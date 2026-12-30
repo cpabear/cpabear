@@ -264,14 +264,14 @@ cards h=220
 [left 38]
 image retired 1:1 w=480
 [right]
-big @rt2 To prepare one Schedule C
+big @rt2 To prepare a whole tax return
 list plain
 - @rt3 It is __@rt4=yellow just one return__, for a friend
 - @rt5 He has __@rt6=yellow no license__
 - @rt7 But he was paid, so he is __@rt8* a preparer__, // and he needs a PTIN
 ```
 
-Some people are [ti1] never preparers, no matter how much they do. [v1] One is anybody who helps [v1w] for free. [v2] Another is somebody who only does [v2w] the typing, like the intern. [v3] The third is an employee who prepares [v3w] their own employer's return. [v4] And the last is [v4w] an executor or a trustee, who does it for the estate or the trust. [rt] Now, what about this one? A retired teacher does a friend's Schedule C, and the friend [ti2] pays him $300. [rt2] Is he a preparer? [rt3] It's [rt4] just one return, for a friend. [rt5] And he [rt6] doesn't have a license. [rt7] None of that matters. He was paid, so he's [rt8] a preparer, and he needs a {PTIN|P tin}.
+Some people are [ti1] never preparers, no matter how much they do. [v1] One is anybody who helps [v1w] for free. [v2] Another is somebody who only does [v2w] the typing, like the intern. [v3] The third is an employee who prepares [v3w] their own employer's return. [v4] And the last is [v4w] an executor or a trustee, who does it for the estate or the trust. [rt] Now, what about this one? A retired teacher does a friend's whole tax return, and the friend [ti2] pays him $300. [rt2] Is he a preparer? [rt3] It's [rt4] just one return, for a friend. [rt5] And he [rt6] doesn't have a license. [rt7] None of that matters. He was paid, so he's [rt8] a preparer, and he needs a {PTIN|P tin}.
 
 ## The two answers can differ (both)
 

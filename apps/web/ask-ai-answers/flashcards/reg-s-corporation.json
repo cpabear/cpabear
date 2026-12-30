@@ -1347,98 +1347,98 @@
     },
     {
       "question": "reg-s-corporation.debt-basis-restoration",
-      "hash": "699155516470",
+      "hash": "a0bfac964289",
       "answers": [
         {
-          "id": "reg-s-corporation.debt-basis-restoration.card-detail.v2",
+          "id": "reg-s-corporation.debt-basis-restoration.card-detail.v3",
           "preset": "card-detail",
-          "text": "Think of two buckets: the owner's stock and the owner's loan to the corporation. A loss drains the stock bucket first and the loan bucket only when the stock is empty. When profit returns, the loan bucket fills first, and only the overflow goes to stock.\n\n**Why losses hit stock first.** Stock is the owner's own stake, which takes the first loss in any business. A lender is supposed to be repaid ahead of owners, so the loan is touched last.\n\n**Why income restores the loan first.** The loan is expected to be paid back in full. If its basis stayed low after the company recovered, the owner would be taxed on receiving their own money.\n\n**The limits**\n\n- Neither basis falls below zero. A loss that exceeds both is suspended.\n- Debt basis is restored only up to the amount still owed. A $10,000 loan can never have $12,000 of basis.\n- If losses never reduced the loan, there is nothing to restore, and all of the income goes to stock.\n\n\"Net income\" means what is left for the year after its losses, expenses, and distributions. A year in which everything earned was paid out does not rebuild the loan.\n\nThe order down and the order up are reversed, and an exam question may test that. A wrong choice may refill stock first, or split the income between the two in proportion.",
+          "text": "Think of two buckets: the owner's stock and the owner's loan to the corporation. A loss drains the stock bucket first and the loan bucket only when the stock is empty. When profit returns, the loan bucket fills first, and only the overflow stays in stock.\n\n**Why losses hit stock first.** Stock is the owner's own stake, which takes the first loss in any business. A lender is supposed to be repaid ahead of owners, so the loan is touched last.\n\n**Why the loan is restored first.** The loan is expected to be paid back in full. If its basis stayed low after the company recovered, the owner would be taxed on receiving their own money.\n\n**What a net increase is.** It is not the same as the year's income. Losses, nondeductible expenses, and distributions come off first, and so do losses carried over from earlier years. A year in which everything earned was paid out does not rebuild the loan at all.\n\n**The limits**\n\n- Neither basis falls below zero. A loss that exceeds both is suspended.\n- Debt basis is restored only up to the amount still owed. A $10,000 loan can never have $12,000 of basis.\n- If losses never reduced the loan, there is nothing to restore, and the year's items all go through stock basis.\n\nThe order down and the order up are reversed, and an exam question may test that. A wrong choice may refill stock first, or restore the loan with all of the income in a year with a distribution.",
           "followups": [
             "What if the loan is repaid before its basis recovers?",
             "Can debt basis make a distribution tax free?",
             "Do bank loans the owner guarantees count as debt basis?"
           ],
           "model": "claude-code",
-          "written": "2026-12-25"
+          "written": "2026-12-30"
         },
         {
-          "id": "reg-s-corporation.debt-basis-restoration.card-example.v2",
+          "id": "reg-s-corporation.debt-basis-restoration.card-example.v3",
           "preset": "card-example",
-          "text": "Mira owns all of Bear Co., an S corporation. Mira's stock basis is $8,000, and Mira has lent Bear $10,000.\n\n**Year 1: a $13,000 loss.**\n\n1. Stock takes the first $8,000 and falls to $0.\n2. The remaining $13,000 - $8,000 = $5,000 reduces the loan: $10,000 - $5,000 = $5,000 of debt basis.\n3. All $13,000 is within basis, so nothing is suspended.\n\n**Year 2: $9,000 of income and no distributions.**\n\n1. The loan is short by $5,000, so the first $5,000 brings debt basis back to $10,000.\n2. The remaining $9,000 - $5,000 = $4,000 goes to stock. Stock basis is **$4,000**.\n\n**Change one fact.** Year 2 income is only $3,000. All of it goes to the loan, so debt basis rises to $8,000. Stock basis stays at $0, although Bear had a profitable year. If Bear then has no income in Year 3, any cash distributed to Mira that year is a capital gain from the first dollar (Bear has no old E&P).",
+          "text": "Mira owns all of Bear Co., an S corporation. Mira's stock basis is $8,000, and Mira has lent Bear $10,000.\n\n**Year 1: a $13,000 loss.**\n\n1. Stock takes the first $8,000 and falls to $0.\n2. The remaining $13,000 - $8,000 = $5,000 reduces the loan: $10,000 - $5,000 = $5,000 of debt basis.\n3. All $13,000 is within basis, so nothing is suspended.\n\n**Year 2: $9,000 of income and no distributions.**\n\n1. Nothing comes off the income, so the net increase is $9,000.\n2. The loan is short by $5,000, so the first $5,000 brings debt basis back to $10,000.\n3. The remaining $9,000 - $5,000 = $4,000 goes to stock. Stock basis is **$4,000**.\n\n**Change one fact.** Bear distributes $6,000 to Mira in Year 2. The net increase is only $9,000 - $6,000 = $3,000. All of it goes to the loan, so debt basis rises to $8,000, and stock basis ends at $0. The distribution is tax free, because the year's income covers it, but the loan is still $2,000 short.",
           "followups": [
             "What if the Year 1 loss had been $20,000?",
-            "What if Bear repaid the loan at the end of Year 1?",
+            "What if Bear repaid the loan after Year 1?",
             "What would another loss in Year 3 reduce first?"
           ],
           "model": "claude-code",
-          "written": "2026-12-25"
+          "written": "2026-12-30"
         },
         {
-          "id": "reg-s-corporation.debt-basis-restoration.card-matters.v2",
+          "id": "reg-s-corporation.debt-basis-restoration.card-matters.v3",
           "preset": "card-matters",
-          "text": "The order decides which cash an owner can take out of a recovering company without tax. It favors repaying the loan, because that is the basis that comes back first.\n\nSuppose the owner of Panda Industries lent it $10,000, and past losses took both bases to zero. This year Panda earns $10,000 and pays nothing out. Debt basis is back to $10,000, and stock basis is still zero. Early next year, a year with no income, Panda sends the owner $10,000.\n\n- **As a loan repayment:** tax free, because the loan has full basis.\n- **As a distribution:** a $10,000 capital gain, because there is no stock basis. At 15%, that is $1,500 of tax.\n\nThe cash is the same. Only the entry in the books is different, and the bookkeeper may choose the label without asking anyone.\n\nAn owner who puts the income into stock first gets both answers wrong. They would report a gain on a repayment that was tax free, and miss the gain on a distribution that was not. Keeping two separate columns in the basis schedule, one for stock and one for the loan, prevents this.",
+          "text": "The order decides which cash an owner can take out of a recovering company without tax. It favors repaying the loan, because that is the basis that comes back first.\n\nSuppose the owner of Panda Industries lent it $10,000, and past losses took both bases to zero, with none left suspended. This year Panda earns $10,000 and pays nothing out. Debt basis is back to $10,000, and stock basis is still zero. Early next year, a year with no income, Panda sends the owner $10,000.\n\n- **As a loan repayment:** tax free, because the loan has full basis.\n- **As a distribution:** a $10,000 capital gain, because there is no stock basis. At 15%, that is $1,500 of tax.\n\nThe cash is the same. Only the entry in the books is different, and the bookkeeper may choose the label without asking anyone.\n\nAn owner who puts the income into stock first gets both answers wrong. They would report a gain on a repayment that was tax free, and miss the gain on a distribution that was not. Keeping two separate columns in the basis schedule, one for stock and one for the loan, prevents this.",
           "followups": [
             "How is gain on a reduced-basis loan computed?",
             "Does the type of loan document change the gain?",
             "What happens to losses that exceed both bases?"
           ],
           "model": "claude-code",
-          "written": "2026-12-25"
+          "written": "2026-12-30"
         }
       ],
       "versions": {
         "reg-s-corporation.debt-basis-restoration.card-plain": 1,
-        "reg-s-corporation.debt-basis-restoration.card-example": 2,
-        "reg-s-corporation.debt-basis-restoration.card-matters": 2,
-        "reg-s-corporation.debt-basis-restoration.card-detail": 2
+        "reg-s-corporation.debt-basis-restoration.card-example": 3,
+        "reg-s-corporation.debt-basis-restoration.card-matters": 3,
+        "reg-s-corporation.debt-basis-restoration.card-detail": 3
       }
     },
     {
       "question": "reg-s-corporation.debt-basis-restoration-computation",
-      "hash": "cba714ffdcb3",
+      "hash": "086fe31deba0",
       "answers": [
         {
-          "id": "reg-s-corporation.debt-basis-restoration-computation.card-detail.v1",
+          "id": "reg-s-corporation.debt-basis-restoration-computation.card-detail.v2",
           "preset": "card-detail",
-          "text": "Earlier losses used up part of this owner's loan. The corporation still owes the full $15,000, but only $5,000 of it is left as basis. The missing $10,000 is loss the owner has already deducted. When income returns, it repairs that gap first.\n\n**The repair has a ceiling.** A loan can be made whole but not more than whole. It takes $10,000 to bring debt basis back to $15,000, and there it stops, however large the income is.\n\n**The rest goes to stock.** $8,000 of the income is left, so stock basis rises from zero to $8,000. If the income had been $10,000 or less, stock basis would still be zero.\n\n**The income is taxed either way.** The owner reports all $18,000 this year. Restoring basis is not a deduction and does not shelter any of it. It only records that the owner's investment has been rebuilt with taxed profit.\n\nNo distribution is mentioned here. A distribution in the same year would have used some of the income first, leaving less to restore the loan.\n\nTo find how much to restore, compare debt basis with the amount the corporation still owes. If part of the loan had been repaid earlier, the ceiling would be the balance now owed and not the original amount.",
+          "text": "Earlier losses used up part of this owner's loan. The corporation still owes the full $15,000, but only $5,000 of it is left as basis. The missing $10,000 is loss the owner has already deducted. The year's net increase repairs that gap first.\n\n**The repair has a ceiling.** A loan can be made whole but not more than whole. It takes $10,000 to bring debt basis back to $15,000, and there it stops, however large the net increase is.\n\n**The rest goes to stock.** $8,000 is left, so stock basis rises from zero to $8,000. If the net increase had been $10,000 or less, stock basis would still be zero.\n\n**Why the card mentions distributions.** The net increase is the year's income less its losses and distributions. With none of either, it is the whole $18,000. A $12,000 distribution would have cut it to $6,000, and debt basis would have reached only $11,000.\n\n**The income is taxed either way.** The owner reports all $18,000 this year. Restoring basis is not a deduction and does not shelter any of it. It only records that the owner's investment has been rebuilt with taxed profit.\n\nTo find how much to restore, compare debt basis with the amount the corporation still owes. If part of the loan had been repaid earlier, the ceiling would be the balance now owed and not the original amount.",
           "followups": [
             "Could the corporation now repay the loan tax free?",
             "How did losses reduce the debt basis in the first place?",
             "How much stock basis is available for a distribution next year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-25"
+          "written": "2026-12-30"
         },
         {
-          "id": "reg-s-corporation.debt-basis-restoration-computation.card-steps.v3",
+          "id": "reg-s-corporation.debt-basis-restoration-computation.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Find how much of the loan's basis is missing.** The corporation owes $15,000, and basis is $5,000: $15,000 - $5,000 = $10,000. This is the most that can be restored.\n2. **Restore it from this year's income.** The $18,000 is more than enough, so debt basis is $5,000 + $10,000 = **$15,000**.\n3. **Find what is left.** $18,000 - $10,000 = $8,000.\n4. **Add it to stock basis.** $0 + $8,000 = **$8,000**.\n5. **Check the total.** The two together rose from $5,000 to $15,000 + $8,000 = $23,000, an increase of $18,000, which equals the income.\n\nAn easy mistake is to add all of the income to stock, which gives stock basis of $18,000 and leaves the loan at $5,000. The total is still $23,000, so the check in step 5 will not catch it. Another mistake is to add it all to the loan, which gives debt basis of $23,000 on a $15,000 loan.",
+          "text": "1. **Find the net increase.** Income is $18,000, and there are no distributions or losses to subtract, so it is $18,000.\n2. **Find how much of the loan's basis is missing.** The corporation owes $15,000, and basis is $5,000: $15,000 - $5,000 = $10,000. This is the most that can be restored.\n3. **Restore it.** The net increase is more than enough, so debt basis is $5,000 + $10,000 = **$15,000**.\n4. **Add the rest to stock basis.** $18,000 - $10,000 = $8,000, so stock basis is $0 + $8,000 = **$8,000**.\n5. **Check the total.** The two together rose from $5,000 to $15,000 + $8,000 = $23,000, an increase of $18,000, which equals the net increase.\n\nAn easy mistake is to add everything to stock, which gives stock basis of $18,000 and leaves the loan at $5,000. The total is still $23,000, so the check in step 5 will not catch it. Another mistake is to add it all to the loan, which gives debt basis of $23,000 on a $15,000 loan.",
           "followups": [
-            "What if income had been only $6,000?",
+            "What if the corporation had distributed $12,000?",
             "What would a $20,000 loss next year do?",
             "What if the corporation then repaid $15,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-25"
+          "written": "2026-12-30"
         },
         {
-          "id": "reg-s-corporation.debt-basis-restoration-computation.card-matters.v2",
+          "id": "reg-s-corporation.debt-basis-restoration-computation.card-matters.v3",
           "preset": "card-matters",
-          "text": "Total basis is the same whichever way the income is split, so the mistake is easy to make and hard to see. It shows up later, when the owner takes cash out, because stock basis and debt basis protect different payments.\n\nSuppose the owner's schedule is wrong: loan $5,000, stock $18,000. The correct figures are $15,000 and $8,000. Next year, the corporation has no income and no old E&P.\n\n- **If it repays the $15,000 loan,** the wrong schedule shows a $10,000 gain, because it still has the loan short by $10,000. The true gain is zero. The owner pays tax that is not owed.\n- **If it distributes $18,000 instead,** the wrong schedule shows the payment as tax free. In fact, stock basis covers $8,000, and $10,000 is a capital gain. At 15%, the owner has underpaid $1,500.\n\nThe correct split is also useful for planning. This owner can take $15,000 as a loan repayment and $8,000 as a distribution, $23,000 in all, with no tax. Paying the same total as a distribution alone would produce a $15,000 gain.",
+          "text": "Total basis is the same whichever way the net increase is split, so the mistake is easy to make and hard to see. It shows up later, when the owner takes cash out, because stock basis and debt basis protect different payments.\n\nSuppose the owner's schedule is wrong: loan $5,000, stock $18,000. The correct figures are $15,000 and $8,000. Next year, the corporation has no income and no old E&P.\n\n- **If it repays the $15,000 loan,** the wrong schedule shows a $10,000 gain, because it still has the loan short by $10,000. The true gain is zero. The owner pays tax that is not owed.\n- **If it distributes $18,000 instead,** the wrong schedule shows the payment as tax free. In fact, stock basis covers $8,000, and $10,000 is a capital gain. At 15%, the owner has underpaid $1,500.\n\nThe correct split is also useful for planning. This owner can take $15,000 as a loan repayment and $8,000 as a distribution, $23,000 in all, with no tax. Paying the same total as a distribution alone would produce a $15,000 gain.",
           "followups": [
             "How is gain figured when a reduced loan is repaid?",
             "Does it matter whether the loan has a written note?",
             "Which basis does the next loss use first?"
           ],
           "model": "claude-code",
-          "written": "2026-12-25"
+          "written": "2026-12-30"
         }
       ],
       "versions": {
         "reg-s-corporation.debt-basis-restoration-computation.card-plain": 1,
-        "reg-s-corporation.debt-basis-restoration-computation.card-steps": 3,
-        "reg-s-corporation.debt-basis-restoration-computation.card-matters": 2,
-        "reg-s-corporation.debt-basis-restoration-computation.card-detail": 1
+        "reg-s-corporation.debt-basis-restoration-computation.card-steps": 4,
+        "reg-s-corporation.debt-basis-restoration-computation.card-matters": 3,
+        "reg-s-corporation.debt-basis-restoration-computation.card-detail": 2
       }
     },
     {
@@ -1544,7 +1544,7 @@
         {
           "id": "reg-s-corporation.shareholder-loan-repayment.card-detail.v1",
           "preset": "card-detail",
-          "text": "The shareholder has already deducted $12,000 of losses against this $20,000 loan. When the corporation pays some of it back, part of the money is an amount the shareholder has already deducted. That part has to be income, or the same dollars would give a deduction and then a tax-free return.\n\n**Why each payment is split.** The untaxed part is 60% of the loan: $12,000 ÷ $20,000. The law spreads it evenly over the repayments, so 60 cents of every dollar is gain and 40 cents is the shareholder's own money. The shareholder cannot treat the first payments as pure return of basis.\n\n**Why the note matters.** Payment on a written note is treated much like selling the note, so the gain is capital. An open account is a running balance with no note, and its repayment gives ordinary income. The amount of gain is the same. Only the kind changes.\n\n**What to check first.** Net income in the year of repayment restores debt basis before the gain is measured. If enough income restores the loan to its full $20,000, there is no gain at all. The computation here applies because the reduced basis of $8,000 was still in place.\n\nA loan that losses never touched has full basis, so its repayment is simply tax free.",
+          "text": "The shareholder has already deducted $12,000 of losses against this $20,000 loan. When the corporation pays some of it back, part of the money is an amount the shareholder has already deducted. That part has to be income, or the same dollars would give a deduction and then a tax-free return.\n\n**Why each payment is split.** The untaxed part is 60% of the loan: $12,000 ÷ $20,000. The law spreads it evenly over the repayments, so 60 cents of every dollar is gain and 40 cents is the shareholder's own money. The shareholder cannot treat the first payments as pure return of basis.\n\n**Why the note matters.** Payment on a written note is treated much like selling the note, so the gain is capital. An open account is a running balance with no note, and its repayment gives ordinary income. The amount of gain is the same. Only the kind changes.\n\n**What to check first.** The year's net increase (income less losses and distributions) restores debt basis before the gain is measured. If it brings the loan back to its full $20,000, there is no gain at all. The computation here applies because the reduced basis of $8,000 was still in place.\n\nA loan that losses never touched has full basis, so its repayment is simply tax free.",
           "followups": [
             "What is the debt basis after this repayment?",
             "How did the losses reduce the debt basis?",
@@ -1583,6 +1583,241 @@
         "reg-s-corporation.shareholder-loan-repayment.card-steps": 3,
         "reg-s-corporation.shareholder-loan-repayment.card-matters": 2,
         "reg-s-corporation.shareholder-loan-repayment.card-detail": 1
+      }
+    },
+    {
+      "question": "reg-s-corporation.repayment-after-a-distribution",
+      "hash": "c30a4eac5eb8",
+      "answers": [
+        {
+          "id": "reg-s-corporation.repayment-after-a-distribution.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two payments went to the same owner in one year, and they affect each other. The distribution is not taxed, but it makes the repayment more expensive.\n\n**Why the distribution is tax free.** The year's income goes into stock basis before the distribution comes out. $9,000 of income covers a $3,000 distribution.\n\n**Why it still costs something.** What restores the loan is the net increase, the year's income less its losses and distributions. The $3,000 that was paid out cannot also repair the loan, so only $6,000 is left for it. Without the distribution, debt basis would have been $19,000, or 95% of the note, and the gain would have been $250.\n\n**Why the gain is a fraction.** Each dollar of the note is now 80 cents of basis and 20 cents that the owner has already deducted as a loss. A partial repayment brings back the same mix, so it is never all basis first.\n\n**What the card leaves open.** The gain is capital because the loan is on a note. The date of the repayment within the year makes no difference, since the net increase is added just before the first repayment. Suspended losses, if there were any, would have come off the income as well.\n\nAfter the repayment, $15,000 is owed, with $16,000 - $4,000 = $12,000 of basis, still 80%.",
+          "followups": [
+            "What if the whole $8,000 had been a loan repayment?",
+            "What if there were $6,000 of suspended losses?",
+            "What if the distribution were larger than the income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-s-corporation.repayment-after-a-distribution.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the net increase.** $9,000 of income - $3,000 distributed = $6,000.\n2. **Add it to debt basis.** $10,000 + $6,000 = $16,000. The note is for $20,000, so all of the net increase fits, and none is left for stock.\n3. **Find the part of the note that has basis.** $16,000 ÷ $20,000 = 80%.\n4. **Split the repayment.** 80% × $5,000 = $4,000 is tax free. The other $5,000 - $4,000 = **$1,000** is gain.\n5. **Check with the used-up part.** $20,000 - $16,000 = $4,000 of the note has no basis, which is 20% of it, and 20% × $5,000 = $1,000.\n\nAn easy mistake is to restore the note with all $9,000 of income. That gives $19,000, or 95%, and a gain of only $250. Another is to skip the restoration and use the $10,000 from the start of the year, which gives 50% × $5,000 = $2,500. The distribution comes off first, and then the net increase goes on.",
+          "followups": [
+            "What if the corporation had distributed nothing?",
+            "What if it repaid the whole $20,000?",
+            "What if the income were $15,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-s-corporation.repayment-after-a-distribution.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A distribution leaves no mark on the note, so a preparer who works on the loan alone will not think of it. The error is small on a small loan and grows with the business.\n\nSuppose Jules owns Honey Supply, an S corporation that owes Jules $200,000 on a note. Losses have cut debt basis to $100,000. This year Honey Supply earns $90,000, distributes $30,000, and repays $50,000 of the note.\n\n- **What the preparer does.** All $90,000 of income goes to the note: $190,000, or 95%. The gain is 5% × $50,000 = $2,500.\n- **What is right.** The net increase is $60,000, so basis is $160,000, or 80%, and the gain is $10,000.\n\nJules's income is $7,500 too low. At a 20% rate, that is $1,500 of tax, plus interest.\n\nThe larger harm is in the schedule. It shows $190,000 - $47,500 = $142,500 of debt basis at year-end, and the correct figure is $120,000. If losses come back, Jules may deduct $22,500 that has no basis behind it.\n\nAn owner who knows the rule can also choose. Cash that can wait until after the repayment year leaves more of the income to restore the note.",
+          "followups": [
+            "How would Jules plan the two payments better?",
+            "Is Jules's gain capital or ordinary?",
+            "Does a distribution ever reduce debt basis directly?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-s-corporation.repayment-after-a-distribution.card-detail": 1,
+        "reg-s-corporation.repayment-after-a-distribution.card-steps": 1,
+        "reg-s-corporation.repayment-after-a-distribution.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-s-corporation.when-the-net-increase-counts",
+      "hash": "6fff73645b63",
+      "answers": [
+        {
+          "id": "reg-s-corporation.when-the-net-increase-counts.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Basis is normally adjusted once a year, at the end. That would be hard on an owner who was repaid in March, before the year's profit had been counted. So in a year with a repayment, the regulations move the restoration to the moment just before the first repayment.\n\n**What is moved.** The whole net increase for the year: all of the income items, less the losses, deductions, and distributions. It does not matter how much of it had been earned by March. Nobody has to close the books on the date of the repayment.\n\n**What it does.** A higher basis in the loan means a smaller part of each repayment is gain. If the net increase brings the loan back to the full amount owed, there is no gain at all.\n\n**Which loan comes first.** An owner may have lent money several times. The net increase goes first to the loan that is being repaid, where it prevents a gain. Only what is left goes to the other loans, and then to stock basis.\n\n**The other side of the rule.** The year has to be over before anyone knows the answer. A repayment that looked safe in March turns out to be partly taxable if the profit never comes, or if it is paid out as a distribution later in the year.\n\nDo not read the rule as covering next year's income. A profit earned the following January comes too late for a repayment made this year.",
+          "followups": [
+            "What if the corporation has a loss for the year?",
+            "How is the gain on the repayment computed?",
+            "Does the rule work the same without a written note?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-s-corporation.when-the-net-increase-counts.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Kitchens, an S corporation, owes its owner, Rowan, $24,000 on a note. Losses have cut Rowan's stock basis to zero and debt basis to $6,000, with none suspended. Cub repays $8,000 in March. It then has its best fall ever and ends the year with $12,000 of income. It pays no distributions.\n\n1. **Net increase for the year:** $12,000.\n2. **Debt basis just before the March repayment:** $6,000 + $12,000 = $18,000, or 75% of the $24,000 owed.\n3. **Gain:** 25% × $8,000 = **$2,000**.\n\nIt does not matter that Cub had earned almost nothing by March.\n\n**Change one fact.** The good season comes a few months later, so Cub breaks even this year and earns the $12,000 next year. Now there is no net increase for the year of the repayment. Debt basis is still $6,000, or 25%, and the gain is 75% × $8,000 = $6,000. Next year's income can restore only the $16,000 that is still owed.",
+          "followups": [
+            "What if Cub had distributed $4,000 in December?",
+            "What if Cub repaid the note in two parts?",
+            "What is Rowan's debt basis after the repayment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-s-corporation.when-the-net-increase-counts.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A preparer who goes through the year in calendar order will tax a repayment that should be tax free, or nearly so.\n\nSuppose Teagan's S corporation, Polar Prints, owes Teagan $40,000 on a note with $20,000 of basis. It repays $10,000 in February and has $20,000 of income for the year, with no distributions.\n\n- **In calendar order.** In February, half of the note has basis, so the preparer reports half of the repayment, $5,000, as gain. At 15%, that is $750.\n- **Under the rule.** The $20,000 counts just before the repayment. The note is whole, and there is no gain.\n\nTeagan pays $750 that nobody owed, and may never find out, because the IRS has no reason to object.\n\nThe rule can also surprise an owner in the other direction. Suppose Polar Prints repays the $10,000 in February because it expects a good year, and then only breaks even. The $5,000 is taxable after all, and the cash has been spent. An owner who is unsure can wait until late in the year, when the result is known, before the corporation repays.",
+          "followups": [
+            "How would a December distribution change Teagan's result?",
+            "What if Polar Prints owed Teagan on two notes?",
+            "When is a repayment never taxable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-s-corporation.when-the-net-increase-counts.card-detail": 1,
+        "reg-s-corporation.when-the-net-increase-counts.card-example": 1,
+        "reg-s-corporation.when-the-net-increase-counts.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-s-corporation.open-account-netting",
+      "hash": "4b98f5f7f5c1",
+      "answers": [
+        {
+          "id": "reg-s-corporation.open-account-netting.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An open account is a running balance, like a tab. The owner moves money in and out, and nothing but an entry in the books records it. The tax law treats the balance as one debt and looks at how it changed over the year, not at each transfer.\n\n**Why the year is netted.** This owner got $12,000 back and put $8,000 in again. At year-end, the corporation has reduced what it owes by only $4,000, so only that much has really been repaid. A new advance in the same year covers an earlier repayment.\n\n**Why part of it is income.** Losses had used up $15,000 of the $20,000 loan. The owner deducted that money once, so when it comes back, it is taxed. Each net dollar repaid is 25 cents of basis and 75 cents of income.\n\n**Why it is ordinary.** Collecting on a written note is treated like selling it, which gives capital gain. With no note, there is nothing to sell, and the income is ordinary.\n\n**When netting stops.** If the balance is more than $25,000 at the end of a year, repayments count one by one from the next year on.\n\nAn advance that comes after the year has ended does not help. If the $8,000 had been lent the next January, the full $12,000 would have been this year's net repayment, and $9,000 of it would have been income.",
+          "followups": [
+            "What if the new advance were $12,000?",
+            "What if the corporation had income this year?",
+            "What balance is tested against the $25,000 limit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-s-corporation.open-account-netting.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Check that netting applies.** There is no written note, and the balance is not above $25,000.\n2. **Net the year's transfers.** $12,000 repaid - $8,000 advanced = a net repayment of $4,000.\n3. **Check for a net increase.** There is no income this year, so basis stays at $5,000.\n4. **Find the part of the debt that losses used up.** ($20,000 - $5,000) ÷ $20,000 = 75%.\n5. **Compute the income.** 75% × $4,000 = **$3,000**, ordinary because there is no note.\n6. **Update the account.** The other $1,000 recovers basis. The corporation now owes $20,000 - $4,000 = $16,000, and basis is $5,000 - $1,000 = $4,000.\n\nAn easy mistake is to tax the $12,000 repayment by itself: 75% × $12,000 = $9,000. That is how a written note works. Another is to say that the $4,000 is covered by the $5,000 of basis, which gives $0. Basis comes back in proportion, never first.",
+          "followups": [
+            "What if this were a written note?",
+            "What if the owner advanced $15,000 instead?",
+            "What happens if the $16,000 is repaid next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-s-corporation.open-account-netting.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Owners of small corporations often lend and collect money without telling their preparer. The books show the balance at the start and at the end of the year, and the transfers in between are easy to miss or to misread.\n\nTake Ellis, who owns Bear Plumbing, an S corporation. The open account started the year at $20,000, with $5,000 of basis. Bear repaid $12,000 in spring, and Ellis lent it $8,000 in the fall.\n\n- **A preparer who sees only the repayment** reports $9,000 of ordinary income. At a 32% rate, that is $2,880.\n- **The correct amount** is $3,000 on the net $4,000, or $960 of tax.\n\nEllis would overpay $1,920 because nobody mentioned the fall advance.\n\nThe opposite mistake is to see only that the balance fell by $4,000, less than the $5,000 of basis, and to report nothing.\n\nA written note is not better in every way. It would make the gain capital, but the fall advance would no longer cover the spring repayment. What always helps is a list of the year's transfers, with dates, handed over with the rest of the records.",
+          "followups": [
+            "When is a written note the better choice?",
+            "How does the income affect Ellis's stock basis?",
+            "What if Ellis had lent the $8,000 in January instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-s-corporation.open-account-netting.card-detail": 1,
+        "reg-s-corporation.open-account-netting.card-steps": 1,
+        "reg-s-corporation.open-account-netting.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-s-corporation.open-account-limit",
+      "hash": "c3a7d783b4dd",
+      "answers": [
+        {
+          "id": "reg-s-corporation.open-account-limit.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Netting lets a new advance cover an earlier repayment in the same year. It is meant to keep the records of small accounts simple. The $25,000 limit keeps it to small accounts.\n\n**When the balance is tested.** Only at the end of each year. A balance that rises to $40,000 in June and is back to $20,000 on December 31 is within the limit.\n\n**When the change takes effect.** The next year. In the year in which the balance first ends above $25,000, the advances and repayments are still netted.\n\n**What changes.** For adjusting basis, the debt is treated as if it were on a written note. A repayment is measured when it is made, against the basis of the debt at that time. A later advance is new money lent and does not cancel it.\n\n**What does not change.** The income is still ordinary. Only a real written note makes the gain capital. So an owner above the limit has the disadvantages of both: no netting, and no capital gain.\n\n**Why there is a limit.** Without one, an owner could lend a large sum for a few days around each December 31 and cover the year's repayments with it, year after year, so that the income never had to be reported.\n\nThe limit matters only when losses have reduced the basis of the debt. If basis is equal to the amount owed, a repayment is tax free with or without netting.",
+          "followups": [
+            "How are the year's advances and repayments netted?",
+            "Should the owner replace the account with a note?",
+            "What if the balance is exactly $25,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-s-corporation.open-account-limit.card-example.v1",
+          "preset": "card-example",
+          "text": "Avery owns all of Panda Tiles, an S corporation. On December 31, Year 1, it owes Avery $30,000 on open account, and losses have cut the basis of the account to $12,000, or 40%. In Year 2, Panda has no income. It repays $10,000 in April, and Avery lends it $10,000 in September.\n\n1. **Test the balance.** $30,000 at the end of Year 1 is over $25,000, so Year 2 has no netting.\n2. **Take the April repayment by itself.** Losses have used up 60% of the account, so 60% × $10,000 = $6,000 is income.\n3. **Name it.** There is no written note, so the $6,000 is ordinary.\n\nThe September advance gives Avery $10,000 of new debt basis, but it does not undo the income from April.\n\n**Change one fact.** The balance at the end of Year 1 is $24,000. Now netting applies in Year 2: $10,000 repaid less $10,000 advanced is zero. There is no net repayment, so Avery has no income.",
+          "followups": [
+            "What if Avery had held a written note?",
+            "What if Panda had $18,000 of income in Year 2?",
+            "How could Avery get the balance under the limit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-s-corporation.open-account-limit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The limit is easy to cross without noticing. The corporation has a slow winter, the owner covers payroll twice, and the account ends the year at $28,000. Nothing happens on that day. The effect comes the next year.\n\nSuppose Marlow owns that corporation, and losses have used up all of the basis in the account. In Year 2, it repays $20,000 in May, and Marlow lends it $20,000 again in November. Marlow believes that the two cancel, as they did in earlier years.\n\n- **What Marlow reports:** nothing.\n- **What is right:** the May repayment counts by itself, so $20,000 is ordinary income. At a 32% rate, the tax is $6,400.\n\nThe November loan is still useful. It creates $20,000 of new debt basis. But it does not erase the income.\n\nTwo simple steps would have helped. In December of Year 1, a repayment of $3,000 would have brought the balance down to $25,000 and kept netting in place. Or a written note, signed when the money was lent, would at least have made the gain capital. Both have to be done before the money comes back.",
+          "followups": [
+            "How much income would the $3,000 repayment cause?",
+            "Does Marlow need Form 7203 for Year 2?",
+            "What if the corporation had been profitable in Year 2?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-s-corporation.open-account-limit.card-detail": 1,
+        "reg-s-corporation.open-account-limit.card-example": 1,
+        "reg-s-corporation.open-account-limit.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-s-corporation.suspended-losses-before-restoration",
+      "hash": "69ca78994256",
+      "answers": [
+        {
+          "id": "reg-s-corporation.suspended-losses-before-restoration.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A profitable year does not go straight into basis when old losses are waiting. The income first lets the owner deduct them, and only what is left rebuilds the note.\n\n**Why the losses come off.** A loss that exceeded basis in an earlier year was not lost. It is treated as a loss of the next year in which there is basis for it. So this year has two items: $28,000 of income and $10,000 of loss. The net increase is the difference.\n\n**Why all of it goes to the note.** After losses have reduced debt basis, a net increase restores the debt before it adds to stock. The note needs $25,000 to be whole, and only $18,000 is available, so none is left for the stock.\n\n**What the owner reports.** $28,000 of income and a $10,000 deduction, if it also clears the at-risk and passive activity limits. The $10,000 reduces basis even if one of those later limits holds the deduction back.\n\n**What comes next.** The note is still $7,000 short. The first $7,000 of next year's net increase goes there, and only after that does stock basis start to grow. Until then, a repayment of the note is partly gain, and a distribution in a year with no income is all gain.\n\nThree figures should pass from year to year: stock basis, debt basis, and suspended losses. The third is the one most easily left behind.",
+          "followups": [
+            "What if the suspended losses were $30,000?",
+            "What if there had been a $5,000 distribution?",
+            "Do suspended losses ever expire?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-s-corporation.suspended-losses-before-restoration.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Let the suspended losses in.** The $28,000 of income is more than the $10,000 waiting, so all of it is deductible this year as far as basis goes.\n2. **Find the net increase.** $28,000 - $10,000 = $18,000. There are no distributions to subtract.\n3. **Find what the note needs.** $25,000 owed - $0 of basis = $25,000.\n4. **Restore the note first.** The $18,000 is less than $25,000, so all of it goes to the note. Debt basis is **$18,000**.\n5. **See what is left for the stock.** Nothing, so stock basis is **$0**.\n\nAn easy mistake is to restore the note from the income alone: $25,000 to the note and $3,000 to the stock. That forgets the suspended losses, and the total basis comes out $10,000 too high. Another is to put the $18,000 in stock basis, which reverses the order. Write the losses down first, and the rest follows.",
+          "followups": [
+            "What if this year's income were $40,000?",
+            "What if this year's income were only $6,000?",
+            "What gain follows if $5,000 of the note is repaid?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-s-corporation.suspended-losses-before-restoration.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Suspended losses live only on the owner's own schedule. The corporation's return does not show them, and a new preparer may never hear of them.\n\nSuppose Sasha owns Grizzly Signs, an S corporation that owes Sasha $25,000 on a note. Both accounts are at zero, and $10,000 of losses is suspended. This year Grizzly earns $28,000 and pays nothing out. Sasha has changed preparers, and the old schedule was not passed on.\n\n- **Deduction lost.** The new preparer reports $28,000 of income and no loss. At a 24% rate, Sasha overpays 24% × $10,000 = $2,400.\n- **Basis overstated.** The new schedule shows $25,000 in the note and $3,000 in the stock. The correct figures are $18,000 and zero.\n\nThe second error costs something later. If Grizzly repays the note next year, a year with no income, the schedule shows no gain. The true gain is $25,000 - $18,000 = $7,000.\n\nSasha can amend the return to claim the loss, but only for a limited time. The simple safeguard is to ask every new S corporation shareholder for last year's basis form before starting the return.",
+          "followups": [
+            "What does Form 7203 show about suspended losses?",
+            "What if Sasha had sold the stock this year?",
+            "Which other limits apply after basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-s-corporation.suspended-losses-before-restoration.card-detail": 1,
+        "reg-s-corporation.suspended-losses-before-restoration.card-steps": 1,
+        "reg-s-corporation.suspended-losses-before-restoration.card-matters": 1
       }
     },
     {

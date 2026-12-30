@@ -146,6 +146,194 @@
       }
     },
     {
+      "question": "reg-how-to-review-form-1040.wrong-form-1099",
+      "hash": "08f2136a7779",
+      "answers": [
+        {
+          "id": "reg-how-to-review-form-1040.wrong-form-1099.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A wrong form does not change what the taxpayer earned, but the IRS has a copy, so the return has to be right and also explain itself. That is what the four steps do together.\n\n**Ask in writing.** A phone call leaves no trace. A letter or an email shows that the taxpayer objected, and when. If the payer agrees, it sends a corrected form to the IRS too, which can end the problem at its source.\n\n**Report the right amount.** The return is signed as true, so the payer's mistake cannot go on it. There is no need to wait for the correction. A payer may take months, or never answer.\n\n**Explain the difference.** Some parts of the return have a place for this. On Schedule C, a statement is attached when the Forms 1099-NEC come to more than gross receipts. On Schedule B, interest that belongs to someone else is shown and then subtracted. Where there is no such place, the explanation waits in the file.\n\n**Keep the proof.** The IRS may ask a year or two later. Records made at the time are much stronger than a story told afterward.\n\n**What not to do.** Do not leave the form off with no explanation. And do not invent an expense to bring a wrong total back down, since that puts two false figures on the return.",
+          "followups": [
+            "What if the payer has gone out of business?",
+            "What does a corrected Form 1099 look like?",
+            "What if the form shows too little?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-how-to-review-form-1040.wrong-form-1099.card-example.v1",
+          "preset": "card-example",
+          "text": "Lou, a self-employed photographer, was paid $9,000 by Kodiak Corp. in 2026. Kodiak's Form 1099-NEC says $19,000.\n\n1. **Ask.** Lou emails Kodiak on February 10, asks for a corrected form, and saves the email.\n2. **Report.** By April, no form has come. Lou's Schedule C shows the $9,000, together with what other clients paid.\n3. **Explain.** Lou's forms add up to more than gross receipts, so Lou attaches a short statement: \"Kodiak Corp. reported $19,000 and paid $9,000. A corrected form was requested on February 10.\"\n4. **Keep.** The file holds the invoices, the bank statements, and the email.\n\n**Change one fact.** Kodiak's form says $6,000, less than it paid. Lou still reports $9,000. The forms no longer come to more than gross receipts, so no statement is needed. A form that is too low never lowers income.",
+          "followups": [
+            "What if Lou's other clients sent no forms?",
+            "What if Kodiak insists that it paid $19,000?",
+            "Does Lou owe self-employment tax on the $9,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-how-to-review-form-1040.wrong-form-1099.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The step that people skip decides how the problem ends.\n\nSuppose Ada, a consultant, gets a Form 1099-NEC for $52,000 from a client that paid $32,000. An extra invoice was counted twice.\n\n- **She reports $52,000 to be safe.** She pays income tax and self-employment tax on $20,000 that she never had, which could easily be $6,000 or more.\n- **She reports $32,000 and says nothing.** The match finds a $20,000 gap, and a notice arrives more than a year later. By then, the person who sent the form has left the client, and Ada has changed banks. She was right, and it takes her weeks to show it.\n- **She takes all four steps.** The client sends a corrected form in March. If a notice comes anyway, she answers it in an afternoon with copies of what is already in her file.\n\nFor a reviewer, a client's remark that a form is wrong is where the work starts. The questions to ask are what was paid, how the client knows, and whether anyone has written to the payer.",
+          "followups": [
+            "How does the IRS's matching work?",
+            "How long should Ada keep the proof?",
+            "Can a payer be penalized for a wrong form?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-how-to-review-form-1040.wrong-form-1099.card-detail": 1,
+        "reg-how-to-review-form-1040.wrong-form-1099.card-example": 1,
+        "reg-how-to-review-form-1040.wrong-form-1099.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-how-to-review-form-1040.disputed-form-in-court",
+      "hash": "d248a059cbfd",
+      "answers": [
+        {
+          "id": "reg-how-to-review-form-1040.disputed-form-in-court.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An information return is only the payer's statement. When it is the IRS's whole case, a taxpayer who has played fair can make the IRS bring more.\n\n**Two conditions.**\n\n- **A reasonable dispute.** The taxpayer has a real ground for saying that the form is wrong. A bare denial of every form is not enough.\n- **Full cooperation.** The taxpayer has given the IRS timely access to the witnesses, information, and documents under their control. Someone who refused to hand over bank statements cannot complain that the IRS has only the form.\n\n**What the IRS must then produce.** Information that is reasonable and *probative*, meaning that it helps to prove the payment: bank records, canceled checks, or a signed receipt.\n\n**Why the rule is needed.** A taxpayer can prove an expense with a receipt. Income that never came leaves no paper, so without this rule a payer's mistake would be nearly impossible to answer.\n\n**What it does not do.** It applies in court, not to a notice in the mail. It is a duty to produce evidence, and the court still weighs both sides. And it is a much lighter standard than the clear and convincing evidence that the IRS needs for civil fraud.",
+          "followups": [
+            "What makes a dispute reasonable?",
+            "Who has the burden of proof in other tax cases?",
+            "What if the payer cannot find its records?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-how-to-review-form-1040.disputed-form-in-court.card-example.v1",
+          "preset": "card-example",
+          "text": "A Form 1099-NEC says that Grizzly Inc. paid Sam, a roofer, $40,000. Sam reported $25,000, which matches the bank deposits. The IRS taxes the other $15,000, and Sam goes to the Tax Court.\n\n1. **Is the dispute reasonable?** Yes. Sam's deposits and invoices all point to $25,000.\n2. **Did Sam cooperate fully?** Yes. Sam gave the IRS the bank statements when it asked and named the people who could speak about the jobs.\n3. **What does the IRS have?** Only the form.\n4. **Result:** the IRS has to bring reasonable and probative information beyond it, such as checks from Grizzly for the $15,000. Without that, its case on the $15,000 is in trouble.\n\n**Change one fact.** The IRS asked three times for Sam's bank statements, and Sam never answered. The second condition fails. The IRS does not have the extra burden, and it is up to Sam to show that the form is wrong.",
+          "followups": [
+            "What if the IRS finds checks for $5,000?",
+            "Could Sam have settled this before court?",
+            "What if Grizzly says that it paid in cash?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-how-to-review-form-1040.disputed-form-in-court.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The rule rewards what a taxpayer does long before any case reaches a court.\n\nSuppose two waiters, Bea and Cal, each get a Form 1099-MISC for $12,000 from a promoter they have never worked for. Both are right that nothing was paid.\n\n- **Bea** writes to the promoter, answers the IRS's first letter, and sends her bank statements for the year. If the matter ever got to court, the IRS would need more than the form. In practice, a file like hers may end the matter well before that.\n- **Cal** puts the letters in a drawer. A notice of deficiency comes, and he petitions the court on the last day. He has the same facts, but he has not cooperated, so he cannot call on this rule. He has to persuade the court himself that a payment did not happen.\n\nThe facts are the same in both cases, and only the conduct differs. An adviser's best help is early: answer each letter by its date, send what is asked for, and keep copies of what was sent.",
+          "followups": [
+            "What if the form comes from identity theft?",
+            "What should the first answer to the IRS include?",
+            "Does the rule help with a wrong Form W-2?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-how-to-review-form-1040.disputed-form-in-court.card-detail": 1,
+        "reg-how-to-review-form-1040.disputed-form-in-court.card-example": 1,
+        "reg-how-to-review-form-1040.disputed-form-in-court.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-how-to-review-form-1040.cp2000-notice",
+      "hash": "61fa5d90b6da",
+      "answers": [
+        {
+          "id": "reg-how-to-review-form-1040.cp2000-notice.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A CP2000 says that the IRS's copy of a form and the taxpayer's return do not agree. It lists the item, what the return showed, what the payer reported, and the tax that would follow if the payer is right.\n\n**Why it is not a bill.** The IRS has compared papers and has not decided anything. The payer may have made a mistake, or the item may be on another line of the return. So the notice asks for an answer.\n\n**The answer.** The taxpayer sends the response form, signed if they agree. If they disagree with any of it, they add a signed statement and copies of their proof. The due date is 30 days after the notice's date, or 60 days for someone outside the United States, and the IRS may allow more time on request.\n\n**If no answer comes.** The next letter is a statutory notice of deficiency, sent by certified mail. It gives 90 days to petition the Tax Court, where the tax can be disputed before it is paid. After that comes a bill.\n\n**What it is confused with.** An audit looks into the return itself and may ask for all kinds of records. A math error notice corrects arithmetic, and the IRS can make that change without a notice of deficiency. A CP2000 is about one thing, a form that does not match.",
+          "followups": [
+            "Can the IRS extend the 90 days?",
+            "Does a CP2000 lead to an audit?",
+            "What if the taxpayer never received the notice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-how-to-review-form-1040.cp2000-notice.card-example.v1",
+          "preset": "card-example",
+          "text": "In May 2026, Jo gets a CP2000 for 2024. It proposes $1,150 of tax on $5,000 of dividends that Polar Inc. reported and that Jo's return seems to leave out.\n\n1. **Read the date.** The notice is dated May 4, so the answer is due by June 3.\n2. **Compare.** Jo looks at the 2024 return. The $5,000 is there, but Jo typed it on the line for interest.\n3. **Decide.** The income was reported, so Jo disagrees.\n4. **Answer.** Jo sends the response form, a signed statement that says where the $5,000 is, and copies of the form and the return.\n\nIf Jo's dividends were qualified, the statement should ask for the lower rate too.\n\n**Change one fact.** Jo puts the notice aside. In the fall, a notice of deficiency comes by certified mail. Jo now has 90 days to petition the Tax Court, over something that one page could have settled in May.",
+          "followups": [
+            "What if Jo needed more than 30 days?",
+            "What if the $5,000 really was missing?",
+            "Is Jo charged a penalty for the wrong line?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-how-to-review-form-1040.cp2000-notice.card-matters.v1",
+          "preset": "card-matters",
+          "text": "People tend to misread this notice in one of two ways, and both cost money.\n\nSuppose the IRS sends Panda's bookkeeper, Ray, a CP2000 that proposes $4,400 of tax. A broker reported $20,000 from a sale of shares, with no basis, and Ray's return does not show the sale. The shares had cost $19,000.\n\n- **Ray takes it for a bill** and pays the $4,400. The tax on a $1,000 gain would have been a few hundred dollars at most. The IRS had asked a question, and he answered yes.\n- **Ray takes it for junk mail** and ignores it. A notice of deficiency follows, and then a bill for the $4,400 with interest. By then, the easy way to dispute it has passed.\n\nThe right reading takes ten minutes. It is a proposal based on half of the facts, and he has the other half: the record of what the shares cost.\n\nSo whoever opens the notice should look first at its date, and then at whether its figures are right. Only after that comes the question of paying.",
+          "followups": [
+            "How does Ray prove what the shares cost?",
+            "Can a paid amount be claimed back?",
+            "How do I tell a real notice from a scam?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-how-to-review-form-1040.cp2000-notice.card-detail": 1,
+        "reg-how-to-review-form-1040.cp2000-notice.card-example": 1,
+        "reg-how-to-review-form-1040.cp2000-notice.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-how-to-review-form-1040.agreeing-with-a-cp2000",
+      "hash": "e29dd480ed8e",
+      "answers": [
+        {
+          "id": "reg-how-to-review-form-1040.agreeing-with-a-cp2000.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The notice already contains the correction, so a taxpayer who agrees only has to say so. The signed response form does that, and the IRS changes the account itself.\n\n**Why an amended return adds nothing.** Form 1040-X tells the IRS about something that it does not know. Here it knows the item, the amount, and the tax. Sending the same change twice can cause a delay, or even have it counted twice.\n\n**When Form 1040-X is needed.** Sometimes the notice makes the taxpayer look again and find more: another form that was missed, an expense that goes with the income, or a credit. The IRS cannot work those out. The taxpayer then sends Form 1040-X with the response form and writes \"CP2000\" on top, so that the two are kept together.\n\n**Who signs.** Both spouses, if the return was a joint one.\n\n**What agreeing costs.** The tax and the interest on it. There may be a penalty as well, which the notice will list. A taxpayer can agree with the tax and still ask for the penalty to be removed for reasonable cause.\n\n**The step after.** The notice covers one year. If the same account was left off other years' returns, those need amended returns of their own, and it is better to send them before the IRS writes again.",
+          "followups": [
+            "What if the taxpayer cannot pay in full?",
+            "What counts as reasonable cause?",
+            "What if a state return is affected too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-how-to-review-form-1040.agreeing-with-a-cp2000.card-example.v1",
+          "preset": "card-example",
+          "text": "A CP2000 says that Max and Una left $3,400 of interest from Honey Bank off their joint 2024 return. They check, and it is true.\n\n1. **Is the amount right?** Yes, it matches the bank's Form 1099-INT.\n2. **Is there anything else to change for 2024?** No.\n3. **What to send:** the response form, signed by both. There is no Form 1040-X.\n4. **Other years:** they opened the account in 2023 and missed that year's interest too. For 2023, they file Form 1040-X, since the notice does not cover it.\n\n**Change one fact.** While checking 2024, they find a second bank's form for $900, which the notice does not mention. Now they do have something else to report. They send the response form and a Form 1040-X for 2024, with \"CP2000\" written on top.",
+          "followups": [
+            "What if only one spouse signs?",
+            "Should they pay before the bill comes?",
+            "What if they had moved the money to an IRA?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-how-to-review-form-1040.agreeing-with-a-cp2000.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Knowing that a signature is enough saves time. Knowing when it is not enough can save tax.\n\nSuppose Gil's return left off $15,000 that Grizzly Inc. reported on a Form 1099-NEC, and a CP2000 proposes tax on the whole amount. The income is real, so Gil wants to sign at once.\n\n- **If Gil signs,** the case closes with tax on $15,000.\n- **If someone asks about expenses first,** it turns out that Gil spent $6,000 on materials for the work. The IRS cannot know that. A Form 1040-X with a Schedule C, sent with the response form, brings the taxed profit down to $9,000. Both the income tax and the self-employment tax fall with it.\n\nSo \"agree\" has two parts: the item is right, and nothing else changes. For missing interest, the second part is nearly always true. For missing business income, a sale of shares, or a retirement distribution, there is often a cost, a basis, or a rollover that belongs with it.\n\nThe useful question before signing is what goes with this income.",
+          "followups": [
+            "What if Gil already signed and sent the form?",
+            "Does Gil need receipts for the materials?",
+            "How does self-employment tax appear on the notice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-how-to-review-form-1040.agreeing-with-a-cp2000.card-detail": 1,
+        "reg-how-to-review-form-1040.agreeing-with-a-cp2000.card-example": 1,
+        "reg-how-to-review-form-1040.agreeing-with-a-cp2000.card-matters": 1
+      }
+    },
+    {
       "question": "reg-how-to-review-form-1040.rollover-withholding",
       "hash": "72f6f881f318",
       "answers": [
@@ -191,6 +379,53 @@
         "reg-how-to-review-form-1040.rollover-withholding.card-steps": 3,
         "reg-how-to-review-form-1040.rollover-withholding.card-matters": 2,
         "reg-how-to-review-form-1040.rollover-withholding.card-detail": 1
+      }
+    },
+    {
+      "question": "reg-how-to-review-form-1040.direct-rollover-lines",
+      "hash": "ba1ff1ef4553",
+      "answers": [
+        {
+          "id": "reg-how-to-review-form-1040.direct-rollover-lines.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Form 1040 has two lines for a pension: the gross amount and the taxable amount. A direct rollover to a traditional IRA is a full amount on the first and zero on the second.\n\n**Why nothing is taxed.** The money was never taxed on the way into the 401(k) plan, and it will be taxed when it comes out of the IRA. Moving it between the two is not the moment for tax. The plan paid the IRA directly, so there is no 20% withholding and no 60-day deadline either.\n\n**Why it is shown.** The plan files a Form 1099-R, with the full amount in box 1, $0 in box 2a, and code G in box 7. The IRS looks for the box 1 amount on the return. The checked Rollover box tells it why the taxable amount is zero.\n\n**Why the pension lines.** The source decides, and the source is an employer's plan. A rollover from one IRA to another would go on the IRA lines.\n\n**What would change it:**\n\n- **A Roth IRA on the receiving end.** Pretax money that goes from a 401(k) plan to a Roth IRA is taxable, though the form still has code G.\n- **A check to the employee.** The plan then withholds 20%, and the employee has 60 days to put the full amount into an IRA.",
+          "followups": [
+            "Which form shows that the IRA received the money?",
+            "What if part of the 401(k) was after-tax money?",
+            "What if the employee misses the 60 days?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-how-to-review-form-1040.direct-rollover-lines.card-example.v1",
+          "preset": "card-example",
+          "text": "Fay retires from Polar Inc. in 2026. The plan sends $80,000 straight to her traditional IRA. Later in the year, she takes $5,000 out of that IRA to pay for a trip.\n\n1. **Form 1099-R from the plan:** $80,000 in box 1, $0 in box 2a, code G.\n2. **Pension lines:** $80,000 gross, $0 taxable, Rollover box checked.\n3. **Form 1099-R from the IRA:** $5,000, an ordinary distribution.\n4. **IRA lines:** $5,000, all of it taxable.\n\nTwo forms, two pairs of lines, and $5,000 of income.\n\n**Change one fact.** Fay asks the plan to send the $80,000 to a Roth IRA instead. The form still has code G, but the taxable amount is now $80,000, because the money had never been taxed. The pension lines show $80,000 on both.",
+          "followups": [
+            "Does Fay's age matter for the $5,000?",
+            "How is Fay's later Roth withdrawal taxed?",
+            "What if Fay had moved the money herself?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-how-to-review-form-1040.direct-rollover-lines.card-matters.v1",
+          "preset": "card-matters",
+          "text": "There are two ways to get this wrong, and one of them is very expensive.\n\nSuppose Walt moves $150,000 from an old 401(k) plan to a traditional IRA and brings the Form 1099-R to his preparer.\n\n- **The preparer enters box 1 as taxable.** Walt's income goes up by $150,000. He may pay $35,000 or more in tax on money that he has not touched. It can also raise what he pays for Medicare two years later, or cut a credit that depends on income. A notice is unlikely to correct it, since the IRS's match looks mostly for income that is missing.\n- **The preparer leaves it off.** The tax is right. Then the IRS finds a $150,000 form with no match, and a notice proposes tax on all of it. Walt has to find the IRA's records and answer in 30 days.\n\nEntering three things avoids both: the gross amount, the zero, and the check mark. The reviewer's test is just as short. Find code G on the form, and then look at the two lines and the box.",
+          "followups": [
+            "How would Walt get the extra tax back?",
+            "What proves that the IRA received the money?",
+            "Which other codes should a reviewer know?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-how-to-review-form-1040.direct-rollover-lines.card-detail": 1,
+        "reg-how-to-review-form-1040.direct-rollover-lines.card-example": 1,
+        "reg-how-to-review-form-1040.direct-rollover-lines.card-matters": 1
       }
     },
     {
@@ -482,6 +717,53 @@
       }
     },
     {
+      "question": "reg-how-to-review-form-1040.health-coverage-code-dd",
+      "hash": "441c84cb5074",
+      "answers": [
+        {
+          "id": "reg-how-to-review-form-1040.health-coverage-code-dd.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Code DD tells an employee what their health coverage at work cost for the year, the employer's share and the employee's share together. It is often one of the largest figures on the Form W-2, which is why it draws attention.\n\n**Why it is not income.** Coverage that an employer pays for is excluded from an employee's wages. The law requires many employers to show the cost, so that people can see it, and changes nothing about the tax.\n\n**Where it goes.** Nowhere on Form 1040. It is not added to box 1, and it is not a medical expense to deduct either. The employee's share is usually paid with pretax dollars, so it has already been left out of box 1.\n\n**How it differs from its neighbors.** Box 12 mixes several kinds of codes:\n\n- **For information only:** DD.\n- **Already left out of box 1:** D, pretax deferrals to a 401(k) plan.\n- **Already in box 1:** V, income from exercising nonqualified stock options.\n- **Needs a form of its own:** W, contributions to a health savings account through the employer, which go on Form 8889.\n\nThe shared lesson is that box 1 is already the right figure for wages. A code in box 12 explains it, or feeds another form, and is not added to it.",
+          "followups": [
+            "Does code DD affect the premium tax credit?",
+            "What does code W mean for my HSA deduction?",
+            "Which box 12 codes mean extra tax?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-how-to-review-form-1040.health-coverage-code-dd.card-example.v1",
+          "preset": "card-example",
+          "text": "Noor's Form W-2 from Grizzly Inc. shows $72,000 in box 1. Box 12 shows code D with $6,000 and code DD with $15,500.\n\n1. **Wages:** $72,000, straight from box 1.\n2. **Code D:** Noor put $6,000 into the 401(k) plan before tax. Box 1 has already left it out, so nothing is added or subtracted.\n3. **Code DD:** the health coverage cost $15,500. It is not entered anywhere.\n4. **Line for wages on Form 1040:** **$72,000**.\n\nA draft with $87,500 of wages has added code DD. One with $93,500 has added both codes.\n\n**Change one fact.** Box 12 also shows code W with $2,000, for Noor's health savings account. The wages stay at $72,000. But this code has a job to do: the $2,000 goes on Form 8889 as an employer contribution, and it uses up part of what Noor may contribute for the year.",
+          "followups": [
+            "Why is the employee's own HSA payroll money in code W?",
+            "What if box 1 seems too low?",
+            "How does box 3 compare with box 1?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-how-to-review-form-1040.health-coverage-code-dd.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The mistake adds a large amount of income, and nothing in the IRS's process is likely to catch it.\n\nSuppose a preparer types Omar's Form W-2 by hand: $58,000 in box 1, and code DD with $21,000 for family coverage. The preparer adds the two, thinking that a benefit from an employer must be taxable.\n\n- Omar's wages are $79,000 on the return. At a 22% rate, he pays $4,620 too much.\n- The higher income may also cut a credit or a deduction that phases out.\n- The IRS compares box 1 with the return and sees more income than it expected. It looks for income that is missing and does not usually write about income that is extra.\n\nOmar would have to notice it himself, and he has three years or so to claim the refund.\n\nA reviewer finds it in seconds by checking that the wages on the return equal the sum of the box 1 amounts. If they do not, the difference is often the exact amount of a code in box 12, which says at once where it came from.",
+          "followups": [
+            "How does Omar claim the money back?",
+            "Which fringe benefits are taxable?",
+            "What other amounts should wages include?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-how-to-review-form-1040.health-coverage-code-dd.card-detail": 1,
+        "reg-how-to-review-form-1040.health-coverage-code-dd.card-example": 1,
+        "reg-how-to-review-form-1040.health-coverage-code-dd.card-matters": 1
+      }
+    },
+    {
       "question": "reg-how-to-review-form-1040.form-1099-div-boxes",
       "hash": "27bed397a082",
       "answers": [
@@ -575,6 +857,100 @@
         "reg-how-to-review-form-1040.blank-broker-basis.card-steps": 3,
         "reg-how-to-review-form-1040.blank-broker-basis.card-matters": 2,
         "reg-how-to-review-form-1040.blank-broker-basis.card-detail": 1
+      }
+    },
+    {
+      "question": "reg-how-to-review-form-1040.wrong-basis-vs-no-basis",
+      "hash": "b2979ee5ac03",
+      "answers": [
+        {
+          "id": "reg-how-to-review-form-1040.wrong-basis-vs-no-basis.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Both cases end with the same gain. What differs is what the IRS already has, and the return is laid out so that it can be compared with that.\n\n**A wrong basis that the IRS has.** The return repeats the broker's basis, even though it is wrong, so the line agrees with the form. The adjustment column then moves the gain by the difference, and code B says why. A basis that is too low needs a negative adjustment, since the gain has to come down.\n\n**No basis with the IRS.** There is no figure to agree with. The right basis goes in the basis column, and the sale is listed in the part of the form for sales whose basis was not reported.\n\n**How to tell which it is.** Form 1099-B says whether the basis was reported to the IRS. Some brokers print a basis for the customer and note that it was not reported. That counts as no basis, so any correction goes straight into the basis column.\n\n**Where wrong figures come from.** Shares from employee stock options are the common case, because the broker reports the price paid and leaves out the part taxed as wages. Missing figures are common for inherited shares and for shares bought before brokers had to track basis.",
+          "followups": [
+            "What do boxes A through F on Form 8949 mean?",
+            "Does a wash sale use the same columns?",
+            "Which records prove the right basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-how-to-review-form-1040.wrong-basis-vs-no-basis.card-example.v1",
+          "preset": "card-example",
+          "text": "Tia sells two holdings in 2026, each for $30,000.\n\n**Shares from a stock option.** The broker reported a basis of $18,000 to the IRS. Another $7,000 was taxed as wages, so the right basis is $25,000.\n\n1. Proceeds: $30,000. Basis: $18,000, as reported.\n2. Adjustment: ($7,000), with code B.\n3. Gain: $30,000 - $18,000 - $7,000 = **$5,000**.\n\n**Shares inherited from an aunt.** The broker's form has no basis. They were worth $26,000 when she died.\n\n1. Proceeds: $30,000. Basis: $26,000.\n2. Adjustment: none.\n3. Gain: **$4,000**.\n\n**Change one fact.** The broker's form shows a basis of $11,000 for the inherited shares, what the aunt had paid, and says that it was not reported to the IRS. Nothing changes on the return. Tia enters $26,000 directly, because the IRS never received the $11,000.",
+          "followups": [
+            "Is Tia's inherited gain long-term?",
+            "What if the $11,000 had been reported to the IRS?",
+            "Where do the totals go after Form 8949?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-how-to-review-form-1040.wrong-basis-vs-no-basis.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A right answer in the wrong column can still bring a notice, and a missing correction brings extra tax.\n\nSuppose Vic sells shares from his employer for $60,000. The broker reported a basis of $35,000 to the IRS. The right one is $55,000, since $20,000 was taxed as wages.\n\n- **Vic accepts the form.** His gain is $25,000 in place of $5,000. At 15%, he pays $3,000 too much, on income that was already taxed once. Nothing on the form warns him.\n- **Vic enters $55,000 as the basis with no code.** His gain is right. But the IRS's copy says $35,000, and the return does not say why it differs. He may have to explain it by mail a year or more later.\n- **Vic uses the adjustment column.** The line agrees with the form, code B explains the $20,000, and the gain is right.\n\nThe third way takes no longer than the second. It works because it answers the reader's question, why the basis is different, in the place where the reader looks.",
+          "followups": [
+            "Where does Vic find the $20,000?",
+            "Can Vic amend an old return for this?",
+            "Do brokers ever send the corrected basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-how-to-review-form-1040.wrong-basis-vs-no-basis.card-detail": 1,
+        "reg-how-to-review-form-1040.wrong-basis-vs-no-basis.card-example": 1,
+        "reg-how-to-review-form-1040.wrong-basis-vs-no-basis.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-how-to-review-form-1040.sale-left-off",
+      "hash": "5298452f926d",
+      "answers": [
+        {
+          "id": "reg-how-to-review-form-1040.sale-left-off.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The IRS can only work with the forms that it has. When a sale is missing from the return and the broker gave no basis, the IRS has a selling price and nothing to subtract, so its notice may treat every dollar as income.\n\n**Why taxpayers leave sales off.** The usual reasons sound sensible. The shares were inherited, and an inheritance is not taxed. The sale lost money. The gain was tiny. None of them is visible on the broker's form.\n\n**Why the basis is missing.** Brokers have to report basis only for certain property, mostly stock bought in 2011 or later. Older shares, and many inherited ones, come with a blank.\n\n**What reporting the sale does.** Form 8949 puts the proceeds and the basis side by side. The proceeds match the broker's form, and the basis answers the next question before anyone asks it. Even a sale with no gain needs the line.\n\n**If a notice comes anyway.** The taxpayer disagrees with the amount and sends proof of the basis: a purchase record, or the value on the date of death for inherited shares. The gain is still taxed, if there is one.\n\n**A loss has its own reason.** Leaving off a sale at a loss does not only invite a notice. It also gives up a deduction.",
+          "followups": [
+            "How do I prove the basis of very old shares?",
+            "What if I cannot find the basis at all?",
+            "Is a loss on inherited shares deductible?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-how-to-review-form-1040.sale-left-off.card-example.v1",
+          "preset": "card-example",
+          "text": "Eli sells old shares of Bear Co. for $16,000 in 2025. They cost $15,500 in 2009, and the broker's form leaves the basis blank. Eli thinks that a $500 gain is too small to matter and leaves the sale off.\n\n1. **What the IRS sees:** proceeds of $16,000, no basis, and no sale on the return.\n2. **What it may propose:** tax on $16,000 of income.\n3. **What Eli owes:** tax on $500.\n4. **What settles it:** the response form, a signed statement, and a copy of the 2009 purchase record.\n\n**Change one fact.** The shares had cost $19,000. Eli lost $3,000 on the sale and left it off because there was no gain to tax. The IRS may still propose tax on $16,000. Reporting the sale would have avoided the notice, and it would have given Eli a $3,000 capital loss to deduct.",
+          "followups": [
+            "Can Eli still claim the loss later?",
+            "What if Eli has no purchase record?",
+            "Is the $500 gain long-term?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-how-to-review-form-1040.sale-left-off.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A sale with almost no tax on it can turn into a proposed bill of thousands, for want of one line on the return.\n\nSuppose Rosa sells shares that she inherited from her mother for $90,000. They were worth $89,000 at her mother's death. Her preparer asks about new investments, and Rosa says that there were none, only \"some of Mom's stock, which isn't taxable.\"\n\n- **The return is filed without the sale.** More than a year later, a notice proposes tax on $90,000. At 15%, that is $13,500, for a gain on which Rosa owed $150.\n- **She has to rebuild the value** at a date years in the past, with 30 days to answer. The estate's lawyer has retired, and the old broker has merged with another.\n\nAt filing time, the same facts were on her desk: the broker's form, and the estate's list of values.\n\nSo the preparer's question should not be whether anything taxable was sold. Clients answer that one with their own idea of what is taxable. A better question is whether anything was sold at all.",
+          "followups": [
+            "Which other questions find missing sales?",
+            "Would the IRS use the 15% rate in its notice?",
+            "What records should Rosa keep from the estate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-how-to-review-form-1040.sale-left-off.card-detail": 1,
+        "reg-how-to-review-form-1040.sale-left-off.card-example": 1,
+        "reg-how-to-review-form-1040.sale-left-off.card-matters": 1
       }
     },
     {
@@ -719,6 +1095,53 @@
         "reg-how-to-review-form-1040.nonemployee-fees-misplaced.card-example": 3,
         "reg-how-to-review-form-1040.nonemployee-fees-misplaced.card-matters": 3,
         "reg-how-to-review-form-1040.nonemployee-fees-misplaced.card-detail": 1
+      }
+    },
+    {
+      "question": "reg-how-to-review-form-1040.form-1099-nec-filers",
+      "hash": "eb82187949db",
+      "answers": [
+        {
+          "id": "reg-how-to-review-form-1040.form-1099-nec-filers.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Form 1099-NEC is a report by a business about someone who is not its employee. Whether a form is due depends on who paid, for what, and how much.\n\n**Who paid.** The payer has to be in a trade or business, and the payment has to be part of it. A shop that hires a painter for the shop files. The shop's owner, hiring the same painter for their own house, does not.\n\n**For what.** Services by someone who is not an employee. Wages go on Form W-2 instead. Payments to most corporations are left out too, though payments to lawyers are not.\n\n**How much.** At least $2,000 in the year, counting all payments to the same person together. That is the figure for payments made in 2026. For years after 2026, it is adjusted for inflation.\n\n**What the threshold does not do.** It is a rule about paperwork. A worker who is paid $1,900 by each of ten businesses gets no forms and has $19,000 of income to report.\n\n**Why it matters for a review.** Before 2026, a client with several small customers might have had a form from each. With a threshold more than three times as high, more of that income arrives without one, so the forms in the file show less of the whole.",
+          "followups": [
+            "When are the forms due?",
+            "What is the difference between 1099-NEC and 1099-MISC?",
+            "What about payments by credit card?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-how-to-review-form-1040.form-1099-nec-filers.card-example.v1",
+          "preset": "card-example",
+          "text": "Dee runs a cleaning service and is paid by four customers in 2026, all by check:\n\n| Customer | Paid | Form 1099-NEC? |\n|---|---:|---|\n| Polar Inc., an office | $6,500 | Yes |\n| Cub Co., a shop | $1,400 | No, under $2,000 |\n| A dentist's practice | $2,000 | Yes, it reaches $2,000 |\n| A family, for their home | $4,800 | No, not a business |\n\n1. **Forms:** two, for $8,500 in all.\n2. **Income:** $6,500 + $1,400 + $2,000 + $4,800 = **$14,700**.\n3. **The gap:** $6,200 that Dee reports from her own records.\n\n**Change one fact.** Cub Co. pays Dee another $700 in December. Its payments for the year now come to $2,100, so it files a form for all of it, not only for the last payment. Dee's income goes up by $700, and the form changes nothing else.",
+          "followups": [
+            "What if Dee's business were a corporation?",
+            "What if Cub Co. forgets to file?",
+            "How does Dee report her supplies?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-how-to-review-form-1040.form-1099-nec-filers.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The threshold is easy to mistake for a rule about income, and the mistake grows with the number of small customers.\n\nSuppose Hugo, a piano tuner, is paid $1,500 by each of six schools and churches and $11,000 by families in 2026. No one owes him a Form 1099-NEC. He earned $20,000.\n\n- **He believes that no form means no tax.** He reports nothing. The IRS's matching finds nothing to compare, so no letter comes for a while. If his return is examined, his deposits show the $20,000. He then owes income tax and self-employment tax, with interest and penalties.\n- **His preparer asks only for the forms.** Hugo truthfully says that there are none. The return goes out without the business, and the preparer has missed it by asking the wrong question.\n\nA better question is, \"What work did you do, and what were you paid for it?\" Bank deposits, invoices, and a calendar of appointments can support the answer.\n\nThe same applies to a client whose forms fell from eight to two after 2025. The first thing to check is whether the work fell too, or only the paper.",
+          "followups": [
+            "What penalties apply to income left off?",
+            "What does Hugo owe in self-employment tax?",
+            "What if a client admits to unreported income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-how-to-review-form-1040.form-1099-nec-filers.card-detail": 1,
+        "reg-how-to-review-form-1040.form-1099-nec-filers.card-example": 1,
+        "reg-how-to-review-form-1040.form-1099-nec-filers.card-matters": 1
       }
     },
     {

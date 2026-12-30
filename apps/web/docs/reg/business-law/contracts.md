@@ -57,7 +57,7 @@ An offer must be made with **intent to be bound** (judged objectively), must be 
 ```drawing
 # An offer has to pass three tests
 text: Three questions in order. Does it show an intent to be bound, judged objectively? Are its terms definite? Was it communicated to the offeree? A no to any of them means there is no offer, and three yes answers make an offer.
-slide: reg/3.3/offer/2
+slide: reg/3.4/offer/2
 stairs
 - Does it show // intent to be bound? | No > Not an offer
 - Are its terms // definite? | No > Not an offer
@@ -108,7 +108,7 @@ The mailbox rule has three limits. An offer may say that an acceptance counts on
 ```drawing
 # Grizzly's acceptance counts from the day it is mailed
 text: A timeline. Grizzly Inc. mails its acceptance on May 1, and the contract exists from that day. Panda's call to revoke the offer on May 2 comes too late, and it does not matter that the letter arrives only days later.
-slide: reg/3.3/dates
+slide: reg/3.4/dates
 timeline 0..10
 - 1.6 May 1 ;; Grizzly mails // its acceptance
 - 4.6 May 2 ;; Panda revokes // __=yellow too late__
@@ -172,7 +172,7 @@ An **unliquidated** debt is one whose existence or amount is disputed honestly a
 ```drawing
 # The same $6,000 payment, with two results
 text: Two bars for the same $8,000 bill. If Panda agrees that it owes the $8,000, a payment of $6,000 leaves $2,000 that Grizzly may still recover. If the bill is honestly disputed and the parties settle for $6,000, nothing more is owed.
-slide: reg/3.4/debt/3
+slide: reg/3.5/debt/3
 stack max=8000 Panda agrees that it owes $8,000
 - gray 6000 $6,000 ;; Paid
 - green 2000 $2,000 ;; Still owed
@@ -323,7 +323,7 @@ The year runs from the day the contract is made, not from the day the work start
 ```drawing
 # A one-year job can take longer than a year
 text: A timeline of two years. The parties agree on June 1, the job starts on October 1, and it ends on September 30 of the next year. One year from the agreement runs out on the next June 1, before the job ends, so the contract falls within the one-year rule.
-slide: reg/3.5/writing/3
+slide: reg/3.6/writing/3
 timeline 0..19.8
 - year gray 0..8.9 This year
 - year gray 8.9..19.8 Next year
@@ -424,6 +424,96 @@ When the parties sign a writing intended as their final and complete agreement, 
 
 </MultipleChoice>
 
+### One Contract and Four Claims {/* #one-contract-and-four-claims */}
+
+On April 10, Vera signs a contract with Gus, who will build a dock at her small hotel on a lake for \$20,000. The contract says that it is the whole agreement, and that the dock has to be ready "by the start of the season". Before long, they disagree about what they agreed.
+
+| Somebody says | May it be proved? |
+|---|---|
+| Vera: in March, Gus promised to add a bench for free | No. It is an earlier promise that adds to a complete writing. |
+| Gus: on May 3, they agreed that he would make the dock 10 feet longer for \$4,000 more | Yes. It came after the writing, and it is supported by consideration. |
+| Vera: Gus told her that he had built 30 docks, and he had built none | Yes. It shows fraud in forming the contract. |
+| Gus: "the season" means the hotel's, from June 15, and not the fishing season, from May 15 | Yes. It explains an ambiguous term. |
+
+```drawing
+# Before the paper or after it?
+text: A timeline of the first two claims. The free bench was promised in March, before Vera and Gus signed on April 10, so it stays out. The change of May 3, 10 more feet for $4,000, came after the paper, so it gets in.
+slide: reg/3.7/four/2
+timeline 0..10
+- 1.4 March ;; Gus promises // a free bench
+- 4.5 April 10 ;; They sign
+- 8 May 3 ;; 10 feet longer, // for $4,000 more
+- span gray 0..4.5 __=yellow Before: it stays out__
+- span green 4.5..10 __Later: it gets in__
+```
+
+The rule asks when the promise was made and what it is for, not whether the witness is honest. Even if everybody admits that Gus promised the bench, Vera cannot add it to the contract. And evidence that comes in does not have to win: a judge who hears about both seasons may still decide that they meant the fishing season.
+
+<MultipleChoice id="MCQ-REG-01345">
+
+Bear Co. and Cub Construction sign a written contract, stated to be their complete and final agreement, for Cub to remodel Bear's lobby in three months. A week earlier, Cub had orally promised to add window blinds at no extra charge. Cub admits making the promise. Can Bear enforce it?
+
+- Yes, because Cub admits that it made the promise
+  > The parol evidence rule does not ask whether the witness is honest. An earlier promise that adds to a complete writing stays out even if everybody agrees that it was made.
+- Yes, because the promise does not contradict the contract
+  > The rule bars earlier promises that add to a complete writing, not only those that contradict it. Free blinds are an added term.
+- [o] No, because the promise came before a complete writing
+  > The parties said that the writing was their whole agreement, and the promise was made a week before they signed it. The parol evidence rule keeps it out.
+- No, because a contract to remodel a lobby must be in writing
+  > A contract for services falls under the Statute of Frauds only if it cannot be performed within one year. This job takes three months.
+
+When the parties sign a writing that they intend as their complete and final agreement, the parol evidence rule bars evidence of earlier agreements that contradict it or add to it. The rule asks when the promise was made and what it is for, not whether it was really made, so Cub's admission does not help Bear. The promise of free blinds came a week before the signing and adds a term, and nothing suggests fraud, an ambiguous term, or another exception. Bear cannot enforce it as part of the contract.
+
+</MultipleChoice>
+
+### Which Side Promises Are Kept Out {/* #which-side-promises-are-kept-out */}
+
+In the fall of 1923, a buyer looked at a farm in New York and disliked the ice house across the road. The sellers promised aloud to take it down by the next spring. The written contract to buy the farm for \$8,400 said nothing about it, and the ice house stayed. In 1928, [New York's highest court](https://static.case.law/ny/247/html/0377-01.html) accepted that the promise had been made, and still refused to enforce it. A promise like that would naturally have been in the contract, which spelled out in detail what each side had to do.
+
+The court said when an oral side agreement may come in beside a written contract, and all three conditions have to be met:
+
+1. It is a **separate** (collateral) agreement in form.
+2. It does **not contradict** the written contract.
+3. It is one that the parties would **not ordinarily be expected to put in the writing**.
+
+The ice house failed the third. Two of the seven judges disagreed about how the rule applied to it, which shows how close these cases can be.
+
+For a sale of goods, the UCC starts from the same place: a final writing may not be contradicted by an earlier agreement, or by an oral one made at the same time. It does let the parties explain or supplement the writing with their **course of performance**, their **course of dealing**, or a **usage of trade**. It also lets in consistent additional terms, unless the writing was meant to be the complete and exclusive statement of the deal ([UCC 2-202](https://www.law.cornell.edu/ucc/2/2-202)).
+
+<MultipleChoice id="MCQ-REG-01346">
+
+Polar Co. signs a detailed written contract to buy Bear Co.'s warehouse for \$600,000. Just before signing, the two made an oral agreement that the contract does not mention. Which of the following oral agreements would a court most likely enforce beside the written contract?
+
+- Bear would replace the warehouse's furnace before the closing.
+  > Work on the property before the closing is what buyers and sellers would naturally put in a detailed contract to sell it. Leaving it out suggests that it was not part of the deal.
+- Bear would accept \$590,000 if Polar paid the price in cash.
+  > This contradicts the written price of \$600,000. An oral side agreement may come in only if it does not contradict the writing.
+- Bear would include its four forklifts in the \$600,000 price.
+  > What the price covers belongs in the contract that states the price. The parties would ordinarily be expected to write it there.
+- [o] Polar would sell Bear a used conference table for \$300.
+  > This is a separate deal, with a price of its own. It contradicts nothing in the contract, and nobody would expect to find it in a contract to sell a warehouse.
+
+An oral side agreement may come in beside a written contract only if it meets three conditions: it is separate in form, it does not contradict the writing, and the parties would not ordinarily be expected to put it in the writing. The sale of the table meets all three. The lower price for cash contradicts the contract. The furnace and the forklifts are parts of the warehouse deal itself, so a detailed contract would naturally have mentioned them.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-01347">
+
+Bear Co. contracts in writing to buy 2,000 "standard bales" of hay from Polar Co. for \$16,000. The parties meant the writing to be the complete and exclusive statement of their deal. In a later dispute, which of the following may Bear use as evidence under the Uniform Commercial Code?
+
+- [o] Their earlier contracts, in which a standard bale was 50 pounds
+  > This is a course of dealing. The UCC lets the parties explain a term of the writing with it, even when the writing is complete and exclusive.
+- Polar's oral promise, the day before signing, of free delivery
+  > This is an additional term. The UCC lets in consistent additional terms, but not when the writing was meant to be the complete and exclusive statement of the deal.
+- Polar's letter, a week before signing, agreeing to a \$15,000 price
+  > This contradicts the price in the final writing. An earlier agreement may not do that, even if it was in writing too.
+- Their oral agreement, at the signing, to raise the order to 2,200 bales
+  > This contradicts the quantity in the writing. The UCC keeps out an oral agreement made at the same time as the writing, not only earlier ones.
+
+Hay is a good, so Article 2 of the UCC applies. A final writing may not be contradicted by an earlier agreement or by an oral one made at the same time, which keeps out the \$15,000 price and the 2,200 bales. The writing may be supplemented with consistent additional terms, such as free delivery, only if it was not meant to be the complete and exclusive statement of the deal, and this one was. But it may always be explained by a course of performance, a course of dealing, or a usage of trade. The earlier contracts are a course of dealing that shows what "standard bales" means.
+
+</MultipleChoice>
+
 ---
 
 ## Third-Party Rights {/* #third-party-rights */}
@@ -437,9 +527,89 @@ When the parties sign a writing intended as their final and complete agreement, 
 
 > **Example:** Panda Industries hires a builder to construct a warehouse, and the contract requires the builder to pay Cub Supply, a materials vendor, directly. Cub Supply is an **intended beneficiary** and can sue the builder if it is not paid.
 
+An intended beneficiary is either a **donee beneficiary**, to whom a party wants to make a gift, or a **creditor beneficiary**, to whom a party owes something that the contract will pay. Cub Supply is a creditor beneficiary. Everybody else who would gain from the contract is an incidental beneficiary, however much depends on it.
+
+In March 1982, a referee called a late foul in a college basketball game, and the free throws gave Purdue a last-minute win over Iowa. A shop in Iowa City that sold souvenirs of the Iowa team lost its hope of selling champions' goods. It asked for \$175,000 from the referee, in part as a beneficiary of his contract with the Big Ten Conference. In 1984, an [Iowa court](https://static.case.law/nw2d/357/html/0047-01.html) said no. Even if there was such a contract, nobody had made it as a gift to the shop or to pay the shop a debt, so the shop was at most an incidental beneficiary.
+
+<MultipleChoice id="MCQ-REG-01348">
+
+Morgan gives Cub Construction a truck. In return, Cub promises to build a deck at the home of Morgan's sister, Ana, as a wedding present to her, and to pay the \$4,000 that Morgan owes Polar Bank. What types of beneficiaries of Cub's promises are Ana and Polar Bank, respectively?
+
+- A creditor beneficiary; a donee beneficiary
+  > This reverses the two. Morgan owes Ana nothing and wants to give her a present, while the bank is owed \$4,000.
+- [o] A donee beneficiary; a creditor beneficiary
+  > The deck is Morgan's gift to Ana, so she is a donee beneficiary. Cub's payment will settle Morgan's debt to the bank, so the bank is a creditor beneficiary.
+- A donee beneficiary; an incidental beneficiary
+  > The bank does not gain by accident. Paying the bank is one of the two things that Cub promised to do, so the bank is an intended beneficiary.
+- An incidental beneficiary; a creditor beneficiary
+  > Ana gave nothing for the deck, but that does not make her an incidental beneficiary. The contract was made in part to give it to her.
+
+An intended beneficiary is a person whom the parties meant to benefit, and there are two types. A donee beneficiary is a person to whom a party wants to make a gift, as Morgan does to Ana. A creditor beneficiary is a person to whom a party owes something that the contract will pay, as Morgan owes the bank. Both can enforce Cub's promise once their rights vest. An incidental beneficiary would gain only indirectly and could not.
+
+</MultipleChoice>
+
+#### When a Beneficiary's Rights Vest {/* #when-a-beneficiarys-rights-vest */}
+
+The two parties who made a contract may change their minds. Until an intended beneficiary's rights **vest**, they can change or cancel the promise without asking the beneficiary. Under the rule that most states follow, the rights vest when the beneficiary, before hearing of the change, does one of three things:
+
+- **Relies** on the promise by materially changing its position
+- **Sues** to enforce the promise
+- **Agrees** to the promise at the request of one of the parties
+
+After that, the parties can no longer take the promise away without the beneficiary's consent. A contract may also say that the beneficiary's rights cannot be revoked. The [Illinois Supreme Court](https://static.case.law/ill-2d/177/html/0396-01.html) adopted the majority rule in 1997, in place of its old one, under which the rights vested at once.
+
+> **Example:** Vera's contract with Gus also has him build a small landing for her neighbor, Rosa, as a gift from Vera. Rosa is a donee beneficiary. If Vera and Gus drop the landing a week later, before Rosa has done anything about it, she has no claim. If Rosa bought a \$6,000 boat on May 20 because of the promise, and they drop the landing after that, her rights have vested, and she can hold Gus to it.
+
+```drawing
+# After Rosa buys the boat, it is too late to drop the landing
+text: A timeline. Vera and Gus sign on April 10, and until May 20 they can still change the promise to Rosa. On May 20, she buys a boat for $6,000 because of it, and from then on her rights have vested.
+slide: reg/3.7/gift/3
+timeline 0..10
+- 1 April 10 ;; Vera and Gus sign
+- 6 May 20 ;; Rosa buys a boat // for $6,000
+- span gray 1..6 They can still change it
+- span green 6..10 __Her rights have vested__
+```
+
+A beneficiary's rights come from somebody else's contract, so they are only as good as that contract. The party who made the promise may raise against the beneficiary any **defense** that it has under that contract. A claim that it has against the other party from some other deal does not count. If Vera never paid Gus what was due before he had to start, for example, he could use that against Rosa too.
+
+<MultipleChoice id="MCQ-REG-01349">
+
+On May 1, Morgan hires Cub Paving to pave the driveway of a friend, Lee, as a gift. Lee hears of it on May 3. On May 10, Morgan and Cub cancel the contract and tell Lee, who still buys a matching gate on May 12. Under the rule that most states follow, may Lee enforce Cub's promise?
+
+- Yes, because Lee was a donee beneficiary of the contract
+  > Lee was one, but an intended beneficiary's rights must vest first. Until then, the two parties may cancel the promise without asking the beneficiary.
+- Yes, because Lee relied on the promise by buying the gate
+  > Reliance makes the rights vest only if it comes before the beneficiary hears of the change. Lee bought the gate two days after hearing of it.
+- [o] No, because Lee had not yet relied on it by May 10
+  > By May 10, Lee had only heard of the promise. Lee had not relied on it, sued on it, or agreed to it at a party's request, so Morgan and Cub were free to cancel.
+- No, because Lee gave Cub nothing in return for the promise
+  > A donee beneficiary gives nothing and can still enforce the promise once the rights vest. Morgan's side of the contract is the consideration for it.
+
+Under the rule that most states follow, an intended beneficiary's rights vest when the beneficiary, before hearing of a change, materially changes its position in reliance on the promise, sues to enforce it, or agrees to it at the request of one of the parties. Hearing of the promise is not enough. Lee did none of these things by May 10, when Morgan and Cub canceled the contract and said so. The gate came too late, so Lee has no claim.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-01350">
+
+Panda Industries agrees to sell Grizzly Inc. a machine. In exchange, Grizzly promises to pay the \$30,000 price to Kodiak Bank, Panda's creditor, and the bank agrees to this at Panda's request. Panda never delivers the machine. Can the bank collect the \$30,000 from Grizzly?
+
+- No, because only Panda may enforce a promise made to Panda
+  > The bank is a creditor beneficiary, and its rights have vested, so it may sue in its own name. It fails because of Panda's breach, not because the promise was made to Panda.
+- [o] No, because Panda broke its side of the contract
+  > A beneficiary's rights are only as good as the contract they come from. Grizzly may raise against the bank the same defense that it has against Panda.
+- Yes, because the bank's rights vested when it agreed
+  > Vesting keeps Panda and Grizzly from changing the promise without the bank's consent. It does not take away Grizzly's defenses under the contract.
+- Yes, because the bank had no part in Panda's breach
+  > The bank's innocence does not help it. Its claim depends on the contract between Panda and Grizzly, and Panda did not do what Grizzly was to pay for.
+
+The bank is an intended beneficiary of Grizzly's promise, and its rights vested when it agreed to the promise at Panda's request. But those rights come from the contract between Panda and Grizzly. The party who made the promise may raise against the beneficiary any defense that it has under that contract. Panda never delivered the machine, so Grizzly would not have to pay Panda, and it does not have to pay the bank. The bank still has its claim against Panda for the debt.
+
+</MultipleChoice>
+
 ### Assignment and Delegation {/* #assignment-and-delegation */}
 
-An **assignment** transfers contract **rights** to a third party. Most rights can be assigned, unless the contract prohibits it, the assignment would materially change the other party's duties or risk, or the rights are personal in nature. A **delegation** transfers contract **duties**. Duties requiring personal skill cannot be delegated, and the delegating party stays liable if the delegate fails to perform, unless all parties agree to a **novation** that substitutes the new party and releases the original one.
+An **assignment** transfers contract **rights** to a third party. Most rights can be assigned, unless the contract prohibits it (a ban that the UCC generally overrides for a right to be paid for goods or services), the assignment would materially change the other party's duties or risk, or the rights are personal in nature. A **delegation** transfers contract **duties**. Duties requiring personal skill cannot be delegated, and the delegating party stays liable if the delegate fails to perform, unless all parties agree to a **novation** that substitutes the new party and releases the original one.
 
 <MultipleChoice id="MCQ-REG-00132">
 
@@ -469,7 +639,7 @@ The assignee also takes the right subject to the obligor's defenses. The obligor
 ```drawing
 # The notice decides whether Bear Co. pays twice
 text: Bear Co. pays Cub Painting $20,000. If it pays before it hears from Polar Bank, the payment counts, and the bank must collect from Cub. If it pays after the bank's notice, the payment does not count, and Bear still owes the bank $20,000.
-slide: reg/3.6/hand/3
+slide: reg/3.8/hand/3
 buckets h=190
 - ![cash] Paid before the notice
   - The payment counts
@@ -493,6 +663,158 @@ Grizzly Inc. owes Panda Industries \$40,000 for consulting services. On March 1,
   > This measures from the date of the assignment rather than the date of notice. Grizzly had not heard of the assignment when it paid on March 5, so that payment counts.
 
 An assignment needs no consent from the obligor, but until the obligor receives notice of it, the obligor may pay the assignor and be discharged. Grizzly's \$15,000 payment on March 5 came before Kodiak's March 10 notice, so it discharged that much of the debt, and Kodiak can collect the \$15,000 only from Panda, which holds it for Kodiak. Grizzly's \$25,000 payment on March 20 came after notice, so it did not discharge Grizzly, which still owes Kodiak \$25,000 (Panda holds that payment for Kodiak too, but Kodiak need not look to Panda for it). The \$36,000 Kodiak paid for the assignment does not limit what it may collect.
+
+</MultipleChoice>
+
+#### What the Obligor Can Hold Against the Assignee {/* #what-the-obligor-can-hold-against-the-assignee */}
+
+An assignee stands in the assignor's shoes: it gets the assignor's right, with whatever is wrong with it. The obligor may use two kinds of claims to pay the assignee less ([UCC 9-404](https://www.law.cornell.edu/ucc/9/9-404)):
+
+- Those that arise from the **same contract**, whenever they come up
+- **Other claims** against the assignor, but only if they arose **before** the obligor received notice of the assignment
+
+These claims reduce what the obligor owes. They do not make the assignee pay money out.
+
+> **Example:** Vera owes Gus \$24,000 for the dock. He sells his right to the money to a bank, and Vera gets the bank's letter on June 5. She has three complaints about Gus.
+>
+> - **Loose boards on the dock**, which cost \$3,000 to fix. They come from the same contract, so they count, even if she finds them after June 5.
+> - **An unpaid hotel bill** of \$500, from last summer. It has nothing to do with the dock, but it is older than the letter, so it counts.
+> - **A broken sign** worth \$800, which Gus hits with his truck in July. It has nothing to do with the dock, and it came after the letter, so she can hold it only against Gus.
+>
+> Vera owes the bank \$24,000 - \$3,000 - \$500 = **\$20,500**.
+
+```drawing
+# The bank gets what Gus would have got
+text: A bridge from the $24,000 that Vera owed Gus for the dock, less $3,000 for the loose boards and $500 for the old hotel bill, to the $20,500 that she owes the bank. The $800 sign is left out, because it came after the letter.
+slide: reg/3.7/less/3
+bridge h=430 $
+- (start) The dock | 24,000
+- Loose boards | -3,000
+- Old hotel bill | -500
+- (total) To the bank | 20,500
+```
+
+A contract may take these defenses away. If Vera had agreed with Gus not to raise them against an assignee, a bank that paid value in good faith, without notice of the problem, could generally enforce that promise and collect in full ([UCC 9-403](https://www.law.cornell.edu/ucc/9/9-403)). Consumers have more protection.
+
+A letter may also be a fraud. An obligor that is told to pay a stranger may ask for **reasonable proof** of the assignment. Until the assignee provides it, the obligor may go on paying the assignor ([UCC 9-406](https://www.law.cornell.edu/ucc/9/9-406)). Without that request, the letter counts: if Vera forgets it and pays Gus on June 8, she has to pay the bank as well.
+
+<MultipleChoice id="MCQ-REG-01351">
+
+Polar Co. owes Cub Roofing \$15,000 for a new roof. Cub assigns its right to be paid to Kodiak Bank for \$14,000, and the bank notifies Polar. Polar, which has paid nothing so far, then finds that the roof was badly built and will cost \$18,000 to repair. What amount, if any, may Polar recover from the bank?
+
+- [o] \$0
+  > Polar may use the \$18,000 to cut what it owes the bank from \$15,000 to nothing. It may not make the bank pay out money, so it must look to Cub for the rest.
+- \$3,000
+  > This is the part of Polar's loss above the \$15,000 that it owes. Polar can recover it only from Cub, which built the roof.
+- \$4,000
+  > This compares the loss with the \$14,000 that the bank paid Cub. What the bank paid does not matter, and the bank does not have to pay for Cub's work.
+- \$18,000
+  > This treats the bank as if it had taken over Cub's duties. The bank received only Cub's right to be paid, not Cub's liability for the roof.
+
+An assignee stands in the assignor's shoes, so Polar may raise the bad work against the bank, even though it found the problem after the notice. The claim comes from the same contract as the debt. But such a claim only reduces what the obligor owes the assignee. It wipes out the \$15,000, so Polar owes the bank nothing. It does not make the bank pay the other \$18,000 - \$15,000 = \$3,000, which Polar may claim from Cub. Polar may recover \$0 from the bank.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-01352">
+
+Bear Co. owes Cub Painting \$12,000. Grizzly Finance, a stranger to Bear, writes that Cub has assigned it the debt. Bear at once asks Grizzly for proof, hears nothing for three weeks, and pays Cub when the debt is due. The assignment was genuine. Does Bear still owe Grizzly the \$12,000?
+
+- Yes, because Bear paid Cub after it had notice of the assignment
+  > Payment to the assignor after notice usually does not count. The exception is an obligor that has asked for reasonable proof of the assignment and has not received it.
+- Yes, because an assignment is valid without the obligor's consent
+  > The assignment was valid, but that does not decide whom Bear could safely pay. Until Bear's request for proof was answered, it could go on paying Cub.
+- No, because Bear never agreed to deal with Grizzly Finance
+  > Bear's agreement was not needed. Had Grizzly sent the proof, Bear would have had to pay Grizzly, whether or not it wanted to deal with it.
+- [o] No, because Grizzly never gave the proof that Bear asked for
+  > An obligor may ask for reasonable proof of the assignment. Until the assignee provides it, a payment to the assignor discharges the debt.
+
+Once an obligor has notice of an assignment, it generally has to pay the assignee, and a payment to the assignor does not count. But a letter from a stranger may be a fraud, so the obligor may ask for reasonable proof of the assignment, and until the assignee provides it, the obligor may go on paying the assignor. Bear asked at once, waited three weeks without an answer, and paid Cub. That payment discharged its debt, and Grizzly must collect the \$12,000 from Cub. If Bear had ignored the letter instead of asking for proof, it would have had to pay twice.
+
+</MultipleChoice>
+
+#### Rights That Cannot Be Assigned {/* #rights-that-cannot-be-assigned */}
+
+A right to be paid money is the easiest to assign, since it costs the obligor no more to pay one party than another. Under the UCC, even a clause in the contract that forbids the assignment is generally ineffective against the assignment of a business's right to be paid for goods or services ([UCC 9-406](https://www.law.cornell.edu/ucc/9/9-406)).
+
+Other rights change with the person who holds them. An assignment is not allowed if it would materially change the obligor's duty, increase its burden or risk, or reduce its chance of getting what it was promised in return.
+
+> **Example:** Back in April, before Gus starts, Vera wants to assign her right to the dock. She may assign it to the buyer of her hotel, because the dock is the same and in the same place. She may not assign it to a friend whose house is on the ocean, where the waves are 10 feet high. That would be a different job, so Gus may refuse.
+
+```drawing
+# Can Vera give her right to the dock to somebody else?
+text: Two cases side by side. If Vera sells the hotel, its buyer gets the same dock on the same lake, so Gus still has to build it. If her friend lives by the ocean, where the waves are 10 feet high, it is another job, so Gus can say no.
+slide: reg/3.7/ocean
+buckets h=190
+- ![lodge] She sells the hotel
+  - The same dock, on the same lake
+  - Gus __still has to build it__
+- ![beach-hotel] Her friend lives by the ocean
+  - The waves are 10 feet high
+  - Gus __=yellow can say no__
+```
+
+<MultipleChoice id="MCQ-REG-01353">
+
+Cub Cleaning's contract to clean Polar Co.'s offices says that neither party may assign its rights. After doing \$9,000 of work, Cub assigns its right to be paid to Kodiak Bank, which notifies Polar and proves the assignment. Under the Uniform Commercial Code, which of the following is correct?
+
+- [o] Polar must pay the bank, because the ban generally does not stop this assignment.
+  > The right is a business's right to be paid for services. Under the UCC, a clause that forbids assignment is generally ineffective against the assignment of such a right.
+- Polar must pay the bank, because a contract may never forbid an assignment of its rights.
+  > This goes too far. A contract may forbid the assignment of many rights. The UCC overrides the ban for a business's right to be paid for goods or services.
+- Polar may pay Cub, because the contract forbids either party to assign its rights.
+  > A clause like this one can stop the assignment of other rights, but it is generally ineffective against a right to be paid for services. Polar has notice and proof, so it must pay the bank.
+- Polar may pay Cub, because an assignment needs the consent of the party who owes.
+  > An obligor's consent is not needed. It costs Polar no more to pay the bank than to pay Cub.
+
+Most contract rights can be assigned without the other party's consent, and a contract may often forbid it. But a right to be paid money is the easiest to assign, since the obligor pays the same amount either way, and the UCC generally makes a ban ineffective against the assignment of a business's right to be paid for goods or services. Cub's right to \$9,000 for cleaning is such a right. The assignment is good, and since Polar has notice and proof of it, Polar must pay the bank.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-01354">
+
+None of the following contracts mentions assignment. In each case, the party who owes the performance objects to the new party. Which of the following assignments is most likely valid?
+
+- A small cafe's right to all the coffee it needs, to a national chain
+  > A national chain needs far more coffee than a small cafe. The assignment would greatly increase the supplier's burden, so the supplier may refuse.
+- [o] A store owner's right to weekly window washing, to the store's buyer
+  > The windows, the place, and the work stay the same, so the window washer's duty does not change. The objection alone does not stop the assignment.
+- A store owner's right to coverage under a fire policy, to the store's buyer
+  > The insurer agreed to cover the first owner. A new owner may run the store differently, which changes the insurer's risk.
+- An executive's right to private coaching, to a colleague at the same firm
+  > Coaching depends on the person who receives it. A right that is personal in nature cannot be assigned.
+
+A contract right can generally be assigned without the consent of the party who owes the performance. An assignment is not allowed if it would materially change that party's duty, increase its burden or risk, or reduce its chance of getting what it was promised in return, or if the right is personal. Coffee for a national chain is a much bigger burden, a new owner is a new risk for the fire insurer, and private coaching is personal. Washing the same windows for the store's new owner is the same job, so that assignment is most likely valid.
+
+</MultipleChoice>
+
+#### Who Answers for a Delegated Duty {/* #who-answers-for-a-delegated-duty */}
+
+Most business duties can be delegated, because most of them do not depend on one person's talent. In December 1967, Macke, a large vending company, bought the assets of a small one, Virginia Coffee Service, and took over its contracts for cold drink machines in six Maryland pizza shops. The shops tried to get out, and said that they had picked Virginia for its personal service. In 1970, [Maryland's highest court](https://static.case.law/md/259/html/0479-01.html) held them to the contracts. The contracts did not forbid an assignment, and keeping a machine working and full does not take a rare skill. The court quoted a California case from 1866: "Rare genius and extraordinary skill are not transferable," but they are not needed to dig down a sand hill, so a contract for that can pass to somebody else.
+
+After a delegation, the other party has **two** people to look to. The delegating party is still liable on its promise. The delegate who agreed to do the work is liable too, because its promise was made for the other party's benefit, which makes the other party an intended beneficiary. It can be paid for its loss only once. In a sale of goods, a party that is worried about the delegate may also demand assurances from it, without giving up its rights against the delegating party ([UCC 2-210](https://www.law.cornell.edu/ucc/2/2-210)).
+
+> **Example:** Gus is busy, so he delegates Rosa's landing to Hal, another builder, who agrees to build it. Vera hears of it and does not object. The landing is crooked, and it costs \$2,000 to fix. Gus is liable, because letting Hal do the work did not release him. Hal is liable too, because he agreed to do it. If Vera, Gus, and Hal had all agreed, before Rosa's rights vested, that Hal would take Gus's place, that would have been a **novation**, and only Hal would be liable.
+
+| | What moves | Does the first party stay liable? | Who has to agree? |
+|---|---|---|---|
+| **Assignment** | A right | Yes, for its own duties | Assignor and assignee |
+| **Delegation** | The work | Yes | Delegating party and delegate |
+| **Novation** | The whole duty | No | All three |
+
+<MultipleChoice id="MCQ-REG-01355">
+
+Bear Co. hires Cub Landscaping to plant trees for \$15,000. Cub delegates the job to Grizzly Gardens, which promises Cub that it will do the work. Bear hears of this and does not object. Grizzly plants the trees badly, and Bear pays \$4,000 to have them replanted. From whom may Bear recover that cost?
+
+- Cub only, because Bear has no contract with Grizzly
+  > Grizzly made its promise to Cub, but for Bear's benefit. That makes Bear an intended beneficiary, who can enforce the promise against Grizzly.
+- Grizzly only, because Bear did not object to the delegation
+  > Not objecting is not a novation. Cub would be released only if Bear, Cub, and Grizzly had all agreed that Grizzly would take Cub's place.
+- [o] Either Cub or Grizzly, but not more than \$4,000 in all
+  > Cub is still liable on its own promise to Bear, and Grizzly is liable on the promise that it made for Bear's benefit. Bear can be paid for its loss only once.
+- Both Cub and Grizzly, for \$4,000 from each of them
+  > Both are liable, but for the same loss. Collecting \$4,000 from each would pay Bear \$8,000 for a loss of \$4,000.
+
+After a delegation, the other party has two people to look to. The delegating party, Cub, stays liable, because letting somebody else do the work does not release it. The delegate, Grizzly, is liable too, because it promised to do work that was meant for Bear, which makes Bear an intended beneficiary of that promise. Only a novation, to which all three agree, would have released Cub. Bear may collect its \$4,000 from either of them, but not more than \$4,000 in all.
 
 </MultipleChoice>
 
@@ -543,7 +865,7 @@ The table's three excuses for an event that nobody expected are easy to mix up. 
 ```drawing
 # What did the event take away?
 text: Three questions in order. Is it still possible to perform? If not, it is impossibility. Is the cost still reasonable? If not, it is commercial impracticability. Does the contract still have a purpose? If not, it is frustration of purpose. With three yes answers, the party must perform.
-slide: reg/3.6/purpose/5
+slide: reg/3.8/purpose/5
 fork
 - Is it still possible to perform? | No > Impossibility
 - Is the cost still reasonable? | No > Commercial impracticability
@@ -595,7 +917,7 @@ The injured party has a **duty to mitigate**: it must take reasonable steps to l
 ```drawing
 # Polar recovers only what it could not have avoided
 text: Two bars of the $6,000 that Polar paid over the $20,000 price. With no cheaper bid, all $6,000 is damages. If Polar turned down a $22,000 bid, its damages are $2,000, because it could have avoided the other $4,000.
-slide: reg/3.7/mitigate/3
+slide: reg/3.9/mitigate/3
 stack max=6000 $26,000 is the best bid
 - green 6000 $6,000 ;; Damages
 stack max=6000 Polar turned down a $22,000 bid

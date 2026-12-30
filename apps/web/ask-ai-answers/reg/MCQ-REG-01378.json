@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01378",
+  "hash": "d3280da05707",
+  "answers": [
+    {
+      "id": "MCQ-REG-01378.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The CPA may charge the flat fee of $8,000, due when the return is delivered. It is the only fee that stays the same whatever the IRS decides, and Circular 230 bars a fee that depends on the result for preparing an original return.\n\n**A flat fee of $8,000, due when the return is delivered.** This is the answer. The CPA is paid for the work, not for the outcome. If the credit fails, Grizzly still owes $8,000. If it survives, Grizzly owes nothing more.\n\n**A flat fee of $8,000, paid back if the IRS turns down the credit.** The amount is flat, which makes this one look safe. But the CPA keeps it only if the credit survives, so the fee depends on the result. A promise to refund all or part of a fee is a contingent fee under another name.\n\n**A fee of $5,000, plus $3,000 more if the IRS accepts the credit.** Most of this fee is fixed. The last $3,000 is not, and a fee is contingent if any part of it depends on the result. A success bonus also gives the CPA a reason to claim a credit that is weak.\n\n**A fee of $5,000, plus 10% of any refund above $50,000.** A percentage of the refund grows with the refund that the CPA puts on the return. Starting the percentage at $50,000 makes it smaller, but does not change what it is.\n\nNo exception helps here. The three exceptions cover certain work tied to an examination, claims for interest or penalties alone, and court cases. Preparing an original return is none of these.",
+      "followups": [
+        "Could the CPA charge a percentage in a later audit?",
+        "Is there a limit on how high a fee may be?",
+        "What does the AICPA Code say about contingent fees?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01378.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A contingent fee is one that depends, even in part, on the result. Circular 230 generally bans it, because a practitioner who earns more when a position succeeds has a reason to push positions that are too weak.\n\nThe definition is wider than a percentage. It covers:\n\n- a share of the refund or of the tax saved,\n- an extra payment if a position is accepted, and\n- a promise to pay back all or part of a fee if the IRS challenges a position or does not accept it.\n\nThe last one is easy to miss, because the price itself is a flat amount. The test is what the practitioner ends up with. If that changes with the IRS's answer, the fee is contingent.\n\nThere are three exceptions: services in an IRS examination of an original return, or on an amended return or refund claim filed within 120 days after the client received written notice of the examination; services on a claim for refund of interest or penalties only; and services in a court case. Preparing an original return is not on the list.\n\nSo Grizzly cannot hand part of its risk to the CPA through the fee. It can ask for something else: advice on how strong the credit is, and on whether disclosing the position would protect it from a penalty. The $8,000 that is due on delivery pays for that work whatever happens later.\n\nSee [Fees That Depend on the Result](/textbook/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#fees-that-depend-on-the-result).",
+      "followups": [
+        "When does the 120-day period start?",
+        "What makes a fee unconscionable?",
+        "Is an hourly rate ever a contingent fee?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01378.mcq-explain-choices": 1,
+    "MCQ-REG-01378.mcq-concept": 1
+  }
+}

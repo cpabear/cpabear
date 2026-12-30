@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01404",
+  "hash": "e31818c8a76e",
+  "answers": [
+    {
+      "id": "MCQ-REG-01404.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The canoe rentals belong in ordinary business income on page 1, because customers use a canoe for only 2,000 ÷ 500 = 4 days on average. Property used for an average of 7 days or less is not a rental activity under the passive activity regulations, and the return follows that meaning.\n\n**In ordinary business income on page 1.** This is the answer. A business that hires things out for a few days at a time works like any other trade or business: it serves a stream of customers and keeps its goods ready for the next one. So its income and costs sit with Polar's sales and other costs.\n\n**As net rental real estate income from Form 8825.** Form 8825 is only for real estate, such as an apartment or a floor of a building. A canoe is not real estate, so this form would be wrong even if each canoe were leased for a year.\n\n**As other net rental income on Schedule K.** This is the right place for equipment that is a rental activity, such as a machine leased for a year. It tempts because a canoe is equipment that customers pay to use. An average of 4 days takes it out of that group.\n\n**On page 1 for the short rentals and on Schedule K for the rest.** This applies the test to each rental. The test uses one average for the year, and the three-week rentals are already in the 2,000 days. The whole activity goes to one place.",
+      "followups": [
+        "What if the average rental were 12 days?",
+        "What counts as significant personal services?",
+        "Are the canoe profits self-employment income for a general partner?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01404.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when renting something out is a \"rental activity\" on the return and when it is an ordinary business.\n\nThe label matters because rental activities are generally passive, and each partner has to apply the passive activity rules on his or her own return. So their net income is stated separately on Schedule K. A business that rents things for a day or a weekend is different. It deals with new customers all the time, and its owners' work looks like that of any shop. The regulations therefore leave two kinds of short rental out of the term:\n\n- **Average use of 7 days or less.** Nothing else is needed.\n- **Average use of 30 days or less, with significant personal services.** The owner has to provide the services along with the property.\n\nThe average is the total number of days in all of the year's rental periods, divided by the number of rentals. It is one figure for the activity, so a few long rentals do not get a treatment of their own.\n\nPolar's average is 2,000 ÷ 500 = 4 days. That passes the first test, so it does not matter that Polar provides no services. The income and costs stay on page 1.\n\nHad the average been 12 days with no services, both tests would fail. The net income would then be other net rental income, separately stated on Schedule K. See [Rentals that stay on page 1](/textbook/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#rentals-that-stay-on-page-1).",
+      "followups": [
+        "Why are rental activities generally passive?",
+        "Where would a one-year equipment lease go?",
+        "Do the same tests apply to an S corporation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01404.mcq-explain-choices": 1,
+    "MCQ-REG-01404.mcq-concept": 1
+  }
+}

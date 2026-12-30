@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01359",
+  "hash": "6dce2c4a820e",
+  "answers": [
+    {
+      "id": "MCQ-REG-01359.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the IRS generally waits until the end of 2030 to decide the question. The election on Form 5213 postpones it until the end of the fourth tax year after the year the activity began, and Opal began in 2026.\n\n**The IRS generally waits until the end of 2030 to decide the question.** Counting starts after the first year: 2027, 2028, 2029, and 2030. By then there are 5 years of results, enough to apply the test of a profit in 3 of the last 5 years.\n\n**The activity is presumed to be engaged in for profit through the end of 2030.** The election buys time, not a presumption. If Opal does not reach 3 profitable years by 2030, nothing is presumed in her favor, and she must show a profit motive from the facts.\n\n**The losses are suspended until a year in which the activity shows a profit.** Nothing is suspended. Opal reports the losses on her return each year. If the activity is later found to be a hobby, the IRS can disallow all of them at once and charge the tax with interest.\n\n**The IRS has the usual time after each return to assess tax on the activity.** This misses the price of the election. For the activity's deductions, every year in the period stays open until 2 years after the due date of the return for 2030. Without that, the early years could close before anyone looked at the results.",
+      "followups": [
+        "When is Form 5213 due?",
+        "How long is the period for a horse activity?",
+        "What if Opal never makes the election?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01359.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the election to postpone the question of a profit motive.\n\nA new activity has a problem of timing. It is presumed to be engaged in for profit if it shows a profit in 3 of the last 5 tax years, but most ventures lose money at first. If the IRS looks in the second year, the owner cannot have met the test yet.\n\nForm 5213 answers that. The owner elects to put off the question until the end of the fourth tax year after the year the activity began, so that 5 years of results are in. For breeding, training, showing, or racing horses, it is the sixth year after, since that test covers 7 years.\n\nThe election has limits and a price:\n\n- **It proves nothing.** Profits decide the presumption, and without enough of them the owner relies on all the facts.\n- **It is due early.** The form must be filed within 3 years after the due date of the return for the first year, or within 60 days after an IRS notice proposing to disallow the deductions, if that is sooner.\n- **It gives the IRS time.** For the activity's deductions, the period to assess tax runs until 2 years after the due date of the return for the last year in the period.\n\nOpal began in 2026, so the question waits until the end of 2030. See [Showing a Profit Motive](/textbook/reg/taxation-of-individuals/loss-limitations#showing-a-profit-motive).",
+      "followups": [
+        "Which facts would show a profit motive without the presumption?",
+        "Can the IRS still disallow the 2026 loss later?",
+        "When would the election be a bad idea?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01359.mcq-explain-choices": 1,
+    "MCQ-REG-01359.mcq-concept": 1
+  }
+}

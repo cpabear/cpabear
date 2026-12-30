@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01449",
+  "hash": "a270687273ee",
+  "answers": [
+    {
+      "id": "MCQ-REG-01449.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0 for 2026 and $25,000 for 2027, because a nonbusiness bad debt gives no deduction until it is wholly worthless.\n\n**$0; $25,000.** This is the answer. In 2026, creditors were told to expect about 20%, so part of the debt still had value. In 2027, the case closes and no more can come. Bruno lent $30,000 and got back $5,000, so his loss is $25,000, all of it in 2027.\n\n**$0; $30,000.** This has the right year and the wrong amount. The $5,000 that Bruno received is a return of part of his money, not a loss. Only what he never gets back counts.\n\n**$24,000; $1,000.** This takes the 80% that looked lost in 2026, $30,000 × 80% = $24,000, and the rest of the loss a year later. It is how a business could treat a bad debt, because a business may deduct the part that has become worthless. An individual who lent outside a business has to wait.\n\n**$30,000; $0.** This treats the filing itself as the end of the debt. A bankruptcy is good evidence that a debtor cannot pay everything, but it may show that only part of the debt is lost. With a payment still expected, the debt was not wholly worthless in 2026.\n\nWaiting costs Bruno time, not the loss. The full $25,000 is still deductible as a short-term capital loss once the case closes.",
+      "followups": [
+        "What if creditors had been told to expect nothing?",
+        "What if Bruno had lent the money for his business?",
+        "How is the $25,000 used if he has no gains?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01449.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question is about timing. A nonbusiness bad debt is deductible only for the year in which it becomes **wholly worthless**, and a partly worthless one gives nothing.\n\nThe rule keeps the loss from being guessed. While a payment is still possible, nobody knows how much will be lost. Once no more can come, the loss is a fact: the amount lent, less the amount recovered.\n\nThe lender does not always have to sue. If a judgment could not be collected, a lawsuit would prove nothing. But the lender must take reasonable steps to collect, and must be able to say why the debt has no value left. A borrower's bankruptcy is good evidence, and it can point either way. If creditors will get nothing, the debt is worthless at once. If they will get something, the lender waits for it.\n\nA **business** bad debt is different. It can be deducted as it becomes partly worthless, and the loss is ordinary rather than capital.\n\nBruno lent to a friend, outside any business. In 2026, a payment of about 20% was expected, so he deducts nothing. In 2027, he receives $5,000 and the case closes, which leaves a loss of $30,000 - $5,000 = $25,000 for that year. It is a short-term capital loss, even though the loan was three years old. See [Was It Really a Loan?](/textbook/reg/property-transactions/gains-and-losses#was-it-really-a-loan).",
+      "followups": [
+        "Why is the loss always short-term?",
+        "What if Bruno deducts the loss for the wrong year?",
+        "What counts as a reasonable step to collect?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01449.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Name the debt.** Bruno lent to a friend and is not in the business of lending, so this is a nonbusiness debt. It must be wholly worthless before he can deduct anything.\n2. **Test 2026.** Creditors expect about 20% of what they are owed: $30,000 × 20% = $6,000. The debt still has some value, so the 2026 loss is **$0**.\n3. **Test 2027.** The final payment arrives and the case closes. Nothing more can come, so this is the year of the loss.\n4. **Compute the loss.** $30,000 lent - $5,000 received = **$25,000**.\n5. **Name its character.** It is a short-term capital loss, however old the loan is.\n\nThe slip to avoid is deducting the hopeless part early. Taking 80% in 2026 gives $24,000, and then $25,000 - $24,000 = $1,000 in 2027. The total is right, but only a business bad debt can be split that way.",
+      "followups": [
+        "What if the final payment had been $6,000?",
+        "How much of the loss comes off Bruno's wages in 2027?",
+        "What if the friend had repaid $10,000 before 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01449.mcq-explain-choices": 1,
+    "MCQ-REG-01449.mcq-concept": 1,
+    "MCQ-REG-01449.mcq-steps": 1
+  }
+}

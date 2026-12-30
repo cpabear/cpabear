@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01462",
+  "hash": "43ec759dc787",
+  "answers": [
+    {
+      "id": "MCQ-REG-01462.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to file Form 3115 with her 2026 return. It is the only choice that properly puts the missed deduction in 2026, the year in which Dana wants it.\n\n**Amend her 2025 return, because only one return is wrong.** Dana may do this, as long as she amends before she files for 2026. But the deduction would then lower her 2025 income, when her tax rate was lower. The reason given is the usual rule for one wrong return, and it misses the exception for an asset placed in service only last year.\n\n**File Form 3115 with her 2026 return.** This is the answer. For such an asset, the taxpayer may treat the method as adopted after a single return. The missed deduction becomes a §481(a) adjustment, and one that lowers income is deducted in full in the year of the change, 2026.\n\n**Add the missed amount to the machine's 2026 MACRS deduction.** A year's MACRS deduction comes from that year's rate and the asset's basis. It has no room for an amount that belongs to an earlier year. Dana gets the missed deduction in 2026 only by changing her method, which takes Form 3115.\n\n**Wait until two returns have the error, and then file Form 3115.** Waiting would work against her. Her 2026 return would leave out the very deduction that she wants for 2026, and the correction would come in 2027. She would also be filing a return that she knows is wrong.\n\nAmending and Form 3115 lead to the same total deduction for the machine. What separates them is the year, and a deduction is worth more to Dana in the year with the higher rate.",
+      "followups": [
+        "What if Dana had already filed her 2026 return?",
+        "How much is the missed deduction?",
+        "What if the machine was bought in 2024?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01462.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a special choice for an asset placed in service only last year.\n\n**The usual rule.** A taxpayer generally adopts a wrong method by using it on two or more returns in a row. One wrong return is amended, and two or more take Form 3115.\n\n**The exception.** When the asset was placed in service in the year just before this one, only one return can be wrong so far. The IRS lets the taxpayer pick the correction:\n\n| | Amend last year's return | File Form 3115 |\n|---|---|---|\n| When | Before filing this year's return | With this year's return |\n| Year of the missed deduction | Last year | This year, all at once |\n\n**Why Dana's error is a method.** Bonus depreciation applies unless the taxpayer elects out, so a return that is silent about it has not declined it. Leaving it out is a wrong way of computing depreciation, not a choice.\n\n**Why the error has to be fixed.** Basis falls by the depreciation that was allowable, whether or not it was claimed. If Dana did nothing, she would lose the deduction and still have the lower basis when she sells the machine.\n\nDana's 2025 return is her only wrong one, and she has not filed for 2026, so both ways are open. She prefers a 2026 deduction, so she uses Form 3115. See [Errors That Are Not a Method](/textbook/reg/property-transactions/how-to-review-a-depreciation-schedule#errors-that-are-not-a-method).",
+      "followups": [
+        "How does a taxpayer elect out of bonus depreciation?",
+        "When would amending be the better choice?",
+        "Does this exception cover a wrong class too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01462.mcq-explain-choices": 1,
+    "MCQ-REG-01462.mcq-concept": 1
+  }
+}

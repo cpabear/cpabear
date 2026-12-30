@@ -83,7 +83,7 @@ The book should read like a book, not a rulebook. Open each chapter by saying wh
 
 To add a page, create the Markdown file in the right `docs/<section>/` folder, give it a `uid` in its front matter, run `npm run write-heading-ids`, and add its ID to `sidebars.ts`.
 
-A section can end with a practice question in a `<MultipleChoice>` card, written in the style of the CPA exam, and each chapter closes with a review set of them. The book has about 6,390, split across the exam sections in proportion to their length, and `npm run check-questions` lints them. Every choice needs its own explanation, and every question needs an overall explanation; the build fails without them. See "Practice Questions" in [AGENTS.md](AGENTS.md).
+A section can end with a practice question in a `<MultipleChoice>` card, written in the style of the CPA exam, and each chapter closes with a review set of them. The book has about 6,540, split across the exam sections in proportion to their length, and `npm run check-questions` lints them. Every choice needs its own explanation, and every question needs an overall explanation; the build fails without them. See "Practice Questions" in [AGENTS.md](AGENTS.md).
 
 Every chapter and heading has an ID (`far-inventory`, `far-inventory#lower-of-cost-and-net-realizable-value`) that links from the test bank can rely on. After launch an ID will never change or be reused; while the book is in development, IDs may change and nothing needs to be retired. Each build checks the IDs and publishes them, with the current URL and a hash of each section's text, in `/refs.json`. See "Stable References" in [AGENTS.md](AGENTS.md).
 

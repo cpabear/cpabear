@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01415",
+  "hash": "ad82fcd71f9a",
+  "answers": [
+    {
+      "id": "MCQ-REG-01415.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Leave the balance as it is and write a note that explains it. The reviewer has already found the figure right, and a negative tax capital account is not an error when the partner's share of the debt stands behind it.\n\n**Report Ben's ending balance as zero, the lowest it can be.** This confuses two measures. Outside basis can never go below zero. A tax capital account can, because it leaves out debt. Entering zero would also break the tie between the K-1s and the partnership's total capital.\n\n**Add the $90,000 to the balance, so that it becomes positive.** The sum is worth knowing: -$15,000 + $90,000 = $75,000 is Ben's outside basis. But item L asks for tax capital, and a share of the partnership's debt is not part of it. The K-1 reports the debt in an item of its own.\n\n**Move $15,000 of Ben's distributions to another partner's K-1.** Distributions are facts. Each belongs to the partner who received the cash. Moving one to clear a message would make two partners' K-1s wrong, and two capital accounts with them.\n\n**Leave the balance as it is and write a note that explains it.** This is the answer. The note says what the reviewer checked, gives the $90,000 share of the debt as the explanation, and names the loan papers. The return does not change.",
+      "followups": [
+        "What would make a negative balance a real error?",
+        "When would Ben have a taxable gain?",
+        "What happens if the bank loan is repaid?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01415.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a negative tax capital account means and how to answer a message that is about a correct figure.\n\nThe two measures of a partner's investment move together, except for debt:\n\n- **Tax capital account:** what the partner contributed and earned, less losses and distributions. It leaves out the partnership's debt.\n- **Outside basis:** all of that, plus the partner's share of the partnership's liabilities. It can never go below zero.\n\nA partnership can borrow money and use it to pay expenses or make distributions. Those reduce capital, and the loan adds nothing to it, so the account can end below zero. The debt still counts in outside basis. That is why partners are often able to take deductions and cash even when their capital is negative.\n\nFor Ben, -$15,000 + $90,000 = $75,000 of outside basis. That is well above zero, so the losses and distributions were covered.\n\nThe second point is about the message. Software flags a negative balance because it is unusual, not because it knows that something is wrong. Once the figure has been recomputed and explained, the right response is a note in the file, with the paper that supports it. Changing a right number to quiet a message makes the return wrong. See [Three results](/textbook/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#three-results).",
+      "followups": [
+        "What if outside basis were less than the distribution?",
+        "Which other messages may need only a note?",
+        "How do general partners share a bank loan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01415.mcq-explain-choices": 1,
+    "MCQ-REG-01415.mcq-concept": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01420",
+  "hash": "272a8ccee888",
+  "answers": [
+    {
+      "id": "MCQ-REG-01420.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The machine is placed in service on November 10, 2026, when it is ready and available for the work it was bought to do. Payment, delivery, and first use do not decide the date.\n\n**June 15, 2026.** This is the date of payment. Paying early can matter for other questions, but not for this one. On that day, Polar did not even have the machine.\n\n**September 28, 2026.** This is the date of delivery, and it is the most tempting wrong date, because the machine is now in Polar's hands. But it could not do its job yet. It still had to be installed and tested. If it had arrived ready to run, delivery and readiness would have fallen on the same day.\n\n**November 10, 2026.** This is the answer. Installation and testing are finished, and nothing more has to be done to the machine before it can work.\n\n**January 8, 2027.** This waits for the first production run. The machine stood idle for two months only because orders were slow, not because it was unfinished. Property that is ready and available is in service even while it is not being used.\n\nThe date does two things here. Depreciation starts in 2026, not 2027. And the machine counts as fourth-quarter property in the 40% test, which could bring in the mid-quarter convention for all of Polar's 2026 purchases. Using the delivery date would have put it in the third quarter.",
+      "followups": [
+        "How does the date affect the mid-quarter convention?",
+        "Does the acquisition date matter for bonus depreciation?",
+        "What if the machine needed one more part to run?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01420.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when property is **placed in service**, the date on which depreciation begins.\n\nDepreciation matches the cost of an asset with the time in which it serves the business. So the test is about the state of the asset: it is in service when it is **ready and available** for its intended use. Compare the other dates in an asset's early life:\n\n| Event | Places it in service? |\n|---|---|\n| Order or contract | No |\n| Payment | No |\n| Delivery, with work still to do | No |\n| Ready for its job | Yes |\n| First actual use | Not needed |\n\nThe rule cuts both ways. An asset that arrives in December but needs weeks of installation belongs to the next year. An asset that is finished in December and stands idle until spring belongs to this year.\n\nThe date matters more than it seems to. It sets the first year of depreciation. For bonus depreciation, it is the year of the deduction, while the date of the contract decides which rate applies. And it puts the asset in a quarter: if more than 40% of the year's property, leaving out buildings, was placed in service in the last quarter, the mid-quarter convention applies to all of it.\n\nPolar's machine was installed, tested, and ready on November 10, 2026, so that is its date, although production began in January. See [The Date That Counts](/textbook/reg/property-transactions/cost-recovery-depreciation-and-amortization#the-date-that-counts).",
+      "followups": [
+        "What is the difference between acquired and placed in service?",
+        "Can an idle machine still be depreciated?",
+        "How would a building's placed-in-service date be decided?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01420.mcq-explain-choices": 1,
+    "MCQ-REG-01420.mcq-concept": 1
+  }
+}

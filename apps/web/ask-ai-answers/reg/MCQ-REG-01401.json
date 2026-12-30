@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01401",
+  "hash": "42782612bffd",
+  "answers": [
+    {
+      "id": "MCQ-REG-01401.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is all $40,000. Grizzly accepted the machine and then kept quiet about the defect for ten months, so it owes the price and has lost its claim.\n\n**Nothing, because the machine failed to conform to the contract.** This applies the perfect tender rule at the wrong stage. The rule lets a buyer **reject** goods that fail to conform in any respect. Grizzly accepted the machine, and from that moment it owed the price, even though the machine was flawed.\n\n**Nothing, because a buyer that finds a hidden defect may revoke.** Revoking an acceptance is possible, but it has limits. The defect must substantially impair the machine's value, and the buyer must notify the seller within a reasonable time after finding it. Grizzly found the defect after a month and used the machine for ten more without a word.\n\n**All $40,000, because Grizzly gave no timely notice of the defect.** This is the answer. A buyer that has accepted goods must tell the seller about a breach within a reasonable time after it discovers it, or should have. If it does not, it loses every remedy.\n\n**The $40,000 less $8,000, because accepted goods must still conform.** This would be right if Grizzly had spoken up in time. Damages for accepted goods cover the difference between their value as promised and as delivered, here $8,000. The late notice took that claim away. It also cost Polar the chance to repair the machine, or to complain in turn to its own supplier.",
+      "followups": [
+        "What if Grizzly had told Polar within two weeks?",
+        "What if the defect had been hidden for a year?",
+        "How long is a reasonable time to give notice?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01401.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "After a buyer accepts goods, two rules work together: it owes the price, and it must speak up about any defect.\n\n**The price.** Acceptance ends the right to reject. The buyer has the goods, so it owes what it promised to pay.\n\n**The defect.** Acceptance does not excuse the seller. A buyer that keeps defective goods can recover its loss, usually the difference between their value as promised and as delivered. If the defect is serious and was hard to find, it may even revoke its acceptance and hand the goods back.\n\n**The condition for both remedies is notice.** The buyer must notify the seller within a reasonable time after it discovers the breach, or should have discovered it. If it does not, it is barred from **any** remedy. The reasons are practical. Prompt notice lets the seller repair or replace the goods, collect evidence while it is fresh, and settle early. It also stops a buyer from inventing a complaint only when the bill arrives.\n\nWhat is reasonable depends on the goods and the facts. Fresh fish may call for notice within hours, and a machine may allow longer. A buyer that knows about the defect, keeps using the machine for ten months, and gives no reason for its silence has waited too long.\n\nSo Grizzly can neither revoke nor deduct the $8,000, and it owes Polar the full $40,000. See [Rejecting, Accepting, and Revoking in Time](/textbook/reg/business-law/sales-article-of-the-ucc#rejecting-accepting-and-revoking-in-time).",
+      "followups": [
+        "Does the notice have to be in writing?",
+        "What counts as accepting goods?",
+        "How does rejecting differ from revoking an acceptance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01401.mcq-explain-choices": 1,
+    "MCQ-REG-01401.mcq-concept": 1
+  }
+}

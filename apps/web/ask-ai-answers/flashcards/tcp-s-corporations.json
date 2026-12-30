@@ -531,50 +531,50 @@
     },
     {
       "question": "tcp-s-corporations.order-of-restoring-basis",
-      "hash": "871bcedb6a41",
+      "hash": "8d5e1663b4da",
       "answers": [
         {
-          "id": "tcp-s-corporations.order-of-restoring-basis.card-detail.v1",
+          "id": "tcp-s-corporations.order-of-restoring-basis.card-detail.v2",
           "preset": "card-detail",
-          "text": "Income goes back on in the reverse order of the losses. Losses used up stock basis and then debt basis, so later net income repairs debt basis first and stock basis afterward.\n\n**The ceiling.** Debt basis rises only to its original amount, meaning the amount of the loan still owed. It never goes above that. Every dollar after the loan is whole again goes to stock basis.\n\n**Why the loan comes first.** The corporation may repay a loan at any time, and a repayment is tax-free only to the extent the loan has basis. Repairing it first protects the shareholder from being taxed on getting back their own money. It is also a matter of symmetry: the last layer the losses reached is the first one repaired.\n\n**The timing.** Restoration normally counts at year-end. If the loan is repaid during the year, that year's net income is treated as restoring debt basis just before the repayment. So a repayment in March can be protected by income earned through December.\n\n**What does not restore debt basis.** A capital contribution goes to stock basis, even when debt basis is zero. Only net income repairs the loan.\n\nAn exam question may give a year of income after a loss year and ask for both ending balances. Fill the loan up to its original amount, then give what is left to the stock. Candidates who start with the stock get both numbers wrong.",
+          "text": "Basis goes back on in the reverse order of the losses. Losses used up stock basis and then debt basis, so a later net increase repairs debt basis first and stock basis afterward.\n\n**The ceiling.** Debt basis rises only to its original amount, meaning the amount of the loan still owed. It never goes above that. Whatever is left after the loan is whole again goes to stock basis.\n\n**Why the loan comes first.** The corporation may repay a loan at any time, and a repayment is tax-free only to the extent the loan has basis. Repairing it first protects the shareholder from being taxed on getting back their own money.\n\n**Why \"net\" matters.** Distributions come off the year's income before anything is restored. A shareholder who takes out everything the corporation earned leaves nothing to repair the loan. Losses carried over from earlier years come off too.\n\n**The timing.** Restoration normally counts at year-end. If the loan is repaid during the year, that year's net increase is treated as restoring debt basis just before the repayment. So a repayment in March can be protected by income earned through December.\n\n**What does not restore debt basis.** A capital contribution goes to stock basis, even when debt basis is zero.\n\nAn exam question may give a year of income after a loss year and ask for both ending balances. Find the net increase, fill the loan up to its original amount, then give what is left to the stock.",
           "followups": [
             "How is a partial repayment taxed when basis is still reduced?",
             "What if the corporation has another loss next year?",
             "Can a new loan release my suspended losses?"
           ],
           "model": "claude-code",
-          "written": "2026-12-25"
+          "written": "2026-12-30"
         },
         {
-          "id": "tcp-s-corporations.order-of-restoring-basis.card-example.v2",
+          "id": "tcp-s-corporations.order-of-restoring-basis.card-example.v3",
           "preset": "card-example",
-          "text": "Riley lent Cub Inc., an S corporation, $30,000 on a written note. Past losses cut Riley's stock basis to zero and debt basis to $12,000, and no losses are suspended. This year Riley's share of net income is $25,000, and there are no distributions.\n\n1. **Find the gap in the loan.** $30,000 - $12,000 = $18,000 is needed to make debt basis whole.\n2. **Fill it first.** $18,000 of the income goes to debt basis, which returns to $30,000.\n3. **Give the rest to the stock.** $25,000 - $18,000 = $7,000 becomes stock basis.\n\nIf Cub repays the $30,000 this year, Riley has no gain, because the income counts just before the repayment.\n\n**Change one fact.** Riley's share of income is only $10,000. All of it goes to the loan, so debt basis is $22,000 and stock basis stays at zero. A full repayment this year would now bring a gain of $30,000 - $22,000 = $8,000.",
+          "text": "Riley lent Cub Inc., an S corporation, $30,000 on a written note. Past losses cut Riley's stock basis to zero and debt basis to $12,000, and no losses are suspended. This year Riley's share of income is $25,000, and there are no distributions, so the net increase is $25,000.\n\n1. **Find the gap in the loan.** $30,000 - $12,000 = $18,000 is needed to make debt basis whole.\n2. **Fill it first.** $18,000 of the net increase goes to debt basis, which returns to $30,000.\n3. **Give the rest to the stock.** $25,000 - $18,000 = $7,000 becomes stock basis.\n\nIf Cub repays the $30,000 this year, Riley has no gain, because the net increase counts just before the repayment.\n\n**Change one fact.** Cub also distributes $15,000 to Riley. The net increase is now $25,000 - $15,000 = $10,000. All of it goes to the loan, so debt basis is $22,000, and stock basis ends at zero. A full repayment this year would now bring a gain of $30,000 - $22,000 = $8,000.",
           "followups": [
             "What if Cub distributed $5,000 the next year?",
             "How would a new loss use up these balances?",
             "What if Riley's loan had no written note?"
           ],
           "model": "claude-code",
-          "written": "2026-12-25"
+          "written": "2026-12-30"
         },
         {
-          "id": "tcp-s-corporations.order-of-restoring-basis.card-matters.v3",
+          "id": "tcp-s-corporations.order-of-restoring-basis.card-matters.v4",
           "preset": "card-matters",
-          "text": "The order decides which kind of payment from the corporation is safe. Loan repayments draw on debt basis, and distributions draw on stock basis, so an owner needs to know which one the income has rebuilt.\n\nSuppose Ben lent Polar Inc. $20,000, and losses took both of Ben's bases to zero, with none left suspended. In Year 2, Ben's share of income is $20,000. All of it goes to the loan. In Year 3, Polar has no income and Ben wants $20,000 of cash.\n\n- **As a loan repayment:** debt basis is $20,000, so the cash is tax-free.\n- **As a distribution:** stock basis is still zero, so all $20,000 is capital gain, or $3,000 of tax at a 15% rate.\n\nA preparer who restores stock basis first tells Ben the opposite. Ben takes a distribution, believing it to be covered, and reports nothing, so income is understated by $20,000. Or Polar repays the loan and the return shows a gain that never happened.\n\nThe cash is the same either way. Only a correct schedule tells Ben which label costs nothing.",
+          "text": "The order decides which kind of payment from the corporation is safe. Loan repayments draw on debt basis, and distributions draw on stock basis, so an owner needs to know which one has been rebuilt.\n\nSuppose Ben lent Polar Inc. $20,000, and losses took both of Ben's bases to zero, with none left suspended. In Year 2, Ben's share of income is $20,000, and Polar pays nothing out. All of it goes to the loan. In Year 3, Polar has no income and Ben wants $20,000 of cash.\n\n- **As a loan repayment:** debt basis is $20,000, so the cash is tax-free.\n- **As a distribution:** stock basis is still zero, so all $20,000 is capital gain, or $3,000 of tax at a 15% rate.\n\nA preparer who restores stock basis first tells Ben the opposite. Ben takes a distribution, believing it to be covered, and reports nothing, so income is understated by $20,000. Or Polar repays the loan and the return shows a gain that never happened.\n\nThe cash is the same either way. Only a correct schedule tells Ben which label costs nothing.",
           "followups": [
             "Does the dividend rule apply if Polar has accumulated E&P?",
             "When must Ben attach Form 7203 for these payments?",
             "What if Year 2 income had been $26,000?"
           ],
           "model": "claude-code",
-          "written": "2026-12-25"
+          "written": "2026-12-30"
         }
       ],
       "versions": {
         "tcp-s-corporations.order-of-restoring-basis.card-plain": 1,
-        "tcp-s-corporations.order-of-restoring-basis.card-example": 2,
-        "tcp-s-corporations.order-of-restoring-basis.card-matters": 3,
-        "tcp-s-corporations.order-of-restoring-basis.card-detail": 1
+        "tcp-s-corporations.order-of-restoring-basis.card-example": 3,
+        "tcp-s-corporations.order-of-restoring-basis.card-matters": 4,
+        "tcp-s-corporations.order-of-restoring-basis.card-detail": 2
       }
     },
     {
@@ -584,7 +584,7 @@
         {
           "id": "tcp-s-corporations.partial-loan-repayment.card-detail.v2",
           "preset": "card-detail",
-          "text": "A partial repayment is part return of the shareholder's own money and part gain, in the same proportion as the loan as a whole. Nothing comes out first.\n\n**Where the gap came from.** The shareholder lent $50,000 and later deducted $20,000 of the corporation's losses against the loan. That is why debt basis is $30,000. The $20,000 was already deducted, so if it comes back in cash, it has to be taxed.\n\n**Why the gain is spread.** Each dollar the corporation owes carries 60 cents of basis and 40 cents of earlier deductions. A repaid dollar brings that same mix with it. If basis came out first, a shareholder could take repayments for years and put off the gain until the last one.\n\n**Why the card mentions no net income.** Net income of the repayment year restores debt basis just before the payment. With $20,000 or more of it, basis would be back to $50,000, and there would be no gain at all. A question has to give you the income, so look for it before computing the fraction.\n\n**Why the gain is capital.** The loan is on a written note. On an open account advance with no separate written instrument, the same $8,000 would be ordinary income.\n\nWhat remains keeps the same ratio: $18,000 of basis on $30,000 still owed. If the rest is repaid with no income in between, the other $12,000 is gain, for $20,000 in all.",
+          "text": "A partial repayment is part return of the shareholder's own money and part gain, in the same proportion as the loan as a whole. Nothing comes out first.\n\n**Where the gap came from.** The shareholder lent $50,000 and later deducted $20,000 of the corporation's losses against the loan. That is why debt basis is $30,000. The $20,000 was already deducted, so if it comes back in cash, it has to be taxed.\n\n**Why the gain is spread.** Each dollar the corporation owes carries 60 cents of basis and 40 cents of earlier deductions. A repaid dollar brings that same mix with it. If basis came out first, a shareholder could take repayments for years and put off the gain until the last one.\n\n**Why the card mentions no net income.** The net increase for the repayment year (income less losses and distributions) restores debt basis just before the payment. With $20,000 or more of it, basis would be back to $50,000, and there would be no gain at all. A question has to give you the income, so look for it before computing the fraction.\n\n**Why the gain is capital.** The loan is on a written note. On an open account advance with no separate written instrument, the same $8,000 would be ordinary income.\n\nWhat remains keeps the same ratio: $18,000 of basis on $30,000 still owed. If the rest is repaid with no income in between, the other $12,000 is gain, for $20,000 in all.",
           "followups": [
             "What if net income that year had been $10,000?",
             "How does another loss affect the remaining $18,000 of basis?",
@@ -608,9 +608,9 @@
         {
           "id": "tcp-s-corporations.partial-loan-repayment.card-matters.v4",
           "preset": "card-matters",
-          "text": "A shareholder who has deducted losses against a loan has already had the benefit of that money. Taxing each repayment in proportion collects it back steadily instead of leaving it all to the end.\n\nAn easy error is to report nothing, because getting back part of a loan does not feel like income. Suppose Mira is this shareholder and signs a return with no gain.\n\n- **This year:** income is short by $8,000. At a 15% rate, that is $1,200 of tax, plus interest once the IRS asks.\n- **On the schedule:** debt basis is shown as $10,000 instead of $18,000. When the last $30,000 is repaid, the schedule gives a gain of $20,000 instead of the correct $12,000.\n\nThe year of the repayment also mattered. If Mira had asked the corporation to wait for a year in which Mira's share of net income was $20,000, debt basis would have been whole again, and the same payment would have been tax-free. A phone call before the check was written could have saved the $1,200. Afterward, all that is left is to report it correctly.",
+          "text": "A shareholder who has deducted losses against a loan has already had the benefit of that money. Taxing each repayment in proportion collects it back steadily instead of leaving it all to the end.\n\nAn easy error is to report nothing, because getting back part of a loan does not feel like income. Suppose Mira is this shareholder and signs a return with no gain.\n\n- **This year:** income is short by $8,000. At a 15% rate, that is $1,200 of tax, plus interest once the IRS asks.\n- **On the schedule:** debt basis is shown as $10,000 instead of $18,000. When the last $30,000 is repaid, the schedule gives a gain of $20,000 instead of the correct $12,000.\n\nThe year of the repayment also mattered. If Mira had asked the corporation to wait for a year in which Mira's share of net income was $20,000 and nothing was distributed, debt basis would have been whole again, and the same payment would have been tax-free. A phone call before the check was written could have saved the $1,200. Afterward, all that is left is to report it correctly.",
           "followups": [
-            "What does net income restore after debt basis is whole?",
+            "What does a net increase restore after debt basis is whole?",
             "Would a distribution have been taxed differently from a repayment?",
             "What records should support the loan's original amount?"
           ],
@@ -635,7 +635,7 @@
           "text": "The amount of the gain does not depend on the paperwork, but its character does. Gain is the repayment less the basis that goes with it. A written note then makes it capital, and the lack of one makes it ordinary.\n\n**Written note.** The note is a debt instrument, which is a capital asset in the shareholder's hands. Being repaid on it is treated like selling it, so the gain is capital. If the note has been held for more than a year, the gain is long-term and gets the lower rates.\n\n**Open account advance.** This is money put into the business with no separate written instrument, often just a transfer between bank accounts. There is nothing to be treated as sold, so collecting the money produces ordinary income.\n\n**The $25,000 rule.** Owners of small companies may move money in and out dozens of times a year. Rather than follow each transfer, the regulations combine a shareholder's open advances and repayments into a single debt, as long as the total owed at year-end is $25,000 or less. It simplifies tracking. It does not exempt anyone from tax.\n\nRemember when the question comes up at all. If losses never reduced debt basis, or income has fully restored it, a repayment brings no gain, and the paperwork makes no difference. An exam question may hide the answer in a phrase such as \"evidenced by a note\", so look for it.",
           "followups": [
             "How is gain figured when only part is repaid?",
-            "How does net income restore debt basis before repayment?",
+            "How does a net increase restore debt basis before repayment?",
             "Which losses reduce debt basis in the first place?"
           ],
           "model": "claude-code",
@@ -644,7 +644,7 @@
         {
           "id": "tcp-s-corporations.character-of-repayment-gain.card-example.v2",
           "preset": "card-example",
-          "text": "Ava and Ben each own an S corporation, and each lent it $20,000 more than a year ago. Losses cut the basis of each loan to $5,000. This year neither company has net income, and both loans are repaid in full.\n\n1. **Amount.** Each has a gain of $20,000 - $5,000 = $15,000.\n2. **Ava** holds a signed note. The gain is long-term capital gain. At a 15% rate, say, the tax is $2,250.\n3. **Ben** simply moved cash into the company's account. The gain is ordinary. At a 32% rate, say, the tax is $4,800.\n\nThe same loan and the same loss history cost Ben $4,800 - $2,250 = $2,550 more.\n\n**Change one fact.** Each company earns $15,000 of net income this year. That income restores debt basis to $5,000 + $15,000 = $20,000 just before the repayment. Neither owner has any gain, so Ben's missing note costs nothing.",
+          "text": "Ava and Ben each own an S corporation, and each lent it $20,000 more than a year ago. Losses cut the basis of each loan to $5,000. This year neither company has net income, and both loans are repaid in full.\n\n1. **Amount.** Each has a gain of $20,000 - $5,000 = $15,000.\n2. **Ava** holds a signed note. The gain is long-term capital gain. At a 15% rate, say, the tax is $2,250.\n3. **Ben** simply moved cash into the company's account. The gain is ordinary. At a 32% rate, say, the tax is $4,800.\n\nThe same loan and the same loss history cost Ben $4,800 - $2,250 = $2,550 more.\n\n**Change one fact.** Each company earns $15,000 this year and distributes none of it. That income restores debt basis to $5,000 + $15,000 = $20,000 just before the repayment. Neither owner has any gain, so Ben's missing note costs nothing.",
           "followups": [
             "What if each company repaid only $10,000?",
             "What if Ben had several advances during the year?",

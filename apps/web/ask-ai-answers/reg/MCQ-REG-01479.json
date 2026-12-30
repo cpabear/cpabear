@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01479",
+  "hash": "f29f4b48a29a",
+  "answers": [
+    {
+      "id": "MCQ-REG-01479.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,500: half of the lunches, all of the concert tickets, and half of the food at the concert. The picnic is deductible in full, so none of it is added back.\n\n**$8,500.** This is the answer. It is $3,000 for the lunches, $5,000 for the tickets, and $500 for the food at the concert.\n\n**$9,000.** This adds back all $1,000 of the food at the concert, because the customers ate it at an entertainment event. That would be right if the food were part of the ticket price. It was billed separately, so it is treated as a meal, and half is deductible.\n\n**$10,000.** This takes the name of the account at its word and halves the total, $20,000 ÷ 2. Only meals with customers get the 50% rule. Halving everything allows part of the tickets, which are not deductible at all, and refuses part of the picnic, which is deductible in full.\n\n**$12,500.** This treats the picnic as another business meal and adds back half of it, $4,000. A party that is primarily for employees, other than highly compensated ones, falls outside the 50% limit. This one was for all 90 employees.\n\nThe mistakes in this question all come from giving one rule to costs that have different ones. Sort the invoices first, then apply the rule for each kind.",
+      "followups": [
+        "What if the food had been included in the ticket price?",
+        "Would a dinner for the officers alone be deductible in full?",
+        "Are these differences permanent or temporary?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01479.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how one expense account can hold costs that the return treats in three different ways.\n\nCongress limits these deductions because they mix business with pleasure. The more a cost looks like someone's personal enjoyment, the less of it can be deducted:\n\n- **Entertainment, such as tickets to a concert or a game:** nothing is deductible, even when the guests are customers and the talk is about business.\n- **Business meals:** generally 50%.\n- **A party or picnic that is primarily for employees,** other than highly compensated ones: 100%. It is closer to a cost of employing people.\n\nFood at an entertainment event sits on the line. If it is bought separately, or has a price of its own on the bill, it is a meal, and half can be deducted. If it is folded into the ticket price, it counts as entertainment, and nothing can.\n\nThe books deduct all of these costs, so the part that the return refuses is added back on Schedule M-1. It never becomes deductible later, so it is a permanent difference.\n\nFor Honey Security, the lunches and the food at the concert are half added back, $3,000 + $500. The tickets are added back in full, $5,000, and the picnic not at all: $8,500. See [One Account, Several Kinds of Cost](/textbook/reg/taxation-of-entities/book-tax-differences#one-account-several-kinds-of-cost).",
+      "followups": [
+        "How are free meals in an on-site cafeteria treated from 2026?",
+        "How would Schedule M-3 show this account?",
+        "Which other accounts can hold several kinds of cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01479.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Lunches with customers.** Business meals are 50% deductible, so add back 50% × $6,000 = $3,000.\n2. **Concert tickets.** They are entertainment, which is not deductible, so add back all $5,000.\n3. **Food at the concert.** It was billed separately from the tickets, so it is a meal: add back 50% × $1,000 = $500.\n4. **Picnic.** It was for all of the employees, so it is deductible in full. Add back $0.\n5. **Total.** $3,000 + $5,000 + $500 + $0 = $8,500.\n6. **Check it from the other side.** The return deducts $3,000 + $0 + $500 + $8,000 = $11,500, and $20,000 - $11,500 = $8,500.\n\nThe shortcut to avoid is halving the account: 50% × $20,000 = $10,000. It treats tickets and a picnic as if they were meals with customers.",
+      "followups": [
+        "What if the picnic had been for customers?",
+        "What if the caterer's bill had not listed the food separately?",
+        "Does this addback create a deferred tax asset?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01479.mcq-explain-choices": 1,
+    "MCQ-REG-01479.mcq-concept": 1,
+    "MCQ-REG-01479.mcq-steps": 1
+  }
+}

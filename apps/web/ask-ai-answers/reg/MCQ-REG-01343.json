@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01343",
+  "hash": "704ef0767c97",
+  "answers": [
+    {
+      "id": "MCQ-REG-01343.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Bear is liable for the cyclist's injury only, because the technician's frolic ended somewhere between the ballpark and the next customer's street.\n\n**The dented car only, because the technician meant to go back to work.** The intent is there, but it is only half of the test. The technician was still in the ballpark's lot, 30 miles from the day's route. An employee who has left the job also has to be reasonably near the place of the work again before the employer answers for a tort.\n\n**The cyclist only, because the technician was back at work by then.** This is the answer. By 4:00 p.m., the technician was on the way to see a customer, on that customer's street, and within working hours. That is the work Bear pays for, so Bear is liable under respondeat superior. The technician is personally liable too.\n\n**Both accidents, because both of them happened during working hours.** Time is one factor among several. Courts also ask whether the act was the kind of work the employee was hired to do and whether it was meant, at least in part, to serve the employer. Three hours at a ball game, 30 miles away, served only the technician.\n\n**Neither accident, because a frolic lasts until the end of the day.** A frolic is not a penalty that lasts for the rest of the shift. It ends when the employee takes up the employer's work again, even hours late. Otherwise, the cyclist would have no claim against Bear for harm done by an employee who was doing Bear's work.",
+      "followups": [
+        "What if the technician had been halfway back to the route?",
+        "How does a detour differ from a frolic?",
+        "Can Bear recover from the technician what it pays the cyclist?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01343.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an employee **comes back** within the scope of employment after a frolic.\n\nAn employer answers for an employee's torts because they come out of its business. While the employee is on a substantial trip for purely personal reasons, a **frolic**, that reason is gone, and only the employee is liable. When the employee takes up the work again, the reason returns, and so does the employer's liability.\n\nTwo things have to be true at the time of the accident:\n\n1. The employee **means to serve the employer** again.\n2. The employee is **reasonably near** the place and the hours of the job.\n\nThe second condition stops an employee's change of mind from making the employer liable at once, far from where the work is done. How near is near enough is a question of fact. When reasonable people could disagree, a jury decides.\n\nThe two accidents test one condition each. In the ballpark's lot at 3:00 p.m., the technician meant to go back but was 30 miles away, so the first condition was met and the second was not. On the next customer's street at 4:00 p.m., both were met. So Bear is liable to the cyclist, and only the technician is liable for the dented car.\n\nIt does not help Bear that the technician was hours late, or that it would never have allowed the trip. See [Coming Back from a Frolic](/textbook/reg/business-law/agency#coming-back-from-a-frolic).",
+      "followups": [
+        "What factors decide the scope of employment?",
+        "Would a ten-minute stop for lunch be a frolic?",
+        "Is the technician liable for both accidents?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01343.mcq-explain-choices": 1,
+    "MCQ-REG-01343.mcq-concept": 1
+  }
+}

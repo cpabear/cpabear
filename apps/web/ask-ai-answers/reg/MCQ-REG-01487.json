@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01487",
+  "hash": "0c02f2ca392c",
+  "answers": [
+    {
+      "id": "MCQ-REG-01487.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to show a pension distribution of $45,000 with none of it taxable. The return has to account for the whole form, and it has separate places for what was distributed and what is taxed.\n\n**Not at all, because a rollover to an IRA is not taxable income.** The reason is true, and the conclusion does not follow. Form 1040 asks for some amounts that are not taxed, and this is one of them. The IRS has a form for $45,000 and would have nothing on the return to match it with.\n\n**As an IRA distribution of $45,000, none of it taxable.** This gets the tax right and the source wrong. Money that comes *out of* an IRA goes on the IRA lines. Kai's money came out of an employer's plan and went *into* an IRA, so it belongs on the lines for pensions and annuities.\n\n**As a pension distribution of $45,000, all of it taxable.** This follows box 1 and overlooks the rest of the form. Box 2a says that the taxable amount is $0, and code G says why: the plan paid the IRA directly. Taxing it would add $45,000 to income by mistake.\n\n**As a pension distribution of $45,000, none of it taxable.** This is the answer. The gross line shows $45,000, the taxable line shows $0, and the Rollover box is checked. A reader of the return can see that the money was moved and not spent.\n\nThe kind of IRA matters. Kai's is traditional, so the money will be taxed when it comes out later. A direct rollover of the same pretax money to a Roth IRA would also have code G, and it would be taxable now.",
+      "followups": [
+        "What if the plan had paid Kai instead?",
+        "Which code would an ordinary retirement distribution have?",
+        "Is any tax withheld on a direct rollover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01487.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between what goes *on* a return and what is *taxed* on it. Several items on Form 1040 have two lines, a gross amount and a taxable amount. Pensions, IRA distributions, and Social Security benefits all work that way.\n\n**What a direct rollover is.** The plan pays the new account itself, and the employee never has the money. Moving pretax money from a 401(k) plan to a traditional IRA is not taxable, because it will be taxed when it is withdrawn. Form 1099-R marks it with code G and a taxable amount of $0.\n\n**Why it is still reported.** The payer files the Form 1099-R with the IRS, which matches it to the return. The gross line gives the match something to find. The $0 beside it, and the Rollover box, explain why no tax follows.\n\n**Which lines.** The source decides. A distribution from an employer's plan goes with pensions and annuities, on lines 5a and 5b. One from an IRA goes on lines 4a and 4b. Where the money went makes no difference.\n\nKai's $45,000 left an employer's plan, so line 5a shows all of it and line 5b shows $0. See [Boxes That Only Look Like Income](/textbook/reg/taxation-of-individuals/how-to-review-form-1040#boxes-that-only-look-like-income).",
+      "followups": [
+        "How is a 60-day rollover different?",
+        "How is a rollover to a Roth IRA reported?",
+        "What happens if the rollover is left off?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01487.mcq-explain-choices": 1,
+    "MCQ-REG-01487.mcq-concept": 1
+  }
+}

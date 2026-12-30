@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01385",
+  "hash": "83501307a425",
+  "answers": [
+    {
+      "id": "MCQ-REG-01385.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The service becomes a tax return preparer by advising Polar which of its workers are employees. That advice takes tax judgment and decides what goes on the payroll returns. Everything else on the list only carries out what Polar has told it.\n\n**Sending the tax to the IRS from Polar's bank account.** Handling a client's money sounds serious, and the service has to do it carefully. But paying an amount that is already worked out is not a decision about the return.\n\n**Filing the returns electronically rather than on paper.** The service already files the returns, and it is still not a preparer. The way they travel to the IRS changes nothing in them.\n\n**Giving Polar a printed copy of every return.** A signing preparer has to give the taxpayer a copy, so this can look like a preparer's work. It does not run the other way: handing over a copy does not make anybody a preparer. Printing is mechanical help.\n\n**Advising Polar which of its workers are employees.** This is the answer. An employee's pay goes on the payroll returns, with tax withheld, and a contractor's pay does not. Whoever decides that for a fee is deciding what the returns say. Until now, Polar made that decision and the service followed it.\n\nThe monthly fee does not settle the matter. The service is paid in every case, so compensation is not what divides the four choices.",
+      "followups": [
+        "What penalties could the service face as a preparer?",
+        "Is a data-entry clerk ever a tax return preparer?",
+        "What if Polar's own bookkeeper gave this advice?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01385.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A tax return preparer is paid to use judgment on somebody else's return. Help that takes no judgment is called **mechanical**, and it is left out of the definition, however much of it there is and however well it is paid. Typing, copying, data entry, arithmetic done by software, and sending a finished return are all mechanical.\n\nThe test is who decides. If the client says what each number is and how to treat it, the person who puts the numbers on the form decides nothing. Once that person is paid to say what is taxable, what is deductible, or how much, the work is preparation.\n\nA payroll service usually stands on the mechanical side. Polar gives it the pay and says who is an employee and who is a contractor. The service multiplies, fills in, and files. If it also advises Polar on that classification, it decides whether a worker's pay belongs on the returns at all, and it crosses the line.\n\nThe same test works in the other direction. A person who never touches the form can still be a preparer, if they supply so much information and advice that filling it in is only clerical work.\n\nSo for any helper, ask two things: is the person paid, and does the person decide something that the return will say?\n\nSee [One Fact That Changes the Answer](/textbook/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#one-fact-that-changes-the-answer).",
+      "followups": [
+        "Does software that prepares returns count as a preparer?",
+        "Is advice on one entry enough to be a preparer?",
+        "Who else is paid but still not a preparer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01385.mcq-explain-choices": 1,
+    "MCQ-REG-01385.mcq-concept": 1
+  }
+}

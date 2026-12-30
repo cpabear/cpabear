@@ -1,24 +1,24 @@
 # Where the series stands
 
-As of December 30, 2026. All 605 scripts are written and checked. What is left is the voice, and the new format for the three sections that do not have it yet.
+As of December 30, 2026. All 624 scripts are written and checked. What is left is the voice, and the new format for the three sections that do not have it yet.
 
-**Wait before you voice any more.** The project's owner wants another format: begin with the topic rather than a made-up case, use real companies, more pictures and more depth, and leave out the question at the end. FAR 2.3, AUD 12.3, and REG 5.1 are the pilot, voiced by Rob (see The next format in [WRITING.md](WRITING.md)). The owner has approved it for REG, FAR, and AUD. **All 100 REG scripts, all 134 FAR scripts, and all 120 AUD scripts are in it now,** each checked by a second reader and with its pictures, and 351 of them wait for Rob: the owner asked for no voice yet. BAR, ISC, and TCP wait for the owner's word. Every script that changes needs a new recording, so the counts below will change too.
+**Wait before you voice any more.** The project's owner wants another format: begin with the topic rather than a made-up case, use real companies, more pictures and more depth, and leave out the question at the end. FAR 2.3, AUD 12.3, and REG 5.1 are the pilot, voiced by Rob (see The next format in [WRITING.md](WRITING.md)). The owner has approved it for REG, FAR, and AUD. **All 119 REG scripts, all 134 FAR scripts, and all 120 AUD scripts are in it now,** each checked by a second reader and with its pictures, and 370 of them wait for Rob: the owner asked for no voice yet. BAR, ISC, and TCP wait for the owner's word. Every script that changes needs a new recording, so the counts below will change too.
 
-**The series is to grow by 246 lessons.** The first 42 are written, 20 in AUD and 22 in FAR, and the next are 19 in REG. [TODO.md](../TODO.md) has the steps, with links to the plan and the list.
+**The series is to grow by 246 lessons.** The first 61 are written: 20 in AUD, 22 in FAR, and 19 in REG. [TODO.md](../TODO.md) has the steps, with links to the plan and the list.
 
 **FAR's and AUD's recordings by Lauren say the old scripts,** so don't add to them. They are kept in [cpabear/narration](https://github.com/cpabear/narration), and the review page keeps the videos made from them until the new ones are voiced.
 
-In the current design, 503 videos were rendered before the rewrite: 213 with the voice and 290 silent, with captions. The 307 rewritten videos have only been built and checked since, so the renders of those show the old scripts. So have the 44 new ones: AUD 1.4 and 1.5, on assertions, and the 42 lessons of December 29 and 30, 2026. The AUD and FAR videos after a new one moved to later numbers.
+In the current design, 503 videos were rendered before the rewrite: 213 with the voice and 290 silent, with captions. The 307 rewritten videos have only been built and checked since, so the renders of those show the old scripts. So have the 63 new ones: AUD 1.4 and 1.5, on assertions, and the 61 lessons of December 29 and 30, 2026. The AUD, FAR, and REG videos after a new one moved to later numbers.
 
 | Section | Scripts | Voiced | To voice | A few passages again | Credits, about |
 |---|---:|---:|---:|---:|---:|
 | FAR | 134 | 1 | 133 | None | None (Rob: $16) |
 | AUD | 120 | 1 | 119 | None | None (Rob: $13) |
-| REG | 100 | 1 | 99 | None | None (Rob: $12) |
+| REG | 119 | 1 | 118 | None | None (Rob: $14) |
 | BAR | 94 | 5 | 89 | None | 139,000 |
 | ISC | 78 | 78 | None | None | None |
 | TCP | 79 | 5 | 74 | None | 116,000 |
-| **All** | **605** | **91** | **514** | **None** | **255,000** |
+| **All** | **624** | **91** | **533** | **None** | **255,000** |
 
 The credits are ElevenLabs's, and estimates, at what was charged in December 2026: about 0.22 a character, or 1,500 a video. Until a video is voiced, it is rendered silent, with its captions turned on.
 
@@ -111,28 +111,28 @@ These have `voice: Rob` at their top, so `narrate.py` sends them to Mistral. Tha
 | 14. Other reporting | 4 of 4 | 14.1, 14.2, 14.3, 14.4 | 34,400 |
 | 15. Reviews, attestation, and government audits | 10 of 10 | 15.1, 15.2, 15.3, 15.4, 15.5, 15.6, 15.7, 15.8, 15.9, 15.10 | 85,100 |
 
-### REG: 99 videos with Rob, about 914,000 characters, or $12
+### REG: 118 videos with Rob, about 1,086,000 characters, or $14
 
-These have `voice: Rob` at their top, so `narrate.py` sends them to Mistral. That is before any retakes, and it passes `ASK_AT` with what ISC and the pilot took, so ask the project's owner before raising it. Five of them had Lauren's voice until their scripts were rewritten: 3.9, 6.2, 10.1, 11.2, and 11.3.
+These have `voice: Rob` at their top, so `narrate.py` sends them to Mistral. That is before any retakes, and it passes `ASK_AT` with what ISC and the pilot took, so ask the project's owner before raising it. Five of them had Lauren's voice until their scripts were rewritten: 3.11, 6.2, 10.1, 11.3, and 11.5.
 
-Some of these tell a story that isn't over, so look it up again before you voice them: 1.5 (Coca-Cola's appeal, "still in court in June 2026"), 2.6 (FedEx, decided on December 7, 2026: whether the government asked again; and whether 3M went to the Supreme Court), 6.4 and 8.5 (whether a bill brought digital assets under the wash sale rule), and 11.4 (whether the 1% floor lowers the 10% limit on a corporation's gifts, which the final instructions for the 2026 Form 1120 should say).
+Some of these tell a story that isn't over, so look it up again before you voice them: 1.7 (Coca-Cola's appeal, "still in court in June 2026"), 2.6 (FedEx, decided on December 7, 2026: whether the government asked again; and whether 3M went to the Supreme Court), 6.4 and 8.5 (whether a bill brought digital assets under the wash sale rule), 7.5 (whether the new form for amortization is final), 11.6 (whether the 1% floor lowers the 10% limit on a corporation's gifts, which the final instructions for the 2026 Form 1120 should say), and 12.6 (the Chicago Cubs case, which both sides appealed).
 
 | Unit | To voice | Videos | Characters |
 |---|---:|---|---:|
 | 0. Start here | 1 of 1 | 0.1 | 9,100 |
-| 1. Tax practice and the audit | 6 of 6 | 1.1, 1.2, 1.3, 1.4, 1.5, 1.6 | 52,100 |
+| 1. Tax practice and the audit | 8 of 8 | 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8 | 69,300 |
 | 2. Positions, penalties, and the accountant's liability | 9 of 9 | 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 2.7, 2.8, 2.9 | 81,300 |
-| 3. Agency, contracts, and sales of goods | 10 of 10 | 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7, 3.8, 3.9, 3.10 | 84,800 |
+| 3. Agency, contracts, and sales of goods | 13 of 13 | 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7, 3.8, 3.9, 3.10, 3.11, 3.12, 3.13 | 109,500 |
 | 4. Debtors and creditors | 5 of 5 | 4.1, 4.2, 4.3, 4.4, 4.5 | 44,700 |
-| 5. Federal rules and business structures | 5 of 6 | 5.2, 5.3, 5.4, 5.5, 5.6 | 46,100 |
-| 6. Basis, gains, and losses | 8 of 8 | 6.1, 6.2, 6.3, 6.4, 6.5, 6.6, 6.7, 6.8 | 75,800 |
-| 7. Depreciation and amortization | 4 of 4 | 7.1, 7.2, 7.3, 7.4 | 37,600 |
+| 5. Federal rules and business structures | 5 of 6 | 5.2, 5.3, 5.4, 5.5, 5.6 | 45,400 |
+| 6. Basis, gains, and losses | 9 of 9 | 6.1, 6.2, 6.3, 6.4, 6.5, 6.6, 6.7, 6.8, 6.9 | 85,700 |
+| 7. Depreciation and amortization | 7 of 7 | 7.1, 7.2, 7.3, 7.4, 7.5, 7.6, 7.7 | 65,900 |
 | 8. Income and filing status | 9 of 9 | 8.1, 8.2, 8.3, 8.4, 8.5, 8.6, 8.7, 8.8, 8.9 | 82,400 |
-| 9. Deductions, K-1s, and loss limits | 9 of 9 | 9.1, 9.2, 9.3, 9.4, 9.5, 9.6, 9.7, 9.8, 9.9 | 87,600 |
-| 10. Tax, credits, and the finished return | 6 of 6 | 10.1, 10.2, 10.3, 10.4, 10.5, 10.6 | 59,400 |
-| 11. Book income and the C corporation | 8 of 8 | 11.1, 11.2, 11.3, 11.4, 11.5, 11.6, 11.7, 11.8 | 77,800 |
-| 12. Partnerships and LLCs | 7 of 7 | 12.1, 12.2, 12.3, 12.4, 12.5, 12.6, 12.7 | 66,200 |
-| 13. S corporations | 8 of 8 | 13.1, 13.2, 13.3, 13.4, 13.5, 13.6, 13.7, 13.8 | 74,000 |
+| 9. Deductions, K-1s, and loss limits | 11 of 11 | 9.1, 9.2, 9.3, 9.4, 9.5, 9.6, 9.7, 9.8, 9.9, 9.10, 9.11 | 106,500 |
+| 10. Tax, credits, and the finished return | 8 of 8 | 10.1, 10.2, 10.3, 10.4, 10.5, 10.6, 10.7, 10.8 | 77,200 |
+| 11. Book income and the C corporation | 10 of 10 | 11.1, 11.2, 11.3, 11.4, 11.5, 11.6, 11.7, 11.8, 11.9, 11.10 | 97,500 |
+| 12. Partnerships and LLCs | 9 of 9 | 12.1, 12.2, 12.3, 12.4, 12.5, 12.6, 12.7, 12.8, 12.9 | 84,800 |
+| 13. S corporations | 10 of 10 | 13.1, 13.2, 13.3, 13.4, 13.5, 13.6, 13.7, 13.8, 13.9, 13.10 | 91,800 |
 | 14. Exempt organizations and states | 4 of 4 | 14.1, 14.2, 14.3, 14.4 | 35,400 |
 
 ### BAR: 89 videos, about 139,000 credits
@@ -185,6 +185,6 @@ Read the opening of 8.4 once before you voice it. It tells the story of *Bob Jon
    for d in $(ls -dv videos/aud/*/); do [ -f "$d/captions.srt" ] || .venv/bin/python videos/narrate.py "$d" || break; done
    ```
 
-4. Listen to each one all the way through. Words to listen for: respondeat superior (REG 3.2), PTIN and Circular 230 (REG 1.1 to 1.3), FinCEN and Bittner (REG 2.2), Cohan, Ultramares, Kovel, Valero, and Osborne where they come up in REG, NVIDIA (REG 11.8), Ferelith (REG 10.6), NFL and AARP (REG 14.1), MAD (BAR 4.4), and JEDI (BAR 10.1).
+4. Listen to each one all the way through. Words to listen for: respondeat superior (REG 3.2), PTIN and Circular 230 (REG 1.1 to 1.6), FinCEN and Bittner (REG 2.2), Cohan, Ultramares, Kovel, Valero, and Osborne where they come up in REG, NVIDIA (REG 11.10), Ferelith (REG 10.6), NFL and AARP (REG 14.1), MAD (BAR 4.4), and JEDI (BAR 10.1).
 5. Render it again, since the voice changes its timing, and use that in place of the silent video.
 6. Commit its `captions.srt`, and take its number out of the lists above.

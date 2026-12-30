@@ -338,6 +338,147 @@
       }
     },
     {
+      "question": "reg-how-to-review-a-depreciation-schedule.last-years-new-asset",
+      "hash": "c9c074305f00",
+      "answers": [
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.last-years-new-asset.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Normally the number of wrong returns decides the fix, and one wrong return is amended. An asset placed in service only last year is the exception: the taxpayer may choose.\n\n**Amend last year's return.** This is the ordinary fix for one wrong return. It has a deadline here. The amended return has to be filed before this year's return, because filing this year's with the same error would make two in a row.\n\n**File Form 3115 with this year's return.** A taxpayer generally adopts a wrong method only by using it on two returns in a row. For last year's new asset, the IRS lets the taxpayer treat it as adopted after one. The difference for last year then becomes a §481(a) adjustment on this year's return.\n\n**What the choice changes.** The total deduction is the same. The year is not:\n\n- A missed deduction is worth more in the year with the higher tax rate.\n- Amending can bring a refund for last year. Form 3115 lowers this year's tax instead.\n\n**What the choice does not cover.** The error has to be a method, such as a wrong class, a wrong convention, or bonus depreciation left out without an election. A posting error is still corrected by amending. An older asset does not qualify either: if it has been wrong on two or more returns, only Form 3115 is left.",
+          "followups": [
+            "What counts as a method for depreciation?",
+            "What if this year's return is already filed?",
+            "Is the adjustment deducted all at once?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.last-years-new-asset.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries, a calendar-year company, placed $30,000 of shelving in service in June 2025 and elected out of bonus depreciation. Its 2025 return used the 15-year class. The shelving is 7-year property. The accountant finds the error in March 2027, before filing for 2026.\n\n1. **Is it a method?** Yes, a wrong class is.\n2. **How many returns are wrong?** One, for 2025, the year just before this one.\n3. **What was missed?** $30,000 × (14.29% - 5.00%) = $2,787.\n4. **First way:** amend 2025, and deduct $2,787 there.\n5. **Second way:** file Form 3115 with the 2026 return, and deduct $2,787 there.\n\nEither way, the 2026 return uses the 7-year table.\n\n**Change one fact.** Panda bought the shelving in June 2024, so the 2024 and 2025 returns are both wrong. Now there is no choice. Panda has adopted the wrong method, and it has to file Form 3115.",
+          "followups": [
+            "Which way should Panda choose?",
+            "What if the class had been too short?",
+            "What if Panda had entered the wrong cost?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.last-years-new-asset.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The choice lets a taxpayer decide which year gets a deduction, and that can be worth real money.\n\nTake Ben, a sole proprietor whose 2025 return left out $50,000 of bonus depreciation on a new machine. The income that it would have offset was taxed at 12% in 2025. In 2026, Ben's rate is 32%.\n\n- **Amended return for 2025:** the deduction saves $6,000 of income tax.\n- **Form 3115 for 2026:** the same deduction saves up to $16,000.\n\nA preparer who knows only the usual rule sees one wrong return and amends it at once. The deduction is claimed, nothing looks wrong, and $10,000 is gone.\n\nThe rule can work in the other direction too. If 2025 was the year with the higher rate, amending is better, but only while the 2026 return has not been filed. After that, two returns in a row have the error, and Form 3115 is the only way.\n\nSo an error in last year's new assets is worth finding early in the review, while both ways are still open.",
+          "followups": [
+            "Do state taxes affect the choice?",
+            "What if both years have the same rate?",
+            "How long do I have to amend a return?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-how-to-review-a-depreciation-schedule.last-years-new-asset.card-detail": 1,
+        "reg-how-to-review-a-depreciation-schedule.last-years-new-asset.card-example": 1,
+        "reg-how-to-review-a-depreciation-schedule.last-years-new-asset.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-how-to-review-a-depreciation-schedule.errors-not-a-method",
+      "hash": "f56c8b982191",
+      "answers": [
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.errors-not-a-method.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Form 3115 changes a method of accounting, which is a consistent way of deciding *when* a cost is deducted. These three errors are something else, so the form does not reach them.\n\n1. **An arithmetic or posting error** is a slip. The way of computing depreciation was right, and a number went in wrong: two digits swapped, or a zero left out.\n2. **A wrong placed-in-service date** is a mistake of fact. The tax regulations say in so many words that correcting it is not a change in method.\n3. **A late or revoked election** is a change of mind. Section 179 and electing out of bonus depreciation are choices, and the depreciation was right for the choice that was made.\n\n**How they are fixed.** A posting error goes on amended returns. A date can be corrected that way too, or by adjustments on this year's return and later ones. A late or revoked election generally needs the IRS's approval.\n\n**Repetition does not change this.** Two wrong returns in a row turn a wrong *method* into an adopted one. A swapped digit repeated for six years is still a swapped digit.\n\n**What they are confused with.** A wrong class, a wrong convention, not depreciating an asset, and leaving out bonus depreciation without an election are all methods. Those do take Form 3115 once two returns have them.",
+          "followups": [
+            "Can a Section 179 election be changed later?",
+            "What if the posting error is in a closed year?",
+            "Why is leaving out bonus depreciation a method?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.errors-not-a-method.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. finds two errors in assets from 2023. Both have run through three returns.\n\n**A forklift** cost $42,000 and was entered as $24,000.\n\n1. Is it a way of computing depreciation? No, the digits were swapped.\n2. Polar amends the 2023, 2024, and 2025 returns to claim depreciation on the other $18,000.\n3. There is no §481(a) adjustment.\n\n**A set of desks** was entered as 5-year property instead of 7-year.\n\n1. Is it a way of computing depreciation? Yes, the class sets the rate for every year.\n2. Three returns in a row used it, so Polar files Form 3115.\n3. The excess from the three years becomes a §481(a) adjustment.\n\n**Change one fact.** The forklift's cost was right, but it was never entered on the tax schedule at all. Not depreciating an asset is a method. After three returns, Polar files Form 3115 and deducts all of the missed depreciation at once.",
+          "followups": [
+            "When does the desks' excess go into income?",
+            "What if the forklift's 2023 year is closed?",
+            "What if the desks were wrong on one return?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.errors-not-a-method.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The wrong form can cost the whole correction, because amended returns have a time limit and Form 3115 does not work for these errors.\n\nSuppose Kodiak Corp. entered a $96,000 machine as $69,000 in 2023. In early 2027, its accountant sees that several returns are wrong and prepares Form 3115 with an adjustment for the missing depreciation.\n\n- The IRS refuses the change. A posting error is not a method, so there is nothing to change and no adjustment to deduct.\n- That answer comes a year or two later. By then, the time to amend the 2023 return has run out, and the depreciation missed in that year is lost.\n- If Kodiak had amended right away, every year would still have been open.\n\nThe opposite mistake hurts too. A preparer who amends three returns for a wrong *class* has used the wrong form for an adopted method, and those claims can be refused.\n\nSo the first note about an old error should say what kind it is. A slip, a date, or an election goes one way, and a method goes the other. Counting returns comes after that.",
+          "followups": [
+            "How long is a return open to amend?",
+            "What happens to basis if depreciation is lost?",
+            "How does Form 3115 reach a closed year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-how-to-review-a-depreciation-schedule.errors-not-a-method.card-detail": 1,
+        "reg-how-to-review-a-depreciation-schedule.errors-not-a-method.card-example": 1,
+        "reg-how-to-review-a-depreciation-schedule.errors-not-a-method.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-how-to-review-a-depreciation-schedule.positive-adjustment",
+      "hash": "010e7d8da3dd",
+      "answers": [
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.positive-adjustment.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A positive §481(a) adjustment is income: depreciation that was deducted too early and now comes back. It appears when a wrong method has been too generous, such as a class that is too short.\n\n**How it is measured.** Add up the depreciation deducted in all the earlier years and subtract what was allowable. The change reaches back to the year in which the asset was placed in service, even when that year is closed.\n\n**Why it is spread.** The excess built up over several years, so taxing it all at once could push the taxpayer into a higher bracket. One quarter goes into income in the year of the change and in each of the next three.\n\n**Why one might not want the spread.** A taxpayer with a loss, or a low tax rate, this year may prefer to be done with it. The election on Form 3115 allows that when the *whole* adjustment is less than $50,000. The test is the full amount, not the quarter for one year.\n\n**The other direction.** An adjustment for too little depreciation is negative. It lowers income, so there is nothing to soften, and all of it is deducted in the year of the change.\n\n**What stays separate.** This year's depreciation comes from the right table and goes on Form 4562. The adjustment is other income of the business.",
+          "followups": [
+            "What if the asset is sold before four years pass?",
+            "Which errors lead to a positive adjustment?",
+            "Is the $50,000 limit adjusted for inflation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.positive-adjustment.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. put $200,000 of office furniture in service in 2024, elected out of bonus depreciation, and used the 5-year class. Furniture is 7-year property. Grizzly finds the error while preparing its 2026 return.\n\n1. **Deducted, 5-year:** $200,000 × (20.00% + 32.00%) = $104,000.\n2. **Allowable, 7-year:** $200,000 × (14.29% + 24.49%) = $77,560.\n3. **Adjustment:** $104,000 - $77,560 = $26,440, which adds to income.\n4. **General rule:** $26,440 ÷ 4 = **$6,610** of income in each year from 2026 through 2029.\n5. **Election:** the whole amount is less than $50,000, so Grizzly may report $26,440 in 2026 instead.\n\n**Change one fact.** The furniture cost $400,000. Every amount doubles, and the adjustment is $52,880. That is not less than $50,000, so there is no election. Grizzly adds $13,220 a year for four years.",
+          "followups": [
+            "What is Grizzly's 2026 depreciation?",
+            "When would Grizzly want to make the election?",
+            "What if the class had been too long?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.positive-adjustment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The rule decides which years are taxed, and it goes on mattering for three returns after the one with Form 3115.\n\nSuppose Nell, a sole proprietor, changes a wrong class in 2026 and has a positive adjustment of $40,000. It is a slow year, with a top tax rate of 12% in place of her usual 24%.\n\n- **No one mentions the election.** Only $10,000 is taxed at 12%. The other $30,000 lands in 2027, 2028, and 2029, at 24%. Reporting all of it in 2026 could have saved up to $3,600.\n- **No one carries the schedule forward.** The 2026 return shows the first $10,000. A different preparer does the 2027 return and does not know that three more parts are coming. The income is left out, and the IRS, which has the Form 3115, can ask for it with interest.\n\nSo the reviewer does two things in the year of the change: compares the four-year spread with the one-year election, and leaves a note in the file for each of the next three returns. The second step takes a minute and is easy to forget.",
+          "followups": [
+            "Can the election be made in a later year?",
+            "When is spreading the better choice?",
+            "Where is the adjustment shown each year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-how-to-review-a-depreciation-schedule.positive-adjustment.card-detail": 1,
+        "reg-how-to-review-a-depreciation-schedule.positive-adjustment.card-example": 1,
+        "reg-how-to-review-a-depreciation-schedule.positive-adjustment.card-matters": 1
+      }
+    },
+    {
       "question": "reg-how-to-review-a-depreciation-schedule.allowed-or-allowable",
       "hash": "82852bed368a",
       "answers": [
@@ -383,6 +524,147 @@
         "reg-how-to-review-a-depreciation-schedule.allowed-or-allowable.card-steps": 3,
         "reg-how-to-review-a-depreciation-schedule.allowed-or-allowable.card-matters": 2,
         "reg-how-to-review-a-depreciation-schedule.allowed-or-allowable.card-detail": 1
+      }
+    },
+    {
+      "question": "reg-how-to-review-a-depreciation-schedule.class-too-long",
+      "hash": "f2766453b9f9",
+      "answers": [
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.class-too-long.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A class that is too long deducts the cost too slowly. Three returns in a row have used it, so it is an adopted method, and Form 3115 is the way to change it. The return for the year of the change then has two separate amounts.\n\n**This year's depreciation.** The asset moves to the 5-year table at its own place in it. In its fourth year, it uses the fourth-year rate. The change does not restart the five years. The fourth-year rate in the right class can even be a little lower than the one in the wrong class, because more of the cost should already have been deducted.\n\n**The shortfall.** This is the total that the 5-year class allowed for the three years less the total deducted. It lowers income, so all of it is deducted in the year of the change. Only an adjustment that raises income is spread over four years.\n\n**Why they are kept apart.** Form 4562 reports depreciation for this year. A catch-up for earlier years is not that, so a business puts it with its other deductions. On Schedule C, it goes with other expenses.\n\n**What would change the fix.** With only one wrong return, the taxpayer would amend it. If the error were a wrong cost rather than a wrong class, it would amend all three.",
+          "followups": [
+            "What if the class were too short instead?",
+            "What happens to the asset's basis?",
+            "Can closed years be part of the adjustment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.class-too-long.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. bought a $30,000 delivery van in 2023, elected out of bonus depreciation, and used the 7-year class for 2023, 2024, and 2025. A van is 5-year property.\n\n1. **The right table for 2026:** the van is in its fourth year, so depreciation is $30,000 × 11.52% = **$3,456**.\n2. **Allowable for 2023 to 2025:** $30,000 × 71.20% = $21,360.\n3. **Deducted for 2023 to 2025:** $30,000 × 56.27% = $16,881.\n4. **Shortfall:** $21,360 - $16,881 = **$4,479**, deducted in full in 2026.\n\nForm 4562 shows the $3,456. The $4,479 is a separate deduction, with Form 3115 to explain it.\n\n**Change one fact.** Bear bought the van in 2025, so only the 2025 return is wrong. Bear may amend that return before it files for 2026, or use Form 3115 with the 2026 return, because the van was placed in service only last year.",
+          "followups": [
+            "Where do 71.20% and 56.27% come from?",
+            "What will Bear deduct in 2027?",
+            "What if Bear had not elected out of bonus?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.class-too-long.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A half-finished correction is a common result when the two amounts are not kept apart, and either half can go missing.\n\nTake Kodiak Corp., which finds that a $120,000 group of trucks has been in the 7-year class for three years.\n\n- **Only the class is fixed.** Someone changes 7 to 5 in the software. This year's depreciation is now right, and a little lower than before. The $17,916 that Kodiak missed in the earlier years is never claimed. The trucks' tax basis falls by it anyway, because basis is reduced by the depreciation that was allowable. When Kodiak sells the trucks, it pays tax on a gain that the missed deductions helped to create.\n- **Both amounts go on Form 4562.** The total deduction is right, but the form shows far more depreciation than any table gives for trucks in their fourth year, and there is no Form 3115 to say why.\n\nA good working paper shows the wrong table, the right table, and the difference for each year. The last line is this year's rate, and the sum of the lines above it is the adjustment.",
+          "followups": [
+            "How is the $17,916 worked out?",
+            "What if the trucks are sold this year?",
+            "Does Form 3115 need approval first?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-how-to-review-a-depreciation-schedule.class-too-long.card-detail": 1,
+        "reg-how-to-review-a-depreciation-schedule.class-too-long.card-example": 1,
+        "reg-how-to-review-a-depreciation-schedule.class-too-long.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-how-to-review-a-depreciation-schedule.equipment-trade-in",
+      "hash": "32863b1a907c",
+      "answers": [
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.equipment-trade-in.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Trading in equipment is taxed as two events, even though the dealer writes one invoice.\n\n**The sale.** The business gave up a machine and received $14,000 of value for it. Its basis was $9,000, so it has a $5,000 gain. That gain is ordinary income up to the depreciation taken on the machine. The basis has to be the one on the date of the trade, after the depreciation allowed for the year of the sale.\n\n**The purchase.** The cost of the new machine is everything the business gave for it: the cash and the old machine's value. That is why $14,000 appears in both calculations. It is what the business received for the old machine, and then what it spent on the new one.\n\n**Why the gain is not put off.** Before 2018, a trade of one machine for a similar one could be a like-kind exchange, with no gain and a carried-over basis. That rule now covers only real property held for business or investment.\n\n**What it means for deductions.** The new machine's full cost can qualify for bonus depreciation or Section 179, so in the same year the business may have a $50,000 deduction next to its $5,000 of income.\n\n**What to check.** An allowance above the old machine's real value may be a discount in disguise, so compare it with what the machine would sell for.",
+          "followups": [
+            "What if the old machine had a loss?",
+            "Is the gain always ordinary income?",
+            "How does a like-kind exchange of land work?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.equipment-trade-in.card-steps.v1",
+          "preset": "card-steps",
+          "text": "Split the trade into a sale and a purchase, with the old machine's value in each.\n\n1. **Amount received for the old machine:** its value, $14,000.\n2. **Gain:** $14,000 - $9,000 of basis = **$5,000**.\n3. **Cost of the new machine:** $36,000 of cash + $14,000 of value given up = **$50,000**.\n\nThere is a way to check the two against each other. The old basis plus the cash plus the gain should equal the new cost: $9,000 + $36,000 + $5,000 = $50,000.\n\nTwo wrong amounts come from skipping half of the trade. **$36,000** treats the $14,000 as a discount, so the new machine's cost is too low and the sale is never reported. **$45,000** adds the old *basis* to the cash, the way a like-kind exchange would. That was once possible for equipment, but not for trades since 2018.",
+          "followups": [
+            "What if the business also owed money on the old machine?",
+            "How is the $5,000 reported?",
+            "What if the dealer's allowance were $16,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.equipment-trade-in.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The dealer's invoice hides the sale, so a trade-in can leave two errors on the same schedule.\n\nSuppose Polar Inc. trades in a tractor and pays $70,000 in cash for a new one. The old tractor was worth $30,000, and its basis was $12,000. The bookkeeper enters what was paid.\n\n- **The new tractor goes in at $70,000.** Its cost was $100,000, so Polar gives up $30,000 of deductions, whether at once or over the years.\n- **The old tractor stays on the schedule.** No one has said that it was sold, so the software goes on depreciating it.\n- **The $18,000 gain is never reported.** If the return is examined, Polar owes tax and interest on income that it did not know it had.\n\nThe clue is easy to find. A roll-forward of the tax schedule shows two tractors, and the company's yard has one. The invoice then explains it, in the line that takes $30,000 off the price.\n\nSo when a new asset replaces an old one, ask what happened to the old one before accepting the cost.",
+          "followups": [
+            "What does the old tractor's final year look like?",
+            "How do the books treat a trade-in?",
+            "Can Polar fix this after filing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-how-to-review-a-depreciation-schedule.equipment-trade-in.card-detail": 1,
+        "reg-how-to-review-a-depreciation-schedule.equipment-trade-in.card-steps": 1,
+        "reg-how-to-review-a-depreciation-schedule.equipment-trade-in.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-how-to-review-a-depreciation-schedule.commuting-miles",
+      "hash": "6af19a8dd5aa",
+      "answers": [
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.commuting-miles.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Business use is business miles over all miles, and the miles between home and a regular workplace are not business miles. Here that leaves 4,800 of 10,000.\n\n**Why commuting is personal.** Where someone lives is a personal choice, so the cost of getting to work is a personal expense. It does not matter that the driver owns the business, answers calls on the way, or carries tools. Trips from the workplace to clients do count, and so do trips between two work locations.\n\n**Why 50% matters.** Cars and most light trucks are listed property, which is easy to use personally. To get regular MACRS, bonus depreciation, or Section 179, business use has to be *more than* 50%. Exactly 50% fails.\n\n**What is left below the line.** The business share of the cost is depreciated straight-line under ADS, over 5 years for a car. The deduction is still there, but it comes slowly.\n\n**Later years.** The test is repeated each year of the recovery period. A vehicle that passes at first and later falls to 50% or less moves to ADS, and the extra depreciation taken before comes back as income.\n\n**What proves it.** A log kept at the time, with the date, the miles, and the purpose of each trip. An estimate at tax time is not enough.",
+          "followups": [
+            "What if the office is in the home?",
+            "Which vehicles escape the listed property rules?",
+            "Do trips to a second job count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.commuting-miles.card-steps.v1",
+          "preset": "card-steps",
+          "text": "Take the personal miles out first, then divide.\n\n1. **Business miles:** the 4,800 to clients.\n2. **Not business:** 1,000 commuting and 4,200 personal, or 5,200 in all.\n3. **Business use:** 4,800 ÷ 10,000 = **48%**.\n4. **Test:** 48% is not more than 50%, so there is **no bonus depreciation** and no Section 179.\n5. **What remains:** ADS straight-line on 48% of the car's cost.\n\nThe mistake to avoid is adding the commute to the client trips. That gives 5,800 ÷ 10,000 = 58%, which passes the test, and the return then claims a large deduction that the log does not support. The commute is a tenth of the miles, and it decides everything.\n\nIt also belongs in the denominator. Leaving it out altogether gives 4,800 ÷ 9,000 = 53%, which passes too, and is just as wrong.",
+          "followups": [
+            "What is the first-year deduction on a $40,000 car?",
+            "What if 300 more miles were to clients?",
+            "How is ADS figured for a car?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-how-to-review-a-depreciation-schedule.commuting-miles.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A few hundred miles can decide whether a car is mostly deducted now or slowly over the years, and clients rarely know that the commute does not count.\n\nSuppose Grizzly's owner, a sole proprietor, tells the preparer that a new $50,000 truck is \"about 60% business.\" Its weight puts it above the dollar caps. The preparer types 60%, and the software gives $30,000 of bonus depreciation.\n\nTwo years later, the IRS asks for the log. It shows 46% for deliveries and 14% for the drive from home to the store.\n\n- Business use was 46%, so none of the bonus depreciation was allowed.\n- The right deduction for the first year was $50,000 × 46% × 10% = $2,300.\n- The owner owes tax on the other $27,700, with interest, and perhaps a penalty.\n\nThe number that the client gave was honest. It answered a different question, how much of the driving was *for work*. So the preparer should ask for the log, and then ask where the owner lives and where the business is.",
+          "followups": [
+            "What should a mileage log show?",
+            "What if the owner has no log at all?",
+            "What if business use improves in a later year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-how-to-review-a-depreciation-schedule.commuting-miles.card-detail": 1,
+        "reg-how-to-review-a-depreciation-schedule.commuting-miles.card-steps": 1,
+        "reg-how-to-review-a-depreciation-schedule.commuting-miles.card-matters": 1
       }
     },
     {

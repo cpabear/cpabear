@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01367",
+  "hash": "f0d0b23df6d4",
+  "answers": [
+    {
+      "id": "MCQ-REG-01367.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,000, the cottage costs that did not fit under the rent. A residence rented for 15 days or more carries its extra rental costs forward. A hobby's costs do not carry forward, because they are not deductible in the first place.\n\n**$0.** This treats the cottage like the hobby. In both, the costs cannot reduce other income this year, so the two seem alike. But the cottage's extra costs are only delayed. They wait for a year in which the rent has room for them.\n\n**$3,000.** This is $13,000 - $10,000. In 2027, it is tested again against that year's rent from the cottage.\n\n**$3,500.** This is $7,500 - $4,000, the hobby's costs above its income. It assumes that a hobby may deduct costs up to its income and save the rest. A hobby deducts nothing. All $4,000 is income, and the whole $7,500 is lost, not only the part above the income.\n\n**$6,500.** This carries forward the extra costs of both: $3,000 + $3,500. Only the first belongs there.\n\nNote how differently the first dollars are treated too. The cottage's $10,000 of rent is matched by $10,000 of deductions, so Faye has no taxable rental income. The lessons add their full $4,000 to her income. Riding lessons are a service, so there is no cost of goods sold to reduce it.",
+      "followups": [
+        "What if the cottage were rented for only 12 days?",
+        "What if the lessons were a business?",
+        "Can the $3,000 offset Faye's other income in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01367.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between two rules that both stop personal costs from sheltering other income.\n\nA vacation home and a hobby have something in common: the owner enjoys them. So the law does not let either produce a loss to use against wages. But it goes about it in two different ways.\n\n- **A home used as a residence and rented for 15 days or more.** The rental is accepted as a rental. Its costs are deductible up to the rent, and the rest carries forward with no time limit, to be used against later rent from the home.\n- **An activity not engaged in for profit.** Its income is taxed, and its expenses are not deductible at all. Only the cost of goods sold reduces its income. Nothing carries forward, because there was never a deduction to carry.\n\nThe two rules are never applied to the same home in the same year. Once the residence limit governs a home, the hobby rules stay out.\n\nA third case is worth keeping apart: a rented home that is *not* a residence can show a loss, which then goes to the passive activity rules.\n\nFaye has one activity of each kind. The cottage carries $3,000 to 2027. The riding lessons carry nothing, and their $4,000 of income is taxed in full. See [A Vacation Home Compared With a Hobby](/textbook/reg/taxation-of-individuals/loss-limitations#a-vacation-home-compared-with-a-hobby).",
+      "followups": [
+        "Which costs of the cottage are deducted first?",
+        "How is hobby income reported?",
+        "What makes the cottage a residence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01367.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "Take the two activities apart, since each has a rule of its own.\n\n1. **Classify the cottage.** It is a residence rented for 60 days, which is 15 or more. The rent is income, and rental costs are deductible up to the rent.\n2. **Compute what does not fit.** $13,000 - $10,000 = $3,000. It carries forward to 2027.\n3. **Classify the lessons.** They are not engaged in for profit, so this is a hobby.\n4. **Compute what carries forward.** $0. None of the $7,500 is deductible, now or later. The $4,000 is income.\n5. **Add the carryforwards.** $3,000 + $0 = $3,000.\n\nThe answer is $3,000.\n\nThe slip to watch for is giving both activities the same rule. Treating the hobby like the cottage adds $3,500 and gives $6,500, and treating the cottage like the hobby gives $0. Name the rule for each activity before you touch the amounts.",
+      "followups": [
+        "What is Faye's total income from the two activities?",
+        "What if the cottage's costs were only $9,000?",
+        "What if Faye sold saddles as well as lessons?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01367.mcq-explain-choices": 1,
+    "MCQ-REG-01367.mcq-concept": 1,
+    "MCQ-REG-01367.mcq-steps": 1
+  }
+}

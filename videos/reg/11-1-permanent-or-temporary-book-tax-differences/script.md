@@ -315,4 +315,4 @@ Here's all of it. The question is whether [ti1] the gap ever closes. [r1] If one
 
 ## Where to go next (outro)
 
-So that's the whole idea: some gaps close, and some never do. [links] The full chapter is free on cpabear.com, along with its practice questions. [next] In the next video, we'll take one company from its book income to its taxable income, on Schedule M-1, and we'll do it a line at a time. [date] See you there.
+So that's the whole idea: some gaps close, and some never do. [links] The full chapter is free on cpabear.com, along with its practice questions. [next] In the next video, we'll take four differences that are harder to call: stock options, goodwill, investments at fair value, and a share of another company's profit. [date] See you there.

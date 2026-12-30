@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01443",
+  "hash": "781e4595c5eb",
+  "answers": [
+    {
+      "id": "MCQ-REG-01443.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,000. The year's net increase of $12,000 brings the note's basis to $32,000, or 80% of the $40,000 that Nora is owed, so 20% of the $10,000 repayment is gain.\n\n**$0.** This compares the $10,000 repayment with the note's basis and sees enough to cover it. That is not how a repayment works. While the note's basis is less than the amount owed, every dollar repaid is part basis and part gain, in the same proportion as the whole note.\n\n**$500.** This restores the note with all $18,000 of income: $38,000 ÷ $40,000 = 95%, which leaves 5% × $10,000 = $500. The timing is right, but the amount restored is too large. Only the net increase restores debt basis, and the $6,000 distribution comes off the income first.\n\n**$2,000.** This is the answer. $18,000 - $6,000 = $12,000 of net increase, and $20,000 + $12,000 = $32,000 of basis. The repayment recovers 80% × $10,000 = $8,000, and the rest is capital gain, because the note is in writing.\n\n**$5,000.** This uses the basis on January 1, when half of the note had been used up. It is tempting, because the repayment came in March and most of the income came later. But the net increase for the whole year is added just before the year's first repayment.\n\nThe distribution is not taxed itself. The year's income gives Nora enough stock basis to cover it. Its cost is that $6,000 less went to the note.",
+      "followups": [
+        "What if Kodiak had paid no distribution?",
+        "What is the note's basis after the repayment?",
+        "What if the loan had no written note?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01443.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how much of a year's income restores a shareholder's debt basis, and when.\n\nLosses that pass through an S corporation use up stock basis first and then debt basis. The corporation still owes the full loan, so a repayment gives the shareholder back money that was already deducted. That part is gain, spread evenly over the repayments.\n\nLater profits can repair the loan first. Three rules decide by how much:\n\n1. **Only the net increase counts.** Take the year's income items, and subtract its losses, deductions, nondeductible expenses, and distributions. Losses carried over from earlier years come off too, once the new income lets them in.\n2. **It goes to the debt first,** until its basis is back to the amount owed. Only the rest stays in stock basis.\n3. **It counts early.** In a year with a repayment, the net increase for the whole year is added just before the first repayment.\n\nThe first rule has a practical side. A distribution and a repayment both put cash in the owner's pocket, but the distribution makes the repayment more expensive. Here, without the $6,000 distribution, the note would have been 95% whole, and the gain would have been $500 instead of $2,000. See [Income and distributions in the year of a repayment](/textbook/reg/taxation-of-entities/s-corporation#income-and-distributions-in-the-year-of-a-repayment).",
+      "followups": [
+        "Why is the gain spread over each repayment?",
+        "What if the shareholder made two loans?",
+        "Does tax-exempt income count in the net increase?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01443.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the net increase.** Income of $18,000 less the $6,000 distribution = $12,000. No losses are suspended, so nothing else comes off.\n2. **Add it to the note, just before the March repayment.** $20,000 + $12,000 = $32,000. That is less than the $40,000 owed, so none of the net increase is left for stock basis.\n3. **Find the share of the note that has basis.** $32,000 ÷ $40,000 = 80%.\n4. **Split the repayment.** 80% × $10,000 = $8,000 is a return of basis. The other $10,000 - $8,000 = **$2,000** is gain.\n5. **Name the gain.** The loan is on a written note, so the gain is capital.\n6. **Check what is left.** The note's basis is $32,000 - $8,000 = $24,000, and $24,000 ÷ $30,000 still owed is 80% again.\n\nThe slip to avoid is adding the whole $18,000 of income to the note. Look for a distribution before you restore anything.",
+      "followups": [
+        "What if Kodiak distributed all $18,000?",
+        "What if the income had been $30,000?",
+        "What is the gain on the next $10,000 repayment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01443.mcq-explain-choices": 1,
+    "MCQ-REG-01443.mcq-concept": 1,
+    "MCQ-REG-01443.mcq-steps": 1
+  }
+}

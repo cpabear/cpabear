@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01463",
+  "hash": "86c4662e3c5c",
+  "answers": [
+    {
+      "id": "MCQ-REG-01463.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $90,000; $7,000. Trading in equipment is a sale of the old machine and a purchase of the new one, and each has its own amount.\n\n**$68,000; $0.** This follows the dealer's invoice, where the allowance looks like a discount. A discount asks for nothing in return. Polar gave up a machine worth $22,000, so that value is both the price of the old machine and part of what the new one cost.\n\n**$68,000; $7,000.** This sees the sale and gets its gain right. It then forgets where the $22,000 went: Polar spent it on the new machine, together with the cash. Bonus depreciation on $68,000 would leave $22,000 of cost undeducted.\n\n**$83,000; $0.** This is the like-kind treatment: no gain now, with the old machine's $15,000 basis added to the cash. Since 2018, only real property can be exchanged that way.\n\n**$90,000; $7,000.** This is the answer. The cost is the cash plus the value of what Polar gave up, $68,000 + $22,000. Polar bought the machine after January 19, 2025, and did not elect out, so the whole cost is deductible as bonus depreciation. The gain is $22,000 - $15,000.\n\nThe third choice reaches the same net amount for 2026, since $90,000 less a $7,000 gain is $83,000. The return still has to show both halves, because the deduction goes on Form 4562 and the gain on Form 4797.",
+      "followups": [
+        "Is the $7,000 gain ordinary or capital?",
+        "What if the dealer allowed more than the old machine's value?",
+        "How is a trade of real property different?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01463.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a trade-in of equipment is taxed: as a sale and a purchase on the same day.\n\n**Why it is a sale.** Giving up property for something of value is a taxable event unless an exception applies. The like-kind rule is an exception that puts the gain off, but since 2018 it covers only real property. Machines, vehicles, and other equipment fall back on the general rule.\n\n**The sale.** The amount realized is the value that the dealer gives for the old asset. It is compared with the adjusted basis on the date of the trade, so depreciation for the year of the sale comes first. Under the half-year convention, that is half of the year's amount. The gain is ordinary up to the depreciation taken on the asset.\n\n**The purchase.** The new asset's cost is everything given for it, the cash and the old asset's value. That whole cost starts its own depreciation, with bonus depreciation if the asset qualifies.\n\n**The usual mistake.** Dealers show the allowance as a subtraction from the price. A bookkeeper who enters only the cash paid understates the new asset and never records the sale of the old one, which then goes on being depreciated.\n\nPolar's old machine brought $22,000 against a basis of $15,000, and its new one cost $90,000. See [Six Messages and the Papers That Answer Them](/textbook/reg/property-transactions/how-to-review-a-depreciation-schedule#six-messages-and-the-papers-that-answer-them).",
+      "followups": [
+        "How does depreciation in the year of sale work?",
+        "When is part of the gain not ordinary?",
+        "What if the old machine was worth less than its basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01463.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "Work the trade as two transactions, the purchase and then the sale.\n\n1. **Cost of the new machine:** $68,000 of cash + $22,000 of value given up = $90,000. This matches its price, as it should when the allowance is the old machine's fair market value.\n2. **Bonus depreciation:** the machine was bought after January 19, 2025, and Polar did not elect out, so the rate is 100%. The deduction is $90,000.\n3. **Amount realized on the old machine:** $22,000, the value that the dealer credited.\n4. **Adjusted basis:** $15,000. It is already after 2026 depreciation, so nothing more comes off.\n5. **Gain:** $22,000 - $15,000 = $7,000.\n\nThe answer is **$90,000; $7,000**.\n\nThe step to watch is the first. The invoice asks for $68,000, but that is only what Polar paid in cash.",
+      "followups": [
+        "What if the basis had been before 2026 depreciation?",
+        "What if Polar had elected out of bonus?",
+        "Where does each amount go on the return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01463.mcq-explain-choices": 1,
+    "MCQ-REG-01463.mcq-concept": 1,
+    "MCQ-REG-01463.mcq-steps": 1
+  }
+}

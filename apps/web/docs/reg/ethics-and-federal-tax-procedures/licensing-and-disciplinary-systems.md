@@ -30,7 +30,7 @@ The key contrast is with the **AICPA**. The AICPA is a voluntary professional as
 ```drawing
 # A board's rules reach every CPA it licenses
 text: A state board of accountancy is a government agency, and its rules bind every CPA it licenses. The AICPA is an association that a CPA chooses to join, and its Code binds only its members.
-slide: reg/1.4/jobs/3
+slide: reg/1.6/jobs/3
 buckets h=200
 - ![statehouse] A state board
   - A government agency
@@ -138,7 +138,7 @@ The board also makes **peer review** a condition of renewing the permit of a fir
 ```drawing
 # CPAs have to own more than half
 text: A bar of the ownership of Grizzly CPAs. Seven CPAs own 70%, which is past the line at half. Three tax specialists who work in the firm own the other 30%.
-slide: reg/1.4/firm/2
+slide: reg/1.6/firm/2
 stack max=100 Grizzly CPAs
 - green 70 70% ;; Seven licensed CPAs
 - gray 30 30% ;; Three tax specialists, who all work there
@@ -260,7 +260,7 @@ Discipline usually begins with a **complaint** from a client, another CPA, a gov
 ```drawing
 # From a complaint to the board's decision
 text: The five steps of board discipline in order: a complaint, an investigation, notice to the licensee, the chance for a hearing, and the board's decision, which a court can review.
-slide: reg/1.4/trouble/3
+slide: reg/1.6/trouble/3
 svg w=1800 h=458
 <trail y="268" stops="s1 150, s2 520, s3 890, s4 1260, s5 1630" />
 <g><picture name="letter" x="150" y="220" width="210" height="190" /><text x="150" y="350" text-anchor="middle">Complaint</text></g>
@@ -322,7 +322,7 @@ The privilege comes with a condition: by practicing in a state, the CPA **consen
 ```drawing
 # A second state brings a second board
 text: A CPA licensed in State A has a client in State B. State A's board can take the CPA's license. State B's board can take the right to practice there.
-slide: reg/1.4/cross/2
+slide: reg/1.6/cross/2
 tree
 - Licensed in State A, // practicing in State B
   - State A's board ;; Can take away the license

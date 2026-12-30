@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01374",
+  "hash": "ff37223b5785",
+  "answers": [
+    {
+      "id": "MCQ-REG-01374.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Enzo must prove the 2022 loss and how much of it earlier years used. A net operating loss (NOL) deduction has to be supported in the year that claims it, however long ago the loss arose. The taxpayer carries that burden, not the IRS.\n\n**It must be allowed, because the audit of the 2023 return accepted the loss.** Each tax year stands on its own. The IRS may let a deduction pass in one year for many reasons, including not having looked at it closely. That does not bind it in 2027.\n\n**It must be allowed, because the time to assess tax for 2022 has run out.** The IRS can no longer charge more tax for 2022, and it is not trying to. It is examining 2027, which is open, and it may look back at 2022 to see whether the 2027 deduction is right.\n\n**Enzo can prove it with a copy of the 2022 return that he signed and filed.** A return shows what he claimed, not that the claim was true. Proof means the records behind it: the books, bank statements, invoices, and receipts of the business.\n\n**Enzo must prove the 2022 loss and how much of it earlier years used.** Both halves are needed. A real $300,000 loss does not help if earlier income had already absorbed all of it. The returns for the years in between, with the computation of the NOL used in each, show what was left.",
+      "followups": [
+        "How long should Enzo keep the 2022 records?",
+        "What if some records from 2022 are lost?",
+        "Could a penalty apply if the deduction fails?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01374.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests who has to prove an old loss, and when.\n\nDeductions are the taxpayer's to prove. An NOL adds a twist, because the facts lie in one year and the deduction in another, perhaps ten years later. The rule is that the proof is due in the year of the deduction. The taxpayer must be able to show:\n\n1. **That the loss happened.** This takes the records of the loss year: income, expenses, and the owner's right to deduct them.\n2. **That it is still there.** An NOL is used up by the income of the years after it, up to the limit each year. The taxpayer must show how much each year took.\n\nThree things do not count as proof. A filed return is only the taxpayer's own statement. An earlier audit that changed nothing binds nobody in a later year. And the end of the period to assess tax for the loss year protects only that year's tax, not a deduction claimed in a later one.\n\nThe practical advice follows. Keep the records of a loss year for as long as any of the NOL is left, and then for 3 years after the last of it is used.\n\nEnzo's $50,000 is the last piece of a 2022 loss, so he needs the 2022 records and the history since. See [Proving an NOL](/textbook/reg/taxation-of-individuals/loss-limitations#proving-an-nol).",
+      "followups": [
+        "Why does an NOL last for so many years?",
+        "How is each year's use of an NOL computed?",
+        "What is the 80% limit on using an NOL?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01374.mcq-explain-choices": 1,
+    "MCQ-REG-01374.mcq-concept": 1
+  }
+}

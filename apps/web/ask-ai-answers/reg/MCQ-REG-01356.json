@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01356",
+  "hash": "dada3cac9b38",
+  "answers": [
+    {
+      "id": "MCQ-REG-01356.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $134,000, because only $30,000 of the business's $50,000 capital gain counts as business income. The net business loss is $420,000 - $30,000 = $390,000, which is $134,000 over the $256,000 threshold.\n\n**$44,000.** This starts from the right net business loss and then takes off the $90,000 of wages as well. It is tempting because wages do count as business income in a different computation, the one for a net operating loss. For the excess business loss limit, pay earned as an employee is left out.\n\n**$114,000.** This subtracts the whole gain: $420,000 - $50,000 - $256,000. The gain does come from the business, but a cap applies. It counts only up to Hugo's net gain on all of his capital assets, and the $20,000 loss on the stock brings that down to $30,000.\n\n**$134,000.** This uses the smaller of two amounts, the $50,000 net gain on the business's own capital assets and the $30,000 net gain on all capital assets. The wages stay out of the computation.\n\n**$164,000.** This leaves the gain out: $420,000 - $256,000. What never counts here is a capital *loss*. A gain on an asset of the business is business income up to the cap, so it makes the net business loss smaller.\n\nThe $134,000 is delayed rather than lost. It becomes part of Hugo's net operating loss carryforward. The loss under the threshold can offset his wages and other income in 2026.",
+      "followups": [
+        "What if Hugo had no loss on the stock?",
+        "Why are wages left out of this limit?",
+        "When can Hugo use the $134,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01356.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how capital gains and losses enter the excess business loss limit.\n\nThe limit caps how much business loss a noncorporate taxpayer may use against other income, such as wages and investments, in one year. So the first job is to measure business alone. The income and deductions of every trade or business are combined, and the net loss is compared with a threshold. What is over the threshold joins the net operating loss carryforward.\n\nCapital items need rules of their own, because they can be part business and part investment:\n\n- **Capital losses** never count as a business deduction here. They have their own annual limit and their own carryforward.\n- **Capital gains** count as business income, but only up to the smaller of the net gain on the businesses' own capital assets and the taxpayer's net gain on all capital assets.\n\nThe second amount matters because a capital loss elsewhere can cancel a business gain on the return. A gain that has been canceled is not income that a business loss could offset, so it should not make the business loss look smaller.\n\nHere, the business's gain is $50,000. Netted with the $20,000 loss on the stock, it is $30,000. The smaller amount counts, and the net business loss is $390,000. Wages and interest are not business income under this rule, whatever their size. See [Working Out an Excess Business Loss](/textbook/reg/taxation-of-individuals/loss-limitations#working-out-an-excess-business-loss).",
+      "followups": [
+        "What if the business had sold the asset at a loss?",
+        "Do wages count when computing a net operating loss?",
+        "What happens to the amount over the threshold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01356.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List what belongs to the business.** A $420,000 ordinary loss and a $50,000 capital gain on the business's own asset.\n2. **Net all capital gains and losses.** $50,000 - $20,000 loss on the stock = a $30,000 net gain.\n3. **Cap the gain that counts.** Take the smaller of $50,000 (business assets) and $30,000 (all capital assets): $30,000.\n4. **Find the net business loss.** $420,000 - $30,000 = $390,000. Leave out the $90,000 of wages, because employee pay is not business income for this limit.\n5. **Compare it with the threshold.** $390,000 - $256,000 = $134,000.\n\nThe excess business loss is $134,000, and it carries forward as part of Hugo's net operating loss.\n\nThe slip to watch for is counting the whole $50,000 gain, which gives $114,000. Whenever a question gives a capital loss beside a business's capital gain, net the two before you decide how much of the gain counts.",
+      "followups": [
+        "What if the stock loss were $60,000?",
+        "How much of the loss does Hugo use in 2026?",
+        "What happens to a capital loss that never counts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01356.mcq-explain-choices": 1,
+    "MCQ-REG-01356.mcq-concept": 1,
+    "MCQ-REG-01356.mcq-steps": 1
+  }
+}

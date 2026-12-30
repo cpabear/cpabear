@@ -440,7 +440,7 @@ The 2% test looks through the family and across the whole year. A person is a mo
 ```drawing
 # Whose stock counts as yours
 text: Two groups of relatives. Stock owned by your spouse, your children and grandchildren, and your parents counts as yours. Stock owned by your brothers and sisters or your grandparents does not.
-slide: reg/13.7/two
+slide: reg/13.9/two
 buckets h=200
 - ![family] It counts as yours
   - Your spouse's
@@ -504,7 +504,7 @@ One timing rule matters in a year when losses and deductions (other than distrib
 ```drawing
 # The distribution goes first, and the loss can take AAA below zero
 text: AAA during a year with a loss. It starts at $40,000. The $30,000 distribution comes out first, and then the $50,000 loss, which takes AAA to negative $40,000 at the end of the year.
-slide: reg/13.6/lossy/2
+slide: reg/13.8/lossy/2
 bridge h=380 $ min=-40000
 - (start) AAA at the start | 40000
 - Paid out | -30000
@@ -549,7 +549,7 @@ AAA and stock basis start from different amounts and move differently. AAA falls
 ```drawing
 # Bear's $120,000 comes out in three layers
 text: A bar of the $120,000 distribution in the order it comes out. The first $60,000 is AAA, tax free. The next $40,000 is accumulated E&P, a dividend. The last $20,000 is remaining stock basis, tax free.
-slide: reg/13.6/deep
+slide: reg/13.8/deep
 stack max=120000 The distribution: $120,000
 - green 60000 $60,000 ;; 1. AAA: // tax free
 - dark 40000 $40,000 ;; 2. Accumulated E&P: // __=yellow a dividend__
@@ -616,7 +616,7 @@ Suppose a shareholder starts the year with \$30,000 of stock basis, receives \$1
 ```drawing
 # The order protects the distribution
 text: Two bars, each of the $18,000 distribution and the $20,000 loss, against $30,000 of basis. In the law's order, the $18,000 distribution is tax free, $12,000 of the loss is deducted, and $8,000 of the loss is suspended. In the wrong order, the $20,000 loss is deducted, $10,000 of the distribution is tax free, and $8,000 of it is taxed as a capital gain.
-slide: reg/13.4/orders/2
+slide: reg/13.5/orders/2
 stack max=38000 The law's order: cash first
 - gray 18000 $18,000 ;; Distribution, tax free
 - green 12000 $12,000 ;; Loss, deducted
@@ -702,7 +702,7 @@ Second, what matters is to whom the corporation owes the money, not where the mo
 ```drawing
 # The same bank's money, with two results
 text: Two ways for a bank's money to reach the corporation. When the bank lends to the corporation and the shareholder guarantees the loan, the corporation owes the bank, and there is no debt basis. When the bank lends to the shareholder, who lends the money to the corporation, the corporation owes the shareholder, and the loan is debt basis.
-slide: reg/13.5/owe/4
+slide: reg/13.6/owe/4
 svg h=640
 <g><picture name="bank" x="120" y="230" width="220" height="200" /><text x="120" y="282" text-anchor="middle">Bank</text></g>
 <g><picture name="drive-in" x="860" y="230" width="230" height="200" /><text x="860" y="282" text-anchor="middle">Corporation</text></g>
@@ -755,7 +755,7 @@ An S corporation shareholder has debt basis only in debt the corporation owes di
 
 ### Losses limited to stock and debt basis {/* #losses-limited-to-stock-and-debt-basis */}
 
-A shareholder can deduct passed-through losses only up to **stock basis plus debt basis**. Losses first reduce stock basis to zero and then reduce debt basis. Any excess is **suspended** and carries forward indefinitely, to be used when basis is restored. When debt basis has been reduced, later net income restores **debt basis first**, before it increases stock basis.
+A shareholder can deduct passed-through losses only up to **stock basis plus debt basis**. Losses first reduce stock basis to zero and then reduce debt basis. Any excess is **suspended** and carries forward indefinitely, to be used when basis is restored. When debt basis has been reduced, a later year's **net increase** (its income less its losses and distributions) restores **debt basis first**, before it increases stock basis.
 
 > **Example:** Marcus owns 100% of Cub Entertainment, an S corporation. His stock basis is \$10,000, and he has lent the corporation \$15,000, so his debt basis is \$15,000. Cub Entertainment passes through a \$35,000 ordinary loss. Marcus deducts **\$25,000** (his total basis), stock and debt basis both fall to zero, and the remaining **\$10,000** is suspended.
 
@@ -878,7 +878,7 @@ If the corporation repays a shareholder loan whose debt basis was reduced by los
 ```drawing
 # With $5,000 of debt basis, two thirds of the repayment is gain
 text: Two bars. The $15,000 loan has $5,000 of debt basis and $10,000 that losses used up, two thirds of it. The $6,000 repayment splits the same way: $2,000 is tax free and $4,000 is gain.
-slide: reg/13.5/early/3
+slide: reg/13.6/early/3
 stack max=15000 Marcus's loan: $15,000
 - gray 5000 $5,000 ;; Debt basis
 - (hatch) 10000 $10,000 ;; Used up by losses
@@ -901,6 +901,197 @@ Sarah owns 100% of Bear Co., an S corporation. Several years ago she lent Bear \
   > This treats the whole repayment as gain, which is right only when debt basis has been reduced to zero. Sarah still has \$12,000 of basis in the note.
 
 The gain on repaying a loan with reduced basis is the repayment times (face amount - debt basis) ÷ face amount: \$5,000 × (\$20,000 - \$12,000) ÷ \$20,000 = \$2,000. The other \$3,000 is a return of basis, so Sarah's basis in the note falls from \$12,000 to \$9,000, and the remaining \$15,000 of principal still carries the same 40% of built-in gain (\$6,000 ÷ \$15,000). Because the loan is evidenced by a written note, the gain is capital gain; on an open account it would be ordinary income.
+
+</MultipleChoice>
+
+#### Income and distributions in the year of a repayment {/* #income-and-distributions-in-the-year-of-a-repayment */}
+
+Income restores a reduced debt basis before it adds to stock basis, but not all of the year's income counts. What restores debt basis is the **net increase**: the year's income items, less its losses, deductions, and nondeductible expenses, and less its distributions. Form 7203 also takes off losses carried over from earlier years, which the new income lets in. The net increase goes to the debt until its basis is back up to what the corporation owes, and only the rest stays in stock basis.
+
+The timing helps the shareholder. The net increase for the whole year is added just before the year's first repayment, even if the corporation repays in March and earns the income in December. If it owes the shareholder on several loans and repays one of them, the increase goes to that loan first.
+
+> **Example:** Ramona owns all of Polar Inc., an S corporation, which owes her \$30,000 on a written note. At the start of 2028, her stock basis is zero and her basis in the note is \$20,000. During 2028, Polar earns \$12,000 and repays \$10,000 of the note. The gain depends on whether it also pays her a distribution:
+
+| 2028 | \$8,000 distribution | No distribution |
+|---|---:|---:|
+| Net increase | \$4,000 | \$12,000 |
+| Basis in the note before the repayment | 24,000 | 30,000 |
+| Part of the note that has basis | 80% | 100% |
+| Tax-free part of the \$10,000 | 8,000 | 10,000 |
+| **Gain** | **\$2,000** | **\$0** |
+
+The distribution itself is tax free, because income raises her stock basis before the distribution is taken off. But it uses up \$8,000 of the net increase that would have restored the note. Without it, the note needs only \$10,000 to be whole, and the other \$2,000 of income stays in her stock basis.
+
+```drawing
+# With the distribution, a fifth of the repayment is gain
+text: Two bars, for the year with the $8,000 distribution. The $30,000 note has $24,000 of basis, or 80%, and $6,000 that losses used up. The $10,000 repayment splits the same way: $8,000 is tax free and $2,000 is gain.
+slide: reg/13.7/third/3
+stack max=30000 Ramona's note: $30,000
+- gray 24000 $24,000 ;; Debt basis
+- (hatch) 6000 $6,000 ;; Used up
+stack max=30000 The repayment: $10,000
+- gray 8000 $8,000 ;; Tax free
+- dark 2000 $2,000 ;; Gain
+```
+
+<MultipleChoice id="MCQ-REG-01443">
+
+Kodiak Inc., which has always been an S corporation, owes Nora, its sole shareholder, \$40,000 on a written note. On January 1, 2026, after losses in earlier years, her stock basis is zero and her basis in the note is \$20,000, and no losses are suspended. In March, Kodiak repays \$10,000 of the note. For all of 2026, it earns \$18,000 of ordinary business income and distributes \$6,000 to Nora. What gain does she recognize on the repayment?
+
+- \$0
+  > This treats the repayment as a return of basis because it is less than the basis of the note. While that basis is less than the amount owed, each repayment is part basis and part gain.
+- \$500
+  > This restores the note's basis by all \$18,000 of income, to \$38,000, or 95% of what Nora is owed. The \$6,000 distribution comes off first, because only the net increase restores debt basis.
+- [o] \$2,000
+  > The net increase is \$18,000 - \$6,000 = \$12,000, which raises the note's basis to \$32,000, or 80% of the \$40,000. The other 20% of the repayment is gain.
+- \$5,000
+  > This uses the note's basis on January 1, half of what Nora is owed. The year's net increase is added just before the first repayment, even one made in March.
+
+Debt basis is restored by the year's net increase: its income items less its losses, deductions, and distributions. Kodiak's is \$18,000 - \$6,000 = \$12,000, and it counts just before the March repayment, although most of the income came later. The note's basis is then \$20,000 + \$12,000 = \$32,000, or 80% of the \$40,000 owed. The repayment recovers 80% × \$10,000 = \$8,000 of basis, and the other \$2,000 is capital gain, because there is a written note.
+
+</MultipleChoice>
+
+#### Loans without a written note {/* #loans-without-a-written-note */}
+
+Shareholders often lend by simply moving money to the corporation, with nothing but an entry in the books. Such advances, and the repayments on them, are **open account debt**. The difference from a written note is more than the kind of gain:
+
+| | Written note | Open account |
+|---|---|---|
+| Repayments | Each one counts by itself | Netted with the year's new advances at year-end |
+| Gain | Capital: Form 8949 and Schedule D | Ordinary: Form 4797 |
+
+Netting has a limit. If the balance is more than \$25,000 at the end of a year, then from the next year on the debt is treated like a written note when basis is adjusted, so each repayment counts by itself and a new advance no longer covers it. The gain is still ordinary.
+
+The limit comes from a case. In 1997, each of the two owners of an S corporation in Alabama lent it \$500,000 without a note, and two years of losses used up that basis. The corporation repaid the loans in January 1999, but on the last day of that year each owner lent it \$800,000. It repaid that three days later, and in December 2000 each owner lent \$1.1 million. The IRS taxed the repayments. In [Brooks v. Commissioner](https://law.onecle.com/tax/2005/br2ooks.tcm.wpd01.html) (2005), the Tax Court ruled for the owners: with no note, a year's advances and repayments are netted at year-end, so the new advances "shielded petitioners from the realization of gain upon the repayments during those years." In 2008, the Treasury [changed the regulations](https://www.govinfo.gov/content/pkg/FR-2008-10-20/pdf/E8-24926.pdf) in response, and added the \$25,000 limit.
+
+```drawing
+# Each new loan covered that year's repayment
+text: A timeline of one owner's loans in the Brooks case. January 1999: $500,000 is repaid. December 31, 1999: $800,000 is lent. January 3, 2000: $800,000 is repaid. December 29, 2000: $1.1 million is lent.
+slide: reg/13.7/kind/2
+timeline 0..12
+- 0.6 Jan 1999 ;; $500,000 repaid
+- 5 Dec 31, 1999 ;; $800,000 lent
+- 6.4 ^ Jan 3, 2000 ;; $800,000 repaid
+- 11 Dec 29, 2000 ;; $1.1 million lent
+```
+
+<MultipleChoice id="MCQ-REG-01444">
+
+Lin owns all of the stock of Panda Industries, an S corporation, and lends it money on open account, with no written note. On January 1, 2026, it owes him \$20,000, the most it ever has, and losses have reduced his stock basis to zero and his basis in the advances to \$8,000. In 2026, Panda has no income or loss. It repays Lin \$15,000 in March, and he advances it \$10,000 in November. What amount of ordinary income does Lin recognize?
+
+- \$0
+  > This treats the net repayment of \$5,000 as a return of basis because it is less than Lin's \$8,000. Basis is only 40% of what he is owed, so only 40% of the net repayment is tax free.
+- [o] \$3,000
+  > The year's repayment and new advance are netted to a \$5,000 repayment, and 60% of it (\$12,000 ÷ \$20,000) is income.
+- \$5,000
+  > This taxes the whole net repayment, which is right only when the advances have no basis left. Lin's basis covers 40% of it.
+- \$9,000
+  > This taxes the March repayment by itself, 60% × \$15,000, as if there were a written note. On an open account of \$25,000 or less, the November advance is netted against it.
+
+Advances with no written note are open account debt. As long as the balance was not more than \$25,000 at the end of an earlier year, the year's repayments and new advances are netted at year-end, so Lin has a net repayment of \$15,000 - \$10,000 = \$5,000. Losses used up \$20,000 - \$8,000 = \$12,000 of his basis, or 60% of what he is owed, so 60% × \$5,000 = \$3,000 is income. It is ordinary, because there is no note. The other \$2,000 recovers basis, which leaves \$6,000 of basis in the \$15,000 that Panda still owes.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-01445">
+
+On December 31, 2025, Grizzly Inc., an S corporation, owes Lee, its sole shareholder, \$40,000 on open account, with no written note, and losses have reduced his basis in the advances to \$10,000. In 2026, Grizzly has no income or loss, repays \$15,000 in March, and receives a new \$15,000 advance from Lee in October. How is the March repayment treated?
+
+- Netted with the October advance, so none of it is income
+  > Netting stops once the balance is more than \$25,000 at the end of a year. Grizzly owed \$40,000 at the end of 2025, so in 2026 the repayment counts by itself.
+- By itself, as a return of basis, so none of it is income
+  > Lee's basis is only a quarter of what he is owed, so only a quarter of each dollar repaid is a return of basis. The rest is income.
+- By itself, with a capital gain on part of it
+  > The repayment does count by itself, but the gain is not capital. Going over \$25,000 changes how repayments are counted, and only a written note makes the gain capital.
+- [o] By itself, with ordinary income on part of it
+  > The balance was more than \$25,000 at the end of 2025, so the new advance does not cover the repayment, and with no written note, the gain is ordinary.
+
+The \$25,000 limit on open account debt is tested at the end of each year. Once the balance is over it, then from the next year on the debt is treated like a written note when basis is adjusted, and each repayment counts by itself. Lee's basis is \$10,000 ÷ \$40,000 = 25% of what he is owed, so 75% × \$15,000 = \$11,250 of the March repayment is income, and the October advance does not reduce it. There is still no written note, so the income is ordinary.
+
+</MultipleChoice>
+
+### A shareholder's basis over three years {/* #a-shareholders-basis-over-three-years */}
+
+Questions about basis often run over more than one year, and the order matters in each. Keep two columns, stock and debt, and finish one year before you start the next. Here is how Ramona's accounts came to be where the 2028 example found them. She owns all of Polar Inc., which runs a sledding hill, and works there full time, so the passive activity rules do not limit her losses. At the start of 2026, her stock basis is \$10,000, and her basis in the \$30,000 note is \$30,000.
+
+- **2026: losses greater than both accounts.** Polar passes through a \$60,000 ordinary loss and a \$20,000 §1231 loss. Her \$40,000 of basis is half of the \$80,000, so half of each is allowed: \$30,000 and \$10,000. The other \$30,000 and \$10,000 are suspended. Both accounts are at zero, although Polar still owes her \$30,000.
+- **2027: income returns.** Polar earns \$60,000 and pays no distribution. The income makes room for all \$40,000 of suspended losses, which she deducts in 2027. The net increase is \$60,000 - \$40,000 = \$20,000, and all of it goes to the note.
+- **2028: a distribution and a repayment.** Polar earns \$12,000, distributes \$8,000, and repays \$10,000 of the note. The net increase of \$4,000 brings the note's basis to \$24,000, or 80% of what she is owed. The repayment recovers \$8,000 of basis, and the other **\$2,000** is capital gain.
+
+| | Stock basis | Debt basis |
+|---|---:|---:|
+| Start of 2026 | \$10,000 | \$30,000 |
+| Losses allowed | (10,000) | (30,000) |
+| End of 2026 | 0 | 0 |
+| Net increase | 0 | 20,000 |
+| End of 2027 | 0 | 20,000 |
+| Net increase | 0 | 4,000 |
+| Repayment | 0 | (8,000) |
+| **End of 2028** | **\$0** | **\$16,000** |
+
+```drawing
+# Ramona's two accounts over three years
+text: Columns for stock basis and debt basis at four dates. Start of 2026: $10,000 and $30,000. End of 2026: both zero. End of 2027: stock zero and debt $20,000. End of 2028: stock zero and debt $16,000.
+slide: reg/13.7/form/2
+columns h=430 $
+- (legend) gray Stock basis
+- (legend) green Debt basis
+- Start of 2026 | 10000 | 30000
+- End of 2026 | 0 | 0
+- End of 2027 | 0 | 20000
+- End of 2028 | 0 | 16000
+[phone]
+columns h=200 $
+- (legend) gray Stock basis at year-end
+- (gray) Start | 10000
+- (gray) 2026 | 0
+- (gray) 2027 | 0
+- (gray) 2028 | 0
+columns h=300 $
+- (legend) green Debt basis at year-end
+- (green) Start | 30000
+- (green) 2026 | 0
+- (green) 2027 | 20000
+- (green) 2028 | 16000
+```
+
+Two changes to the facts of 2026 show what the losses depend on:
+
+- **She pays on a guarantee.** If Ramona had guaranteed a bank's loan to Polar, the guarantee would give her no basis. If she then paid the bank \$8,000 before the end of 2026, she would have \$48,000 of basis against \$80,000 of losses. That is 60%, so she would deduct \$36,000 of the ordinary loss and \$12,000 of the §1231 loss.
+- **She sells.** If she had sold all of her stock at the end of 2026, the \$40,000 of suspended losses would be gone. The buyer would not get them, and they would not lower her gain.
+
+Ramona works all of this out on **Form 7203**, S Corporation Shareholder Stock and Debt Basis Limitations. She files it with her own return for any year in which she deducts a loss from the corporation, receives a distribution other than a dividend, disposes of stock, or receives a repayment of a loan. The form follows stock basis, then debt basis and any gain on a repayment, and then the losses that are allowed and the ones carried over.
+
+<MultipleChoice id="MCQ-REG-01446">
+
+On January 1, 2026, Sarah has a basis of \$20,000 in the stock of Bear Co., her wholly owned S corporation, and of \$30,000 in its written note to her, the full amount that it owes. Bear passes through a \$70,000 ordinary loss for 2026 and \$45,000 of ordinary business income for 2027. It makes no distributions and repays none of the note. What are her stock basis and her basis in the note on December 31, 2027, respectively?
+
+- [o] \$0; \$25,000
+  > The 2026 loss takes both to zero, with \$20,000 suspended. The 2027 net increase is \$45,000 less those \$20,000 of losses, and all \$25,000 goes to the note.
+- \$15,000; \$30,000
+  > This leaves the \$20,000 of suspended losses out of 2027. The year's income makes room for them, so they come off before anything is left to restore basis.
+- \$25,000; \$0
+  > This computes the net increase correctly but adds it to stock basis. After losses have reduced debt basis, a net increase restores debt basis first.
+- \$45,000; \$0
+  > This adds all of the income to stock basis. The suspended losses that the income lets in come off first, and the net increase then goes to the note.
+
+Take one year at a time. In 2026, Sarah has \$20,000 + \$30,000 = \$50,000 of basis against a \$70,000 loss, so the basis limit allows \$50,000, both accounts fall to zero, and \$20,000 is suspended. In 2027, the \$45,000 of income lets her deduct the suspended \$20,000, so the net increase is \$45,000 - \$20,000 = \$25,000. It goes to the note first, and since the note needs \$30,000 to be whole, nothing is left for the stock.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-01447">
+
+Ana, an individual, owns 40% of the stock of Polar Co., an S corporation that has some accumulated earnings and profits and has never had a loss. Which of the following 2026 events, by itself, would require Ana to file Form 7203 with her own return?
+
+- Polar allocates ordinary business income to her
+  > Income raises Ana's stock basis, and she should keep track of it, but it does not require the form. A deducted loss would.
+- She guarantees a bank's new loan to Polar
+  > A guarantee gives a shareholder no basis and is not one of the events that require the form. A repayment of her own loan is.
+- [o] Polar repays part of a loan that she made to it
+  > A loan repayment is one of the four events that require Form 7203, because part of it is gain if losses have reduced debt basis.
+- Polar pays her a dividend out of its earnings and profits
+  > Only a distribution other than a dividend requires the form. A dividend is taxed in full, so it does not depend on Ana's stock basis or change it.
+
+A shareholder files Form 7203 for a year in which he or she deducts a loss from the S corporation, receives a distribution other than a dividend, disposes of stock, or receives a repayment of a loan. In each of them, the tax result depends on stock basis or debt basis, so the form shows the IRS how the basis was figured. The repayment requires it even if Ana's debt basis is whole and she has no gain. In other years, she should still keep the same computation in her own records.
 
 </MultipleChoice>
 

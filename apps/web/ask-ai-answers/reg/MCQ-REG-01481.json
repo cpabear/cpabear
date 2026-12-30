@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01481",
+  "hash": "691dbc3ee166",
+  "answers": [
+    {
+      "id": "MCQ-REG-01481.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,000. City bonds change two accounts in opposite directions: Grizzly subtracts the $13,000 of interest that they pay and adds back the $5,000 of interest on the loan that bought them.\n\n**$8,000.** This is the answer: $13,000 - $5,000. The bank interest and the mortgage interest are treated the same way on the books and on the return, so they need no adjustment.\n\n**$13,000.** This stops after the income account. It is the half that is easy to see, because tax-exempt interest is a familiar item. Bonds on the balance sheet should also send you to interest expense, where the loan that paid for them has $5,000 that the return cannot deduct.\n\n**$14,000.** This subtracts all of the interest income, $19,000, and adds back the $5,000. The exclusion is for interest on bonds of a state or local government. The $6,000 from the bank is taxed like any other interest.\n\n**$18,000.** This finds both items and then moves them the same way, $13,000 + $5,000. The loan interest was deducted on the books. Taking away a deduction raises taxable income, so it is added.\n\nTo avoid the last mistake, take each item by itself. Income that is not taxed comes out. An expense that is not deducted goes back in.",
+      "followups": [
+        "Why is the interest on the bond loan not deductible?",
+        "Are both of these differences permanent?",
+        "What if Grizzly had bought the bonds with its own cash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01481.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests a pair of rules that belong together: interest on city bonds is not taxed, and interest on a loan used to buy them is not deducted.\n\nThe first rule lets states and cities borrow at a lower rate, because their lenders pay no federal income tax on the interest. The second keeps a borrower from gaining twice. Without it, a corporation could borrow, buy bonds that pay tax-free interest, and deduct the interest on the loan against its other income. So the tax law treats both sides of such an investment alike: neither the income nor its cost is on the return.\n\nThe books show both. That gives two adjustments:\n\n- **Tax-exempt interest** is income on the books only. **Subtract** it.\n- **Interest on the loan that carries the bonds** is an expense on the books only. **Add** it back.\n\nBoth are permanent, because no later return will count either amount. When you see bonds like these on a trial balance, look at interest income and interest expense, and ask what each loan was for.\n\nA third rule may touch interest expense. The limit on business interest can postpone a deduction, which is a temporary difference. Here it does not apply.\n\nFor Grizzly, $13,000 comes out and $5,000 goes back in, a net subtraction of $8,000. See [Interest on Both Sides](/textbook/reg/taxation-of-entities/book-tax-differences#interest-on-both-sides).",
+      "followups": [
+        "How is life insurance on an officer a similar pair?",
+        "How does the limit on business interest work?",
+        "Is a gain on selling city bonds also tax-exempt?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01481.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Split the interest income.** $13,000 from city bonds is tax-exempt. $6,000 from the bank is taxable, as on the books.\n2. **Adjust the income.** Subtract the $13,000, since net income has it and taxable income does not. Leave the $6,000 alone.\n3. **Split the interest expense.** $5,000 is on the loan that paid for the bonds, and $29,000 is on the mortgage.\n4. **Adjust the expense.** The $5,000 is not deductible, because the loan bought tax-exempt bonds, so add it back. The mortgage interest is deductible, and the limit on business interest does not reduce it.\n5. **Net the two.** -$13,000 + $5,000 = -$8,000, a net subtraction of $8,000.\n\nAs a check, the books show $19,000 - $34,000 = -$15,000 for the two accounts, and the return shows $6,000 - $29,000 = -$23,000. The return is lower by $8,000. The slip to avoid is subtracting the $5,000 as well, which gives $18,000.",
+      "followups": [
+        "What if the loan had paid for corporate bonds instead?",
+        "Which lines of Schedule M-1 hold these two amounts?",
+        "What if the bond loan were only partly used for bonds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01481.mcq-explain-choices": 1,
+    "MCQ-REG-01481.mcq-concept": 1,
+    "MCQ-REG-01481.mcq-steps": 1
+  }
+}

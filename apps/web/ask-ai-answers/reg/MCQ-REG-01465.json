@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01465",
+  "hash": "d8ec58b723ae",
+  "answers": [
+    {
+      "id": "MCQ-REG-01465.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,608; $5,972. Nora used a class that is too long on three returns in a row, so she files Form 3115 and makes two corrections on her 2026 return: the right depreciation for 2026, and everything that she missed before it.\n\n**$4,608; $1,493.** The depreciation is right. The adjustment is $5,972 ÷ 4, as if it had to be spread over four years. That is the general rule for an adjustment that *adds* to income. Nora's lowers it, so she deducts all of it now.\n\n**$4,608; $5,972.** This is the answer. The 5-year table gives $40,000 × 11.52% for 2026. Over the three earlier years, the 5-year class allows $28,480, and Nora deducted $22,508. The difference is hers to deduct in 2026.\n\n**$4,996; $5,972.** The adjustment is right. The depreciation is $40,000 × 12.49%, the 7-year rate for the fourth year. Form 3115 changes the class starting with the year of the change, so 2026 cannot stay on the old table.\n\n**$10,580; $0.** This adds the two correct amounts together and calls the sum depreciation. The total deduction would be the same, but Form 4562 would show a figure that no table supports. The adjustment is not depreciation for 2026. As a sole proprietor, Nora deducts it with her other expenses on Schedule C.",
+      "followups": [
+        "Why is only a positive adjustment spread out?",
+        "What if Nora had sold the computers in 2025?",
+        "Why is the 2026 rate lower in the right class?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01465.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a change from a wrong class to the right one works in the year of the change. It has two parts that are easy to mix up.\n\n**This year's depreciation.** From the year of the change on, the asset is on the right table, at the rate for its own year. Computers placed in service in 2023 are in their fourth year in 2026. The change does not start a new recovery period.\n\n**The earlier years.** The §481(a) adjustment is the total that was allowable less the total that was deducted. It is a one-time catch-up, not depreciation, so it is reported with the business's other income or expenses and stays off Form 4562.\n\n**The direction decides the timing.** A class that is too long deducts too little, so the adjustment lowers income and is deducted all at once. A class that is too short deducts too much. That adjustment raises income and is generally spread over four years.\n\n**Why the fourth-year rate drops.** Under the 5-year table, more of the cost was deductible early, so less is left for 2026. Nora's depreciation for the year falls a little, from $4,996 to $4,608, while the adjustment gives her $5,972.\n\nShe uses Form 3115 because a class is a method of accounting and three returns in a row used the wrong one. See [The Truck's Three Wrong Years](/textbook/reg/property-transactions/how-to-review-a-depreciation-schedule#the-trucks-three-wrong-years).",
+      "followups": [
+        "Does Form 3115 need the IRS's approval first?",
+        "Does the adjustment reduce self-employment income?",
+        "What is the computers' basis after the change?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01465.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "Find the 2026 depreciation from the right table, then the shortfall from the three earlier years.\n\n1. **2026 depreciation, 5-year class:** $40,000 × 11.52% = $4,608.\n2. **Allowable for 2023 through 2025:** $8,000 + $12,800 + $7,680 = $28,480, from rates of 20.00%, 32.00%, and 19.20%.\n3. **Deducted for 2023 through 2025:** $5,716 + $9,796 + $6,996 = $22,508, from rates of 14.29%, 24.49%, and 17.49%.\n4. **Adjustment:** $28,480 - $22,508 = $5,972.\n5. **Timing:** Nora deducted too little, so the adjustment lowers income and is deducted in full in 2026.\n\nThe answer is **$4,608; $5,972**.\n\nAs a check, the three 5-year rates add up to 71.20% and the three 7-year rates to 56.27%. The gap is 14.93%, and $40,000 × 14.93% = $5,972.",
+      "followups": [
+        "What would happen with one wrong return?",
+        "What if the computers were half personal use?",
+        "How would a corporation report the adjustment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01465.mcq-explain-choices": 1,
+    "MCQ-REG-01465.mcq-concept": 1,
+    "MCQ-REG-01465.mcq-steps": 1
+  }
+}

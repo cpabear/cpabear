@@ -1,35 +1,35 @@
 # The REG series
 
-A series of 100 videos for the REG section, about 14.9 hours in total. The average is 9.0 minutes, and the longest is 11. The order follows the book, with four small moves explained under Units.
+A series of 119 videos for the REG section, about 20.6 hours in total. The average is 10.4 minutes, and the longest is 12. The order follows the book, with four small moves explained under Units.
 
 - **Lesson** (36 videos): one idea, a diagram that builds as you talk, and one question at the end. Most of the business law and ethics videos are lessons, each told as a short story with two or three parties and a decision at the end.
-- **Worked problem** (58): a short rule, then one problem solved line by line, and one question at the end. Most of the tax videos are worked problems.
+- **Worked problem** (77): a short rule, then one problem solved line by line, and one question at the end. Most of the tax videos are worked problems.
 - **Simulation** (6): one of the site's own simulations worked in the exam view. Another 67 videos have a simulation listed to link to as the next step.
 
 Every length is a target, not a measurement. `list.json` is the list the build uses, and it has changed since this plan was written: where the two differ, go by `list.json`.
 
-The questions have short stems: a median of 54 words and at most 74, counting any table. 69 of the 93 are 60 words or fewer. Each of the other 24 is there because no shorter question in the chapter or its practice set tests the video's main point.
+The questions have short stems: a median of 54 words and at most 83, counting any table. 82 of the 112 are 60 words or fewer.
 
 ## Units
 
 | Unit | Videos | Minutes |
 |---|---:|---:|
-| 0. Start here | 1 | 6 |
-| 1. Tax practice and the audit | 6 | 56 |
-| 2. Positions, penalties, and the accountant's liability | 9 | 79 |
-| 3. Agency, contracts, and sales of goods | 10 | 91 |
-| 4. Debtors and creditors | 5 | 43 |
-| 5. Federal rules and business structures | 6 | 51 |
-| 6. Basis, gains, and losses | 8 | 72 |
-| 7. Depreciation and amortization | 4 | 40 |
-| 8. Income and filing status | 9 | 77 |
-| 9. Deductions, K-1s, and loss limits | 9 | 81 |
-| 10. Tax, credits, and the finished return | 6 | 57 |
-| 11. Book income and the C corporation | 8 | 75 |
-| 12. Partnerships and LLCs | 7 | 63 |
-| 13. S corporations | 8 | 72 |
-| 14. Exempt organizations and states | 4 | 33 |
-| **Total** | **100** | **896** |
+| 0. Start here | 1 | 10 |
+| 1. Tax practice and the audit | 8 | 79 |
+| 2. Positions, penalties, and the accountant's liability | 9 | 94 |
+| 3. Agency, contracts, and sales of goods | 13 | 127 |
+| 4. Debtors and creditors | 5 | 51 |
+| 5. Federal rules and business structures | 6 | 63 |
+| 6. Basis, gains, and losses | 9 | 95 |
+| 7. Depreciation and amortization | 7 | 73 |
+| 8. Income and filing status | 9 | 93 |
+| 9. Deductions, K-1s, and loss limits | 11 | 120 |
+| 10. Tax, credits, and the finished return | 8 | 86 |
+| 11. Book income and the C corporation | 10 | 108 |
+| 12. Partnerships and LLCs | 9 | 94 |
+| 13. S corporations | 10 | 104 |
+| 14. Exempt organizations and states | 4 | 41 |
+| **Total** | **119** | **1,238** |
 
 Four topics leave the book's order, each so that a viewer meets the idea it rests on first:
 
@@ -42,11 +42,11 @@ Four topics leave the book's order, each so that a viewer meets the idea it rest
 
 | Area | Videos' share of the minutes | Exam range | Middle |
 |---|---:|---:|---:|
-| I. Ethics, professional responsibilities, and federal tax procedures | 15% | 10-20% | 15% |
-| II. Business law | 21% | 15-25% | 20% |
-| III. Property transactions | 10% | 5-15% | 10% |
-| IV. Individuals | 27% | 22-32% | 27% |
-| V. Entities | 27% | 23-33% | 28% |
+| I. Ethics, professional responsibilities, and federal tax procedures | 14% | 10-20% | 15% |
+| II. Business law | 20% | 15-25% | 20% |
+| III. Property transactions | 14% | 5-15% | 10% |
+| IV. Individuals | 24% | 22-32% | 27% |
+| V. Entities | 28% | 23-33% | 28% |
 
 The first video is left out of that split. Every content group and topic in the REG blueprint has at least one video, checked against the 2026 blueprint in `apps/web/content/`; the book's REG introduction says the only task that changes for 2027 adds digital assets, which 8.5 teaches. The exam does not test amounts that are indexed for inflation, so the videos teach the steps, and a script that needs such an amount gives it, as the exam does.
 
@@ -56,11 +56,11 @@ They cover all three formats and four of the five content areas, with five kinds
 
 | Video | Why |
 |---|---|
-| 3.9 Who bears the loss when the goods burn | A business law story: a seller, a buyer, a truck on the road, and one decision at the end |
+| 3.11 Who bears the loss when the goods burn | A business law story: a seller, a buyer, a truck on the road, and one decision at the end |
 | 6.2 Gifts and the dual basis rule | A worked problem whose middle answer (no gain and no loss) one number line makes clear |
 | 10.1 How the tax is stacked | The bar in parts, and the idea that every individual tax problem ends with |
-| 11.2 From book income to taxable income: Schedule M-1 | A bridge built one line at a time, like the FAR cash flow video |
-| 11.3 Simulation: review a draft Schedule M-1 | Follows 11.2 and tests the simulation format on a tax form |
+| 11.3 From book income to taxable income: Schedule M-1 | A bridge built one line at a time, like the FAR cash flow video |
+| 11.5 Simulation: review a draft Schedule M-1 | Follows 11.3 and tests the simulation format on a tax form |
 
 ## A pattern for each video
 
@@ -86,10 +86,12 @@ Question and simulation IDs are from the book. Each source link opens the first 
 |---|---|---|---:|---|---|---|---|
 | 1.1 | Who may practice, and who is a preparer | Lesson | 10 | Decision tree: three people in one office, each traced to what they may do | [REG-00904](https://cpabear.com/ref/MCQ-REG-00904) |  | [Ethics and Responsibilities in Tax Practice](https://cpabear.com/textbook/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#who-may-practice) |
 | 1.2 | A client's mistake: what Circular 230 makes you do | Lesson | 9 | Last year's return as a document, the error marked, then the letter to the client | [REG-00003](https://cpabear.com/ref/MCQ-REG-00003) | TBS-REG-00001 | [Ethics and Responsibilities in Tax Practice](https://cpabear.com/textbook/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#duties-of-every-practitioner) |
-| 1.3 | Preparer penalties, line by line | Worked problem | 10 | Table filled in: the fee, half or three quarters of it, the flat amount, the larger one circled | [REG-00028](https://cpabear.com/ref/MCQ-REG-00028) | TBS-REG-00002 | [Ethics and Responsibilities in Tax Practice](https://cpabear.com/textbook/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#understatements-due-to-unreasonable-positions-6694a) |
-| 1.4 | State boards: the license, the permit, and discipline | Lesson | 9 | State board, AICPA, and federal regulators in columns, with each power dropped into one | [REG-00038](https://cpabear.com/ref/MCQ-REG-00038) | TBS-REG-00051 | [Licensing and Disciplinary Systems](https://cpabear.com/textbook/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#role-and-authority) |
-| 1.5 | From audit to court | Lesson | 9 | Hand-drawn road from the first letter to the courts, forking at pay first or petition | [REG-00051](https://cpabear.com/ref/MCQ-REG-00051) | TBS-REG-00004 | [Federal Tax Procedures](https://cpabear.com/textbook/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#types-of-audits) |
-| 1.6 | How long the IRS has: three years, six years, or forever | Worked problem | 9 | Timeline from the filing date, stretched when the 25% test is met | [REG-00053](https://cpabear.com/ref/MCQ-REG-00053) |  | [Federal Tax Procedures](https://cpabear.com/textbook/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#statute-of-limitations) |
+| 1.3 | Conflicts, fees, records, and written advice | Worked problem | 10 | One week in a tax office, with a letter, a fee, a box of records, and a memo to judge | [REG-01378](https://cpabear.com/ref/MCQ-REG-01378) |  | [Ethics and Responsibilities in Tax Practice](https://cpabear.com/textbook/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#conflicts-of-interest), [Ethics and Responsibilities in Tax Practice](https://cpabear.com/textbook/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#fees-records-and-advertising) |
+| 1.4 | Preparer penalties, line by line | Worked problem | 10 | Table filled in: the fee, half or three quarters of it, the flat amount, the larger one circled | [REG-00028](https://cpabear.com/ref/MCQ-REG-00028) | TBS-REG-00002 | [Ethics and Responsibilities in Tax Practice](https://cpabear.com/textbook/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#understatements-due-to-unreasonable-positions-6694a) |
+| 1.5 | Who counts as a preparer | Worked problem | 10 | Everyone who touched one return, sorted into signing, nonsigning, and neither, with the steps each one missed | [REG-01384](https://cpabear.com/ref/MCQ-REG-01384) |  | [Ethics and Responsibilities in Tax Practice](https://cpabear.com/textbook/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#who-is-a-tax-return-preparer), [Ethics and Responsibilities in Tax Practice](https://cpabear.com/textbook/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#compliance-failures-6695) |
+| 1.6 | State boards: the license, the permit, and discipline | Lesson | 9 | State board, AICPA, and federal regulators in columns, with each power dropped into one | [REG-00038](https://cpabear.com/ref/MCQ-REG-00038) | TBS-REG-00051 | [Licensing and Disciplinary Systems](https://cpabear.com/textbook/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#role-and-authority) |
+| 1.7 | From audit to court | Lesson | 9 | Hand-drawn road from the first letter to the courts, forking at pay first or petition | [REG-00051](https://cpabear.com/ref/MCQ-REG-00051) | TBS-REG-00004 | [Federal Tax Procedures](https://cpabear.com/textbook/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#types-of-audits) |
+| 1.8 | How long the IRS has: three years, six years, or forever | Worked problem | 9 | Timeline from the filing date, stretched when the 25% test is met | [REG-00053](https://cpabear.com/ref/MCQ-REG-00053) |  | [Federal Tax Procedures](https://cpabear.com/textbook/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#statute-of-limitations) |
 
 ### 2. Positions, penalties, and the accountant's liability
 
@@ -115,20 +117,23 @@ Real case for 2.9: United States v. Arthur Young & Co., 1984: the Supreme Court 
 
 ### 3. Agency, contracts, and sales of goods
 
-Real case for 3.3: Leonard v. Pepsico, decided in 1999 and affirmed on appeal: a commercial showed a Harrier jet for 7 million Pepsi points, and a viewer tried to accept. The courts held that the commercial was not an offer ([appeals court](https://caselaw.findlaw.com/us-2nd-circuit/1082299.html)).
+Real case for 3.4: Leonard v. Pepsico, decided in 1999 and affirmed on appeal: a commercial showed a Harrier jet for 7 million Pepsi points, and a viewer tried to accept. The courts held that the commercial was not an offer ([appeals court](https://caselaw.findlaw.com/us-2nd-circuit/1082299.html)).
 
 | No. | Video | Type | Min | Main visual | Question | Simulation | Source |
 |---|---|---|---:|---|---|---|---|
 | 3.1 | Actual, apparent, and ratified authority | Lesson | 10 | Triangle of principal, agent, and seller, with the line that binds drawn three ways | [REG-00101](https://cpabear.com/ref/MCQ-REG-00101) | TBS-REG-00011 | [Agency](https://cpabear.com/textbook/reg/business-law/agency#actual-authority) |
 | 3.2 | Who is liable: hidden principals, duties, and torts | Lesson | 10 | The delivery driver's route drawn as a map, with the detour and the frolic | [REG-00105](https://cpabear.com/ref/MCQ-REG-00105) | TBS-REG-00012 | [Agency](https://cpabear.com/textbook/reg/business-law/agency#the-agents-duties) |
-| 3.3 | Offer and acceptance, by mail | Lesson | 9 | Timeline of letters crossing: each marked when sent and when received | [REG-00121](https://cpabear.com/ref/MCQ-REG-00121) | TBS-REG-00013 | [Contracts](https://cpabear.com/textbook/reg/business-law/contracts#offer) |
-| 3.4 | Consideration: settling a debt for less | Lesson | 8 | A balance scale: what each side gives up, for a debt in dispute and one that is not | [REG-00123](https://cpabear.com/ref/MCQ-REG-00123) |  | [Contracts](https://cpabear.com/textbook/reg/business-law/contracts#consideration) |
-| 3.5 | Void, voidable, or not in writing | Lesson | 10 | One contract document stamped void, voidable, or unenforceable as the facts change | [REG-00119](https://cpabear.com/ref/MCQ-REG-00119) |  | [Contracts](https://cpabear.com/textbook/reg/business-law/contracts#capacity-and-legality) |
-| 3.6 | When a contract is finished: performance and discharge | Lesson | 8 | Questions in order, Yes or No, from full performance to impossibility | [REG-00141](https://cpabear.com/ref/MCQ-REG-00141) | TBS-REG-00015 | [Contracts](https://cpabear.com/textbook/reg/business-law/contracts#conditions-and-the-standard-of-performance) |
-| 3.7 | A builder walks away: breach and damages | Worked problem | 9 | Bridge from the contract price to the damages, one cost or saving at a time | [REG-00965](https://cpabear.com/ref/MCQ-REG-00965) | TBS-REG-00016 | [Contracts](https://cpabear.com/textbook/reg/business-law/contracts#conditions-and-the-standard-of-performance) |
-| 3.8 | Goods change the rules: firm offers and the battle of the forms | Lesson | 9 | Purchase order and invoice side by side, with the terms that clash marked | [REG-00228](https://cpabear.com/ref/MCQ-REG-00228) | TBS-REG-00014 | [Sales Article of the UCC](https://cpabear.com/textbook/reg/business-law/sales-article-of-the-ucc#overview) |
-| 3.9 | Who bears the loss when the goods burn | Lesson | 9 | A truck on a road from seller to buyer, with the point where the risk passes | [REG-00236](https://cpabear.com/ref/MCQ-REG-00236) |  | [Sales Article of the UCC](https://cpabear.com/textbook/reg/business-law/sales-article-of-the-ucc#delivery-terms) |
-| 3.10 | Warranties and remedies: covering the loss | Worked problem | 9 | Bar in parts: contract price, cover price, and the gap the seller pays | [REG-00261](https://cpabear.com/ref/MCQ-REG-00261) | TBS-REG-00072 | [Sales Article of the UCC](https://cpabear.com/textbook/reg/business-law/sales-article-of-the-ucc#express-warranties) |
+| 3.3 | Who is bound? Six cases | Worked problem | 10 | The same triangle six times, with a line to whoever owes the money | [REG-01341](https://cpabear.com/ref/MCQ-REG-01341) |  | [Agency](https://cpabear.com/textbook/reg/business-law/agency#liability-to-third-parties), [Agency](https://cpabear.com/textbook/reg/business-law/agency#torts) |
+| 3.4 | Offer and acceptance, by mail | Lesson | 9 | Timeline of letters crossing: each marked when sent and when received | [REG-00121](https://cpabear.com/ref/MCQ-REG-00121) | TBS-REG-00013 | [Contracts](https://cpabear.com/textbook/reg/business-law/contracts#offer) |
+| 3.5 | Consideration: settling a debt for less | Lesson | 8 | A balance scale: what each side gives up, for a debt in dispute and one that is not | [REG-00123](https://cpabear.com/ref/MCQ-REG-00123) |  | [Contracts](https://cpabear.com/textbook/reg/business-law/contracts#consideration) |
+| 3.6 | Void, voidable, or not in writing | Lesson | 10 | One contract document stamped void, voidable, or unenforceable as the facts change | [REG-00119](https://cpabear.com/ref/MCQ-REG-00119) |  | [Contracts](https://cpabear.com/textbook/reg/business-law/contracts#capacity-and-legality) |
+| 3.7 | Strangers with rights in the contract | Worked problem | 10 | Two names on a contract, and a third person who steps in from outside | [REG-01351](https://cpabear.com/ref/MCQ-REG-01351) |  | [Contracts](https://cpabear.com/textbook/reg/business-law/contracts#the-parol-evidence-rule), [Contracts](https://cpabear.com/textbook/reg/business-law/contracts#third-party-rights) |
+| 3.8 | When a contract is finished: performance and discharge | Lesson | 8 | Questions in order, Yes or No, from full performance to impossibility | [REG-00141](https://cpabear.com/ref/MCQ-REG-00141) | TBS-REG-00015 | [Contracts](https://cpabear.com/textbook/reg/business-law/contracts#conditions-and-the-standard-of-performance) |
+| 3.9 | A builder walks away: breach and damages | Worked problem | 9 | Bridge from the contract price to the damages, one cost or saving at a time | [REG-00965](https://cpabear.com/ref/MCQ-REG-00965) | TBS-REG-00016 | [Contracts](https://cpabear.com/textbook/reg/business-law/contracts#conditions-and-the-standard-of-performance) |
+| 3.10 | Goods change the rules: firm offers and the battle of the forms | Lesson | 9 | Purchase order and invoice side by side, with the terms that clash marked | [REG-00228](https://cpabear.com/ref/MCQ-REG-00228) | TBS-REG-00014 | [Sales Article of the UCC](https://cpabear.com/textbook/reg/business-law/sales-article-of-the-ucc#overview) |
+| 3.11 | Who bears the loss when the goods burn | Lesson | 9 | A truck on a road from seller to buyer, with the point where the risk passes | [REG-00236](https://cpabear.com/ref/MCQ-REG-00236) |  | [Sales Article of the UCC](https://cpabear.com/textbook/reg/business-law/sales-article-of-the-ucc#delivery-terms) |
+| 3.12 | Warranties and remedies: covering the loss | Worked problem | 9 | Bar in parts: contract price, cover price, and the gap the seller pays | [REG-00261](https://cpabear.com/ref/MCQ-REG-00261) | TBS-REG-00072 | [Sales Article of the UCC](https://cpabear.com/textbook/reg/business-law/sales-article-of-the-ucc#express-warranties) |
+| 3.13 | What a seller or a buyer can do about a breach | Worked problem | 10 | One order that goes wrong at four moments, with the remedies open at each | [REG-01395](https://cpabear.com/ref/MCQ-REG-01395) |  | [Sales Article of the UCC](https://cpabear.com/textbook/reg/business-law/sales-article-of-the-ucc#sellers-remedies), [Sales Article of the UCC](https://cpabear.com/textbook/reg/business-law/sales-article-of-the-ucc#anticipatory-repudiation-and-adequate-assurance) |
 
 ### 4. Debtors and creditors
 
@@ -163,8 +168,9 @@ Real case for 5.3: Siemens, 2008: bribes to officials for contracts such as tran
 | 6.4 | Wash sales and homes turned into rentals | Worked problem | 9 | Timeline with the 30 days before and after the sale shaded, and the loss carried into the new shares | [REG-00277](https://cpabear.com/ref/MCQ-REG-00277) | TBS-REG-00021 | [Determination of Basis](https://cpabear.com/textbook/reg/property-transactions/determination-of-basis#stock-acquired-in-a-wash-sale) |
 | 6.5 | Start-up costs and buying a business | Worked problem | 10 | One purchase price poured into buckets in order, goodwill last, then costs before opening day | [REG-00281](https://cpabear.com/ref/MCQ-REG-00281) | TBS-REG-00010 | [Determination of Basis](https://cpabear.com/textbook/reg/property-transactions/determination-of-basis#allocating-the-price-of-a-business), [Cost Recovery, Depreciation, and Amortization](https://cpabear.com/textbook/reg/property-transactions/cost-recovery-depreciation-and-amortization#section-197-intangibles) |
 | 6.6 | Netting capital gains and losses | Worked problem | 10 | Two columns, short-term and long-term, whose totals cancel until one number is left | [REG-00544](https://cpabear.com/ref/MCQ-REG-00544) | TBS-REG-00024 | [Gains and Losses](https://cpabear.com/textbook/reg/property-transactions/gains-and-losses#netting-gains-and-losses), [Loss Limitations](https://cpabear.com/textbook/reg/taxation-of-individuals/loss-limitations#annual-deduction-limit-and-carryforward) |
-| 6.7 | Selling a home | Worked problem | 8 | The gain as a bar in parts: excluded, taxed at up to 25%, and taxed as capital gain | [REG-01046](https://cpabear.com/ref/MCQ-REG-01046) |  | [Gains and Losses](https://cpabear.com/textbook/reg/property-transactions/gains-and-losses#sale-of-a-principal-residence-121) |
-| 6.8 | Losses that never count: relatives, personal property, and hobbies | Worked problem | 9 | A sister's sale to her brother, then his sale, on one price line, with the lost loss shaded | [REG-00305](https://cpabear.com/ref/MCQ-REG-00305) | TBS-REG-00034 | [Gains and Losses](https://cpabear.com/textbook/reg/property-transactions/gains-and-losses#related-party-losses-267), [Loss Limitations](https://cpabear.com/textbook/reg/taxation-of-individuals/loss-limitations#hobby-losses-183) |
+| 6.7 | Three years of capital losses | Worked problem | 10 | Two columns, short and long, netted three years in a row, with what is left carried on | [REG-01458](https://cpabear.com/ref/MCQ-REG-01458) |  | [Gains and Losses](https://cpabear.com/textbook/reg/property-transactions/gains-and-losses#worthless-securities-and-section-1244-stock), [Gains and Losses](https://cpabear.com/textbook/reg/property-transactions/gains-and-losses#nonbusiness-bad-debts) |
+| 6.8 | Selling a home | Worked problem | 8 | The gain as a bar in parts: excluded, taxed at up to 25%, and taxed as capital gain | [REG-01046](https://cpabear.com/ref/MCQ-REG-01046) |  | [Gains and Losses](https://cpabear.com/textbook/reg/property-transactions/gains-and-losses#sale-of-a-principal-residence-121) |
+| 6.9 | Losses that never count: relatives, personal property, and hobbies | Worked problem | 9 | A sister's sale to her brother, then his sale, on one price line, with the lost loss shaded | [REG-00305](https://cpabear.com/ref/MCQ-REG-00305) | TBS-REG-00034 | [Gains and Losses](https://cpabear.com/textbook/reg/property-transactions/gains-and-losses#related-party-losses-267), [Loss Limitations](https://cpabear.com/textbook/reg/taxation-of-individuals/loss-limitations#hobby-losses-183) |
 
 ### 7. Depreciation and amortization
 
@@ -172,8 +178,11 @@ Real case for 5.3: Siemens, 2008: bribes to officials for contracts such as tran
 |---|---|---|---:|---|---|---|---|
 | 7.1 | MACRS and its conventions | Worked problem | 11 | A year of 12 months for each asset, with the months that count shaded under each convention | [REG-00321](https://cpabear.com/ref/MCQ-REG-00321) | TBS-REG-00022 | [Cost Recovery, Depreciation, and Amortization](https://cpabear.com/textbook/reg/property-transactions/cost-recovery-depreciation-and-amortization#recovery-periods) |
 | 7.2 | Section 179, then bonus, then MACRS | Worked problem | 10 | One machine's cost as a bar, cut in order by each deduction | [REG-01058](https://cpabear.com/ref/MCQ-REG-01058) |  | [Cost Recovery, Depreciation, and Amortization](https://cpabear.com/textbook/reg/property-transactions/cost-recovery-depreciation-and-amortization#the-rule) |
-| 7.3 | A car used for work and for home | Worked problem | 8 | Chart of business use by year against the 50% line, with recapture where it falls below | [REG-00328](https://cpabear.com/ref/MCQ-REG-00328) | TBS-REG-00055 | [Cost Recovery, Depreciation, and Amortization](https://cpabear.com/textbook/reg/property-transactions/cost-recovery-depreciation-and-amortization#listed-property-and-vehicles) |
-| 7.4 | Simulation: review a depreciation schedule | Simulation | 11 | The exam view, exhibits first |  | TBS-REG-00009 | [How to Review a Depreciation Schedule](https://cpabear.com/textbook/reg/property-transactions/how-to-review-a-depreciation-schedule#how-to-review-a-depreciation-schedule), [Review Exercise: Depreciation Schedule](https://cpabear.com/textbook/reg/property-transactions/reviewing-a-depreciation-schedule#review-checklist) |
+| 7.3 | When fourth-quarter purchases change the year | Worked problem | 10 | A year of purchases on a timeline, with the last quarter weighed against the rest | [REG-01421](https://cpabear.com/ref/MCQ-REG-01421) |  | [Cost Recovery, Depreciation, and Amortization](https://cpabear.com/textbook/reg/property-transactions/cost-recovery-depreciation-and-amortization#mid-quarter-convention), [Cost Recovery, Depreciation, and Amortization](https://cpabear.com/textbook/reg/property-transactions/cost-recovery-depreciation-and-amortization#the-alternative-depreciation-system) |
+| 7.4 | A car used for work and for home | Worked problem | 8 | Chart of business use by year against the 50% line, with recapture where it falls below | [REG-00328](https://cpabear.com/ref/MCQ-REG-00328) | TBS-REG-00055 | [Cost Recovery, Depreciation, and Amortization](https://cpabear.com/textbook/reg/property-transactions/cost-recovery-depreciation-and-amortization#listed-property-and-vehicles) |
+| 7.5 | Amortize it over 15 years, or not at all | Worked problem | 10 | What one buyer paid for a business, item by item, with the years each one takes | [REG-01427](https://cpabear.com/ref/MCQ-REG-01427) |  | [Cost Recovery, Depreciation, and Amortization](https://cpabear.com/textbook/reg/property-transactions/cost-recovery-depreciation-and-amortization#section-197-intangibles), [Cost Recovery, Depreciation, and Amortization](https://cpabear.com/textbook/reg/property-transactions/cost-recovery-depreciation-and-amortization#research-and-experimental-expenditures) |
+| 7.6 | Simulation: review a depreciation schedule | Simulation | 11 | The exam view, exhibits first |  | TBS-REG-00009 | [How to Review a Depreciation Schedule](https://cpabear.com/textbook/reg/property-transactions/how-to-review-a-depreciation-schedule#how-to-review-a-depreciation-schedule), [Review Exercise: Depreciation Schedule](https://cpabear.com/textbook/reg/property-transactions/reviewing-a-depreciation-schedule#review-checklist) |
+| 7.7 | Clear the messages on a depreciation schedule | Worked problem | 10 | A schedule beside its invoices, with each message pinned to a line and cleared | [REG-01464](https://cpabear.com/ref/MCQ-REG-01464) |  | [Review Exercise: Depreciation Schedule](https://cpabear.com/textbook/reg/property-transactions/reviewing-a-depreciation-schedule#messages-raised-by-the-software), [How to Review a Depreciation Schedule](https://cpabear.com/textbook/reg/property-transactions/how-to-review-a-depreciation-schedule#errors-from-earlier-years) |
 
 ### 8. Income and filing status
 
@@ -206,6 +215,8 @@ Real case for 8.6: Lucas v. Earl, 1930: a contract made a husband's future pay t
 | 9.7 | A K-1 arrives: where each item goes | Worked problem | 9 | Schedule K-1 as a document, with each box sent to a line of Form 1040 | [REG-00516](https://cpabear.com/ref/MCQ-REG-00516) | TBS-REG-00025 | [Pass-Through Entity Reporting for Individuals](https://cpabear.com/textbook/reg/taxation-of-individuals/pass-through-entity-reporting#why-items-are-separately-stated) |
 | 9.8 | Four hurdles for a loss | Worked problem | 10 | A runner and four hurdles, with part of the loss left behind at each | [REG-00706](https://cpabear.com/ref/MCQ-REG-00706) | TBS-REG-00029 | [Loss Limitations](https://cpabear.com/textbook/reg/taxation-of-individuals/loss-limitations#pass-through-losses-the-four-hurdles), [General Partnership](https://cpabear.com/textbook/reg/taxation-of-entities/general-partnership#limits-on-deducting-partnership-losses) |
 | 9.9 | Passive losses and the \$25,000 rental allowance | Worked problem | 9 | Chart of the allowance falling as modified AGI rises from \$100,000 to \$150,000 | [REG-00527](https://cpabear.com/ref/MCQ-REG-00527) |  | [Loss Limitations](https://cpabear.com/textbook/reg/taxation-of-individuals/loss-limitations#passive-active-and-portfolio-income) |
+| 9.10 | When losses are bigger than income | Worked problem | 10 | One big loss, with what this year may use and what moves on to the next | [REG-01371](https://cpabear.com/ref/MCQ-REG-01371) |  | [Loss Limitations](https://cpabear.com/textbook/reg/taxation-of-individuals/loss-limitations#computing-an-individuals-nol), [Loss Limitations](https://cpabear.com/textbook/reg/taxation-of-individuals/loss-limitations#hurdle-4-excess-business-loss-461l) |
+| 9.11 | Vacation homes and hobbies | Worked problem | 10 | A calendar of rented and personal days, and the expenses in the order that they come off | [REG-01363](https://cpabear.com/ref/MCQ-REG-01363) |  | [Loss Limitations](https://cpabear.com/textbook/reg/taxation-of-individuals/loss-limitations#vacation-homes-rented-part-of-the-year), [Loss Limitations](https://cpabear.com/textbook/reg/taxation-of-individuals/loss-limitations#hobby-losses-183) |
 
 ### 10. Tax, credits, and the finished return
 
@@ -217,19 +228,23 @@ Real case for 8.6: Lucas v. Earl, 1930: a contract made a husband's future pay t
 | 10.4 | Two surtaxes: 0.9% and 3.8% | Worked problem | 9 | One couple's wages and investment income as two bars, each crossing the same threshold line | [REG-00589](https://cpabear.com/ref/MCQ-REG-00589) | TBS-REG-00067 | [Other Individual Taxes](https://cpabear.com/textbook/reg/taxation-of-individuals/other-individual-taxes#additional-medicare-tax) |
 | 10.5 | Estimated tax safe harbors | Worked problem | 8 | Three targets side by side, with four payments building toward the lowest | [REG-00586](https://cpabear.com/ref/MCQ-REG-00586) | TBS-REG-00032 | [Other Individual Taxes](https://cpabear.com/textbook/reg/taxation-of-individuals/other-individual-taxes#estimated-tax-and-the-underpayment-penalty) |
 | 10.6 | Simulation: review a draft Form 1040 | Simulation | 11 | The exam view, exhibits first |  | TBS-REG-00077 | [How to Review Form 1040](https://cpabear.com/textbook/reg/taxation-of-individuals/how-to-review-form-1040#how-to-work-a-diagnostic-message), [Review Exercise: Form 1040](https://cpabear.com/textbook/reg/taxation-of-individuals/reviewing-form-1040#review-checklist) |
+| 10.7 | Match the return to its W-2s and 1099s | Worked problem | 10 | A stack of forms, with a line from each box to its line on the return | [REG-01490](https://cpabear.com/ref/MCQ-REG-01490) |  | [How to Review Form 1040](https://cpabear.com/textbook/reg/taxation-of-individuals/how-to-review-form-1040#information-returns-that-do-not-match), [How to Review Form 1040](https://cpabear.com/textbook/reg/taxation-of-individuals/how-to-review-form-1040#sales-reported-on-form-1099-b) |
+| 10.8 | Check the losses on a draft return | Worked problem | 10 | A draft return whose losses are crossed out and put right, one by one | [REG-01469](https://cpabear.com/ref/MCQ-REG-01469) |  | [Review Exercise: Form 1040](https://cpabear.com/textbook/reg/taxation-of-individuals/reviewing-form-1040#exercise-2-avery-losses), [Review Exercise: Form 1040](https://cpabear.com/textbook/reg/taxation-of-individuals/reviewing-form-1040#review-checklist) |
 
 ### 11. Book income and the C corporation
 
 | No. | Video | Type | Min | Main visual | Question | Simulation | Source |
 |---|---|---|---:|---|---|---|---|
 | 11.1 | Permanent or temporary | Lesson | 9 | Book and tax as two lines on a chart: one gap that closes later, and one that never does | [REG-00650](https://cpabear.com/ref/MCQ-REG-00650) |  | [Book-Tax Differences](https://cpabear.com/textbook/reg/taxation-of-entities/book-tax-differences#permanent-differences) |
-| 11.2 | From book income to taxable income: Schedule M-1 | Worked problem | 10 | Bridge from net income per books to taxable income, one line of Schedule M-1 at a time | [REG-00659](https://cpabear.com/ref/MCQ-REG-00659) | TBS-REG-00068 | [Book-Tax Differences](https://cpabear.com/textbook/reg/taxation-of-entities/book-tax-differences#schedule-m-1-or-schedule-m-3) |
-| 11.3 | Simulation: review a draft Schedule M-1 | Simulation | 11 | The exam view, exhibits first |  | TBS-REG-00037 | [Book-Tax Differences](https://cpabear.com/textbook/reg/taxation-of-entities/book-tax-differences#schedule-m-1-format) |
-| 11.4 | A corporation's gifts: the floor and the cap | Worked problem | 9 | One gift as a bar between two lines, the 1% floor and the 10% cap | [REG-01268](https://cpabear.com/ref/MCQ-REG-01268) |  | [C Corporation](https://cpabear.com/textbook/reg/taxation-of-entities/c-corporation#charitable-contributions) |
-| 11.5 | The dividends-received deduction | Worked problem | 9 | Three corporations in a chain, with ownership on each link, then three cases in a table | [REG-00751](https://cpabear.com/ref/MCQ-REG-00751) | TBS-REG-00038 | [C Corporation](https://cpabear.com/textbook/reg/taxation-of-entities/c-corporation#dividends-received-deduction) |
-| 11.6 | NOLs, capital losses, and the order of the limits | Worked problem | 10 | Step strip of the order, over a table that fills one deduction at a time | [REG-01339](https://cpabear.com/ref/MCQ-REG-01339) | TBS-REG-00040 | [C Corporation](https://cpabear.com/textbook/reg/taxation-of-entities/c-corporation#capital-gains-and-losses) |
-| 11.7 | Pay, bad debts, and the interest limit | Worked problem | 9 | Income statement as a document, with three expenses marked and cut to what the tax law allows | [REG-00766](https://cpabear.com/ref/MCQ-REG-00766) |  | [C Corporation](https://cpabear.com/textbook/reg/taxation-of-entities/c-corporation#compensation) |
-| 11.8 | The corporation's tax, credits, and payments | Worked problem | 8 | Bridge from the 21% tax through credits and four payments to the balance due | [REG-00763](https://cpabear.com/ref/MCQ-REG-00763) | TBS-REG-00078 | [C Corporation](https://cpabear.com/textbook/reg/taxation-of-entities/c-corporation#the-21-flat-rate) |
+| 11.2 | Differences that take a second look | Worked problem | 10 | Four accounts, each with a book side and a tax side that meet or never do | [REG-01471](https://cpabear.com/ref/MCQ-REG-01471) |  | [Book-Tax Differences](https://cpabear.com/textbook/reg/taxation-of-entities/book-tax-differences#stock-options), [Book-Tax Differences](https://cpabear.com/textbook/reg/taxation-of-entities/book-tax-differences#equity-method-investments) |
+| 11.3 | From book income to taxable income: Schedule M-1 | Worked problem | 10 | Bridge from net income per books to taxable income, one line of Schedule M-1 at a time | [REG-00659](https://cpabear.com/ref/MCQ-REG-00659) | TBS-REG-00068 | [Book-Tax Differences](https://cpabear.com/textbook/reg/taxation-of-entities/book-tax-differences#schedule-m-1-or-schedule-m-3) |
+| 11.4 | Find the differences in a trial balance | Worked problem | 10 | A trial balance read line by line, with the support that decides each one | [REG-01482](https://cpabear.com/ref/MCQ-REG-01482) |  | [Book-Tax Differences](https://cpabear.com/textbook/reg/taxation-of-entities/book-tax-differences#reviewing-a-trial-balance-for-book-tax-differences), [Book-Tax Differences](https://cpabear.com/textbook/reg/taxation-of-entities/book-tax-differences#temporary-differences) |
+| 11.5 | Simulation: review a draft Schedule M-1 | Simulation | 11 | The exam view, exhibits first |  | TBS-REG-00037 | [Book-Tax Differences](https://cpabear.com/textbook/reg/taxation-of-entities/book-tax-differences#schedule-m-1-format) |
+| 11.6 | A corporation's gifts: the floor and the cap | Worked problem | 9 | One gift as a bar between two lines, the 1% floor and the 10% cap | [REG-01268](https://cpabear.com/ref/MCQ-REG-01268) |  | [C Corporation](https://cpabear.com/textbook/reg/taxation-of-entities/c-corporation#charitable-contributions) |
+| 11.7 | The dividends-received deduction | Worked problem | 9 | Three corporations in a chain, with ownership on each link, then three cases in a table | [REG-00751](https://cpabear.com/ref/MCQ-REG-00751) | TBS-REG-00038 | [C Corporation](https://cpabear.com/textbook/reg/taxation-of-entities/c-corporation#dividends-received-deduction) |
+| 11.8 | NOLs, capital losses, and the order of the limits | Worked problem | 10 | Step strip of the order, over a table that fills one deduction at a time | [REG-01339](https://cpabear.com/ref/MCQ-REG-01339) | TBS-REG-00040 | [C Corporation](https://cpabear.com/textbook/reg/taxation-of-entities/c-corporation#capital-gains-and-losses) |
+| 11.9 | Pay, bad debts, and the interest limit | Worked problem | 9 | Income statement as a document, with three expenses marked and cut to what the tax law allows | [REG-00766](https://cpabear.com/ref/MCQ-REG-00766) |  | [C Corporation](https://cpabear.com/textbook/reg/taxation-of-entities/c-corporation#compensation) |
+| 11.10 | The corporation's tax, credits, and payments | Worked problem | 8 | Bridge from the 21% tax through credits and four payments to the balance due | [REG-00763](https://cpabear.com/ref/MCQ-REG-00763) | TBS-REG-00078 | [C Corporation](https://cpabear.com/textbook/reg/taxation-of-entities/c-corporation#the-21-flat-rate) |
 
 ### 12. Partnerships and LLCs
 
@@ -240,8 +255,10 @@ Real case for 8.6: Lucas v. Earl, 1930: a contract made a husband's future pay t
 | 12.3 | Guaranteed payments and self-employment income | Worked problem | 8 | The year's profit as a bar: one partner's fixed slice comes off first, then the split | [REG-00418](https://cpabear.com/ref/MCQ-REG-00418) | TBS-REG-00044 | [General Partnership](https://cpabear.com/textbook/reg/taxation-of-entities/general-partnership#guaranteed-payments), [Gross Income](https://cpabear.com/textbook/reg/taxation-of-individuals/gross-income#guaranteed-payments-from-a-partnership) |
 | 12.4 | A partner's outside basis, year by year | Worked problem | 10 | Rollforward table over three years, with a line at zero that basis cannot cross | [REG-00704](https://cpabear.com/ref/MCQ-REG-00704) | TBS-REG-00043 | [General Partnership](https://cpabear.com/textbook/reg/taxation-of-entities/general-partnership#the-base-mnemonic) |
 | 12.5 | Limited partners: debt, risk, and passive losses | Worked problem | 8 | Two partners side by side, with each loan drawn to the partner who carries it | [REG-00721](https://cpabear.com/ref/MCQ-REG-00721) | TBS-REG-00080 | [Limited Partnership](https://cpabear.com/textbook/reg/taxation-of-entities/limited-partnership#basis-and-liabilities) |
-| 12.6 | Simulation: review a draft Form 1065 | Simulation | 11 | The exam view, exhibits first |  | TBS-REG-00070 | [General Partnership](https://cpabear.com/textbook/reg/taxation-of-entities/general-partnership#ordinary-business-income-vs-separately-stated-items), [Review Exercise: Forms 1120-S and 1065](https://cpabear.com/textbook/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#how-to-work-a-diagnostic-message) |
-| 12.7 | How an LLC is taxed | Lesson | 8 | Decision tree from the number of members to the return that gets filed | [REG-00732](https://cpabear.com/ref/MCQ-REG-00732) | TBS-REG-00059 | [Limited Liability Company](https://cpabear.com/textbook/reg/taxation-of-entities/limited-liability-company#default-classification-rules) |
+| 12.6 | When partnership debt changes a partner's basis | Worked problem | 10 | One stack of debt, cut into new shares each time that something changes | [REG-01439](https://cpabear.com/ref/MCQ-REG-01439) |  | [Limited Partnership](https://cpabear.com/textbook/reg/taxation-of-entities/limited-partnership#basis-and-liabilities), [General Partnership](https://cpabear.com/textbook/reg/taxation-of-entities/general-partnership#partners-tax-basis-outside-basis) |
+| 12.7 | Simulation: review a draft Form 1065 | Simulation | 11 | The exam view, exhibits first |  | TBS-REG-00070 | [General Partnership](https://cpabear.com/textbook/reg/taxation-of-entities/general-partnership#ordinary-business-income-vs-separately-stated-items), [Review Exercise: Forms 1120-S and 1065](https://cpabear.com/textbook/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#how-to-work-a-diagnostic-message) |
+| 12.8 | Clear the messages on a draft Form 1065 | Worked problem | 10 | A draft Form 1065 with a message pinned to each line, and the paper that clears it | [REG-01411](https://cpabear.com/ref/MCQ-REG-01411) |  | [Review Exercise: Forms 1120-S and 1065](https://cpabear.com/textbook/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#exercise-2-grizzly-partners-form-1065), [Review Exercise: Forms 1120-S and 1065](https://cpabear.com/textbook/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#how-to-work-a-diagnostic-message) |
+| 12.9 | How an LLC is taxed | Lesson | 8 | Decision tree from the number of members to the return that gets filed | [REG-00732](https://cpabear.com/ref/MCQ-REG-00732) | TBS-REG-00059 | [Limited Liability Company](https://cpabear.com/textbook/reg/taxation-of-entities/limited-liability-company#default-classification-rules) |
 
 ### 13. S corporations
 
@@ -250,11 +267,13 @@ Real case for 8.6: Lucas v. Earl, 1930: a contract made a husband's future pay t
 | 13.1 | Who can be an S corporation, and how to elect | Lesson | 9 | Form 2553 as a document, with a shareholder list beside it, checked name by name | [REG-00773](https://cpabear.com/ref/MCQ-REG-00773) | TBS-REG-00047 | [S Corporation](https://cpabear.com/textbook/reg/taxation-of-entities/s-corporation#eligibility-requirements) |
 | 13.2 | How the S election ends | Lesson | 8 | One year's calendar cut into an S part and a C part, at a different date for each cause | [REG-00780](https://cpabear.com/ref/MCQ-REG-00780) |  | [S Corporation](https://cpabear.com/textbook/reg/taxation-of-entities/s-corporation#1-voluntary-revocation) |
 | 13.3 | Ordinary or separately stated on Form 1120-S | Worked problem | 9 | Income and expense items sorted into two columns, with only one total carried to page 1 | [REG-00782](https://cpabear.com/ref/MCQ-REG-00782) | TBS-REG-00069 | [S Corporation](https://cpabear.com/textbook/reg/taxation-of-entities/s-corporation#ordinary-business-income-and-separately-stated-items) |
-| 13.4 | Stock basis, in order | Worked problem | 9 | Bridge from opening to closing stock basis, with the order numbered along the top | [REG-00789](https://cpabear.com/ref/MCQ-REG-00789) |  | [S Corporation](https://cpabear.com/textbook/reg/taxation-of-entities/s-corporation#stock-basis-ordering) |
-| 13.5 | Lending to your own S corporation: debt basis | Worked problem | 10 | Two tanks, stock and debt, that a loss drains in order and income refills in reverse | [REG-00803](https://cpabear.com/ref/MCQ-REG-00803) | TBS-REG-00045 | [S Corporation](https://cpabear.com/textbook/reg/taxation-of-entities/s-corporation#debt-basis) |
-| 13.6 | The accumulated adjustments account and distributions | Worked problem | 10 | One distribution poured down through four layers, each with its own tax result | [REG-00802](https://cpabear.com/ref/MCQ-REG-00802) | TBS-REG-00046 | [S Corporation](https://cpabear.com/textbook/reg/taxation-of-entities/s-corporation#computing-aaa-for-the-year) |
-| 13.7 | Salary, benefits, or distribution | Lesson | 8 | The same \$100,000 paid to an owner two ways, as bars with the payroll tax marked | [REG-00805](https://cpabear.com/ref/MCQ-REG-00805) | TBS-REG-00079 | [S Corporation](https://cpabear.com/textbook/reg/taxation-of-entities/s-corporation#fringe-benefits-for-more-than-2-shareholders) |
-| 13.8 | Clear the messages on a draft Form 1120-S | Worked problem | 9 | Draft return as a document, with each software message pinned to a line and cleared | [REG-00844](https://cpabear.com/ref/MCQ-REG-00844) | TBS-REG-00049 | [Review Exercise: Forms 1120-S and 1065](https://cpabear.com/textbook/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#how-to-work-a-diagnostic-message) |
+| 13.4 | Separately stated or not? Twenty items | Worked problem | 10 | Twenty cards dropped into two trays, for an S corporation and for a partnership | [REG-01407](https://cpabear.com/ref/MCQ-REG-01407) |  | [Review Exercise: Forms 1120-S and 1065](https://cpabear.com/textbook/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#classification-reference), [Review Exercise: Forms 1120-S and 1065](https://cpabear.com/textbook/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#interest-expense-business-or-investment) |
+| 13.5 | Stock basis, in order | Worked problem | 9 | Bridge from opening to closing stock basis, with the order numbered along the top | [REG-00789](https://cpabear.com/ref/MCQ-REG-00789) |  | [S Corporation](https://cpabear.com/textbook/reg/taxation-of-entities/s-corporation#stock-basis-ordering) |
+| 13.6 | Lending to your own S corporation: debt basis | Worked problem | 10 | Two tanks, stock and debt, that a loss drains in order and income refills in reverse | [REG-00803](https://cpabear.com/ref/MCQ-REG-00803) | TBS-REG-00045 | [S Corporation](https://cpabear.com/textbook/reg/taxation-of-entities/s-corporation#debt-basis) |
+| 13.7 | A shareholder's basis over three years | Worked problem | 10 | Two accounts side by side, stock and debt, over three years | [REG-01446](https://cpabear.com/ref/MCQ-REG-01446) |  | [S Corporation](https://cpabear.com/textbook/reg/taxation-of-entities/s-corporation#losses-limited-to-stock-and-debt-basis), [S Corporation](https://cpabear.com/textbook/reg/taxation-of-entities/s-corporation#repayment-of-a-shareholder-loan-with-reduced-basis) |
+| 13.8 | The accumulated adjustments account and distributions | Worked problem | 10 | One distribution poured down through four layers, each with its own tax result | [REG-00802](https://cpabear.com/ref/MCQ-REG-00802) | TBS-REG-00046 | [S Corporation](https://cpabear.com/textbook/reg/taxation-of-entities/s-corporation#computing-aaa-for-the-year) |
+| 13.9 | Salary, benefits, or distribution | Lesson | 8 | The same \$100,000 paid to an owner two ways, as bars with the payroll tax marked | [REG-00805](https://cpabear.com/ref/MCQ-REG-00805) | TBS-REG-00079 | [S Corporation](https://cpabear.com/textbook/reg/taxation-of-entities/s-corporation#fringe-benefits-for-more-than-2-shareholders) |
+| 13.10 | Clear the messages on a draft Form 1120-S | Worked problem | 9 | Draft return as a document, with each software message pinned to a line and cleared | [REG-00844](https://cpabear.com/ref/MCQ-REG-00844) | TBS-REG-00049 | [Review Exercise: Forms 1120-S and 1065](https://cpabear.com/textbook/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#how-to-work-a-diagnostic-message) |
 
 ### 14. Exempt organizations and states
 
@@ -269,7 +288,7 @@ Real case for 14.2: Two cases that set the line. Wisconsin v. Wrigley, 1992: rep
 
 ## Real cases
 
-Ten, all from sources that were opened, and noted above with their units: Bittner (2.2), Loper Bright (2.6), Ultramares (2.8), Arthur Young (2.9), Leonard v. Pepsico (3.3), Siemens (5.3), Glenshaw Glass (8.4), Lucas v. Earl (8.6), and Wrigley and Wayfair (14.2). Each needs only a sentence or two at the start of its video.
+Ten, all from sources that were opened, and noted above with their units: Bittner (2.2), Loper Bright (2.6), Ultramares (2.8), Arthur Young (2.9), Leonard v. Pepsico (3.4), Siemens (5.3), Glenshaw Glass (8.4), Lucas v. Earl (8.6), and Wrigley and Wayfair (14.2). Each needs only a sentence or two at the start of its video.
 
 ## The rewrite, and what it has room for
 
@@ -277,46 +296,37 @@ In December 2026 the owner chose the pilot's format for the whole section (see [
 
 | Video | Room for |
 |---|---|
-| 1.2 | Written advice and best practices |
-| 1.4 | What it takes to get a license, moving it to another state, and the PCAOB |
-| 1.5 | Math error notices, and interest |
+| 1.6 | What it takes to get a license, moving it to another state, and the PCAOB |
+| 1.7 | Math error notices, and interest |
 | 3.1 | Ending an agency |
-| 3.5 | Parol evidence |
-| 3.6 | Assignment, and third-party beneficiaries |
-| 3.8 | Auctions |
-| 3.9 | Entrusting goods, and voidable title |
+| 3.10 | Auctions |
+| 3.11 | Entrusting goods, and voidable title |
 | 4.4 | Reaffirming a debt |
 | 5.2 | The premium tax credit and the small employer's credit |
 | 5.5 | How a corporation is formed, and what venture investors get |
-| 6.5 | Research costs |
-| 6.6 | Worthless securities, Section 1244 stock, and nonbusiness bad debts |
 | 8.2 | The kiddie tax |
 | 8.4 | Gambling |
 | 8.8 | Who must file |
 | 9.1 | The deductions for tips, overtime, seniors, and car loans |
 | 9.2 | Joining an HSA partway through the year, and Roth conversions |
-| 9.8 | An individual's net operating loss |
-| 9.9 | Vacation homes |
 | 10.1 | The alternative minimum tax, in a sentence or two |
 | 10.2 | The adoption and energy credits |
-| 11.1 | Stock options |
-| 11.2 | Schedule M-3 |
-| 11.8 | The research and foreign tax credits, and the penalty taxes |
-| 12.7 | Changing an LLC's classification |
+| 11.3 | Schedule M-3 |
+| 11.10 | The research and foreign tax credits, and the penalty taxes |
+| 12.9 | Changing an LLC's classification |
 | 13.1 | The trusts that may own the stock |
 | 14.1 | A private foundation's taxes |
 | 14.4 | Combined reporting, and pass-through entity taxes |
 
-A topic whose sections the chapter keeps short stays short in the video too, and one that makes a video run past 11 minutes stays out.
+A topic whose sections the chapter keeps short stays short in the video too, and one that makes a video run past 11 minutes stays out. Written advice (1.3), parol evidence, assignment, and third-party beneficiaries (3.7), worthless securities, Section 1244 stock, and nonbusiness bad debts (6.7), research costs (7.5), an individual's net operating loss (9.10), vacation homes (9.11), and stock options (11.2) were in this table too, until each got a video of its own on December 30, 2026.
 
 ## What stays in the text
 
 These sections have no video of their own. Most are narrow rules, or topics that the REG blueprint does not name:
 
-- **Not named in the blueprint:** the alternative minimum tax and its credit, an individual's net operating loss, forming a corporation (Section 351), corporate distributions and earnings and profits, the corporate penalty taxes, and the chapter on venture capital
-- **Ethics and procedures:** what it takes to get a license, the PCAOB, written advice and best practices in detail, math error notices, interest, and moving a license to another state
-- **Business law:** ending an agency, assignment and third-party beneficiaries, parol evidence, auctions, entrusting and voidable title, reaffirmation agreements, and the health care credits
-- **Property:** worthless securities and Section 1244 stock, nonbusiness bad debts, and research costs
-- **Individuals:** who must file, the kiddie tax, vacation homes, gambling, the deductions for tips, overtime, seniors, and car loans, partial-year HSA rules, Roth conversions, and the adoption and energy credits
-- **Entities:** Schedule M-3 in detail, stock options, the research and foreign tax credits, trusts that may own S corporation stock beyond a mention, a change in an LLC's classification, private foundation taxes in detail, combined reporting, and pass-through entity taxes
+- **Not named in the blueprint:** the alternative minimum tax and its credit, forming a corporation (Section 351), corporate distributions and earnings and profits, the corporate penalty taxes, and the chapter on venture capital
+- **Ethics and procedures:** what it takes to get a license, the PCAOB, math error notices, interest, and moving a license to another state
+- **Business law:** ending an agency, auctions, entrusting and voidable title, reaffirmation agreements, and the health care credits
+- **Individuals:** who must file, the kiddie tax, gambling, the deductions for tips, overtime, seniors, and car loans, partial-year HSA rules, Roth conversions, and the adoption and energy credits
+- **Entities:** Schedule M-3 in detail, the research and foreign tax credits, trusts that may own S corporation stock beyond a mention, a change in an LLC's classification, private foundation taxes in detail, combined reporting, and pass-through entity taxes
 - **Simulations with no video:** TBS-REG-00033, TBS-REG-00039, TBS-REG-00048, TBS-REG-00050, TBS-REG-00056, TBS-REG-00061, TBS-REG-00071. They repeat a topic that has another simulation, or cover one of the topics above. TBS-REG-00048 (Form 1120 from a trial balance) is a good one, but its exhibit has too many lines to read on a screen.

@@ -125,6 +125,87 @@ Riley's loan was a bona fide debt made outside a trade or business, so it is a n
 
 </MultipleChoice>
 
+#### Was It Really a Loan? {/* #was-it-really-a-loan */}
+
+The deduction turns on what both sides intended **when the money changed hands**, and the lender has to prove it. A signed note, interest, and a date for repayment all help, and so do payments already made and letters that ask for the rest. Money for a relative starts at a disadvantage, because the courts presume that a transfer between family members is a gift.
+
+One return for 2010 shows what happens without that proof. A bridge and tunnel worker deducted five bad debts, \$20,900 in all, for money given to a daughter, a son, a brother, and two friends. There were no loan papers for the family and no letters that asked for the money back. One friend's note was dated in March 2011, after the tax year had ended, and said that the friend "will be borrowing" the money. In 2015, the Tax Court ([docket 2452-14](https://dawson.ustaxcourt.gov/case-detail/2452-14)) allowed none of the five.
+
+The debt must also be beyond hope. The lender does not have to sue if a court judgment could not be collected, but must have taken reasonable steps to collect. The borrower's bankruptcy is good evidence, though it may show that only part of the debt is lost, and part is not enough.
+
+> **Example:** Thea lent a friend \$9,000 under a signed note with interest, and in 2025 the friend goes bankrupt. If nothing will be paid on the note, Thea has a \$9,000 short-term capital loss for 2025. If creditors are still expected to get a third of what they are owed, she deducts nothing for 2025. She waits for the last payment, and if it brings her total to \$3,000, she deducts the other \$6,000 for the year when no more can come.
+
+```drawing
+# Does Thea's bad loan count?
+text: Two questions, in order. Did both sides expect the loan to be paid back? If not, it was a gift. Is all of it gone? If not, there is no deduction yet. If both answers are yes, as with Thea's signed note and bankrupt friend, it is a short-term capital loss.
+slide: reg/6.7/loan/3
+fork
+- Did both sides expect it // to be paid back? ;; A signed note, with interest | No > A gift
+- Is all of it gone? ;; The friend is bankrupt, and will pay nothing | No > Not yet
+- (end) A short-term capital loss
+```
+
+The loss goes on Form 8949, Part I, with a statement that describes the debt, names the borrower and any relationship, and says what the lender did to collect it and why it is worthless. A person who guarantees a loan for a friend as a favor, and then has to pay it, has made a gift and deducts nothing.
+
+<MultipleChoice id="MCQ-REG-01448">
+
+In 2023, Nadia transferred \$25,000 to her brother, who planned to open a bakery. The bakery failed, and in 2026 he goes bankrupt with nothing left for his creditors. Nadia claims a nonbusiness bad debt. Which of the following facts best supports her position that the transfer was a loan?
+
+- A letter in which she forgave the balance in 2025
+  > Giving up the balance by choice makes it look like a gift. A lender should show steps to collect, such as letters that ask for payment.
+- Her bank's record of the 2023 transfer to him
+  > The record proves that money moved, but not why. A gift and a loan look the same in a bank statement.
+- [o] Interest he paid under a note signed in 2023
+  > A note made when the money changed hands, and payments under it, show that both of them meant the money to be repaid.
+- A note he signed in 2026, after his bankruptcy filing
+  > A note made after the money was lost says little about what they intended in 2023, when it changed hands.
+
+The deduction depends on whether both sides intended a real debt when the money changed hands. The courts presume that a transfer between family members is a gift, so Nadia has to prove otherwise. A note from the time of the transfer, interest, and payments under the note are strong evidence of a loan. A note written afterward is weak evidence, a bank record does not show intent, and a letter that forgives the balance points to a gift.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-01449">
+
+In 2024, Bruno lent a friend \$30,000 under a signed note with interest. Bruno is not in the business of lending money. In 2026, the friend, who has repaid nothing, files for bankruptcy, and creditors are told to expect about 20% of what they are owed. In 2027, Bruno receives a final payment of \$5,000, and the case closes. What short-term capital loss does Bruno have for 2026 and 2027, respectively?
+
+- [o] \$0; \$25,000
+  > The debt is only partly worthless in 2026, so nothing is deductible yet. In 2027 no more can come, and \$30,000 - \$5,000 is lost.
+- \$0; \$30,000
+  > This gets the year right but ignores the \$5,000 that Bruno received. The loss is only what he does not get back.
+- \$24,000; \$1,000
+  > This deducts the 80% that looks lost in 2026. Only a business bad debt can be deducted while part of it may still be paid.
+- \$30,000; \$0
+  > This treats the bankruptcy filing as proof that the whole debt is lost. Creditors still expected a payment, so the debt was not wholly worthless in 2026.
+
+A nonbusiness bad debt gives no deduction until it is wholly worthless. The bankruptcy shows that Bruno will lose most of the \$30,000, but a payment was still expected, so he deducts nothing for 2026. When the case closes in 2027, he has \$5,000 and no hope of more, so his short-term capital loss for 2027 is \$30,000 - \$5,000 = \$25,000. He nets it with his other capital gains and losses, and up to \$3,000 of a net loss comes off his other income.
+
+</MultipleChoice>
+
+#### Business or Nonbusiness? {/* #business-or-nonbusiness-bad-debt */}
+
+An owner who works for a small company often has two reasons to lend it money: to keep the job and to protect the investment. The loss is a business bad debt only if the job or business was the **dominant** reason, not just one of the reasons.
+
+The president of a family construction company owned 44% of it, worked there six to eight hours a week, and was paid \$12,000 a year. In 1962 the company could not finish two projects, and he had to pay its bonding company about \$162,000. He deducted that as a business bad debt and said that he had promised it only to protect his job. In 1972 the [Supreme Court](https://static.case.law/us/405/html/0093-01.html) ruled for the government. A small salary could not explain so large a risk by someone who had also bought shares in the company and lent it money. When an owner's main reason is to protect an investment, the loss is a nonbusiness bad debt: a short-term capital loss, with the \$3,000 limit described below.
+
+Under today's law, even winning would get him no deduction. An employee's business bad debt is a miscellaneous itemized deduction, which individuals can no longer take (§67(h)). The ordinary loss is for someone who runs a business, such as a shop owner who lends money to a supplier to keep the shop going.
+
+<MultipleChoice id="MCQ-REG-01450">
+
+In 2026, four individuals each hold a signed note that becomes wholly worthless. Each loan was a real debt, and none of the lenders is in the business of lending money. Which of the following lenders may deduct the loss as an ordinary loss on a 2026 return?
+
+- An engineer who lent to her employer mainly to keep her job
+  > Protecting a job makes this a business bad debt, but an employee's is a miscellaneous itemized deduction, which individuals can no longer take.
+- An investor who lent to a company in which he owns half the stock
+  > A loan made to protect an investment is a nonbusiness bad debt. The loss is a short-term capital loss.
+- A retiree who lent to a friend's company at a high interest rate
+  > Charging interest helps to show a real debt, but it does not make lending the retiree's business. The loss is a short-term capital loss.
+- [o] A sole proprietor who lent to a supplier to keep goods coming
+  > The main reason for the loan was the lender's own business, so it is a business bad debt, and the loss is ordinary.
+
+A bad debt is a business bad debt only if a trade or business was the dominant reason for the loan. The sole proprietor lent to keep a business supplied, so the loss is ordinary and has no \$3,000 limit. The investor and the retiree have nonbusiness bad debts, which are short-term capital losses. The engineer's reason was her job, which counts as a business, but an employee's business bad debt is a miscellaneous itemized deduction, and individuals can no longer take those.
+
+</MultipleChoice>
+
 ---
 
 ## Holding Period {/* #holding-period */}
@@ -378,6 +459,75 @@ The short-term items net to a \$5,000 loss (\$2,000 - \$7,000) and the long-term
 
 </MultipleChoice>
 
+#### A Year with Little Income {/* #a-year-with-little-income */}
+
+The deduction uses up the carryforward only as far as there is income for it to reduce (§1212(b)(2)). A taxpayer whose taxable income would be zero without it does not waste the loss.
+
+> **Example:** Sam, who is single, has \$14,000 of wages and an \$8,000 net long-term capital loss for 2026. The return deducts \$3,000, for AGI of \$11,000. But the \$16,100 standard deduction is more than the \$14,000 of wages, so Sam would have owed no tax without the \$3,000. None of the loss is used up, and all \$8,000 carries to 2027.
+
+If income covers part of the \$3,000, only that part is used up. The Capital Loss Carryover Worksheet in the Schedule D instructions works this out. Its line 8 is the short-term carryforward, for line 6 of next year's Schedule D, and its line 13 is the long-term carryforward, for line 14.
+
+<MultipleChoice id="MCQ-REG-01451">
+
+Dot, who files single, has \$18,000 of wages for 2026 and a \$9,000 net long-term capital loss on stock. She has no other income, no adjustments to income, and no carryovers from earlier years, and she takes the \$16,100 standard deduction. Her return deducts \$3,000 of the capital loss, and her taxable income is zero. What is Dot's capital loss carryover to 2027?
+
+- \$6,000
+  > This treats the whole \$3,000 as used. Without it, Dot's taxable income would be only \$1,900, so only \$1,900 of the loss did any good.
+- [o] \$7,100
+  > Dot had \$18,000 - \$16,100 = \$1,900 of income for the loss to reduce, so \$1,900 is used up and \$7,100 carries over.
+- \$7,900
+  > This subtracts \$1,100, the part of the \$3,000 that Dot did not need. The part that she did use, \$1,900, is what reduces the carryover.
+- \$9,000
+  > This treats none of the loss as used. That would be right if Dot's wages were no more than her standard deduction, but they are \$1,900 more.
+
+The deduction uses up a capital loss only as far as there is income for it to reduce. Without the \$3,000, Dot's taxable income would be \$18,000 - \$16,100 = \$1,900, so \$1,900 of the loss is used up. The other \$1,100 of the deduction did nothing for her and stays in the carryover, which is \$9,000 - \$1,900 = \$7,100, all long-term.
+
+</MultipleChoice>
+
+#### Who Gets the Carryforward {/* #who-gets-the-carryforward */}
+
+A carryforward belongs to the person who had the loss.
+
+- **Two people who marry** and file a joint return combine their carryforwards. The joint return still deducts no more than \$3,000 a year.
+- **A couple who filed jointly and now file separately** divide what is left by whose losses it came from, not in half. If they are still married, each deducts up to \$1,500 a year.
+- **When a taxpayer dies,** the carryforward can be used on the final return, under the same limits, and then it ends. Neither the estate nor the heirs can deduct it.
+
+> **Example:** Thea carries a \$5,000 long-term capital loss into 2028 and dies that year. With no other sales, her final return deducts \$3,000. The other \$2,000 is lost.
+
+<MultipleChoice id="MCQ-REG-01452">
+
+Ada and Ben filed a joint return for 2025, which left a \$24,000 long-term capital loss carryover. Of that, \$18,000 came from stock that Ada alone owned and \$6,000 from stock that Ben alone owned. For 2026, they are still married but file separate returns. Each has \$80,000 of wages and no capital gains or losses for the year. What amounts may Ada deduct for 2026 and carry over to 2027, respectively?
+
+- \$1,500; \$10,500
+  > This splits the \$24,000 in half. The carryover follows the spouse whose losses it came from, so Ada starts with \$18,000.
+- [o] \$1,500; \$16,500
+  > Ada takes the \$18,000 that came from her stock, deducts the \$1,500 allowed on a separate return, and carries over the rest.
+- \$3,000; \$9,000
+  > This splits the \$24,000 in half and uses the \$3,000 limit. The carryover is divided by whose losses it came from, and a married person who files separately may deduct only \$1,500.
+- \$3,000; \$15,000
+  > This starts with the right \$18,000 but uses the limit for other returns. A married person who files separately may deduct only \$1,500 a year.
+
+When a couple stops filing jointly, what is left of a joint carryover is divided by whose losses it came from, not in half. Ada's share is the \$18,000 from her own stock. Because she is married and files separately, she may deduct only \$1,500 of it against her wages, and she carries over \$18,000 - \$1,500 = \$16,500 to 2027, still long-term.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-01453">
+
+Ned, who was single, died in August 2026. He had a \$20,000 long-term capital loss carryover from 2025. In 2026, before he died, he earned \$70,000 of wages and sold stock at a \$6,000 long-term gain, his only sale of the year. In 2027, his estate and his daughter, who inherits everything he owned, each sell investments at a gain. How much of the \$20,000 carryover is never used by anyone?
+
+- \$0
+  > This passes what is left to the estate or the daughter. A carryover belongs to the person who had the loss, and it ends with that person's final return.
+- [o] \$11,000
+  > The final return uses \$6,000 against the gain and \$3,000 against wages. The other \$11,000 ends with Ned.
+- \$14,000
+  > This leaves out the \$3,000 deduction. The final return follows the usual rules, so up to \$3,000 of a net capital loss still comes off Ned's wages.
+- \$17,000
+  > This leaves out the stock gain. The carryover offsets the year's \$6,000 gain before any of it is deducted against wages.
+
+A capital loss carryover can be used on the taxpayer's final return, under the same limits as in any other year, and then it ends. On Ned's 2026 return, the \$20,000 first offsets the \$6,000 gain, which leaves a \$14,000 net capital loss, and \$3,000 of that comes off his wages. The remaining \$11,000 is lost. Neither the estate nor the daughter can use it, whatever gains they have.
+
+</MultipleChoice>
+
 ### C Corporations {/* #c-corporations */}
 
 C corporations follow different rules: their capital gains get no preferential rate, their capital losses can offset only capital gains, and an unused net capital loss is carried back 3 years and forward 5 years as a short-term loss. See [C Corporation](../taxation-of-entities/c-corporation.md#capital-gains-and-losses).
@@ -440,6 +590,192 @@ Leo's loss is \$150,000 - \$20,000 = \$130,000. Because he bought the stock dire
 
 </MultipleChoice>
 
+#### The Year a Security Became Worthless {/* #the-year-a-security-became-worthless */}
+
+The loss belongs to the year in which the security became worthless, and the investor cannot choose another. In 1929, an investor paid \$32,440 for stock in a furniture company. Receivers took the company over in 1932, and it stopped operating in 1933. She claimed the loss for 1934, and the IRS said that the stock had not become worthless that year. In 1937, a lawsuit against the directors was settled, her share was \$12,500, and she claimed the remaining \$19,940 for 1937. The IRS said that the stock had not become worthless that year, either. The Tax Court found that it was already worthless before 1937, and in 1945 the [Supreme Court](https://static.case.law/us/326/html/0287-01.html) upheld that. The test, it said, is "a flexible, practical one, varying according to the circumstances of each case." What the investor believed counts, but so do events that anyone can see, such as a receivership, the end of operations, and debts far larger than what the company owns.
+
+Because the right year can be hard to see, the law gives more time to fix it. A taxpayer has **7 years** from the due date of that year's return, rather than the usual 3 years from filing, to claim a refund for a worthless security or a bad debt (§6511(d)(1)).
+
+Stock that has lost 98% of its value is not worthless. The owner can sell it, or **abandon** it by giving up all rights in it for nothing in return. Abandoned stock is treated like worthless stock, as sold on the last day of the year, if the loss otherwise qualifies.
+
+<MultipleChoice id="MCQ-REG-01454">
+
+In 2018, Gil bought stock in Arctic Freight Co. In December 2022, creditors shut the company down. It owed far more than it owned, and its shareholders had no hope of receiving anything. Gil filed his 2022 return in April 2023 without claiming a loss, and in November 2026 he learns what happened. How may Gil claim his loss on the stock?
+
+- On his 2026 return, because that is when he learned of it
+  > The loss belongs to the year in which the stock became worthless, 2022. When the investor finds out does not move it.
+- On his 2026 return, if he sells the shares to a stranger for \$1
+  > Stock that is already worthless cannot be given a later loss by a token sale. It counts as sold on the last day of 2022.
+- [o] On an amended 2022 return, within 7 years of its due date
+  > The loss belongs to 2022, and the time to claim a refund for a worthless security is 7 years from that return's due date.
+- He may not claim it, because more than 3 years have passed
+  > Three years from filing is the usual time to claim a refund. A worthless security or a bad debt gets 7 years from the return's due date.
+
+A loss on a worthless security belongs to the year in which the security became worthless, which events that anyone can see help to fix. When Arctic Freight shut down in December 2022 with debts far above its assets, the stock was worthless, so it is treated as sold on December 31, 2022. The usual 3 years to claim a refund ended in April 2026, but the law allows 7 years from the return's due date for a worthless security, so Gil can still amend his 2022 return.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-01455">
+
+Rita paid \$40,000 in 2019 for Panda Industries stock, which she holds as an investment. In December 2026, the company is still operating, but her shares are worth only \$300. Rita wants to deduct her loss for 2026. Which of the following steps, taken before the end of the year, gives her a deductible loss for 2026?
+
+- Selling all of the shares to her brother for \$300
+  > A brother is a related party, so the loss on a sale to him is disallowed, even at a fair price.
+- Selling the shares and buying them back a week later
+  > Buying the same stock within 30 days makes this a wash sale. The loss is disallowed and added to the basis of the new shares.
+- Asking her broker to certify that they are nearly worthless
+  > Stock that is nearly worthless gives no deduction while the owner keeps it. It must be sold, abandoned, or wholly worthless.
+- [o] Giving up all rights in the shares for nothing in return
+  > This is an abandonment. Abandoned stock is treated like worthless stock, as sold for nothing on the last day of the year.
+
+Stock that has only fallen in value, even by more than 99%, gives no deduction while its owner keeps it. Rita can sell it to an unrelated buyer, or she can abandon it by permanently giving up all rights in it for nothing in return. Abandoned stock is treated as if it became worthless, so she would have a \$40,000 long-term capital loss on December 31, 2026. A sale to her brother is a disallowed related-party loss, and a sale followed by a quick repurchase is a wash sale.
+
+</MultipleChoice>
+
+#### More on Section 1244 Stock {/* #more-on-section-1244-stock */}
+
+- **Money added later.** A contribution to the company's capital, with no new shares for it, raises the owner's basis, but that part of the basis is not Section 1244 stock. If an owner pays \$40,000 for new shares, later adds \$10,000 without getting more, and loses all of it, \$40,000 of the loss can be ordinary and \$10,000 is capital.
+- **A gain is still a capital gain.** Section 1244 changes only losses.
+- **The ordinary part counts as a business loss.** It can create or increase a net operating loss (§1244(d)(3)).
+- **Two forms.** The ordinary part goes on Form 4797, line 10. Anything over the limit goes on Form 8949 and Schedule D.
+
+<MultipleChoice id="MCQ-REG-01456">
+
+In 2021, Greta paid \$60,000 for newly issued stock of Sun Bear Co., which is Section 1244 stock. In 2023, she contributed another \$20,000 to the company's capital and received no new shares for it. In 2026, the company fails, and her stock becomes wholly worthless. Greta and her husband file a joint return and have no capital gains. What are the amounts of their ordinary loss and their capital loss on the stock, respectively?
+
+- \$0; \$80,000
+  > This lets the later contribution spoil the whole investment. The \$60,000 that Greta paid for new shares still qualifies.
+- \$50,000; \$30,000
+  > This uses the \$50,000 limit for a single filer. On a joint return, the limit is \$100,000, so it does not cut the \$60,000.
+- [o] \$60,000; \$20,000
+  > Only the \$60,000 that Greta paid for newly issued shares is Section 1244 stock. The \$20,000 added later is a capital loss.
+- \$80,000; \$0
+  > This treats the \$20,000 as Section 1244 stock because the total is under \$100,000. Money added without new shares raises basis, but that part of the basis does not qualify.
+
+Greta's basis is \$60,000 + \$20,000 = \$80,000, and all of it is lost. Section 1244 covers stock issued for money or property, and she received no stock for the \$20,000, so the loss on that part of her basis is a capital loss. The other \$60,000 is within the \$100,000 limit for a joint return, so it is an ordinary loss in full.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-01457">
+
+In 2026, Uri, who files single, has \$20,000 of wages and a \$65,000 loss on Section 1244 stock, which he bought from the corporation in 2020 and sells to an unrelated buyer. He has no other income, gains, or losses, and he takes the \$16,100 standard deduction. What is Uri's net operating loss (NOL) for 2026?
+
+- \$0
+  > This treats the stock as an investment whose loss cannot create an NOL. The ordinary part of a Section 1244 loss counts as a business loss.
+- [o] \$30,000
+  > The \$50,000 ordinary part of the loss counts as a business loss, and the \$20,000 of wages reduces it.
+- \$45,000
+  > This counts the whole \$65,000 as a business loss. Only the \$50,000 ordinary part does, and the other \$15,000 is a capital loss.
+- \$46,100
+  > This adds the \$16,100 standard deduction to the loss. Nonbusiness deductions such as this one do not increase an NOL.
+
+For a single filer, \$50,000 of the \$65,000 loss is ordinary and \$15,000 is a capital loss. The ordinary part of a Section 1244 loss is treated as a loss from a trade or business, so it can create an NOL. Uri's wages reduce it: \$50,000 - \$20,000 = \$30,000. The standard deduction is a nonbusiness deduction, and he has no nonbusiness income for it to offset, so it adds nothing. The \$15,000 capital loss carries to 2027 as a capital loss, not as part of the NOL.
+
+</MultipleChoice>
+
+### Three Years of Losses, Step by Step {/* #three-years-of-losses-step-by-step */}
+
+A large loss has to be followed one year at a time, because what a year starts with decides what its gains and losses do. Each year takes the same four steps:
+
+1. Bring in last year's carryforward, each part in its own column.
+2. Net the short-term column and the long-term column separately.
+3. If one column is a gain and the other a loss, net them against each other.
+4. Deduct up to \$3,000, and carry the rest forward with its label.
+
+Thea is single and earns \$90,000 every year. Her investments do this:
+
+- **In 2025,** she sells Polar Inc. stock after 6 months at a \$2,000 gain and Bear Co. stock after 4 years at a \$1,000 gain. The \$9,000 that she lent a friend becomes wholly worthless. So does her Kodiak Corp. stock, which she bought from another investor for \$7,000 in August 2024 and which fails in April 2025.
+- **In 2026,** she sells Panda Industries stock after 5 months at a \$5,000 gain.
+- **In 2027,** she sells her shares of Cub Canoe Co. for \$5,000. She paid the company \$65,000 for them in 2022, and they are Section 1244 stock. She also sells Koala Inc. stock after 3 years at a \$4,000 gain.
+
+**2025: two losses, and nothing cancels**
+
+- **Short-term:** \$2,000 - \$9,000 = a \$7,000 loss. The bad loan is short-term however long it was out.
+- **Long-term:** \$1,000 - \$7,000 = a \$6,000 loss. Kodiak counts as sold on December 31, 2025, 16 months after she bought it.
+- **Deduction:** \$3,000, all from the short-term loss.
+- **Carried to 2026:** **\$4,000 short-term and \$6,000 long-term.**
+
+**2026: one gain meets both losses**
+
+- **Short-term:** \$5,000 - \$4,000 carried in = a \$1,000 gain.
+- **Long-term:** the \$6,000 loss carried in.
+- **Across the columns:** the \$1,000 gain cancels part of the long-term loss, which leaves \$5,000.
+- **Deduction:** \$3,000, now from the long-term loss.
+- **Carried to 2027:** **\$2,000 long-term.**
+
+```drawing
+# What the 2026 gain and deduction use up
+text: Three bars. Thea's $5,000 gain on Panda Industries cancels all $4,000 of the short-term loss that she carried in, and the other $1,000 crosses over to the long-term loss. Of the $6,000 long-term loss, that gain cancels $1,000, $3,000 is deducted, and $2,000 is carried to 2027.
+slide: reg/6.7/two/2
+stack max=6000 Gain on Panda Industries: $5,000
+- gray 4000 $4,000 ;; Cancels the short-term loss
+- dark 1000 $1,000 ;; Crosses over
+stack max=6000 Short-term loss carried in: $4,000
+- gray 4000 $4,000 ;; Canceled
+stack max=6000 Long-term loss carried in: $6,000
+- dark 1000 $1,000 ;; Canceled
+- green 3000 $3,000 ;; Deducted
+- (hatch) 2000 $2,000 ;; Carried to 2027
+```
+
+**2027: part of the loss is ordinary**
+
+- **Cub Canoe:** the loss is \$65,000 - \$5,000 = \$60,000. Of that, \$50,000 is ordinary and comes off her wages in full. The other \$10,000 is a long-term capital loss.
+- **Long-term:** \$4,000 - \$2,000 carried in - \$10,000 = an \$8,000 loss.
+- **Deduction:** \$3,000, on top of the \$50,000.
+- **Carried to 2028:** **\$5,000 long-term.**
+
+Adding up the years is a quick check that no loss was dropped or used twice. Thea's capital losses are \$9,000 + \$7,000 + \$10,000 = \$26,000. Her gains used \$12,000 of them and three deductions used \$9,000, so \$5,000 is left.
+
+```drawing
+# Do the three years add up?
+text: A running total. Thea's capital losses over three years are $26,000. Her gains canceled $12,000 of them, and three deductions of $3,000 used $9,000. The $5,000 that is left is the loss that she carries to 2028.
+slide: reg/6.7/check
+bridge h=440 $
+- (start) Capital // losses | 26000
+- Used by // gains | -12000
+- $3,000 // a year | -9000
+- (total) Left // for 2028 | ((5000))
+```
+
+The label matters even when the total does not change. If the 2026 gain had been long-term, it would have canceled \$5,000 of the \$6,000 long-term loss, and the \$3,000 deduction would have come out of the \$4,000 short-term loss. Thea would still carry \$2,000 to 2027, but \$1,000 of it would be short-term.
+
+Two other facts would change 2027. If Thea were married and filed a joint return, the \$100,000 limit would make the whole \$60,000 ordinary, and she would have a \$2,000 net gain and nothing to carry. If she had bought the Cub Canoe shares from another owner, none of the loss would be ordinary, and she would carry \$55,000 to 2028.
+
+<MultipleChoice id="MCQ-REG-01458">
+
+Zoe, who files single and earns \$90,000 a year, had a \$9,000 short-term capital loss and a \$5,000 long-term capital loss in 2025, with no capital gains and no carryovers from earlier years. In 2026, her only sale is of stock that she held for 4 years, at a \$7,000 gain. What is Zoe's capital loss carryover to 2027?
+
+- [o] \$1,000, all short-term
+  > The \$6,000 short-term loss carried into 2026 is cut by \$2,000 of long-term gain and by the \$3,000 deduction, which leaves \$1,000.
+- \$1,000, all long-term
+  > This uses the long-term gain against the short-term loss first. A long-term gain first offsets the long-term loss carried in, and only the \$2,000 left over crosses to the short-term side.
+- \$3,000, all short-term
+  > This leaves the two groups apart. The \$2,000 net long-term gain must offset part of the \$6,000 short-term loss before the \$3,000 is deducted.
+- \$4,000, all short-term
+  > This stops at the 2026 net capital loss. Zoe also deducts \$3,000 of it against her other income for 2026.
+
+In 2025, nothing offsets the losses. The \$3,000 deduction comes out of the short-term loss, so \$6,000 short-term and \$5,000 long-term carry to 2026. In 2026, the long-term group is \$7,000 - \$5,000 = a \$2,000 gain, and the short-term group is the \$6,000 loss. Together they are a \$4,000 net loss, all short-term. After the \$3,000 deduction, \$1,000 carries to 2027. As a check, the losses were \$14,000, the gain used \$7,000, and two deductions used \$6,000, which leaves \$1,000.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-01459">
+
+Luis, who files single and has \$120,000 of wages, starts 2026 with a \$4,000 long-term capital loss carryover. During 2026, he sells Section 1244 stock, which he bought from the corporation in 2020 for \$75,000, to an unrelated buyer for \$10,000. He also sells other stock, held for 3 years, at a \$9,000 gain. What is Luis's capital loss carryover to 2027?
+
+- \$0
+  > This treats the whole \$65,000 as ordinary. The \$100,000 limit is for a joint return, and Luis's is \$50,000, so \$15,000 is a capital loss.
+- \$3,000
+  > This leaves out the \$4,000 carried in from 2025. It joins the year's long-term items before anything is netted.
+- [o] \$7,000
+  > The long-term items net to \$9,000 - \$4,000 - \$15,000 = a \$10,000 loss, and Luis deducts \$3,000 of it.
+- \$57,000
+  > This treats the whole \$65,000 as a capital loss. Luis bought the stock from the corporation, so \$50,000 of the loss is ordinary and never enters the netting.
+
+The loss on the Section 1244 stock is \$75,000 - \$10,000 = \$65,000. For a single filer, \$50,000 of it is ordinary and comes off his wages in full, and the other \$15,000 is a long-term capital loss. With the \$4,000 carried in and the \$9,000 gain, the long-term items net to a \$10,000 loss. Luis deducts \$3,000 more and carries \$7,000 to 2027, all long-term.
+
+</MultipleChoice>
+
 ---
 
 ## Sale of a Principal Residence (§121) {/* #sale-of-a-principal-residence-121 */}
@@ -451,7 +787,7 @@ A tenant who lives in a house for 2 years, then buys it, moves out, and sells it
 ```drawing
 # The two years can be different years
 text: A timeline of the 5 years before the sale. The seller lives in the house as a tenant for 2 of them, from the end of year 1 to the end of year 3, then buys it, moves out, and owns it for the last 2.
-slide: reg/6.7/tests/4
+slide: reg/6.8/tests/4
 timeline 0..5 pad=110
 - 0 5 years before
 - 1 Rents it ;; Moves in
@@ -522,7 +858,7 @@ Time after the owner moves out does not count if it falls within the 5 years bef
 ```drawing
 # The years before it was their home are taxed
 text: A timeline of the 8 years that Hana and Theo owned the house. For the first 4, from January 2019, it was a vacation home. From January 2023 until the sale in December 2026, it was their home. So 4 of 8 years, or half of the gain, is taxed.
-slide: reg/6.7/before/2
+slide: reg/6.8/before/2
 timeline 0..8 pad=110
 - 0 January 2019 ;; They buy it
 - 4 January 2023 ;; They move in
@@ -632,7 +968,7 @@ A loss on a sale or exchange between **related parties** is disallowed. Related 
 ```drawing
 # Up, down, and to the side, but no farther
 text: A family tree around the seller. In green, the seller's related parties: parents and grandparents, brothers and sisters, a spouse, and children and grandchildren. In gray, the relatives who do not count: aunts and uncles, nieces and nephews, and in-laws.
-slide: reg/6.8/family/2
+slide: reg/6.9/family/2
 svg h=460
 <path d="M960 104V205M960 285V390M600 285V390M1010 245H1240M1335 245H1570M600 205V155H960M355 60H915" fill="none" stroke="var(--line)" stroke-width="4" />
 <g><icon name="user" x="960" y="217" size="56" /><text x="916" y="259" text-anchor="end" font-weight="500">The seller</text></g>
@@ -668,7 +1004,7 @@ The buyer takes a cost basis. If the buyer later sells to an unrelated party at 
 ```drawing
 # Priya's result depends on two numbers
 text: A line of prices in three zones. Below $60,000, what Priya paid, she has a loss of her own. Between $60,000 and $80,000, her father's basis, she has no gain or loss, as at $65,000. Above $80,000, she has a gain: at $90,000, a gain of $10,000.
-slide: reg/6.8/prices/4
+slide: reg/6.9/prices/4
 svg h=465
 <g><text x="840" y="36" text-anchor="middle" font-weight="500">$65,000</text></g><pointer from="840 62" to="840 128" class="gray" bend="0" />
 <g><text x="1410" y="36" text-anchor="middle" font-weight="500">$90,000</text></g><pointer from="1410 62" to="1410 128" class="green" bend="0" />

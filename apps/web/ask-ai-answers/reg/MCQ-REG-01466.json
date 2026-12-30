@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01466",
+  "hash": "af80ff2742df",
+  "answers": [
+    {
+      "id": "MCQ-REG-01466.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $166,000. The machine's $90,000 comes off, half of the van's $8,000 comes off, and the fence's $30,000 stays in the total on a different line.\n\n**$136,000.** This takes the fence out as well: $260,000 - $90,000 - $4,000 - $30,000. The fence cannot use Section 179, because a land improvement is not Section 179 property. It is new 15-year property, though, so bonus depreciation gives the same $30,000.\n\n**$162,000.** This handles the van as if a sale wiped out the year's depreciation: $260,000 - $90,000 - $8,000. Under the half-year convention, an asset gets half a year's depreciation in the year in which it is sold, whatever the month.\n\n**$166,000.** This is the answer: $260,000 - $90,000 - $4,000. The machine was not ready for use until January 2027, so its deduction belongs to 2027.\n\n**$170,000.** This removes only the machine: $260,000 - $90,000. It leaves the van with a full year, which is what software gives an asset when no one has entered the sale.\n\nThe fence shows that an error can leave the total alone and still need fixing. Section 179 cannot be more than the business's income for the year, and bonus depreciation has no such limit. In a poor year, the wrong line could put off part of the deduction.",
+      "followups": [
+        "What if the van were under the mid-quarter convention?",
+        "Can Grizzly use Section 179 on the machine in 2027?",
+        "Which other assets are land improvements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01466.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how separate findings about a depreciation schedule turn into one corrected total. Each finding is settled by its own rule, and not all of them change the amount.\n\n**A finding can move an amount to another year.** Depreciation starts when an asset is ready and available for use, not when it is paid for or delivered. A machine that still has to be installed and tested has no deduction yet.\n\n**A finding can shrink an amount.** Under the half-year convention, an asset sold during the year gets half of that year's depreciation. The deduction does not disappear, and it does not stay whole.\n\n**A finding can move an amount to another line.** Section 179 is for equipment, off-the-shelf software, and certain improvements to nonresidential buildings. Fences, sidewalks, and parking lots are land improvements, which do not qualify. They are 15-year property, so they qualify for bonus depreciation, and at a 100% rate the deduction is the same.\n\nA reviewer writes down each finding with its effect, then adds the effects to the draft's total. That keeps a change of line from being counted as a change of amount.\n\nFor Grizzly, the effects are -$90,000 for the machine, -$4,000 for the van, and zero for the fence. See [The Corrected Schedule](/textbook/reg/property-transactions/how-to-review-a-depreciation-schedule#the-corrected-schedule).",
+      "followups": [
+        "Which papers show when a machine was ready?",
+        "What convention applies to buildings that are sold?",
+        "Why does the Section 179 income limit matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01466.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "Start from the draft's total and take each finding in turn.\n\n1. **Machine:** it was not ready for use until January 2027, so it has no 2026 deduction. $260,000 - $90,000 = $170,000.\n2. **Van:** it was sold in 2026, so the half-year convention allows half of $8,000, or $4,000. The other $4,000 comes off. $170,000 - $4,000 = $166,000.\n3. **Fence:** it does not qualify for Section 179, so $30,000 leaves that line. It is new 15-year property, and Grizzly did not elect out of bonus depreciation, so $30,000 goes on the bonus depreciation line. The net change is zero.\n\nThe corrected Form 4562 shows **$166,000**.\n\nThe third step is where a total often goes wrong. Before taking a disallowed deduction out, check whether the asset qualifies for another one.",
+      "followups": [
+        "What if Grizzly had elected out of bonus?",
+        "What does the van's sale add to the return?",
+        "What if the machine had been ready in December?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01466.mcq-explain-choices": 1,
+    "MCQ-REG-01466.mcq-concept": 1,
+    "MCQ-REG-01466.mcq-steps": 1
+  }
+}

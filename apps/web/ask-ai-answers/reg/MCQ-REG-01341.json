@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01341",
+  "hash": "fd794624d017",
+  "answers": [
+    {
+      "id": "MCQ-REG-01341.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Either Bear or Ivy may enforce the contract, because a contract that an agent makes with authority for an undisclosed principal works in both directions, and nobody lied to Polar.\n\n**Neither Bear nor Ivy, because Polar would not have sold to Bear.** Polar would not have chosen Bear, but it did choose Ivy, and it has a contract with her on the terms it agreed to. A wish that it had known more is no defense when it did not ask and nobody told it anything false.\n\n**Ivy only, because Polar knew of no other party to the contract.** Ivy may enforce it, but not only Ivy. She had Bear's authority, so the contract binds Bear, an undisclosed principal, even though Polar had never heard of it. If Polar could hold Bear to the contract, it is fair that Bear can hold Polar to it.\n\n**Bear only, because Ivy was acting for Bear and not for herself.** This is the rule for an agent who signs in the name of a disclosed principal and is generally no party to the contract. Ivy signed in her own name. That makes her personally liable for the price, and it gives her the right to enforce the contract too.\n\n**Either Bear or Ivy, because Ivy had authority and told no lie.** This is the answer, and both conditions matter. Without actual authority, the contract would not bind an undisclosed principal at all. And if Polar had asked and Ivy had falsely said that she had no principal, Polar might be able to cancel for fraud, since it would never have dealt with Bear.",
+      "followups": [
+        "What if Ivy had told Polar that she was buying for herself?",
+        "If Bear does not pay, whom may Polar sue?",
+        "What if Ivy had bought more than Bear authorized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01341.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the rights of an **undisclosed principal**, one that the third party knows nothing about.\n\nCandidates usually learn the burden first: when an agent with actual authority contracts in its own name, the hidden principal is bound. The right that goes with it is easy to forget. Since the principal can be held to the contract, it may also **enforce** it. So may the agent, who is a party because it signed in its own name.\n\nWhy does the third party's preference not matter? Because it did not lose anything it bargained for. It has a contract with the person it chose, that person is personally liable, and the goods and the price are the same. If it matters to a seller who the final buyer is, the seller can ask or can write a condition into the contract.\n\nA lie changes this. If the agent falsely says that it represents nobody, or denies acting for this principal, the third party may be able to cancel the contract for **fraud**. Silence is not usually a lie when nobody asks.\n\nIn this question, Bear authorized the purchase, Ivy signed in her own name, and Polar did not ask whether anybody stood behind her. So Polar must deliver, and either Bear or Ivy may hold it to that. That Bear is Polar's competitor explains why Polar is unhappy, but it does not decide the case.\n\nSee [When the Hidden Principal Enforces the Contract](/textbook/reg/business-law/agency#when-the-hidden-principal-enforces-the-contract).",
+      "followups": [
+        "Can apparent authority bind an undisclosed principal?",
+        "How does a partially disclosed principal differ?",
+        "Must Bear repay Ivy if Polar collects from her?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01341.mcq-explain-choices": 1,
+    "MCQ-REG-01341.mcq-concept": 1
+  }
+}

@@ -290,6 +290,100 @@
       }
     },
     {
+      "question": "reg-cost-recovery-depreciation-and-amortization.ads-required-vs-elected",
+      "hash": "7c599fdc84a2",
+      "answers": [
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.ads-required-vs-elected.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Ask why the property is under ADS. If the law put it there, the fast deductions are gone. If the taxpayer put it there, they are not.\n\n**Required.** The law sends property to ADS when it does not want to reward the investment: equipment that works in another country, property paid for with tax-exempt bonds, property on a long lease to a government, or a car used 50% or less for business. Bonus depreciation is a reward, so it would make no sense there. For property used mainly abroad, Section 179 is closed too.\n\n**Elected.** Here nothing is wrong with the property. The taxpayer only wants straight-line depreciation over a longer period, usually because it expects more income later. The property is still eligible for bonus depreciation, and bonus depreciation comes before regular depreciation of any kind.\n\nThat makes a bare ADS election nearly useless at a 100% rate, since no basis is left for ADS to spread. To slow the deductions down, the taxpayer makes two elections for the class: one for ADS, and one out of bonus depreciation.\n\nBoth cover the whole class of property placed in service that year, such as all 7-year property. The ADS election has one more sting. It cannot be revoked.\n\nDo not confuse electing ADS with electing out of bonus depreciation alone. The second leaves the property on regular MACRS, with its declining balance rates.",
+          "followups": [
+            "Which cases require ADS?",
+            "Why would a business want slower deductions?",
+            "Does ADS use the same conventions as regular MACRS?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.ads-required-vs-elected.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries buys two forklifts in 2026 for $60,000 each. One works in its warehouse in Ohio, the other in its warehouse in Mexico. Panda elects ADS for the class of the Ohio forklift and makes no other election.\n\n1. **Mexico.** The forklift is used mainly outside the United States, so ADS is required. It gets no bonus depreciation, and its cost is spread straight-line over its ADS period.\n2. **Ohio.** ADS is Panda's own choice here, so bonus depreciation still applies, at 100%. Panda deducts all $60,000 in 2026, and nothing is left for ADS.\n\nSo the ADS election did nothing for the Ohio forklift.\n\n**Change one fact.** Suppose Panda also elects out of bonus depreciation for the class. Now both forklifts are written off the slow way, with the same small deduction each year. The Ohio forklift got there by two choices, and the one in Mexico by law. Panda could have kept the Ohio forklift's $60,000 deduction, but it never had that option in Mexico.",
+          "followups": [
+            "What if the Mexican forklift moves to Ohio?",
+            "What does the first year of ADS look like?",
+            "Can Panda elect ADS for one forklift only?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.ads-required-vs-elected.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The two rules pull in opposite directions, and each has its own way of going wrong.\n\nTake a company that wants slow deductions. Koala Co. has little income in 2026 and expects a lot in 2028. It buys $500,000 of equipment and elects ADS, meaning to spread the cost over many years. It does not elect out of bonus depreciation. By law, the whole $500,000 is deducted in 2026. Koala has almost no income to use it against, so it reports a large loss, and that loss can offset at most 80% of taxable income in a later year. The deductions reach 2028 only as a loss carryover, with a limit that depreciation does not have.\n\nThe other mistake costs more. A company with equipment abroad sees \"100% bonus depreciation\" and claims it on everything. The deduction is not allowed, so its return understates income, and the IRS can ask for the tax with interest and a penalty.\n\nBoth mistakes start from the same gap: treating ADS as one thing. A preparer has to ask first whether the property must use ADS, and then whether the client also wants out of bonus depreciation. Software follows the boxes that are checked, so nobody else will ask.",
+          "followups": [
+            "How is the election out of bonus depreciation made?",
+            "How are net operating losses carried forward?",
+            "Which line of Form 4562 shows ADS property?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-cost-recovery-depreciation-and-amortization.ads-required-vs-elected.card-detail": 1,
+        "reg-cost-recovery-depreciation-and-amortization.ads-required-vs-elected.card-example": 1,
+        "reg-cost-recovery-depreciation-and-amortization.ads-required-vs-elected.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-cost-recovery-depreciation-and-amortization.ads-first-year-computation",
+      "hash": "2ad1b7722c33",
+      "answers": [
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.ads-first-year-computation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Property used mainly outside the United States is on the slow track, called the Alternative Depreciation System (ADS). The law does not reward investment abroad with fast deductions, so three things change at once:\n\n- **The method** is straight-line, not 200% declining balance.\n- **The period** is the ADS period. For this equipment it is 9 years, although its class is still 5-year property.\n- **The first-year write-offs** are gone: no bonus depreciation, and no Section 179 deduction.\n\nOne thing does not change. ADS uses the same **conventions** as regular MACRS. Under the half-year convention, the equipment counts as placed in service in the middle of the year, so the first year gets half of a full year's amount.\n\nThat missing half is not lost. It comes at the end, so a 9-year period touches ten tax years: half a year, eight full years, and half a year.\n\nThe class name is the likely source of confusion. \"Five-year property\" tells you the regular recovery period. It says nothing about ADS, which has its own table of periods. For cars and computers the two are the same, 5 years, but most property has a longer period under ADS. Office furniture goes from 7 years to 10.\n\nIf the year's purchases had fallen under the mid-quarter convention, the first year would run from the middle of the equipment's quarter instead.",
+          "followups": [
+            "What does the equipment get in its second year?",
+            "What would the same equipment get if used in Ohio?",
+            "What does \"mainly\" outside the United States mean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.ads-first-year-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Choose the system.** The equipment is used only in Canada. Property used mainly outside the United States must use ADS, so the 5-year class and its declining balance rate drop out.\n2. **Rule out the first-year write-offs.** No bonus depreciation and no Section 179 deduction, so the whole $54,000 is depreciated.\n3. **Find a full year.** ADS is straight-line over the ADS period: $54,000 ÷ 9 = $6,000.\n4. **Apply the convention.** The half-year convention allows half a year in the first year: $6,000 × 1/2 = **$3,000**.\n\nTwo mistakes are easy here. Using regular MACRS gives $54,000 × 20% = $10,800, because the card mentions 5-year property. Using straight-line over the wrong period gives $54,000 ÷ 5 × 1/2 = $5,400. The number of years to divide by is always the ADS period.\n\nAs a check, the later years add up: $3,000 + 8 × $6,000 + $3,000 = $54,000.",
+          "followups": [
+            "What if the equipment had been placed in service in December?",
+            "What if it is moved to the United States later?",
+            "What would 100% bonus depreciation have given in Ohio?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.ads-first-year-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company that opens a plant abroad tends to use the software settings that it uses at home. For depreciation, that gives the wrong system for everything in the plant.\n\nSuppose Grizzly Inc. buys $900,000 of equipment for a new plant in Poland. The ADS period is 9 years. The depreciation software is set to claim bonus depreciation on all new equipment.\n\n- **As filed:** $900,000 deducted in the first year.\n- **Correct:** $900,000 ÷ 9 × 1/2 = $50,000.\n\nIncome is understated by $850,000. At 21%, that is $178,500 of tax not paid on time, with interest and perhaps a penalty when the IRS finds it.\n\nThe rule also changes the decision to invest. If Grizzly compares a plant in Poland with one in Texas, the Texas equipment can be written off at once, and the Polish equipment comes back over ten tax years. A comparison that gives both the same deductions makes the plant abroad look better than it is.\n\nA reviewer can catch this by asking one question of each addition on the schedule: where is it used? The class and the cost look the same in both places, so the invoice does not raise a flag.",
+          "followups": [
+            "What other property must use ADS?",
+            "How would Grizzly correct a return that is already filed?",
+            "Where does Form 4562 show ADS depreciation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-cost-recovery-depreciation-and-amortization.ads-first-year-computation.card-detail": 1,
+        "reg-cost-recovery-depreciation-and-amortization.ads-first-year-computation.card-steps": 1,
+        "reg-cost-recovery-depreciation-and-amortization.ads-first-year-computation.card-matters": 1
+      }
+    },
+    {
       "question": "reg-cost-recovery-depreciation-and-amortization.half-year-convention",
       "hash": "7226552ead73",
       "answers": [
@@ -431,6 +525,335 @@
         "reg-cost-recovery-depreciation-and-amortization.mid-quarter-computation.card-steps": 3,
         "reg-cost-recovery-depreciation-and-amortization.mid-quarter-computation.card-matters": 2,
         "reg-cost-recovery-depreciation-and-amortization.mid-quarter-computation.card-detail": 1
+      }
+    },
+    {
+      "question": "reg-cost-recovery-depreciation-and-amortization.placed-in-service-date",
+      "hash": "3724ad1213a9",
+      "answers": [
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.placed-in-service-date.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Depreciation spreads a cost over the time that an asset serves the business. So the clock starts when the asset is able to serve, and two words carry the test: **ready** and **available**.\n\n**Ready** means that nothing is left to do before the asset can do its job. A machine that still has to be installed, wired, or tested is not ready, although it has been delivered and paid for. If the buyer needs a certain change before the asset is any use to it, the asset is not ready until the change is made.\n\n**Available** means that the business could use it now. It does not have to be in use. A standby generator is in service from the day it could be switched on, even if the power never fails.\n\nThe date settles several things:\n\n- the tax year of the first depreciation deduction\n- the year in which bonus depreciation or Section 179 is claimed\n- the quarter in which the asset counts for the mid-quarter 40% test\n- for a building, the month from which depreciation runs\n\nDo not mix it up with the date of **acquisition**. For bonus depreciation, the date of a binding contract decides which rate schedule applies, and the placed-in-service date decides the year. One asset can be acquired in one year and placed in service in the next, and both dates count.",
+          "followups": [
+            "How does the date affect the mid-quarter convention?",
+            "When is a building ready if it has no tenants yet?",
+            "What evidence shows that an asset was ready?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.placed-in-service-date.card-example.v1",
+          "preset": "card-example",
+          "text": "Salmon Entertainment, a calendar-year company, buys a sound mixing system for $80,000. It pays in October and receives the system on December 12. Technicians have to connect and tune it before anyone can record with it, and they finish on January 20.\n\n1. **Payment in October.** This does not count. Salmon has nothing yet.\n2. **Delivery on December 12.** The system is in the building, but it cannot record.\n3. **January 20.** The system is ready and available, so it is placed in service on this day.\n\nSalmon gets no deduction for it in the first year. The whole deduction, bonus depreciation included, belongs to the next year.\n\n**Change one fact.** Suppose the technicians finish on December 28, and the first recording session is on January 20. Now the system is placed in service on December 28. It stood unused for three weeks, but it was ready. Salmon claims the deduction a year earlier, and the system also counts as fourth-quarter property for that year.",
+          "followups": [
+            "What if the system worked but lacked one optional part?",
+            "Would the bonus depreciation rate depend on the contract date?",
+            "How could one late system change Salmon's other depreciation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.placed-in-service-date.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The last weeks of December are when this date matters, because a few days can move a whole deduction from one year to another.\n\nSuppose Polar Inc. wants to cut its tax for the year. On December 20, it buys a $400,000 packaging line and claims 100% bonus depreciation. The line arrives on December 29, and the installers finish on February 10.\n\n- **As filed:** $400,000 deducted in the first year.\n- **Correct:** nothing in the first year, and $400,000 in the second.\n\nAt 21%, Polar paid $84,000 too little tax for the first year. It will get the deduction in the end, but it owes interest for the year between, and maybe a penalty. If the owner had known the rule, the installers could have been booked before the year ended.\n\nAn invoice alone does not show the problem. It has a December date, and so do the payment and the delivery slip. The proof is in other papers: the installer's report, the first test run, or the certificate that allows the equipment to be used. That is why a reviewer asks for them for every large addition near the end of the year.",
+          "followups": [
+            "How does a reviewer test placed-in-service dates?",
+            "Can Polar claim Section 179 for the first year instead?",
+            "What if only half of the line was ready?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-cost-recovery-depreciation-and-amortization.placed-in-service-date.card-detail": 1,
+        "reg-cost-recovery-depreciation-and-amortization.placed-in-service-date.card-example": 1,
+        "reg-cost-recovery-depreciation-and-amortization.placed-in-service-date.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-cost-recovery-depreciation-and-amortization.forty-percent-test-exclusions",
+      "hash": "e6115e1f315d",
+      "answers": [
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.forty-percent-test-exclusions.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The test asks how much of the year's property came in the last quarter. It only makes sense for property that the half-year convention would otherwise cover, and each exclusion follows from that.\n\n- **Buildings.** They have a convention of their own, mid-month, which already counts from the month in which they are placed in service.\n- **Cost expensed under Section 179.** That cost has been deducted, so there is no depreciation left to time. It comes off the last quarter if the asset was bought then, and off the year's total in any case.\n- **Property bought and sold in the same year.** It gets no MACRS depreciation at all.\n- **What MACRS does not cover.** Land never depreciates, and software and goodwill are written off by the month under other rules.\n\nThe item to be careful with is one that is **not** on the list: cost deducted as **bonus depreciation**. It feels like Section 179, since the cost is gone in the first year. But it stays in the test in full.\n\nADS property stays in too, as long as it is not a building. ADS changes the method and the period, and it still needs a convention.\n\nWhat is left goes into one fraction, last quarter over whole year, with all classes together. If the result is more than 40%, the mid-quarter convention covers every asset in the test, but not the ones that were left out.",
+          "followups": [
+            "Why are Section 179 and bonus treated differently?",
+            "Does a parking lot count in the test?",
+            "What happens at exactly 40%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.forty-percent-test-exclusions.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co., a calendar-year company, places this property in service during the year:\n\n| Quarter | Property | Cost |\n|---|---|---:|\n| First | Delivery vans | $90,000 |\n| Second | Land and a warehouse | 700,000 |\n| Fourth | Shelving | 70,000 |\n| Fourth | Off-the-shelf software | 30,000 |\n\nIt claims no Section 179 deduction.\n\n1. **Cross out the warehouse and the land.** One is 39-year property, and the other is not depreciable.\n2. **Cross out the software.** MACRS does not cover it.\n3. **Test the rest.** $70,000 ÷ ($90,000 + $70,000) = 43.75%.\n\nThat is more than 40%, so the mid-quarter convention applies to the vans and the shelving.\n\n**Change one fact.** Suppose Cub expenses $20,000 of the shelving under Section 179. The share becomes $50,000 ÷ $140,000, about 35.7%, and the half-year convention applies. If Cub had claimed bonus depreciation on the shelving instead, its full $70,000 would have stayed in the test.",
+          "followups": [
+            "What if the vans had been sold in November?",
+            "Which convention applies to the warehouse?",
+            "How much do the vans get under each convention?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.forty-percent-test-exclusions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "One item wrongly counted can flip the answer, and the answer covers the whole year's property.\n\nSuppose Grizzly Inc. buys a warehouse for $1,000,000 in May, equipment for $100,000 in June, and equipment for $150,000 in November. All of the equipment is 5-year property, and Grizzly elects out of bonus depreciation. The preparer puts everything in the test.\n\n- **As tested:** $150,000 ÷ $1,250,000 = 12%, so the half-year convention: $250,000 × 20% = $50,000.\n- **Correct:** without the warehouse, $150,000 ÷ $250,000 = 60%, so the mid-quarter convention: $100,000 × 25% + $150,000 × 5% = $32,500.\n\nGrizzly deducts $17,500 too much. Every later year then starts from the wrong basis, and the schedule stays wrong until somebody runs the test again.\n\nThe error can hide for years, because nothing looks odd. A share of 12% is far below the limit, so nobody checks how it was figured. A building is the most dangerous item to leave in. It usually costs more than all of the equipment together, so it drowns the last quarter's share.\n\nThe exclusions keep the test pointed at its purpose, which is late purchases of property that would otherwise get half a year of depreciation for a few weeks of use.",
+          "followups": [
+            "How does Grizzly fix the schedule in a later year?",
+            "What if the November equipment took bonus depreciation?",
+            "Does property under ADS count in the test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-cost-recovery-depreciation-and-amortization.forty-percent-test-exclusions.card-detail": 1,
+        "reg-cost-recovery-depreciation-and-amortization.forty-percent-test-exclusions.card-example": 1,
+        "reg-cost-recovery-depreciation-and-amortization.forty-percent-test-exclusions.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-cost-recovery-depreciation-and-amortization.mid-quarter-months-by-quarter",
+      "hash": "39d9f8489e1e",
+      "answers": [
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.mid-quarter-months-by-quarter.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Under the mid-quarter convention, the day of purchase does not matter, only the quarter. Every asset is treated as if it came in the middle of its quarter. The numbers follow from the calendar: a quarter has three months, so its middle is a month and a half in.\n\n- A first-quarter asset misses 1.5 months, which leaves 10.5.\n- Each later quarter loses three more: 7.5, 4.5, and 1.5.\n\nSo you can rebuild the list from one number. Start at 10.5 and subtract 3 each time.\n\nTo get a first-year deduction, take a full year at the asset's rate and multiply by months ÷ 12. For 5-year property, the yearly rate of 40% becomes 35%, 25%, 15%, and 5%. For 7-year property, the 2/7 rate is cut down in the same way.\n\nCompare the six months of the half-year convention. The first two quarters do better under mid-quarter, and the last two do worse.\n\n**The tax year's quarters.** A company whose year ends on June 30 has its last quarter in April through June. An asset that it buys in November is in its second quarter, with 7.5 months.\n\nIn the **year of a sale**, the count runs from the other end. The asset is depreciated from the start of the year to the middle of the quarter of the sale, so the months are 1.5, 4.5, 7.5, and 10.5.",
+          "followups": [
+            "When does the mid-quarter convention apply?",
+            "How many months does a second-year asset get?",
+            "How does the mid-month convention count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.mid-quarter-months-by-quarter.card-example.v1",
+          "preset": "card-example",
+          "text": "Honey Security, a calendar-year company, is on the mid-quarter convention for the year. It bought $84,000 of 7-year property in May and $84,000 in October, with no Section 179 or bonus depreciation.\n\n1. **Find a full year.** The rate for 7-year property is 2 ÷ 7, so each purchase would give $84,000 × 2/7 = $24,000.\n2. **May is in the second quarter:** 7.5 months. $24,000 × 7.5/12 = $15,000.\n3. **October is in the fourth quarter:** 1.5 months. $24,000 × 1.5/12 = $3,000.\n\nThe two purchases cost the same, yet the first gives five times as much in the first year.\n\n**Change one fact.** Suppose the second purchase had been made on September 30. It would fall in the third quarter, with 4.5 months: $24,000 × 4.5/12 = $9,000. A slightly earlier purchase would have tripled it. In that case, though, nothing would be left in the last quarter, so the mid-quarter convention would not apply at all. Each purchase would get half a year, or $12,000.",
+          "followups": [
+            "What is the second-year deduction for the May property?",
+            "Why does the mid-quarter convention apply to Honey Security?",
+            "What if the tax year ended on September 30?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.mid-quarter-months-by-quarter.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The months turn a rule about conventions into a number on a return, and an error in them is easy to make and hard to see.\n\nSuppose Koala Co. has a tax year that ends on June 30. In November it buys $240,000 of 5-year equipment, and in May it buys $200,000 more. It elects out of bonus depreciation. The preparer knows that the mid-quarter convention applies but reads the quarters from an ordinary calendar.\n\n- **As filed:** November as the fourth quarter, $240,000 × 5% = $12,000, and May as the second, $200,000 × 25% = $50,000. The total is $62,000.\n- **Correct:** November is in Koala's second quarter, $240,000 × 25% = $60,000, and May is in its fourth, $200,000 × 5% = $10,000. The total is $70,000.\n\nKoala gives up $8,000 of deductions in the first year, and pays $1,680 more tax than it owes at 21%. The later years are wrong too, since each asset now carries another quarter's rates.\n\nAn error in the client's favor tends to be found. One that costs the client money, as here, can stay on the schedule until the assets are gone. Writing down the year-end and the four quarters first takes a minute and prevents it.",
+          "followups": [
+            "How does the 40% test work for a June 30 year-end?",
+            "Can Koala recover the missed depreciation later?",
+            "What would the half-year convention have given?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-cost-recovery-depreciation-and-amortization.mid-quarter-months-by-quarter.card-detail": 1,
+        "reg-cost-recovery-depreciation-and-amortization.mid-quarter-months-by-quarter.card-example": 1,
+        "reg-cost-recovery-depreciation-and-amortization.mid-quarter-months-by-quarter.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-cost-recovery-depreciation-and-amortization.section-179-avoids-mid-quarter",
+      "hash": "e1ebc8db1b2a",
+      "answers": [
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.section-179-avoids-mid-quarter.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A taxpayer chooses which assets to expense under Section 179, and how much of each. Since that cost leaves the 40% test, the choice can move the share up or down.\n\n**On last-quarter property,** the election lowers the share. The amount comes off the top of the fraction and off the bottom.\n\n**On property from the first three quarters,** the election raises it. The top stays the same, and the bottom gets smaller. An election in the wrong place can bring in the mid-quarter convention for a company that would have escaped it.\n\nBecause the amount comes off the total as well, the share falls more slowly than people expect. Say that $60,000 of a year's $100,000 came in the last quarter. Expensing $20,000 of it does not leave 40%. It leaves $40,000 ÷ $80,000, or 50%.\n\nExactly 40% is safe, since the test asks for **more than** 40%.\n\nTwo things limit the plan. Section 179 has a dollar limit and cannot be more than the taxpayer's income from active businesses. And bonus depreciation is no substitute, because cost deducted that way stays in the test.\n\nIs the half-year convention always the goal? No. If the earlier purchases came mostly in the first half of the year, the mid-quarter convention can give a larger deduction. Work it out both ways before choosing.",
+          "followups": [
+            "What if the business has too little income for the election?",
+            "Can the election be changed on an amended return?",
+            "How does bonus depreciation affect the test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.section-179-avoids-mid-quarter.card-example.v1",
+          "preset": "card-example",
+          "text": "Bruin Supply places $100,000 of 5-year equipment in service in July and $100,000 in December. It elects out of bonus depreciation and wants to expense $40,000 under Section 179.\n\n1. **With no election,** December has 50% of the year's property, so the mid-quarter convention would apply.\n2. **$40,000 on the December equipment.** December falls to $60,000 of $160,000, or 37.5%. The half-year convention applies: $160,000 × 20% = $32,000. With the $40,000, the total is **$72,000**.\n3. **$40,000 on the July equipment.** December keeps $100,000 of $160,000, or 62.5%. The mid-quarter convention applies: $60,000 × 15% + $100,000 × 5% = $14,000. The total is **$54,000**.\n\nThe same election is worth $18,000 more in the first year when it goes on the December equipment.\n\n**Change one fact.** Suppose Bruin expenses only $30,000 of the December equipment. The share is $70,000 ÷ $170,000, about 41.2%, and the mid-quarter convention is back.",
+          "followups": [
+            "What is the smallest election that works for Bruin?",
+            "How do the two plans compare in the second year?",
+            "What if the first purchase had been in January?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.section-179-avoids-mid-quarter.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The choice is made on a form after the year is over, and it costs nothing to make it well. Made badly, it can cost a good part of the first year's deduction.\n\nSuppose Polar Co. bought $200,000 of 5-year equipment in August and $200,000 in November. It elects out of bonus depreciation and expenses $100,000. The preparer goes down the list of assets from the top and puts the election on the first one, the August equipment.\n\n- **As filed:** November is $200,000 of $300,000, about 67%. Mid-quarter: $100,000 × 15% + $200,000 × 5% = $25,000 of MACRS.\n- **With the election on November:** November is $100,000 of $300,000, about 33%. Half-year: $300,000 × 20% = $60,000 of MACRS.\n\nNothing in the first return is wrong. The IRS will not write, and the software will not complain. But Polar deducts $35,000 less in the first year than it could have, and pays $7,350 more tax at 21%.\n\nIt gets the deductions back later, so the loss is one of timing. For a business that is short of cash, a year's use of that money is worth having. And if someone notices, the election can still be changed on an amended return.",
+          "followups": [
+            "How does an amended return change a Section 179 election?",
+            "What would 100% bonus depreciation have given Polar?",
+            "When does the mid-quarter convention help the taxpayer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-cost-recovery-depreciation-and-amortization.section-179-avoids-mid-quarter.card-detail": 1,
+        "reg-cost-recovery-depreciation-and-amortization.section-179-avoids-mid-quarter.card-example": 1,
+        "reg-cost-recovery-depreciation-and-amortization.section-179-avoids-mid-quarter.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-cost-recovery-depreciation-and-amortization.mid-quarter-second-year",
+      "hash": "f4e36b439fb2",
+      "answers": [
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.mid-quarter-second-year.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A small first year is followed by a large second one, and the reason is the base that the rate works on.\n\n**Year 1** is a partial year. The property counts as placed in service in the middle of the last quarter, so it gets 1.5 months, whatever day in December it arrived.\n\n**Year 2** is a full year. A convention has nothing to say about the years between the first and the last. The 40% declining balance rate applies to everything not yet recovered, and after a fourth-quarter start that is 95% of the cost.\n\nThe convention is fixed by the purchases of Year 1. If the company buys evenly in Year 2, that year's property gets the half-year convention, and the Year 1 property stays where it is. A schedule can therefore show both conventions side by side.\n\nThe IRS tables reach the same amount in one step. For 5-year property placed in service in the fourth quarter, the second-year rate is 38%, and it applies to the **full cost**: $60,000 × 38% = $22,800. Do not mix the two methods. The 40% rate goes with the basis that is left, and the 38% rate goes with the original basis.\n\nThe total over the years is the cost, no more and no less. The mid-quarter convention only moves deductions from the first year to later ones.",
+          "followups": [
+            "What are the second-year table rates for other quarters?",
+            "When does the property switch to straight-line?",
+            "What is the depreciation in Year 3?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.mid-quarter-second-year.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the yearly rate.** For 5-year property, 2 ÷ 5 = 40%.\n2. **Compute Year 1.** December is in the fourth quarter, so the property gets 1.5 months: $60,000 × 40% × 1.5/12 = $3,000.\n3. **Find the basis left.** $60,000 - $3,000 = $57,000.\n4. **Compute Year 2.** It is a full year, so the whole rate applies: $57,000 × 40% = **$22,800**.\n\nTwo mistakes are easy to make:\n\n- Taking the half-year convention for Year 1. That gives $12,000 the first year and $48,000 × 40% = $19,200 the second.\n- Taking 40% of the full cost, $24,000. When you work directly, the rate applies only to what has not been recovered.\n\nIf a question gives a table instead, use the second-year rate for the fourth quarter, 38%, on the full $60,000. It should match.",
+          "followups": [
+            "What if the property were 7-year property?",
+            "What if $20,000 had been expensed under Section 179?",
+            "What would a first-quarter purchase get in Year 2?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.mid-quarter-second-year.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The first year gets the attention, but an error there is carried into every year after it.\n\nSuppose Panda Industries put $300,000 of 5-year equipment in service in November of Year 1, its only purchase, with no bonus depreciation. The preparer deducted $15,000 for Year 1, which is right. In Year 2, a new preparer takes over. The software is set to the half-year convention, so it applies the ordinary second-year table rate of 32%.\n\n- **As filed:** $300,000 × 32% = $96,000.\n- **Correct:** $300,000 × 38% = $114,000.\n\nPanda deducts $18,000 too little and pays $3,780 more tax than it owes at 21%. The ordinary table also assumes that 20% of the cost was deducted in Year 1, when only 5% was. If nobody notices, 15% of the cost, or $45,000, falls between the two tables and is not deducted at all by the end.\n\nThat is why a depreciation schedule lists the convention for each asset, and not only its class and its date. A reviewer who sees \"MQ\" in Year 1 should expect to see it every year until the asset is gone.",
+          "followups": [
+            "How would Panda correct the Year 2 return?",
+            "Can an asset's convention ever change?",
+            "How does a reviewer check later years on a schedule?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-cost-recovery-depreciation-and-amortization.mid-quarter-second-year.card-detail": 1,
+        "reg-cost-recovery-depreciation-and-amortization.mid-quarter-second-year.card-steps": 1,
+        "reg-cost-recovery-depreciation-and-amortization.mid-quarter-second-year.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-cost-recovery-depreciation-and-amortization.mid-quarter-year-of-sale",
+      "hash": "c8196691d84e",
+      "answers": [
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.mid-quarter-year-of-sale.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An asset is depreciated up to the point at which it leaves, and the convention sets that point. An asset that came in under the mid-quarter convention goes out under it as well.\n\nCount from January to the middle of the quarter of the sale:\n\n| Quarter of sale | Months |\n|---|---:|\n| First | 1.5 |\n| Second | 4.5 |\n| Third | 7.5 |\n| Fourth | 10.5 |\n\nThis is the reverse of the first year, when the count runs from the middle of the quarter to the end of the year. A third-quarter purchase gets 4.5 months, and a third-quarter sale gets 7.5. Mixing up the two is the likeliest slip.\n\nThe exact date does not matter. A sale on July 1 and one on September 30 give the same deduction.\n\nThe full-year amount comes from the asset's own table rate or declining balance computation for that year. The tables assume that the asset is kept, so the part-year cut is up to you.\n\nThis last deduction feeds the sale. It lowers the adjusted basis, so it raises the gain or lowers the loss. Depreciation also decides how much of a gain on equipment is ordinary income under Section 1245.\n\nOne special case: property that is bought and sold in the **same** year gets no MACRS depreciation at all.",
+          "followups": [
+            "What does a sale do under the mid-month convention?",
+            "How is the gain on the sale figured?",
+            "What about an asset that took 100% bonus depreciation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.mid-quarter-year-of-sale.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Check the asset's convention.** It is mid-quarter, and an asset keeps the convention that it started with.\n2. **Find the quarter of the sale.** August is in the third quarter, July through September.\n3. **Find its middle.** That is the middle of August, 7.5 months after January 1.\n4. **Take that part of the full year.** $12,000 × 7.5/12 = **$7,500**.\n\nThe mistakes to avoid:\n\n- **Using 4.5 months,** which gives $4,500. That is the count for a third-quarter purchase. In a purchase year, you count what comes after the middle of the quarter. In a sale year, you count what comes before it.\n- **Using half a year,** which gives $6,000. That is for assets on the half-year convention.\n- **Taking the full $12,000.** The amount in the table is for an asset that is kept all year.",
+          "followups": [
+            "What if the sale had been in October?",
+            "How does this deduction change the adjusted basis?",
+            "What if the asset is scrapped, not sold?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.mid-quarter-year-of-sale.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The last deduction is easy to forget, since the asset is no longer on the floor when the return is prepared. Leaving it out bends two numbers at once.\n\nSuppose Grizzly Inc. sells a machine in November for $30,000. The machine is on the mid-quarter convention, its adjusted basis at the start of the year was $25,000, and a full year of depreciation would be $8,000. The preparer takes the machine off the schedule and claims no depreciation for the year.\n\n- **As filed:** no depreciation, and a gain of $30,000 - $25,000 = $5,000.\n- **Correct:** depreciation of $8,000 × 10.5/12 = $7,000, an adjusted basis of $18,000, and a gain of $12,000.\n\nFor equipment, the two often cancel out, because the gain is ordinary income up to the depreciation taken: $5,000 of income as filed, and $12,000 - $7,000 = $5,000 when it is done right. But the lines of the return are wrong. The gain on Form 4797 does not match the sale papers, and depreciation on Form 4562 is too low.\n\nThey do not always cancel. An individual's business may be subject to limits that look at one line and not the other. And basis falls by the depreciation that was allowable, whether or not it was claimed.",
+          "followups": [
+            "What does \"allowed or allowable\" mean?",
+            "Where is the sale of equipment reported?",
+            "How does a reviewer find assets that were already sold?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-cost-recovery-depreciation-and-amortization.mid-quarter-year-of-sale.card-detail": 1,
+        "reg-cost-recovery-depreciation-and-amortization.mid-quarter-year-of-sale.card-steps": 1,
+        "reg-cost-recovery-depreciation-and-amortization.mid-quarter-year-of-sale.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-cost-recovery-depreciation-and-amortization.bonus-in-the-forty-percent-test",
+      "hash": "d7a7c08d9a9f",
+      "answers": [
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.bonus-in-the-forty-percent-test.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two provisions let a business deduct a cost in the first year, and the 40% test treats them in opposite ways.\n\n- **Section 179** is subtracted before the test. The expensed cost disappears from the last quarter and from the year.\n- **Bonus depreciation** is not. The cost counts in full, even at 100%, when no basis is left.\n\nThe difference comes from how each is seen. Section 179 is an election to expense a cost instead of depreciating it. Bonus depreciation is itself depreciation, taken early, on property that remains MACRS property. So the property still belongs to the group that is tested.\n\n**When it matters.** If all of a company's property takes 100% bonus depreciation, the convention has nothing to work on, and nobody cares about the test. It matters when some property does not take it:\n\n- a class for which the taxpayer elected out\n- property bought from a related party, or used by the taxpayer before\n- property that must use ADS\n- property under a binding contract from before January 20, 2025, which gets only 20% in 2026\n\nFor these, a big fourth-quarter purchase of other property can decide the rate.\n\n**Which way it goes.** Assets from the first and second quarters gain from the mid-quarter convention. Those from the third and fourth lose. So the late purchase can help or hurt.",
+          "followups": [
+            "What happens to basis left after 20% bonus depreciation?",
+            "How does Section 179 change the test?",
+            "Which convention applies if all property takes 100% bonus?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.bonus-in-the-forty-percent-test.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Corp. buys used trucks for $150,000 in August 2026 from a company that its owner also controls. In November, it buys new office furniture for $350,000. It makes no elections. The trucks are 5-year property.\n\n1. **Bonus depreciation.** The furniture takes 100%, or $350,000. The trucks came from a related party, so they get none.\n2. **The 40% test.** The furniture stays in: $350,000 ÷ $500,000 = 70%. The mid-quarter convention applies.\n3. **The trucks.** They were placed in service in the third quarter, so they get 4.5 months: $150,000 × 40% × 4.5/12 = $22,500.\n4. **Total:** $372,500.\n\nLeaving the furniture out of the test would have given the trucks the half-year rate, $30,000, which is $7,500 too much.\n\n**Change one fact.** Suppose Kodiak expenses all of the furniture under Section 179, within its limits. The furniture is then out of the test, and the trucks are the only property left in it. The half-year convention applies, and they get $30,000.",
+          "followups": [
+            "Why does property from a related party get no bonus depreciation?",
+            "What if the trucks had been bought in February?",
+            "What limits would Section 179 face here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.bonus-in-the-forty-percent-test.card-matters.v1",
+          "preset": "card-matters",
+          "text": "With 100% bonus depreciation, it is natural to think that conventions no longer matter. The mistake shows up in the property that did not take the bonus.\n\nSuppose Bear Co. buys $400,000 of 5-year equipment in July and elects out of bonus depreciation for that class, because it expects higher income later. In December, it buys $600,000 of furniture and takes 100% bonus depreciation on it. The preparer writes off the furniture, forgets about it, and gives the equipment the half-year rate.\n\n- **As filed:** $400,000 × 20% = $80,000 on the equipment.\n- **Correct:** the furniture is 60% of the year's property, so the mid-quarter convention applies: $400,000 × 15% = $60,000.\n\nBear deducts $20,000 too much and underpays $4,200 at 21%. The equipment then carries the wrong convention for the rest of its life, so each later year is off as well.\n\nWhat makes this hard to catch is that the two purchases seem to have nothing to do with each other. They are in different classes, five months apart, and the furniture's own line on the schedule is right. The test ties them together. A reviewer has to run it on the total cost of the year's purchases, before any bonus depreciation, and only then look at the rates.",
+          "followups": [
+            "Would Section 179 on the furniture have avoided this?",
+            "Why would Bear elect out of bonus depreciation?",
+            "What is the equipment's deduction in the second year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-cost-recovery-depreciation-and-amortization.bonus-in-the-forty-percent-test.card-detail": 1,
+        "reg-cost-recovery-depreciation-and-amortization.bonus-in-the-forty-percent-test.card-example": 1,
+        "reg-cost-recovery-depreciation-and-amortization.bonus-in-the-forty-percent-test.card-matters": 1
       }
     },
     {
@@ -1202,6 +1625,241 @@
       }
     },
     {
+      "question": "reg-cost-recovery-depreciation-and-amortization.software-period",
+      "hash": "f95818188848",
+      "answers": [
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.software-period.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two questions settle the period: is the software custom or off the shelf, and did a business come with it?\n\n**Off-the-shelf software** is sold to the general public, without changes for one buyer. It has a public price and a short life, so it gets 36 months in every case, even when it is one of the assets of a business that somebody buys.\n\n**Custom software** is written or changed for a particular user. Bought on its own, it gets 36 months too. Bought with a business, it joins the goodwill and the customer lists as a Section 197 intangible and takes 15 years.\n\nWhy should the same program take five times as long? Because in the sale of a business, one price covers many things, and nobody outside can check how much of it was for the program. One period for the whole group removes the reason to argue.\n\nThe 36 months run by the month, from the month in which the software is placed in service. No half-year convention applies, and software stays out of the mid-quarter 40% test.\n\nSoftware that a company **develops** itself is a third case. Its costs are research costs, deducted currently when the work is done in the United States.\n\nSoftware that comes already installed on a computer, with no separate price, is generally treated as part of the computer and depreciated with it.",
+          "followups": [
+            "How are the costs of developing software abroad treated?",
+            "When may software be expensed under Section 179?",
+            "Is a yearly software subscription amortized?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.software-period.card-example.v1",
+          "preset": "card-example",
+          "text": "In May, Panda Industries, a calendar-year company, buys a rival's whole business. The price includes $180,000 for a custom ordering system and $7,200 for an off-the-shelf accounting program. Both are in use the same month, and Panda elects out of bonus depreciation for software.\n\n1. **Ordering system.** It is custom software that came with a business, so it is a Section 197 intangible: $180,000 ÷ 180 = $1,000 a month.\n2. **Accounting program.** It is off the shelf, so it keeps its 36 months, although it came in the same deal: $7,200 ÷ 36 = $200 a month.\n3. **First year.** May through December is 8 months: $8,000 + $1,600 = **$9,600**.\n\n**Change one fact.** Suppose Panda buys only the ordering system from the rival, which stays in business. Now it is custom software bought on its own, and 36 months apply: $180,000 ÷ 36 = $5,000 a month, or $40,000 for the first year. The program and its price are the same. Only the business is missing from the deal.",
+          "followups": [
+            "What if Panda had not elected out of bonus depreciation?",
+            "What happens if Panda stops using the ordering system?",
+            "Could Panda expense the accounting program under Section 179?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.software-period.card-matters.v1",
+          "preset": "card-matters",
+          "text": "In the purchase of a business, the software is one line among many, and the wrong period on it can cost years of deductions, or claim them too soon.\n\nSuppose Polar Inc. buys a delivery company in January. Of the price, $360,000 is for the routing software that the company had written for itself. Polar's preparer knows the 36-month rule and uses it.\n\n- **As filed:** $360,000 ÷ 36 × 12 = $120,000 for the first year.\n- **Correct:** $360,000 ÷ 180 × 12 = $24,000.\n\nThe deduction is $96,000 too high, and Polar underpays $20,160 at 21%. The same happens in the second and third years, so three returns have to be corrected.\n\nThe opposite mistake is quieter. A company buys a custom program from a developer, sees the word \"custom,\" and spreads the cost over 15 years. It pays more tax than it owes, and nobody writes to tell it so.\n\nBoth come from memorizing half of the rule. The software's type is not enough. The preparer has to read the purchase agreement and see what else was in the deal. For a reviewer, the check is quick: for each software line on the schedule, ask for the contract that it came from.",
+          "followups": [
+            "How does Polar correct three years of returns?",
+            "How is the price of a business divided among its assets?",
+            "What does Section 197 leave out besides software?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-cost-recovery-depreciation-and-amortization.software-period.card-detail": 1,
+        "reg-cost-recovery-depreciation-and-amortization.software-period.card-example": 1,
+        "reg-cost-recovery-depreciation-and-amortization.software-period.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-cost-recovery-depreciation-and-amortization.patent-bought-alone-vs-with-business",
+      "hash": "79d26fabad70",
+      "answers": [
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.patent-bought-alone-vs-with-business.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A patent ends on a known date. So when a buyer pays for one patent and nothing else, there is nothing to guess: the cost is spread over the years in which the patent will be useful, which are at most the years it has left.\n\nIn the purchase of a **business**, that clarity is gone. One price covers patents, goodwill, customers, and more. The law puts them all on the same 15 years, so that no buyer gains by loading the price onto a patent that is about to expire.\n\nSo the answer depends on the deal and not on the patent:\n\n- **Alone:** remaining useful life, which may be shorter or longer than 15 years.\n- **With a business:** 180 months from the month of purchase, even if the patent has three years left.\n\nA patent that the taxpayer **develops** is a third case. Its costs, the lawyers' fees for the application included, are research costs with their own rules.\n\nThe likely mix-up is with **trademarks**, trade names, and franchises. They look like patents, since each is a legal right in an idea or a name. But they take 15 years even when they are bought alone. A trademark can be renewed without end, so it has no remaining life to measure.\n\nCopyrights go with patents, not with trademarks.",
+          "followups": [
+            "Why do trademarks take 15 years even when bought alone?",
+            "What if a patent bought alone becomes worthless?",
+            "How are the costs of developing a patent recovered?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.patent-bought-alone-vs-with-business.card-example.v1",
+          "preset": "card-example",
+          "text": "In January, Salmon Entertainment buys the copyright in a popular song from its writer for $120,000. It expects the song to earn money for 10 years. It buys nothing else from the writer.\n\n1. **What came with it?** Only the copyright, no business. So Section 197 does not apply.\n2. **What is the life?** Ten years of expected use, although the copyright itself lasts much longer.\n3. **Yearly deduction:** $120,000 ÷ 10 = **$12,000**.\n\n**Change one fact.** Suppose that Salmon buys the writer's whole music publishing business, and $120,000 of the price is for the same song. Now the copyright is a Section 197 intangible, and its expected life no longer matters. The deduction is $120,000 ÷ 15 = $8,000 a year.\n\nThe change slows Salmon down here because the song has less than 15 years to earn. For a copyright that is expected to last 20 years, it would work the other way: $6,000 a year alone, and $8,000 with a business.",
+          "followups": [
+            "How would a patent with four years left compare?",
+            "Who decides how long the song will be useful?",
+            "What if the song stops earning after six years?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.patent-bought-alone-vs-with-business.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Patents can be a large part of what a company pays for, and the two periods may be far apart.\n\nSuppose Bruin Supply buys a competitor in January, and $900,000 of the price is for a patent with 5 years left. The preparer sees an expiration date and uses it.\n\n- **As filed:** $900,000 ÷ 5 = $180,000 a year.\n- **Correct:** $900,000 ÷ 15 = $60,000 a year.\n\nThe deduction is $120,000 too high in each of five years, and at 21% the return underpays $25,200 a year. When the patent expires, another surprise follows. $600,000 has not been deducted, and Bruin cannot take it as a loss while it still has other intangibles from the purchase, such as goodwill.\n\nThis should be known before the deal is signed. A buyer that plans on $180,000 of deductions a year will offer more than the business is worth to it.\n\nIf the patent itself is what the buyer wants, buying it alone gives the faster write-off. That is a real choice, but only if the seller agrees to keep the rest of the business. A purchase of the whole business does not become a purchase of a patent because the contract says so.",
+          "followups": [
+            "What happens to the patent's basis when it expires?",
+            "How is the price divided among a business's assets?",
+            "Is a purchased patent amortized in the financial statements?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-cost-recovery-depreciation-and-amortization.patent-bought-alone-vs-with-business.card-detail": 1,
+        "reg-cost-recovery-depreciation-and-amortization.patent-bought-alone-vs-with-business.card-example": 1,
+        "reg-cost-recovery-depreciation-and-amortization.patent-bought-alone-vs-with-business.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-cost-recovery-depreciation-and-amortization.one-intangible-dropped",
+      "hash": "339800be9a8d",
+      "answers": [
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.one-intangible-dropped.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The intangibles that come with one purchase are treated as a package. As long as part of the package is left, the law does not accept that a piece was lost.\n\n**The reason.** The split of the price among the intangibles is an estimate. If a buyer could deduct the balance each time one of them was dropped, it would pay to put a high price on things that will soon be useless. Its value may also have moved into what is kept: customers from an abandoned brand may stay as goodwill.\n\n**What happens to the basis.** The balance is divided among the other intangibles from the same purchase, in proportion to their own bases. All of them began their 15 years on the same date, so they end together. The amount for each month does not change. Only the name of the asset that carries it does.\n\n**When a loss is allowed:**\n\n- when the last intangible from the purchase goes\n- when an intangible was bought on its own, and all of it is sold or given up\n\nThe rule reaches **losses** only. A gain on selling one of the intangibles is taxed in the year of the sale.\n\nA covenant not to compete is stricter still: it is not treated as worthless until the buyer's entire interest in the business is gone.\n\nTangible assets are outside the package. A machine from the same purchase that is scrapped can give a loss.",
+          "followups": [
+            "What if one intangible is sold at a loss?",
+            "Does losing customers from a purchased list count?",
+            "When does a covenant not to compete give a loss?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.one-intangible-dropped.card-example.v1",
+          "preset": "card-example",
+          "text": "In January 2026, Honey Security buys an alarm company. The price includes $180,000 for its name and $540,000 for goodwill. In January 2031, after 60 months, Honey Security stops using the name.\n\n1. **The name's basis.** It has been amortized for five years: $180,000 ÷ 15 × 5 = $60,000. That leaves $120,000.\n2. **Is there a loss?** No. Honey Security still has the goodwill from the same purchase.\n3. **Where does it go?** The $120,000 is added to the goodwill, whose own balance is $540,000 - $180,000 = $360,000. The new balance is $480,000.\n4. **From then on:** $480,000 over the 120 months left is $4,000 a month. Before, the name gave $1,000 and the goodwill $3,000, so the total is the same.\n\n**Change one fact.** Suppose that the name had been bought alone, in a separate deal with another owner. Then abandoning it would give a loss of $120,000 in 2031, since nothing from that deal would be left.",
+          "followups": [
+            "What if Honey Security sold the name for $50,000?",
+            "What if there were three intangibles left?",
+            "Would a loss on the trademark be ordinary or capital?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.one-intangible-dropped.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company that buys a business often changes it. It drops the old name, closes a product line, or replaces the software. In the books, the cost of what was dropped is written off, and it is natural to do the same on the return.\n\nSuppose Panda Industries bought a bakery chain in January 2026, with $1,500,000 of intangibles. In January 2029, it retires the chain's brand, which cost $450,000. The books show a loss for the balance.\n\n- **As filed:** a deduction of $450,000 × 12/15 = $360,000 in 2029.\n- **Correct:** no loss. The $360,000 joins the other intangibles, and $30,000 a year of it is deducted, as before.\n\nIncome for 2029 is understated by $330,000, and tax by $69,300 at 21%. The deductions for the next eleven years are too small by $30,000 each, so those returns are wrong as well.\n\nThe rule asks for a difference between the books and the return, and somebody has to track it. When a tax return shows a loss on an intangible, a reviewer should ask what else came in the same purchase, and whether any of it is still there. If the answer is yes, the loss does not belong on the return.",
+          "followups": [
+            "How do the books treat a brand that is dropped?",
+            "When could Panda deduct everything that is left?",
+            "Where is the difference shown on a corporation's return?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-cost-recovery-depreciation-and-amortization.one-intangible-dropped.card-detail": 1,
+        "reg-cost-recovery-depreciation-and-amortization.one-intangible-dropped.card-example": 1,
+        "reg-cost-recovery-depreciation-and-amortization.one-intangible-dropped.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-cost-recovery-depreciation-and-amortization.covenant-expires",
+      "hash": "9ddc0dc33b50",
+      "answers": [
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.covenant-expires.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A covenant not to compete is a promise by the seller of a business to stay out of the buyer's market for some years. When the years are over, the promise is worth nothing. The tax write-off goes on anyway, for two reasons.\n\n**The period never followed the promise.** A covenant made in connection with buying an interest in a business is a Section 197 intangible. It takes 15 years, whether the promise runs for one year or for ten.\n\n**The end of the promise is not a loss.** The law says that such a covenant is not treated as disposed of, or as worthless, until the buyer has given up its **entire interest in the business**. Keeping even part of the business keeps the amortization going.\n\nThe reason lies in how the price is set. A buyer pays the seller one amount and decides with the seller how much of it is for the promise. A quick write-off would be an invitation to call goodwill a covenant.\n\nThis is stricter than the rule for other intangibles from a purchase. For those, a loss is allowed when the last one goes. For a covenant, it does not help that nothing else is left, as in a purchase of stock, where the covenant may be the only intangible.\n\nThe rule covers a purchase of assets and a purchase of stock alike.",
+          "followups": [
+            "When has a buyer given up its entire interest?",
+            "How does the seller report the payment?",
+            "What about a covenant with an employee who leaves?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.covenant-expires.card-example.v1",
+          "preset": "card-example",
+          "text": "In January, Bear Co. buys a chain of bakeries. It pays the owner $300,000 for a promise not to open a bakery in the area for 4 years.\n\n1. **Yearly amortization:** $300,000 ÷ 15 = $20,000, not $300,000 ÷ 4 = $75,000.\n2. **The promise ends after Year 4.** Bear has deducted $80,000, and $220,000 is left.\n3. **Year 5:** Bear still runs the bakeries, so it has no loss. It deducts $20,000 again, and goes on through Year 15.\n\n**Change one fact.** Suppose that Bear sells the whole chain to another company on the last day of Year 5 and keeps no interest in it. After five years, $200,000 of the covenant's cost is left. Now Bear's entire interest in the business is gone, so the balance no longer has to wait. If Bear had sold only some of the bakeries, it would have kept part of the business, and the $20,000 a year would go on.",
+          "followups": [
+            "What if the owner breaks the promise in Year 2?",
+            "What if the promise had run for 20 years?",
+            "How is Bear's gain on selling the chain figured?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.covenant-expires.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Accounting and tax part ways here, and a return prepared from the books gets it wrong.\n\nSuppose Cub Co. buys a competitor in January and pays $750,000 for a 5-year covenant not to compete. In its financial statements, Cub amortizes the covenant over the 5 years in which it is useful. The preparer copies the expense to the return.\n\n- **As filed:** $750,000 ÷ 5 = $150,000 a year.\n- **Correct:** $750,000 ÷ 15 = $50,000 a year.\n\nThe deduction is $100,000 too high in each of five years. At 21%, that is $21,000 of tax a year, plus interest. For ten years after that, Cub has a deduction on its return that its books do not show, and it has to remember to take it.\n\nBuyers should know the rule before they sign. For the buyer, it makes little difference how much of the price is called a covenant, since goodwill and the covenant both take 15 years. For the seller, payments for a promise not to compete are ordinary income, while a gain on goodwill is generally capital gain. So the split matters far more on one side of the table than on the other.",
+          "followups": [
+            "How do the books and the return differ for goodwill?",
+            "Why is a covenant payment ordinary income to the seller?",
+            "When may Cub deduct the balance at once?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-cost-recovery-depreciation-and-amortization.covenant-expires.card-detail": 1,
+        "reg-cost-recovery-depreciation-and-amortization.covenant-expires.card-example": 1,
+        "reg-cost-recovery-depreciation-and-amortization.covenant-expires.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-cost-recovery-depreciation-and-amortization.self-created-fifteen-years",
+      "hash": "eca4c1e3ee80",
+      "answers": [
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.self-created-fifteen-years.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Section 197 is mostly about purchases of businesses. A company that builds its own good name usually has nothing to amortize: wages and advertising were deducted as they were paid. So intangibles that a taxpayer creates are left out in general, and the three on this list are the exceptions.\n\n**Licenses and permits from a government,** such as a liquor or broadcast license. The cost of getting one, or of renewing it, is capitalized and takes 15 years. Many are renewed again and again, so they have no clear end. When the end is clear, the exception on the card applies: a fixed term of less than 15 years, with no business bought, means the cost is spread over the term. Renewals that can reasonably be expected count in that term.\n\n**Covenants not to compete,** but only those made in connection with buying an interest in a business. A payment to an employee who leaves does not belong here.\n\n**Franchises, trademarks, and trade names.** The cost of registering or defending a trademark is part of its cost.\n\nWhat is missing from the list matters as much. A **patent** that a company develops is not on it. Its costs are research costs. Neither is **goodwill** that a company earns, nor a customer list that it builds by doing business.\n\nAll three kinds also take 15 years when they do come with a business.",
+          "followups": [
+            "How are the costs of developing a patent recovered?",
+            "When does the amortization of a new trademark begin?",
+            "Why is self-created goodwill left out?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.self-created-fifteen-years.card-example.v1",
+          "preset": "card-example",
+          "text": "In January, Koala Co. opens a restaurant that it built itself. It pays for three things:\n\n- $45,000 to the state for a liquor license, which can be renewed every year without limit\n- $18,000 to lawyers to register the restaurant's name as a trademark\n- $30,000 for advertising that makes the name known\n\n1. **License.** It comes from a government and has no real end: 15 years. $45,000 ÷ 15 = $3,000 a year.\n2. **Trademark.** Fees to register it are part of its cost: 15 years. $18,000 ÷ 15 = $1,200 a year.\n3. **Advertising.** It builds goodwill, which is not on the list when a company creates it. Koala deducts the $30,000 as it is paid.\n\n**Change one fact.** Suppose the state issues the license for a fixed 5 years, and no renewal can be expected. It did not come with a business, so its cost is spread over the term: $45,000 ÷ 5 = $9,000 a year.",
+          "followups": [
+            "What if Koala had bought a restaurant with its license?",
+            "What if Koala pays to renew the license?",
+            "What about advertising before the restaurant opens?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.self-created-fifteen-years.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The two easy mistakes run in opposite directions: spreading what should be deducted, and deducting what should be spread.\n\nSuppose Grizzly Inc. launches a new brand. It spends $400,000 on advertising and $60,000 on lawyers to register the trademark. The preparer sees one project, a brand, and treats everything the same way.\n\n- **If all of it is amortized:** $460,000 ÷ 15, about $30,667 a year. Grizzly gives up most of a $400,000 deduction that it could take now. At 21%, that is about $78,000 more tax for the year than it owes.\n- **If all of it is deducted:** the $60,000 of legal fees is taken at once instead of at $4,000 a year. The deduction is $56,000 too high, or $11,760 of tax.\n- **Correct:** $400,000 deducted, and $60,000 amortized.\n\nThe invoices do not help much, because everything is charged to the same project in the accounting system. A preparer has to ask what each payment bought: a legal right that the company now holds, or attention that it hopes to keep.\n\nThe list is short, which makes it a good first question. If a self-created intangible is not one of the three kinds, 15 years is probably the wrong answer.",
+          "followups": [
+            "How are the costs of a new product's design treated?",
+            "What if Grizzly later sells the trademark?",
+            "How does a purchased brand compare with one Grizzly builds?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-cost-recovery-depreciation-and-amortization.self-created-fifteen-years.card-detail": 1,
+        "reg-cost-recovery-depreciation-and-amortization.self-created-fifteen-years.card-example": 1,
+        "reg-cost-recovery-depreciation-and-amortization.self-created-fifteen-years.card-matters": 1
+      }
+    },
+    {
       "question": "reg-cost-recovery-depreciation-and-amortization.domestic-vs-foreign-research",
       "hash": "a5914e1f2270",
       "answers": [
@@ -1247,6 +1905,194 @@
         "reg-cost-recovery-depreciation-and-amortization.domestic-vs-foreign-research.card-example": 2,
         "reg-cost-recovery-depreciation-and-amortization.domestic-vs-foreign-research.card-matters": 3,
         "reg-cost-recovery-depreciation-and-amortization.domestic-vs-foreign-research.card-detail": 2
+      }
+    },
+    {
+      "question": "reg-cost-recovery-depreciation-and-amortization.sixty-month-research-election",
+      "hash": "f99e876478c2",
+      "answers": [
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.sixty-month-research-election.card-detail.v1",
+          "preset": "card-detail",
+          "text": "U.S. research costs have a simple general rule: for tax years beginning after 2024, they are deducted currently. The 60-month election is a choice to give up that deduction and take it more slowly.\n\n**Why would anyone want that?** A deduction needs income to work against. A company with little income this year, and more expected later, may prefer to have the deduction then.\n\n**The terms:**\n\n- The period is **at least 60 months**. The taxpayer may pick a longer one.\n- It starts with the **month in which the taxpayer first benefits** from the costs, such as the month in which a new product is first sold. When the money was spent does not matter.\n- It is straight-line, by the month. No half-year convention applies.\n- It is made by the due date of the return, extensions included, and it holds for later years unless the IRS approves a change.\n\n**Do not confuse it** with two other periods. The old five-year rule, for U.S. costs paid in 2022 through 2024, was required, and it began at the midpoint of the year. And a second election lets a taxpayer spread the costs over 10 years, beginning with the year in which they are paid.\n\nResearch done abroad has no choice at all. It takes 15 years.",
+          "followups": [
+            "What counts as research and experimental costs?",
+            "How does the 10-year election differ from this one?",
+            "What happens if the project is given up?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.sixty-month-research-election.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Check where the work was done.** It was done in the United States, so the taxpayer has a choice. It elected 60 months.\n2. **Find a month's amount.** $180,000 ÷ 60 = $3,000.\n3. **Find the first month.** The period starts when the taxpayer first benefits from the costs: September.\n4. **Count the months.** September, October, November, and December are four.\n5. **Multiply.** $3,000 × 4 = **$12,000**.\n\nWrong answers to watch for:\n\n- **$9,000** leaves out September. The month of first benefit counts in full.\n- **$18,000** uses the midpoint of the year, $180,000 ÷ 5 × 1/2. That was the start for U.S. costs from 2022 through 2024.\n- **$36,000** is a full year. It is right for the second year.\n- **$180,000** forgets the election.\n\nThe other $168,000 is deducted over the next 56 months.",
+          "followups": [
+            "What if the first benefit had come in the next year?",
+            "What would a 72-month period give?",
+            "What would the 10-year election give for this year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.sixty-month-research-election.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The election gives companies control over timing. Used with care, it moves a deduction to the years in which it is worth something. Used without thought, it is expensive.\n\nSuppose Polar Inc. spends $600,000 on U.S. research and has $700,000 of other taxable income. A preparer who learned the rules for 2022 through 2024 believes that research costs must be capitalized. The return is filed with a 60-month election, and the first benefit comes in July.\n\n- **With the election:** $600,000 ÷ 60 × 6 = $60,000 deducted, and $640,000 of taxable income.\n- **Without it:** $600,000 deducted, and $100,000 of taxable income.\n\nPolar pays $113,400 more tax this year at 21%. It gets the deductions back over the next five years. But it needed the cash now, and the election cannot simply be dropped. It applies to later years' costs as well, until the IRS approves a change.\n\nSo the first question is not how to compute the 60 months. It is whether the client wants them. A preparer looks at this year's income, at what is expected later, and at other limits that depend on taxable income. The election belongs on the return only if the slow way comes out ahead.",
+          "followups": [
+            "How does a taxpayer ask the IRS for a change?",
+            "When does the slow way come out ahead?",
+            "What other deductions depend on taxable income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-cost-recovery-depreciation-and-amortization.sixty-month-research-election.card-detail": 1,
+        "reg-cost-recovery-depreciation-and-amortization.sixty-month-research-election.card-steps": 1,
+        "reg-cost-recovery-depreciation-and-amortization.sixty-month-research-election.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-cost-recovery-depreciation-and-amortization.foreign-research-abandoned",
+      "hash": "a6cebcf9a751",
+      "answers": [
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.foreign-research-abandoned.card-detail.v1",
+          "preset": "card-detail",
+          "text": "When a business gives up on something it paid for, it usually deducts what is left. A machine that is scrapped or a building that is torn down leaves a basis with nothing behind it. Research costs that have been capitalized do not follow that pattern.\n\nFor research done outside the United States, the law requires **15 years** of amortization, starting at the **midpoint** of the tax year in which the costs are paid. It goes on to say that if the property the costs were for is disposed of, retired, or abandoned, there is **no deduction** for the balance. The schedule runs to its end.\n\nWhy so strict? The long period is meant to make research at home more attractive, and U.S. research is generally deducted currently. If a company could end the schedule by closing a project, it would do so whenever a project had served its purpose. And nobody outside could tell a failed project from a finished one.\n\nThree things to keep apart:\n\n- **The result of the work** does not matter. Success and failure have the same 15 years.\n- **The place of the work** does. The same project in the United States would have been deducted as it went.\n- **Selling the results** does not free the balance either, although the sale itself is reported.\n\nThe rule also held for U.S. research costs from 2022 through 2024, over five years.",
+          "followups": [
+            "What counts as research done outside the United States?",
+            "What if a project is done in two countries?",
+            "When does the last deduction come?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.foreign-research-abandoned.card-example.v1",
+          "preset": "card-example",
+          "text": "In Year 1, Salmon Entertainment pays $450,000 to engineers in Ireland to develop a new sound format. In Year 3, it gives up. The format does not work, and nobody will buy it.\n\n1. **A full year:** $450,000 ÷ 15 = $30,000.\n2. **Year 1:** half a year, from the midpoint: $15,000.\n3. **Year 2:** $30,000.\n4. **Year 3:** $30,000 again. The balance at the start of the year, $405,000, is not a loss.\n5. **After that:** $30,000 a year through Year 15, and the last $15,000 in Year 16.\n\n**Change one fact.** Suppose the engineers had worked in Ohio, in a year in which U.S. research costs are deducted currently. Salmon would have deducted all $450,000 in Year 1, unless it chose otherwise. When the project failed in Year 3, there would have been nothing left to argue about. The failure is the same in both cases. Only the place of the work is different.",
+          "followups": [
+            "What if Salmon sold the failed format for $20,000?",
+            "What if half of the engineers had worked in Ohio?",
+            "Can Salmon elect a shorter period for the Irish costs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.foreign-research-abandoned.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The mistake here comes from good accounting instincts. A dead project should not sit on a schedule, so somebody cleans it up.\n\nSuppose Panda Industries paid $900,000 for research in Germany in Year 1. In Year 4, it closes the project. The balance at the start of the year is $900,000 - $30,000 - $60,000 - $60,000 = $750,000, and the preparer deducts all of it as an abandonment loss.\n\n- **As filed:** $750,000.\n- **Correct:** $900,000 ÷ 15 = $60,000.\n\nIncome is understated by $690,000, and tax by $144,900 at 21%. With the balance gone from the schedule, the later years' deductions of $60,000 are missed as well, so the error runs in both directions for more than ten years.\n\nThe rule should be on the table much earlier, when a company decides where to put its laboratory. Lower wages abroad can look good in a budget. But the money spent abroad comes back over 16 tax years, even if the work leads nowhere, while the same work at home is deducted at once.\n\nFor a reviewer, a write-off of capitalized research is one of the few entries that is nearly always wrong. It deserves a question whenever it appears.",
+          "followups": [
+            "How is Panda's schedule corrected?",
+            "How do the financial statements treat research costs?",
+            "Is a loss allowed for equipment used in the project?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-cost-recovery-depreciation-and-amortization.foreign-research-abandoned.card-detail": 1,
+        "reg-cost-recovery-depreciation-and-amortization.foreign-research-abandoned.card-example": 1,
+        "reg-cost-recovery-depreciation-and-amortization.foreign-research-abandoned.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-cost-recovery-depreciation-and-amortization.old-research-costs-choices",
+      "hash": "2c53669308a5",
+      "answers": [
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.old-research-costs-choices.card-detail.v1",
+          "preset": "card-detail",
+          "text": "For tax years 2022 through 2024, U.S. research costs could not be deducted as they were paid. They had to be amortized over five years, from the midpoint of the year. Since then, new U.S. costs are deducted currently again. The three choices deal with what the old years left behind.\n\n**Deduct it all.** The whole balance is taken in the first tax year beginning after 2024, which is 2025 for a calendar-year company. This suits a company with enough income to use it.\n\n**Spread it over two years.** Half goes in that year and half in the next.\n\n**Do nothing.** The five-year schedule runs on. A cost from 2022 ends in the middle of 2027, one from 2023 in the middle of 2028, and one from 2024 in the middle of 2029.\n\nThe first two are choices for one particular year. A company cannot wait until 2027 and then decide to take what is left.\n\nSmall businesses had a fourth way. They could amend their returns for 2022 through 2024 and deduct the costs in the years in which they paid them, but only until July 6, 2026.\n\nNone of this touches **foreign** research. Costs of work done abroad stay on 15 years, whichever year they come from. A company with both kinds has to keep them apart.",
+          "followups": [
+            "How is the balance at the start of 2025 figured?",
+            "Which businesses counted as small for this rule?",
+            "How are U.S. research costs from 2026 treated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.old-research-costs-choices.card-example.v1",
+          "preset": "card-example",
+          "text": "Honey Security, a calendar-year company, paid $600,000 for U.S. research in 2024. A full year of five-year amortization is $120,000, and 2024 got half of it, $60,000. At the start of 2025, $540,000 was left.\n\n| Choice | 2025 | 2026 | 2027 to 2029 |\n|---|---:|---:|---:|\n| Deduct it all | $540,000 | $0 | $0 |\n| Spread it over two years | 270,000 | 270,000 | 0 |\n| Do nothing | 120,000 | 120,000 | 300,000 |\n\nEach row adds up to $540,000. The choice changes when Honey Security gets the deductions, not how much. With high income in 2025, it would take the first row. With low income then and more later, one of the others may serve it better.\n\n**Change one fact.** Suppose the work had been done in Portugal. Then there is no choice to make. The cost takes 15 years: $20,000 for 2024 and $40,000 a year after that, with the balance at the start of 2025 at $580,000.",
+          "followups": [
+            "Which choice is best if 2025 income is low?",
+            "What would the figures be for costs paid in 2022?",
+            "When does the five-year schedule for 2023 costs end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.old-research-costs-choices.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Many companies carry balances from those three years, and the choice was made on one return, for the first tax year beginning after 2024. Someone who prepares a later return has to find out what was done.\n\nSuppose Kodiak Corp. paid $1,000,000 for U.S. research in 2023. At the start of 2025, $1,000,000 - $100,000 - $200,000 = $700,000 was left, and Kodiak deducted all of it for 2025. A new preparer takes over the 2026 return, finds the old amortization schedule in the files, and continues it.\n\n- **As filed for 2026:** $1,000,000 ÷ 5 = $200,000.\n- **Correct:** $0, because nothing is left.\n\nKodiak deducts the same cost twice, and understates its tax by $42,000 at 21%.\n\nThe reverse happens too. A company makes no election, and the next preparer assumes that the balance was written off in 2025. Then a deduction that the company is entitled to is lost.\n\nSo the 2025 return is the first thing to ask for. It shows which way the company went, and the later years follow from it. The file should also show which costs were for work abroad, since those stay on their own schedule in any case.",
+          "followups": [
+            "How does Kodiak correct a double deduction?",
+            "What if Kodiak had amended its 2023 return?",
+            "Where does amortization appear on the return?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-cost-recovery-depreciation-and-amortization.old-research-costs-choices.card-detail": 1,
+        "reg-cost-recovery-depreciation-and-amortization.old-research-costs-choices.card-example": 1,
+        "reg-cost-recovery-depreciation-and-amortization.old-research-costs-choices.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-cost-recovery-depreciation-and-amortization.amortization-start-dates",
+      "hash": "5f4845a932a7",
+      "answers": [
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.amortization-start-dates.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each kind of cost begins at the point at which the law thinks it starts to work for the business, and the three points differ.\n\n**Section 197 intangibles** count whole months. A business bought on the 28th gets the full month. The second part of the rule is for a buyer that is not in business yet: a franchise bought in spring for a shop that opens in fall starts in fall. Take the later of the two months.\n\n**Software with a 36-month period** starts with the month in which it is **placed in service**, which means ready for use. Software that is bought in May and still being set up in June starts when the setup is finished, and that month counts in full.\n\n**Foreign research costs** ignore months. They start at the **midpoint of the year** in which they are paid, whether the work was done in January or in December. The first year gets half of a year's amount, and so does the last.\n\nA fourth start belongs next to these: U.S. research costs under the 60-month election begin with the month in which the taxpayer **first benefits** from them.\n\nThe mix-up to avoid is with MACRS. Its half-year and mid-quarter conventions are for tangible property such as equipment. The half year for foreign research looks similar, but it always applies, and no 40% test can change it.",
+          "followups": [
+            "When does the amortization of start-up costs begin?",
+            "When does a business begin for this rule?",
+            "In which month does each write-off end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.amortization-start-dates.card-example.v1",
+          "preset": "card-example",
+          "text": "Bruin Supply, a calendar-year company that has been in business for years, pays for three things:\n\n- **March 25:** $90,000 for the goodwill of a small supplier whose business it buys\n- **June 10:** $10,800 for off-the-shelf software, which is set up and ready on August 4\n- **November:** $60,000 for research at a laboratory in Canada\n\nIt elects out of bonus depreciation for software.\n\n1. **Goodwill** starts in March, the month of purchase. Ten months: $90,000 ÷ 180 × 10 = $5,000.\n2. **Software** starts in August, when it is placed in service. Five months: $10,800 ÷ 36 × 5 = $1,500.\n3. **Research** starts at the middle of the year, although the work was done in November: $60,000 ÷ 15 × 1/2 = $2,000.\n\nThe total for the year is **$8,500**.\n\n**Change one fact.** Suppose Bruin were a new company that opened its doors in July. The goodwill would then start in July and not in March: $90,000 ÷ 180 × 6 = $3,000.",
+          "followups": [
+            "What would the research give if done in Texas?",
+            "What if the software had been ready in June?",
+            "What are the three deductions in the second year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-cost-recovery-depreciation-and-amortization.amortization-start-dates.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The amounts at stake in the first year are often small, but a wrong start puts every later year off, and the last year most of all.\n\nSuppose Koala Co. is formed in January and pays $1,080,000 for a franchise that month. Its first shop, and so its business, opens in October. The preparer starts the amortization with the month of purchase.\n\n- **As filed:** $1,080,000 ÷ 180 = $6,000 a month, times 12 = $72,000.\n- **Correct:** October through December, $6,000 × 3 = $18,000.\n\nThe deduction is $54,000 too high. Koala has hardly any income in its first year, so the error turns into a larger loss, which it carries to the next year and deducts there. The mistake has now spread to a second return.\n\nThe dates have to come from different places, which is why this goes wrong. The purchase date is in the contract, the opening date is not in any contract, and the date on which software was ready may be known only to the person who installed it. A schedule that has one column for \"date acquired\" invites the same start for everything.\n\nA good check is to ask for each line which event started the clock, and to see proof of that event and not only of the payment.",
+          "followups": [
+            "How does Koala treat its costs before the opening?",
+            "What if the shop never opens?",
+            "How is an amortization error in an earlier year corrected?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-cost-recovery-depreciation-and-amortization.amortization-start-dates.card-detail": 1,
+        "reg-cost-recovery-depreciation-and-amortization.amortization-start-dates.card-example": 1,
+        "reg-cost-recovery-depreciation-and-amortization.amortization-start-dates.card-matters": 1
       }
     }
   ]

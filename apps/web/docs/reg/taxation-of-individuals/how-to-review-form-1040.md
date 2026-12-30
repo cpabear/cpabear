@@ -7,7 +7,7 @@ description: "How to review Form 1040: work a diagnostic message and find where 
 
 Three topics in Area IV of the REG blueprint, Federal Taxation of Individuals, end with the same pair of tasks at the **Analysis** skill level: review Form 1040 and the source data behind it to determine whether the gross income, the adjusted gross income (AGI) and taxable income, or the losses reported are complete and accurate, and resolve the discrepancies that automated diagnostic and validation checks identify. A task-based simulation can hand you a stack of Forms W-2, 1099, and K-1, a draft return, and a list of software messages, and ask what is wrong. Answering takes more than knowing the rules. It takes a method for working each message and a map of where each item belongs on the return.
 
-This chapter supplies both. It starts with how to work a diagnostic message, including what to do when an information return does not match the return. Then comes a one-page reference to where each common item goes on the 2026 Form 1040, followed by notes on the information returns behind the most common errors, from Forms 1099-R and SSA-1099 to Form W-2G. The rules themselves are taught in [Gross Income](./gross-income.md), [Adjustments and Deductions](./adjustments-and-deductions.md), [Pass-Through Entity Reporting](./pass-through-entity-reporting.md), and [Loss Limitations](./loss-limitations.md); this chapter shows where they land on the return. [Review Exercise: Form 1040](./reviewing-form-1040.md) then puts the method and the map to work on two complete returns for tax year 2026.
+This chapter supplies both. It starts with how to work a diagnostic message, including what to do when an information return does not match the return. Then comes a one-page reference to where each common item goes on the 2026 Form 1040, followed by notes on the information returns behind the most common errors, from Forms 1099-R and SSA-1099 to Form W-2G, and a worked example that takes one couple's stack of forms to the return. The rules themselves are taught in [Gross Income](./gross-income.md), [Adjustments and Deductions](./adjustments-and-deductions.md), [Pass-Through Entity Reporting](./pass-through-entity-reporting.md), and [Loss Limitations](./loss-limitations.md); this chapter shows where they land on the return. [Review Exercise: Form 1040](./reviewing-form-1040.md) then puts the method and the map to work on two complete returns for tax year 2026.
 
 ## How to Work a Diagnostic Message {/* #how-to-work-a-diagnostic-message */}
 
@@ -136,6 +136,153 @@ Early in 2026, Pat cashed in a five-year certificate of deposit at Kodiak Bank. 
   > This is the draft's treatment. Leaving the form off creates a mismatch with the IRS's copy, and it gives up the \$300 by which the penalty exceeds the interest.
 
 The interest and the penalty go on separate lines: the \$900 in box 1 on Schedule B, and the \$1,200 in box 2 as an adjustment to income on Schedule 1, which Pat can take whether or not she itemizes. The correction lowers her AGI by \$300, the amount the draft gave up, and Schedule B now agrees with the IRS's copy of the form.
+
+</MultipleChoice>
+
+#### A Form the Taxpayer Disputes {/* #a-form-the-taxpayer-disputes */}
+
+An information return is evidence, and it can be wrong. In 1991, a federal appeals court heard the case of a house painter in El Paso, [Portillo v. Commissioner](https://static.case.law/f2d/932/html/1128-01.html). The painter had reported \$10,800 from one contractor for 1984, and the contractor's Form 1099 said \$35,305. The painter agreed that \$3,125 had been missed, which brought the total to \$13,925, exactly the checks that the contractor could show. The contractor said that the other \$21,380 had been paid in cash, with nothing to prove it. The IRS taxed the painter on the whole gap because of the form, and the court held that the form alone was not enough: the IRS's notice "lacks any 'ligaments of fact.'"
+
+```drawing
+# What could the contractor prove?
+text: A bar of the $35,305 on the contractor's form, in three parts. The painter had reported $10,800, and had missed $3,125 more, both paid by check. The other $21,380 was said to be cash, and nothing showed it.
+slide: reg/10.7/painter/2
+stack max=35305 The contractor's Form 1099: $35,305
+- gray 10800 $10,800 ;; Reported
+- green 3125 $3,125 ;; Missed
+- (hatch) 21380 $21,380 ;; "Cash," with no records
+[phone]
+stack max=35305 The contractor's Form 1099: $35,305
+- gray 13925 $13,925 ;; Paid by check
+- (hatch) 21380 $21,380 ;; "Cash," with no records
+```
+
+Congress has since written a rule of its own. When a taxpayer reasonably disputes a form in court and has cooperated fully with the IRS, the IRS must bring "reasonable and probative information" beyond the form itself ([26 U.S.C. 6201(d)](https://www.law.cornell.edu/uscode/text/26/6201)).
+
+Neither rule makes it safe to ignore a form. The painter still owed tax on the \$3,125, and lost a deduction for \$7,462 of supplies because there were no receipts. When a form is wrong, the taxpayer takes four steps:
+
+1. **Ask the payer for a corrected form,** in writing, and keep a copy of the request.
+2. **Report the right amount,** whether or not the corrected form has come.
+3. **Explain the difference on the return** where there is a place to do it. On Schedule C, when the Forms 1099-NEC add up to more than the gross receipts on line 1, the taxpayer attaches a statement that explains why ([Instructions for Schedule C](https://www.irs.gov/pub/irs-pdf/i1040sc.pdf)).
+4. **Keep the proof,** such as invoices, bank deposits, and the letter to the payer.
+
+<MultipleChoice id="MCQ-REG-01483">
+
+Tess, a self-employed translator, was paid \$18,000 by Polar Co. in 2026 and nothing by anyone else. Polar's Form 1099-NEC says \$28,000. Polar agrees that the form is wrong, but no corrected form has come by the time Tess files. How should she report the income on Schedule C?
+
+- Gross receipts of \$28,000, with a \$10,000 expense for the difference
+  > This matches the form and reaches the right profit, but Tess never paid a \$10,000 expense. A return cannot claim a deduction for something that did not happen.
+- Gross receipts of \$28,000, with a refund claim once the corrected form comes
+  > This pays income tax and self-employment tax on \$10,000 that Tess never earned. She reports what she was paid, whether or not the corrected form has come.
+- [o] Gross receipts of \$18,000, with a statement that explains the difference
+  > Tess reports what she earned. Because the form shows more than her gross receipts, she attaches a statement that says why.
+- Gross receipts of \$18,000, with an explanation only if the IRS asks for one
+  > The amount is right, but the IRS has a form for \$28,000. When the Forms 1099-NEC come to more than the gross receipts, the statement goes with the return.
+
+A form that is wrong does not change what the taxpayer earned. Tess asks Polar in writing for a corrected form and keeps a copy of the request. She reports the right amount, \$18,000, on Schedule C, line 1. The Forms 1099-NEC add up to more than line 1, so she attaches a statement that explains why. And she keeps the proof, such as her invoices, her bank deposits, and Polar's answer.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-01484">
+
+In a case before the Tax Court, Hal reasonably disputes \$15,000 of income that a payer reported on a Form 1099-MISC. Hal has cooperated fully with the IRS, whose only evidence so far is the form. Under the Internal Revenue Code, what must the IRS produce about the \$15,000?
+
+- [o] Reasonable and probative information in addition to the form
+  > When a taxpayer reasonably disputes an information return in court and has cooperated fully, the IRS cannot rest on the form alone.
+- Nothing more, because a form that was filed is presumed correct
+  > An information return is evidence, not proof. A reasonable dispute from a taxpayer who has cooperated puts a burden of producing more on the IRS.
+- Clear and convincing evidence that Hal received the money
+  > That is the standard that the IRS must meet to prove civil fraud. Here it only has to bring reasonable and probative information beyond the form.
+- The payer's own return, showing a deduction for the payment
+  > The payer's records could help the IRS, but the Code does not ask for any one document. It asks for reasonable and probative information.
+
+A payer can make a mistake, or report a payment that it never made, and a taxpayer can hardly prove that something did not happen. So the Code gives the IRS a burden of producing evidence. It has two conditions: the taxpayer reasonably disputes the income in court, and has cooperated fully with the IRS, which includes giving it access to witnesses and documents on time. The rule helps only a taxpayer who answers the form. It is not a reason to leave one off a return.
+
+</MultipleChoice>
+
+#### The IRS's Match and the CP2000 {/* #the-irs-match-and-the-cp2000 */}
+
+The IRS receives a copy of almost every form in the stack. In its 2025 fiscal year, it received about 4.5 billion information returns. Its Automated Underreporter Program, which matches them with people's returns, closed about 987,000 cases in which it had sent a notice, and assessed about \$5.9 billion more in tax and interest ([IRS Data Book, Table 3-8](https://www.irs.gov/pub/irs-pdf/p55b.pdf)).
+
+What people get wrong depends a good deal on what the IRS can see. For tax years 2014 to 2016, it estimates that about 1% of wages were misreported, since they come with a Form W-2 and withholding. For income with substantial reporting but no withholding, the figure was 6%, and for income with little or no reporting, such as a sole proprietor's, it was 55% ([IRS Publication 5869](https://www.irs.gov/pub/irs-pdf/p5869.pdf)).
+
+```drawing
+# Less reporting, more mistakes
+text: Three columns with the share of income that people misreported, by the IRS's estimates for tax years 2014 to 2016. Wages, with a Form W-2 and withholding, 1%. Income with substantial reporting but no withholding, 6%. Income with little or no reporting, 55%.
+slide: reg/10.7/none/2
+columns h=360 %
+- gray Wages, // with a W-2 | 1%
+- gray A form, but // no withholding | 6%
+- green Little or // no reporting | 55%
+small Share of income misreported, tax years 2014 to 2016 (IRS estimates)
+```
+
+So a reviewer first ties every form to the return, and then asks about the income that came with no form.
+
+When a return and a form differ, the IRS usually sends a [**CP2000**](https://www.irs.gov/individuals/understanding-your-cp2000-series-notice). It lists what the return said, what the payer reported, and the change in tax that would follow. It is a proposal, not a bill. The answer depends on who is right ([Topic 652](https://www.irs.gov/taxtopics/tc652)):
+
+| The taxpayer | What to send |
+|---|---|
+| Agrees | The signed response form. No amended return is needed if nothing else changes. |
+| Agrees with part, or disagrees | The response form, a signed statement that says why, and copies (never originals) of the papers that prove it |
+| Has other income, credits, or expenses to report | Form 1040-X as well, with "CP2000" written on top |
+
+The answer is due within 30 days of the notice's date, or 60 days for a taxpayer outside the United States, and the IRS may give more time to someone who asks for it. On a joint return, both spouses sign. A taxpayer who does not answer gets a statutory notice of deficiency by certified mail, which gives 90 days to petition the Tax Court, and then a bill. And a taxpayer who agrees should look at other years too. If the same form was missed before, amend those returns.
+
+```drawing
+# What happens to a CP2000 with no answer
+text: A line in time. The CP2000 comes, and an answer is due 30 days after its date. With no answer, a statutory notice of deficiency comes by certified mail, and the taxpayer has 90 days from then to petition the Tax Court.
+slide: reg/10.7/letter/3
+timeline pad=0 0..12
+- year gray 0..7.2 The CP2000
+- year gray 7.2..12
+- 3 30 days ;; The answer is due
+- 7.2 A notice of deficiency ;; By certified mail
+- 10.8 90 days ;; To petition // the Tax Court
+```
+
+The best answer to a CP2000 is a return that never draws one, because it accounts for every form where the IRS will look for it:
+
+| If the form | The return |
+|---|---|
+| Includes somebody else's interest or dividends | Shows the whole amount on Schedule B, then subtracts the other person's share as a nominee distribution |
+| Is a Form 1099-R for a rollover | Shows the whole distribution on line 4a or 5a, the taxable part on line 4b or 5b, and a check in the Rollover box |
+| Shows no basis, or the wrong one | Shows the sale on Form 8949 at the full proceeds, with the right basis or an adjustment |
+| Has too much nonemployee compensation | Has a statement that explains the difference from Schedule C, line 1 |
+
+Leaving an item off because no tax is due on it invites the notice. The broker's form shows what a sale brought in, and only the return can show what the shares cost.
+
+<MultipleChoice id="MCQ-REG-01485">
+
+Remy, who files single, receives a CP2000 notice. It proposes \$620 more tax for 2025, because Remy's return left out \$2,600 of interest that a bank reported on a Form 1099-INT. Remy agrees with the notice and has nothing else to change for 2025. What should Remy do?
+
+- File an amended return for 2025, and pay the tax with it
+  > An amended return is needed only when there is something more to report, such as other income, credits, or expenses. Remy has nothing else to change.
+- Report the \$2,600 as interest on the 2026 return
+  > The interest is income of 2025, the year in which it was paid. Reporting it a year later does not answer the notice or correct 2025.
+- Petition the Tax Court within 90 days of the notice
+  > A CP2000 is only a proposal. The right to petition comes with a notice of deficiency, and Remy does not dispute the tax anyway.
+- [o] Sign the response form, and send it back to the IRS
+  > A taxpayer who agrees signs and returns the response form. No amended return is needed when nothing else changes.
+
+A CP2000 proposes a change because an information return does not match the taxpayer's return. It is not a bill. A taxpayer who agrees with all of it signs the response form and sends it back by the date in the notice, generally 30 days after the notice's date. One who disagrees, in whole or in part, sends the form with a signed statement and copies of the proof. An amended return, with "CP2000" written on top, is for a taxpayer with other items to report. Remy should also check other years for the same bank's interest.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-01486">
+
+The IRS sends Gwen, who lives in Ohio, a CP2000 notice that proposes more income tax for 2024. She thinks that the notice is wrong, but she does not answer it. What will the IRS send her next?
+
+- A bill for the tax, which Gwen has to pay before she can dispute it
+  > The CP2000 is a proposal. For tax proposed this way, the IRS first has to give Gwen a chance to go to the Tax Court without paying.
+- [o] A notice of deficiency, with 90 days to petition the Tax Court
+  > When a CP2000 goes unanswered, the IRS sends a statutory notice of deficiency by certified mail. The bill comes only if Gwen does not petition in time.
+- A math error notice, with 60 days to ask the IRS to take it back
+  > That notice is for arithmetic and clerical errors, which the IRS may correct directly. Income that does not match a payer's form is not one of them.
+- A notice of a tax lien on her property for the proposed amount
+  > A lien arises only after the tax has been assessed, billed, and not paid. Nothing has been assessed yet.
+
+A CP2000 asks for an answer, generally within 30 days of its date. With no answer, the IRS sends a statutory notice of deficiency by certified mail. It gives a taxpayer in the United States 90 days to petition the Tax Court without paying first. If she does nothing then either, the IRS assesses the tax and sends a bill. Gwen would have done better to answer: to disagree, she returns the response form with a signed statement and copies of the papers that show why the notice is wrong.
 
 </MultipleChoice>
 
@@ -919,6 +1066,183 @@ Cora, who files single, itemizes deductions for 2026. A Form W-2G reports \$8,00
   > This is the draft's figure, which deducts every dollar of losses. Starting in 2026 only 90% of losses count, and the deduction cannot exceed winnings.
 
 Gambling losses are an itemized deduction, and starting in 2026 only 90% of them count: 90% × \$12,000 = \$10,800. The deduction is then limited to the year's winnings, \$8,000, and the excess cannot be carried to another year. With \$30,000 of other itemized deductions, Cora still itemizes, so the correction lowers her deduction by \$4,000 and raises taxable income by the same amount.
+
+</MultipleChoice>
+
+### Worked Example: One Couple's Stack of Forms {/* #worked-example-one-couples-stack-of-forms */}
+
+Astrid and Linus file a joint return for 2026. Astrid works for Polar Inc., and Linus has a small piano-tuning business. Linus made the first draft himself and entered every amount he found on their forms as income. The draft shows \$243,850 of total income on line 9.
+
+| Form, from | Boxes |
+|---|---|
+| Form W-2, Polar Inc. | Box 1, \$74,000; box 12, code DD, \$14,200 |
+| Form 1099-INT, Kodiak Bank | Box 1, \$420 |
+| Form 1099-DIV, Sun Bear Securities | Box 1a, \$1,900; box 1b, \$1,500 |
+| Form 1099-R, Linus's old employer's plan | Box 1, \$62,000; box 2a, \$0; box 7, code G |
+| Form 1099-G, their state | Box 2, \$780 refund of 2025 income tax |
+| Form 1099-NEC, a music school | \$41,000 |
+| Form 1099-B, Sun Bear Securities | Grizzly Inc. shares, proceeds \$38,000; Panda Growth Fund, proceeds \$31,000; no basis for either |
+
+Their notes add what the forms do not say:
+
+- They took the standard deduction in 2025.
+- The music school paid Linus \$4,100, and his invoices and bank deposits agree. Somebody at the school typed one zero too many.
+- Linus also earned \$850 from neighbors, in cash, and spent \$950 on tools and travel.
+- Astrid inherited the Grizzly shares from an aunt, who had bought them in 1995 and died in February 2026, when they were worth \$36,500. Astrid sold them in June.
+- The couple bought the fund in 2000 for \$20,000. Through 2011, it reinvested \$6,400 of distributions, all taxed when they were paid, and since then it has paid them in cash.
+
+#### Boxes That Only Look Like Income {/* #boxes-that-only-look-like-income */}
+
+Three of the couple's amounts go on the return just as the forms show them: \$74,000 of wages on line 1a, \$420 of interest on line 2b, and \$1,900 of dividends on line 3b. Four others were never new income, for four different reasons.
+
+- **The health coverage,** \$14,200 in box 12 with code DD, is there for information only. It goes nowhere on the return.
+- **The qualified dividends,** \$1,500 in box 1b, are already part of the \$1,900 in box 1a. They go on line 3a, where they get the lower rates, and are not added to income again.
+- **The 401(k) money,** \$62,000, went straight from the old plan to an IRA. The return shows \$62,000 on line 5a, \$0 on line 5b, and a check in the Rollover box on line 5c.
+- **The state refund,** \$780, gives back a tax that they never deducted, because they took the standard deduction in 2025. None of it is income.
+
+<MultipleChoice id="MCQ-REG-01487">
+
+In 2026, the 401(k) plan of Kai's old employer sent his whole \$45,000 balance straight to his traditional IRA. His Form 1099-R shows \$45,000 in box 1, \$0 in box 2a, and code G in box 7. How should Kai's Form 1040 show the transfer?
+
+- Not at all, because a rollover to an IRA is not taxable income
+  > The transfer adds nothing to income, but the IRS has a copy of the form. A distribution that is missing from the return invites a notice.
+- As an IRA distribution of \$45,000, none of it taxable
+  > An IRA received the money, but the employer's plan paid it. The line depends on where a distribution comes from, not on where it goes.
+- As a pension distribution of \$45,000, all of it taxable
+  > This copies box 1 into income. Code G marks a direct rollover, and one from a 401(k) plan to a traditional IRA is not taxable.
+- [o] As a pension distribution of \$45,000, none of it taxable
+  > The gross amount and the taxable amount go on separate lines, so the return accounts for the whole form and taxes nothing.
+
+Code G is a direct rollover, and moving money from a 401(k) plan to a traditional IRA is not taxable. It still goes on the return. The distribution came from an employer's plan, so it belongs with pensions and annuities: \$45,000 as the gross amount on line 5a, \$0 as the taxable amount on line 5b, and a check in the Rollover box. That way the return agrees with the IRS's copy of the form and shows why nothing is taxed.
+
+</MultipleChoice>
+
+#### A Wrong Form, and No Form {/* #a-wrong-form-and-no-form */}
+
+Linus asks the school for a corrected form and reports what he earned. The \$850 from neighbors came with no form, and it is income all the same. For payments made in 2026, a business generally files a Form 1099-NEC or 1099-MISC only when it pays someone \$2,000 or more in the year, up from \$600 ([26 U.S.C. 6041](https://www.law.cornell.edu/uscode/text/26/6041)). The \$2,000 is adjusted for inflation for payments made after 2026. And a neighbor who pays for a personal service files nothing at all. So more income than before comes with no form.
+
+| Schedule C | Draft | Corrected |
+|---|---:|---:|
+| Gross receipts, line 1 | \$41,000 | \$4,950 |
+| Expenses | (950) | (950) |
+| **Net profit, to Schedule 1, line 3** | **\$40,050** | **\$4,000** |
+
+The corrected line 1 is \$4,100 + \$850. It is less than the \$41,000 on the school's form, so unless a corrected form comes in time, Linus attaches a statement that explains the difference.
+
+<MultipleChoice id="MCQ-REG-01488">
+
+In 2026, Kit, a self-employed gardener, is paid \$1,700 by Polar Co. for work at its office, \$2,600 by Grizzly Inc. for work at its warehouse, and \$3,000 by a family for work in the garden of their home, all by check. The 2026 reporting threshold for Form 1099-NEC is \$2,000. What are Kit's gross receipts for the year, and how much of them should Forms 1099-NEC report, respectively?
+
+- \$2,600; \$2,600
+  > This counts only income that comes with a form. All of Kit's pay is income, whether or not anyone reports it.
+- \$5,600; \$5,600
+  > This leaves out the \$1,700, as if pay below the threshold were not income, and expects a form from the family. The threshold decides who files a form, not what Kit reports.
+- [o] \$7,300; \$2,600
+  > All three payments are income. Only Grizzly files a form: Polar paid less than \$2,000, and the family paid for personal work, not in a business.
+- \$7,300; \$5,600
+  > The gross receipts are right, but the family does not file a form. Only a payer in a trade or business reports what it pays for services.
+
+Kit reports all of the pay on Schedule C, line 1: \$1,700 + \$2,600 + \$3,000 = \$7,300. The forms will show less. A business files a Form 1099-NEC when its payments for the year reach the threshold, \$2,000 for 2026, so Grizzly files and Polar does not. The family paid more than \$2,000, but for its own garden rather than a business, so it files nothing. The gap between the forms and the income is why a reviewer asks what a client was paid without a form.
+
+</MultipleChoice>
+
+#### Two Sales With No Basis {/* #two-sales-with-no-basis */}
+
+The broker left both basis boxes blank, and the draft used \$0 for one and the first check for the other.
+
+- **The inherited shares** take their value at the aunt's death. The gain is \$38,000 - \$36,500 = **\$1,500**. It is long-term although Astrid held the shares for only four months, so the sale goes in Part II of Form 8949, with "INHERITED" in column (b) in place of a date. The \$36,500 is not what anyone paid, so they attach a short explanation of it, as the [Instructions for Form 8949](https://www.irs.gov/pub/irs-pdf/i8949.pdf) ask when basis is not the actual cost.
+- **The fund** takes what they paid plus every distribution that was reinvested: \$20,000 + \$6,400 = \$26,400. The gain is \$31,000 - \$26,400 = **\$4,600**, also long-term.
+
+```drawing
+# How Form 8949 shows the inherited shares
+text: One line of Form 8949, Part II, for long-term sales. Column (a), Grizzly Inc. shares. Column (b), the word INHERITED in place of a date. Column (d), proceeds of $38,000. Column (e), basis of $36,500. Column (h), a gain of $1,500.
+slide: reg/10.7/basis/3
+doc Form 8949, Part II ;; Long-term, with box E checked
+- Column (a), property | Grizzly Inc. shares
+- Column (b), date acquired | __INHERITED__
+- Column (d), proceeds | $38,000
+- Column (e), basis | 36,500
+- (total) Column (h), gain | $1,500
+```
+
+Because the broker reported no basis to the IRS, there is nothing to adjust. The right basis goes in column (e), and box E at the top of Part II tells the IRS that the form had none. If the broker had reported a wrong basis to the IRS, they would leave it in column (e) and correct it in column (g), with code B in column (f). Line 7a is \$1,500 + \$4,600 = \$6,100, not the draft's \$49,000.
+
+<MultipleChoice id="MCQ-REG-01489">
+
+Zoe exercised a stock option and later sold the shares for \$25,000. The broker's Form 1099-B, which the IRS received too, shows a basis of \$12,000, the price that she paid. Her correct basis is \$20,000, because another \$8,000 was taxed as wages. How should Zoe show the sale on Form 8949?
+
+- [o] With a basis of \$12,000 and an \$8,000 adjustment
+  > When the broker has reported a wrong basis to the IRS, the return shows that basis and corrects it in the adjustment column, with a code that says why.
+- With a basis of \$20,000 and no adjustment or code
+  > The gain is right, but the basis no longer agrees with the form that the IRS has. This is how to show a sale when the broker reported no basis.
+- With proceeds of \$17,000 and a basis of \$12,000
+  > This takes the \$8,000 off the proceeds. The gain is right, but the broker's form says \$25,000, and it is the basis that is wrong.
+- With a basis of \$12,000, and \$8,000 deducted on Schedule 1
+  > The \$8,000 is part of what the shares cost Zoe, so it reduces her capital gain. It is not an adjustment to income.
+
+Which columns to use depends on what the broker told the IRS. If it reported a wrong basis, the taxpayer leaves that basis in place, enters the correction in the adjustment column, and gives code B, which says that the basis on the form is wrong: \$25,000 - \$12,000 - \$8,000 = \$5,000 of gain. If it reported no basis, there is nothing to correct, and the taxpayer enters the right one directly. Either way, the return starts from the figures that the IRS already has and shows how the gain follows from them.
+
+</MultipleChoice>
+
+#### From the Draft to Line 9 {/* #from-the-draft-to-line-9 */}
+
+| Line | Draft | Corrected |
+|---|---:|---:|
+| 1a, wages | \$88,200 | \$74,000 |
+| 2b, taxable interest | 420 | 420 |
+| 3b, ordinary dividends | 3,400 | 1,900 |
+| 5b, taxable pensions | 62,000 | 0 |
+| 7a, capital gain | 49,000 | 6,100 |
+| 8, from Schedule 1: state refund | 780 | 0 |
+| 8, from Schedule 1: business income | 40,050 | 4,000 |
+| **9, total income** | **\$243,850** | **\$86,420** |
+
+One more line changes because of these. The \$4,000 of net profit bears \$565 of self-employment tax on Schedule SE (\$4,000 × 92.35% × 15.3%), and half of it, \$283, is an adjustment to income. So AGI is \$86,137.
+
+<MultipleChoice id="MCQ-REG-01490">
+
+A draft 2026 Form 1040 shows total income of \$140,000. The reviewer traces four amounts to their sources and finds everything else right.
+
+| Source | Amount | In the draft |
+|---|---:|---|
+| Form W-2, box 12, code DD | \$12,000 | Added to box 1 wages |
+| Form 1099-DIV, box 1b | 1,800 | Added to box 1a dividends |
+| Form 1099-R, code G, 401(k) to traditional IRA | 30,000 | Taxed in full |
+| Fees from a side business with no expenses, no form | 2,500 | Left off |
+
+What total income should the corrected return show?
+
+- \$96,200
+  > This makes the first three corrections but still leaves the \$2,500 of fees off. Income is reported whether or not a form came with it.
+- [o] \$98,700
+  > The health coverage, the qualified dividends, and the rollover were never extra income, and the fees are: \$140,000 - \$12,000 - \$1,800 - \$30,000 + \$2,500.
+- \$100,500
+  > This leaves the \$1,800 of qualified dividends in twice. Box 1b is the part of box 1a that gets the lower rates, not an addition to it.
+- \$110,700
+  > This leaves the \$12,000 in wages. Code DD is the cost of employer-sponsored health coverage, shown for information only.
+
+Each amount is sorted by what it is, not by the fact that a form shows it. Code DD is for information only. Qualified dividends are already inside ordinary dividends. A direct rollover from a 401(k) plan to a traditional IRA is reported but not taxed. Those three come out, \$43,800 in all. The fees go in, although nobody sent a form. Total income is \$140,000 - \$43,800 + \$2,500 = \$98,700. Profit from a side business also brings self-employment tax, and half of that tax reduces AGI, not total income.
+
+</MultipleChoice>
+
+#### If a Sale Is Left Off {/* #if-a-sale-is-left-off */}
+
+Suppose that Astrid had left the Grizzly shares off the return, because an inheritance is not taxed. She is right about the inheritance and wrong about the sale. The IRS has the broker's form, which shows \$38,000 of proceeds and no basis, so a CP2000 may count the whole \$38,000 as income. The couple should not agree, and should not ignore it either. They answer within 30 days that they disagree with the amount, both sign, and they send copies of the papers that show what the shares were worth when the aunt died. The right change is the \$1,500 gain. On a return that had shown the sale on Form 8949, there would have been nothing to ask about.
+
+<MultipleChoice id="MCQ-REG-01491">
+
+Ivy inherited shares worth \$21,000 at her uncle's death and sold them for \$24,000. She left the sale off her return. The broker's form showed no basis, and a CP2000 notice now counts the whole \$24,000 as income. Which of the following is Ivy's best answer to the notice?
+
+- Agree with it, because the sale should have been on the return
+  > The sale did belong on the return, but only its gain is income. Agreeing would tax Ivy on the \$21,000 that she inherited.
+- Disagree with it, because an inheritance is not taxed
+  > The inheritance is not taxed, but the sale that followed is. The \$3,000 by which the price beat the shares' value at death is a taxable gain.
+- [o] Disagree with the amount, and prove the \$21,000 value
+  > Inherited shares take their value at death as basis. Copies of the papers that show it bring the change down to a \$3,000 long-term gain.
+- Leave it unanswered, and report the gain next year
+  > The gain belongs to the year of the sale. A notice with no answer leads to a notice of deficiency for tax on the whole \$24,000.
+
+The IRS sees what the broker reported, \$24,000 of proceeds and no basis, and it cannot know what the shares were worth when Ivy's uncle died. She can show it. Her basis is \$21,000, so the right change is a gain of \$24,000 - \$21,000 = \$3,000, long-term because the shares were inherited. She sends the response form by its due date, generally 30 days after the notice's date, with a signed statement and copies of the proof. Reporting the sale on Form 8949 in the first place would have answered the question before the IRS asked it.
 
 </MultipleChoice>
 

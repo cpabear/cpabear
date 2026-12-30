@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01349",
+  "hash": "98e474e291af",
+  "answers": [
+    {
+      "id": "MCQ-REG-01349.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Lee may not enforce the promise, because Morgan and Cub canceled it, and told Lee so, before Lee had done anything that would make the rights vest.\n\n**Yes, because Lee was a donee beneficiary of the contract.** Lee was one, because the driveway was Morgan's gift. But being an intended beneficiary is only the first step. Until the rights vest, the two parties who made the contract may change or cancel it without asking the beneficiary.\n\n**Yes, because Lee relied on the promise by buying the gate.** Buying a gate to match the new driveway could be reliance. It came on May 12, though, and Lee had heard on May 10 that there would be no driveway. Nobody can rely on a promise that they know has been withdrawn.\n\n**No, because Lee had not yet relied on it by May 10.** This is the answer. Between May 3 and May 10, Lee only knew of the promise. Lee did not change position because of it, did not sue, and did not agree to it at the request of Morgan or Cub. So nothing stood in the way when they canceled.\n\n**No, because Lee gave Cub nothing in return for the promise.** The result is the same, but the reason is wrong. A beneficiary of a gift never gives anything. Morgan's promise to pay Cub is the consideration, and it would have supported a claim by Lee if the rights had vested.\n\nHad Lee bought the gate on May 9, the answer would be different.",
+      "followups": [
+        "What if Lee had bought the gate on May 5?",
+        "Could Morgan and Cub have made the gift irrevocable?",
+        "Could Morgan sue if Cub had simply refused to pave?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01349.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when an intended beneficiary's rights **vest**, which is the moment when the promise can no longer be taken away without the beneficiary's consent.\n\nTwo interests pull against each other. The parties made the contract, so they should be free to change it. But a beneficiary who has acted on the promise would be hurt if it disappeared. The rule that most states follow draws the line at the point where the beneficiary has done something about the promise. Before hearing of any change, the beneficiary has to do one of three things:\n\n- **Rely** on the promise by materially changing position\n- **Sue** to enforce it\n- **Agree** to it when one of the parties asks\n\nKnowing of the promise, or being pleased about it, is not on the list. The dates therefore decide most questions, and the one that counts is the day when the beneficiary **hears of the change**.\n\nFor Lee, that day was May 10. Before it, Lee had heard of the gift and had done nothing. The gate came two days after it, when Lee knew that the promise was gone. The rights never vested, so Lee cannot enforce Cub's promise.\n\nThe contract itself can also settle the point, by saying that the beneficiary's rights cannot be revoked. And some courts have treated the rights as vested earlier, which is why a question may name the majority rule.\n\nSee [When a Beneficiary's Rights Vest](/textbook/reg/business-law/contracts#when-a-beneficiarys-rights-vest).",
+      "followups": [
+        "Does an incidental beneficiary's right ever vest?",
+        "What defenses can Cub raise against a beneficiary?",
+        "What counts as materially changing position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01349.mcq-explain-choices": 1,
+    "MCQ-REG-01349.mcq-concept": 1
+  }
+}

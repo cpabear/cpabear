@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01428",
+  "hash": "2f66838da09a",
+  "answers": [
+    {
+      "id": "MCQ-REG-01428.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,500: three months of a 36-month write-off. Custom software that is bought on its own, without a business, is not a Section 197 intangible.\n\n**$900.** This uses 15 years, $54,000 ÷ 180 × 3. It would be right if Panda had bought the developer's whole business and the program had come with it. Panda bought one program and nothing else.\n\n**$4,500.** This is the answer. The cost is spread evenly over 36 months, beginning with the month in which the program is placed in service: $54,000 ÷ 36 = $1,500 a month for October, November, and December.\n\n**$9,000.** This is the right three-year period with the wrong start: half of a year's $18,000. The half-year convention is a MACRS rule for equipment, furniture, and vehicles. Software is written off by the month.\n\n**$18,000.** This is a full year, $54,000 ÷ 3. The program was in service for only the last three months of 2026.\n\nTwo facts in the question shut other doors. Panda elected out of bonus depreciation for software, which would otherwise have let it deduct all $54,000 in 2026. And the program is custom software, so Section 179 was never open to it. Section 179 takes only software that is sold off the shelf to the general public.",
+      "followups": [
+        "What makes software \"off the shelf\"?",
+        "How would software that Panda writes itself be treated?",
+        "What if the program had come with a business?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01428.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which recovery period applies to purchased software. Two facts decide it: what kind of software it is, and what came with it.\n\n| Software | Recovery |\n|---|---|\n| Off-the-shelf, bought alone or with a business | 36 months |\n| Custom, bought on its own | 36 months |\n| Custom, bought with a business | 15 years |\n\nThe 36 months reflect how quickly software goes out of date. They start with the **month in which the software is placed in service**, and the write-off is straight-line. The 15-year period belongs to Section 197, which gathers the intangibles that a buyer gets with a business, so that nobody has to argue about how to divide the price among them. Off-the-shelf software stays out even then, because anyone can see what it costs.\n\nThere are faster choices. Software with a 36-month period qualifies for bonus depreciation, unless the taxpayer elects out. Off-the-shelf software also qualifies for Section 179, and custom software does not.\n\nPanda's program is custom software, bought from a developer that sold it nothing else. So the period is 36 months, from October 2026. With bonus depreciation elected out, the 2026 deduction is $54,000 ÷ 36 × 3 = $4,500. See [What Section 197 Leaves Out](/textbook/reg/property-transactions/cost-recovery-depreciation-and-amortization#what-section-197-leaves-out).",
+      "followups": [
+        "Does software count in the mid-quarter 40% test?",
+        "What does Panda deduct for the program in 2027?",
+        "Why would Panda elect out of bonus depreciation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01428.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Name the software.** It is custom software, not a program sold off the shelf.\n2. **Ask what came with it.** Nothing: Panda did not acquire a business. So the 15-year period of Section 197 does not apply, and the period is 36 months.\n3. **Check the faster choices.** Panda elected out of bonus depreciation for software, and Section 179 does not cover custom software.\n4. **Find a month's amount.** $54,000 ÷ 36 = $1,500.\n5. **Count the months.** The write-off starts with the month in which the program is placed in service. October, November, and December are three months.\n6. **Multiply.** $1,500 × 3 = $4,500.\n\nThe slip to avoid is reaching for 15 years as soon as the question says \"custom.\" That gives $54,000 ÷ 180 × 3 = $900. The word matters only when a business comes with the software.",
+      "followups": [
+        "In which month does the write-off end?",
+        "What if Panda had not elected out?",
+        "What if the program had come with the developer's business?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01428.mcq-explain-choices": 1,
+    "MCQ-REG-01428.mcq-concept": 1,
+    "MCQ-REG-01428.mcq-steps": 1
+  }
+}

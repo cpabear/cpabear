@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01491",
+  "hash": "ac995397de41",
+  "answers": [
+    {
+      "id": "MCQ-REG-01491.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to disagree with the amount and prove the $21,000 value. The IRS is right that a sale is missing and wrong about how much of it is income.\n\n**Agree with it, because the sale should have been on the return.** Admitting the mistake is not the same as accepting the figure. A signed response form accepts both. Ivy would pay tax on $24,000 when her gain was $3,000, because the notice gives her no basis at all.\n\n**Disagree with it, because an inheritance is not taxed.** This mixes up two events. Receiving the shares was an inheritance, which is not income. Selling them was a sale, and it is taxed on the gain over their value at death. Telling the IRS that nothing is taxable would be wrong by $3,000.\n\n**Disagree with the amount, and prove the $21,000 value.** This is the answer. Ivy returns the response form, marks that she disagrees, and adds a signed statement and copies of her proof. A brokerage statement for the date of death, or the estate's records, would show the $21,000.\n\n**Leave it unanswered, and report the gain next year.** Silence helps the wrong figure along. The next letter is a notice of deficiency for tax on the full proceeds. Reporting the gain on a later return would put it in the wrong year and answer nothing.\n\nThe gap in the broker's form caused all of this. The broker reported what the shares sold for and knew nothing of what they were worth when Ivy's uncle died, so only she could supply it.",
+      "followups": [
+        "What proves the value on the date of death?",
+        "Is Ivy's gain long-term?",
+        "Does Ivy also need to amend her return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01491.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to answer a CP2000 that is partly right. The notice comes from a match between forms and a return, so it can only be as complete as the forms.\n\n**Why the notice says $24,000.** A broker's form always shows the proceeds. For inherited shares, it often shows no basis. If the sale is not on the return either, the IRS has a sale price and nothing to subtract, so it proposes to tax all of it.\n\n**What the right amount is.** Inherited property takes its fair market value at the owner's death as basis. Any rise in value during the uncle's life is never taxed as income to Ivy. Only the change after his death is, and it is long-term whatever the holding period.\n\n**How to disagree with part.** The taxpayer returns the response form with a signed statement of what is wrong and copies of the papers that show it. The IRS then works out the tax again on the right amount.\n\n**How to avoid it.** Reporting the sale, even one with little or no gain, puts the basis in front of the IRS from the start.\n\nIvy's basis is $21,000, so her answer brings the proposed $24,000 of income down to a $3,000 gain. See [If a Sale Is Left Off](/textbook/reg/taxation-of-individuals/how-to-review-form-1040#if-a-sale-is-left-off).",
+      "followups": [
+        "How would the sale look on Form 8949?",
+        "What if the shares had been a gift instead?",
+        "What if Ivy had sold them at a loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01491.mcq-explain-choices": 1,
+    "MCQ-REG-01491.mcq-concept": 1
+  }
+}

@@ -43,6 +43,55 @@ How is each reported?
 
 Reporting only a net figure would leave Schedule B out of step with the form.
 
+## wrong-form-1099
+title: Form 1099 that shows too much
+section: a-form-the-taxpayer-disputes
+
+Form 1099 shows more than was paid: four steps
+
+???
+
+1. Ask the payer in writing for a **corrected form**.
+2. Report the **right amount**, whether or not the corrected form has come.
+3. **Explain the difference** on the return where there is a place for it.
+4. **Keep the proof**, such as invoices and bank deposits.
+
+## disputed-form-in-court
+title: IRS's burden on a disputed form
+section: a-form-the-taxpayer-disputes
+
+Disputed Form 1099 in court: when must the IRS show more than the form?
+
+???
+
+When the taxpayer **reasonably disputes** the income and has **cooperated fully** with the IRS.
+
+Then the IRS must produce reasonable and probative information in addition to the form.
+
+## cp2000-notice
+title: What a CP2000 is
+section: the-irs-match-and-the-cp2000
+
+CP2000 notice
+
+???
+
+A **proposal**, not a bill. A payer's form does not match the return, and the notice shows the change in tax that would follow. An answer is due **30 days** after its date.
+
+With no answer, the IRS sends a **notice of deficiency**, with 90 days to petition the Tax Court.
+
+## agreeing-with-a-cp2000
+title: Agreeing with a CP2000
+section: the-irs-match-and-the-cp2000
+
+Agree with a CP2000: amended return needed?
+
+???
+
+**No, if nothing else changes.** Sign the response form and send it back.
+
+To report other income, credits, or expenses, send Form 1040-X as well, with "CP2000" written on top. And check other years for the same mistake.
+
 ## rollover-withholding
 title: Rollover paid to the participant
 section: retirement-distributions-and-social-security-benefits
@@ -56,6 +105,18 @@ Taxable amount?
 **\$10,000**, the amount withheld and not rolled over. To roll over the whole distribution, the employee must make up the withheld \$10,000 from other funds.
 
 A taxable amount not rolled over also bears the 10% additional tax before age 59½, unless an exception applies.
+
+## direct-rollover-lines
+title: Direct rollover on Form 1040
+section: boxes-that-only-look-like-income
+
+Direct rollover, 401(k) to traditional IRA: on the return or not?
+
+???
+
+**On it, with nothing taxed.** The whole amount goes on the gross line for pensions and annuities, \$0 on the taxable line, and the Rollover box is checked.
+
+The IRS has the Form 1099-R, so leaving the rollover off invites a notice.
 
 ## qualified-charitable-distribution
 title: Gift sent straight from an IRA
@@ -135,6 +196,18 @@ Traditional 401(k) deferrals are left out of **box 1** but are still subject to 
 
 Designated **Roth** deferrals come out of after-tax pay, so they stay in box 1. A draft that subtracts them understates wages.
 
+## health-coverage-code-dd
+title: Box 12 with code DD
+section: boxes-that-only-look-like-income
+
+Form W-2, box 12, code DD
+
+???
+
+The cost of **employer-sponsored health coverage**, shown for information only. It is not income and goes nowhere on Form 1040.
+
+Adding it to box 1 overstates wages.
+
 ## form-1099-div-boxes
 title: Reading Form 1099-DIV
 section: dividends-on-form-1099-div
@@ -160,6 +233,29 @@ What to report?
 ???
 
 **A \$200 long-term capital gain.** A blank basis means the broker did not report it, not that it is zero. Inherited shares take fair market value at the date of death and are always long-term.
+
+## wrong-basis-vs-no-basis
+title: Fixing the broker's basis
+section: two-sales-with-no-basis
+
+Form 8949: broker reported the wrong basis vs. no basis
+
+???
+
+- **Wrong basis, reported to the IRS:** keep it in the basis column, and correct it in the adjustment column with **code B**.
+- **No basis:** enter the right one in the basis column, with nothing to adjust.
+
+## sale-left-off
+title: A sale missing from the return
+section: if-a-sale-is-left-off
+
+Sale left off the return, no basis on Form 1099-B: what may the IRS count as income?
+
+???
+
+The **whole proceeds**. The broker's form shows what the sale brought in, and only the taxpayer can show what the shares cost.
+
+So report every sale on Form 8949, even with little gain or none.
 
 ## stock-option-basis
 title: Shares from a nonqualified stock option
@@ -200,6 +296,18 @@ Business's 1099-NEC fees on Schedule 1: where do they belong?
 On **Schedule C**, with the business's expenses, and on Schedule SE.
 
 The correction usually **lowers AGI**, through the expenses and the deduction for half of self-employment tax, while it **raises total tax**, through the self-employment tax the draft missed.
+
+## form-1099-nec-filers
+title: Who files Form 1099-NEC
+section: a-wrong-form-and-no-form
+
+Form 1099-NEC: who files for 2026 payments?
+
+???
+
+Generally a **business** that pays a nonemployee **\$2,000 or more** for services in the year. It was \$600 before 2026 and is adjusted for inflation after it.
+
+Someone who pays for a personal service files nothing. The worker reports the income either way.
 
 ## royalties-schedule-c-or-e
 title: Royalties, Schedule C or Schedule E

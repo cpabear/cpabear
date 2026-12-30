@@ -1250,6 +1250,147 @@
       }
     },
     {
+      "question": "reg-contracts.admitted-earlier-promise",
+      "hash": "3fb52d1cf8a5",
+      "answers": [
+        {
+          "id": "reg-contracts.admitted-earlier-promise.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Most rules of evidence ask whether something is true. The parol evidence rule asks something else: what did the parties finally agree on?\n\n**The idea.** Before a signing, people offer many things and drop some of them. When they sign a writing as their complete and final agreement, it replaces everything that was said before. A promise that did not make it into the writing is treated as dropped, even if both sides remember it well.\n\n**So two questions decide.**\n\n- **When** was the promise made? Before the writing, or orally at the same time, is too early. A promise made after the writing is not covered by the rule.\n- **What is it for?** If it would add a term or contradict one, it stays out. If it shows fraud, duress, or a mistake, explains an ambiguous term, or proves a condition that had to occur first, it comes in.\n\n**The writing has to be complete.** If the parties did not mean the paper to be their whole agreement, that can be proved, and then the earlier promise may count. A sentence in the contract saying that it is the entire agreement makes this hard.\n\n**What it is confused with.** The Statute of Frauds is about contracts with **no** signed writing, and an admission can matter there: under the UCC, a party who admits in court that there was an oral sale of goods can be held to it. The parol evidence rule starts from a writing that **exists**, and an admission does not get around it.",
+          "followups": [
+            "Which exceptions does the parol evidence rule have?",
+            "Does the rule cover written promises too?",
+            "What is an integrated contract?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-contracts.admitted-earlier-promise.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. signs a contract, stated to be the parties' entire agreement, for Honey Security to guard its warehouse at $4,000 a month. The day before, Honey's manager had said, \"We will throw in two cameras for free.\" Honey does not deny it, but it refuses to install them.\n\n1. **When was the promise made?** Before the signing.\n2. **What would it do?** Add a term, the two cameras.\n3. **Is the writing complete?** It says so.\n4. **Does an exception apply?** No. There is no fraud and no unclear term.\n\nPolar cannot enforce the promise, although Honey admits it.\n\n**Change one fact.** Honey makes the promise a month after the signing, in return for $100 more a month. The parol evidence rule does not cover a later agreement, and the extra $100 is consideration. Polar can enforce it.",
+          "followups": [
+            "What if the later promise had been free of charge?",
+            "What if Honey never intended to supply any cameras?",
+            "What if the contract did not claim to be complete?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-contracts.admitted-earlier-promise.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The rule makes a signed contract reliable. A lender, an auditor, or a new manager can read it and know the deal, without asking everybody what was said at lunch.\n\nThe price is that a real promise can be lost. Suppose that Kodiak Inc. leases copiers for $60,000 over three years. The salesperson promises free toner, worth about $9,000, and Kodiak's manager signs without looking for it. The lease says that it is the entire agreement. When the first toner bill comes, the salesperson says, \"Yes, I did say that,\" and the company still sends the bill.\n\nKodiak has budgeted $60,000 for a deal that costs $69,000. The honest salesperson does not help, because the promise was made before a complete writing. It would have taken one line in the lease to save $9,000.\n\nThe mistake can also reach the accounts. If Kodiak treats the toner as free and leaves the bills unpaid, it leaves out an expense and a liability that it really has.\n\nSo the time to use an oral promise is before the signing. Read the draft with a list of everything that was promised, and have whatever is missing written in. After the signing, only a new agreement will help.",
+          "followups": [
+            "What can Kodiak do after it has signed?",
+            "Would proof of fraud change the result?",
+            "Does a later change to the lease need consideration?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-contracts.admitted-earlier-promise.card-detail": 1,
+        "reg-contracts.admitted-earlier-promise.card-example": 1,
+        "reg-contracts.admitted-earlier-promise.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-contracts.side-agreement-conditions",
+      "hash": "2682c5c2a165",
+      "answers": [
+        {
+          "id": "reg-contracts.side-agreement-conditions.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The three conditions separate a second contract from a missing piece of the first one. Two parties can make several contracts on one day. The parol evidence rule protects the written one, but it does not cancel the others.\n\n1. **Separate in form.** The side agreement should be able to stand on its own feet, usually with its own subject and its own price or exchange.\n2. **No contradiction.** If the writing says $50,000, no side agreement can make it $45,000. This includes contradictions with what the writing clearly implies.\n3. **Not expected in the writing.** Ask, \"If this had really been part of the deal, would these parties have put it in this paper?\" The answer depends on how detailed the paper is and how closely the promise is tied to its subject. A long contract that covers everything about a building, and says nothing about a promise to repair it, suggests that the promise was dropped.\n\n**The third one decides most cases,** and it is a matter of judgment. Judges who agree on the rule can disagree on how it applies.\n\n**What it is confused with.** The exceptions to the parol evidence rule, such as fraud or an ambiguous term, deal with evidence **about the written contract**. This test deals with **another agreement** beside it. An oral side agreement also has to meet the Statute of Frauds on its own, so a side sale of land still needs a writing.",
+          "followups": [
+            "What are the exceptions to the parol evidence rule?",
+            "Does it matter that the contract says it is complete?",
+            "How does the UCC treat consistent additional terms?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-contracts.side-agreement-conditions.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Company signs a ten-page contract to buy Cub Co.'s bakery for $300,000. On the same day, Cub's owner orally agrees to teach a weekend baking class at Koala's other store for $400.\n\n1. **Separate?** Yes. It has its own subject and its own price.\n2. **Any contradiction?** No. The contract says nothing about classes.\n3. **Expected in the contract?** Probably not. A class at another store is not part of buying this bakery.\n\nAll three conditions are met, so Koala can probably prove the agreement about the class.\n\n**Change one fact.** The oral promise is that Cub's owner will not open another bakery in town for two years. It does not contradict the contract. But a buyer who cared about this would be expected to have it written into a ten-page contract for the business. It fails the third condition, and Koala will probably not be able to enforce it.",
+          "followups": [
+            "What if the contract were only half a page long?",
+            "What if the owner made the promise a week later?",
+            "When is a promise not to compete enforceable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-contracts.side-agreement-conditions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Business people settle details by handshake all the time. The rule decides which of those handshakes survive once a formal contract is signed.\n\nSuppose that Salmon Entertainment buys a theater for $1,200,000. The seller's president says at the closing table, \"Of course, we will fix the elevator before you open.\" Nobody adds it to the contract, which has 30 pages and lists other repairs. The elevator costs $85,000 to fix, and the seller refuses.\n\nSalmon will probably have to pay. The promise concerns the very building that was sold, and a contract that lists other repairs would naturally have listed this one. Its owners now need $85,000 that they did not borrow, just when they are about to open.\n\nAn accountant who helps with such a purchase can prevent this. When a client mentions an oral promise, the useful question is, \"Where is it in the contract?\" If the answer is \"nowhere,\" there are two ways to be safe: add it to the contract, or put it in a separate signed agreement with its own terms.\n\nThe test helps on the other side too. A seller who really did make a separate deal, such as a sale of some old seats for $2,000, cannot escape it merely because the theater contract does not mention it.",
+          "followups": [
+            "What makes a side agreement separate in form?",
+            "Would Salmon have a claim if the president had lied?",
+            "Does a side agreement need its own consideration?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-contracts.side-agreement-conditions.card-detail": 1,
+        "reg-contracts.side-agreement-conditions.card-example": 1,
+        "reg-contracts.side-agreement-conditions.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-contracts.ucc-evidence-beside-a-writing",
+      "hash": "32e9c74d2fad",
+      "answers": [
+        {
+          "id": "reg-contracts.ucc-evidence-beside-a-writing.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The UCC lets in more outside evidence than the common law traditionally did, because merchants write short contracts and leave much unsaid.\n\n**Three kinds of background, always allowed:**\n\n- **Course of performance:** how the parties have acted under **this** contract, such as accepting four deliveries that came on Fridays.\n- **Course of dealing:** how they acted under their **earlier** contracts.\n- **Usage of trade:** what people in the **industry** generally mean or do.\n\nThey come in even when the words look clear, since the words may mean something special to these parties. When they conflict, the most specific one usually counts the most: the performance of this contract, then earlier dealings, then the trade. A clear term of the writing itself comes before all three.\n\n**Consistent additional terms.** These are terms that the writing leaves out and that do not conflict with it. They are allowed beside a final writing, but not beside one that is **complete and exclusive**. So a writing can be final about what it says without claiming to say everything.\n\n**What stays out.** Earlier agreements, and oral ones made at the same time, that contradict the writing.\n\n**What it is confused with.** The gap fillers of Article 2 supply a missing price or place of delivery when the parties agreed on nothing. The evidence here shows what they **did** agree on. Agreements made after the writing are modifications, which this rule does not cover.",
+          "followups": [
+            "How does the common law treat an additional term?",
+            "What does Article 2 do when the price is missing?",
+            "What makes a writing complete and exclusive?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-contracts.ucc-evidence-beside-a-writing.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. agrees in writing to sell Bear Co. \"100 cords of dry firewood\" for $25,000. The writing is final but does not say that it is complete. The wood arrives, and Bear says that it is too wet.\n\n1. **Usage of trade.** In the firewood business, \"dry\" means at most 20% moisture. Bear may prove this, because it explains a term.\n2. **Consistent additional term.** The day before signing, Grizzly had orally agreed to stack the wood. This does not conflict with the writing, so Bear may prove it too.\n3. **Contradiction.** Grizzly says that they had earlier agreed on $28,000. This stays out, because the writing says $25,000.\n\n**Change one fact.** The writing says that it is the complete and exclusive statement of the deal. The meaning of \"dry\" can still be shown, but the promise to stack the wood is now kept out.",
+          "followups": [
+            "What if the parties' earlier contracts allowed 25% moisture?",
+            "What if Grizzly agreed to stack the wood after signing?",
+            "What can Bear do about wet wood?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-contracts.ucc-evidence-beside-a-writing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A contract for goods may be one page long and still rest on years of shared habits. The rule lets a court read the page the way the parties did.\n\nSuppose that Panda Industries buys 5,000 \"units\" of cloth from Kodiak Inc. for $50,000. In their ten earlier contracts, a unit was a roll of 20 yards. A new manager at Kodiak ships 5,000 rolls of 10 yards and says, \"The contract does not state a length, so anything goes.\"\n\nIf Panda's accountant believed that nothing outside the contract could count, Panda would record $50,000 of inventory and pay the bill for half the cloth it needed. In fact, the earlier contracts are a course of dealing that shows what \"unit\" means. Panda can say that the delivery does not conform and insist on what it was promised.\n\nThe other half of the rule matters as well. Had Kodiak's old manager promised a free cutting service on the phone before the signing, and had the contract said that it was complete and exclusive, Panda could not add the service later.\n\nSo keep the old contracts and records of deliveries. They are evidence of meaning. But a new promise belongs in the contract itself.",
+          "followups": [
+            "What remedies does a buyer of nonconforming goods have?",
+            "Which kind of evidence counts most when they conflict?",
+            "What if this were Panda's first contract with Kodiak?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-contracts.ucc-evidence-beside-a-writing.card-detail": 1,
+        "reg-contracts.ucc-evidence-beside-a-writing.card-example": 1,
+        "reg-contracts.ucc-evidence-beside-a-writing.card-matters": 1
+      }
+    },
+    {
       "question": "reg-contracts.intended-vs-incidental-beneficiary",
       "hash": "8209174dee00",
       "answers": [
@@ -1298,51 +1439,192 @@
       }
     },
     {
-      "question": "reg-contracts.rights-not-assignable",
-      "hash": "ceaca1d728d8",
+      "question": "reg-contracts.donee-vs-creditor-beneficiary",
+      "hash": "0eacaea4efaa",
       "answers": [
         {
-          "id": "reg-contracts.rights-not-assignable.card-detail.v1",
+          "id": "reg-contracts.donee-vs-creditor-beneficiary.card-detail.v1",
           "preset": "card-detail",
-          "text": "A right to be paid is a kind of property, and it can usually be handed to someone else. The person who owes the money loses nothing by paying a different name. The three exceptions cover the cases in which the switch would not be fair.\n\n1. **The contract prohibits it.** The parties agreed in advance to deal only with each other.\n2. **A material change in duty or risk.** A promise to insure one owner's quiet warehouse is not a promise to insure whoever buys it. A promise to supply \"all the flour you need\" to one small bakery is not a promise to supply a national chain.\n3. **Personal rights.** Some rights depend on who the person is, such as a right to private lessons or to a particular person's advice.\n\n**What is not an exception.** The other party's dislike of the new holder is no reason, and its consent is not required.\n\n**What the assignee gets.** The assignee stands in the assignor's shoes. If the work was defective, the debtor may subtract the damages, just as it could have against the assignor.\n\n**Rights and duties are different.** Assigning a right moves the benefit. Transferring a duty is a delegation, which has its own rules and does not free the person who delegates.\n\nOn the exam, ask, \"Would this change make the other side's job harder or riskier?\" If not, the assignment is usually good.",
+          "text": "Both types answer the same question: why did a party to the contract want the performance to go to somebody else?\n\n**Donee.** The party wants to be generous. It pays for something and has it delivered to a relative, a friend, or a charity. Life insurance is the common example: the policyholder pays the premiums, and the insurer pays the person named in the policy.\n\n**Creditor.** The party wants to get rid of a debt. In place of being paid itself, it has the other party pay its lender. A common example is a buyer of real estate who promises the seller to take over the payments on the seller's mortgage. The lender can hold the buyer to that promise.\n\n**Why the difference matters.** In both cases, the beneficiary can enforce the promise once its rights vest. They differ in what is left if the promise fails. A creditor still has its **original claim** against the party who owed it money. A donee usually has no claim against the giver, because a promise to make a gift is generally not enforceable.\n\n**What it is confused with.** An **incidental** beneficiary also gains from the contract, but nobody made it for that purpose. A cafe that would have more customers if an office were built next door is one. A mention in the contract is not required for an intended beneficiary, but a performance that goes directly to the person is a strong sign.",
+          "followups": [
+            "When do a beneficiary's rights vest?",
+            "Can an incidental beneficiary ever sue?",
+            "What defenses can be raised against a beneficiary?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-contracts.donee-vs-creditor-beneficiary.card-example.v1",
+          "preset": "card-example",
+          "text": "Riley sells a food truck to Dana for $40,000. The contract tells Dana to pay $25,000 to Polar Bank, which lent Riley the money for the truck, and $15,000 to Riley's nephew, Lee, as a graduation present.\n\n1. **Polar Bank.** Riley owes it money, and Dana's payment will settle that. It is a **creditor beneficiary**.\n2. **Lee.** Riley owes him nothing and wants to give him a present. He is a **donee beneficiary**.\n3. **The effect.** Once their rights vest, both can sue Dana if they are not paid. If Dana cannot pay, the bank can still collect its $25,000 from Riley. Lee has no such claim.\n\n**Change one fact.** The contract says only that Dana will pay Riley $40,000. Riley has told Lee, \"I will be able to help you once Dana pays.\" Lee now would gain only from what Riley might do later. He is an **incidental beneficiary** and cannot enforce the contract.",
+          "followups": [
+            "What if the truck does not run?",
+            "What if Riley and Dana change the contract?",
+            "Does Lee have to give anything in return?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-contracts.donee-vs-creditor-beneficiary.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The distinction tells a lender, a relative, or a charity whether it may rely on somebody else's contract, and what remains if that contract fails.\n\nSuppose that Cub Co. owes Polar Bank $80,000. It sells its equipment to Grizzly Inc., which promises to pay the $80,000 straight to the bank. The bank's loan officer decides, \"We have no contract with Grizzly, so this does not concern us,\" and does nothing. A year later, Cub is out of business, and Grizzly has paid nobody.\n\nThe officer had missed a good claim. The bank was a creditor beneficiary and could have sued Grizzly in its own name. If the officer writes the loan off as a loss without asking Grizzly to pay, the bank gives up $80,000 that it might still collect.\n\nThe opposite mistake is just as costly. A supplier hears that a hotel chain has signed a contract to build next door and orders $30,000 of extra stock. The hotel is never built. Nobody made that contract for the supplier. It is an incidental beneficiary, and the $30,000 is its own problem.\n\nSo before anybody counts on a contract that they did not sign, they should ask whether its performance was promised **to them**, as a gift or as payment of a debt.",
+          "followups": [
+            "Can the bank still claim against Cub?",
+            "What could the bank have done to make its rights vest?",
+            "How is an assignee different from a beneficiary?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-contracts.donee-vs-creditor-beneficiary.card-detail": 1,
+        "reg-contracts.donee-vs-creditor-beneficiary.card-example": 1,
+        "reg-contracts.donee-vs-creditor-beneficiary.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-contracts.vesting-of-beneficiary-rights",
+      "hash": "b404522666c8",
+      "answers": [
+        {
+          "id": "reg-contracts.vesting-of-beneficiary-rights.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Before the rights vest, a promise to a beneficiary is like a gift that has been wrapped but not handed over. The parties made it, and they can still change their minds.\n\n**The three ways have one thing in common.** In each of them, the beneficiary has done something about the promise, so taking it away would now be unfair.\n\n1. **Reliance.** It has to be a real change of position, such as signing a lease or turning down a job. Being happy about the news is not enough.\n2. **Suing.** A beneficiary who goes to court has shown that it accepts and counts on the promise.\n3. **Agreeing at a party's request.** A lender that is asked, \"Will you look to the buyer for payment?\" and says yes has agreed.\n\n**The clock.** Each of them counts only if it comes **before** the beneficiary hears that the promise has been changed or canceled.\n\n**After vesting,** the two parties need the beneficiary's consent for any change that takes the promise away. They can also give up the power to change it from the start, by saying in the contract that the beneficiary's rights are irrevocable.\n\n**What it is confused with.** Vesting does not guarantee payment. A vested right can still be defeated by a defense, such as the other party's failure to perform. And vesting concerns only **intended** beneficiaries. An incidental beneficiary's reliance, however expensive, creates no right.",
+          "followups": [
+            "What defenses survive after the rights vest?",
+            "Does a beneficiary have to know about the promise?",
+            "What is the difference from promissory estoppel?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-contracts.vesting-of-beneficiary-rights.card-example.v1",
+          "preset": "card-example",
+          "text": "On March 1, Morgan pays Honey Security $3,000 to protect the shop of a friend, Ivy, for a year, as a gift. Ivy hears of it on March 4. On March 8, Ivy cancels her own alarm service, which she can restart only for a $500 fee. On March 12, Morgan and Honey agree to call the contract off.\n\n1. **Is Ivy an intended beneficiary?** Yes, a donee.\n2. **What did she do?** She gave up her alarm service because of the promise.\n3. **When?** On March 8, before she heard of any change.\n\nHer rights vested on March 8, so Morgan and Honey needed her consent. Ivy can hold Honey to its promise.\n\n**Change one fact.** Morgan tells Ivy on March 7 that the contract is off, and she cancels her alarm service anyway. Now the reliance comes after she heard of the change. Nothing had vested, and she has no claim.",
+          "followups": [
+            "What if Ivy had only thanked Morgan on March 5?",
+            "What if Morgan had never paid Honey?",
+            "Could the contract have made the gift irrevocable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-contracts.vesting-of-beneficiary-rights.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two sides need to know the moment when the rights vest: the parties who might want to change their contract, and the beneficiary who is thinking of counting on it.\n\nSuppose that Bear Co. buys a business from Kodiak Inc. and promises to pay Kodiak's $60,000 debt to Polar Bank. Kodiak asks the bank to accept Bear as the one who will pay, and the bank writes back that it does. Two months later, Bear finds out that the business is worth less than it had thought. Kodiak, which wants to keep a good customer, agrees that Bear need not pay the bank after all. Bear takes the $60,000 out of its liabilities.\n\nThat is a mistake. The bank had agreed to the promise at Kodiak's request, so its rights had vested. Kodiak could no longer let Bear off. Bear still owes the bank $60,000, and its liabilities are understated by that amount.\n\nThe beneficiary can lose as well. Had the bank never answered Kodiak's letter, and never sued or relied on Bear, nothing would have vested, and the two companies could have changed the deal without asking it. A short reply was worth $60,000.",
+          "followups": [
+            "Would Kodiak still owe the bank anything?",
+            "What if Bear had a defense against Kodiak?",
+            "What kind of beneficiary is the bank?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-contracts.vesting-of-beneficiary-rights.card-detail": 1,
+        "reg-contracts.vesting-of-beneficiary-rights.card-example": 1,
+        "reg-contracts.vesting-of-beneficiary-rights.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-contracts.defenses-against-a-beneficiary",
+      "hash": "b4522afd28f2",
+      "answers": [
+        {
+          "id": "reg-contracts.defenses-against-a-beneficiary.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The beneficiary's claim is borrowed. It comes from a contract between two other people, so anything that would defeat the claim there defeats it here.\n\n**Which defenses count.** The party who made the promise may use any defense that comes from that same contract. A debt that the other party owes it from some other deal does not count. The usual ones are:\n\n- The other party **never performed**, or committed a material breach.\n- The promise was obtained by **fraud** or duress.\n- A **condition** for payment never occurred.\n- The contract was **unenforceable**, for example because it needed a writing.\n\n**Why this is fair.** The promise was the price of something. If the party who made it never received that something, sending the payment to a different address does not make it due. The beneficiary usually gave nothing for the promise, or still has its old claim against the other party.\n\n**Vesting does not change this.** Vesting stops the two parties from **agreeing** to take the promise away. A defense is not an agreement between them. It is a reason why the promise was never owed.\n\n**What it is confused with.** An **assignee** is in a similar place: it takes a right that somebody transferred to it, with the defenses that go with it. The difference is how each gets the right. A beneficiary is named or meant from the start, in the contract itself. An assignee comes later, when a party to the contract transfers its right.",
+          "followups": [
+            "What if the other party performed badly, but did perform?",
+            "Does a creditor beneficiary keep its original claim?",
+            "Can the beneficiary be sued for the other party's breach?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-contracts.defenses-against-a-beneficiary.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Co. agrees to sell a delivery van to Panda Industries for $35,000. Cub asks Panda to pay Polar Bank, to which Cub owes that amount, and the bank agrees to look to Panda. Cub told Panda that the van had never been in an accident, knowing that it had.\n\n1. **What is the bank?** A creditor beneficiary, and its rights have vested.\n2. **What could Panda say to Cub?** That it was induced to buy by fraud. It may cancel the contract.\n3. **What can Panda say to the bank?** The same. Once Panda returns the van and cancels, it owes the bank nothing.\n\nThe bank must look to Cub for its $35,000.\n\n**Change one fact.** Cub told the truth, and the van is fine. Panda simply regrets the purchase, and Cub kindly agrees to cancel it. That is not a defense but a new agreement, and it comes after the bank's rights vested. Panda still owes the bank $35,000.",
+          "followups": [
+            "What if the bank had not yet agreed when they canceled?",
+            "What if Panda decided to keep the van?",
+            "Is fraud in the inducement a reason to cancel?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-contracts.defenses-against-a-beneficiary.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A lender that is told, \"The buyer will pay you directly,\" may think that its risk is gone. It has only changed. The lender now depends on whether two other companies keep their promises to each other.\n\nSuppose that Grizzly Inc. owes Polar Bank $200,000 and sells a machine to Kodiak Inc., which promises to pay the bank. The bank agrees, marks the loan \"safe,\" and stops asking about Grizzly. Grizzly then runs out of money and never delivers the machine. Kodiak refuses to pay, and it is right to refuse, because it received nothing.\n\nThe bank still has its claim against Grizzly, but Grizzly cannot pay. If the bank had set aside nothing for this loan, its assets are overstated by the part of the $200,000 that it will never collect.\n\nTwo questions would have shown the danger earlier: has the other party performed, and does the buyer have any complaint? A careful bank asks for proof of delivery before it relaxes.\n\nThe rule protects Kodiak as well. Without it, a dishonest seller could take an order, name its bank as the one to be paid, and deliver nothing, and the buyer would have to pay all the same.",
+          "followups": [
+            "What if Kodiak had received a machine with small defects?",
+            "Could the bank ask Kodiak to give up its defenses?",
+            "When did the bank's rights vest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-contracts.defenses-against-a-beneficiary.card-detail": 1,
+        "reg-contracts.defenses-against-a-beneficiary.card-example": 1,
+        "reg-contracts.defenses-against-a-beneficiary.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-contracts.rights-not-assignable",
+      "hash": "5e1efda96dd3",
+      "answers": [
+        {
+          "id": "reg-contracts.rights-not-assignable.card-detail.v2",
+          "preset": "card-detail",
+          "text": "A right to be paid is a kind of property, and it can usually be handed to someone else. The person who owes the money loses nothing by paying a different name. The three exceptions cover the cases in which the switch would not be fair.\n\n1. **The contract prohibits it.** The parties agreed in advance to deal only with each other. But under the UCC, such a ban is generally ineffective against a business's right to be paid for goods or services. Businesses borrow against those rights or sell them, and one line in a customer's contract should not spoil that.\n2. **A material change in duty or risk.** A promise to insure one owner's quiet warehouse is not a promise to insure whoever buys it. A promise to supply \"all the flour you need\" to one small bakery is not a promise to supply a national chain.\n3. **Personal rights.** Some rights depend on who the person is, such as a right to private lessons.\n\n**What is not an exception.** The other party's dislike of the new holder is no reason, and its consent is not required.\n\n**What the assignee gets.** The assignee stands in the assignor's shoes. If the work was defective, the debtor may subtract the damages.\n\n**Rights and duties are different.** Assigning a right moves the benefit. Transferring a duty is a delegation, which has its own rules and does not free the person who delegates.\n\nIf a question gives a contract that bans assignment, ask first **what kind of right** is being assigned.",
           "followups": [
             "Why does notice of an assignment matter?",
             "What is a novation?",
             "Which duties cannot be delegated?"
           ],
           "model": "claude-code",
-          "written": "2026-12-25"
+          "written": "2026-12-30"
         },
         {
-          "id": "reg-contracts.rights-not-assignable.card-example.v2",
+          "id": "reg-contracts.rights-not-assignable.card-example.v3",
           "preset": "card-example",
-          "text": "Riley finishes a $6,000 job for Polar Inc. and assigns the payment to a bank.\n\n1. **Does the contract forbid it?** No.\n2. **Is Polar's duty harder or riskier?** No. It pays the same amount on the same day.\n3. **Is the right personal?** No. Money is money.\n\nThe assignment is **valid**, and Polar's consent is not needed. But part of Riley's work was defective, and Polar is entitled to $1,000 off. The bank stands in Riley's place, so it can collect only $6,000 - $1,000 = **$5,000**.\n\n**Change one fact.** The right that is assigned is not payment but insurance. Polar sells its quiet warehouse to a fireworks company and tries to pass along its fire policy. The insurer priced the risk of a quiet warehouse, and fireworks change that risk completely. The assignment **fails** unless the insurer agrees.",
+          "text": "Riley's design firm finishes a $6,000 job for Polar Inc. and assigns the payment to a bank. The contract says, \"No assignment without Polar's consent.\"\n\n1. **Does the ban stop it?** Generally no. This is a business's right to be paid for services, and the UCC overrides the clause for it.\n2. **Is Polar's duty harder or riskier?** No. It pays the same amount on the same day.\n3. **Is the right personal?** No. Money is money.\n\nThe assignment is **valid**. But part of the work was defective, and Polar is entitled to $1,000 off. The bank stands in Riley's place, so it can collect only $6,000 - $1,000 = **$5,000**.\n\n**Change one fact.** The right that is assigned is not payment but insurance. Polar sells its quiet warehouse to a fireworks company and tries to pass along its fire policy. The insurer priced the risk of a quiet warehouse, and fireworks change that risk completely. The assignment **fails** unless the insurer agrees.",
           "followups": [
             "What if Polar had paid Riley before hearing of the assignment?",
             "What if Riley assigned the duty to do the job?",
             "Can the bank recover the $1,000 from Riley?"
           ],
           "model": "claude-code",
-          "written": "2026-12-25"
+          "written": "2026-12-30"
         },
         {
-          "id": "reg-contracts.rights-not-assignable.card-matters.v3",
+          "id": "reg-contracts.rights-not-assignable.card-matters.v4",
           "preset": "card-matters",
-          "text": "Businesses raise cash by selling the money that customers owe them. That works only because most payment rights can be transferred, and only as well as the buyer checks what it is buying.\n\nSuppose Polar Bank pays Cub Co. $95,000 for $100,000 of invoices. It expects to earn $5,000. One customer, who owes $30,000, proves that Cub's work was defective and that $12,000 should come off. The customer could have said so to Cub, so it may say so to the bank. The bank collects $100,000 - $12,000 = $88,000 and has lost $7,000, unless it can recover from Cub.\n\nA careful buyer of receivables reads the contracts, asks the larger customers whether they have complaints, and makes the seller promise to cover any shortfall.\n\nThe exceptions protect the party that has to perform. Suppose Grizzly Bakery Supply promised a corner bakery all the flour it needs for two years at a fixed price, perhaps ten bags a week. The bakery assigns that right to a chain that uses two thousand. If flour prices rise, Grizzly would be ruined by a promise that it never made. Since the change is material, the assignment fails, and Grizzly owes the chain nothing.",
+          "text": "Businesses raise cash by selling the money that customers owe them. That works only because most payment rights can be transferred, even when a customer's contract says that they cannot, and only as well as the buyer checks what it is buying.\n\nSuppose Polar Bank pays Cub Co. $95,000 for $100,000 of invoices. It expects to earn $5,000. One customer, who owes $30,000, proves that Cub's work was defective and that $12,000 should come off. The customer could have said so to Cub, so it may say so to the bank. The bank collects $100,000 - $12,000 = $88,000 and has lost $7,000, unless it can recover from Cub. A careful buyer of receivables asks the larger customers whether they have complaints and makes the seller promise to cover any shortfall.\n\nThe exceptions protect the party that has to perform. Suppose Grizzly Bakery Supply promised a corner bakery all the flour it needs for two years at a fixed price, perhaps ten bags a week. The bakery assigns that right to a chain that uses two thousand. If flour prices rise, Grizzly would be ruined by a promise that it never made. Since the change is material, the assignment fails, and Grizzly owes the chain nothing.",
           "followups": [
             "What defenses can a debtor raise against an assignee?",
             "When does an assignment take effect?",
             "How should the bank notify Cub's customers?"
           ],
           "model": "claude-code",
-          "written": "2026-12-25"
+          "written": "2026-12-30"
         }
       ],
       "versions": {
         "reg-contracts.rights-not-assignable.card-plain": 1,
-        "reg-contracts.rights-not-assignable.card-example": 2,
-        "reg-contracts.rights-not-assignable.card-matters": 3,
-        "reg-contracts.rights-not-assignable.card-detail": 1
+        "reg-contracts.rights-not-assignable.card-example": 3,
+        "reg-contracts.rights-not-assignable.card-matters": 4,
+        "reg-contracts.rights-not-assignable.card-detail": 2
       }
     },
     {
@@ -1439,6 +1721,194 @@
         "reg-contracts.payment-after-assignment.card-steps": 4,
         "reg-contracts.payment-after-assignment.card-matters": 2,
         "reg-contracts.payment-after-assignment.card-detail": 1
+      }
+    },
+    {
+      "question": "reg-contracts.claims-against-an-assignee",
+      "hash": "728e7012aadd",
+      "answers": [
+        {
+          "id": "reg-contracts.claims-against-an-assignee.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Selling a debt should not leave the person who owes it worse off. So the obligor keeps its complaints, but the date of the notice draws a line between two kinds.\n\n**From the same contract.** The debt and the complaint are two halves of one deal: $10,000 for a good fence. If the fence is bad, the $10,000 was never fully earned. It does not matter when the fault shows, and the assignee knew that it was buying payment for that work.\n\n**Other claims.** An old unpaid bill, or damage from an accident, has nothing to do with the debt. The obligor could have set it off against what it owed the assignor, and it keeps that right for claims that **arose before notice**. After the notice, it knows that the money belongs to somebody else, so new unrelated claims have to be taken up with the assignor.\n\n**Reduce, not recover.** The assignee took over a right, not the assignor's liabilities. The claims can bring the debt down to zero. They cannot turn it into money owed by the assignee.\n\n**An agreement can change this.** A business may promise in its contract not to raise its defenses against an assignee. One that paid value in good faith, without notice of the problem, can generally hold the business to that.\n\n**What it is confused with.** Notice also decides whether a **payment** to the assignor counts. That is a separate question from whether a **claim** counts. Answer each on its own.",
+          "followups": [
+            "What if the obligor paid the assignor after notice?",
+            "Do consumers have more protection?",
+            "Who bears the loss when the claims exceed the debt?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-contracts.claims-against-an-assignee.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries owes Cub Printing $30,000 for catalogs. Cub assigns the payment to Kodiak Bank, whose notice reaches Panda on April 10. Panda has three complaints about Cub:\n\n1. **Misprinted pages** in the catalogs, found on April 25: $4,000. Same contract, so it counts.\n2. **Unpaid rent** of $1,500 for a storage room that Cub used in January. Unrelated, but older than the notice, so it counts.\n3. **A broken window**, hit by Cub's driver on April 20: $700. Unrelated and later than the notice, so it does not count.\n\nPanda owes the bank $30,000 - $4,000 - $1,500 = **$24,500**. It has to ask Cub for the $700.\n\n**Change one fact.** The misprints ruin all of the catalogs and cost Panda $33,000. The claim wipes out the $30,000, and Panda owes the bank nothing. The bank does not have to pay the other $3,000. Panda can claim it only from Cub.",
+          "followups": [
+            "What if the driver had hit the window on April 5?",
+            "What if Panda had agreed to waive its defenses?",
+            "Can the bank recover the shortfall from Cub?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-contracts.claims-against-an-assignee.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Whoever buys or lends against invoices needs to know what they are really worth, and the customers need to know what they may hold back.\n\nSuppose that a finance company buys a $50,000 invoice from Grizzly Roofing. The customer, Honey Company, has two complaints: the roof leaks, which costs $8,000, and Grizzly has just backed into Honey's gate, which costs $3,000. The notice of the assignment came a week before the accident. Honey subtracts both and pays $39,000.\n\nIt has paid $3,000 too little. The leak belongs to the same contract, but the gate does not, and it came after the notice. The finance company can still demand the $3,000. If Honey has already closed its books with the invoice marked as paid, it has left out a liability.\n\nThe finance company can be wrong too. If it lists the invoice at $50,000 because \"the customer never complained to us,\" it overstates its asset by $8,000. It has to accept the complaint about the roof, even one that comes months later.\n\nA short call to the customer before the purchase, asking about the work and any other claims, would have shown most of this in advance.",
+          "followups": [
+            "How can Honey recover the $3,000 for the gate?",
+            "What could the finance company require from Grizzly?",
+            "What does notice of an assignment have to say?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-contracts.claims-against-an-assignee.card-detail": 1,
+        "reg-contracts.claims-against-an-assignee.card-example": 1,
+        "reg-contracts.claims-against-an-assignee.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-contracts.proof-of-an-assignment",
+      "hash": "25550bcffa20",
+      "answers": [
+        {
+          "id": "reg-contracts.proof-of-an-assignment.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A letter that says \"pay us now, not them\" is either an ordinary notice of an assignment or an attempt at fraud, and on the first day the two can look the same. The rule lets the obligor find out without taking a risk.\n\n**The danger without it.** After notice, a payment to the assignor no longer counts. But a payment to an impostor does not count either. An obligor who cannot tell which it is could lose both ways.\n\n**What to ask for.** Reasonable proof, such as a copy of the assignment signed by the assignor. The obligor may also call the assignor, using contact details that it already had and not those in the letter.\n\n**What happens in the meantime.** The debt still falls due on its usual date. Until the proof arrives, the obligor may pay the **assignor**, and that payment discharges the debt, even if the assignment turns out to be genuine. The assignee then has to collect from the assignor.\n\n**When the protection ends.** Once the assignee provides the proof, only a payment to the assignee counts.\n\n**What it is confused with.** Asking for proof is not refusing consent. An obligor generally cannot block an assignment because it prefers its old creditor. And staying silent is not asking. If the obligor doubts the letter, does nothing, and pays the assignor, it has to pay again if the letter was true.",
+          "followups": [
+            "What if the proof arrives after the payment is made?",
+            "Does the obligor have to consent to the assignment?",
+            "Who usually sends the notice, and why?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-contracts.proof-of-an-assignment.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. owes Koala Cleaning $8,000, due on June 30. On June 12, it gets an email from \"Salmon Funding\" that says, \"Koala has sold us this debt. Please pay us.\" Bear has never heard of Salmon.\n\n1. **June 12:** Bear replies, \"Please send us proof of the assignment.\" Salmon does not answer.\n2. **June 30:** The debt is due. Bear pays Koala $8,000.\n3. **July 9:** Salmon sends a copy of the assignment, signed by Koala on June 1.\n\nThe assignment was genuine, but Bear's debt is **discharged**. When Bear paid, its request had not been met. Salmon has to collect the $8,000 from Koala.\n\n**Change one fact.** Salmon sends the signed copy on June 14, and Bear overlooks it and pays Koala on June 30. Now Bear had notice and proof. The payment does not count against Salmon, and Bear has to pay another $8,000 and try to get the first payment back from Koala.",
+          "followups": [
+            "What if Bear had paid Koala on June 10?",
+            "What if Bear had never replied to the email?",
+            "Could Bear subtract a claim for poor cleaning?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-contracts.proof-of-an-assignment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Criminals send false changes of payment details because a busy office may simply follow them. The rule gives such an office a lawful way to slow down.\n\nSuppose that Polar Inc. owes a supplier $75,000. A letter arrives from an unknown finance company with an account number. A clerk, afraid of paying the wrong party after notice, sends the $75,000 to the new account at once. The letter was a fraud. The supplier never assigned anything and still wants its money, so Polar pays $75,000 again.\n\nThe clerk knew half of the rule: that notice changes whom to pay. The other half would have saved the money. Polar could have asked for proof and, if none came, paid the supplier on the due date with no risk.\n\nIgnoring the letter is not safe either. If it had been genuine, and Polar had paid the supplier without asking anything, it would have paid twice for the other reason.\n\nSo a company should treat every such letter in the same way: log the date, ask for the signed assignment in writing, call the supplier at a known number, and let somebody other than the person who opens the mail approve the change. An auditor who tests cash payments would look for these steps.",
+          "followups": [
+            "What internal control would prevent this fraud?",
+            "What counts as reasonable proof?",
+            "Can Polar recover from the false finance company?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-contracts.proof-of-an-assignment.card-detail": 1,
+        "reg-contracts.proof-of-an-assignment.card-example": 1,
+        "reg-contracts.proof-of-an-assignment.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-contracts.assignment-that-changes-the-job",
+      "hash": "b8adab975b15",
+      "answers": [
+        {
+          "id": "reg-contracts.assignment-that-changes-the-job.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The painter agreed to paint one particular store. The question is whether the painter would now have to do something else.\n\n**The store's buyer.** The walls, the address, and the date are the same. Only the name on the other side has changed, and a name is not part of the work. The painter's consent is not needed.\n\n**Another store's owner.** The second store may be larger, farther away, or in worse condition. Even if it is about the same size, the painter never looked at it before setting the price. An assignment may move a right, but it may not rewrite the bargain.\n\n**The three limits in the rule** protect different things:\n\n- **Duty:** what the other party has to do.\n- **Burden or risk:** how hard or dangerous it is, such as insuring a careless owner in place of a careful one.\n- **Return performance:** the chance of being paid. A buyer's right to goods on credit is hard to assign to somebody who may not pay.\n\n**Money is the easy case.** Paying a new party is no harder, so a right to be paid is almost always assignable.\n\n**What it is confused with.** A delegation asks whether a new party may **do** the work, and turns on personal skill. An assignment asks whether a new party may **receive** it, and turns on what changes for the one who does it. The person who assigns a right also still owes its own side of the bargain, unless the other party releases it.",
+          "followups": [
+            "What makes a right personal?",
+            "Can the contract itself forbid the assignment?",
+            "Who pays the painter after the assignment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-contracts.assignment-that-changes-the-job.card-example.v1",
+          "preset": "card-example",
+          "text": "Honey Company has a contract with Cub Snow Removal. For $5,000, Cub will plow Honey's parking lot, which has 40 spaces, all winter. In December, Honey wants to pass this right on.\n\n1. **To Dana, who buys Honey's building.** It is the same lot, with the same 40 spaces. Cub's work does not change, so the assignment is valid, even if Cub would rather not deal with Dana.\n2. **To Riley, whose lot across town has 45 spaces.** The number is close, but it is another place, with a steep driveway. Cub would have a different route and a harder job. It may refuse.\n\n**Change one fact.** Dana buys the building and builds 60 more spaces in January. The place is the same, but the job has more than doubled. Cub must plow the 40 spaces that it agreed to, and it does not have to plow 100 for the same $5,000.",
+          "followups": [
+            "What if Cub agreed to plow Riley's lot?",
+            "Does Honey still owe the $5,000 after assigning?",
+            "Could Cub delegate the plowing to another company?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-contracts.assignment-that-changes-the-job.card-matters.v1",
+          "preset": "card-matters",
+          "text": "When a business is sold, much of its value is in contracts: leases, supply agreements, licenses, service plans. A buyer who assumes that all of them come along may pay for something that it cannot have.\n\nSuppose that Grizzly Inc. buys a small brewery for $900,000. The price includes $150,000 for a contract under which a farm must supply all the hops that the brewery needs, at a low fixed price, for five years. Grizzly runs a chain and plans to use the contract for all ten of its breweries. The farm refuses. Ten times the hops is a different duty and a far greater burden, so Grizzly cannot demand it. It has overpaid, and the value that it put on the contract in its records is too high.\n\nThe same rule can help the buyer. If Grizzly only wants the hops for the brewery it bought, in about the same amounts, the farm will probably have to deliver them, whether or not it likes the new owner.\n\nThe time to find this out is before the purchase. The buyer should go through the seller's contracts one at a time and ask what would change for the other side. Where the answer is not clear, it can ask that party for its written consent.",
+          "followups": [
+            "What if the contract forbids any assignment?",
+            "Can a lease be assigned to a buyer?",
+            "What if the farm had agreed to the new owner?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-contracts.assignment-that-changes-the-job.card-detail": 1,
+        "reg-contracts.assignment-that-changes-the-job.card-example": 1,
+        "reg-contracts.assignment-that-changes-the-job.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-contracts.liability-after-a-delegation",
+      "hash": "22c2615f3835",
+      "answers": [
+        {
+          "id": "reg-contracts.liability-after-a-delegation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two promises were made about the same work, so two people can be held to it.\n\n**The delegating party.** It promised the work to the other party, and nobody released it from that promise. Having somebody else do the work is only a way to keep it. If the work is bad, the promise is broken, whoever held the tools.\n\n**The delegate.** It has no contract with the other party. But it promised the delegating party that it would do the work, and that work is **meant for** the other party. This makes the other party an intended beneficiary, who can enforce the promise.\n\n**If the delegate promised nothing,** the second claim is missing. Suppose that it was only given a chance to do the work and never agreed to. Then the other party can look only to the delegating party.\n\n**One loss, one payment.** The other party may choose whom to pursue, or claim against both, but it stops once its loss is covered. If the delegating party pays, it can usually recover from the delegate, whose promise to it was broken too.\n\n**What it is confused with.** In a **novation**, all three agree that the new party takes the old one's place. Only then is the first party free. Knowing of the delegation, or not objecting to it, is not enough.",
+          "followups": [
+            "Which duties can never be delegated?",
+            "What if the contract forbids delegation?",
+            "How does this compare with an employee doing the work?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-contracts.liability-after-a-delegation.card-example.v1",
+          "preset": "card-example",
+          "text": "Salmon Entertainment hires Kodiak Lighting to light a concert for $12,000. Kodiak is short of staff, so Cub Lighting agrees to do the job for Kodiak. Half of the lights fail, and Salmon has to refund $3,000 of tickets, a loss that everybody could foresee.\n\n1. **Is Kodiak liable?** Yes. It promised Salmon a lit stage and was never released.\n2. **Is Cub liable?** Yes. It agreed to do work that was meant for Salmon, so Salmon is an intended beneficiary.\n3. **How much can Salmon collect?** $3,000 in all, from either one.\n\nIf Kodiak pays, it can turn to Cub.\n\n**Change one fact.** Before the concert, Salmon signs a letter with both companies saying that Cub takes over the contract and that Kodiak is released. This is a novation. Salmon can now claim only from Cub, and if Cub cannot pay, the $3,000 is lost.",
+          "followups": [
+            "What if Cub had never agreed to do the job?",
+            "Could Salmon have refused to let Cub do it?",
+            "What if Salmon had only said, \"Fine with us\"?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-contracts.liability-after-a-delegation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Companies pass work on to others every day. The rule tells each of them whose problem it is when the work goes wrong.\n\nSuppose that Bear Construction has a $500,000 contract to build a clinic and passes the electrical work to a smaller firm, which agrees to do it. The wiring fails an inspection, and it costs $40,000 to put right. The clinic asks Bear to pay. Bear's controller answers, \"Take it up with the electrician,\" and sees no reason to record anything.\n\nBear is liable all the same. It promised a working clinic, and the clinic never released it. If the $40,000 is probable, leaving it out understates Bear's liabilities. Bear's own claim against the electrician is a separate matter. If the electrician goes out of business, that claim may be worth nothing, while Bear still owes the clinic.\n\nThe clinic can make a mistake too, if it believes that it may turn only to Bear. If Bear were the one to fail, the clinic could claim from the electrician, whose promise was made for its benefit.\n\nBear can protect itself before it delegates. It can choose a sound firm, ask for insurance or a bond, or ask the clinic to agree to a novation.",
+          "followups": [
+            "What does a novation require?",
+            "Why might the clinic refuse a novation?",
+            "When does work need the original party's own skill?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-contracts.liability-after-a-delegation.card-detail": 1,
+        "reg-contracts.liability-after-a-delegation.card-example": 1,
+        "reg-contracts.liability-after-a-delegation.card-matters": 1
       }
     },
     {

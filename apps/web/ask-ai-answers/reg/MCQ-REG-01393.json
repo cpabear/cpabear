@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01393",
+  "hash": "6208417323a0",
+  "answers": [
+    {
+      "id": "MCQ-REG-01393.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,200. Polar resold privately without telling Bear that it intended to, so it cannot use the resale price and must measure its damages by the market price.\n\n**$0.** This treats the missing notice as the end of Polar's claim. The notice is a condition of one measure of damages, not of all of them. Bear still broke the contract, and Polar can still recover the contract price minus the market price.\n\n**$4,200.** This is the answer. The market price at the time and place of tender was $80, which is $10 below the contract price: $10 × 400 = $4,000. Polar adds the $600 of storage, a cost that the breach caused, and subtracts the $400 of delivery costs that the breach spared it: $4,000 + $600 - $400 = $4,200.\n\n**$4,600.** This uses the right measure but stops too early: $4,000 + $600 = $4,600. Polar never had to deliver the heaters to Bear. If it kept that $400 on top of full damages, it would end up better off than if Bear had performed.\n\n**$8,200.** This uses the resale price: ($90 - $70) × 400 = $8,000, plus $600, minus $400. It is tempting because Polar really did receive only $70 a heater. But a private resale counts against the buyer only if the seller first gives reasonable notice that it intends to resell. The notice lets the buyer look after its own interest, by finding someone who will pay more, for example. Polar gave none, so it bears the gap between $70 and $80 itself.",
+      "followups": [
+        "What if the heaters had been sold at an auction?",
+        "What makes a resale commercially reasonable?",
+        "What if Polar had resold the heaters for $95?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01393.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a seller may use its own resale to measure what the buyer owes.\n\nAfter a buyer breaches, a seller that still has the goods may resell them and recover the contract price minus the resale price. That is convenient for the seller, because the sale itself proves the loss. It is also a risk for the buyer, because the seller chooses the price and someone else pays for a bad one. So the UCC attaches conditions:\n\n- Every part of the resale, including its method, time, place, and terms, must be **commercially reasonable**.\n- Before a **private** sale, the seller must give the buyer reasonable notice that it intends to resell.\n- Before a **public** sale, the seller must give reasonable notice of the time and place, unless the goods are perishable or may lose value quickly.\n\nA seller that misses a condition does not lose its claim. It falls back on the other measure: the contract price minus the **market price** at the time and place of tender. Under both measures, it adds incidental damages and subtracts the expenses that it saved.\n\nPolar sold privately and gave no notice, so its $70 resale price drops out and the $80 market price takes its place. The difference is $10 a heater, or $4,000. With $600 of storage added and $400 of saved delivery costs taken off, Polar recovers $4,200. See [Reselling the Goods](/textbook/reg/business-law/sales-article-of-the-ucc#reselling-the-goods).",
+      "followups": [
+        "Does the seller need notice for an auction of fresh fruit?",
+        "May the seller buy the goods at its own auction?",
+        "When could the seller recover the full price instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01393.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Look for the notice.** Polar resold in a private sale. That requires reasonable notice to the buyer that the seller intends to resell, and Polar gave none.\n2. **Pick the measure.** Without the notice, the $70 resale price cannot be used. Use the market price at the time and place of tender, $80.\n3. **Find the difference.** ($90 - $80) × 400 heaters = $4,000.\n4. **Add incidental damages.** The storage was needed because of the breach: $4,000 + $600 = $4,600.\n5. **Subtract expenses saved.** Polar did not have to deliver to Bear: $4,600 - $400 = **$4,200**.\n\nThe easy slip is in step 1. When a question gives a resale price and a market price, it is natural to take the resale price because the sale really happened. Read how the seller resold first. With no notice, or a careless sale, the market price is the one that counts.",
+      "followups": [
+        "What would Polar recover with proper notice?",
+        "What if the market price had been $65?",
+        "Would a broker's fee for the resale be added?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01393.mcq-explain-choices": 1,
+    "MCQ-REG-01393.mcq-concept": 1,
+    "MCQ-REG-01393.mcq-steps": 1
+  }
+}

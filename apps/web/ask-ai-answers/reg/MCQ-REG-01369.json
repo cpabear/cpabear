@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01369",
+  "hash": "cb359a1b5992",
+  "answers": [
+    {
+      "id": "MCQ-REG-01369.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $82,000. Zane's nonbusiness income of $24,100 is larger than his $16,100 standard deduction. The extra $8,000 uses up part of the business loss, and so do his wages: $120,000 - $30,000 - $8,000 = $82,000.\n\n**$65,900.** This takes all $24,100 of pension and interest off the loss, as if the standard deduction did not count. Nonbusiness deductions do count, up to nonbusiness income. The $16,100 is within the $24,100, so all of it is allowed.\n\n**$82,000.** This matches the plain taxable income: $30,000 + $24,100 - $120,000 - $16,100 = a negative $82,000. Nothing has to be added back, so that number is already the net operating loss (NOL).\n\n**$90,000.** This is the business loss less the wages. That shortcut works only when nonbusiness deductions are at least as large as nonbusiness income, so that the two cancel. Here there is $8,000 of income left over, and it cannot be ignored.\n\n**$112,000.** This takes off the $8,000 but leaves out the wages. Working as an employee counts as a business in this computation, so the $30,000 reduces the NOL.\n\nThe two sides do not work alike. Extra nonbusiness *deductions* are thrown out, so they never make an NOL larger. Extra nonbusiness *income* stays in, so it makes the NOL smaller. The reason is that the income really did absorb some of the loss in 2026.",
+      "followups": [
+        "What if Zane had only $4,100 of nonbusiness income?",
+        "Why do wages count as business income here?",
+        "How much of the NOL could Zane use next year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01369.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens when nonbusiness income is larger than nonbusiness deductions.\n\nA net operating loss is the part of a business loss that the year's income did not use. All income uses it up, whatever its source. Personal deductions are handled with more care, because they are not business losses and should not travel to other years.\n\nSo the rule has two sides:\n\n- **Nonbusiness deductions over nonbusiness income:** the excess is added back. It does not increase the NOL.\n- **Nonbusiness income over nonbusiness deductions:** the excess stays in. It reduces the NOL, just as wages or business income would.\n\nNonbusiness income includes interest, dividends, pensions, annuities, and Social Security. The main nonbusiness deduction is the standard deduction, or most itemized deductions.\n\nThe practical result is a check to make first. If nonbusiness deductions are the larger side, the NOL is the business loss less wages and other business income. If nonbusiness income is the larger side, subtract the extra as well.\n\nZane is on the second side. His pension and interest of $24,100 exceed the $16,100 standard deduction by $8,000. The NOL is $120,000 - $30,000 - $8,000 = $82,000, which is also his negative taxable income. See [Business and Nonbusiness Items](/textbook/reg/taxation-of-individuals/loss-limitations#business-and-nonbusiness-items).",
+      "followups": [
+        "Which deductions count as nonbusiness?",
+        "How does a net capital loss change the NOL?",
+        "Does the 80% limit apply in the loss year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01369.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Add the nonbusiness income.** $20,000 pension + $4,100 interest = $24,100.\n2. **Compare the nonbusiness deduction.** The standard deduction is $16,100. It is smaller than $24,100, so all of it is allowed, and nothing is added back.\n3. **Find the income left over.** $24,100 - $16,100 = $8,000.\n4. **Take off the business income.** Wages count as business income: $120,000 - $30,000 = $90,000.\n5. **Take off the leftover nonbusiness income.** $90,000 - $8,000 = $82,000.\n6. **Check against taxable income.** $30,000 + $24,100 - $120,000 - $16,100 = a negative $82,000. With nothing to add back, the two agree.\n\nThe answer is $82,000.\n\nThe slip to avoid is stopping at step 4 with $90,000. The shortcut of loss less wages holds only when nonbusiness deductions cover all of the nonbusiness income.",
+      "followups": [
+        "What if Zane itemized $30,000 of deductions?",
+        "Would rental income change step 4 or step 5?",
+        "Does the NOL expire?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01369.mcq-explain-choices": 1,
+    "MCQ-REG-01369.mcq-concept": 1,
+    "MCQ-REG-01369.mcq-steps": 1
+  }
+}

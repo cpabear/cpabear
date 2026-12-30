@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01484",
+  "hash": "fb30da2c2214",
+  "answers": [
+    {
+      "id": "MCQ-REG-01484.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is reasonable and probative information in addition to the form. Hal has met both conditions for this rule: his dispute is reasonable, and he has cooperated fully. The IRS then has to bring something more than the payer's word.\n\n**Reasonable and probative information in addition to the form.** This is the answer. *Probative* means that the information helps to prove the point. The payer's bank records or canceled checks made out to Hal would be examples.\n\n**Nothing more, because a form that was filed is presumed correct.** A form is a claim by the payer, and no rule treats it as correct because it was filed. If it were, one careless entry by a payer could settle a person's tax, and Hal would have to prove that a payment never happened.\n\n**Clear and convincing evidence that Hal received the money.** Clear and convincing evidence is a much higher standard. The IRS has to meet it to prove civil fraud. Nothing here is about fraud, only about whether $15,000 was paid.\n\n**The payer's own return, showing a deduction for the payment.** The payer's return might be useful, but the Code does not name any one document. It would also be weak proof by itself, since a payer that made a mistake on the form could repeat it on its own return.\n\nThe conditions matter as much as the rule. If Hal had ignored the IRS's requests for his bank statements, or had no reasonable ground for the dispute, the IRS would not have this added burden, and he would be in a far weaker position.",
+      "followups": [
+        "What counts as cooperating fully?",
+        "Does this rule apply before the case reaches court?",
+        "What if the IRS finds only part of the payment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01484.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests who has to come forward with evidence when a taxpayer and an information return disagree in court.\n\n**The starting point.** In a tax case, the taxpayer generally has to show that the IRS is wrong. That works well for a deduction, since the taxpayer has the receipts. It works badly for income that the taxpayer says was never received, because it is hard to prove that something did not happen.\n\n**The rule.** So the Code shifts part of the work. The IRS must produce reasonable and probative information in addition to the form when the taxpayer:\n\n- **Reasonably disputes** the income in a court proceeding, and\n- **Has cooperated fully** with the IRS, which includes giving it timely access to witnesses, information, and documents.\n\n**What the rule does not do.** It does not say that the form is wrong or that the taxpayer wins. If the IRS brings bank records that support the form, the court weighs them. It also gives no protection to someone who left a form off the return and never answered the letters about it.\n\nHal meets both conditions, and the IRS has only the form, so it needs more before it can tax him on the $15,000. See [A Form the Taxpayer Disputes](/textbook/reg/taxation-of-individuals/how-to-review-form-1040#a-form-the-taxpayer-disputes).",
+      "followups": [
+        "When else does the burden of proof shift to the IRS?",
+        "What makes a dispute reasonable?",
+        "What should a taxpayer do before going to court?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01484.mcq-explain-choices": 1,
+    "MCQ-REG-01484.mcq-concept": 1
+  }
+}

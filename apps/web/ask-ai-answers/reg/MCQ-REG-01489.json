@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01489",
+  "hash": "0b097ed2046b",
+  "answers": [
+    {
+      "id": "MCQ-REG-01489.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a basis of $12,000 and an $8,000 adjustment. The broker told the IRS that the basis was $12,000, so the return starts from that figure and then shows the correction.\n\n**With a basis of $12,000 and an $8,000 adjustment.** This is the answer. Zoe keeps the reported basis, enters $8,000 as an adjustment that lowers the gain, and gives code B, which says that the basis on the form is wrong. The gain is $25,000 - $12,000 - $8,000 = $5,000.\n\n**With a basis of $20,000 and no adjustment or code.** This also gives $5,000, so nothing is wrong with the tax. But the IRS's form says $12,000, and nothing on the return says why Zoe's figure is different. Entering the right basis directly is for a sale whose basis the broker did not report to the IRS.\n\n**With proceeds of $17,000 and a basis of $12,000.** This gives $5,000 as well, by lowering the wrong number. Zoe did receive $25,000. The return's proceeds would no longer match the form, which adds a second mismatch and leaves the wrong basis in place.\n\n**With a basis of $12,000, and $8,000 deducted on Schedule 1.** This gives a gain of $13,000 and a separate deduction. The $8,000 is part of what the shares cost Zoe, since it was taxed to her as wages. It belongs in the gain, and Schedule 1 has no adjustment for it.\n\nThe first three choices all give a gain of $5,000, so the arithmetic alone does not pick one. The question is how the return explains the difference to someone who holds the broker's form.",
+      "followups": [
+        "Why did the broker report only $12,000?",
+        "Where does Zoe find the $8,000?",
+        "What if the broker had reported no basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01489.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to correct a broker's basis on Form 8949. The correction depends on what the IRS has already been told.\n\n| What the broker did | Basis column | Adjustment column |\n|---|---|---|\n| Reported a wrong basis to the IRS | The broker's figure | The correction, with code B |\n| Did not report a basis to the IRS | The right basis | Nothing for the basis |\n\n**The reason for the difference.** The IRS compares the return with the form line by line. Where the form has a basis, the return repeats it, so the two agree, and then shows the change as a change. Where the form has none, there is nothing to agree with.\n\n**Why a broker's basis can be wrong.** For shares bought with an employee stock option, brokers generally report only the price that the employee paid. Any part of the value that was taxed as wages is also part of the cost, or the employee would be taxed on it twice.\n\n**What never changes.** The proceeds stay as the broker reported them. The correct basis is the same either way, and so is the gain. Only the route to it on the form differs.\n\nZoe's broker reported $12,000 to the IRS, so the first row applies. See [Two Sales With No Basis](/textbook/reg/taxation-of-individuals/how-to-review-form-1040#two-sales-with-no-basis).",
+      "followups": [
+        "What are the other adjustment codes?",
+        "How can I tell whether basis was reported to the IRS?",
+        "What if the correct basis were lower than the broker's?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01489.mcq-explain-choices": 1,
+    "MCQ-REG-01489.mcq-concept": 1
+  }
+}

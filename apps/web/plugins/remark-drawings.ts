@@ -111,8 +111,6 @@ type Part = { share: number; blocks: Block[] };
 /** How wide an svg block says it is: "svg w=900 h=400". */
 const widthOf = (args: string): number => Number(/(?:^| )w=(\d+)/.exec(args)?.[1] ?? 0);
 
-/** How far the box of a mark's svg reaches past the words, on every side. */
-const PAST = 48;
 /**
  * Draws the pen's marks on words. A slide is laid out first, and then the pen
  * goes around the words where they are. Here nobody knows that until a reader
@@ -148,12 +146,10 @@ const marked = (html: string, page: Page, problems: string[]): string => {
       const plain = plainOf(words);
       const [w, h] = [Math.max(wideOf(plain), 20), 36 * 1.35];
       const paths = drawnFor(style, n, plain, { x: 0, y: 0, w, h });
-      // In parts of the words' own box, so that the mark reaches as far past
-      // them as it does on a slide, whatever size they are.
-      const share = (part: number, whole: number) => `${+((100 * part) / whole).toFixed(2)}%`;
-      const [wide, high] = [w + 2 * PAST, h + 2 * PAST];
-      const place = `left:${share(-PAST, w)};top:${share(-PAST, h)};width:${share(wide, w)};height:${share(high, h)}`;
-      return `<svg class="ink ${style}" viewBox="${-PAST} ${-PAST} ${+wide.toFixed(1)} ${+high.toFixed(1)}" preserveAspectRatio="none" style="${place}">${paths}</svg>${words}`;
+      // Its box is the words' own, whatever size they are. The mark is drawn
+      // past it, as on a slide, but a box as wide as the mark would widen a
+      // phone's page when the words end at its edge.
+      return `<svg class="ink ${style}" viewBox="0 0 ${+w.toFixed(1)} ${h}" preserveAspectRatio="none" style="width:100%;height:100%">${paths}</svg>${words}`;
     },
   );
 };

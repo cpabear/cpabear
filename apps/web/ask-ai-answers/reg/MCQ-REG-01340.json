@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01340",
+  "hash": "5655dedd7d76",
+  "answers": [
+    {
+      "id": "MCQ-REG-01340.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Lee's best theory is agency by estoppel, because the loss came from Kodiak's own lack of care and not from anything that Kodiak told Lee.\n\n**Agency by estoppel, because Kodiak's lack of care made it possible.** This is the answer. Kodiak knew that impostors were cheating customers of nearby stores, and it still left its showroom unstaffed over lunch. Lee was a careful customer and was fooled all the same. A store that lets an impostor pose as its salesperson in this way may not escape by saying that the impostor had no authority.\n\n**Apparent authority, because the stranger acted like a salesperson.** This is tempting, because Lee did believe that the stranger worked there. But that belief has to come from the principal's words or conduct. The suit and the greeting were the stranger's own acting, and Kodiak did nothing to hold the stranger out as its agent.\n\n**Ratification, because Kodiak allowed the stranger into its showroom.** Ratification comes after the act. The principal has to learn the material facts and then approve what was done in its name, in words or by keeping the benefits. Kodiak never saw the $900 and approved nothing. Letting the public into a showroom is not approval of a sale.\n\n**Respondeat superior, because the loss took place in Kodiak's showroom.** This doctrine makes an employer answer for the torts of its employees within the scope of employment. The test is who did the act and for whom, not where it happened. The stranger never worked for Kodiak.\n\nEstoppel depends on both halves. If Kodiak had been careful, or if Lee had ignored obvious warning signs, the claim would probably fail.",
+      "followups": [
+        "What if the stranger had been a fired Kodiak salesperson?",
+        "What counts as ordinary care by a customer?",
+        "Could Kodiak recover the $900 from the impostor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01340.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests **agency by estoppel**, which can make a business answer for somebody who was never its agent.\n\nThe usual rule protects the principal. A contract binds it only if it gave the agent authority, or if its own words or conduct made the agent look authorized. An impostor has neither kind of authority, however convincing the act is. If that were the end of it, though, a careless store could leave its customers to any con artist who walks in, and then point out that the con artist did not work there.\n\nSo the law adds a second question: whose carelessness made the loss possible? The business is liable when two things are true:\n\n- **The business lacked care.** It failed to do what a reasonable business would do to keep impostors from posing as its staff.\n- **The customer used ordinary care.** A reasonable person in the customer's place would have been fooled as well.\n\nThe basis of the claim differs from that of apparent authority. Apparent authority rests on what the principal showed the third party. Estoppel, in a case like this one, rests on what the principal failed to do.\n\nHere Kodiak knew that impostors were at work nearby and left its showroom unstaffed, and Lee was careful. Both conditions can be met, so Lee may be able to recover the $900 even though the stranger had no authority. See [An Impostor in the Store](/textbook/reg/business-law/agency#an-impostor-in-the-store).",
+      "followups": [
+        "How does apparent authority arise?",
+        "In what other ways can an agency arise without an agreement?",
+        "What if Kodiak had posted a guard at the door?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01340.mcq-explain-choices": 1,
+    "MCQ-REG-01340.mcq-concept": 1
+  }
+}

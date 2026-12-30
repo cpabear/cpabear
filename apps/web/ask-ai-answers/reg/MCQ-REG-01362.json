@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01362",
+  "hash": "d22b85ec0e73",
+  "answers": [
+    {
+      "id": "MCQ-REG-01362.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $9,000, all 15 days of rent at $600. Rent on the owner's residence stays out of income only when the home is rented for fewer than 15 days in the year. Sid reached 15, so the exclusion is gone for every day.\n\n**$0.** This treats 15 days as inside the exclusion. The rule says *fewer than* 15 days, so 14 is the most. It is an easy line to misread, and the whole answer turns on it.\n\n**$600.** This taxes only the day past the fourteenth. The rule is not an allowance of 14 free days. It is a test for the whole year, and a home that fails it has all of its rent taxed.\n\n**$6,800.** This is the rent less the rental share of the costs, $9,000 - $2,200. That is his net rental income, but the question asks for gross income. Rent goes in at its full amount, and the costs are then deducted against it.\n\n**$9,000.** This is 15 × $600. Because the home is Sid's residence and was rented for 15 days or more, he may deduct the rental share of his costs, up to the rent.\n\nOne day changed a great deal. At 14 days, Sid would have collected $8,400, reported none of it, and itemized his mortgage interest and property taxes as if nobody had rented the home. At 15 days, he reports $9,000 and deducts $2,200.",
+      "followups": [
+        "What if the rental share of the costs were $10,000?",
+        "Does the exclusion have a dollar limit?",
+        "What if Sid rented the home twice, for 8 days each?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01362.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the rule for a home that is rented for only a few days a year.\n\nA rental of a week or two is too small to be worth sharing out a home's costs for. So the law ignores it in both directions. When the owner uses a home as a residence and rents it for fewer than 15 days in the year, the rent is not included in income, and the costs of those days are not rental expenses. Mortgage interest and property taxes are itemized as if nobody had rented the home.\n\nThere is no limit on the amount. Two weeks at a very high price are excluded just like two weeks at a low one. That is why the rule is well known in towns that hold a big yearly event.\n\nThe test is all or nothing:\n\n- **14 days or fewer:** no rent is reported, and no rental expense is deducted.\n- **15 days or more:** all of the rent is income, from the first day. The rental share of the costs is then deductible, but only up to the rent, because the home is still a residence.\n\nThe days are counted for the whole year, so several short rentals are added together.\n\nSid's 15 days at $600 are one day too many. All $9,000 is income, and his $2,200 of costs can be deducted against it. See [A Home Rented for Fewer Than 15 Days](/textbook/reg/taxation-of-individuals/loss-limitations#a-home-rented-for-fewer-than-15-days).",
+      "followups": [
+        "What makes a home a residence under this rule?",
+        "Is the renter's payment still deductible for the renter?",
+        "What happens if the costs are more than the rent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01362.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check that the home is a residence.** Sid lives there for the rest of the year, so his personal use is far more than the greater of 14 days or 10% of the rental days.\n2. **Count the rental days.** 15 days.\n3. **Compare with the cutoff.** The exclusion needs *fewer than* 15 days. Fifteen is not fewer than 15, so it does not apply.\n4. **Include all of the rent.** 15 × $600 = $9,000.\n5. **Keep the costs apart.** The $2,200 is a deduction against the rent. It does not reduce gross income.\n\nThe answer is $9,000.\n\nThe slip to watch for is taxing only the day over the limit, $600. The cutoff works like a switch. Once the home is rented for 15 days, every day's rent is income. At 14 days, the amount would have been $0.",
+      "followups": [
+        "What would Sid report if he rented for 14 days?",
+        "How much would his taxable income rise in total?",
+        "Which form does the $9,000 go on?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01362.mcq-explain-choices": 1,
+    "MCQ-REG-01362.mcq-concept": 1,
+    "MCQ-REG-01362.mcq-steps": 1
+  }
+}

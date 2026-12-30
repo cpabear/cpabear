@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01388",
+  "hash": "3b3f4faa7d82",
+  "answers": [
+    {
+      "id": "MCQ-REG-01388.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The total is $4,000: $1,800 for Kofi and $2,200 for the lawyer. In one firm, only one individual answers for a position, and a preparer in another firm is judged separately.\n\n**$1,800.** This is Kofi's penalty, 50% × $3,600. It takes the rule of one person too far, as if only one individual anywhere could owe the penalty. The rule works inside each firm. The lawyer is in another firm, is a nonsigning preparer, and should have known, so the lawyer owes a separate penalty.\n\n**$4,000.** This is the answer. Kofi owes the greater of $1,000 or 50% × $3,600 = $1,800. The lawyer owes the greater of $1,000 or 50% × $4,400 = $2,200. Ines owes nothing, because Kofi answers in her place.\n\n**$4,700.** This is $2,500 for Ines and $2,200 for the lawyer. Starting with the signing preparer is right, and without other information Ines would be the one. But credible information shows that Kofi was primarily responsible for the position, and that moves the penalty from her to Kofi.\n\n**$6,500.** This charges all three: $2,500, $1,800, and $2,200. Each of them should have known, which makes it look fair. Still, Ines and Kofi work in the same firm, and the penalty for one position falls on one of them or the other.\n\nThe firm itself could owe a penalty too, but only in a few cases, such as when it had no reasonable procedures for reviewing the position. The question asks about the three individuals.",
+      "followups": [
+        "When does the firm itself owe this penalty?",
+        "What if the position had been disclosed?",
+        "What would show that Kofi was primarily responsible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01388.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A return often passes through several hands, and a weak position in it may have been seen by all of them. If each person owed a penalty, a careful reviewer would pay for a colleague's decision. So the rules look for the individual who was **primarily responsible** for the position.\n\n**Inside one firm,** one individual answers for each position. The IRS starts with the signing preparer, who is responsible for the return as a whole. If credible information shows that somebody else in the firm was primarily responsible for the position, that person answers in place of the signer. As a rule, it is the one who supervised the work on it. It is never both.\n\n**In another firm,** a preparer is judged separately. An outside adviser who is a nonsigning preparer can owe the penalty for the same position, because no colleague's name on the return covers that work.\n\n**The firm** can owe a penalty as well, in three cases: its principal managers took part in the conduct or knew of it, it had no reasonable procedures for reviewing the position, or it disregarded its procedures willfully, recklessly, or through gross indifference.\n\nThe amount for each person is the greater of $1,000 or 50% of that person's own income from the position. That gives Kofi $1,800 and the lawyer $2,200. Ines, who signed, owes nothing.\n\nSee [Who Answers for a Position](/textbook/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#who-answers-for-a-position).",
+      "followups": [
+        "May a signing preparer rely on a colleague's work?",
+        "What counts as reasonable cause?",
+        "Is the penalty higher for reckless conduct?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01388.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm that the penalty applies.** The position is unreasonable and undisclosed, all three should have known, and nobody has reasonable cause.\n2. **Sort the people by firm.** Ines and Kofi are in one firm. The lawyer is in another.\n3. **Choose one person in the first firm.** The starting point is the signer, Ines. Credible information shows that Kofi was primarily responsible for the position, so Kofi answers in her place, and she owes $0.\n4. **Compute Kofi's penalty.** 50% × $3,600 = $1,800. That is more than $1,000, so Kofi owes **$1,800**.\n5. **Compute the lawyer's penalty.** The lawyer is judged separately. 50% × $4,400 = $2,200, which is more than $1,000, so the lawyer owes **$2,200**.\n6. **Add them.** $1,800 + $2,200 = **$4,000**.\n\nThe easy slip is in step 3. Charging everybody who should have known gives $6,500, and charging the signer without reading on gives $4,700. Decide who owes before you compute anything.",
+      "followups": [
+        "What if Kofi's income had been only $1,500?",
+        "What if no one could say who was responsible?",
+        "Which hours of the lawyer's advice count?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01388.mcq-explain-choices": 1,
+    "MCQ-REG-01388.mcq-concept": 1,
+    "MCQ-REG-01388.mcq-steps": 1
+  }
+}

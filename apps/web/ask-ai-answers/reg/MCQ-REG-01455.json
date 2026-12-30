@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01455",
+  "hash": "eef6f0ed0646",
+  "answers": [
+    {
+      "id": "MCQ-REG-01455.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Giving up all rights in the shares for nothing in return works, because abandoned stock is treated like worthless stock, as sold on the last day of the year.\n\n**Selling all of the shares to her brother for $300.** A sale at a fair price is usually enough to claim a loss. Not here: a brother is a related party, and a loss on a sale between related parties is disallowed. Her brother could use Rita's loss only to reduce a later gain of his own.\n\n**Selling the shares and buying them back a week later.** The sale produces a loss, but the purchase undoes it. Buying the same stock within 30 days before or after the sale is a wash sale. The loss is added to the basis of the new shares, so Rita would deduct nothing for 2026.\n\n**Asking her broker to certify that they are nearly worthless.** Nearly worthless is not worthless. While the company operates and the shares have a price, a drop in value is not a loss for tax purposes, whoever confirms it.\n\n**Giving up all rights in the shares for nothing in return.** This is the answer. Rita has to give up every right for good and accept nothing. She then has a $40,000 long-term capital loss for 2026.\n\nSelling the shares to a stranger for $300 would work too, for a loss of $39,700.",
+      "followups": [
+        "How much of the $40,000 can Rita deduct in 2026?",
+        "What if Rita's sister bought the shares on the market?",
+        "What if the company fails completely in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01455.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A drop in value is not a deductible loss. The tax law waits for something to happen: a sale, complete worthlessness, or an abandonment.\n\nStock that has lost 99% of its price can still recover, and its owner still has whatever it is worth. So the owner of nearly worthless stock has two ways to act:\n\n- **Sell it** to an unrelated buyer, at any price. The loss is the basis less what the buyer pays.\n- **Abandon it** by permanently giving up all rights in it and receiving nothing. Abandoned stock is treated as if it had become worthless, so it counts as sold for nothing on the last day of the year.\n\nWaiting is the third choice. If the company later fails completely, the loss comes in that year.\n\nA sale also has to survive the rules that disallow losses. Two of them reach stock:\n\n- A sale to a **related party**, such as a brother, a parent, or a child, gives no loss.\n- A repurchase within 30 days makes a **wash sale**, which moves the loss into the basis of the new shares.\n\nRita's shares cost $40,000 and are worth $300. Selling to her brother meets the first rule, buying back meets the second, and a broker's letter is not an event at all. Abandoning the shares is the only listed step that ends her ownership with a loss that counts. See [The Year a Security Became Worthless](/textbook/reg/property-transactions/gains-and-losses#the-year-a-security-became-worthless).",
+      "followups": [
+        "Is it better to sell the shares or abandon them?",
+        "Could Rita's loss be ordinary under Section 1244?",
+        "Which relatives count as related parties?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01455.mcq-explain-choices": 1,
+    "MCQ-REG-01455.mcq-concept": 1
+  }
+}

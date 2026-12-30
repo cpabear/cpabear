@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01354",
+  "hash": "794480a481cc",
+  "answers": [
+    {
+      "id": "MCQ-REG-01354.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The right to window washing is the one that can be assigned, because the store's buyer needs exactly the same work that the window washer promised to the first owner.\n\n**A small cafe's right to all the coffee it needs, to a national chain.** The amount depends on who holds the right. The supplier agreed to serve one small cafe, perhaps with a few bags a week. A chain might need thousands. That is a material increase in the supplier's burden, so it may refuse.\n\n**A store owner's right to weekly window washing, to the store's buyer.** This is the answer. It is the same store, the same windows, and the same schedule, and only the owner's name changes. The window washer's objection does not matter, because the consent of the party who owes the performance is generally not needed.\n\n**A store owner's right to coverage under a fire policy, to the store's buyer.** Here, too, the building stays the same, which makes this tempting. But an insurer looks at the owner as well as the building: how careful the owner is and what kind of business it runs. A new owner is a different risk from the one that the insurer agreed to take.\n\n**An executive's right to private coaching, to a colleague at the same firm.** The coach's work is built around one person's needs, strengths, and habits. Coaching somebody else is a different job, even at the same firm and for the same fee. A right that is personal in this way cannot be assigned.",
+      "followups": [
+        "What if the store's buyer had twice as many windows?",
+        "What if the window washing contract forbade assignment?",
+        "Can a right to be paid always be assigned?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01354.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which contract rights can be **assigned** over the objection of the party who owes the performance.\n\nThe starting point is freedom. A contract right is a kind of property, and its owner may generally transfer it without asking. The limit comes from fairness to the other side, which agreed to one bargain and should not be made to perform another. So an assignment is not allowed if it would:\n\n- **Materially change** the other party's duty\n- **Increase its burden or risk**\n- **Reduce its chance** of getting what it was promised in return\n\nRights that are **personal** cannot be assigned either, because the performance depends on who receives it.\n\nA dislike of the new party is not enough. The question is whether the performance itself, or its risk, becomes different. For each assignment, imagine the performing party on the day after it, and ask what it would have to do that it did not have to do before:\n\n- **Coffee supplier:** deliver far more coffee.\n- **Window washer:** wash the same windows.\n- **Fire insurer:** bear the risk of an owner whom it did not choose.\n- **Coach:** work with another person.\n\nOnly the window washer's job stays the same, so that assignment is most likely valid. A right to be paid money passes this test most easily of all, since paying a new party costs no more.\n\nSee [Rights That Cannot Be Assigned](/textbook/reg/business-law/contracts#rights-that-cannot-be-assigned).",
+      "followups": [
+        "What if the insurer agreed to the new owner?",
+        "How does an assignment differ from a delegation?",
+        "Does the first store owner still have to pay the washer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01354.mcq-explain-choices": 1,
+    "MCQ-REG-01354.mcq-concept": 1
+  }
+}

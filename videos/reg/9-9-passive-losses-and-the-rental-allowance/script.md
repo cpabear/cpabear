@@ -348,4 +348,4 @@ Here's the whole thing. [ra] A rental loss is generally [rab] passive, however m
 
 ## Where to go next (outro)
 
-So when you see a rental loss, don't count the hours first. Ask who makes the decisions, and what their income is. [links] The full chapter is free on cpabear.com, along with practice questions. [next] In the next video, we'll put a whole year of income together, and see how the tax is stacked. [date] See you there.
+So when you see a rental loss, don't count the hours first. Ask who makes the decisions, and what their income is. [links] The full chapter is free on cpabear.com, along with practice questions. [next] In the next video, somebody loses more than they earn, and we'll see how much counts this year, and what moves on to the next. [date] See you there.

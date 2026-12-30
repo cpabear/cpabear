@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01396",
+  "hash": "a0d983301bcb",
+  "answers": [
+    {
+      "id": "MCQ-REG-01396.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $240. Cub lost nothing by the breach, so it may keep only the smaller of $500 or 20% of the price, which is $360 here, and it must return the rest.\n\n**$0.** This lets Cub keep the whole $600. A deposit is not automatically forfeited when the buyer backs out. The contract has no clause that sets reasonable liquidated damages, and Cub cannot prove a loss, so it has no right to more than the amount that the UCC allows.\n\n**$100.** This lets Cub keep $500: $600 - $500 = $100. It remembers half of the rule. The seller keeps $500 or 20% of the total price, **whichever is smaller**, and 20% of $1,800 is only $360. The $500 limit takes over when the price is more than $2,500.\n\n**$240.** This is the answer. Cub keeps $1,800 × 20% = $360 and returns $600 - $360 = $240. The desk was one of a kind and brought the same $1,800 at no added cost, so Cub has no larger loss to claim.\n\n**$600.** This returns everything because Cub was not harmed. That would be the natural result of a rule that only makes up for losses, but the UCC gives the seller a small fixed amount even with no proven loss. Ava is the one who broke the contract, and she gets back only what is above that amount.",
+      "followups": [
+        "What if Cub had resold the desk for $1,300?",
+        "What if the contract had set liquidated damages of $300?",
+        "What if the desk were one of many identical ones?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01396.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests who keeps a deposit when the buyer is the one who breaks the contract.\n\nTwo unfair results are possible. If the seller could always keep the deposit, a buyer that had paid most of the price would lose far more than the seller did. If the seller always had to return it, the buyer could back out for free. The UCC takes a middle path.\n\n- **A liquidated damages clause.** If the contract sets a reasonable amount for a breach, that amount decides.\n- **No clause and no proven loss.** The seller may keep the smaller of **$500 or 20%** of the total price. It returns whatever the buyer paid above that.\n- **A larger loss that the seller proves.** The seller keeps enough to cover its actual damages in place of the fixed amount, not on top of it.\n\nWithout a clause, then, the question is what the seller lost. A seller of a one-of-a-kind item that resells it for the same price at no added cost has lost nothing. A dealer with plenty of stock might have lost the profit on a sale.\n\nCub's contract was silent, and the antique desk was unique and brought the same $1,800, so Cub lost nothing. The fixed amount applies: 20% of $1,800 is $360, which is less than $500. Cub keeps $360 of the $600 and returns $240. See [The Lost-Volume Seller](/textbook/reg/business-law/sales-article-of-the-ucc#the-lost-volume-seller).",
+      "followups": [
+        "When is a liquidated damages clause a penalty?",
+        "What does a lost-volume seller keep from a deposit?",
+        "What if Ava had a good reason to reject the desk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01396.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Look for a clause on damages.** The contract says nothing about deposits or damages, so the UCC's own rule applies.\n2. **Check for a loss.** Cub resold the only desk for the same $1,800, at no added cost. Its loss is $1,800 - $1,800 = $0.\n3. **Compute 20% of the total price.** $1,800 × 20% = $360. Use the price, not the deposit.\n4. **Compare with $500 and take the smaller.** $360 is less than $500, so Cub may keep $360.\n5. **Subtract it from the deposit.** $600 - $360 = **$240** goes back to Ava.\n\nTwo slips are easy to make. One is keeping $500 without checking the 20%, which returns only $100. The other is taking 20% of the $600 deposit, or $120, which would return $480. At the end, read whether the question asks what the seller keeps or what it returns.",
+      "followups": [
+        "What if the desk's price had been $4,000?",
+        "What if Ava's deposit had been only $200?",
+        "What if Cub had spent $450 to resell the desk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01396.mcq-explain-choices": 1,
+    "MCQ-REG-01396.mcq-concept": 1,
+    "MCQ-REG-01396.mcq-steps": 1
+  }
+}

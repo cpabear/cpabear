@@ -242,6 +242,288 @@
       }
     },
     {
+      "question": "reg-limited-partnership.events-that-change-debt-shares",
+      "hash": "2be906841d07",
+      "answers": [
+        {
+          "id": "reg-limited-partnership.events-that-change-debt-shares.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A partner's share of debt is a snapshot, not a fixed number. It answers one question, who would have to pay this loan today, and each of the five events can change the answer.\n\n- **Borrowing.** A new recourse loan goes to the general partners, who are liable for it. A new nonrecourse loan is shared by all the partners, by profits.\n- **Repaying.** Whoever had the loan loses it. Paying off a recourse loan does nothing to the limited partners, who never had a share.\n- **Guaranteeing.** A partner who guarantees a nonrecourse loan now bears the risk, so the loan moves to that partner and away from the others.\n- **Contributing property with a loan on it.** The loan stops being the partner's own and becomes the partnership's. The contributor gets back only a share of it, and the other partners take on the rest.\n- **Admitting a partner.** The debt that everybody shares is divided among more people, so the earlier partners' shares shrink.\n\nEach change moves basis as cash would. A larger share is treated as money that the partner contributed, and a smaller one as money that the partnership distributed. A decrease larger than the partner's basis is a gain.\n\nIncome, losses, and ordinary distributions change basis too, but they do not change who has the debt. Keep the two apart. In a year with both, adjust basis for the income before you test a decrease in debt.",
+          "followups": [
+            "Which of these events can cause a taxable gain?",
+            "How is a loan that a partner guarantees divided?",
+            "What happens when a partner leaves the partnership?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-limited-partnership.events-that-change-debt-shares.card-example.v1",
+          "preset": "card-example",
+          "text": "Honey Trails LP has a general partner, Avery, with 20% of profits, and a limited partner, Jules, with 80%.\n\n1. **It borrows $50,000 on a recourse loan.** Only Avery is liable, so Avery's basis rises by $50,000. Jules's does not change.\n2. **It borrows $200,000 on a nonrecourse mortgage.** The partners share it by profits. Avery's basis rises by 20% × $200,000 = $40,000, and Jules's by $160,000.\n3. **It repays the $50,000 loan.** Avery's basis falls by $50,000. Jules never had a share of it.\n\nAfter the three events, Avery has $40,000 of the debt and Jules has $160,000, which is all $200,000 that Honey Trails still owes.\n\n**Change one fact.** Suppose that Avery also guarantees the mortgage. Avery would now have to pay it, so all $200,000 moves to Avery. Avery's basis rises by $160,000, and Jules's falls by the same $160,000. If Jules had only $100,000 of basis left at that point, the other $60,000 would be a gain, although Jules signed nothing and was paid nothing.",
+          "followups": [
+            "What if Jules had guaranteed the mortgage instead?",
+            "What if a third partner joined after the repayment?",
+            "Does Jules's share of the mortgage count as at risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-limited-partnership.events-that-change-debt-shares.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A partner's basis can fall in a year when the partner did nothing at all. Someone who watches only their own checks and K-1 income will miss it.\n\nSuppose Robin is a limited partner in Polar Ridge LP with $45,000 of basis, $40,000 of which is a share of a bank's nonrecourse mortgage on its building. In December, the bank asks the general partner to guarantee the mortgage, and the general partner signs. Nobody tells Robin. The whole mortgage is now the general partner's, so Robin's basis falls to $5,000.\n\nRobin's share of the year's loss is $30,000, and Robin has passive income to use it against.\n\n- **What Robin expects.** $45,000 of basis covers the whole loss, and the share of the mortgage counts as at risk too.\n- **What is right.** Only $5,000 is deductible, and $25,000 is suspended.\n\nAt a 24% rate, the return understates the tax by 24% × $25,000 = $6,000, plus interest.\n\nThe clue was on the K-1, which shows the partner's share of each kind of liability at the beginning and at the end of the year. Comparing the two figures takes a minute. A preparer should do it every year and ask what happened when they differ.",
+          "followups": [
+            "Can Robin use the suspended loss later?",
+            "Would Robin have a gain if the share fell by $60,000?",
+            "What should Robin ask the partnership to report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-limited-partnership.events-that-change-debt-shares.card-detail": 1,
+        "reg-limited-partnership.events-that-change-debt-shares.card-example": 1,
+        "reg-limited-partnership.events-that-change-debt-shares.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-limited-partnership.net-change-in-debt-share",
+      "hash": "61dfd5318a45",
+      "answers": [
+        {
+          "id": "reg-limited-partnership.net-change-in-debt-share.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The partnership owes $100,000 before and after, yet the general partner's basis falls. What changed is who stands behind the debt.\n\n**Before.** The loan was recourse. If the partnership could not pay, the lender could collect from the general partner, so the whole loan was in that partner's share. The limited partners had none of it.\n\n**After.** The new loan is nonrecourse. The lender can take only the property, so no partner bears the risk, and all of them share the loan by profits. The general partner has 25%, and the limited partners have the other 75%.\n\n**Why the net change.** The old loan goes out and the new one comes in as parts of one refinancing. Treating the $100,000 as a distribution by itself would ignore that the partner still carries $25,000. The regulations let the increase offset the decrease when both come from the same transaction, and only the difference counts.\n\nThis matters most when basis is low. A partner with $80,000 of basis would seem to have a $20,000 gain on a $100,000 distribution. On the net $75,000, there is none.\n\nThe same netting applies when a partner contributes property with a loan on it: the partner's own debt goes down and a share of it comes back. It does not reach changes that have nothing to do with each other, so keep separate events separate.",
+          "followups": [
+            "What happens to the limited partners' basis here?",
+            "When would this decrease be a taxable gain?",
+            "How does netting work for contributed property with a mortgage?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-limited-partnership.net-change-in-debt-share.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the general partner's old share.** The first loan is recourse, and only the general partner is liable for it: $100,000.\n2. **Find the new share.** The second loan is nonrecourse, so it is shared by profits: 25% × $100,000 = $25,000.\n3. **Take the net change.** $25,000 - $100,000 = a decrease of **$75,000**. It is treated as cash distributed to the general partner, so basis falls by that amount.\n4. **Follow the rest of the debt.** The limited partners had none of the first loan and have 75% × $100,000 = $75,000 of the second. Their basis rises by exactly what the general partner's falls.\n\nAn easy mistake is to answer that basis does not change, because the partnership owes the same amount. Another is to report a decrease of $100,000, which leaves out the share of the new loan. Write down the partner's share before and after the refinancing, and the net change is the difference.",
+          "followups": [
+            "What if the general partner had half of the profits?",
+            "What if the new loan were $140,000?",
+            "What if the general partner guaranteed the new loan?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-limited-partnership.net-change-in-debt-share.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Refinancing looks like a matter between the partnership and the bank. For the partners, it can decide who may deduct losses and who owes tax.\n\nTake Cub Harbor LP, which replaces a $100,000 recourse loan with a nonrecourse one. Drew, the general partner, has 25% of profits and $60,000 of basis.\n\n- **The net decrease** in Drew's share is $75,000, which counts as cash.\n- **The gain** is $75,000 - $60,000 = $15,000, although Drew was paid nothing. At a 15% rate, that is $2,250 of tax.\n\nIf Drew reports nothing, because the partnership's debt did not change, the return is short by that amount. If the preparer uses the whole $100,000, the gain comes out as $40,000, and Drew overpays by $3,750.\n\nThe refinancing also helps somebody. The limited partners gain $75,000 of basis among them, which may let them use losses that had been suspended.\n\nAll of this can be seen before the papers are signed. Drew might wait for a year with more income, or put cash in, to have enough basis for the decrease. After the closing, the only thing left to do is to report it.",
+          "followups": [
+            "How could Drew avoid the gain?",
+            "Is Drew's gain capital or ordinary?",
+            "What if Drew's share of income that year were $20,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-limited-partnership.net-change-in-debt-share.card-detail": 1,
+        "reg-limited-partnership.net-change-in-debt-share.card-steps": 1,
+        "reg-limited-partnership.net-change-in-debt-share.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-limited-partnership.guarantee-of-a-nonrecourse-loan",
+      "hash": "b0dde75db472",
+      "answers": [
+        {
+          "id": "reg-limited-partnership.guarantee-of-a-nonrecourse-loan.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A nonrecourse loan has no partner behind it. The lender's only security is the property, so the partners share the loan by profits, and this limited partner starts with 30% of it. The guarantee ends that arrangement.\n\n**Why the whole loan moves.** Debt follows the economic risk of loss. If the property is worth less than the loan, the guarantor now has to make up the difference, and no other partner has to. So the loan becomes recourse to the guarantor, and profit shares no longer matter for it.\n\n**It does not matter that the partner is a limited one.** A limited partner is normally safe from the partnership's debts, but a guarantee is a separate promise to the lender. It gives up that protection for this loan.\n\n**A partial guarantee moves only its part.** If the partner had guaranteed the first $30,000 of loss, that $30,000 would be the guarantor's, and the other $60,000 would still be shared.\n\n**What the others lose.** Their decrease is treated as cash distributed to them. It lowers their basis, and a partner with too little basis has a gain.\n\nDo not carry this rule over to an S corporation. A shareholder who guarantees the corporation's bank loan gets no basis for it until the shareholder actually pays the bank. A guarantee also fails to move debt when another partner would have to pay the guarantor back.",
+          "followups": [
+            "What if the general partner already owed this loan?",
+            "What is a bottom dollar guarantee?",
+            "Does the guarantee raise the partner's amount at risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-limited-partnership.guarantee-of-a-nonrecourse-loan.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the share before the guarantee.** Nobody is liable for the loan, so it is shared by profits: 30% × $90,000 = **$27,000**.\n2. **Ask who would pay after it.** The limited partner guaranteed the whole loan, so that partner bears all of the risk.\n3. **Find the share after it.** The loan is recourse to the guarantor, so all **$90,000** is in the guarantor's share.\n4. **Find the change in basis.** $90,000 - $27,000 = $63,000. It is treated as cash that the guarantor contributed.\n5. **Check the other partners.** They had 70% × $90,000 = $63,000 and now have nothing, so their basis falls by the same amount, as if they had received cash.\n\nAn easy mistake is to add the guarantee to the old share: $27,000 + $90,000 = $117,000. That is more than the partnership owes. A partner's share can never be larger than the loan, and all the partners' shares together have to equal it.",
+          "followups": [
+            "What if the partner guaranteed only $40,000 of the loan?",
+            "What if two partners guaranteed the loan together?",
+            "What happens when the partnership repays the loan?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-limited-partnership.guarantee-of-a-nonrecourse-loan.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A guarantee is often signed at the bank's request, as one more paper in a stack. For tax, it moves basis from the partners who did not sign to the one who did.\n\nSuppose Quinn, a limited partner in Bear Lodge LP, guarantees its $90,000 mortgage. Skyler, another limited partner, had 40% of profits, so Skyler's share of the mortgage falls by $36,000. Losses had already brought Skyler's basis down to $10,000.\n\n- **Skyler's result.** The first $10,000 of the deemed distribution is tax free, and the other $26,000 is gain. At 15%, that is $3,900 of tax, with no cash to pay it.\n- **Quinn's result.** More basis, which may free suspended losses. But Quinn could now lose $90,000 of personal money if the lodge fails.\n\nIf the preparer keeps dividing the mortgage by profits, both returns are wrong. Skyler's leaves out a gain, and Quinn's leaves out basis.\n\nThe loan file is where the mistake can be caught. A preparer should ask every year whether any partner has signed a guarantee, because the partnership's own books show the same $90,000 either way.",
+          "followups": [
+            "Could Skyler have avoided the gain?",
+            "What if Quinn's guarantee is released next year?",
+            "Is the guaranteed amount at risk for Quinn?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-limited-partnership.guarantee-of-a-nonrecourse-loan.card-detail": 1,
+        "reg-limited-partnership.guarantee-of-a-nonrecourse-loan.card-steps": 1,
+        "reg-limited-partnership.guarantee-of-a-nonrecourse-loan.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-limited-partnership.guarantees-that-move-nothing",
+      "hash": "bb0db0f69dcc",
+      "answers": [
+        {
+          "id": "reg-limited-partnership.guarantees-that-move-nothing.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A guarantee moves debt to the guarantor only if the guarantor would really be out of pocket. These two look like a risk on paper, but in the end somebody else bears the loss.\n\n**A loan the general partner already owes.** A general partner is personally liable for the partnership's recourse debt. A limited partner who pays the lender steps into the lender's place and can collect from the general partner. The law generally assumes that a partner who owes money will pay it, so the general partner still bears the loss, and the loan stays in that partner's share. If the limited partner had no right to collect from anyone, the answer could change.\n\n**Only the last part of a loan.** Say that a building secures a $500,000 loan and a partner promises to cover just the last $50,000. The lender must first lose $450,000 before the partner pays anything. Partners once used such promises to keep basis at almost no risk. Since October 2016, the regulations generally ignore them.\n\nWhat does move debt is a guarantee of a nonrecourse loan that covers the first loss, with nobody to collect from. A useful test is to ask who has less money after everything is paid and everyone has collected what they are owed. The debt belongs to that partner.",
+          "followups": [
+            "Which guarantee does add to a limited partner's basis?",
+            "How does a guarantee of only part of a loan work?",
+            "Is a remote chance of paying enough to count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-limited-partnership.guarantees-that-move-nothing.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Ranch LP owes $80,000 on a recourse loan, for which its general partner, Reese, is liable, and $400,000 on a nonrecourse mortgage. Emerson is a limited partner with 50% of profits.\n\n1. **Emerson guarantees the $80,000 loan.** If Emerson paid it, Reese would owe Emerson $80,000. Reese still bears the loss, so Emerson's share of this loan stays at $0.\n2. **Emerson promises to pay the last $40,000 of the mortgage.** The bank would first have to lose the other $360,000. The promise is not counted, and Emerson's share of the mortgage stays at 50% × $400,000 = $200,000.\n\nTwo signatures later, Emerson's basis has not changed by a dollar.\n\n**Change one fact.** Emerson guarantees the bank's first $40,000 of loss on the mortgage. Now Emerson pays as soon as the bank loses anything, with nobody to collect from. That $40,000 is all Emerson's, and the other $360,000 is still shared, so Emerson has $40,000 + 50% × $360,000 = $220,000. Basis rises by $20,000.",
+          "followups": [
+            "What if Reese guaranteed the mortgage?",
+            "Would Emerson's amount at risk change too?",
+            "What if Emerson guaranteed the whole mortgage?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-limited-partnership.guarantees-that-move-nothing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Basis is what lets a partner deduct losses, so partners look for ways to get more of it. A guarantee that carries no real risk would give the deduction without the investment. These rules close that door.\n\nSuppose Marlow is a limited partner in Panda Mills LP with $5,000 of basis and a $45,000 share of the year's loss. In December, a promoter suggests guaranteeing a $60,000 recourse loan that the general partner already owes. Marlow signs, adds $60,000 to basis, and deducts the whole loss against passive income.\n\n- **What is right.** The general partner would have to reimburse Marlow, so the guarantee adds nothing. Only $5,000 is deductible, and $40,000 is suspended.\n- **The cost.** At a 32% rate, the tax is short by 32% × $40,000 = $12,800, with interest and perhaps a penalty.\n\nMarlow is worse off in another way. The bank can still demand the $60,000 from Marlow, who would then have to chase the general partner for it.\n\nA preparer should read the guarantee before using it. The questions are what part of the loss it covers and whom the guarantor could collect from.",
+          "followups": [
+            "What could Marlow do to get real basis?",
+            "How long do Marlow's suspended losses last?",
+            "When is a limited partner's loss passive?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-limited-partnership.guarantees-that-move-nothing.card-detail": 1,
+        "reg-limited-partnership.guarantees-that-move-nothing.card-example": 1,
+        "reg-limited-partnership.guarantees-that-move-nothing.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-limited-partnership.new-partner-and-old-partners-basis",
+      "hash": "112c253791aa",
+      "answers": [
+        {
+          "id": "reg-limited-partnership.new-partner-and-old-partners-basis.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A new partner takes a share of the profits, and shared debt follows profits. So the debt that all the partners carry is cut into more pieces, and each of the earlier partners is left with a smaller one.\n\n**Why it counts as cash.** While Kim had 60% of the loan, that $48,000 was part of Kim's basis and could support losses or tax-free distributions. When part of it passes to somebody else, Kim has been relieved of that much debt. The law treats relief from debt like money received.\n\n**Why Kim loses 15% and not 25%.** The new partner's 25% comes from all the earlier partners together. Kim had 60% of the profits and gives up a quarter of that, 15 points. The others give up the remaining 10.\n\n**What is not divided again.** Recourse debt stays with the partner who is liable for it, and a guaranteed loan stays with its guarantor. If Kim had guaranteed this loan, Kim's share would have stayed at $80,000.\n\n**When it is taxed.** The $12,000 is tax free as long as Kim has that much basis. Only a partner who has already used up basis through losses and distributions has a gain.\n\nThe new partner's contribution of cash does not change Kim's basis. It goes into the partnership and is credited to the new partner, whose basis starts with the contribution plus a share of the debt.",
+          "followups": [
+            "What is the new partner's share of the loan?",
+            "What if Kim's basis were only $7,000?",
+            "What if the partnership used the new cash to repay debt?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-limited-partnership.new-partner-and-old-partners-basis.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find Kim's old share of the loan.** It is nonrecourse, so it follows profits: 60% × $80,000 = $48,000.\n2. **Find Kim's new share.** 45% × $80,000 = $36,000.\n3. **Subtract.** $48,000 - $36,000 = **$12,000**. The decrease is treated as cash distributed to Kim, and basis falls by that amount.\n4. **Check against the whole loan.** The new partner takes 25% × $80,000 = $20,000. Kim gives up $12,000 of it, so the other earlier partners give up $8,000. Their share goes from 40% to 30%, and 10% × $80,000 = $8,000.\n\nAn easy mistake is to take the new partner's 25% as Kim's decrease, which gives $20,000. Another is to say that nothing changes, because the partnership still owes $80,000 and Kim was paid nothing. Use the change in Kim's own percentage, and apply it only to debt that is shared by profits.",
+          "followups": [
+            "What if the loan were $200,000?",
+            "What if Kim were personally liable for the loan?",
+            "How would a later repayment of the loan change Kim's basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-limited-partnership.new-partner-and-old-partners-basis.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Partners usually welcome a new investor, since fresh money comes in and nobody takes any out. The tax effect on the partners who are already there is easy to overlook.\n\nSuppose Kim's basis is down to $4,000 after years of losses when the new partner arrives. The $12,000 decrease uses up the $4,000, and the other $8,000 is gain. At a 15% rate, Kim owes $1,200, and the partnership has sent no check to pay it with.\n\nIf Kim reports nothing, two things go wrong:\n\n- **This year's income** is too low by $8,000.\n- **Next year's basis** is too high. A schedule that still shows $4,000 will let Kim deduct a loss that has no basis behind it.\n\nThe new partner can make the opposite mistake. Someone who invests $50,000 and records a basis of $50,000 has left out a $20,000 share of the loan. That partner may suspend losses that were deductible.\n\nA careful partnership works out the new shares of debt before the closing and tells everyone. Kim could then contribute a little cash, or guarantee part of the loan, and have no gain.",
+          "followups": [
+            "How would guaranteeing part of the loan help Kim?",
+            "Does Kim's K-1 show the decrease?",
+            "Is Kim's gain capital or ordinary?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-limited-partnership.new-partner-and-old-partners-basis.card-detail": 1,
+        "reg-limited-partnership.new-partner-and-old-partners-basis.card-steps": 1,
+        "reg-limited-partnership.new-partner-and-old-partners-basis.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-limited-partnership.reporting-a-drop-in-debt-share",
+      "hash": "a7d7e5226765",
+      "answers": [
+        {
+          "id": "reg-limited-partnership.reporting-a-drop-in-debt-share.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The work is split because the information is split. The partnership knows its loans and how they are shared. The partner knows, or should know, the outside basis. Neither can find the gain alone.\n\n**What the K-1 gives.** Schedule K-1 (Form 1065) lists the partner's share of three kinds of debt, nonrecourse, qualified nonrecourse, and recourse, at the beginning and at the end of the year. When the total falls, the partnership also reports the decrease among the distributions, as money.\n\n**What the partner does.** Start with basis at the beginning of the year and add the year's share of income. Then subtract the distributions of money, real and deemed. Whatever goes past zero is gain. Losses come last, so a decrease in debt can also leave no basis for the year's loss.\n\n**What kind of gain.** Generally capital. A part is ordinary if the partnership has unrealized receivables or inventory, to the extent of the partner's share of them.\n\n**What the K-1 does not say.** It shows no gain and gives no warning. It also reports the partner's capital account, which is not the same as outside basis, because capital leaves out the partner's share of the debt. Someone who uses the capital account as basis will get the wrong answer.\n\nWithout a decrease in debt, the same steps apply to a cash distribution. A deemed one is only harder to notice.",
+          "followups": [
+            "How is outside basis different from the capital account?",
+            "When is part of the gain ordinary income?",
+            "What if the partner has kept no record of basis?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-limited-partnership.reporting-a-drop-in-debt-share.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Point LP repays part of a mortgage. Finley, a limited partner, gets a Schedule K-1 that shows a share of liabilities of $50,000 at the start of the year and $20,000 at the end. It also shows $6,000 of ordinary income and a distribution of $30,000, although Finley was paid nothing. Finley's basis at the start of the year was $19,000.\n\n1. **Add the income.** $19,000 + $6,000 = $25,000.\n2. **Subtract the deemed distribution.** The decrease is $50,000 - $20,000 = $30,000, which is $5,000 more than the basis.\n3. **Report the gain.** Finley reports $5,000 on Form 8949 and Schedule D, and ending basis is zero. The $6,000 of income is reported separately.\n\n**Change one fact.** Finley also received a $2,000 check during the year. Distributions are then $32,000, and the gain is $32,000 - $25,000 = $7,000. The check itself seems harmless, but by then the decrease in debt has already used all of the basis.",
+          "followups": [
+            "What if Finley's share of income had been a loss?",
+            "What if the liabilities had gone up instead?",
+            "How would Finley's gain change with $15,000 of income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-limited-partnership.reporting-a-drop-in-debt-share.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A gain that comes with no money and no message is one that people leave off their returns. This reporting system works only if someone puts the two halves together.\n\nSuppose Hollis hands a tax preparer a K-1 with a $24,000 distribution on it. Hollis says that no such money ever arrived. The preparer decides that the partnership made a mistake and leaves it out.\n\nIt was a deemed distribution, from a loan that the partnership had paid off. Hollis's basis, after the year's income, was $9,000.\n\n- **The gain left out** is $24,000 - $9,000 = $15,000. At 15%, the tax is $2,250.\n- **The record left wrong** is worse. Hollis's schedule still shows $9,000 of basis instead of zero, so the next loss or distribution will be wrong too.\n\nThe IRS has a copy of the K-1 and can ask about the $24,000.\n\nThe right response was a second look at the same page. The shares of liabilities at the beginning and at the end of the year would have shown a drop of exactly $24,000. That is worth checking whenever a K-1 shows more cash than the partner remembers.",
+          "followups": [
+            "What does a partnership do when its debt goes up?",
+            "Must a partner attach a basis schedule to the return?",
+            "How can a partner rebuild a missing basis record?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-limited-partnership.reporting-a-drop-in-debt-share.card-detail": 1,
+        "reg-limited-partnership.reporting-a-drop-in-debt-share.card-example": 1,
+        "reg-limited-partnership.reporting-a-drop-in-debt-share.card-matters": 1
+      }
+    },
+    {
       "question": "reg-limited-partnership.limited-partner-material-participation",
       "hash": "5e64b78784c4",
       "answers": [

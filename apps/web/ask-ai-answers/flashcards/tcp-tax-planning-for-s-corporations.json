@@ -963,50 +963,50 @@
     },
     {
       "question": "tcp-tax-planning-for-s-corporations.timing-a-loan-repayment",
-      "hash": "9fa1eb08b072",
+      "hash": "b75a3a5a0812",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-s-corporations.timing-a-loan-repayment.card-detail.v1",
+          "id": "tcp-tax-planning-for-s-corporations.timing-a-loan-repayment.card-detail.v2",
           "preset": "card-detail",
-          "text": "The owner lent $30,000 and has already deducted $18,000 of losses against that loan, so its tax basis is only $12,000. Getting back more than basis is gain, because those dollars were deducted once and are now being returned.\n\n**Why income changes the answer.** Pass-through income rebuilds what losses used up. It goes to debt basis first, until the loan is back to its full amount, and only then to stock basis. The $18,000 of income brings the loan back to $30,000, and a repayment of $30,000 then returns exactly the basis.\n\n**Why the date within the year does not matter.** Income for the year of the repayment is counted before the repayment is measured. The corporation can repay in March and earn the income by December.\n\n**The income is still taxed.** The owner reports the $18,000 either way. What the timing avoids is $18,000 of gain on top of it.\n\n**What kind of gain.** Capital if the loan is evidenced by a note, ordinary if it is an open account with no note.\n\n**Partial repayments.** The gain is proportionate. Paying back half of the loan while basis is $12,000 gives gain on half of the $18,000, or $9,000. The owner cannot treat the first $12,000 repaid as tax-free basis.\n\nIncome goes to debt basis before stock basis, while losses use up stock basis first. Candidates often reverse one of the two.",
+          "text": "The owner lent $30,000 and has already deducted $18,000 of losses against that loan, so its tax basis is only $12,000. Getting back more than basis is gain, because those dollars were deducted once and are now being returned.\n\n**Why income changes the answer.** A net increase rebuilds what losses used up. It goes to debt basis first, until the loan is back to its full amount, and only then to stock basis. The $18,000 brings the loan back to $30,000, and a repayment of $30,000 then returns exactly the basis.\n\n**Why \"none distributed\" matters.** The net increase is the year's income less its losses and distributions. If the corporation had also distributed $6,000, only $12,000 would have gone to the loan, and the repayment would have brought $6,000 of gain.\n\n**Why the date within the year does not matter.** The net increase for the year of the repayment is counted before the repayment is measured. The corporation can repay in March and earn the income by December.\n\n**The income is still taxed.** The owner reports the $18,000 either way. What the timing avoids is $18,000 of gain on top of it.\n\n**What kind of gain.** Capital if the loan is evidenced by a note, ordinary if it is an open account with no note.\n\n**Partial repayments.** The gain is proportionate. Paying back half of the loan while basis is $12,000 gives gain on half of the $18,000, or $9,000.",
           "followups": [
             "How did losses come to reduce the loan's basis?",
             "What happens once debt basis is fully restored?",
             "Does lending more money create new debt basis?"
           ],
           "model": "claude-code",
-          "written": "2026-12-25"
+          "written": "2026-12-30"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.timing-a-loan-repayment.card-steps.v3",
+          "id": "tcp-tax-planning-for-s-corporations.timing-a-loan-repayment.card-steps.v4",
           "preset": "card-steps",
-          "text": "**No income this year:**\n\n1. **Debt basis:** $12,000, as losses left it. Nothing restores it.\n2. **Gain on repayment:** $30,000 - $12,000 = **$18,000**.\n\n**With $18,000 of income:**\n\n1. **Restore debt basis first.** $12,000 + $18,000 = $30,000. The loan is whole again, and nothing is left over for stock basis.\n2. **Measure the repayment after that.** $30,000 - $30,000 = **$0** of gain. The order matters, because the year's income counts even if the repayment came first on the calendar.\n3. **Report the income.** The owner is taxed on the $18,000 of pass-through income, as they would be with or without the repayment.\n\nAn easy mistake is to add the income to stock basis. Debt basis would then stay at $12,000, and the repayment would seem to produce $18,000 of gain in both cases. Another is to report the full $30,000 as gain, which ignores the basis that is left.",
+          "text": "**No income this year:**\n\n1. **Debt basis:** $12,000, as losses left it. Nothing restores it.\n2. **Gain on repayment:** $30,000 - $12,000 = **$18,000**.\n\n**With $18,000 of income, none distributed:**\n\n1. **Find the net increase.** Nothing comes off the income, so it is $18,000.\n2. **Restore debt basis first.** $12,000 + $18,000 = $30,000. The loan is whole again, and nothing is left over for stock basis.\n3. **Measure the repayment after that.** $30,000 - $30,000 = **$0** of gain. The order matters, because the year's net increase counts even if the repayment came first on the calendar.\n4. **Report the income.** The owner is taxed on the $18,000 of pass-through income, as they would be with or without the repayment.\n\nAn easy mistake is to add the income to stock basis. Debt basis would then stay at $12,000, and the repayment would seem to produce $18,000 of gain in both cases. Another is to report the full $30,000 as gain, which ignores the basis that is left.",
           "followups": [
             "What if the year's income were only $10,000?",
-            "What if only $15,000 of the loan were repaid?",
-            "What if the loan had no written note?"
+            "What if the corporation also distributed $6,000?",
+            "What if only $15,000 of the loan were repaid?"
           ],
           "model": "claude-code",
-          "written": "2026-12-25"
+          "written": "2026-12-30"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.timing-a-loan-repayment.card-matters.v2",
+          "id": "tcp-tax-planning-for-s-corporations.timing-a-loan-repayment.card-matters.v3",
           "preset": "card-matters",
-          "text": "A repayment of a loan does not feel like income, so owners rarely ask about it first. The tax law, though, remembers the losses that the owner already deducted against the loan.\n\nSuppose Jordan's S corporation has a flat year and repays the $30,000 in October, because Jordan wants the cash. Jordan has $18,000 of gain, which costs $3,600 at a 20% rate. If the corporation had waited until the next year, when it earned $40,000, the same repayment would have been free of tax. Nothing about the business would have been different.\n\nThe mistake often does not even show on the return. The corporation's books still list the loan at $30,000, the note says $30,000, and the check is for $30,000, so Jordan reports nothing. Income is understated by $18,000. The IRS can see the losses that passed through in earlier years, and it asks for the tax with interest.\n\nOnly the shareholder's own basis record shows the $12,000. It should be read before the check is written, while the date can still be changed.",
+          "text": "A repayment of a loan does not feel like income, so owners rarely ask about it first. The tax law, though, remembers the losses that the owner already deducted against the loan.\n\nSuppose Jordan's S corporation has a flat year and repays the $30,000 in October, because Jordan wants the cash. Jordan has $18,000 of gain, which costs $3,600 at a 20% rate. If the corporation had waited until the next year, when it earned $40,000 and distributed none of it, the same repayment would have been free of tax. Nothing about the business would have been different.\n\nThe mistake often does not even show on the return. The corporation's books still list the loan at $30,000, the note says $30,000, and the check is for $30,000, so Jordan reports nothing. Income is understated by $18,000. The IRS can see the losses that passed through in earlier years, and it asks for the tax with interest.\n\nOnly the shareholder's own basis record shows the $12,000. It should be read before the check is written, while the date can still be changed.",
           "followups": [
             "Why does a written note matter for the gain?",
             "What order do losses follow through stock and debt basis?",
             "How would a partial repayment be taxed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-25"
+          "written": "2026-12-30"
         }
       ],
       "versions": {
         "tcp-tax-planning-for-s-corporations.timing-a-loan-repayment.card-plain": 1,
-        "tcp-tax-planning-for-s-corporations.timing-a-loan-repayment.card-steps": 3,
-        "tcp-tax-planning-for-s-corporations.timing-a-loan-repayment.card-matters": 2,
-        "tcp-tax-planning-for-s-corporations.timing-a-loan-repayment.card-detail": 1
+        "tcp-tax-planning-for-s-corporations.timing-a-loan-repayment.card-steps": 4,
+        "tcp-tax-planning-for-s-corporations.timing-a-loan-repayment.card-matters": 3,
+        "tcp-tax-planning-for-s-corporations.timing-a-loan-repayment.card-detail": 2
       }
     },
     {

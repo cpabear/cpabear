@@ -257,6 +257,22 @@ Buyer reasonably doubts seller's performance: rights
 
 Failure to provide assurance within a reasonable time, not more than **30 days**, is a **repudiation**.
 
+## retracting-a-repudiation
+title: Taking back a refusal to perform
+section: when-the-other-side-looks-shaky
+
+Retracting a repudiation: until when?
+
+???
+
+Until the party's **performance is due**, unless the other party has already:
+
+- **canceled** the contract,
+- **materially changed its position**, such as by selling the goods to someone else, or
+- said that it considers the repudiation **final**.
+
+The retraction must include any assurance that the other party has justifiably demanded.
+
 ## seller-resale-damages
 title: Seller's damages after resale
 section: sellers-remedies
@@ -268,6 +284,58 @@ Seller's damages?
 ???
 
 **\$3,600.** Contract price \$20,000 - resale price \$16,500 = \$3,500, plus \$400 of incidental damages, minus \$300 of expenses saved.
+
+## notice-before-resale
+title: Notice of a seller's resale
+section: reselling-the-goods
+
+Resale after a buyer's breach: what must the buyer be told first?
+
+???
+
+- **Private sale:** that the seller intends to resell.
+- **Public sale:** the time and place, unless the goods are perishable or may lose value quickly.
+
+Without the notice, damages are the contract price minus the **market price**, not the resale price.
+
+## unfinished-goods
+title: Unfinished goods after a breach
+section: reselling-the-goods
+
+Buyer repudiates, goods half finished: seller's two choices
+
+???
+
+Using reasonable commercial judgment, the seller may:
+
+1. **Finish** them and resell, or
+2. **Stop** and sell what there is for scrap or salvage value.
+
+## lost-volume-seller
+title: Dealer that could have sold to both
+section: the-lost-volume-seller
+
+Dealer with unlimited supply. Truck: price \$60,000, cost \$52,000. Buyer repudiates, and another buys it for \$60,000.
+
+Dealer's damages?
+
+???
+
+**\$8,000**, its lost profit: \$60,000 - \$52,000. Any incidental damages are added.
+
+The dealer could have sold a truck to both buyers, so the second sale does not replace the first.
+
+## deposit-after-a-breach
+title: Deposit of a buyer that backs out
+section: the-lost-volume-seller
+
+Buyer backs out, seller has no loss: how much of the deposit may it keep?
+
+???
+
+The **smaller of \$500 or 20%** of the total price, unless the contract sets reasonable liquidated damages. The rest goes back to the buyer.
+
+A seller that proves a larger loss keeps that amount **instead**, not on top.
 
 ## action-for-the-price
 title: Seller's action for the price
@@ -283,6 +351,43 @@ Seller's suit for the full price: three cases
 
 Otherwise, the seller is limited to damages based on the resale or market price.
 
+## goods-held-for-the-price
+title: Goods held during a suit for the price
+section: when-the-seller-can-have-the-whole-price
+
+Suing for the price: what happens to goods the seller still has?
+
+???
+
+The seller **holds them for the buyer**, who gets them by paying the judgment.
+
+If a chance to resell comes first, the seller may take it, and the **net proceeds** come off what the buyer owes.
+
+## stopping-goods-by-size
+title: Which shipments a seller may stop
+section: stopping-goods-in-transit
+
+Stopping goods in transit: insolvent buyer vs. another breach
+
+???
+
+- **Insolvent buyer:** a shipment of **any size**.
+- **Repudiation, or a missed payment due before delivery:** only a **truckload, carload, planeload, or larger** shipment.
+
+An insolvent buyer can still have the goods for **cash**, including payment for anything already delivered under the contract.
+
+## end-of-the-right-to-stop
+title: Too late to stop the goods
+section: stopping-goods-in-transit
+
+Right to stop goods in transit: three events that end it
+
+???
+
+1. The buyer **receives** the goods.
+2. A **warehouse** or other bailee tells the buyer that it is holding them for the buyer.
+3. The buyer receives a **negotiable document of title** covering them.
+
 ## buyer-cover-damages
 title: Buyer's damages after cover
 section: buyers-remedies
@@ -294,6 +399,57 @@ Buyer's damages?
 ???
 
 **\$1,700.** Cover price \$9,500 - contract price \$8,000 = \$1,500, plus \$200 of incidental damages. Any recoverable consequential damages would be added.
+
+## ways-to-accept-goods
+title: How a buyer accepts goods
+section: rejecting-accepting-and-revoking-in-time
+
+Three ways a buyer accepts goods
+
+???
+
+1. **Says so** after a reasonable chance to inspect.
+2. **Fails to reject** them within a reasonable time.
+3. **Treats them as its own,** such as by putting them on sale.
+
+The buyer then owes the price. It keeps its remedies for a defect only if it notifies the seller within a reasonable time.
+
+## rejecting-vs-revoking
+title: Rejection vs. revocation
+section: rejecting-accepting-and-revoking-in-time
+
+Rejecting goods vs. revoking an acceptance
+
+???
+
+- **Reject,** before accepting: for **any** nonconformity, within a reasonable time after delivery.
+- **Revoke,** after accepting: only if the defect **substantially impairs** the value, and the buyer had not found it or expected a cure that never came.
+
+Both require **notice** to the seller within a reasonable time.
+
+## market-price-date
+title: Date of the market price
+section: how-the-two-sides-damages-differ
+
+No substitute deal: market price on which date, for each side?
+
+???
+
+- **Seller's damages:** contract price minus the market price at the **time and place of tender**.
+- **Buyer's damages:** market price when the buyer **learned of the breach**, minus the contract price.
+
+Both add incidental damages and subtract expenses saved.
+
+## consequential-damages-by-side
+title: Consequential damages under the UCC
+section: how-the-two-sides-damages-differ
+
+Consequential damages under the UCC: seller vs. buyer
+
+???
+
+- **Seller:** not available. It adds only incidental damages.
+- **Buyer:** available if the seller had **reason to know** of them and the buyer could not reasonably have **prevented** them.
 
 ## perfect-tender-vs-installment
 title: Perfect tender vs. installment contracts

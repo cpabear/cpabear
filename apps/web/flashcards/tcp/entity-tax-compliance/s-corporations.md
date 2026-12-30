@@ -161,13 +161,13 @@ The \$35,000 must still clear the at-risk and passive activity limits.
 title: Rebuilding reduced debt basis
 section: restoring-debt-basis-and-repayments
 
-S corp losses cut stock and debt basis: which does later net income restore first?
+S corp losses cut stock and debt basis: which does a later net increase restore first?
 
 ???
 
-**Debt basis first**, up to its original amount, then stock basis.
+**Debt basis first**, up to its original amount, then stock basis. The net increase is the year's income less its losses and distributions.
 
-It is the reverse of how losses use basis up: stock first, then debt.
+Losses use basis up in the reverse order: stock first, then debt.
 
 ## partial-loan-repayment
 title: Partial repayment with reduced debt basis

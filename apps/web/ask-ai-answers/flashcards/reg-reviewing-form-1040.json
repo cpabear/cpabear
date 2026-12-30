@@ -338,6 +338,194 @@
       }
     },
     {
+      "question": "reg-reviewing-form-1040.software-blind-spots",
+      "hash": "339884c6f003",
+      "answers": [
+        {
+          "id": "reg-reviewing-form-1040.software-blind-spots.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Tax software is a very good reader of its own entries. It can tell that two lines disagree, that a limit was passed, or that a form is missing for an amount on the return. It cannot tell that an amount should have been there and is not.\n\nErrors therefore fall into two groups:\n\n- **Inside the return:** a total that does not match its schedule, a loss above its limit, an employer HSA contribution deducted a second time. These raise messages.\n- **Outside the return:** income with no form, a form that never arrived, a purchase at another broker, a day count that the client guessed. These raise nothing.\n\nThere is also a middle group. An amount can be typed in wrong and still fit everything around it. A personal loss entered as an investment loss looks like any other sale.\n\nSo a clean set of diagnostics answers only one question: does the return agree with itself? Whether it agrees with the facts is for the reviewer. The tools for that are the source documents, last year's return, and questions to the client.\n\nThe opposite mistake is to treat each message as an error. Some messages point to items that are right, such as a zero deduction that the rules call for. Those are cleared with a note, not a change.",
+          "followups": [
+            "What should a note that clears a message say?",
+            "How does last year's return help find missing items?",
+            "Which mistakes does the IRS find by matching forms?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-reviewing-form-1040.software-blind-spots.card-example.v1",
+          "preset": "card-example",
+          "text": "Avery's draft return has no messages. The preparer entered a Form W-2, one Form 1099-INT, and a Form 1099-B with a $4,000 loss on Bear Co. stock. The reviewer checks it another way.\n\n1. **Compare with last year.** Last year's return had interest from two banks. This year has one. Avery finds the second form, for $900.\n2. **Ask about the loss.** Did Avery buy Bear Co. stock again? Yes, two weeks later, at a different broker. The $4,000 loss is a wash sale and comes off the return.\n3. **Ask about other work.** Avery taught music for $2,500 in cash, and nobody sent a form.\n\nThree errors, and none of them left a trace in the software.\n\n**Change one fact.** Suppose the preparer had entered the second Form 1099-INT but left its $900 out of total interest. Now the entry and the total disagree, both of them are in the return, and a message appears.",
+          "followups": [
+            "Where does the income from teaching music go?",
+            "What happens to the $4,000 wash sale loss?",
+            "What would the IRS do about the missing $900?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-reviewing-form-1040.software-blind-spots.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A preparer who trusts a clean screen can sign a return that is wrong, and the client pays for it.\n\nTake a client who sold a vacant lot and never mentioned it. The preparer enters everything in the folder, and the software reports no errors. Two years later, a notice arrives, because the IRS had a Form 1099-S for the sale. The tax on a $60,000 gain at 15% is $9,000. Interest has been running since the return was due, and a penalty may be added.\n\nSaying that software prepared the return does not help. A taxpayer is responsible for what goes into it, and courts have upheld negligence penalties when the information was incomplete. The software was only as good as what it was given.\n\nThe cost of the better habit is small. A page of questions at the start, about sales, new accounts, cash income, and purchases near the date of a loss, brings out most of what no form shows. A comparison with last year's payers finds missing forms. Both take minutes. Neither is something that the software will remind anyone to do.",
+          "followups": [
+            "What penalty applies to a negligent return?",
+            "When is the preparer penalized too?",
+            "What should a client questionnaire ask about losses?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-reviewing-form-1040.software-blind-spots.card-detail": 1,
+        "reg-reviewing-form-1040.software-blind-spots.card-example": 1,
+        "reg-reviewing-form-1040.software-blind-spots.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-reviewing-form-1040.broker-box-1g-blank",
+      "hash": "ed1183bd647d",
+      "answers": [
+        {
+          "id": "reg-reviewing-form-1040.broker-box-1g-blank.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Box 1g shows what the broker was required to report, not what the tax law disallows. The two tests differ in three ways:\n\n- **Accounts.** The broker looks at one account. The law looks at every account that the taxpayer has.\n- **People.** The broker looks at its customer. The law also counts a purchase by the customer's spouse.\n- **Securities.** The broker looks for the same security. The law covers substantially identical ones, including options to buy the stock.\n\nThe broker's test is narrow for a practical reason. A broker cannot see what its customer buys somewhere else, so it could not be asked to report it.\n\nThe gap leaves the work to the taxpayer. The loss must be taken off the return even though the form shows it as allowed. On Form 8949, the sale gets code W and an adjustment equal to the disallowed loss. The loss is generally added to the basis of the shares that were bought, so the taxpayer also has to keep that record. The second broker will not know about it.\n\nIf only some of the shares were bought back, only that part of the loss is disallowed.\n\nAn amount in box 1g is good evidence of a wash sale. A blank box is evidence only about one account.",
+          "followups": [
+            "What if the replacement shares are in an IRA?",
+            "How long is the wash sale window in all?",
+            "What happens when the replacement shares are sold?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-reviewing-form-1040.broker-box-1g-blank.card-example.v1",
+          "preset": "card-example",
+          "text": "Casey sells 100 shares of Polar Inc. on November 2 at a $2,000 loss, in an account at one broker. On November 20, Casey buys 100 shares of Polar for $5,000 in an account at another. The first broker's Form 1099-B leaves box 1g blank.\n\n1. **Check the window.** The purchase came 18 days after the sale, within 30 days.\n2. **Check the accounts.** They are different, which explains the blank box and nothing more.\n3. **Fix the return.** The $2,000 loss is disallowed. The sale goes on Form 8949 with code W and a $2,000 adjustment.\n4. **Fix the basis.** The new shares have a basis of $5,000 + $2,000 = $7,000. Casey has to keep track of it, because the second broker's records will show $5,000.\n\n**Change one fact.** Casey buys the shares on December 10. That is 38 days after the sale, outside the window. The loss is allowed, and the basis of the new shares is their $5,000 cost.",
+          "followups": [
+            "What if Casey had bought only 40 shares?",
+            "What if the purchase had come before the sale?",
+            "What does Casey report when the new shares are sold?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-reviewing-form-1040.broker-box-1g-blank.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A blank box looks like an answer, so people stop asking. For someone with accounts at two or three brokers, that is an easy way to deduct a loss that does not count.\n\nTake a client who sells a stock at a $15,000 loss in December and buys it again in a second account a week later. The return uses the loss against a $15,000 short-term gain. At a 24% rate, that saves $3,600. If the IRS puts the two accounts together, the client owes the $3,600 with interest.\n\nThere is a second harm that nobody notices. The disallowed loss should have gone into the basis of the new shares. If the wash sale is never seen, the basis is too low in the client's records. When the loss is later denied, the client may have already sold the new shares and reported too much gain.\n\nOne question prevents both: did you, your spouse, or your IRA buy the same thing within 30 days before or after? It has to be asked about every loss, since the form cannot raise it. The answer also belongs in the file, so that the next preparer knows why the basis differs from the broker's.",
+          "followups": [
+            "What if the new shares were bought before the sale?",
+            "Does the wash sale rule reach digital assets?",
+            "How is an amount in box 1g reported?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-reviewing-form-1040.broker-box-1g-blank.card-detail": 1,
+        "reg-reviewing-form-1040.broker-box-1g-blank.card-example": 1,
+        "reg-reviewing-form-1040.broker-box-1g-blank.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-reviewing-form-1040.loss-review-order",
+      "hash": "89678071c6b5",
+      "answers": [
+        {
+          "id": "reg-reviewing-form-1040.loss-review-order.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The order follows one principle: settle a number before you use it. Some limits depend on AGI, and AGI depends on the other losses.\n\n- **Schedule D is first** because the later limits need its result, and it needs none of theirs. It gives a net capital loss of at most $3,000 for the year, and that goes into AGI.\n- **Pass-through losses are next.** Each goes through basis, then at risk, then passive activity. What one limit stops never reaches the next, so the order inside this step matters too.\n- **The rental allowance comes third.** It falls by 50% of modified AGI over $100,000. Modified AGI starts from AGI, so it needs the capital loss and any deductible business losses. It leaves out passive losses.\n- **The total comes last,** with a list of what was not deducted and where each part waits.\n\nThe error to fear is a loss that lets in another. If a passive partnership loss is wrongly deducted first, it lowers income and raises the rental allowance. Then two numbers are wrong, and the rental's own papers show no reason for it.\n\nThe last step matters as much as the others. A net capital loss carries forward with its label, a passive loss waits on Form 8582, and a loss over basis waits in the owner's own records. A review that stops at taxable income leaves next year's return with a wrong start.",
+          "followups": [
+            "Where does the excess business loss limit fit?",
+            "What if there is passive income as well?",
+            "Which forms hold the losses that wait?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-reviewing-form-1040.loss-review-order.card-example.v1",
+          "preset": "card-example",
+          "text": "Dana files single and has $118,000 of wages. She has a $9,000 net capital loss, a $6,000 loss from Grizzly Partners, where she is a limited partner who does no work, and a $25,000 loss on a rental that she actively manages. Both losses clear basis and at risk.\n\n1. **Schedule D.** $3,000 is deducted, and $6,000 carries forward.\n2. **Grizzly.** The loss is passive, and she has no passive income, so $6,000 waits.\n3. **The rental.** Modified AGI is $118,000 - $3,000 = $115,000. The allowance is $25,000 - 50% × $15,000 = $17,500, and $7,500 waits.\n4. **The total.** AGI is $118,000 - $3,000 - $17,500 = $97,500.\n\n**Change one fact.** Dana works 700 hours a year in Grizzly's business. Its loss is no longer passive, so she deducts $6,000 in step 2. Modified AGI falls to $109,000, and the allowance rises to $20,500. One change moved two losses.",
+          "followups": [
+            "What is Dana's AGI after the change?",
+            "Can a limited partner materially participate?",
+            "What if Dana's wages were $160,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-reviewing-form-1040.loss-review-order.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Working in the wrong order does not just risk one error. It spreads it.\n\nFollow a preparer who starts with the K-1 because it is on top of the pile. The client, with $130,000 of wages, has a $20,000 loss from a partnership in which she does no work. The preparer deducts it. Then comes her rental, with a $20,000 loss. With income of $110,000, the allowance is $25,000 - $5,000 = $20,000, so the whole rental loss goes through.\n\nThe partnership loss was passive, so $0 of it was deductible. At $130,000, the allowance is $25,000 - $15,000 = $10,000. The return deducted $40,000 when $10,000 was right. In a 22% bracket, that is $30,000 × 22% = $6,600 of tax.\n\nA reviewer who finds only the partnership error fixes $20,000 and leaves the other $10,000 in place. The rental's papers are in order, and its allowance was figured correctly from the wrong income. It takes a second pass, in the right order, to find it.\n\nSo after any correction to a loss, go back through each step below it. The number that you fixed may have been holding up another one.",
+          "followups": [
+            "Which other deductions depend on AGI?",
+            "What should a reviewer do after each correction?",
+            "How does the client use the losses that wait?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-reviewing-form-1040.loss-review-order.card-detail": 1,
+        "reg-reviewing-form-1040.loss-review-order.card-example": 1,
+        "reg-reviewing-form-1040.loss-review-order.card-matters": 1
+      }
+    },
+    {
+      "question": "reg-reviewing-form-1040.rental-allowance-modified-agi",
+      "hash": "499419bc1689",
+      "answers": [
+        {
+          "id": "reg-reviewing-form-1040.rental-allowance-modified-agi.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The allowance is a favor for people of moderate income who run their own rentals. It lets up to $25,000 of a passive rental loss reduce wages and other income, and modified AGI measures who counts as moderate.\n\nThe measure starts from AGI and is then adjusted. Two items pull in different directions:\n\n- **The capital loss deduction stays in.** Up to $3,000 of a net capital loss is part of AGI, and nothing takes it back out. It lowers modified AGI and raises the allowance.\n- **Passive losses come out.** The rental loss is itself a passive loss, so leaving it in would be circular: the loss would lower the income that decides how much of the loss is allowed. The partnership's passive loss is left out for the same reason.\n\nThen the phase-out applies. The allowance falls by 50 cents for each dollar above $100,000 and is gone at $150,000.\n\nTwo conditions come before any of this. The owner must have at least 10% of the property, and must **actively participate**, for example by approving tenants and setting rents. A limited partner's interest in a rental generally cannot meet that test.\n\nThe phase-out amounts are for single people and joint returns. A married person who files separately has a smaller allowance, or none.\n\nWhat the allowance does not cover waits as a passive loss for a later year.",
+          "followups": [
+            "How does filing separately change the allowance?",
+            "What frees the losses that wait?",
+            "Is active participation easier than material participation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-reviewing-form-1040.rental-allowance-modified-agi.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with wages.** $130,000.\n2. **Subtract the capital loss deduction.** $130,000 - $3,000 = **$127,000**. It is part of AGI, so it counts.\n3. **Leave the partnership loss out.** It is passive, so it waits, and modified AGI does not include it. Modified AGI stays at $127,000.\n4. **Find the excess over $100,000.** $127,000 - $100,000 = $27,000.\n5. **Take 50% of it.** $27,000 × 50% = $13,500.\n6. **Subtract that from the full allowance.** $25,000 - $13,500 = **$11,500**.\n\nThe deduction is the smaller of $11,500 and the rental loss.\n\nThe mistake that gives a wrong amount is to subtract the $10,000 too. Modified AGI would be $117,000 and the allowance $16,500, which is $5,000 too much. Stopping at wages is the opposite mistake: $25,000 - $15,000 = $10,000, which is $1,500 too little. Ask of each loss whether it is passive. If it is, it stays out.",
+          "followups": [
+            "What if the rental loss were only $8,000?",
+            "What if wages were $155,000?",
+            "What if the partnership loss were not passive?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "reg-reviewing-form-1040.rental-allowance-modified-agi.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The phase-out turns a small error in income into an error in a second number. Each dollar that modified AGI is off moves the allowance by 50 cents.\n\nSay a landlord earns $145,000 and has a $25,000 loss on a duplex. She also has a $30,000 passive loss from a limited partnership. The draft subtracts that loss from income before it figures the allowance: $145,000 - $30,000 = $115,000, for an allowance of $17,500. The right modified AGI is $145,000, and the allowance is $2,500. She has deducted $15,000 too much on the duplex alone. In a 24% bracket, that is $3,600 of tax.\n\nWhat makes this hard to see is that the duplex is fine. The rents, the repairs, and the depreciation all check out. The error came from a different activity, through a number that appears on neither set of papers.\n\nThe mistake in the other direction hurts the client. A preparer who works from wages and forgets a $3,000 capital loss gives up $1,500 of allowance. It is not lost, since the unused part waits, but the client pays more tax now. Tracing modified AGI from line to line takes a minute and catches both.",
+          "followups": [
+            "Where does the unused rental loss wait?",
+            "What else is left out of modified AGI?",
+            "Can the landlord use the losses when she sells?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "reg-reviewing-form-1040.rental-allowance-modified-agi.card-detail": 1,
+        "reg-reviewing-form-1040.rental-allowance-modified-agi.card-steps": 1,
+        "reg-reviewing-form-1040.rental-allowance-modified-agi.card-matters": 1
+      }
+    },
+    {
       "question": "reg-reviewing-form-1040.loss-limit-forms",
       "hash": "66fe90e3cab0",
       "answers": [

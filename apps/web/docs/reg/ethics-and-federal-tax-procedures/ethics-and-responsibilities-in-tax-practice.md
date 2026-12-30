@@ -185,6 +185,69 @@ Representing Alex in an innocent spouse claim is directly adverse to Morgan, so 
 
 </MultipleChoice>
 
+#### When Consent Is Not Enough {/* #when-consent-is-not-enough */}
+
+The pull in another direction does not have to come from a second client. It can come from duties to a **former client** or to a third person, or from the practitioner's own interests, such as a share in the business whose return the IRS is examining. Whatever the source, each affected client gives consent once the practitioner knows of the conflict, and the IRS may ask to see the written consents.
+
+Consent is only the last of the three conditions. If the practitioner cannot reasonably believe that every affected client will get competent and diligent work, or if the law prohibits the representation, no signature makes up for it.
+
+> **Example:** Tessa, a CPA, prepared a joint return for Milo and Anya, who are now divorcing. The IRS says that the return left out income from Milo's shop. Both ask Tessa to represent them, and Anya wants innocent spouse relief.
+>
+> - **The conflict:** If Anya gets relief, Milo is left with the whole bill. What helps one of them hurts the other.
+> - **The consent:** Tessa explains this, and both agree on March 1, 2027. Each has to confirm it in writing within a reasonable time, and by **March 31, 2027**, at the latest.
+> - **The records:** Tessa's work for them ends on June 30, 2027, so she keeps the written consents until at least **June 30, 2030**.
+>
+> What if Milo and Anya each say that the other one hid the income? To defend one, Tessa would have to attack the other. She cannot reasonably believe that she can do both jobs well, so she cannot represent both, even if both sign. Keeping only one of them does not end the problem either: the other is then a former client, and Tessa still owes that person duties.
+
+```drawing
+# When does each spouse have to confirm it?
+text: A timeline of Tessa's conflict. Milo and Anya both agree on March 1, 2027. They have 30 days, until March 31, 2027, to confirm it in writing. Tessa's work ends on June 30, 2027, and she keeps the consents for 36 months, until June 30, 2030.
+slide: reg/1.3/opposite/4
+timeline 0..100 pad=4
+- 0 March 1, 2027 ;; Both agree
+- 28 __March 31, 2027__ ;; Last day to // confirm it
+- 48 June 30, 2027 ;; Her work ends
+- 100 __June 30, 2030__ ;; She can let // the papers go
+- span green 0..28 30 days
+- span gray 48..100 36 months
+```
+
+A case with the same conflict reached a federal appeals court. After the singer Nat King Cole died, his longtime lawyer went on working for his widow, Maria Cole. She married again in 1969 and divorced in 1978, but in the Tax Court, over the taxes of those years, the former spouses still shared a lawyer: first him, and after he died, another one. The ex-husband was held liable for \$135,302 of tax and a \$6,765 penalty for 1970, and together with her for more than \$300,000 for 1971 through 1975. He then said that their shared lawyers had not raised defenses that would have cut his bill, such as that he was an innocent spouse. In [*Devore v. Commissioner*](https://static.case.law/f2d/963/html/0280-01.html) (1992), the court sent the case back for a hearing on whether the conflict had harmed him. By the time of the trial, it wrote, "the marriage was clearly over."
+
+<MultipleChoice id="MCQ-REG-01375">
+
+Until last year, a CPA prepared Panda Industries' returns. Grizzly Inc. now asks her to represent it in an IRS examination, where its main argument is that a price allocation she prepared for Panda was wrong. Under Circular 230, which of the following is correct?
+
+- She has no conflict of interest, because Panda is no longer her client
+  > The end of an engagement does not end every duty that came with it. Duties to a former client can limit what a practitioner does for a new one, and that risk is a conflict.
+- She has a conflict of interest only if Panda objects in writing
+  > The facts create a conflict, not an objection. The practitioner has to recognize it herself, whether or not anybody complains.
+- [o] She has a conflict of interest, because of her duties to a former client
+  > Arguing for Grizzly means attacking work she did for Panda. There is a significant risk that her duties to Panda, and her own interest in that work, will hold her back.
+- She has no conflict of interest unless the IRS also examines Panda's return
+  > The IRS does not have to be examining both companies. The risk comes from what Grizzly's case asks her to argue.
+
+Under Circular 230 §10.29, a conflict of interest exists when representing one client is directly adverse to another, or when there is a significant risk that the work for a client will be materially limited by the practitioner's duties to someone else, including a former client, or by her own interests. To help Grizzly, the CPA would have to show that the allocation she prepared for Panda was wrong. She may take the case only if she reasonably believes that she can still represent Grizzly competently and diligently, no law prohibits it, and each affected client gives informed consent, confirmed in writing.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-01376">
+
+A CPA represents two companies whose positions in IRS examinations are adverse to each other, as Circular 230 allows. Both give informed consent orally on April 10, 2027, and her work for both ends on September 15, 2027. What is the last date for confirming the consents in writing, and until what date must she keep them, respectively?
+
+- May 10, 2027; April 10, 2030
+  > The first date is right. The 36 months for keeping the consents run from the end of the engagement, not from the day the clients consented.
+- [o] May 10, 2027; September 15, 2030
+  > The writing may come no later than 30 days after the consent, and the practitioner keeps it for at least 36 months after the engagement ends.
+- October 15, 2027; September 15, 2030
+  > This counts the 30 days from the end of the engagement. They run from the consent, so that the clients confirm it near the start of the work.
+- October 15, 2027; October 15, 2030
+  > This counts the 30 days from the end of the engagement, and then the 36 months from the writing. The first runs from the consent and the second from the end of the engagement.
+
+Two periods start on two different days. Each affected client has to confirm an informed consent in writing within a reasonable time, and no later than 30 days after giving it: 30 days after April 10, 2027, is May 10, 2027. The practitioner then keeps the written consents for at least 36 months after the engagement ends: 36 months after September 15, 2027, is September 15, 2030. The IRS may ask to see them during that time.
+
+</MultipleChoice>
+
 ### Return Positions and Written Advice {/* #return-positions-and-written-advice */}
 
 A practitioner may not willfully, recklessly, or through gross incompetence sign a return, or advise a client to take a position, that lacks a **reasonable basis** or that would expose the preparer to the Code's penalty for an unreasonable position. A practitioner also must tell the client about any penalties that are reasonably likely to apply to a position and explain how disclosure could avoid them. The confidence levels behind these standards appear in the ladder of authority in [Federal Tax Procedures](./federal-tax-procedures.md#standards-for-return-positions).
@@ -207,6 +270,43 @@ A CPA advises Polar Co. in writing that a deduction has a reasonable basis but n
   > Disclosure is the client's choice, made on its return. Circular 230 does not require the CPA to report a client's position to the IRS.
 
 A practitioner may not advise a position that lacks a reasonable basis, and this one has a reasonable basis. The practitioner must also tell the client about any penalties reasonably likely to apply to the position and explain how disclosure could avoid them. Here, disclosing the deduction on Form 8275 would protect Polar from the accuracy-related penalty, and the CPA must say so. Polar's audit history is irrelevant: written advice may not take into account the chance that a return will not be audited.
+
+</MultipleChoice>
+
+#### What Written Advice May Rest On {/* #what-written-advice-may-rest-on */}
+
+The rules for written advice, in §10.37, cover an email as much as a formal letter. They do not cover a talk given only to teach other practitioners. The practitioner has to make **reasonable efforts to find the facts** that matter, not just use the ones that the client offered.
+
+The practitioner may rely on what the client or somebody else says, including a financial forecast or an appraisal, unless relying on it would be unreasonable. It is unreasonable when the practitioner knows, or should know, that a statement or an assumption behind it is incorrect, incomplete, or inconsistent. Advice from another professional works the same way. It cannot be relied on if the practitioner knows or should know that the opinion is not reliable, that the other person is not competent or qualified to give it, or that the other person has a conflict of interest that Circular 230 does not allow.
+
+To judge the advice, the IRS asks what a **reasonable practitioner** would have done. It looks harder at an opinion that will be used to sell a tax shelter to other people, because the writer does not know their facts.
+
+> **Example:** Bear Co. gave a piece of land to a charity and wants a letter from its CPA that supports a deduction of \$1,000,000. It bought the land two years earlier for \$200,000. Three sentences in the first draft break the rules:
+
+| The Draft Says | What Is Wrong |
+|---|---|
+| "We relied on the appraisal that you sent us." | \$1,000,000 does not fit with a price of \$200,000 two years earlier. The CPA has to ask why before relying on it. |
+| "We assumed that the city will allow houses there." | An assumption has to be reasonable, and nobody made an effort to find out. |
+| "The IRS rarely audits a gift like this one." | The chance that nobody audits the return may not count at all. |
+
+<RealExample logos="kpmg" title="Letters that called a tax shelter an investment" />
+
+From 1996 through 2003, KPMG sold tax shelters to wealthy people who wanted large losses on paper. Its opinion letters said that the clients were investing. In August 2005, the firm [admitted](https://www.irs.gov/newsroom/kpmg-to-pay-456-million-for-criminal-violations) that the letters were, in the words of the IRS's announcement, "false and fraudulent in numerous respects", beginning with the claim that the deals were real investments. KPMG agreed to pay \$456 million, which also covered other conduct, such as not registering the shelters, and the government agreed to drop its charge if the firm kept to the agreement. This was a criminal case, and today's §10.37 came later. The first test of the rule would stop such a letter now: advice cannot rest on facts that its writer knows are wrong.
+
+<MultipleChoice id="MCQ-REG-01377">
+
+Bear Co. closed one of its plants and sold the building. Its CPA is writing a letter that advises Bear on the tax treatment of the costs. Under Circular 230, on which of the following may the CPA rely in the letter without asking further questions?
+
+- An opinion from a lawyer who, as the CPA knows, has never handled a tax matter
+  > A practitioner may not rely on another person's advice when the practitioner knows, or should know, that the person is not competent or qualified to give it.
+- An opinion from a lawyer who also represents the buyer, without anyone's consent
+  > Advice cannot be relied on when its author has a conflict of interest that Circular 230 does not allow. Without informed consent, representing both sides of the sale is one.
+- Bear's statement that the plant was empty all year, though its ledger shows rent from it
+  > Relying on a statement is unreasonable when the practitioner knows, or should know, that it is inconsistent. An empty plant earns no rent, so the CPA has to ask.
+- [o] Bear's list of the closing costs, which agrees with the invoices that the CPA has seen
+  > A practitioner may rely on what the client says unless doing so would be unreasonable. Nothing here looks incorrect, incomplete, or inconsistent.
+
+Circular 230 lets a practitioner rely in written advice on what the client or somebody else says, unless relying on it would be unreasonable. It is unreasonable when the practitioner knows, or should know, that a statement is incorrect, incomplete, or inconsistent, that another professional's opinion is not reliable, that its author is not competent or qualified to give it, or that its author has a conflict of interest that the rules do not allow. The two opinions and the statement about the empty plant each fail one of these tests. The list of costs fails none, because it agrees with everything that the CPA knows.
 
 </MultipleChoice>
 
@@ -270,6 +370,116 @@ Bear Co. proposes several fee arrangements to its CPA. Under Circular 230, which
   > A ruling request is a matter before the IRS, and a fee that is due only if it succeeds is contingent. None of the three exceptions covers a ruling request.
 
 A practitioner generally may not charge a fee that depends on the outcome of a matter before the IRS. The exceptions are services in connection with an IRS examination of, or challenge to, an original return, or an amended return or refund claim filed within 120 days after the client received written notice of the examination; services on a refund claim solely for statutory interest or penalties; and services in a judicial proceeding under the Code. Only the fee for representing Bear in the examination of its original return fits an exception.
+
+</MultipleChoice>
+
+#### Fees That Depend on the Result {/* #fees-that-depend-on-the-result */}
+
+A **contingent fee** is any fee that depends, even in part, on the result. A percentage of the refund or of the tax saved is the usual one. A **money-back promise** is one too: a flat fee is contingent if the practitioner will give back all or part of it when the IRS challenges the position or does not accept it. The ban is also wider than audits, because a matter before the IRS includes tax planning, tax advice, and preparing returns.
+
+> **Example:** Grizzly Inc.'s CPA thinks about four fees for its original return and what may follow.
+
+| The Fee | Circular 230 | Why |
+|---|---|---|
+| 20% of the refund on the original return | Not allowed | It depends on the result, and preparing a return is not one of the exceptions |
+| \$5,000, paid back if the IRS turns down a deduction | Not allowed | The promise to pay it back makes the flat fee contingent |
+| 25% of the tax saved in an audit of that return | Allowed | An IRS examination of an original return is an exception |
+| \$5,000, whatever happens | Allowed | It does not depend on the result |
+
+For an amended return or a refund claim, count the 120 days from the day the client receives the written notice of the examination, or a written challenge to the original return. If Grizzly Inc. receives the notice on May 3, 2027, a claim filed by August 31, 2027, is in time for a contingent fee.
+
+```drawing
+# With an amended return, count 120 days
+text: A timeline. The notice of the audit arrives on May 3. A contingent fee is allowed for a claim filed in the next 120 days, through August 31. A claim filed on October 15 is too late.
+slide: reg/1.3/fee/4
+timeline 0..180 pad=4
+- 0 May 3 ;; The notice of // the audit arrives
+- 120 __August 31__ ;; The last day
+- 165 October 15 ;; Too late
+- span green 0..120 A contingent fee is allowed
+- span gray 120..180 Not allowed
+```
+
+One CPA broke this rule on returns that were false as well. From 1999, the CPA filed returns for clients who lived and worked in California and called their pay foreign income, claiming that "California was not part of the United States." The fee was based on the refund that each client expected, but the CPA told IRS agents that it was a "little flat fee." The CPA pleaded guilty to a tax crime in 2009, and [a judge disbarred them](https://www.irs.gov/pub/opr-taxpros/2012-00006-decision-by-default-ocr-redacted-final.pdf) from practice before the IRS in 2013, for the false returns and a list of other violations, the contingent fee among them.
+
+A fee can break the rules without being contingent, if it is unconscionable. In [another case](https://www.irs.gov/pub/opr-taxpros/po70058-2014-00004-decision-on-2nd-appeal-redacted-final.pdf), a practitioner charged \$161,500 to prepare two amended returns that claimed refunds of \$171,707, about 94% of the refunds. The client had paid only part of it, and the returns were never filed, but charging that much was enough. The fee was one of the violations that led to disbarment in 2018.
+
+<MultipleChoice id="MCQ-REG-01378">
+
+Grizzly Inc.'s original return will claim a large research credit that the IRS may question. Grizzly asks its CPA to share the risk through the fee. Under Circular 230, which of the following fees may the CPA charge for preparing the return?
+
+- [o] A flat fee of \$8,000, due when the return is delivered
+  > The CPA earns the same \$8,000 whatever happens to the credit, so the fee does not depend on the result.
+- A flat fee of \$8,000, paid back if the IRS turns down the credit
+  > A promise to pay a fee back if a position fails makes it contingent. What the CPA keeps depends on the IRS's answer, however flat the fee looks.
+- A fee of \$5,000, plus \$3,000 more if the IRS accepts the credit
+  > A fee is contingent if any part of it depends on the result. The extra \$3,000 is earned only if the credit survives.
+- A fee of \$5,000, plus 10% of any refund above \$50,000
+  > A percentage of the refund is the most familiar contingent fee. The fixed \$5,000 beside it does not change what the 10% is.
+
+A contingent fee is any fee that depends, even in part, on the result. It includes a percentage of the refund or of the tax saved, an extra amount for success, and a promise to pay all or part of a fee back if the IRS challenges a position or does not accept it. Preparing an original return is not one of the exceptions to Circular 230's ban, so the CPA may charge only a fee that stays the same whatever happens: the \$8,000 due on delivery. The CPA cannot share Grizzly's risk through the fee.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-01379">
+
+The IRS mails Panda Industries a notice that it will examine Panda's original return. The notice is dated March 3, 2027, and Panda receives it on March 10, 2027. Panda's CPA offers to prepare an amended return for 20% of the refund. Under Circular 230, what is the last date on which the amended return may be filed for the CPA to charge that fee?
+
+- June 8, 2027
+  > This counts 90 days from the day that Panda received the notice. The period for this exception is 120 days.
+- July 1, 2027
+  > This counts 120 days from the date on the notice. The period starts on the day that the client receives it.
+- [o] July 8, 2027
+  > The exception covers an amended return filed within 120 days after the client receives the written notice, and 120 days after March 10 is July 8.
+- July 10, 2027
+  > This counts four calendar months from March 10. The rule counts 120 days, which end two days sooner.
+
+A fee of 20% of the refund is contingent, and Circular 230 generally bans it. One exception covers services in connection with an examination, and it reaches an amended return or a refund claim only if it is filed within 120 days after the client receives written notice of the examination. Count from March 10, not from the March 3 date on the letter: 21 days are left in March, then 30 in April, 31 in May, and 30 in June make 112, and the 120th day is July 8, 2027.
+
+</MultipleChoice>
+
+#### Which Papers Belong to the Client {/* #which-papers-belong-to-the-client */}
+
+Whether a paper goes back depends on where it came from. The client's records are the papers that **existed before the engagement**, and anything that the client or a third party prepared and gave to the practitioner. They also include a return or another document that the practitioner prepared and **already delivered in an earlier engagement**, if the client needs it for current tax obligations. They do not include a document that the practitioner prepared and is holding until the client pays the fee **for that document**.
+
+```drawing
+# Does this paper go back to the client?
+text: Two questions about each paper during a fee dispute. Did the practitioner prepare it? If not, it goes back. Is the fee for that paper still unpaid? If not, it goes back. If both are true, it can wait until the client pays.
+slide: reg/1.3/box/2
+fork
+- Did the practitioner prepare it? | No > Give it back
+- Is the fee for it still unpaid? | No > Give it back
+- (end) It can wait
+```
+
+> **Example:** A carpenter owes a CPA \$900 for preparing this year's return, and asks for everything in the folder.
+
+| In the Folder | Does It Go Back? | Why |
+|---|---|---|
+| Bank statements and receipts | Yes | They existed before the engagement |
+| An appraisal of the workshop by somebody else | Yes | A third party prepared it |
+| Last year's return, which the CPA already delivered | Yes | The carpenter needs it for this year's return |
+| This year's finished return | It can wait | The CPA prepared it, and its own fee is not paid |
+
+Change one fact at a time:
+
+- **The return is paid for, but the carpenter owes for other work.** The return is no longer held for its own fee, so the CPA cannot keep it for that reason.
+- **State law lets the CPA keep records during a fee dispute.** Now only what has to be attached to the return goes back, such as a Form W-2. The carpenter may still come in, read the rest, and copy it.
+
+<MultipleChoice id="MCQ-REG-01380">
+
+Bear Co. has paid its CPA in full for its current-year return, which is finished but not delivered. Bear still owes \$6,000 for separate advice on a lease, and state law gives the CPA no right to keep client records. Under Circular 230, may the CPA hold the return because of the unpaid \$6,000?
+
+- Yes, because the CPA prepared the return, so it is the CPA's own work
+  > Preparing a document is only half of the test. The practitioner may hold it only while the fee for that document is unpaid.
+- [o] No, because the fee for the return itself has been paid
+  > A practitioner may hold back a document it prepared only until the client pays the fee for that document. This one is paid for.
+- Yes, because Bear still owes the CPA for other work on a tax matter
+  > The unpaid fee has to be the one for the document that is held. A return cannot be kept to collect another bill.
+- No, because a finished return must be delivered, whether paid for or not
+  > This goes too far. If the fee for the return were unpaid, the CPA could hold it until Bear paid.
+
+A practitioner has to return the client's records on request, even in a fee dispute. A document that the practitioner prepared is an exception, but only while the practitioner is waiting for the fee for that document. Bear has paid for its return, so the unpaid \$6,000 for the lease advice gives the CPA no reason to hold it. The CPA may still bill Bear for the advice and collect it in the ordinary ways.
 
 </MultipleChoice>
 
@@ -391,7 +601,7 @@ OPR may censure, suspend, or disbar a practitioner, or impose a monetary penalty
 
 ### Who Is a Tax Return Preparer? {/* #who-is-a-tax-return-preparer */}
 
-Under IRC §7701(a)(36), a **tax return preparer** is any person who prepares for compensation, or who employs others to prepare for compensation, all or a substantial portion of a tax return or claim for refund. Every paid preparer must have a **Preparer Tax Identification Number (PTIN)**. Three parts of the definition drive most exam questions:
+Under IRC §7701(a)(36), a **tax return preparer** is any person who prepares for compensation, or who employs others to prepare for compensation, all or a substantial portion of a tax return or claim for refund. A preparer who prepares, or helps prepare, all or substantially all of a return must have a **Preparer Tax Identification Number (PTIN)**. Three parts of the definition drive most exam questions:
 
 - **Compensation is required.** Someone who prepares a return for a friend or relative for free is not a tax return preparer.
 - **A substantial portion is enough.** A person who prepares a schedule, or gives advice on an entry, that is a substantial portion of the return is a preparer even without preparing the whole return. For a nonsigning preparer, a portion is not substantial if it involves less than \$10,000, or less than \$400,000 and also less than 20% of the gross income shown on the return (for an individual, adjusted gross income). Outside that safe harbor, a portion is substantial if the tax it affects is a substantial part of the tax the return should show, judged by facts such as the item's size and complexity compared with the return's gross income and the understatement it causes compared with the tax reported.
@@ -426,6 +636,148 @@ A paid adviser who neither prepares nor signs the return is a nonsigning prepare
 
 </MultipleChoice>
 
+#### Advice Before and After the Deal {/* #advice-before-and-after-the-deal */}
+
+Advice makes someone a nonsigning preparer only when it is about events that **have already happened**. Advice on a deal that is still a plan is tax planning, even if the deal later shows up on a return. Advice after the deal, on whether an item goes on the return, what kind of item it is, or how much it is, counts as preparing that entry.
+
+An adviser who planned a deal often gets a question about it later, so a little follow-up is ignored: time spent after the event does not count if it is **less than 5%** of all the time that the person spent on the position. The rule also works against anyone who tries to use it. The earlier hours do count if the position comes mainly from that advice, the advice was given early mainly to avoid becoming a preparer, and the adviser confirmed it afterward for the return.
+
+```drawing
+# Advice counts once the deal is done
+text: A timeline of one deal. Before the client signs, advice about it is tax planning, which does not count toward being a preparer. After the client signs, advice about the return counts.
+slide: reg/1.5/deal/2
+timeline 0..100 pad=4
+- 60 The client signs ;; The deal is done
+- span gray 0..60 Tax planning: does not count
+- span green 60..100 Afterward: it counts
+```
+
+> **Example:** Judith owns a bicycle shop. She pays her landlord \$75,000 to end the shop's lease early, and her return shows adjusted gross income of \$300,000. A lawyer spent 40 hours on the tax side of the plan before she signed.
+>
+> - **One hour afterward:** The lawyer answers one more question after the payment. That is 1 hour of 41, or 2.4%, so it is ignored. The lawyer is **not a preparer**.
+> - **Ten hours afterward:** The lawyer works out how much Judith can deduct on this return. That is 10 hours of 50, or 20%, so it counts. The deduction is 25% of adjusted gross income, outside the safe harbor, and a large part of Judith's tax depends on it. The lawyer is a **nonsigning preparer**.
+
+<RealExample logos="ey" title="When a door is called a movable partition" />
+
+In the early 1980s, the accounting firm Ernst & Whinney, now part of EY, sold studies that looked for equipment in new buildings, because equipment earned a tax credit and the building itself did not. The IRS sued, and said that the studies gave parts of the building new names: doors became "movable partitions-wood". The firm answered that it only gave advice and prepared no returns. In 1984, [a federal appeals court](https://static.case.law/f2d/735/html/1296-01.html) let the case go on. Advice that leads straight to an entry can make the adviser a preparer, it said, but that has to be decided return by return. The court did not decide whether the firm was one, or whether the IRS's claims were true.
+
+<MultipleChoice id="MCQ-REG-01381">
+
+Dana, a tax lawyer, spent 95 hours advising Polar Co. on a sale that it was planning. After the sale, she was paid for 4 more hours, on how to report the gain, a substantial portion of Polar's return. Nothing suggests that she advised early to avoid the preparer rules. Is Dana a tax return preparer for Polar's return?
+
+- Yes, because the gain is a substantial portion of the return
+  > Size is only one of the questions. The advice also has to count, and later advice that takes less than 5% of the person's time on the position is ignored.
+- Yes, because all 99 hours concerned an entry on the return
+  > Advice about a deal that is still a plan is tax planning. The first 95 hours do not count, even though the sale later went on the return.
+- No, because a lawyer's advice on a deal is never return preparation
+  > Advice can make a person a nonsigning preparer, whatever the person's profession, when it is given after the event and enough time is spent on it.
+- [o] No, because the later hours are under 5% of her time on the gain
+  > Dana spent 4 of her 99 hours after the sale, about 4%. Time after the event is ignored when it is less than 5% of all the time spent on the position.
+
+Advice makes a person a nonsigning preparer only when it is about events that have already happened. Dana's 95 hours of planning do not count, because nothing suggests that she gave the advice early mainly to avoid becoming a preparer. Her 4 later hours would count, but time after the event is ignored when it is less than 5% of all the time that the person spent on the position: 4 ÷ 99 is about 4%. So Dana is not a preparer, although the gain is a substantial portion of the return. At 5 hours of 100, exactly 5%, the later advice would have counted.
+
+</MultipleChoice>
+
+#### Items Are Added Together {/* #items-are-added-together */}
+
+The size test looks at everything that one person worked on. The items are **added together** first, and the total is compared with the limits:
+
+| A Consultant's Work on Judith's Return | Amount | Share of \$300,000 | Inside the Safe Harbor? |
+|---|---:|---:|---|
+| Depreciation on the shop's equipment | \$50,000 | 16.7% | Yes, under \$400,000 and under 20% |
+| A retirement plan deduction as well | \$20,000 | 6.7% | |
+| **Both together** | **\$70,000** | **23.3%** | **No** |
+
+Outside the safe harbor, the question is still how much of the tax depends on the items. The safe harbor also protects only a **nonsigning** preparer. A person with primary responsibility for the whole return is its preparer, however small its amounts are.
+
+<MultipleChoice id="MCQ-REG-01382">
+
+A consultant is paid for part of the work on an individual's return, which shows adjusted gross income of \$200,000. She does not sign the return and has no responsibility for the rest of it. In which of the following cases does her work fall inside the safe harbor for portions that are not substantial?
+
+- [o] She works on two deductions, of \$20,000 and \$15,000
+  > Together they come to \$35,000, which is less than \$400,000 and only 17.5% of adjusted gross income, so the second test is met.
+- She works on three separate deductions, of \$15,000 each
+  > Each is 7.5% of adjusted gross income, but the items are added together first. The total, \$45,000, is 22.5%.
+- She works on five separate deductions, of \$9,000 each
+  > Each one is under \$10,000, but that test looks at the total of one person's items too. \$45,000 is over \$10,000, and it is 22.5% of adjusted gross income.
+- She works on one deduction, of \$40,000
+  > This is exactly 20% of adjusted gross income. The test asks for less than 20%, so it is just outside.
+
+For a nonsigning preparer, a portion is not substantial if it involves less than \$10,000, or less than \$400,000 and also less than 20% of gross income (adjusted gross income for an individual). Everything that one person worked on is added together before the test. With \$200,000 of adjusted gross income, the total has to be under \$40,000. Only \$20,000 + \$15,000 = \$35,000 is. Outside the safe harbor, the work is not substantial automatically: it depends on how much of the tax rests on it.
+
+</MultipleChoice>
+
+#### When One Return Feeds Another {/* #when-one-return-feeds-another */}
+
+Preparing one return does not make someone a preparer of another just because the first affects the second. It does if the entry goes **directly onto the other return** and is a substantial portion of it. So the only preparer of a partnership or S corporation return is also a preparer of an owner's return, if the amounts on the owner's Schedule K-1 are a substantial portion of that return.
+
+In [*Goulding v. United States*](https://static.case.law/f2d/957/html/1420-01.html) (1992), a lawyer who was also a CPA had prepared the returns of three partnerships for 1979 through 1981. Each partner copied one number, a large deduction, from a Schedule K-1 onto a return of their own. The IRS penalized the lawyer as the preparer of the partners' returns. The lawyer argued that nobody can prepare returns that they "never saw or touched", as the court put it. A federal appeals court disagreed. The one number rested on the lawyer's analysis of the whole partnership, and a partner could not easily check it. (The size limits were lower then than they are today.)
+
+<MultipleChoice id="MCQ-REG-01383">
+
+Lena is paid to prepare the return of Kodiak Partners, a partnership, and is its only preparer. She never sees the partners' returns. Omar, a partner, enters a loss from his Schedule K-1 on his own Form 1040, where it is a substantial portion of the return. Of which returns is Lena a tax return preparer?
+
+- Kodiak's only, because she never saw Omar's return or worked on it
+  > Lena did not have to see it. An entry that goes directly from one return onto another makes its preparer a preparer of both if it is a substantial portion of the second.
+- Kodiak's only, because Omar prepared his own return
+  > Omar filled in the form, but the loss came straight from the return that Lena prepared. Copying a number is not preparing it.
+- [o] Kodiak's and Omar's, because the loss is a substantial portion of his
+  > The loss goes directly from the Schedule K-1 onto Omar's return and is a substantial portion of it, so Lena is a preparer of his return as well.
+- Kodiak's and every partner's, because each of them received a Schedule K-1
+  > A Schedule K-1 alone is not enough. Its amounts have to be a substantial portion of the partner's return, which has to be tested for each partner.
+
+Preparing one return does not make a person the preparer of another only because the first affects the second. It does when an entry goes directly onto the other return and is a substantial portion of it. The amounts on a Schedule K-1 go directly onto the partner's return, so the only preparer of the partnership's return is also a preparer of a partner's return if those amounts are a substantial portion of it, as Omar's loss is. Another partner with a small share and a large salary might not meet that test.
+
+</MultipleChoice>
+
+#### One Fact That Changes the Answer {/* #one-fact-that-changes-the-answer */}
+
+Each person in the first column below is not a preparer. One different fact changes the answer:
+
+| Not a Preparer | Why | A Preparer If |
+|---|---|---|
+| A payroll service that files a client's payroll returns | It only processes the client's numbers | It is also paid to advise whether the workers are employees or contractors |
+| A bookkeeper on the client's own payroll | Works for that employer regularly (returns of the employer's owners, officers, and employees are covered too) | The bookkeeper is paid to prepare returns for other people |
+| An executor who prepares the estate's return | Acts as a fiduciary, even if the estate pays | Not the executor, but the CPA whom the executor pays |
+| A clerk or a software service that enters data and does the arithmetic | The help is mechanical | They decide what is deductible, or how much |
+| A neighbor who helps and gets a jar of honey as thanks | Nobody agreed on any pay | They agreed, in words or not, on something in return, such as painting a fence |
+
+It also works the other way. Someone who supplies so much information and advice that filling in the form is only clerical work **is** a preparer, even if they never touch the form. A preparer needs no degree, no license, and no office in the United States.
+
+<MultipleChoice id="MCQ-REG-01384">
+
+Each of the following people prepares the entire federal income tax return of somebody else. Under the Internal Revenue Code, which of them is a tax return preparer for that return?
+
+- A neighbor who is surprised afterward with a basket of fruit as thanks
+  > Nobody agreed on any pay. A present that comes as a surprise is not compensation, so the neighbor only did a favor.
+- [o] A neighbor who does it in exchange for a month of dog walking
+  > Compensation does not have to be money. The two agreed on something in return, so the neighbor is paid for the return.
+- A company's full-time accountant who prepares its president's return
+  > An employee may prepare returns for the regular employer, and for its owners, officers, and employees, without being a preparer.
+- A trustee, paid by a trust, who prepares the trust's return
+  > A person who prepares a return as a fiduciary is not a preparer, even though the trust pays the trustee.
+
+A tax return preparer prepares all or a substantial portion of a return for compensation. Compensation can be anything of value that the two sides agree on, in words or not, so a month of dog walking counts, and an unexpected present does not. Two of the others are paid and still excluded: a person who prepares a return for a regular employer, or for its owners, officers, or employees, and a person who prepares a return as a fiduciary, such as a trustee or an executor.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-01385">
+
+Polar Co. tells a payroll service what each worker earns and whether the worker is an employee or a contractor. For a monthly fee, the service computes the withholding and files Polar's payroll tax returns. Which of the following added services would make it a tax return preparer?
+
+- Sending the tax to the IRS from Polar's bank account
+  > Moving the money is a mechanical step. It takes no judgment about what the tax law requires.
+- Filing the returns electronically rather than on paper
+  > How a return is sent does not matter. The service would still only process what Polar told it.
+- Giving Polar a printed copy of every return
+  > Printing and copying are clerical help, which does not make anyone a preparer.
+- [o] Advising Polar which of its workers are employees
+  > Deciding how a worker is classified takes tax judgment, and it decides what goes on the payroll returns. Paid advice of that kind makes the service a preparer.
+
+A service that only processes the client's numbers gives mechanical help, so it is not a tax return preparer, even though it is paid and files the returns. That changes when it is also paid for advice that decides what the returns say. Whether a worker is an employee or a contractor decides whether the pay belongs on a payroll return at all. Payment, printing, and electronic filing carry out what has already been decided.
+
+</MultipleChoice>
+
 ### Signing and Nonsigning Preparers {/* #signing-and-nonsigning-preparers */}
 
 Several people often work on one return, so the regulations divide preparers into two groups:
@@ -457,6 +809,62 @@ A consultant paid by Kodiak Inc. computes the depreciation and passive activity 
   > Mechanical help means typing, data entry, and similar clerical work. Computing depreciation and passive activity loss limits takes tax judgment.
 
 Under §7701(a)(36), a tax return preparer is anyone who prepares all or a substantial portion of a return, or gives advice on it, for compensation. The regulations name one signing preparer, the individual with primary responsibility for the return's overall substantive accuracy, and treat every other paid preparer of a substantial portion as a nonsigning preparer. The consultant was paid and prepared a substantial portion, but the CPA holds primary responsibility, so the consultant is a nonsigning preparer and is subject to the preparer penalties.
+
+</MultipleChoice>
+
+#### One Return, Many Hands {/* #one-return-many-hands */}
+
+Take the return of Judith, the bicycle shop owner, from start to finish. Her Form 1040 shows adjusted gross income of \$300,000:
+
+| Who | What They Did | Counts As |
+|---|---|---|
+| **Faye**, a partner in a CPA firm | Reviewed everything and made the final decisions | Signing preparer |
+| **Anton**, who works for Faye | Prepared the whole Schedule C, with \$900,000 of sales, in twice as many hours as Faye | Nonsigning preparer |
+| A clerk in another office | Typed in the Forms W-2 and 1099 | Neither |
+| A software service | Did the arithmetic and printed the return | Neither |
+| A consultant | Worked out \$50,000 of depreciation, and nothing else | Neither |
+| A lawyer | Advised for 40 hours before the lease ended and 10 hours afterward | Nonsigning preparer |
+| A payroll service | Processed the shop's payroll returns | Neither |
+
+If Faye is away when the return is ready, another preparer may sign it only after reviewing the whole preparation of the return.
+
+<MultipleChoice id="MCQ-REG-01386">
+
+Ines, a partner in a CPA firm, has primary responsibility for Panda Industries' return. She is traveling and cannot be reached when it is ready to file. Yusuf, another partner, has not worked on it, and Kim, a senior, prepared most of it. Under the tax return preparer rules, who may sign the return?
+
+- [o] Yusuf, after he reviews the whole preparation of the return
+  > When the signing preparer is not available, another preparer may take over that role by reviewing the entire preparation of the return, and then signing it.
+- Yusuf, as soon as Kim tells him that the return is complete
+  > The person who signs takes responsibility for the whole return. Hearing that it is complete is not a review of how it was prepared.
+- Kim, without further review, because she spent the most hours on it
+  > Hours do not decide who signs. Kim prepared most of the return, but she has not reviewed the whole of it as the person responsible for its accuracy.
+- Nobody, until Ines is back and can sign the return herself
+  > The rules do not make the client wait. They let another preparer sign, on the condition that the preparer reviews the whole preparation first.
+
+The signing preparer is the individual with primary responsibility for the overall substantive accuracy of the return. If that person is not available when the return is ready, another preparer may sign it, but only after reviewing the whole preparation of the return, because the signature carries that responsibility with it. Yusuf can do that although he has not worked on the return before. Rank, hours, and Kim's word that the return is complete do not take the place of the review.
+
+</MultipleChoice>
+
+#### Preparers Who Will Not Sign {/* #preparers-who-will-not-sign */}
+
+What makes a signing preparer is responsibility, not a signature. Someone who is paid to prepare a whole return and will not sign it is still its **signing preparer**, and has broken the rule. The IRS calls such a person a **ghost preparer**, because the return looks as if the taxpayer had prepared it. Taxpayers can protect themselves by asking for the preparer's signature and PTIN on the return, and for a copy of it.
+
+A tax business in San Antonio, run by a former IRS employee, worked this way. According to [the IRS's announcement](https://www.irs.gov/compliance/criminal-investigation/former-irs-employee-sentenced-to-federal-prison-for-preparing-false-tax-returns) of January 2026, its owner prepared 61 false returns for tax years 2016 through 2021, for 13 clients and one undercover agent, and signed none of them. The returns showed business losses that were not real, and the clients did not know. The lost tax was \$579,682. The sentence was 24 months in prison and a \$150,000 fine, for the false returns and not for the missing signatures, which have their own [penalties](#which-duties-reach-a-nonsigning-preparer).
+
+<MultipleChoice id="MCQ-REG-01387">
+
+Casey, who has no PTIN, charges Omar \$350 to prepare his whole Form 1040. She does not sign it, and she tells him to file it as if he had prepared it himself. Under the tax return preparer rules, how is Casey classified?
+
+- Not a tax return preparer, because Omar filed the return as his own
+  > How the return looks to the IRS does not matter. Casey prepared the whole return for pay, which is what the definition asks.
+- A nonsigning preparer, because she did not sign the return
+  > "Nonsigning" describes a person without primary responsibility for the return, such as an adviser. It does not describe one who should have signed and did not.
+- [o] A signing preparer who failed to sign the return
+  > Casey has primary responsibility for the accuracy of the whole return, so she is its signing preparer, and she owes a signature that she did not give.
+- Not a tax return preparer until she gets a PTIN
+  > A PTIN is something that a paid preparer of a whole return must have. Working without one breaks a rule but does not take her outside the definition.
+
+A signing preparer is the individual with primary responsibility for the overall substantive accuracy of the return. Responsibility decides it, not a signature. Casey prepared the whole return for \$350 and nobody else worked on it, so she is its signing preparer. By leaving off her signature and a PTIN, she has failed two of a signing preparer's duties, and each failure has its own penalty. The IRS calls someone who works this way a ghost preparer, because the return looks as if the taxpayer had prepared it.
 
 </MultipleChoice>
 
@@ -495,6 +903,58 @@ Section 6694(a) penalizes a preparer for an understatement caused by a position 
 
 </MultipleChoice>
 
+#### Who Answers for a Position {/* #who-answers-for-a-position */}
+
+When several people worked on the same position, the penalty does not fall on all of them:
+
+- **In one firm, one individual answers for each position.** The IRS starts with the signing preparer. If credible information shows that somebody else in the firm was primarily responsible for the position, that nonsigning preparer answers in place of the signer, and as a rule it is the one who supervised the work on it. It is one or the other, never both.
+- **A preparer in another firm is judged separately,** and can owe a penalty on the same position.
+- **The firm can owe a penalty too, but only in three cases:** its principal managers took part in the conduct or knew of it, it had no reasonable procedures for reviewing the position, or it disregarded its procedures willfully, recklessly, or through gross indifference.
+
+A signing preparer may rely in good faith on another preparer's or adviser's work without checking it, just as with information from the client. The limit is the same as well: the preparer has to ask when something looks incorrect or incomplete.
+
+The penalty starts from the pay for the whole engagement. If the preparer shows how much of it was for the position itself, only that part counts, and for advice, only the hours **after** the events.
+
+> **Example:** On the return of Judith, the bicycle shop owner, the \$75,000 deduction for ending the lease turns out to have no support. Nobody disclosed it. Faye, the partner who signed, and the lawyer from another firm should both have known.
+>
+> - **Faye:** She earned \$1,600 for her work on the position. Half is \$800, so she owes the minimum, **\$1,000**.
+> - **Anton,** who works for Faye: **\$0**. Faye made the decision, and only one of them can owe the penalty.
+> - **The lawyer** earned \$500 an hour. The 40 hours before the deal came to \$20,000, and they do not count. The 10 hours afterward came to \$5,000, and half of that is **\$2,500**.
+
+<MultipleChoice id="MCQ-REG-01388">
+
+A return takes an unreasonable, undisclosed position. Ines signed it, but credible information shows that Kofi, a manager in her firm, was primarily responsible for the position. A lawyer in another firm, a nonsigning preparer, also advised on it. All three should have known, and none has reasonable cause. Their income from the position was \$5,000 for Ines, \$3,600 for Kofi, and \$4,400 for the lawyer. What total penalty do the three owe?
+
+- \$1,800
+  > This is Kofi's penalty alone. Only one individual in each firm can owe it, but the lawyer works in another firm and is judged separately.
+- [o] \$4,000
+  > Kofi answers for the position in place of Ines, for 50% × \$3,600 = \$1,800. The lawyer owes 50% × \$4,400 = \$2,200.
+- \$4,700
+  > This charges Ines, 50% × \$5,000 = \$2,500, in place of Kofi. The IRS starts with the signer, but credible information points to Kofi.
+- \$6,500
+  > This charges all three. In one firm, only one individual can owe the penalty for a position, so it is Kofi or Ines, never both.
+
+The penalty for an unreasonable position is the greater of \$1,000 or 50% of the preparer's income from it. In one firm, one individual answers for each position. That is the signing preparer, unless credible information shows that somebody else in the firm was primarily responsible, as it does for Kofi. Kofi owes the greater of \$1,000 or 50% × \$3,600 = \$1,800, and Ines owes nothing. A preparer in another firm is judged separately, so the lawyer owes the greater of \$1,000 or 50% × \$4,400 = \$2,200. The total is \$1,800 + \$2,200 = \$4,000.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-01389">
+
+A lawyer spent 40 hours advising Kodiak Inc. on a deal before it closed, and 12 hours afterward on how to report it, all at \$400 an hour. She is a nonsigning preparer of Kodiak's return. The position she advised on was unreasonable and not disclosed, she should have known that, and she has no reasonable cause. What is her penalty for the unreasonable position?
+
+- \$0
+  > A person does not have to sign to owe the penalty. A nonsigning preparer who should have known that a position was unreasonable owes it too.
+- \$1,000
+  > This is the minimum. It applies only when 50% of the income that counts is less than \$1,000, and here it is more.
+- [o] \$2,400
+  > Only the 12 hours after the deal count: 12 × \$400 = \$4,800, and 50% of that is \$2,400, more than the \$1,000 minimum.
+- \$10,400
+  > This takes 50% of the pay for all 52 hours, \$20,800. The 40 hours before the deal closed were tax planning, and their pay is left out.
+
+The penalty for an unreasonable position is the greater of \$1,000 or 50% of the income that the preparer derived from it. For advice, only the hours after the events count, because advice on a deal that is still a plan is not return preparation. The lawyer's 12 later hours came to 12 × \$400 = \$4,800, and 50% × \$4,800 = \$2,400, which is more than \$1,000. The 40 earlier hours, \$16,000 of pay, do not enter the computation.
+
+</MultipleChoice>
+
 ### Willful or Reckless Conduct: §6694(b) {/* #willful-or-reckless-conduct-6694b */}
 
 A more severe penalty applies when the understatement results from a **willful** attempt to understate the tax or from a **reckless or intentional disregard** of rules and regulations. The penalty is the **greater of \$5,000 or 75%** of the income derived from the return. The two penalties do not stack: the §6694(b) penalty is reduced by any §6694(a) penalty paid for the same position.
@@ -506,7 +966,7 @@ In both penalties, the flat amount is a floor. It decides the penalty while the 
 ```drawing
 # A small fee still costs the flat amount
 text: Two lines that show the penalty for fees from $0 to $10,000. The §6694(a) penalty is $1,000 up to a fee of $2,000, and half of the fee above that. Marcus's $3,000 fee costs him $1,500. The §6694(b) penalty is $5,000 up to a fee of about $6,667, and 75% of the fee above that. Sarah's $10,000 fee costs her $7,500.
-slide: reg/1.3/flat/2
+slide: reg/1.4/flat/2
 chart h=640 x=0..10000 y=0..8000:2000 $ xt="0 Small fee, 10000 Large fee" right=30
 - line dark 0,5000 6667,5000 10000,7500 at=1100,6700 to=2100 ;; §6694(b): willful or reckless
 - line green 0,1000 2000,1000 10000,5000 at=5700,1200 to=7300 ;; §6694(a): unreasonable position
@@ -571,6 +1031,66 @@ Jamie, a paid preparer who filed 300 returns in 2027, did not sign 4 client retu
   > This also charges \$65 for her brother's return. She prepared it without compensation, so she is not a tax return preparer for that return.
 
 Section 6695 penalizes compliance failures whether or not any tax is understated. Jamie owes 4 × \$65 = \$260 for the unsigned client returns and 2 × \$665 = \$1,330 for the refund checks, a total of \$1,590, far below the \$33,000 annual cap. Her brother's return carries no penalty, because a person who prepares a return without compensation is not a tax return preparer. The 300 returns she filed do not affect the computation.
+
+</MultipleChoice>
+
+#### Which Duties Reach a Nonsigning Preparer {/* #which-duties-reach-a-nonsigning-preparer */}
+
+Some of these duties belong to the signing preparer alone, and others to every preparer of the return:
+
+| Duty | Signing Preparer | Nonsigning Preparer |
+|---|---|---|
+| Sign the return | Yes | No |
+| Put a PTIN on it | Yes | No |
+| Give the client a copy | Yes | No |
+| Keep a copy or a list | Yes | No |
+| Never endorse the client's refund check | Yes | Yes |
+| Due diligence for the credits and the status they decide | Yes, files Form 8867 | Yes, gives Form 8867 to the signing preparer |
+| Enough support for each position (§6694) | Yes | Yes |
+
+When the signing preparer works for a firm, the **firm** is the one that has to give the client a copy and keep one. The signature and the PTIN stay with the individual. A nonsigning preparer who is paid to prepare all or substantially all of a return needs a PTIN as well, though it does not go on the return. An adviser on one item usually needs none.
+
+> **Example:** Use the amounts for returns filed in 2027. On the return of Judith, the bicycle shop owner:
+>
+> - **Faye,** the partner, signed it and left off her PTIN: **\$65**.
+> - **Her firm** never gave Judith a copy: **\$65**.
+> - **Anton,** who prepared the Schedule C, did not sign: **\$0**, because that is not his duty.
+> - **The lawyer,** a nonsigning preparer, endorsed Judith's refund check: **\$665**.
+> - **The clerk** who typed in the forms did nothing else: **\$0**, because the clerk is not a preparer.
+>
+> A ghost preparer who skips all four of the signing preparer's steps owes 4 × \$65 = **\$260** for one return, and \$26,000 for 100 of them, before any penalty for what the returns say.
+
+<MultipleChoice id="MCQ-REG-01390">
+
+Ravi, who works for a CPA firm, prepared only the Schedule C, a substantial portion of a return filed in 2027. A partner had primary responsibility for the return. Ravi did not sign it, put a PTIN on it, or give the client a copy, and he endorsed and cashed the client's refund check. The penalty is \$65 for each missing signature, PTIN, or copy, and \$665 for each check. What is Ravi's penalty?
+
+- \$0
+  > A nonsigning preparer is free of some duties, not of all. The ban on endorsing a client's refund check applies to every preparer.
+- [o] \$665
+  > Ravi is a nonsigning preparer, so the signature, the PTIN, and the client's copy are not his duties. The refund check is.
+- \$730
+  > This adds \$65 for the missing signature. Signing is the duty of the person with primary responsibility for the return, here the partner.
+- \$860
+  > This adds 3 × \$65 = \$195 for the signature, the PTIN, and the copy. None of the three is a nonsigning preparer's duty.
+
+Ravi prepared a substantial portion of the return for pay, and a partner had primary responsibility for it, so Ravi is a nonsigning preparer. Signing the return and putting a PTIN on it are the signing preparer's duties, and when that person works for a firm, the firm has to give the client a copy. No preparer, signing or not, may endorse or cash a client's refund check, so Ravi owes \$665 for the one check. The three missing items may cost the partner and the firm \$65 each, but not Ravi.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-01391">
+
+Four people work on Grizzly Inc.'s income tax return, which a partner in a CPA firm reviews and signs. Which of the following, besides the partner, must have a Preparer Tax Identification Number (PTIN)?
+
+- [o] A staff accountant at the firm who prepares nearly all of it
+  > A person who is paid to prepare all or substantially all of a return needs a PTIN, even when somebody else signs. The staff accountant's number does not go on the return.
+- A lawyer who is paid to advise on the treatment of one lawsuit
+  > Advice on one item is not all or substantially all of a return, so an adviser like this one usually needs no PTIN, even if the item makes the lawyer a nonsigning preparer.
+- A clerk at the firm who enters the trial balance in the tax software
+  > Data entry is mechanical help. The clerk is not a preparer and needs no PTIN, whatever share of the figures the clerk types.
+- Grizzly's controller, who drafts schedules for the return as an employee
+  > An employee who works on the regular employer's return is not a tax return preparer, so the controller needs no PTIN.
+
+A PTIN is the number that identifies a paid preparer to the IRS. Anyone who is paid to prepare, or help prepare, all or substantially all of a return must have one, whether or not that person signs. The staff accountant prepares nearly all of Grizzly's return for pay, so the staff accountant needs a PTIN as well as the partner, though only the signing preparer's number goes on the return. The lawyer advises on one item, the clerk only enters data, and the controller works on the employer's own return.
 
 </MultipleChoice>
 

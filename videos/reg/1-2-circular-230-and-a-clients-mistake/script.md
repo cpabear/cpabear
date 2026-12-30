@@ -327,4 +327,4 @@ Here's the whole thing. [r1] If something looks wrong, [z1] ask before you use i
 
 ## Where to go next (outro)
 
-So if a question hands you a client's mistake, and one of the answers is to call the IRS, you can cross that one out. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] In the next video, a return goes wrong, and it's the preparer who has to pay. We'll work out how much, line by line. [date] See you there.
+So if a question hands you a client's mistake, and one of the answers is to call the IRS, you can cross that one out. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] In the next video, we'll look at the other duties you meet in a tax office, with two clients who want different things, a fee, and a box of records. [date] See you there.

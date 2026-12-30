@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01386",
+  "hash": "0ed1700b557e",
+  "answers": [
+    {
+      "id": "MCQ-REG-01386.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Yusuf may sign, after he reviews the whole preparation of the return. When the signing preparer is not available, another preparer may take over the role, and the review is what earns the signature.\n\n**Yusuf, after he reviews the whole preparation of the return.** This is the answer. He did not work on the return, and he does not need to have. By reviewing everything that went into it, he can take primary responsibility for its accuracy, and that is what a signature stands for.\n\n**Yusuf, as soon as Kim tells him that the return is complete.** Yusuf is the right person, but the step before signing is missing. \"Complete\" says that the work is done, not that it is right. Signing on Kim's word would put a name on the return that has no knowledge behind it.\n\n**Kim, without further review, because she spent the most hours on it.** Kim knows most of the return, which makes this tempting. But hours do not decide who signs. She prepared most of it and not all of it, and nobody has looked at the whole. If Kim reviewed the entire preparation, she could sign too.\n\n**Nobody, until Ines is back and can sign the return herself.** The rules allow for a signer who is away, so a client's filing does not depend on one person's travel. Waiting would be allowed if the deadline left room for it, but it is not required.",
+      "followups": [
+        "What does primary responsibility for a return mean?",
+        "What is the penalty for an unsigned return?",
+        "Whose PTIN goes on the return if Yusuf signs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01386.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A signature on a return is not a formality. It tells the IRS and the client which individual stands behind the whole of it. So the rules tie the signature to **responsibility**, not to hours, rank, or who typed the last number.\n\nThe **signing preparer** is the individual with primary responsibility for the overall substantive accuracy of the return. Everyone else who was paid to prepare a substantial portion is a nonsigning preparer.\n\nThat raises a practical problem. The person with that responsibility may be ill, traveling, or gone from the firm when the return is ready. The rules answer it with a condition: another preparer may sign, but must first **review the entire preparation** of the return. The review moves the responsibility from one person to the other. Without it, the signature would name somebody who cannot answer for the return.\n\nIn this firm, Ines had the responsibility and cannot be reached. Yusuf may step in once he has reviewed everything. Kim's many hours make her a nonsigning preparer and do not, by themselves, let her sign.\n\nAfterward, Yusuf is the signing preparer in every sense. His PTIN goes on the return, and if a position in it turns out to be unreasonable, the IRS starts with him.\n\nSee [One Return, Many Hands](/textbook/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#one-return-many-hands).",
+      "followups": [
+        "When does the IRS look past the signing preparer?",
+        "Does a nonsigning preparer need a PTIN?",
+        "Who has to keep a copy of the return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01386.mcq-explain-choices": 1,
+    "MCQ-REG-01386.mcq-concept": 1
+  }
+}

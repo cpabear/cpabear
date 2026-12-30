@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01358",
+  "hash": "a32934c69a31",
+  "answers": [
+    {
+      "id": "MCQ-REG-01358.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $9,000, the expenses that a business may deduct and a hobby may not. As a hobby, the activity adds $5,600 to adjusted gross income (AGI). As a business, it takes away $3,400. The distance between the two is $9,000.\n\n**$3,400.** This is the loss that a business would report: $5,600 - $9,000. Losing that deduction is only half of the change. The hobby also has $5,600 of income of its own that no expense offsets, and that raises AGI too.\n\n**$5,600.** This is the hobby's gross income, $4,000 from the walks plus $1,600 of profit on the prints. It compares the hobby with doing nothing at all, not with a business. A business would have shown a loss that lowered AGI.\n\n**$9,000.** Gross income is the same $5,600 either way. The only difference is whether the $9,000 of rental, permit, and travel costs comes off, so AGI differs by exactly that amount.\n\n**$9,900.** This adds the $900 that the prints cost to make, as if a hobby lost that cost as well. Cost of goods sold is not a deduction. It is subtracted from sales in figuring gross income, so a hobby keeps it.\n\nA quick check for a question of this kind: ask which costs are treated differently under the two labels. The cost of goods sold is treated alike. Every other expense counts for a business and is lost for a hobby.",
+      "followups": [
+        "How does cost of goods sold differ from a deduction?",
+        "Can a hobby's expenses be itemized?",
+        "What would show that the activity is a business?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01358.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the hobby label costs a taxpayer.\n\nThe idea is that the tax law shares in business losses but not in the cost of a pastime. If an activity is not engaged in for profit, its income is still taxed, because income is income whatever the motive. Its expenses are personal, so they are not deductible at all, not even for a taxpayer who itemizes.\n\nOne cost survives. When a hobby sells goods, the cost of the goods sold is subtracted from sales in figuring gross income, before any question of deductions arises. A hobby that provides a service has no goods, so everything it takes in is income.\n\nA business starts from the same gross income. It then deducts its ordinary expenses, and a loss can reduce other income, subject to the limits on losses.\n\nFor Nolan, the walks bring in $4,000 with nothing against them, and the prints $2,500 - $900 = $1,600. Gross income is $5,600 under either label.\n\n- **Hobby:** AGI goes up by $5,600.\n- **Business:** $5,600 - $9,000 is a $3,400 loss, so AGI goes down by $3,400.\n\nSo the label is worth $9,000 of AGI, although the money spent is the same. See [A Hobby's Income and Costs on the Return](/textbook/reg/taxation-of-individuals/loss-limitations#a-hobbys-income-and-costs-on-the-return).",
+      "followups": [
+        "Where is hobby income reported on the return?",
+        "Do hobby losses carry forward to a later year?",
+        "How many profitable years create a presumption of profit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01358.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find gross income, which is the same either way.** Walks: $4,000, with no goods and so no cost of goods sold. Prints: $2,500 - $900 = $1,600. Total: $5,600.\n2. **Treat the activity as a hobby.** None of the $9,000 of expenses is deductible, so adjusted gross income (AGI) goes up by $5,600.\n3. **Treat it as a business.** $5,600 - $9,000 = a $3,400 loss. No limit applies, so AGI goes down by $3,400.\n4. **Measure the difference.** From $3,400 below to $5,600 above is $3,400 + $5,600 = $9,000.\n5. **Check it.** The $9,000 of expenses is the only item that the two labels treat differently, and it matches.\n\nThe answer is $9,000. The slip to avoid is stopping at step 2 or step 3. Each gives only one side of the comparison, and the question asks how far apart the two results are.",
+      "followups": [
+        "What if the business showed a profit instead?",
+        "Why is the $900 not lost for a hobby?",
+        "What if a passive loss limit applied to the business?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01358.mcq-explain-choices": 1,
+    "MCQ-REG-01358.mcq-concept": 1,
+    "MCQ-REG-01358.mcq-steps": 1
+  }
+}

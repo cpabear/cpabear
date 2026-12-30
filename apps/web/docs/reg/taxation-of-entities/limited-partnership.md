@@ -116,6 +116,189 @@ Dana's amount at risk starts with her \$40,000 of cash. The bank mortgage is qua
 
 </MultipleChoice>
 
+#### When a partner's share of the debt changes {/* #when-a-partners-share-of-the-debt-changes */}
+
+A partner's share of the debt is not settled when the loan is made. It is worked out again whenever something changes, and each change moves basis the way cash would. An increase in a partner's share is treated as money that the partner contributed, and a decrease as money that the partnership distributed (§752(a) and (b)), even though no money moves. So the question after every event is the same: who would have to pay each loan now?
+
+| What happens | Whose basis moves |
+|---|---|
+| The partnership borrows | Up for the partners who share the new loan |
+| A partner guarantees a nonrecourse loan | Up for that partner, down for the others |
+| The partnership repays a loan | Down for the partners who had it |
+| A partner contributes property with a loan on it | The partner's own debt leaves and a share of it comes back, and only the net change counts |
+| A new partner joins | Up for the new partner and down for the others, on the loans that they all share |
+
+Suppose that Floyd and Selma start Moon Bear Partners LP, a hot-air balloon business that breaks even every year. Floyd, the general partner, puts in \$20,000 of cash for 25% of profits and losses. Selma, a limited partner, puts in \$60,000 for 75%.
+
+- **Two new loans (2026).** The partnership borrows \$40,000 on a recourse loan for balloons, which is all Floyd's, and \$80,000 on a nonrecourse mortgage for a field, which they share \$20,000 and \$60,000. Floyd's basis is \$20,000 + \$40,000 + \$20,000 = **\$80,000**, and Selma's is \$60,000 + \$60,000 = **\$120,000**.
+- **A guarantee (2027).** Selma guarantees the mortgage, so all of it becomes hers. Floyd's share falls by \$20,000 and hers rises by \$20,000. His basis is **\$60,000**, and hers is **\$140,000**.
+- **A repayment (2027).** The partnership pays off the \$40,000 balloon loan. It was all Floyd's, so only his basis falls, to **\$20,000**.
+- **Property with a loan on it (2028).** Floyd contributes a barn worth \$120,000, with a basis of \$110,000 and a \$100,000 nonrecourse loan. The loan stops being his own, and 25% of it comes back as his share of the partnership's debt. The net decrease of \$75,000 counts as cash paid to him. His basis is \$20,000 + \$110,000 - \$75,000 = **\$55,000**.
+- **Cash from the other partner (2028).** To keep her 75%, Selma contributes \$60,000 of cash, and her share of the barn's loan is \$75,000. Her basis is \$140,000 + \$60,000 + \$75,000 = **\$275,000**.
+
+Floyd has no gain on the barn, because the \$75,000 is less than the \$130,000 of basis that he has with the barn in it. Comparing the whole \$100,000 loan with his basis, before his share comes back, is the common mistake: when one transaction both raises and lowers a partner's share, only the net change is a contribution or a distribution.
+
+Profit shares are the last of three steps for nonrecourse debt in the regulations. The first two give a partner a share of the gain that would arise if the property were given up for the loan alone, so they matter only when a property's basis is less than the loan on it. Neither of Moon Bear's properties is in that position, and an exam question that gives only profit shares wants you to use them.
+
+<MultipleChoice id="MCQ-REG-01438">
+
+Grizzly Partners LP has two partners: Lee, its general partner, with a 30% interest in profits, and Dana, a limited partner, with 70%. In 2026, it pays off a \$200,000 recourse bank loan, for which only Lee was liable, with a new \$200,000 nonrecourse mortgage, which it shares in proportion to profit shares. By what amounts does the refinancing decrease Lee's outside basis and increase Dana's, respectively?
+
+- \$0; \$0
+  > This looks only at the partnership's total debt, which is still \$200,000. Basis depends on each partner's share, and the shares change when a nonrecourse loan replaces a recourse one.
+- \$140,000; \$0
+  > Lee's net decrease is right, but this gives Dana no share of the new mortgage. Limited partners share nonrecourse debt in proportion to profits.
+- [o] \$140,000; \$140,000
+  > Lee loses the \$200,000 recourse loan and takes on 30% of the mortgage, \$60,000. Dana had no share of the old loan and has 70% of the new one.
+- \$200,000; \$140,000
+  > This counts the recourse loan that leaves Lee's share but not the \$60,000 of the new mortgage that comes in. When one transaction does both, only the net change counts.
+
+The recourse loan was all Lee's, because only he would have had to repay it. No partner is liable for the mortgage, so the partners share it by profits: \$60,000 to Lee and \$140,000 to Dana. Lee's share falls from \$200,000 to \$60,000, and the net decrease of \$140,000 is treated as cash distributed to him. Dana's share rises from zero to \$140,000, which is treated as cash that she contributed. The two changes offset, because the partnership owes the same amount as before.
+
+</MultipleChoice>
+
+#### When a partner guarantees a loan {/* #when-a-partner-guarantees-a-loan */}
+
+A loan is recourse to a partner to the extent that the partner bears the economic risk of loss, whatever the bank calls it. So a partner who guarantees a nonrecourse loan turns the guaranteed part into recourse debt, and that part moves to the guarantor. The other partners lose their shares of it, although they signed nothing and may not know.
+
+```drawing
+# Selma signs, and the mortgage is all hers
+text: Two bars of the $80,000 mortgage. Before Selma signs a guarantee, it is nonrecourse, and Floyd has $20,000 of it and Selma has $60,000. After she signs, it is recourse to her, and she has all $80,000.
+slide: reg/12.6/sign/2
+stack max=80000 Before she signs: $80,000, nonrecourse
+- green 20000 $20,000 ;; Floyd
+- gray 60000 $60,000 ;; Selma
+stack max=80000 After she signs: $80,000, recourse
+- gray 80000 $80,000 ;; Selma
+```
+
+Two kinds of guarantee move nothing:
+
+- **A limited partner guarantees a loan that the general partner already owes.** If Selma had guaranteed the balloon loan and had to pay it, she could collect the money from Floyd, who is liable for it as the general partner. He would still bear the loss, so the loan would stay all his.
+- **A partner promises to pay only the last part of a loan.** Since October 2016, such a "bottom dollar" guarantee is generally not counted, because the partner pays nothing until the lender has already lost the rest of the loan.
+
+<RealExample logos="chicago-cubs" title="The 5% partner that guaranteed most of the debt" />
+
+In 2009, Tribune put the Chicago Cubs into a new partnership and kept a 5% interest. It also guaranteed most of the debt. For that year, the partnership reported that Tribune had 5% of the debt that it had not guaranteed, about \$6.1 million, and all of the debt that it had guaranteed, about \$673.8 million. The IRS argued that the chance of ever having to pay was so remote that the guarantees should be ignored. In 2021, [the Tax Court held](https://tpcases.com/wp-content/uploads/US-Tax-Court-TC-MEMO-2021-122.htm) that a remote chance "is not sufficient to disregard" a real guarantee, so the \$425 million that banks had lent was Tribune's share. The other \$248.8 million, which came from a company related to the new owners, did not count, because the court found that it was really equity and not debt. Both sides [appealed](https://www.sec.gov/Archives/edgar/data/1142417/000119312526449939/R19.htm).
+
+<MultipleChoice id="MCQ-REG-01439">
+
+Pat, a limited partner in Kodiak Partners LP, has a 40% interest in profits. Kodiak's only debt is a \$300,000 nonrecourse mortgage, which it shares in proportion to profit shares. In 2026, Pat signs a guarantee to pay the lender's first \$100,000 of loss on the mortgage, with no right to be repaid by anyone. Immediately afterward, what amount of the mortgage is included in Pat's outside basis?
+
+- \$80,000
+  > This gives the guaranteed \$100,000 to the general partner and Pat only 40% of the rest. The guaranteed part belongs to the partner who would have to pay it, which is Pat.
+- \$100,000
+  > This counts only the guaranteed part. The other \$200,000 is still nonrecourse debt, and Pat shares it with the other partners.
+- \$120,000
+  > This takes 40% of the whole mortgage, as if Pat had signed nothing. The guarantee turns \$100,000 of it into recourse debt that is all Pat's.
+- [o] \$180,000
+  > All of the guaranteed \$100,000 is Pat's, because Pat bears the risk of loss on it, and 40% of the other \$200,000 adds \$80,000.
+
+A loan is recourse to a partner to the extent that the partner bears the economic risk of loss. Pat's guarantee splits the mortgage in two. The \$100,000 that Pat would have to pay is recourse to Pat, so all of it is in Pat's share. No partner is liable for the other \$200,000, so the partners still share it by profits, and Pat's part is 40% × \$200,000 = \$80,000. Pat's share is \$180,000, up from 40% × \$300,000 = \$120,000 before the guarantee, and the other partners' shares fall by the same \$60,000.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-01440">
+
+Dana is a limited partner in Sun Bear Partners LP. Its general partner is personally liable for all of its recourse debt and would have to reimburse any other partner who paid that debt. Which of the following, by itself, would increase Dana's share of Sun Bear's debt?
+
+- Her guarantee of a bank loan that is recourse to the general partner
+  > If Dana paid the bank, she could collect the money from the general partner, who would still bear the loss. The loan stays in the general partner's share.
+- [o] Her guarantee of a nonrecourse mortgage on the partnership's building
+  > No partner was liable for the mortgage before. Dana now bears the economic risk of loss on it, so all of it moves into her share.
+- The general partner's guarantee of a nonrecourse mortgage on the building
+  > This lowers Dana's share. The mortgage becomes recourse to the general partner, and she loses the part that she had through her interest in profits.
+- Her promise to pay the last 10% of a nonrecourse mortgage if the lender loses the rest
+  > This is a "bottom dollar" guarantee, which is generally not counted, because Dana pays nothing until the lender has already lost the other 90%.
+
+Debt goes to the partner who would have to pay it in the end. A guarantee moves a loan to the guarantor only when the guarantor would bear the loss, with nobody to collect from. That is true of a nonrecourse mortgage, which no partner would otherwise have to pay. It is not true of a recourse loan, because the general partner would have to reimburse Dana, and a promise to pay only the last part of a loan is generally disregarded.
+
+</MultipleChoice>
+
+#### When a new partner joins {/* #when-a-new-partner-joins */}
+
+A new partner takes over part of the debt that all the partners share, so the shares of the partners who were there before fall. Loans that belong to one partner, because of a guarantee or because that partner is personally liable, stay where they are.
+
+Say that Pippa now joins Moon Bear as a limited partner, for \$40,000 of cash and a 20% interest. Floyd goes from 25% to 20%, and Selma from 75% to 60%. The \$80,000 mortgage is still all Selma's, because she guaranteed it. Only the barn's \$100,000 loan is divided again.
+
+```drawing
+# The barn's loan gets a third slice
+text: Two bars of the barn's $100,000 nonrecourse loan. Before Pippa joins, Floyd has 25%, or $25,000, and Selma has 75%, or $75,000. After she joins, Floyd has 20%, or $20,000, Selma has 60%, or $60,000, and Pippa has 20%, or $20,000.
+slide: reg/12.6/join/3
+stack max=100000 Before Pippa joins
+- green 25000 $25,000 ;; Floyd, 25%
+- gray 75000 $75,000 ;; Selma, 75%
+stack max=100000 After Pippa joins
+- green 20000 $20,000 ;; Floyd, 20%
+- gray 60000 $60,000 ;; Selma, 60%
+- dark 20000 $20,000 ;; Pippa, 20%
+```
+
+| Basis | Before | Change | After |
+|---|---:|---:|---:|
+| Floyd | \$55,000 | (\$5,000) | \$50,000 |
+| Selma | 275,000 | (15,000) | 260,000 |
+| Pippa | 0 | 60,000 | 60,000 |
+
+Pippa's basis is her \$40,000 of cash plus her \$20,000 share of the loan. Floyd and Selma are treated as if the partnership had paid them \$5,000 and \$15,000, though neither received anything.
+
+<RealExample logos="enterprise-products" title="New units, and a payment that nobody receives" />
+
+Enterprise Products Partners, which runs pipelines, is a partnership whose units trade on an exchange, so it can take in new partners by issuing units. [Its 2026 registration statement](https://www.sec.gov/Archives/edgar/data/0001061219/000119312526361233/d150739ds3.htm) warns the owners it already has that a smaller percentage interest means a smaller share of its nonrecourse debt, and "thus will result in a corresponding deemed distribution of cash."
+
+<MultipleChoice id="MCQ-REG-01441">
+
+Morgan, a limited partner in Polar Partners LP, has a 50% interest in profits. Polar owes \$200,000 on a nonrecourse mortgage, which it shares in proportion to profit shares, and \$90,000 on a bank loan that is allocated entirely to Morgan because he guaranteed it. In 2026, Riley contributes \$60,000 of cash for a 20% interest in profits, which lowers Morgan's to 40%. By what amount, if any, does Riley's admission decrease Morgan's outside basis?
+
+- \$0
+  > This looks only for cash that Morgan received. A decrease in his share of the partnership's debt is treated as a distribution of cash to him, even though no money moves.
+- [o] \$20,000
+  > Morgan's share of the mortgage falls from 50% to 40% of \$200,000, or by \$20,000. The loan that he guaranteed is still all his.
+- \$29,000
+  > This takes 10% of both loans. The loan that Morgan guaranteed is not shared by profits, so a new partner takes none of it.
+- \$40,000
+  > This is Riley's 20% share of the mortgage, as if all of it came from Morgan. The other partners give up part of it too, and Morgan's part is the 10% by which his interest fell.
+
+A new partner takes over part of the debt that all the partners share. Morgan's share of the mortgage falls from 50% × \$200,000 = \$100,000 to 40% × \$200,000 = \$80,000, and the \$20,000 decrease is treated as cash distributed to him, which lowers his basis. The \$90,000 bank loan stays entirely in his share, because he still bears the risk of loss on it. Riley's own basis is \$60,000 of cash plus 20% × \$200,000 = \$40,000 of the mortgage, or \$100,000.
+
+</MultipleChoice>
+
+#### When a smaller share of the debt is taxed {/* #when-a-smaller-share-of-the-debt-is-taxed */}
+
+A deemed distribution is taxed like a real one: tax free up to the partner's basis, and gain beyond it. The gain is generally capital, but it is ordinary to the extent of the partner's share of unrealized receivables and inventory. Because basis includes the partner's share of the debt, a drop in that share can exceed basis only when the partner has taken out more, in losses and distributions, than the partner put in and earned.
+
+> **Example:** Suppose instead that losses and distributions had already brought Floyd's basis down to \$2,000 when Pippa joined. His share of the barn's loan still falls by \$5,000. The first \$2,000 is tax free and takes his basis to zero, and the other \$3,000 is gain, although he received no cash.
+
+```drawing
+# The drop is more than Floyd's basis
+text: One bar of $5,000, the drop in Floyd's share of the debt. The first $2,000 is tax free, because it is covered by his basis, and the other $3,000 is gain.
+slide: reg/12.6/gain/3
+stack max=5000 Floyd's share of the debt falls by $5,000
+- gray 2000 $2,000 ;; Tax free: his basis
+- green 3000 $3,000 ;; Gain
+```
+
+Schedule K-1 (Form 1065) shows the partner what to look for. It lists the partner's share of nonrecourse, qualified nonrecourse, and recourse liabilities at the beginning and at the end of the year, and it reports a decrease among the distributions, as a deemed distribution of money. The partnership does not compute the gain. The partner does, after adding the year's income to basis, and reports it on Form 8949 and Schedule D.
+
+None of this carries over to an S corporation. A bank's loan to the corporation gives a shareholder no basis, and neither does guaranteeing it (see [Debt basis](/textbook/reg/taxation-of-entities/s-corporation#debt-basis)).
+
+<MultipleChoice id="MCQ-REG-01442">
+
+In 2026, Polar Partners LP pays down its mortgage, and the share of its liabilities allocated to Sam, a limited partner, falls by \$30,000. Sam receives no cash. Sam's outside basis, after the year's income but before the decrease, is \$22,000. Polar has no receivables or inventory. How is the decrease reported for 2026?
+
+- [o] Polar reports a \$30,000 distribution to Sam, and Sam reports an \$8,000 gain
+  > The decrease is a deemed distribution of money, which Polar shows on Sam's Schedule K-1. Sam compares it with basis and reports the \$8,000 excess.
+- Polar reports a \$30,000 distribution to Sam, and Sam reports a \$30,000 gain
+  > This taxes the whole deemed distribution. It is tax free up to Sam's \$22,000 of basis, and only the rest is gain.
+- Polar reports a capital gain of \$8,000 to Sam on Schedule K-1 as a separately stated item
+  > The amount is right, but Polar does not compute it. The gain depends on Sam's outside basis, which is the partner's own record to keep.
+- Neither Polar nor Sam reports anything, because Sam received no cash
+  > A decrease in a partner's share of the partnership's liabilities is treated as a distribution of money, even though no money moves.
+
+The \$30,000 decrease in Sam's share of the liabilities is treated as cash distributed to Sam. Polar reports it among the distributions on Sam's Schedule K-1, which also shows Sam's share of the liabilities at the beginning and at the end of the year. Like any cash distribution, it is tax free up to basis, so \$22,000 takes Sam's basis to zero and the other \$30,000 - \$22,000 = \$8,000 is gain. Sam computes that gain and reports it on Form 8949 and Schedule D.
+
+</MultipleChoice>
+
 ### Passive activity treatment {/* #passive-activity-treatment */}
 
 A limited partner's share of losses is generally **passive**, because a limited partner can show material participation under only three of the seven tests (more than 500 hours, material participation in 5 of the prior 10 years, or a personal service activity in which the partner materially participated in 3 prior years). Passive losses can offset only passive income until the partner disposes of the interest.

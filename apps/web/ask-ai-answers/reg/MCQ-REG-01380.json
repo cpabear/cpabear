@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01380",
+  "hash": "0ab2f0044275",
+  "answers": [
+    {
+      "id": "MCQ-REG-01380.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "No, the CPA may not hold the return, because the fee for the return itself has been paid. Circular 230 lets a practitioner hold back a document it prepared only while the fee for that document is unpaid.\n\n**Yes, because the CPA prepared the return, so it is the CPA's own work.** This is half of the rule. A return that the CPA prepared is not one of the client's records while the CPA is waiting to be paid for it. Bear has paid, so that reason is gone.\n\n**No, because the fee for the return itself has been paid.** This is the answer. The rule matches one document with one fee. Whatever the return cost, Bear has settled it, and only the lease advice is unpaid.\n\n**Yes, because Bear still owes the CPA for other work on a tax matter.** Holding a finished return to collect another bill would give the practitioner a strong hold on the client, who needs the return to file on time. The rule does not allow that. The lease advice is a separate piece of work with its own bill.\n\n**No, because a finished return must be delivered, whether paid for or not.** The result is right and the reason is wrong. If Bear had not paid for the return, the CPA could keep it until Bear did. Only the client's own records have to go back in every case.\n\nState law does not change the answer. Where it lets a practitioner keep a client's records during a fee dispute, Circular 230 narrows what must be returned, but here it gives no such right.",
+      "followups": [
+        "What else in Bear's file must go back?",
+        "May the CPA keep copies of Bear's records?",
+        "What if state law did allow keeping records?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01380.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "In a fee dispute, a practitioner holds papers that the client needs and is owed money by the client. Circular 230 draws the line between the two, so that a client can always file its returns.\n\nThe **client's records** go back on request, paid or not. They are:\n\n- papers that existed before the engagement,\n- anything that the client or a third party prepared and gave to the practitioner, and\n- a return or another document that the practitioner already delivered in an earlier engagement, if the client needs it for current tax obligations.\n\nA document that the practitioner prepared may be **held back**, but only until the client pays the fee **for that document**. The practitioner is not forced to give away unpaid work, and also cannot use one piece of work to collect the price of another.\n\nFor each paper, ask two questions. Did the practitioner prepare it? Is its own fee still unpaid? Only two answers of yes let the practitioner keep it. For Bear's return, the first answer is yes and the second is no, so the CPA cannot hold it. The $6,000 is a debt like any other, and the CPA can bill for it and collect it in the usual ways.\n\nOne exception depends on state law. If it lets a practitioner keep a client's records during a fee dispute, only the ones that must be attached to the return have to go back, and the client may review and copy the rest.\n\nSee [Which Papers Belong to the Client](/textbook/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#which-papers-belong-to-the-client).",
+      "followups": [
+        "Is an outside appraisal one of the client's records?",
+        "What about last year's return, already delivered?",
+        "Which papers have to be attached to a return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01380.mcq-explain-choices": 1,
+    "MCQ-REG-01380.mcq-concept": 1
+  }
+}

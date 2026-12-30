@@ -63,6 +63,40 @@ A **short-term capital loss**, however long the loan was outstanding, in the yea
 
 A business bad debt is an ordinary loss, even when partly worthless. Either way, the lender must have basis, so fees a cash-method taxpayer was never paid do not count.
 
+## loan-or-gift-evidence
+title: Loan or gift to a relative
+section: was-it-really-a-loan
+
+Money lent to a relative: proof that it was a loan
+
+???
+
+The courts presume a **gift**, so the lender needs evidence from **when the money changed hands**: a signed note, interest, and a date for repayment.
+
+Payments already made, and letters that ask for the rest, help too. A note written later says little.
+
+## guarantee-as-a-favor
+title: Paying on a guarantee for a friend
+section: was-it-really-a-loan
+
+Guaranteed a friend's loan as a favor, then paid it: bad debt?
+
+???
+
+**No.** The payment is treated as a **gift** to the friend, so the guarantor deducts nothing, however real the bank's loan was.
+
+## dominant-reason-bad-debt
+title: Owner who lends to the company
+section: business-or-nonbusiness-bad-debt
+
+Owner-employee lends to the company: business bad debt?
+
+???
+
+Only if protecting the **job or business** was the **dominant** reason, not just one of them. If the main reason was the **investment**, the loss is a short-term capital loss.
+
+Even a business bad debt gives an **employee** no deduction now, because it is a miscellaneous itemized deduction.
+
 ## one-year-holding-period
 title: Counting the holding period
 section: holding-period
@@ -137,6 +171,42 @@ Gain left, and its rate?
 2. **25% group** (unrecaptured §1250 gain): none here
 3. **0/15/20% group:** the other \$12,000
 
+## capital-loss-low-income
+title: Capital loss with little income
+section: a-year-with-little-income
+
+Single: wages \$17,000, standard deduction \$16,100, net capital loss \$5,000.
+
+Carryover?
+
+???
+
+**\$4,100.** Without the \$3,000 deduction, taxable income would be \$17,000 - \$16,100 = \$900, so only \$900 of the loss is used up.
+
+The rest of the \$3,000 did no good, so it carries forward too.
+
+## carryover-separate-returns
+title: Couple's carryover on separate returns
+section: who-gets-the-carryforward
+
+Joint capital loss carryover, then separate returns: who gets it?
+
+???
+
+It is divided by **whose losses** it came from, not in half. If they are still married, each deducts up to **\$1,500** a year.
+
+Two people who marry do the reverse and combine theirs, but a joint return still deducts only \$3,000.
+
+## carryover-at-death
+title: Carryover when the taxpayer dies
+section: who-gets-the-carryforward
+
+Capital loss carryover at the taxpayer's death
+
+???
+
+It can be used on the **final return**, under the usual limits, and then it **ends**. Neither the estate nor the heirs can deduct what is left.
+
 ## worthless-securities
 title: Worthless stock
 section: worthless-securities-and-section-1244-stock
@@ -162,6 +232,70 @@ Character of the loss?
 **\$100,000 ordinary and \$30,000 capital.** The ordinary loss is limited to \$50,000 a year, or \$100,000 on a joint return.
 
 Only the original owner qualifies. Stock bought from another shareholder or received for services does not.
+
+## missed-worthless-stock-loss
+title: Missed loss on worthless stock
+section: the-year-a-security-became-worthless
+
+Worthless stock never deducted: time to claim a refund
+
+???
+
+**7 years** from the due date of the return for the year it became worthless, rather than the usual 3 years from filing. A bad debt gets the same 7 years.
+
+The loss belongs to that year alone, so the investor cannot take it in a later one.
+
+## nearly-worthless-stock
+title: Stock with almost no value
+section: the-year-a-security-became-worthless
+
+Stock down 98%: two ways to take the loss
+
+???
+
+**Sell it**, or **abandon it** by giving up all rights in it for nothing in return. Abandoned stock is treated like worthless stock, as sold on the last day of the year.
+
+Just keeping it gives no deduction, because it is not wholly worthless.
+
+## section-1244-added-capital
+title: Capital added to Section 1244 stock
+section: more-on-section-1244-stock
+
+Section 1244 stock, then more capital for no new shares: loss on the addition?
+
+???
+
+A **capital loss**. The money raises the owner's basis, but that part of the basis is not Section 1244 stock, because no stock was issued for it.
+
+The loss on the original shares can still be ordinary, up to the yearly limit.
+
+## section-1244-reporting
+title: Where Section 1244 results go
+section: more-on-section-1244-stock
+
+Section 1244 stock: loss within the limit, loss over it, gain
+
+???
+
+- **Within the limit:** an ordinary loss, on Form 4797. It counts as a business loss, so it can create an NOL.
+- **Over the limit:** a capital loss, on Form 8949 and Schedule D.
+- **Gain:** still a capital gain.
+
+## loss-carryover-two-kinds
+title: Carryover from two kinds of loss
+section: three-years-of-losses-step-by-step
+
+Losses carried in: \$5,000 short-term, \$6,000 long-term. This year: a \$4,000 long-term gain.
+
+Carried to next year?
+
+???
+
+**\$2,000 short-term and \$2,000 long-term.**
+
+1. Long-term: \$4,000 - \$6,000 = a \$2,000 loss
+2. Short-term: the \$5,000 loss
+3. Deduct \$3,000, which comes out of the short-term loss first
 
 ## home-sale-exclusion-tests
 title: Home sale exclusion for a joint return

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01436",
+  "hash": "348eff741ad1",
+  "answers": [
+    {
+      "id": "MCQ-REG-01436.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000, the last half year of the five-year schedule. Kodiak made no election in 2025, so it stayed on that schedule, which ends in the middle of 2027.\n\n**$0.** This counts five calendar years, 2022 through 2026, and finds nothing left. But the first year held only half a year of amortization, because the period started at the midpoint of 2022. The missing half comes at the end, so five years of amortization touch six tax years.\n\n**$40,000.** This is the answer: $400,000 ÷ 5 = $80,000 a year, and half of that for the first half of 2027.\n\n**$80,000.** This is right for 2023 through 2026, but 2027 is not a full year. If Kodiak deducted $80,000 in 2027 too, its deductions would add up to $440,000, which is more than it paid.\n\n**$200,000.** This is the balance at the start of 2025: $400,000 - $40,000 - $80,000 - $80,000. The law let taxpayers deduct that balance in 2025, or half of it in 2025 and half in 2026. Both were choices, made for the first tax year beginning after 2024. Kodiak made neither, and nothing about 2027 lets it catch up.\n\nWaiting cost Kodiak time, not deductions. It recovers the full $400,000, only more slowly than it could have.",
+      "followups": [
+        "What would the two-year choice have given each year?",
+        "Why might a company pass up the faster deduction?",
+        "How were foreign research costs from 2022 treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01436.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what became of U.S. research costs from 2022 through 2024.\n\nFor those three years, the law did not let a business deduct research costs as it paid them. It had to capitalize them and amortize them over **five years**, starting at the **midpoint** of the year. Then the rule changed. For tax years beginning after 2024, U.S. research costs are deducted currently again.\n\nThat left businesses with balances from the old years. The law gave them a choice for their first tax year beginning after 2024:\n\n- deduct the whole balance at once\n- spread it over that year and the next\n- do nothing, and stay on the five-year schedule\n\nSmall businesses could also go back and amend their earlier returns, for a limited time. Costs of foreign research got none of this. They stay on their 15-year schedule.\n\nThe third choice is the one that takes care. A five-year period that starts in the middle of a year also ends in the middle of one. So it reaches six tax years, with half a year at each end.\n\nKodiak's costs are from 2022, and it did nothing in 2025. Its five years run from the middle of 2022 to the middle of 2027. For 2027, that leaves half of $80,000, or $40,000. See [What Is Left From 2022 to 2024](/textbook/reg/property-transactions/cost-recovery-depreciation-and-amortization#what-is-left-from-2022-to-2024).",
+      "followups": [
+        "When does the schedule for costs from 2024 end?",
+        "How are U.S. research costs from 2027 treated?",
+        "What is the 60-month election for new costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01436.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find a full year.** U.S. research costs from 2022 are amortized over five years: $400,000 ÷ 5 = $80,000.\n2. **Find the start.** The period begins at the midpoint of 2022, so 2022 gets half a year, $40,000.\n3. **Check for a faster choice.** Kodiak made no election in 2025 and amended no return. The five-year schedule goes on.\n4. **Run the schedule.** 2022: $40,000. 2023, 2024, 2025, and 2026: $80,000 each, or $320,000. Total through 2026: $360,000.\n5. **Find what is left for 2027.** $400,000 - $360,000 = $40,000.\n6. **Check it with the dates.** Five years from mid-2022 end in mid-2027, so 2027 has half a year: $80,000 × 1/2 = $40,000.\n\nThe slip to avoid is counting five tax years and stopping at 2026. A period that starts in the middle of a year ends in the middle of one.",
+      "followups": [
+        "What would Kodiak have deducted in 2025 with an election?",
+        "What would the schedule be for costs from 2023?",
+        "How does the return report this amortization?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01436.mcq-explain-choices": 1,
+    "MCQ-REG-01436.mcq-concept": 1,
+    "MCQ-REG-01436.mcq-steps": 1
+  }
+}

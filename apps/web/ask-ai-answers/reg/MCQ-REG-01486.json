@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01486",
+  "hash": "df4bf7ab9a5c",
+  "answers": [
+    {
+      "id": "MCQ-REG-01486.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a notice of deficiency, with 90 days to petition the Tax Court. The IRS cannot go straight from an unanswered proposal to a bill. The law gives Gwen a chance to dispute the tax in court first.\n\n**A bill for the tax, which Gwen has to pay before she can dispute it.** A bill does come in the end if Gwen goes on doing nothing. But income tax that the IRS proposes this way is a deficiency, and she has the right to take it to the Tax Court before paying. The notice of deficiency gives her that right.\n\n**A notice of deficiency, with 90 days to petition the Tax Court.** This is the answer. The notice comes by certified mail. The 90 days run from the date on which it is mailed, and the IRS cannot extend them, so this is the letter that she cannot leave unopened.\n\n**A math error notice, with 60 days to ask the IRS to take it back.** The IRS may correct arithmetic and clerical errors without a notice of deficiency, and the taxpayer then has 60 days to ask for the change to be reversed. A mismatch with a payer's form is a question about income, not about arithmetic.\n\n**A notice of a tax lien on her property for the proposed amount.** A lien needs three things: an assessment, a bill, and a failure to pay it. None has happened. A CP2000 is only a proposal.\n\nGwen has not lost anything yet, but she has made it harder. Answering the CP2000 with copies of her proof might have ended the matter by mail. Now a petition may be her only way to dispute the tax before paying it.",
+      "followups": [
+        "What if Gwen misses the 90 days?",
+        "Can she still send proof after the CP2000's due date?",
+        "What if she lived outside the United States?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01486.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the order of the IRS's letters after its computers find a mismatch. Each one gives the taxpayer a different right, so it matters which comes next.\n\n1. **CP2000.** A proposal to change the tax, because a payer's form does not match the return. The taxpayer answers by mail, generally within 30 days of the notice's date.\n2. **Statutory notice of deficiency.** Sent by certified mail when the matter is not settled. The taxpayer has 90 days to petition the Tax Court, or 150 if the notice is addressed to someone outside the United States.\n3. **Assessment and bill.** If there is no petition, the IRS records the tax as owed and sends a bill. Collection steps, such as liens and levies, come only after that.\n\n**Why the middle step exists.** The Tax Court is the court in which a taxpayer can dispute income tax *without paying it first*. The notice of deficiency is what opens it, so the law requires the notice before the IRS assesses this kind of tax.\n\n**The exception.** Arithmetic and clerical errors on a return skip the second step. The IRS corrects them directly, and the taxpayer has 60 days to object.\n\nGwen's notice is about income that does not match, so the full order applies, and the notice of deficiency is next. See [The IRS's Match and the CP2000](/textbook/reg/taxation-of-individuals/how-to-review-form-1040#the-irs-match-and-the-cp2000).",
+      "followups": [
+        "Which courts hear a case after the tax is paid?",
+        "Can the IRS extend the 90 days?",
+        "What does a math error notice look like?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01486.mcq-explain-choices": 1,
+    "MCQ-REG-01486.mcq-concept": 1
+  }
+}

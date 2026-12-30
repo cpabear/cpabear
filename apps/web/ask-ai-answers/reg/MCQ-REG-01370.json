@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01370",
+  "hash": "7c086c6c30d5",
+  "answers": [
+    {
+      "id": "MCQ-REG-01370.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $9,000, the whole capital loss. Arlo's return deducted $3,000 of it, but his taxable income was already far below zero without that deduction. It saved him nothing, so it used up none of the loss.\n\n**$0.** This folds the capital loss into the net operating loss (NOL). The two travel separately. An individual's NOL is computed with no deduction for a net capital loss, so the $3,000 is added back there, and the loss carries forward under its own rules.\n\n**$3,000.** This is the amount that the 2026 return deducted. It is not what is left. Even in an ordinary year, the carryover would be the part *not* deducted.\n\n**$6,000.** This is the result in an ordinary year: $9,000 - $3,000. It is wrong here only because taxable income was negative. A capital loss is used up to the extent that the deduction reduces taxable income that is above zero, and Arlo had none.\n\n**$9,000.** Take the $3,000 away, and taxable income is still a negative $126,100. The deduction made no difference to the tax, so the law lets Arlo keep all of the loss. It stays long-term.\n\nSo the $3,000 is neither wasted nor counted twice. It is taken out of the NOL and put back into the capital loss carryover. Arlo goes into 2027 with two carryforwards, $110,000 of NOL and $9,000 of capital loss.",
+      "followups": [
+        "How is Arlo's $110,000 NOL computed?",
+        "What can the capital loss offset in 2027?",
+        "What if taxable income were a positive $1,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01370.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a net capital loss carries forward from a year with no taxable income.\n\nAn individual may deduct up to $3,000 of net capital loss a year against other income, and the rest carries forward with no time limit. In a normal year, the carryover is the net loss less the $3,000.\n\nThat would be unfair in a year with a large business loss. Taxable income is already below zero, so the $3,000 does not lower the tax. If the taxpayer still had to subtract it from the carryover, $3,000 of real loss would vanish. So the carryover is reduced only by the part of the deduction that did some good.\n\nA second rule fits with the first. The NOL is computed with no deduction for a net capital loss. Otherwise the same $3,000 could be carried forward twice, once in the NOL and once as a capital loss.\n\nPut together, the capital loss stays whole and stays apart:\n\n- The NOL takes only the business loss that the year's income did not use, here $180,000 - $70,000 = $110,000.\n- The capital loss carryover is all $9,000, and it keeps its long-term character.\n\nIf the deduction had saved some tax, the carryover would be smaller. See [From Negative Taxable Income to the NOL](/textbook/reg/taxation-of-individuals/loss-limitations#from-negative-taxable-income-to-the-nol).",
+      "followups": [
+        "Does the 80% limit apply to a capital loss carryover?",
+        "What if the capital loss were short-term?",
+        "What else is added back in computing the NOL?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01370.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the net capital loss.** $9,000, all long-term. The annual limit lets the return deduct $3,000.\n2. **Ask whether the deduction did any good.** Taxable income is a negative $129,100 with it. Without it: -$129,100 + $3,000 = -$126,100, still below zero.\n3. **Find the part used up.** None. A deduction that only makes a negative number more negative reduces no tax.\n4. **Compute the carryover.** $9,000 - $0 = $9,000, long-term.\n5. **Keep it out of the NOL.** The $3,000 is added back there, so the NOL is $180,000 - $70,000 = $110,000.\n\nThe answer is $9,000.\n\nThe slip to avoid is subtracting $3,000 out of habit, which gives $6,000. Look at taxable income first. If it is below zero by $3,000 or more, the capital loss carries forward whole.",
+      "followups": [
+        "Why is the standard deduction missing from step 5?",
+        "What if taxable income were only $1,000 below zero?",
+        "How much capital loss can Arlo deduct in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01370.mcq-explain-choices": 1,
+    "MCQ-REG-01370.mcq-concept": 1,
+    "MCQ-REG-01370.mcq-steps": 1
+  }
+}

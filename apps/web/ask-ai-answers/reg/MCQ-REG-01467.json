@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01467",
+  "hash": "cb63872e36a1",
+  "answers": [
+    {
+      "id": "MCQ-REG-01467.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The software is most likely to flag the loss on Form 1040 that is larger than the one Schedule D allows, because both numbers are in the return and they do not match.\n\n**A loss on Form 1040 larger than the loss that Schedule D allows.** This is the answer. A diagnostic check compares one entry with another. Here two lines that must agree do not, which is the kind of error that it is built to find.\n\n**Cash fees that the client earned and did not tell the preparer about.** No form reports the fees, and nobody entered them. The return is consistent with itself, and it is wrong. Questions to the client or a look at bank deposits may bring them out.\n\n**A Form 1099-INT that the client received and forgot to send along.** This one is tempting, because the IRS has a copy of the form and will match it. The preparer's software does not have that copy. Comparing this year's payers with last year's is how a reviewer finds the gap.\n\n**A stock loss where the client bought the shares back at another broker.** The first broker sees only the sale, so its Form 1099-B shows no wash sale. With nothing entered about the purchase, the loss looks like any other.\n\nThe last three have something in common. Each depends on a fact that is not in the file at all.",
+      "followups": [
+        "Which questions would bring out missing income?",
+        "Must every diagnostic message lead to a change?",
+        "How does the IRS find a missing Form 1099-INT?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01467.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Tax software checks a return against itself. It adds, applies limits, and compares entries that should agree. It has no way to compare the return with the client's life.\n\nThat gives it real strengths. It can see that:\n\n- a total on one form differs from the same total on another\n- a box on a Form W-2 was entered but its effect was not\n- a loss was deducted without the form that limits it\n\nAnd it gives it a blind spot: anything that **was never entered**. A form left in a drawer, cash that nobody mentioned, or a purchase in another account leaves no trace. The return can be complete, consistent, and wrong.\n\nIt follows that no messages does not mean no errors. The reviewer has to do what the software cannot, which is to work from the outside in. Match every source document to its line. Compare this year's documents with last year's. Ask about the things that no form shows, such as shares bought back elsewhere.\n\nThe reverse holds as well. A message is a reason to look, and the item it points to may be right.\n\nIn this question, the loss on Form 1040 and the loss on Schedule D are both entries, so the software can compare them. The cash fees, the missing form, and the repurchase are not entries at all. See [When the Software Says Nothing](/textbook/reg/taxation-of-individuals/reviewing-form-1040#when-the-software-says-nothing).",
+      "followups": [
+        "When is a flagged item correct as reported?",
+        "Can a taxpayer blame the software for an error?",
+        "Which losses need a form that limits them?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01467.mcq-explain-choices": 1,
+    "MCQ-REG-01467.mcq-concept": 1
+  }
+}

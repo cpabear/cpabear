@@ -225,6 +225,21 @@ Excess, and what happens to it?
 
 Wages do not count as business income here, so they do not reduce the net business loss.
 
+## excess-business-loss-items
+title: Items in the excess business loss test
+section: working-out-an-excess-business-loss
+
+Excess business loss test: wages, interest, capital losses, capital gains?
+
+???
+
+Wages, investment interest, and capital losses are **left out**.
+
+Capital gains count as business income only up to the **smaller** of:
+
+1. the net gain on the businesses' own capital assets, and
+2. the taxpayer's net gain on all capital assets.
+
 ## hobby-profit-presumption
 title: Presumption of a profit motive
 section: hobby-losses-183
@@ -248,6 +263,28 @@ Gross income and deductions?
 ???
 
 **\$4,000 of income and no deductions.** Cost of goods sold reduces gross receipts, but a hobby's other expenses are **not deductible at all**, even for a taxpayer who itemizes.
+
+## hobby-service-income
+title: Hobby that provides a service
+section: a-hobbys-income-and-costs-on-the-return
+
+Hobby that sells services: what reduces its income?
+
+???
+
+**Nothing.** Only the cost of goods sold reduces a hobby's income, and a service has no goods. Everything it takes in is income, and what it costs is lost for good.
+
+## profit-question-postponed
+title: Postponing the profit motive question
+section: showing-a-profit-motive
+
+Form 5213: effect, and its price
+
+???
+
+It postpones the question of a profit motive until the end of the **fourth tax year after** the year the activity began (the sixth for horses).
+
+The price is time to assess tax on the activity's deductions: the IRS gets until **2 years** after the due date of the return for the last year in the period.
 
 ## wash-sale-across-year-end
 title: Wash sale around year-end
@@ -298,6 +335,94 @@ Treatment of rent and rental expenses?
 
 The rent is **excluded** from income, and the rental expenses are **not deductible**. This applies when a home used as a residence is rented for **fewer than 15 days** in the year.
 
+## vacation-home-personal-days
+title: Family and exchange stays
+section: counting-the-days-of-use
+
+Vacation home at a fair rental: two cases that are still personal use
+
+???
+
+1. **Family:** a spouse, sibling, ancestor, or descendant, unless it is that person's **main home**.
+2. **Exchange:** someone who lets the owner use another home in return.
+
+Any day at less than a fair rental is personal too, whoever the guest is.
+
+## vacation-home-neither-days
+title: Days outside both counts
+section: counting-the-days-of-use
+
+Vacation home days: neither rental nor personal
+
+???
+
+- Days on which the owner works **substantially full time on repairs**
+- Days when **nobody** uses the home, even if it is offered for rent
+
+Neither kind goes into the test of personal use against rental days.
+
+## home-rented-14-vs-15-days
+title: Fourteen rental days vs. fifteen
+section: a-home-rented-for-fewer-than-15-days
+
+Owner's residence, rented at \$800 a day: 14 days vs. 15 days.
+
+Rent in gross income?
+
+???
+
+**\$0** vs. **\$12,000.** Under 15 days, the rent is left out of income, however high it is. At 15 days, **all** of it is income, not just the last day's, and the rental share of the costs is deductible up to the rent.
+
+## interest-and-taxes-two-ways
+title: Sharing a residence's interest and taxes
+section: sharing-the-costs-two-ways
+
+Rental share of a residence's interest and taxes: IRS vs. courts
+
+???
+
+| Method | Rental days over |
+|---|---|
+| IRS | Days the home was **used** |
+| Courts | **All days** of the year |
+
+Every other cost is shared by days used either way. The courts' way leaves more interest and taxes to itemize, and more room under the rent for depreciation.
+
+## short-stay-rental
+title: Rentals with short stays
+section: when-the-home-is-not-a-residence
+
+Vacation home rented for stays of 7 days or less on average: passive rules?
+
+???
+
+It is **not a rental activity**, so there is no \$25,000 allowance for its loss. The loss is passive unless the owner **materially participates**, as with any other business.
+
+This is for a home that the owner does not use as a residence.
+
+## non-residence-interest
+title: Interest and taxes on a rented home
+section: when-the-home-is-not-a-residence
+
+Home not used as a residence: personal share of mortgage interest vs. property taxes
+
+???
+
+The **interest** cannot be itemized, because the owner does not use the home enough for it to be a qualified residence. The **property taxes** still can, subject to the usual limits.
+
+## residence-vs-hobby-costs
+title: Vacation home vs. hobby
+section: a-vacation-home-compared-with-a-hobby
+
+Costs above the income: residence rental vs. hobby
+
+???
+
+- **Residence rented 15 days or more:** they carry forward, for use against later rent from the home.
+- **Hobby:** they are lost for good.
+
+When the limit for a residence applies to a home, the hobby rules do not.
+
 ## nol-80-percent-limit
 title: NOL deduction limit
 section: net-operating-losses-for-individuals
@@ -325,3 +450,86 @@ Individual's NOL?
 **\$35,000**, the business loss less the wages. Nonbusiness deductions, including the standard deduction, count only up to **nonbusiness income**, so \$2,000 of the standard deduction offsets the interest and the other \$14,000 is added back.
 
 Wages do count as business income here, unlike in the excess business loss rule.
+
+## nol-nonbusiness-items
+title: Nonbusiness items in an NOL
+section: business-and-nonbusiness-items
+
+Individual's NOL: nonbusiness income and deductions
+
+???
+
+- **Income:** interest, dividends, annuities, pensions, Social Security
+- **Deductions:** the standard deduction, most itemized deductions, contributions to an IRA, an HSA, or one's own retirement plan
+
+Wages, rent, half of self-employment tax, and self-employed health insurance are **business** items.
+
+## nol-extra-nonbusiness-income
+title: Nonbusiness income above the deductions
+section: business-and-nonbusiness-items
+
+Sole proprietorship loss \$80,000, wages \$20,000, interest \$25,000, standard deduction \$16,000.
+
+Individual's NOL?
+
+???
+
+**\$51,000.** The standard deduction covers \$16,000 of the interest. The other \$9,000 uses up part of the business loss: \$80,000 - \$20,000 - \$9,000.
+
+Extra nonbusiness income reduces an NOL, but extra nonbusiness deductions do not increase it.
+
+## nol-with-excess-business-loss
+title: Excess business loss in the carryforward
+section: from-negative-taxable-income-to-the-nol
+
+Single: \$300,000 business loss, \$100,000 wages. Excess business loss threshold \$256,000.
+
+NOL carried forward?
+
+???
+
+**\$200,000**, in two parts:
+
+1. Excess business loss: \$300,000 - \$256,000 = \$44,000. Wages do not reduce it.
+2. Loss that counts this year, less wages: \$256,000 - \$100,000 = \$156,000.
+
+## capital-loss-in-nol-year
+title: Capital loss in a year with an NOL
+section: from-negative-taxable-income-to-the-nol
+
+Taxable income far below zero, after deducting \$3,000 of a \$7,000 net capital loss.
+
+Capital loss carryover?
+
+???
+
+**All \$7,000.** Taxable income was below zero without the \$3,000, so the deduction did no good and used up none of the loss.
+
+The \$3,000 is added back in computing the NOL, so it does not count twice.
+
+## nol-deduction-effects
+title: What an NOL deduction lowers
+section: using-an-nol-in-later-years
+
+NOL deduction: effect on AGI, income tax, and self-employment tax
+
+???
+
+It lowers **AGI**, taxable income, and income tax. It does **not** lower **self-employment tax**, which is figured without it.
+
+On the return, it is a negative amount on Schedule 1.
+
+## nol-proof
+title: Proving an NOL deduction
+section: proving-an-nol
+
+NOL from an old year: two things to prove
+
+???
+
+In the year that uses it:
+
+1. that the loss **happened**, and
+2. that earlier years **have not used it up**.
+
+The old return is not proof by itself. Keep the loss year's records until **3 years** after the last of the NOL is used.

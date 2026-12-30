@@ -61,6 +61,8 @@ When both groups end in a loss, the annual deduction comes out of the **net shor
 
 See [Gains and Losses](../property-transactions/gains-and-losses.md) for the rate groups within long-term gains and the order in which a net short-term loss offsets them.
 
+That chapter also follows [one person's losses for three years](../property-transactions/gains-and-losses.md#three-years-of-losses-step-by-step) and explains [who gets the carryforward](../property-transactions/gains-and-losses.md#who-gets-the-carryforward) when a couple files separately or a taxpayer dies.
+
 <MultipleChoice id="MCQ-REG-00522">
 
 Dana is married and files separately for 2026. She has \$70,000 of wages, a \$1,000 short-term capital gain, a \$3,000 short-term capital loss, and a \$6,000 long-term capital loss. She has no capital loss carryovers from earlier years. What is Dana's capital loss carryover to 2027?
@@ -419,6 +421,84 @@ The excess business loss limit combines the income and deductions of all of a no
 
 </MultipleChoice>
 
+#### Working Out an Excess Business Loss {/* #working-out-an-excess-business-loss */}
+
+The limit looks at business alone, and at all of the taxpayer's businesses together:
+
+- **Counted:** the income and deductions of every trade or business, including shares from partnerships and S corporations, once each loss has cleared the first three hurdles.
+- **Left out:** wages and anything else earned as an employee, interest and dividends from investments, the standard deduction, and any NOL or QBI deduction.
+- **Capital gains and losses:** a capital loss never counts as a business deduction here. Capital gains count as business income only up to the smaller of the net gain on the businesses' own capital assets and the taxpayer's net gain on all capital assets, short-term and long-term together.
+
+> **Example:** Celeste, who is single, teaches astronomy at a university for \$180,000 of wages. She also owns and runs a planetarium as a sole proprietor, and in 2026 it loses \$356,000. The loss clears the first three hurdles.
+>
+> | Celeste in 2026 | Amount |
+> |---|---:|
+> | Net loss from all of her businesses | \$356,000 |
+> | Less: the threshold for 2026 | (256,000) |
+> | **Excess business loss** | **\$100,000** |
+>
+> She uses the other \$256,000 this year. Her wages do not make the \$100,000 any smaller.
+
+Change one fact at a time, and the excess moves:
+
+- **A second business.** If Celeste also owned a telescope shop with \$30,000 of net income, her net business loss would be \$356,000 - \$30,000 = \$326,000, and the excess **\$70,000**.
+- **A joint return.** If she filed jointly with a spouse whose bakery earned \$50,000, the couple's net business loss would be \$306,000. That is under the \$512,000 threshold for a joint return, so nothing would be excess.
+- **Separate returns.** If that couple filed separately, Celeste would have the \$256,000 threshold and none of the bakery's income, so \$100,000 would be excess again.
+
+```drawing
+# The same loss, on one return or two
+text: On a joint return, a net business loss of $306,000 is under the $512,000 threshold, so all of it counts this year. On her own separate return, $256,000 of the $356,000 loss counts and $100,000 is over the threshold.
+slide: reg/9.10/facts/3
+stack max=600000 One joint return: a net loss of $306,000
+- green 306000 $306,000 ;; All of it counts
+- (mark) 512000 The most: $512,000
+stack max=600000 Her own separate return: a loss of $356,000
+- green 256000 $256,000 ;; Counts
+- (hatch) 100000 $100,000 ;; __=yellow Too much__
+[phone]
+stack max=356000 One joint return: a net loss of $306,000
+- green 306000 $306,000 ;; All of it counts, under $512,000
+stack max=356000 Her own separate return: a loss of $356,000
+- green 256000 $256,000 ;; Counts
+- (hatch) 100000 $100,000 ;; __=yellow Too much__
+```
+
+On Form 1040, the whole loss goes on Schedule C and Schedule 1, line 3. Form 461 then works out the excess, which is added back on Schedule 1, line 8p. In the next year it is part of an NOL deduction, which this limit leaves out, so the same dollars are not tested at this hurdle twice.
+
+<MultipleChoice id="MCQ-REG-01356">
+
+In 2026, Hugo, who files single, has a \$420,000 ordinary loss from a sole proprietorship that he runs. The business also sells one of its own capital assets at a \$50,000 gain, and Hugo sells stock held as an investment at a \$20,000 loss. He earns \$90,000 of wages. The business loss clears the basis, at-risk, and passive activity limits, and the excess business loss threshold is \$256,000. What is Hugo's excess business loss for 2026?
+
+- \$44,000
+  > This also subtracts the \$90,000 of wages. Wages are not business income for this limit, so they cannot shrink the net business loss.
+- \$114,000
+  > This counts the whole \$50,000 gain. A business's capital gain counts only up to the taxpayer's net gain on all capital assets, here \$30,000.
+- [o] \$134,000
+  > Only \$30,000 of the gain counts, so the net business loss is \$420,000 - \$30,000 = \$390,000, which is \$134,000 over the threshold.
+- \$164,000
+  > This leaves out the gain. A gain on the business's own capital asset does count as business income, up to the net gain on all capital assets.
+
+The limit compares the net loss from all of Hugo's businesses with the threshold. Capital gains count as business income only up to the smaller of two amounts: the \$50,000 net gain on the business's own capital assets, and his net gain on all capital assets, \$50,000 - \$20,000 = \$30,000. The net business loss is \$420,000 - \$30,000 = \$390,000, and the excess over \$256,000 is \$134,000. The stock loss is not a business deduction, and the wages do not count.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-01357">
+
+Ivy and Noel are married. In 2026, Ivy has a \$340,000 net loss from a business that she runs, and Noel has \$45,000 of net income from a business that he runs and \$200,000 of wages. The loss clears the basis, at-risk, and passive activity limits. The excess business loss threshold is \$512,000 on a joint return and \$256,000 on a separate return. What is the couple's total excess business loss if they file separately and if they file jointly, respectively?
+
+- \$0; \$0
+  > This uses the \$512,000 threshold on Ivy's separate return too. A separate return gets only \$256,000, so \$84,000 of her loss is over it.
+- \$39,000; \$0
+  > This nets Noel's income against Ivy's loss on her separate return. If they file separately, his business income stays on his return.
+- [o] \$84,000; \$0
+  > On her own return, Ivy's \$340,000 loss is \$84,000 over \$256,000. On a joint return, the net loss of \$295,000 is under \$512,000.
+- \$84,000; \$39,000
+  > This compares the couple's net loss of \$295,000 with the separate threshold. A joint return has a \$512,000 threshold.
+
+If they file separately, Ivy's return has only her business: \$340,000 - \$256,000 = \$84,000 of excess business loss, and Noel's return has no business loss. If they file jointly, the businesses of both spouses are combined, \$340,000 - \$45,000 = \$295,000, and the threshold is \$512,000, so nothing is over it. Noel's wages do not count as business income on either return.
+
+</MultipleChoice>
+
 ---
 
 ## Hobby Losses (§183) {/* #hobby-losses-183 */}
@@ -442,7 +522,7 @@ A couple in Illinois bred Tennessee Walking Horses and reported a loss in every 
 ```drawing
 # Sixteen years of horses, and one profit
 text: Sixteen blocks, one for each year from 1994 to 2009. Only 1997 is green, for a profit of $1,500. The other fifteen years are losses.
-slide: reg/6.8/motive/4
+slide: reg/6.9/motive/4
 blocks 16 ;; 1994 | 2009
 - gray 3
 - green 1
@@ -485,6 +565,63 @@ Four taxpayers each have a net loss from an activity for 2026. Which of the foll
   > A business plan is one of the factors that can show a profit motive, but the presumption depends on profitable years, and Dee has none.
 
 An activity is presumed to be engaged in for profit if it shows a profit in 3 of the last 5 years, or 2 of the last 7 for breeding, training, showing, or racing horses. Only Ana meets a test. The others may still prove a profit motive under the nine factors, but they have to make that case without the presumption, and the IRS may rebut even a presumption with contrary facts.
+
+</MultipleChoice>
+
+### A Hobby's Income and Costs on the Return {/* #a-hobbys-income-and-costs-on-the-return */}
+
+The cost of goods sold helps only a hobby that sells goods. A hobby that provides a service has no goods, so everything it takes in is income.
+
+> **Example:** Cora takes people fishing on her boat on weekends and sells lures that she makes, for fun rather than for profit. In 2026, she takes in \$5,000 from the trips and \$3,000 from the lures, which cost her \$1,000 to make. She also spends \$12,000 on the boat, fuel, and dock fees.
+>
+> | Cora in 2026 | As a hobby | As a business |
+> |---|---:|---:|
+> | Fishing trips | \$5,000 | \$5,000 |
+> | Lures, less what they cost to make | 2,000 | 2,000 |
+> | Boat, fuel, and dock | 0 | (12,000) |
+> | **On her return** | **\$7,000** | **(\$5,000)** |
+>
+> Cora is out \$5,000 either way. As a hobby, the activity puts \$7,000 of income on Schedule 1, line 8j, and the \$12,000 is lost for good. As a business, it goes on Schedule C, and the \$5,000 loss offsets her other income, subject to the usual hurdles.
+
+<MultipleChoice id="MCQ-REG-01358">
+
+On weekends in 2026, Nolan leads photography walks and sells prints. He receives \$4,000 for the walks and \$2,500 for the prints, which cost him \$900 to make. He also spends \$9,000 on equipment rental, permits, and travel. If the activity is a business, no loss limit applies to it. By what amount is Nolan's adjusted gross income higher if the activity is not engaged in for profit than if it is a business?
+
+- \$3,400
+  > This only takes away the loss that a business would show. A hobby also adds its own income of \$5,600 to adjusted gross income.
+- \$5,600
+  > This is the income that a hobby adds. It leaves out the \$3,400 loss that would have reduced adjusted gross income if the activity were a business.
+- [o] \$9,000
+  > A hobby adds \$5,600 of income, and a business would subtract a \$3,400 loss. The gap is the \$9,000 of expenses that a hobby cannot deduct.
+- \$9,900
+  > This treats the \$900 cost of the prints as lost too. Cost of goods sold reduces gross receipts, so it counts even for a hobby.
+
+Either way, gross income is \$4,000 + (\$2,500 - \$900) = \$5,600. The walks are a service, so no cost of goods sold goes against them. As a business, the activity deducts the \$9,000 and shows a \$3,400 loss, which reduces Nolan's other income. As a hobby, it deducts none of the \$9,000, so the \$5,600 is added to adjusted gross income. The difference is \$5,600 + \$3,400 = \$9,000.
+
+</MultipleChoice>
+
+### Showing a Profit Motive {/* #showing-a-profit-motive */}
+
+Under the nine factors, what the taxpayer does counts for more than what the taxpayer says. A reasonable expectation of profit is not required, but the facts must show a real objective of making one, and a small chance of a large profit can be enough. Losses in the first years do not by themselves count against an activity, and neither do losses from bad luck, such as a storm, a fire, or a weak market. Losses that go on past that point, with nothing changed, do.
+
+Say that Cora has lost money on her boat in each of the last 5 years. Nothing is presumed in her favor, but she can still show a profit motive with the facts. A separate bank account, complete books, prices that cover her costs, a course in guiding, and dropping the trips that lose the most would all point to a business. A large salary from another job, no records, and trips on which she mostly fishes with friends would point to a hobby.
+
+The presumption looks at the 5 tax years ending with the current one, or 7 for horses, so an activity that starts with losses cannot meet it in its first years. The owner may elect on **Form 5213** to postpone the question until the end of the fourth tax year after the year the activity began (the sixth for horses). The form is due within 3 years after the due date of the return for that first year, or within 60 days after the IRS gives notice that it proposes to disallow the deductions, if that comes sooner. The price is time: for the activity's deductions, the IRS then has until 2 years after the due date of the return for the last year in that period.
+
+<MultipleChoice id="MCQ-REG-01359">
+
+Opal, a calendar-year taxpayer, starts keeping bees and selling honey in 2026, and she expects losses in the first years. She makes a timely election on Form 5213 to postpone the decision on whether the activity is engaged in for profit. Which of the following is an effect of the election?
+
+- [o] The IRS generally waits until the end of 2030 to decide the question
+  > The election postpones the question until the end of the fourth tax year after the year the activity began, 2026.
+- The activity is presumed to be engaged in for profit through the end of 2030
+  > The election only postpones the question. The presumption still takes a profit in 3 of 5 years, and without it Opal must show a profit motive from the facts.
+- The losses are suspended until a year in which the activity shows a profit
+  > The election does not suspend losses. Opal reports them each year, and the IRS may disallow them later if the activity turns out to be a hobby.
+- The IRS has the usual time after each return to assess tax on the activity
+  > The election gives the IRS more time: until 2 years after the due date of the return for the last year in the period.
+
+An activity that starts with losses cannot meet the presumption, a profit in 3 of the last 5 years, in its first years. Form 5213 lets the owner postpone the question until the end of the fourth tax year after the year the activity began (the sixth for horses), here the end of 2030. The price is time: for the activity's deductions, the IRS then has until 2 years after the due date of the 2030 return to assess tax. The election proves nothing about the profit motive.
 
 </MultipleChoice>
 
@@ -670,6 +807,249 @@ Hope's 30 days of personal use exceed the greater of 14 days or 9 days (10% of 9
 
 </MultipleChoice>
 
+#### Counting the Days of Use {/* #counting-the-days-of-use */}
+
+Every result for a vacation home starts from two counts, the days of rental use and the days of personal use. Who sleeps there matters, and so does what they pay:
+
+| Who Uses the Home | The Day Counts As |
+|---|---|
+| A renter at a fair rental | Rental |
+| The owner or a co-owner | Personal |
+| The owner's spouse, brother, sister, parent, grandparent, child, or grandchild | Personal, **even at a fair rental**, unless it is that person's main home and the rental is fair |
+| Anyone who pays less than a fair rental, such as a friend who stays for free | Personal |
+| Someone who lets the owner use another home in return | Personal, even at a fair rental |
+| The winner of a week that the owner gave to a charity's auction | Personal |
+| The owner, working substantially full time on repairs | Neither |
+| Nobody, even if the home is offered for rent | Neither |
+
+> **Example:** Cora owns a beach house. In 2026, renters pay a fair rental for 73 days. Cora stays for 45 days, her sister's family for 14, and a friend, for free, for 7. A family with a mountain cabin stays for 7 more, in exchange for a week at the cabin. Cora also spends 5 days painting the house, full time, and it is empty for the rest of the year.
+>
+> - **Rental days:** 73
+> - **Personal days:** 45 + 14 + 7 + 7 = 73
+> - **Neither:** the 5 days of painting, and the 214 days when the house was empty
+> - **The test:** 10% of 73 is 7.3 days, so the larger number is 14, and 73 days of personal use are far over it. Cora used the house as a residence.
+
+```drawing
+# The year has three kinds of days
+text: Of the 365 days in the year, 73 are rental days, 73 are personal days, and 219 are neither, because the house was empty or being painted.
+slide: reg/9.11/days/3
+stack max=365 365 days at Cora's beach house
+- green 73 73 ;; Rented
+- dark 73 73 ;; Personal
+- (hatch) 219 219 ;; Neither: empty, or being painted
+```
+
+<MultipleChoice id="MCQ-REG-01360">
+
+Rita owns a ski condominium. In 2026, skiers rent it at a fair rental for 120 days. Her brother, whose main home is elsewhere, rents it at the same fair rental for 10 days, and a friend pays half of a fair rental for 6 days. Rita vacations there for 9 days, and for 4 more days she works full time on repairs. How many days of personal use does the condominium have for 2026?
+
+- 9 days
+  > This counts only Rita's own vacation. Days used by a family member, or by anyone who pays less than a fair rental, are personal days too.
+- 15 days
+  > This leaves out her brother's 10 days because he paid a fair rental. A brother's use is personal at any price, unless the home is his main home.
+- [o] 25 days
+  > Rita's 9 vacation days, her brother's 10 days, and the friend's 6 days at half price are all personal use: 9 + 10 + 6.
+- 29 days
+  > This adds the 4 days of repairs. Days on which the owner works substantially full time on repairs are neither personal nor rental days.
+
+Personal use covers the owner's own stays, stays by family members (even at a fair rental, unless the home is the relative's main home), and any day rented for less than a fair rental: 9 + 10 + 6 = 25 days. The 4 repair days and the days when the condominium is empty count as neither. The skiers' 120 days are rental days, so the limit is 14 days, the greater of 14 and 12 (10% of 120), and Rita used the condominium as a residence.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-01361">
+
+Saul is the only owner of a house near a lake. He rents it out for part of 2026 and lets others use it at other times. Which of the following counts as rental use of the house, rather than as personal use by Saul?
+
+- [o] A spring lease to his son, at a fair rental, as the son's main home
+  > A relative's use is personal even at a fair rental, with one exception: the relative uses the home as a main home and pays a fair rental.
+- A week's vacation by his sister, who pays him a fair rental for her stay
+  > Use by a sister is personal at any price, unless the home is her main home. A vacation stay does not meet that exception.
+- A week's stay by the winner of a charity auction to which Saul gave the week
+  > A week donated to a charity's auction is personal use by the owner, whatever the winner paid the charity for it.
+- A week at a fair rental by a friend whose ski cabin Saul uses in return
+  > A stay under an exchange of homes is personal use, even when each side pays a fair rental.
+
+A day counts as rental use when the home is rented at a fair rental to someone whose use is not treated as the owner's own. Use by a spouse, sibling, ancestor, or descendant is treated as the owner's, and so is use by someone who lets the owner use another home in return, or by the winner of a week the owner gave to charity. The one exception for family is a relative who pays a fair rental and lives in the home as a main home, as Saul's son does.
+
+</MultipleChoice>
+
+#### A Home Rented for Fewer Than 15 Days {/* #a-home-rented-for-fewer-than-15-days */}
+
+When the owner uses a home as a residence and rents it for fewer than 15 days in the year, the rent is not reported at all, however high it is. The costs of those days are not rental expenses, and the owner itemizes mortgage interest and property taxes as if nobody had rented the home.
+
+> **Example:** If Cora rents the beach house for 14 days, during a surfing contest, at \$500 a day, her \$7,000 of rent is not taxed. If one renter stays a day longer, she has 15 rental days and \$7,500 of rent, and **all** of it is income, not just the last \$500. She may then deduct the rental share of her costs against it.
+
+This is often called the **Augusta rule**, after the city in Georgia that holds a famous golf tournament each April. In 2019, the [suggested price](https://taxfoundation.org/blog/augusta-exemption-masters-tax-rental-income/) for a five-bedroom house near the course was \$9,000 to \$11,000 for the week. For a homeowner who rents for that week alone, the IRS's advice is short: ["don't report any of the rental income and don't deduct any expenses as rental expenses."](https://www.irs.gov/taxtopics/tc415)
+
+The rule covers the owner's income, not the renter's deduction. Three owners of a group of gyms in Louisiana had their company rent their homes for business meetings, at about \$3,000 a month for each home, and left the rent out of their own income. The company deducted \$290,900 over three years. In 2023, the [Tax Court](https://bradfordtaxinstitute.com/Endnotes/TC_Memo_2023-105.pdf) left it with \$16,500: \$500, a fair price for a meeting space there, for each of 33 meetings.
+
+<MultipleChoice id="MCQ-REG-01362">
+
+Sid lives in his home for all of 2026 except 15 days during a golf tournament, when he rents it to visitors at a fair rental of \$600 a day. The rental share of his costs for the year, including mortgage interest and property taxes, is \$2,200. What amount of rent does Sid include in gross income for 2026?
+
+- \$0
+  > This applies the exclusion for a home rented for fewer than 15 days. Sid rented his home for exactly 15 days, one too many.
+- \$600
+  > This taxes only the rent for the fifteenth day. Once a home is rented for 15 days or more, the rent for every day is income.
+- \$6,800
+  > This is the rent less the rental share of the costs. Gross income includes all of the rent, and the costs are deducted separately.
+- [o] \$9,000
+  > The home was rented for 15 days, so the exclusion does not apply, and all of the rent, 15 × \$600, is income.
+
+Rent on a home that the owner uses as a residence is left out of income only if the home is rented for fewer than 15 days in the year. At 15 days, all of the rent is income, not just the part for the last day: 15 × \$600 = \$9,000. In return, Sid may deduct the rental share of his costs, \$2,200, because it is less than the rent. With one day less, he would have reported no rent and deducted no rental expenses.
+
+</MultipleChoice>
+
+#### Sharing the Costs Two Ways {/* #sharing-the-costs-two-ways */}
+
+When a residence is rented for 15 days or more, its costs are shared between the rental and the owner. For utilities, insurance, repairs, and depreciation, there is one way to do it: rental days over the **days the home was used**, rental and personal together. For mortgage interest and property taxes, there are two.
+
+- **The IRS's way** uses the same share for every cost. It is the way of Publication 527 and its worksheet, and the one to use unless you are told otherwise.
+- **The courts' way** shares interest and taxes over **all the days of the year**, because they build up every day, whether or not anybody is there.
+
+The courts' way comes from a [1981 Tax Court case](https://static.case.law/tc/77/html/0104-01.html), Bolton v. Commissioner. A couple rented out their Palm Springs home for 91 days, used it for 30, and left it empty for 244. The rent was \$2,700. The IRS put 91/121 of the interest and taxes against it, \$2,606, which left room for \$94 of upkeep. The couple put 91/365 against it, \$868, which left room for \$1,832. The court, which called the law's provisions "exasperatingly convoluted," agreed with the couple, and a [federal appeals court](https://static.case.law/f2d/694/html/0556-01.html) did too, in 1982.
+
+> **Example:** Cora's 73 rental days are 50% of the 146 days that the house was used and 20% of the 365 days in the year. The rent is \$12,000. For the year, she pays \$12,000 of mortgage interest and property taxes and \$8,000 for utilities, insurance, and repairs, and depreciation on the whole house is \$12,000.
+>
+> | Cora's Beach House | The IRS's Way | The Courts' Way |
+> |---|---:|---:|
+> | Rent | \$12,000 | \$12,000 |
+> | Interest and taxes, at 50% or 20% | (6,000) | (2,400) |
+> | Utilities, insurance, and repairs, at 50% | (4,000) | (4,000) |
+> | Room left for depreciation | \$2,000 | \$5,600 |
+> | Depreciation, at 50% | \$6,000 | \$6,000 |
+> | Depreciation deducted this year | (2,000) | (5,600) |
+> | **Depreciation carried forward** | **\$4,000** | **\$400** |
+> | **Interest and taxes left to itemize** | **\$6,000** | **\$9,600** |
+
+Either way, Cora deducts \$12,000 against \$12,000 of rent, and her rental income is \$0. The courts' way moves \$3,600 of interest and taxes from the rental to Schedule A, where they can still be deducted, subject to the usual limits, and lets \$3,600 more depreciation come off this year instead of waiting.
+
+```drawing
+# What the two ways change
+text: Under the IRS's way, $4,000 of depreciation waits and $6,000 of interest and taxes is left to itemize. Under the courts' way, only $400 waits and $9,600 is left to itemize.
+slide: reg/9.11/court/4
+columns h=360
+- (legend) gray The IRS's way
+- (legend) green The courts' way
+- Depreciation // that waits | $4,000 | $400
+- Interest and taxes // to itemize | $6,000 | (($9,600))
+```
+
+An owner who takes the standard deduction itemizes none of the interest and taxes. On the IRS's worksheet, their rental share then moves down a step and comes off with the operating expenses. Costs of the rental itself, such as an agent's fee or advertising, are not shared at all, and come off in the first step.
+
+<MultipleChoice id="MCQ-REG-01363">
+
+In 2026, Uma rents her beach condominium at a fair rental for 100 days, for \$15,000, and uses it herself for 25 days. It is empty for the other 240 days. For the whole year, her costs are \$10,000 of mortgage interest and property taxes, \$6,000 of utilities, insurance, and repairs, and \$9,000 of depreciation. If the same rental share is used for every cost, as in IRS publications, what amount of depreciation may Uma deduct for 2026?
+
+- \$0
+  > This puts the whole year's interest, taxes, and operating costs against the rent. Only the rental share of each cost, 80%, comes off.
+- [o] \$2,200
+  > At 80%, interest and taxes take \$8,000 of the rent and operating costs \$4,800, which leaves \$2,200 of room for depreciation.
+- \$5,000
+  > This is the depreciation that does not fit and carries forward, \$7,200 - \$2,200, not the part that Uma may deduct.
+- \$7,200
+  > This is the full rental share of the depreciation. Uma used the condominium as a residence, so her deductions stop at the rent.
+
+Uma's 25 days of personal use exceed the greater of 14 days or 10 days (10% of 100), so she used the condominium as a residence, and her rental deductions stop at the \$15,000 of rent. The rental share is rental days over the days used, 100 / (100 + 25) = 80%. In order: interest and taxes, 80% × \$10,000 = \$8,000; operating costs, 80% × \$6,000 = \$4,800; then depreciation, 80% × \$9,000 = \$7,200, of which only \$15,000 - \$8,000 - \$4,800 = \$2,200 fits. The other \$5,000 carries forward.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-01364">
+
+Quinn, who itemizes deductions, uses a mountain house as a residence. In 2026, the house is rented at a fair rental for 73 days, for \$14,000, used by Quinn for 27 days, and empty for 265 days. Mortgage interest and property taxes for the year are \$15,000. Quinn uses the method accepted by the courts, which spreads interest and taxes over every day of the year. Before any limits on itemized deductions, what amount of the interest and taxes is left to itemize?
+
+- \$3,000
+  > This is the rental share, 73 / 365 of \$15,000, which comes off against the rent. The question asks for the part that is left.
+- \$4,050
+  > This is what is left under the method in IRS publications, which gives the rental 73 / 100 of the cost, based on the days used.
+- \$10,950
+  > This is the rental share under the method in IRS publications, 73 / 100 of \$15,000, not the part left to itemize under the courts' method.
+- [o] \$12,000
+  > The rental share is 73 / 365 = 20% of \$15,000, or \$3,000, and the other \$12,000 is left to itemize.
+
+The courts reasoned that interest and property taxes build up every day of the year, whether or not anybody uses the house. So the rental share is rental days over all the days of the year: 73 / 365 = 20%, or \$3,000, and \$12,000 is left for Schedule A. The method in IRS publications uses the days the house was used, 73 / 100 = 73%, which would leave only \$4,050. The courts' method also leaves more room under the rent for operating costs and depreciation, which are shared by days used either way.
+
+</MultipleChoice>
+
+#### When the Home Is Not a Residence {/* #when-the-home-is-not-a-residence */}
+
+If the owner's own use stays within the greater of 14 days or 10% of the rental days, the home is a rental with a little personal use. The costs are still shared by days, but they no longer stop at the rent.
+
+> **Example:** In 2027, Cora rents the beach house for 184 days, for \$30,000, and stays there for 16. Her 16 days are more than 14, but not more than 18.4 (10% of 184), so the house is not a residence. Its costs for the year are \$40,000.
+>
+> - **Rental share:** 184 / (184 + 16) = 92%
+> - **Rental costs:** 92% × \$40,000 = \$36,800
+> - **Rental loss:** \$30,000 - \$36,800 = a **\$6,800** loss, on Schedule E
+>
+> The loss goes on to the passive activity rules. If her renters stay more than 7 days on average, she actively participates, and her modified AGI is \$100,000 or less, the \$25,000 allowance covers it.
+
+Two things to watch for:
+
+- **Short stays.** If renters stay 7 days or less on average, the home is not a "rental activity" under the passive rules, so there is no \$25,000 allowance. The loss is then passive unless the owner materially participates.
+- **Mortgage interest.** A second home counts as a qualified residence only if the owner uses it enough to pass the same 14-day or 10% test. So when the home is not a residence, the personal share of its mortgage interest cannot be itemized. The personal share of its property taxes still can.
+
+<MultipleChoice id="MCQ-REG-01365">
+
+In 2026, Viv, who files single, rents her cabin at a fair rental for 190 days, to guests who stay 10 days on average, and uses it herself for 10 days. The rent is \$24,000, and the cabin's costs for the whole year, shared by days of use, are \$40,000. Viv actively participates in the rental, her modified AGI is \$130,000, and she has no passive income. What amount of the cabin's rental loss may Viv deduct for 2026?
+
+- \$0
+  > This stops the deductions at the rent. That limit applies only to a home used as a residence, and Viv's 10 days are within the 19 days allowed.
+- \$4,000
+  > This is the part of the \$14,000 loss that is suspended because it is over her \$10,000 allowance, not the part that she may deduct.
+- [o] \$10,000
+  > The \$14,000 loss is passive, and the \$25,000 allowance is reduced by 50% × (\$130,000 - \$100,000) = \$15,000, to \$10,000.
+- \$14,000
+  > This deducts the whole rental loss, as if the \$25,000 allowance did not shrink. It falls by half of modified AGI over \$100,000.
+
+Viv's 10 days of personal use do not exceed the greater of 14 days or 19 days (10% of 190), so the cabin is not a residence, and its deductions may exceed the rent. The rental share is 190 / 200 = 95%, so the rental costs are \$38,000 and the loss is \$24,000 - \$38,000 = \$14,000. The loss is passive, but Viv actively participates, and her guests stay more than 7 days on average, so she has the rental allowance: \$25,000 - \$15,000 = \$10,000. The other \$4,000 is suspended.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-01366">
+
+Walt owns a beach house that he never uses himself. In 2026, he rents it to guests who stay 4 days on average, and it has a \$9,000 loss. Walt approves the guests and sets the rents, which takes him 60 hours, while a manager works there for 700 hours. His modified AGI is \$80,000, and he has no passive income. How is the loss treated for 2026?
+
+- Deductible, because Walt actively participates in the rental
+  > Active participation opens the \$25,000 allowance only for a rental activity. With stays of 7 days or less on average, the house is not one.
+- Deductible, because such short stays make the loss nonpassive
+  > Short stays take the house out of the rental rules, but the loss is still passive unless Walt materially participates.
+- Limited to the rent, because the house is used as a residence
+  > That limit needs personal use of more than the greater of 14 days or 10% of the rental days, and Walt has no personal use.
+- [o] Suspended, because Walt does not materially participate
+  > The house is treated as a business rather than a rental activity, and Walt's 60 hours, against the manager's 700, meet no test of material participation.
+
+When guests stay 7 days or less on average, the home is not a rental activity under the passive activity rules. That has two results. The \$25,000 allowance, which covers only rental real estate activities, is not available, even with active participation and a low modified AGI. And the ordinary test for a business applies: the loss is passive unless the owner materially participates. Walt works 60 hours and a manager 700, so the loss is passive, and with no passive income it is suspended.
+
+</MultipleChoice>
+
+#### A Vacation Home Compared With a Hobby {/* #a-vacation-home-compared-with-a-hobby */}
+
+When the limit for a residence applies, the hobby rules do not: the two are never applied to the same home in the same year. Both keep the costs of something the owner enjoys from offsetting other income, but the results differ:
+
+| Activity | Income | Costs | What Does Not Fit |
+|---|---|---|---|
+| Residence, rented fewer than 15 days | Not taxed | None against the rent | Nothing to carry |
+| Residence, rented 15 days or more | Taxed | Up to the rent | Carries forward |
+| Rented home that is not a residence | Taxed | All of the rental share | A loss, under the passive rules |
+| Hobby | Taxed | Only the cost of goods sold | Lost for good |
+
+<MultipleChoice id="MCQ-REG-01367">
+
+In 2026, Faye rents out a lake cottage, which she uses as a residence, for 60 days. The rent is \$10,000, and the rental share of the cottage's costs is \$13,000. She also gives riding lessons, an activity not engaged in for profit, which bring in \$4,000 and cost her \$7,500. What amount of these 2026 costs carries forward to 2027?
+
+- \$0
+  > This treats the cottage's extra costs as lost, like a hobby's. Costs above the rent of a residence rented for 15 days or more carry forward.
+- [o] \$3,000
+  > The \$3,000 of cottage costs above the rent carries forward. The hobby's costs are not deductible at all, so none of them carries forward.
+- \$3,500
+  > This carries forward the lesson costs above the lesson income. A hobby's expenses are not deductible, in 2026 or in any later year.
+- \$6,500
+  > This carries forward the extra costs of both activities. Only the cottage's extra costs carry forward, and the hobby's are lost for good.
+
+The two activities look alike, because in both the owner's costs cannot offset other income, but the rules differ. The cottage is a residence rented for 15 days or more, so \$10,000 of its rental costs is deducted against the rent, and the other \$3,000 carries forward, to be tested against the rent of 2027. The riding lessons are a hobby, so the \$4,000 is income and none of the \$7,500 is deductible, now or later.
+
+</MultipleChoice>
+
 ---
 
 ## Net Operating Losses for Individuals {/* #net-operating-losses-for-individuals */}
@@ -734,6 +1114,217 @@ In 2026, Tai, who files single, has a \$90,000 loss from his sole proprietorship
   > This is the business loss alone. Wages are business income in computing an NOL, so they reduce the loss.
 
 Tai's taxable income is \$25,000 + \$4,000 + \$2,000 - \$90,000 - \$16,100, a negative \$75,100. Nonbusiness deductions are allowed only up to nonbusiness income: the \$16,100 standard deduction exceeds the \$6,000 of interest and dividends by \$10,100, which is added back. The NOL is \$75,100 - \$10,100 = \$65,000, the same as the business loss less the wages, which count as business income. It carries forward indefinitely, subject to the 80% limit.
+
+</MultipleChoice>
+
+#### Business and Nonbusiness Items {/* #business-and-nonbusiness-items */}
+
+The computation depends on which side of the line each item falls. The instructions to Form 172, where an individual figures an NOL, sort them this way:
+
+| | Business | Nonbusiness |
+|---|---|---|
+| **Income** | Wages, self-employment income, rental income, unemployment compensation, gain on business property, and a share of a partnership's or S corporation's business income | Interest, dividends, annuities, pensions, IRA distributions, and Social Security benefits |
+| **Deductions** | Losses from a business or a rental, half of self-employment tax, self-employed health insurance, educator expenses, and state income tax on business income and wages | The standard deduction, most itemized deductions, contributions to an IRA, an HSA, or one's own self-employed retirement plan, and deductible alimony |
+
+The two sides do not treat an excess alike. Nonbusiness deductions over nonbusiness income are left out of the NOL. But nonbusiness income over nonbusiness deductions stays in, so it uses up part of the business loss.
+
+<MultipleChoice id="MCQ-REG-01368">
+
+In 2026, Yara has a profit from her sole proprietorship and a much larger loss from an S corporation that she runs. She has no capital gains or losses. In computing her net operating loss for the year, which of the following deductions is allowed only up to her nonbusiness income?
+
+- [o] The contribution to her own self-employed retirement plan
+  > A self-employed person's contribution to her own retirement plan is a nonbusiness deduction, so any excess over nonbusiness income is left out.
+- The premiums that she pays for self-employed health insurance
+  > Self-employed health insurance is a business deduction in this computation, so it counts in full.
+- One-half of the self-employment tax on the profit of her business
+  > The deduction for half of self-employment tax is a business deduction here, so it counts in full.
+- The loss that passes through to her from the S corporation's business
+  > A loss from a business, including a share of an S corporation's, is a business deduction. It is what creates the net operating loss.
+
+An individual's NOL is meant to hold business losses only, so nonbusiness deductions count only up to nonbusiness income, such as interest, dividends, and pensions. The standard deduction, most itemized deductions, and contributions to an IRA, an HSA, or one's own self-employed retirement plan are nonbusiness. Half of self-employment tax, self-employed health insurance, and losses from a business or a rental are business deductions, which count in full.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-01369">
+
+In 2026, Zane, who files single, has a \$120,000 loss from his sole proprietorship, \$30,000 of wages, \$20,000 of pension income, and \$4,100 of interest. He takes the \$16,100 standard deduction and has no capital gains or losses. The business loss is below the excess business loss threshold. What is Zane's net operating loss for 2026?
+
+- \$65,900
+  > This subtracts all \$24,100 of nonbusiness income. The standard deduction offsets that income first, up to \$16,100 of it.
+- [o] \$82,000
+  > The business loss, less the \$30,000 of wages and less the \$8,000 of nonbusiness income that the standard deduction does not cover.
+- \$90,000
+  > This is the business loss less the wages. It leaves out the \$8,000 by which nonbusiness income exceeds the standard deduction, which uses up part of the loss.
+- \$112,000
+  > This leaves out the wages. Wages count as business income in computing a net operating loss, so they reduce it.
+
+Zane's nonbusiness income is \$20,000 + \$4,100 = \$24,100, and his nonbusiness deduction is the \$16,100 standard deduction, which is allowed in full because it is smaller. The \$8,000 of nonbusiness income left over uses up part of the business loss: \$120,000 - \$30,000 - \$8,000 = \$82,000. This is the same as his negative taxable income, since nothing has to be added back. If his nonbusiness deductions had been the larger amount, the excess would have been left out of the NOL.
+
+</MultipleChoice>
+
+#### From Negative Taxable Income to the NOL {/* #from-negative-taxable-income-to-the-nol */}
+
+Go back to Celeste, whose planetarium loses \$356,000 in 2026, with \$100,000 of it an excess business loss. She also has \$180,000 of wages, \$10,000 of interest, and an \$8,000 net capital loss on stock, of which \$3,000 is deductible. She takes the \$16,100 standard deduction. Her return ends with a negative number:
+
+| Celeste's 2026 Return | Amount |
+|---|---:|
+| Wages | \$180,000 |
+| Interest | 10,000 |
+| Capital loss, up to the annual limit | (3,000) |
+| Loss from the planetarium | (356,000) |
+| Excess business loss, added back | 100,000 |
+| **AGI** | **(\$69,000)** |
+| Standard deduction | (16,100) |
+| **Taxable income before it stops at zero** | **(\$85,100)** |
+
+That is not her NOL, because some of it did not come from a business. Two steps take those parts out, and a third brings in the excess business loss:
+
+| Celeste's NOL | Amount |
+|---|---:|
+| Negative taxable income | (\$85,100) |
+| 1. Add back the capital loss | 3,000 |
+| 2. Add back the standard deduction over the interest: \$16,100 - \$10,000 | 6,100 |
+| **NOL for 2026** | **(\$76,000)** |
+| 3. Excess business loss, which joins it | (100,000) |
+| **Carried to 2027** | **(\$176,000)** |
+
+A short check: the \$256,000 of business loss that counted this year, less \$180,000 of wages, is \$76,000. And the whole \$356,000 loss, less the wages, is \$176,000. So wages do not shrink the excess business loss, but they do shrink the NOL.
+
+```drawing
+# Where did the whole loss go?
+text: The planetarium's $356,000 loss in three parts. Wages used $180,000 of it, $76,000 is the NOL for 2026, and $100,000 is the excess business loss. The last two, $176,000 together, go on to 2027.
+slide: reg/9.10/nol/5
+stack max=356000 The planetarium's loss: $356,000
+- gray 180000 $180,000 ;; Used by her wages
+- green 76000 $76,000 ;; NOL
+- (hatch) 100000 $100,000 ;; Excess business loss
+eq $76,000 | + $100,000 | = [g:$176,000]
+text All of that __goes on to 2027__
+```
+
+The capital loss is not wasted. Her taxable income was below zero without it, so none of it did any good in 2026, and the whole \$8,000 goes on to 2027 as a capital loss, not \$5,000.
+
+Now say that Celeste's interest was \$26,100 instead. That is \$10,000 more than her standard deduction, so nothing is added back in step 2, and the extra \$10,000 uses up part of the loss. Her NOL is **\$66,000**.
+
+<MultipleChoice id="MCQ-REG-01370">
+
+In 2026, Arlo, who files single, has \$70,000 of wages, a \$180,000 loss from a business that he runs, and a \$9,000 net long-term capital loss on stock. No other limit applies to the business loss. After a \$3,000 deduction for the capital loss and the \$16,100 standard deduction, his taxable income, before it stops at zero, is a negative \$129,100. What is Arlo's capital loss carryover to 2027?
+
+- \$0
+  > This makes the capital loss part of the net operating loss. A net capital loss is left out of an NOL and carries forward on its own.
+- \$3,000
+  > This is the amount deducted on the 2026 return, not an amount that is left to carry forward.
+- \$6,000
+  > This subtracts the \$3,000 deduction. Arlo's taxable income was below zero without it, so the deduction did not use up any of the loss.
+- [o] \$9,000
+  > The \$3,000 deduction saved Arlo nothing, because his taxable income was already below zero, so the whole capital loss carries forward.
+
+A net capital loss reduces the carryover only to the extent that the annual deduction does some good. Without the \$3,000, Arlo's taxable income would still be a negative \$126,100, so none of the capital loss was used in 2026, and all \$9,000 carries forward as a long-term capital loss. For the same reason, the \$3,000 is added back in computing his NOL, so it is not counted twice. The NOL is \$180,000 - \$70,000 = \$110,000.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-01371">
+
+In 2026, Bella, who files single, has a \$400,000 loss from a business that she runs, \$150,000 of wages, and \$12,000 of interest. She takes the \$16,100 standard deduction and has no capital gains or losses. The business loss clears the basis, at-risk, and passive activity limits, and the excess business loss threshold is \$256,000. What amount of net operating loss does Bella carry forward to 2027?
+
+- \$106,000
+  > This leaves out the excess business loss. The \$144,000 that the limit stops in 2026 joins the rest of the NOL that carries forward.
+- \$144,000
+  > This is the excess business loss alone. The \$256,000 of loss that counts in 2026 is also more than her wages, by \$106,000.
+- [o] \$250,000
+  > The \$256,000 of loss that counts in 2026 less \$150,000 of wages is \$106,000, and the \$144,000 excess business loss joins it.
+- \$400,000
+  > This carries forward the whole loss. Wages are business income in computing an NOL, so they use up \$150,000 of it.
+
+The excess business loss is \$400,000 - \$256,000 = \$144,000, and wages do not reduce it. The other \$256,000 counts in 2026. Wages are business income in the NOL computation, so they use \$150,000 of it and leave \$106,000. The interest is covered by the standard deduction, and the \$4,100 of standard deduction above the interest is left out. The carryforward is \$106,000 + \$144,000 = \$250,000, which is also the whole business loss less the wages.
+
+</MultipleChoice>
+
+#### Using an NOL in Later Years {/* #using-an-nol-in-later-years */}
+
+> **Example:** Celeste has \$120,000 of taxable income in 2027 and \$150,000 in 2028, before any NOL deduction.
+>
+> | | 2027 | 2028 |
+> |---|---:|---:|
+> | Taxable income before the NOL | \$120,000 | \$150,000 |
+> | The limit: 80% of it | \$96,000 | \$120,000 |
+> | NOL available | \$176,000 | \$80,000 |
+> | **NOL deduction** | **\$96,000** | **\$80,000** |
+> | Still taxed | \$24,000 | \$70,000 |
+> | Carried forward | \$80,000 | \$0 |
+>
+> In 2027, the limit stops her. In 2028, the NOL runs out first.
+
+```drawing
+# In 2027, the loss meets a limit
+text: Of Celeste's $120,000 of taxable income in 2027, the NOL takes off 80%, or $96,000, and $24,000 is taxed. Of the $176,000 loss that she brought, $96,000 is used and $80,000 goes on to 2028.
+slide: reg/9.10/later/2
+stack max=176000 Her income in 2027: $120,000
+- green 96000 $96,000 ;; Taken off: 80%
+- gray 24000 $24,000 ;; Taxed
+stack max=176000 The loss that she brought: $176,000
+- green 96000 $96,000 ;; Used
+- (hatch) 80000 $80,000 ;; Goes on to 2028
+```
+
+The 80% applies to taxable income before both the NOL deduction and the QBI deduction. The deduction goes on Schedule 1, line 8a, as a negative amount, so it lowers AGI too. It does not lower self-employment tax, which is figured without it.
+
+<MultipleChoice id="MCQ-REG-01372">
+
+Carl has a \$130,000 net operating loss from 2026, the only one he has ever had. His taxable income before any NOL deduction is \$90,000 for 2027 and \$110,000 for 2028, and he has no QBI deduction in either year. What is Carl's NOL deduction for 2028?
+
+- \$40,000
+  > This assumes that 2027 used \$90,000 of the NOL. The deduction for 2027 stops at 80% of taxable income, \$72,000, which leaves more for 2028.
+- [o] \$58,000
+  > The 2027 deduction is 80% × \$90,000 = \$72,000, which leaves \$58,000, and that is less than the 2028 limit of \$88,000.
+- \$72,000
+  > This is the deduction for 2027, 80% × \$90,000. By 2028, only \$58,000 of the NOL is left.
+- \$88,000
+  > This is the limit for 2028, 80% × \$110,000. Carl cannot deduct more than the \$58,000 of NOL that he still has.
+
+Each year's deduction is the smaller of two amounts: the NOL still available and 80% of that year's taxable income before the NOL deduction. For 2027, the limit is 80% × \$90,000 = \$72,000, less than the \$130,000 available, so Carl deducts \$72,000 and carries \$58,000 to 2028. For 2028, the limit is 80% × \$110,000 = \$88,000, more than the \$58,000 he has left, so he deducts all \$58,000 and has no NOL after that.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-01373">
+
+In 2027, Lena, a self-employed architect with a profit for the year, deducts a net operating loss carried forward from 2026. Which of the following amounts for 2027 is figured without the NOL deduction?
+
+- [o] The self-employment tax on her profit
+  > Self-employment tax is figured on the year's own business profit, with no deduction for an NOL from another year.
+- The adjusted gross income that she reports
+  > The NOL deduction goes on Schedule 1 as a negative amount in other income, so it lowers adjusted gross income.
+- The taxable income left after her deductions
+  > The NOL deduction lowers adjusted gross income, so it lowers taxable income too. Its limit is 80% of taxable income before the deduction.
+- The income tax from the tax rate schedule
+  > Income tax is figured on taxable income, which the NOL deduction lowers.
+
+An NOL deduction reduces income tax only. It is a negative amount on Schedule 1, so it lowers adjusted gross income, then taxable income, and then the income tax. Self-employment tax is a separate tax on the year's net earnings from self-employment, and those are figured without any NOL carried from another year. So Lena may owe little income tax for 2027 and still owe self-employment tax on all of her profit.
+
+</MultipleChoice>
+
+#### Proving an NOL {/* #proving-an-nol */}
+
+An NOL can be used many years after the loss, and the taxpayer has to prove two things in the year that uses it: that the loss happened, and that earlier years have not used it up. A CPA in Miami, who also ran restaurants, learned both. She deducted about \$4.2 million of old losses for 2014, and about \$4.1 million for 2015, and reported no tax. The losses went back to 1999 and 2000, when her returns had shown about \$1.9 million of them. For proof, she relied mostly on old returns and on worksheets of her own. In Amos v. Commissioner, the Tax Court allowed her nothing, and charged a 20% penalty, and in 2024 a [federal appeals court](https://media.ca11.uscourts.gov/opinions/unpub/files/202310532.pdf) agreed. A signed return, it said, "is merely a statement of the petitioner's claim." An audit of an earlier year that changed nothing did not help her either, because a deduction that the IRS lets pass in one year does not bind it in another. The courts did not find that the losses never happened, only that she had not proved them.
+
+So keep the records of a loss year for as long as any of its NOL is left, and then for 3 years after the last of it is used, as the instructions to Form 172 say.
+
+These are large numbers in the country as a whole. For 2023, individual returns deducted about \$156 billion of NOLs from other years, and added back about \$67 billion of excess business losses, according to [IRS Publication 4801](https://www.irs.gov/pub/irs-pdf/p4801.pdf).
+
+<MultipleChoice id="MCQ-REG-01374">
+
+Enzo reported a \$300,000 net operating loss on his 2022 return. He has carried it forward since then, and he deducts the last \$50,000 of it on his 2027 return, which the IRS examines. An audit of his 2023 return, which deducted part of the loss, changed nothing. Which of the following is correct about the \$50,000 deduction?
+
+- It must be allowed, because the audit of the 2023 return accepted the loss
+  > A deduction that the IRS lets pass in one year does not bind it in another year, so the audit of 2023 proves nothing for 2027.
+- It must be allowed, because the time to assess tax for 2022 has run out
+  > The IRS is examining 2027, the year that uses the loss. It may question the loss in that year, even though it can no longer assess tax for 2022.
+- Enzo can prove it with a copy of the 2022 return that he signed and filed
+  > A return is only the taxpayer's own statement of the loss. Enzo needs records, such as the books and receipts of the business for 2022.
+- [o] Enzo must prove the 2022 loss and how much of it earlier years used
+  > The taxpayer must show in the year of the deduction that the loss happened and that earlier years have not used it up.
+
+The taxpayer has the burden of proving an NOL deduction in the year that uses it, however old the loss is. That takes proof of two things: that the 2022 loss happened, and that \$50,000 of it was still left after the years in between. A filed return only states the claim, and an earlier audit that changed nothing does not bind the IRS. So Enzo should keep the records of 2022 until 3 years after the last of the loss is used.
 
 </MultipleChoice>
 

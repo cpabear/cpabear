@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01405",
+  "hash": "1a10063c068c",
+  "answers": [
+    {
+      "id": "MCQ-REG-01405.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $175,000. The snowmobiles and the festival stages are too short-term to be rental activities, so their net income joins the $140,000 on page 1. The cargo trailers are a rental activity, so their $12,000 is separately stated.\n\n**$140,000.** This keeps all three activities off page 1. It is tempting to think that everything customers pay to use is a rental on the return. The passive activity regulations leave out property used for an average of 7 days or less, and property used for an average of 30 days or less when the owner provides significant personal services with it.\n\n**$160,000.** This adds only the snowmobiles: $140,000 + $20,000. It knows the 7-day test and misses the second one. The stages are used for 21 days on average, and Grizzly provides significant services with them, so they stay on page 1 too.\n\n**$175,000.** This is the answer: $140,000 + $20,000 + $15,000. Each of the two passes one of the tests, and passing one is enough.\n\n**$187,000.** This adds the trailers as well: $175,000 + $12,000. Their 25 days are under 30, but the 30-day test has a second condition. Grizzly provides no services with the trailers, so customers are paying for the use of property and nothing more. That is a rental activity, and the $12,000 goes to Schedule K as other net rental income.",
+      "followups": [
+        "What if Grizzly delivered and serviced the trailers daily?",
+        "Why isn't the trailer income reported on Form 8825?",
+        "How do the partners report the trailers' income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01405.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two short-rental tests that decide whether renting property is part of the business on page 1 or a rental activity on Schedule K.\n\nA rental activity earns its money from letting somebody use property for a while, with little work from the owner. The tax law treats it as generally passive, so it is separately stated, and each partner applies the passive activity rules. The shorter the rentals and the more work that comes with them, the more the activity looks like an ordinary business. The passive activity regulations draw the line with averages:\n\n- **7 days or less.** The average alone is enough. No services are needed.\n- **30 days or less.** The average is not enough. The owner must also provide **significant personal services** with the property.\n- **More than 30 days.** Neither test helps, so the activity is generally a rental activity.\n\nEach activity is tested by itself, with its own average. The snowmobiles average 3 days, so they pass the first test. The stages average 21 days and come with significant services, so they pass the second. The trailers average 25 days and come with none, so they pass neither.\n\nPage 1 therefore has $140,000 + $20,000 + $15,000 = $175,000. The trailers' $12,000 goes to Schedule K, line 3, because trailers are not real estate. See [Rentals that stay on page 1](/textbook/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#rentals-that-stay-on-page-1).",
+      "followups": [
+        "How is the average period of use computed?",
+        "Which rentals go on Form 8825 instead?",
+        "Does moving a rental change the Schedule M-1 total?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01405.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test the snowmobiles.** The average is 3 days, which is 7 or less. They are not a rental activity, so their $20,000 stays on page 1.\n2. **Test the festival stages.** The average of 21 days is over 7, so go to the second test. It is 30 or less, and Grizzly provides significant personal services. Their $15,000 stays on page 1.\n3. **Test the cargo trailers.** The average of 25 days is over 7. It is under 30, but there are no services, so the second test fails. Their $12,000 is other net rental income on Schedule K.\n4. **Add what stays on page 1.** $140,000 + $20,000 + $15,000 = $175,000.\n\nThe slip to watch for is reading \"30 days or less\" as a test of its own. It works only together with significant personal services. Without them, 7 days is the limit, and adding the trailers would give $187,000.",
+      "followups": [
+        "What if the stages came with no services?",
+        "What if the snowmobiles averaged 8 days?",
+        "What is each partner told about the trailers' income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01405.mcq-explain-choices": 1,
+    "MCQ-REG-01405.mcq-concept": 1,
+    "MCQ-REG-01405.mcq-steps": 1
+  }
+}

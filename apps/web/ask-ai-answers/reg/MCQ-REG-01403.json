@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01403",
+  "hash": "e0c2f4e372da",
+  "answers": [
+    {
+      "id": "MCQ-REG-01403.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,500. Bear did not cover, so its damages use the market price on the day that it learned of the breach, May 12, and the freight that it saved comes off.\n\n**$2,500.** This uses the May 1 market price: $104,000 - $100,000 - $1,500 = $2,500. May 1 is when Polar should have tendered the monitors. The time of tender sets the market price for a **seller's** damages. A buyer's price is set later, when the buyer knows that it needs other goods.\n\n**$7,500.** This is the answer: $109,000 - $100,000 = $9,000, and $9,000 - $1,500 = $7,500. On May 12, Bear could have gone out and bought monitors for $109,000, so that is what the breach cost it on that day.\n\n**$9,000.** This uses the right date and forgets the freight. Bear would have paid $1,500 to have the monitors shipped if Polar had performed. It never paid it, so full damages without this deduction would leave Bear $1,500 better off than the contract would have.\n\n**$10,500.** This uses the price on the day that Bear sued: $112,000 - $100,000 - $1,500 = $10,500. If that were the rule, a buyer could watch the market rise and choose the best day to file. The date is fixed when the buyer learns of the breach, so a later rise in the price is the buyer's own risk.",
+      "followups": [
+        "What if Bear had bought monitors on May 14 for $110,000?",
+        "What if the market price had fallen by May 12?",
+        "Could Bear add profits it lost on resales?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01403.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a buyer's loss is measured when the goods never arrive and the buyer does not replace them.\n\nA buyer in that position still has its money, but it has lost the bargain: the right to goods worth more than their contract price. The UCC measures the bargain as the **market price minus the contract price**, plus incidental and consequential damages, minus expenses saved.\n\nMarket prices move, so the date matters:\n\n| Who claims | Date of the market price |\n|---|---|\n| A seller whose buyer refuses the goods | The time of tender |\n| A buyer whose seller does not deliver | When the buyer learned of the breach |\n\nThe reason for the buyer's date is that a buyer can act only once it knows. From then on, it could buy substitute goods, which is called cover. If it does cover in good faith and without unreasonable delay, its actual cover price takes the place of the market price. If it does not, the law treats it as if it had bought at the market price on that day. Waiting for a higher price gains it nothing.\n\nPolar should have shipped on May 1, but Bear learned on May 12 that it had not. So the $109,000 price applies, and the prices on May 1 and June 1 do not. Bear recovers $109,000 - $100,000 - $1,500 of freight saved = $7,500. See [How the Two Sides' Damages Differ](/textbook/reg/business-law/sales-article-of-the-ucc#how-the-two-sides-damages-differ).",
+      "followups": [
+        "What makes a purchase a proper cover?",
+        "When would the time of tender be the right date?",
+        "What if the seller refuses before the delivery date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01403.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Ask whether the buyer covered.** Bear bought no other monitors, so use the market price, not a cover price.\n2. **Find the date.** A buyer's damages use the market price when it learned of the breach. Bear learned on May 12, when the price was $109,000.\n3. **Subtract the contract price.** $109,000 - $100,000 = $9,000.\n4. **Subtract expenses saved.** Bear never paid the freight: $9,000 - $1,500 = **$7,500**.\n5. **Look for additions.** The facts give no incidental or consequential damages.\n\nThe slip to avoid is taking May 1 because delivery was due then. When a question gives three market prices, write beside each one what happened that day: tender was due, the buyer learned, the buyer sued. Then match the date to the side that is claiming. For a buyer, it is the day it learned.",
+      "followups": [
+        "What if Bear had learned of the breach on May 1?",
+        "What if Bear had paid a $20,000 deposit?",
+        "What would a seller recover if the buyer refused on May 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01403.mcq-explain-choices": 1,
+    "MCQ-REG-01403.mcq-concept": 1,
+    "MCQ-REG-01403.mcq-steps": 1
+  }
+}

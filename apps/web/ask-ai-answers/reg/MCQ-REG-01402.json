@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01402",
+  "hash": "8e1c24739828",
+  "answers": [
+    {
+      "id": "MCQ-REG-01402.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $9,000. Cub recovers the contract price minus the resale price, plus the broker's fee, but not the profit that it lost on another deal.\n\n**$8,000.** This is the price difference alone: $60,000 - $52,000 = $8,000. It leaves out the $1,000 that Cub paid to arrange the resale. Cub would not have needed a broker if Bear had taken the machinery, so the fee is an incidental damage, and it is added.\n\n**$9,000.** This is the answer: $8,000 + $1,000 = $9,000. Cub gave notice and resold in a commercially reasonable way, so the resale price sets the difference, and incidental damages come on top. The facts mention no expenses saved, so nothing comes off.\n\n**$10,500.** This adds the wrong extra: $8,000 + $2,500 = $10,500. It treats the lost profit as the seller's added loss and drops the broker's fee. The two belong to different kinds of damages, and only the fee is recoverable.\n\n**$11,500.** This adds both: $9,000 + $2,500 = $11,500. It is tempting because Bear had reason to expect the loss, and foreseeability is what usually lets a party recover consequential damages. That test helps a buyer. The UCC does not give a seller consequential damages at all, so the profit on the other deal is out, however foreseeable it was.",
+      "followups": [
+        "What if Bear were the seller and Cub the buyer?",
+        "What if Cub had saved $700 of freight?",
+        "Which of a seller's costs count as incidental damages?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01402.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a difference between the two sides of a sale: a buyer may recover consequential damages, and a seller may not.\n\nThree kinds of loss can follow a breach:\n\n- **The price difference.** For a seller that resells properly, it is the contract price minus the resale price.\n- **Incidental damages.** These are the reasonable costs of dealing with the breach itself, such as storing the goods, stopping a shipment, or paying a commission on the resale. Both sides may recover them.\n- **Consequential damages.** These are losses further away, in the injured party's other business, such as a profit missed on another deal. Only a **buyer** may recover them, and only if the seller had reason to know of them and the buyer could not reasonably have prevented them.\n\nWhy the difference? A seller is mainly owed money, and money from the resale or a loan can usually fill the gap. A buyer is owed goods, and a missing part can stop a whole factory.\n\nTo sort a cost, ask what it was spent on. A cost of handling the unsold goods is incidental. A loss on a different transaction is consequential.\n\nThe broker's $1,000 was a cost of reselling this machinery, so it is incidental. The $2,500 was lost on a different deal, so it is consequential, and it stays out even though Bear could foresee it. Cub recovers $8,000 + $1,000 = $9,000. See [How the Two Sides' Damages Differ](/textbook/reg/business-law/sales-article-of-the-ucc#how-the-two-sides-damages-differ).",
+      "followups": [
+        "What consequential damages might a buyer recover?",
+        "Can a contract exclude consequential damages?",
+        "When does a seller recover a lost profit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01402.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the measure.** Cub gave notice and resold in a commercially reasonable sale, so use the contract price minus the resale price: $60,000 - $52,000 = $8,000.\n2. **Add incidental damages.** The broker's $1,000 was a cost of the resale, which the breach made necessary: $8,000 + $1,000 = **$9,000**.\n3. **Subtract expenses saved.** The facts give none.\n4. **Test the other loss.** The $2,500 was a profit on a separate deal, so it is a consequential damage. A seller cannot recover those, so leave it out.\n\nThe slip to avoid is adding the $2,500 because Bear could foresee it. Before you test whether a loss was foreseeable, check who is claiming. Foreseeability matters for a buyer's consequential damages. For a seller, the question never comes up.",
+      "followups": [
+        "What if Cub had resold without telling Bear?",
+        "What if the resale had brought $63,000?",
+        "What if the market price had been $50,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01402.mcq-explain-choices": 1,
+    "MCQ-REG-01402.mcq-concept": 1,
+    "MCQ-REG-01402.mcq-steps": 1
+  }
+}

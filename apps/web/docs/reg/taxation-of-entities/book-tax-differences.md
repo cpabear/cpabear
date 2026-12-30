@@ -63,7 +63,7 @@ Facebook had a large one in 2019. It recorded \$5.0 billion of expense for its s
 | **Public company pay over \$1 million** to a covered employee | Expense | Not deductible (§162(m)) | Add back the excess |
 | **Federal income tax expense** | Expense | Not deductible (§275) | Add back |
 
-Under §162(m), a **covered employee** is the chief executive officer, the chief financial officer, the three other highest-paid officers, or anyone who was a covered employee in any year after 2016 (see [C Corporation](./c-corporation.md#compensation)).
+Under §162(m), a **covered employee** is the chief executive officer, the chief financial officer, one of the three other highest-paid officers, or anyone who was a covered employee in any year after 2016. For tax years beginning after 2026, the year's next five highest-paid employees are covered too (see [C Corporation](./c-corporation.md#compensation)).
 
 Life insurance proceeds on an **employee** are excluded in full only if the employee was told about the policy and consented in writing before it was issued (§101(j)). Without that notice and consent, the corporation excludes only the premiums it paid, and the rest of the proceeds is generally taxable.
 
@@ -182,6 +182,79 @@ In January 2024, Kodiak Inc., a C corporation, granted its officers nonqualified
   > This subtracts the deduction but leaves the \$40,000 of 2026 book expense in place. Book expense for the options is never deductible as such, so it is still added back.
 
 The book expense for a nonqualified option is not deductible; instead, the corporation deducts the spread at exercise, in the year the employees include it in income. In 2026, Kodiak adds back the \$40,000 of book expense and subtracts the \$200,000 spread, a net subtraction of \$160,000. Over the three years, Kodiak added back \$120,000 and deducted \$200,000: the \$80,000 added back in 2024 and 2025 reverses now, and the \$80,000 by which the deduction exceeds the total book expense never reverses.
+
+</MultipleChoice>
+
+#### From Grant to Exercise {/* #from-grant-to-exercise */}
+
+One award can take years to play out, so follow it from the day it is granted. Kodiak Inc. makes hot air balloons. In January 2026, it gives Ada, its designer, 10,000 nonqualified options, and Otto, its test pilot, 4,000 incentive stock options. Each option can buy one share for \$20 and has a fair value of \$6 on the grant date. The options vest after three years. In January 2029, when a share is worth \$32, Ada and Otto exercise all of them.
+
+Ada's options have a fair value of 10,000 × \$6 = \$60,000, which the books expense over the three years. Her spread, and so Kodiak's deduction, is 10,000 × (\$32 - \$20) = \$120,000.
+
+| Ada's nonqualified options | 2026 | 2027 | 2028 | 2029 | In all |
+|---|---:|---:|---:|---:|---:|
+| Expense on the books | \$20,000 | \$20,000 | \$20,000 | \$0 | \$60,000 |
+| Deduction on the return | \$0 | \$0 | \$0 | \$120,000 | \$120,000 |
+| Schedule M-1 | Add \$20,000 | Add \$20,000 | Add \$20,000 | Subtract \$120,000 | Subtract \$60,000 |
+
+The first \$60,000 of the deduction reverses the three add-backs. The books never go back to change what the options cost, so the other \$60,000 never appears there. The share price at exercise decides how much of the difference turns around:
+
+- **A share is worth \$32.** The deduction is \$120,000. All of the \$60,000 turns around, and \$60,000 more is never on the books.
+- **A share is worth \$23.** The deduction is 10,000 × \$3 = \$30,000. Half of the \$60,000 turns around, and the other half never does.
+- **A share is worth \$20 or less until the options expire.** Nobody exercises them, so there is no deduction, and none of the \$60,000 turns around.
+
+```drawing
+# The share price decides the deduction
+text: Three columns. The books expense $60,000 for Ada's options, fixed in 2026. If a share is worth $32 when she exercises, the return deducts $120,000. If a share is worth $23, it deducts $30,000.
+slide: reg/11.2/price
+columns h=330 $
+- gray Expense on the books | 60000
+- green Deduction at $32 a share | 120000
+- green Deduction at $23 a share | 30000
+[phone]
+columns h=330 $
+- gray Books | 60000
+- green At $32 | 120000
+- green At $23 | 30000
+```
+
+Otto's options have a fair value of 4,000 × \$6 = \$24,000, so Kodiak adds back \$8,000 a year. It gets no deduction in 2029, although his spread is \$48,000, as long as he keeps the shares until both of two dates have passed: **two years after the grant** and **one year after the exercise** (§422(a)). The first passed in January 2028, so the second, in January 2030, is the one that matters. If Otto sells before then, Kodiak deducts the ordinary income that he reports, in the year of the sale (§421(b)).
+
+<RealExample logos="tesla" title="Options that outgrew their value on the books" />
+
+Tesla shows how far apart the grant and the exercise can be. In 2012, it gave its chief executive a ten-part option award, which its [proxy statement](https://ir.tesla.com/_flysystem/s3/sec/000119312513158904/d506419ddef14a.html) valued at \$78.1 million on the grant date. In 2021, the chief executive exercised most of the options, when the shares were worth \$23.5 billion more than the price paid for them ([Form 10-K/A for 2021](https://ir.tesla.com/_flysystem/s3/sec/000156459022016871/tsla-10ka_20211231-gen.pdf)). That is more than 300 times as much. Tesla's filings do not say how much of it was deducted. A public company could not count on deducting a gain like that on options it grants today. It can deduct no more than \$1 million a year of a covered employee's pay (§162(m)), and for tax years after 2017, gains on options no longer escape that limit as performance-based pay.
+
+<MultipleChoice id="MCQ-REG-01471">
+
+In January 2024, Polar Co., a calendar-year C corporation, granted nonqualified stock options with a fair value of \$90,000, which its books expensed evenly over 2024, 2025, and 2026. In March 2027, employees exercised all of the options, paying \$150,000 for shares worth \$210,000. Of the \$90,000 that Polar added back on Schedule M-1, what amount never reverses?
+
+- \$0
+  > This assumes that the add-backs for a nonqualified option always reverse in full. They reverse only up to the spread, and here the spread is less than the book expense.
+- [o] \$30,000
+  > Polar deducts the spread, \$210,000 - \$150,000 = \$60,000. That reverses \$60,000 of the \$90,000 added back, and the other \$30,000 never gets a deduction.
+- \$60,000
+  > This is the part that does reverse. The \$60,000 spread is Polar's deduction in 2027, and the question asks for what is left of the \$90,000 after it.
+- \$90,000
+  > This treats the options like incentive stock options whose shares are held long enough, which give the corporation no deduction. A nonqualified option gives a deduction for the spread.
+
+The books expense a nonqualified option's fair value on the grant date, \$90,000 here, whatever the shares are worth later. The return deducts the spread in the year of exercise: \$210,000 - \$150,000 = \$60,000 in 2027. So \$60,000 of the earlier add-backs reverses, and \$90,000 - \$60,000 = \$30,000 is an expense that the return never deducts. If the spread had been more than \$90,000, all of the add-backs would have reversed, and the extra deduction would never have been on the books.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-01472">
+
+On March 1, 2026, Grizzly Inc., a C corporation, grants incentive stock options to four employees, with an exercise price equal to the shares' value that day. The shares then rise steadily in value, and all four employees stay with Grizzly. Which of the following employees' actions gives Grizzly a tax deduction?
+
+- Exercised on June 1, 2026, and sold the shares on April 3, 2028
+  > This counts the two years from the exercise. They run from the grant, so they ended on March 1, 2028, and the employee also held the shares for more than a year after exercising. Grizzly gets no deduction.
+- Exercised on May 1, 2027, and has not sold the shares
+  > This treats the option as nonqualified. Exercising an incentive stock option gives the corporation no deduction. Only an early sale of the shares does.
+- [o] Exercised on May 1, 2028, and sold the shares on March 2, 2029
+  > The two years after the grant were over, but the employee sold ten months after exercising. That is a disqualifying disposition, so Grizzly deducts the ordinary income that the employee reports.
+- Exercised on April 1, 2029, and sold the shares on June 1, 2030
+  > This assumes that any sale of the shares gives a deduction. The employee sold more than two years after the grant and more than one year after the exercise, so Grizzly gets none.
+
+An incentive stock option gives the corporation no deduction if the employee keeps the shares until both dates have passed: two years after the grant and one year after the exercise. Here, the first date is March 1, 2028, for everyone. The employee who exercised on May 1, 2028, had to keep the shares until May 1, 2029, and sold them about two months too soon. That employee has ordinary income in 2029, and Grizzly deducts the same amount in that year. The others either met both dates or have not sold.
 
 </MultipleChoice>
 
@@ -322,6 +395,58 @@ For tax, Polar's gain is \$110,000 - \$80,000 = \$30,000, all in 2026, the year 
 
 </MultipleChoice>
 
+#### Adjustments That Add Up to Zero {/* #adjustments-that-add-up-to-zero */}
+
+From the purchase to the sale, the books and the return count the same total, so the adjustments on Schedule M-1 add up to zero. Suppose that Kodiak Inc. buys shares of a public company for \$100,000 in 2026. They are worth \$130,000 at the end of 2026 and \$90,000 at the end of 2027, and Kodiak sells them for \$115,000 in 2028.
+
+| | 2026 | 2027 | 2028 | In all |
+|---|---:|---:|---:|---:|
+| Gain or loss on the books | \$30,000 | (\$40,000) | \$25,000 | \$15,000 |
+| Gain on the return | \$0 | \$0 | \$15,000 | \$15,000 |
+| Schedule M-1 | Subtract \$30,000 | Add \$40,000 | Subtract \$10,000 | \$0 |
+
+- **2026:** Only the books count the gain, so it goes on line 7, income on the books that is not on the return.
+- **2027:** Only the books count the loss, so it goes on line 5, expenses on the books that are not on the return.
+- **2028:** The books start from last year's value, \$115,000 - \$90,000 = \$25,000. The return starts from the cost, \$115,000 - \$100,000 = \$15,000. The other \$10,000 goes on line 7.
+
+Schedule M-1 starts from net income, so this adjustment is only for changes in value that go **through net income**. An available-for-sale debt security is carried at fair value too, but its unrealized gains and losses go to other comprehensive income (apart from credit losses). They never enter net income while the security is held, so there is nothing to take out.
+
+```drawing
+# The gap closes at the sale
+text: Two lines for the gain counted so far. The books count $30,000 at the end of 2026, a loss of $10,000 in all at the end of 2027, and a gain of $15,000 in all at the sale in 2028. The return counts nothing until the sale, and then the same $15,000.
+slide: reg/11.2/fair/2
+chart h=500 x=0..3 y=-20000..40000:20000 $ xt="0 Bought, 1 End of 2026, 2 End of 2027, 3 Sold in 2028" right=60
+- line green 0,0 1,30000 2,-10000 3,15000 at=1.95,33000 to=1.25 ;; Gain on the books so far
+- line dark 0,0 2.94,0 3,15000 at=0.62,-13500 to=0.45 ;; Gain on the return so far
+- ring 3,15000
+[phone]
+chart h=500 x=0..3 y=-20000..40000:20000 $ xt="0 Start, 1 2026, 2 2027, 3 Sale" right=60
+- line green 0,0 1,30000 2,-10000 3,15000 at=1.75,34000 to=1.2 ;; Books so far
+- line dark 0,0 2.94,0 3,15000 at=0.1,-15000 to=0.6 ;; Return so far
+- ring 3,15000
+```
+
+<RealExample logos="berkshire-hathaway" title="Gains on the books now, and tax later" />
+
+At the end of 2025, Berkshire Hathaway's stocks had cost it \$85.4 billion and were worth \$297.8 billion, according to its [2025 annual report](https://www.berkshirehathaway.com/2025ar/2025ar.pdf). The \$212.4 billion of growth is already on its books, but the return counts a gain only when Berkshire sells. So its balance sheet carries \$48.4 billion of deferred tax liabilities for its investments, half of all its deferred tax liabilities. (That amount covers all of its investments, not only these stocks.) It is not a bill that is due. It is tax that waits for a sale.
+
+<MultipleChoice id="MCQ-REG-01473">
+
+Bear Co., a calendar-year C corporation, bought two investments in 2026 and still held both at year end. Its shares of a public company, which give it no significant influence, had risen in value by \$24,000. Its bonds of another company, which it classifies as available for sale, had risen by \$9,000. What amount should Bear subtract on its 2026 Schedule M-1 for the two investments?
+
+- \$0
+  > Neither gain is taxed until a sale, but that does not mean that nothing is subtracted. The gain on the shares is in net income on the books, so it has to come out.
+- \$9,000
+  > This reverses the two investments. The gain on the bonds is in other comprehensive income, not in net income. The gain on the shares is the one that net income includes.
+- [o] \$24,000
+  > The books count the gain on the shares in net income, and the return waits for the sale. The gain on the bonds went to other comprehensive income, so net income never included it.
+- \$33,000
+  > This subtracts both gains. Schedule M-1 starts with net income per books, which does not include the \$9,000 gain on the bonds, so there is nothing to take out for them.
+
+Schedule M-1 starts with net income per books, so an unrealized gain is subtracted only if it went through net income. Changes in the value of shares held without significant influence do, so Bear subtracts \$24,000, a temporary difference that reverses when it sells the shares. Unrealized gains on available-for-sale debt securities go to other comprehensive income, so they are in neither net income nor taxable income, and need no adjustment.
+
+</MultipleChoice>
+
 ### Equity Method Investments {/* #equity-method-investments */}
 
 A corporation that owns enough stock to exert significant influence over another corporation, generally 20% to 50%, uses the equity method on its books. It records its share of the investee's net income as income and treats dividends from the investee as a return of its investment, not as income. The tax return does the reverse: the investee's earnings are not the investor's income, and the dividends are. On Schedule M-1, the investor **subtracts** its equity in the investee's earnings and **adds** the dividends received. The difference is temporary, since it is the growth of the investment's book carrying amount over its tax basis, and it reverses as the investee pays out those earnings or the investor sells the stock.
@@ -355,6 +480,39 @@ Grizzly Inc., a calendar-year C corporation, owns 25% of Salmon Entertainment, a
   > This leaves the equity income in taxable income and adds nothing for the dividends, taking only the deduction. Salmon's earnings are not taxable to Grizzly; the dividends are.
 
 For tax, Grizzly's income from Salmon is the \$20,000 of dividends, not its \$80,000 share of Salmon's earnings. Taxable income before special deductions is \$500,000 - \$80,000 + \$20,000 = \$440,000. Grizzly owns 25% of Salmon, so its dividends-received deduction is 65% × \$20,000 = \$13,000, well within the taxable income limit, and taxable income is \$427,000. The \$60,000 net subtraction on Schedule M-1 is a temporary difference; the \$13,000 deduction is permanent.
+
+</MultipleChoice>
+
+#### From the Purchase to the Sale {/* #from-the-purchase-to-the-sale */}
+
+In a year when an investee pays out more than it earns, the adjustment changes direction, and by the time the investor sells its shares, the adjustments add up to zero. Suppose that Kodiak Inc. pays \$200,000 in January 2026 for 30% of a domestic corporation that owns a cloth mill, and uses the equity method. The mill earns \$100,000 and pays \$40,000 of dividends in 2026. In 2027, it earns \$20,000 and pays \$50,000. In January 2028, Kodiak sells its shares for \$230,000.
+
+| | 2026 | 2027 | 2028 | In all |
+|---|---:|---:|---:|---:|
+| On the books: 30% of the earnings, then the gain | \$30,000 | \$6,000 | \$21,000 | \$57,000 |
+| On the return: 30% of the dividends, then the gain | \$12,000 | \$15,000 | \$30,000 | \$57,000 |
+| Schedule M-1, net | Subtract \$18,000 | Add \$9,000 | Add \$9,000 | \$0 |
+
+- **On the form,** each year takes two lines: the \$30,000 of equity income goes on line 7, and the \$12,000 of dividends on line 4.
+- **The gain on the books** starts from the investment account: \$200,000 + \$30,000 - \$12,000 + \$6,000 - \$15,000 = \$209,000, so it is \$230,000 - \$209,000 = \$21,000.
+- **The gain on the return** starts from the cost: \$230,000 - \$200,000 = \$30,000.
+
+The dividends-received deduction is the part that never turns around. Kodiak deducts 65% × \$12,000 = \$7,800 in 2026 and 65% × \$15,000 = \$9,750 in 2027, both after Schedule M-1 ends, and the books never have an expense to match them. So one investment gives Kodiak a difference of each kind.
+
+<MultipleChoice id="MCQ-REG-01474">
+
+In January 2025, Panda Industries, a calendar-year C corporation, paid \$300,000 for 25% of a domestic corporation's stock and used the equity method. Over 2025 and 2026, its books recorded \$70,000 as its share of the investee's earnings, and it received \$30,000 of dividends. In January 2027, Panda sold all of the stock for \$360,000. What amount should Panda add on its 2027 Schedule M-1 for the sale?
+
+- \$20,000
+  > This is the gain on the books, \$360,000 - \$340,000, which net income already includes. The adjustment is the amount by which the gain on the return is larger.
+- \$30,000
+  > This adds the dividends. Panda added them on Schedule M-1 in 2025 and 2026, the years it received them, so they are not added again at the sale.
+- [o] \$40,000
+  > The gain is \$360,000 - \$300,000 = \$60,000 on the return and \$360,000 - \$340,000 = \$20,000 on the books, so Panda adds the \$40,000 between them.
+- \$60,000
+  > This adds the whole gain on the return. Net income per books already includes \$20,000 of it, so only the other \$40,000 is added.
+
+Under the equity method, the investment account grows with Panda's share of the earnings and shrinks with the dividends: \$300,000 + \$70,000 - \$30,000 = \$340,000. So the books show a gain of \$20,000. The return ignores the earnings and has already taxed the dividends, so it measures the gain from the \$300,000 cost, \$60,000. Panda adds \$40,000. That is the same \$70,000 - \$30,000 that it subtracted, net, in 2025 and 2026, so the temporary difference has fully reversed.
 
 </MultipleChoice>
 
@@ -395,6 +553,82 @@ Panda Industries, a publicly traded, calendar-year C corporation, acquired \$1,5
   > Panda adds back the \$400,000 impairment loss, which is not deductible, and subtracts the \$100,000 of tax amortization, a net addition of \$300,000.
 
 An impairment loss on goodwill reduces book income, but the return recovers goodwill only through 15-year amortization (and on a sale). So in 2026 Panda adds back the \$400,000 impairment loss and subtracts the \$100,000 of tax amortization, a net addition of \$300,000. Both differences are temporary: the books and the return recover the same \$1,500,000 cost, just on different schedules.
+
+</MultipleChoice>
+
+#### Goodwill Bought With Stock {/* #goodwill-bought-with-stock */}
+
+The 15 years belong to a purchase of **assets**. When a corporation buys another company's **stock** instead, what it has paid for, in the tax law's eyes, is shares, and Section 197 gives no amortization for the cost of shares (Treas. Reg. §1.197-2(c)(1)). Its consolidated balance sheet still shows goodwill, because the books look through the shares to the business. So that goodwill is on the books and never on the return, and an impairment loss is a **permanent** difference, added back with nothing to reverse it. Example 7 in the IRS's [instructions for Schedule M-3](https://www.irs.gov/pub/irs-pdf/i1120sm3.pdf) reports an impairment charge the same way when the goodwill cannot be amortized for tax. (An election under Section 338 is an exception: it treats a qualifying purchase of stock as a purchase of the assets.)
+
+Suppose that Kodiak Inc. buys a basket maker on October 1, 2026, and that \$180,000 of the price is goodwill. Its books do not amortize goodwill, and they record a \$50,000 impairment loss in 2028.
+
+| | Kodiak buys the assets | Kodiak buys the stock |
+|---|---:|---:|
+| Goodwill on the books | \$180,000 | \$180,000 |
+| Deducted on the return in 2026, 3 months | \$3,000 | \$0 |
+| Deducted on the return in each full year | \$12,000 | \$0 |
+| Schedule M-1 in 2028: impairment on the books | Add \$50,000 | Add \$50,000 |
+| Schedule M-1 in 2028: amortization on the return | Subtract \$12,000 | Nothing |
+| Kind of difference | Temporary | Permanent |
+
+<RealExample logos="microsoft" title="Goodwill with no deduction to come" />
+
+In December 2016, Microsoft bought all of LinkedIn's shares for \$27.0 billion, and \$16.8 billion of that was goodwill. The note in Microsoft's [annual report for fiscal 2017](https://www.sec.gov/Archives/edgar/data/789019/000156459017014900/R17.htm) says, "None of the goodwill is expected to be deductible for income tax purposes." The note does not say why, but it is what you would expect when a company buys shares.
+
+<MultipleChoice id="MCQ-REG-01475">
+
+In January 2026, Polar Co., a C corporation, bought all of a competitor's stock for cash and made no election to treat the purchase as one of assets. The two file a consolidated return. Their consolidated balance sheet shows \$900,000 of goodwill, which the books do not amortize, and in 2028 they record a \$130,000 impairment loss on it. What adjustment should be made on the 2028 Schedule M-1 for the goodwill, and what kind of difference is it, respectively?
+
+- Subtract \$60,000; temporary
+  > This takes 15-year amortization on the return and leaves the impairment loss deducted. Amortization belongs to a purchase of assets, and the return never deducts an impairment loss.
+- Add \$70,000; temporary
+  > This is right for a purchase of assets: \$130,000 less \$60,000 of tax amortization. Polar bought stock, and the cost of shares is not amortized.
+- Add \$130,000; temporary
+  > The amount is right, but nothing will reverse it. The return has no deduction to come for this goodwill, so the difference is permanent.
+- [o] Add \$130,000; permanent
+  > For tax, Polar bought shares, whose cost is not amortized. The return never deducts this goodwill, so the whole impairment loss is added back and never reverses.
+
+The 15-year amortization of goodwill belongs to a purchase of a business's assets. Polar bought stock and made no election to be treated otherwise, so in the tax law's eyes it paid for shares, and there is no goodwill on the return to amortize. The consolidated books still show goodwill, because they look through the shares to the business. When they write it down by \$130,000, the return has no matching deduction in that year or any other. The loss is added back in full, a permanent difference.
+
+</MultipleChoice>
+
+### Four Accounts on One Schedule M-1 {/* #four-accounts-on-one-schedule-m-1 */}
+
+Take Kodiak Inc.'s accounts from the sections above, with the basket maker's assets bought rather than its stock. In 2027, they put five amounts on Schedule M-1, on four lines:
+
+| Account | Amount | Line on Schedule M-1 |
+|---|---:|---|
+| Dividends from the cloth mill | \$15,000 | 4, income on the return only |
+| Expense for both kinds of options, \$20,000 + \$8,000 | 28,000 | 5, expenses on the books only |
+| Unrealized loss on the public company's shares | 40,000 | 5, expenses on the books only |
+| Equity in the cloth mill's earnings | (6,000) | 7, income on the books only |
+| Amortization of the basket maker's goodwill | (12,000) | 8, deductions on the return only |
+| **Added to book income, net** | **\$65,000** | |
+
+Whether each one turns around takes a second look:
+
+| Account | Turns around | Never does |
+|---|---|---|
+| Shares at fair value | All of it, by the sale | |
+| Equity method | Earnings against dividends | The dividends-received deduction |
+| Goodwill | Bought with assets | Bought with stock |
+| Nonqualified options | Up to the spread at exercise | The rest of the book expense, or of the spread |
+| Incentive stock options | Only what an early sale lets the corporation deduct | The rest of the book expense |
+
+<MultipleChoice id="MCQ-REG-01476">
+
+A preparer is sorting the book-tax differences of Bear Co., a C corporation, into those that turn around later and those that never do. Which of the following differences will reverse in full?
+
+- Impairment loss on goodwill that came with the purchase of another company's stock
+  > The cost of shares is not amortized for tax, so the return never deducts this goodwill. The loss is a permanent difference.
+- Dividends-received deduction on dividends from a domestic corporation that is 30% owned
+  > The return deducts part of the dividends, and the books never record an expense to match it, so this difference is permanent. The one that reverses is between the investee's earnings and its dividends.
+- Expense for nonqualified options that were exercised when the spread was less than the expense
+  > Only part of this turns around. The deduction for the spread reverses the add-backs up to its own amount, and the rest of the expense is never deducted.
+- [o] Unrealized loss on a public company's shares, which Bear will sell in a later year
+  > The books count the change in value before the sale, and the return counts it at the sale. Over the whole period, both report the same gain or loss from cost.
+
+A difference reverses in full only when the books and the return count the same total in different years. That is true of shares carried at fair value: by the sale, both sides have counted the sale price less the cost, so the adjustments add up to zero. The dividends-received deduction and the impairment of goodwill bought with stock appear on one side only, so they are permanent. Nonqualified options fall in between, because the books fix their expense at the grant and the return deducts the spread at exercise.
 
 </MultipleChoice>
 
@@ -473,7 +707,7 @@ On the form itself, the federal income tax has a line of its own, and Polar's ot
 ```drawing
 # Where Polar's amounts go on Schedule M-1
 text: Polar's Schedule M-1 for 2026. Line 1, net income per books, $400,000. Line 2, federal income tax, $100,000. Line 5, premiums and fines, $13,000. Line 6, the total so far, $513,000. Line 7, tax-exempt interest, $15,000. Line 8, extra tax depreciation, $25,000. Line 9, lines 7 and 8, $40,000. Line 10, line 6 less line 9, $473,000.
-slide: reg/11.2/less/4
+slide: reg/11.3/less/4
 [left 62]
 doc Schedule M-1 ;; Polar Co., 2026
 - 1. Net income per books | $400,000
@@ -605,7 +839,7 @@ When you review an adjusted trial balance, certain accounts should prompt you to
 ```drawing
 # The return takes only what was written off
 text: A T account of Salmon's allowance. It starts at $40,000, goes up by $22,000 of expense, goes down by $12,000 written off, and ends at $50,000. The books deduct the $22,000, the return deducts the $12,000, and Salmon adds back the $10,000 between them.
-slide: reg/11.7/bad
+slide: reg/11.9/bad
 [left 60]
 tacct Salmon's allowance
 - right Start | 40,000
@@ -633,6 +867,295 @@ While reviewing Grizzly Inc.'s 2026 adjusted trial balance, a preparer finds tha
   > This gets the direction backward. When accruals exceed payments, the books deduct more than the return, so taxable income is higher than book income.
 
 Book warranty expense is the change in the liability plus the claims paid: \$45,000 - \$30,000 + \$25,000 = \$40,000. For tax, warranty costs are deductible only when paid, so Grizzly deducts \$25,000 and adds back the \$15,000 difference, which equals the growth in the liability. It is a temporary difference: it reverses when the remaining claims are paid, and it gives rise to a deferred tax asset on the books.
+
+</MultipleChoice>
+
+### Reading a Trial Balance From Top to Bottom {/* #reading-a-trial-balance-from-top-to-bottom */}
+
+Nobody hands the preparer a list of differences. Finding them means reading the trial balance from the top, stopping at each account that may hold one, and opening the papers behind it. Here is a whole trial balance to practice on.
+
+Sun Bear Inc., an accrual-method, calendar-year C corporation, builds saunas. This is its trial balance for 2026:
+
+| Account | Debit | Credit |
+|---|---:|---:|
+| Cash | \$120,000 | |
+| Accounts receivable | 160,000 | |
+| Allowance for bad debts | | \$14,000 |
+| Inventory | 130,000 | |
+| Equipment, net of depreciation | 240,000 | |
+| City bonds | 200,000 | |
+| Warranty liability | | 28,000 |
+| Deferred revenue | | 30,000 |
+| Loans | | 480,000 |
+| Stock, and retained earnings on January 1 | | 151,000 |
+| Sales and service | | 1,500,000 |
+| Interest income | | 9,000 |
+| Cost of sales | 800,000 | |
+| Wages and rent | 368,000 | |
+| Bad debts | 12,000 | |
+| Warranty | 23,000 | |
+| Depreciation | 40,000 | |
+| Meals and entertainment | 18,000 | |
+| Penalties | 9,000 | |
+| Insurance | 14,000 | |
+| Interest | 24,000 | |
+| Loss on sale of shares | 12,000 | |
+| Federal income tax | 42,000 | |
+| **Total** | **\$2,212,000** | **\$2,212,000** |
+
+Its income before federal income tax is \$1,509,000 - \$1,320,000 = \$189,000, and its net income is \$189,000 - \$42,000 = \$147,000. Some accounts need no more than a glance: for Sun Bear, the books and the return count the cost of sales, wages, and rent in the same way.
+
+#### Balances That Moved {/* #balances-that-moved */}
+
+The balance sheet often has the clue. An allowance or a liability that rests on an estimate holds what the books have deducted and the return has not, so the **change** in it is this year's difference. When it grows, add the growth back. When it shrinks, subtract.
+
+| Balance sheet account | January 1 | December 31 | Schedule M-1 |
+|---|---:|---:|---|
+| Allowance for bad debts | \$9,000 | \$14,000 | Add \$5,000 |
+| Warranty liability | \$20,000 | \$28,000 | Add \$8,000 |
+
+The expense accounts lead to the same answers. Sun Bear's bad debt expense was \$12,000, and it wrote off \$7,000. Its warranty expense was \$23,000, and it paid \$15,000 for repairs.
+
+An allowance for slow-moving inventory deserves the same look. In 1964, Thor Power Tool wrote its excess spare parts down by \$926,952, kept them on the shelf, and went on selling them at the old prices. Its books were right to do so, but in 1979 the [Supreme Court](https://static.case.law/us/439/html/0522-01.html) refused the deduction. For other goods, which Thor had scrapped or sold at reduced prices, the IRS had allowed the write-down. The books take an estimate. The return waits for something to happen.
+
+**Depreciation** has a schedule for each side. Sun Bear's books show \$40,000, and its tax depreciation report shows \$95,000, so it subtracts \$55,000.
+
+<MultipleChoice id="MCQ-REG-01477">
+
+While reviewing Cub Corp.'s 2026 trial balance, a preparer finds that the allowance for slow-moving inventory rose from \$15,000 to \$40,000. During the year, Cub scrapped goods that had cost \$10,000 and charged them to the allowance. It still offers the rest of the slow-moving goods at their regular prices. What amount should the preparer add back on the 2026 Schedule M-1 for the allowance?
+
+- \$0
+  > This accepts the books' estimate as a deduction. The goods still on the shelf have not been scrapped or marked down, so the return does not deduct the fall in their value yet.
+- [o] \$25,000
+  > Book expense is \$40,000 - \$15,000 + \$10,000 = \$35,000, and the return deducts only the \$10,000 of goods that were scrapped. The rest equals the growth in the allowance.
+- \$35,000
+  > This adds back all of the book expense. The goods that Cub scrapped are gone, so the return deducts their \$10,000 cost.
+- \$40,000
+  > This adds back the whole balance at year end. The \$15,000 that was there on January 1 came from earlier years, when it was added back.
+
+An allowance that rests on an estimate holds what the books have deducted and the return has not, so the change in it is the year's difference: \$40,000 - \$15,000 = \$25,000. The expense leads to the same answer. The books charged \$35,000 to income, and the return deducts the \$10,000 cost of the scrapped goods, because something has happened to them. For goods still offered at regular prices, the return waits. The difference is temporary and reverses as those goods are sold, scrapped, or marked down.
+
+</MultipleChoice>
+
+#### Money That Came Early {/* #money-that-came-early */}
+
+For deferred revenue, the balance alone does not give the answer. Ask **when the money came in**. Sun Bear sells service plans that last two years, and it uses the deferral method, so the return can wait one year at most.
+
+| Service plans | Sold July 1, 2025, for \$24,000 | Sold July 1, 2026, for \$32,000 |
+|---|---:|---:|
+| Left in deferred revenue on December 31, 2026 | \$6,000 | \$24,000 |
+| Counted on the books in 2026 | \$12,000 | \$8,000 |
+| Counted on the return in 2026 | \$18,000 | \$8,000 |
+| Schedule M-1 for 2026 | Add \$6,000 | Nothing |
+
+For the older plans, the return counted \$6,000 in 2025, as the books did, and all of the other \$18,000 in 2026. The newer plans have not waited a year yet, so they make no difference until 2027.
+
+```drawing
+# The plans from 2025: in 2026, the year is up
+text: The $24,000 of service plans sold in July 2025, by the year that each side counts them. On the books: $6,000 in 2025, $12,000 in 2026, and $6,000 in 2027. On the return: $6,000 in 2025, and all of the other $18,000 in 2026.
+slide: reg/11.4/early/2
+stack max=24000 On the books
+- gray 6000 $6,000 ;; 2025
+- green 12000 $12,000 ;; 2026
+- gray 6000 $6,000 ;; 2027
+stack max=24000 On the return
+- gray 6000 $6,000 ;; 2025
+- green 18000 $18,000 ;; 2026
+```
+
+<RealExample logos="aaa" title="Dues that were taxed when members paid" />
+
+The rule against waiting goes back to cases like the one that the American Automobile Association lost. Its members paid a year's dues in advance, and for 1952 and 1953, AAA counted in each year only the months that fell in it, on its books and on its return. The IRS counted the dues when they were received. In 1961, the [Supreme Court](https://static.case.law/us/367/html/0687-01.html) agreed with the IRS, 5 to 4, partly because AAA's services were "rendered solely upon a member's demand", so an even share for each month did not follow the services. The law is kinder now. Section 451(c) allows the one-year deferral, and a membership organization can elect to spread prepaid dues over the time it owes the services (§456).
+
+<MultipleChoice id="MCQ-REG-01478">
+
+Salmon Entertainment, an accrual-method, calendar-year C corporation, sells three-year service plans and uses the deferral method for advance payments. It sold plans for \$36,000 on October 1, 2025, and for \$72,000 on October 1, 2026. Its audited financial statements recognize the revenue evenly over the 36 months. What amount should Salmon add on its 2026 Schedule M-1 for the plans?
+
+- [o] \$21,000
+  > For the 2025 plans, the return counts all that was left, \$33,000, and the books count \$12,000. For the 2026 plans, both count \$6,000.
+- \$33,000
+  > This is everything that the return counts in 2026 for the older plans. The books already count \$12,000 of it, so only the difference is added.
+- \$66,000
+  > This adds the unearned part of the new plans, as if they were taxed in full when sold. Under the deferral method, that part waits until 2027. It is the older plans that make a difference in 2026.
+- \$87,000
+  > This adds the whole balance of deferred revenue at year end, \$21,000 + \$66,000. The \$66,000 is from plans sold in 2026, which the return can defer for one year.
+
+Under the deferral method, the return follows the financial statements in the year the money comes in and counts all the rest in the next year. The 2025 plans earn \$1,000 a month. The return counted \$3,000 in 2025, so it counts \$36,000 - \$3,000 = \$33,000 in 2026, while the books count 12 months, \$12,000. Salmon adds \$21,000. The 2026 plans earn \$2,000 a month, and the books and the return both count \$6,000 for October through December, so they make no difference until 2027.
+
+</MultipleChoice>
+
+#### One Account, Several Kinds of Cost {/* #one-account-several-kinds-of-cost */}
+
+An expense account can hold costs that the return treats in different ways. Its name does not settle anything, so open the invoices:
+
+| Account | What the invoices show | Amount | Deducted | Added back |
+|---|---|---:|---:|---:|
+| Meals and entertainment | Dinners with customers | \$8,000 | \$4,000 | \$4,000 |
+| | Hockey tickets for customers | 5,000 | 0 | 5,000 |
+| | Holiday party for all employees | 5,000 | 5,000 | 0 |
+| Penalties | City fine for building without a permit | 2,000 | 0 | 2,000 |
+| | Paid to a customer for a late delivery, under the contract | 7,000 | 7,000 | 0 |
+| Insurance | Fire insurance on the workshop | 11,000 | 11,000 | 0 |
+| | Life insurance on the president, payable to Sun Bear | 3,000 | 0 | 3,000 |
+
+- **Meals and entertainment.** A party that is primarily for employees, other than highly compensated ones, is deductible in full (§274(e)(4)). The rule that ends the deduction for employer-provided meals from 2026 (§274(o)) is about meals from an on-site eating facility or for the employer's convenience, not about a party like this. Food at an entertainment event counts as entertainment, unless it is bought separately or has a price of its own on the bill. Then it is a meal, and half can be deducted (Treas. Reg. §1.274-11(b)(1)(ii)). Only by chance is the \$9,000 added back half of Sun Bear's account, so never halve the total.
+- **Penalties.** Section 162(f) refuses what is paid to a government, or at its direction, over a violation of a law. A payment to a customer for breaking a contract is not that, so it is an ordinary business expense. Even in a case with a government, a corporation can deduct what it shows to be restitution, or the cost of coming into compliance with the law, if the settlement or court order identifies it that way.
+- **Insurance.** Fire insurance is an ordinary business expense, even though it pays Sun Bear after a fire. For **life** insurance, ask who gets the money. If it is the corporation, the premiums are not deductible (§264).
+
+```drawing
+# Three kinds of cost in one account
+text: Sun Bear's meals and entertainment account holds three kinds of cost. Dinners with customers, $8,000: half is deducted, $4,000. Hockey tickets, $5,000: nothing is deducted. A holiday party for all employees, $5,000: all of it is deducted.
+slide: reg/11.4/meals
+buckets h=200
+- ![customer-lunch] Dinners with customers
+  - Paid: $8,000
+  - Deducted: __half__, $4,000
+- ![hockey-tickets] Hockey tickets
+  - Paid: $5,000
+  - Deducted: __=yellow nothing__
+- ![party] Holiday party for all
+  - Paid: $5,000
+  - Deducted: __all of it__
+```
+
+<RealExample logos="churchill-downs" title="The gala before the Kentucky Derby" />
+
+Churchill Downs, which runs the Kentucky Derby, holds parties around the race for invited guests. For 1994 and 1995, it deducted the full cost of its "Sport of Kings" gala and other events, which it saw as part of the entertainment that it sells. The IRS looked at what the money had bought and found entertainment, which was half deductible under the law then. In 2002, a federal [appeals court](https://static.case.law/f3d/307/html/0423-01.html) agreed. The public could not buy a ticket to these parties, and as the IRS put it, the company was "in the horse racing business, not the business of throwing parties." The law is stricter now. Since 2018, entertainment has generally not been deductible at all.
+
+<MultipleChoice id="MCQ-REG-01479">
+
+Honey Security, a calendar-year C corporation, has \$20,000 in its 2026 meals and entertainment account. The invoices show the following:
+
+| Item | Amount |
+|---|---:|
+| Lunches with customers | \$6,000 |
+| Concert tickets for customers | 5,000 |
+| Food at the concert, billed separately from the tickets | 1,000 |
+| Summer picnic for all 90 employees | 8,000 |
+
+What amount should Honey Security add back on its 2026 Schedule M-1 for the account?
+
+- [o] \$8,500
+  > Half of the lunches (\$3,000), all of the tickets (\$5,000), and half of the food billed separately (\$500). The picnic for employees is deductible in full.
+- \$9,000
+  > This treats the food at the concert as entertainment. Because it was billed separately from the tickets, it is a meal, and half of it can be deducted.
+- \$10,000
+  > This halves the total of the account. Each kind of cost has its own rule: nothing for entertainment, half for meals with customers, and all of a picnic for the employees.
+- \$12,500
+  > This adds back half of the picnic too. A party that is primarily for employees, other than highly compensated ones, is deductible in full.
+
+Sort the account by what each invoice bought. Lunches with customers are business meals, so half, \$3,000, is added back. The concert tickets are entertainment, which is not deductible at all, so \$5,000 is added back. Food at an entertainment event counts as a meal when it is bought separately or has its own price on the bill, so half of the \$1,000 is added back. The picnic for all employees is deductible in full. The total is \$3,000 + \$5,000 + \$500 = \$8,500, all of it permanent.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-01480">
+
+The penalties account on Panda Industries' 2026 trial balance holds three payments:
+
+| Payment | Amount |
+|---|---:|
+| To a customer for a late delivery, as their contract requires | \$12,000 |
+| To a state, to settle a case over a chemical spill | 20,000 |
+| To a city, as a fine for blocking a street | 3,000 |
+
+The settlement agreement identifies \$14,000 of the \$20,000 as restitution for the damage, and Panda can show that it was. The other \$6,000 is a penalty. What amount should Panda, a C corporation, add back on its 2026 Schedule M-1 for the account?
+
+- \$3,000
+  > This deducts the whole settlement. Only the part that the agreement identifies as restitution, \$14,000, can be deducted. The \$6,000 penalty is paid to a government over a violation of a law.
+- [o] \$9,000
+  > Panda adds back the \$6,000 penalty to the state and the \$3,000 fine to the city. The contract payment and the restitution are deductible.
+- \$21,000
+  > This adds back the \$12,000 paid to the customer as well. A payment for breaking a contract is not a penalty for violating a law, so it is an ordinary business expense.
+- \$23,000
+  > This adds back all \$20,000 paid to the state. The \$14,000 that the agreement identifies as restitution, and that Panda can show to be so, is deductible.
+
+What decides is who was paid and why, not the account's name. Amounts paid to a government, or at its direction, over a violation of a law are not deductible, so the \$6,000 penalty and the \$3,000 fine are added back. There is an exception for restitution and for the cost of coming into compliance, when the settlement or court order identifies the amount that way and the taxpayer can show it. The payment to the customer settles a contract, not a violation of a law. The addback is \$6,000 + \$3,000 = \$9,000, a permanent difference.
+
+</MultipleChoice>
+
+#### Interest on Both Sides {/* #interest-on-both-sides */}
+
+City bonds on the balance sheet should send you to two accounts, interest income and interest expense:
+
+- **Interest income, \$9,000:** \$2,000 from the bank, which is taxed, and \$7,000 from the city bonds, which is not. Subtract \$7,000.
+- **Interest expense, \$24,000:** \$20,000 on the loan for the workshop, which is deducted, and \$4,000 on a loan that Sun Bear took out to buy the bonds, which is not (§265). Add back \$4,000.
+
+Two accounts are left. Sun Bear lost \$12,000 on shares and had no capital gains, so none of the loss is deducted this year. It is carried to years that have gains. And it adds back the \$42,000 of federal income tax.
+
+<MultipleChoice id="MCQ-REG-01481">
+
+Grizzly Inc., a C corporation, reports \$19,000 of interest income on its 2026 trial balance: \$13,000 from city bonds and \$6,000 from a bank. Its interest expense is \$34,000: \$5,000 on the loan that paid for the bonds and \$29,000 on a mortgage on its plant. The limit on business interest does not reduce its deduction. What net amount should Grizzly subtract on its 2026 Schedule M-1 for the two accounts?
+
+- [o] \$8,000
+  > Grizzly subtracts the \$13,000 of tax-exempt interest and adds back the \$5,000 of interest on the loan that paid for the bonds.
+- \$13,000
+  > This stops at the income. Interest on a loan used to buy tax-exempt bonds is not deductible, so \$5,000 of the interest expense is added back.
+- \$14,000
+  > This treats all \$19,000 of the interest income as tax-exempt. The \$6,000 from the bank is taxable, so it stays in income.
+- \$18,000
+  > This subtracts the interest on the bond loan instead of adding it back. The books deducted it and the return cannot, so it raises taxable income.
+
+City bonds touch two accounts. The \$13,000 of interest that they pay is in book income but is not taxed, so it is subtracted. The \$5,000 of interest on the loan that paid for them is an expense on the books but is not deductible, so it is added back: \$13,000 - \$5,000 = \$8,000. The bank interest is taxed and the mortgage interest is deducted, as on the books, so neither needs an adjustment. Both differences are permanent.
+
+</MultipleChoice>
+
+#### The List, and Two Checks {/* #the-list-and-two-checks */}
+
+In the order of Schedule M-1, Sun Bear's differences are:
+
+| Line | Difference | Amount | Kind |
+|---|---|---:|---|
+| 1 | Net income on the books | \$147,000 | |
+| 2 | Federal income tax | 42,000 | Permanent |
+| 3 | Net capital loss | 12,000 | Temporary |
+| 4 | Service plans sold in 2025 | 6,000 | Temporary |
+| 5 | Bad debts | 5,000 | Temporary |
+| 5 | Warranty | 8,000 | Temporary |
+| 5 | Dinners and hockey tickets | 9,000 | Permanent |
+| 5 | City fine | 2,000 | Permanent |
+| 5 | Life insurance on the president | 3,000 | Permanent |
+| 5 | Interest on the loan for the bonds | 4,000 | Permanent |
+| 6 | Lines 1 to 5, added up | 238,000 | |
+| 7 | Interest from the city bonds | (7,000) | Permanent |
+| 8 | Depreciation | (55,000) | Temporary |
+| 10 | **Taxable income** | **\$176,000** | |
+
+Two checks catch many of the mistakes in a list like this:
+
+1. **Add it up a second way.** Start from income before tax, and add each kind of difference by itself. The permanent ones, without the tax, come to \$9,000 + \$2,000 + \$3,000 + \$4,000 - \$7,000 = \$11,000. The temporary ones come to \$12,000 + \$6,000 + \$5,000 + \$8,000 - \$55,000 = -\$24,000. Then \$189,000 + \$11,000 - \$24,000 = \$176,000, the same as line 10. This finds a slip in the adding, but not a difference that is missing from the list.
+2. **Test the tax on the books.** Temporary differences move tax from one year to another, but they do not change the total of current and deferred tax expense. So when the 21% rate has not changed and there are no credits, special deductions, valuation allowance, or other tax adjustments, that expense is 21% of the income before tax plus the permanent differences: 21% × (\$189,000 + \$11,000) = \$42,000, which is Sun Bear's. If the two did not match, a permanent difference might be missing from the list. A missing temporary difference would not show here.
+
+```drawing
+# The first check: add it up a second way
+text: Four columns. Income before tax is $189,000. The permanent differences, without the federal income tax, add $11,000. The temporary differences take away $24,000. Taxable income is $176,000.
+slide: reg/11.4/list/3
+bridge h=400 $
+- (start) Before tax | 189000
+- Permanent | +11000
+- Temporary | -24000
+- (total) Taxable income | 176000
+[phone]
+bridge h=400 $
+- (start) Books | 189000
+- Perm. | +11000
+- Temp. | -24000
+- (total) Return | 176000
+```
+
+<MultipleChoice id="MCQ-REG-01482">
+
+A preparer's list for Kodiak Inc., a C corporation, starts with income before federal income tax of \$400,000. It has permanent differences that add a net \$10,000 and temporary differences that subtract a net \$60,000. Kodiak's books, which are correct, show total federal income tax expense, current and deferred, of \$88,200. The tax rate has always been 21%, and Kodiak has no credits, special deductions, or valuation allowance. Which of the following is most likely missing from the list?
+
+- \$10,000 of accrued warranty costs, not yet paid
+  > A missing temporary difference would not show in this test. It moves tax between current and deferred expense and leaves the total as it was.
+- \$10,000 of interest earned on city bonds
+  > This is permanent, but in the wrong direction. Tax-exempt interest lowers tax expense, and the books show more expense than the list explains.
+- \$10,000 of tax depreciation above book depreciation
+  > This is a temporary difference, so it does not change the total of current and deferred tax expense. The test cannot find it.
+- [o] \$10,000 of fines paid to a city
+  > The expense implies \$20,000 of permanent differences, and the list has \$10,000. A fine is never deductible, so leaving it out explains the gap.
+
+With a steady rate and no other tax adjustments, total federal income tax expense is 21% of income before tax plus the permanent differences. The list gives 21% × (\$400,000 + \$10,000) = \$86,100, but the books show \$88,200. The extra \$2,100 is 21% of \$10,000, so the list is short by \$10,000 of permanent differences that are added back. A fine paid to a city fits. Temporary differences do not enter the test, because the deferred tax on them offsets their effect on current tax.
 
 </MultipleChoice>
 

@@ -1,0 +1,7 @@
+{
+  "planetarium": {"shape": "square", "bears": [], "shows": "A small round white building with a big smooth charcoal dome on top and a green front door, on a tile of grass at dusk, with a few simple white stars floating just above the dome. No sign and no words."},
+  "celeste": {"shape": "square", "bears": ["polar"], "heads": [[0.35, 0.02]], "shows": "A grown polar bear in a green knitted cardigan stands on the left and rests one paw on a planetarium projector on the right: a big dark gray ball with many tiny holes, on a sturdy gray stand, lower than the bear's head. Nothing stands above or behind its head. No words."},
+  "celeste-teaches": {"shape": "square", "bears": ["polar"], "shows": "A grown polar bear in a green knitted cardigan stands beside a wooden desk and holds up a small model of the sun and four planets on thin gray arms: one yellow ball in the middle, and gray, green, and blue balls around it. No words."},
+  "celeste-counts": {"shape": "square", "bears": ["polar"], "shows": "A grown polar bear in a green knitted cardigan sits alone in the middle of a row of empty gray theater seats, holds a white tax form with plain gray lines, and looks at it with a puzzled face. No words and no numbers."},
+  "celeste-married": {"shape": "square", "bears": ["polar", "brown"], "shows": "A grown polar bear in a green knitted cardigan and a grown brown bear in a white baker's apron over a gray shirt stand side by side and smile. The brown bear holds a round basket full of brown loaves of bread. No words."}
+}

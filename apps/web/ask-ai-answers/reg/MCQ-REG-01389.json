@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01389",
+  "hash": "d1eae7055958",
+  "answers": [
+    {
+      "id": "MCQ-REG-01389.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The penalty is $2,400, which is 50% of the $4,800 that the lawyer earned after the deal closed. For advice, only the pay for the hours after the events counts.\n\n**$0.** This treats an adviser as out of reach because she did not sign. The penalty for an unreasonable position applies to every preparer who knew or should have known, and she is a nonsigning preparer who should have known.\n\n**$1,000.** This is the smallest amount that the penalty can be. It is the answer only when half of the income that counts is less than $1,000, which means income under $2,000. Hers was $4,800, so the percentage decides.\n\n**$2,400.** This is the answer. The 12 hours after the deal came to 12 × $400 = $4,800. Half of that is $2,400, which is more than $1,000.\n\n**$10,400.** This takes half of the pay for all 52 hours: 52 × $400 = $20,800. The first 40 hours were about a deal that was still a plan. That is tax planning, not return preparation, so the $16,000 for them is left out.\n\nThe hours after the deal are 12 of 52, about 23%, far above the 5% under which later advice is ignored. That is why she is a preparer at all. If the work had been willful or reckless, a different penalty would apply, the greater of $5,000 or 75% of the income that counts.",
+      "followups": [
+        "What if she had spent only 2 hours afterward?",
+        "Would disclosing the position have changed the penalty?",
+        "Could the signing preparer owe a penalty too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01389.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The penalty for an unreasonable position is meant to take away part of what the preparer earned from it. That is why it is the greater of $1,000 or **50% of the income** that the preparer derived, and why the first thing to settle is which income counts.\n\nTwo rules narrow it down:\n\n- **For the position, not the whole engagement.** The IRS starts from the pay for the whole engagement. If the preparer shows how much of it was for the position itself, only that part counts.\n- **For advice, after the events only.** Advice on a deal that has not happened yet is tax planning. It does not make anybody a preparer, so the pay for it does not go into a preparer's penalty.\n\nThe lawyer was paid for 40 hours of planning and 12 hours of advice on how to report the deal. Only the 12 hours count: 12 × $400 = $4,800, and half of that is $2,400.\n\nThe rule can lead to a small penalty for somebody who earned a large fee. That is deliberate. The preparer penalties deal with the return, and a lawyer who only planned the deal would owe nothing under them. Other rules, such as Circular 230's standards for written advice, cover the planning.\n\nThe $1,000 minimum matters when the income that counts is below $2,000.\n\nSee [Who Answers for a Position](/textbook/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#who-answers-for-a-position).",
+      "followups": [
+        "When is later advice too small to count?",
+        "What support does an undisclosed position need?",
+        "What if her earlier advice was timed to avoid the rules?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01389.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check that she is a preparer.** The question says that she is a nonsigning preparer. Her later hours are 12 of 52, about 23% of her time, well above the 5% that would be ignored.\n2. **Check that the penalty applies.** The position was unreasonable and not disclosed, she should have known, and she has no reasonable cause. It does.\n3. **Split her pay at the closing.** Before: 40 × $400 = $16,000. After: 12 × $400 = $4,800.\n4. **Keep only what counts.** The hours before the deal were tax planning, so the $16,000 drops out. The base is **$4,800**.\n5. **Take 50%.** 50% × $4,800 = $2,400.\n6. **Compare with the minimum.** $2,400 is more than $1,000, so the penalty is **$2,400**.\n\nThe easy slip is skipping step 4. Half of her whole pay, 50% × $20,800, gives $10,400, more than four times the right amount.",
+      "followups": [
+        "What if her later pay had been $1,800?",
+        "What would the penalty be for reckless conduct?",
+        "Whose penalty is computed first in a firm?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01389.mcq-explain-choices": 1,
+    "MCQ-REG-01389.mcq-concept": 1,
+    "MCQ-REG-01389.mcq-steps": 1
+  }
+}

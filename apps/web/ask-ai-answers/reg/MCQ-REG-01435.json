@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01435",
+  "hash": "269e12709d62",
+  "answers": [
+    {
+      "id": "MCQ-REG-01435.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Panda goes on amortizing the $270,000 on the 15-year schedule. The cost of foreign research cannot be written off early, even when the project fails and is abandoned.\n\n**Deduct all of it as a loss in 2028.** This is how most failed investments work: once an asset is worthless, the cost that is left becomes a loss. For capitalized research costs, the law says otherwise. Giving up the project allows no deduction for the balance.\n\n**Deduct it in equal parts over 2028 and 2029.** A two-year choice does exist, but it was for something else: the balance of U.S. research costs from 2022 through 2024. It started with the first tax year beginning after 2024. Panda's research was done in Spain, and its costs are from 2026.\n\n**Go on amortizing it on the 15-year schedule.** This is the answer. Panda deducts $300,000 ÷ 15 = $20,000 for 2028 and for each full year after it. The last half year falls in 2041.\n\n**Amortize it over 60 months from the abandonment.** The 60-month period is an election for U.S. research costs. It starts with the month in which the taxpayer first benefits from the research, and a failed project brings no benefit at all.\n\nThe place where the work is done decides the treatment. If the same laboratory work had been done in the United States, Panda could have deducted all $300,000 in 2026.",
+      "followups": [
+        "How was the $270,000 balance figured?",
+        "What if Panda had sold the research instead?",
+        "Does it matter that the laboratory is a separate company?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01435.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens to the cost of foreign research when the project is given up.\n\nResearch done outside the United States must be capitalized and amortized over **15 years**, starting at the **midpoint** of the tax year in which the costs are paid. There is no election out of it. Research done in the United States is generally deducted currently. The difference is meant to encourage companies to do their research at home.\n\nThe 15-year rule would be easy to escape if a company could deduct the balance by declaring a project dead. So the law closes that door. If property that the costs were for is disposed of, retired, or abandoned, the taxpayer gets **no deduction** for what is left. The amortization goes on as if nothing had happened.\n\nCompare a building or a machine: if it is abandoned, the basis that is left is generally a loss. Research is harder to check from the outside: what a failed project taught may be used in the next one.\n\nPanda paid $300,000 in 2026, for a yearly amount of $20,000. It deducted $10,000 for 2026, half a year, and $20,000 for 2027, which leaves $270,000. The failure in 2028 is bad news for the business, but it does nothing for the return: Panda deducts $20,000 again. See [The Choices for Research Costs](/textbook/reg/property-transactions/cost-recovery-depreciation-and-amortization#the-choices-for-research-costs).",
+      "followups": [
+        "What if part of the work had been done in Texas?",
+        "When does the 15-year period end?",
+        "Can U.S. research costs be amortized instead of deducted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01435.mcq-explain-choices": 1,
+    "MCQ-REG-01435.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01426",
+  "hash": "72aa13590f5d",
+  "answers": [
+    {
+      "id": "MCQ-REG-01426.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $344,000: $260,000 of bonus depreciation on the furniture, plus $84,000 of regular depreciation on the equipment at the mid-quarter rate. The furniture stays in the 40% test although its whole cost is deducted.\n\n**$84,000.** This is the right depreciation on the equipment, but it leaves out the furniture. Bonus depreciation is part of the year's depreciation deduction.\n\n**$260,000.** This is the bonus depreciation alone. Electing out for 5-year property does not mean no deduction for it. The equipment goes to regular MACRS.\n\n**$308,000.** This gives the equipment the half-year rate: $240,000 × 20% = $48,000, plus $260,000. It assumes that the furniture drops out of the 40% test because no basis is left after bonus depreciation. That is how Section 179 works, not bonus depreciation. The furniture stays in, and it is $260,000 of $500,000, or 52%.\n\n**$344,000.** This is the answer. With 52% of the year's property placed in service in the last quarter, the mid-quarter convention applies. The equipment was placed in service in the first quarter: $240,000 × 35% = $84,000. The furniture's deduction is not affected, because 100% of its cost is deducted whatever the convention.\n\nHere the mid-quarter convention helps Panda. The equipment came early in the year, so it gets 10.5 months of depreciation in place of six, which is worth $36,000 more in 2026.",
+      "followups": [
+        "What if Panda had expensed the furniture under Section 179?",
+        "What if the equipment had been bought in August?",
+        "Why would Panda elect out for the equipment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01426.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests whether property that takes bonus depreciation still counts in the 40% test. It does.\n\nTwo provisions let a business deduct a cost at once, and the test treats them differently:\n\n- **Section 179** comes off first. Cost expensed under it is not in the test, on the top or on the bottom.\n- **Bonus depreciation** stays in. The cost counts in full, although nothing may be left to depreciate.\n\nSo the convention can matter even when most of a company's property is written off in the first year. For an asset with 100% bonus depreciation, it changes nothing. For any other property of the same year, it decides the first-year rate. That property may be a class for which the taxpayer elected out, or property that gets no bonus depreciation, such as an asset bought from a related party.\n\nPanda has both kinds. The December furniture takes 100% bonus depreciation, and the March equipment does not. The furniture makes the last quarter 52% of the year, which is more than 40%, so the mid-quarter convention applies to everything. The equipment gets the first-quarter rate of 35% rather than 20%.\n\nThe effect can go either way. Property from the first half of the year gains from the change, and property from the second half loses. See [Why It Still Matters With 100% Bonus](/textbook/reg/property-transactions/cost-recovery-depreciation-and-amortization#why-it-still-matters-with-100-bonus).",
+      "followups": [
+        "Which property gets no bonus depreciation in 2026?",
+        "Does an office building bought in December count in the test?",
+        "How does a taxpayer elect out of bonus depreciation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01426.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Run the 40% test first.** Bonus depreciation does not take the furniture out of it. Last quarter: $260,000. Year: $240,000 + $260,000 = $500,000. Share: 52%.\n2. **Pick the convention.** 52% is more than 40%, so the mid-quarter convention applies.\n3. **Furniture.** It takes 100% bonus depreciation: $260,000. No basis is left, so the convention does not matter for it.\n4. **Equipment.** Panda elected out for 5-year property, so it gets regular MACRS. March is in the first quarter: $240,000 × 35% = $84,000.\n5. **Add the two.** $260,000 + $84,000 = $344,000.\n\nThe slip to avoid is testing the equipment alone. It was all placed in service in March, which would seem to leave the half-year rate: $240,000 × 20% = $48,000, for a total of $308,000. Test all of the year's property together, before any bonus depreciation.",
+      "followups": [
+        "What would Panda deduct without electing out?",
+        "What if the furniture had cost $160,000?",
+        "What is the equipment's depreciation in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01426.mcq-explain-choices": 1,
+    "MCQ-REG-01426.mcq-concept": 1,
+    "MCQ-REG-01426.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01390",
+  "hash": "2d9dcbc08a65",
+  "answers": [
+    {
+      "id": "MCQ-REG-01390.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Ravi's penalty is $665, for the refund check. He is a nonsigning preparer, so signing, adding a PTIN, and giving the client a copy were not his duties. Leaving a client's refund check alone was.\n\n**$0.** This treats a nonsigning preparer as free of every duty. Some duties belong to the signer alone, but the ban on endorsing or cashing a client's refund check covers every preparer of the return.\n\n**$665.** This is the answer. There was one check, at $665. It does not matter whether the tax on the return was right, or whether Ravi meant to pass the money on to the client.\n\n**$730.** This adds $65 for the missing signature. The person with primary responsibility for the whole return has to sign it, and that was the partner. Ravi prepared one schedule.\n\n**$860.** This adds $65 three times, for the signature, the PTIN, and the copy: $195 + $665. Ravi did leave all three undone, but a penalty follows a duty, and none of these was his. The signature and the PTIN were the partner's. The copy was the firm's, because a signing preparer who works for a firm leaves that duty to it.\n\nThe Schedule C still matters. It is a substantial portion of the return, which is what makes Ravi a preparer and brings the $665 rule down on him. A clerk who had only typed numbers would not be one.",
+      "followups": [
+        "Which other duties do nonsigning preparers have?",
+        "What do the partner and the firm owe here?",
+        "Does the penalty change if the client agreed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01390.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Some of a preparer's duties are about the **return**, and one person can do them for everybody. Others are about how a preparer **behaves**, and each person has to do those alone. That is the idea behind the split between signing and nonsigning preparers.\n\n**The signing preparer's duties:** sign the return, put a PTIN on it, give the client a copy, and keep a copy or a list. When that person works for a firm, the firm has to give the client the copy and keep one, while the signature and the PTIN stay with the individual.\n\n**Every preparer's duties:** never endorse or cash a client's refund check, do the due diligence for the credits and the head of household status that they decide, and have enough support for each position.\n\nThe ban on refund checks is strict. It applies even to a deposit into a client's trust account, and the penalty is charged for each check. A client's refund should go straight to the client.\n\nRavi prepared a substantial portion of the return for pay without being responsible for the whole, so he is a nonsigning preparer. The three $65 items are on the first list. The check is on the second, so $665 is all that he owes.\n\nSee [Which Duties Reach a Nonsigning Preparer](/textbook/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#which-duties-reach-a-nonsigning-preparer).",
+      "followups": [
+        "Are these penalties capped each year?",
+        "Do they apply if the tax is right?",
+        "What is due diligence for a nonsigning preparer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01390.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify Ravi.** He was paid, he prepared a substantial portion of the return, and a partner had primary responsibility for it. He is a **nonsigning preparer**.\n2. **List what went wrong.** No signature, no PTIN, no copy for the client, and one refund check endorsed and cashed.\n3. **Keep the failures that were his duty.** The signature and the PTIN belong to the signing preparer. The copy belongs to the signing preparer's firm. The check is off limits for every preparer. One failure is left.\n4. **Price it.** 1 check × $665 = **$665**.\n5. **Check the other amounts.** $665 + $65 = $730 adds the signature, and $665 + 3 × $65 = $860 adds all three.\n\nThe easy slip is starting from the list of failures and multiplying. Ask whose duty each one was first, and then apply the amounts. The question gives the $65 rate because the reader has to decide not to use it.",
+      "followups": [
+        "What if Ravi had cashed two checks?",
+        "What would the partner owe on this return?",
+        "What if Ravi had prepared the whole return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01390.mcq-explain-choices": 1,
+    "MCQ-REG-01390.mcq-concept": 1,
+    "MCQ-REG-01390.mcq-steps": 1
+  }
+}

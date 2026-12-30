@@ -62,6 +62,18 @@ Agent claims authority, principal silent: apparent authority?
 
 **No.** Apparent authority must come from the **principal's** words or conduct, which lead a reasonable third party to believe the agent has authority. An agent's own claims never create it.
 
+## impostor-in-a-store
+title: Impostor in a store
+section: an-impostor-in-the-store
+
+Impostor poses as a salesperson: when is the store liable?
+
+???
+
+When the store's own **lack of care** let it happen, and the customer used **ordinary care** (agency by estoppel).
+
+There is no apparent authority, because the store did nothing to make the impostor look like its agent.
+
 ## ratification-requirements
 title: Requirements for ratification
 section: ratification
@@ -178,6 +190,43 @@ No authority, no ratification: who is liable to the third party?
 
 **The agent, personally**, for breaching the implied promise that the agent had authority. The principal is not bound.
 
+## hidden-principal-as-plaintiff
+title: Lawsuit by an undisclosed principal
+section: when-the-hidden-principal-enforces-the-contract
+
+May an undisclosed principal enforce the contract?
+
+???
+
+**Yes**, and so may the agent. It is no defense that the third party would have refused to deal with the principal.
+
+The third party may be able to cancel for **fraud** if the agent falsely said that nobody stood behind it.
+
+## agent-running-a-hidden-business
+title: Agent who runs a hidden principal's business
+section: when-the-hidden-principal-enforces-the-contract
+
+Undisclosed principal's agent goes past a secret limit: who is bound?
+
+???
+
+**Generally only the agent.**
+
+If the principal put the agent **in charge of its business**, the principal is liable too, for purchases that are **usual** in such a business, even if it had forbidden them.
+
+## third-party-who-knew
+title: Third party who knew of the limit
+section: when-nobody-is-bound
+
+Third party knew that the agent had no authority: who is bound?
+
+???
+
+**Nobody**, unless the principal ratifies.
+
+- **Principal:** no apparent authority, because the third party knew the truth.
+- **Agent:** no breach of the implied promise of authority, because the third party was not misled.
+
 ## respondeat-superior
 title: Respondeat superior
 section: torts
@@ -200,6 +249,21 @@ Detour vs. frolic: employer's liability
 
 - **Detour:** a minor side trip on the job. It stays within the scope of employment, so the **employer is liable**.
 - **Frolic:** a substantial departure for purely personal reasons. It is outside the scope, so only the employee is liable.
+
+## end-of-a-frolic
+title: End of a frolic
+section: coming-back-from-a-frolic
+
+When does a frolic end?
+
+???
+
+When the employee is **both**:
+
+1. acting for the **employer** again, and
+2. **reasonably near** the place and hours of the job.
+
+Meaning to go back is not enough.
 
 ## intentional-torts-of-employees
 title: Intentional torts by employees

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01365",
+  "hash": "a7c0ebcd2d45",
+  "answers": [
+    {
+      "id": "MCQ-REG-01365.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,000. The cabin is not a residence, so its costs may exceed the rent and produce a $14,000 loss. That loss is passive, and Viv's rental allowance at $130,000 of modified adjusted gross income (AGI) is $10,000.\n\n**$0.** This applies the limit for a home used as a residence, which stops deductions at the rent. That needs personal use of more than the greater of 14 days or 10% of the rental days. Here 10% of 190 is 19 days, and Viv used the cabin for 10.\n\n**$4,000.** This is what remains suspended: $14,000 - $10,000. It carries forward until Viv has passive income, has room under the allowance in a later year, or sells the cabin.\n\n**$10,000.** The allowance starts at $25,000 and falls by half of modified AGI over $100,000: $25,000 - 50% × $30,000 = $10,000. Viv qualifies because she actively participates, and because her guests stay more than 7 days on average, so the cabin is a rental activity.\n\n**$14,000.** This stops after finding the loss. It would be right if her modified AGI were $100,000 or less, when the whole $25,000 allowance would cover it.\n\nThe loss itself takes a step that is easy to miss. The $40,000 of costs is for the whole year, and only 190 / 200 = 95% of it, $38,000, belongs to the rental. Using all $40,000 would give a loss of $16,000.",
+      "followups": [
+        "When can Viv use the suspended $4,000?",
+        "What if her guests stayed 5 days on average?",
+        "What happens to the 5% personal share of the costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01365.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens when a vacation home is used too little by its owner to be a residence.\n\nTwo sets of rules can hold back the loss on a vacation home, and only one applies at a time.\n\n- **Used as a residence** (personal use over the greater of 14 days or 10% of the rental days): deductions stop at the rent, and the rest carries forward. The passive activity rules stay out.\n- **Not a residence:** the rental share of the costs is deductible in full, even past the rent. The passive activity rules then decide when the loss can be used.\n\nThe costs are shared by days in both cases, since even a few personal days are not a rental cost.\n\nA rental loss is passive, so it normally offsets only passive income. An owner who actively participates may deduct up to $25,000 against other income. That allowance is meant for people of moderate income, so it shrinks by 50% of modified AGI over $100,000 and is gone at $150,000. It covers only a rental activity, which requires stays of more than 7 days on average.\n\nViv's 10 days are within the 19 allowed, so the cabin is not a residence. Her loss is $24,000 - $38,000 = $14,000. At $130,000 of modified AGI, she may use $10,000 of it now. See [When the Home Is Not a Residence](/textbook/reg/taxation-of-individuals/loss-limitations#when-the-home-is-not-a-residence).",
+      "followups": [
+        "What does active participation take?",
+        "What if Viv had used the cabin for 20 days?",
+        "Can Viv itemize her share of the mortgage interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01365.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test for a residence.** 10% × 190 = 19 days, which is more than 14. Viv's 10 days are within 19, so the cabin is not a residence, and its loss is not cut off at the rent.\n2. **Find the rental share.** 190 / (190 + 10) = 95%.\n3. **Compute the loss.** 95% × $40,000 = $38,000 of costs. $24,000 - $38,000 = a $14,000 loss.\n4. **Check for the allowance.** The stays average 10 days, which is over 7, so it is a rental activity. Viv actively participates.\n5. **Shrink the allowance.** $25,000 - 50% × ($130,000 - $100,000) = $10,000.\n6. **Take the smaller amount.** The loss is $14,000 and the allowance $10,000, so Viv deducts $10,000 and suspends $4,000.\n\nThe answer is $10,000.\n\nThe slip to avoid is treating any personal use as enough for the residence limit, which gives $0. Always run the day test first.",
+      "followups": [
+        "What if modified AGI were $90,000?",
+        "What if Viv had $6,000 of passive income?",
+        "Would a sale of the cabin free the suspended loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01365.mcq-explain-choices": 1,
+    "MCQ-REG-01365.mcq-concept": 1,
+    "MCQ-REG-01365.mcq-steps": 1
+  }
+}

@@ -822,7 +822,7 @@ export const simulations: TbsQuestion[] = [
           cell("Losses suspended and carried forward to 2027"),
           num(
             18000,
-            "$72,000 of losses - $54,000 allowed = $18,000 ($13,500 ordinary and $4,500 §1231, each keeping its character). Her stock and debt basis are both zero at year end, and later net income will restore the note's basis first.",
+            "$72,000 of losses - $54,000 allowed = $18,000 ($13,500 ordinary and $4,500 §1231, each keeping its character). Her stock and debt basis are both zero at year end, and a later net increase (income less losses and distributions) will restore the note's basis first.",
           ),
           num(
             24000,

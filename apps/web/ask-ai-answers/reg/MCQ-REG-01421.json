@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01421",
+  "hash": "01995d143e13",
+  "answers": [
+    {
+      "id": "MCQ-REG-01421.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 45.0%: $90,000 of furniture in December, out of the $200,000 of property that belongs in the test. The office building and the forklift are left out.\n\n**9.0%.** This divides $90,000 by everything that Grizzly bought, $1,000,000. The building alone is $750,000 of that. It is 39-year property, which has its own mid-month convention and never enters the 40% test. The forklift does not belong there either.\n\n**36.0%.** This takes out the building but keeps the forklift: $90,000 ÷ $250,000. It is the dangerous mistake here, because 36% would keep the half-year convention. Property bought and sold in the same year gets no MACRS depreciation, and it is left out of the test.\n\n**45.0%.** This is the answer. The machinery ($70,000), the computers ($40,000), and the furniture ($90,000) come to $200,000, and $90,000 ÷ $200,000 = 45.0%. That the three assets fall in different classes does not matter, because the test takes the year's property together.\n\n**81.8%.** This compares December with the other quarters, $90,000 ÷ $110,000. The bottom of the fraction is the whole year, so the last quarter's property belongs there as well.\n\nSince 45% is more than 40%, the mid-quarter convention applies to the machinery, the computers, and the furniture. The building keeps the mid-month convention.",
+      "followups": [
+        "How much depreciation would the February machinery get?",
+        "What if Grizzly expensed some furniture under Section 179?",
+        "Why does a forklift sold in the same year get no depreciation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01421.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what goes into the 40% test for the mid-quarter convention.\n\nThe half-year convention gives half a year of depreciation to every asset, even one bought on December 30. The mid-quarter convention limits that gift. It replaces the half-year convention when **more than 40%** of the year's property was placed in service in the last three months of the tax year.\n\nThe test is a fraction, and most mistakes come from putting the wrong things in it. The top is the basis placed in service in the last quarter. The bottom is the basis for the whole year, the last quarter included. These stay out of both:\n\n- 27.5- and 39-year buildings, which use the mid-month convention\n- property bought and sold in the same year, which gets no MACRS depreciation\n- cost expensed under Section 179\n- anything that MACRS does not cover, such as land, software, and goodwill\n\nCost deducted as bonus depreciation, on the other hand, stays in.\n\nFor Grizzly, the building and the forklift drop out. What is left is $70,000 + $40,000 + $90,000 = $200,000, with $90,000, or 45%, in December. The convention then reaches back over the whole year: the February machinery is treated as placed in service in the middle of the first quarter, and the furniture in the middle of the last. See [A Year of Purchases, Tested](/textbook/reg/property-transactions/cost-recovery-depreciation-and-amortization#a-year-of-purchases-tested).",
+      "followups": [
+        "Does property under ADS count in the test?",
+        "What happens when the share is exactly 40%?",
+        "Which quarter is last for a June 30 year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01421.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Cross out real property.** The office building is 39-year property, so its $750,000 is not in the test.\n2. **Cross out property that came and went.** The forklift was bought in April and sold in September of the same year. Its $50,000 is out too.\n3. **Subtract any Section 179 deduction.** Grizzly made no election, so there is nothing to take off.\n4. **Add up what is left.** $70,000 + $40,000 + $90,000 = $200,000.\n5. **Find the last quarter's part.** Grizzly has a calendar year, so the quarter is October through December. Only the furniture falls in it: $90,000.\n6. **Divide.** $90,000 ÷ $200,000 = 45.0%.\n\nThat is more than 40%, so the mid-quarter convention applies. The slip to avoid is leaving the forklift in. It gives $90,000 ÷ $250,000 = 36.0%, which points to the wrong convention for every asset.",
+      "followups": [
+        "What would the deduction be under the mid-quarter convention?",
+        "How much Section 179 would bring the share to 40%?",
+        "What if the furniture had arrived in September?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01421.mcq-explain-choices": 1,
+    "MCQ-REG-01421.mcq-concept": 1,
+    "MCQ-REG-01421.mcq-steps": 1
+  }
+}

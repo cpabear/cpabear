@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01473",
+  "hash": "35a44534e9c5",
+  "answers": [
+    {
+      "id": "MCQ-REG-01473.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $24,000. Schedule M-1 starts with net income per books, and only the gain on the shares is in it. The gain on the bonds went to other comprehensive income.\n\n**$0.** This reasons that nothing was sold, so nothing needs an adjustment. The first half is right: the return counts neither gain in 2026. But the books already count the gain on the shares in net income. Unless Bear takes it out, it pays tax on a gain that it has not realized.\n\n**$9,000.** This switches the two investments. It takes out the gain on the bonds, which net income never included, and leaves in the gain on the shares, which it did.\n\n**$24,000.** This is the answer. Shares held without significant influence are carried at fair value, with the change in net income. The return waits for the sale, so Bear subtracts the $24,000 now and reverses it when it sells the shares.\n\n**$33,000.** This takes out both gains because both investments are carried at fair value. The balance sheet does show both at fair value. What matters for Schedule M-1 is where the change in value went. Subtracting $9,000 that was never in net income would make taxable income $9,000 too low.\n\nSo for each investment, ask first whether its gain is in net income. If it is not, there is nothing to take out.",
+      "followups": [
+        "What if the bonds had a credit loss?",
+        "What happens on Schedule M-1 when Bear sells the shares?",
+        "How would a loss on the shares be treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01473.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which changes in fair value need an adjustment on Schedule M-1: only those that went through net income.\n\nSchedule M-1 is a bridge from net income per books to taxable income. It corrects items that are in one and not in the other. An item in neither needs no correction.\n\nThe tax law counts a gain on an investment like these when it is sold, not when its price rises. So an unrealized gain is never in taxable income. Whether it is in net income depends on the investment:\n\n- **Shares held without significant influence,** with a readily determinable fair value: the change in value goes through **net income**. An unrealized gain is subtracted on Schedule M-1, and an unrealized loss is added back.\n- **Available-for-sale debt securities:** the balance sheet shows fair value too, but the unrealized gain or loss goes to **other comprehensive income**. Net income never includes it while the bonds are held, so there is no adjustment. A credit loss is the exception: it goes through net income.\n\nThe adjustment for the shares is temporary. When they are sold, the return counts the whole gain from cost, the books count only the change since the last balance sheet date, and Schedule M-1 makes up the gap.\n\nFor Bear, the $24,000 on the shares is in net income and comes out. The $9,000 on the bonds was never there. See [Adjustments That Add Up to Zero](/textbook/reg/taxation-of-entities/book-tax-differences#adjustments-that-add-up-to-zero).",
+      "followups": [
+        "Why does GAAP treat the shares and the bonds differently?",
+        "Does the gain on the bonds create deferred tax?",
+        "How do equity method shares differ from these?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01473.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Name the starting point.** Schedule M-1 starts with net income per books, so the question for each gain is whether net income includes it.\n2. **Shares of the public company.** Bear has no significant influence, so the shares are carried at fair value with the change in net income. The $24,000 gain is in book income.\n3. **Bonds.** They are available for sale, so the $9,000 gain is in other comprehensive income. Net income does not include it.\n4. **Turn to the return.** Bear sold neither investment, so the return counts $0 for both.\n5. **Compute the adjustment.** Shares: $24,000 on the books less $0 on the return means subtract $24,000. Bonds: $0 less $0 means no adjustment.\n\nThe slip to avoid is adding the two gains because both investments are at fair value: $24,000 + $9,000 = $33,000. That takes $9,000 out of net income that was never in it.",
+      "followups": [
+        "What if both investments had fallen in value?",
+        "What if Bear sold the shares early in 2027?",
+        "What if the shares were accounted for by the equity method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01473.mcq-explain-choices": 1,
+    "MCQ-REG-01473.mcq-concept": 1,
+    "MCQ-REG-01473.mcq-steps": 1
+  }
+}

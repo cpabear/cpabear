@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01482",
+  "hash": "3af38204e636",
+  "answers": [
+    {
+      "id": "MCQ-REG-01482.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,000 of fines paid to a city. The tax expense on the books points to $10,000 more of permanent add-backs than the list has, and a fine is one.\n\nThe test is that total federal tax expense, current and deferred, equals 21% of income before tax plus the permanent differences. The list gives 21% × ($400,000 + $10,000) = $86,100. The books show $88,200, which is $2,100 more, and $2,100 ÷ 21% = $10,000.\n\n**$10,000 of accrued warranty costs, not yet paid.** These are added back too, but they are deducted later. Leaving them out changes current tax by $2,100 and deferred tax by the same amount the other way, so the total does not move.\n\n**$10,000 of interest earned on city bonds.** This is permanent, so the test would notice it. But it is subtracted. If it were missing, the books' tax expense would be lower than the list suggests, not higher.\n\n**$10,000 of tax depreciation above book depreciation.** This is temporary, like the warranty costs. The tax it saves now is recorded as deferred tax expense, so the total stays the same.\n\n**$10,000 of fines paid to a city.** This is the answer. The return never deducts a fine, so it raises tax expense by 21% × $10,000 = $2,100 with nothing to offset it later. That is the whole gap.",
+      "followups": [
+        "How could the preparer find a missing temporary difference?",
+        "What if a tax credit had been claimed?",
+        "What tax expense would show missing city bond interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01482.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests a check on a list of book-tax differences: whether the tax expense on the books agrees with the permanent differences on the list.\n\nTotal federal income tax expense has two parts. **Current** tax is the tax on this year's return. **Deferred** tax is the tax that this year's temporary differences move to or from other years.\n\nA **temporary** difference changes both parts by the same amount in opposite directions. Extra depreciation lowers current tax and raises deferred tax, so the total stays put. A **permanent** difference changes current tax only, with no deferred tax to balance it. So the total depends on permanent differences alone:\n\nTotal tax expense = 21% × (income before tax + permanent differences)\n\nIf the books are right and the two sides do not match, a permanent difference may be missing from the list. The direction of the gap says which way: more expense than expected points to a missing add-back, and less points to missing tax-exempt income.\n\nThe check has limits. It works only when the rate has not changed and there are no credits, special deductions, valuation allowance, or other tax adjustments. And it says nothing about a missing temporary difference.\n\nKodiak's books show $88,200, and the list explains $86,100. The $2,100 between them is 21% of a $10,000 permanent add-back, such as a fine. See [The List, and Two Checks](/textbook/reg/taxation-of-entities/book-tax-differences#the-list-and-two-checks).",
+      "followups": [
+        "Why does a change in the tax rate break the check?",
+        "How do permanent differences change the effective tax rate?",
+        "What does the dividends-received deduction do to this check?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01482.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the expense that the list explains.** Income before tax plus the permanent differences, times the rate: 21% × ($400,000 + $10,000) = $86,100. Leave out the $60,000 of temporary differences, because they do not change the total.\n2. **Compare it with the books.** $88,200 - $86,100 = $2,100 more expense than the list explains.\n3. **Turn the gap into a difference.** $2,100 ÷ 21% = $10,000.\n4. **Decide the kind.** Only a permanent difference changes total tax expense, so the warranty costs and the depreciation are out.\n5. **Decide the direction.** The expense is higher than expected, so the missing item is added back. City bond interest is subtracted, so it is out too. That leaves the fines.\n6. **Check it.** 21% × ($400,000 + $20,000) = $88,200, the amount on the books.\n\nThe slip to avoid is using taxable income in step 1. Tax on $350,000 is $73,500, which is the current part alone.",
+      "followups": [
+        "How much of the $88,200 is deferred tax?",
+        "What if the books had shown $84,000?",
+        "What would the first check of adding up the list find?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01482.mcq-explain-choices": 1,
+    "MCQ-REG-01482.mcq-concept": 1,
+    "MCQ-REG-01482.mcq-steps": 1
+  }
+}

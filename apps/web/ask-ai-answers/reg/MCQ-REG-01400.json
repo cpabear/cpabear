@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01400",
+  "hash": "09b4b7178cad",
+  "answers": [
+    {
+      "id": "MCQ-REG-01400.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Panda owes the contract price, less any damages for the lining. It rejected the jackets properly, then undid the rejection by selling them as its own.\n\n**Panda owes nothing, because it rejected the jackets promptly.** The rejection was good when Panda made it. But a rejection means that the goods still belong to the seller. A buyer that then acts as their owner contradicts itself, and the seller may treat that act as an acceptance. By suing for the price, Cub did.\n\n**Panda owes nothing, because it may still revoke an acceptance.** Revocation protects a buyer that accepted without discovering a hidden defect, or because it expected a cure that never came. Panda knew about the lining before it put the jackets on sale, and nothing says that Cub had promised to fix it.\n\n**Panda owes only what the jackets bring, because it sells them for Cub.** A merchant buyer may have to sell rejected goods for the seller's account, but only if the seller has no agent or place of business nearby, and then on the seller's instructions, or without any if the goods are perishable or losing value quickly. Jackets can wait for Cub to collect them, and Panda was selling for itself.\n\n**Panda owes the contract price, less any damages for the lining.** This is the answer. Acceptance makes the buyer owe the price. It does not erase the defect. Panda told Cub about the lining within a reasonable time, so it can still claim the loss in value.",
+      "followups": [
+        "What should Panda have done with the jackets?",
+        "How is the damage from the wrong lining measured?",
+        "What if Panda had paid half the price in advance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01400.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A buyer that receives the wrong goods has to choose: they are the seller's goods, or they are its own. It cannot have both.\n\n**If it rejects,** it must do so within a reasonable time after delivery and notify the seller. From then on, it holds the goods for the seller. It must take reasonable care of them until the seller can collect them, and it may not use them as its own.\n\n**If it accepts,** it owes the contract price. There are three ways to accept:\n\n- telling the seller, after a reasonable chance to inspect, that it will take the goods,\n- failing to reject them in time, or\n- doing something that only an owner would do, such as putting them on sale.\n\nThe third way needs no words, and it can happen even after a rejection. The seller then has a choice. It may object to the misuse of its goods, or treat the act as an acceptance and ask for the price.\n\nAccepting is not the same as giving up. A buyer that has notified the seller of a defect within a reasonable time can still recover its damages, usually the difference between the value of the goods as promised and as delivered.\n\nPanda rejected in time, then put all 200 jackets on sale. Cub treated that as an acceptance, so Panda owes the price, less its damages for the lining. See [Rejecting, Accepting, and Revoking in Time](/textbook/reg/business-law/sales-article-of-the-ucc#rejecting-accepting-and-revoking-in-time).",
+      "followups": [
+        "When may a rejecting buyer resell the goods?",
+        "Can the seller cure after the buyer rejects?",
+        "What happens if the buyer never gives notice of a defect?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01400.mcq-explain-choices": 1,
+    "MCQ-REG-01400.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01474",
+  "hash": "382ef4d32173",
+  "answers": [
+    {
+      "id": "MCQ-REG-01474.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000. The return shows a gain of $60,000, measured from cost, and the books show $20,000, measured from the investment account. Schedule M-1 adds the gap between them.\n\n**$20,000.** This is the gain on the books: $360,000 less the investment account of $340,000. Net income already includes it. Adding it again would count it twice and still leave $20,000 of the taxable gain out.\n\n**$30,000.** This adds the dividends that Panda received. They were taxable in 2025 and 2026, and Panda added them on Schedule M-1 in those years. In 2027, they matter only because they had reduced the investment account.\n\n**$40,000.** This is the answer. The gain is $360,000 - $300,000 = $60,000 on the return and $360,000 - $340,000 = $20,000 on the books, so $40,000 is still missing from book income.\n\n**$60,000.** This is the whole taxable gain, and it is a natural amount to pick, because it is what the return reports. But Schedule M-1 starts with net income, which already has $20,000 of the gain. Adding $60,000 would put $80,000 into taxable income.\n\nThe amount can be checked against the earlier years. Panda subtracted $70,000 of earnings and added $30,000 of dividends, a net subtraction of $40,000. The sale adds the same $40,000 back, so the temporary difference has fully reversed.",
+      "followups": [
+        "What if Panda had sold the stock for $320,000?",
+        "What dividends-received deduction did Panda take?",
+        "Is the taxable gain a capital gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01474.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an equity method difference reverses when the investment is sold. The books and the return start from different amounts, so the same sale gives each a different gain.\n\n**On the books,** the investment account follows the investee. It goes up by the investor's share of earnings and down by the dividends received. By the sale, it holds the cost plus the earnings that were not paid out.\n\n**On the return,** none of that happened. The investee's earnings were never the investor's income, and the dividends were taxed when received. The basis is still the cost.\n\nSo the return's gain is larger by the investor's share of the earnings that were kept in the investee. The books counted those earnings year by year, and the return counts them only now, as part of the gain. Schedule M-1 adds them in the year of sale. If the investee had paid out more than it earned, the gap would run the other way.\n\nThis is what makes the difference **temporary**. From the purchase to the sale, both sides count the same total. The part that never turns around is the dividends-received deduction, which comes after Schedule M-1 ends.\n\nFor Panda, the kept earnings are $70,000 - $30,000 = $40,000, which is also the gap between the $60,000 taxable gain and the $20,000 book gain. See [From the Purchase to the Sale](/textbook/reg/taxation-of-entities/book-tax-differences#from-the-purchase-to-the-sale).",
+      "followups": [
+        "Why do dividends reduce the investment account?",
+        "What did Schedule M-1 show in 2025 and 2026?",
+        "What deferred tax existed just before the sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01474.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Build the investment account.** Start with the cost, add the share of earnings, and take off the dividends: $300,000 + $70,000 - $30,000 = $340,000.\n2. **Find the gain on the books.** $360,000 - $340,000 = $20,000. Net income for 2027 includes it.\n3. **Find the gain on the return.** The basis is the cost: $360,000 - $300,000 = $60,000.\n4. **Find the adjustment.** The return has $60,000 and the books have $20,000, so Panda adds $60,000 - $20,000 = $40,000.\n5. **Check it with the earlier years.** In 2025 and 2026, Panda subtracted $70,000 of earnings and added $30,000 of dividends, a net subtraction of $40,000. Adding $40,000 now brings the total to zero.\n\nAn easy slip is to add all $60,000. Schedule M-1 starts with net income, so add only the part of the gain that is not there yet.",
+      "followups": [
+        "What if the investee had paid $80,000 of dividends to Panda?",
+        "What if the stock had sold for less than its cost?",
+        "How would the adjustment change at 15% ownership?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01474.mcq-explain-choices": 1,
+    "MCQ-REG-01474.mcq-concept": 1,
+    "MCQ-REG-01474.mcq-steps": 1
+  }
+}

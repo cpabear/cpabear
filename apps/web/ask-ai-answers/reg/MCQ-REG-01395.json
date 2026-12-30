@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01395",
+  "hash": "568efa03d8f3",
+  "answers": [
+    {
+      "id": "MCQ-REG-01395.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $9,500. Polar can get as many tractors as it can sell, so Bear's breach cost it a whole sale, and it recovers the profit on that sale plus its incidental damages.\n\n**$0.** This subtracts the resale price from the contract price: $48,000 - $48,000 = $0. The formula assumes that the second customer took Bear's place. But that customer would have bought a tractor anyway, and Polar could have supplied both. Without the breach, Polar would have made two sales, and it made one.\n\n**$500.** This uses the same price difference of $0 and adds the storage and insurance. It pays Polar back for a month of costs but still ignores the lost sale.\n\n**$9,000.** This is the profit on the lost sale: $48,000 - $39,000 = $9,000. It leaves out the $500 that Polar spent because Bear did not take the tractor. Lost profit and incidental damages are separate losses, and a lost-volume seller recovers both.\n\n**$9,500.** This is the answer: $9,000 of lost profit plus $500 of incidental damages. It puts Polar where it would have been if Bear had kept its promise, with a $9,000 profit from Bear and nothing spent on a month of storage.\n\nThe result would change if Polar had only this one tractor and could not get another. Then it could have made only one sale. The second customer would have replaced Bear, and Polar's damages would be the $500.",
+      "followups": [
+        "Why does the lost profit include overhead?",
+        "What if the second customer had paid only $46,000?",
+        "What if Bear had paid a $5,000 deposit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01395.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Damages should put the seller where it would have been if the buyer had performed, and for a dealer with plenty of stock, a resale does not do that.\n\nThe usual measure is the contract price minus the resale price. It rests on an assumption: the second buyer could buy only because the first one backed out. That is true of a seller with one item. It is not true of a dealer or manufacturer that can get or build as many as it can sell. That seller would have sold to both buyers. It has lost a sale, however good the resale price was, and is called a **lost-volume seller**.\n\nFor such a seller, the UCC uses a different measure: the **profit** that it would have made from full performance, including reasonable overhead, plus incidental damages. For a dealer, the profit is normally the selling price minus its cost of the goods. For a manufacturer, it is the price minus the cost of making them.\n\nTwo facts have to be there:\n\n- The seller could have supplied both buyers.\n- The other customer would have bought anyway.\n\nPolar can get as many tractors as it can sell, and another customer paid the same $48,000. So Polar lost its $9,000 profit on the sale to Bear. It also spent $500 to store and insure the tractor, so it recovers $9,500. See [The Lost-Volume Seller](/textbook/reg/business-law/sales-article-of-the-ucc#the-lost-volume-seller).",
+      "followups": [
+        "Can someone selling a used car be a lost-volume seller?",
+        "Are the seller's lawyer's fees incidental damages?",
+        "How does this compare with suing for the whole price?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01395.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Ask whether the resale replaced the lost sale.** Polar can get as many tractors as it can sell, so it could have sold one to Bear and one to the other customer. The resale replaced nothing.\n2. **Choose the measure.** The contract price minus the resale price is $48,000 - $48,000 = $0, which would leave Polar short one sale. Use its lost profit.\n3. **Compute the lost profit.** $48,000 price - $39,000 cost = $9,000.\n4. **Add incidental damages.** Storing and insuring the tractor for a month was a cost of the breach: $9,000 + $500 = **$9,500**.\n\nThe slip to avoid is stopping at $0 or $500 because the resale brought the full price. The words \"as many tractors as it can sell\" are the signal. They tell you that the seller's supply was not the limit, so each lost buyer is a lost sale.",
+      "followups": [
+        "What if Polar's only tractor had gone to the second customer?",
+        "What if the tractor had cost Polar $42,000?",
+        "When does a resale replace the lost sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01395.mcq-explain-choices": 1,
+    "MCQ-REG-01395.mcq-concept": 1,
+    "MCQ-REG-01395.mcq-steps": 1
+  }
+}

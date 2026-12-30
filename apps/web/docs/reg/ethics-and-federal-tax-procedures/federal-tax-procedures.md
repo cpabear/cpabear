@@ -184,7 +184,7 @@ Appeals from the Tax Court and the district courts go to the **U.S. Court of App
 ```drawing
 # Where an appeal goes
 text: Appeals from the Tax Court and the district courts go to the Court of Appeals for the taxpayer's circuit. Appeals from the Court of Federal Claims go to the Federal Circuit. Above both is the Supreme Court, which takes very few tax cases.
-slide: reg/1.5/courts/4
+slide: reg/1.7/courts/4
 tree
 - Supreme Court ;; Takes very few tax cases
   - Court of Appeals, // taxpayer's circuit
@@ -235,7 +235,7 @@ A **refund claim** must be filed within **3 years** of the date the return was f
 ```drawing
 # How long the IRS has for Bear Co.'s return
 text: Bear Co. files on March 1, 2026, but the clock starts on the due date, April 15, 2026. The 3 years end on April 15, 2029. If more than 25% of the gross income was left out, 6 years end on April 15, 2032.
-slide: reg/1.6/clock/3
+slide: reg/1.8/clock/3
 timeline 0..6 pad=90
 - 0 w=300 April 15, 2026 ;; The clock starts
 - 3 w=300 April 15, 2029
@@ -295,7 +295,7 @@ Second, an amount the return leaves out of gross income does not count as omitte
 ```drawing
 # Panda's omission is under the 25% line
 text: Panda left out $300,000. The 6-year period would apply only above $510,000, which is 25% of the $2,040,000 of gross income stated in its return.
-slide: reg/1.6/base/2
+slide: reg/1.8/base/2
 stack max=640 Panda's omitted sales
 - green 300 $300,000 ;; Left out
 - (mark) 510 25% is $510,000

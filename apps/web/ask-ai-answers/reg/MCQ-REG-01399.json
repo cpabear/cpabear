@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01399",
+  "hash": "1750a3e772b2",
+  "answers": [
+    {
+      "id": "MCQ-REG-01399.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $21,000. A seller that learns that its buyer is insolvent may insist on cash for the goods it is about to deliver and for the goods it has already delivered under the same contract.\n\n**$6,000.** This collects the past lots and still leaves the third one on credit. That would put Kodiak at risk for another $15,000 with a buyer that cannot pay. Once Bear is insolvent, Kodiak no longer has to honor the 30-day terms for goods that have not reached Bear.\n\n**$15,000.** This charges cash for the third lot alone. It is a natural answer, because a cash sale of the third lot sounds fair. But the UCC goes one step further: the cash may include payment for all goods delivered earlier under the contract, so the $6,000 for the first two lots belongs in the total.\n\n**$21,000.** This is the answer: $15,000 for the third lot + $6,000 for the first two = $21,000. All three lots are parts of one contract, and it does not matter that the 30 days on the earlier lots may still be running.\n\n**$23,000.** This adds everything that Bear owes: $21,000 + $2,000 = $23,000. The right covers goods delivered under **the contract**, not every debt between the parties. For the $2,000 under the separate contract, Kodiak is an ordinary creditor and must collect in the usual way.",
+      "followups": [
+        "What if Bear cannot pay the $21,000?",
+        "Could Kodiak take back the first two lots?",
+        "What if Bear were late with a payment but solvent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01399.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Credit rests on trust that the buyer will pay later, so a seller that learns its buyer is insolvent does not have to go on giving credit.\n\nA buyer is insolvent under the UCC if it has generally stopped paying its debts in the ordinary course of business, cannot pay them as they come due, or is insolvent under bankruptcy law. When the seller discovers this, it may protect itself at each stage:\n\n- **Before shipping,** it may refuse to deliver except for **cash**.\n- **While the goods are in transit,** it may stop them, whatever the size of the shipment, and then ask for cash.\n- **After the buyer has the goods,** it has only a short time to demand them back.\n\nThe cash that the seller may require has two parts: the price of the goods about to be delivered, and payment for all goods already delivered **under the same contract**. The reason is that the parties made one bargain. The seller need not finish its side while the buyer leaves its own unpaid.\n\nThe buyer is not shut out. The contract still stands, and a buyer that finds the cash is entitled to the goods.\n\nKodiak may ask for $15,000 for the third lot and $6,000 for the first two, or $21,000. The $2,000 comes from another contract, so it stays an ordinary debt. See [Stopping Goods in Transit](/textbook/reg/business-law/sales-article-of-the-ucc#stopping-goods-in-transit).",
+      "followups": [
+        "How does a seller reclaim goods already delivered?",
+        "Does a genuine billing dispute make a buyer insolvent?",
+        "What ends the right to stop goods in transit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01399.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the trigger.** Bear is insolvent, so Kodiak may stop the third lot in transit, whatever its size, and refuse to deliver except for cash.\n2. **Start with the goods being held.** The third lot costs $15,000. The 30-day credit no longer applies to it.\n3. **Add goods already delivered under the same contract.** Bear owes $6,000 for the first two lots: $15,000 + $6,000 = **$21,000**.\n4. **Leave out other debts.** The $2,000 is owed under a separate contract, so it is not part of the cash that Kodiak may require for this lot.\n\nThe slip to avoid is in step 3 or step 4. Some readers stop at $15,000, because only the third lot is being held. Others add everything that Bear owes and reach $23,000. Sort the debts by contract: those under this contract count, and the others do not.",
+      "followups": [
+        "What if Bear had already paid for the first two lots?",
+        "What if Bear pays the $21,000 in cash?",
+        "Can Kodiak recover the cost of stopping the lot?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01399.mcq-explain-choices": 1,
+    "MCQ-REG-01399.mcq-concept": 1,
+    "MCQ-REG-01399.mcq-steps": 1
+  }
+}

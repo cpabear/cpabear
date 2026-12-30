@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01345",
+  "hash": "87134e5bf040",
+  "answers": [
+    {
+      "id": "MCQ-REG-01345.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Bear cannot enforce the promise of free blinds, because it was made a week before Bear and Cub signed a writing that they called their complete and final agreement.\n\n**Yes, because Cub admits that it made the promise.** It seems unfair to ignore a promise that nobody denies. But the parol evidence rule is not a test of honesty. It treats a complete final writing as the last word on what was agreed, so an earlier promise that was left out is taken to have been dropped.\n\n**Yes, because the promise does not contradict the contract.** The blinds do not conflict with any term, and with a writing that was final but not complete, that could matter. Here the parties said that the writing was complete. The rule then keeps out earlier promises that add a term as well as those that contradict one.\n\n**No, because the promise came before a complete writing.** This is the answer. The promise is earlier than the writing, and it adds something that the writing leaves out. No exception fits: Bear does not claim fraud, duress, or a mistake, no term is ambiguous, and the parties themselves said that the writing was complete.\n\n**No, because a contract to remodel a lobby must be in writing.** The result is the same, but the reason is wrong. Remodeling is a service. A contract for services needs a writing only if it cannot be performed within one year, and this job takes three months.\n\nIf Cub had made the promise after the signing, the parol evidence rule would not have kept it out, although Bear would have needed to give consideration for it.",
+      "followups": [
+        "What if Cub had promised the blinds after signing?",
+        "What if Cub had lied about its experience?",
+        "When is a written contract not a complete agreement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01345.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the **parol evidence rule**, which protects a final written contract from earlier promises.\n\nBefore people sign, they talk. They make offers, drop some of them, and settle on others. When they then sign a writing that they intend as their **complete and final agreement**, the law takes them at their word. Evidence of earlier agreements, oral or written, or of oral agreements made at the same time, may not be used to **contradict** the writing or to **add** to it. Each side can then rely on the paper, without a fight later about who said what.\n\nSo the rule turns on two things: when the promise was made, and what the evidence is for. It does not turn on whether the promise was really made. That is why an admission changes nothing.\n\nSome evidence still comes in:\n\n- Fraud, duress, or mistake in forming the contract\n- The meaning of an ambiguous term\n- A condition that had to occur before the contract took effect\n- Proof that the writing was not meant to be complete\n- Any agreement made **after** the writing\n\nHere, the promise was made a week before the signing, it adds free blinds to the job, and the writing says that it is complete. None of the exceptions applies, so Bear cannot enforce the promise. Bear should have had the blinds written into the contract before it signed.\n\nSee [The Parol Evidence Rule](/textbook/reg/business-law/contracts#the-parol-evidence-rule).",
+      "followups": [
+        "How does the rule differ from the Statute of Frauds?",
+        "Does an oral change after signing need consideration?",
+        "How does the UCC treat additional terms?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01345.mcq-explain-choices": 1,
+    "MCQ-REG-01345.mcq-concept": 1
+  }
+}

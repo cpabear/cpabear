@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01456",
+  "hash": "96f8aed91ade",
+  "answers": [
+    {
+      "id": "MCQ-REG-01456.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000; $20,000. Section 1244 covers only stock that the corporation issued for money or property, and Greta received no stock for the second payment.\n\n**$0; $80,000.** This lets the 2023 contribution disqualify everything. It does not. The shares that Greta bought in 2021 are still Section 1244 stock, and she still gets an ordinary loss on what she paid for them.\n\n**$50,000; $30,000.** The $50,000 limit is for a single filer. On a joint return, up to $100,000 of the loss can be ordinary, so the limit cuts nothing here.\n\n**$60,000; $20,000.** This is the answer. The $60,000 that bought new shares is an ordinary loss. The $20,000 raised Greta's basis in those shares, but the loss on that part of the basis is a capital loss.\n\n**$80,000; $0.** The total is under the $100,000 limit, which makes this tempting. But the limit comes second. First ask how much of the loss belongs to Section 1244 stock, and then apply the limit to that amount.\n\nThe split is worth real money. The ordinary $60,000 comes off the couple's other income at once. With no capital gains, only $3,000 of the $20,000 is deductible for 2026, and $17,000 carries forward. If Greta had asked for new shares in return for the $20,000, and those shares had met the same tests, all $80,000 could have been ordinary.",
+      "followups": [
+        "What if Greta had filed as a single person?",
+        "What if she had lent the $20,000 instead?",
+        "Which tests must the corporation meet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01456.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Section 1244 lets an individual treat a loss on small business stock as ordinary, up to $50,000 a year, or $100,000 on a joint return. It is meant to encourage people to buy stock from small companies. So the ordinary loss goes only with **stock issued by the corporation for money or property**.\n\nMoney added later without new shares is a different thing. It is a contribution to the company's capital. It raises the owner's basis, because the owner has put more in. But the corporation issued no stock for it, so that part of the basis does not qualify. A loss on the whole investment then has two parts:\n\n- the part that belongs to the original price, which can be ordinary up to the limit\n- the part that belongs to the later contribution, which is a capital loss\n\nThe order of the steps matters. First divide the loss between the two parts. Then apply the yearly limit to the first part alone. Anything over the limit joins the capital loss.\n\nGreta paid $60,000 for new shares and added $20,000 for none. When the company failed, she lost her full basis of $80,000. The first $60,000 is within the $100,000 joint limit, so it is ordinary. The $20,000 is a capital loss, usable against capital gains and up to $3,000 a year of other income. See [More on Section 1244 Stock](/textbook/reg/property-transactions/gains-and-losses#more-on-section-1244-stock).",
+      "followups": [
+        "What happens if Section 1244 stock is sold at a gain?",
+        "Does stock received for services qualify?",
+        "On which form does the ordinary loss go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01456.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the basis.** $60,000 for the shares + $20,000 contributed later = $80,000.\n2. **Find the loss.** The stock is wholly worthless, so all **$80,000** is lost.\n3. **Separate the part that qualifies.** Greta received new shares only for the $60,000. The $20,000 came with no shares, so it is not Section 1244 stock.\n4. **Apply the limit to that part.** The joint limit is $100,000, and $60,000 is under it, so the ordinary loss is **$60,000**.\n5. **The rest is capital.** $80,000 - $60,000 = **$20,000**.\n\nA slip here is to compare the whole $80,000 with $100,000 and call all of it ordinary. The limit is a ceiling on qualifying losses, and it does not make a loss qualify. A second slip is to use the single filer's $50,000 because only Greta owned the stock. The filing status sets the limit, whichever spouse is the owner.",
+      "followups": [
+        "What if Greta had paid $120,000 for the shares?",
+        "How much of the $80,000 lowers income in 2026?",
+        "What if the $20,000 had bought more new shares?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01456.mcq-explain-choices": 1,
+    "MCQ-REG-01456.mcq-concept": 1,
+    "MCQ-REG-01456.mcq-steps": 1
+  }
+}

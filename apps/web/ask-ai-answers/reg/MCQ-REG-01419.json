@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01419",
+  "hash": "b373583adfa5",
+  "answers": [
+    {
+      "id": "MCQ-REG-01419.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $130,000: $120,000 of bonus depreciation on the machine in Texas, plus $10,000 of ADS depreciation on the machine in Canada. The machines are identical, but where each is used decides which system applies.\n\n**$130,000.** This is the answer. Kodiak made no elections, so 100% bonus depreciation applies on its own to the Texas machine. The Canadian machine is used mainly outside the United States, so it must use ADS and gets no bonus depreciation. A full year of ADS is $120,000 ÷ 6 = $20,000, and the half-year convention allows $10,000 for 2026.\n\n**$140,000.** This adds a full year of ADS depreciation, $20,000. ADS changes the method and the recovery period, but not the convention. An ADS asset still gets only half a year when it is placed in service.\n\n**$144,000.** This sees that the Canadian machine gets no bonus depreciation, but then puts it on regular MACRS at 20%, for $24,000. Property used mainly abroad cannot use the regular system at all. The 20% rate in the question is there to test this.\n\n**$240,000.** This claims bonus depreciation on both machines. The purchases look the same, and both machines are 5-year property. But property that must use ADS is not eligible, so the Canadian machine's cost comes back over its 6-year ADS period instead.",
+      "followups": [
+        "What would Kodiak deduct if it elected out of bonus depreciation?",
+        "When is a machine used mainly outside the United States?",
+        "What does Kodiak deduct for the Canadian machine in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01419.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the place where property is used changes its depreciation.\n\nFast depreciation is an incentive to invest in the United States. Property used mainly outside the country does not get it. It must use the Alternative Depreciation System (ADS), and three things follow:\n\n- **Method:** straight-line, not declining balance.\n- **Period:** the ADS recovery period, which is usually longer. Here it is 6 years instead of 5.\n- **No first-year write-offs:** no bonus depreciation, and no Section 179 deduction.\n\nWhat ADS leaves alone is the **convention**. An ADS asset follows the half-year, mid-quarter, or mid-month convention like any other asset, and personal property under ADS counts in the 40% test for the mid-quarter convention.\n\nProperty used in the United States follows the regular rules. Bonus depreciation applies to it automatically at 100% if it was acquired after January 19, 2025, unless the taxpayer elects out for the class.\n\nSo Kodiak's two machines part ways in the first year. The Texas machine is written off at once, $120,000. The Canadian one gets half a year of straight-line depreciation, $120,000 ÷ 6 × 1/2 = $10,000. The difference is one of timing: the Canadian machine's whole cost is recovered too, but it takes until 2032, because the half year missing at the start is added at the end. See [One Asset Under Both Systems](/textbook/reg/property-transactions/cost-recovery-depreciation-and-amortization#one-asset-under-both-systems).",
+      "followups": [
+        "Does ADS always use a longer period than regular MACRS?",
+        "Would electing ADS for the Texas machine change its deduction?",
+        "Which other property must use ADS?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01419.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Ask where each machine is used.** The one in Texas is used in the United States, so the regular rules apply. The one in Canada is used mainly abroad, so ADS is required.\n2. **Texas: check for bonus depreciation.** The machine was bought in 2026, is 5-year property, and Kodiak made no election out. The rate is 100%: $120,000 × 100% = $120,000. Nothing is left for the 20% rate.\n3. **Canada: rule out the first-year write-offs.** Property that must use ADS gets no bonus depreciation, and property used mainly abroad gets no Section 179 deduction.\n4. **Canada: find a full year of ADS.** It is straight-line over 6 years: $120,000 ÷ 6 = $20,000.\n5. **Apply the convention.** ADS uses the half-year convention too: $20,000 × 1/2 = $10,000.\n6. **Add the two.** $120,000 + $10,000 = $130,000.\n\nThe slip to avoid is using the 20% rate for the Canadian machine once bonus depreciation is ruled out. That rate belongs to regular MACRS, which this machine cannot use.",
+      "followups": [
+        "What if Kodiak had elected out of bonus depreciation?",
+        "How many tax years does the Canadian machine take?",
+        "What if the machines had been bought in November?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01419.mcq-explain-choices": 1,
+    "MCQ-REG-01419.mcq-concept": 1,
+    "MCQ-REG-01419.mcq-steps": 1
+  }
+}

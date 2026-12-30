@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01427",
+  "hash": "487a6840a3d2",
+  "answers": [
+    {
+      "id": "MCQ-REG-01427.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,000. Four of the six items are Section 197 intangibles, they cost $360,000 in all, and 2026 gets two months of their 180.\n\n**$2,000.** This is one month. It starts in December, because the purchase closed after November had begun. But the month of purchase counts in full, whatever the day.\n\n**$3,500.** This uses $315,000, without the workforce in place. The value of having trained employees already at work may not look like something a buyer can own, but it is on the list of Section 197 intangibles when it comes with a business.\n\n**$4,000.** This is the answer. The liquor license, the name, the workforce, and the goodwill total $120,000 + $60,000 + $45,000 + $135,000 = $360,000. Over 180 months, that is $2,000 a month, and November and December give $4,000.\n\n**$6,000.** This adds the $180,000 of land, for $540,000 ÷ 180 × 2. Land is a tangible asset that does not wear out. Its cost stays in its basis until Grizzly sells it.\n\nThe kitchen equipment is not part of the answer either, but for another reason. Its cost is recovered under MACRS, not by amortization. When a price is split among many assets, the first job is to sort them into three groups: amortized, depreciated, and neither.",
+      "followups": [
+        "How is the price of a business divided among its assets?",
+        "What is the deduction for a full year?",
+        "Does the liquor license's own term matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01427.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to sort the assets in the purchase of a business, and how the intangible ones are written off.\n\nBefore the law had one rule for intangibles, a buyer had to show how long each one would last. A customer list might last seven years, and goodwill had no life that anyone could prove. The law now gives almost every intangible that comes with a business the same treatment: **straight-line over 15 years**, or 180 months, starting with the **month of purchase**. These are the Section 197 intangibles:\n\n- goodwill and going-concern value\n- customer lists, supplier relationships, and the workforce in place\n- government licenses and permits\n- franchises, trademarks, and trade names\n- covenants not to compete, and patents, copyrights, and custom software that come with the business\n\nHow long an item will really last changes nothing.\n\nTangible assets follow their own rules. Equipment is depreciated under MACRS, and land is not written off at all.\n\nIn Grizzly's purchase, the license, the name, the workforce, and the goodwill are amortized together. $360,000 ÷ 180 = $2,000 a month, and November counts in full although the deal closed on November 3. That makes two months, or $4,000, for 2026. See [One Purchase, Item by Item](/textbook/reg/property-transactions/cost-recovery-depreciation-and-amortization#one-purchase-item-by-item).",
+      "followups": [
+        "Which software is not a Section 197 intangible?",
+        "What if Grizzly gives up the restaurant's name later?",
+        "Is goodwill treated the same way in the financial statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01427.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the six items.** Kitchen equipment goes to MACRS. Land is never written off. The other four are Section 197 intangibles.\n2. **Add the four.** $120,000 (license) + $60,000 (name) + $45,000 (workforce) + $135,000 (goodwill) = $360,000.\n3. **Find a month's amount.** Fifteen years is 180 months: $360,000 ÷ 180 = $2,000.\n4. **Count the months.** Amortization starts with the month of purchase. November counts in full, so 2026 has November and December. That the deal closed on the third of the month changes nothing.\n5. **Multiply.** $2,000 × 2 = $4,000.\n\nOne step does the work for all four, because they share the same period and the same starting month. The slip to avoid is losing the first month: starting in December gives $2,000.",
+      "followups": [
+        "When does the amortization of these intangibles end?",
+        "What would the kitchen equipment's bonus depreciation be?",
+        "What if the business had been bought on November 30?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01427.mcq-explain-choices": 1,
+    "MCQ-REG-01427.mcq-concept": 1,
+    "MCQ-REG-01427.mcq-steps": 1
+  }
+}

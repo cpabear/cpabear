@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01394",
+  "hash": "1cf650463b77",
+  "answers": [
+    {
+      "id": "MCQ-REG-01394.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Cub may finish the kayaks, resell them, and recover its damages from Grizzly. A seller caught with unfinished goods may complete them when that is a reasonable commercial judgment.\n\n**Finish the kayaks, resell them, and recover its damages from Grizzly.** This is the answer. Another $6,000 of work raises what the kayaks will bring from $1,000 to $19,000. Grizzly gains too. If Cub finishes and resells, its loss on the $20,000 price is about $1,000. If it stops, its loss is $20,000 - $1,000 of scrap - $6,000 of work saved = $13,000.\n\n**Finish the kayaks and recover the whole price without trying to resell them.** The first half is right and the second is not. A seller that still has the goods can recover their price only when it cannot resell them at a reasonable price. These are standard kayaks, and other shops would pay $19,000.\n\n**Finish the kayaks only if Grizzly agrees to pay for the extra work.** A buyer that has repudiated does not control what the seller does next. The choice is Cub's, as long as it is commercially reasonable, and it needs no new promise from Grizzly.\n\n**Stop work at once, because finishing would add to Grizzly's damages.** This borrows the usual rule for construction and services, where work done after the other side says stop only increases the loss. Goods are different, because finished goods can be sold to someone else. Here finishing makes the damages smaller, not larger. Stopping would be the reasonable choice if nobody else wanted the finished kayaks.",
+      "followups": [
+        "What if the kayaks had Grizzly's logo on them?",
+        "What notice must Cub give before it resells?",
+        "What if the market falls after Cub finishes them?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01394.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a seller may do when the buyer backs out while the goods are still being made.\n\nAn injured party must take reasonable steps to keep its loss down. For a builder or another provider of services, that usually means stopping, because half a roof or half an audit has no other customer. Goods can have one. So the UCC gives the seller a choice, to be made with **reasonable commercial judgment**:\n\n- **Complete the goods.** The seller finishes them and resells them. This makes sense when finished goods will bring much more than the extra work costs.\n- **Stop.** The seller sells what there is for scrap or salvage value. This makes sense when the finished goods would be hard to sell, as with goods made to one buyer's design.\n\nThe seller does not need the buyer's consent, and it is judged by what looked reasonable when it decided, not by how things turned out. After it resells, its damages follow the usual formula: the contract price minus the resale price, plus incidental damages, minus expenses saved.\n\nFinishing does not by itself give the seller the right to the whole price. That remedy is for goods that cannot be resold at a reasonable price.\n\nFor Cub, $6,000 of work adds $18,000 of value, and shops are ready to buy. Finishing and reselling is clearly reasonable. See [Reselling the Goods](/textbook/reg/business-law/sales-article-of-the-ucc#reselling-the-goods).",
+      "followups": [
+        "Which costs count as incidental damages here?",
+        "When does a seller recover the whole price?",
+        "What if Cub could build unlimited kayaks for everyone?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01394.mcq-explain-choices": 1,
+    "MCQ-REG-01394.mcq-concept": 1
+  }
+}

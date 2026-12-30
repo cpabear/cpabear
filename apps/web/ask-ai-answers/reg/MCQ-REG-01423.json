@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01423",
+  "hash": "58616cb3e0c1",
+  "answers": [
+    {
+      "id": "MCQ-REG-01423.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,000. It leaves $80,000 of December equipment in a year of $200,000, which is exactly 40%, and the mid-quarter convention applies only when the share is more than 40%.\n\n**$30,000.** This takes 40% of the original total, $250,000 × 40% = $100,000, and expenses December down to that. But cost expensed under Section 179 leaves the whole test, so the year's total falls too. The share is $100,000 ÷ $220,000 = 45.5%, still too high.\n\n**$50,000.** This is the answer. December falls to $130,000 - $50,000 = $80,000, and the year to $250,000 - $50,000 = $200,000. The share is 40%, not more, so the half-year convention applies to all of the equipment that is left. At $49,000, the share would be $81,000 ÷ $201,000, about 40.3%, and the mid-quarter convention would come back.\n\n**$80,000.** This confuses the cost that may stay with the cost that has to go. An election of $80,000 does work, since it leaves December with $50,000 of $170,000, about 29%. It is more than Bear needs.\n\n**$130,000.** This removes December from the test altogether. That works as well, but the last quarter is allowed to hold up to 40%.\n\nWhich asset Bear picks matters as much as the amount. The same $50,000 on the March equipment would leave December with $130,000 of $200,000, or 65%.",
+      "followups": [
+        "How much more does Bear deduct under the half-year convention?",
+        "Could Bear use bonus depreciation to lower the share?",
+        "Can Bear expense only part of an asset's cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01423.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a Section 179 election can decide the convention for the whole year.\n\nThe mid-quarter convention applies when **more than 40%** of the year's property, leaving out buildings, was placed in service in the last quarter. The test is run after Section 179, because cost that has been expensed is no longer there to depreciate. And a taxpayer chooses where Section 179 goes: which assets, and how much of the cost of each.\n\nPut together, those rules give a taxpayer a way to plan. Expensing property from the last quarter lowers the share. Expensing property from an earlier quarter does the opposite: it leaves the last quarter as it was and shrinks the total around it.\n\nTwo details decide how much is needed:\n\n- The amount comes off both the top and the bottom of the fraction, so each dollar moves the share less than it seems to.\n- Exactly 40% is low enough. The law asks for more than 40%.\n\nBonus depreciation does not work this way. Cost deducted as bonus depreciation stays in the test.\n\nBear starts at $130,000 ÷ $250,000 = 52%. With $50,000 of the December equipment expensed, the share is $80,000 ÷ $200,000 = 40%, and the half-year convention applies. The gain is mostly in timing, since the full cost is deducted in the end under either convention. See [Choosing Where Section 179 Goes](/textbook/reg/property-transactions/cost-recovery-depreciation-and-amortization#choosing-where-section-179-goes).",
+      "followups": [
+        "What limits apply to a Section 179 election?",
+        "When would the mid-quarter convention be better for Bear?",
+        "Can Bear change its election after filing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01423.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the share with no election.** $130,000 ÷ ($120,000 + $130,000) = 52%. That is more than 40%, so the mid-quarter convention would apply.\n2. **Use the March equipment as the fixed point.** An election on the December equipment does not touch it. If December may be at most 40% of the total, March has to be at least 60%.\n3. **Find the largest total allowed.** $120,000 ÷ 60% = $200,000.\n4. **Find the December cost that may stay.** $200,000 - $120,000 = $80,000.\n5. **Find the amount to expense.** $130,000 - $80,000 = $50,000.\n6. **Check it.** $80,000 ÷ $200,000 = 40%, which is not more than 40%.\n\nIf the 60% step is hard to see, test the choices instead, taking the amount off both the December cost and the total. The slip to avoid is taking it off December alone, which makes $30,000 look like enough: $100,000 ÷ $250,000 = 40%.",
+      "followups": [
+        "What if Bear expensed the March equipment instead?",
+        "What is the total first-year deduction with this election?",
+        "Does the business income limit affect the 40% test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01423.mcq-explain-choices": 1,
+    "MCQ-REG-01423.mcq-concept": 1,
+    "MCQ-REG-01423.mcq-steps": 1
+  }
+}

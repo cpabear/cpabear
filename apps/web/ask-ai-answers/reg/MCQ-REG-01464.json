@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01464",
+  "hash": "3f6e1ee55679",
+  "answers": [
+    {
+      "id": "MCQ-REG-01464.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,700. Leo's trips between home and the shop are personal, so his business use is only 45%, and a truck used 50% or less for business gets nothing but straight-line depreciation under ADS.\n\n**$2,700.** This is the answer. Business miles are 9,000 of 20,000, or 45%. The deduction is $60,000 × 45% × 10%.\n\n**$5,400.** This starts with the right 45% but multiplies by the MACRS rate, 20%. A pickup truck is listed property, which has to pass a test before it can use MACRS: business use of more than 50%.\n\n**$27,000.** This takes bonus depreciation on the business share, $60,000 × 45%. Bonus depreciation has the same test, so a truck at 45% gets none.\n\n**$39,000.** This adds the 4,000 miles to and from the shop, which makes 13,000 of 20,000, or 65%. The truck would then pass the test, and 65% of its cost would be deductible at once. But driving from home to a regular place of work is commuting, a personal expense, even for an owner.\n\nThe weight rating is there for a reason, and it does not rescue the deduction. At more than 6,000 pounds, the truck escapes the yearly dollar caps on passenger automobiles. It is still a vehicle that is easy to use personally, so the business-use test still applies.",
+      "followups": [
+        "What if the shop were in Leo's home?",
+        "What if business use rises above 50% next year?",
+        "What records does Leo need for his miles?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01464.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the business-use test for listed property, and which miles count toward it.\n\n**Listed property** is property that is easy to use personally, such as cars and most pickup trucks. Because of that, the fast deductions come with a condition. Business use must be **more than 50%** for the property to get regular MACRS, bonus depreciation, or Section 179. At 50% or less, it gets only straight-line depreciation under ADS, and only on the business share.\n\n**Which miles are business.** Trips to customers, suppliers, and temporary job sites count. Trips between home and a regular workplace do not. They are commuting, which is personal however far the owner lives from the shop. The denominator is every mile driven in the year.\n\n**Why a few miles matter so much.** The test has a cliff in it. One percentage point can separate a deduction of about half the truck's cost from one of about a twentieth. So a reviewer reads the log itself and does not accept a percentage from the client.\n\n**The other limit.** Dollar caps apply to vehicles of 6,000 pounds or less. A heavier truck avoids the caps but not the business-use test.\n\nLeo's log gives 45% once the commuting is taken out, so ADS is all that he can use. See [Six Messages and the Papers That Answer Them](/textbook/reg/property-transactions/how-to-review-a-depreciation-schedule#six-messages-and-the-papers-that-answer-them).",
+      "followups": [
+        "Which vehicles are not listed property?",
+        "What happens if business use falls to 50% later?",
+        "Does investment use count toward the 50% test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01464.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "Find the business use first, because it decides which depreciation system applies.\n\n1. **Sort the miles:** 9,000 to customers are business. The 4,000 between home and the shop are commuting, which is personal, and so are the 7,000 on personal trips.\n2. **Business use:** 9,000 ÷ 20,000 = 45%.\n3. **Test it:** 45% is not more than 50%, so there is no bonus depreciation, no Section 179, and no regular MACRS. Only ADS straight-line is left.\n4. **Business share of the cost:** $60,000 × 45% = $27,000.\n5. **First-year deduction:** $27,000 × 10% = **$2,700**. The 10% is a half year of 5-year straight-line, since 20% ÷ 2 = 10%.\n\nCounting the commute would give 65%. The truck would pass the test, and the deduction would come out at $39,000.",
+      "followups": [
+        "What will Leo deduct in the second year?",
+        "What if 1,500 more miles were for business?",
+        "Why is the ADS rate only 10%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01464.mcq-explain-choices": 1,
+    "MCQ-REG-01464.mcq-concept": 1,
+    "MCQ-REG-01464.mcq-steps": 1
+  }
+}

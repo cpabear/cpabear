@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01406",
+  "hash": "e5e9048a548e",
+  "answers": [
+    {
+      "id": "MCQ-REG-01406.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Bear states the interest separately because it can raise the limit on a shareholder's investment interest deduction. The rate is the same as for ordinary business income, so the reason has to be something else on the shareholder's own return, and that limit is it.\n\n**It is taxed at a lower rate than ordinary income on a shareholder's return.** This is the reason for qualified dividends and long-term capital gains. The question says that interest is taxed at the same rates as ordinary business income, so a rate cannot be the reason here.\n\n**It can raise the limit on a shareholder's investment interest deduction.** This is the answer. An individual deducts investment interest expense only up to net investment income. Interest from a savings account is investment income, so a share of Bear's $4,000 can make room for more of the deduction.\n\n**It is excluded from income, although it raises a shareholder's stock basis.** This describes interest on state and local government bonds. That interest is separately stated too, on a different line. Interest on a savings account is taxable.\n\n**It is taxed to a shareholder only when the corporation distributes the cash.** This is how a C corporation's shareholders are taxed, on dividends they receive. An S corporation's income passes through in the year it is earned, and the shareholders report it whether or not the cash leaves the company.",
+      "followups": [
+        "What else counts as net investment income?",
+        "Where does an S corporation report tax-exempt interest?",
+        "Is this interest part of qualified business income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01406.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why some items leave page 1 even though they are taxed at ordinary rates.\n\nAn S corporation puts everything that every shareholder treats alike into one total, ordinary business income. An item is **separately stated** when it could come out differently for different shareholders. There are three common reasons:\n\n- **A rate.** Qualified dividends and long-term capital gains have rates of their own.\n- **A limit.** Some items are capped on the owner's return, or count toward a cap. The Section 179 deduction and charitable contributions are capped there. Interest income counts toward one.\n- **An exclusion.** Municipal bond interest is not taxed at all, though it still raises basis.\n\nInterest on Bear's savings account meets the second reason. An individual may deduct investment interest expense only up to **net investment income**, and interest is part of that income. A shareholder who borrowed to buy stocks may be able to deduct more because of a share of the $4,000. A shareholder with no such debt has no use for it. Bear cannot know which is which, so it tells each one the share and leaves the rest to that person's return.\n\nIt does not matter that the cash was earned by the business's own account. The interest is still investment income, not income from selling kitchen tools. See [Sixteen that match](/textbook/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#sixteen-that-match).",
+      "followups": [
+        "Does a partnership report interest income the same way?",
+        "Why is bonus depreciation not separately stated?",
+        "How does the investment interest limit work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01406.mcq-explain-choices": 1,
+    "MCQ-REG-01406.mcq-concept": 1
+  }
+}

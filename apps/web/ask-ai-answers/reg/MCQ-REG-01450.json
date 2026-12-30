@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01450",
+  "hash": "6186a92c8440",
+  "answers": [
+    {
+      "id": "MCQ-REG-01450.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The sole proprietor has the ordinary loss, because the loan was made mainly to keep the lender's own business running.\n\n**An engineer who lent to her employer mainly to keep her job.** This is the closest wrong choice. Working as an employee counts as a business, so a loan made mainly to protect a job is a business bad debt. The trouble comes next: an employee's business bad debt is a miscellaneous itemized deduction, and individuals can no longer take those. She deducts nothing.\n\n**An investor who lent to a company in which he owns half the stock.** Owning a large share of a company does not make its business his. A loan that protects an investment is a nonbusiness bad debt, so the loss is a short-term capital loss.\n\n**A retiree who lent to a friend's company at a high interest rate.** Interest helps to prove that the money was a loan and not a gift. It does not turn the retiree into someone in the business of lending. This is a short-term capital loss too.\n\n**A sole proprietor who lent to a supplier to keep goods coming.** This is the answer. Without the supplier, the lender's business would have had nothing to sell, so the business was the dominant reason for the loan. The loss is ordinary, with no $3,000 limit on using it against other income.",
+      "followups": [
+        "What if the engineer also owned stock in her employer?",
+        "Can a business bad debt be deducted when partly worthless?",
+        "How does the investor use his short-term capital loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01450.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A bad debt takes its character from the reason for the loan. The loss is a business bad debt only if the lender's trade or business was the **dominant** reason for making it. One reason among several is not enough.\n\nThe line matters because the two kinds are treated so differently:\n\n- **Business bad debt:** an ordinary loss, and it can be deducted when only part of the debt is worthless.\n- **Nonbusiness bad debt:** a short-term capital loss, only when the debt is wholly worthless. After offsetting capital gains, up to $3,000 a year comes off other income.\n\nPeople with two reasons are the hard cases. An owner who also works for a company may lend to it to keep a salary and to save an investment. If the loan is far larger than the salary could explain, the investment was the main reason, and the loss is a nonbusiness one.\n\nAn employee who does show that the job came first wins little. An employee's business bad debt is a miscellaneous itemized deduction, and individuals can no longer take those.\n\nSo the ordinary loss is for someone who runs a business. The sole proprietor lent to a supplier to keep goods coming, which is a business reason and nothing else. The investor and the retiree lent as investors, and the engineer is an employee. See [Business or Nonbusiness?](/textbook/reg/property-transactions/gains-and-losses#business-or-nonbusiness-bad-debt).",
+      "followups": [
+        "How do courts decide which reason was dominant?",
+        "What if a friend's loan was never documented?",
+        "Is an unpaid customer invoice a business bad debt?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01450.mcq-explain-choices": 1,
+    "MCQ-REG-01450.mcq-concept": 1
+  }
+}

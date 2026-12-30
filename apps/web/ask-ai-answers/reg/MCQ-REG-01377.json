@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01377",
+  "hash": "8f6dd46f71be",
+  "answers": [
+    {
+      "id": "MCQ-REG-01377.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The CPA may rely on Bear's list of the closing costs, which agrees with the invoices. Circular 230 lets a practitioner rely on what others say unless relying on it would be unreasonable, and nothing about the list raises a question.\n\n**An opinion from a lawyer who, as the CPA knows, has never handled a tax matter.** A law license makes this look safe. But advice cannot be relied on when the practitioner knows, or should know, that its author is not competent or qualified to give it. The CPA knows that this lawyer has no experience with tax.\n\n**An opinion from a lawyer who also represents the buyer, without anyone's consent.** The buyer and Bear want different things from the same sale, so this lawyer has a conflict of interest. Circular 230 would allow it only with informed consent, and nobody gave any. An opinion written under a conflict that the rules do not allow cannot be relied on.\n\n**Bear's statement that the plant was empty all year, though its ledger shows rent from it.** A client's word is usually enough. It stops being enough when it does not fit with something else that the CPA knows. An empty plant earns no rent, so the CPA has to ask Bear which of the two is right.\n\n**Bear's list of the closing costs, which agrees with the invoices that the CPA has seen.** This is the answer. The list does not look incorrect, incomplete, or inconsistent, and it comes from the party that paid the costs. The CPA does not have to audit it.",
+      "followups": [
+        "May the letter say that audits are rare?",
+        "Do these rules cover an email to a client?",
+        "What must the CPA do about the rent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01377.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Nobody who writes tax advice can check every fact alone, so Circular 230 allows a practitioner to rely on other people. The limit is one word: relying has to be **reasonable**.\n\nFor **facts**, such as a client's statement, an appraisal, or a forecast, relying is unreasonable when the practitioner knows, or should know, that the statement or an assumption behind it is incorrect, incomplete, or inconsistent.\n\nFor **another professional's advice**, it is unreasonable when the practitioner knows, or should know, that:\n\n- the opinion is not reliable,\n- its author is not competent or qualified to give it, or\n- its author has a conflict of interest that Circular 230 does not allow.\n\n\"Should know\" matters. A practitioner cannot look away from a warning sign and then say that nobody told them. The IRS asks what a reasonable practitioner would have done.\n\nThere is a duty behind all of this. The practitioner has to make reasonable efforts to find the facts that matter, and not only take the ones that the client offers. That does not mean auditing the client. When a statement is complete and fits with everything else, as Bear's list of costs does, the practitioner may use it as it is.\n\nWritten advice also may not count on the chance that the IRS never looks at the return. That says nothing about whether the position is right.\n\nSee [What Written Advice May Rest On](/textbook/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#what-written-advice-may-rest-on).",
+      "followups": [
+        "Is a talk to other CPAs written advice?",
+        "What if advice will be used to sell a tax shelter?",
+        "When may a preparer rely on another preparer's work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01377.mcq-explain-choices": 1,
+    "MCQ-REG-01377.mcq-concept": 1
+  }
+}

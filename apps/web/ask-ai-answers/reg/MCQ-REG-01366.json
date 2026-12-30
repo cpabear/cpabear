@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01366",
+  "hash": "d0e59f82a3c5",
+  "answers": [
+    {
+      "id": "MCQ-REG-01366.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the loss is suspended, because Walt does not materially participate. With stays of 4 days on average, the house is not a rental activity under the passive activity rules. It is judged like any other business, and his 60 hours are not enough.\n\n**Deductible, because Walt actively participates in the rental.** Approving guests and setting rents would be active participation, and his income is low enough for the full $25,000 allowance. But the allowance covers only rental real estate activities. Stays of 7 days or less on average take the house out of that group.\n\n**Deductible, because such short stays make the loss nonpassive.** This goes a step too far. Short stays end the rule that a rental is passive whatever the owner does. They do not make the loss nonpassive by themselves. The owner still has to materially participate.\n\n**Limited to the rent, because the house is used as a residence.** That limit is for owners who use the home themselves for more than the greater of 14 days or 10% of the rental days. Walt has no personal days at all.\n\n**Suspended, because Walt does not materially participate.** He is under 100 hours, and a manager works 700, so no test based on this year's hours is met. With no passive income to absorb it, the $9,000 carries forward.\n\nThe result can surprise an owner. The same loss, with guests who stay for two weeks, would be deductible now under the allowance.",
+      "followups": [
+        "What would make Walt a material participant?",
+        "What if the average stay were 10 days?",
+        "When can Walt use the suspended $9,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-REG-01366.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the length of the guests' stays changes the passive activity rules.\n\nA rental activity is passive however hard the owner works, and in exchange an owner who actively participates may get an allowance of up to $25,000. Both rules assume an ordinary landlord, with tenants who stay for months and little to do in between.\n\nA house with new guests every few days is closer to a hotel. So when stays average 7 days or less, the property is not a rental activity for these rules. Both special rules fall away together:\n\n- **No automatic passive label.** The loss is nonpassive if the owner materially participates, for example with more than 500 hours, or with more than 100 hours when nobody else works more.\n- **No $25,000 allowance.** Active participation, a lower bar, no longer helps.\n\nThis cuts both ways. An owner who runs the place alone can deduct the loss against wages, with no income limit from the allowance. An owner who hires a manager and stays in the background is worse off than a landlord.\n\nWalt is in the second group. He works 60 hours and the manager 700, so he does not materially participate. The loss is passive, he has no passive income, and all $9,000 is suspended. The residence limit plays no part, since he never uses the house. See [When the Home Is Not a Residence](/textbook/reg/taxation-of-individuals/loss-limitations#when-the-home-is-not-a-residence).",
+      "followups": [
+        "How many hours count as material participation?",
+        "What does active participation mean?",
+        "Does the residence limit come before the passive rules?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01366.mcq-explain-choices": 1,
+    "MCQ-REG-01366.mcq-concept": 1
+  }
+}

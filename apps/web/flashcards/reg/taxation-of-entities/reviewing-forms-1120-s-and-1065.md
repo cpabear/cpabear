@@ -42,6 +42,36 @@ Move both to **Form 8825** and report **\$16,000** of net rental real estate inc
 
 Page 1 is for trade or business items only.
 
+## short-rental-tests
+title: Short rentals on page 1
+section: rentals-that-stay-on-page-1
+calculation: no
+
+Short rentals that stay on page 1: two tests
+
+???
+
+Average use by customers of either:
+
+1. **7 days or less**, or
+2. **30 days or less**, when the owner also provides **significant personal services**.
+
+Otherwise the net income is separately stated.
+
+## average-rental-period
+title: Average period of customer use
+section: rentals-that-stay-on-page-1
+
+A partnership's kayaks: 400 rentals, 1,600 days in all, no services.
+
+Page 1 or separately stated?
+
+???
+
+**Page 1.** The average is 1,600 ÷ 400 = **4 days**, and 7 days or less is not a rental activity.
+
+One average covers the whole year, so a few long rentals do not move to Schedule K by themselves.
+
 ## interest-tracing
 title: Classifying interest expense
 section: interest-expense-business-or-investment
@@ -56,6 +86,60 @@ Reported how?
 - **\$3,000** is investment interest expense, separately stated.
 
 Interest follows the **use of the proceeds**, not the collateral.
+
+## why-interest-is-separate
+title: Bank interest on Schedule K
+section: sixteen-that-match
+
+Interest is taxed at ordinary rates: why separately stated?
+
+???
+
+It counts toward an owner's **net investment income**, which limits the owner's deduction for investment interest expense.
+
+Netted into ordinary business income, it would be lost to that computation.
+
+## rate-limit-or-exclusion
+title: Three reasons for separate statement
+section: sixteen-that-match
+
+Qualified dividends, Section 179, municipal interest: why each is separately stated
+
+???
+
+- **Qualified dividends:** a **rate** of their own
+- **Section 179:** a **limit** that applies again to each owner
+- **Municipal interest:** an **exclusion** from income, though it still raises the owner's basis
+
+## owner-pay-on-two-forms
+title: Owner's pay on the two forms
+section: four-that-differ
+calculation: no
+
+Pay for an owner's work: Form 1120-S vs. Form 1065
+
+???
+
+- **Form 1120-S:** wages, on the line for officers if the owner is one, with a Form W-2.
+- **Form 1065:** a guaranteed payment, on page 1 and Schedule K, line 4a.
+
+Health premiums for the owner follow the pay (for an S corporation, if the owner has more than 2%). They never go with the staff's benefits.
+
+## line-14a-from-page-1
+title: Schedule K self-employment earnings
+section: page-1-of-each-shop
+
+General partnership: ordinary income \$90,000, with \$10,000 of recapture in it, after a \$30,000 guaranteed payment for services.
+
+Line 14a?
+
+???
+
+**\$110,000** = \$90,000 - \$10,000 + \$30,000.
+
+Recapture is gain on property, not self-employment income, so it comes out. The guaranteed payment was deducted, so it goes back in.
+
+Form 1120-S has no such line.
 
 ## tax-capital-vs-outside-basis
 title: Tax capital account vs. outside basis
@@ -110,6 +194,78 @@ Partnership or partner elects: §179, bonus opt-out, foreign credit?
 The **partnership** makes the first two on its own return, and they bind every partner. Each **partner** makes the foreign tax choice.
 
 Almost every election that affects how a pass-through entity's income is computed belongs to the entity.
+
+## amounts-before-results
+title: Order for clearing messages
+section: amounts-first-results-after
+
+Messages about amounts vs. results: which first?
+
+???
+
+**Amounts first:** anything a person entered, such as an expense or an ownership percentage.
+
+Then rerun the checks and look at the **results**, such as the Schedule M-1 difference, self-employment earnings, and ending capital. Some of those messages will be gone.
+
+## partner-personal-bill
+title: Partner's personal bill in repairs
+section: five-amounts-five-papers
+
+Partnership pays a partner's personal bill: treatment
+
+???
+
+A **distribution to that partner alone**, as if the partner had been handed the cash.
+
+It comes out of the page 1 deductions, nobody deducts it, and it lowers only that partner's capital account and outside basis.
+
+## extraordinary-item-in-proration
+title: Property sold after shares change
+section: five-amounts-five-papers
+
+Partners agree to prorate the year. Gain on a building sold in November?
+
+???
+
+**Not prorated.** Gain on business property sold outside the ordinary course is an **extraordinary item**, generally shared by the partners' interests on the **day of the sale**.
+
+An S corporation that keeps its books open spreads even that gain over every day of the year.
+
+## error-m-1-cannot-find
+title: What Schedule M-1 cannot find
+section: three-results
+
+Expense error that Schedule M-1 can never reveal
+
+???
+
+One that the **books and the return share**, such as a partner's personal bill recorded as repairs in both.
+
+Schedule M-1 compares the two. When both are wrong by the same amount, it agrees, and only the invoice shows the mistake.
+
+## guaranteed-payment-and-capital
+title: Guaranteed payment on Schedule M-2
+section: prove-that-the-return-agrees
+
+Guaranteed payment for services: in ending capital?
+
+???
+
+**No.** The Analysis of Net Income (Loss) includes it as the partner's income, so Schedule M-2 takes it **back out**.
+
+It was paid to the partner as compensation, not credited to a capital account.
+
+## three-pairs-of-totals
+title: Totals that must agree
+section: prove-that-the-return-agrees
+
+Form 1065: three pairs of totals that must agree
+
+???
+
+1. **Schedule K** and the total of the **K-1s**, line by line
+2. **Schedule M-1** and the **Analysis of Net Income (Loss)**
+3. Ending capital on **Schedule M-2** and the total of **item L**
 
 ## reclassify-vs-disallow
 title: Correcting page 1 deductions
