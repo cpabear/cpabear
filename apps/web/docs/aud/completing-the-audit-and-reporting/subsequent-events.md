@@ -5,6 +5,8 @@ description: "Subsequent events in an audit: the two types, required procedures,
 
 # Subsequent Events
 
+<Picture name="weigh-dates" />
+
 The balance sheet captures one moment, but the auditor's report is usually dated weeks or months later, and business does not stop in between. A customer goes bankrupt, a lawsuit settles, a warehouse burns down. Some of these events tell us more about conditions that already existed at year-end; others are new. The first kind changes the numbers, the second kind may need to be disclosed, and the auditor has to look for both. This chapter explains the two types of subsequent events, the procedures the auditor performs to find them, how the report date limits the auditor's responsibility, what happens when the auditor learns of a fact after the report date, when to dual date the report, and how a registration statement extends the search.
 
 For nonissuers, the standard is **AU-C 560**, *Subsequent Events and Subsequently Discovered Facts*. For issuers, the corresponding standards are **AS 2801**, *Subsequent Events*, and **AS 2905**, *Subsequent Discovery of Facts Existing at the Date of the Auditor's Report*. The concepts are the same.
@@ -14,6 +16,8 @@ For nonissuers, the standard is **AU-C 560**, *Subsequent Events and Subsequentl
 ## Two Types of Subsequent Events {/* #two-types-of-subsequent-events */}
 
 **Subsequent events** are events that occur between the date of the financial statements and the date of the auditor's report. The accounting rules (FASB ASC 855) sort them by one question: **did the condition exist at the balance sheet date?**
+
+<Picture name="closed-office" />
 
 **Recognized subsequent events** (often called Type 1) provide additional evidence about conditions that **existed at the balance sheet date**. Because the condition was already there, the financial statements are **adjusted** to reflect the better information. Examples include:
 
@@ -55,9 +59,13 @@ timeline -20..60 pad=0 down=88
 - span gray 36..60 Polar's loss: __disclose__
 ```
 
-<RealExample logos="starbucks" title="An arbitrator's order after year-end" />
+<RealExample logos="starbucks" title="An arbitrator's order after year-end">
+
+<Picture name="hot-coffee" />
 
 A recognized event can take away a year's profit. Starbucks' fiscal 2013 ended on September 29, 2013, and on October 30 it [announced](https://www.sec.gov/Archives/edgar/data/829224/000082922413000039/sbux-9292013xexhibit991.htm) net earnings of about \$1.7 billion. On November 12, an arbitrator ordered it to pay Kraft, in a dispute over packaged coffee that had begun in 2010. The annual report was not out yet, and the dispute was already there at year-end, so Starbucks put the whole charge, about \$2.8 billion before tax, in fiscal 2013. Its [Form 10-K](https://www.sec.gov/Archives/edgar/data/829224/000082922413000044/sbux-9292013x10k.htm) of November 18 shows net earnings of \$8.3 million. Nothing had to be restated, because the first numbers were only in a press release.
+
+</RealExample>
 
 The entity evaluates subsequent events through the date its financial statements are issued (for SEC filers) or available to be issued (for other entities, which must also disclose that date). The auditor's responsibility to search for them runs through the date of the auditor's report.
 
@@ -109,9 +117,13 @@ The test is whether the condition existed at the balance sheet date. The acciden
 
 ### Prices and Rates That Change After Year-End {/* #prices-and-rates-that-change-after-year-end */}
 
+<Picture name="share-drop" />
+
 Some balances are measured at a price or rate on the balance sheet date. Investments in equity securities are reported at their fair value on that date, receivables and payables in a foreign currency at that date's exchange rate, and deferred taxes at the tax rates enacted by that date. When the price or rate moves after year-end, the move is a new condition, not better evidence about the old one, so it is a nonrecognized event. A market decline in February does not reduce the December 31 fair values, a later exchange rate does not change the year-end measurement, and a tax rate enacted in February is reflected in the year that includes the enactment date, not in the year just ended. Each is disclosed if material.
 
 Inventory works differently, because its year-end measurement is an estimate. Most inventory is carried at the lower of cost and net realizable value, and a sale after year-end at a price below cost can show what the goods were really worth on December 31. If the low price reflects a condition that existed at year-end, such as obsolescence or damage, the sale is a recognized event and the inventory is written down. If the price fell because of something new, such as a competitor's product launched in February, the event is nonrecognized.
+
+<Picture name="old-heaters" />
 
 **Example:** At December 31, Year 1, Bear Co. holds equity securities with a fair value of \$500,000 and obsolete inventory that cost \$80,000. In January, the securities fall to \$420,000 in a broad market decline, and the inventory sells for \$50,000, net of selling costs. Bear reports the securities at \$500,000, disclosing the decline if it is material, and writes the inventory down to \$50,000.
 
@@ -153,9 +165,13 @@ Deferred taxes are measured at the tax rates enacted by the balance sheet date, 
 
 For a nonrecognized event, disclosure is the only treatment, so the note has to tell readers enough. When an event is material enough that leaving it out would make the financial statements misleading, ASC 855 requires the entity to disclose the nature of the event and an estimate of its financial effect, or a statement that such an estimate cannot be made. Occasionally an event is so significant that the entity also presents pro forma financial data, giving effect to the event as if it had occurred on the balance sheet date.
 
-<RealExample logos="las-vegas-sands" title="Casinos that closed after year-end" />
+<RealExample logos="las-vegas-sands" title="Casinos that closed after year-end">
+
+<Picture name="closed-casino" />
 
 Las Vegas Sands' annual report for 2019 had both parts. On February 4, 2020, the government of Macao, where the company runs casinos, announced that casinos there would close from the next day because of the coronavirus. The company filed its Form 10-K on February 7. Its 2019 numbers did not change. A [note](https://www.sec.gov/Archives/edgar/data/1300514/000130051420000011/R10.htm) described the closing and said that the effect "will be material, but cannot be reasonably estimated at this time."
+
+</RealExample>
 
 The auditor checks that the disclosure is there and complete. A note that describes the event but gives neither an estimate nor a statement that no estimate can be made is incomplete. If management will not include a required disclosure, the financial statements are misstated by the omission, and the auditor responds as it would to any uncorrected misstatement: a qualified opinion if the effect is material but not pervasive, or an adverse opinion if it is pervasive. An emphasis-of-matter paragraph is no substitute, because it can only draw attention to a matter that is already disclosed.
 
@@ -182,6 +198,8 @@ The fire arose after year-end, so it is a nonrecognized subsequent event: Polar 
 
 ## Procedures to Identify Subsequent Events {/* #procedures-to-identify-subsequent-events */}
 
+<Picture name="minutes-table" />
+
 The auditor performs procedures designed to identify subsequent events that require adjustment or disclosure, covering the period from the date of the financial statements through the date of the auditor's report, or as close to it as practicable. Under AU-C 560, these procedures include:
 
 - obtaining an understanding of the procedures management has established to identify subsequent events;
@@ -190,6 +208,8 @@ The auditor performs procedures designed to identify subsequent events that requ
 - **reading the entity's latest interim financial statements**, if any.
 
 Two other procedures are timed to support the same period. The auditor's inquiry of the entity's **legal counsel** about litigation, claims, and assessments should be dated close to the report date, and management's **written representations** are dated as of the report date and include a representation that all subsequent events requiring adjustment or disclosure have been reflected.
+
+<Picture name="review-talk" />
 
 Inquiries of management typically cover whether there have been:
 
@@ -242,6 +262,8 @@ Two procedures outside the core subsequent events list are timed to cover the sa
 ---
 
 ## The Report Date Ends the Search {/* #the-report-date-ends-the-search */}
+
+<Picture name="report" />
 
 The auditor's report is dated **no earlier than** the date on which the auditor has obtained sufficient appropriate evidence to support the opinion, including evidence that the complete financial statements (with notes) have been prepared and that management has taken responsibility for them. That date matters because it marks the end of the auditor's responsibility to search for subsequent events. After the report date, the auditor has **no obligation to perform any audit procedures** on the financial statements. The auditor responds only to facts that come to the auditor's attention.
 
@@ -343,13 +365,17 @@ When a fact comes to light after the report date but before release, the auditor
 
 If the auditor learns of such a fact **after the report has been released**, the steps begin the same way: discuss the matter with management and those charged with governance, determine whether the financial statements need revision, and if so ask how management intends to address it.
 
+<Picture name="aud/12.2/two-reports" />
+
 If management **revises** the financial statements, the auditor performs the necessary procedures on the revision and issues a new report on the revised statements. When the revision corrects a material misstatement, the new report includes an **emphasis-of-matter paragraph** that says the statements have been restated to correct it and refers to the note that explains the correction. If the new opinion differs from the earlier one, an emphasis-of-matter or other-matter paragraph also gives the date of the earlier report, the type of opinion it expressed, the main reasons for the change, and the fact that the opinions differ. The auditor also assesses whether management's steps are timely and appropriate to inform anyone who received the original statements.
 
 If management **does not take the necessary steps** (it neither revises the statements nor informs the people relying on them), the auditor notifies management and those charged with governance that the auditor will seek to prevent future reliance on the report. If they still do not act, the auditor takes appropriate action to prevent reliance, which may include notifying regulators and other known users, usually after consulting legal counsel.
 
 **Example:** After Honey Entertainment's audited statements have been issued, the auditor learns that a large receivable was fictitious: a former employee fabricated it, and it never existed. Because the fact existed at the report date and would have changed the report, the auditor discusses it with management, which agrees to restate. The auditor audits the restatement, issues a new report on the revised statements, and confirms that management notifies the bank and other users who received the original statements.
 
-<RealExample logos="norfolk-southern" title="A derailment on the day the report came out" />
+<RealExample logos="norfolk-southern" title="A derailment on the day the report came out">
+
+<Picture name="freight-train" />
 
 A new event has a different result. On February 3, 2023, at 2:24 p.m., the SEC [received](https://www.sec.gov/Archives/edgar/data/702165/000070216523000010/0000702165-23-000010-index.html) Norfolk Southern's annual report for 2022, with its auditor's report in it. At about 8:54 that evening, one of the railroad's trains [derailed](https://www.ntsb.gov/investigations/AccidentReports/Reports/RIR2405%20CORRECTED.pdf) in East Palestine, Ohio. The derailment did not exist at the report date, so, as we read the rule, the auditor had no duty to do anything about the 2022 report. The company's [first charge](https://www.sec.gov/Archives/edgar/data/702165/000155278123000242/e23230_ex99-1.htm) for it, \$387 million, went into the first quarter of 2023, and the 2022 numbers did not change.
 
@@ -362,6 +388,8 @@ stairs
 - Might it have // changed the report? | No > No duty to act
 - (end) The auditor // has to act
 ```
+
+</RealExample>
 
 :::warning
 
@@ -406,6 +434,8 @@ When a subsequently discovered fact leads management to revise statements that h
 ### Omitted Procedures Discovered After the Report Release Date {/* #omitted-procedures-discovered-after-the-report-release-date */}
 
 A subsequently discovered fact is new information about the financial statements. Sometimes the problem is in the auditor's own work instead: a post-issuance inspection or a peer review finds that a procedure the auditor considered necessary at the time of the audit was never performed, though nothing suggests that the statements are misstated. AU-C 585, *Consideration of Omitted Procedures After the Report Release Date* (AS 2901 for issuers), covers this case. The auditor has no duty to look back over released engagements for omissions; these steps apply once it learns of one.
+
+<Picture name="one-missed" />
 
 The auditor first assesses how important the omitted procedure is to its **present ability to support** the opinion it expressed. Other procedures may make up for the omission. If the team did not confirm receivables but traced cash received after year-end to the same accounts, the opinion may still be supported, and nothing more is needed. If the omission does impair the auditor's present ability to support the opinion, and the auditor believes people are relying, or likely to rely, on the report, it **promptly performs the omitted procedure or alternative procedures**. If that work reveals facts that existed at the report date and would have affected the report, the auditor follows the requirements for subsequently discovered facts described above. If the auditor cannot perform the procedures, it consults legal counsel about its responsibilities to the client, regulators, and the people relying on the report.
 
@@ -459,6 +489,8 @@ AU-C 585 applies when the auditor learns after the report release date that a ne
 
 ## Dual Dating {/* #dual-dating */}
 
+<Picture name="new-page" />
+
 Suppose a subsequent event comes to the auditor's attention after the report date but before the report is released, and management revises the financial statements to reflect it. The auditor has two choices for dating the report (AU-C 560; for issuers, AS 3110, *Dating of the Independent Auditor's Report*). The same two choices apply to the new report when statements are revised after the original report was released.
 
 **Dual dating.** The report keeps its original date for everything except the revised matter, which receives a later date. For example: "March 5, Year 2, except for Note 15, as to which the date is March 22, Year 2." The auditor's procedures after the original date are limited to the revised matter, and so is the auditor's responsibility.
@@ -486,9 +518,13 @@ timeline -9..24 pad=0 down=88
 - span gray row=2 -9..17 One later date: all events
 ```
 
-<RealExample logos="wk-kellogg" title="One report with two dates" />
+<RealExample logos="wk-kellogg" title="One report with two dates">
+
+<Picture name="cereal" />
 
 WK Kellogg, the cereal company, shows dual dating after the release. Its auditor's report on the 2024 statements was dated February 25, 2025. That summer, the company found that it had counted some manufacturing expenses twice, so cost of goods sold was \$11 million too high. On July 31, it told investors that the statements ["should no longer be relied upon"](https://www.sec.gov/Archives/edgar/data/1959348/000119312525170500/d14409d8k.htm). On August 7, it filed [restated statements](https://www.sec.gov/Archives/edgar/data/1959348/000162828025038568/klg-20241228.htm), with net income of \$81 million rather than \$72 million. The new report kept the date of February 25, 2025, except for the restatement and a related matter, "as to which the date is August 7, 2025."
+
+</RealExample>
 
 :::tip[Exam Tip]
 
@@ -517,6 +553,8 @@ When the auditor learns of an event after the report date but before release and
 
 The date on a report tells readers how far the auditor's work reaches, so each way of dating a revised report needs evidence that reaches as far as its date. With **dual dating**, the auditor's work after the original date is limited to the revised matter. It performs the procedures needed on the revision and the note that describes it, and it repeats none of its other procedures, because the rest of the report still speaks as of the original date. What it asks management for depends on the client. For an issuer, the auditor considers whether to obtain a further written representation about that matter. For a nonissuer, it requests written representations as of the second date about two things: whether anything management represented earlier has to change, and whether any other event has occurred that the statements should reflect.
 
+<Picture name="telescope" />
+
 With a **single later date**, the whole report speaks as of the new date, so the evidence must reach that date too. The auditor extends its subsequent events procedures (inquiry of management, reading minutes and the latest interim statements) to the new date and requests written representations from management **as of the new report date**, since written representations are dated as of the date of the auditor's report. Because the response from the entity's legal counsel should be dated close to the report date, the auditor usually obtains an update from counsel as well.
 
 **Example:** The report on Polar Inc., an issuer, was dated March 5, Year 2. On March 18, before the report was released, Polar completed a stock issuance and added Note 12 to disclose it. If the auditor dual dates the report "March 5, Year 2, except for Note 12, as to which the date is March 20, Year 2," its added work covers only the issuance, perhaps with a representation from management about Note 12. If it instead dates the whole report March 20, it extends its subsequent events procedures to March 20 and obtains written representations from management dated March 20.
@@ -541,6 +579,8 @@ When the auditor redates the entire report instead of dual dating it, its respon
 ### Two Events, and What Each Date Covers {/* #two-events-and-what-each-date-covers */}
 
 The choice between two dates and one is easiest to see when two things happen after the original date and the auditor hears about only one of them.
+
+<Picture name="theater-deal" />
 
 **Example.** Honey Entertainment, an issuer, runs movie theaters. The auditor's report on its Year 1 statements is dated March 4, Year 2, and is due to be released on March 21. On March 9, Honey signs an agreement to buy four theaters from a rival for \$9 million, and tells the auditor. The auditor had stopped looking for new events on March 4, but it cannot ignore one that it knows about. The purchase did not exist at year-end, so no amount in the statements changes. It is large enough, though, that readers would be misled without it, so Honey describes it in a new Note 14, which is finished on March 17. (If Honey had refused to add the note, the auditor would have modified its opinion.)
 
@@ -569,6 +609,8 @@ timeline -8..17 pad=0 down=88
 - span green 0..13 Two dates: Note 14 only
 - span gray row=2 -8..13 One later date: all events
 ```
+
+<Picture name="storm-theater" />
 
 The dates decide what the auditor has to look for, not what it may ignore. If the auditor hears about the storm before the report is released, it has to act on it under either date, just as it did on the purchase.
 
@@ -612,7 +654,9 @@ After the report date, the auditor has no duty to search for new events, but it 
 
 Statements that are already out are sometimes issued again with something changed. The report that goes with them gets a new date in one of the same two ways. The change may correct an error, as it did for WK Kellogg above, but it need not: a new event, or a new use for the statements, can call for new notes when nothing was wrong with the old ones.
 
-<RealExample logos="norwegian-cruise-line" title="Three reports on the same 2019 numbers" />
+<RealExample logos="norwegian-cruise-line" title="Three reports on the same 2019 numbers">
+
+<Picture name="docked-ship" />
 
 The auditor of Norwegian Cruise Line signed its report on the 2019 statements on February 27, 2020. Within weeks, COVID-19 had stopped the company's ships. [In May](https://www.sec.gov/Archives/edgar/data/1513761/000110465920056537/nclh-20200416xex991.htm), Norwegian issued the 2019 statements again with new notes: it had no voyages, debts were coming due, and there was substantial doubt about its ability to continue as a going concern. The report now carried two dates: February 27, "except with respect to our opinion on the consolidated financial statements insofar as it relates to the matters that raise substantial doubt" and the note about later events, "as to which the date is May 5, 2020." By July, the company had raised \$3.95 billion in debt and equity, before costs, and [issued the 2019 statements a third time](https://www.sec.gov/Archives/edgar/data/1513761/000155837020008069/nclh-20200708xex991.htm). The second date became July 8, 2020, for the matters "which have removed the substantial doubt." Each time, the company said that no other changes had been made to the statements. The date of February 27 still told readers when the search for everything else had ended.
 
@@ -622,7 +666,11 @@ The auditor of Norwegian Cruise Line signed its report on the 2019 statements on
 | In May | February 27, 2020 | May 5, 2020 |
 | In July | February 27, 2020 | July 8, 2020 |
 
-<RealExample logos="airbnb" title="Two later dates, and no bad news" />
+</RealExample>
+
+<RealExample logos="airbnb" title="Two later dates, and no bad news">
+
+<Picture name="split-share" />
 
 A report can carry more than two dates. Airbnb's auditor dated its report on the 2019 statements March 3, 2020, while the company was still private. To sell shares to the public, Airbnb had to add information that a private company does not have to give, such as its loss per share and its segments, and the report got a second date, August 19, for those additions. In October, Airbnb split its stock two for one. A split after year-end changes the share counts of the past years that the statements show, so the report got a third date: "except for the effects of the stock split discussed in Note 2 to the consolidated financial statements, as to which the date is [October 26, 2020](https://www.sec.gov/Archives/edgar/data/1559720/000119312520306257/d81668dex231.htm)." Each later date covers its own matter and nothing more.
 
@@ -636,6 +684,8 @@ timeline 0..12 pad=0
 - 7.6 w=400 August 19 ;; Loss per share // and segments
 - 9.8 ^ w=400 October 26 ;; The stock split
 ```
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-02049">
 
@@ -666,6 +716,8 @@ It is different when the auditor has learned of an event since the original date
 | Of an event that calls for an adjustment | Adjusted, with a note | Two dates, or one later date |
 | Of an event that calls for disclosure only | A note that the auditor audits | Two dates, or one later date |
 | Of the same kind of event | A note marked "unaudited" | Original date |
+
+<Picture name="another-copy" />
 
 **Example.** The auditor of Polar Inc., an issuer, dated its report March 5, Year 2. In June, Polar asks for a copy to give to a lender. The auditor knows of nothing that has happened since, so it reissues the report, still dated March 5, and does no new work. If it dated the copy in June, it would be saying that it had searched for subsequent events for three more months.
 
@@ -719,6 +771,8 @@ When the auditor learns of an event after the original date that calls for discl
 ## Registration Statements Under the Securities Act of 1933 {/* #registration-statements-under-the-securities-act-of-1933 */}
 
 There is one important exception to the rule that the search ends on the report date. When audited financial statements are included in a **registration statement** filed under the Securities Act of 1933, such as a Form S-1 for an initial public offering, the registration statement speaks as of its **effective date**, which can be weeks or months after the report date. The auditor can be liable for misleading statements as of that date unless it made a "reasonable investigation," so the auditor **extends its subsequent events procedures to the effective date**, or as close to it as is reasonable and practicable. This work is sometimes called an S-1 review.
+
+<Picture name="shareholders" />
 
 The requirements are in **AS 4101** for issuers and **AU-C 925** for nonissuers whose statements appear in a 1933 Act filing. At or near the effective date, the auditor performs the usual subsequent events procedures and also:
 
@@ -777,6 +831,8 @@ Under the Securities Act of 1933, the auditor can be liable for misleading state
 ### The Auditor's Consent {/* #the-auditors-consent */}
 
 A company cannot put its auditor's report into a registration statement on its own. The Securities Act of 1933 requires the **written consent** of any accountant who is named as having audited statements used in it, and the company files that consent with the registration statement, usually as Exhibit 23. The same goes for a report that the filing only refers to, such as the one in the company's latest Form 10-K ("incorporated by reference"). Airbnb's consent, for example, identified the report by all three of its dates.
+
+<Picture name="signs-report" />
 
 Signing a consent is not a formality. An accountant who has consented to be named can be liable under Section 11 of the act if the audited statements in the filing are materially misleading on the effective date. So before consenting, the auditor completes the procedures described above. AS 4101 also has it read the part of the prospectus that names its experts, to make sure that nothing there suggests it takes more responsibility than it means to. The statements are management's, not the auditor's.
 

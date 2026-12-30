@@ -7,6 +7,8 @@ description: "Circular 230, tax return preparer rules, and the penalties prepare
 
 ## Introduction {/* #introduction */}
 
+<Picture name="client-visit" />
+
 A tax practitioner serves two parties at once. The client wants the lowest tax the law allows, and the tax system depends on returns that are honest and complete. Two bodies of rules keep that balance. **Treasury Department Circular 230** governs people who practice before the IRS, and the **Internal Revenue Code (IRC)** imposes penalties directly on anyone who prepares a return for pay. On the exam, you will be asked to recall these rules and to apply them to short scenarios.
 
 This chapter starts with Circular 230: who may practice, what duties practitioners owe, and how the IRS disciplines them. It then turns to the Code's definition of a tax return preparer and the penalties preparers face.
@@ -18,6 +20,8 @@ This chapter starts with Circular 230: who may practice, what duties practitione
 ### Who May Practice {/* #who-may-practice */}
 
 **Practice before the IRS** covers every matter connected with a presentation to the IRS: preparing and filing documents, corresponding with the IRS, giving written advice that could affect a filing, and representing a client at conferences, hearings, and meetings. Circular 230 (31 C.F.R. Part 10) says who may do this and sets the standards they must meet.
+
+<Picture name="exam-desk" />
 
 Preparing a tax return is not, by itself, practice before the IRS. In *Loving v. IRS* (2014), a federal appeals court held that the law on practice does not let the IRS regulate people who only prepare returns, so the IRS could not require them to pass a test and take yearly courses. They still need a PTIN to prepare returns for pay, and the preparer penalties later in this chapter still apply to them.
 
@@ -92,6 +96,8 @@ Circular 230 §10.7 lets certain people who are not practitioners represent a ta
 
 ### Duties of Every Practitioner {/* #duties-of-every-practitioner */}
 
+<Picture name="marked-return" />
+
 Circular 230 imposes a short list of affirmative duties:
 
 - **Furnishing information.** A practitioner must promptly provide records or information the IRS lawfully requests, unless the practitioner believes in good faith that the information is privileged.
@@ -102,9 +108,13 @@ Circular 230 imposes a short list of affirmative duties:
 
 The duty on discovering an omission is to advise the **client**, not the IRS. Circular 230 does not require the practitioner to report the error, and the decision to amend belongs to the client. If the same error would carry into a return the practitioner is preparing now, the return-position rules below still apply to that new return.
 
-<RealExample logos="h-r-block" title="600,000 returns held up by one form" />
+<RealExample logos="h-r-block" title="600,000 returns held up by one form">
+
+<Picture name="laptops" />
 
 The preparer's side makes mistakes too, and the duty to tell the client is the same. In early 2013, some tax software, including some of H&R Block's, sent the IRS a form for education credits filled in the wrong way, because the IRS had changed how its yes-or-no questions had to be answered. [About 600,000 returns](https://abcnews.go.com/blogs/business/2013/03/hr-block-snafu-delays-600k-tax-returns/), across several software companies, were held up, and refunds could take up to six weeks longer. H&R Block's chief executive [wrote to its clients](https://www.taxgirl.com/2013/03/16/hr-block-ceo-offers-apology-for-education-credit-fiasco/), "This was our mistake."
+
+</RealExample>
 
 A practitioner may generally rely in good faith on information the client provides, without verifying it. The practitioner may not ignore what the information implies, and must ask further questions when it looks incorrect, inconsistent, or incomplete.
 
@@ -145,6 +155,8 @@ Circular 230 requires a practitioner to be competent for any matter she takes on
 </MultipleChoice>
 
 ### Conflicts of Interest {/* #conflicts-of-interest */}
+
+<Picture name="two-clients" />
 
 A **conflict of interest** exists when representing one client is directly adverse to another client, or when there is a significant risk that the representation will be materially limited by the practitioner's own interests or duties to someone else. A practitioner may still go ahead if all three conditions are met:
 
@@ -189,6 +201,8 @@ Representing Alex in an innocent spouse claim is directly adverse to Morgan, so 
 
 The pull in another direction does not have to come from a second client. It can come from duties to a **former client** or to a third person, or from the practitioner's own interests, such as a share in the business whose return the IRS is examining. Whatever the source, each affected client gives consent once the practitioner knows of the conflict, and the IRS may ask to see the written consents.
 
+<Picture name="quarrel" />
+
 Consent is only the last of the three conditions. If the practitioner cannot reasonably believe that every affected client will get competent and diligent work, or if the law prohibits the representation, no signature makes up for it.
 
 > **Example:** Tessa, a CPA, prepared a joint return for Milo and Anya, who are now divorcing. The IRS says that the return left out income from Milo's shop. Both ask Tessa to represent them, and Anya wants innocent spouse relief.
@@ -211,6 +225,8 @@ timeline 0..100 pad=4
 - span green 0..28 30 days
 - span gray 48..100 36 months
 ```
+
+<Picture name="pulled-lawyer" />
 
 A case with the same conflict reached a federal appeals court. After the singer Nat King Cole died, his longtime lawyer went on working for his widow, Maria Cole. She married again in 1969 and divorced in 1978, but in the Tax Court, over the taxes of those years, the former spouses still shared a lawyer: first him, and after he died, another one. The ex-husband was held liable for \$135,302 of tax and a \$6,765 penalty for 1970, and together with her for more than \$300,000 for 1971 through 1975. He then said that their shared lawyers had not raised defenses that would have cut his bill, such as that he was an innocent spouse. In [*Devore v. Commissioner*](https://static.case.law/f2d/963/html/0280-01.html) (1992), the court sent the case back for a hearing on whether the conflict had harmed him. By the time of the trial, it wrote, "the marriage was clearly over."
 
@@ -250,6 +266,8 @@ Two periods start on two different days. Each affected client has to confirm an 
 
 ### Return Positions and Written Advice {/* #return-positions-and-written-advice */}
 
+<Picture name="signing-no" />
+
 A practitioner may not willfully, recklessly, or through gross incompetence sign a return, or advise a client to take a position, that lacks a **reasonable basis** or that would expose the preparer to the Code's penalty for an unreasonable position. A practitioner also must tell the client about any penalties that are reasonably likely to apply to a position and explain how disclosure could avoid them. The confidence levels behind these standards appear in the ladder of authority in [Federal Tax Procedures](./federal-tax-procedures.md#standards-for-return-positions).
 
 When a practitioner gives **written advice** on a federal tax matter, the advice must rest on reasonable factual and legal assumptions, consider all relevant facts the practitioner knows or should know, and relate the law to those facts. The practitioner may not take into account the chance that a return will not be audited or that an issue will not be raised.
@@ -275,6 +293,8 @@ A practitioner may not advise a position that lacks a reasonable basis, and this
 
 #### What Written Advice May Rest On {/* #what-written-advice-may-rest-on */}
 
+<Picture name="letter-desk" />
+
 The rules for written advice, in §10.37, cover an email as much as a formal letter. They do not cover a talk given only to teach other practitioners. The practitioner has to make **reasonable efforts to find the facts** that matter, not just use the ones that the client offered.
 
 The practitioner may rely on what the client or somebody else says, including a financial forecast or an appraisal, unless relying on it would be unreasonable. It is unreasonable when the practitioner knows, or should know, that a statement or an assumption behind it is incorrect, incomplete, or inconsistent. Advice from another professional works the same way. It cannot be relied on if the practitioner knows or should know that the opinion is not reliable, that the other person is not competent or qualified to give it, or that the other person has a conflict of interest that Circular 230 does not allow.
@@ -289,9 +309,13 @@ To judge the advice, the IRS asks what a **reasonable practitioner** would have 
 | "We assumed that the city will allow houses there." | An assumption has to be reasonable, and nobody made an effort to find out. |
 | "The IRS rarely audits a gift like this one." | The chance that nobody audits the return may not count at all. |
 
-<RealExample logos="kpmg" title="Letters that called a tax shelter an investment" />
+<RealExample logos="kpmg" title="Letters that called a tax shelter an investment">
+
+<Picture name="tax-shelter" />
 
 From 1996 through 2003, KPMG sold tax shelters to wealthy people who wanted large losses on paper. Its opinion letters said that the clients were investing. In August 2005, the firm [admitted](https://www.irs.gov/newsroom/kpmg-to-pay-456-million-for-criminal-violations) that the letters were, in the words of the IRS's announcement, "false and fraudulent in numerous respects", beginning with the claim that the deals were real investments. KPMG agreed to pay \$456 million, which also covered other conduct, such as not registering the shelters, and the government agreed to drop its charge if the firm kept to the agreement. This was a criminal case, and today's §10.37 came later. The first test of the rule would stop such a letter now: advice cannot rest on facts that its writer knows are wrong.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-REG-01377">
 
@@ -319,6 +343,8 @@ Circular 230 lets a practitioner rely in written advice on what the client or so
 - Services in a judicial proceeding under the Code
 
 Separately, a practitioner may not charge an **unconscionable** fee for any IRS matter.
+
+<Picture name="courthouse" />
 
 A court has limited how far the ban reaches. In *Ridgely v. Lew* (2014), a federal district court held that preparing an **ordinary refund claim**, an amended return or refund claim filed before the IRS examines the return, is not practice before the IRS, so the IRS cannot enforce the ban on contingent fees for that work.
 
@@ -375,6 +401,8 @@ A practitioner generally may not charge a fee that depends on the outcome of a m
 
 #### Fees That Depend on the Result {/* #fees-that-depend-on-the-result */}
 
+<Picture name="refund-slice" />
+
 A **contingent fee** is any fee that depends, even in part, on the result. A percentage of the refund or of the tax saved is the usual one. A **money-back promise** is one too: a flat fee is contingent if the practitioner will give back all or part of it when the IRS challenges the position or does not accept it. The ban is also wider than audits, because a matter before the IRS includes tax planning, tax advice, and preparing returns.
 
 > **Example:** Grizzly Inc.'s CPA thinks about four fees for its original return and what may follow.
@@ -399,6 +427,8 @@ timeline 0..180 pad=4
 - span green 0..120 A contingent fee is allowed
 - span gray 120..180 Not allowed
 ```
+
+<Picture name="judge" />
 
 One CPA broke this rule on returns that were false as well. From 1999, the CPA filed returns for clients who lived and worked in California and called their pay foreign income, claiming that "California was not part of the United States." The fee was based on the refund that each client expected, but the CPA told IRS agents that it was a "little flat fee." The CPA pleaded guilty to a tax crime in 2009, and [a judge disbarred them](https://www.irs.gov/pub/opr-taxpros/2012-00006-decision-by-default-ocr-redacted-final.pdf) from practice before the IRS in 2013, for the false returns and a list of other violations, the contingent fee among them.
 
@@ -439,6 +469,8 @@ A fee of 20% of the refund is contingent, and Circular 230 generally bans it. On
 </MultipleChoice>
 
 #### Which Papers Belong to the Client {/* #which-papers-belong-to-the-client */}
+
+<Picture name="carpenter-box" />
 
 Whether a paper goes back depends on where it came from. The client's records are the papers that **existed before the engagement**, and anything that the client or a third party prepared and gave to the practitioner. They also include a return or another document that the practitioner prepared and **already delivered in an earlier engagement**, if the client needs it for current tax obligations. They do not include a document that the practitioner prepared and is holding until the client pays the fee **for that document**.
 
@@ -485,6 +517,8 @@ A practitioner has to return the client's records on request, even in a fee disp
 
 #### Publishing Fees and Soliciting Clients {/* #publishing-fees-and-soliciting-clients */}
 
+<Picture name="newspaper" />
+
 Circular 230 §10.30 adds a few concrete rules to the ban on false or misleading advertising. A practitioner may publish fixed fees for specific routine services, hourly rates, a range of fees for particular services, and the fee for an initial consultation. Once published, a fee is a commitment: the practitioner must adhere to it for **at least 30 calendar days after the last date it was published**. Each time an advertisement runs again, the 30 days start over.
 
 Solicitation is allowed too, within limits. A practitioner may not make an uninvited solicitation that federal or state law, or a rule of the practitioner's profession, prohibits. A lawful solicitation must clearly identify itself as a solicitation and, if applicable, name the source of the information used to choose the recipient. A practitioner may not keep contacting a prospective client who has said they do not want to be solicited. For direct mail and electronic communications, the practitioner keeps a copy of the actual communication, with a list or description of the people it went to, for at least **36 months** after it was last sent or used.
@@ -524,6 +558,8 @@ Under Circular 230 §10.30, a practitioner who publishes fee information must ad
 Circular 230 §10.33 lists **best practices** for tax advisors: communicate clearly with the client about the terms of the engagement, establish the facts and evaluate any assumptions, reach a conclusion supported by the law and the facts, advise the client of the significance of that conclusion, and act fairly and with integrity before the IRS. Best practices are aspirations. Failing to follow them does not, by itself, lead to discipline.
 
 #### Procedures to Ensure Compliance {/* #procedures-to-ensure-compliance */}
+
+<Picture name="boss" />
 
 Section 10.36 sits next to the best practices but works differently, because it is enforced by discipline. Anyone who has, or shares, **principal authority and responsibility for overseeing a firm's tax practice** must take reasonable steps to make sure the firm has adequate procedures for complying with Circular 230 and that those procedures are followed. If a firm names no one, the IRS may identify the responsible individuals itself.
 
@@ -601,6 +637,8 @@ OPR may censure, suspend, or disbar a practitioner, or impose a monetary penalty
 
 ### Who Is a Tax Return Preparer? {/* #who-is-a-tax-return-preparer */}
 
+<Picture name="preparer" />
+
 Under IRC §7701(a)(36), a **tax return preparer** is any person who prepares for compensation, or who employs others to prepare for compensation, all or a substantial portion of a tax return or claim for refund. A preparer who prepares, or helps prepare, all or substantially all of a return must have a **Preparer Tax Identification Number (PTIN)**. Three parts of the definition drive most exam questions:
 
 - **Compensation is required.** Someone who prepares a return for a friend or relative for free is not a tax return preparer.
@@ -638,6 +676,8 @@ A paid adviser who neither prepares nor signs the return is a nonsigning prepare
 
 #### Advice Before and After the Deal {/* #advice-before-and-after-the-deal */}
 
+<Picture name="lawyer" />
+
 Advice makes someone a nonsigning preparer only when it is about events that **have already happened**. Advice on a deal that is still a plan is tax planning, even if the deal later shows up on a return. Advice after the deal, on whether an item goes on the return, what kind of item it is, or how much it is, counts as preparing that entry.
 
 An adviser who planned a deal often gets a question about it later, so a little follow-up is ignored: time spent after the event does not count if it is **less than 5%** of all the time that the person spent on the position. The rule also works against anyone who tries to use it. The earlier hours do count if the position comes mainly from that advice, the advice was given early mainly to avoid becoming a preparer, and the adviser confirmed it afterward for the return.
@@ -657,9 +697,13 @@ timeline 0..100 pad=4
 > - **One hour afterward:** The lawyer answers one more question after the payment. That is 1 hour of 41, or 2.4%, so it is ignored. The lawyer is **not a preparer**.
 > - **Ten hours afterward:** The lawyer works out how much Judith can deduct on this return. That is 10 hours of 50, or 20%, so it counts. The deduction is 25% of adjusted gross income, outside the safe harbor, and a large part of Judith's tax depends on it. The lawyer is a **nonsigning preparer**.
 
-<RealExample logos="ey" title="When a door is called a movable partition" />
+<RealExample logos="ey" title="When a door is called a movable partition">
+
+<Picture name="door-tag" />
 
 In the early 1980s, the accounting firm Ernst & Whinney, now part of EY, sold studies that looked for equipment in new buildings, because equipment earned a tax credit and the building itself did not. The IRS sued, and said that the studies gave parts of the building new names: doors became "movable partitions-wood". The firm answered that it only gave advice and prepared no returns. In 1984, [a federal appeals court](https://static.case.law/f2d/735/html/1296-01.html) let the case go on. Advice that leads straight to an entry can make the adviser a preparer, it said, but that has to be decided return by return. The court did not decide whether the firm was one, or whether the IRS's claims were true.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-REG-01381">
 
@@ -708,6 +752,8 @@ For a nonsigning preparer, a portion is not substantial if it involves less than
 </MultipleChoice>
 
 #### When One Return Feeds Another {/* #when-one-return-feeds-another */}
+
+<Picture name="copied-number" />
 
 Preparing one return does not make someone a preparer of another just because the first affects the second. It does if the entry goes **directly onto the other return** and is a substantial portion of it. So the only preparer of a partnership or S corporation return is also a preparer of an owner's return, if the amounts on the owner's Schedule K-1 are a substantial portion of that return.
 
@@ -780,6 +826,8 @@ A service that only processes the client's numbers gives mechanical help, so it 
 
 ### Signing and Nonsigning Preparers {/* #signing-and-nonsigning-preparers */}
 
+<Picture name="team" />
+
 Several people often work on one return, so the regulations divide preparers into two groups:
 
 - **Signing preparer:** the individual preparer with primary responsibility for the overall substantive accuracy of the return. That person signs it, regardless of who spent the most hours or holds the highest rank.
@@ -847,6 +895,8 @@ The signing preparer is the individual with primary responsibility for the overa
 
 #### Preparers Who Will Not Sign {/* #preparers-who-will-not-sign */}
 
+<Picture name="ghost-return" />
+
 What makes a signing preparer is responsibility, not a signature. Someone who is paid to prepare a whole return and will not sign it is still its **signing preparer**, and has broken the rule. The IRS calls such a person a **ghost preparer**, because the return looks as if the taxpayer had prepared it. Taxpayers can protect themselves by asking for the preparer's signature and PTIN on the return, and for a copy of it.
 
 A tax business in San Antonio, run by a former IRS employee, worked this way. According to [the IRS's announcement](https://www.irs.gov/compliance/criminal-investigation/former-irs-employee-sentenced-to-federal-prison-for-preparing-false-tax-returns) of January 2026, its owner prepared 61 false returns for tax years 2016 through 2021, for 13 clients and one undercover agent, and signed none of them. The returns showed business losses that were not real, and the clients did not know. The lost tax was \$579,682. The sentence was 24 months in prison and a \$150,000 fine, for the false returns and not for the missing signatures, which have their own [penalties](#which-duties-reach-a-nonsigning-preparer).
@@ -905,6 +955,8 @@ Section 6694(a) penalizes a preparer for an understatement caused by a position 
 
 #### Who Answers for a Position {/* #who-answers-for-a-position */}
 
+<Picture name="signs-report" />
+
 When several people worked on the same position, the penalty does not fall on all of them:
 
 - **In one firm, one individual answers for each position.** The IRS starts with the signing preparer. If credible information shows that somebody else in the firm was primarily responsible for the position, that nonsigning preparer answers in place of the signer, and as a rule it is the one who supervised the work on it. It is one or the other, never both.
@@ -912,6 +964,8 @@ When several people worked on the same position, the penalty does not fall on al
 - **The firm can owe a penalty too, but only in three cases:** its principal managers took part in the conduct or knew of it, it had no reasonable procedures for reviewing the position, or it disregarded its procedures willfully, recklessly, or through gross indifference.
 
 A signing preparer may rely in good faith on another preparer's or adviser's work without checking it, just as with information from the client. The limit is the same as well: the preparer has to ask when something looks incorrect or incomplete.
+
+<Picture name="offer" />
 
 The penalty starts from the pay for the whole engagement. If the preparer shows how much of it was for the position itself, only that part counts, and for advice, only the hours **after** the events.
 
@@ -956,6 +1010,8 @@ The penalty for an unreasonable position is the greater of \$1,000 or 50% of the
 </MultipleChoice>
 
 ### Willful or Reckless Conduct: §6694(b) {/* #willful-or-reckless-conduct-6694b */}
+
+<Picture name="fake-receipt" />
 
 A more severe penalty applies when the understatement results from a **willful** attempt to understate the tax or from a **reckless or intentional disregard** of rules and regulations. The penalty is the **greater of \$5,000 or 75%** of the income derived from the return. The two penalties do not stack: the §6694(b) penalty is reduced by any §6694(a) penalty paid for the same position.
 
@@ -1010,6 +1066,8 @@ Section 6695 penalizes routine compliance failures, whether or not any tax is un
 | Not filing correct information about the preparers a firm employs | §6695(e) | Per failure, with an annual cap |
 | Endorsing or negotiating a client's refund check | §6695(f) | Per check |
 | Failing due diligence for the earned income credit, child tax credit, American Opportunity credit, or head of household status | §6695(g) | Per failure |
+
+<Picture name="refund-check" />
 
 The dollar amounts are indexed for inflation. For returns filed in 2027 (mostly 2026 returns), the penalty is \$65 per failure (capped at \$33,000 a year) for subsections (a) through (e), and \$665 per check or per due-diligence failure. For returns filed in 2028, the amounts are \$65 (capped at \$34,500) and \$690.
 
@@ -1096,12 +1154,16 @@ A PTIN is the number that identifies a paid preparer to the IRS. Anyone who is p
 
 #### Due Diligence for Credits and Head of Household Status {/* #due-diligence-for-credits-and-head-of-household-status */}
 
+<Picture name="checklist" />
+
 The last line of the table works differently from the others. When a paid preparer prepares a return that claims the earned income credit, the child tax credit (including the additional child tax credit and the credit for other dependents), or the American Opportunity credit, or that uses head of household filing status, the regulations under §6695(g) impose four due diligence requirements:
 
 1. **Form 8867.** Complete the Paid Preparer's Due Diligence Checklist from information the client provides or the preparer otherwise knows, and submit it with the return.
 2. **Computation.** Complete the worksheet for each credit, or keep the preparer's own record of how it was computed.
 3. **Knowledge.** Do not use information the preparer knows, or has reason to know, is incorrect. When information appears incorrect, inconsistent, or incomplete, make reasonable inquiries, and **document the questions and the client's answers at the time** they are made.
 4. **Records.** Keep Form 8867, the computations, and the record of the inquiries for **3 years**.
+
+<Picture name="parent-child" />
 
 The penalty applies **separately to each credit and to head of household status** for which the requirements are not met, so one return can draw several penalties. Credits outside the list, such as the child and dependent care credit, carry no due diligence penalty.
 
@@ -1167,13 +1229,19 @@ Section 6701 penalizes anyone, not only a tax return preparer, who helps prepare
 
 #### Injunctions and Criminal Prosecution {/* #injunctions-and-criminal-prosecution */}
 
+<Picture name="closed-office" />
+
 The penalties above cost a preparer money but do not stop the preparer from working. Two other tools can.
 
 **Injunctions (§7407).** At the IRS's request, the United States may sue a tax return preparer in federal district court for an injunction. The court may order the preparer to stop specific conduct if the preparer has engaged in conduct subject to a §6694 or §6695 penalty or a criminal penalty, misrepresented the preparer's eligibility to practice before the IRS or the preparer's experience or education, guaranteed the payment of a refund or the allowance of a credit, or engaged in other fraudulent or deceptive conduct that substantially interferes with tax administration, and an injunction is appropriate to prevent the conduct from happening again. If the preparer has engaged in such conduct **continually or repeatedly** and an order aimed at that conduct alone would not be enough, the court may bar the person from **acting as a tax return preparer** at all.
 
+<Picture name="ship-meal" />
+
 An order can be narrow. A CPA had deducted the cost of meals for clients who worked on ships, though their employers gave them the meals for free. The Tax Court ruled against two of the clients in 2000, but the CPA went on claiming the deduction. In [*United States v. Kapp*](https://static.case.law/f3d/564/html/1103-01.html) (2009), a federal appeals court upheld an order under §7407 that barred the CPA for good from preparing returns with that deduction, and made the CPA tell the clients that the advice was wrong.
 
 An order can also close a business. Instant Tax Service, a franchise whose offices filed more than 110,000 returns a year in 2011 and 2012, trained them to file from pay stubs rather than Forms W-2 and to hide that from the IRS, such as by creating fake Forms W-2. After a trial in 2013, a court barred the company behind it from any business to do with preparing returns, and [an appeals court](https://www.govinfo.gov/content/pkg/USCOURTS-ca6-13-04341/pdf/USCOURTS-ca6-13-04341-0.pdf) upheld nearly all of that order in 2014. The court used its general power to enforce the tax laws (§7402) rather than §7407, which is aimed at preparers.
+
+<Picture name="handcuffs" />
 
 **Criminal prosecution (§7206(2)).** Anyone who willfully aids or assists in, or advises on, the preparation of a return or other document that is false or fraudulent as to any material matter commits a **felony**, punishable by a fine and up to **3 years** in prison. It makes no difference whether the taxpayer knew the return was false. Compare the disclosure crime under §7216 above, a misdemeanor with a 1-year maximum.
 

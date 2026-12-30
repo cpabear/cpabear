@@ -5,6 +5,8 @@ description: "Emphasis-of-matter, other-matter, and explanatory paragraphs: when
 
 # Emphasis of Matter and Other Matter Paragraphs
 
+<Picture name="points-at-note" />
+
 Sometimes the auditor wants to say more than the standard report says, without changing the opinion. AICPA standards provide two tools for this. An **emphasis-of-matter paragraph** points readers to something already disclosed in the financial statements, and an **other-matter paragraph** tells readers something about the audit or the report that the statements do not contain. PCAOB standards use explanatory and emphasis paragraphs for the same purposes. This chapter explains each tool, when it is required, and how to tell them apart on the exam.
 
 None of these paragraphs modifies the opinion. An unmodified opinion with an emphasis-of-matter paragraph is still an unmodified opinion. They also cannot fix a problem: a paragraph that draws attention to a matter is no substitute for a modified opinion when the statements are misstated, or for a disclosure that management should have made.
@@ -20,6 +22,8 @@ Under AU-C 706, an **emphasis-of-matter paragraph** refers to a matter that is *
 - States that the auditor's **opinion is not modified** with respect to the matter
 
 The auditor uses an emphasis-of-matter paragraph only for a matter that does not require a modified opinion. If the auditor is reporting key audit matters and the matter is one of them, it is described in the key audit matters section instead.
+
+<Picture name="subway-car" />
 
 The report on New York's transit agency, the MTA, has all three features. [Its auditor's opinions for 2025](https://www.mta.info/document/212771) are clean, and after the basis for them comes a section headed "Emphasis of Matters." It points to Note 1 and says that the MTA requires "significant subsidies" from the city and from the states of New York and Connecticut, and "depends on certain tax revenues that are economically sensitive." It ends, "Our opinions are not modified with respect to this matter." This is not a going concern paragraph. It asks readers not to miss something that the statements already tell them.
 
@@ -71,6 +75,8 @@ Some AU-C sections require an emphasis-of-matter paragraph: AU-C 708 for a mater
 
 ### When It Is the Auditor's Choice {/* #when-it-is-the-auditors-choice */}
 
+<Picture name="gavel" />
+
 The auditor may also add an emphasis-of-matter paragraph for other matters that are properly disclosed and important to users, such as:
 
 - An uncertainty about the outcome of unusually important litigation or regulatory action
@@ -118,6 +124,8 @@ An uncertainty that is properly accounted for and disclosed is neither a misstat
 
 An emphasis-of-matter paragraph does not require an unmodified opinion. The conditions in AU-C 706 concern the matter emphasized: it must be appropriately presented or disclosed, and it must not itself require a modified opinion. So a report whose opinion is qualified for one reason can still emphasize a different, properly disclosed matter.
 
+<Picture name="two-books" />
+
 The two matters stay in separate parts of the report. The matter that causes the qualification is described in the Basis for Qualified Opinion section, because the statements are misstated, or the evidence is insufficient, with respect to it. The emphasized matter gets its own Emphasis of Matter section, which, as always, refers to the note and states that the opinion is not modified with respect to that matter. The reason for the qualification can never be the subject of an emphasis-of-matter paragraph: the auditor cannot point readers to a disclosure as appropriate while also reporting that the statements are misstated with respect to it.
 
 **Example.** Grizzly Industries has not written its inventory down to net realizable value, a material but not pervasive misstatement, so the auditor qualifies its opinion. Grizzly also discloses in Note 11 that, after year-end, it agreed to sell its largest division. The report includes a Basis for Qualified Opinion section on the inventory and an Emphasis of Matter section on the sale, which states that the opinion is not modified with respect to that matter.
@@ -163,6 +171,8 @@ An **other-matter paragraph** refers to a matter **other than** those presented 
 | The auditor's **updated opinion on a prior period differs** from the one originally issued | The date and type of the earlier opinion, the substantive reasons for the different opinion, and that the updated opinion differs |
 | Use of the report must be **restricted** to specified parties (for example, some contractual or regulatory basis statements) | An alert restricting use of the report |
 
+<Picture name="statehouse" />
+
 Information that accompanies the statements is **not** reported in an other-matter paragraph. Each kind has its own section of the report instead:
 
 - **required supplementary information**, such as a government's MD&A, under AU-C 730, and **supplementary information** that the auditor reports on, such as a consolidating schedule, under AU-C 725 (see [Supplementary Information](./supplementary-information.md)); and
@@ -183,9 +193,11 @@ timeline 0..24 pad=0
 text The current auditor mentions 20X3 __in an other-matter paragraph__
 ```
 
-<RealExample logos="wikipedia" title="Last year's auditor, in an other-matter paragraph" />
+<RealExample logos="wikipedia" title="Last year's auditor, in an other-matter paragraph">
 
 The Wikimedia Foundation, the nonprofit behind Wikipedia, also changed auditors, and [its report for the year ended June 30, 2026](https://upload.wikimedia.org/wikipedia/foundation/b/b3/Wikimedia_Foundation_FY26_Audit_Report_Final.pdf) has a paragraph just like this one. Under the heading "Other Matter," it says: "The 2025 consolidated financial statements of the Foundation were audited by other auditors, whose report dated September 30, 2025 expressed an unmodified opinion on those statements." One sentence gives everything the table asks for: other auditors, the date of their report, and the type of opinion. It does not name the earlier firm, and it does not have to.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-01893">
 
@@ -222,6 +234,8 @@ A report on contractual basis statements carries two separate paragraphs. The em
 </MultipleChoice>
 
 #### Prior Periods That Were Not Audited, Reviewed, or Compiled {/* #prior-periods-that-were-not-audited-reviewed-or-compiled */}
+
+<Picture name="theater" />
 
 The table covers a prior period that a CPA reviewed or compiled. Sometimes no CPA performed any service on the prior period at all, as when a company that has never engaged one presents last year's internally prepared statements beside its first audited year. Two things follow. The prior-period statements are clearly marked to show their status, for example as "unaudited," so that readers do not assume the auditor's work covers them. And the auditor's report includes an other-matter paragraph stating that the auditor has not audited, reviewed, or compiled the prior-period statements and assumes no responsibility for them.
 
@@ -281,6 +295,8 @@ fork
 
 ### Communicating the Paragraph in Advance {/* #communicating-the-paragraph-in-advance */}
 
+<Picture name="board" />
+
 Neither kind of paragraph should come as a surprise to the client. Under AU-C 706, when the auditor expects to include an emphasis-of-matter or other-matter paragraph in its report, it communicates with those charged with governance about that expectation and about the proposed wording of the paragraph.
 
 The communication serves both sides. Those charged with governance learn what the report will say before it is released and why the auditor thinks the matter deserves readers' attention. It may also prompt them to look again at a disclosure, which matters for an emphasis-of-matter paragraph, since that paragraph can only point to information the statements already contain. And the auditor learns whether the committee sees the matter differently, for example whether a note the paragraph will cite is about to change.
@@ -309,6 +325,8 @@ Under AU-C 706, if the auditor expects to include an emphasis-of-matter or other
 ---
 
 ## Explanatory and Emphasis Paragraphs (Issuers) {/* #explanatory-and-emphasis-paragraphs-issuers */}
+
+<Picture name="shareholders" />
 
 PCAOB standards do not use the terms "emphasis of matter" or "other matter." Instead, AS 3101 and related standards require **explanatory paragraphs** in specific situations and permit **emphasis paragraphs** at the auditor's discretion. Explanatory language is required, for example, when:
 

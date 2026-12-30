@@ -5,11 +5,15 @@ description: "Governmental accounting for FAR: funds, modified accrual, measurem
 
 # Governmental Accounting
 
+<Picture name="public-school" />
+
 State and local governments, such as cities, counties, school districts, and special-purpose districts like water authorities, follow standards set by the **Governmental Accounting Standards Board (GASB)**, not the Financial Accounting Standards Board (FASB). Government-owned hospitals and public universities follow GASB too. Governments report for a different reason than businesses do. Instead of measuring profit, governmental reporting demonstrates **accountability**: it shows that public money was raised and spent in line with laws, budgets, and donor or grantor restrictions. FAR tests two foundational ideas, the **measurement focus and basis of accounting** used in each kind of statement and the choice of the right **fund** for an activity, and this chapter covers both. Budgetary accounting, encumbrances, fund balance classifications, and the full reporting model are tested in BAR.
 
 The FAR references for this topic are the GASB Codification, the GASB Statements, and, starting with the 2027 blueprint, the Statements and Interpretations of the National Council on Governmental Accounting (NCGA). The NCGA was GASB's predecessor, and its pronouncements remain in effect unless GASB has superseded them. NCGA Statement 1, for example, set out the basic principles of fund accounting, and NCGA Interpretation 3 is the source of the 60-day rule for property tax revenue discussed below.
 
 ## Fund Accounting {/* #fund-accounting */}
+
+<Picture name="four-envelopes" />
 
 A government runs many activities with money that comes with strings attached: a gas tax that may be spent only on roads, a bond issue that must pay for a new school, a trust held for retired employees. To show that each pool of money was used as required, governments use **fund accounting**. A **fund** is a fiscal and accounting entity with a **self-balancing set of accounts** that tracks the resources dedicated to a particular activity or objective. Fund accounting serves three purposes:
 
@@ -34,6 +38,8 @@ Two terms describe how any set of governmental statements is prepared. The **mea
 | Interest on long-term debt | Generally recognized when due | Accrued |
 
 The current financial resources focus answers a narrow question: what resources does the fund have available to spend in the near term, and what near-term claims are there against them? That is why a governmental fund reports no buildings and no bonds payable. The economic resources focus answers the business-style question: what does the government own and owe, and what did its services cost this year?
+
+<Picture name="fire-truck" />
 
 Take one fire truck. On January 1, Year 1, Bear City pays \$200,000 for it from the General Fund. The truck should last ten years, with no residual value. The General Fund reports a \$200,000 expenditure in Year 1 and nothing after that, because a truck is not a resource the fund can spend. The government-wide statements report an asset that is used up over ten years, at \$20,000 of straight-line depreciation a year:
 
@@ -160,6 +166,8 @@ Under modified accrual, principal and interest on general long-term debt are gen
 
 ### Property Taxes Collected in Advance {/* #property-taxes-collected-in-advance */}
 
+<Picture name="early-tax" />
+
 Property taxes are revenue of the year **for which they are levied**, whenever the cash arrives. The governmental funds and the government-wide statements share this rule; where they differ is the availability test, which the funds apply and the government-wide statements do not. Many governments mail their tax bills before the year the taxes are meant to finance, and some owners pay early. Taxes collected before the year for which they are levied are not yet revenue in either view. Both report them as a **deferred inflow of resources** until that year begins.
 
 Suppose Bear City mails its Year 2 tax bills in November, Year 1, and owners pay \$300,000 of them by December 31, Year 1. The General Fund records the cash this way, and the government-wide statements report the same deferred inflow:
@@ -190,6 +198,8 @@ The government-wide statements use the economic resources focus and the accrual 
 
 ### Liabilities That Are Not Yet Due {/* #liabilities-that-are-not-yet-due */}
 
+<Picture name="hammock" />
+
 The when-due rule for bond principal and interest is one case of a broader principle (GASB Interpretation 6). A governmental fund reports a liability, and the matching expenditure, only to the extent the liability will be paid from the fund's current financial resources, and a government is normally expected to use those resources for liabilities that have **matured**, meaning they have come due for payment. The same rule therefore covers **claims and judgments**, **compensated absences** such as unused vacation, and similar long-term obligations. The fund reports what came due during the year, including any amount due but still unpaid at year-end, such as vacation pay owed to an employee who retired in December. The rest waits for the years it comes due. The government-wide statements, on the accrual basis, report the whole obligation as an expense and a liability when it is incurred.
 
 Suppose a court orders Bear City in Year 1 to pay \$900,000 to settle a claim, in three yearly installments of \$300,000, the first due and paid in December, Year 1. The General Fund reports a \$300,000 expenditure for Year 1 and no liability. Governmental activities report a \$900,000 expense and a \$600,000 liability at year-end.
@@ -205,6 +215,8 @@ stack max=900000 Government-wide: a $900,000 expense in Year 1
 - green 300000 $300,000 ;; Paid
 - gray 600000 $600,000 ;; A liability
 ```
+
+<Picture name="calendar" />
 
 The rule has one exception, and it runs the other way. When a government has provided resources to a **debt service fund** during the year for principal and interest due early in the next year, a short period of no more than a month, it may report the expenditure and the liability in the year it provided the resources. The choice is optional, and it does not reach payments due later in the next year, even if their resources are already in the fund.
 
@@ -352,6 +364,8 @@ Proprietary funds account for business-type activities financed mainly by user c
 | **Internal Service Fund** | Provides goods or services to **other departments** of the government, on a cost-reimbursement basis (for example, a motor pool, central IT, or printing) |
 | **Enterprise Fund** | Provides goods or services to the **general public** for a fee (for example, water, sewer, and electric utilities, airports, and toll roads) |
 
+<Picture name="water-company" />
+
 An activity **must** be reported as an enterprise fund if any one of three criteria is met: it is financed with debt secured solely by a pledge of the net revenues from its fees and charges; laws or regulations require its costs, including capital costs, to be recovered through fees; or its pricing policies set fees to recover its costs, including capital costs.
 
 <MultipleChoice id="MCQ-FAR-00786">
@@ -455,6 +469,8 @@ A government should use the **General Fund** unless a law, contract, GASB standa
 | A trust for city employees' retirement benefits | Pension Trust Fund |
 | Unclaimed (escheat) property the state holds in trust for its owners | Private-Purpose Trust Fund |
 
+<Picture name="library-gift" />
+
 Two contrasts trip up candidates. A **permanent fund** holds the government's own resources, such as a donor's gift, when only the earnings may be spent, while a **private-purpose trust fund** holds resources in trust for others. Older materials often give a scholarship trust as the classic private-purpose trust, but under GASB 84 gifts a government receives come from voluntary nonexchange transactions, which are never fiduciary activities. A donated scholarship fund therefore goes in a governmental fund: a permanent fund when only the earnings may be spent, or a special revenue fund when the gift itself may be. An **internal service fund** sells to other departments, while an **enterprise fund** sells to the public.
 
 For an activity that is not in the table, two questions narrow the choice to one of the three categories. After that, the fund's purpose decides:
@@ -520,6 +536,8 @@ A government that holds resources for others reports them in a fiduciary fund. W
 
 ### Special Assessment Projects {/* #special-assessment-projects */}
 
+<Picture name="new-sidewalk" />
+
 Some capital improvements benefit only one neighborhood: new sidewalks, streetlights, or sewer lines along a few streets. A government often charges their cost to the owners of the property that benefits, through **special assessments**, and finances the work with special assessment bonds that the assessments repay. Such a project has two phases, and they can land in different funds.
 
 The construction is reported like any other capital improvement, usually in a capital projects fund. The fund for the debt service depends on whether the government is **obligated in some manner** for the debt:
@@ -551,6 +569,8 @@ A special assessment project has two phases. The construction is reported like o
 ---
 
 ## Government-Wide and Fund Financial Statements {/* #government-wide-and-fund-financial-statements */}
+
+<Picture name="government" />
 
 A government's basic financial statements present two views of the same government.
 
@@ -604,6 +624,8 @@ A governmental fund uses the current financial resources focus and the modified 
 </MultipleChoice>
 
 ### Bond Premiums and Issuance Costs {/* #bond-premiums-and-issuance-costs */}
+
+<Picture name="city-bond" />
 
 A bond issue shows how differently the two views treat the same cash. In a governmental fund, the face amount of the bonds is an **other financing source**. A premium is an additional other financing source and a discount an other financing use, and issuance costs are **debt service expenditures**, whether the government pays them itself or the underwriter withholds them from the proceeds. Nothing is deferred or amortized, because the fund reports no debt. In the government-wide statements, the bonds are a liability reported with their unamortized premium or discount, which is amortized over the life of the bonds, and issuance costs, other than any prepaid bond insurance, are expensed when incurred.
 

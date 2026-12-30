@@ -5,6 +5,8 @@ description: "The AICPA Code of Professional Conduct: principles, threats and sa
 
 # Code of Professional Conduct
 
+<Picture name="audit" />
+
 An audit opinion is only worth something if the person giving it is honest, competent, and independent of the client. The **AICPA Code of Professional Conduct** is where those expectations are written down, and every AICPA member must follow it. On the AUD exam you will be asked to recognize what the Code requires and, more often, to apply it to a situation: Is this relationship a threat? Does a specific rule prohibit it? Can safeguards fix it? This chapter starts with how the Code is organized and the principles behind it, then explains the conceptual framework that ties the rules together, and then works through the rules the exam tests most: independence, integrity and objectivity, confidentiality, and fees.
 
 ---
@@ -34,6 +36,8 @@ For an auditor, Part 1 matters most. Its main rules are summarized below. Indepe
 | **Advertising and Solicitation** | Do not advertise or solicit in a false, misleading, or deceptive way |
 | **Confidential Client Information** | Do not disclose confidential client information without the client's specific consent, except as the rule permits |
 | **Form of Organization and Name** | Practice only in a permitted form of organization, under a name that is not misleading |
+
+<Picture name="law-books" />
 
 The Code cites its guidance by section number (ET sec.). In the current numbering, used since the Code was reorganized in 2014, the first digit is the part: ET sec. 1.200.001 is the Independence Rule in Part 1, ET sec. 1.210.010 is the Conceptual Framework for Independence, and ET sec. 1.700.001 is the Confidential Client Information Rule. Older study materials use the earlier rule numbers, such as Rule 101 for independence and Rule 301 for confidentiality, which no longer appear in the Code.
 
@@ -95,6 +99,8 @@ When a client asks for its records, often because it is changing accountants, an
 | **Supporting records** | Adjusting or consolidating entries, not in the client's books, needed to complete them | Yes, but the member may first require payment of fees due for that work |
 | **Working papers** | Audit documentation and other papers prepared solely for the engagement | No; they are the member's property |
 
+<Picture name="ruth-folders" />
+
 The member responds as soon as practicable and, absent extenuating circumstances, no later than **45 days** after the request. It may charge a reasonable fee for the time and expense of retrieving and copying the records.
 
 **Example:** Panda Records changes accountants and asks the firm that kept its books for its records. The firm holds Panda's original vendor invoices and the general ledger it prepared, and Panda has not paid \$9,000 for the bookkeeping that produced the ledger. The firm must return the invoices within 45 days whether or not Panda pays. It may hold the ledger until the \$9,000 is paid, and its own working papers stay with the firm.
@@ -119,6 +125,8 @@ The records requests interpretation of the Acts Discreditable Rule sorts records
 ### Referral Fees {/* #referral-fees */}
 
 A referral fee and a commission sound alike, but the Commissions and Referral Fees Rule treats them differently. A **commission** is compensation for recommending or referring a product or service supplied by someone else, such as a software vendor or an insurance company, or for recommending a client's product or service. A member may not accept a commission involving a client for whom the firm performs an audit, review, examination of prospective financial information, or a compilation that third parties will use without an independence disclosure.
+
+<Picture name="offer" />
 
 A **referral fee** is compensation for recommending or referring the **services of a CPA**, or a payment made to obtain a client. The rule does not prohibit referral fees for any kind of client, attest clients included. Its only requirement is **disclosure**: a member who accepts a referral fee for recommending a CPA's services, or who pays one to obtain a client, discloses it to the client.
 
@@ -148,6 +156,8 @@ The Form of Organization and Name Rule lets a member practice public accounting 
 - CPAs must own a **majority** of the firm, in both financial interests and voting rights;
 - each non-CPA owner must be **actively engaged** in providing services to the firm's clients as his or her principal occupation, so passive outside investors cannot be owners; and
 - a CPA must have ultimate responsibility for the firm's attest work.
+
+<Picture name="business-card" />
 
 The name rule is about not misleading the public. A firm name may include the names of **past owners**, so a firm can keep a retired or deceased founder's name. A firm may describe itself as "Members of the American Institute of Certified Public Accountants" only if **all of its CPA owners** are AICPA members.
 
@@ -199,6 +209,8 @@ The six principles are Responsibilities, The Public Interest, Integrity, Objecti
 
 ## The Conceptual Framework Approach {/* #the-conceptual-framework-approach */}
 
+<Picture name="scale" />
+
 No list of rules can anticipate every situation. The Code therefore includes **conceptual frameworks**: one for members in public practice, one for members in business, and one specifically for independence. They all work the same way. When a relationship or circumstance is not addressed by a specific rule or interpretation, the member:
 
 1. **Identifies threats** to compliance with the rules (for independence, threats to the auditor's independence).
@@ -218,6 +230,8 @@ flow
 - Can a safeguard bring it down? | Yes > Apply it, and go on
 - (end) Decline or end the service
 ```
+
+<Picture name="lake-families" />
 
 **Example:** Bear Co. hires a new CFO, who turns out to be the brother of the engagement partner's spouse. A brother-in-law is neither immediate family nor a close relative as the Code defines those terms (both are explained below), so no specific rule addresses the relationship. The firm applies the framework. The relationship creates a familiarity threat, and because the two families are close and the CFO is responsible for the financial statements, the firm judges the threat significant. It applies a safeguard: a different partner takes over the engagement. With that safeguard, the threat is at an acceptable level and the firm can continue the audit.
 
@@ -273,9 +287,13 @@ The Code names seven categories of threats. Most exam questions in this area des
 
 The same threat can come from very different services. Advocacy, for example, arises whenever the firm takes the client's side in front of others: promoting its shares in an offering, testifying as an expert witness in support of its claims in a lawsuit, or representing it in court. Self-review arises whenever the firm will later audit something its own people produced, whether a depreciation schedule, a valuation, or a system.
 
-<RealExample logos="ey" title="Lobbying for audit clients" />
+<RealExample logos="ey" title="Lobbying for audit clients">
+
+<Picture name="statehouse" />
 
 Ernst & Young's group in Washington shows how a service can turn into advocacy. The SEC found that the group had lobbied for two of the firm's audit clients: it sent congressional staff letters that urged them to pass bills one client wanted, and it marked up a draft bill with words the other client had written. In 2014, the firm agreed to pay [\$4.07 million](https://www.sec.gov/newsroom/press-releases/2014-136), without admitting or denying the findings. The rule was the SEC's, not the AICPA's, but the threat is the same one.
+
+</RealExample>
 
 For expert witness work, a specific interpretation settles the question. Under the forensic accounting interpretation, the advocacy threat from serving as an expert witness for an attest client cannot be reduced to an acceptable level by any safeguard, so independence is impaired. The one exception is testimony for a large group of plaintiffs or defendants that includes attest clients, if at the outset the firm's attest clients make up less than 20% of the group's members, voting interests, and claim, none of them is the lead plaintiff or defendant, and none alone can select or approve the expert.
 
@@ -378,6 +396,8 @@ buckets h=210
   - More lenient rules
 ```
 
+<Picture name="same-sign" />
+
 Independence can also reach beyond the firm. Many firms belong to a **network**, an association of firms that cooperate and share one or more characteristics, such as a common brand name, common control, shared profits or costs, a common business strategy, a significant part of their professional resources, or common quality policies and procedures. Each **network firm** must be independent of the financial statement audit and review clients of the other network firms when the use of the audit or review report is not restricted. For other attest clients, the firm considers any threats it knows or has reason to believe network firms' interests and relationships create.
 
 A revised definition of the **attest engagement team** takes effect for attest engagements beginning on or after December 15, 2026. It states explicitly that internal auditors, the auditor's external specialists, and referred-to auditors and practitioners are not part of the team. Under the AICPA's policy for new pronouncements, the revised definition should become eligible for testing in the second quarter of 2027.
@@ -417,6 +437,8 @@ Independence can reach beyond the firm to its network. Each network firm must be
 </MultipleChoice>
 
 #### The Period of the Professional Engagement {/* #the-period-of-the-professional-engagement */}
+
+<Picture name="hourglass" />
 
 Covered members must be independent at the right times as well as in the right ways. Most of the independence rules, including those on financial interests and loans, apply during the **period of the professional engagement**. That period begins when the member signs an initial engagement letter or other agreement to perform attest services, or begins the attest work, whichever comes first. It lasts for the entire professional relationship, which can span many years, and it ends when the member or the client gives notice, formal or informal, that the relationship is over, or when the report is issued, whichever is later. Some interpretations also reach the period the financial statements cover (the Code's "period covered by the attest report"), such as those on nonattest services and on immediate family members in key positions. A covered member's stock in the client, by contrast, impairs independence only if it is held during the period of the professional engagement, so a holding sold before a new client's engagement began does not, even if it falls within the year being audited.
 
@@ -459,11 +481,17 @@ The period of the professional engagement begins when the member signs an initia
 
 A **direct financial interest** in an attest client, such as stock, bonds, or a partnership interest held by a covered member or the member's immediate family, impairs independence no matter how small. An **indirect financial interest**, held through an intermediary like a diversified mutual fund, impairs independence only if it is material to the covered member.
 
-<RealExample logos="kpmg" title="The firm's own cash in a client's fund" />
+<RealExample logos="kpmg" title="The firm's own cash in a client's fund">
+
+<Picture name="safe" />
 
 An accident is no excuse. The SEC found that in May 2000, KPMG put \$25 million of its own cash into a money market fund that it audited, and that the money stayed there until December. Nobody had checked the firm's list of banned investments. In 2002, the SEC [censured the firm](https://www.sec.gov/news/press/2002-4.txt), which settled without admitting or denying the findings. That was the SEC's rule, but the AICPA's Code reaches the same place, because the firm itself is a covered member.
 
+</RealExample>
+
 **Example:** An audit partner on the Grizzly Industries engagement inherits 10 shares of Grizzly Industries stock. A direct interest of any size would normally impair independence. Because the shares were unsolicited (an inheritance), independence is not impaired if the partner disposes of them as soon as practicable, and no later than 30 days after learning of the shares and gaining the right to sell them. If the partner instead holds a diversified mutual fund that owns some Grizzly Industries stock, that is an indirect interest, and independence is impaired only if the partner's interest is material to the partner.
+
+<Picture name="will" />
 
 The 30 days need both halves: knowing about the shares and being able to sell them. Suppose the partner hears about the inheritance on March 12, but the estate cannot hand over the shares until April 1. The 30 days run from April 1, so May 1 is the last day, and a partner who can reasonably sell sooner must do so. If the shares were material to the partner, the partner would also have to stay off the engagement team until April 1.
 
@@ -516,6 +544,8 @@ A direct financial interest in an attest client normally impairs independence no
 
 ### Employment and Family Relationships {/* #employment-and-family-relationships */}
 
+<Picture name="boss" />
+
 Independence is impaired if a covered member's **immediate family member** holds a **key position** at an attest client. A key position is one with primary responsibility for significant accounting functions or the preparation of the financial statements, or the ability to influence their contents, such as CEO, CFO, controller, or chief accounting officer.
 
 For **close relatives**, the rule is narrower, and it depends on the covered member's role:
@@ -523,11 +553,15 @@ For **close relatives**, the rule is narrower, and it depends on the covered mem
 - **An individual on the attest engagement team.** Independence is impaired if a close relative holds a key position at the client. It is also impaired if a close relative has a financial interest in the client that the individual knows or has reason to believe is material to the relative, or that lets the relative exercise significant influence over the client. Either one is enough.
 - **An individual in a position to influence the engagement, or a partner in the office where the lead partner primarily practices.** A close relative's key position impairs independence here too. A financial interest does so only when it meets both tests: the covered member knows or has reason to believe it is material to the relative, **and** it lets the relative exercise significant influence over the client.
 
+<Picture name="shares" />
+
 For example, suppose a partner in the lead partner's office does no work on the audit of Bear Co., and her brother owns 1% of Bear's stock, which she knows is material to him. The holding gives him no significant influence over Bear, so it does not impair independence. If she joined the engagement team, it would.
 
 Close relationships that the rule does not specifically address are evaluated under the conceptual framework.
 
 The Code also limits working for an attest client while working for the firm. Under a revised interpretation effective September 15, 2026, covered members may not be simultaneously employed by or associated with an attest client, and partners and professional employees of the firm generally may not hold a key position at one; the exceptions are narrow, such as certain independent contractor arrangements. A team member who is considering an offer of employment from an attest client must report it to the firm and step off the engagement until the offer is rejected or employment is no longer being sought.
+
+<Picture name="former-partner" />
 
 When a **former partner or professional employee** joins an attest client in a key position or as a board member, the firm's independence is impaired unless the individual has truly separated from the firm. The amounts owed to the individual (capital balances and retirement benefits) must be immaterial to the firm, the formula used to calculate the payments must stay fixed during the payout period, and the individual may not participate, or appear to participate, in the firm's business or be in a position to influence it. The firm also considers whether the familiarity threat requires safeguards, such as changing the engagement team.
 
@@ -569,6 +603,8 @@ When a former partner or professional employee joins an attest client in a key p
 
 ### Nonattest Services {/* #nonattest-services */}
 
+<Picture name="preparer" />
+
 A firm can provide nonattest services, such as tax preparation, bookkeeping, or consulting, to an attest client without impairing independence, but only if the client stays in charge. The general requirements are:
 
 1. The client agrees to perform all **management responsibilities** related to the service.
@@ -597,9 +633,13 @@ list numbers
 - Take responsibility ;; __Kodiak__
 ```
 
-<RealExample logos="pwc" title="A software system set up for an audit client" />
+<RealExample logos="pwc" title="A software system set up for an audit client">
+
+<Picture name="servers" />
 
 What counts is the work done, not what the engagement letter calls it. The SEC found that PwC broke the agency's independence rules in 2014, when it managed, designed, and set up a risk and compliance software system for a technology company that it audited. The letter called the work assessments and recommendations, but the client let the firm "make those decisions for us". In 2019, the firm agreed to pay [about \$7.9 million](https://www.sec.gov/newsroom/press-releases/2019-184), without admitting or denying the findings. Those were SEC and PCAOB rules, but the AICPA's ban on management responsibilities is much the same.
+
+</RealExample>
 
 Some services are addressed by specific interpretations. The **tax services** interpretation was revised (and released in July 2026) to give a principles-based framework for evaluating the self-review and advocacy threats that tax services to attest clients can create. It takes effect January 15, 2027, with early implementation allowed, and under the AICPA's policy should become eligible for testing April 1, 2027.
 
@@ -621,6 +661,8 @@ A firm can provide nonattest services to an attest client if the client agrees t
 </MultipleChoice>
 
 #### Appraisal, Valuation, and Actuarial Services {/* #appraisal-valuation-and-actuarial-services */}
+
+<Picture name="own-mirror" />
 
 Valuations get their own interpretation because the audit team may later have to audit the very number the firm produced, a self-review threat. The interpretation draws the line with two tests. Independence is impaired if the firm performs an appraisal, valuation, or actuarial service for an attest client when the results, individually or in the aggregate, would be **material** to the financial statements **and** the service involves a **significant degree of subjectivity**. Both conditions must be met.
 
@@ -658,6 +700,8 @@ For the books, the payroll, and other payments, an interpretation shows where he
 | Compute the payroll from time records that the client provided and approved | Authorize or approve a transaction |
 | Print unsigned checks from documents that the client approved | Sign or cosign a check, even only in an emergency |
 | Send the approved payroll to the client's bank, once the client has arranged with the bank to limit each payment's amount and payee, if the client then authorizes the bank to process it | Keep the client's bank account, or otherwise have custody of its money |
+
+<Picture name="jam" />
 
 **Example:** Sun Bear Foods, a private company that makes jam, asks its auditor to run its payroll. Every two weeks, a manager at Sun Bear approves the time records. The firm computes the pay and prints the checks, and Sun Bear's controller reviews them and signs. The firm stays independent. If the controller went on vacation and the firm signed the checks instead, it would not, whatever the reason.
 
@@ -714,6 +758,8 @@ Hosting services means having custody or control of the client's data or systems
 </MultipleChoice>
 
 #### Information Systems {/* #information-systems */}
+
+<Picture name="pick-block" />
 
 For a system that produces information significant to the financial statements, the interpretation separates building software from setting it up. The firm impairs its independence if it **designs or develops** a financial information system for an attest client. If the client buys an off-the-shelf package from a vendor, the answer depends on the step:
 
@@ -789,6 +835,8 @@ An audit firm knows many accountants, so clients ask it for help with hiring. Th
 | Recommend candidates | More than one, and not ranked | More than one; if only one meets the criteria, evaluate the threats |
 | Negotiate, or hire for the client | Impairs | Impairs |
 
+<Picture name="three-chairs" />
+
 So Sun Bear's auditor may interview the three people whom Sun Bear is considering for CFO and say how each one meets Sun Bear's criteria. It may not go out and find the three, rank them, or tell Sun Bear to hire a particular one.
 
 Instead of a permanent employee, a client may want to borrow someone from the firm. Under such a **staff augmentation arrangement**, the client directs the person's work and the firm sends the bill. It impairs independence unless every safeguard is met. An unexpected situation would create a significant hardship for the client to arrange anything else, the arrangement is not expected to happen again, and it lasts only a short time, presumed to be no more than 30 days. The person does nothing that the rules on nonattest services prohibit, such as filling in as the CFO, and has no part in an attest engagement for any period that includes the loan. Someone at the client with suitable skill, knowledge, and experience supervises the work.
@@ -828,6 +876,8 @@ Lending staff to an attest client impairs independence unless every safeguard is
 </MultipleChoice>
 
 #### Internal Audit, Finance, and Investment Advice {/* #internal-audit-finance-and-investment-advice */}
+
+<Picture name="checkbook" />
 
 Three more interpretations apply the same idea: the firm may help and advise, and the client decides and acts.
 
@@ -871,6 +921,8 @@ With an attest client's investments, the firm may advise and report, and the cli
 
 #### Lawsuits and Tax Disputes {/* #lawsuits-and-tax-disputes */}
 
+<Picture name="hearing" />
+
 When a client has a dispute, the threat changes from self-review to **advocacy**. An **expert witness** gives an opinion that supports one side, so serving as one for an attest client impairs independence, with a narrow exception for a large group of plaintiffs or defendants in which attest clients play a small part. A **fact witness** only says what the member saw or did. Testifying to the facts of the audit work is not a nonattest service, and it does not impair independence. Between the two is **litigation consulting**, which means advising on the case without testifying. It is allowed under the general requirements, but independence is impaired if the firm later agrees to be the expert witness.
 
 Tax disputes have a line of their own, at the courthouse door. The firm may represent an attest client before the IRS in an examination or an appeal, as long as the client agrees before the firm commits it to a specific resolution. Representing the client in **court** impairs independence, whether it is the Tax Court, a district court, or the Court of Federal Claims, or a state court of the same kind.
@@ -910,6 +962,8 @@ The AICPA Code draws its line for tax disputes at the courthouse door. The firm 
 </MultipleChoice>
 
 #### Several Services at Once, and Services Before the Audit {/* #several-services-at-once-and-services-before-the-audit */}
+
+<Picture name="work-tower" />
 
 Services that are each allowed can add up. Before it agrees to another one, the firm evaluates whether all of its nonattest services to the client, **taken together**, create a threat that the general requirements cannot reduce to an acceptable level. If they do, the firm needs more safeguards, and if none would be enough, taking the work would impair its independence. Services by other firms in its network do not have to be counted in this evaluation.
 
@@ -953,11 +1007,15 @@ Before it agrees to another nonattest service, the firm evaluates whether all of
 
 ### Fees {/* #fees */}
 
+<Picture name="cash" />
+
 Fees can create self-interest threats, and several rules address them.
 
 - **Unpaid fees.** Long-overdue fees start to look like a loan to the client, so the firm weighs how significant they are to it and how old they are. The threat is **not at an acceptable level** if, when the current-year report is issued, unpaid fees are both significant to the firm and for services provided more than one year before the report date. Independence is then impaired unless the firm applies safeguards that bring the threat down, such as collecting enough that the rest is insignificant, agreeing with the client on a payment schedule, or having someone who has not served the client review the work. Only fees that are clearly insignificant and less than a year old are always acceptable; anything in between calls for judgment.
 - **Determining the attest fee.** Since January 1, 2025, the Code has addressed the threat that arises when the fee for an attest engagement is influenced by other services the firm provides to the client. The attest fee should be set on its own merits.
 - **Fee dependency.** When fees from one attest client are significant to the firm, the firm evaluates the resulting self-interest and undue influence threats. If the dependency continues for five years, safeguards are required.
+
+<Picture name="waiting-bill" />
 
 **Example:** Panda Records' auditor plans to issue its report on the Year 1 financial statements on March 15, Year 2. Panda Records still owes \$85,000 for tax work the firm performed in January, Year 1, more than one year before the report date. The amount is significant to the firm, so unless Panda Records pays before the report is issued, or the firm applies other safeguards that bring the threat down to an acceptable level, independence is impaired.
 
@@ -1022,6 +1080,8 @@ The Code treats gifts and entertainment differently. When a member of the attest
 
 ### Actual or Threatened Litigation {/* #actual-or-threatened-litigation */}
 
+<Picture name="quarrel" />
+
 A lawsuit between a firm and its attest client puts the two on opposite sides, the clearest case of an adverse interest threat. An auditor defending itself against the client's claims cannot be expected to judge that client's financial statements objectively, and management cannot be expected to be candid with it. The interpretation on actual or threatened litigation addresses the common cases directly.
 
 Independence is impaired when the client's present management **starts litigation** against the firm alleging deficiencies in its attest work, or when the firm starts litigation against present management alleging fraud or deceit. A **threat** of litigation is enough when management expresses an intention to sue the firm over deficiencies in its attest work and the firm concludes that it is **probable** that the claim will be filed.
@@ -1050,6 +1110,8 @@ Actual or threatened litigation between a firm and its attest client creates an 
 ---
 
 ## Integrity and Objectivity: Responding to Noncompliance With Laws and Regulations {/* #integrity-and-objectivity-responding-to-noncompliance-with-laws-and-regulations */}
+
+<Picture name="gavel" />
 
 The Integrity and Objectivity Rule also governs what a member does on discovering that a client may be breaking the law. Under the **noncompliance with laws and regulations (NOCLAR)** interpretations, which took effect June 30, 2023, a member in public practice who becomes aware of actual or suspected NOCLAR while providing professional services should:
 
@@ -1104,6 +1166,8 @@ The Integrity and Objectivity Rule also binds members in business, such as a com
 3. If the difference is not resolved, take it to the appropriate higher levels in the organization, such as the supervisor's superior, senior management, or those charged with governance.
 4. If it is still not resolved, consider documenting the matter, whether to continue the relationship with the employer, whether there is any responsibility to communicate with third parties such as regulators or the external accountant, and whether to consult legal counsel.
 
+<Picture name="unsold-canoes" />
+
 **Example:** Bear Co.'s assistant controller believes that \$400,000 of obsolete inventory must be written down, and that leaving it on the books would materially misstate Bear's statements. She raises it with the controller, who refuses. She then takes it to the CFO and the audit committee. If they also refuse, she considers documenting the matter, whether to stay at Bear, and whether she has a duty to tell anyone outside the company.
 
 <MultipleChoice id="MCQ-AUD-00025">
@@ -1151,11 +1215,17 @@ A member in public practice may not disclose confidential client information wit
 - having the work reviewed in a peer review or similar quality review; or
 - responding to an inquiry by, or filing a complaint with, the AICPA, a state society, or a board of accountancy.
 
-<RealExample logos="herbalife" title="A leak that undid three years of audits" />
+<RealExample logos="herbalife" title="A leak that undid three years of audits">
+
+<Picture name="cash-watch" />
 
 A leak can cost the client, too. A senior partner at Herbalife's audit firm told a friend secret news about five audit clients, and was paid with cash and a Rolex. The friend made [more than \$1.2 million](https://www.sec.gov/newsroom/press-releases/2013-2013-58htm) by trading on it. In April 2013, the firm resigned from Herbalife and [said](https://www.sec.gov/Archives/edgar/data/0001180262/000129993313000642/htm_47441.htm) that it "had no option but to withdraw its audit reports" for 2010 through 2012. Another firm audited the three years again, with no material changes, and Herbalife spent [about \$20.4 million](https://www.sec.gov/Archives/edgar/data/0001180262/000119312514057107/d646721d10k.htm) in 2013 on the second audit and related costs.
 
+</RealExample>
+
 The blueprint specifically tests confidentiality when a member uses **automated or third-party tools, including artificial intelligence**. The Code's existing rules answer the question. Before using a third-party service provider that will have access to confidential client information, the member should inform the client. Before disclosing confidential information to the provider, the member should either have a contract requiring the provider to keep the information confidential (and be reasonably assured the provider has procedures to do so) or obtain the client's specific consent. A cloud-based or generative AI tool whose provider can retain, view, or train on the data entered into it is a third party for this purpose.
+
+<Picture name="theo-chatbot" />
 
 **Example:** A staff accountant wants to paste Polar Inc.'s customer aging report into a free public AI chatbot to summarize it. The chatbot's terms allow the provider to keep and use what users enter. Doing so would disclose confidential client information to a third party without a confidentiality agreement or Polar Inc.'s consent, which violates the rule. The firm's approved AI tool, licensed under a contract that bars the provider from retaining or using client data, can be used instead. Either way, the member remains responsible for checking the tool's output, because due care and supervision apply to work produced with technology just as they do to work produced by people.
 

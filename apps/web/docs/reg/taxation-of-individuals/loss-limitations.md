@@ -5,6 +5,8 @@ description: "Capital losses, basis, at-risk, and passive limits, hobby losses, 
 
 # Loss Limitations
 
+<Picture name="share-drop" />
+
 The tax law generally lets taxpayers deduct losses, but it does not let them shelter other income with losses they have not truly borne, with losses from activities they do not run, or with losses from activities that are not really businesses. Several separate regimes enforce that idea: the capital loss limit (§1211), the basis, at-risk, passive activity, and excess business loss rules for business losses (§§704(d), 1366(d), 465, 469, and 461(l)), the hobby loss rules (§183), the wash sale rule (§1091), and the bar on losses from personal-use property.
 
 This chapter takes them in that order. The four-step ordering for losses from partnerships and S corporations is one of the highest-yield topics in REG, because a single question can require all four steps. [Review Exercise: Form 1040](./reviewing-form-1040.md) applies these limits to a prepared return.
@@ -52,6 +54,8 @@ Netting within each group first: short-term, \$9,000 - \$12,000 = a \$3,000 net 
 </MultipleChoice>
 
 ### Annual Deduction Limit and Carryforward {/* #annual-deduction-limit-and-carryforward */}
+
+<Picture name="finn-sack" />
 
 An individual may deduct up to **\$3,000** of net capital loss against ordinary income each year (**\$1,500** for MFS). The limit is fixed by statute. Any excess carries forward **indefinitely** and keeps its short-term or long-term character; individuals cannot carry capital losses back. In a later year, the carryforward simply joins that year's netting.
 
@@ -125,6 +129,8 @@ An owner cannot deduct losses greater than his or her **tax basis** in the entit
 | **S corporation** | Stock basis (investment, plus income, less distributions and losses) **plus debt basis** from loans the shareholder made directly to the corporation |
 | **Partnership** | Outside basis (built the same way) **plus** the partner's share of **all partnership liabilities**, recourse and nonrecourse |
 
+<Picture name="hurdles" />
+
 The difference in the second column is a favorite exam point. A partner's share of a bank loan to the partnership increases basis; an S corporation shareholder gets basis only from his or her own direct loans to the corporation, not from the corporation's borrowing, even if the shareholder guarantees it.
 
 Two owners of an S corporation had each put in \$10,000. The corporation borrowed \$300,000 from a bank, the owners guaranteed the loan, and the two deducted more than \$10,000 each. In 1989, a [federal appeals court](https://law.resource.org/pub/us/case/reporter/F2/875/875.F2d.420.88-3129.html) held that they could not. "The guarantee is merely a promise to pay in the future if certain unfortunate events should occur," it said, and they had not paid anything on it.
@@ -149,6 +155,8 @@ A partner's basis includes his share of all partnership liabilities, recourse an
 </MultipleChoice>
 
 ### Hurdle 2: At Risk (§465) {/* #hurdle-2-at-risk-465 */}
+
+<Picture name="loan" />
 
 A loss that passes the basis test is next limited to the amount the taxpayer has **at risk** in the activity. The at-risk amount generally includes:
 
@@ -231,6 +239,8 @@ Material participation turns a business activity into a nonpassive one, and any 
 
 #### The \$25,000 Rental Real Estate Allowance {/* #the-25000-rental-real-estate-allowance */}
 
+<Picture name="sybil-tenants" />
+
 An individual who owns at least 10% of a rental real estate activity and **actively participates** in it (a lower bar than material participation, met by approving tenants and setting rents) may deduct up to **\$25,000** of rental losses against nonpassive income each year. The allowance shrinks by 50% of modified AGI over \$100,000 and is gone at \$150,000. These amounts are fixed by statute. An MFS filer who lived with his or her spouse at any time during the year gets no allowance.
 
 > **Example:** Sam actively participates in a rental property that produces a \$30,000 loss, and Sam's modified AGI is \$120,000. The allowance is reduced by 50% × (\$120,000 - \$100,000) = \$10,000, leaving \$15,000. Sam deducts **\$15,000** and suspends the other \$15,000.
@@ -267,6 +277,8 @@ Rental activities are passive, so Carla's loss could normally offset only passiv
 </MultipleChoice>
 
 #### Disposing of a Passive Activity {/* #disposing-of-a-passive-activity */}
+
+<Picture name="sybil-sells" />
 
 When a taxpayer sells his or her **entire interest** in a passive activity to an unrelated party in a fully taxable transaction, all suspended losses from that activity are released and become deductible that year.
 
@@ -355,6 +367,8 @@ Both partnerships are passive activities for Fern, a limited partner who does no
 
 #### The Rental Allowance for Married Taxpayers {/* #the-rental-allowance-for-married-taxpayers */}
 
+<Picture name="couple" />
+
 The \$25,000 allowance belongs to the return, not to each spouse. A married couple filing jointly gets a single \$25,000 allowance, and the phase-out is measured with their combined modified AGI, starting at \$100,000.
 
 Filing separately changes the numbers. As noted above, a spouse filing separately who lived with the other spouse at any time during the year gets no allowance at all. A spouse filing separately who **lived apart from the other spouse for the entire year** gets half of everything: an allowance of up to **\$12,500**, reduced by 50% of his or her own modified AGI over **\$50,000**, so it is gone at \$75,000. Like the amounts for other filers, these are fixed by statute.
@@ -379,6 +393,8 @@ A married individual who files separately and lived apart from his or her spouse
 </MultipleChoice>
 
 ### Hurdle 4: Excess Business Loss (§461(l)) {/* #hurdle-4-excess-business-loss-461l */}
+
+<Picture name="shopkeeper" />
 
 After the first three hurdles, a noncorporate taxpayer's **net business losses** for the year (business deductions minus business income and gains, combined across all businesses; wages do not count as business income) are deductible only up to an indexed threshold. The excess is disallowed for the year and carries forward as part of the taxpayer's **net operating loss**. The One Big Beautiful Bill Act (OBBBA, P.L. 119-21) made this limit permanent (it was already scheduled to run through 2028) and reset the threshold to a lower base starting in 2026. For 2026, the threshold is \$256,000 (\$512,000 MFJ); for 2027, it is \$264,000 (\$528,000 MFJ).
 
@@ -422,6 +438,8 @@ The excess business loss limit combines the income and deductions of all of a no
 </MultipleChoice>
 
 #### Working Out an Excess Business Loss {/* #working-out-an-excess-business-loss */}
+
+<Picture name="planetarium" />
 
 The limit looks at business alone, and at all of the taxpayer's businesses together:
 
@@ -503,6 +521,8 @@ If they file separately, Ivy's return has only her business: \$340,000 - \$256,0
 
 ## Hobby Losses (§183) {/* #hobby-losses-183 */}
 
+<Picture name="honey" />
+
 If an activity is **not engaged in for profit**, its losses cannot offset other income. Whether there is a profit motive depends on all the facts. The regulations list nine factors, none of them decisive:
 
 1. The manner in which the activity is carried on (businesslike records, separate accounts)
@@ -516,6 +536,8 @@ If an activity is **not engaged in for profit**, its losses cannot offset other 
 9. Elements of personal pleasure or recreation
 
 An activity that shows a profit in **3 of the last 5 years** (2 of 7 for horse breeding, training, showing, or racing) is presumed to be engaged in for profit. The presumption can be rebutted, and a taxpayer who misses it can still prove a profit motive.
+
+<Picture name="horses" />
 
 A couple in Illinois bred Tennessee Walking Horses and reported a loss in every year from 1994 to 2009 but one. For 2003 to 2005 alone, they deducted about \$430,000 of those losses. In 2016, a [federal appeals court](https://static.case.law/f3d/811/html/0890-01.html) agreed with the IRS that they had not run it for profit. Their records were poor, and as the losses went on, not much changed.
 
@@ -604,6 +626,8 @@ Either way, gross income is \$4,000 + (\$2,500 - \$900) = \$5,600. The walks are
 
 Under the nine factors, what the taxpayer does counts for more than what the taxpayer says. A reasonable expectation of profit is not required, but the facts must show a real objective of making one, and a small chance of a large profit can be enough. Losses in the first years do not by themselves count against an activity, and neither do losses from bad luck, such as a storm, a fire, or a weak market. Losses that go on past that point, with nothing changed, do.
 
+<Picture name="boat" />
+
 Say that Cora has lost money on her boat in each of the last 5 years. Nothing is presumed in her favor, but she can still show a profit motive with the facts. A separate bank account, complete books, prices that cover her costs, a course in guiding, and dropping the trips that lose the most would all point to a business. A large salary from another job, no records, and trips on which she mostly fishes with friends would point to a hobby.
 
 The presumption looks at the 5 tax years ending with the current one, or 7 for horses, so an activity that starts with losses cannot meet it in its first years. The owner may elect on **Form 5213** to postpone the question until the end of the fourth tax year after the year the activity began (the sixth for horses). The form is due within 3 years after the due date of the return for that first year, or within 60 days after the IRS gives notice that it proposes to disallow the deductions, if that comes sooner. The price is time: for the activity's deductions, the IRS then has until 2 years after the due date of the return for the last year in that period.
@@ -679,6 +703,8 @@ A loss on stock or securities is disallowed when the taxpayer acquires substanti
 </MultipleChoice>
 
 ### Partial Replacements and Purchases by a Spouse {/* #partial-replacements-and-purchases-by-a-spouse */}
+
+<Picture name="finn-sorts" />
 
 The wash sale rule disallows a loss only to the extent the shares are replaced. When the taxpayer buys back fewer shares than were sold, the loss is split per share: the loss on the number of shares bought back is disallowed and added to their basis, and the loss on the rest is deductible.
 
@@ -760,6 +786,8 @@ The car and the sailboat are personal-use property: the \$3,000 gain on the sail
 </MultipleChoice>
 
 ### Vacation Homes Rented Part of the Year {/* #vacation-homes-rented-part-of-the-year */}
+
+<Picture name="beach-house" />
 
 A vacation home that the owner both uses and rents out is partly personal-use property and partly a rental, and §280A keeps the personal side from producing a rental loss. The test is whether the owner **used the home as a residence**: personal use for more than the greater of **14 days** or **10% of the days rented** at a fair rental. Personal use includes days the owner or a family member uses the home and days it is rented to anyone at less than a fair rental, but not days the owner spends working full time on repairs.
 
@@ -879,6 +907,8 @@ When the owner uses a home as a residence and rents it for fewer than 15 days in
 
 > **Example:** If Cora rents the beach house for 14 days, during a surfing contest, at \$500 a day, her \$7,000 of rent is not taxed. If one renter stays a day longer, she has 15 rental days and \$7,500 of rent, and **all** of it is income, not just the last \$500. She may then deduct the rental share of her costs against it.
 
+<Picture name="golf-outing" />
+
 This is often called the **Augusta rule**, after the city in Georgia that holds a famous golf tournament each April. In 2019, the [suggested price](https://taxfoundation.org/blog/augusta-exemption-masters-tax-rental-income/) for a five-bedroom house near the course was \$9,000 to \$11,000 for the week. For a homeowner who rents for that week alone, the IRS's advice is short: ["don't report any of the rental income and don't deduct any expenses as rental expenses."](https://www.irs.gov/taxtopics/tc415)
 
 The rule covers the owner's income, not the renter's deduction. Three owners of a group of gyms in Louisiana had their company rent their homes for business meetings, at about \$3,000 a month for each home, and left the rent out of their own income. The company deducted \$290,900 over three years. In 2023, the [Tax Court](https://bradfordtaxinstitute.com/Endnotes/TC_Memo_2023-105.pdf) left it with \$16,500: \$500, a fair price for a meeting space there, for each of 33 meetings.
@@ -906,6 +936,8 @@ When a residence is rented for 15 days or more, its costs are shared between the
 
 - **The IRS's way** uses the same share for every cost. It is the way of Publication 527 and its worksheet, and the one to use unless you are told otherwise.
 - **The courts' way** shares interest and taxes over **all the days of the year**, because they build up every day, whether or not anybody is there.
+
+<Picture name="judge" />
 
 The courts' way comes from a [1981 Tax Court case](https://static.case.law/tc/77/html/0104-01.html), Bolton v. Commissioner. A couple rented out their Palm Springs home for 91 days, used it for 30, and left it empty for 244. The rent was \$2,700. The IRS put 91/121 of the interest and taxes against it, \$2,606, which left room for \$94 of upkeep. The couple put 91/365 against it, \$868, which left room for \$1,832. The court, which called the law's provisions "exasperatingly convoluted," agreed with the couple, and a [federal appeals court](https://static.case.law/f2d/694/html/0556-01.html) did too, in 1982.
 
@@ -972,6 +1004,8 @@ The courts reasoned that interest and property taxes build up every day of the y
 </MultipleChoice>
 
 #### When the Home Is Not a Residence {/* #when-the-home-is-not-a-residence */}
+
+<Picture name="beach-renters" />
 
 If the owner's own use stays within the greater of 14 days or 10% of the rental days, the home is a rental with a little personal use. The costs are still shared by days, but they no longer stop at the rent.
 
@@ -1095,6 +1129,8 @@ An NOL that arose in 2024 cannot be carried back to 2022 (farming losses aside),
 </MultipleChoice>
 
 ### Computing an Individual's NOL {/* #computing-an-individuals-nol */}
+
+<Picture name="worried" />
 
 An individual's NOL is not simply negative taxable income. Section 172(d) adjusts the computation so that only real business losses carry to other years. The adjustment the exam tests most is for **nonbusiness deductions**, including the standard deduction: they are allowed only up to **nonbusiness income**, such as interest, dividends, and annuities. Any excess is added back. Wages count as business income here, because working as an employee is a trade or business, the opposite of the excess business loss rule, where wages do not count. The computation also allows no deduction for a net capital loss, for an NOL carried from another year, or for the QBI deduction.
 
@@ -1304,6 +1340,8 @@ An NOL deduction reduces income tax only. It is a negative amount on Schedule 1,
 </MultipleChoice>
 
 #### Proving an NOL {/* #proving-an-nol */}
+
+<Picture name="dusty-files" />
 
 An NOL can be used many years after the loss, and the taxpayer has to prove two things in the year that uses it: that the loss happened, and that earlier years have not used it up. A CPA in Miami, who also ran restaurants, learned both. She deducted about \$4.2 million of old losses for 2014, and about \$4.1 million for 2015, and reported no tax. The losses went back to 1999 and 2000, when her returns had shown about \$1.9 million of them. For proof, she relied mostly on old returns and on worksheets of her own. In Amos v. Commissioner, the Tax Court allowed her nothing, and charged a 20% penalty, and in 2024 a [federal appeals court](https://media.ca11.uscourts.gov/opinions/unpub/files/202310532.pdf) agreed. A signed return, it said, "is merely a statement of the petitioner's claim." An audit of an earlier year that changed nothing did not help her either, because a deduction that the IRS lets pass in one year does not bind it in another. The courts did not find that the losses never happened, only that she had not proved them.
 

@@ -5,6 +5,8 @@ description: "Variables sampling: PPS, mean-per-unit, ratio, and difference meth
 
 # Sampling for Substantive Tests
 
+<Picture name="magnifier" />
+
 Tests of controls ask how often a control failed. Tests of details ask a different question: how many dollars of misstatement does the account contain? **Variables sampling** answers that question by measuring misstatements in a sample and projecting them to the population. This chapter starts with the factors that drive sample size, then covers the two families of variables sampling the exam tests: probability-proportional-to-size (PPS) sampling and classical variables sampling. It closes with stratification and with projecting misstatements from a nonstatistical sample.
 
 ---
@@ -22,6 +24,8 @@ Tests of controls ask how often a control failed. Tests of details ask a differe
 | **Variability of the population** (classical methods) | Greater variability (larger standard deviation), larger sample |
 | **Acceptable risk of incorrect rejection** (classical methods) | Lower acceptable risk, larger sample |
 | **Number of items in the population** | Little effect for large populations |
+
+<Picture name="mixed-boxes" />
 
 The relationships most often tested are these: a **higher tolerable misstatement** means a **smaller** sample, **more expected misstatement** means a **larger** sample, and a **higher acceptable risk of incorrect acceptance** means a **smaller** sample. Assessed risk matters too, because when controls are weak or risk is high, the auditor needs more substantive evidence.
 
@@ -83,9 +87,13 @@ The formula divides the recorded amount of the population to be sampled by toler
 
 ### Which Items to Test in Full {/* #which-items-to-test-in-full */}
 
+<Picture name="aging-piles" />
+
 Before sizing a sample, the auditor decides what not to sample. Under PCAOB standards, the auditor examines every item for which it is not willing to accept any sampling risk, such as an item whose misstatement could by itself equal or exceed tolerable misstatement. AU-C 530 adds a reason that has nothing to do with size: the auditor might first examine the items it considers high risk and then sample the rest. A balance with a related party could be one, and so could a balance that is long past due.
 
 Items chosen this way are not a sample, however many there are. In a sample, every item in the population has a chance of being picked, so the picks can speak for the items left out. Items chosen because they are large speak only for themselves. Their misstatements count as found, and whatever is left still needs evidence of its own, usually from a sample.
+
+<Picture name="fertilizer-top" />
 
 The PCAOB [penalized a small audit firm in Texas](https://assets.pcaobus.org/pcaob-dev/docs/default-source/enforcement/decisions/documents/105-2025-002-ssa.pdf?sfvrsn=5bc62ca7_2) in January 2025 for missing this difference, among other failures. The firm audited China Green Agriculture, a fertilizer company, and had identified revenue at one subsidiary as a fraud risk. For fiscal 2021 its only test of details of that revenue was the 35 largest customer sales, about \$6.5 million of \$59.4 million, or 11%. For fiscal 2022 it was sales to the 121 customers that owed the most at year-end, about \$8.6 million of \$54 million, or 16%. Not every sale had an opportunity to be picked, so "the selection did not constitute audit sampling," the order says, and its results could not be projected. More than 80% of the subsidiary's revenue went untested in each year. The order does not say that the revenue was misstated. The firm and its partner settled, with a \$65,000 penalty, without admitting or denying the findings.
 
@@ -119,6 +127,8 @@ The auditor examines in full the items for which it will not accept any sampling
 ---
 
 ## Probability-Proportional-to-Size (PPS) Sampling {/* #probability-proportional-to-size-pps-sampling */}
+
+<Picture name="dollar-line" />
 
 **PPS sampling**, also called **monetary unit sampling** or **dollar unit sampling**, treats each individual dollar in the population as a sampling unit. A \$40,000 receivable contains 40,000 dollars and is 40 times as likely to be selected as a \$1,000 receivable. When a dollar is selected, the auditor tests the whole item (the customer balance, invoice, or line item) that contains it. PPS borrows the mathematics of attribute sampling but expresses its conclusion in dollars, which is why it is used for tests of details.
 
@@ -190,6 +200,8 @@ The reliability factor is still the one for zero misstatements. The expansion fa
 | 90% | 10% | 1.5 |
 | 85% | 15% | 1.4 |
 | 80% | 20% | 1.3 |
+
+<Picture name="cinema" />
 
 **Example.** Cub Entertainment's receivables are recorded at \$2,000,000. Tolerable misstatement is \$100,000, the auditor expects \$10,000 of misstatement, and it wants 95% confidence. The denominator is \$100,000 - (\$10,000 × 1.6) = \$84,000, so the sample size is \$2,000,000 × 3.00 ÷ \$84,000 = 71.4, rounded up to 72, and the sampling interval is about \$28,000. Had no misstatement been expected, 60 items would have been enough. The expected misstatement shrinks the interval and enlarges the sample, which leaves room for the misstatements the auditor expects to find.
 
@@ -273,6 +285,8 @@ The expected misstatement, times the expansion factor, is taken out of tolerable
 </MultipleChoice>
 
 #### Selecting the Sample {/* #selecting-the-sample */}
+
+<Picture name="big-stone" />
 
 In practice the auditor applies the interval to a running (cumulative) total of the recorded amounts. Each item covers a range of dollars in that total, from the dollar after the previous item's cumulative total up to its own. The selected dollars are the random start, the start plus one interval, the start plus two intervals, and so on, and the auditor selects each item whose range contains a selected dollar.
 
@@ -365,6 +379,8 @@ For each misstatement found, the auditor computes a **projected misstatement**:
 | C | \$2,000 | \$1,500 | \$500 | 25% | 25% × \$50,000 = \$12,500 |
 | **Total** | | | **\$5,500** | | **\$21,500** |
 
+<Picture name="calculator-tape" />
+
 The smaller the item, the more its misstatement grows when it is projected: Customer B's is multiplied by 5, and Customer C's by 25, so the smallest misstatement found becomes the largest projected.
 
 The auditor found only \$5,500 of actual misstatement, but the best estimate of misstatement in the population is \$21,500. That projection is still only a point estimate, so the auditor adds an **allowance for sampling risk** to get the **upper misstatement limit**:
@@ -375,6 +391,8 @@ $$
 
 - **Basic precision** is the allowance the auditor would need even if the sample contained no misstatements: the reliability factor for zero misstatements times the interval, here 3.00 × \$50,000 = \$150,000.
 - The **incremental allowance** covers the extra uncertainty each misstatement adds. The auditor ranks the projected misstatements of items smaller than the interval from largest to smallest and multiplies each by the increase in the reliability factor for one more misstatement, minus 1. At 95% confidence the factors for zero, one, and two misstatements are 3.00, 4.75, and 6.30, so the multipliers are 0.75 (4.75 - 3.00 - 1) and 0.55 (6.30 - 4.75 - 1). Customer C's \$12,500 × 0.75 = \$9,375, and Customer B's \$5,000 × 0.55 = \$2,750, for a total of \$12,125. Customer A gets no allowance, because every dollar of it was tested.
+
+<Picture name="strike-line" />
 
 The upper misstatement limit is \$21,500 + \$150,000 + \$12,125 = \$183,625, which exceeds the \$150,000 tolerable misstatement. In fact, basic precision alone used up the entire tolerable misstatement, so any misstatement at all would have pushed the limit over. (Had the sample turned up no misstatements, the limit would have been exactly \$150,000, and the auditor could have accepted the balance.) The auditor cannot conclude that receivables are fairly stated at 95% confidence and would ask Polar Inc. to investigate and correct the population, perform additional testing, or propose an adjustment. Had the auditor expected some misstatement during planning, the sample would have been larger and left room for these findings.
 
@@ -434,6 +452,8 @@ The balance of \$15,000 is smaller than the \$60,000 interval, so its misstateme
 ### Advantages and Disadvantages {/* #advantages-and-disadvantages */}
 
 PPS is popular because it is efficient when few misstatements are expected. It automatically emphasizes large items, so no separate stratification step is needed. Its sample size does not depend on the population's standard deviation, which the auditor would otherwise have to estimate. Sample selection can begin before the complete population is available, for example by applying the interval to transactions as they are processed.
+
+<Picture name="empty-page" />
 
 The weaknesses come from the same design. Items recorded at small amounts are unlikely to be selected, and items recorded at zero (or not recorded at all) cannot be selected, so PPS is poorly suited to finding **understatements**. Credit balances in a debit population need separate treatment. When many misstatements exist, the allowance for sampling risk grows quickly and the projection can be overly conservative.
 
@@ -538,6 +558,8 @@ $$
 \text{Estimated Population Misstatement} = \text{Mean Difference per Item} \times \text{Number of Items in Population}
 $$
 
+<Picture name="notes-check" />
+
 If 80 of Polar Inc.'s fixed asset records show an average overstatement of \$45 and the population has 2,000 items, the estimated overstatement is \$45 × 2,000 = \$90,000. Difference estimation works best when misstatements are **roughly constant in dollar amount**, regardless of item size.
 
 Both ratio and difference estimation need the recorded value of each item, and both need a reasonable number of misstatements in the sample to produce a reliable estimate. When the sample contains few or no misstatements, PPS is usually the better choice.
@@ -630,7 +652,9 @@ Sloth Security has 3,000 customer accounts ranging from \$100 to \$750,000. The 
 
 Stratification matters most for classical variables sampling, where variability drives sample size. PPS stratifies automatically, because every dollar has an equal chance of selection and large items therefore dominate the sample.
 
-<RealExample logos="humana" title="Three groups of Medicare members" />
+<RealExample logos="humana" title="Three groups of Medicare members">
+
+<Picture name="chart-check" />
 
 Government auditors stratify too. In 2021 the inspector general of the Department of Health and Human Services [reported on one Medicare contract of the insurer Humana](https://oig.hhs.gov/documents/audit/8733/A-07-16-01165-Complete%20Report.pdf). Medicare pays insurers more for sicker members, and the auditors checked its payments for 2015 against medical records. They split 255,518 of the contract's members into three groups by health risk score and drew 200 at random. In the group with the highest scores, the net overpayment averaged \$1,827 for each of the 100 members sampled, and \$1,827 × the group's 85,145 members is about \$155.6 million. The report prints only the total, so the amount for each group is our own arithmetic. It is the arithmetic of difference estimation, done one stratum at a time.
 
@@ -647,6 +671,8 @@ small Overpayments for 2015, in millions. We worked out each group's amount from
 ```
 
 The three groups together come to about \$269 million, the same as the report's own estimate. This was an audit of payments, not of financial statements, and its result is an estimate, not a finding of fraud. Humana disagreed with the findings and questioned the sampling method.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-00650">
 
@@ -669,6 +695,8 @@ Stratification divides a population into groups of similar items, usually by dol
 
 A stratum that the auditor tests in full has nothing left to project. Its misstatements are added as found, and only the sampled strata are projected.
 
+<Picture name="school-bus-check" />
+
 A government audit of school buses shows how much that difference is worth. In New Hampshire, schools billed Medicaid for driving students whose special education plans included medical services. In 2012 the inspector general of the Department of Health and Human Services [reported on 227,553 bills that it considered at high risk of overpayment](https://oig.hhs.gov/documents/audit/5695/A-01-11-00008-Complete%20Report.pdf), about \$15.8 million in all. The auditors tested every bill of \$15,000 or more, split the rest into two groups, and drew a random sample from each:
 
 | Group | Bills | Tested | Errors found | Average error per bill tested | Total for the group |
@@ -679,6 +707,8 @@ A government audit of school buses shows how much that difference is worth. In N
 | Total | 227,553 | 115 | \$272,327 | | \$7,364,430 |
 
 The last two columns are our own arithmetic from the report's tables. They use the difference method, and they come within \$500 of the report's estimate of \$7,364,913. The 15 large bills held 98% of the dollars found in error, but they make up only about 4% of the estimate, because they stand for no other bill. The \$5,486 found in the two samples stands for about \$7.1 million.
+
+<Picture name="three-groups" />
 
 The report gives the reason for the groups in one line: "the purpose of stratification is to group like items to reduce variability and result in a more accurate estimate." Like the Humana audit, this was a statistical sample in an audit of payments, and most of the errors came from the state's misreading of the rules. The state disputed some of the findings.
 
@@ -708,6 +738,8 @@ Whatever the method, the auditor must project the misstatements found in the sam
 Bear Co.'s accounts payable total \$2,000,000. The auditor tests items totaling \$400,000 and finds \$6,000 of misstatement, a rate of 1.5%. The projected misstatement is 1.5% × \$2,000,000 = \$30,000. (Difference projection works the same way, using the average misstatement per item instead.)
 
 When the auditor has also tested some items in full, such as every balance above a threshold, those items are not part of the sample. Their misstatements are added as found, not projected, and the sample's misstatement rate is applied only to the part of the population the sample was drawn from.
+
+<Picture name="scale" />
 
 The auditor then compares projected misstatement to tolerable misstatement. If projected misstatement exceeds tolerable misstatement, the sample does not support the recorded amount. If it is well below, as \$30,000 is below a tolerable misstatement of \$100,000, the auditor can usually conclude the account is not materially misstated. If it is close, a nonstatistical sample cannot measure the remaining sampling risk, so the auditor generally performs more testing or asks the client to investigate and correct the population. The projected misstatement, not just the \$6,000 actually found, goes onto the summary of misstatements described in [Misstatements and Internal Control Deficiencies](../completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies.md).
 
@@ -748,6 +780,8 @@ The sample's misstatement rate is \$11,500 ÷ \$500,000 = 2.3%, and projected mi
 ### Misstatements That Look Isolated {/* #misstatements-that-look-isolated */}
 
 Now and then a misstatement found in a sample looks like a one-off, such as a pallet counted twice on the one day a scanner malfunctioned. AU-C 530 gives the auditor no option to set it aside. The auditor investigates the **nature and cause** of every deviation and misstatement, evaluates its possible effect on the rest of the audit, and projects the sample's misstatements to the population, the one-off included. PCAOB standards also require projection with no such exception. A convincing explanation from management does not change this, and neither does the misstatement's size.
+
+<Picture name="bad-apple" />
 
 The rule is a deliberate difference from the international standard. ISA 530 lets the auditor treat a misstatement as an **anomaly**, and leave it out of the projection, in extremely rare circumstances and with a high degree of certainty that it is not representative of the population. The Auditing Standards Board left that option out because auditors would not read those terms consistently and could misuse them.
 
@@ -800,6 +834,8 @@ Under AU-C 530, the auditor investigates the nature and cause of the misstatemen
 
 ### One Nonstatistical Sample from Start to Finish {/* #one-nonstatistical-sample-from-start-to-finish */}
 
+<Picture name="canoe-shop" />
+
 Kodiak Corp., a nonissuer, makes canoes, and its customers owe it \$1,600,000 at year-end. Tolerable misstatement is \$60,000. The auditor confirms balances with customers, and chooses and evaluates them without statistics.
 
 1. **Test the large balances in full.** Five store chains owe more than \$60,000 each, \$400,000 in all. An error in any one of them could exceed tolerable misstatement by itself, so the auditor tests all five.
@@ -835,6 +871,8 @@ svg h=1010 w=800
 | 60 shops | \$600,000 | \$300,000 | \$3,000 | 1% | \$6,000 |
 | 600 small customers | \$600,000 | \$24,000 | \$480 | 2% | \$12,000 |
 | Total | \$1,600,000 | \$724,000 | \$6,480 | | **\$21,000** |
+
+<Picture name="big-fish" />
 
 One rate for everything would be wrong. Dividing the \$6,480 by the \$724,000 tested, and applying that rate to \$1,600,000, gives only \$14,320. It lets the large balances, which were tested in full, hide the higher rate among the small ones. Both AICPA and PCAOB standards require projection to the population the sample came from, and when the auditor has split that population, the PCAOB says to project each group separately and add the results.
 
@@ -893,6 +931,8 @@ The ratio method applies the sample's misstatement per dollar to the group's rec
 
 ### Judging the Result Without a Computed Allowance {/* #judging-the-result-without-a-computed-allowance */}
 
+<Picture name="own-judgment" />
+
 A nonstatistical sample gives no allowance for sampling risk to add to the projection, but the risk is still there, and the auditor has to weigh it. There are two comparisons to make.
 
 **With tolerable misstatement.** The larger the gap, the less likely it is that the true misstatement is over the limit. The PCAOB's own example is an account of \$1 million with tolerable misstatement of \$50,000: a total projection of \$10,000 may leave the auditor reasonably assured, and one close to \$50,000 may not.
@@ -900,6 +940,8 @@ A nonstatistical sample gives no allowance for sampling risk to add to the proje
 **With the misstatement expected.** Under AU-C 530, if the projection is greater than the misstatement the auditor expected when it set the sample size, the auditor may conclude that the sampling risk is unacceptable, even though the projection is below tolerable misstatement. A nonstatistical test of controls uses the same yardstick (see [Evaluating a Nonstatistical Sample](./sampling-for-tests-of-controls.md#evaluating-a-nonstatistical-sample)).
 
 Kodiak's \$21,000 is far below its \$60,000, so the sample supports the balance, as long as it is also no more than the auditor expected. An auditor who had expected almost none might need to test more. The projection still counts at the end of the audit, when the auditor adds up the misstatements from every test (see [Accumulating Misstatements](../completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies.md#accumulating-misstatements)). If Kodiak corrects nothing, the whole \$21,000 goes on that list, not only the \$6,480 that the auditor found.
+
+<Picture name="no-answer" />
 
 Now suppose that one small customer in the sample, who owes \$1,200, never answers, and the auditor finds no payment, shipping record, or other evidence for the balance. AU-C 530 treats an item that cannot be tested as a misstatement:
 

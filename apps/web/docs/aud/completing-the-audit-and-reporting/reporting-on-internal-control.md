@@ -5,6 +5,8 @@ description: "Integrated audits: the top-down approach, material weaknesses, and
 
 # Reporting on Internal Control
 
+<Picture name="locked-files" />
+
 In an ordinary financial statement audit, the auditor considers internal control only to plan the work and never says publicly whether the controls are effective. In an **integrated audit**, the auditor goes further and gives a separate opinion on the effectiveness of the entity's **internal control over financial reporting (ICFR)**. For larger public companies, SOX requires it. This chapter explains when an integrated audit is required, the top-down approach the auditor uses, how deficiencies are classified and communicated, the possible opinions and what the report contains, how the two opinions relate, and the choice between combined and separate reports.
 
 The governing standard for issuers is **PCAOB AS 2201**, *An Audit of Internal Control Over Financial Reporting That Is Integrated With an Audit of Financial Statements*. A nonissuer can also engage its auditor for an integrated audit under **AU-C 940**, which follows the same model. Banks subject to FDICIA are a common example.
@@ -12,6 +14,8 @@ The governing standard for issuers is **PCAOB AS 2201**, *An Audit of Internal C
 ---
 
 ## When an Integrated Audit Is Required {/* #when-an-integrated-audit-is-required */}
+
+<Picture name="shareholders" />
 
 Under SOX Section 404(a), the management of every public company must assess and report on the effectiveness of ICFR each year, using a suitable framework (almost always COSO). A newly public company starts with its second annual report. Under Section 404(b), the company's auditor must also attest to ICFR, but only for **accelerated filers and large accelerated filers**. Smaller public companies (non-accelerated filers) and emerging growth companies provide management's assessment without an auditor's opinion on ICFR.
 
@@ -138,6 +142,8 @@ AS 2201's top-down approach begins at the financial statement level, evaluates e
 
 ### Timing of Tests and Changes in Controls {/* #timing-of-tests-and-changes-in-controls */}
 
+<Picture name="calendar" />
+
 Because the opinion on ICFR speaks as of year-end, timing matters. Testing a control over a longer period gives more evidence than testing it over a short one, and testing closer to year-end gives more evidence than testing earlier in the year. The auditor balances the two: it tests close enough to year-end to support an opinion as of that date, over a period long enough to show that the control operates effectively.
 
 When the auditor tests controls at an interim date, it determines what **additional evidence** it needs about how they operated during the **remaining period**. That roll-forward depends on the specific control and its risks, the results of the interim tests, how much evidence they provided, the length of the remaining period, and the possibility of significant changes in ICFR since the interim date. A low-risk control with clean interim results and a short remaining period needs less additional evidence than a high-risk control tested months before year-end.
@@ -159,9 +165,11 @@ timeline 0..13.6 pad=0
 - span green 10..12 Control tests
 ```
 
-<RealExample logos="macys" title="A weakness fixed by the last day of the year" />
+<RealExample logos="macys" title="A weakness fixed by the last day of the year">
 
 Macy's shows how much one day decides. In the fall of 2024, it found a material weakness. In December, it said that its report on ICFR as of February 3, 2024, and its auditor's opinion on it, ["should no longer be relied upon."](https://www.sec.gov/Archives/edgar/data/794367/000162828024050691/n-20241211.htm) The statements for that year were not withdrawn. Macy's put new controls in place and tested them, and management concluded that the weakness was fixed as of February 1, 2025, the last day of the next fiscal year. So [the auditor's next opinion on ICFR](https://www.sec.gov/Archives/edgar/data/794367/000162828025014315/m-20250201.htm) was clean.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-01006">
 
@@ -251,6 +259,8 @@ AS 2201 gives the auditor specific factors for the two questions behind every cl
 
 **Magnitude.** The size of the potential misstatement depends on the financial statement amounts or total of transactions exposed to the deficiency and on the volume of activity in the current period or expected in future periods. The maximum amount by which an account balance or total of transactions can be **overstated** is generally its recorded amount, but an **understatement** can be larger. A small recorded balance does not limit how much may have been left out.
 
+<Picture name="notes-check" />
+
 **Compensating controls.** The auditor considers compensating controls, but one mitigates a deficiency only if it operates at a level of **precision** that would prevent or detect a misstatement that could be material.
 
 AS 2201 also has the auditor consider what would satisfy prudent officials in the conduct of their own affairs. A deficiency that might keep prudent officials from concluding that they have reasonable assurance that transactions are recorded as necessary to prepare financial statements in conformity with GAAP is an indicator of a material weakness.
@@ -303,6 +313,8 @@ AS 2201 requires the auditor to evaluate the effect of compensating controls in 
 ---
 
 ## Communicating Deficiencies {/* #communicating-deficiencies */}
+
+<Picture name="review-talk" />
 
 AS 2201 requires the auditor to communicate **in writing**:
 
@@ -363,6 +375,8 @@ The auditor forms the opinion by evaluating evidence from all sources: its own t
 | One or more material weaknesses | **Adverse** |
 | Restriction on the scope of the engagement | **Disclaimer**, or withdrawal from the engagement |
 
+<Picture name="one-chair-broken" />
+
 There is no qualified opinion on ICFR. ICFR is either effective or it is not, and a single material weakness means it is not. When the opinion is adverse, the report includes the definition of a material weakness, states that one or more material weaknesses have been identified, and identifies them as described in management's assessment. If management's assessment does not include a material weakness the auditor found, the report says so and describes it.
 
 :::warning
@@ -412,6 +426,8 @@ AS 2201 requires the auditor to modify its ICFR report in several situations bes
 </MultipleChoice>
 
 ### Management's Report on ICFR {/* #managements-report-on-icfr */}
+
+<Picture name="boss" />
 
 The auditor's opinion sits beside management's own report on ICFR, which SEC rules (Regulation S-K, Item 308(a)) require in every public company's annual report. Management's report must include:
 
@@ -463,9 +479,11 @@ text An open door is a weakness, even if nothing is gone
 | Adverse | Unqualified | Yes, if expanded substantive procedures support it |
 | Adverse | Qualified or adverse | Yes, if a material misstatement remains uncorrected |
 
-<RealExample logos="wk-kellogg" title="Fair statements, and controls that were not effective" />
+<RealExample logos="wk-kellogg" title="Fair statements, and controls that were not effective">
 
 WK Kellogg's 2024 audit ended with the second line of the table. In February 2025, its auditor said that the statements were fairly presented and that ICFR was effective. Then the company found an error and corrected the statements. [The auditor's new report](https://www.sec.gov/Archives/edgar/data/1959348/000162828025038568/klg-20241228.htm), in August 2025, says that the corrected statements "present fairly," but that the company "did not maintain" effective ICFR. One material weakness was enough, in the controls over an account related to inventory variances.
+
+</RealExample>
 
 :::tip[Exam Tip]
 
@@ -493,6 +511,8 @@ The two opinions answer different questions. The financial statement opinion ask
 ---
 
 ## Combined or Separate Reports {/* #combined-or-separate-reports */}
+
+<Picture name="signs-report" />
 
 The auditor may issue a **combined report** containing both opinions or **separate reports**. Either way, the reports must be **dated the same date**, because the two audits are performed together and end together.
 

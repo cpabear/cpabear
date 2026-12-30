@@ -5,6 +5,8 @@ description: "Fair value under ASC 820: principal market, valuation approaches, 
 
 # Fair Value Measurement
 
+<Picture name="marked" />
+
 Fair value appears all over the financial statements: investments in securities, assets and liabilities acquired in a business combination, impaired long-lived assets, and items measured under the fair value option. Accounting Standards Codification (ASC) 820 gives one definition of fair value and one framework for measuring it, used wherever another standard calls for fair value. FAR asks you to identify the valuation techniques, apply the key assumptions (market participants, highest and best use, and unit of account), and classify a measurement within the fair value hierarchy. This chapter follows that order: the definition, the assumptions, the approaches, and the hierarchy.
 
 ## What Fair Value Means {/* #what-fair-value-means */}
@@ -20,6 +22,8 @@ Three features of the definition drive almost every exam question.
 **It assumes an orderly transaction.** The transaction is assumed to have had normal exposure to the market before the measurement date. A forced sale or liquidation price is not fair value.
 
 **It is market-based, not entity-specific.** Fair value uses the assumptions that **market participants** would use in pricing the asset or liability, including assumptions about risk. Market participants are buyers and sellers in the principal (or most advantageous) market who are independent of the entity, knowledgeable, and able and willing to transact. What the entity itself intends to do with the asset does not matter.
+
+<Picture name="far/13.7/syrup-barrels" />
 
 Take a barrel of maple syrup that Bear Co. owns. Sold today in a rush, it would bring \$60. Sold in the usual way, in the market where syrup trades, it would bring \$100. Another barrel like it would cost Bear \$118, and in Bear's own candy it is worth \$125. Its fair value is \$100, the only one of the four that is a selling price, in an orderly sale, to market participants.
 
@@ -100,6 +104,8 @@ Fair value is an exit price, and a transaction price is an entry price. The two 
 
 For a liability, fair value is the price that would be paid to **transfer** it to a market participant at the measurement date, not the amount it would take to settle it with the creditor. The transfer assumes the liability stays outstanding and the market participant who takes it on must fulfill it. Its fair value therefore reflects nonperformance risk, including the entity's own credit risk, which is assumed to be the same before and after the transfer.
 
+<Picture name="bond-sale" />
+
 Liabilities are rarely transferred, so a quoted transfer price is seldom available. When another party holds the identical item as an asset, as investors hold a company's bonds, the entity measures the liability from that holder's point of view. It uses, in order of preference, the quoted price of the identical item traded as an asset in an active market; other observable inputs, such as a quoted price in an inactive market; and otherwise a valuation technique, such as the present value of the payments. A quoted price for the identical item held as an asset, used without adjustment, is a Level 1 measurement for the liability (the hierarchy is described below).
 
 Cub Entertainment has \$2,000,000 face amount of bonds outstanding, which it measures at fair value. At year-end the bonds trade actively among investors at 97, so their fair value is \$1,940,000, a Level 1 measurement. That Cub would have to pay 102 to call the bonds early, or the full face amount at maturity, does not change it.
@@ -124,6 +130,8 @@ The fair value of a liability is the price to transfer it. When no transfer pric
 ---
 
 ## Principal Market vs. Most Advantageous Market {/* #principal-market-vs-most-advantageous-market */}
+
+<Picture name="two-shops" />
 
 Fair value is measured using the price in one market:
 
@@ -191,11 +199,15 @@ Polar has a principal market, so it measures fair value there without looking fo
 
 ### Finding the Principal Market {/* #finding-the-principal-market */}
 
+<Picture name="far/13.8/members-gate" />
+
 "The greatest volume" is the volume of the whole market, not the entity's own. A company that sells nearly all of its goods in a small market may still have a larger one as its principal market. Three points settle most cases:
 
 - **No endless search.** The entity does not have to look at every possible market, but it cannot ignore information that it could reasonably get. Unless there is evidence to the contrary, the market where it normally sells is presumed to be the principal market or, if there is none, the most advantageous one.
 - **Access counts.** The entity has to be able to enter the market on the measurement date, although it need not be able to sell that very asset on that day. If the largest market is open only to its members, an outsider uses the largest market that it can enter.
 - **Each entity has its own.** Because access differs, two companies that hold the same asset can have different principal markets, and so report different fair values on the same day.
+
+<Picture name="digital-coin" />
 
 Two funds show how close the answers can be, and still differ. The iShares Bitcoin Trust and the VanEck Bitcoin ETF both held bitcoin at the end of 2025, and each used the price in its own principal market at 11:59 p.m. Eastern time on December 31. One got \$87,463.03 and the other \$87,432, about \$31 apart. For the 770,792 bitcoin that the iShares trust held, \$31 a coin comes to about \$24 million (Forms 10-K for 2025 of [iShares](https://www.ishares.com/us/literature/annual-filings/ibit-1231.pdf) and [VanEck](https://www.vaneck.com/us/en/investments/bitcoin-etf-hodl/hodl-10k-2025-december-31.pdf)). A third fund, the Grayscale Bitcoin Trust, names its market. It ranks markets once a year by twelve months of trading volume, and it went from Coinbase's price at the end of 2024 to Crypto.com's at the end of 2025 ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/1588489/000119312526071956/R15.htm)).
 
@@ -249,6 +261,8 @@ Kodiak Corp. buys a small coffee company, and what it gets goes on its books at 
 1. **Pick the market.** Port is the largest, but Kodiak cannot sell there. Of the other two, City has by far the most trading, so it is Kodiak's principal market. Hill would leave Kodiak with more, and that does not matter.
 2. **Measure the price there.** \$310 - \$15 of transport = \$295 a sack. The commission stays out.
 3. **Multiply.** 1,000 × \$295 = **\$295,000**, the beans' amount in inventory on the balance sheet.
+
+<Picture name="beans" />
 
 What if City and Hill traded about the same amount, so that neither was the principal market? Then Kodiak would use the most advantageous one. After all costs, Hill leaves \$290 and City \$287, so it is Hill, and the beans' fair value is 1,000 × (\$325 - \$10) = \$315,000.
 
@@ -304,6 +318,8 @@ Inventory acquired in a business combination is recorded at fair value: the prin
 
 ## Highest and Best Use {/* #highest-and-best-use */}
 
+<Picture name="farmland" />
+
 For a **nonfinancial asset**, such as land, a building, or equipment, fair value assumes the asset is put to its **highest and best use** by market participants. That is the use that is physically possible, legally permissible, and financially feasible, and that produces the highest value. The highest and best use may be to use the asset on its own or in combination with other assets. An entity's current use is presumed to be the highest and best use unless market or other factors suggest a different use would be worth more.
 
 Grizzly Inc. owns land that it uses as a parking lot. As a parking lot, the land would sell for \$2,000,000. Zoning permits residential development, and market participants would pay \$3,000,000 for the land as a development site, after the cost of preparing it. The land's fair value is **\$3,000,000**, even though Grizzly plans to keep running the parking lot. For the same reason, an asset acquired in a business combination that the acquirer does not plan to use is still measured at the value market participants would get from it.
@@ -340,6 +356,8 @@ Fair value of a nonfinancial asset assumes its highest and best use by market pa
 
 ### Comparing Two Uses of Land {/* #comparing-two-uses-of-land */}
 
+<Picture name="demolition" />
+
 To find the highest and best use, compare what buyers would pay for the property as it stands, with everything on it, and what they would pay for a site that is ready for the other use, **less** every cost of getting there. The higher amount is fair value.
 
 The coffee company that Kodiak Corp. bought also owns a warehouse across town, on land where homes could be built:
@@ -371,6 +389,8 @@ Now change one fact at a time:
 - **Tearing down and clearing cost \$600,000 in all.** Homes are worth only \$800,000 then, so the best use is the warehouse, at \$900,000.
 - **Kodiak plans to keep using the warehouse.** Nothing changes. Fair value is still \$1,100,000, because an owner's own plan does not count.
 
+<Picture name="horses" />
+
 The buyer who pays the most may want land for something else entirely. Churchill Downs, a company that runs racetracks, owned one on 326 acres in Arlington Heights, Illinois. In February 2023 it sold the property for \$197.2 million, more than twice its carrying amount of \$82.0 million, and the buyer was a football team, the Chicago Bears ([Form 10-K for 2023](https://www.sec.gov/Archives/edgar/data/20212/000002021224000055/R12.htm)). Neither number is a fair value measurement: one is the price of a sale, and the other comes from what the track had cost. The filing does not say what the land was worth as a racetrack.
 
 <MultipleChoice id="MCQ-FAR-01498">
@@ -393,6 +413,8 @@ The highest and best use has to be legally permissible, but that takes in the le
 ### Assets That Are Worth More Together {/* #assets-that-are-worth-more-together */}
 
 Equipment is often worth more beside the assets it works with than on its own. When that is its highest and best use, fair value assumes that the buyer already has those other assets, or can get them. Each asset is still measured and recorded by itself, as its own [unit of account](#unit-of-account), at what such a buyer would pay for that one asset.
+
+<Picture name="far/13.8/two-buyers" />
 
 The coffee company's plant has a roaster. Pulled out and sold as a used machine, it would bring \$200,000. A coffee company that had the rest of the plant would pay \$500,000 for it, in place and ready to run, so its fair value is \$500,000. That amount includes what it costs to bring a roaster there and install it, because a buyer would have to pay those costs too. The beans' transport cost came off because the beans still had to go to their market. The roaster is already where it will be used.
 
@@ -470,6 +492,8 @@ A nonfinancial asset may be worth the most in combination with other assets. Its
 ---
 
 ## Unit of Account {/* #unit-of-account */}
+
+<Picture name="machine-tags" />
 
 The **unit of account** is the level at which an asset or liability is aggregated or disaggregated for measurement: a single share, a block of shares, a single machine, or a group of assets. Other standards set the unit of account; ASC 820 then measures the fair value of that unit.
 
@@ -587,6 +611,8 @@ The income approach discounts the expected cash flows to a single present value 
 
 #### Expected Cash Flows {/* #expected-cash-flows */}
 
+<Picture name="coins" />
+
 The patent example used one set of cash flows, the most likely amounts, discounted at a rate that includes a premium for the risk that they will turn out differently. That is the **discount rate adjustment technique**. When the amount or timing of the cash flows is uncertain, ASC 820 also describes an **expected present value technique**, which starts from the **expected cash flow**: the probability-weighted average of the possible outcomes. Risk is then reflected once, either by discounting the expected cash flows at a rate that adds market participants' risk premium to the risk-free rate, or by deducting a risk adjustment from the cash flows and discounting at the risk-free rate. Counting risk twice, or leaving it out, misstates fair value.
 
 Panda Industries expects a contract to pay it \$100,000, \$200,000, or \$400,000 in one year, with probabilities of 20%, 50%, and 30%. The expected cash flow is \$20,000 + \$100,000 + \$120,000 = \$240,000. If market participants would discount expected cash flows like these at 5%, the risk-free rate plus a risk premium, fair value is \$240,000 × 0.952381 = \$228,571. The most likely amount, \$200,000, plays no part in this technique.
@@ -626,6 +652,8 @@ The expected cash flow is 20% × \$50,000 + 60% × \$150,000 + 20% × \$300,000 
 ### Using and Changing Valuation Techniques {/* #using-and-changing-valuation-techniques */}
 
 An entity may use one valuation technique or several. When it uses more than one, it does not simply average the results: it considers how reasonable the range of values is and picks the point within it that is most representative of fair value in the circumstances.
+
+<Picture name="newspaper" />
 
 Techniques are applied consistently from period to period. A change in technique, or in how one is applied (such as new weights for multiple techniques), is appropriate when it produces a measurement that is equally or more representative of fair value, for example because new markets develop, new information becomes available, information used before is no longer available, valuation techniques improve, or market conditions change. The revised measurement is accounted for as a **change in accounting estimate**, prospectively: it affects the period of the change and later periods, and prior periods are not restated. The disclosures normally required for a change in estimate are not required, but the fair value disclosures for Level 2 and Level 3 measurements describe the change in approach or technique and the reason for it.
 
@@ -685,13 +713,19 @@ The level depends on the **inputs**, not on the valuation approach. A DCF model 
 
 :::
 
-<RealExample logos="travelers" title="An insurer's bonds at Levels 1, 2, and 3" />
+<RealExample logos="travelers" title="An insurer's bonds at Levels 1, 2, and 3">
 
 One portfolio can have bonds at all three levels. At the end of 2025, Travelers, an insurance company, held about \$89.8 billion of bonds. About \$3.9 billion was at Level 1, nearly all of it in U.S. Treasury bonds. About \$85.6 billion was at Level 2, where a price taken from similar bonds belongs, and that included all \$31.4 billion of its bonds of states and cities. Only about \$0.3 billion, in corporate and other bonds, was at Level 3 ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/86312/000008631226000065/R73.htm)).
 
-<RealExample logos="google, spacex" title="When a private company goes public" />
+</RealExample>
+
+<RealExample logos="google, spacex" title="When a private company goes public">
+
+<Picture name="rocket" />
 
 The level of an item can change as its market does. Alphabet, Google's parent, owned shares of SpaceX while it was a private company, with no quoted price. Alphabet puts private shares that it has remeasured at Level 2 or Level 3. Then SpaceX went public. At June 30, 2026, Alphabet reported about \$94.1 billion of SpaceX shares, all at Level 1, even though most of them were under short-term restrictions on their sale ([Form 10-Q for the second quarter of 2026](https://s206.q4cdn.com/479360582/files/doc_financials/2026/q2/GOOG-10-Q-Q2-2026.pdf)).
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00700">
 
@@ -760,6 +794,8 @@ The inputs, not the valuation technique, decide the level, and the whole measure
 
 ### Reporting a Fund at Net Asset Value {/* #reporting-a-fund-at-net-asset-value */}
 
+<Picture name="locked-fund" />
+
 A fund's net asset value per share is what it owns, less what it owes, divided by its shares or units. An investor may use it in place of its own estimate when:
 
 - **The fund has no readily determinable fair value.** Its units have no price on an exchange, and no published price at which investors buy and sell. A mutual fund fails this test, because it publishes a price per share and deals with investors at that price. Its shares are measured at that price and go in the hierarchy.
@@ -767,6 +803,8 @@ A fund's net asset value per share is what it owns, less what it owes, divided b
 - **The NAV is from the investor's own measurement date.** If the fund's last NAV is older, or was not based on fair values, the investor first considers whether it needs an adjustment, for example for what the markets did in the meantime.
 
 The expedient is optional. The investor chooses it one investment at a time and applies it to its whole position, except for units that it will probably sell for some other amount. Units that are not measured with the expedient get a fair value like any other investment's, and a level in the hierarchy.
+
+<Picture name="buy-back" />
 
 Bear Co. paid \$100,000 for 2,000 units of Summit Fund, a private fund over which it has no significant influence. At December 31, Year 1:
 
@@ -795,7 +833,7 @@ Fund measured at net asset value | 102,000
 
 The note also says what a level would not: what the fund invests in, when investors can take their money out, and how much more Bear has promised to put in.
 
-<RealExample logos="yale" title="Most of a university's investments have no level" />
+<RealExample logos="yale" title="Most of a university's investments have no level">
 
 At June 30, 2026, Yale University had about \$59.3 billion of investments. Only about \$9.0 billion of it was in Levels 1, 2, and 3. The other \$50.3 billion, about 85%, was measured at net asset value, including about \$15.3 billion of venture capital and \$11.5 billion of leveraged buyouts. Yale shows it on a line of its own, "not part of a leveling category" ([audited financial statements for the year](https://your.yale.edu/media/4641/download?inline)).
 
@@ -807,6 +845,8 @@ stack max=59.3 $59.3 billion of investments, June 30, 2026
 - gray 9.0 $9.0 billion ;; In the levels
 - green 50.3 __$50.3 billion__ ;; At net asset value
 ```
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-01501">
 
@@ -845,6 +885,8 @@ A fund's net asset value per unit is the fair value of what it owns, less what i
 ---
 
 ## Fair Value Option {/* #fair-value-option */}
+
+<Picture name="cement-paw" />
 
 Under ASC 825, an entity may **elect** to measure many financial assets and financial liabilities at fair value, with changes in fair value reported in earnings. The election is made instrument by instrument, generally when the instrument is first recognized, and it is **irrevocable**.
 
@@ -901,6 +943,8 @@ Dr. Notes payable[l] 60,000
 </MultipleChoice>
 
 ### Eligible Items and Election Dates {/* #eligible-items-and-election-dates */}
+
+<Picture name="loan" />
 
 The fair value option is available for most recognized financial assets and financial liabilities: investments in debt securities, loans and notes receivable, bonds and notes payable, and investments in other companies that would otherwise be accounted for by the equity method. It is also available for firm commitments that involve only financial instruments. A few items are excluded, mostly because other standards already set how they are measured:
 
@@ -976,6 +1020,8 @@ The fair value option is elected item by item at specified events: when an item 
 
 ### What One Election Covers {/* #what-one-election-covers */}
 
+<Picture name="bond-twins" />
+
 An election covers **one instrument, and all of it**. An entity cannot choose fair value for part of a loan, such as its interest rate risk or some of its payments. But it can choose it for one loan and not for an identical one, or for only some of the bonds in a single issue. There are exceptions, where the election has to cover more:
 
 - **Several advances on one contract,** as with a line of credit or a construction loan, that become part of one larger balance. The option applies to the whole balance.
@@ -1027,6 +1073,8 @@ Dr. Bonds payable[l] 40,000
 - **Splitting the change.** One accepted way is to work out how much of the change comes from a market rate, such as a risk-free or benchmark rate, and treat the rest as the entity's own credit. The entity uses the same method every period.
 - **The other side.** Panda Industries owns \$100,000 of these bonds and has chosen the option for its investment. At 96, they are worth \$96,000, so it has a loss of \$4,000. All of it is in net income, the \$1,000 from Grizzly's weaker credit too. The OCI rule is only for an entity's own liabilities.
 
+<Picture name="bond" />
+
 The gain does not last. Grizzly still has to pay \$1,000,000 at the end of Year 5, so if it keeps the bonds until then, their fair value climbs back to face value. Leaving the issue costs out again, suppose they are worth \$975,000 at the end of Year 2, \$990,000 at the end of Year 3, and \$995,000 at the end of Year 4. Each increase is a loss. Over the five years the gains and losses add up to zero.
 
 ```drawing
@@ -1060,9 +1108,11 @@ Dr. Other comprehensive income, own credit risk[oci] 10,000
     Cr. Gain on bonds, own credit risk[g] 10,000
 ```
 
-<RealExample logos="morgan-stanley" title="When weaker credit counted as revenue" />
+<RealExample logos="morgan-stanley" title="When weaker credit counted as revenue">
 
 In the third quarter of 2011, investors trusted Morgan Stanley's debt less, so the debt that it carried at fair value lost value. Under the rule at the time, the whole decrease counted in earnings. The bank's net revenues of \$9.9 billion included "positive revenue of \$3.4 billion, or \$1.12 per diluted share" from it, and its income from continuing operations was \$1.14 a diluted share ([earnings release of October 19, 2011](https://www.sec.gov/Archives/edgar/data/0000895421/000115752311005775/a50030597_ex991.htm)). ASU 2016-01 then sent that part of the change to OCI. When it happened again in the first quarter of 2020, about \$3.8 billion after tax went to OCI. Net income was \$1.8 billion, and with OCI of \$5.0 billion in all, comprehensive income was \$6.8 billion ([Form 10-Q for the first quarter of 2020](https://www.sec.gov/Archives/edgar/data/895421/000089542120000323/R3.htm)).
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-01504">
 

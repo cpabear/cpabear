@@ -5,6 +5,8 @@ description: "Government Auditing Standards (GAGAS): engagement types, independe
 
 # Governmental Auditing
 
+<Picture name="yellow-book" />
+
 Governments and organizations that spend public money answer to taxpayers, legislators, and grantors, not just to creditors and owners. To serve those users, the **Government Accountability Office (GAO)** issues **Government Auditing Standards**, known as the **Yellow Book** or **GAGAS** (generally accepted government auditing standards). GAGAS builds on the AICPA's auditing standards and adds requirements for ethics, competence, quality management, and reporting. This chapter explains when GAGAS applies, the types of GAGAS engagements, the general requirements every GAGAS auditor must meet, and the extra reports a GAGAS financial audit produces. The single audit, which layers federal program requirements on top of GAGAS, is introduced at the end and covered in depth in the next chapter.
 
 ---
@@ -12,6 +14,8 @@ Governments and organizations that spend public money answer to taxpayers, legis
 ## What GAGAS Is and When It Applies {/* #what-gagas-is-and-when-it-applies */}
 
 The Yellow Book is issued by the **Comptroller General of the United States**, who heads the GAO. It is not an AICPA or PCAOB standard. Auditors follow it when a law, regulation, contract, grant agreement, or policy requires it, which is common for state and local governments, federal agencies, and nonprofits and other entities that receive government awards.
+
+<Picture name="filing-pile" />
 
 The GAO audits, too. Every year it audits the financial statements of the IRS, which collected about \$5.6 trillion in fiscal year 2026. Its [report for that year](https://www.gao.gov/products/gao-27-108909), issued in November 2026, says more than whether the statements are fair. It also covers the IRS's internal control, where the GAO still found a significant deficiency over unpaid taxes, and whether the IRS complied with the laws that the GAO tested. When the money is public, readers want to know about all three.
 
@@ -93,6 +97,8 @@ GAGAS applies a conceptual framework to independence and is stricter than the AI
 </MultipleChoice>
 
 ### Competence and Continuing Professional Education {/* #competence-and-continuing-professional-education */}
+
+<Picture name="checklist" />
 
 Auditors who plan, direct, perform, or report on GAGAS engagements must complete **80 hours of CPE every two years**, with at least **20 hours in each year**. At least **24 of the 80 hours** must relate directly to government auditing, the government environment, or the specific environment in which the audited entity operates; the other 56 hours may cover any subject that directly enhances the auditor's professional expertise.
 
@@ -180,6 +186,8 @@ The 2024 revision replaced the Yellow Book's system of quality control with a **
 
 #### Peer Review Ratings and Reports {/* #peer-review-ratings-and-reports */}
 
+<Picture name="peer-visit" />
+
 A GAGAS peer review ends with one of three ratings. **Pass** means the review team found no deficiencies. **Pass with deficiencies** means the system of quality management is suitably designed and complied with, except for the deficiencies the report describes. **Fail** means the team found **significant deficiencies**, so the system as a whole does not provide reasonable assurance of performing and reporting in conformity with professional standards. The team chooses the rating by weighing the nature, causes, patterns, and pervasiveness of what it found, alone and together.
 
 GAGAS also cares about who sees the result. An **external** audit organization, such as a CPA firm, must make its most recent peer review report **publicly available**, usually by posting it on a website; a separate letter detailing findings and recommendations does not have to be made public. An internal audit organization gives its report to those charged with governance instead. A firm seeking a contract for GAGAS work gives the contracting party its most recent peer review report, and any later ones received during the contract, when asked. Auditors who use another audit organization's work request that organization's most recent report.
@@ -207,6 +215,8 @@ GAGAS requires an external audit organization, such as a CPA firm, to make its m
 
 ## Additional Reporting in a GAGAS Financial Audit {/* #additional-reporting-in-a-gagas-financial-audit */}
 
+<Picture name="report" />
+
 The defining feature of a GAGAS financial audit is the extra reporting. The auditor's report states that the audit was conducted in accordance with GAGAS (in practice, the opinion cites both GAAS and *Government Auditing Standards*, issued by the Comptroller General of the United States). Besides the opinion on the financial statements, the auditor reports on **internal control over financial reporting** and on **compliance with provisions of laws, regulations, contracts, and grant agreements**. In practice this is usually one report, issued separately from the opinion and titled along the lines of "Report on Internal Control Over Financial Reporting and on Compliance and Other Matters Based on an Audit of Financial Statements Performed in Accordance With Government Auditing Standards." When the report is separate, the opinion on the financial statements refers to it and states that it is an integral part of a GAGAS audit.
 
 The report:
@@ -218,6 +228,8 @@ The report:
 - Includes the views of responsible officials on the findings
 
 Two points are tested often. First, the report is issued **even when nothing is found**; the auditor simply states that no material weaknesses or reportable noncompliance were identified. Second, it gives **no opinion** on internal control or on compliance. Noncompliance and fraud that are less than material but still warrant the attention of those charged with governance are communicated in writing to officials of the audited entity.
+
+<Picture name="one-signature" />
 
 Each finding is developed using the **elements of a finding**: the **criteria** (what should be), the **condition** (what is), the **cause** (why it happened), and the **effect or potential effect** (the consequence of the gap between condition and criteria), usually followed by a recommendation.
 
@@ -287,12 +299,16 @@ GAGAS findings are developed using four elements. The criteria are what should b
 
 ### Reporting Findings Directly to Outside Parties {/* #reporting-findings-directly-to-outside-parties */}
 
+<Picture name="locked-files" />
+
 Ordinarily, an auditor's duty of confidentiality keeps findings within the client. Because public money is at stake, GAGAS adds two situations in which the auditor must report identified or suspected **fraud or noncompliance** directly to parties **outside** the audited entity:
 
 1. Management fails to meet a **legal or regulatory requirement** to report the matter to specified external parties. The auditor first tells **those charged with governance** about the failure. If the entity still does not report as soon as practicable, the auditor reports the information directly to the parties the law or regulation specifies.
 2. Management fails to take **timely and appropriate steps** to respond to fraud or noncompliance that is likely to have a material effect and involves **funding received directly or indirectly from a government agency**. The auditor first reports management's failure to those charged with governance. If the entity still does not act as soon as practicable, the auditor reports the failure directly to the **funding agency**.
 
 These duties outlast the engagement: they apply even if the auditor resigns or is dismissed before the audit is complete. And when management says it has already reported a matter, the auditor obtains evidence, such as a confirmation from the outside party, to corroborate the claim; if it cannot, the auditor reports directly.
+
+<Picture name="aud/15.8/council" />
 
 **Example:** During Bear City's audit, Honeycomb & Hollow LLP finds that a department has been billing a federal grant for fictitious costs, a fraud the firm judges likely to have a material effect on the financial statements. Management does nothing about it. The firm tells the city council, which oversees the audit. When the city still takes no timely action, the firm reports the failure to the federal agency that funded the grant.
 
@@ -327,6 +343,8 @@ GAGAS requires auditors to report fraud or noncompliance directly to parties out
 
 A GAGAS report presents not only the auditor's findings but also the audited entity's side. The auditor obtains and reports the **views of responsible officials** on the findings, conclusions, and recommendations, and on any **planned corrective actions**, usually by giving them a draft of the report. Written comments go into the report as a copy or a summary. Written comments are preferred, but oral comments are acceptable: the auditor prepares a summary of them, gives it to the officials to **verify** that it represents their comments accurately, and includes it in the report.
 
+<Picture name="letter" />
+
 When the comments conflict with the findings, the auditor evaluates them. If they are valid and supported by sufficient, appropriate evidence, the auditor modifies the report; if the auditor disagrees, the report **explains the reasons for the disagreement**. If the entity refuses to comment, or cannot comment within a reasonable time, the auditor issues the report without comments and **states that the entity did not provide them**.
 
 **Example:** Grizzly County's finance director disputes a draft finding that the county paid 12 vendors without the required competitive bids, saying that 4 of the purchases were emergencies exempt from bidding. The auditor finds emergency declarations for 3 of the 4. The final report cites 9 vendors (12 - 3), includes the director's comments, and explains why the auditor disagrees about the fourth purchase.
@@ -353,6 +371,8 @@ GAGAS requires auditors to obtain and report the views of responsible officials 
 ## Single Audits in Brief {/* #single-audits-in-brief */}
 
 The **Single Audit Act** (as amended) and OMB's **Uniform Guidance** (2 CFR Part 200, Subpart F) require a **single audit** of any non-federal entity that **expends \$1,000,000 or more** in federal awards during its fiscal year. The \$1,000,000 threshold applies to fiscal years beginning on or after October 1, 2024; the threshold for earlier years was \$750,000.
+
+<Picture name="bear-city" />
 
 A single audit is a GAGAS financial audit plus a **compliance audit** of the entity's major federal programs. On top of the GAGAS reports described above, the auditor issues an **opinion on compliance for each major program**, a report on **internal control over compliance**, an opinion on the **schedule of expenditures of federal awards** in relation to the financial statements, and a **schedule of findings and questioned costs**. The [Uniform Guidance for Single Audits](./uniform-guidance-for-single-audits.md) chapter covers the threshold, major program determination, compliance testing, and the reporting package.
 

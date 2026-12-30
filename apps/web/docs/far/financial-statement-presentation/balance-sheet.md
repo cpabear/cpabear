@@ -5,6 +5,8 @@ description: "The classified balance sheet: current and noncurrent items, equity
 
 # Balance Sheet / Statement of Financial Position
 
+<Picture name="bookkeeper" />
+
 The **balance sheet** (also called the **statement of financial position**) reports an entity's **assets**, **liabilities**, and **stockholders' equity** at a specific **point in time**. It is the only primary financial statement that shows a snapshot rather than activity over a period, and it answers a simple question: what does the company own, what does it owe, and what is left for the owners right now?
 
 $$
@@ -16,6 +18,8 @@ Lenders and investors read the balance sheet mainly to judge liquidity and solve
 ---
 
 ## Classified and Unclassified Balance Sheets {/* #classified-and-unclassified-balance-sheets */}
+
+<Picture name="bank" />
 
 A **classified** balance sheet separates assets and liabilities into **current** and **noncurrent** groups. Most commercial and industrial companies use it, and it is the format the exam tests almost exclusively. An **unclassified** balance sheet lists assets and liabilities without that split, usually in order of liquidity. Banks and other financial institutions often use it, because for them the current/noncurrent line is less meaningful. The Sample Financial Statements chapter shows [both kinds](./sample-financial-statements.md#how-industries-differ): Bear Co., Apple, Costco, and Con Edison classify their balance sheets, and JPMorgan Chase does not.
 
@@ -35,9 +39,13 @@ stack max=5 A winery: a cycle of three years
 - gray 2 Noncurrent
 ```
 
-<RealExample logos="brown-forman" title="Whiskey that ages for years as a current asset" />
+<RealExample logos="brown-forman" title="Whiskey that ages for years as a current asset">
+
+<Picture name="whiskey-barrels" />
 
 Whiskey works the same way. Brown-Forman, the maker of Jack Daniel's, ages most of its whiskey in barrels for three years or more. At April 30, 2026, it had about \$1.6 billion of whiskey in barrels and reported all of it as a current asset. Its [Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/14693/000001469326000024/R10.htm) gives industry practice as the reason, and the operating cycle rule leads to the same answer.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00086">
 
@@ -117,6 +125,8 @@ Cash and cash equivalents are \$60,000 + \$25,000 + \$40,000 = \$125,000. The si
 
 #### Installment Receivables and Long-Term Prepayments {/* #installment-receivables-and-long-term-prepayments */}
 
+<Picture name="invoice" />
+
 The one-year (or operating cycle) test has a few refinements for receivables and prepayments. **Installment receivables** from customers are current in full, even when some payments are due more than a year away, as long as the terms match the company's normal trade practice, because they are part of its ordinary business. A receivable from an **unusual transaction**, such as a loan to an officer, an employee, or an affiliate, or the sale of a building or equipment, is different: it is current only for the part expected to be collected within 12 months.
 
 **Prepaid expenses** are current assets even though they will never turn into cash, because paying in advance spares current assets that would otherwise be used during the coming year. A prepayment that covers several years, though, is current only for the part that will be used up in the coming year (or operating cycle); the rest is a noncurrent asset.
@@ -189,6 +199,8 @@ Of the \$90,000 rent prepayment, \$30,000 expired in Year 2, \$30,000 covers Yea
 </MultipleChoice>
 
 ### Noncurrent Assets {/* #noncurrent-assets */}
+
+<Picture name="coins" />
 
 **Investments and funds** include equity method investments, held-to-maturity debt securities, AFS debt securities not expected to be sold within one year, sinking funds, and the cash surrender value of life insurance. Whether an AFS debt security is current depends on when management expects to turn it into cash, by selling it or collecting it at maturity, not on its original term. A 10-year bond that management plans to sell next quarter is current.
 
@@ -275,6 +287,8 @@ A declared but unpaid cash dividend is a current liability, because the declarat
 
 Two classification rules for debt come up often.
 
+<Picture name="note-swap" />
+
 **Short-term debt expected to be refinanced.** A short-term obligation is classified as **current** unless the entity intends to refinance it on a long-term basis **and** demonstrates the ability to do so before the financial statements are issued (or available to be issued). Under ASC 470-10, it demonstrates that ability either by actually refinancing the obligation on a long-term basis after the balance sheet date, or by entering into a qualifying financing agreement that clearly permits long-term refinancing.
 
 Panda Industries, for example, owes \$100,000 on a note due February 15, Year 3. On February 1, it issues \$75,000 of five-year notes, and on February 15 it uses that money and \$25,000 of its own cash to pay the old note. It issues its Year 2 statements on March 10. In its December 31, Year 2, balance sheet, \$75,000 of the old note is noncurrent, and only the \$25,000 that it paid from its own cash is current:
@@ -295,9 +309,13 @@ stack max=100 The $100,000 note at December 31
 
 The order matters. If Panda had paid the whole note with cash and issued the new notes afterward, all \$100,000 would be current at December 31, because paying the note used up current assets that the new notes only replaced.
 
-<RealExample logos="marriott" title="Short-term paper reported as long-term debt" />
+<RealExample logos="marriott" title="Short-term paper reported as long-term debt">
+
+<Picture name="mountain-hotel" />
 
 An agreement can show the ability too. At the end of 2025, Marriott owed about \$1.2 billion of commercial paper, which generally comes due in 45 days or less, and it reported all of that paper as long-term debt. According to its [Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/1048286/000104828626000007/R18.htm), it intends to refinance the paper on a long-term basis, and a \$4.5 billion bank facility that runs to December 2027 gives it the ability to.
+
+</RealExample>
 
 **Debt covenant violations.** Long-term debt becomes **current** if the borrower has violated a covenant at the balance sheet date and the violation makes the debt callable by the lender. It stays noncurrent only if the lender waives the right to demand repayment for more than one year from the balance sheet date, or if the agreement gives a grace period and it is probable that the violation will be cured within it.
 
@@ -322,9 +340,13 @@ timeline upright 0..18
 - 13 Waived until February 1, Year 4 ;; Long enough: noncurrent
 ```
 
-<RealExample logos="benihana" title="A waiver that covered only year-end" />
+<RealExample logos="benihana" title="A waiver that covered only year-end">
+
+<Picture name="restaurant" />
 
 Benihana, the restaurant company, had to change a balance sheet that it had already published. In its annual report for the year ended March 28, 2004, \$18.5 million of its bank debt was in long-term liabilities. It had not met a covenant that quarter, and its bank had waived the violation, but only as of year-end rather than for the year that followed. So Benihana filed the report again, "to restate the classification of bank debt included in the consolidated balance sheet at March 28, 2004" ([Form 10-K/A](https://www.sec.gov/Archives/edgar/data/0000935226/000093522604000068/form10k-a_32804.txt)). Its current liabilities went from about \$24 million to \$42.5 million, while its total liabilities, equity, and net income stayed as they were.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00092">
 
@@ -462,6 +484,8 @@ Noncurrent liabilities are \$960,000 + \$250,000 + \$70,000 + \$200,000 = \$1,48
 
 #### Debt to Be Paid from a Sinking Fund {/* #debt-to-be-paid-from-a-sinking-fund */}
 
+<Picture name="locked-fund" />
+
 The current portion of long-term debt is current because it will be paid with current assets. The same reasoning runs the other way: debt due within the next year that will be paid from assets **not** classified as current, such as a bond sinking fund, stays a **noncurrent** liability. Paying it will not use up working capital, so reporting it as current would make the company look less liquid than it is. The fund appears with investments and funds, and the debt it will retire stays with long-term liabilities.
 
 Kodiak Corp. has \$600,000 of bonds payable due on June 30, Year 3. At December 31, Year 2, its bond sinking fund, reported with investments and funds, holds \$600,000 set aside to retire them, so Kodiak reports the bonds as a noncurrent liability. If the fund held only \$450,000 and Kodiak planned to pay the other \$150,000 from its general cash, the \$150,000 would be a current liability and the \$450,000 would stay noncurrent.
@@ -575,6 +599,8 @@ $$
 
 Bear Co. has current assets of \$548,000 and current liabilities of \$310,000. Its working capital is \$238,000 (\$548,000 - \$310,000), and its current ratio is about 1.77 (\$548,000 ÷ \$310,000). A current ratio above 1.0 means current assets exceed current liabilities. The financial ratio analysis chapter covers the other liquidity ratios.
 
+<Picture name="call-loan" />
+
 Now suppose that Bear left a \$150,000 bank loan in noncurrent liabilities, although it had violated a covenant and the bank could call the loan at year-end. Its current liabilities are really \$460,000, so its working capital is \$88,000, not \$238,000, and its current ratio is about 1.19, not 1.77. Total liabilities and net income are the same either way, so neither one would reveal the mistake.
 
 ```drawing
@@ -650,6 +676,8 @@ Polar nets the two First Bank accounts, \$50,000 - \$8,000 = \$42,000, and repor
 
 ### Offsetting Assets and Liabilities {/* #offsetting-assets-and-liabilities */}
 
+<Picture name="two-debts" />
+
 Assets and liabilities are normally reported gross. Netting them would hide both the company's resources and its obligations, so a receivable from one party is never subtracted from a payable to another, and even amounts owed to and by the same party stay gross unless a **right of setoff** exists. Under ASC 210-20, a right of setoff exists only when all four of these conditions are met:
 
 1. Each of the two parties owes the other determinable amounts.
@@ -661,9 +689,11 @@ The bank overdraft rule above applies this test: accounts at the same bank may b
 
 Panda Industries sells goods to Polar Co. and also buys services from it. At year-end, Polar owes Panda \$70,000 and Panda owes Polar \$30,000. Their contract gives each the legally enforceable right to settle the two balances net, and Panda intends to do so, so Panda may report a single net receivable of \$40,000. Without the contract right, or if Panda planned to collect and pay separately, it would report a \$70,000 receivable and a \$30,000 payable.
 
-<RealExample logos="apple" title="What suppliers owe Apple has its own line" />
+<RealExample logos="apple" title="What suppliers owe Apple has its own line">
 
 Apple shows both sides. It sells components to some of the manufacturers that build its products, so they owe it money while it owes its suppliers for what they deliver. Its balance sheet at September 27, 2025, reports \$33.2 billion of vendor non-trade receivables in current assets and \$69.9 billion of accounts payable in current liabilities ([Form 10-K for fiscal 2025](https://s2.q4cdn.com/470004039/files/doc_earnings/2025/q4/filing/10K-Q4-2025-as-filed.pdf)). The filing does not say how much of the payables is owed to those same manufacturers, but a reader can see what Apple is to collect and what it has to pay.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00101">
 
@@ -694,6 +724,8 @@ A right of setoff requires that each party owe the other determinable amounts, t
 </MultipleChoice>
 
 ### Checking a Draft against Its Support {/* #checking-a-draft-against-its-support */}
+
+<Picture name="letter" />
 
 A simulation may hand you a draft balance sheet and a stack of papers: a bank letter, an aging, a vendor's statement, a loan agreement. You **agree** each line to the paper behind it, and where the paper disagrees with the amount, or shows that the line is in the wrong place, you correct the draft. Ask three questions about each line:
 
@@ -818,6 +850,8 @@ Dr. Accounts receivable[a] 20,000
 Cr. Accounts payable[l] 20,000
 ```
 
+<Picture name="paid-twice" />
+
 Each entry adds the same amount to current assets and current liabilities, so working capital does not change. The current ratio does. Because it is above 1.0, adding the same amount to both sides lowers it, from 2.35 to 2.28 (\$410,000 ÷ \$180,000), and then to 2.15 (\$430,000 ÷ \$200,000).
 
 The mistake also happens the other way around. When a company has overpaid a vendor, that vendor's account in the payables ledger has a [debit balance](../liabilities/current-liabilities-and-contingencies.md#goods-in-transit-and-vendor-debit-balances), which is a receivable and is not netted against what the company owes to its other vendors.
@@ -897,6 +931,8 @@ A company cannot own itself, so shares that it has bought back are not an invest
 Dr. Treasury stock[ce] 40,000
 Cr. Investment in own shares[a] 40,000
 ```
+
+<Picture name="buy-back" />
 
 Total assets and total equity both fall by \$40,000. Nothing goes to income, because a company has no gain or loss on its own shares.
 

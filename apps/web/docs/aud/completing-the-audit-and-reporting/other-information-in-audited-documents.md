@@ -5,6 +5,8 @@ description: "The auditor's duties for other information in an annual report, an
 
 # Other Information in Audited Documents
 
+<Picture name="annual-report" />
+
 Audited financial statements rarely travel alone. They usually sit in an annual report next to a letter from the CEO, management's discussion and analysis, operating highlights, and charts. Readers do not always notice where the audited part ends, so if the surrounding material contradicts the financial statements, it undermines them. The auditor does not audit this **other information**, but it does have to read it. This chapter covers what counts as other information, the auditor's responsibilities under AU-C 720 (nonissuers) and PCAOB AS 2710 (issuers), how the auditor responds to problems, and how the auditor's report describes the work.
 
 For nonissuers, AU-C 720 as revised by SAS 137 sets the auditor's responsibilities, and the "Other Information" section of the auditor's report comes from that standard together with the AICPA's reporting model in SAS 134. Both apply to audits of financial statements for periods ending on or after December 15, 2021.
@@ -57,6 +59,8 @@ Other information is financial or nonfinancial information, other than the finan
 </MultipleChoice>
 
 ### Identifying the Annual Report {/* #identifying-the-annual-report */}
+
+<Picture name="shareholders" />
 
 Whether a document is an annual report does not depend on its title. A document, or a combination of documents, is an annual report when it is prepared each year, usually by management or those charged with governance, to tell owners or similar stakeholders about the entity's operations and its financial results and position, and it contains, accompanies, or incorporates by reference the audited financial statements and the auditor's report. A not-for-profit's "Year in Review" that includes the audited statements is an annual report; a fundraising brochure mailed on its own, with no link to the statements, is not.
 
@@ -125,6 +129,8 @@ An ACFR has introductory, financial, and statistical sections. The basic financi
 
 ## The Auditor's Responsibilities {/* #the-auditors-responsibilities */}
 
+<Picture name="notes-check" />
+
 The auditor does **not** audit or review the other information and provides **no assurance** on it. The auditor's responsibility is to read it and consider it, using what the auditor already knows from the audit:
 
 1. **Read** the other information.
@@ -133,6 +139,8 @@ The auditor does **not** audit or review the other information and provides **no
 4. **Remain alert** for signs that other information unrelated to the statements or to the auditor's knowledge appears to be materially misstated.
 
 Under the revised AU-C 720, the umbrella term is a **misstatement of the other information**: other information that is incorrectly stated or otherwise misleading, including because it leaves out or obscures something needed to understand it properly. PCAOB AS 2710 still uses the older pair of terms: a **material inconsistency** with the financial statements and a **material misstatement of fact**.
+
+<Picture name="ceo-bike" />
 
 **Example.** Bear Co.'s MD&A says revenue grew 15% over the prior year, but the audited income statement shows growth of 8%. This is a material inconsistency, and the auditor must find out which document is wrong.
 
@@ -198,6 +206,8 @@ In reading the other information, the auditor compares with the financial statem
 
 ## Responding to a Problem {/* #responding-to-a-problem */}
 
+<Picture name="review-talk" />
+
 When the auditor identifies an apparent material inconsistency, or other information that appears to be materially misstated, the auditor discusses it with management and performs other procedures as needed to decide where the problem lies.
 
 - **If the financial statements are wrong**, the problem is a misstatement of the financial statements. If management does not correct it, the auditor evaluates it like any other misstatement and modifies the opinion if it is material.
@@ -258,6 +268,8 @@ When the auditor finds an apparent material inconsistency, it discusses the matt
 ## Reporting on Other Information {/* #reporting-on-other-information */}
 
 ### Nonissuers {/* #nonissuers */}
+
+<Picture name="report" />
 
 When the auditor has obtained some or all of the other information by the report date, the auditor's report includes a separate section titled **"Other Information"** (commonly "Other Information Included in the Annual Report"). It:
 
@@ -320,6 +332,8 @@ Under AU-C 720, the auditor's report includes an Other Information section when 
 
 ### Issuers {/* #issuers */}
 
+<Picture name="signing-no" />
+
 PCAOB AS 2710 imposes the same read-and-consider duty but does **not** require a separate section in the auditor's report. If a material inconsistency is not resolved, the auditor considers adding an explanatory paragraph to the report describing it, withholding the report, or withdrawing from the engagement. For a material misstatement of fact that management will not correct, the auditor considers steps such as notifying the company in writing of its views and consulting its own legal counsel.
 
 :::warning[Exam Trap]
@@ -349,9 +363,13 @@ PCAOB AS 2710 gives the auditor of an issuer the same duty to read the other inf
 
 AS 2710 applies to other information in annual reports to holders of securities or beneficial interests, in annual reports of charitable or philanthropic organizations distributed to the public, and in annual reports filed with regulators under the Securities Exchange Act of 1934, such as Form 10-K. It also applies to other documents to which the auditor devotes attention at the company's request. It does **not** apply when the financial statements and the auditor's report appear in a registration statement filed under the Securities Act of 1933, such as one for a new stock offering. The auditor's responsibilities for those filings come from AS 4101, *Responsibilities Regarding Filings Under Federal Securities Statutes*, which has its own procedures, including extending subsequent events procedures up to, or close to, the registration statement's effective date.
 
-<RealExample logos="lyft" title="A forecast with one zero too many" />
+<RealExample logos="lyft" title="A forecast with one zero too many">
+
+<Picture name="car" />
 
 A press release that stands alone is not an annual report, so the auditor has no duty to read it. On February 13, 2024, Lyft announced its results in [a release](https://www.sec.gov/Archives/edgar/data/1759509/000175950924000011/lyft-2023x12x31pressreleas.htm) that expected a profit margin to grow by about 500 basis points, or 5 percentage points. The number it meant was 50, half a point, and it soon filed [a corrected release](https://www.sec.gov/Archives/edgar/data/1759509/000175950924000015/lyft-2023x12x31pressreleas.htm). Its Form 10-K came out a week later. The same forecast printed there would have been other information, which the auditor reads and considers.
+
+</RealExample>
 
 Within its scope, AS 2710 asks no more of the auditor than AU-C 720 does. The auditor's responsibility does not extend beyond the financial information identified in its report, and it has no obligation to perform procedures to corroborate the other information. It reads the other information and considers whether that information, or the manner of its presentation, is materially inconsistent with the information, or the manner of its presentation, in the financial statements.
 

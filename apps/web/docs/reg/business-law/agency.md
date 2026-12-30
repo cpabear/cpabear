@@ -7,6 +7,8 @@ description: "Agency law: how an agency forms, actual and apparent authority, du
 
 ## Introduction {/* #introduction */}
 
+<Picture name="lawyer" />
+
 Businesses act through people. A corporation signs contracts through its officers, a partnership through its partners, and a sole proprietor through employees. **Agency** is the body of law that decides when one person's acts bind another. An agency relationship exists when one party, the **principal**, authorizes another, the **agent**, to act on the principal's behalf and subject to the principal's control. On the exam, agency questions usually ask whether an agent had authority, who is liable to a third party, or what duties the parties owe each other. This chapter takes those questions in order, then covers independent contractors and how an agency ends.
 
 ---
@@ -14,6 +16,8 @@ Businesses act through people. A corporation signs contracts through its officer
 ## Formation of an Agency {/* #formation-of-an-agency */}
 
 Most agencies are created by **agreement**, which may be oral or written. No consideration is required, so a friend who agrees to run an errand for free can be an agent. The principal must have legal capacity to enter the contracts the agent will make, but the agent need not: a minor can serve as an agent.
+
+<Picture name="deed" />
 
 An agency can also arise without an agreement:
 
@@ -92,9 +96,13 @@ svg h=750
 <text x="820" y="282" text-anchor="end" class="ax">Apparent</text><text x="820" y="326" text-anchor="end" class="ax">authority</text>
 ```
 
-<RealExample logos="csx" title="An email address is not authority" />
+<RealExample logos="csx" title="An email address is not authority">
+
+<Picture name="railcars" />
 
 What a supposed agent shows about itself can look convincing and still not count. In 2003, the railroad CSX let a man have old rail cars for scrap after he emailed from an address at recoveryexpress.com and said that he was with that company. His check bounced, and CSX sued Recovery Express for the \$115,757.36. In 2006, a [federal court in Massachusetts](https://static.case.law/f-supp-2d/415/html/0006-01.html) ruled for Recovery Express: on its own, an email address with a company's name does not create apparent authority, and neither does a business card.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-REG-00099">
 
@@ -116,6 +124,8 @@ Polar is bound only if Lee had actual or apparent authority. He had no express a
 #### An Impostor in the Store {/* #an-impostor-in-the-store */}
 
 The rule that apparent authority must come from the principal has one hard case. Suppose that a stranger walks onto a store's sales floor, acts as a salesperson, and takes a customer's money. The store said and did nothing to make him look like its agent, so he has no apparent authority. But if the store's own **lack of care** let him pose as its salesperson, and a customer who used ordinary care was fooled, the store may not escape by pointing to his lack of authority. This is **agency by estoppel**: the store is liable for the customer's loss because of what it failed to do.
+
+<Picture name="sofa-showroom" />
 
 In August 1956, a shopper in a New Jersey furniture store was helped by a tall man in a light gray suit. He took her order for bedroom furniture and \$168.50 in cash, and the furniture never came. The store had no record of the sale and said that he did not work there. In 1957, an [appeals court](https://static.case.law/nj-super/47/html/0224-01.html) took away the judgment she had won, because apparent authority cannot be proved "by the mere proof that a mountebank in fact exercised it" (a mountebank is a con artist). It allowed her a new trial, though, to show that the store's lack of care had made the trick possible. The court did not say that the store had been careless.
 
@@ -165,6 +175,8 @@ The agent had actual authority only for purchases up to \$10,000, so the \$18,00
 </MultipleChoice>
 
 #### Timing and Effect of Ratification {/* #timing-and-effect-of-ratification */}
+
+<Picture name="torn-contract" />
 
 Ratification works as if the agent had been authorized from the start, but the law limits it to protect the third party. Until the principal ratifies, no one with authority has agreed to the contract, so the third party is not bound yet either. The third party may **withdraw** at any time before ratification, and a principal who tries to ratify after that comes too late. Ratification is also ineffective after a change in circumstances that would make binding the third party unfair, such as the destruction of the subject matter, unless the third party chooses to go ahead.
 
@@ -263,6 +275,8 @@ An agent is a fiduciary. The duty of loyalty forbids secret profits, the duty of
 
 #### Reimbursement and Indemnification {/* #reimbursement-and-indemnification */}
 
+<Picture name="receipts" />
+
 The duties to reimburse and indemnify keep an agent from paying for the principal's business out of its own pocket. **Reimbursement** covers expenses the agent pays while acting within its actual authority, such as travel to meet a customer. **Indemnification** covers losses and liabilities the agent incurs in carrying out authorized acts. The most common example is a contract on which the agent is personally liable because the principal was undisclosed or partially disclosed: if the third party collects from the agent, the principal must repay the agent.
 
 Neither duty covers losses the agent brings on itself. The principal owes nothing for expenses it did not authorize, for losses caused by the agent's own negligence, or for acts the agent knew were unauthorized or illegal. When the roles are reversed, so is the duty: if the principal has to pay a third party because of the agent's own wrong, such as an employee's negligent driving under respondeat superior, the agent must indemnify the principal.
@@ -321,6 +335,8 @@ Who is liable on a contract the agent signs depends on what the third party knew
 | **Partially disclosed** | That there is a principal, but not who | Yes, if the agent had authority | Yes |
 | **Undisclosed** | Nothing; believes the agent acts for itself | Yes, if the agent had actual authority | Yes |
 
+<Picture name="search" />
+
 With an undisclosed principal, the third party thought it was dealing with the agent personally, so the agent is always liable. Under the traditional rule, once the principal is discovered, the third party may choose to hold either the principal or the agent liable, but not both. (The Restatement (Third) of Agency drops the choice: each stays liable until the third party has been paid.) An undisclosed principal cannot be bound by apparent authority, because the third party never knew there was a principal to rely on.
 
 An agent who signs a contract without any authority, actual or apparent, is personally liable to the third party for breaching the implied promise that the agent had authority.
@@ -339,9 +355,13 @@ cards h=200
 - ![contract] The agent's name alone ;; Undisclosed, so // __the agent is liable too__
 ```
 
-<RealExample logos="disney" title="A land buyer who kept its name quiet" />
+<RealExample logos="disney" title="A land buyer who kept its name quiet">
+
+<Picture name="swamp" />
 
 A buyer may have good reasons to stay hidden. In 1964 and 1965, Disney bought [more than 27,440 acres near Orlando](https://d23.com/we-say-its-disney/) in the names of new companies. Its lawyer, who called himself Bob Price, told people only that he represented a large corporate client. The land cost about \$180 an acre on average. Soon after Disney announced its plans, it says, [a nearby acre sold for \$131,000](https://thewaltdisneycompany.com/origins-disney-parks-expansion-florida-project-press-conference/). In this chapter's terms, a principal is partially disclosed to a seller who hears of a client but not its name, and undisclosed to a seller who hears of none.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-REG-00105">
 
@@ -363,6 +383,8 @@ Grizzly is a partially disclosed principal: Polar knew the agent was acting for 
 #### When the Hidden Principal Enforces the Contract {/* #when-the-hidden-principal-enforces-the-contract */}
 
 A contract made for an undisclosed principal works in both directions. The third party may hold the principal to it, and the **principal may enforce it** against the third party. So may the agent, who is a party to it. It is no defense that the third party would have refused to deal with the principal, because it has a contract with the very person it meant to deal with. The answer may differ if the agent lied. A third party that asks, and is told falsely that nobody stands behind the agent, may be able to cancel the contract for fraud.
+
+<Picture name="secret-buyer" />
 
 A paving company once needed asphalt blocks that a competitor sold, and it suspected that the competitor would not quote it a price. So another man ordered the blocks in his own name. They turned out to be bad, and the paving company sued. The seller answered that it would never have sold to a competitor. In 1914, [New York's highest court](https://static.case.law/ny/211/html/0068-01.html) let the paving company sue all the same: the seller had never asked who the blocks were for, and nobody had said anything false. The man who ordered them was bound as well. As between him and the seller, the court said, "he is liable as principal to the same extent as if he had not been acting for another."
 
@@ -386,6 +408,8 @@ Bear is an undisclosed principal, and Ivy had actual authority to buy the cocoa.
 </MultipleChoice>
 
 #### When Nobody Is Bound {/* #when-nobody-is-bound */}
+
+<Picture name="chair-shop" />
 
 An agent who signs without authority is usually liable for breaching the implied promise that it had authority. That promise protects a third party who was misled. A third party who **knows** that the agent lacks authority was not misled, so the agent is not liable to it (a [Wisconsin court](https://static.case.law/wis/255/html/0634-01.html) quotes this rule from the Restatement of Agency). For the same reason the agent has no apparent authority. Unless the principal ratifies, neither the principal nor the agent is bound.
 
@@ -421,6 +445,8 @@ Sam had no actual authority for an \$18,000 order. He had no apparent authority 
 
 ### Torts {/* #torts */}
 
+<Picture name="max" />
+
 A principal is liable for the **torts** of an **employee** committed within the **scope of employment** under the doctrine of **respondeat superior** (vicarious liability). Courts look at whether the act was the kind the employee was hired to do, whether it happened substantially within working hours and places, and whether it was meant, at least in part, to serve the employer. A minor side trip on the job (a **detour**) stays within the scope of employment, but a substantial departure for purely personal reasons (a **frolic**) does not. The employer is liable even if it told the employee not to act that way. The employee remains personally liable too. An employer is generally not liable for an employee's crimes unless it authorized or took part in them.
 
 > **Example:** A Bear Co. delivery driver stops for coffee on the route and rear-ends another car. The stop is a detour, so Bear Co. is liable. If the driver instead takes the van on a weekend trip to visit family and causes the same accident, the trip is a frolic, and only the driver is liable.
@@ -449,9 +475,13 @@ svg h=640
 <text x="470" y="126" text-anchor="end" font-weight="500">Frolic</text><text x="470" y="174" text-anchor="end">Only the driver is liable</text>
 ```
 
-<RealExample logos="walgreens" title="An expense account, a motel, and a fire" />
+<RealExample logos="walgreens" title="An expense account, a motel, and a fire">
+
+<Picture name="motel" />
 
 How far the job reaches is often for a jury to decide. In 1973, a Walgreens district manager worked about 17 hours, went back to his motel room, and filled out his expense account, probably while smoking. A fire started in or beside the wastebasket and did \$330,360 of damage to the motel. In 1979, the [Minnesota Supreme Court](https://static.case.law/nw2d/277/html/0011-01.html) held Walgreens liable for his share of it, 60%. Even at that hour, in a motel room, it was reasonable for the jury to find that filling out an expense account was part of his job.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-REG-00106">
 
@@ -488,6 +518,8 @@ timeline 0..10
 - span green 5..10 __Bear Co.'s work__
 ```
 
+<Picture name="gavel" />
+
 In December 1985, a chef at Snowbird, a ski resort in Utah, was asked to look in on one of its restaurants before his shift. He skied there and inspected the kitchen, then took four more runs for himself, and then headed down to start work. On the way, he hit another skier, who was badly injured. The trial judge ruled for the resort. In 1991, the [Utah Supreme Court](https://static.case.law/p2d/808/html/1037-01.html) said that a jury had to decide. It could find that he had gone back to work by then, or that four runs had never been enough to count as leaving the job.
 
 <MultipleChoice id="MCQ-REG-01343">
@@ -511,9 +543,13 @@ A trip of 30 miles to watch a ball game is a frolic, so it is outside the scope 
 
 Respondeat superior is not limited to careless driving and other negligence. An employer is also liable for an employee's **intentional torts**, such as assault or false imprisonment, when they fall within the scope of employment. That is most likely when using force or confronting people is part of the job, or when the employee acted at least partly to serve the employer: a nightclub bouncer who uses too much force removing a patron, or a store guard who wrongly detains a shopper suspected of theft. The employer is not liable when the employee acts for purely personal reasons that have nothing to do with the work, such as hitting someone over a private quarrel, even during working hours. This is liability for damages only; it does not make the employer guilty of any crime the employee committed.
 
-<RealExample logos="baltimore-orioles" title="A pitcher, some hecklers, and a thrown ball" />
+<RealExample logos="baltimore-orioles" title="A pitcher, some hecklers, and a thrown ball">
+
+<Picture name="bullpen" />
 
 In September 1975, a Baltimore Orioles pitcher warmed up at Fenway Park in Boston while fans in the bleachers heckled him for three innings. He turned and threw the ball toward them at more than 80 miles an hour, and it went through a wire fence and hit a fan. The trial judge ended the fan's claim for battery. In 1981, an [appeals court](https://static.case.law/f2d/643/html/0020-01.html) brought it back, against the pitcher and against the team. Under Massachusetts law, a jury could find that the heckling was interfering with his work at that very moment, and that the throw was his answer to it. If so, the team could be liable for an act that nobody had hired him to do. Paying somebody back for a past annoyance would have been his own affair. The court ordered a new trial, and did not decide who should pay.
+
+</RealExample>
 
 A separate rule covers **misrepresentations**. A principal is liable for an agent's false statements to a third party when the agent has actual or apparent authority to make statements on that subject, such as a sales agent's statements about the goods it is authorized to sell. Because this rule rests on authority rather than on control, it applies to agents who are not employees, and the principal is liable even if it never knew of the statement. If the statement was fraudulent, the third party may rescind the contract or recover damages, and the agent who made it is liable too.
 
@@ -567,6 +603,8 @@ Respondeat superior generally applies only to employees, so the line between an 
 | **Payment** | Wages or salary | By the job or project |
 
 The same distinction drives employment taxes, covered in [Government Regulation of Business](./government-regulation-of-business.md#worker-classification).
+
+<Picture name="demolition" />
 
 A principal is generally **not** liable for an independent contractor's torts. The exceptions are work that is **inherently dangerous**, a principal who retains **control** over how the work is done, and duties the law makes **nondelegable**.
 
@@ -644,6 +682,8 @@ A principal is generally not liable for the torts of an independent contractor. 
 
 ### By the Parties {/* #by-the-parties */}
 
+<Picture name="hourglass" />
+
 An agency ends by **mutual agreement**, by **expiration** of its term, or when its **purpose is accomplished**. Either party may also end it unilaterally: the principal by **revocation**, or the agent by **renunciation**. A party always has the **power** to end the agency this way, but may not have the **right**. If ending it breaches a contract, the party who ended it owes damages.
 
 <MultipleChoice id="MCQ-REG-00110">
@@ -687,6 +727,8 @@ An agency coupled with an interest exists when the agent holds a property intere
 </MultipleChoice>
 
 ### Notice to Third Parties {/* #notice-to-third-parties */}
+
+<Picture name="newspaper" />
 
 When an agency is ended by act of the parties, the agent's **apparent authority** continues until third parties learn of the termination. To cut it off, the principal must give:
 

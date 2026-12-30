@@ -5,6 +5,8 @@ description: "Consistency and comparative statements: accounting changes, prior 
 
 # Comparative Statements and Consistency
 
+<Picture name="audit" />
+
 Most financial statements show two or more years side by side, and readers compare them. That comparison is only meaningful if the years were prepared on the same basis, so the auditor must evaluate, and sometimes report on, anything that breaks comparability. This chapter covers the consistency evaluation under AU-C 708 (and PCAOB AS 2820 for issuers), the reporting that follows a change in accounting principle or a restatement, how the auditor reports on prior periods in comparative statements, and what changes when the prior period was audited by someone else or was not audited at all.
 
 ---
@@ -15,6 +17,8 @@ The 2027 blueprint names three factors that can affect the comparability or cons
 
 ### Change in Accounting Principle {/* #change-in-accounting-principle */}
 
+<Picture name="warehouse" />
+
 A change in accounting principle is a change from one generally accepted principle to another, including a change in the method of applying a principle. Changes come in two kinds:
 
 - **Voluntary changes**, such as Bear Co. switching from FIFO to weighted-average cost for inventory. Management must justify that the new principle is **preferable**, and the auditor evaluates that justification, along with whether the new principle is generally accepted and whether the change is properly accounted for and disclosed.
@@ -22,7 +26,7 @@ A change in accounting principle is a change from one generally accepted princip
 
 Under ASC 250, most changes in principle are applied **retrospectively**: the prior periods presented are adjusted as if the new principle had always been used, unless the new standard says otherwise. (ASC 250 reserves the word **restatement** for the correction of an error.)
 
-<RealExample logos="trex" title="From LIFO to FIFO, with a letter from the auditor" />
+<RealExample logos="trex" title="From LIFO to FIFO, with a letter from the auditor">
 
 Trex, which makes decking out of recycled wood and plastic, made a voluntary change like that. In the fourth quarter of 2025, it switched its inventory from LIFO to FIFO and [applied the new method to the earlier years](https://www.sec.gov/Archives/edgar/data/1069878/000119312526066985/trex-ex99_1.htm) that it presents, so its net income for 2024 went from \$226.4 million to \$238.4 million. [Its auditor wrote a letter](https://www.sec.gov/Archives/edgar/data/1069878/000119312526068732/trex-ex18_1.htm) that calls FIFO preferable in the company's circumstances. It also says: "There are no authoritative criteria for determining a 'preferable' inventory method based on the particular circumstances." The auditor's report has a paragraph about the change.
 
@@ -43,6 +47,8 @@ columns h=380 $
 - Changed to FIFO | 238.4
 small In millions. Trex, earnings release, February 2026
 ```
+
+</RealExample>
 
 A change in **accounting estimate**, such as revising an asset's useful life, is not a consistency matter. The one exception is a change in estimate effected by a change in principle, such as a change in depreciation method. ASC 250 accounts for it prospectively, like an estimate, but for the auditor's consistency evaluation it is treated as a **change in accounting principle**.
 
@@ -69,6 +75,8 @@ When management restates previously issued statements to correct a material miss
 
 #### From an Unacceptable Principle to an Acceptable One {/* #from-an-unacceptable-principle-to-an-acceptable-one */}
 
+<Picture name="pen-change" />
+
 Not every switch in accounting method is a change in accounting principle. ASC 250 treats a change from an accounting principle that is **not** generally accepted to one that is as the **correction of an error**. The old method was never acceptable, so the earlier statements were misstated, and the change fixes them rather than choosing between two acceptable alternatives.
 
 That classification drives the audit consequences. No preferability justification is involved, because preferability is a question only when the entity chooses between acceptable principles. If the effect on previously issued statements is material, management restates the prior periods presented, and the auditor's report includes an emphasis-of-matter paragraph (an explanatory paragraph for issuers) about the correction of a material misstatement, as described under Reporting a Consistency Matter below. The auditor evaluates the restatement and its disclosure as it would any other correction.
@@ -93,6 +101,8 @@ ASC 250 treats a change from an accounting principle that is not generally accep
 </MultipleChoice>
 
 ### Material Change in Classification {/* #material-change-in-classification */}
+
+<Picture name="filing-cabinet" />
 
 A reclassification, such as moving a line item from operating expenses to cost of sales in both years, generally is not a consistency matter, because both periods are presented on the same basis after the change. The auditor evaluates whether the reclassification and its disclosure are appropriate. If the "reclassification" is really the correction of a misstatement or a change in principle, it is treated as such.
 
@@ -119,6 +129,8 @@ If a change in accounting principle or the correction of a material misstatement
 **Example language:**
 
 > *As discussed in Note 4 to the financial statements, in 20X5 the Company changed its method of accounting for inventory from the first-in, first-out method to the weighted-average method. Our opinion is not modified with respect to this matter.*
+
+<Picture name="calendar" />
 
 How long the paragraph stays depends on how the change was applied. For a change in principle applied **retrospectively** to all periods presented, the paragraph is needed only in the year of the change. For a change that is not applied retrospectively (Grizzly Industries switching from double-declining-balance to straight-line depreciation, for example), the paragraph continues in later years' reports until every period presented uses the new principle.
 
@@ -213,11 +225,13 @@ A continuing auditor reports on both years and updates the opinion on the prior 
 
 ### A Predecessor Audited the Prior Period {/* #a-predecessor-audited-the-prior-period */}
 
+<Picture name="pass-file" />
+
 When the prior year was audited by a different firm, the predecessor's report may or may not be presented again.
 
 **If the predecessor's report is reissued**, both reports appear. Management, not the successor, asks the predecessor to reissue. Before doing so, the predecessor reads the current financial statements, compares the prior-period statements it reported on with those now presented, and obtains **representation letters** from management and from the successor auditor (the successor's letter states whether its audit revealed anything that might materially affect the prior-period statements).
 
-<RealExample logos="t-mobile" title="Three years of income, two auditors' reports" />
+<RealExample logos="t-mobile" title="Three years of income, two auditors' reports">
 
 T-Mobile's annual report for 2023 is an example. The company had changed auditors in 2022, and [the filing](https://www.sec.gov/Archives/edgar/data/1283699/000128369924000008/tmus-20231231.htm) presents three years of income, so it has two auditors' reports. Its new auditor's covers 2022 and 2023. The one from the auditor before it covers 2021 only and keeps its original date. Each firm answers only for the years that it audited. T-Mobile is an issuer, so it had to file its predecessor's report.
 
@@ -236,6 +250,10 @@ table Whose report | It covers | Its date
 - The successor | 2022 and 2023 | February 2, 2024
 small T-Mobile US, Form 10-K for 2023, Item 8
 ```
+
+</RealExample>
+
+<Picture name="report" />
 
 **If the predecessor's report is not reissued**, the successor includes an **other-matter paragraph** stating that the prior-period statements were audited by another auditor, the date of that report, the type of opinion, and, if the opinion was modified, the reasons. If the predecessor's report included an emphasis-of-matter or other-matter paragraph, the successor's paragraph also describes its nature. The successor does not name the predecessor unless the predecessor's practice was acquired by or merged with the successor's.
 
@@ -280,6 +298,8 @@ When a predecessor audited the prior period and its report is not reissued, the 
 </MultipleChoice>
 
 #### When the Prior Period Needs Revision {/* #when-the-prior-period-needs-revision */}
+
+<Picture name="old-folder" />
 
 Sometimes the successor's work turns up evidence that the statements the predecessor reported on are wrong. Under AU-C 510, if the successor becomes aware of information that leads it to believe the prior-period statements may require revision, it asks management to inform the predecessor and to arrange for the three parties to discuss the information and try to resolve the matter. The successor also gives the predecessor any information the predecessor may need to decide whether its report can still be relied on. If management refuses to inform the predecessor, or the successor is not satisfied with how the matter is resolved, the successor evaluates the implications for the current audit and whether to withdraw from the engagement, and it may consult legal counsel.
 
@@ -362,6 +382,8 @@ In the first year a firm audits an entity, the auditor must obtain sufficient ap
 | The auditor cannot obtain sufficient evidence about opening balances | Qualified opinion or disclaimer on the results of operations and cash flows; the ending balance sheet may still receive an unmodified opinion |
 | Opening balances contain a misstatement that materially affects the current period and is not properly corrected | Qualified or adverse opinion, depending on pervasiveness |
 
+<Picture name="coat-count" />
+
 Inventory shows why the results can be in doubt while the ending balance sheet is not. In a new firm's first audit of Polar Inc., which makes winter coats, the auditor observes the count of closing inventory, \$450,000. Nobody can support the opening inventory of \$300,000. If that amount is wrong, cost of sales is wrong by the same amount, and so is income before taxes. The closing inventory on the balance sheet is not affected.
 
 ```drawing
@@ -404,6 +426,8 @@ In an initial audit, the auditor needs evidence that opening balances are free o
 An initial audit inherits the predecessor's conclusions as well as its balances. If the predecessor modified its opinion on the prior period, AU-C 510 has the auditor evaluate the effect of the matter that caused the modification when it assesses the risks of material misstatement in the current period. If the matter remains relevant and material to the current period's financial statements, the auditor modifies its own opinion on the current period as well.
 
 Whether a matter carries forward depends on what has happened since. A departure from GAAP that management has not corrected usually still misstates the current statements, so the modification continues under the new auditor. A matter that no longer affects the current statements does not call for a modification of the current opinion. For example, a misstatement that management has corrected by restating the prior period no longer misstates anything, although the restatement itself calls for an emphasis-of-matter paragraph.
+
+<Picture name="farmland" />
 
 **Example.** The predecessor qualified its opinion on Bear Co.'s Year 1 statements because Bear carried its land at appraised value, \$400,000 above cost. In Year 2, Bear still reports the land at appraised value. The departure remains relevant and material to the Year 2 balance sheet, so the successor's opinion on Year 2 is qualified too. Had Bear restated the land to cost, the matter would no longer affect Year 2, and the successor would instead include an emphasis-of-matter paragraph about the correction.
 

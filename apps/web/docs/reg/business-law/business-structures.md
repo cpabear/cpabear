@@ -7,6 +7,8 @@ description: "Sole proprietorships, partnerships, LLCs, and corporations: format
 
 ## Introduction {/* #introduction */}
 
+<Picture name="wall" />
+
 The legal form of a business decides who is liable for its debts, who runs it, how ownership can change hands, how the business ends, and how it is taxed. The REG blueprint asks you to summarize how each common form is formed, operated, and terminated, and to identify the rights, duties, and authority of owners and managers in a given scenario. This chapter moves from the simplest form to the most formal: sole proprietorships, general partnerships, limited partnerships, LLCs and LLPs, and corporations. It ends with the fiduciary duties of managers and a side-by-side comparison. The tax rules for each entity are covered in the Taxation of Entities chapters.
 
 ---
@@ -22,6 +24,8 @@ A **sole proprietorship** is one individual doing business without forming a sep
 ## General Partnership {/* #general-partnership */}
 
 ### Formation and Operation {/* #formation-and-operation */}
+
+<Picture name="partners" />
 
 A **general partnership** is an association of two or more persons carrying on a business as co-owners for profit. It is governed by the partnership agreement and, where the agreement is silent, by the state's partnership act, usually based on the **Revised Uniform Partnership Act (RUPA)**. No filing is required: a partnership can be formed by written or oral agreement, or simply by conduct, such as sharing the profits of a business.
 
@@ -64,6 +68,8 @@ Under RUPA, partners share profits equally unless they agree otherwise, and they
 #### Partners' Authority to Bind the Partnership {/* #partners-authority-to-bind-the-partnership */}
 
 Because every partner is an agent of the partnership, one partner can often bind the partnership even when the others disagree. Under RUPA, a partner's act that is **apparently for carrying on in the ordinary course** the partnership's business, or business of the kind it carries on, binds the partnership. The only exception is when the partner in fact had no authority in that matter **and** the third party knew it or had received notice of it. A limit in the partnership agreement therefore protects the partnership only against outsiders who know about it. Against everyone else, the partnership is bound, and the partner who broke the limit is liable to the partnership for any resulting loss.
+
+<Picture name="hands" />
 
 An act that is **not** apparently in the ordinary course of the partnership's business binds the partnership only if the other partners actually authorized it. Selling the building the business operates from, guaranteeing someone else's debt, and starting a different line of business are examples, and under the default rules they need the consent of all the partners.
 
@@ -138,6 +144,8 @@ Under RUPA, all partners are jointly and severally liable for partnership obliga
 
 ### Dissociation and Dissolution {/* #dissociation-and-dissolution */}
 
+<Picture name="leaving" />
+
 A partner **dissociates** by withdrawing, dying, being expelled, or going bankrupt. Under RUPA, dissociation does not automatically end the partnership. In many cases the partnership simply buys out the departing partner's interest and continues.
 
 The partnership itself **dissolves** when, for example, a partner of an at-will partnership gives notice of withdrawal, the term or purpose of the partnership ends, all partners agree, the business becomes illegal, or a court orders it. Dissolution starts **winding up**: the partners finish existing business, sell assets, and distribute the proceeds, first to **creditors** (including partners who lent money to the partnership) and then to the partners according to their capital accounts.
@@ -203,6 +211,8 @@ The assets sell for \$60,000 less than their \$260,000 book value, and the partn
 
 When a partner leaves and the partnership continues, the remaining partners usually buy out the departing partner's interest and agree that the partnership will pay its debts. That agreement binds the partners, but not the partnership's creditors. Under RUPA, dissociation does not by itself end a partner's liability for partnership obligations incurred **before** dissociation. A creditor may still hold the departed partner personally liable for those debts unless the creditor agrees, with the continuing partners, to release the partner. If the creditor collects from a partner who was bought out, the partnership must repay that partner.
 
+<Picture name="wallet" />
+
 The accounting firm Laventhol & Horwath, a partnership, shows how far back this can reach. It was the seventh largest in the country when it failed in November 1990, facing a pile of lawsuits. Under the bankruptcy plan confirmed in 1992, more than 600 current and former partners had to pay in about \$47 million of their own money, about \$75,000 each on average and about \$391,400 at the most. Anyone who had been a partner since January 1984 was brought in, even after retiring or resigning, according to [a study of the firm's failure](https://neb-a.org/wp-content/uploads/2024/12/ebjip2010stiner.pdf).
 
 For obligations incurred **after** dissociation, the departed partner is generally not liable. The exception protects outsiders who do not know about the departure: for two years after dissociation, the departed partner is liable to a party who enters into a transaction with the partnership reasonably believing the departed partner is still a partner and without notice of the dissociation. Filing a **statement of dissociation** with the state cuts this short, because outsiders are treated as having notice 90 days after it is filed.
@@ -250,6 +260,8 @@ A **limited partnership (LP)** has at least one **general partner**, who manages
 | **Management** | Full management authority | No management role; cannot bind the LP |
 | **Withdrawal** | May dissolve the LP unless the remaining partners continue it | Generally does not dissolve the LP |
 
+<Picture name="in-charge" />
+
 Under the **Revised Uniform Limited Partnership Act (RULPA)**, a limited partner who **participates in control** of the business can lose limited liability to third parties who reasonably believed the limited partner was a general partner. RULPA also lists activities that are **not** participating in control, including working for the partnership as an employee or contractor, consulting with and advising a general partner, guaranteeing the partnership's debts, and voting on fundamental matters such as dissolution, a sale of substantially all the assets, or the admission or removal of a general partner. Newer statutes based on the 2001 uniform act drop the control rule entirely, so a limited partner keeps limited liability even when participating in management, but the control rule still appears on the exam.
 
 <MultipleChoice id="MCQ-REG-00204">
@@ -272,6 +284,8 @@ A limited partner's liability is generally limited to the capital contributed. U
 ### Profits, Losses, and Distributions {/* #profits-losses-and-distributions */}
 
 Candidates often carry the general partnership's equal-sharing default into a limited partnership by mistake. In a general partnership, partners share profits equally unless they agree otherwise, whatever each contributed. A limited partnership usually brings together investors who put in very different amounts, so its default follows the money. Under RULPA, if the partnership agreement does not say how profits and losses are shared, they are allocated in proportion to the value of each partner's contributions that the LP has **received and not returned**. Distributions follow the same ratio, and the 2001 uniform act keeps this contribution-based default for distributions. A promised contribution that has not yet been paid does not count. Whatever a limited partner's share of losses, its liability for the LP's debts stays limited to its capital contribution.
+
+<Picture name="stake" />
 
 The agreement controls when it sets a different ratio, and most LP agreements do.
 
@@ -340,6 +354,8 @@ An LLC interest has two parts: the economic rights (the member's share of profit
 
 ### LLP {/* #llp */}
 
+<Picture name="assistant" />
+
 A **limited liability partnership (LLP)** is a general partnership that has registered with the state as an LLP. It is popular with accounting and law firms. An LLP partner is **not** personally liable for the negligence or misconduct of **other** partners or of employees the partner does not supervise. Each partner remains liable for the partner's **own** negligence, which includes careless supervision of others, and many state statutes also keep a partner liable for misconduct by anyone under the partner's direct supervision and control. The firm's assets remain exposed. Under RUPA, and in most states, the LLP shield covers all partnership obligations, including contract debts such as the firm's lease, not just malpractice claims.
 
 > **Example:** Kodiak Partners LLP is an accounting firm. One partner commits malpractice on an audit. The firm's assets and that partner's personal assets are exposed, but the other partners are **not** personally liable for the malpractice.
@@ -366,6 +382,8 @@ In an LLP, the firm's assets are exposed to every claim against it, but a partne
 ## Corporations {/* #corporations */}
 
 ### Formation {/* #formation */}
+
+<Picture name="filing-cabinet" />
 
 A corporation is formed by one or more **incorporators** who file **articles of incorporation** with the state. Under the **Revised Model Business Corporation Act (RMBCA)**, the articles must state:
 
@@ -417,6 +435,8 @@ A promoter who signs a contract for a corporation that does not yet exist is per
 | **Board of directors** | Sets policy, appoints and removes officers, declares dividends, and approves major transactions. Directors act as a body at meetings with a quorum, or by unanimous written consent |
 | **Officers** | Run day-to-day operations as agents of the corporation (CEO, CFO, secretary, and others) |
 
+<Picture name="shareholders" />
+
 Shareholders have no right to a dividend until the board declares one, and the board's power to declare is limited. Under the RMBCA, a corporation may not pay a dividend or other distribution if afterward it could not pay its debts as they come due, or its total assets would be less than its total liabilities (plus the amount preferred shareholders would receive in a dissolution). Directors who carelessly vote for an unlawful distribution are personally liable to the corporation for the excess, and they can recover from shareholders who accepted it knowing it was unlawful.
 
 Suppose Koala Inc. has assets of \$800,000 and liabilities of \$500,000, and its preferred shareholders would receive \$100,000 in a dissolution. The most it can pay on its common stock is \$200,000, and only if it could still pay its debts as they come due. If its directors carelessly vote for a dividend of \$260,000, they owe Koala the \$60,000 excess.
@@ -464,6 +484,8 @@ Under the RMBCA, a corporation may not make a distribution if, afterward, it cou
 
 A **derivative suit** lets a shareholder enforce a claim that belongs to the corporation, usually against directors or officers who have harmed it, when the board will not act. It differs from a **direct suit**, in which a shareholder sues for a wrong done to the shareholder personally, such as being denied the right to vote, to inspect records, or to receive a dividend the board has already declared. The test is who was injured. If the corporation was harmed, and the shareholders lost only because their shares fell in value, the claim is derivative.
 
+<Picture name="refuse" />
+
 Under the RMBCA, the shareholder must have owned shares when the wrong occurred and must first make a **written demand** that the corporation take suitable action. The shareholder then must wait **90 days** before suing, unless the corporation rejects the demand sooner or waiting would cause irreparable injury to the corporation. Because the claim belongs to the corporation, any recovery goes to the **corporation**, not to the shareholder who sued. If the suit results in a substantial benefit to the corporation, the court may order the corporation to pay the shareholder's reasonable expenses, including attorney's fees.
 
 > **Example:** A director of Panda Industries sells Panda a parcel of land for twice its value. A shareholder demands that the board sue, the board refuses, and the shareholder wins a \$400,000 judgment against the director. The \$400,000 is paid to Panda.
@@ -489,9 +511,11 @@ svg h=480
 <g><text x="410" y="38" text-anchor="middle" font-weight="500">A derivative suit</text></g>
 ```
 
-<RealExample logos="boeing" title="A settlement paid to the company" />
+<RealExample logos="boeing" title="A settlement paid to the company">
 
 In a real case, pension funds that owned Boeing stock sued its directors on Boeing's behalf after the 737 MAX crashes, and in November 2021 the two sides agreed to settle. The directors' insurers would pay \$237.5 million, less the lawyers' fees, and all of it would go to Boeing. The [notice to shareholders](https://investors.boeing.com/investors/news/press-release-details/2021/Summary-Notice-of-Pendency-of-Derivative-Action-Proposed-Settlement-of-Derivative-Action-Settlement-Hearing-and-Right-to-Appear/default.aspx) said that "Individual Boeing stockholders will not receive any direct payment from the Settlement." A Delaware judge [approved the settlement](https://www.lieffcabraser.com/securities/boeing/) in February 2022. A settlement is not a finding that anyone did wrong.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-REG-00210">
 
@@ -528,6 +552,8 @@ In a derivative suit, a shareholder enforces a claim that belongs to the corpora
 </MultipleChoice>
 
 ### Limited Liability and Piercing the Veil {/* #limited-liability-and-piercing-the-veil */}
+
+<Picture name="pet-bill" />
 
 Shareholders are generally liable only to the extent of their investment. A court may **pierce the corporate veil** and hold shareholders personally liable when the corporation is a mere **alter ego** of its owners, when corporate formalities are ignored and funds are commingled, when the corporation was **inadequately capitalized** from the start, or when the corporate form is used to commit **fraud**.
 
@@ -582,6 +608,8 @@ An S corporation may have no more than 100 shareholders, and they must be indivi
 </MultipleChoice>
 
 ### Dissolution {/* #dissolution */}
+
+<Picture name="sale" />
 
 A corporation can end in three ways:
 
@@ -660,6 +688,8 @@ The business judgment rule protects directors from liability for decisions made 
 
 ### Conflict-of-Interest Transactions {/* #conflict-of-interest-transactions */}
 
+<Picture name="handshake" />
+
 The business judgment rule does not protect a director who has a personal stake in a decision, but that does not make every such deal improper. A corporation may well benefit from buying from, or leasing from, a company one of its directors owns. The RMBCA gives these deals a safe harbor. A **director's conflicting interest transaction** cannot be set aside, and the director cannot be made to pay damages, because of the director's interest if any one of these is true:
 
 1. A majority of the **qualified directors** (those with no interest in the deal) who voted on it approved it after the interested director disclosed the conflict and all material facts.
@@ -699,6 +729,8 @@ Under the RMBCA, a director's conflicting interest transaction cannot be set asi
 | **Management** | Owner | All partners equally | General partners | Members or managers | All partners | Board and officers | Board and officers |
 | **Maximum owners** | 1 | No limit | No limit | No limit | No limit | No limit | 100 |
 | **Transfer of full ownership rights** | N/A | Requires consent | Requires consent | Requires consent | Requires consent | Shares freely transferable | Transferable, but eligibility rules apply |
+
+<Picture name="closed" />
 
 The row on owners' liability is easiest to see with one debt. Nina and Omar own a bowling alley together. It closes, and \$120,000 of its debts are still unpaid. If it is a general partnership, a creditor can collect the whole amount from either of them. If it is a limited partnership in which Nina is the general partner and Omar only invests, Nina alone owes it. In an LLP, an LLC, or a corporation, neither one does, although a partner in an LLP still answers for his or her own negligence.
 

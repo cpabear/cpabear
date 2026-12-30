@@ -5,6 +5,8 @@ description: "Required supplementary, supplementary, and other information: what
 
 # Supplementary Information
 
+<Picture name="notes" />
+
 Audited financial statements rarely travel alone. A government's statements come with management's discussion and analysis and pension schedules; a private company may add a consolidating schedule or a detailed schedule of expenses; an annual report wraps everything in a letter from the CEO. The auditor's opinion covers the financial statements, so what is the auditor's responsibility for the rest? The answer depends on two questions: is the information **required** by an accounting standard setter, and has the auditor been **engaged to report** on it? This chapter covers required supplementary information, supplementary information on which the auditor reports "in relation to" the financial statements, and, briefly, other information in annual reports, and ends with a comparison of the three.
 
 | Category | AICPA standard | PCAOB standard |
@@ -41,6 +43,8 @@ Required supplementary information is information that a designated standard set
 </MultipleChoice>
 
 ### Limited Procedures {/* #limited-procedures */}
+
+<Picture name="review-talk" />
 
 The auditor does not audit RSI. Instead, the auditor applies **limited procedures**:
 
@@ -79,6 +83,8 @@ For nonissuers, the auditor's report always has a **separate section** on RSI, w
 None of these exceptions affects the opinion on the basic financial statements, because RSI is not part of them. For issuers under AS 2705, the report refers to RSI only when one of these exceptions exists.
 
 Older study materials put RSI, and the supplementary information covered later in this chapter, in an other-matter paragraph. That was the rule before SAS 140, which gave each its own section when the current form of the auditor's report took effect. The words the auditor uses changed little; the place and the heading did.
+
+<Picture name="amos" />
 
 **Example:** Bear County presents a schedule of changes in its net pension liability as RSI. The auditor's inquiries reveal that the schedule uses a discount rate different from the one disclosed in the pension note, and management does not correct it. The auditor's opinion on the basic financial statements is unaffected, but the RSI section of the report states that the schedule departs materially from the GASB's guidelines and describes the departure.
 
@@ -140,6 +146,8 @@ Required supplementary information is not audited; the auditor applies limited p
 The limited procedures depend on management's help. If management will not explain how it prepared the RSI or what assumptions it used, the auditor cannot finish even these modest steps. AU-C 730 asks the auditor to consider whether **management contributed** to that inability. If the auditor concludes that it could not complete the procedures because of **significant difficulties in dealing with management**, it informs **those charged with governance**, just as it reports other significant difficulties it meets during the audit.
 
 The report then says what happened. The RSI section states that the auditor was unable to apply certain limited procedures to the information, gives the reasons, and repeats that the auditor does not express an opinion or provide any assurance on it. The opinion on the basic financial statements is not affected: the auditor's evidence on the statements is complete, and RSI is not part of them, so there is no scope limitation on the statements to qualify for.
+
+<Picture name="signing-no" />
 
 **Example:** Bear County presents a schedule of changes in its total OPEB liability as RSI. Its finance director refuses to answer the auditor's questions about how the schedule was prepared and which assumptions it uses. The auditor concludes that this is a significant difficulty in dealing with management and tells the county's board of commissioners. The opinion on the basic financial statements is unmodified, and the RSI section states that the auditor was unable to apply certain limited procedures to the OPEB schedule because management did not respond to its inquiries.
 
@@ -218,6 +226,8 @@ For supplementary information reported on in relation to the financial statement
 
 ### Reporting {/* #reporting */}
 
+<Picture name="report" />
+
 The auditor reports either in a **separate section** of the auditor's report on the financial statements, with the heading "Supplementary Information" or another appropriate heading, or in a **separate report**. When the opinion on the financial statements is modified, the effect carries through:
 
 - If the opinion on the financial statements is **qualified** and the qualified matter affects the supplementary information, the "in relation to" opinion says so.
@@ -236,6 +246,8 @@ fork
 - Does it stay clear of any qualified matter? | No > The opinion on it says so
 - (end) Fair, __"in relation to"__ the statements
 ```
+
+<Picture name="exhibits" />
 
 **Example:** Panda Industries, a private company, includes a consolidating schedule that breaks its results out by subsidiary. The auditor reconciles each column to the subsidiaries' trial balances used in the audit and the totals to the consolidated financial statements, inquires about the eliminations, and obtains written representations. The Supplementary Information section of the report states that the schedule is fairly stated, in all material respects, in relation to the consolidated financial statements as a whole.
 
@@ -285,6 +297,8 @@ Supplementary information sometimes goes to readers who will not receive the fin
 
 A separate report ties itself to the audit. Along with the "in relation to" opinion, it states that the auditor audited the financial statements, refers to the auditor's report on them, and gives the date of that report, the nature of the opinion expressed, and any modification of it. It is dated no earlier than the date the auditor completed its procedures on the supplementary information.
 
+<Picture name="bank" />
+
 **Example:** Kodiak Partners' bank asks for an audited schedule of revenue by location. The auditor's report on Kodiak's statements, dated March 4, contains an unmodified opinion, and Kodiak posts its audited statements on its website. In April, the auditor completes its procedures and issues a separate report on the schedule. The report refers to the March 4 report and its unmodified opinion and states that the schedule is fairly stated, in all material respects, in relation to the financial statements as a whole.
 
 <MultipleChoice id="MCQ-AUD-00993">
@@ -328,6 +342,8 @@ Under PCAOB standards, **AS 2701** applies when the auditor is engaged to report
 ---
 
 ## Other Information in the Annual Report {/* #other-information-in-the-annual-report */}
+
+<Picture name="annual-report" />
 
 When information that is not RSI, and that the auditor is not engaged to report on, appears in the entity's **annual report** alongside the audited statements (for example, a letter to shareholders or operating highlights), it is **other information**. The auditor reads it and considers whether it is materially inconsistent with the financial statements or with the auditor's knowledge from the audit, and remains alert for other information that appears to be materially misstated. The auditor does not express an opinion on it. These responsibilities, and the "Other Information" section of the auditor's report, are covered in [Other Information in Audited Documents](./other-information-in-audited-documents.md).
 
@@ -398,6 +414,8 @@ Many state and local governments publish their audited statements inside an **an
 The combining statements are the item candidates most often misplace. The basic fund statements show each major fund in its own column and all the nonmajor funds together in one column; the combining statements break that column out fund by fund. They are presented with the basic statements but are neither part of them nor RSI, so the auditor is usually engaged to report on them in relation to the basic financial statements as a whole. The introductory and statistical sections are other information in the annual report: the auditor reads them for material inconsistencies and gives no opinion or assurance on them.
 
 **Example:** Bear City's ACFR includes all five kinds of content. The auditor's report gives an opinion on the basic financial statements, describes the limited procedures on the MD&A and the pension schedules, states that the combining statements for nonmajor funds are fairly stated in relation to the basic financial statements as a whole, and has an Other Information section that names the introductory and statistical sections.
+
+<Picture name="big-city" />
 
 New York City's report shows how this looks on real pages. Its annual comprehensive financial report for the fiscal year that ended June 30, 2026 includes an [auditor's report](https://comptroller.nyc.gov/wp-content/uploads/2026/11/2-Independent-Auditors-Report-FY26-1.pdf) with a section for each category. On the MD&A and the pension schedules, the auditor writes, "We do not express an opinion or provide any assurance on the information," because the limited procedures do not give it enough evidence. The combining statements are "fairly stated, in all material respects, in relation to the basic financial statements as a whole." For the introductory and statistical sections, the auditor's job is to read them and "consider whether a material inconsistency exists" between them and the statements, with no opinion or assurance.
 

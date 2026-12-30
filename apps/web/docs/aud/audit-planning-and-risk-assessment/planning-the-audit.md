@@ -5,6 +5,8 @@ description: "Audit planning: preliminary activities, the overall strategy, the 
 
 # Planning the Audit
 
+<Picture name="planning-table" />
+
 A well-planned audit finds the material misstatements, puts experienced people on the hard areas, and finishes on time. Planning is not a phase that ends when fieldwork begins. It is **iterative**: the plan is revised whenever new information changes the auditor's view of the risks. This chapter follows the planning process in order: the preliminary engagement activities, the overall audit strategy and the detailed audit plan, the working materials that support the plan, the engagement partner's responsibilities, the factors that shape planning, the basics of audit documentation, and the place of assertions in the plan. The AICPA standard is AU-C 300; the PCAOB standard is AS 2101.
 
 ---
@@ -44,6 +46,8 @@ The two terms are sometimes used loosely, but they describe different things. Th
 
 ### Overall Audit Strategy {/* #overall-audit-strategy */}
 
+<Picture name="telescope" />
+
 In establishing the strategy, the auditor considers:
 
 - **Scope**: the financial reporting framework, industry-specific reporting requirements, and the locations or components to be covered
@@ -66,6 +70,8 @@ The audit plan is more detailed. It describes:
 Think of the strategy as the "what and why" and the plan as the "how." The strategy is set first and guides the plan, but both are documented and both are updated as the audit progresses.
 
 :::
+
+<Picture name="tent-watch" />
 
 **Example:** For Bear Co., the engagement partner sets the strategy: all five operating segments are in scope, interim fieldwork begins October 15 and year-end work finishes in February, and two staff members with industry experience are assigned because the revenue arrangements are complex. The audit plan then lists the specific procedures for each segment, such as revenue cutoff testing, receivable confirmations, and inventory observations.
 
@@ -131,6 +137,8 @@ This planning is part of the resources side of the overall audit strategy, and i
 - The assessed risks of material misstatement
 - The capabilities and competence of the team members doing the work
 
+<Picture name="tutoring" />
+
 Risk is the main driver. A higher assessed risk in an area ordinarily calls for more extensive and timelier direction and supervision of the people working there, and a more detailed review of their work. Less experienced team members call for more as well. PCAOB AS 1201 states the same principle for issuer audits: the extent of supervision takes into account, among other things, the risks of material misstatement and the knowledge, skill, and ability of each team member.
 
 **Example:** For the audit of Bear Co., the engagement partner plans for the manager to review the cash and prepaid expense work once it is finished, a routine review. Revenue from Bear's new long-term contracts is a significant risk, so the partner plans to brief the senior on that area before testing begins, meet with the senior each week while the work is under way, and personally review the revenue working papers in detail.
@@ -177,6 +185,8 @@ svg h=960
 <g><picture name="marked-return" x="100" y="938" width="180" height="165" /><text x="226" y="874">What we found last year</text></g>
 ```
 
+<Picture name="client-visit" />
+
 Two supporting documents keep the plan practical:
 
 - **Client assistance request list** (often called a PBC, or "prepared by client," list): the schedules, reconciliations, and documents the client will provide, with an owner and due date for each item
@@ -184,9 +194,13 @@ Two supporting documents keep the plan practical:
 
 **Example:** Polar Inc. replaced its accounting system in the middle of the year. The auditor adds IT audit work on the new system and the data conversion, increases the budgeted hours for cash and revenue, and adds to the client assistance request list a reconciliation of balances converted from the old system to the new one.
 
-<RealExample logos="marks-and-spencer" title="A cyberattack that remade the audit" />
+<RealExample logos="marks-and-spencer" title="A cyberattack that remade the audit">
 
 A change at the client can remake the whole audit. In April 2025, someone broke into the network of Marks & Spencer, a British retailer, and the company took systems offline, its main financial reporting systems among them. The year before, its auditor had relied on controls in a number of processes. For the year ended March 28, 2026, it relied on almost none, brought in more specialists, attended more inventory counts, and confirmed balances directly with suppliers. Its [auditor's report](https://corporate.marksandspencer.com/sites/marksandspencer/files/marksandspencer/annual-report/m-and-s-annual-report-and-financial-statements-2026.pdf), under the United Kingdom's auditing standards, says that the incident "necessitated a change in our audit strategy". In the United States too, the auditor updates the strategy and the plan when the client changes.
+
+</RealExample>
+
+<Picture name="surprise-visit" />
 
 The auditor also communicates an overview of the **planned scope and timing** of the audit, including the significant risks identified, to those charged with governance (see [Communication With Management and Governance](../ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance.md)). The overview stays general. Describing the nature and timing of detailed procedures, such as which locations will get surprise inventory counts or which journal entries will be tested, could make those procedures predictable and less effective, especially when some of those charged with governance also manage the entity.
 
@@ -257,6 +271,8 @@ Under AU-C 220, as revised by SAS 146, the engagement partner takes overall resp
 </MultipleChoice>
 
 ### Consultation and Differences of Opinion {/* #consultation-and-differences-of-opinion */}
+
+<Picture name="asks-page" />
 
 Two of the partner's responsibilities come into play when the team meets a hard question. The first is **consultation**. When the team faces a difficult or contentious matter, or one on which the firm's policies require consultation, the engagement partner takes responsibility for the team consulting the right people, within the team or elsewhere in or outside the firm, such as the firm's national accounting office or an outside expert. The partner also determines that the nature and scope of the consultation, and its conclusions, are agreed with the party consulted, and that those conclusions are implemented on the engagement. The consultation and its conclusions are documented.
 
@@ -334,6 +350,8 @@ Recurring engagements build on prior knowledge. In a first-year audit, the audit
 
 ### Locations and Business Units in an Issuer Audit {/* #locations-and-business-units-in-an-issuer-audit */}
 
+<Picture name="signpost" />
+
 Many companies operate from many places: branches, plants, warehouses, or business units. For an issuer, AS 2101 requires the auditor to decide at which locations or business units to perform procedures, and which procedures, so that it obtains sufficient appropriate evidence about the consolidated statements. The guiding rule is to **correlate audit attention with risk**: the auditor assesses the risks of material misstatement associated with each location or business unit and devotes attention to it in line with that risk, not simply with its size.
 
 The factors AS 2101 lists include:
@@ -381,6 +399,8 @@ AS 2101 requires the auditor to correlate the attention it gives each location o
 ---
 
 ## Audit Documentation Basics {/* #audit-documentation-basics */}
+
+<Picture name="wrap-file" />
 
 **Audit documentation** (working papers) is the record of the procedures performed, the evidence obtained, and the conclusions reached. It must be sufficient for an **experienced auditor** with no previous connection to the engagement to understand the nature, timing, and extent of the procedures, the results and evidence, the significant matters and conclusions, and who performed and reviewed the work and when.
 
@@ -437,6 +457,8 @@ The current file holds the documentation for this year's audit, such as the tria
 ---
 
 ## Assertions in the Audit Plan {/* #assertions-in-the-audit-plan */}
+
+<Picture name="explains-books" />
 
 The audit plan sets out further audit procedures at the **assertion level**. An assertion is a claim that management makes, in words or by implication, when it presents a number: that the receivables on the balance sheet are real, that none are missing, that the company owns them, and that they are worth what it says. Each procedure in the plan tests one or more of these claims, so a line in the plan reads "confirm the 20 largest customer balances (existence)" rather than "check receivables."
 

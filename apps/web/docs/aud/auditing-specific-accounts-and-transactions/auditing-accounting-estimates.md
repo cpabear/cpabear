@@ -5,6 +5,8 @@ description: "Auditing estimates: three ways to respond to the risk, specialists
 
 # Auditing Accounting Estimates
 
+<Picture name="telescope" />
+
 Many amounts in a set of financial statements cannot be measured precisely. Management has to estimate them: the allowance for credit losses, warranty reserves, depreciation, inventory obsolescence, and the fair value of hard-to-price investments. Because an estimate rests on judgment and forecasts, it is a natural place for honest error and for management bias, and the exam expects you to recognize which estimates are risky and how the auditor tests them. This chapter follows the AICPA standard (AU-C 540, as revised by SAS 143) and notes where the PCAOB standard for issuers (AS 2501) takes the same approach. It covers why estimates carry risk, the three ways the auditor responds, how to handle contradictory evidence and specialists, and the signs of management bias.
 
 ---
@@ -25,6 +27,8 @@ The higher these factors, the higher the inherent risk, and the more susceptible
 | Accrued payroll and utilities | Goodwill and long-lived asset impairment |
 | Warranty reserve for a mature product with stable claims | Allowance for credit losses built on forecasts of economic conditions |
 | Bad debt percentage applied to a stable customer base | Pension and other postretirement benefit obligations |
+
+<Picture name="ski-factory" />
 
 Before responding, the auditor learns how management makes each estimate: the method, the significant assumptions, the data, any specialists used, and the controls over the process. The auditor also performs a **retrospective review**, comparing last year's estimates to how they actually turned out. The point is not to second-guess judgments made with the information available at the time. It is to learn how reliable management's process is and to spot a pattern of bias.
 
@@ -70,6 +74,8 @@ Inherent risk is a matter of degree, and SAS 143 asks the auditor to place each 
 
 First, the auditor identifies the controls that address the risk, evaluates their design, and determines whether they have been implemented, even if it does not plan to rely on them. Second, if the auditor does plan to rely on those controls, it tests their operating effectiveness in the current period; evidence from earlier audits is not enough. Third, if the auditor's response consists only of substantive procedures, those procedures must include **tests of details**. Substantive analytical procedures alone cannot answer a significant risk.
 
+<Picture name="stake" />
+
 **Example.** Polar Inc. values a minority stake in a private company with a discounted cash flow model built on unobservable inputs, and the auditor assesses the valuation as a significant risk. The auditor walks through the chief financial officer's review of the model to evaluate the control's design and confirm that it is in place, but decides not to rely on it. The response is therefore substantive, and it includes tests of details: tracing the projected cash flows to board-approved budgets, comparing the discount rate with rates for comparable companies, and recalculating the model. A comparison of this year's value with last year's would not satisfy the requirement on its own.
 
 <MultipleChoice id="MCQ-AUD-00759">
@@ -109,9 +115,13 @@ cards h=200
 
 **2. Test how management made the estimate.** The auditor evaluates whether the **method** is appropriate for the framework and applied consistently, whether the **significant assumptions** are reasonable and supported, and whether the **data** are relevant, complete, and accurate. In practice this means recalculating the estimate, reperforming management's model with the same inputs, and tracing the data back to source records.
 
-<RealExample logos="ford" title="An estimate of repairs still to come" />
+<RealExample logos="ford" title="An estimate of repairs still to come">
+
+<Picture name="car-repair" />
 
 Ford's auditor worked this way on a very large estimate. At the end of 2025, Ford expected to pay about \$17.2 billion for warranty repairs and recalls, after what its suppliers would pay back. Its auditor called the U.S. part, which is most of it, a critical audit matter, because testing it took "a high degree of auditor judgment, subjectivity, and effort." It tested the controls, compared how often vehicles come back and what each repair costs with Ford's own history, and used specialists on the model ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/37996/000003799626000015/f-20251231.htm)). That does not mean that the number was wrong, only that it was hard to test.
+
+</RealExample>
 
 **3. Develop an auditor's point estimate or range.** The auditor builds an independent estimate and compares it to management's amount. A range must include only amounts that the evidence supports and that the auditor has evaluated as reasonable; a range so wide that it would accept almost any answer is not useful. The auditor does not have to build a new model. It can use a different method from management's, or use management's model with assumptions or data that the auditor develops independently, such as a discount rate drawn from market data on comparable companies. Either way, the result is the auditor's own amount, which is then compared with management's.
 
@@ -150,6 +160,8 @@ Testing how management made an estimate has three parts: whether the method is a
 </MultipleChoice>
 
 ### Example: Bear Co.'s Warranty Reserve {/* #example-bear-cos-warranty-reserve */}
+
+<Picture name="receipts" />
 
 Bear Co. records a warranty reserve of \$500,000. The auditor tests how management made it by tracing the claim rate (2% of units sold) to three years of claim records and recalculating the reserve. Using the same history and industry data, the auditor develops a range of \$480,000 to \$530,000. The auditor also reviews claims paid in January and February, which run at the expected pace. Management's \$500,000 falls inside the auditor's range and is supported by subsequent events, so the auditor concludes the estimate is reasonable.
 
@@ -216,6 +228,8 @@ When management's estimate falls outside the auditor's range, the misstatement i
 
 ### Using Events After Year-End {/* #using-events-after-year-end */}
 
+<Picture name="unsold-skis" />
+
 The first approach is often the most efficient, but it works only for some estimates. Events up to the date of the auditor's report are good evidence when they are expected to happen in that window and when they reflect conditions that existed at the balance sheet date. Collections of year-end receivables in January, sales of slow-moving inventory in February, and a lawsuit settled before the report date all qualify: each shows what the year-end amount should have been.
 
 Two kinds of estimates get little help from this approach. One is an estimate whose outcome unfolds over many years, such as a pension obligation or a reserve for five-year warranties, because only a sliver of the outcome is known by the report date. The other is a fair value measurement. Fair value reflects market conditions on the measurement date, so a price change in February reflects new conditions, not evidence about December 31.
@@ -254,6 +268,8 @@ Evidence from events up to the date of the auditor's report is useful when the e
 </MultipleChoice>
 
 ### When Management Has Not Addressed Estimation Uncertainty {/* #when-management-has-not-addressed-estimation-uncertainty */}
+
+<Picture name="careless" />
 
 Management is expected to understand how uncertain each estimate is and to deal with that uncertainty in two ways: by choosing a point estimate that suits the range of possible outcomes, and by disclosing the uncertainty when the framework calls for it. Sometimes the evidence shows it has done neither. A company might simply book the number its model produces, without asking how different the outcome could be, and say nothing about the uncertainty in its notes.
 
@@ -301,9 +317,13 @@ When the audit evidence supports a point estimate, the difference between the au
 
 The auditor evaluates all the evidence, not just the evidence that supports management. If Polar Inc.'s impairment model assumes 10% annual sales growth, but the board minutes discuss losing the company's largest customer, the minutes contradict a significant assumption. The auditor must resolve that conflict before accepting the estimate, often by asking management to revise the model and then testing the revision.
 
-<RealExample logos="kpmg" title="A bargain price that the auditor had to question" />
+<RealExample logos="kpmg" title="A bargain price that the auditor had to question">
+
+<Picture name="oil-pump" />
 
 Sometimes the evidence that disagrees is a price. Miller Energy bought oil and gas properties in Alaska for less than \$5 million, and then reported that they were worth about half a billion dollars. A bargain can happen, but an auditor needs an answer for a gap that wide. In 2017, the SEC said that the company had [reported "grossly overstated values for key oil and gas assets"](https://www.sec.gov/news/press-release/2017-142), and its auditor, KPMG, paid more than \$6.2 million to settle, without admitting or denying the findings.
+
+</RealExample>
 
 Complex estimates often involve specialists. When **management** uses a specialist, such as an actuary for pension obligations or an appraiser for real estate, the auditor evaluates the specialist's competence, capabilities, and objectivity, obtains an understanding of the work, and evaluates whether it is appropriate evidence for the assertion. When the **auditor** needs specialized skill to evaluate the estimate, the auditor may engage an auditor's specialist and remains responsible for the conclusion. The [Using the Work of Others](../audit-evidence-and-procedures/using-the-work-of-others.md) chapter covers both situations.
 
@@ -327,6 +347,8 @@ When management uses a specialist, such as an actuary for pension obligations, t
 ---
 
 ## Indicators of Management Bias {/* #indicators-of-management-bias */}
+
+<Picture name="tilted-scale" />
 
 **Management bias** is a lack of neutrality in preparing information. It can exist in an estimate that still falls within a reasonable range, so the auditor looks for patterns across estimates and across years rather than judging each number alone. Common indicators include:
 
@@ -353,6 +375,8 @@ table Kermode Corp. | Earned | Reported
 - Year 2: releases $10,000 | $100,000 | $110,000
 - Year 3: releases $30,000 | $80,000 | $110,000
 ```
+
+<Picture name="walnuts" />
 
 A pattern can also run through the quarters. The [SEC's complaint](https://sec.gov/litigation/complaints/2014/comp-pr2014-4-diamond.pdf) of January 2014 said that in February 2010, while Diamond Foods was closing a quarter, it cut its estimate of what its walnuts would cost from 82 to 72 cents a pound, when other buyers were paying about 87 cents. It reported earnings of \$0.48 a share, and analysts had expected \$0.47. The next year, it met or beat the analysts' number every quarter. The SEC called it fraud, and the company paid \$5 million to settle, without admitting or denying the allegations.
 
@@ -424,6 +448,8 @@ Management bias can exist in estimates that each fall within a reasonable range,
 ---
 
 ## Concluding on Estimates {/* #concluding-on-estimates */}
+
+<Picture name="letter-desk" />
 
 At the end, the auditor decides whether each significant estimate and its related disclosures are **reasonable** in the context of the framework or are **misstated**. Disclosures matter as much as the amount: when estimation uncertainty is high, the framework often requires disclosure of the assumptions used and how sensitive the amount is to them. For estimates with lower risk and complexity, less evidence is needed to reach this conclusion, but the auditor still needs enough to support it. The auditor also obtains **written representations** from management that the methods, significant assumptions, and data used in making the estimates are appropriate.
 

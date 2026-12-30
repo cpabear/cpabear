@@ -5,6 +5,8 @@ description: "Audit assertions for the AUD CPA exam: existence, completeness, ri
 
 # Financial Statement Assertions
 
+<Picture name="canoe-list" />
+
 When a company hands its auditor a balance sheet, it is making claims. A line that says inventory is \$2 million claims that the goods are there, that they belong to the company, that none were left out, and that they are worth that much. These claims are the **assertions**. An auditor doesn't test "the inventory" so much as each claim about it, which is why nearly every procedure in this book has the name of an assertion beside it.
 
 This chapter explains what assertions are and how the two sets of standards group them. It then takes them one at a time: what each claims, how it can be false, and how an auditor checks it. The last sections show which way each kind of error runs, how to tell similar assertions apart, and how to match an assertion with a procedure. The AICPA's list is in AU-C 315, and the PCAOB's is in AS 1105.
@@ -12,6 +14,8 @@ This chapter explains what assertions are and how the two sets of standards grou
 ---
 
 ## What an Assertion Is {/* #what-an-assertion-is */}
+
+<Picture name="explains-books" />
 
 **Assertions** are the representations, explicit or implicit, that management makes when it presents financial statements. A balance sheet line reading "Accounts receivable, \$4 million" asserts that the receivables exist, that all of them are included, that the entity owns them, and that they are stated at the right amount. The auditor uses assertions to decide what could go wrong and to design procedures that address each risk.
 
@@ -38,6 +42,8 @@ Management rarely says any of this out loud, and it doesn't have to. Nobody writ
 ### Relevant Assertions {/* #relevant-assertions */}
 
 Not every assertion matters for every account. An assertion is **relevant** when it has an identified risk of material misstatement: a reasonable possibility that a misstatement will occur and, if it does, a reasonable possibility that it will be material. A class of transactions, an account balance, or a disclosure with at least one relevant assertion is **significant**, and the auditor performs substantive procedures for each of its relevant assertions. [Assessing the Risk of Material Misstatement](./risk-assessment-procedures.md#financial-statement-level-and-assertion-level) covers how those risks are found.
+
+<Picture name="watched-count" />
 
 The auditor decides which assertions are relevant **before considering any related controls**, so the decision rests on inherent risk. A good control may lower control risk for the existence of inventory, but it does not make existence any less relevant. PCAOB standards (AS 2201) leave controls out of the decision too.
 
@@ -79,6 +85,8 @@ Under AU-C 315, as revised by SAS 145, the assertions fall into two groups: thos
 | **Cutoff** (transactions) | Transactions are recorded in the correct period |
 | **Classification** (both) | Items are recorded in the proper accounts |
 | **Presentation** (both) | Items are appropriately aggregated or disaggregated and clearly described, and disclosures are relevant and understandable |
+
+<Picture name="calendar" />
 
 The split follows the statements. Revenue and expenses build up over a year, so the questions are whether each transaction **happened** and whether it fell in **that year**: occurrence and cutoff. A balance is what is there on one date, so the questions are whether the item **exists** on that date and whether it **belongs** to the entity: existence, and rights and obligations. Completeness, accuracy, classification, and presentation apply to both.
 
@@ -142,6 +150,8 @@ Each assertion answers a plain question. Learn the question first, and the name 
 
 ### Occurrence and Existence {/* #occurrence-and-existence */}
 
+<Picture name="cardboard-customer" />
+
 **Is it real?** **Occurrence** asks this about transactions: the recorded sale, purchase, or paycheck happened, and it pertains to the entity. **Existence** asks it about balances: the recorded asset, liability, or equity interest is there at the balance sheet date. Both fail when something is recorded that shouldn't be, so a failure **overstates** the amount.
 
 - **How it goes wrong:** a sale to an invented customer, the same invoice recorded twice, a paycheck for someone who has left, or inventory on the books that was stolen.
@@ -167,6 +177,8 @@ The direction of the test decides the assertion. Vouching starts from an entry i
 </MultipleChoice>
 
 ### Completeness {/* #completeness */}
+
+<Picture name="missing-month" />
 
 **Is anything missing?** Everything that should have been recorded or disclosed has been. When completeness fails, something was left out, so the amount is **understated**.
 
@@ -201,6 +213,8 @@ Completeness asks whether everything that should have been recorded has been. A 
 
 ### Rights and Obligations {/* #rights-and-obligations */}
 
+<Picture name="my-truck" />
+
 **Is it ours?** The entity holds or controls the rights to its assets, and its recorded liabilities are its own obligations. The assertion is about balances alone. An item can be there, counted, and correctly priced, and still belong to somebody else.
 
 - **How it goes wrong:** goods held for a supplier are counted as inventory, receivables stay on the books after they were sold, or a loan that the owner took out personally is recorded as the company's.
@@ -228,6 +242,8 @@ The rights and obligations assertion is that the entity holds the rights to its 
 </MultipleChoice>
 
 ### Accuracy, Valuation, and Allocation {/* #accuracy-valuation-and-allocation */}
+
+<Picture name="torn-tent" />
 
 **Is the amount right?** For transactions, the assertion is **accuracy**: the recorded amount matches what happened. For balances, it is **accuracy, valuation, and allocation**, because a balance needs more than correct arithmetic:
 
@@ -267,6 +283,8 @@ The PCAOB calls this assertion valuation or allocation, and the AICPA calls it a
 
 ### Cutoff {/* #cutoff */}
 
+<Picture name="books-close" />
+
 **Is it in the right period?** The sale, purchase, or payment was recorded in the period in which it took place. Cutoff is about transactions alone, and the risk gathers in the few days on either side of year-end.
 
 - **How it goes wrong:** a company holds its books open and records January shipments as December sales, or it records a December delivery only when the bill comes in January.
@@ -292,6 +310,8 @@ The cutoff assertion is that transactions are recorded in the correct period. A 
 </MultipleChoice>
 
 ### Classification {/* #classification */}
+
+<Picture name="aud/1.4/wrong-tray" />
 
 **Is it in the right account?** The transaction happened, and its amount and its period are right, but it was put in the wrong place.
 
@@ -321,6 +341,8 @@ Classification means that transactions are recorded in the proper accounts. A lo
 
 ### Presentation {/* #presentation */}
 
+<Picture name="notes-check" />
+
 **Can a reader understand it?** Items are combined or broken out at a sensible level and clearly described, and the related disclosures are relevant and understandable. The records can be perfect and the statements still poor.
 
 - **How it goes wrong:** a large loan to the chief executive sits inside "other assets," unlike items share one line, or a note is so technical that it tells a reader nothing.
@@ -336,6 +358,8 @@ Disclosures carry assertions too, and a misstatement in a note can matter as muc
 - **Completeness:** every disclosure the framework requires has been included.
 - **Accuracy:** the amounts and other information disclosed are appropriately measured and described.
 - **Presentation:** disclosures are relevant and understandable, with items suitably aggregated or disaggregated and clearly described.
+
+<Picture name="board" />
 
 The completeness assertion deserves particular care, because an omitted disclosure leaves nothing in the records to vouch. The auditor looks for what should be there, by reading the minutes of board meetings, significant contracts, and the lawyers' responses to its inquiries.
 
@@ -375,6 +399,8 @@ Some assertions can fail in only one direction, and that tells the auditor where
 
 Managers who want their results to look better overstate assets and revenue and understate liabilities and expenses. So for **assets and revenue**, the auditor usually worries most about existence and occurrence, and for **liabilities and expenses**, about completeness. The worry turns around when the motive does. An owner who wants a smaller tax bill has a reason to leave sales out.
 
+<Picture name="shipping-log" />
+
 The direction of a test often decides which assertion it addresses. **Vouching** starts with an item in the records and examines the documents that support it, so it tests existence or occurrence: a recorded sale with no shipping document behind it may never have happened. **Tracing** starts with source documents and follows them into the records, so it tests completeness: a shipping document with no matching sale in the sales journal points to a sale that was never recorded.
 
 ```drawing
@@ -396,9 +422,11 @@ svg h=520
 
 [Audit Evidence](../audit-evidence-and-procedures/audit-evidence.md#direction-of-testing-vouching-and-tracing) works through both directions with one company's sales.
 
-<RealExample logos="luckin-coffee, monsanto" title="Sales that never happened, and rebates left out" />
+<RealExample logos="luckin-coffee, monsanto" title="Sales that never happened, and rebates left out">
 
 Two SEC cases show the two problems. In December 2020, the SEC said that Luckin Coffee had made up more than \$300 million of retail sales from at least April 2019 through January 2020 ([press release](https://www.sec.gov/newsroom/press-releases/2020-319)). A sale that is in the books and never happened is a problem of occurrence. In 2016, the SEC found that Monsanto had left \$44.5 million of rebates that it had promised to two distributors out of its books for fiscal 2009, which made its revenue too high ([order](https://www.sec.gov/files/litigation/admin/2016/33-10037.pdf)). A rebate that is owed and not in the books is a problem of completeness. Both companies settled without admitting or denying what the SEC said.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-01902">
 
@@ -441,6 +469,8 @@ table The question | If the answer is no
 - Is it in the right period? | Cutoff
 - Is it in the right account? | Classification
 ```
+
+<Picture name="signpost" />
 
 Completeness isn't among the five, because they start from an item that is recorded. If the item isn't in the records at all, completeness is the answer.
 
@@ -505,6 +535,8 @@ Once the auditor knows which claim is at risk, the procedure follows from one qu
 | Read the invoices behind repairs expense | Classification |
 | Compare the notes with a disclosure checklist | Completeness and presentation of disclosures |
 
+<Picture name="one-light" />
+
 One procedure can say something about several assertions, and it never covers them all. A customer who confirms a balance shows that the debt exists and that the customer owes it to this company. The reply says little about whether the customer can pay, and nothing about receivables that were left off the list. The auditor therefore plans the work assertion by assertion, and [strong evidence about one cannot stand in for another](../audit-evidence-and-procedures/audit-evidence.md#evidence-about-one-assertion-cannot-replace-another).
 
 :::tip[Exam Tip]
@@ -561,6 +593,8 @@ For Sloth Security's accounts receivable at year-end, the auditor asks:
 - **Completeness:** Have all amounts customers owe been recorded?
 - **Accuracy, valuation, and allocation:** Are receivables stated at the amount expected to be collected, after the allowance for credit losses?
 - **Rights and obligations:** Does Sloth own the receivables, or were some sold or pledged?
+
+<Picture name="alarm-install" />
 
 Suppose the books show \$400,000, and each question turns up a problem. A customer that owes \$30,000 does not exist. An alarm that Sloth put in on December 18, for \$25,000, was billed only in January and is not in the balance. Honey Entertainment is real, but it is closing, and \$55,000 of what it owes will never be collected. And \$40,000 was billed for another company, Kodiak Alarms, which owns the money. The balance should be \$300,000:
 

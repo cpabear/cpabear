@@ -5,6 +5,8 @@ description: "The acquisition method for FAR: goodwill, bargain purchases, nonco
 
 # Business Combinations
 
+<Picture name="park-deal" />
+
 A **business combination** occurs when one company, the **acquirer**, obtains control of a business. FAR tests consolidated financial statements, and every consolidation of an acquired subsidiary starts from numbers set on the acquisition date: the fair value of what was acquired, the noncontrolling interest, and goodwill. This chapter covers those foundations and the elimination entry they produce, which the [Consolidated Financial Statements](./consolidated-financial-statements.md) chapter then builds on. The topic as a whole, including business versus asset acquisitions, the consideration transferred, contingent consideration, and measurement period adjustments, is tested in the BAR section and covered in depth in the BAR [Business Combinations](../../bar/technical-accounting-combinations-and-reporting/business-combinations.md) chapter.
 
 ## The Acquisition Method {/* #the-acquisition-method */}
@@ -254,6 +256,8 @@ Dr. Goodwill[a] 100,000
 
 ### When Fair Value Reduces Net Assets {/* #when-fair-value-reduces-net-assets */}
 
+<Picture name="sale" />
+
 Polar's adjustments are all increases, but remeasurement to fair value works in both directions. An acquired asset worth less than its carrying amount, such as a building in a weak property market or inventory that has become hard to sell, is written down to fair value, so line B of the elimination entry credits that asset. Liabilities assumed are measured at fair value too. Fixed-rate debt is worth more than its carrying amount when market interest rates have fallen since it was issued, and less when they have risen, so the elimination entry records a premium or a discount on it.
 
 A write-down of an asset and a write-up of a liability both reduce the fair value of the identifiable net assets. With the consideration and the noncontrolling interest unchanged, each one raises goodwill by the same amount.
@@ -299,6 +303,8 @@ Sloth's identifiable net assets at fair value are \$250,000 + \$540,000 + \$230,
 
 ### The Consolidated Balance Sheet on the Acquisition Date {/* #the-consolidated-balance-sheet-on-the-acquisition-date */}
 
+<Picture name="three-books" />
+
 A question that asks for consolidated amounts "immediately after the acquisition" needs only the elimination entry: the subsidiary has earned nothing for the group yet, and there are no intercompany transactions to remove. Start from the parent's own balance sheet after it has recorded the acquisition. The cash it paid has already left its books, any shares it issued are already in its equity, and its investment in the subsidiary is an asset. Then remove the investment, add all of the subsidiary's assets and liabilities at fair value (including identifiable intangibles the subsidiary never recorded), add goodwill, and add the noncontrolling interest to equity. The parent's own assets and liabilities stay at their carrying amounts.
 
 Back in the original example, suppose Bear paid cash for its 80% of Polar, and after recording the payment, Bear's own balance sheet shows total assets of \$2,000,000, including the \$640,000 investment in Polar, liabilities of \$700,000, and equity of \$1,300,000. Consolidated total assets are \$2,000,000 - \$640,000 + \$850,000 of Polar's assets at fair value (including the customer relationships) + \$150,000 of goodwill = \$2,360,000. Consolidated liabilities are \$700,000 + \$200,000 = \$900,000, and consolidated equity is Bear's \$1,300,000 plus the \$160,000 noncontrolling interest, \$1,460,000. The two sides balance at \$2,360,000, a useful check on the work.
@@ -335,6 +341,8 @@ Goodwill is (\$540,000 + \$60,000) - (\$620,000 - \$150,000) = \$130,000. Bear's
 </MultipleChoice>
 
 ### Fair Value Adjustments in Later Years {/* #fair-value-adjustments-in-later-years */}
+
+<Picture name="ledger" />
 
 The subsidiary keeps its own books at its old carrying amounts unless it elects pushdown accounting, so the fair value adjustments exist only in the consolidation worksheet. Each year the worksheet records them again and then records the expense they have caused, because a stepped-up asset costs the group more as it is used up than it cost the subsidiary.
 

@@ -5,6 +5,8 @@ description: "How to review a tax depreciation schedule step by step, with a qui
 
 # How to Review a Depreciation Schedule
 
+<Picture name="ledger" />
+
 A depreciation schedule lists every asset a business holds, each with a cost, a placed-in-service date, a recovery period, a convention, and often an election, and it feeds Form 4562 and the return. Tax software computes flawlessly from whatever it is given, so the errors that survive are input errors, and the REG blueprint tests whether you can find them. Two of its cost recovery tasks, at the **Analysis** skill level, ask you to review a depreciation and amortization schedule against its source data and to resolve the discrepancies that automated diagnostic and validation checks identify. Both rest on the **Application** tasks of calculating MACRS depreciation, determining which property is eligible for bonus depreciation or a Section 179 deduction, and calculating amortization of intangibles.
 
 This chapter gives you the method. It walks through a review in the order the numbers are built, shows how to work the messages tax software raises, and covers the errors that start in an earlier year or with a change in how an asset is used. A worked example then clears seven messages on one small business's schedule. A quick reference follows: recovery periods and eligibility for bonus depreciation and Section 179, amortization periods, and the rules for the year an asset is disposed of. The rules themselves are taught in [Cost Recovery, Depreciation, and Amortization](./cost-recovery-depreciation-and-amortization.md); this chapter turns them into a review. [Review Exercise: Depreciation Schedule](./reviewing-a-depreciation-schedule.md) then applies the method to a full schedule for Kodiak Coffee Inc.
@@ -12,6 +14,8 @@ This chapter gives you the method. It walks through a review in the order the nu
 ---
 
 ## The Review, Step by Step {/* #how-to-review-a-depreciation-schedule */}
+
+<Picture name="checklist" />
 
 A **depreciation schedule** (also called a fixed-asset report) lists every asset the business holds, with its cost, placed-in-service date, class, method, convention, and the current year's deduction. The schedule feeds **Form 4562**, Depreciation and Amortization, and Form 4562 feeds the return. Review it in the order the numbers are built:
 
@@ -62,13 +66,17 @@ Form 4562, line 22, should equal the depreciation deducted on the return, wherev
 
 ### Validation Checks and Diagnostics {/* #validation-checks-and-diagnostics */}
 
+<Picture name="invoice" />
+
 Tax software raises two kinds of messages. **Validation checks** test whether the return agrees with itself: the schedule total equals Form 4562, line 22; line 22 equals the depreciation on the return; the Section 179 deduction on line 12 is within the dollar limit on line 5 and the business income limit on line 11; and the carryover on line 10 equals line 13 of last year's Form 4562. Many programs also compare the schedule's ending cost with the book fixed-asset register.
 
 **Diagnostics** flag inputs that look wrong. An asset with **no placed-in-service date** gets no depreciation, or depreciation from a default date, until the real date is entered. A **vehicle without business-use data** may default to 100% business use, which the evidence rarely supports. An **addition classed as land** is flagged so the reviewer confirms that it really is land and not a land improvement such as paving or fencing, which is depreciable 15-year property. A **39-year asset with a half-year convention** means someone overrode the mid-month convention that real property requires.
 
 Work every message the same way: find the asset and amount, trace them to the source document, apply the rule, then correct the input that caused the problem (the date, class, business-use percentage, or election) and rerun the schedule. If the item is right as reported, leave it and write a workpaper note explaining why. Never override a computed deduction or suppress a message to make it go away. Remember too that some errors raise no message, because software cannot read a mileage log or a purchase agreement; steps 1 to 7 are what find them. And fix Section 179 **last**, because the business income limit depends on every other deduction.
 
-<RealExample logos="wm" title="Garbage trucks and their salvage values" />
+<RealExample logos="wm" title="Garbage trucks and their salvage values">
+
+<Picture name="garbage-truck" />
 
 A schedule can also add up perfectly and still be wrong, because of what somebody put into it. In March 2002, the SEC [sued six former officers of Waste Management](https://www.sec.gov/newsroom/press-releases/2002-44-waste-management-founder-five-other-former-top-officers-sued-massive-fraud) over its financial statements for 1992 to 1997. Among other things, the SEC said that they had "avoided depreciation expenses on their garbage trucks by both assigning unsupported and inflated salvage values and extending their useful lives." The company had already corrected its profits in 1998, by about \$1.7 billion, for this and other items. A tax schedule is not open to those two changes, because MACRS sets the years and ignores salvage value. The rest of what goes into it still comes from a person.
 
@@ -85,6 +93,8 @@ buckets h=220
   - Business use
   - Elections
 ```
+
+</RealExample>
 
 <MultipleChoice id="MCQ-REG-00342">
 
@@ -123,6 +133,8 @@ The log puts business use at 45%, and because the driver owns more than 5% of Po
 ### Errors From Earlier Years {/* #errors-from-earlier-years */}
 
 Some errors began before the current year: an asset that was never entered, a wrong recovery period, a convention someone overrode. Fixing the current year is not enough, and how to fix the earlier years depends on how long the error has run. If the wrong depreciation was claimed on only **one** return, the taxpayer generally corrects it on an amended return for that year. If an impermissible method, including not depreciating an asset at all, was used on **two or more consecutive** returns, the taxpayer has adopted it as a method of accounting, and amending those returns is not allowed. Instead the taxpayer changes to a permissible method by filing **Form 3115**, Application for Change in Accounting Method, with the current year's return under the IRS's automatic consent procedures. The cumulative difference between the depreciation allowable and the depreciation claimed is taken into account as a **§481(a) adjustment**. An adjustment that reduces income, such as depreciation never claimed, is deducted in full in the year of the change; one that increases income is generally spread over four years.
+
+<Picture name="hourglass" />
 
 The error does not protect basis. Basis is reduced by the depreciation **allowed or allowable**: the amount claimed, but never less than the amount the taxpayer was entitled to claim. An asset left off the schedule still loses basis every year, so if it is sold before the missed depreciation is recovered, the taxpayer is taxed on a gain computed as if the depreciation had been taken, without ever having deducted it.
 
@@ -177,6 +189,8 @@ Basis is reduced by the depreciation allowed or allowable: the amount claimed, b
 
 #### When Too Much Was Deducted {/* #when-too-much-was-deducted */}
 
+<Picture name="cafe" />
+
 An error can run the other way. An asset in too short a class is written off too fast, and the change to the right class then adds income: a positive §481(a) adjustment. It is generally spread evenly over four years, the year of the change and the next three, as other income of the business. A taxpayer whose whole adjustment is less than \$50,000 may elect on Form 3115 to report all of it in the year of the change instead ([Publication 946](https://www.irs.gov/pub/irs-pdf/p946.pdf)), which makes sense in a year with a low tax rate or a loss to absorb it.
 
 > **Example:** In June 2024, Polar Co. paid \$40,000 for a stone patio at its cafe. It elected out of bonus depreciation and entered the patio as 7-year property. A patio is a land improvement, 15-year property, and the reviewer of the 2026 schedule finds the error after two returns.
@@ -219,6 +233,8 @@ A class that is too short is a wrong method, and two returns in a row used it, s
 </MultipleChoice>
 
 #### Errors That Are Not a Method {/* #errors-that-are-not-a-method */}
+
+<Picture name="receipts" />
 
 Form 3115 is for a method, and not every depreciation error is one. Some are corrected on amended returns instead, however many years they ran, and with no §481(a) adjustment ([Publication 946](https://www.irs.gov/pub/irs-pdf/p946.pdf)):
 
@@ -266,6 +282,8 @@ Leaving out bonus depreciation that no one elected out of is a wrong method, and
 
 ### Correcting a Section 179 Election {/* #correcting-a-section-179-election */}
 
+<Picture name="form" />
+
 Sometimes a review shows that the problem with an earlier year was the election, not the arithmetic: the taxpayer could have expensed an asset and did not, or expensed one it would rather have depreciated. The two first-year elections are corrected very differently.
 
 Section 179 is flexible. It is elected asset by asset for the year the property is placed in service, and the taxpayer may make, change, or revoke the election on an amended return for that year without the IRS's consent, as long as the year is still open. A revocation is final: once revoked, the election for that property cannot be made again. The deduction also belongs only to the placed-in-service year. An asset that was not expensed in that year cannot be expensed on a later return; its remaining basis is simply depreciated. The fix is an amended return, not Form 3115.
@@ -292,6 +310,8 @@ Section 179 is elected for the year property is placed in service, and the regul
 </MultipleChoice>
 
 ### Property Converted From Personal Use {/* #property-converted-from-personal-use */}
+
+<Picture name="car" />
 
 A sole proprietor's schedule often includes property the owner used personally before putting it to work in the business: a car, a computer, or part of a home. Two inputs need checking. The placed-in-service date is the date of conversion, not the date of purchase. And the depreciable basis is the **lesser** of the property's adjusted basis and its fair market value on the date of conversion, so a decline in value while the property was personal is never deducted as depreciation. Software usually takes cost as the basis, so the reviewer enters the lower value when there is one.
 
@@ -322,6 +342,8 @@ The building's adjusted basis is \$464,000 - \$100,000 = \$364,000, and its valu
 </MultipleChoice>
 
 ### Business Use That Falls to 50% or Less {/* #business-use-that-falls-to-50-or-less */}
+
+<Picture name="calendar" />
 
 The more-than-50% test for listed property is not passed once and forgotten. It applies in every year of the recovery period, so each year's schedule needs that year's business-use percentage from that year's log. Tax software usually carries last year's percentage forward until someone changes it, which is how a vehicle that has drifted into mostly personal use keeps getting accelerated depreciation.
 
@@ -368,6 +390,8 @@ Business use fell from 75% to 45%, so for 2026 and later years the vehicle is de
 </MultipleChoice>
 
 ### Worked Example: Bram's Cider House {/* #worked-example-brams-cider-house */}
+
+<Picture name="reg/7.7/bram" />
 
 Bram presses apples and sells the cider from a small building he owns. He is a sole proprietor, so his depreciation goes from Form 4562 to Schedule C, line 13. His profit for 2026, before any depreciation, is \$290,000. The draft return deducts \$433,641 of depreciation, which turns the profit into a loss of \$143,641, and the software raises seven messages about the schedule.
 
@@ -455,6 +479,8 @@ The seventh message says that a truck is in the 7-year class. Trucks are 5-year 
 | 2024 | 12,245 | 16,000 | 3,755 |
 | 2025 | 8,745 | 9,600 | 855 |
 | **Total** | **\$28,135** | **\$35,600** | **\$7,465** |
+
+<Picture name="delivery-truck" />
 
 A wrong class is a method, and three returns in a row have used it. So Bram does not amend them. He files Form 3115 with his 2026 return and makes two corrections:
 
@@ -567,9 +593,13 @@ Three findings make two changes to the total. The machine was not ready for use 
 | Roof or rooftop HVAC unit on a nonresidential building | 39-year, straight-line | Mid-month | No | Yes |
 | Land | Not depreciable | None | No | No |
 
+<Picture name="wall-paint" />
+
 **QIP** is an improvement to the interior of a nonresidential building made after the building was first placed in service (by anyone), other than an enlargement, an elevator or escalator, or the internal structural framework. Location matters for building systems. Section 179 covers HVAC, fire protection, alarm, and security systems added to a nonresidential building wherever they are, but only interior work, such as new ductwork or sprinklers inside an existing office building, can be QIP and get bonus depreciation. A roof or a rooftop HVAC unit is outside, so it stays 39-year property.
 
 Bonus depreciation is **100%** for property acquired after January 19, 2025, new or used, as long as a used asset was not previously used by the taxpayer and was not bought from a related party. Property acquired earlier, including property bought under a written binding contract signed before January 20, 2025, stays on the old phase-down: **20%** if placed in service in 2026 and nothing after that. Listed property used 50% or less for business gets neither bonus depreciation nor Section 179.
+
+<Picture name="cash" />
 
 The exercise in [Review Exercise: Depreciation Schedule](./reviewing-a-depreciation-schedule.md#exercise-kodiak-coffee-inc) uses three indexed amounts for 2026, which an exam question would give you. The Section 179 dollar limit is \$2,560,000, reduced dollar for dollar by the cost of Section 179 property placed in service above \$4,090,000, and a sport utility vehicle over 6,000 pounds is limited to \$32,000 of Section 179 expense (Rev. Proc. 2025-32). A passenger automobile placed in service in 2026 may be depreciated by no more than \$20,300 in its first year if bonus depreciation applies, or \$12,300 if it does not (Rev. Proc. 2026-15), with each cap multiplied by the business-use percentage.
 
@@ -632,6 +662,8 @@ Rent from dwelling units is \$123,000 ÷ (\$123,000 + \$27,000) = 82% of the bui
 
 #### Section 179 Property Must Be Purchased {/* #section-179-property-must-be-purchased */}
 
+<Picture name="reg/7.6/pickup" />
+
 The table's last column says which classes qualify for Section 179, but how an asset was acquired matters too. Section 179 covers only property acquired by **purchase**, and the Code defines purchase narrowly. Property does not qualify if it was acquired:
 
 - from a related person whose losses on a sale to the taxpayer would be disallowed, with an individual's family limited for this purpose to a spouse, ancestors, and lineal descendants;
@@ -661,6 +693,8 @@ Section 179 applies only to property acquired by purchase. A purchase excludes p
 </MultipleChoice>
 
 #### The Business Income Limit for Individuals {/* #the-business-income-limit-for-individuals */}
+
+<Picture name="coins" />
 
 The exercise in [Review Exercise: Depreciation Schedule](./reviewing-a-depreciation-schedule.md#exercise-kodiak-coffee-inc) works the business income limit for a corporation. For an individual, the limit draws on a different set of income, and drafts often get it wrong. It is the taxable income from all the trades or businesses the individual actively conducts during the year, added together, so a loss from one active business reduces the income from another. Wages, salaries, and tips earned as an employee count too, because working as an employee is treated as a trade or business. Investment income does not: interest on personal savings, dividends, and gains from a brokerage account are left out. The total is figured before the Section 179 deduction itself, the deduction for one-half of self-employment tax, and any net operating loss carryover, and on a joint return both spouses' amounts are combined. As for a corporation, any amount elected above the limit carries forward.
 
@@ -731,6 +765,8 @@ Start-up costs are deductible only once the active trade or business begins, eve
 
 #### Computer Software {/* #computer-software */}
 
+<Picture name="laptop" />
+
 Purchased software is either depreciated over 36 months or amortized over 15 years, and drafts often do neither, treating it as 5-year property like the computer it runs on. Which treatment applies depends on how the software was acquired. **Off-the-shelf software**, meaning software that is readily available to the general public, licensed on a nonexclusive basis, and not substantially modified, is never a Section 197 intangible, even when it comes with the purchase of a business, and neither is other software bought on its own. It is depreciated straight-line over **36 months**, beginning with the month it is placed in service, and it qualifies for bonus depreciation; off-the-shelf software also qualifies for Section 179. Software acquired as part of buying a business, other than off-the-shelf software, is a Section 197 intangible, amortized over 180 months from the month acquired like the goodwill that comes with it.
 
 > **Example:** In April 2026, Polar Co. buys off-the-shelf inventory software for \$18,000. It elects out of bonus depreciation for computer software, which is a class of its own for the election, and makes no Section 179 election. Polar deducts \$18,000 ÷ 36 = \$500 a month for April through December, or \$4,500. Treating the software as 5-year property would give \$3,600, and amortizing it as a Section 197 intangible would give only \$900.
@@ -778,6 +814,8 @@ An asset sold, scrapped, or retired during the year still gets depreciation for 
 | Half-year | Midpoint of the year | 50% |
 | Mid-quarter | Midpoint of the quarter of disposition | 12.5%, 37.5%, 62.5%, or 87.5% for a disposal in the first, second, third, or fourth quarter |
 | Mid-month | Midpoint of the month of disposition | Full months before the month of disposition, plus half a month, divided by 12 |
+
+<Picture name="loader" />
 
 An asset keeps the convention it was placed in service under. Equipment that went in under the mid-quarter convention uses the mid-quarter rule in the year it is sold, whatever convention that year's additions use. A schedule that still shows a full year's depreciation for an asset sold during the year, as in [Review Exercise: Depreciation Schedule](./reviewing-a-depreciation-schedule.md#exercise-kodiak-coffee-inc), overstates the deduction. If the gain on the sale is figured from the schedule's adjusted basis, the gain is overstated by the same amount, because the extra depreciation lowers basis.
 
@@ -867,6 +905,8 @@ The truck was placed in service and sold in 2026, so it gets no depreciation and
 </MultipleChoice>
 
 #### Idle and Abandoned Assets {/* #idle-and-abandoned-assets */}
+
+<Picture name="excavator" />
 
 Two kinds of assets sit on a schedule without being used, and they are treated in opposite ways. An asset that is **temporarily idle**, such as a machine shut down for a slow season or while the business waits for orders, is still in service, so its depreciation continues for the full year. Skipping that depreciation saves nothing, because basis is reduced by the depreciation allowable whether or not it is claimed. An asset that is **abandoned**, permanently retired by scrapping or junking it with nothing received in return, has been disposed of. It gets depreciation for the year of abandonment under its convention, like an asset that is sold, and its remaining adjusted basis is deducted as an ordinary loss, because an abandonment is not a sale or exchange. The reviewer needs evidence of which it is: an idle asset the business intends to use again stays on the schedule, and a scrapped one comes off.
 

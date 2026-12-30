@@ -5,6 +5,8 @@ description: "The goal of financial reporting, a complete set of financial state
 
 # Financial Reporting Foundations
 
+<Picture name="notes" />
+
 Before you memorize a single rule, it helps to know what financial statements are for and how they fit together. Many Financial Accounting and Reporting (FAR) questions are not really about math. They test whether you can pick the right statement, the right element, and the right place to report an item under U.S. generally accepted accounting principles (GAAP). This chapter covers the goal of general-purpose reporting, the statements that make up a complete set, how one transaction flows through several of them, and the presentation ideas that come up again and again on the exam.
 
 ## The Goal of General-Purpose Financial Reporting {/* #the-goal-of-general-purpose-financial-reporting */}
@@ -14,6 +16,8 @@ General-purpose financial reporting helps investors, lenders, and other creditor
 Different users weigh these questions differently. Bear Co.'s bank may focus on current assets and current liabilities before renewing a line of credit. Kodiak Partners, thinking about an equity investment, might care more about earnings trends and the company's capacity to service its debt.
 
 ### Liquidity and Solvency {/* #liquidity-and-solvency */}
+
+<Picture name="bond" />
 
 Two of those judgments sound alike but are not the same. **Liquidity** is an entity's ability to meet its obligations as they come due in the near term, roughly the next year. It depends on how quickly assets turn into cash, so users look at current assets and current liabilities on the balance sheet and at cash flows from operations. **Solvency** is the ability to meet obligations over the long term, including paying interest and repaying debt as it matures. It depends on the entity's capital structure (how much of its assets are financed with debt rather than equity) and on its ability to generate cash year after year.
 
@@ -73,6 +77,8 @@ A complete set of GAAP financial statements includes the five statements below, 
 | Statement of comprehensive income | Which nonowner changes in equity bypassed net income? |
 | Statement of cash flows | Where did cash come from, and where did it go? |
 | Statement of changes in stockholders' equity | How did each equity account change during the period? |
+
+<Picture name="linked-pages" />
 
 Each statement answers a different kind of exam question. Classification questions (current or noncurrent, asset or expense) usually come back to the balance sheet. Questions about revenues, expenses, gains, and losses belong to the income statement, while other comprehensive income (OCI) for the period belongs to the statement of comprehensive income. The statement of cash flows sorts activity into operating, investing, and financing, and the statement of changes in stockholders' equity tracks stock issuances, dividends, treasury stock, and the rollforward of accumulated other comprehensive income (AOCI), the running total of OCI that sits in equity on the balance sheet.
 
@@ -191,9 +197,13 @@ svg w=760 h=1610
 <text x="50" y="1434" font-weight="500">Balance sheet</text><line x1="50" y1="1452" x2="686" y2="1452" style="stroke:var(--text);stroke-width:3" /><text x="50" y="1500">Cash</text><text x="686" y="1500" text-anchor="end">25,000</text><text x="50" y="1548">Retained earnings</text><text x="686" y="1548" text-anchor="end">40,000</text><text x="50" y="1596">AOCI</text><text x="686" y="1596" text-anchor="end">3,000</text>
 ```
 
-<RealExample logos="mattel" title="The same numbers in more than one statement" />
+<RealExample logos="mattel" title="The same numbers in more than one statement">
+
+<Picture name="toys" />
 
 You can check the same links in any company's report. Mattel, the maker of Barbie and Hot Wheels, earned about \$398 million in 2025. That net income is also the first line of its statement of cash flows. And because Mattel declared no dividends, it is the whole change in retained earnings, which went from about \$3.6 billion to \$4.0 billion. The cash at the end of its statement of cash flows, about \$1,243 million, is the cash on its balance sheet ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/63276/000162828026010716/R3.htm)).
+
+</RealExample>
 
 Because the statements tie together, you can work backward from one to another. Suppose Bear Co.'s retained earnings rose from \$500,000 to \$560,000 during the year, and Bear declared \$40,000 of dividends. If nothing else affected retained earnings, net income must have been \$100,000:
 
@@ -232,6 +242,8 @@ Beginning retained earnings plus net income less dividends declared equals endin
 ## Core Presentation Ideas Tested in FAR {/* #core-presentation-ideas-tested-in-far */}
 
 **Classification matters.** The exam often tests where an item belongs rather than whether it exists. A short-term investment may be a cash equivalent or a marketable security, depending on its maturity. A liability may be current or noncurrent, depending on when it will be settled. A gain may belong in net income or in OCI, depending on the topic.
+
+<Picture name="guard-payment" />
 
 **Accrual accounting drives the statements.** Under accrual accounting, an entity recognizes economic events when they occur, not when cash changes hands. That is why deferred revenue, accrued expenses, prepaid items, and receivables appear so often in FAR. It is also why a common mistake is treating every cash receipt as revenue and every cash payment as an expense.
 
@@ -342,6 +354,8 @@ Offsetting is improper unless a right of setoff exists, and that requires two pa
 </MultipleChoice>
 
 ## A Short Illustration {/* #a-short-illustration */}
+
+<Picture name="buy-back" />
 
 Two other common mistakes are confusing net income with comprehensive income and mixing up transactions with owners with other changes in equity. One example shows the difference. Panda Industries reports the following for the year:
 

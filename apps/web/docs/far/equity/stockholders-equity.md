@@ -5,6 +5,8 @@ description: "Common and preferred stock, treasury stock, dividends, splits, ret
 
 # Stockholders' Equity
 
+<Picture name="shareholders" />
+
 **Stockholders' equity** is the residual interest in a corporation's assets after deducting its liabilities: the owners' claim on the company's net assets. Unlike assets and liabilities, equity is not measured directly. Its balance is the cumulative result of transactions with owners (issuing stock, buying it back, paying dividends) and of the company's earnings. FAR tests those owner transactions in journal entry form, especially stock issuances, treasury stock, stock dividends, and stock splits. This chapter starts with the components of equity, then works through common and preferred stock, treasury stock, distributions to shareholders, retained earnings, and book value per share, and closes with a short note on noncontrolling interest.
 
 ## Components of Equity {/* #components-of-equity */}
@@ -78,9 +80,13 @@ stack max=25 Each share sells for $25
 
 Direct costs of issuing stock, such as underwriting and legal fees, reduce the proceeds, so they are debited to APIC rather than expensed.
 
-<RealExample logos="airbnb" title="Almost all of the money went to APIC" />
+<RealExample logos="airbnb" title="Almost all of the money went to APIC">
+
+<Picture name="guest-cottage" />
 
 Airbnb went public in December 2020 by selling [55 million shares at \$68 each](https://www.sec.gov/Archives/edgar/data/1559720/000155972021000010/airbnb-10k.htm), and after the underwriters' fees and other costs it had about \$3.65 billion. Its par value is \$0.0001 a share, so its [statement of stockholders' equity](https://www.sec.gov/Archives/edgar/data/1559720/000155972022000006/R7.htm) shows only \$6 thousand of that money in common stock. All the rest is APIC.
+
+</RealExample>
 
 Some states allow **no-par stock**. If no-par stock has a **stated value**, the stated value is treated like par value. If there is no stated value, the entire proceeds are credited to Common Stock. When Grizzly Inc. issues 1,000 shares of no-par stock with no stated value at \$40 per share, it credits Common Stock for the full \$40,000.
 
@@ -149,6 +155,8 @@ The cash debit is the \$600,000 of proceeds less the \$18,000 of issuance costs 
 
 ### Issuing Stock for Noncash Consideration {/* #issuing-stock-for-noncash-consideration */}
 
+<Picture name="brick-shop" />
+
 Stock issued for property or services is recorded at the **fair value of the consideration received** or the **fair value of the stock issued**, whichever is more readily determinable. Polar Co. issues 5,000 shares of \$1 par common stock, which trades at \$30 per share, in exchange for a building with an appraised value of \$140,000. A quoted market price is more reliable than an appraisal, so Polar uses the stock's fair value of \$150,000 (5,000 × \$30):
 
 ```journal
@@ -195,6 +203,8 @@ Dr. Land[a] 360,000
 </MultipleChoice>
 
 ### Stock Rights and Subscriptions {/* #stock-rights-and-subscriptions */}
+
+<Picture name="first-ticket" />
 
 **Stock rights** (or warrants) give existing shareholders the right to buy additional shares at a specified price. Issuing rights to existing shareholders requires only a memo entry. If they are exercised, the corporation records an ordinary stock issuance at the exercise price; if they expire, nothing is recorded.
 
@@ -248,6 +258,8 @@ Equity increases by \$50,000 + \$110,000 - \$96,000 = \$64,000. Each later colle
 A corporation's charter sets the number of **authorized** shares, the most it may issue without amending the charter. Shares are **issued** once the corporation has sold or otherwise distributed them, and they stay issued until they are retired. **Outstanding** shares are the issued shares held by stockholders, so shares in treasury are issued but not outstanding:
 
 $$\text{Shares outstanding} = \text{Shares issued} - \text{Treasury shares}$$
+
+<Picture name="shares-in-safe" />
 
 The three counts drive different amounts. The Common Stock account carries the par value of every issued share, including those in treasury, because neither treasury stock method changes it when shares are bought back. Dividends, voting rights, and book value per share use the shares outstanding. A stock dividend adds shares to both counts, and a stock split multiplies both. Retiring treasury shares reduces the shares issued but leaves the shares outstanding unchanged, because those shares left the outstanding count when they were reacquired. The balance sheet or the notes report the number of shares authorized, issued, and outstanding for each class of stock.
 
@@ -392,6 +404,8 @@ Dr. APIC (Preferred)[e] 20,000
 
 ### Allocating Dividends Between Preferred and Common {/* #allocating-dividends-between-preferred-and-common */}
 
+<Picture name="first-slice" />
+
 When both classes are outstanding, dividends go to preferred stockholders first, including any arrears on cumulative preferred stock. Dividends in arrears are **not a liability** until the board declares them, but they must be **disclosed** in the notes.
 
 Polar Co. has 10,000 shares of \$100 par, 6% cumulative preferred stock and 200,000 shares of \$1 par common stock. Preferred dividends are two years in arrears, and the board declares total dividends of \$200,000 in Year 3. The annual preferred dividend is \$60,000 (10,000 × \$100 × 6%):
@@ -458,6 +472,8 @@ Preferred dividends come first, including arrears on the cumulative class:
 
 #### Participating Preferred Stock {/* #participating-preferred-stock */}
 
+<Picture name="second-helping" />
+
 **Participating** preferred stock, listed in the table at the start of this section, shares in dividends beyond its stated rate. **Fully participating** preferred stock first receives its stated dividend, including any arrears if it is cumulative. Common stock then receives the same rate on its own par value, and whatever is left is shared between the two classes in proportion to their total par values. (A partially participating issue shares the same way, but only up to a stated maximum rate.) Nonparticipating preferred stock, the usual kind, never receives more than its stated dividend.
 
 Kodiak Corp. has 10,000 shares of \$100 par, 5% noncumulative, fully participating preferred stock (\$1,000,000 of par) and 300,000 shares of \$10 par common stock (\$3,000,000 of par). Its board declares dividends of \$400,000:
@@ -514,6 +530,8 @@ The market price of the common stock plays no part in the allocation.
 
 ### Preferred Stock Redeemable at the Holder's Option {/* #preferred-stock-redeemable-at-the-holders-option */}
 
+<Picture name="buy-back-date" />
+
 Mandatorily redeemable preferred stock is a liability because the issuer cannot avoid paying it off. Preferred stock that the **holder** can require the issuer to redeem for cash (often called puttable preferred stock), or that becomes redeemable on an event outside the issuer's control, such as a change in control, falls short of that test: redemption is possible but not certain, so ASC 480 does not make it a liability. A company that is not a Securities and Exchange Commission (SEC) registrant reports it in stockholders' equity and discloses its redemption terms.
 
 SEC registrants follow an added rule. Because the issuer cannot prevent the redemption, SEC guidance requires the stock to be presented outside permanent equity, as **temporary equity** (also called mezzanine equity), in a separate caption between liabilities and stockholders' equity. It is still equity, not a liability, so its dividends reduce retained earnings rather than being reported as interest expense. If redemption later becomes certain, for example because a holder exercises the right to redeem, those shares are reclassified as a liability.
@@ -547,11 +565,15 @@ Preferred stock is a liability under ASC 480 only when the issuer is uncondition
 
 ## Treasury Stock {/* #treasury-stock */}
 
+<Picture name="own-mirror" />
+
 **Treasury stock** is a corporation's own stock that has been **issued and later reacquired** but not retired. Companies buy back shares to return cash to shareholders, to offset shares issued to employees, or to support the stock price. Treasury stock is not an asset, because a company cannot own itself. It is reported as a **deduction from total stockholders' equity**. Treasury shares are issued but not outstanding: they have no voting or dividend rights and are excluded from the share count in [earnings per share (EPS)](../specialized-reporting/public-company-reporting.md#earnings-per-share-eps). No gain or loss is ever recognized on treasury stock transactions, because they are transactions with owners.
 
-<RealExample logos="mcdonalds" title="Buybacks larger than retained earnings" />
+<RealExample logos="mcdonalds" title="Buybacks larger than retained earnings">
 
 Large buybacks can take a profitable company's equity below zero. At December 31, 2025, McDonald's had about \$70.3 billion of retained earnings, and it had spent about \$79.3 billion on the shares in its treasury, so its [balance sheet](https://www.sec.gov/Archives/edgar/data/63908/000006390826000035/R7.htm) shows total equity of about -\$1.8 billion. The rest of its equity, retained earnings included, adds up to about \$77.5 billion, so it is the treasury stock that takes the total below zero.
+
+</RealExample>
 
 GAAP allows two methods. The **cost method** is far more common.
 
@@ -633,6 +655,8 @@ No gain or loss is reported in income on treasury stock transactions, because th
 
 #### Retirement Below the Original Issue Price {/* #retirement-below-the-original-issue-price */}
 
+<Picture name="buy-back" />
+
 The retirement above involved shares bought back for more than they were originally issued for. When the reacquisition cost is **less** than the original issue price, retirement still removes the par value and the original APIC on the shares, and the difference is credited to APIC, often in an account called APIC (Retirement of Stock). It never goes to retained earnings or to income, because a company cannot profit from dealing in its own shares.
 
 Grizzly Inc. originally issued its \$10 par common stock at \$30 per share. It reacquires 2,000 shares at \$24 per share under the cost method and later retires them. Retirement removes \$20,000 of par and \$40,000 of original APIC, and the \$12,000 by which the original issue price exceeds the cost (\$6 × 2,000) is credited to APIC:
@@ -673,6 +697,8 @@ APIC is \$340,000 - \$68,000 + \$16,000 = \$288,000. Neither net income nor reta
 </MultipleChoice>
 
 ### Par Value Method {/* #par-value-method */}
+
+<Picture name="far/9.3/shred-shares" />
 
 The par value method treats a repurchase as if the shares were retired. Treasury stock is recorded at **par value**, the original APIC on those shares is removed, and any excess of cost over the original issue price is charged to retained earnings (or credited to APIC from treasury stock if the cost is lower). Grizzly Inc. reacquires 500 shares of its own \$10 par common stock, originally issued at \$28 per share, at \$32 per share:
 
@@ -798,6 +824,8 @@ The stock dividend of 8,000 shares (10% of 80,000) is recorded within equity, so
 
 #### Liquidating Dividends {/* #liquidating-dividends */}
 
+<Picture name="oil-pump" />
+
 Most dividends distribute earnings, so they are charged to retained earnings. A **liquidating dividend** instead returns part of the stockholders' investment, and it is charged to paid-in capital, usually APIC. A dividend is liquidating to the extent that it exceeds retained earnings, or when the board declares it as a return of capital. Mining and oil companies sometimes pay dividends equal to net income plus depletion; the part based on depletion is liquidating. Because stockholders could otherwise mistake a return of their capital for a share of profits, the company tells them how much of each dividend is liquidating.
 
 Kodiak Corp. has retained earnings of \$300,000 and APIC of \$900,000 when it declares a cash dividend of \$400,000. The first \$300,000 distributes earnings, and the other \$100,000 is a liquidating dividend:
@@ -885,6 +913,8 @@ Retained earnings fall by a net \$140,000, the land's original carrying amount, 
 
 ### Stock Dividends {/* #stock-dividends */}
 
+<Picture name="far/9.4/extra-share" />
+
 A **stock dividend** distributes additional shares to existing shareholders. No assets leave the corporation, and each shareholder's percentage ownership is unchanged; the dividend simply moves an amount from retained earnings to contributed capital. How much it moves depends on the size of the dividend.
 
 A **small stock dividend** (less than 20% to 25% of the shares outstanding) is recorded at the **fair value** of the shares distributed, on the theory that it is small enough not to affect the market price. Cub Entertainment has 100,000 shares outstanding (\$1 par, market price \$30) and declares a 10% stock dividend of 10,000 shares:
@@ -897,9 +927,11 @@ Dr. Retained Earnings[e]        300,000
 
 When the shares are distributed, Cub debits Common Stock Dividend Distributable and credits Common Stock for \$10,000. Between declaration and distribution, Common Stock Dividend Distributable is reported in **equity**, not as a liability, because the company will never pay out assets to settle it.
 
-<RealExample logos="tootsie-roll" title="A 3% stock dividend every year" />
+<RealExample logos="tootsie-roll" title="A 3% stock dividend every year">
 
 Tootsie Roll, the candy maker, pays a small stock dividend every year: 3 new shares for every 100. In 2025, that was about 2.1 million shares, and it moved [\$66.4 million out of retained earnings](https://www.sec.gov/Archives/edgar/data/98677/000110465926021621/R3.htm) and into [common stock and paid-in capital](https://www.sec.gov/Archives/edgar/data/98677/000110465926021621/R12.htm). That is more than twice the \$26.0 million of cash dividends for the year. The cash dividends lowered total equity, and the stock dividend did not.
+
+</RealExample>
 
 A **large stock dividend** (more than 20% to 25%) is likely to reduce the market price per share, much like a split, so it is recorded at **par value** only. If Cub instead declares a 50% stock dividend of 50,000 shares, it debits Retained Earnings and credits Common Stock Dividend Distributable for \$50,000 (50,000 × \$1).
 
@@ -970,15 +1002,21 @@ A **stock split** increases the number of shares outstanding and reduces the par
 | Par value per share | \$10 | \$5 |
 | Total par value | \$1,000,000 | \$1,000,000 |
 
-<RealExample logos="sherwin-williams" title="Three times the shares at a third of the par" />
+<RealExample logos="sherwin-williams" title="Three times the shares at a third of the par">
+
+<Picture name="paint-cans" />
 
 In March 2021, the paint maker Sherwin-Williams split its stock 3 for 1 and [cut the par value](https://www.sec.gov/Archives/edgar/data/89800/000119312521067572/d133201d8k.htm) of each share from \$1.00 to 33 1/3 cents. Three times the shares at a third of the par is the same total, so common stock on its [balance sheet](https://www.sec.gov/Archives/edgar/data/89800/000008980021000016/R5.htm) was about \$90 million both before and after the split.
 
+</RealExample>
+
 If the par value is **not** changed, the transaction is a stock split effected in the form of a dividend: the par value of the new shares is transferred to Common Stock, from Retained Earnings, as for a large stock dividend, or from Additional Paid-in Capital. Total stockholders' equity does not change either way.
 
-<RealExample logos="walmart" title="A 3-for-1 split that kept the par value" />
+<RealExample logos="walmart" title="A 3-for-1 split that kept the par value">
 
 Walmart used the paid-in capital when it [split its stock 3 for 1](https://www.sec.gov/Archives/edgar/data/104169/000010416924000056/R9.htm) in February 2024 and kept the par value at \$0.10 a share.
+
+</RealExample>
 
 | Type                                 | Assets Leave? | Retained Earnings Impact           | Shares Change? | Par Value Change? |
 | ------------------------------------ | ------------- | ---------------------------------- | -------------- | ----------------- |
@@ -1059,6 +1097,8 @@ Dr. Deferred Tax Liability[l] 10,000
 </MultipleChoice>
 
 ### Appropriations {/* #appropriations */}
+
+<Picture name="ski-build" />
 
 The board of directors may **appropriate** (restrict) part of retained earnings for a specific purpose, such as plant expansion or to signal a loan covenant restriction. Appropriated retained earnings are still part of total retained earnings, and the appropriation sets aside no cash or other asset. It is simply a reclassification within equity that tells readers those earnings are not available for dividends.
 
@@ -1174,6 +1214,8 @@ Preferred stock equity is \$520,000 (5,000 × \$104) plus one year of arrears, \
 ---
 
 ## Noncontrolling Interest {/* #noncontrolling-interest */}
+
+<Picture name="stake" />
 
 When a parent consolidates a subsidiary that it does not wholly own, the portion of the subsidiary's equity that belongs to outside shareholders is reported as **noncontrolling interest (NCI)**. NCI is presented **within equity** in the consolidated balance sheet, separately from the parent's equity, and it increases for the noncontrolling shareholders' share of the subsidiary's net income and decreases for their share of its dividends. [Consolidated Financial Statements](../special-topics-and-transactions/consolidated-financial-statements.md) covers the computations.
 

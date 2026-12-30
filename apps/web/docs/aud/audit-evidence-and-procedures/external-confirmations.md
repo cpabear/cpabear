@@ -5,6 +5,8 @@ description: "External confirmations: positive, negative, and blank forms, keepi
 
 # External Confirmations
 
+<Picture name="letter" />
+
 An **external confirmation** is audit evidence obtained as a direct written response to the auditor from a third party (the **confirming party**), on paper or by electronic or other means. Confirmations are persuasive for two reasons: the information comes from outside the entity, and it travels directly to the auditor, so management has no chance to change it. This chapter covers when confirmations are required (an area where AICPA and PCAOB standards now differ), the forms of confirmation requests, how the auditor keeps control of the process, what to do when management refuses, and how to evaluate exceptions, nonresponses, and incomplete responses. The AICPA standards are AU-C 505 and AU-C 330; the PCAOB standard is AS 2310, *The Auditor's Use of Confirmation*.
 
 ---
@@ -41,6 +43,8 @@ AU-C 330 presumes that the auditor will confirm accounts receivable. The auditor
 </MultipleChoice>
 
 ### Issuers: PCAOB AS 2310 {/* #issuers-pcaob-as-2310 */}
+
+<Picture name="bank" />
 
 The PCAOB replaced AS 2310 with a new standard for audits of fiscal years ending on or after June 15, 2025. It requires the auditor to:
 
@@ -115,6 +119,8 @@ Both forms are positive confirmations, so the auditor expects a reply in every c
 
 #### Confirming Invoices Instead of Balances {/* #confirming-invoices-instead-of-balances */}
 
+<Picture name="invoice" />
+
 A request works only if the confirming party can answer it. In designing a positive request, the auditor considers what the respondent's own records can readily show. Some customers, especially large companies and governments, pay through **voucher systems** that track each invoice separately and never compute a running balance owed to each supplier. Asked to confirm a total balance, such a customer often cannot answer, or answers without really checking.
 
 For these customers the auditor can ask instead about the **individual invoices** that make up the balance: their numbers, dates, and amounts, and whether each was unpaid at year-end. More customers reply, and each reply is more reliable, because the respondent is checking something its records actually contain. The auditor covers any part of the balance the request leaves out with other procedures, such as examining payments received after year-end.
@@ -139,6 +145,8 @@ In designing a confirmation request, the auditor considers whether the confirmin
 </MultipleChoice>
 
 ### Negative Confirmations {/* #negative-confirmations */}
+
+<Picture name="unread" />
 
 A **negative confirmation** asks the confirming party to respond **only if it disagrees**. Silence is treated as agreement, which is the weakness: the auditor cannot tell whether a recipient checked the balance and agreed, or never opened the request.
 
@@ -222,6 +230,8 @@ The risk is understatement, so the relevant assertion is completeness, and the s
 
 ### Confirming Terms and Side Agreements {/* #confirming-terms-and-side-agreements */}
 
+<Picture name="customer-lunch" />
+
 Confirmations are not limited to balances. A request can ask the confirming party about the **terms** of a contract or transaction, such as delivery terms, rights of return, payment terms, or a bill-and-hold arrangement, and about the **absence** of conditions that would change the accounting. A side agreement is the classic example: an understanding outside the written contract that lets a customer return unsold goods or delay payment until it resells them. A balance confirmation can come back in full agreement while a side agreement makes the revenue premature. When the risk lies in the terms, as it often does with the presumed fraud risk in revenue recognition, the auditor confirms the terms, including that no side agreements exist.
 
 Who receives the request matters as much as what it asks. Responses are more relevant and reliable when the request goes to someone at the confirming party who is **knowledgeable** about the information being confirmed. A customer's accounts payable clerk can confirm an amount owed but may know nothing of terms negotiated by the purchasing director, so a request about terms goes to the person who negotiated or approved them.
@@ -265,6 +275,8 @@ Responses to confirmation requests are more relevant and reliable when the reque
 ---
 
 ## Maintaining Control Over the Process {/* #maintaining-control-over-the-process */}
+
+<Picture name="ash-offers" />
 
 The value of a confirmation depends on management having no opportunity to intercept, alter, or fabricate it. The auditor must therefore **control the process from start to finish**:
 
@@ -316,6 +328,8 @@ The value of a confirmation depends on the auditor controlling the process from 
 
 ### Electronic Confirmations and Intermediaries {/* #electronic-confirmations-and-intermediaries */}
 
+<Picture name="laptop" />
+
 Most bank confirmations, and many receivable confirmations, now go through **secure electronic platforms** operated by **intermediaries**. These are fast, leave a complete audit trail, and reduce the risk of interception. They do not remove the auditor's responsibility. The auditor evaluates the intermediary's controls over the process (often using its SOC report), how it authenticates respondents, and whether it has any relationship with the entity that could compromise the responses.
 
 <MultipleChoice id="MCQ-AUD-00571">
@@ -348,6 +362,8 @@ Sometimes management asks the auditor not to confirm a particular balance. The a
 1. **Ask why**, and seek evidence about whether the reason is valid and reasonable (for example, an ongoing legal dispute with the customer)
 2. **Evaluate the implications** for the assessed risk of material misstatement, including the risk of **fraud**, and for the other procedures planned
 3. **Perform alternative procedures** to obtain relevant and reliable evidence
+
+<Picture name="says-no" />
 
 If the refusal is **unreasonable**, or alternative procedures cannot provide sufficient evidence, the auditor communicates the matter to those charged with governance and considers the effect on the audit and the opinion. When alternative procedures fail, that usually means a **scope limitation**, which leads to a qualified opinion or a disclaimer. When they succeed, an unreasonable refusal still goes to those charged with governance, but it does not by itself limit the scope of the audit.
 
@@ -389,13 +405,19 @@ When management refuses to let the auditor confirm a balance, AU-C 505 requires 
 
 ### Is the Response Reliable? {/* #is-the-response-reliable */}
 
+<Picture name="ash-reply" />
+
 Before relying on a response, the auditor considers whether it really came from the confirming party and reached the auditor directly. A response from an unexpected email address, a reply routed through the client, or signs of alteration call for follow-up, such as contacting the confirming party directly. An **oral** response is not an external confirmation. Restrictive language or a disclaimer in a response may also limit how much the auditor can rely on it.
 
-<RealExample logos="parmalat, bank-of-america" title="A bank confirmation that the SEC called forged" />
+<RealExample logos="parmalat, bank-of-america" title="A bank confirmation that the SEC called forged">
 
 A forged reply can look exactly like a real one. In 2003, [the SEC alleged](https://www.sec.gov/litigation/complaints/comp18527.htm) that Parmalat, an Italian dairy company, had reported 3.95 billion euros of cash and securities, about \$4.9 billion, in an account at Bank of America in New York. A subsidiary's auditors, it said, had relied on a confirmation that seemed to come from the bank. According to the complaint, "The accounts and assets did not exist and the purported confirmation had been forged."
 
+<Picture name="bank-visit" />
+
 Going back to the source is how such replies are caught. In 2011, the auditor of Longtop Financial Technologies, a Chinese software company listed in New York, already had the banks' written replies when it decided to visit some of the banks. There it learned, [the auditor wrote](https://www.sec.gov/Archives/edgar/data/1412494/000095012311052882/d82501exv99w2.htm), that "confirmation replies previously received were said to be false." By its account, it began a second round of confirmations on May 17, which company officials stopped within hours. Five days later it resigned, citing "the deliberate interference by the management in our audit process."
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-00573">
 
@@ -417,6 +439,8 @@ Before relying on a response, the auditor considers whether it really came from 
 #### Disclaimers and Restrictive Language {/* #disclaimers-and-restrictive-language */}
 
 Many responses, especially from banks, arrive with a disclaimer or other restrictive language. Its effect depends on what it says. Wording that only limits the respondent's legal exposure, such as "provided as a courtesy, without warranty or liability" or "provided solely for use in your audit," does not ordinarily make the response unreliable. Wording that casts doubt on the **completeness or accuracy** of the information itself is different, such as "this information may not include all accounts," "this information is not guaranteed to be accurate or current," or "the recipient may not rely on this information."
+
+<Picture name="phonecall" />
 
 When restrictive language raises doubt, the auditor may ask the respondent to clarify or remove it, or perform other procedures to obtain the evidence the response was meant to provide. If the auditor concludes that a response is not reliable, it evaluates the effect on its assessment of the related risks of material misstatement, including the risk of fraud, and on its other procedures.
 
@@ -465,6 +489,8 @@ An **exception** is a response that differs from the entity's records. Not every
 | **Dispute** | Customer disputes an invoice or claims an unrecorded credit | Investigate whether the recorded balance is correct |
 | **Misstatement** | Wrong amount recorded, or a fictitious transaction | Propose an adjustment; consider the cause, including fraud |
 | **Respondent error** | The confirming party made a mistake | Resolve with the respondent |
+
+<Picture name="postbox" />
 
 **Example:** Bear Co.'s auditor sends positive confirmations to 30 customers. Twenty-five agree without exception. Three report payments mailed before year-end that arrived in January, which the auditor verifies in the January cash receipts records. One customer disputes a \$12,000 invoice for goods it returned as defective in November; receiving records show the return arrived but was never recorded, so the auditor proposes a \$12,000 reduction of receivables. The last customer reports owing nothing on a recorded \$45,000 balance, and investigation shows that a sales manager recorded a fictitious sale. That finding triggers expanded fraud procedures.
 
@@ -558,9 +584,13 @@ When a positive request goes unanswered after follow-up, the auditor performs al
 
 #### Requests Returned Undelivered {/* #requests-returned-undelivered */}
 
+<Picture name="empty-address" />
+
 A positive request that comes back undelivered, whether a letter returned by the post office or an email that bounces, counts as a **nonresponse**. But it deserves more attention than a request that is simply ignored, because it raises a question about the confirming party itself. A customer that cannot be reached at the address in the client's records may have moved, or the address may be wrong, but the customer may also not exist.
 
 The auditor first finds out why the request failed. It obtains a correct address from a source independent of the client, such as the customer's website or a business directory, and sends the request again. It considers whether the failure points to a **fictitious** customer or another fraud risk, and it performs alternative procedures, giving particular weight to evidence from outside the client, such as cash received from the customer after year-end. Several failed requests for customers recorded near year-end form a pattern that is a warning sign in itself.
+
+<Picture name="search" />
 
 **Example:** Two of Kodiak Corp.'s confirmation requests come back marked "addressee unknown." The auditor finds one customer's new address on its website, resends the request, and receives an agreeing reply. For the other, a \$95,000 balance from a sale in late December, the auditor finds no public record of the business and no payment since year-end. The auditor treats the balance as a possible fictitious sale and expands its procedures.
 

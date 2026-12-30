@@ -5,6 +5,8 @@ description: "Loss and gain contingencies: probable, reasonably possible, or rem
 
 # Contingencies
 
+<Picture name="gavel" />
+
 On any balance sheet date, some outcomes are still open. A customer injured by a product has sued, a regulator is looking at an old plant site, and the company has guaranteed a dealer's bank loan. None of these is an ordinary payable with a fixed amount and due date, yet each can cost real money. Accounting Standards Codification (ASC) 450 sorts these uncertain situations by how likely a loss or gain is, and ASC 460 fills in the details for guarantees. Mistakes in either direction matter. An unrecorded probable loss overstates income, and so does a recorded gain that never arrives.
 
 The FAR blueprint tests this area at three skill levels, and this page takes up the first two as they apply to contingencies. At **Remembering and Understanding**: "Recall the recognition and disclosure criteria used to identify commitments and contingencies." At **Application**: "Calculate amounts of contingencies and prepare journal entries." The **Analysis** task, reviewing supporting documentation to decide whether a commitment or contingency needs recognition or disclosure, is worked in [Commitments and Warranties](./commitments-and-warranties.md), along with commitments, warranties, and premiums.
@@ -14,6 +16,8 @@ This page starts with the rules: what a contingency is, the three likelihood cat
 ---
 
 ## Contingencies Defined {/* #contingencies-defined */}
+
+<Picture name="kettle-repair" />
 
 A **contingency** is an existing condition, situation, or set of circumstances involving uncertainty about a possible **gain** or **loss**. The uncertainty is resolved when one or more future events occur or fail to occur (ASC 450). The key point is that the **condition already exists** at the balance sheet date. A lawsuit has been filed, a product has been sold with a warranty, a loan has been guaranteed. Only the **outcome** is uncertain.
 
@@ -127,6 +131,8 @@ ASC 450 sorts future events into three categories: probable (likely to occur), r
 | More likely than not | A likelihood of more than 50% | Recording a valuation allowance against a deferred tax asset; recognizing the benefit of an uncertain tax position |
 | Reasonably certain | A high degree of likelihood | Including a renewal or purchase option in a lessee's lease term and lease payments |
 
+<Picture name="lawyer" />
+
 More likely than not is a lower bar than probable, so an outcome can be more likely than not without being probable. Suppose Bear Co.'s counsel thinks a loss on a lawsuit is somewhat more likely than not but stops short of calling it probable. Bear discloses the suit as a reasonably possible loss and accrues nothing. If Bear reached the same judgment about whether a \$100,000 deferred tax asset will go unrealized, it would record a valuation allowance, because ASC 740 asks only whether that outcome is more likely than not. Same judgment, different standard, different answer.
 
 <MultipleChoice id="MCQ-FAR-00357">
@@ -157,9 +163,13 @@ A loss contingency is **accrued** (recognized as a liability and an expense) whe
 
 If a loss is probable but cannot be reasonably estimated, or if it is only reasonably possible, the contingency is **disclosed** in the notes but not accrued. The disclosure describes the nature of the contingency and gives an estimate of the possible loss or range of loss, or states that an estimate cannot be made.
 
-<RealExample logos="3m" title="Lost trials, and still no liability" />
+<RealExample logos="3m" title="Lost trials, and still no liability">
+
+<Picture name="ear-plugs" />
 
 Being sued is not enough for an accrual, and neither is losing a trial. At the end of 2021, 3M faced claims that earplugs it had sold to the military were defective, and it had already lost some trials. It had recorded no liability, because it believed that any liability was "not probable and reasonably estimable at this time" ([Form 10-K for 2021](https://www.sec.gov/Archives/edgar/data/66740/000006674022000010/R26.htm)). In the second quarter of 2022, it recorded a charge of \$1.2 billion. In August 2023, it settled for \$6.0 billion, to be paid through 2029, and it recorded another \$4.2 billion that quarter ([Form 10-K for 2023](https://www.sec.gov/Archives/edgar/data/66740/000006674024000016/R28.htm)).
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00358">
 
@@ -223,9 +233,11 @@ stack max=500000 Counsel names $350,000 as the most likely
 
 Change the facts and the answer changes. If counsel instead advised that the loss was only **reasonably possible**, Kodiak would record no entry and would disclose the lawsuit and the \$200,000 to \$500,000 range. If counsel considered the loss **remote**, as with a frivolous claim, Kodiak would generally neither record nor disclose anything.
 
-<RealExample logos="microsoft" title="One amount accrued, another disclosed" />
+<RealExample logos="microsoft" title="One amount accrued, another disclosed">
 
 Microsoft's [Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/R24.htm) gives both kinds of number in two sentences. At June 30, 2026, it had accrued \$553 million for its legal matters, and it disclosed that losses of up to about \$400 million more than that were reasonably possible.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00360">
 
@@ -269,9 +281,13 @@ When one amount in a range is a better estimate than any other, it is accrued; G
 
 ### What the Notes Disclose {/* #what-the-notes-disclose */}
 
+<Picture name="notes" />
+
 For an accrued loss, the note describes the nature of the accrual and, when needed to keep the statements from being misleading, the amount accrued. Use a descriptive name such as "estimated litigation liability," not "reserve." If it is reasonably possible that the loss will exceed the accrual, the note also gives the nature of the contingency and an estimate of the additional loss or range, or says that an estimate cannot be made. An unaccrued loss that is reasonably possible, or probable but not estimable, gets the same disclosure.
 
 The note cannot wait until a matter is settled. From late 2014, the Justice Department investigated whether Mylan had overcharged Medicaid for the EpiPen. According to the SEC, Mylan's reports said nothing about the investigation until October 2016, when it announced a \$465 million settlement, but it should have disclosed the possible loss from the third quarter of 2015 and accrued one from the second quarter of 2016. In 2019, Mylan agreed to pay \$30 million to settle, without admitting or denying the [SEC's allegations](https://www.sec.gov/newsroom/press-releases/2019-194).
+
+<Picture name="rainy-park" />
 
 **General or unspecified business risks** are not contingencies. A possible recession, a tariff increase, or the chance of a future fire creates no present obligation, so it is neither accrued nor disclosed under ASC 450. A board that wants to signal such a risk may **appropriate retained earnings**, but the appropriation stays in equity, and no cost or loss may ever be charged against it.
 
@@ -377,11 +393,15 @@ One event can lead to several claims, and each is judged on its own. In November
 | The farms will claim, and a loss of \$50,000 to \$250,000 is reasonably possible | A note with the range |
 | The farms will claim, and a loss is probable, most likely \$120,000 | A \$120,000 liability |
 
+<Picture name="dump-drums" />
+
 A claim by the government over a polluted site is different in one way. When the claim has been made, or is probable, and the company is linked to the site, the loss itself is presumed to be probable (see [Environmental Remediation Liabilities](#environmental-remediation-liabilities)). So a company that finds its own old drums, and knows that the state will act once it hears of them, cannot wait for the state's letter.
 
-<RealExample logos="target" title="A claim that nobody had made yet" />
+<RealExample logos="target" title="A claim that nobody had made yet">
 
 In the last weeks of 2013, thieves took the numbers of about 40 million payment cards from Target. When its fiscal year ended on February 1, 2014, the card networks had not made a claim, but Target's notes said, "we believe it is probable that the payment card networks will make claims against us," and it recorded an amount for them. For more than 80 lawsuits that had already been filed, it recorded nothing, because it did not think that a loss was probable. Its costs for the breach that year were \$61 million, its insurance receivable was \$44 million, and its net expense was \$17 million ([Form 10-K for fiscal 2013](https://www.sec.gov/Archives/edgar/data/27419/000002741914000014/R26.htm)). So a claim that nobody had made was on the books, and claims in court were not: what counts is how likely the claim and the loss are, not whether the papers have arrived.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-01575">
 
@@ -426,6 +446,8 @@ For a polluted site, the loss is presumed to be probable when two things are tru
 </MultipleChoice>
 
 ### Insurance and Other Recoveries {/* #insurance-and-other-recoveries */}
+
+<Picture name="shield" />
 
 An insurance policy, an indemnity from a supplier, or another party's share of a cleanup can make a loss less painful, but it does not make the liability smaller. The liability is measured on its own. The recovery is a separate **asset**, recognized only when it is **probable**, and only up to the amount of the loss recognized; any recovery expected above that amount is a gain contingency. On the balance sheet the two are reported **gross**. The company owes the plaintiff and the insurer owes the company, so the conditions for offsetting, which require amounts owed between the same two parties, are almost never met. In the income statement, the recovery may reduce the related loss.
 
@@ -506,9 +528,11 @@ The loss and the recovery are judged by the same word, but apart, and often in d
 - **The cost of getting it.** Legal fees to pursue a recovery are not part of the liability for the loss. They are expensed as incurred until the recovery is probable and on the books, and any that are still to come then count in measuring it.
 - **Where it shows.** The receivable is an asset of its own. In the income statement, a recovery of cleanup costs goes on the same line as the costs.
 
-<RealExample logos="norfolk-southern" title="The costs came first, the insurance later" />
+<RealExample logos="norfolk-southern" title="The costs came first, the insurance later">
 
 In February 2023, a Norfolk Southern train derailed in East Palestine, Ohio. For that year, the railroad recorded \$1,217 million of costs, \$836 million of them for the environmental cleanup, and it recognized \$101 million of insurance. The difference is the \$1,116 million line on [its income statement](../financial-statement-presentation/income-statement.md#income-from-continuing-operations). Its notes said that more would be "reflected in future periods in which recovery is considered probable." It recognized another \$650 million in 2024 and \$338 million in 2025 ([Form 10-K for 2023](https://www.sec.gov/Archives/edgar/data/702165/000070216524000005/R26.htm); [Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/702165/000162828026006268/R28.htm)). So most of the insurance went on the books in later years, as it became probable.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-01577">
 
@@ -536,6 +560,8 @@ The cash in Year 3 only settles the receivable.
 </MultipleChoice>
 
 ### Events After the Balance Sheet Date {/* #events-after-the-balance-sheet-date */}
+
+<Picture name="calendar" />
 
 The likelihood test is applied as of the balance sheet date, but evidence keeps arriving until the statements are issued (or, for an entity that is not an SEC filer, available to be issued). Information in that window about a condition that **existed at year-end** is used to decide whether to accrue and how much. If Kodiak settles its lawsuit on February 10 for \$260,000, before its statements are issued, the settlement is the best evidence of the year-end loss: Kodiak accrues \$260,000, an increase of \$60,000 over the \$200,000 minimum. A loss from an event **after** year-end, such as a lawsuit over a January accident, is never accrued in the year-end statements. It is disclosed if leaving it out would make the statements misleading.
 
@@ -576,6 +602,8 @@ The likelihood test is applied at the balance sheet date, but information receiv
 </MultipleChoice>
 
 ### Settlements After the Statements Are Issued {/* #settlements-after-the-statements-are-issued */}
+
+<Picture name="hourglass" />
 
 The window for using new evidence closes when the statements are issued (or available to be issued). If a matter settles later for a different amount, the earlier statements are not restated. The accrual was the best estimate the information then allowed, so the difference is a **change in accounting estimate**, recognized in income in the period of the settlement. Restatement is reserved for an **error**, such as an accrual that ignored information that was available when the statements were prepared.
 
@@ -639,9 +667,13 @@ When a matter settles after the statements are issued for an amount different fr
 
 ### Environmental Remediation Liabilities {/* #environmental-remediation-liabilities */}
 
+<Picture name="farm-well" />
+
 Contaminated soil and groundwater are among the most common loss contingencies, and ASC 410-30 applies the ASC 450 rules to them with a few refinements. A company accrues a remediation liability when a loss is probable and can be reasonably estimated. When a claim has been asserted, or is probable of assertion, and the company is associated with the site (it owned or operated the site, or sent or carried hazardous waste there), an unfavorable outcome is presumed to be probable. Being named a potentially responsible party (PRP) for such a site usually settles the question. The estimate often starts as a range and narrows as studies progress, and the best estimate, or the minimum when no amount is better, is accrued as usual.
 
 Three measurement points are specific to cleanups. First, PRPs are usually jointly and severally liable, so the government could collect the whole cost from any one of them. Each accrues its allocable share, plus its share of any amount that other PRPs or the government will not pay, for example because a PRP is insolvent. Second, the estimate includes the incremental direct costs of the remediation (outside engineers and consultants, contractors, government oversight, and post-remediation monitoring the plan requires) and the compensation of employees expected to spend a significant amount of time directly on it. Third, the accrual is not discounted unless the amount and timing of the payments are fixed or reliably determinable, and a probable recovery from an insurer or another party is a separate asset.
+
+<Picture name="fourth-chair" />
 
 Bear Co. is one of four PRPs at a former landfill. The best estimate of the total cleanup cost is \$2,000,000, and Bear's allocable share is 30%. A PRP with a 20% share is insolvent, and the three paying parties, who hold 80% of the shares, will absorb its \$400,000 in proportion to their own shares. Bear accrues \$600,000 + (30/80 × \$400,000) = \$750,000:
 
@@ -731,6 +763,8 @@ The liability holds what the cleanup itself will cost the company, including the
 
 For the cost of defending a lawsuit, U.S. GAAP leaves a company a choice. It expenses the fees as they are incurred, or it includes its estimate of them in the loss that it accrues. It keeps to that policy from year to year, and discloses it when the amounts are material.
 
+<Picture name="soil-sample" />
+
 Three more points decide the amount:
 
 - **Part of it may come first.** At the start, often the only cost that anybody can estimate is the study of the site. The company records its share of that, as the minimum, and says in the notes that more will follow. It cannot wait forever: once the study that compares the ways to clean up is substantially complete, it should record at least a minimum for the whole cleanup, even if the shares and the recoveries are still being argued about.
@@ -784,6 +818,8 @@ A company does not wait for a full estimate when part of the cost can be estimat
 
 #### A Shared Cleanup From Start to Finish {/* #a-shared-cleanup-from-start-to-finish */}
 
+<Picture name="drum-delivery" />
+
 Years ago, Black Bear Inc. and three other companies sent drums of old solvent to the same dump beside a river. In Year 1, the state names all four as responsible for the cleanup. By December 31, Year 1, these facts are known:
 
 - The engineers' study of the site will cost \$300,000, the state's oversight \$150,000, and the water tests that the plan requires after the cleanup \$450,000.
@@ -804,6 +840,8 @@ The state has made its claim, and Black Bear is linked to the site, so a loss is
 | **Liability** | **\$1,600,000** |
 
 The common mistake is in the third row. If each of the three paying companies took its old percentage of the \$600,000 (40%, 30%, and 10%), a fifth of it, \$120,000, would have nobody to pay it, so each one's share is measured against the 80% that is left. Whether the others can pay is a judgment about their finances, and Black Bear looks at it again as the cleanup goes on.
+
+<Picture name="excavator" />
 
 The cleanup could cost \$800,000 more than the low end, and Black Bear would pay 40% of that plus half of the bankrupt company's 20%. So the notes disclose a reasonably possible loss of up to \$400,000 above the amount recorded. Nothing is discounted, because the amounts and dates are not fixed. The insurer has agreed to pay, so that recovery is probable, and it becomes an asset of its own:
 
@@ -921,9 +959,13 @@ The new tests are new information, so the increase is a change in accounting est
 
 ## Guarantees {/* #guarantees */}
 
+<Picture name="stand-ready" />
+
 A guarantee is a promise to pay someone else's obligation if that party does not. When Bear Co. guarantees another company's bank loan, it takes on two obligations at once: it must **stand ready** to pay for the whole term (the noncontingent part), and it must **actually pay** if the borrower defaults (the contingent part). The default may be remote, but the stand-ready obligation is real from the first day.
 
 **Disclosure, even when remote.** Guarantees of the indebtedness of others (including indirect guarantees), standby letters of credit, and guarantees to repurchase receivables that have been sold are disclosed even when the chance of paying is remote. The note gives the nature of the guarantee (its term, how it arose, what would trigger payment, and the current status of the risk), the **maximum potential amount of future payments**, undiscounted and not reduced by possible recoveries, the carrying amount of any liability, and any recourse or collateral that would let the guarantor recover what it pays.
+
+<Picture name="signing" />
 
 **Recognition at inception.** ASC 460 requires the guarantor to recognize a liability at the start of the guarantee for the **fair value** of its stand-ready obligation, even when payment is remote. When the guarantee is issued for a fee in a standalone, arm's-length transaction with an unrelated party, the fee is used as the fair value. The liability is then reduced, with a credit to income, as the guarantor is released from risk, usually by systematic amortization over the term. The contingent part, the chance of actually paying, is accounted for separately: under the credit loss rules of ASC 326 for a guarantee of a loan, and under the loss contingency rules for other guarantees.
 
@@ -937,9 +979,11 @@ Dr. Cash[a] 27,000
 
 Each year Bear Co. reduces the liability by \$9,000 (debit guarantee liability, credit guarantee fee income), and it discloses the \$900,000 maximum potential payment.
 
-<RealExample logos="ford" title="The most it could pay, and what is on the books" />
+<RealExample logos="ford" title="The most it could pay, and what is on the books">
 
 The two numbers can be very far apart. At December 31, 2025, the most that Ford could have had to pay on its financial guarantees was \$5.4 billion, and the liability on its books for guarantees and limited indemnities was \$92 million ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/37996/000003799626000015/R133.htm)).
+
+</RealExample>
 
 **Exceptions to recognition, not to disclosure.** A parent's guarantee of its subsidiary's debt, a subsidiary's guarantee of its parent's debt, and guarantees between companies under common control are disclosed but not recognized. Product warranties are a kind of guarantee too, but they follow the warranty rules in [Commitments and Warranties](./commitments-and-warranties.md#warranties).
 
@@ -978,6 +1022,8 @@ Bear records the \$48,000 fee as a guarantee liability at inception and reduces 
 </MultipleChoice>
 
 ### Guarantees Issued Without a Separate Fee {/* #guarantees-issued-without-a-separate-fee */}
+
+<Picture name="loan" />
 
 Not every guarantee comes with a fee that can stand in for its fair value. A seller may guarantee the buyer's bank loan to close the sale of a business, or a company may guarantee an unrelated supplier's loan and charge nothing. The guarantor still recognizes a liability at inception for the fair value of its obligation to stand ready to perform. With no fee to point to, it estimates that fair value, for example as the premium it would charge to issue the same guarantee in a standalone, arm's-length transaction with an unrelated party.
 
@@ -1038,6 +1084,8 @@ With no fee, Grizzly estimates the fair value of its obligation to stand ready, 
 ---
 
 ## Gain Contingencies {/* #gain-contingencies */}
+
+<Picture name="jury" />
 
 Gain contingencies are never accrued. A probable or reasonably possible gain may be disclosed, with care not to mislead readers about how likely it is to be realized. Polar Co. files a patent infringement lawsuit against a competitor, and legal counsel considers a favorable outcome **probable**. Polar Co. may only disclose the expected gain in the notes:
 
@@ -1101,6 +1149,8 @@ A gain is recognized when it is realized, typically when a court judgment is fin
 ### Insurance Proceeds Above a Loss {/* #insurance-proceeds-above-a-loss */}
 
 Insurance can turn a loss into a gain. Property policies often pay replacement cost, which can be far more than the carrying amount of a building that has been depreciated for years. The destruction of the asset is an involuntary conversion, a disposal like a sale, and its gain or loss is recognized even if the proceeds are spent on a replacement. But when the claim is still open at year-end, the timing follows the contingency rules.
+
+<Picture name="check" />
 
 When the asset is destroyed, the company writes off its carrying amount as a loss. If a recovery is probable, it recognizes a receivable, but only up to the loss recognized, so the net loss can fall to zero. Any expected recovery above that amount is a gain contingency, recognized only when it is realized, typically when the claim is settled. An insurer's acceptance of the claim makes the recovery probable, but it does not realize the gain.
 

@@ -5,6 +5,8 @@ description: "Cash basis, modified cash basis, and income tax basis statements, 
 
 # Modified Cash Basis and Other Special Purpose Frameworks
 
+<Picture name="cub-owners" />
+
 Not every set of financial statements follows U.S. GAAP. A small business that answers to one bank and its owners may find full GAAP more expensive than it is worth, and a company whose lender only wants to see the numbers from its tax return can simply report on that basis. **Special purpose frameworks** are bases of accounting other than GAAP, described in AU-C Section 800 of the auditing standards: the **cash basis** (including the **modified cash basis**), the **income tax basis**, **regulatory** bases, **contractual** bases, and **other** bases that apply a definite set of logical, reasonable criteria to all material items. The cash, tax, regulatory, and other bases are often called by their older name, **other comprehensive bases of accounting (OCBOA)**. FAR tests four skills here: choosing the right statement titles, preparing cash and modified cash basis statements, converting cash basis amounts to the accrual basis, and preparing income tax basis statements. The chapter takes them in that order.
 
 ## Presentation Rules and Statement Titles {/* #presentation-rules-and-statement-titles */}
@@ -50,6 +52,8 @@ Special purpose framework statements must not look like GAAP statements. Their t
 ---
 
 ## Cash Basis and Modified Cash Basis {/* #cash-basis-and-modified-cash-basis */}
+
+<Picture name="cash-box" />
 
 Under the **pure cash basis**, revenue is recorded when cash is received and expenses when cash is paid. The statements are simple and objective, but they can badly distort performance. A company that buys a \$50,000 truck reports a \$50,000 expense that year and none in the later years it uses the truck.
 
@@ -170,6 +174,8 @@ The modified cash basis starts with cash receipts and payments and adds the accr
 
 ## Converting Cash Basis to Accrual Basis {/* #converting-cash-basis-to-accrual-basis */}
 
+<Picture name="late-envelope" />
+
 Exam questions often give cash receipts and payments plus beginning and ending balances, and ask for accrual-basis revenue or expense. The logic follows the T-accounts. Revenue earned this year is the cash collected, adjusted for the change in what customers owe and for the change in what was collected in advance. Expenses incurred are the cash paid, adjusted for the change in what is still owed and for the change in what was paid in advance.
 
 $$
@@ -276,6 +282,8 @@ $$
 \text{Cost of Goods Sold} = \text{Beginning Inventory} + \text{Purchases} - \text{Ending Inventory}
 $$
 
+<Picture name="packages" />
+
 Panda Industries paid suppliers \$100,000 during a year in which its accounts payable to suppliers rose from \$10,000 to \$14,000 and its inventory fell from \$30,000 to \$25,000. Its purchases were \$100,000 + \$14,000 - \$10,000 = \$104,000, and its cost of goods sold was \$30,000 + \$104,000 - \$25,000 = \$109,000. Both changes push cost of goods sold above the cash paid: Panda bought goods it has not yet paid for, and it sold goods it had bought in an earlier year.
 
 ```drawing
@@ -327,6 +335,8 @@ The revenue formula assumes that every receivable either was collected or is sti
 $$
 \text{Accrual Revenue} = \text{Cash Collected} + \text{Ending A/R} - \text{Beginning A/R} + \text{Accounts Written Off}
 $$
+
+<Picture name="closed-store" />
 
 The unearned revenue adjustment still applies when there is one. Suppose Polar Co. collected \$300,000 from customers during the year, its gross accounts receivable rose from \$40,000 to \$50,000, and it wrote off \$4,000 of accounts it could not collect. Its revenue was \$300,000 + \$50,000 - \$40,000 + \$4,000 = \$314,000. The receivables account confirms it: \$40,000 + \$314,000 of sales - \$300,000 collected - \$4,000 written off leaves \$50,000.
 
@@ -391,6 +401,8 @@ table Kodiak's income | Amount
 - Interest accrued | (1,500)
 - (total) Accrual basis | $92,500
 ```
+
+<Picture name="government" />
 
 The U.S. government publishes a walk like this one too. For fiscal 2025, it reported a budget deficit of \$1.78 trillion, which is mostly a cash number, and a net operating cost of \$2.09 trillion, which is on the accrual basis, under federal accounting standards. The [Treasury's reconciliation](https://fiscal.treasury.gov/accounting/us-financial-report/reconciliations-net-operating-cost-and-budget-deficit) goes from one to the other, item by item. The largest item is mostly benefits for federal employees and veterans that were promised but not paid yet.
 
@@ -462,6 +474,8 @@ Accrual equity is modified cash basis equity plus the assets that basis leaves o
 
 ## Income Tax Basis {/* #income-tax-basis */}
 
+<Picture name="tax-return" />
+
 **Income tax basis** statements use the same methods the entity uses to file its federal income tax return, either the **cash method** or the **accrual method** of tax accounting. Owners and lenders of closely held businesses often prefer them because they are cheap to prepare and tie directly to the return. Statements on the tax cash method look much like modified cash basis statements: revenue when collected and expenses when paid, except that equipment is capitalized and recovered through tax depreciation, as tax law requires. Statements on the tax accrual method look more like GAAP statements.
 
 Several items differ from GAAP, and the differences are the usual exam questions:
@@ -529,6 +543,8 @@ Income tax basis statements follow the methods of the tax return. Because their 
 </MultipleChoice>
 
 ### Advance Rent and Lawsuit Losses {/* #advance-rent-and-lawsuit-losses */}
+
+<Picture name="landlord" />
 
 Two more differences come from the tax rules on timing, and they run in opposite directions. **Rent received in advance** is taxable when it is received, whatever accounting method the taxpayer uses and whatever period the rent covers. GAAP defers it as unearned rent until the rent is earned. So income tax basis statements report advance rent as revenue in the year the cash comes in, with no liability for it.
 

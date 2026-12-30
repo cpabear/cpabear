@@ -5,6 +5,8 @@ description: "Consolidation: when it is required, the worksheet, intercompany el
 
 # Consolidated Financial Statements
 
+<Picture name="three-books" />
+
 When a parent controls a subsidiary, the two companies keep separate books, but investors in the parent care about the group as a whole. **Consolidated financial statements** present the parent and its subsidiaries as a **single economic entity**: their assets, liabilities, revenues, and expenses are combined, and every transaction between members of the group is removed. On FAR you will prepare consolidation adjustments and eliminations, report the noncontrolling interest, and find errors in consolidated amounts. This chapter explains when consolidation is required, walks through the common intercompany eliminations, and then shows how each consolidated statement is presented.
 
 ## When Consolidation Is Required {/* #when-consolidation-is-required */}
@@ -34,9 +36,13 @@ cards h=200
 - ![government] Severe government // controls ;; __=yellow Do not__ consolidate
 ```
 
-<RealExample logos="pepsi" title="Owning 100% without control" />
+<RealExample logos="pepsi" title="Owning 100% without control">
+
+<Picture name="locked-cash" />
 
 PepsiCo owned 100% of its businesses in Venezuela, and in 2015 it stopped consolidating them. Currency controls kept those businesses from turning bolivars into dollars, and government rules limited what they could import and how they could be run. PepsiCo concluded that it no longer met the accounting criteria for control, and it recorded charges of \$1.4 billion ([Form 10-K for 2015](https://www.sec.gov/Archives/edgar/data/77476/000007747616000066/R8.htm)).
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00635">
 
@@ -107,6 +113,8 @@ Dr. Accounts payable (Polar)[l]    50,000
 
 None of these eliminations changes consolidated net income. Each removes equal amounts from both sides.
 
+<Picture name="two-pockets" />
+
 Dividends the subsidiary pays to the parent are intercompany too: the group is only moving cash from one pocket to another. If Polar declares \$20,000 of dividends and Bear owns 80%, the \$16,000 Bear received is eliminated against Polar's dividends. (Under the cost method, Bear recorded the \$16,000 as dividend income, so the elimination debits dividend income. Under the equity method, Bear recorded it as a reduction of its investment account, so it is eliminated along with that account.) The other \$4,000, paid to the noncontrolling shareholders, reduces the NCI balance.
 
 <MultipleChoice id="MCQ-FAR-00637">
@@ -129,6 +137,8 @@ Under the cost method, Bear recorded the dividends it received as income, but wi
 ### When the Parent Uses the Equity Method {/* #when-the-parent-uses-the-equity-method */}
 
 In its own books, a parent may carry a subsidiary at cost, so that its income includes the dividends it receives, or it may use the **equity method**. Under the equity method, its income includes a single line, **equity in the subsidiary's earnings**: its share of the subsidiary's net income after the year's depreciation and amortization of the acquisition-date fair value adjustments. Dividends from the subsidiary reduce the investment account instead of counting as income.
+
+<Picture name="explains-books" />
 
 The method the parent uses in its own books does not change the consolidated statements. The worksheet eliminates the equity in earnings, along with the investment account, and puts all of the subsidiary's revenues and expenses in its place, so the subsidiary's income is not counted twice. When there are no intercompany profits to adjust for, the parent's own net income under the equity method equals the net income attributable to the parent in the consolidated statements, a useful check.
 
@@ -167,6 +177,8 @@ Bear's equity in Polar's earnings is 90% × (\$200,000 - \$20,000) = \$162,000, 
 ---
 
 ## Intercompany Inventory Transactions {/* #intercompany-inventory-transactions */}
+
+<Picture name="shelf-to-shelf" />
 
 When one affiliate sells inventory to another, consolidation eliminates the **intercompany sale**, the related **cost of goods sold (COGS)**, and any **unrealized profit** left in ending inventory. From the group's point of view, the profit is earned only when the goods are sold to an outside customer.
 
@@ -304,6 +316,8 @@ Consolidated cost of goods sold is \$1,500,000 - \$200,000 - \$10,000 + \$16,000
 
 ### Markups on Cost and Gross Margins on Sales {/* #markups-on-cost-and-gross-margins-on-sales */}
 
+<Picture name="toy-tag" />
+
 Exam questions often give the intercompany profit as a percentage instead of giving the seller's cost, and the percentage can rest on either of two bases. A **markup on cost** is a percentage of the seller's cost: goods that cost \$100 and are marked up 25% on cost sell for \$125, so the \$25 profit is only 20% of the selling price. A **gross margin on sales** (a gross profit rate) is a percentage of the selling price itself. The buyer carries the goods at the intercompany selling price, so before applying a markup to the buyer's ending inventory, restate it as a share of the selling price:
 
 $$
@@ -351,6 +365,8 @@ When one affiliate sells land to another, the **unrealized gain or loss** is eli
 Dr. Gain on sale of land[g]    30,000
     Cr. Land[a]                        30,000
 ```
+
+<Picture name="empty-lot" />
 
 The land stays on the consolidated balance sheet at its **original cost** of \$100,000 until it is sold outside the group. Until then, each year's worksheet repeats the elimination, charging the \$30,000 to the seller's beginning retained earnings (or, if the parent uses the equity method, to its investment account) instead of the gain. When the buyer finally sells the land to an outside party, the deferred gain is realized: the consolidated gain is the outside price less the group's original cost.
 
@@ -428,6 +444,8 @@ Bear's gain on the sale was \$120,000 - (\$150,000 - \$60,000) = \$30,000, which
 
 ### Upstream Sales of Depreciable Assets {/* #upstream-sales-of-depreciable-assets */}
 
+<Picture name="small-truck-big" />
+
 In the examples above, the parent sold the asset, so the whole unrealized gain came out of the parent's share of income. When the subsidiary is the seller, the gain is part of the subsidiary's net income, and, as with upstream inventory sales, the noncontrolling interest shares in eliminating it. The worksheet entries are the same; what changes is the income on which the NCI's share is based. In the year of the sale, the subsidiary's net income is reduced by the unrealized gain and increased by that year's excess depreciation. In each later year of the asset's life, it is increased by that year's excess depreciation, because that much more of the gain is realized as the group uses the asset.
 
 Polar Co., 80% owned by Bear Co., sells equipment to Bear on January 1, Year 1, at a gain of \$20,000. The equipment has a remaining life of 5 years, so \$4,000 of excess depreciation is eliminated each year. Polar reports net income of \$100,000 for Year 1, including the gain. Its adjusted net income is \$100,000 - \$20,000 + \$4,000 = \$84,000, and the NCI's share is \$16,800 (20%). If Polar again reports \$100,000 in Year 2, its adjusted net income is \$104,000, and the NCI's share is \$20,800.
@@ -453,6 +471,8 @@ Polar's gain was \$90,000 - (\$100,000 - \$40,000) = \$30,000. Bear depreciates 
 
 ## Intercompany Bonds {/* #intercompany-bonds */}
 
+<Picture name="mirror-debt" />
+
 When one affiliate buys the bonds of another from outside investors, the debt is effectively **retired** from the group's point of view: the group now owes the money to itself. The difference between the bonds' carrying amount and the price paid is a **constructive gain or loss** on retirement, reported in consolidated income even though neither company recorded it.
 
 Grizzly Inc. (parent) has \$200,000 of bonds outstanding with a carrying amount of \$196,000. Its subsidiary, Kodiak Partners, buys these bonds on the open market for \$193,000. The constructive gain is \$196,000 - \$193,000 = \$3,000:
@@ -464,9 +484,11 @@ Dr. Bonds payable (Grizzly)[l]         200,000
     Cr. Gain on constructive retirement[g]       3,000
 ```
 
-<RealExample logos="ford" title="Debt that a group owes to itself" />
+<RealExample logos="ford" title="Debt that a group owes to itself">
 
 At the end of 2009, Ford held \$646 million of the debt of its own finance company, Ford Credit. Ford Credit had not retired or cancelled that debt. Even so, Ford's consolidated balance sheet took it out of both marketable securities and debt, because the group owed that money to itself ([Form 10-Q for the third quarter of 2010](https://www.sec.gov/Archives/edgar/data/37996/000115752310006707/a6499435.htm)).
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00645">
 
@@ -488,6 +510,8 @@ From the group's point of view, Bear's purchase retires 40% of Polar's bonds: th
 ---
 
 ## Noncontrolling Interest in Net Income {/* #noncontrolling-interest-in-net-income */}
+
+<Picture name="park-cake" />
 
 Consolidated net income belongs to two groups of owners, so the income statement divides it. The **NCI's share** is the NCI percentage times the subsidiary's net income, after adjusting that income for amortization or depreciation of the acquisition-date fair value adjustments and for unrealized profits on **upstream** sales.
 
@@ -513,9 +537,13 @@ The NCI balance in equity grows by the NCI's share of income and shrinks by divi
 
 If Bear later buys or sells some Polar shares but keeps control, the change is a transaction between owners, not a sale of a business. No gain or loss is recognized: the NCI balance is adjusted for the change in ownership, and any difference between the price and that adjustment goes to Bear's additional paid-in capital. Losing control is different: the subsidiary is deconsolidated and a gain or loss is recognized, as the BAR chapter on [consolidated financial statements](../../bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements.md#control-is-lost-deconsolidation) shows.
 
-<RealExample logos="walmart" title="Two stakes that changed, with no gain or loss" />
+<RealExample logos="walmart" title="Two stakes that changed, with no gain or loss">
+
+<Picture name="phone-shop" />
 
 Walmart's share of two companies changed in fiscal 2024, and it kept control of both. It bought more of Flipkart, its online store in India, which took it from about 75% to about 85%, and its additional paid-in capital went down by about \$1.1 billion. New investors put about \$0.7 billion into PhonePe, another of its companies in India, which took Walmart from about 89% to about 84%, and its additional paid-in capital went up by about \$0.6 billion. Neither deal put a gain or a loss in its income ([Form 10-K for fiscal 2024](https://stock.walmart.com/_assets/_0a9c01083bcefd96c2d04ff77202e4c1/walmart/db/950/9651/annual_report/Walmart_2024-AR-10K_Searchable.pdf), page 57 and note 3).
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00646">
 
@@ -565,9 +593,13 @@ A parent that reports earnings per share (EPS) computes it for its own common st
 
 Continuing the example above, Bear Co. reports consolidated net income of \$500,000, of which \$483,200 is attributable to Bear. If Bear has 100,000 common shares outstanding all year and no preferred stock, its basic EPS is \$483,200 ÷ 100,000 = \$4.83, not \$5.00. Diluted EPS starts from the same amount.
 
-<RealExample logos="disney" title="ESPN's other owners, and Disney's EPS" />
+<RealExample logos="disney" title="ESPN's other owners, and Disney's EPS">
+
+<Picture name="share-price" />
 
 Disney's fiscal 2026 statements go from the whole group's income to the parent's EPS. At the end of that year, Disney had an effective 72% interest in ESPN, and its statements include all of ESPN. Its net income was \$10.6 billion, and \$0.7 billion of that went to the noncontrolling interests in businesses such as ESPN. The other \$9.9 billion belonged to Disney's shareholders, and that is the amount behind its diluted EPS of \$5.63 ([income statement](https://www.sec.gov/Archives/edgar/data/1744489/000174448926000066/R3.htm) and [ESPN note](https://www.sec.gov/Archives/edgar/data/1744489/000174448926000066/R12.htm) in its Form 10-K).
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00648">
 
@@ -597,6 +629,8 @@ Basic EPS is computed for the parent's common stockholders. Net income attributa
 **Comprehensive income.** The other comprehensive income (OCI) items of the parent and subsidiary are combined, and comprehensive income is divided between the parent and the NCI in the same way.
 
 **Statement of changes in equity.** Show the parent's equity accounts (common stock, additional paid-in capital, retained earnings, and accumulated other comprehensive income) and, in a separate column, the NCI balance and its changes.
+
+<Picture name="park-deal" />
 
 **Statement of cash flows.** Cash paid for an acquisition is an **investing** outflow, reported net of the subsidiary's cash acquired. Only the subsidiary's post-acquisition cash flows are included, and intercompany cash flows are eliminated. If Bear Co. pays \$640,000 cash for 80% of Polar Co. and Polar holds \$40,000 of cash at acquisition, Bear reports an investing outflow of \$600,000 (\$640,000 - \$40,000). Dividends the subsidiary pays to noncontrolling shareholders leave the group, so they are a **financing** outflow; dividends paid to the parent are eliminated.
 
@@ -637,6 +671,8 @@ The group spent \$900,000 of cash but gained Polar's \$60,000, so the net invest
 ### Cash Flows and the Noncontrolling Interest {/* #cash-flows-and-the-noncontrolling-interest */}
 
 Two more rules for the consolidated statement of cash flows involve the NCI. First, under the indirect method, the reconciliation of operating cash flows starts from **consolidated net income**, including the NCI's share. All of the subsidiary's operating cash flows are the group's, and the split of income between the parent and the NCI is an allocation, not a cash flow, so the NCI's share is neither deducted nor added back.
+
+<Picture name="two-envelopes" />
 
 Second, cash flows between the group and the noncontrolling shareholders are **financing** activities, like those with the parent's own stockholders, because the NCI is part of consolidated equity. They include dividends paid to the noncontrolling shareholders, cash received when the parent sells some of its subsidiary shares and keeps control, and cash the parent pays to buy shares from the noncontrolling shareholders. Buying more shares of a subsidiary the parent already controls is a transaction between owners, so it is not an investing activity; paying cash to obtain control is.
 
@@ -691,6 +727,8 @@ Cash flows with the noncontrolling shareholders are financing activities, like t
 ---
 
 ## Pushdown Accounting {/* #pushdown-accounting */}
+
+<Picture name="ledger" />
 
 Normally the acquirer's new basis in the subsidiary's assets exists only in the consolidation worksheet. **Pushdown accounting** is an optional election that lets the acquired company reflect that new basis in its **own standalone financial statements**. The subsidiary may elect it each time an acquirer obtains control, in the period of the change in control or later (a later election is a change in accounting principle). Once made, the election is irrevocable.
 

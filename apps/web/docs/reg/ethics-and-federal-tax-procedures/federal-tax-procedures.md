@@ -7,6 +7,8 @@ description: "IRS audits, appeals, tax courts, the statute of limitations, taxpa
 
 ## Introduction {/* #introduction */}
 
+<Picture name="tax-return" />
+
 The federal income tax runs on **self-assessment**: taxpayers compute their own tax, file a return, and pay what they owe. The IRS then checks a small share of returns through examinations. When a taxpayer disagrees with the result, the dispute moves through IRS Appeals and, if necessary, the courts. This chapter follows that path, then covers the rules that decide how exposed a return is along the way: how long the IRS has to act, when a position must be disclosed, what substantiation is enough, which penalties apply, and how much weight each source of tax law carries. It ends with the reporting rules for foreign bank accounts.
 
 The rules for tax return preparers and the penalties imposed on them are covered in [Ethics and Responsibilities in Tax Practice](./ethics-and-responsibilities-in-tax-practice.md).
@@ -74,6 +76,8 @@ The IRS conducts three types of audits. A correspondence audit is handled entire
 
 ### Math Error Notices {/* #math-error-notices */}
 
+<Picture name="one-digit" />
+
 Not every IRS adjustment is an audit. For a **mathematical or clerical error**, the IRS may assess the corrected tax directly and send a math error notice. The taxpayer then has 60 days to ask the IRS to abate the assessment, and if the taxpayer does, the IRS must follow the normal deficiency procedures described below. The Code lists which errors count, and leaving off a correct identification number that a credit requires, such as a child's on a child tax credit claim or a student's on an education credit claim, has long been one. OBBBA added a missing or incorrect Social Security number on a claim for the new senior, tips, and overtime deductions, and it carried the rule over to the Social Security numbers it now requires for the child tax credit (the taxpayer's own as well as the child's, from 2025) and the education credits (from 2026). A 2025 law, P.L. 119-39, also requires each math error notice to explain the error in plain language and state the abatement deadline. It applies to notices sent after November 25, 2026, so it becomes eligible for testing in the third quarter of 2027.
 
 <MultipleChoice id="MCQ-REG-00049">
@@ -115,6 +119,8 @@ flowchart TD
 
 The **30-day letter** tells the taxpayer about the proposed changes and the right to appeal. It is an administrative step, not a statutory notice.
 
+<Picture name="appeals-talk" />
+
 An **Appeals conference** is an informal meeting with an Appeals Officer. The Independent Office of Appeals is separate from the examination function and may settle a case based on the **hazards of litigation**, meaning its estimate of how likely the IRS is to win in court.
 
 The **90-day letter**, or **statutory notice of deficiency**, is legally required before the IRS can assess additional income tax. The taxpayer has **90 days** (150 days if the notice is addressed to a taxpayer outside the United States) to file a petition with the U.S. Tax Court. If no petition is filed, the deficiency is assessed and the IRS may begin collection. The IRS cannot extend this period. A taxpayer who lets it pass can still litigate, but generally only by paying the tax and suing for a refund in a district court or the Court of Federal Claims. (The federal courts of appeals are split on whether the Tax Court may ever excuse a late petition for reasons of fairness, so treat the deadline as firm.)
@@ -149,6 +155,8 @@ A taxpayer who litigates chooses among three trial courts. The choice turns on w
 | **U.S. Tax Court** | **No** | **No** | Judges specialize in tax; the most common forum; petition due within 90 days of the notice of deficiency |
 | **U.S. District Court** | **Yes** (pay, then sue for a refund) | **Yes**, the only forum with a jury | General jurisdiction; follows the law of its circuit |
 | **U.S. Court of Federal Claims** | **Yes** (pay, then sue for a refund) | **No** | Sits in Washington, D.C.; appeals go to the Federal Circuit |
+
+<Picture name="too-late" />
 
 A refund suit has deadlines of its own (§6532(a)). The taxpayer first files a claim for refund with the IRS, and may sue once the IRS denies the claim or **6 months** pass without a decision. The suit must be filed within **2 years** after the IRS mails its notice denying the claim.
 
@@ -244,6 +252,8 @@ timeline 0..6 pad=90
 - span gray row=2 0..6 6 years, if over 25% was left out
 ```
 
+<Picture name="two-partners" />
+
 A fraudulent return has no such date, and telling the truth later does not create one. Two partners in an electrical business filed false returns for 1965 through 1969. In 1971, they filed honest amended returns and paid the tax. When the IRS billed them for fraud penalties in 1977, they said that the 3 years had run out. In 1984, the Supreme Court [ruled for the IRS](https://static.case.law/us/464/html/0386-01.html): the first returns were false, so there was no time limit. A taxpayer who never filed is better off here, because an honest return, however late, does start the 3 years.
 
 When a federally declared disaster strikes, the IRS may **postpone** filing and payment deadlines for affected taxpayers by up to one year. Under a 2025 law (P.L. 119-29), it may now do the same, at a governor's request, for a qualifying disaster declared by a state.
@@ -285,6 +295,8 @@ A refund claim must be filed within 3 years from the time the return was filed o
 ### Measuring an Omission of Gross Income {/* #measuring-an-omission-of-gross-income */}
 
 The 6-year period applies when a return omits more than 25% of the **gross income stated in the return**. Two rules decide what goes into that comparison.
+
+<Picture name="register" />
 
 First, for a trade or business, gross income here means **gross receipts**: the amounts received or accrued from selling goods or services, **before subtracting cost of goods sold**. That is not the usual meaning of gross income, which for a seller of goods is sales less cost of sales. Using gross receipts makes the base larger, so a business must leave out more before the 6-year period applies.
 
@@ -354,6 +366,8 @@ Substantial authority is an **objective** test. It asks whether the weight of th
 
 ### Disclosing a Position {/* #disclosing-a-position */}
 
+<Picture name="form" />
+
 A taxpayer discloses an uncertain position on **Form 8275**, or on **Form 8275-R** if the position is contrary to a Treasury regulation. Disclosure lowers the standard the position must meet from substantial authority to reasonable basis. It does **not** protect a position with no reasonable basis, a tax shelter position, or an item the taxpayer failed to substantiate or keep records for.
 
 ```drawing
@@ -417,6 +431,8 @@ Section 274(d) requires adequate records or sufficient evidence for travel, gift
 
 #### When the Burden of Proof Shifts to the IRS {/* #when-the-burden-of-proof-shifts-to-the-irs */}
 
+<Picture name="filing-cabinet" />
+
 The taxpayer's burden of proof is the general rule, and §7491 provides the exception. In a court proceeding, the burden of proof on a **factual issue** shifts to the IRS if the taxpayer introduces **credible evidence** on that issue and meets three conditions:
 
 1. The taxpayer complied with the substantiation requirements for the item.
@@ -445,6 +461,8 @@ Under §7491, the burden of proof on a factual issue shifts to the IRS only if t
 </MultipleChoice>
 
 ### Reasonable Cause and Good Faith {/* #reasonable-cause-and-good-faith */}
+
+<Picture name="client-visit" />
 
 A taxpayer can avoid the accuracy-related penalty by showing **reasonable cause** for the underpayment **and** that the taxpayer acted in **good faith**. The defense does **not** save a taxpayer from the fraud penalty in practice, because fraud is the opposite of good faith. The IRS looks at the taxpayer's efforts to find the correct tax, the complexity of the issue, and whether the taxpayer reasonably relied on advice from a competent tax professional. The defense is the only way out for a tax shelter item, which gets no reduction for substantial authority or disclosure. For a corporation's tax shelter item, or any reportable transaction, it requires at least substantial authority and a reasonable belief that the position is more likely than not to be sustained, and a reportable transaction must also have been adequately disclosed.
 
@@ -496,6 +514,8 @@ stack max=5000 Each of the 3 months: $5,000
 - green 500 $500 ;; Paying late, 0.5%
 ```
 
+<Picture name="missed-date" />
+
 Reasonable cause can excuse a late return, but leaving the job to somebody else does not count. The executor of an estate hired a lawyer to file the estate tax return, the lawyer's office left the due date off its calendar, and the return went in about three months late. In 1985, the Supreme Court [let the penalty stand](https://static.case.law/us/469/html/0241-01.html). The same penalty and the same defense apply to income tax returns. Relying on a professional's advice about what the law says is another matter, and can be reasonable cause.
 
 <MultipleChoice id="MCQ-REG-00061">
@@ -518,6 +538,8 @@ Both penalties are based on the tax not paid by the due date, \$40,000, and both
 #### Extensions and the Failure-to-Pay Penalty {/* #extensions-and-the-failure-to-pay-penalty */}
 
 An extension of time to **file** is not an extension of time to **pay**. An individual who files Form 4868 gets 6 more months to file, so no failure-to-file penalty applies if the return is filed by the extended due date. But tax still unpaid after the original due date accrues interest, and the failure-to-pay penalty runs on it from the original due date until it is paid.
+
+<Picture name="nadia" />
 
 The regulations soften this for an individual with an automatic extension. **Reasonable cause is presumed** for the extension period, so no failure-to-pay penalty applies for it, if both of these are true:
 
@@ -566,6 +588,8 @@ The accuracy-related penalty is **20% of the underpayment** attributable to any 
 | **Substantial valuation misstatement** | The value or adjusted basis claimed for property is **150% or more** of the correct amount. The rate doubles to **40%** for a **gross** valuation misstatement (200% or more). Neither rate applies unless the year's underpayment from valuation misstatements exceeds **\$5,000**, or \$10,000 for most C corporations |
 | **Overstated charitable deduction for non-itemizers** | Any overstatement of the deduction for cash gifts by a taxpayer who takes the standard deduction (§170(p), available from 2026). The rate is **50%** |
 
+<Picture name="hal" />
+
 Once an understatement is substantial, the 20% penalty applies to the whole underpayment it causes, not just to the part above the threshold. Items that have substantial authority, or that were adequately disclosed and have a reasonable basis, are left out of the understatement first (never a tax shelter item).
 
 Say that Hal, a house painter who does not claim the QBI deduction, owes \$80,000 of tax for the year and reports \$60,000. The threshold is \$8,000, 10% of the correct tax, and the understatement of \$20,000 is well over it. The penalty is 20% of the whole \$20,000, or \$4,000.
@@ -606,6 +630,8 @@ The understatement is \$60,000 - \$54,000 = \$6,000. For an individual, it is su
 | **Criminal tax evasion (§7201)** | A felony punishable by fines and up to **5 years** in prison | The government must prove guilt **beyond a reasonable doubt** |
 
 The civil fraud penalty and the accuracy-related penalty cannot apply to the same part of an underpayment. Once fraud is established for an amount, §6663 replaces §6662 for that amount. If the IRS proves that any part of an underpayment is due to fraud, the **entire** underpayment is treated as due to fraud, except any part the taxpayer proves, by a preponderance of the evidence, is not. The accuracy-related penalty can still apply to that remaining part.
+
+<Picture name="ticker" />
 
 The two burdens of proof also mean that a person can be cleared of the crime and still owe the penalty. Charles Mitchell, the chairman of the National City Company, claimed a loss of about \$2.9 million for 1929 on bank stock that he said he had sold to his wife. He was tried for tax evasion and found not guilty. The IRS charged him the civil fraud penalty anyway, which was 50% at the time, and in 1938 the Supreme Court [said that it could](https://static.case.law/us/303/html/0391-01.html).
 
@@ -708,6 +734,8 @@ Not every source of tax law carries the same weight. **Primary authority** comes
 | **Administrative** | Treasury regulations (final, temporary, proposed), revenue rulings, revenue procedures, private letter rulings, notices | Final regulations carry the most weight, then temporary regulations. Proposed regulations do not bind anyone. Revenue rulings and procedures bind the IRS and can be relied on by any taxpayer with the same facts. A private letter ruling binds the IRS only for the taxpayer who requested it |
 | **Judicial** | Supreme Court, Courts of Appeals, Tax Court, district courts, Court of Federal Claims | A Supreme Court decision binds every court. A Court of Appeals decision binds the trial courts in its circuit, and the Tax Court follows the law of the circuit to which a case would be appealed |
 
+<Picture name="kitchen-move" />
+
 The last row matters most when two courts of appeals disagree. Here is a made-up example, rulings and all. Two hotel companies, Sun Bear Inc. in Miami and Black Bear Inc. in Denver, each move a kitchen. The court of appeals for Miami has ruled that a company can deduct such a cost in one year, and the one for Denver that it has to be spread over many years. Under the *Golsen* rule, from a [1970 Tax Court case](https://static.case.law/tc/54/html/0742-01.html), the Tax Court gives each hotel the answer of its own circuit, so it decides the same question in two ways.
 
 ```drawing
@@ -724,6 +752,8 @@ buckets h=210
 ```
 
 How courts treat Treasury regulations changed in 2024. In ***Loper Bright Enterprises v. Raimondo***, the Supreme Court overruled the *Chevron* doctrine. Courts no longer defer to an agency's reasonable reading of an ambiguous statute; they decide for themselves what the statute means. Regulations remain highly persuasive, and courts still respect them where Congress expressly gave Treasury the authority to fill in details. But do not describe *Chevron* deference as current law.
+
+<Picture name="law-scale" />
 
 For the **substantial authority** test, the regulations list what counts: the Code and other statutes; proposed, temporary, and final regulations; revenue rulings and revenue procedures; tax treaties and Treasury's explanations of them; court cases; congressional committee reports and the Joint Committee on Taxation's General Explanation (the "Blue Book"); private letter rulings and technical advice memoranda; and IRS notices, announcements, and press releases. Conclusions in treatises, journal articles, legal opinions, and opinions of other tax professionals are **not** authority, no matter how well reasoned.
 
@@ -779,6 +809,8 @@ The Tax Court issues regular opinions on new or important points of law, memoran
 
 ## Reporting Foreign Accounts (FBAR) {/* #reporting-foreign-accounts-fbar */}
 
+<Picture name="passport" />
+
 A U.S. person (a citizen, resident, or domestic entity) with a financial interest in, or signature authority over, **foreign financial accounts** must file a **Report of Foreign Bank and Financial Accounts (FBAR)**, FinCEN Form 114, if the **aggregate** value of those accounts exceeds **\$10,000** at any time during the calendar year.
 
 - The FBAR is filed electronically with the **Financial Crimes Enforcement Network (FinCEN)**, not with the tax return, although the IRS enforces it.
@@ -794,9 +826,13 @@ A U.S. person (a citizen, resident, or domestic entity) with a financial interes
 | **Willful** | The greater of \$100,000 (adjusted for inflation) or 50% of the account balance at the time of the violation |
 | **Criminal** | Fines and imprisonment for willful violations |
 
-<RealExample logos="ty" title="A foreign account that was not reported" />
+<RealExample logos="ty" title="A foreign account that was not reported">
+
+<Picture name="mountain-safe" />
 
 A willful violation can cost far more than the tax. Ty Warner, who created Beanie Babies, hid money in a Swiss bank and evaded \$5.6 million of U.S. tax. Warner pleaded guilty to tax evasion, paid back the tax, and [paid a separate penalty of \$53.6 million](https://static.case.law/f3d/792/html/0847-01.html) for not reporting the account. That was half of its highest balance in 2008, and almost ten times the tax.
+
+</RealExample>
 
 The FBAR is separate from **Form 8938**, which certain taxpayers attach to their income tax return to report specified foreign financial assets above higher thresholds. A taxpayer may have to file both.
 
@@ -829,6 +865,8 @@ The FBAR reaches more than the accounts a person owns outright. A U.S. person co
 
 - **Financial interest.** The person is the owner of record or holds legal title, even for someone else's benefit, or an agent or nominee holds the account for the person. A person also has a financial interest in the accounts of a corporation in which the person owns, directly or indirectly, **more than 50%** of the vote or value, and of a partnership in which the person owns more than 50% of the profits or capital.
 - **Signature authority.** The person can control the disposition of money or other assets in the account by direct communication with the financial institution, alone or together with someone else. An employee with signature authority over an employer's foreign account must file even though the employee owns none of it. Exceptions cover officers and employees of certain banks, other regulated financial institutions, and publicly traded companies.
+
+<Picture name="ledger" />
 
 A person who must file also keeps records of each account, including its name, number, institution, type, and maximum value during the year, for **5 years**.
 

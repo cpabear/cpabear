@@ -5,6 +5,8 @@ description: "Trading, AFS, and HTM debt securities, equity securities, and the 
 
 # Investments
 
+<Picture name="sold-bond" />
+
 Companies invest surplus cash in other entities' bonds and stock, and some buy large enough stakes to influence how the other company is run. The accounting for these investments turns on one idea: **classification drives measurement**. The category an investment falls into determines whether it is carried at fair value or amortized cost, and whether changes in its value hit net income, other comprehensive income, or neither. This chapter covers debt securities first, then equity securities, then the equity method for investments that give the investor significant influence.
 
 ## Financial Instruments {/* #financial-instruments */}
@@ -31,6 +33,8 @@ cards h=230
 | Unrealized gains and losses | Net income | Other comprehensive income (OCI), except credit losses | Not recognized |
 | Credit losses           | Not separately recognized (already in fair value) | Allowance, through net income, limited to the excess of amortized cost over fair value | Allowance for lifetime expected credit losses, through net income |
 | Classification          | Usually current | Current or noncurrent | Noncurrent unless maturing within one year |
+
+<Picture name="bond" />
 
 Interest income on all three categories is recognized using the effective interest method, so any premium or discount is amortized over the life of the security.
 
@@ -104,6 +108,8 @@ Dr. Unrealized loss on AFS (OCI)[oci]  3,000
     Cr. Investment in AFS securities[a]     3,000
 ```
 
+<Picture name="share-drop" />
+
 The investment is now reported at its \$92,000 fair value: \$100,000 of amortized cost, less the \$5,000 allowance and the \$3,000 noncredit decline recorded through OCI. If the credit outlook later improves, the allowance is reduced and the recovery goes to net income.
 
 One case skips the allowance. If Polar **intends to sell** the security, or **more likely than not will be required to sell** it before its amortized cost is recovered, the entire \$8,000 excess of amortized cost over fair value is recognized in net income, and the amortized cost basis is written down to \$92,000.
@@ -121,7 +127,9 @@ stack max=8000 Polar intends to sell the bonds
 
 When an AFS security is sold, the realized gain or loss (proceeds minus amortized cost) goes to net income. The unrealized gain or loss already recorded in OCI for that security is removed with a **reclassification adjustment**, so it is not counted twice in comprehensive income. The [Statement of Comprehensive Income](../financial-statement-presentation/comprehensive-income.md) chapter works through the entries.
 
-<RealExample logos="svb" title="A profit in net income, and a loss in OCI" />
+<RealExample logos="svb" title="A profit in net income, and a loss in OCI">
+
+<Picture name="failed-bank" />
 
 Silicon Valley Bank shows how much can wait in OCI. At the end of 2022, its parent, SVB Financial Group, had AFS securities that had cost about \$28.6 billion and had a fair value of about \$26.1 billion. The balance sheet showed the fair value, but because the bank had not sold the securities, the drop went to OCI. The company's [Form 10-K for 2022](https://www.sec.gov/Archives/edgar/data/719739/000071973923000021/R6.htm) reported a profit and, beside it, a comprehensive loss:
 
@@ -143,6 +151,8 @@ small SVB Financial Group, 2022, in billions, rounded
 ```
 
 On March 8, 2023, SVB [said](https://www.sec.gov/Archives/edgar/data/719739/000119312523064680/d430920dex991.htm) that it had sold substantially all of its AFS securities, at a loss of about \$1.8 billion after tax. Once they were sold, the loss had to go to net income. Two days later, the bank was closed.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00264">
 
@@ -225,6 +235,8 @@ Dr. Investment in HTM securities[a]       713
     Cr. Interest income[r]                  6,713
 ```
 
+<Picture name="coin-sprout" />
+
 After the first year, the carrying amount is \$96,613 (\$95,900 + \$713), and it reaches the \$100,000 face amount at maturity.
 
 A premium works the other way. Had the market rate been 5%, Grizzly would have paid \$104,329 for the same bond. It would have received more cash each year than it earned, and amortizing the premium would have brought the carrying amount down to \$100,000:
@@ -253,9 +265,13 @@ Dr. Credit loss expense[x]               1,200
 
 The bond is then reported at \$95,413, its amortized cost of \$96,613 less the allowance.
 
-<RealExample logos="svb" title="A drop in value shown only in parentheses" />
+<RealExample logos="svb" title="A drop in value shown only in parentheses">
+
+<Picture name="ignore-price" />
 
 The allowance covers expected credit losses only, not a drop in the bond's market price. At the end of 2022, the [balance sheet](https://www.sec.gov/Archives/edgar/data/719739/000071973923000021/R3.htm) of Silicon Valley Bank's parent had \$91.3 billion of HTM securities at amortized cost, and gave their fair value, \$76.2 billion, in parentheses on the same line. The allowance on them was only \$6 million, because the gap of about \$15 billion was not about borrowers who could not pay. It was in neither net income nor equity, and the company's whole equity was \$16.3 billion.
+
+</RealExample>
 
 Because the HTM category depends on intent, selling or transferring an HTM security before maturity is a serious matter. Outside narrow exceptions (such as a significant deterioration in the issuer's credit), a sale calls into question the entity's intent to hold its other HTM securities, which can "taint" the entire portfolio and force it into AFS.
 
@@ -304,6 +320,8 @@ Held-to-maturity securities are reported at amortized cost less an allowance for
 
 An AFS bond bought at a discount or premium is tracked at two amounts at once. Interest income is measured exactly as for an HTM bond: the effective interest method applied to **amortized cost**, never to fair value. The fair value remeasurement is a separate layer on top. At each reporting date, the unrealized holding gain or loss is fair value minus amortized cost, and the amount recorded in OCI for the period is the change in that difference since the last balance sheet date.
 
+<Picture name="move-drawer" />
+
 Suppose Grizzly had classified the \$100,000, 6% bond from the HTM example, bought for \$95,900 to yield 7%, as AFS instead. Interest income for the first year is still \$6,713, and amortized cost rises to \$96,613. If fair value at year-end is \$98,000, the unrealized gain is \$98,000 - \$96,613 = \$1,387, not the \$2,100 rise from the purchase price, because \$713 of that rise is discount amortization already reported as interest income:
 
 ```journal
@@ -342,6 +360,8 @@ Interest income on an available-for-sale bond is measured on amortized cost, jus
 #### Following One Bond from Year to Year {/* #following-one-bond-from-year-to-year */}
 
 Over several years, it helps to treat the gap between fair value and amortized cost as a **balance**. At each reporting date, work out what the gap is now, compare it with what the books already have, and record only the difference in OCI. Keeping the gap in an account of its own, a fair value adjustment, leaves the investment account at amortized cost, which is the amount that interest income needs.
+
+<Picture name="bike-bond" />
 
 On January 1, Year 1, Kodiak Corp. pays \$90,000 for a power company's 7% bond with a face amount of \$100,000. The price yields 10%, the bond pays interest each December 31, and Kodiak classifies it as AFS. Its fair value is \$95,000 at the end of Year 1 and \$93,200 at the end of Year 2, with no credit losses. Ignoring income taxes:
 
@@ -428,6 +448,8 @@ chart h=560 x=0..3 y=80000..100000:5000 $ xt="1 Year 1, 2 Year 2, 3 Year 3" righ
 - span 3,96620 3,84620 dx=0 anchor=start ;; $12,000
 ```
 
+<Picture name="lost-customer" />
+
 Kodiak does not intend to sell the bond and will probably not have to before its price recovers. It estimates the cash that it still expects to collect, and the present value of that cash, at the bond's original 10% effective rate, is \$88,620. The gap is now split in two:
 
 - **The whole gap:** \$96,620 - \$84,620 = \$12,000.
@@ -497,6 +519,8 @@ The allowance on an available-for-sale bond is the smaller of the credit loss an
 
 #### Selling a Bond That Has an Allowance {/* #selling-a-bond-that-has-an-allowance */}
 
+<Picture name="bond-offer" />
+
 Early in January of Year 4, a buyer offers Kodiak \$84,620, the bond's fair value, and Kodiak, which had not planned to sell, accepts. The credit loss has already been in net income, so the loss on the sale is measured from amortized cost **less the allowance**: \$84,620 - (\$96,620 - \$8,000) = (\$4,000). That is the loss that was in AOCI, and a reclassification adjustment takes it out:
 
 ```journal
@@ -522,9 +546,13 @@ The total can be checked against cash. Kodiak received \$21,000 of interest and 
 
 Timing matters here. Had Kodiak decided to sell before the end of Year 3, the whole \$12,000 gap would have been in Year 3 net income, with no allowance and nothing left in AOCI. And if Kodiak decides to sell in Year 4 but still holds the bond at its next reporting date, the allowance is written off against amortized cost, and the rest of the gap goes to net income then, as an impairment loss. The sale itself adds only the change in price since that date.
 
-<RealExample logos="berkshire-hathaway" title="Most of the loss came before the sale" />
+<RealExample logos="berkshire-hathaway" title="Most of the loss came before the sale">
+
+<Picture name="power-plant" />
 
 Berkshire Hathaway bought about \$2 billion of bonds of Energy Future Holdings, a Texas power company whose prospects depended on the price of natural gas. The price fell, and Berkshire wrote the bonds down through net income, by about \$1 billion in 2010 and \$390 million in 2011 ([annual report for 2011](https://www.berkshirehathaway.com/2011ar/2011ar.pdf)), and by \$337 million in 2012 and \$228 million in 2013 ([annual report for 2013](https://www.berkshirehathaway.com/2013ar/2013ar.pdf)). Then, in 2013, it sold them for \$259 million. With the \$837 million of interest that it had received, its loss before tax was \$873 million ([shareholder letter for 2013](https://www.berkshirehathaway.com/letters/2013ltr.pdf)). That was under the rule before ASU 2016-13, when a write-down lowered the bond's cost for good. Today, the credit loss goes in an allowance, which can be reversed if the outlook improves.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-01549">
 
@@ -730,9 +758,13 @@ stack max=7000 From $30,000 to $37,000
 - green 3000 $3,000 ;; In net income // at the sale
 ```
 
-<RealExample logos="berkshire-hathaway" title="Stock gains one year, stock losses the next" />
+<RealExample logos="berkshire-hathaway" title="Stock gains one year, stock losses the next">
+
+<Picture name="shares" />
 
 With a large portfolio of stocks, these changes can outweigh everything else a company earns. Berkshire Hathaway reported about \$78.5 billion of investment and derivative gains for 2021 and net earnings of about \$89.8 billion. For 2022, the same line was a loss of about \$67.9 billion, and the company [reported](https://www.sec.gov/Archives/edgar/data/1067983/000095017023004451/R4.htm) a net loss of about \$22.8 billion. The changes count whether or not the stocks are sold.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00271">
 
@@ -812,6 +844,8 @@ Under the measurement alternative, the carrying amount is cost, plus or minus ob
 
 ## Equity Method Investments {/* #equity-method-investments */}
 
+<Picture name="panda-board" />
+
 When an investor holds enough voting stock to have **significant influence** over the investee's operating and financial policies, but not control, fair value no longer tells the whole story. The investor applies the **equity method** under ASC 323.
 
 Ownership of **20% to 50%** of the voting stock creates a **rebuttable presumption** of significant influence. The presumption can be overcome by evidence such as the investee's successful opposition to the investor's influence, and significant influence can exist below 20%. Indicators include representation on the board of directors, participation in policy-making, material transactions between the two companies, interchange of managerial personnel, and technological dependency. An investor that qualifies for the equity method may instead elect the fair value option.
@@ -832,11 +866,15 @@ timeline 0..100 pad=60
 - 100 100%
 ```
 
-<RealExample logos="coca-cola" title="Three bottlers under the equity method" />
+<RealExample logos="coca-cola" title="Three bottlers under the equity method">
 
 The Coca-Cola Company owns part of many of the companies that bottle its drinks. At the end of 2025, it owned 28% of Coca-Cola FEMSA, 22% of Coca-Cola HBC, and 18% of Coca-Cola Europacific Partners, and [it used the equity method](https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/R15.htm) for all three, although the last stake is below 20%.
 
+</RealExample>
+
 ### Core Mechanics {/* #core-mechanics */}
+
+<Picture name="piggybank" />
 
 The equity method treats the investor's share of the investee's results as if the investor had earned it directly:
 
@@ -878,9 +916,13 @@ tacct Investment in Sloth Security
 - left (total) Year-end | 645,000
 ```
 
-<RealExample logos="coca-cola" title="Twice as much income as cash" />
+<RealExample logos="coca-cola" title="Twice as much income as cash">
 
 So the investor's income and the cash it receives can be far apart. In 2025, Coca-Cola's share of the profits of its equity method companies added about \$2.0 billion to its income, but the [dividends it received from them](https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/R15.htm) were only about \$1.0 billion.
+
+</RealExample>
+
+<Picture name="empty-jar" />
 
 If the investee reports losses, the investor records its share until the investment reaches zero and then generally stops, unless it has guaranteed the investee's obligations or committed to provide more support.
 
@@ -907,6 +949,8 @@ Bear's share of the Year 2 loss is \$120,000 (40% × \$300,000). With no guarant
 
 An investor that has also bought the investee's preferred stock or bonds, or lent it money, can lose that too. So when the common stock is at zero, its share of the losses goes on to its **preferred stock, debt securities, loans, and advances**, starting with the one that would be paid last if the investee closed: preferred stock before a loan, for example. From there on, the share is not simply the common stock percentage. One accepted way is to use the investor's part of each layer: an investor that made 60% of the loans takes 60% of the losses that reach the loans. The recording stops when all of them are at zero, and the investor keeps track of the rest outside its books.
 
+<Picture name="jar-pour" />
+
 When profits return, the investor's share goes back the other way. It first covers the losses that were never recorded, then restores the loan, then the preferred stock, and last the common stock. Each period, the investor records these losses first. Only then does it test what is left of the loan and the other investments under their own rules, such as the one for expected credit losses.
 
 In two cases, the investor goes on past zero:
@@ -914,9 +958,11 @@ In two cases, the investor goes on past zero:
 - **A promise.** If the investor guaranteed the investee's debts or committed to more support, it records its share of the losses up to that amount, as a liability.
 - **One bad event.** If a quick return to profit seems assured, as after a single large loss at a company that normally makes money, the investor keeps recording its share.
 
-<RealExample logos="amazon" title="Down to almost nothing in three years" />
+<RealExample logos="amazon" title="Down to almost nothing in three years">
 
 Around 2000, Amazon owned large stakes in other young internet companies, such as Pets.com and drugstore.com, and used the equity method for them. They lost money, and Amazon's share of the losses was \$305 million in 2000 alone. New investments and mergers also moved the account, but it fell from \$227 million at the end of 1999 to \$52 million a year later, with Pets.com at zero, and to less than \$1 million [at the end of 2002](https://www.sec.gov/Archives/edgar/data/1018724/000095014903000355/v87419ore10vk.htm). Its [report for 2000](https://www.sec.gov/Archives/edgar/data/1018724/000103221001500087/d10k405.txt) gives the rule in one sentence: "Equity-method losses reduce our underlying investment balances until the recorded basis is reduced to zero."
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-01612">
 
@@ -993,6 +1039,8 @@ An investor's share of earnings is computed after the investee's cumulative pref
 
 ### Excess of Cost Over Book Value {/* #excess-of-cost-over-book-value */}
 
+<Picture name="layer-cake" />
+
 An investor usually pays more than its share of the investee's **book value**, because the investee's assets are worth more than their carrying amounts and because of goodwill. The excess is allocated first to identifiable assets whose fair value exceeds book value, with any remainder treated as goodwill. The investor does not record these amounts separately; they are part of the single investment account, but they affect the income it recognizes:
 
 | Item | Treatment |
@@ -1057,6 +1105,8 @@ Bear's \$1,000,000 cost exceeds its \$800,000 share of Polar's book value (40% �
 
 #### Intra-Entity Profits {/* #intra-entity-profits */}
 
+<Picture name="last-fences" />
+
 When an investor and its equity method investee sell goods to each other, part of the profit on the sale is, in effect, profit the investor made dealing with itself. Until the buyer resells the goods to an outside party, the investor eliminates **its percentage** of the profit still held in the buyer's inventory. The rule is the same whether the investor sells to the investee (a downstream sale) or the investee sells to the investor (an upstream sale), and the elimination reduces both equity in earnings and the investment account. When the goods are resold in a later year, the deferred profit is recognized then.
 
 Panda, which owns 30% of Sloth Security, sells Sloth goods for \$100,000 that cost Panda \$60,000. At year-end, Sloth still holds a quarter of the goods. The unrealized profit is \$10,000 (25% × \$40,000), and Panda's share is \$3,000 (30% × \$10,000):
@@ -1086,6 +1136,8 @@ Kodiak's gross profit rate on the sales is 40% (\$60,000 ÷ \$150,000), so the \
 </MultipleChoice>
 
 ### Moving to the Equity Method {/* #moving-to-the-equity-method */}
+
+<Picture name="buy-back" />
 
 When an investor's ownership **increases** to the point of significant influence, for example from 15% to 25%, the equity method is applied **prospectively** from that date. Prior periods are not restated. The investor adds the cost of the new shares to the carrying amount of the shares it already holds. Because the earlier shares were measured at fair value through net income under ASC 321, their past fair value changes are already in earnings, and nothing needs to be reclassified.
 
@@ -1123,11 +1175,15 @@ Two things are measured on the day an investor gains significant influence:
 1. **The old shares, one last time.** They go to fair value first, with the change in net income. That includes old shares with no quoted price that were carried at cost under the measurement alternative, because the price of the new shares is an observable price for them too. Suppose 10% of a company was carried at its cost of \$80,000, and the investor now pays \$300,000 for another 30%, or \$10,000 for each 1%. The old shares are worth \$100,000. The investor records a \$20,000 gain, and the equity method starts at \$400,000.
 2. **The excess over book value, for the whole stake.** The investor compares the total, old shares and new, with its whole share of the investee's book value on that day. It does not go back to the day of the first purchase.
 
+<Picture name="board" />
+
 The day can also come without a purchase. If the investee buys back shares from its other owners, the investor's own shares become a larger part of what is left. Or the investor may win a seat on the board. The equity method starts then, in the same way, except that old shares carried under the measurement alternative stay at that amount if no observable price for them comes with the change.
 
-<RealExample logos="berkshire-hathaway, occidental-petroleum" title="The day Berkshire's votes passed 20%" />
+<RealExample logos="berkshire-hathaway, occidental-petroleum" title="The day Berkshire's votes passed 20%">
 
 In 2022, Berkshire Hathaway bought shares of Occidental Petroleum, an oil company, and carried them at fair value. On August 4, its voting interest passed 20%, and it [changed to the equity method as of that date](https://www.sec.gov/Archives/edgar/data/1067983/000095017023004451/R12.htm). At the end of the year, it owned 21.4%, and the account stood at \$11.5 billion, although the shares were worth \$12.2 billion. By the middle of 2023, the account was about \$8.8 billion more than Berkshire's share of Occidental's equity. Berkshire [concluded that all of the excess was goodwill](https://www.sec.gov/Archives/edgar/data/1067983/000095017023058993/R16.htm), and equity method goodwill is not amortized.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-01614">
 
@@ -1175,6 +1231,8 @@ An investor applies the equity method from the day it gains significant influenc
 
 #### Selling an Equity Method Investment {/* #selling-an-equity-method-investment */}
 
+<Picture name="sells-three" />
+
 When an investor sells some or all of an equity method investment, it first brings the equity method up to the date of sale, recording its share of the investee's income (and any dividends) for the part of the year it held the shares. The gain or loss is then the proceeds minus the carrying amount of the shares sold, which is the same fraction of the investment account as the fraction of the shares sold.
 
 What happens next depends on the influence that remains. If the investor still has significant influence, it continues the equity method on the shares it keeps. If not, it stops applying the equity method: the retained shares keep their carrying amount, with no retroactive adjustment, and from then on they are accounted for as equity securities under ASC 321.
@@ -1209,9 +1267,13 @@ Bear first brings the equity method up to April 1: \$480,000 + \$18,000 (30% × 
 
 #### The Day the Equity Method Stops {/* #the-day-the-equity-method-stops */}
 
+<Picture name="share-price" />
+
 An investor that no longer has significant influence stops recording its share of the investee's results on that day. What it recorded before stays in the carrying amount of the shares it keeps, and that amount is their starting basis under ASC 321. The first measurement follows at once: shares with a quoted price go to fair value on the same day, with the difference in net income. Under the measurement alternative, shares with no quoted price move only if there is an observable price for them, such as the one in the sale itself. So one sale can bring two gains, one on the shares sold and one on the shares kept.
 
 If the investor recorded a share of the investee's other comprehensive income over the years, that total is still in its accumulated other comprehensive income, and it leaves on the same day. After a sale, the part that goes with the shares sold is included in the gain or loss on the sale. The rest, which goes with the shares kept, is not part of that gain: it is offset against the carrying amount of those shares, before they go to fair value (see [When the Investor Sells Its Shares](/textbook/far/financial-statement-presentation/comprehensive-income#when-the-investor-sells-its-shares)).
+
+<Picture name="prints-shares" />
 
 An investor can lose influence without selling anything. When the investee issues new shares to others, the investor's percentage falls, and GAAP treats it as if the investor had sold that part of its stake, with a gain or loss in net income. Suppose Grizzly Inc. owns 24,000 of a company's 100,000 shares, carried at \$240,000, which is 24% of the company's net assets of \$1,000,000:
 
@@ -1292,6 +1354,8 @@ Year 1 is not restated, and the account does not start at \$380,000, the total o
 | Boats (40% × \$125,000), \$10,000 a year | (\$50,000) |
 | Land (40% × \$50,000), never depreciated | (\$20,000) |
 | **Goodwill**, not amortized | **\$30,000** |
+
+<Picture name="bay-bridge" />
 
 In Year 2, Otter earns \$100,000 and pays \$25,000 of dividends. Then a bridge opens across the bay, and Otter loses \$500,000 in Year 3 and \$600,000 in Year 4. At the start of Year 4, Otter's owners lend it \$75,000 in proportion to their shares, so Grizzly lends \$30,000 (40%), but it promises nothing more. Otter turns to sightseeing trips and earns \$200,000 in Year 5 and \$250,000 in Year 6, when it repays the loan. Assume that no lasting drop in value has to be written down along the way.
 

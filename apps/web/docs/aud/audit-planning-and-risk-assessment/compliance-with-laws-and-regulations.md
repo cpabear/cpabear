@@ -5,6 +5,8 @@ description: "Noncompliance with laws and regulations: direct and indirect effec
 
 # Compliance with Laws and Regulations
 
+<Picture name="law-books" />
+
 Every entity operates under laws: tax codes, pension rules, environmental and workplace safety regulations, anti-bribery laws, licensing requirements. Some of these laws determine amounts in the financial statements directly. Others govern how the business operates and affect the statements only when they are broken, through fines, penalties, or lawsuits. The auditor is not a lawyer and cannot be expected to spot every violation, so the standards set a different level of responsibility for each kind of law. This chapter explains the two categories, the procedures the auditor performs, what happens when noncompliance is found or suspected (including the AICPA Code's NOCLAR requirements), the auditor's communication and reporting duties, and the effect on the auditor's report. The AICPA standard is AU-C 250; the PCAOB standard is AS 2405, *Illegal Acts by Clients*.
 
 ---
@@ -57,6 +59,8 @@ AU-C 250 sets two levels of responsibility. For laws generally recognized to hav
 It is **management**, with the oversight of those charged with governance, that is responsible for making sure the entity's operations comply with laws and regulations. The auditor's responsibilities for the two categories exist to support the opinion on the financial statements, not to police the entity's compliance.
 
 AU-C 250 defines **noncompliance** broadly: acts of omission or commission, intentional or unintentional, that are contrary to laws or regulations, including acts carried out by the entity or on its behalf by those charged with governance, management, or employees. It does not include personal misconduct unrelated to the entity's business. AS 2405 draws the same line for illegal acts.
+
+<Picture name="hides-letter" />
 
 Even a well-run audit may not detect material noncompliance, for reasons the standard spells out. Many laws relate to operations, do not affect the statements, and leave no trace in the information system that produces them. Noncompliance may be concealed through collusion, forgery, deliberate failure to record transactions, management override of controls, or misrepresentations to the auditor. And whether an act is noncompliance is ultimately a legal determination. The further an act is from the events and transactions reflected in the statements, the less likely the auditor is to become aware of it or to recognize it as noncompliance.
 
@@ -111,6 +115,8 @@ AU-C 250 recognizes that inherent limitations weigh more heavily on detecting no
 
 As part of understanding the entity, the auditor obtains a general understanding of the legal and regulatory framework that applies to the entity and its industry, and of how the entity complies with it.
 
+<Picture name="receipts" />
+
 For **direct-effect laws**, compliance is tested like any other assertion, as part of the procedures on the affected amounts. The auditor recalculates income tax expense and payroll withholdings under the tax law, or tests whether costs charged to a government grant are allowable under its terms. For Bear Co., the auditor would select costs billed on its government contracts and agree each one to the contract's cost accounting rules.
 
 For **other laws**, the specified procedures are to **inquire** of management and those charged with governance about compliance and to **inspect correspondence** with licensing and regulatory authorities. Beyond that, the auditor stays alert throughout the audit, because ordinary procedures often bring noncompliance to light.
@@ -145,6 +151,8 @@ Environmental regulations are other laws and regulations: they do not determine 
 
 ### Indicators of Possible Noncompliance {/* #indicators-of-possible-noncompliance */}
 
+<Picture name="finds-letter" />
+
 Staying alert means knowing what noncompliance looks like when it surfaces in ordinary audit work. AU-C 250 lists information that may indicate noncompliance, and AS 2405 gives a similar list for issuers. Some indicators come from outside: investigations by regulators or government departments, payments of fines or penalties, and adverse media comment. Others show up in the transactions the auditor tests:
 
 - Payments for unspecified services, or loans to consultants, related parties, employees, or government employees
@@ -155,6 +163,8 @@ Staying alert means knowing what noncompliance looks like when it surfaces in or
 - Unauthorized or improperly recorded transactions, and an information system that fails to provide an adequate audit trail
 
 An indicator is not proof. It is a reason to apply the steps in the next section: understand the matter and gather the information needed to evaluate its possible effect.
+
+<Picture name="cash" />
 
 **Example:** Testing Panda Industries' selling expenses, the auditor finds that Panda paid a consultant in a foreign country a "success fee" of 15% of a government contract, three times the 5% Panda usually pays its sales agents, and that the invoice does not describe any services. The size of the fee compared with Panda's normal rate and the missing description are indicators of possible bribery, so the auditor follows up.
 
@@ -229,6 +239,8 @@ NOCLAR also affects new engagements. Under **SAS 147**, before accepting an enga
 ## Communicating and Reporting Noncompliance {/* #communicating-and-reporting-noncompliance */}
 
 ### Inside the Entity {/* #inside-the-entity */}
+
+<Picture name="climbs-past" />
 
 The auditor communicates to **those charged with governance** all matters involving identified or suspected noncompliance that come to the auditor's attention, other than matters that are clearly inconsequential. Noncompliance that the auditor believes is **intentional and material** is communicated as soon as practicable. If the auditor suspects that management or those charged with governance are involved, the auditor goes to the **next higher level of authority**, such as the audit committee; if there is none, the auditor considers obtaining legal advice.
 
@@ -322,9 +334,13 @@ timeline 0..3 pad=0
 - 2.5 ^ By Wednesday ;; No copy? The auditor sends the report to the SEC itself
 ```
 
-<RealExample logos="kpmg" title="An auditor's letter under Section 10A" />
+<RealExample logos="kpmg" title="An auditor's letter under Section 10A">
+
+<Picture name="envelope" />
 
 Letters like this are rare. On February 2, 2004, KPMG, the auditor of Lancer, a small public company that sold drink equipment, [wrote to its board](https://www.sec.gov/Archives/edgar/data/0000768162/000110465904003308/a04-2131_1ex99d1.htm) under Section 10A. It said that likely illegal acts had come to its attention, that their effect on the statements would be material, and that Lancer "has not taken timely and appropriate remedial actions." It resigned in the same letter and reminded Lancer that it had one business day to notify the SEC. Lancer's audit committee [said that it did so the next day](https://www.sec.gov/Archives/edgar/data/0000768162/000110465904003308/a04-2131_1ex99d3.htm), and the company said that its accounting was appropriate. The letter was KPMG's conclusion, not a court's.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-00284">
 
@@ -382,6 +398,8 @@ Before deciding on the opinion, the auditor has to know whether the statements r
 | **Reasonably possible** | Disclose it the same way, without accruing |
 | **Remote** | No accrual or disclosure required |
 
+<Picture name="dirty-water" />
+
 The difference between what management recorded or disclosed and what ASC 450 requires is a misstatement, and an omitted disclosure counts as much as a missing accrual. If management will not correct a material misstatement, the opinion is qualified or adverse, as the table above shows.
 
 **Example:** A state environmental agency has cited Bear Co. for discharges from its plant. Bear's lawyers say a fine is probable and will fall between \$300,000 and \$900,000, with no amount in the range more likely than another. Bear has recorded nothing. ASC 450 requires an accrual of the minimum, \$300,000, and disclosure that the fine could be up to \$600,000 more, so Bear's liability is understated by \$300,000.
@@ -395,9 +413,11 @@ stack max=900000
 - (hatch) 600000 Up to $600,000 more ;; Disclose it in the notes
 ```
 
-<RealExample logos="walmart" title="From an investigation to a liability" />
+<RealExample logos="walmart" title="From an investigation to a liability">
 
 This is how a law without a direct effect reaches the statements. Walmart was investigated for years over payments abroad and the U.S. law against bribing foreign officials. In November 2017, it said that it could now "[reasonably estimate a probable loss](https://stock.walmart.com/sec-filings/all-sec-filings/content/0000104169-17-000075/0000104169-17-000075.pdf)," and it recorded a liability of \$283 million. In June 2019, it settled for [a little more than \$282 million](https://www.sec.gov/news/press-release/2019-102).
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-00286">
 
@@ -436,6 +456,8 @@ Under ASC 450, a loss contingency that is reasonably possible is not accrued but
 ---
 
 ## Related Procedures {/* #related-procedures */}
+
+<Picture name="lawyer" />
 
 Two other parts of the audit often surface noncompliance. The **letter of audit inquiry to the client's lawyers**, which the auditor sends and the lawyer answers directly to the auditor, corroborates management's information about litigation, claims, and assessments; it is covered in [Litigation, Claims, and Assessments](../auditing-specific-accounts-and-transactions/litigation-claims-and-assessments.md). And noncompliance can threaten an entity's survival. When Cub Entertainment's state liquor commission moves to revoke the license that its concert venues depend on, the auditor must evaluate whether there is substantial doubt about Cub's ability to continue as a going concern, as described in the [Going Concern](../completing-the-audit-and-reporting/going-concern.md) chapter.
 

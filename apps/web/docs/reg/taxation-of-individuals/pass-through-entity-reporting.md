@@ -7,6 +7,8 @@ description: "Where Schedule K-1 items go on Form 1040, guaranteed payments, and
 
 Much of the business income in the United States is never taxed at the entity level. A partnership or S corporation computes its income but generally pays no federal income tax; instead, its income, deductions, gains, losses, and credits **pass through** to the owners, who report them on their own returns. A sole proprietorship or single-member LLC goes further, with no separate return at all.
 
+<Picture name="mailbox" />
+
 On the exam, this shows up as a translation task: given a **Schedule K-1** or a disregarded entity's results, put each item in the right place on Form 1040. This chapter explains which entities pass items through, why some items are separately stated, where each item goes, and the self-employment tax and timing rules that come with them. The entity-level rules are covered in the entity chapters, such as [General Partnership](../taxation-of-entities/general-partnership.md) and [S Corporation](../taxation-of-entities/s-corporation.md).
 
 ---
@@ -62,11 +64,15 @@ buckets h=200
   - The §179 deduction
 ```
 
+<Picture name="sorting" />
+
 Common separately stated items include rental real estate income, interest, dividends, capital gains and losses, §1231 gains and losses, charitable contributions, the §179 deduction, tax-exempt income, foreign taxes paid, and (for partnerships) guaranteed payments and self-employment earnings. Distributions also appear on the K-1, but they are not income; they reduce the owner's basis. The owner is taxed on his or her share of the entity's income whether or not any cash is distributed. That share follows the partnership agreement for a partner, and is strictly pro rata by shares owned and days held for an S corporation shareholder. When a shareholder sells his or her entire interest during the year, the S corporation spreads the year's items evenly over every day of the year, and the seller counts the day of the sale. The only alternative is to close the books on the date of the sale and allocate the items actually earned before and after it, which requires the agreement of the corporation and every affected shareholder (the seller and the buyers).
 
-<RealExample logos="enterprise-products" title="Income to report, with or without cash" />
+<RealExample logos="enterprise-products" title="Income to report, with or without cash">
 
 An owner can owe tax without getting any cash. Enterprise Products Partners runs pipelines, and it is a partnership whose units trade on the New York Stock Exchange. It generally pays no federal income tax itself, and each of its owners gets a K-1. For 2024, it declared \$2.10 of cash a unit, but its [2024 letter to investors](https://enterpriseproducts.com/media-library/epd/2562a37b-fee6-4334-bccf-5627b532b793.pdf) says that unitholders have to report their share of its income "whether or not any cash distributions are paid."
+
+</RealExample>
 
 <MultipleChoice id="MCQ-REG-00502">
 
@@ -86,6 +92,8 @@ S corporation items are allocated per share, per day. Kodiak's \$365,000 of ordi
 </MultipleChoice>
 
 ### Netting Section 1231 Items at the Owner Level {/* #netting-section-1231-items-at-the-owner-level */}
+
+<Picture name="deed" />
 
 Section 1231 items show why separate statement matters. A gain or loss on business property held more than a year does not get its character until all of the taxpayer's §1231 items for the year are netted: a net gain is taxed as long-term capital gain, and a net loss is an ordinary loss, deductible in full. If the entity folded its §1231 items into ordinary business income, its owners could not net them with their own. So the K-1 reports the entity's net §1231 gain or loss on its own line, and each owner combines it on Form 4797 with the §1231 gains and losses from his or her own businesses and other K-1s.
 
@@ -179,6 +187,8 @@ A return often has more than one K-1 to place. For 2023, partnerships sent [abou
 **Tax-exempt income** passed through from an entity keeps its character: it is not taxed, but it **does increase** the owner's basis. Otherwise, the owner would be taxed on it later when selling the interest. Watch for it in basis questions.
 
 :::
+
+<Picture name="pay-stubs" />
 
 The QBI deduction is figured on the owner's return, not the entity's. The K-1 supplies each business's QBI, W-2 wages, and UBIA so the owner can apply the limits described in [Adjustments and Deductions](./adjustments-and-deductions.md). Guaranteed payments to a partner and reasonable compensation paid to an S corporation shareholder are not QBI. Neither are investment items that pass through on the K-1, such as interest, dividends, and capital gains, and distributions are never income at all.
 
@@ -281,6 +291,8 @@ Under §707(c), a **guaranteed payment** is a payment to a partner for services 
 > **Example:** Jordan, a general partner in Grizzly Partners, receives a \$60,000 guaranteed payment for managing the business, and the partnership also allocates Jordan \$40,000 of ordinary income. Jordan reports \$100,000 on Schedule E, and all \$100,000 is self-employment income on Schedule SE (where the 92.35% factor then applies).
 
 Guaranteed payments for services are self-employment income for every partner, including a limited partner, regardless of how much the partner participates. Students often forget this.
+
+<Picture name="ingrid-works" />
 
 Because the partnership deducts a guaranteed payment before it figures ordinary business income, a large guaranteed payment can turn a profit into a loss. The partner who receives the payment then reports the full guaranteed payment as income and also his or her share of the partnership's loss.
 
@@ -458,6 +470,8 @@ A partner reports guaranteed payments, like the distributive share, in the partn
 
 ### When a Partner's Entire Interest Ends {/* #when-a-partners-entire-interest-ends */}
 
+<Picture name="handshake" />
+
 The timing rule has an exception for a partner who leaves. Under §706(c)(2), a partnership's tax year closes for a partner whose entire interest ends, whether by sale, liquidation, or death. That partner's share of the partnership's items for the short period ending on that date goes on the partner's return for the year that includes the date, without waiting for the partnership's year to end. With a fiscal-year partnership, this can put more than 12 months of partnership income on one return.
 
 The year does not close for a partner who sells or gives away only part of an interest, or whose share shrinks when a new partner joins. That partner keeps reporting on the partnership's normal schedule, in the year in which the partnership's year ends.
@@ -514,6 +528,8 @@ Rob reports his share for the partnership year that ends within his tax year: \$
 ---
 
 ## Passive Activity Considerations {/* #passive-activity-considerations */}
+
+<Picture name="shares" />
 
 Each pass-through item is also classified as **passive** or **nonpassive** on the owner's return under §469. Income or loss from a business is passive if the owner does not **materially participate**, and rental activities are generally passive regardless of participation (with an exception for real estate professionals). Passive losses can offset only passive income. See [Loss Limitations](./loss-limitations.md) for the material participation tests and the full ordering of the basis, at-risk, passive, and excess business loss rules.
 

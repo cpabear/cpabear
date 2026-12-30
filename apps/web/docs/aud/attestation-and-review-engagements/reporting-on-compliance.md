@@ -5,6 +5,8 @@ description: "Compliance reporting in a financial statement audit, an attestatio
 
 # Reporting on Compliance
 
+<Picture name="statehouse" />
+
 Lenders, regulators, and grantors often care less about whether the financial statements are fairly stated than about whether the entity followed the rules they set: the covenants in a loan agreement, the terms of a grant, or a regulator's reporting requirements. A CPA can report on compliance in three different settings, and the standard, the work, and the wording of the report all change with the setting. This chapter starts with that map, then works through each setting: a compliance report issued as a by-product of a financial statement audit, a compliance attestation engagement, and a compliance audit of government programs.
 
 ---
@@ -69,6 +71,8 @@ The setting decides the standard. AU-C 806 applies when a financial statement au
 
 ## Reports in Connection With an Audit (AU-C 806) {/* #reports-in-connection-with-an-audit-au-c-806 */}
 
+<Picture name="bank" />
+
 A lender often wants the auditor's comfort that the borrower complied with covenants that are measured from the financial statements, such as a minimum net worth or a maximum debt-to-equity ratio. AU-C 806 allows the auditor to give **negative assurance** on those matters, either in a separate report or in an other-matter paragraph of the auditor's report.
 
 The negative assurance is available only when two conditions hold:
@@ -79,6 +83,8 @@ The negative assurance is available only when two conditions hold:
 The report states that nothing came to the auditor's attention that caused the auditor to believe the entity failed to comply with the specified terms insofar as they relate to accounting matters, notes that the audit was not directed primarily toward obtaining knowledge of compliance, describes any noncompliance found, and includes an alert restricting its use to management, those charged with governance, and the other parties to the agreement or the regulator.
 
 **Example:** Bear Co.'s loan agreement requires a minimum net worth of \$5 million. The audited financial statements show net worth of \$6.2 million. After issuing an unmodified opinion, the auditor issues a separate report stating that nothing came to its attention indicating that Bear Co. failed to comply with the net worth covenant. The report's use is restricted to Bear Co. and its lender.
+
+<Picture name="airport" />
 
 Hollywood Burbank Airport, near Los Angeles, borrowed by selling bonds and promised its bondholders to charge enough to cover the debt. Every year its auditor writes a short report on that promise. The one [for the year ended June 30, 2025](https://www.hollywoodburbankairport.com/pages/reports-meeting-documents) says that "nothing came to our attention" to suggest that the airport broke the rule on rates and charges, and then, "However, our audit was not directed primarily toward obtaining knowledge of such noncompliance." Only the airport's commissioners and management and the bank that acts as trustee for the bondholders may use it.
 
@@ -172,6 +178,8 @@ When compliance is the principal objective, the compliance attestation section o
 
 ### Examination of Compliance {/* #examination-of-compliance */}
 
+<Picture name="vault-guard" />
+
 In an examination, the practitioner obtains **reasonable assurance** about whether the entity complied, in all material respects, with the specified requirements and expresses an **opinion**. The practitioner requests a **written assertion** from the responsible party. The assertion acknowledges management's responsibility for compliance and states whether the entity complied, either as of a point in time or for a period. If the responsible party refuses to provide it, the practitioner ordinarily withdraws from the engagement.
 
 **Example:** Sloth Security holds a government contract that requires specific data handling and security protocols. Management asserts in writing: "Sloth Security complied, in all material respects, with the data security requirements of Contract No. 1234 during the year ended December 31, 20X4." The contracting agency requires an examination, so the CPA tests compliance and issues an opinion.
@@ -210,9 +218,11 @@ Compliance opinions follow the same logic as audit opinions:
 
 When material noncompliance exists, the practitioner reports directly on compliance (the subject matter), not on management's assertion.
 
-<RealExample logos="ford" title="An interest rate mistake at Ford's finance company" />
+<RealExample logos="ford" title="An interest rate mistake at Ford's finance company">
 
 One mistake was enough for a qualified opinion on compliance at Ford's finance company, which collects payments on loans and passes the money to investors. SEC rules make it have an accountant examine whether it follows a list of servicing rules. In July 2006, some investors were paid too little interest because of a mistake with an interest rate, and the company [paid them the rest, \$281,110.30](https://www.sec.gov/Archives/edgar/data/1365283/000003800907000029/ex33_1.htm), a week later. PwC's [report for 2006](https://www.sec.gov/Archives/edgar/data/1365283/000003800907000029/ex34_1.htm) said that the company complied "except for the material noncompliance referenced in the preceding paragraph." It followed the PCAOB's attestation standards, not the AICPA's AT-C 315, because the investors' notes were registered with the SEC. The idea is the same under both: the noncompliance was material but not pervasive, and the opinion was on compliance itself.
+
+</RealExample>
 
 **Example:** Polar Inc. undergoes an examination of its compliance with a regulator's environmental reporting requirements. It failed to file two of the four quarterly reports required for the year, and the unreported emissions are a large part of the total. Because the noncompliance is material and pervasive, the CPA issues an **adverse opinion** on compliance.
 
@@ -235,12 +245,16 @@ Compliance opinions follow the same logic as audit opinions. Material noncomplia
 
 ### Compliance Examinations Under Government Auditing Standards {/* #compliance-examinations-under-government-auditing-standards */}
 
+<Picture name="government" />
+
 A grantor or contracting agency often requires a compliance examination to be performed under Government Auditing Standards (GAGAS) as well as AT-C 315. GAGAS incorporates the attestation standards by reference and adds reporting requirements, much as it does in a financial audit. The examination report states that the examination was conducted in accordance with GAGAS, and it includes:
 
 - All **significant deficiencies and material weaknesses** in internal control that the auditor identified, even those already communicated earlier in the engagement
 - Identified or suspected **noncompliance** with provisions of laws, regulations, contracts, or grant agreements that has a **material effect** on the subject matter, and **fraud** that is material to it
 
 Noncompliance or fraud that is **less than material but warrants the attention of those charged with governance** stays out of the report; the auditor communicates it **in writing to officials** of the audited entity. Smaller matters are communicated as the auditor judges best. If the auditor reports deficiencies, noncompliance, or fraud in a separate report, the examination report refers to it and states that it is an integral part of the GAGAS examination.
+
+<Picture name="guard-records" />
 
 GAGAS adds much less to an agreed-upon procedures engagement on compliance. The report states that the engagement was conducted in accordance with GAGAS but otherwise keeps to the elements AT-C 215 requires, with findings and no opinion or conclusion.
 
@@ -297,6 +311,8 @@ Under GAGAS, the examination report includes identified or suspected noncomplian
 
 When a governmental audit requirement, such as the Uniform Guidance, calls for an audit of compliance in addition to the financial statement audit, the auditor follows **AU-C 935**, together with GAGAS and the governmental requirement itself. The single audit is the main example. It is required for non-federal entities that expend **\$1,000,000 or more** of federal awards in a fiscal year beginning on or after October 1, 2024 (the threshold was \$750,000 for earlier years).
 
+<Picture name="aud/15.7/two-answers" />
+
 In a compliance audit, the auditor identifies the compliance requirements that apply to each major program (using the OMB Compliance Supplement), assesses the risk of material noncompliance, tests internal control over compliance, and performs tests of compliance. **Materiality is set for each major program**, not for the financial statements as a whole. As in a financial statement audit, the auditor also obtains written representations from management (here, about compliance) and looks for subsequent events, such as noncompliance occurring after the period, that could affect the compliance report. The result is a **separate compliance opinion for each major program** and a report on internal control over compliance.
 
 Do not confuse this with the GAGAS report on compliance that accompanies every Yellow Book financial audit. That report covers compliance that could have a direct and material effect on the **financial statements**, and it gives **no opinion**. The single audit report covers each **major program** and **does** give an opinion.
@@ -305,6 +321,8 @@ Do not confuse this with the GAGAS report on compliance that accompanies every Y
 |---|---|---|
 | **GAGAS report on internal control and compliance** | Matters affecting the financial statements | No |
 | **Single audit report on compliance for each major program** | Requirements that could have a direct and material effect on each major program | Yes, one opinion per major program |
+
+<Picture name="job-class" />
 
 **Example:** Grizzly Foundation, a nonprofit, spends \$3 million of federal awards and has a single audit with two major programs. For a workforce training grant, the auditor issues an unmodified compliance opinion. For a research grant, Grizzly did not meet the cost-sharing (matching) requirement, producing \$180,000 of questioned costs that are material to that program. The auditor issues a **qualified opinion** on compliance for the research grant only. Each major program is evaluated on its own.
 
@@ -342,6 +360,8 @@ Under AU-C 935, the auditor sets materiality for each major program and expresse
 A compliance audit uses the audit risk model of a financial statement audit, translated to compliance. **Audit risk of noncompliance** is the risk that the auditor expresses an inappropriate opinion on compliance when material noncompliance exists. It depends on two things. The first is the **risk of material noncompliance**, which combines **inherent risk of noncompliance** (how susceptible a compliance requirement is to material noncompliance before considering controls) and **control risk of noncompliance** (the risk that internal control over compliance will not prevent, or detect and correct, that noncompliance on a timely basis). The second is **detection risk of noncompliance**, the risk that the auditor's procedures will not detect material noncompliance that exists.
 
 The auditor assesses the risks of material noncompliance, whether due to fraud or error, for **each applicable compliance requirement** of each major program, and considers whether any of them are **pervasive** because they could affect many requirements, such as a program manager who does not understand the grant terms. As in any audit, the higher the assessed risk, the lower the detection risk the auditor can accept, so the auditor performs more extensive or more persuasive tests of compliance, such as larger samples.
+
+<Picture name="lab" />
 
 **Example:** In Grizzly Foundation's single audit, the research grant's eligibility requirement is simple and well controlled, but its matching requirement is complex, new this year, and tracked on a spreadsheet that no one reviews. The auditor assesses a low risk of material noncompliance for eligibility and a high risk for matching. It accepts a higher detection risk for eligibility and tests matching with a larger sample of cost-sharing entries.
 

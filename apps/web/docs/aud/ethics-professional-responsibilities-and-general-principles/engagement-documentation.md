@@ -5,6 +5,8 @@ description: "Audit documentation: what it must show, assembly and retention per
 
 # Engagement Documentation
 
+<Picture name="file-reader" />
+
 If it is not documented, it was not done. That old saying is close to how the standards treat **engagement documentation** (the audit file, or workpapers). Documentation is the record of the procedures performed, the evidence obtained, and the conclusions reached, and it is the main support for the auditor's report. It is also what reviewers, inspectors, and courts look at later to decide whether the audit met the standards. This chapter explains what sufficient documentation looks like, the rules for assembling and retaining the file, what may change after the file is closed, and the differences between AICPA and PCAOB requirements, which the exam tests often.
 
 For nonissuers, the standard is **AU-C 230**. For issuers, it is **AS 1215**. Documentation can be on paper or electronic; the requirements are the same either way.
@@ -18,6 +20,8 @@ The test for documentation is whether it would enable an **experienced auditor, 
 1. the **nature, timing, and extent** of the procedures performed;
 2. the **results** of those procedures and the **evidence** obtained;
 3. the **significant findings or issues** that arose, the conclusions reached on them, and the **significant professional judgments** made in reaching those conclusions.
+
+<Picture name="asks-page" />
 
 An experienced auditor here means someone who understands audit processes, the standards, the entity's business environment, and the accounting and auditing issues relevant to its industry. The standard is demanding on purpose. Oral explanations by the engagement team do not, on their own, support work that is not documented; they can only clarify what the file already shows.
 
@@ -54,6 +58,8 @@ AU-C 230 requires documentation that would enable an experienced auditor, having
 
 The experienced auditor standard does not change with the size of the entity, but the amount of documentation it takes does. Documentation for the audit of a smaller, less complex entity is generally less extensive than for a larger, more complex one. The auditor may also find it efficient to record several aspects of the audit in a single document, such as the understanding of the entity and its internal control, the overall strategy and plan, materiality, the assessed risks, and the significant findings, with cross-references to the supporting workpapers.
 
+<Picture name="solo-auditor" />
+
 When the engagement partner performs all of the audit work alone, some documentation has no purpose. There is no engagement team discussion to record, no instructions to staff, and no evidence of review by other team members, because there are no other team members. Everything else remains. The partner must still prepare documentation that an experienced auditor with no previous connection to the engagement could understand, because the file may be examined by outsiders, such as peer reviewers and regulators, who cannot ask the partner what she remembers.
 
 **Example:** Kodiak Partners is audited by a sole practitioner who plans, performs, and concludes on every area herself. Her file has no record of team discussions and no review sign-offs by others, and she combines her understanding of Kodiak, her risk assessment, and her planned responses in one planning memo. Each test still identifies the items examined and records the results and her conclusions, and her memo explains her significant judgments, so a peer reviewer could follow the audit without asking her what she did.
@@ -78,6 +84,8 @@ The experienced auditor standard applies to every audit, whatever its size. In a
 ---
 
 ## What Documentation Must Show {/* #what-documentation-must-show */}
+
+<Picture name="three-folders" />
 
 Documentation takes many forms: audit programs, planning and conclusion memos, lead schedules and reconciliations, confirmation responses, copies or abstracts of key contracts and minutes, checklists, emails, data analytics outputs, and screenshots from the client's systems. Whatever the form, the auditor records:
 
@@ -107,6 +115,8 @@ doc Enough ;; Receivables, Bear Co.
 - Prepared by | Staff accountant, dated
 - Reviewed by | Senior, dated
 ```
+
+<Picture name="blank-sign" />
 
 The dates have to be the real ones. The SEC found that the audit of AmTrust Financial Services, an insurer, for 2013 fell about 870 hours behind, and that the team was told to load "blank or placeholder documents" into the file and sign them off before the report went out. The team did the missing work over the next month and saved it over the placeholders, so the old sign-off dates stayed ([SEC order, 2018](https://www.sec.gov/files/litigation/admin/2018/34-84419.pdf)). The SEC's staff had compared the file as it stood on the release date with the final one. Three people who had worked at the audit firm settled without admitting or denying the findings.
 
@@ -151,6 +161,8 @@ Significant findings and issues include matters involving significant risks, res
 </MultipleChoice>
 
 ### What the File Need Not Contain {/* #what-the-file-need-not-contain */}
+
+<Picture name="plan" />
 
 The standard asks for enough documentation, not for everything. It is neither necessary nor practicable to document every matter the auditor considered or every judgment made. Nor does the auditor need a separate record, such as a checklist, showing compliance with a requirement when other documents in the file already demonstrate it. An adequately documented audit plan shows that the audit was planned, and a signed engagement letter shows that the terms of the engagement were agreed.
 
@@ -203,11 +215,15 @@ After the auditor's report is released, the team has a limited window to assembl
 | **Documentation completion date** | No later than **60 days** after the report release date | No later than **14 days** after the report release date |
 | **Minimum retention period** | **5 years** from the report release date | **7 years** from the report release date |
 
+<Picture name="wrap-file" />
+
 The PCAOB window used to be 45 days. **AS 1000**, adopted in 2024, shortened it to 14 days for audits of fiscal years beginning on or after December 15, 2024. Firms that issued audit reports for 100 or fewer issuers in 2024 received one more year, so the 14-day rule applies to them for fiscal years beginning on or after December 15, 2025.
 
 During the assembly period, the team performs administrative work: organizing and cross-referencing the file, signing off on completion checklists, and discarding superseded drafts. Assembly is not a time to perform new procedures or reach new conclusions. Firms may keep files longer than the minimums, and laws or regulators may require them to.
 
 Retention means more than storing the file. Whether the file is on paper or electronic, the firm's quality management policies should keep it confidential, protect it from unauthorized changes, and make sure it can still be retrieved and read throughout the retention period. For electronic files, that usually means access controls and an audit trail of who changed what; when paper documents are scanned into an electronic file, the scanned copies should be complete and legible.
+
+<Picture name="shredder" />
 
 A retention policy is no reason to destroy papers when an investigation is coming. In October 2001, with the SEC asking questions about Enron, its auditor, Arthur Andersen, told its people to follow the firm's document retention policy. What came next, in the [Supreme Court's words](https://www.law.cornell.edu/supct/html/04-368.ZO.html), was "substantial destruction of paper and electronic documents." The policy itself said that "in cases of threatened litigation, ... no related information will be destroyed." A jury convicted Andersen in 2002. In 2005, the Court unanimously reversed the conviction, because the jury had been told wrongly what the crime was.
 
@@ -269,6 +285,8 @@ For an issuer audit, AS 1215 requires the firm to retain audit documentation for
 
 Assembly happens after the report is released, but most of the documentation has to be finished before the report is even dated. Under AU-C 700, the auditor's report is dated no earlier than the date on which the auditor has obtained sufficient appropriate audit evidence for the opinion, including evidence that the **audit documentation has been reviewed**, that all the statements that make up the financial statements, including the related notes, have been prepared, and that management has asserted that it takes responsibility for them. A file still waiting for the engagement partner's review cannot support a dated report.
 
+<Picture name="refile" />
+
 After the report date, the assembly period is for administrative work. Besides deleting superseded drafts, sorting and cross-referencing, and signing off on completion checklists, the team may document audit evidence that it obtained, discussed, and agreed with the relevant members of the engagement team **before the report date**. It may not perform new procedures or reach new conclusions and file them as if they had supported the report. If the auditor does perform new procedures after the report date, for example because of a subsequently discovered fact, the new documentation is identified as an addition that shows when it was made, by whom, and why.
 
 **Example:** Fieldwork on Bear Co.'s audit ends on February 24. The engagement partner finishes reviewing the documentation on February 25, and on February 27 management completes the notes and asserts its responsibility for the statements in its representation letter. The firm dates its report February 27. During assembly in March, the senior writes up a cutoff test that she performed and discussed with the manager on February 24. The write-up is a normal part of assembly, because the evidence was obtained and agreed before the report date.
@@ -324,6 +342,8 @@ After the report date, the assembly of the final file is an administrative proce
 
 ## Changes After the Documentation Completion Date {/* #changes-after-the-documentation-completion-date */}
 
+<Picture name="case-closed" />
+
 Once the documentation completion date passes, the file is locked. The auditor **must not delete or discard** any documentation before the end of the retention period. If the auditor later needs to add to or modify the file, the addition must show **when** it was made, **who** made and reviewed it, and the **specific reasons** for it. The original documentation stays in the file.
 
 Additions typically arise when the auditor learns of a fact that existed at the report date (a subsequently discovered fact), or when an inspection or peer review requires the auditor to explain work that was performed but not clearly documented.
@@ -346,9 +366,13 @@ doc It goes in: a memo ;; Ursa Security
 - What | New tests, effect on the report
 ```
 
-<RealExample logos="kpmg" title="Workpapers revised before the inspectors came" />
+<RealExample logos="kpmg" title="Workpapers revised before the inspectors came">
+
+<Picture name="swap-page" />
 
 A file that is quietly improved is an altered file. In 2019, KPMG paid a \$50 million penalty and admitted the facts in the SEC's order ([SEC press release](https://www.sec.gov/newsroom/press-releases/2019-95)). People at the firm had obtained confidential lists of the audits that the PCAOB would inspect next, and they reviewed and revised the workpapers of those audits after the reports had been issued, so that inspectors would find fewer deficiencies. The penalty also covered audit staff who had cheated on the firm's internal training exams.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-00126">
 

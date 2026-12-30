@@ -5,6 +5,8 @@ description: "SSARS engagements: preparation, compilation, and review, and what 
 
 # Accounting and Review Services
 
+<Picture name="owner-popcorn" />
+
 Many private companies need financial statements but do not need an audit. An owner may want monthly statements for running the business, and a bank may accept reviewed statements for a line of credit. The **Statements on Standards for Accounting and Review Services (SSARSs)**, issued by the AICPA's Accounting and Review Services Committee (ARSC), govern these engagements for **nonissuers**. This chapter climbs the ladder of service one step at a time: preparation (no report, no assurance), compilation (a report, but no assurance), and review (limited assurance). It then covers misstatements found along the way and facts discovered after the report date.
 
 SSARSs never apply to issuers. Reviews of quarterly information are a separate topic, covered in [Review of Interim Financial Information](../completing-the-audit-and-reporting/review-of-interim-financial-information.md): AU-C 930 governs an interim review performed by a nonissuer's auditor, and PCAOB AS 4105 governs interim reviews of issuers.
@@ -109,6 +111,8 @@ Each step up the ladder adds something, but one thing is common to all three run
 
 ## Preparation Engagements (AR-C 70) {/* #preparation-engagements-ar-c-70 */}
 
+<Picture name="preparer" />
+
 In a **preparation engagement**, the accountant is engaged to prepare financial statements from the entity's records. The accountant does not verify the information, does not issue a report, and provides no assurance. Because no report goes out, the standard protects users another way: **each page** of the financial statements must carry a statement such as "No assurance is provided on these financial statements." If the accountant cannot include that statement on each page, the accountant does one of three things: issues a disclaimer that makes clear no assurance is provided, performs a compilation instead, or withdraws from the engagement.
 
 Independence is not required, and because there is no report, a lack of independence is never disclosed. The accountant may prepare statements that **omit substantially all disclosures** the framework requires, as long as the omission is clearly indicated on the face of the statements and is not intended to mislead. Any other known departure from the framework must be disclosed in the statements.
@@ -134,6 +138,8 @@ AR-C 70 governs preparation engagements. The accountant prepares the statements 
 
 ### Statements Prepared During a Consulting Engagement (SSARS 27) {/* #statements-prepared-during-a-consulting-engagement-ssars-27 */}
 
+<Picture name="client-visit" />
+
 Accountants who provide client advisory services often produce financial statements along the way. **SSARS 27**, issued in April 2025, clarifies that AR-C 70 does not apply to financial statements prepared as part of a consulting engagement performed under the AICPA's consulting standards (CS 100) when preparing the statements is not the primary objective of that engagement. A CPA who is hired to build a cash flow model and produces monthly statements as a by-product is performing a consulting service, not a preparation engagement. If preparing the statements is the primary objective, AR-C 70 still applies, whatever the engagement is called. SSARS 27 is effective for periods ending on or after December 15, 2026, and is eligible for testing starting January 1, 2027.
 
 <MultipleChoice id="MCQ-AUD-01154">
@@ -156,6 +162,8 @@ SSARS 27, an amendment to the Statements on Standards for Accounting and Review 
 ### Preparing Prospective Financial Information {/* #preparing-prospective-financial-information */}
 
 AR-C 70 is not limited to historical statements. Since **SSARS 23**, it also governs an engagement to prepare **prospective financial information**, such as a budget, a forecast, or a projection. A forecast presents the results management expects. A projection presents the results that would follow from one or more **hypothetical assumptions**, the "what if" case, such as a plant that has not been approved. Most of the rules carry over unchanged: the accountant issues no report, provides no assurance, need not be independent, and includes the no-assurance statement on each page.
+
+<Picture name="second-plant" />
 
 The exception is disclosure. Historical statements may omit substantially all disclosures, but no reader can make sense of a forecast without knowing what it assumes. So the accountant may not prepare prospective financial information that leaves out the **summary of significant assumptions**. A projection carries two more requirements: it must **identify the hypothetical assumptions** and **describe the limitations** on the usefulness of the presentation.
 
@@ -181,6 +189,8 @@ AR-C 70 governs the preparation of prospective financial information as well as 
 ---
 
 ## Compilation Engagements (AR-C 80) {/* #compilation-engagements-ar-c-80 */}
+
+<Picture name="reads-pages" />
 
 In a **compilation engagement**, the accountant applies accounting and financial reporting expertise to help management present financial statements, and then issues a **compilation report**. The work is still not designed to find errors. The accountant must understand the applicable financial reporting framework and the entity's significant accounting policies, then **read the financial statements** to consider whether they are appropriate in form and free from obvious material misstatement. The accountant is not required to make inquiries, perform analytical procedures, or verify anything. If the accountant learns that information supplied by management is incorrect or incomplete, the accountant asks for corrected information.
 
@@ -270,6 +280,8 @@ An accountant who is not independent may still perform a compilation, but the re
 
 ## Review Engagements (AR-C 90) {/* #review-engagements-ar-c-90 */}
 
+<Picture name="middle-step" />
+
 A **review engagement** gives users **limited assurance**: the accountant reports whether he or she is aware of any material modifications that should be made for the statements to conform with the applicable framework. A review is much more than a compilation and much less than an audit. The accountant does not obtain an understanding of internal control, assess fraud risk, confirm balances, or observe inventory. The evidence comes mainly from **inquiry** and **analytical procedures**, focused on the areas where the accountant believes misstatements are most likely. The accountant also determines materiality for the financial statements as a whole and uses it to design the procedures and evaluate the results.
 
 Three requirements set a review apart from a compilation: the accountant must be **independent**, must perform procedures and accumulate review evidence, and must obtain a **management representation letter**.
@@ -305,12 +317,16 @@ AR-C 90 builds limited assurance mainly from inquiry and analytical procedures, 
 
 #### Knowing the Industry and the Client {/* #knowing-the-industry-and-the-client */}
 
+<Picture name="reads-up" />
+
 Questions and comparisons only work for someone who knows what normal looks like, so a review starts with two kinds of knowledge.
 
 - **The industry.** The accountant needs to understand the industry the client is in, including the accounting principles and practices generally used there. An accountant who has never had a client in the industry may still accept the engagement, as long as the knowledge is obtained: from AICPA guides, industry publications, the financial statements of other companies in the industry, textbooks, courses, or people who know it well.
 - **The entity.** The accountant needs to know the client's business and the accounting principles and practices it uses, well enough to see where a material misstatement is more likely. This comes from asking the client's people, reading its documents, and experience with the client in earlier years. An accounting policy that is unusual for the industry deserves a second look.
 
 This is less than the understanding an auditor obtains, which includes internal control. Its purpose is to aim the procedures: the inquiries and analytical procedures have to cover **all material items in the statements, including the disclosures**, and the areas where the risk of a material misstatement is higher.
+
+<Picture name="tennis-school" />
 
 **Example:** Birch & Burrow CPAs reviews the Year 2 statements of Koala Tennis, a nonissuer that runs one tennis school and wants a bank loan. Its 400 students pay \$100 a month. Birch & Burrow has never had a tennis school as a client, so it reads up on the industry first, and learns that students often pay long before their lessons. Money received for a lesson that has not been given is a liability, not revenue, so lesson revenue is where a mistake is most likely, and where most of the questions will go.
 
@@ -383,6 +399,8 @@ The inquiries go to the members of management who are responsible for financial 
 | The bookkeeper | When does a payment become revenue? How did you decide how long the ball machines will last? Were there large or unusual entries in the last few days of December? What has happened since December 31? |
 | The head coach | How many students are there? How many coaches? When were the courts closed? |
 
+<Picture name="asks-owner" />
+
 Along with the topics above, AR-C 90 asks for how management decided that its significant estimates are reasonable, unusual or complex transactions, significant transactions in the last several days of the period, misstatements left uncorrected in last year's review, letters from regulators, litigation and claims, and what was decided at meetings of the owners and the board.
 
 The accountant is **not required to corroborate** management's answers with other evidence, as an auditor would. But an answer is not simply written down, either. The accountant considers whether it is reasonable, and whether it is consistent with the results of the other procedures and with what the accountant knows about the business.
@@ -407,6 +425,8 @@ A review sits between two extremes. The accountant is not required to corroborat
 #### Expectations Come First {/* #expectations-come-first */}
 
 An analytical procedure in a review compares a recorded amount with a number the accountant has worked out. It is not a glance at whether an amount seems about right. The accountant decides whether the procedure suits the item, considers how reliable the data behind the expectation is, develops an expectation precise enough to show a misstatement that could be material, and sets the difference that is acceptable without further investigation. Then the accountant compares. The expectation may be less precise than it would be in an audit.
+
+<Picture name="aud/15.2/own-number" />
 
 AR-C 90 names four comparisons to include: the statements with those of the prior period; plausible relationships, including relationships with nonfinancial information, such as payroll with the number of employees; recorded amounts or ratios with the accountant's own expectations; and revenue broken down, for example by month or by product line.
 
@@ -467,6 +487,8 @@ The accountant works out what each amount should be from facts such as the numbe
 
 When an amount differs from the expectation by more than the acceptable difference, the accountant **asks management** why, and **performs other procedures** if the answer is not enough. The same goes for anything else that suggests the statements may be materially misstated. The accountant then performs additional procedures until it is possible to conclude either that a material misstatement is not likely, or that there is one.
 
+<Picture name="review-talk" />
+
 These additional procedures may be more questions or closer comparisons. They may also be a test of details, or even a confirmation from an outside party, which a review does not otherwise call for. Doing one does not turn the review into an audit: the assurance is still limited. If the accountant cannot reach either conclusion, there is not enough evidence for a report, and the accountant **withdraws**.
 
 ```drawing
@@ -505,6 +527,8 @@ Cr. Unearned Lesson Revenue[l] 60,000
 Lesson revenue is now **\$480,000**, as expected, and the profit is \$80,000 rather than \$140,000. The owner's answer was true, and the books were still wrong: a true answer can point straight at the mistake.
 
 A review is not designed to find fraud either, but an accountant who comes to suspect it cannot keep quiet. The accountant tells senior management, at a level above the people involved if possible, or those charged with governance, and asks for management's assessment of the effect on the statements. When senior management is involved, or the fraud results in a material misstatement, the accountant goes directly to those charged with governance. The same holds for a suspected violation of laws or regulations that matters to the statements.
+
+<Picture name="apartments" />
 
 What silence can cost shows in a case from before there were review standards. In the 1960s, the owners of an apartment building in New York paid an accounting firm \$600 a year, while the building's manager was taking their money. The firm said that it had been hired only to write up the books. In 1971, [a New York court](https://case-law.vlex.com/vid/1136-tenants-corp-v-884428350) found that the firm had been hired to do an audit, and had done it badly. But the court added that even if the job had been only to write up the books, the firm "had a duty to at least inform plaintiff of this": one of its own worksheets listed more than \$44,000 of missing invoices. With interest, the judgment came to [\$237,278.83](https://static.case.law/ad2d/36/html/0804-02.html). The profession's [first standard](https://www.journalofaccountancy.com/issues/2010/may/20102466.html) for compilations and reviews followed in December 1978.
 
@@ -546,6 +570,8 @@ When an accountant comes to suspect fraud in a review, the accountant tells seni
 
 A review ends with management putting its key answers in writing. The accountant's inquiries during the review were mostly oral, so the **representation letter** confirms them and makes management's responsibilities explicit. Without it, the review cannot be completed.
 
+<Picture name="letter" />
+
 The accountant requests written representations for **all financial statements and all periods** covered by the review report, from members of management with appropriate responsibility for the statements and knowledge of the matters concerned, usually the chief executive officer and chief financial officer. Among other things, management represents that it has fulfilled its responsibility for preparing and fairly presenting the statements, that all transactions have been recorded, that it has provided all relevant information and answered every inquiry fully and truthfully, that it has disclosed its related parties, any known fraud, and any noncompliance with laws, that it has disclosed all information relevant to the use of the going concern assumption, and that it has accounted for subsequent events.
 
 The letter is **dated as of the date of the accountant's review report**, so management's representations run through the same date as the accountant's conclusion. A compilation or a preparation engagement requires no representation letter.
@@ -572,6 +598,8 @@ AR-C 90 requires the accountant to request written representations for all state
 #### Finishing the Review {/* #finishing-the-review */}
 
 Near the end, the accountant reads the financial statements and considers whether anything that came up in the review suggests that they do not conform to the framework. What is left is mostly the small mistakes.
+
+<Picture name="bookkeeper" />
 
 A client may leave a misstatement uncorrected when it is immaterial. The accountant keeps a list, and in forming the conclusion considers the uncorrected misstatements together, along with those left over from the previous year. The list also goes to management: in the representation letter, management states whether it believes that the effects of the uncorrected misstatements are immaterial, individually and in the aggregate, and a **summary of them is included in the letter or attached to it**.
 
@@ -614,6 +642,8 @@ The accountant keeps a list of the misstatements found, and management may leave
 </MultipleChoice>
 
 #### What a Review Leaves Out {/* #what-a-review-leaves-out */}
+
+<Picture name="no-review" />
 
 A review does not call for an understanding of internal control, an assessment of fraud risk, or tests of the accounting records by inspection, observation, confirmation, or examination of source documents. So it gives no assurance that the accountant would become aware of every significant matter that an audit would bring out. The difference is easiest to see in what each would notice at Koala Tennis:
 
@@ -673,6 +703,8 @@ A review report is titled with the word "independent", describes management's an
 </MultipleChoice>
 
 #### Going Concern in a Review {/* #going-concern-in-a-review */}
+
+<Picture name="worried" />
 
 A review is not designed to find conditions that threaten an entity's survival, but an accountant who sees them cannot ignore them. When the framework requires management to evaluate whether the entity can continue as a going concern, as GAAP does for one year after the statements are issued (or available to be issued), the accountant performs review procedures on four matters: whether the going concern basis of accounting is appropriate, management's evaluation of whether conditions or events raise substantial doubt, management's plans to mitigate any such conditions, and the adequacy of the related disclosures.
 
@@ -734,6 +766,8 @@ Under GAAP, when management's plans alleviate substantial doubt, the notes must 
 
 ### Supplementary Information {/* #supplementary-information */}
 
+<Picture name="three-folders" />
+
 Compiled or reviewed statements often come with **supplementary information**: a schedule of operating expenses, consolidating schedules, or a five-year summary of key figures. It is presented outside the basic financial statements and is not needed for them to be fairly presented. Because users may assume the accountant stands behind everything in the document, the accountant states what responsibility, if any, it takes for the information, either in an other-matter paragraph of its report or in a separate report. Either way, it says that the information is presented for additional analysis, is not a required part of the basic statements, and is the responsibility of management. The rest depends on the work done:
 
 | Engagement and work done | What the accountant says about the information |
@@ -766,6 +800,8 @@ When the accountant has subjected supplementary information to the review proced
 ---
 
 ## When the Statements Are Materially Misstated {/* #when-the-statements-are-materially-misstated */}
+
+<Picture name="shows-owner" />
 
 If the accountant becomes aware during a compilation or review that the statements contain a material departure from the framework (including inadequate disclosure), the first step is to ask management to correct it. If management refuses:
 
@@ -808,6 +844,8 @@ AR-C 90 handles a known departure the way an audit does: describe it and modify 
 ### One Error Under Three Services {/* #one-error-under-three-services */}
 
 The same mistake, at a client that will not correct it, ends up in a different place under each service, because each service gives the reader something different.
+
+<Picture name="broken-melter" />
 
 **Example:** Moon Bear Candles, a nonissuer, has a machine that melts wax. In October, Year 2, the machine cracked. It cannot be repaired, nobody would pay anything for it, and it was not insured, but it is still on the December 31, Year 2, balance sheet at \$90,000. The owner will not write it off, because the bank will see the statements. Without the machine, and ignoring taxes:
 
@@ -871,6 +909,8 @@ GAAP requires an allowance for expected credit losses, so receivables, equity, a
 
 The report gives the effects of a departure if management has determined them, or if the accountant knows them from the procedures already performed. If not, the accountant is **not required to work them out**. The report then says that management has not made that determination. The rule is the same in a compilation and in a review.
 
+<Picture name="water-company" />
+
 Two small public bodies in Louisiana show both reports for the same departure. Neither had recorded its share of what its workers' pension plans still owe, and neither knew the amount. A water district's 2022 statements were compiled, and the [compilation report](https://app.lla.la.gov/publicreports.nsf/0/aed32ef4594f6a8a862589cd006f5500/$file/00001ed1.pdf) has one more paragraph, which ends: "Management has not determined the amount by which this departure would affect the assets, liabilities and expenditures of the business-type activities." The statements of the village of McNary for the year ended June 30, 2023, were reviewed, so the [review report](https://app.lla.state.la.us/PublicReports.nsf/0/168D633070A9768286258A6E004CD251/$FILE/0000332C.pdf) changes its conclusion: "Based on my review, except for the issue noted in the Basis for Qualified Conclusion paragraph, I am not aware of any material modifications that should be made to the accompanying financial statements ..."
 
 The departure can be a large one. A church in Louisiana had about \$13.5 million of property and equipment, 64% of its assets, and recorded no depreciation. Its [review report](https://app.lla.la.gov/publicreports.nsf/0/140a4f3ef64dfe94862588b0007abe11/$file/00027fcb.pdf) for 2021 says so, says that the effects "have not been determined," and has a qualified conclusion.
@@ -894,6 +934,8 @@ When a review report is modified for a departure from GAAP, the basis paragraph 
 
 ### When Notes Are Left Out: All of Them, or One {/* #when-notes-are-left-out */}
 
+<Picture name="notes-empty" />
+
 In a compilation, leaving out all the notes is easier to report than leaving out one.
 
 - **Substantially all of the disclosures are left out.** Management may choose this in a compilation. The report adds a separate paragraph with three statements: management has elected to omit substantially all the disclosures; if they were included, they might influence the user's conclusions about the company; and the statements are therefore not designed for those who are not informed about such matters. There is one limit: the accountant does not issue the report if, in the accountant's judgment, statements without the disclosures would be **misleading** to their users.
@@ -907,6 +949,8 @@ fork
 - Can they go out without // misleading the reader? | No > __=yellow No report__
 - (end) One paragraph with three statements
 ```
+
+<Picture name="own-note" />
 
 In a review, missing disclosures are inadequate disclosure, so the **conclusion is modified**. The basis paragraph describes what was left out, and the accountant includes the missing information itself when that is practicable.
 
@@ -973,6 +1017,8 @@ A compilation has no going concern procedures, but an accountant who learns of s
 
 ### Why There Is No Adverse Opinion {/* #why-there-is-no-adverse-opinion */}
 
+<Picture name="signing-no" />
+
 If the statements are plainly wrong, can the accountant simply say that they are wrong? It depends on the service.
 
 - **In a compilation, no.** The report may describe each departure, but it may not say that the statements as a whole are not in accordance with GAAP. AR-C 80 explains why: that would amount to an **adverse opinion**, and an opinion can be expressed only in an audit.
@@ -1013,6 +1059,8 @@ When management will not correct a material misstatement, a review report modifi
 </MultipleChoice>
 
 ### When the Accountant Withdraws {/* #when-the-accountant-withdraws */}
+
+<Picture name="cpa-leaves" />
 
 In a **compilation**, the accountant should withdraw, and tell management why, when:
 
@@ -1065,6 +1113,8 @@ An accountant withdraws from a review when a report is not possible: when there 
 ---
 
 ## Subsequent Discovery of Facts {/* #subsequent-discovery-of-facts */}
+
+<Picture name="megaphone" />
 
 Sometimes the accountant learns, after the report date, of facts that existed at that date and might have changed the report. This applies to both compilations and reviews, even though the engagement is over. The accountant should:
 

@@ -7,6 +7,8 @@ description: "State boards of accountancy: licensing, discipline, and practicing
 
 ## Introduction {/* #introduction */}
 
+<Picture name="government" />
+
 No national body issues a CPA license. Each state, the District of Columbia, and the U.S. territories license their own CPAs through a **board of accountancy**, and that board can also take the license away. The REG blueprint asks you to understand and explain the role and authority of these boards, so this chapter starts there. It covers what the boards require to earn and keep a license, how they discipline licensees, how a CPA licensed in one state can practice in another, and how the boards fit alongside the AICPA and federal regulators.
 
 ---
@@ -22,6 +24,8 @@ There are 55 boards of accountancy: one for each state, the District of Columbia
 - Sets continuing professional education (CPE) requirements
 - Requires firms that perform audits and other attest work to undergo periodic **peer review**
 - Investigates complaints and disciplines licensees
+
+<Picture name="law-books" />
 
 The boards work together through the **National Association of State Boards of Accountancy (NASBA)**. Most state accountancy laws are based on the **Uniform Accountancy Act (UAA)**, a model law written jointly by NASBA and the AICPA. Because each state adopts the UAA in its own way, the details vary, and the exam tests the common framework rather than any one state's rules.
 
@@ -69,6 +73,8 @@ Every jurisdiction builds its license on the "three Es": education, examination,
 
 The AICPA and NASBA approved model legislation for the newer pathway in May 2025. It applies only in states that adopt it, so a candidate must check the rules of the board where they plan to be licensed.
 
+<Picture name="graduate" />
+
 Each board also sets the **credit window** for the exam, the period in which all four sections must be passed. The NASBA model rule is a rolling 30 months, and some boards allow longer.
 
 > **Example:** A staff accountant at Polar Co. has a bachelor's degree with an accounting concentration and has passed all four sections of the CPA Exam. Her state has adopted the newer pathway, which requires two years of experience. Once she completes those two years, she can apply to her state board for a license.
@@ -103,9 +109,13 @@ To keep a license active, a CPA must complete **CPE**. Requirements vary by boar
 
 A CPA who does not meet the CPE requirement can face nonrenewal or suspension of the license.
 
-<RealExample logos="ey" title="Cheating on the ethics exam" />
+<RealExample logos="ey" title="Cheating on the ethics exam">
+
+<Picture name="answer-keys" />
 
 Cheating on this work is a serious matter, too. From 2017 to 2021, 49 of EY's audit professionals sent or received answer keys to the ethics exams that CPAs take for a license in most states, and hundreds more cheated on courses for their continuing education. In June 2022, EY admitted the facts and agreed to pay \$100 million, at that time the [largest penalty the SEC had ever imposed on an audit firm](https://www.sec.gov/news/press-release/2022-114). The SEC could fine the firm, but only a state board can take away a CPA's license.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-REG-00032">
 
@@ -130,6 +140,8 @@ Boards license firms as well as individuals. Under the UAA approach, a firm need
 
 - A **simple majority** of the firm's ownership, measured by both financial interests and voting rights, must belong to CPAs licensed in some state.
 - Owners who are not CPAs must be individuals who **actively participate** in the firm or an affiliated entity. A passive investor who does not work in the firm cannot be an owner.
+
+<Picture name="audit" />
 
 The board also makes **peer review** a condition of renewing the permit of a firm that performs attest or compilation services. Most boards rely on the AICPA's peer review program, under which a firm is reviewed **once every three years**. The AICPA sets the program's standards and oversees it, and for most firms a state CPA society administers the reviews. A firm that performs audits, or examinations under the attestation standards, has a **system review**, which evaluates the firm's whole system for managing the quality of its work. A firm whose highest level of service is reviews or compilations has an **engagement review**, which looks at a sample of its engagements. A firm that only prepares tax returns and provides consulting needs no peer review.
 
@@ -181,6 +193,8 @@ A board makes peer review a condition of renewing the permit of a firm that perf
 
 ### Who May Use the CPA Title {/* #who-may-use-the-cpa-title */}
 
+<Picture name="report" />
+
 Accountancy laws protect the public by reserving two things for licensees: the title and the reports. Only an individual who holds a license, or who practices under the mobility privilege described below, may use the title "certified public accountant" or "CPA", and a firm generally needs a permit to call itself a CPA firm. Passing the exam is not enough. A candidate who has passed all four sections but is not yet licensed may not put "CPA" on a business card, a website, or a signature, and neither may a person whose license has lapsed or been revoked.
 
 The UAA also reserves **attest and compilation services** for licensees: only a licensee may issue a report on another entity's financial statements, such as an audit, review, or compilation report. Much of an accountant's work is open to anyone, including preparing tax returns (subject to the IRS's rules for paid preparers), keeping books, consulting, and preparing financial statements without issuing a report on them. A person without a license who does that work must simply avoid the CPA title and any wording that suggests an audit, review, or compilation.
@@ -226,6 +240,8 @@ The UAA reserves attest and compilation services for licensees: only a licensee 
 ## How State Boards Discipline Licensees {/* #how-state-boards-discipline-licensees */}
 
 ### Grounds for Discipline {/* #grounds-for-discipline */}
+
+<Picture name="kept-money" />
 
 A board may discipline a CPA for conduct that includes:
 
@@ -290,6 +306,8 @@ list numbers
 
 > **Example:** A CPA issues an unmodified audit opinion for Kodiak Inc. without performing adequate audit procedures. After an investigation and hearing, the state board suspends her license for two years and requires 80 hours of auditing CPE before reinstatement.
 
+<Picture name="dark-office" />
+
 Only the board that issued a license can suspend or revoke it. The AICPA can expel a member, but expulsion does not affect the license, although it may lead the board to open its own investigation.
 
 A firm can lose its license in the same way. Arthur Andersen was the auditor of Enron, and in August 2002 the Texas board [revoked the firm's license](https://www.tsbpa.texas.gov/news/texas-board-seeks-disciplinary-action-against-seven-accountants-involved-in-enron-case/) in Texas. It also [fined the firm \$1,000](https://www.accountingtoday.com/news/texas-board-yanks-andersens-license), the most the law allowed at the time. Next to the loss of the license, the fine hardly mattered.
@@ -316,6 +334,8 @@ A CPA license is granted under state law by a board of accountancy, and only tha
 ## Practicing in Other States {/* #practicing-in-other-states */}
 
 **Mobility**, also called the **practice privilege**, lets a CPA licensed in one state serve clients in another state without getting a second license. Under the UAA approach most states follow, a CPA who holds a license in good standing can practice across state lines without notice or fees, as long as the CPA's qualifications meet the model's standards. The 2025 model legislation that added the newer licensure pathway also moves mobility to an **individual-based** test, so the privilege depends on the individual CPA's qualifications. A safe harbor keeps the privilege for CPAs who were licensed by December 31, 2024 under different education, experience, or exam requirements.
+
+<Picture name="bridge" />
 
 The privilege comes with a condition: by practicing in a state, the CPA **consents to the jurisdiction** of that state's board. The CPA therefore answers to both the home state board and the board of any state where the CPA practices. A firm that performs attest work in another state needs a permit from that state as well, unless it qualifies for [firm mobility](#firm-permits).
 
@@ -349,6 +369,8 @@ Mobility lets a CPA licensed in good standing in one state serve clients in anot
 ### Moving to Another State {/* #moving-to-another-state */}
 
 Mobility is for CPAs who serve clients across a state line without moving there. The UAA ties it to the CPA's **principal place of business**, the office location the CPA designates as the main place of practice, and the privilege covers practice only in states other than that one. A CPA who relocates the principal place of business to a new state therefore cannot rely on the privilege there. To keep practicing as a CPA, the CPA must get a license from the new state's board.
+
+<Picture name="lena-moves" />
 
 The usual route is **reciprocity**: the new board grants a license on the strength of the license the CPA already holds. The CPA does not retake the exam. The board looks at whether the CPA's education, examination, and experience are substantially equivalent to its own requirements, and many states, following the UAA, also accept four years of experience within the ten years before the application. Each board sets its own application process and deadlines for CPAs who move in.
 

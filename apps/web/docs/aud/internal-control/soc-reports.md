@@ -5,6 +5,8 @@ description: "SOC 1, SOC 2, and SOC 3 reports, Type 1 and Type 2, and how a user
 
 # SOC Reports
 
+<Picture name="team" />
+
 Many entities hand important processes to outside providers: payroll to a payroll processor, investment custody to a bank, the entire accounting system to a cloud software company. When those providers process transactions that end up in the financial statements, their controls become part of the entity's system of internal control, and the auditor cannot ignore them just because they sit in someone else's building. The usual way the auditor learns about them is a **SOC report**, a report by the provider's own CPA on its controls. This chapter explains the types of SOC reports, the difference between Type 1 and Type 2 reports, how the auditor uses a report, complementary user entity controls, subservice organizations, and the effect on the auditor's report.
 
 Some vocabulary first. The entity being audited is the **user entity**, and its auditor is the **user auditor**. The provider is the **service organization**, and the CPA who reports on its controls is the **service auditor**. **SOC** stands for **System and Organization Controls**. The user auditor's responsibilities are in **AU-C 402** for nonissuers and **AS 2601** for issuers. The service auditor reports under the attestation standards: **AT-C 320** for SOC 1 reports and **AT-C 205** for SOC 2 and SOC 3 reports.
@@ -13,11 +15,15 @@ Some vocabulary first. The entity being audited is the **user entity**, and its 
 
 ## Why SOC Reports Matter {/* #why-soc-reports-matter */}
 
+<Picture name="client-visit" />
+
 When a user entity outsources a process that is significant to its financial reporting, the controls over that process may sit partly or entirely at the service organization. The user auditor must understand them, and may need evidence that they worked, just as if they were the user entity's own controls. Visiting every service organization would be impractical for both sides, so service organizations engage a service auditor once and provide the resulting report to all their customers and their auditors.
 
-<RealExample logos="adp" title="One payroll company, more than a million clients" />
+<RealExample logos="adp" title="One payroll company, more than a million clients">
 
 ADP, which runs payroll for other companies, shows the size of the problem. In the year ended June 30, 2026, it had more than 1.1 million clients, paid one in six workers in the United States, and moved \$3.5 trillion ([Form 10-K](https://s205.q4cdn.com/887941133/files/content_files/Q4-FY26-Form-10K.pdf)). If the auditor of every client came to test the controls of a company like that, it would have time for nothing else.
+
+</RealExample>
 
 **Example:** Bear Co. outsources payroll to a payroll processor that maintains employee data, calculates pay and withholdings, issues payments, and files payroll tax returns. Payroll is a significant class of transactions for Bear Co., so its auditor needs to understand the processor's controls. The auditor obtains the processor's SOC 1 report.
 
@@ -67,6 +73,8 @@ When a user entity outsources a process that is significant to its financial rep
 ### Degree of Interaction {/* #degree-of-interaction */}
 
 How much the user auditor depends on a service organization's controls turns on the **degree of interaction** between the two organizations: the extent to which the user entity can, and chooses to, implement effective controls of its own over the processing. Interaction is high when the user entity authorizes each transaction and the service organization processes it and does the accounting. The user entity can then check what comes back, for example by approving every payroll change before it is sent and reviewing the payroll register before payment. Interaction is low when the service organization initiates or initially records, processes, and accounts for the transactions itself, as an investment manager with discretion to buy and sell does. The user entity may then have no practical way to check the work, and the controls that matter sit mostly at the service organization.
+
+<Picture name="ledger" />
 
 At the far end of high interaction, AU-C 402 does not apply at all. Services limited to processing transactions that the entity specifically authorizes, in the entity's own account at a financial institution (a bank clearing the entity's checks, or a broker executing the trades the entity orders), do not make the institution a service organization for the audit. The entity keeps its own records of those transactions, and the auditor uses its usual procedures, such as bank confirmations and a review of the reconciliations.
 
@@ -124,6 +132,8 @@ AU-C 402 covers service organizations whose services are part of the user entity
 | **SOC 1** | AT-C 320 | Controls at the service organization relevant to **user entities' internal control over financial reporting** | Management of the service organization, user entities, and user auditors (restricted use) |
 | **SOC 2** | AT-C 205 | Controls relevant to **security, availability, processing integrity, confidentiality, or privacy**, evaluated against the AICPA Trust Services Criteria | Specified parties with sufficient knowledge of the system, such as customers, business partners, and regulators (restricted use) |
 | **SOC 3** | AT-C 205 | The same Trust Services Criteria as SOC 2, in a short report without the detailed description of tests and results | Anyone (general use), for example posted on the provider's website |
+
+<Picture name="report" />
 
 A **SOC 1** report is the one built for financial statement audits. It describes the service organization's system, the **control objectives** (for example, "controls provide reasonable assurance that payroll changes are authorized"), and the controls designed to achieve them.
 
@@ -214,6 +224,8 @@ The user auditor's work with a SOC 1 report follows a logical sequence.
 5. **Address the gap.** If the report period does not cover all of the user entity's year, obtain evidence about the remaining period, for example by asking the service organization about significant changes (often documented in a **bridge letter** from service organization management) and by performing procedures at the user entity.
 6. **Consider complementary user entity controls.** Determine whether the user entity has the controls the service organization assumes its customers have, and test them if the auditor plans to rely on them.
 
+<Picture name="explains-books" />
+
 The user auditor also asks user entity management whether the service organization has reported any fraud, noncompliance with laws and regulations, or uncorrected misstatements affecting the user entity's financial statements, and evaluates how any such matters affect the audit.
 
 If no suitable report is available, the user auditor can obtain evidence in other ways: by performing procedures at the service organization, by having another auditor perform them, or by performing more substantive procedures on the records the user entity keeps.
@@ -258,13 +270,19 @@ The user auditor works through a sequence when using a SOC 1 report: understand 
 
 ### Gap Periods and Bridge Letters {/* #gap-periods-and-bridge-letters */}
 
+<Picture name="boss" />
+
 Service organizations rarely time their reports to each customer's year-end. A SOC 1 Type 2 report may cover, say, October 1 through September 30, which leaves a gap of three months before a user entity's December 31 year-end. Step 5 above calls for evidence about that remaining period. A frequent source is a **bridge letter** (also called a gap letter): a letter from service organization management stating whether there have been significant changes in the system or its controls since the report period ended, and whether management is aware of any deficiencies.
 
 A bridge letter is useful, but it is a representation by the service organization's management, not a report by the service auditor. No one has examined it, and it carries no opinion. The user auditor therefore treats it as inquiry evidence and decides what else is needed, considering how long the gap is, how significant the risks are, how much it plans to rely on the controls, and what controls the user entity itself has over the outsourced processing. A short gap and modest reliance may call for little more than the bridge letter and the user entity's own monitoring, such as its review of the reports the service organization sends. A long gap, or heavy reliance, calls for more, such as tests of the user entity's controls over the processing or more substantive procedures for the gap months.
 
-<RealExample logos="aws" title="A SOC 1 report with a three-month gap" />
+<RealExample logos="aws" title="A SOC 1 report with a three-month gap">
+
+<Picture name="data-center" />
 
 Amazon Web Services, which runs other companies' systems, shows how the pieces fit together. As of late 2026, it puts out a SOC 1 report every quarter, each covering 12 months, and [describes its readers](https://aws.amazon.com/compliance/soc-faqs/) as "Customer management and their auditors." A report comes out about nine or ten weeks after its period ends. The [one from fall 2026](https://aws.amazon.com/blogs/security/fall-2026-soc-1-2-and-3-reports-are-now-available-with-188-services-in-scope/) covers October 1, 2025, to September 30, 2026, so it leaves a gap of three months for a customer whose year ends in December. For the time since then, AWS writes a bridge letter of its own.
+
+</RealExample>
 
 **Example:** Panda Industries' payroll processor issues a SOC 1 Type 2 report for October 1, Year 1, through September 30, Year 2, and a bridge letter for October through December, Year 2. Panda's auditor, relying on the processor's controls for Year 2, also tests Panda's monthly review of the payroll register for October through December.
 
@@ -323,6 +341,8 @@ When a Type 2 report's period ends before the user entity's year-end, the user a
 
 ### Deviations in an Unmodified Report {/* #deviations-in-an-unmodified-report */}
 
+<Picture name="calculator-tape" />
+
 A Type 2 report describes every test of controls and its results, including **deviations**: items in the service auditor's sample for which a control did not operate as described. Deviations do not always lead the service auditor to modify its opinion. The opinion is on whether the controls operated effectively to achieve the stated **control objectives**, and the service auditor may conclude that an objective was achieved despite a few deviations, for example because they were isolated or because other controls supporting the same objective worked. The deviations still appear in the description of tests and results.
 
 The user auditor cannot stop at the opinion. Its question is narrower than the service auditor's: whether the specific controls it plans to rely on operated well enough to support its own risk assessment for the user entity's assertions. So for each relevant control, it reads the results and considers the nature and cause of any deviations; an isolated lapse is different from a control that was skipped for a month. Deviations in a control it plans to rely on may lead it to reduce that reliance and obtain more evidence at the user entity, even though the opinion is unmodified.
@@ -369,6 +389,8 @@ A Type 2 report describes each test and its results, including deviations, even 
 ## Complementary User Entity Controls {/* #complementary-user-entity-controls */}
 
 Service organizations design their systems assuming that each customer will perform certain controls of its own. The system description lists these **complementary user entity controls (CUECs)**. The service organization's controls achieve their objectives only if the user entity's complementary controls are in place and working.
+
+<Picture name="old-login" />
 
 **Example:** Kodiak Partners uses an investment custodian whose SOC 1 Type 2 report covers trade processing and securities pricing. The report lists CUECs, including that each customer:
 
@@ -498,6 +520,8 @@ Each party to a SOC report has its own job. Service organization management prep
 ---
 
 ## Effect on the Auditor's Report {/* #effect-on-the-auditors-report */}
+
+<Picture name="locked-files" />
 
 If the user auditor cannot obtain sufficient appropriate evidence about services that are significant to the user entity's financial statements (for example, there is no SOC report and the service organization will not allow other procedures), the result is a **scope limitation**. Depending on how material and pervasive the possible effects are, the user auditor issues a **qualified opinion** or a **disclaimer of opinion**. When the possible effects are pervasive, a nonissuer's auditor may instead withdraw from the engagement, when practicable.
 

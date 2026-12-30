@@ -7,6 +7,8 @@ description: "Suretyship, secured transactions under UCC Article 9, perfection a
 
 ## Introduction {/* #introduction */}
 
+<Picture name="banker" />
+
 A creditor who lends money wants two kinds of protection: someone else to pay if the debtor does not, and property it can take if the debt goes unpaid. The first comes from **sureties and guarantors**, and the second from a **security interest** under Article 9 of the Uniform Commercial Code (UCC). When a debtor cannot pay its creditors at all, **federal bankruptcy law** decides how its property is divided and which debts survive. This chapter covers those three areas in that order: the rights and duties of sureties, attaching, perfecting, and enforcing a security interest, and how bankruptcy works.
 
 ---
@@ -98,6 +100,8 @@ A surety is primarily liable, so Polar Bank may demand payment as soon as Kodiak
 
 ### Co-Sureties {/* #co-sureties */}
 
+<Picture name="settle-up" />
+
 When several sureties guarantee the same debt, each bears a share in proportion to the maximum amount it agreed to guarantee. A co-surety that pays more than its share can recover the excess from the others (**contribution**).
 
 > **Example:** Polar Co. borrows \$120,000. Three co-sureties guarantee the loan for up to \$120,000, \$80,000, and \$40,000. Their total exposure is \$240,000, so their shares are 50%, 33⅓%, and 16⅔%. If Surety A pays the entire \$120,000, A's share is only \$60,000, and A may recover \$40,000 from Surety B and \$20,000 from Surety C.
@@ -184,6 +188,8 @@ Article 9 sorts goods used as collateral into four classes, and the class decide
 | **Farm products** | As crops, livestock, or their unmanufactured products, in a farming operation |
 | **Equipment** | In any other way, typically for use in a business |
 
+<Picture name="living-room" />
+
 The same item can fall into different classes in different hands. A sofa in a furniture store's showroom is the store's inventory. Once a family buys it for its living room, it is consumer goods, and if a law firm buys the same sofa for its lobby, it is equipment. When the store sells the sofa on credit and keeps a security interest, the collateral is classified by the buyer's use, not the store's.
 
 A piano works the same way. It is inventory in a store that sells pianos, consumer goods in a family's home, and equipment in a hotel's lobby.
@@ -242,6 +248,8 @@ A security interest attaches when the secured party has given value, the debtor 
 
 #### After-Acquired Property and Proceeds {/* #after-acquired-property-and-proceeds */}
 
+<Picture name="piano-truck" />
+
 A security agreement can reach property the debtor does not own yet. Under an **after-acquired property clause**, such as "all equipment the debtor now owns or later acquires," the security interest attaches to each new item as soon as the debtor gets rights in it, with no new agreement. Lenders that finance inventory or accounts receivable depend on these clauses, because the collateral turns over constantly. The one limit protects consumers: an after-acquired property clause reaches **consumer goods** only if the debtor acquires them within **10 days after the secured party gives value**.
 
 A security interest also follows the collateral into its **proceeds**: whatever the debtor receives when it sells, leases, or otherwise disposes of the collateral, such as cash, a check, or an account receivable. The interest attaches to identifiable proceeds automatically, even if the security agreement does not mention them. If the interest in the original collateral was perfected, the interest in the proceeds is perfected too, and it stays perfected in identifiable cash proceeds such as checks and bank deposits.
@@ -295,6 +303,8 @@ Ben bought from a dealer in the ordinary course of business, so he takes the tra
 
 Perfection can never come before attachment. A secured party may file a financing statement before it makes the loan or before the debtor signs the security agreement; the interest is then perfected the moment it attaches. If the secured party files after attachment, the interest is perfected on the filing date.
 
+<Picture name="roped-piano" />
+
 Suppose that Polar Inc., which sells pianos, signs a security agreement with a bank on March 2, and the bank commits to the loan on March 9. The interest attaches on March 9, when the last requirement is met. If the bank files on March 20, it is perfected from March 20, and the filing does not reach back to March 9. If the bank had filed early, on March 1, it would be perfected on March 9.
 
 ```drawing
@@ -322,9 +332,13 @@ stack max=60 If it never filed
 - gray 45 $45,000 ;; The other creditors
 ```
 
-<RealExample logos="general-motors, jpmorgan-chase" title="The wrong filing, ended by mistake" />
+<RealExample logos="general-motors, jpmorgan-chase" title="The wrong filing, ended by mistake">
+
+<Picture name="factory" />
 
 One wrong form can cost a lender its place. In 2006, JPMorgan and other lenders lent General Motors about \$1.5 billion, secured by many of its assets, including the equipment and fixtures at 42 sites. In 2008, GM paid off a smaller deal, and one of the forms filed to end the claims for it ended, by mistake, the main filing for the \$1.5 billion loan too. Nobody noticed. GM went bankrupt in 2009, and in [*In re Motors Liquidation Co.*](https://static.case.law/f3d/777/html/0100-01.html) (2015), a federal appeals court held that the filing was over: JPMorgan had approved the form, and it did not matter that nobody meant it.
+
+</RealExample>
 
 The **2022 amendments** to the UCC, now adopted by most states, bring certain digital assets into this framework. They replace the old term "authenticate" with "sign" throughout Article 9 and add **Article 12** for **controllable electronic records**, such as bitcoin and similar cryptocurrencies. These cannot be held physically, so **control** (the exclusive power to use and transfer the record) takes the place of possession. A security interest in a controllable electronic record can be perfected by filing or by control, and a secured party with control has priority over one that only filed.
 
@@ -352,6 +366,8 @@ A security interest attaches when the secured party has given value, the debtor 
 </MultipleChoice>
 
 ### Priority {/* #priority */}
+
+<Picture name="tug" />
 
 When two or more creditors claim the same collateral, these rules decide who is paid first:
 
@@ -397,9 +413,13 @@ Polar Bank's interest attached to the machine when Panda acquired it, because it
 
 When the debtor defaults, the secured party may take possession of the collateral, without going to court if it can do so **without a breach of the peace**. It may then sell or otherwise dispose of the collateral in a **commercially reasonable** manner after giving the debtor reasonable notice. The proceeds pay, in order, the costs of repossession and sale, the secured debt, and any junior secured party that sends a signed demand for payment before the proceeds are distributed. The debtor gets any **surplus** and owes any **deficiency**. Until the collateral is sold, the debtor may **redeem** it by paying the entire debt plus the secured party's expenses.
 
-<RealExample logos="ford" title="A repossession at 4:30 in the morning" />
+<RealExample logos="ford" title="A repossession at 4:30 in the morning">
+
+<Picture name="night-tow" />
 
 Whether there was a breach of the peace depends on the facts. In [*Williams v. Ford Motor Credit Co.*](https://static.case.law/f2d/674/html/0717-01.html) (1982), the payments on a car were late, and a tow truck came for it at about 4:30 in the morning. The owner woke up, went out, and called to the two men. They were polite, handed over the things that were in the car, and drove off with it. A federal appeals court held, two to one, that there was no breach of the peace, since nobody had been threatened and, as the majority saw it, the owner had not objected. If the debtor does object, the crew has to stop, and the creditor has to go to court.
+
+</RealExample>
 
 Instead of selling, the secured party may propose to keep the collateral in full or partial satisfaction of the debt (**strict foreclosure**). Keeping it in full satisfaction goes ahead unless the debtor objects within 20 days; keeping it in partial satisfaction requires the debtor's agreement. For consumer goods, a creditor that has been paid **60%** of the price or loan must sell the collateral within 90 days after taking possession rather than keep it.
 
@@ -432,6 +452,8 @@ After a default, the proceeds of a commercially reasonable sale are applied in o
 |---|---|---|
 | **Voluntary** | The debtor | Available under Chapters 7, 11, and 13; the debtor need not be insolvent |
 | **Involuntary** | Creditors | Available only under Chapters 7 and 11, and not against a farmer or a nonprofit corporation; the debtor must generally be failing to pay its debts as they come due |
+
+<Picture name="bills" />
 
 For an **involuntary petition**:
 
@@ -480,13 +502,19 @@ Filing a petition creates an automatic stay that immediately halts most collecti
 
 ### The Three Main Chapters {/* #the-three-main-chapters */}
 
+<Picture name="auction" />
+
 **Chapter 7 (liquidation).** A **trustee** collects the debtor's nonexempt property, sells it, and distributes the proceeds to creditors in the order of priority below. An individual debtor keeps **exempt property** (such as a homestead exemption, household goods, and tools of the trade) and usually receives a **discharge** of most remaining debts. Under the **Bankruptcy Abuse Prevention and Consumer Protection Act of 2005 (BAPCPA)**, an individual with primarily consumer debts whose income is above the state median must pass a **means test**. A debtor who can afford to repay a meaningful part of the debts is presumed to be abusing Chapter 7 and is generally steered to Chapter 13.
 
 **Chapter 11 (reorganization).** Used mainly by businesses to restructure their debts while continuing to operate. The debtor usually stays in control as **debtor in possession**. A **plan of reorganization** must be proposed and confirmed by the court. Small businesses can use a simpler version under **Subchapter V**.
 
-<RealExample logos="delta" title="An airline's way through Chapter 11" />
+<RealExample logos="delta" title="An airline's way through Chapter 11">
+
+<Picture name="plane" />
 
 Delta Air Lines filed under Chapter 11 in September 2005 and kept flying while it worked out a plan. The court approved the plan in April 2007, and Delta came out of bankruptcy that month. As its [annual report for 2007](https://www.sec.gov/Archives/edgar/data/27904/000119312508032611/d10k.htm) shows, creditors received shares in the new Delta. The old shares were canceled, and the old shareholders got nothing.
+
+</RealExample>
 
 **Chapter 13 (adjustment of debts of an individual).** Available only to **individuals with regular income** whose debts fall under limits that are adjusted every three years. The debtor keeps their property and pays creditors from future income under a **3- to 5-year plan**.
 
@@ -510,6 +538,8 @@ Chapter 13, the adjustment of debts of an individual, is available only to indiv
 #### The Bankruptcy Estate {/* #the-bankruptcy-estate */}
 
 Filing a petition creates a **bankruptcy estate**, the pool of property that the trustee collects and the creditors share. It includes all of the debtor's legal and equitable interests in property as of the filing date, wherever the property is, along with property the trustee later recovers from preferences and fraudulent transfers. An individual debtor then claims exemptions to take exempt property back out of the estate.
+
+<Picture name="will" />
 
 Property the debtor acquires after filing generally stays outside a Chapter 7 estate. That includes the debtor's **earnings from services performed after filing**, which is what lets an individual make a fresh start. Three kinds of later property come in anyway if the debtor acquires them or becomes entitled to them **within 180 days after filing**: an **inheritance** or bequest, property from a **divorce** settlement or decree, and **life insurance** proceeds payable to the debtor as beneficiary.
 
@@ -578,6 +608,8 @@ The two chapters draw the estate differently. A Chapter 7 estate is the debtor's
 | 7 | **Certain taxes** owed to governments |
 | 8 | **General unsecured claims** |
 
+<Picture name="three-workers" />
+
 The wage cap, like other bankruptcy dollar amounts, is adjusted every three years; for cases filed on or after April 1, 2025, it is \$17,150 per person. Any amount above a cap is a general unsecured claim.
 
 When the money runs out inside a class, the creditors in that class share what is left in proportion to their claims. Suppose that a trustee has \$126,850 of cash, priority claims of \$76,850, and general unsecured claims of \$200,000. The priority claims are paid in full. That leaves \$50,000 for the general claims, or 25% of them, so each general creditor gets 25 cents for every dollar it is owed.
@@ -594,9 +626,11 @@ stack max=200000 General claims: $200,000
 - (hatch) 150000 $150,000 ;; Not paid
 ```
 
-<RealExample logos="lehman-brothers" title="Creditors who were still being paid years later" />
+<RealExample logos="lehman-brothers" title="Creditors who were still being paid years later">
 
 The wait can be long, too. Lehman Brothers, the investment bank, filed for bankruptcy under Chapter 11 in September 2008 and has paid its creditors in rounds since its plan took effect in 2012. By June 30, 2025, according to [its report to the SEC](https://www.sec.gov/Archives/edgar/data/806085/000119312525191036/d11066dex991.htm), the parent company's general unsecured creditors had received about 44 cents for each dollar of their claims.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-REG-00160">
 
@@ -626,6 +660,8 @@ The bank is paid \$90,000 from its collateral, and its \$30,000 deficiency becom
 </MultipleChoice>
 
 ### Discharge {/* #discharge */}
+
+<Picture name="student" />
 
 A **discharge** releases the debtor from personal liability for most debts that arose before the case. In Chapter 7, only **individuals** receive a discharge; a corporation or partnership is liquidated and simply goes out of business with its unpaid debts. Some debts are **not dischargeable**, including:
 
@@ -658,6 +694,8 @@ A Chapter 7 discharge releases an individual from most debts that arose before t
 
 #### Reaffirmation Agreements {/* #reaffirmation-agreements */}
 
+<Picture name="kay-car" />
+
 A debtor sometimes wants to keep paying a debt that the discharge would otherwise wipe out, usually to keep collateral such as a car. A **reaffirmation agreement** makes the debtor personally liable on the debt again, as if there had been no bankruptcy, so the Bankruptcy Code surrounds it with protections. It is enforceable only if all of these are true:
 
 1. It was made **before the discharge** was granted.
@@ -684,6 +722,8 @@ A debtor may rescind a reaffirmation agreement by notifying the creditor at any 
 </MultipleChoice>
 
 ### Preferences and Fraudulent Transfers {/* #preferences-and-fraudulent-transfers */}
+
+<Picture name="hourglass" />
 
 The trustee can recover certain transfers the debtor made before filing:
 

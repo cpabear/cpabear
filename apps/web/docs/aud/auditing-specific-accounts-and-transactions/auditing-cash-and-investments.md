@@ -5,6 +5,8 @@ description: "Auditing cash and investments: bank confirmations, reconciliations
 
 # Auditing Cash and Investments
 
+<Picture name="pocket" />
+
 Cash is the most liquid asset an entity owns, which makes it the easiest to steal and one of the easiest balances to manipulate around year-end. Investments raise a different problem: the balance may be easy to confirm, but its fair value can rest on models and judgment. This chapter covers the core cash procedures (confirmation and the bank reconciliation), two cash fraud schemes the exam likes (lapping and kiting), and then the audit of investments in securities, with emphasis on the audit considerations for measuring and disclosing fair value.
 
 ---
@@ -12,6 +14,8 @@ Cash is the most liquid asset an entity owns, which makes it the easiest to stea
 ## Confirming Cash {/* #confirming-cash */}
 
 The auditor confirms cash balances directly with the financial institutions that hold them. For bank deposits and loans, the AICPA's **Standard Form to Confirm Account Balance Information with Financial Institutions** asks the bank to report each deposit balance and each direct loan, with its interest rate, due date, and collateral. Many confirmations are now sent and returned electronically through an intermediary service, which the auditor must evaluate for reliability (see [External Confirmations](../audit-evidence-and-procedures/external-confirmations.md)).
+
+<Picture name="letter" />
 
 The auditor sends requests to **every bank the client did business with during the year**, including banks where the client closed an account. An account closed in March may have been reopened, and a bank relationship may include a loan the client has not recorded. The standard form does not ask the bank to search its records comprehensively, so the auditor confirms lines of credit, compensating balance arrangements, and guarantees separately, usually with letters addressed to the bank officer responsible for the relationship.
 
@@ -38,6 +42,8 @@ The auditor confirms cash with every bank the client did business with during th
 
 ## Testing the Bank Reconciliation {/* #testing-the-bank-reconciliation */}
 
+<Picture name="bookkeeper" />
+
 The client's year-end bank reconciliation connects the balance the bank reports to the balance in the general ledger. The auditor tests it by:
 
 1. Agreeing the **balance per bank** to the bank confirmation and the **balance per books** to the general ledger.
@@ -47,6 +53,8 @@ The client's year-end bank reconciliation connects the balance the bank reports 
 5. Examining support for any other reconciling items.
 
 The key evidence for steps 3 and 4 is a **cutoff bank statement**: a statement covering a short period after year-end (often 7 to 10 days) that the bank sends **directly to the auditor**. Because it never passes through the client's hands, the client cannot alter it to hide a problem.
+
+<Picture name="both-ways" />
 
 The cutoff bank statement also supports a test in the other direction. The auditor compares the checks dated on or before year-end that cleared on the cutoff statement with the list of outstanding checks. A check that cleared but is missing from the list means outstanding checks were understated, which inflates the adjusted bank balance. Leaving checks off the list is a classic way for an employee who prepares the reconciliation to hide a cash shortage, and tracing only the checks on the list will never find it.
 
@@ -79,9 +87,13 @@ table Check | On the list | At the bank
 
 **Example.** Kodiak Partners' December 31 bank reconciliation shows a balance per bank of \$425,000, outstanding checks of \$42,000, and a deposit in transit of \$15,000. The auditor agrees \$425,000 to the bank confirmation and recalculates: \$425,000 - \$42,000 + \$15,000 = \$398,000, which agrees with the general ledger. Using the cutoff bank statement through January 10, the auditor confirms that the outstanding checks cleared and that the bank recorded the \$15,000 deposit on January 2.
 
-<RealExample logos="patisserie-valerie" title="A cake shop's bank reconciliations" />
+<RealExample logos="patisserie-valerie" title="A cake shop's bank reconciliations">
+
+<Picture name="layer-cake" />
 
 Every reconciling item has to be followed up. Patisserie Valerie was a chain of cake shops in Britain. In 2016, one of its bank accounts held about £543,000 by the bank's own letter, next to £10.6 million of reconciling items. In another account, more than 300 of the deposits that it counted at year-end, September 30, were dated in October. The auditor did not follow them up. Britain's Financial Reporting Council, which [fined the audit firm £2.34 million](https://www.frc.org.uk/documents/1405/Grant_Thornton_Patisserie_Valerie_Final_Report.pdf) in 2021, wrote that "no reconciliation can be audited properly without checking the transaction date to see that it was before year end." The audit followed British standards, but the test is the same one.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-00661">
 
@@ -103,6 +115,8 @@ Understating outstanding checks raises the adjusted bank balance so that it agre
 ### Proof of Cash {/* #proof-of-cash */}
 
 A year-end bank reconciliation proves only that two balances agree on one date. It cannot reveal a receipt and a disbursement of the same amount that were both left out of the books during the month, because they cancel out in the ending balance. A **proof of cash**, sometimes called a four-column reconciliation, closes that gap. It reconciles the beginning balance, the month's receipts, the month's disbursements, and the ending balance, each per bank and per books. Each column must reconcile on its own, so the auditor sees the month's flows and not just its ending position.
+
+<Picture name="calculator-tape" />
 
 To reconcile receipts, the auditor starts with deposits per bank, subtracts the deposits in transit at the beginning of the month (recorded in the books last month), and adds the deposits in transit at the end of the month (recorded in the books but not yet by the bank). The result should equal receipts per books. Disbursements work the same way with outstanding checks: checks paid per bank, less outstanding checks at the beginning of the month, plus outstanding checks at the end, should equal disbursements per books.
 
@@ -130,6 +144,8 @@ In a proof of cash, checks paid per bank, less outstanding checks at the beginni
 ## Cash Fraud Schemes {/* #cash-fraud-schemes */}
 
 ### Lapping {/* #lapping */}
+
+<Picture name="next-hole" />
 
 **Lapping** hides the theft of customer payments by applying later payments to the accounts of earlier customers. An employee at Panda Industries pockets a \$1,000 check from Customer A. When Customer B pays \$1,200, the employee credits \$1,000 of it to Customer A's account. When Customer C pays, part of that payment goes to Customer B, and so on. The shortage never disappears; it just moves from account to account, usually growing over time.
 
@@ -205,11 +221,15 @@ Lapping requires an employee who handles cash receipts and can also post to cust
 
 ### Kiting {/* #kiting */}
 
+<Picture name="check-kite" />
+
 **Kiting** exploits the float, the days between depositing a check in one bank and that check clearing the bank it was drawn on. Near year-end, an employee at Bear Co. writes a check on Bank A and deposits it in Bank B. If the deposit is recorded before year-end but the disbursement is recorded after year-end, the same cash appears in both accounts on the balance sheet, overstating cash. Kiting can also conceal a shortage in one account.
 
-<RealExample logos="keybank" title="A check kite between three banks" />
+<RealExample logos="keybank" title="A check kite between three banks">
 
 A kite can also be a way to borrow from the banks without asking. A payroll company in Indiana wrote checks on its account at one bank and deposited them at KeyBank, covered those with checks from a third bank, and covered the third bank with wires from KeyBank. The scheme began in 2014. In July 2019 the checks came back unpaid, and KeyBank [said that it was out about \$122 million](https://www.bankingdive.com/news/KeyCorp-SEC-fraud-wire-transfer/558946/). The company's owner pleaded guilty and in 2023 was [sentenced to eight years in prison](https://www.wvpe.org/wvpe-news/2023-11-03/elkhart-business-owner-to-serve-eight-years-in-prison-for-fraud). An audit looks for the same trick in the days around year-end.
+
+</RealExample>
 
 The auditor's main tool is a **bank transfer schedule**, which lists every transfer between the client's accounts in the days around year-end, with the dates each side was recorded in the books and cleared each bank.
 
@@ -218,6 +238,8 @@ The auditor's main tool is a **bank transfer schedule**, which lists every trans
 | #1 | 12/30 | 1/3 | 12/30 | 1/2 | No, both sides recorded in December |
 | #2 | **1/3** | 1/5 | **12/31** | 1/4 | **Yes, receipt recorded before the disbursement** |
 | #3 | 12/29 | 1/2 | 12/29 | 1/3 | No, both sides recorded in December |
+
+<Picture name="moves-cash" />
 
 Transfer #2 is the warning sign. Bear Co. recorded the deposit in Bank B on December 31 but did not record the matching disbursement from Bank A until January 3, so the transferred amount is counted twice in year-end cash.
 
@@ -272,6 +294,8 @@ At year-end, kiting overstates cash by recording a transfer's receipt before yea
 ### Holding Checks at Year-End {/* #holding-checks-at-year-end */}
 
 Not every year-end cash scheme involves theft. A company that wants a better current ratio can write checks to its vendors in the last days of December, record them as paid, and hold them in a drawer until January. The books show less cash and fewer payables, but the vendors have not been paid. Because current assets and current liabilities fall by the same amount, the current ratio rises whenever it is above 1 to 1, and a loan covenant that requires a minimum ratio gives management a reason to try it. The correction reverses the December entries, restoring both cash and payables at year-end, and records the payments in January, when the checks were released.
+
+<Picture name="drawer-check" />
 
 **Example.** At December 31, Grizzly Inc.'s books show current assets of \$900,000 and current liabilities of \$500,000, a current ratio of 1.8 to 1. Grizzly recorded \$100,000 of checks to vendors on December 30 but did not mail them until January 12. Correcting the error adds \$100,000 back to both cash and accounts payable, so the ratio is really \$1,000,000 ÷ \$600,000, or about 1.67 to 1.
 
@@ -330,9 +354,13 @@ Recording checks in December but holding them until January understates both cas
 
 ### Existence, Rights, and Classification {/* #existence-rights-and-classification */}
 
+<Picture name="coin-move" />
+
 Most securities are held by a broker, bank, or trustee, so the auditor **confirms** the holdings with the custodian: a description and quantity of each security, and whether any are pledged or restricted. Securities the client holds itself are **inspected**, and the inspection takes place at the same time as the cash count (or with all liquid assets under the auditor's control). Otherwise an employee could use cash to cover missing securities, or securities to cover missing cash, by moving them between counts.
 
 A confirmation has to come from whoever really holds the securities, not from whoever reports them. Bernard Madoff's firm listed shares on its customers' statements that it had never bought. One fund's statement showed about \$2.5 billion of them at January 31, 2005. That day, by a [report of the SEC's inspector general](https://www.sec.gov/files/oig-509-exec-summary.pdf), the depository that keeps nearly everyone's shares had less than \$18 million in the firm's account. The small accounting firm that audited Madoff's firm gave clean reports for 17 years. In 2009, the SEC [charged](https://www.sec.gov/litigation/litreleases/lr-20959) that the accounting firm had performed no procedures to confirm that the securities existed, and it agreed to a [partial judgment](https://www.sec.gov/enforcement-litigation/litigation-releases/lr-21274) without admitting or denying the charge.
+
+<Picture name="hourglass" />
 
 Classification drives the accounting, so the auditor gathers evidence about management's intent. A debt security can be carried at amortized cost as held-to-maturity only if the entity has the positive intent and ability to hold it to maturity. The auditor looks for support in investment committee minutes and the entity's history of holding (or selling) such securities, and obtains a written representation about intent. The auditor also evaluates management's assessment of credit losses on debt securities.
 
@@ -375,6 +403,8 @@ For an equity method investment, the evidence for the investor's share of earnin
 </MultipleChoice>
 
 ### Fair Value: Audit Considerations {/* #fair-value-audit-considerations */}
+
+<Picture name="no-price" />
 
 Fair value is an accounting estimate, so AU-C 540 (as revised by SAS 143) and, for issuers, PCAOB AS 2501 govern the work, and the approaches from [Auditing Accounting Estimates](./auditing-accounting-estimates.md) apply: the auditor tests how management measured fair value, develops an independent estimate, or uses evidence from events after year-end. What changes from one security to the next is how much judgment the measurement involves, and the fair value hierarchy is a good guide to the risk.
 
@@ -441,9 +471,13 @@ The fair value hierarchy is a good guide to the risk in a fair value measurement
 
 ### Pricing Services and Broker Quotes {/* #pricing-services-and-broker-quotes */}
 
+<Picture name="price-list" />
+
 A price from an outside source is not automatically good evidence. AU-C 540 (in an appendix added by SAS 144) and PCAOB AS 2501 (in its Appendix A) ask the same questions about it.
 
 For a **pricing service**, a firm that sells uniform prices to subscribers, reliability depends on the service's experience with the type of security, whether its method is consistent with the fair value framework, and whether management has a relationship with the service that would let it influence the price. Relevance depends on what the price is based on. Trades of the identical security in an active market are the strongest evidence; trades of similar securities are weaker, and the auditor asks how the service chose them; when there have been no recent trades, the auditor evaluates how the price was developed and whether its inputs reflect what market participants would assume. When several pricing services price the same security, mostly from observable inputs, and their prices agree, the auditor needs less information about each service's methods.
+
+<Picture name="turns-dial" />
 
 A good service can still return a bad price if somebody feeds it bad numbers. The Infinity Q Diversified Alpha Fund told investors, and its auditor, that a pricing service valued its swaps independently. The investment chief of the fund's manager was in fact putting wrong numbers into the service's model. In October 2020, the auditor gave the fund's August statements a clean report. Four months later the fund, overvalued by hundreds of millions of dollars, stopped paying investors out. In [a 2026 order](https://www.sec.gov/files/litigation/admin/2026/34-104936.pdf), the SEC found that the auditor had not agreed the terms of the swaps to their term sheets. The auditor settled without admitting or denying the findings.
 
@@ -487,6 +521,8 @@ When management adjusts a price from an outside source, for example by replacing
 
 ### Example: Grizzly Industries' Portfolio {/* #example-grizzly-industries-portfolio */}
 
+<Picture name="share-price" />
+
 Grizzly Industries holds listed equity securities, corporate bonds, and a minority stake in a private company. The auditor:
 
 - Confirms the listed securities and bonds with the brokerage firm and confirms the private company shares with the investee.
@@ -515,9 +551,13 @@ The bonds are a Level 2 measurement: their fair value comes from observable inpu
 
 ### Credit Losses on Debt Securities {/* #credit-losses-on-debt-securities */}
 
+<Picture name="share-drop" />
+
 When the fair value of an available-for-sale debt security falls below its amortized cost, management has to decide how much of the decline, if any, belongs in earnings. The answer turns on the entity's intent and on what caused the decline. If the entity intends to sell the security, or more likely than not will be required to sell it before it recovers its amortized cost, the entire decline to fair value goes to earnings. Otherwise only the **credit loss** goes to earnings, through an allowance. The credit loss is the amount by which amortized cost exceeds the present value of the cash flows the entity expects to collect, discounted at the security's effective interest rate, but it can never be more than the amount by which amortized cost exceeds fair value. The rest of the decline goes to other comprehensive income.
 
 So the auditor needs evidence on both points. For intent, it reads investment committee and board minutes, asks management, and obtains a written representation; for whether a sale may be forced, it looks at cash flow forecasts, debt maturities, and covenants. The expected cash flows are an accounting estimate, tested like any other against the issuer's financial condition, credit ratings, and payment history.
+
+<Picture name="bond" />
 
 **Example.** Panda Industries holds an available-for-sale bond with an amortized cost of \$1,000,000 and a fair value of \$880,000. The present value of the cash flows Panda expects to collect is \$940,000, and nothing suggests that Panda intends or will need to sell the bond. The credit loss of \$60,000 (\$1,000,000 - \$940,000) goes to earnings, and the remaining \$60,000 of the decline goes to other comprehensive income. If the minutes showed that the investment committee had voted in December to sell the bond, the entire \$120,000 would belong in earnings.
 

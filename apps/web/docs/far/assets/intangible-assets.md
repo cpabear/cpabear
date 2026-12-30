@@ -27,6 +27,8 @@ Whether an intangible is recognized depends mainly on how it was obtained:
 | **Acquired in a business combination**                           | Recognize identifiable intangibles at fair value, apart from goodwill    |
 | **Internally developed**                                        | Generally **expensed as incurred**, including research and development (R&D), advertising, and employee training |
 
+<Picture name="customer-cards" />
+
 The logic for expensing internally developed intangibles is that their costs are hard to separate from the cost of running the business. Under ASC 350-30, costs of developing, maintaining, or restoring intangibles that are not specifically identifiable, that have indeterminate lives, or that are inherent in a continuing business are expensed as incurred. That is why internally generated **goodwill**, **brands**, and **customer lists** are never capitalized under U.S. generally accepted accounting principles (GAAP). The direct costs of obtaining legal protection for an internally developed intangible, such as the legal and registration fees for a patent, are capitalized. So are the legal costs of successfully defending a patent; if the defense fails, the costs are expensed and the patent is written off.
 
 Suppose Bear Co. pays an inventor \$120,000 for a patent and \$5,000 in legal fees to register it. Cub Co. spends \$120,000 in its own lab on a similar invention and \$5,000 in legal fees to patent it. Each has spent \$125,000 and owns a patent, but Bear reports an asset of \$125,000 and Cub one of \$5,000:
@@ -84,6 +86,8 @@ Dr. Loss on patent write-off[lo] 90,000
 </MultipleChoice>
 
 ### Intangibles Bought with Other Assets {/* #intangibles-bought-with-other-assets */}
+
+<Picture name="handshake" />
 
 A company sometimes buys an intangible together with other assets for a single price, such as a patent and the machine that uses it, in a deal that is not the purchase of a business. This is an **asset acquisition**, and two rules set it apart from a business combination. First, the assets are recorded at **cost**, which includes the direct costs of the acquisition, such as legal fees, and the total cost is allocated to the assets in proportion to their **relative fair values**. Second, an asset acquisition never creates goodwill or a gain: if the price is above or below the assets' total fair value, the allocation simply spreads the difference over them. In a business combination, by contrast, the identifiable assets are recorded at fair value, transaction costs are expensed, and any excess of the price over the fair value of the net assets is goodwill.
 
@@ -178,6 +182,8 @@ A change in useful life is a change in estimate, applied prospectively. Bear amo
 
 ### Residual Value {/* #residual-value */}
 
+<Picture name="contract" />
+
 The statement that intangibles usually have no residual value is more than a habit: ASC 350-30 requires it unless specific conditions are met. The residual value of a finite-lived intangible is assumed to be **zero** unless the asset is expected to have a useful life to another entity at the end of its useful life to the company **and** either a third party has **committed to buy** it at that time or its residual value can be determined from an **existing market** for the asset that is expected to still exist then. Management's own estimate of what it could sell the asset for is not enough. When a residual value is allowed, it is the expected fair value at the end of the useful life less any disposal costs, and it is deducted from cost before amortizing.
 
 Grizzly Inc. pays \$300,000 for a 10-year license to distribute a product line. It expects to use the license for 6 years, and a competitor has signed an agreement to buy the license from Grizzly for \$60,000 at the end of Year 6. Annual amortization is \$40,000 ((\$300,000 - \$60,000) ÷ 6). Without the competitor's commitment, and with no market for such licenses, the residual value would be zero, and amortization would be \$50,000 (\$300,000 ÷ 6), whatever Grizzly expected to sell the license for.
@@ -200,6 +206,8 @@ The license costs \$360,000 + \$20,000 = \$380,000. It is amortized over the sho
 </MultipleChoice>
 
 ## Impairment of Finite-Lived Intangibles {/* #impairment-of-finite-lived-intangibles */}
+
+<Picture name="hourglass" />
 
 Finite-lived intangibles follow the **same two-step test** as property, plant, and equipment (PP&E) under Accounting Standards Codification (ASC) 360. When a triggering event suggests the carrying amount may not be recoverable, compare the carrying amount with the **undiscounted** future cash flows. If the cash flows are lower, write the asset down to **fair value**.
 
@@ -269,9 +277,13 @@ At December 31, Year 4, the carrying amount is \$50,000 (\$90,000 less four year
 
 An intangible has an **indefinite** life when no legal, regulatory, contractual, competitive, or economic factor limits the period over which it will generate cash flows. Examples include a trademark the entity intends and is able to renew indefinitely and a broadcast license that can be renewed at little cost. Indefinite-lived intangibles are **not amortized**. Instead, they are tested for impairment **at least annually**, and more often if a triggering event occurs, by comparing carrying amount with fair value (after an optional qualitative assessment). Each period the entity also reassesses whether the life is still indefinite; if it has become finite, the entity tests the asset for impairment and then amortizes it over its remaining useful life. An impairment loss alone does not make the life finite: an impaired trademark is written down to fair value and keeps being tested, not amortized, unless something now limits its life.
 
-<RealExample logos="disney" title="Characters that are amortized, trademarks that are not" />
+<RealExample logos="disney" title="Characters that are amortized, trademarks that are not">
+
+<Picture name="projector" />
 
 Disney reports both kinds. At October 3, 2026, it had about \$9.7 billion of character and franchise intangibles, copyrights, and trademarks with finite lives, of which it had amortized about \$4.5 billion. It also had about \$1.8 billion of [intangibles with indefinite lives](https://www.sec.gov/Archives/edgar/data/1744489/000174448926000066/R116.htm), which it does not amortize: the ESPN, Pixar, and Marvel trademarks and its FCC television licenses. Disney bought Pixar and Marvel, so their names are on its balance sheet. Under the rule for internally developed intangibles, a name that a company creates itself, such as Mickey Mouse, is not.
+
+</RealExample>
 
 An indefinite-lived intangible skips the recoverability test, so the same numbers can lead to a different answer. Suppose that a patent and a trademark with an indefinite life each have a carrying amount of \$80,000, expected undiscounted cash flows of \$90,000, and a fair value of \$70,000:
 
@@ -317,6 +329,8 @@ Indefinite-lived intangibles are not amortized, but each period the entity reass
 
 ## Purchased Software {/* #purchased-software */}
 
+<Picture name="software-box" />
+
 Software that a company buys or licenses from a vendor to run its own business is **internal-use software** (ASC 350-40), an intangible asset. Its cost includes the purchase or license price and the external costs of getting the software ready for use, such as installation, configuration, coding, and testing. Training and data conversion are expensed as incurred, because they prepare the company's people and records, not the software. The capitalized cost is amortized on a straight-line basis over the software's estimated useful life, starting when the software is ready for its intended use, and it is tested for impairment like other long-lived assets.
 
 Polar Co. buys a perpetual license for warehouse software for \$60,000. It pays a consultant \$15,000 to configure and test the software, spends \$5,000 training employees, and spends \$3,000 converting old data. It capitalizes \$75,000 (\$60,000 + \$15,000) and expenses the \$8,000 of training and data conversion:
@@ -328,6 +342,8 @@ Dr. Training and data conversion expense[x]  8,000
 ```
 
 Over a five-year useful life, annual amortization is \$15,000 (\$75,000 ÷ 5).
+
+<Picture name="sample-case" />
 
 The impairment test matters when a system does not work out. In 2013, Avon Products tried a new system for handling its orders in Canada, where it caused significant disruption to the business. That December, Avon stopped the rollout and [wrote off](https://www.sec.gov/Archives/edgar/data/8868/000000886813000082/a1220138-k.htm) about \$117 million of capitalized internal-use software, before tax.
 
@@ -353,6 +369,8 @@ The cost of purchased internal-use software is the license price plus the extern
 ### Software Bought with Maintenance and Training {/* #software-bought-with-maintenance-and-training */}
 
 Vendors often sell a software license as a package with other elements, such as a year of maintenance (help desk support and fixes), training, or data conversion, all for one price. Only the license is internal-use software. ASC 350-40 requires the buyer to allocate the price among all the elements in proportion to their fair values, based on objective evidence such as the prices at which the vendor sells each element separately, not necessarily the separate prices the contract happens to list. The license's share is capitalized and amortized. Training and data conversion are expensed as incurred, and maintenance is expensed over the period it covers, so a year of maintenance paid in advance is a prepaid expense until then.
+
+<Picture name="packages" />
 
 Bear Co. pays \$96,000 for a license bundled with one year of maintenance and on-site training. The vendor sells the three separately for \$90,000, \$20,000, and \$10,000, a total of \$120,000, so each element is assigned 80% of its separate price (\$96,000 ÷ \$120,000). Bear capitalizes \$72,000 for the license, records the \$16,000 allocated to maintenance as a prepaid expense recognized over the year, and expenses the \$8,000 allocated to training when the training takes place.
 
@@ -397,6 +415,8 @@ Even in a service contract, the customer often pays significant **implementation
 | **Preliminary project stage** (evaluating alternatives, selecting a vendor) | Expense |
 | **Application development stage** (configuration, integration, testing) | **Capitalize** |
 | **Post-implementation and operation stage** (training, maintenance) | Expense |
+
+<Picture name="cloud-desk" />
 
 Capitalized implementation costs are **not** an intangible asset. They are presented in the same balance sheet line as prepaid hosting fees, amortized on a straight-line basis over the term of the hosting arrangement (including renewals the customer is reasonably certain to exercise), and the amortization is presented in the same income statement line as the hosting fees. Amortization begins when the hosted software, or a module of it, is ready for its intended use and runs to the end of that term. They are tested for impairment under the same long-lived asset model as purchased software.
 
@@ -453,9 +473,11 @@ timeline 0..48 pad=0
 - span green 8..48 40 months
 ```
 
-<RealExample logos="wd-40" title="Cloud software as an asset" />
+<RealExample logos="wd-40" title="Cloud software as an asset">
 
 WD-40 Company's [Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/105132/000010513226000091/R15.htm) has such an asset. At August 31, 2026, the company had capitalized about \$18.4 million of implementation costs for its cloud software and had amortized about \$5.6 million of them. It reports the costs in other assets, not in intangible assets, and amortizes them over the noncancellable term of the arrangement plus any renewals that are reasonably certain.
+
+</RealExample>
 
 :::note[Coming change: ASU 2025-06]
 
@@ -540,6 +562,8 @@ Purchased internal-use software is an intangible asset, and cash paid to acquire
 </MultipleChoice>
 
 ## Franchises {/* #franchises */}
+
+<Picture name="cafe" />
 
 When a franchisee pays an initial franchise fee, it records an **intangible asset** at the **present value** of the payments and amortizes it over the period of expected benefit, usually the franchise term.
 
@@ -633,6 +657,8 @@ Start-up costs, such as training new employees and paying rent before a new faci
 
 Advertising builds brands and customer lists, but those are internally developed intangibles, so advertising does not create an intangible asset. Apart from a narrow exception for some direct-response advertising, ASC 720-35 leaves only one question: **when** it is expensed. The answer depends on the kind of cost.
 
+<Picture name="film-crew" />
+
 The costs of **producing** advertising, such as filming a television commercial or designing a print campaign, are expensed either **as incurred** or **the first time the advertising takes place**. The company chooses one of the two policies and applies it consistently to similar advertising. Under either policy, the costs are not spread over the months the advertising runs or the years it is expected to raise sales. The costs of **communicating** advertising, such as television airtime or magazine space, are expensed when the advertising runs, not when they are paid, so airtime paid for in advance is prepaid advertising, an asset, until it is used.
 
 Polar Co. expenses production costs the first time the advertising takes place. In November, Year 1, it pays \$45,000 to produce a commercial and \$60,000 for airtime: \$20,000 for December, Year 1, and \$40,000 for January and February, Year 2. The commercial first airs in December. Polar's Year 1 advertising expense is \$65,000: the \$45,000 of production costs, because the commercial first ran in December, and the \$20,000 of airtime used. The \$40,000 of airtime for January and February is prepaid advertising at December 31, Year 1.
@@ -698,6 +724,8 @@ Advertising does not create an intangible asset; ASC 720-35 decides only when it
 
 ## Crypto Assets {/* #crypto-assets */}
 
+<Picture name="digital-coin" />
+
 A **crypto asset** (such as bitcoin or ether) is a digital asset recorded on a blockchain. Because it is not cash, a financial instrument, or tangible property, it is an **intangible asset**. Under ASC 350-60, added by ASU 2023-08 and eligible for testing since January 1, 2025, a crypto asset is measured at **fair value**, with changes recognized in **net income**, when it meets **all** of the following conditions:
 
 1. It meets the definition of an intangible asset.
@@ -716,6 +744,8 @@ Dr. Crypto assets[a] 25,000
 ```
 
 Before ASC 350-60, a crypto asset was carried at cost less impairment, so its carrying amount could go down but not up. Strategy, the company formerly named MicroStrategy, shows the difference. At December 31, 2024, its bitcoin was on the balance sheet at about \$23.9 billion. When it [adopted the new standard](https://www.sec.gov/Archives/edgar/data/1050446/000105044626000020/R12.htm) the next day, the same bitcoin went to its fair value, about \$41.8 billion, and the increase, net of tax, went to opening equity rather than income. When the price fell in 2025, an unrealized loss of about \$5.4 billion went through net income.
+
+<Picture name="digital-art" />
 
 Crypto assets measured at fair value are presented separately from other intangibles on the balance sheet, and their remeasurement gains and losses are presented separately from changes in other intangibles in the income statement. A crypto asset that does **not** meet all six conditions, such as a non-fungible token (NFT), follows the general intangible asset guidance: it is carried at cost less impairment.
 

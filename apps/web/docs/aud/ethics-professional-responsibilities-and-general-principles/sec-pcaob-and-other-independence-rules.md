@@ -5,6 +5,8 @@ description: "SEC, PCAOB, GAO, and DOL independence rules: prohibited services a
 
 # SEC, PCAOB, and Other Independence Rules
 
+<Picture name="law-books" />
+
 The AICPA Code sets the baseline, but it is not the only independence rulebook. An auditor of a public company (an **issuer**) must also meet the rules of the **Securities and Exchange Commission (SEC)** and the **Public Company Accounting Oversight Board (PCAOB)**, which the Sarbanes-Oxley Act of 2002 (SOX) made considerably stricter. An auditor of a government or of an entity receiving government awards follows the **GAO's Government Auditing Standards**, and an auditor of an employee benefit plan covered by ERISA follows the **Department of Labor's** independence rules. Each adds requirements in specific places, and the exam tests exactly those places. This chapter takes the regulators in turn: the SEC and PCAOB rules for issuer audits (prohibited services, the audit committee's role, partner rotation, cooling-off periods, and tax services), then the GAO and DOL rules.
 
 ---
@@ -54,9 +56,13 @@ svg w=820 h=390
 <text x="410" y="218" text-anchor="middle" font-weight="500">AICPA Code, for every client</text>
 ```
 
-<RealExample logos="home-depot" title="One plan, three sets of independence rules" />
+<RealExample logos="home-depot" title="One plan, three sets of independence rules">
+
+<Picture name="hardware-shop" />
 
 One client can bring more than one extra layer. Home Depot's workers save for retirement in a plan that held \$15.7 billion at the end of 2025. They can hold Home Depot shares in it, so the plan files a report with the SEC, and [its auditor's report](https://www.sec.gov/Archives/edgar/data/354950/000162828026045225/hd-20251231.htm) says that the auditor must be independent under the SEC and PCAOB rules. The plan is subject to ERISA as well, which brings in the DOL's rules. Most plans hold no employer shares, and the SEC's rules stay out of their audits.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-00053">
 
@@ -119,12 +125,16 @@ The SEC's independence rules rest on four principles: an auditor should not have
 
 ### Covered Persons and Their Families {/* #covered-persons-and-their-families */}
 
+<Picture name="team" />
+
 The SEC's rules on investments do not reach everyone at a large firm. Most of them apply to the firm itself and to **covered persons in the firm**, a defined group of four:
 
 1. the **audit engagement team**, including everyone who consults with the team on technical or industry issues;
 2. the **chain of command**: people who supervise the audit or have direct management responsibility for it, evaluate the audit engagement partner's performance or recommend his or her pay, or provide quality control or other oversight of the audit, up to the firm's chief executive;
 3. any other partner, principal, shareholder, or managerial employee who has provided, or expects to provide on a recurring basis, **ten or more hours of nonaudit services** to the audit client; and
 4. any other partner, principal, or shareholder in the **office where the lead audit engagement partner primarily practices** in connection with the audit.
+
+<Picture name="coins" />
 
 A covered person, or a covered person's **immediate family** (spouse, spousal equivalent, and dependents), may not hold any direct investment in the audit client, however small. A wider circle matters for employment. **Close family members** add parents, nondependent children, and siblings, and the firm is not independent if a close family member of a covered person holds an **accounting role** (more than minimal influence over the accounting records) or a **financial reporting oversight role** (influence over the financial statements, such as CFO or controller) at the audit client.
 
@@ -251,6 +261,8 @@ Tax compliance is not a prohibited service, and Bear's audit committee preapprov
 
 ### The Same Service for a Private and a Public Client {/* #the-same-service-for-a-private-and-a-public-client */}
 
+<Picture name="jam" />
+
 An audit firm often gets the same request from two kinds of client, and it answers them with two different questions. Suppose that one firm audits Sun Bear Foods, a private company that makes jam, and Grizzly Inc., an issuer that makes ice cream.
 
 - **For Sun Bear,** the AICPA Code asks **who decides**. If Sun Bear keeps the management responsibilities, names someone capable to oversee the work, and takes responsibility for the result, most services are allowed (see [Nonattest Services](/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#nonattest-services)). A few are not, because the general requirements cannot cure the threat.
@@ -308,9 +320,13 @@ The AICPA Code allows many services to a nonissuer that oversees them, while the
 
 ### When the Audit Would Not Test the Result {/* #when-the-audit-would-not-test-the-result */}
 
+<Picture name="ledger" />
+
 The first five services on the list (bookkeeping, financial information systems, valuations, actuarial services, and internal audit outsourcing) are there because the auditor would audit its own work. So the SEC's rule has a condition for those five alone. Each is prohibited **unless it is reasonable to conclude that the results will not be subject to audit procedures** during an audit of the client's financial statements.
 
 The condition is narrow. The firm starts from the presumption that its results will be audited, and has to show that they will not. The SEC's staff says that a small amount is no answer. Keeping the books of a subsidiary is prohibited even if the subsidiary looks immaterial, because deciding what is material is itself a part of the audit. A valuation that is used only for tax, such as a study that divides the cost of a building for depreciation on the tax return, is an example of what the condition allows.
+
+<Picture name="three-chairs" />
 
 The rest of the list has no such condition, because the threat is not self-review. These two come up often:
 
@@ -355,6 +371,8 @@ The SEC's rules prohibit management functions: no one from the firm may act as a
 
 A company that sells its shares to the public for the first time files several years of audited statements. In the earlier years it was private, and its auditor may have provided services that only the AICPA's rules covered, and allowed. Must the auditor have been independent under the SEC's rules in all of those years?
 
+<Picture name="opening-bell" />
+
 The SEC's and the PCAOB's rules both answer with a **look-back** of one fiscal year. For a company that files for the first time, the audit and professional engagement period does not include periods that ended before the first day of the last fiscal year before the filing. The condition is that the auditor complied fully with the independence rules that did apply, such as the AICPA's, in all of the earlier periods that the filing covers.
 
 **Example:** Sun Bear Foods decides to go public. It first files with the SEC in March of Year 4, with audited statements for Year 2 and Year 3. Its last fiscal year before the filing is Year 3, so the SEC's rules cover the services in Year 3 and after. Suppose that the auditor set up Sun Bear's accounting software, in a way that the AICPA allows.
@@ -377,9 +395,13 @@ timeline 0..36 pad=0
 
 Partner rotation has no such relief. The [SEC's staff counts](https://www.sec.gov/about/divisions-offices/office-chief-accountant/office-chief-accountant-application-commissions) the years whose audited statements are in the first filing, although the company was private then. A lead partner who audited both of Sun Bear's years has used two of the five.
 
-<RealExample logos="lordstown" title="A second audit of the same year" />
+<RealExample logos="lordstown" title="A second audit of the same year">
+
+<Picture name="aud/2.8/pickup" />
 
 Lordstown Motors, a young Ohio company that planned to build electric pickup trucks, was private in January 2020, when it hired a firm to audit its 2019 statements and to help prepare them. The firm also calculated the company's stock compensation expense, wrote notes to the statements, and issued its report in May. In July, Lordstown was about to merge with a company that was already listed, and hired the firm to audit the same 2019 statements again, this time under PCAOB standards. The SEC's rules now covered 2019 and all of the firm's work on it. During the second audit, Lordstown found and corrected errors, among them "a \$271,103 understatement of stock compensation expense that was previously both prepared and audited by" the firm. In 2024, the SEC found that the firm had "audited its own work and consequently lacked independence", and the firm agreed to pay [more than \$80,000](https://www.sec.gov/newsroom/press-releases/2024-29), without admitting or denying the [findings](https://www.sec.gov/files/litigation/admin/2024/34-99638.pdf).
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-02143">
 
@@ -446,9 +468,13 @@ svg w=820 h=660
 
 The AICPA's Code extends to a financial statement audit client's affiliates too, but with an exception. The firm may provide an otherwise prohibited service to certain affiliates, such as the client's parent or a sister company, if it is reasonable to conclude that the results will not be subject to the audit's procedures, and if any other threats are at an acceptable level. The exception does not reach a subsidiary, whose numbers the audit covers.
 
-<RealExample logos="rsm" title="Services that the audit teams did not know about" />
+<RealExample logos="rsm" title="Services that the audit teams did not know about">
+
+<Picture name="servers" />
 
 In 2019, the SEC found that RSM US, or other firms in its international network, had provided prohibited services to affiliates of at least 15 of its audit clients in 2014 and 2015, or had a prohibited employment relationship with them. The services included payroll outsourcing, loaned staff, bookkeeping, and the design of financial information systems. In one case, a tax partner at the network's Australian firm had sat on the board of a client's Australian subsidiary, without pay. "In each instance," the [order](https://www.sec.gov/files/litigation/admin/2019/34-86770.pdf) says, "the audit teams were unaware of the prohibited non-audit services or relationship." The firm had said that it was independent in more than 100 audit reports. It agreed to pay [\$950,000](https://www.sec.gov/news/press-release/2019-161), without admitting or denying the findings. A firm cannot be independent by accident, so before it accepts a client, and every year after, it needs a way to find out what every office and network firm does for the client's whole group.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-02145">
 
@@ -488,15 +514,21 @@ The AICPA Code's independence rules extend to the affiliates of a financial stat
 
 ## The Audit Committee's Role {/* #the-audit-committees-role */}
 
+<Picture name="committee" />
+
 SOX puts the audit committee, not management, in charge of the auditor relationship. Under Section 301, the audit committee of a listed company is directly responsible for appointing, compensating, and overseeing the auditor, and the auditor reports directly to it. The committee's members must be independent, and the committee must establish procedures for handling complaints about accounting, internal control, and auditing matters, including confidential, anonymous submissions by employees.
 
 The audit committee must **preapprove** every audit service and every permitted nonaudit service. It may do so engagement by engagement or through detailed preapproval policies, and it may delegate the authority to one or more of its own members (who report back to the full committee). It may never delegate preapproval to management. A narrow **de minimis exception** covers nonaudit services that were not recognized as nonaudit services when the engagement began, if their total is no more than 5% of the fees the client paid the auditor for the year and they are promptly brought to the committee and approved before the audit is completed.
 
 For example, suppose that Grizzly Industries pays its auditor \$1,000,000 in all for the year. The 5% limit is \$50,000. Say that one \$40,000 project was not recognized as a nonaudit service when the engagement began, and there were no others. It fits under the limit, if it is brought to the committee promptly and approved before the audit is completed.
 
-<RealExample logos="walmart" title="Every service approved before the work began" />
+<RealExample logos="walmart" title="Every service approved before the work began">
 
 Companies report what their committees approved. In its [2026 proxy statement](https://stock.walmart.com/2026-proxy-statement), Walmart says that its audit committee approved all of its auditor's services for fiscal 2026 before the work began. The fees were about \$46.1 million in all, and \$44.7 million of that was audit fees. The auditor did no tax work, although a public company's auditor may, with the committee's approval.
+
+</RealExample>
+
+<Picture name="letter" />
 
 The PCAOB adds communication rules of its own. Before the audit committee preapproves a tax service, the firm must describe the scope of the service and its fee structure in writing, discuss with the committee how the service could affect independence, and document that discussion (Rule 3524). Rule 3525 requires the same discussion and documentation before the committee preapproves a nonaudit service related to internal control over financial reporting, with a written description of the scope alone. And before accepting an initial engagement, and at least annually afterward, the firm must describe in writing all relationships between the firm (or its affiliates) and the company or people in financial reporting oversight roles there that may reasonably be thought to bear on independence, discuss their potential effects with the audit committee, and document the discussion. The annual communication also affirms in writing that the firm is independent (Rule 3526).
 
@@ -549,6 +581,8 @@ To limit familiarity threats, the SEC's rules require audit partners on an issue
 | **Lead engagement partner** | 5 | 5 years |
 | **Engagement quality review partner** (the rule calls this role the concurring partner) | 5 | 5 years |
 | **Other audit partners** with significant responsibility for the engagement | 7 | 2 years |
+
+<Picture name="new-lead" />
 
 The first year of service counts as year one. Take two partners who both join the audit of Grizzly Industries, an issuer, in Year 3. The lead partner may serve in Years 3 through 7, sits out Years 8 through 12, and may return in Year 13. The other audit partner may serve in Years 3 through 9, sits out Years 10 and 11, and may return in Year 12.
 
@@ -647,9 +681,13 @@ To limit the familiarity threat, the SEC requires the lead engagement partner an
 
 ### Employment Cooling-Off {/* #employment-cooling-off */}
 
+<Picture name="tess-hired" />
+
 When a member of the audit engagement team leaves the firm to join an issuer audit client in a **financial reporting oversight role** (such as CEO, CFO, controller, chief accounting officer, or any role with influence over the financial statements), the firm's independence is impaired unless the individual did not participate in the audit during the **one-year period** before the audit procedures began for the fiscal period that includes the date the individual was hired. For this rule, procedures are treated as beginning the day after the company files its annual report for the previous fiscal period. Team members who provided 10 or fewer hours of audit, review, or attest services during that year are excluded, except the lead partner and the concurring (engagement quality review) partner, who are covered no matter how few hours they worked.
 
 A second condition reaches anyone who leaves the firm for an **accounting role** or a financial reporting oversight role at an audit client, whether or not he or she ever worked on the audit. The firm is not independent unless the former partner, principal, shareholder, or professional employee has no influence over the firm's operations or financial policies, no capital balance in the firm, and no financial arrangement with it other than regular payments of a fixed dollar amount, not dependent on the firm's revenues or profits, from a fully funded retirement plan or a rabbi trust. (A former professional employee who was never a partner, principal, or shareholder and left the firm more than five years ago may instead receive fixed payments that are immaterial to him or her.)
+
+<Picture name="aud/2.6/two-desks" />
 
 **Example:** A senior manager on the Polar Inc. audit accepts a job as Polar Inc.'s controller. If she worked on the Polar Inc. audit during the year before the current audit began, the firm is not independent. Polar Inc. would have to engage a different firm or wait until the cooling-off period has passed. The AICPA, by contrast, has no fixed waiting period; it looks at the amounts owed to the former employee, her continuing ties to the firm, and the familiarity threat.
 
@@ -699,6 +737,8 @@ When a member of the audit engagement team joins an issuer audit client in a fin
 
 ## PCAOB Rules on Tax Services {/* #pcaob-rules-on-tax-services */}
 
+<Picture name="tax-shelter" />
+
 Tax services are not banned for issuer audit clients, but the PCAOB restricts them in three ways:
 
 - **Confidential and aggressive tax transactions (Rule 3522).** The firm is not independent if it markets, plans, or opines in favor of the tax treatment of a confidential transaction or an aggressive tax position transaction. An aggressive tax position transaction is a listed transaction (one the IRS has identified as tax avoidance) or a transaction the firm initially recommended, with a significant purpose of tax avoidance, unless the proposed tax treatment is at least more likely than not to be allowed.
@@ -743,6 +783,8 @@ PCAOB Rule 3522 makes a firm not independent if it markets, plans, or opines in 
 
 ### When Someone Moves Into an Oversight Role {/* #when-someone-moves-into-an-oversight-role */}
 
+<Picture name="plant-boss" />
+
 Rule 3523 turns on the person's role, so a hiring or a promotion can turn an ordinary tax client into a prohibited one. A firm may prepare the personal return of a plant manager at an issuer audit client, because a plant manager has no financial reporting oversight role. If she is promoted to CFO, the firm would normally have to stop. So that work already underway does not end abruptly, Rule 3523 makes an exception for a person who was not in a financial reporting oversight role before a hiring, promotion, or other change in employment, if the tax services are:
 
 1. provided under an engagement that was **in process** before the hiring or promotion; and
@@ -751,6 +793,8 @@ Rule 3523 turns on the person's role, so a hiring or a promotion can turn an ord
 The PCAOB treats an engagement as in process only if the engagement letter has been signed and substantive work has begun. An engagement still being negotiated over scope and fee does not count. The exception covers only that engagement: once the person holds the oversight role, the firm may not take on new tax work for him or her, or for his or her immediate family.
 
 Rule 3523 has one more exception besides the one for directors: a person whose oversight role comes only from a relationship with an affiliate of the audit client, if the affiliate's financial statements are not material to the consolidated financial statements or are audited by another firm.
+
+<Picture name="tax-return" />
 
 **Example:** Honeycomb & Hollow LLP signed an engagement letter in January to prepare the personal return of Polar Inc.'s plant manager and began the work in February. On March 1, Polar promotes her to CFO. The firm may finish that return if it does so by August 28, 180 days after the promotion. It may not prepare her next year's return while she remains CFO.
 
@@ -795,6 +839,8 @@ The PCAOB's ethics requirements for integrity and objectivity were updated along
 
 Auditors who perform audits or attestation engagements under **Government Auditing Standards** follow the GAO's ethical principles (serving the public interest; integrity; objectivity; proper use of government information, resources, and positions; and professional behavior) and its independence requirements. The auditor and the audit organization must be independent in mind and in appearance, both during the period covered by the subject matter and during the engagement.
 
+<Picture name="government" />
+
 GAGAS uses a conceptual framework much like the AICPA's: identify threats, evaluate their significance, and apply safeguards, declining or ending the engagement if threats cannot be reduced to an acceptable level. Its stricter features concern **nonaudit services**. Before providing one to an audited entity, the auditor must determine that management will assume all management responsibilities and has designated an individual with suitable skill, knowledge, or experience to oversee the service, and the auditor documents that conclusion. Some services, such as assuming management responsibilities, impair independence regardless of safeguards. Others create significant threats that must be documented and addressed with safeguards; for example, GAGAS treats preparing an entity's financial statements in their entirety from its trial balance as a significant threat.
 
 The current edition of GAGAS is the 2024 revision, effective for financial audits, attestation engagements, and reviews of financial statements for periods beginning on or after December 15, 2025. Its main changes were to quality management; the independence framework described here carries forward. The [Governmental Auditing](/textbook/aud/attestation-and-review-engagements/governmental-auditing) chapter covers GAGAS engagements in more detail.
@@ -817,6 +863,8 @@ GAGAS uses a conceptual framework for independence and adds specific requirement
 </MultipleChoice>
 
 ### Threats Under GAGAS {/* #threats-under-gagas */}
+
+<Picture name="statehouse" />
 
 The GAGAS conceptual framework sorts threats to independence into seven categories. Five match the AICPA Code's: self-interest, self-review, familiarity, undue influence, and management participation. In place of the Code's adverse interest and advocacy threats, GAGAS has two of its own, shaped by work inside and for governments:
 
@@ -847,6 +895,8 @@ GAGAS sorts threats into seven categories: self-interest, self-review, bias, fam
 ---
 
 ## Department of Labor (ERISA Plan Audits) {/* #department-of-labor-erisa-plan-audits */}
+
+<Picture name="plan-savings" />
 
 Audits of employee benefit plans subject to ERISA are filed with the Department of Labor, and the DOL has its own independence rules. They are stricter than the AICPA Code in three notable ways. First, they apply not only during the engagement and at the date of the opinion but also **during the period covered by the financial statements**. Second, they reach **every partner in the firm**, wherever the partner works, for ties to the plan or the **plan sponsor**. Third, they prohibit **bookkeeping** outright.
 
@@ -896,6 +946,8 @@ Under the AICPA Code, a firm may provide bookkeeping services to a nonissuer att
 
 ### Who Is a Member of the Firm {/* #who-is-a-member-of-the-firm */}
 
+<Picture name="board" />
+
 The DOL's prohibitions reach the accountant, the firm, and any **member of the firm**, and the DOL defines that term broadly. Members are:
 
 - **all partners and shareholder employees** of the firm, wherever they work and whether or not they have anything to do with the plan;
@@ -906,6 +958,8 @@ The DOL's prohibitions reach the accountant, the firm, and any **member of the f
 An office is a reasonably distinct subgroup of the firm whose people generally serve the same clients or work on the same kinds of matters, so substance, not street address, decides which office someone belongs to.
 
 For partners, this is wider than the SEC's rule. A partner of an issuer's auditor who works in another office and has nothing to do with the audit is not a covered person and may own the client's stock. A partner of a plan's auditor is a member of the firm wherever he or she works, so a direct financial interest in the plan sponsor during the engagement, at the opinion date, or during the period covered by the financial statements impairs independence. Staff are treated more narrowly: a professional employee who does not work on the audit, in an office that has no significant part in it, is not a member.
+
+<Picture name="hammock" />
 
 **Example:** Honeycomb & Hollow LLP's Chicago office audits the Panda Industries 401(k) plan. A tax partner in the firm's Miami office owns Panda shares. She has never worked on Panda, but as a partner she is a member of the firm, so her holding impairs the firm's independence of the plan. A Miami staff accountant with the same shares is not a member, because neither he nor his office takes part in the audit.
 
@@ -961,6 +1015,8 @@ Because the DOL's rules look back over the whole period covered by the financial
 
 1. the firm did **not audit** the plan's financial statements for the **immediately preceding** fiscal year; and
 2. the firm, its partners, shareholder employees, and professional employees, and their immediate families **disposed of** every such holding before the earlier of signing the initial engagement letter and beginning any audit, review, or attest procedures, including planning.
+
+<Picture name="shares" />
 
 Publicly traded securities are those listed on a registered stock exchange with published daily quotations, regularly traded over the counter with published quotations, or traded on an officially recognized foreign exchange where the SEC deems the security to have a ready market. The exception covers only the look-back period. A holding during the engagement or at the opinion date still impairs independence, and the exception does not help a continuing auditor or cover stock that is not publicly traded.
 

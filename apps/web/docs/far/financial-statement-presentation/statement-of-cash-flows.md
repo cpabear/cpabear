@@ -5,6 +5,8 @@ description: "The statement of cash flows: operating, investing, and financing, 
 
 # Statement of Cash Flows
 
+<Picture name="three-buckets" />
+
 The **statement of cash flows** reports the cash that came into and went out of an entity during a period, sorted into **operating**, **investing**, and **financing** activities. It reconciles the beginning and ending cash balances and answers one question: where did cash come from, and where did it go? The question matters because accrual accounting and cash can tell different stories. A company can report strong net income and still run out of cash, or report a net loss while generating cash. FAR tests this statement heavily, mostly through the indirect method: preparing the operating section from net income, classifying individual transactions, and spotting errors. This chapter covers what counts as cash, the three sections, both methods for the operating section, a complete statement, how to work out a cash flow that a question leaves out, and the required supplemental disclosures.
 
 ---
@@ -49,6 +51,8 @@ The statement explains the change in cash, cash equivalents, and restricted cash
 ## The Three Sections {/* #the-three-sections */}
 
 ### Operating Activities {/* #operating-activities */}
+
+<Picture name="register" />
 
 **Cash flows from operating activities** come from the entity's principal revenue-producing activities. They generally involve the items that make up net income and the changes in current assets and current liabilities. Inflows include cash received from customers and interest and dividends received. Outflows include cash paid to suppliers and employees, interest, income taxes, and other operating expenses.
 
@@ -117,9 +121,13 @@ Operating is the default category, so test each payment against the other two fi
 
 **Cash flows from financing activities** come from obtaining resources from **owners** and **creditors**, returning resources to owners, and repaying amounts borrowed. Inflows include proceeds from issuing stock, bonds, and notes, and from bank borrowings. Outflows include repurchasing stock (treasury stock), paying dividends, repaying debt principal, and paying the principal portion of finance lease payments. Two details trip people up. Dividends are reported when **paid**, so dividends declared are adjusted for the change in dividends payable. And a finance lease payment is split: the principal portion is financing, while the interest portion is operating, like other interest paid.
 
-<RealExample logos="dynegy" title="A loan reported as operating cash flow" />
+<RealExample logos="dynegy" title="A loan reported as operating cash flow">
+
+<Picture name="power-plant" />
 
 The section matters because readers take operating cash flow as money that the business earned. In 2001, the energy company Dynegy reported \$300 million from a deal that it called Project Alpha as operating cash flow, which raised that year's figure by 37%. The SEC found that the \$300 million was really a loan, and money that a company borrows is financing. The change in total cash was the same either way, but a loan has to be paid back. In September 2002, Dynegy settled the SEC's case and paid \$3 million, without admitting or denying the findings ([SEC Litigation Release No. 17744](https://www.sec.gov/enforcement-litigation/litigation-releases/lr-17744)).
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00110">
 
@@ -180,6 +188,8 @@ A few classifications run against intuition, and they are tested constantly:
 | Crypto assets received from customers as payment and sold nearly immediately | Operating | Under ASU 2023-08, the sale proceeds are in substance collections from customers |
 
 The cash side of a journal entry gives the amount, and the other account usually gives the classification. When Kodiak Partners debits Equipment and credits Cash for \$80,000, the \$80,000 is an investing outflow. When it debits Cash and credits Bonds Payable, the inflow is financing. When it collects \$25,000 of principal on a note receivable from another company, the inflow is investing; the interest it collects on the same note is operating.
+
+<Picture name="far/2.10/wrong-tray" />
 
 The rule covers interest that is capitalized, too. When Kodiak pays \$3,000 of interest while a shop is being built, and the \$3,000 becomes part of the shop's cost, the entry debits Building rather than Interest Expense, and the payment is an investing outflow. The rule fails when two different things share one account. A customer's note and a loan made to a supplier are both notes receivable, so the entry for a collection looks the same for either one, and the section depends on where the note came from.
 
@@ -244,15 +254,21 @@ Not-for-profit entities use the same three sections as businesses, with one nota
 
 Cash collected on a receivable is classified by where the receivable came from. An account or note receivable that arose from selling goods or services to a customer belongs to operating activities, whatever its term: collecting a two-year note that a customer signed for inventory is a collection from a customer, just like collecting an account receivable. A loan the entity made to someone else, such as a supplier, an officer, or another company, is an investment, so making it is an investing outflow and collecting its principal is an investing inflow. The interest on either kind of receivable is operating.
 
+<Picture name="bank" />
+
 The same logic covers receivables turned into cash before they are due. When an entity sells trade receivables to a factor in a transfer accounted for as a sale, the cash it receives is treated like a collection from customers, an operating inflow. When it instead borrows from a bank and pledges its receivables as collateral, the receivables stay on its books, and the cash is a financing inflow, the proceeds of a loan.
 
 A note that the entity signs to pay for its own inventory is the mirror image of a customer's note. The principal it pays to a supplier of goods for resale, or of materials to make them, is an operating outflow, whether the note is short-term or long-term, because it is a payment for goods. If the entity borrows the money from a bank instead, the loan is an ordinary borrowing: financing when it comes in, financing when it is repaid, and operating when the cash goes to the supplier.
 
 During Year 2, Bear Co. collects \$45,000 of principal on a two-year note that a dealer signed for equipment Bear manufactures and sells: operating. It also collects \$20,000 of principal on a loan it made to a supplier: investing. And it sells \$50,000 of trade receivables to a factor without recourse for \$48,000, in a transfer accounted for as a sale: \$48,000 operating.
 
-<RealExample logos="caterpillar" title="What dealers owe moves to operating" />
+<RealExample logos="caterpillar" title="What dealers owe moves to operating">
+
+<Picture name="excavator" />
 
 Caterpillar sells its machines to dealers, and its own finance company carries what the dealers owe. It used to report those receivables in investing activities. In 2004, after the SEC's staff raised concerns about how companies with finance subsidiaries reported such cash flows, Caterpillar moved them, for the earlier years too: "The reclassification properly classifies cash receipts from the sale of inventory as operating activities." The effect on 2003 was large. Net cash from operating activities went from \$2.1 billion provided to \$5.6 billion used, and investing activities went from \$2.8 billion used to \$4.9 billion provided. The change in cash, an increase of \$33 million, stayed as it was. (Operating activities ended up that low because Caterpillar sold part of its receivables to investors, and what it collected on the part that it kept still counted as investing.) ([annual report for 2004, Note 2](https://www.sec.gov/Archives/edgar/data/18230/000001823005000218/ex13.htm)).
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00113">
 
@@ -300,6 +316,8 @@ A note to a supplier of inventory pays for goods, so its principal is an operati
 #### Distributions From Equity Method Investees {/* #distributions-from-equity-method-investees */}
 
 An investor that uses the equity method includes its share of the investee's earnings in net income, but no cash arrives until the investee pays a distribution. Under the indirect method, the investor therefore **subtracts** its equity in the investee's earnings and **adds** the distributions it received that are returns on its investment. If Bear Co. reports \$60,000 of equity in the earnings of Polar Co. and receives \$25,000 of dividends from Polar, the net adjustment to net income is a \$35,000 subtraction.
+
+<Picture name="shareholders" />
 
 A distribution is either a return **on** the investment, an operating inflow, or a return **of** the investment, an investing inflow. The investor elects one of two approaches as an accounting policy. Under the **cumulative earnings approach**, distributions are operating unless the investor's cumulative distributions received, less distributions classified as returns of investment in earlier periods, exceed its cumulative equity in earnings. When they do, the current distribution, up to that excess, is a return of investment and is investing. Under the **nature of the distribution approach**, the investor classifies each distribution by the nature of the investee activity that generated it, when it has the information to do so, and otherwise uses the cumulative earnings approach for that investee.
 
@@ -354,6 +372,8 @@ Cumulative equity in earnings is \$60,000 (\$50,000 + \$10,000), and cumulative 
 
 #### One Year, Item by Item {/* #one-year-item-by-item */}
 
+<Picture name="sled-shop" />
+
 Kodiak Corp. sells snowmobiles. Its cash, including restricted cash, was \$45,000 at January 1, Year 2, and \$100,000 at December 31. Its everyday business (what customers paid at the counter, less what went to suppliers, employees, and the tax authorities) brought in \$90,000. The rest of the year is a list of items that are easy to misplace, and none of them is part of the \$90,000. Two of the rules behind it come later in this chapter: an asset that is paid for after it arrives (see [Payables for Equipment](#payables-for-equipment)) and a purchase without cash (see [Supplemental Disclosures](#supplemental-disclosures)).
 
 | What happened in Year 2 | Operating | Investing | Financing |
@@ -391,6 +411,8 @@ What would a mistake have done? Each of these is common:
 | The mortgage shown as cash in and cash out | 100,000 | (245,000) | 200,000 | 55,000 |
 | The stock shown as cash in and cash out | 100,000 | (175,000) | 130,000 | 55,000 |
 | All eight at once | 125,000 | (335,000) | 265,000 | 55,000 |
+
+<Picture name="coin-move" />
 
 Every line has the same last column. A statement whose total agrees with the change in cash can still have every section wrong, so the total is no test of the classification. An error in the last column means something else, such as an amount that was left out or counted twice, an adjustment with the wrong sign, or a line for a transfer between two of the entity's own cash accounts. Had Kodiak shown the \$20,000 that it moved to the restricted account as an investing outflow, its statement would have explained only \$35,000.
 
@@ -450,6 +472,8 @@ An amount in the wrong section leaves the total alone, and so does an inflow and
 
 ## The Indirect Method {/* #the-indirect-method */}
 
+<Picture name="report" />
+
 The **indirect method** starts with **net income** and adjusts it to cash from operations. It is the method used by almost all companies in practice and the one most often tested. The adjustments fall into three groups:
 
 1. **Add back noncash expenses**, such as depreciation, amortization, and depletion. They reduced net income but used no cash.
@@ -501,7 +525,9 @@ stack max=42000 $42,000 from the sale, all in investing
 - green 12000 $12,000 ;; The gain, also // in net income
 ```
 
-<RealExample logos="netflix" title="A profit, and cash flowing out" />
+<RealExample logos="netflix" title="A profit, and cash flowing out">
+
+<Picture name="film-crew" />
 
 The adjustments can turn a profit into a cash outflow. In 2019, Netflix had net income of about \$1.9 billion, yet its operating activities used about \$2.9 billion of cash ([Form 10-K for 2019](https://www.sec.gov/Archives/edgar/data/1065280/000106528020000040/R5.htm)). The cost of its shows reaches the income statement a piece at a time, as amortization, which was \$9.2 billion that year. But it paid \$14.6 billion for shows in the same year, and Netflix reports those payments in operating activities:
 
@@ -525,6 +551,8 @@ table Netflix | 2019
 - (total) Operating cash | -$2.9
 small In billions of dollars, rounded. "Everything else" is our sum.
 ```
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00116">
 
@@ -570,11 +598,15 @@ The dividends paid appear in the financing section, not here.
 
 The working capital adjustments cover operating assets and liabilities only. When an entity buys equipment on credit, the amount it owes the equipment vendor is not an operating liability, so the change in that payable does not belong in the operating section, even when the entity records it in accounts payable. No cash moves at the purchase, and an unpaid purchase at year-end is a noncash investing activity, disclosed if significant. When the entity pays the vendor at the purchase or soon after it, the payment is an investing outflow, the purchase of equipment. When the seller instead finances the purchase over a longer term, the later principal payments are financing outflows, repayments of debt, just as they are on a mortgage note given to the seller of a building.
 
+<Picture name="machine-crate" />
+
 Panda Industries reports net income of \$300,000, depreciation of \$50,000, and a \$70,000 increase in accounts payable for the year. Of the year-end payables, \$40,000 is owed for a machine bought in December and paid for in January. Only the \$30,000 increase in amounts owed to suppliers of inventory and services is an operating adjustment, so net cash provided by operating activities is \$380,000, not \$420,000. The machine produces no investing outflow this year; the \$40,000 paid in January is an investing outflow of the next year.
 
-<RealExample logos="tesla" title="Equipment bought but not paid for yet" />
+<RealExample logos="tesla" title="Equipment bought but not paid for yet">
 
 Tesla shows what that looks like in practice. At the foot of its [2025 statement of cash flows](https://ir.tesla.com/_flysystem/s3/sec/000162828026003952/tsla-20251231-gen.pdf), it discloses about \$1.9 billion of property and equipment that was still in its liabilities, because it had not paid for it yet. The \$8.5 billion of purchases in its investing section leaves that amount out.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00117">
 
@@ -630,6 +662,8 @@ $$
 \text{Cash paid for operating expenses} = \text{Operating expenses (excluding noncash items)} + \Delta\text{Prepaids} - \Delta\text{Accrued liabilities}
 $$
 
+<Picture name="packages" />
+
 The supplier formula is two steps in one: cost of goods sold and inventory give what the entity bought, and then accounts payable gives how much of that it paid for. Suppose that Panda's cost of goods sold was \$565,000, its inventory rose from \$60,000 to \$90,000, and its accounts payable rose from \$40,000 to \$55,000. It bought \$595,000 of goods and paid \$580,000, the amount in the table above:
 
 ```drawing
@@ -652,9 +686,11 @@ tacct Accounts payable
 
 Net cash from operations is the same under both methods. An entity that uses the direct method must also present a **reconciliation** of net income to cash from operations, which is essentially the indirect method, in a separate schedule.
 
-<RealExample logos="cvs-health" title="A cash flow statement by the direct method" />
+<RealExample logos="cvs-health" title="A cash flow statement by the direct method">
 
 CVS Health is one of the few companies that use the direct method. The operating section of its [statement of cash flows for 2025](https://www.sec.gov/Archives/edgar/data/64803/000006480326000010/R7.htm) starts with about \$389 billion of cash receipts from customers, not with net income. Then it lists what the company paid for inventory and prescriptions, for insurance benefits, to other suppliers and employees, for interest, and for income taxes, and ends with about \$10.6 billion from operations. Right below, it reconciles net income to the same \$10.6 billion.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00118">
 
@@ -787,6 +823,8 @@ Under the indirect method, the \$6,000 loss is added back to net income because 
 
 ### When Cash Flows May Be Reported Net {/* #when-cash-flows-may-be-reported-net */}
 
+<Picture name="calendar" />
+
 Gross reporting is the rule, but ASC 230 allows two exceptions, for items whose gross flows would tell readers little. First, receipts and payments for investments (other than cash equivalents), loans receivable, and debt may be reported net when their turnover is quick, their amounts are large, and their maturities are short, which means an **original maturity of three months or less**. Amounts due on demand count as having a maturity of three months or less. Second, an entity may report net the cash flows of items for which it is substantively holding or disbursing cash on behalf of its customers, such as a bank's demand deposits or a broker's customer accounts.
 
 The three-month cutoff is the same one that defines cash equivalents. Equipment, longer-term investments, and longer-term debt never qualify, however large their volume.
@@ -812,6 +850,8 @@ Cash flows are generally reported gross. The exception for quick turnover, large
 
 ### Finding a Missing Cash Flow {/* #finding-a-missing-cash-flow */}
 
+<Picture name="jam-gap" />
+
 Exam questions often leave out the amount that the statement needs, such as the cash paid for equipment, and give the balances around it instead. The amount can always be worked out, in the same four steps:
 
 1. **Draw the account.** Put in its balance at the start of the year and its balance at the end.
@@ -835,6 +875,8 @@ Grizzly Inc. makes jam. Its balance sheets and the facts for Year 2 give everyth
 Net income was \$270,000, after \$80,000 of depreciation and \$90,000 of income tax expense. Grizzly sold an old jar filler for \$36,000, at a gain of \$6,000. It borrowed \$150,000 from the bank, and it distributed a stock dividend of \$20,000.
 
 #### Cash Paid for Equipment {/* #cash-paid-for-equipment */}
+
+<Picture name="jar-filler" />
 
 Start with the sale. The account loses what the books carried the jar filler at, not what the buyer paid. A gain is the cash less the carrying amount, so the carrying amount was \$36,000 - \$6,000 = \$30,000. (With a loss, add it: a machine sold for \$36,000 at a \$6,000 loss was carried at \$42,000.)
 
@@ -932,6 +974,8 @@ Dividends take two accounts, because retained earnings shows what was declared a
 
 - **What was declared.** Retained earnings starts at \$400,000 and gains \$270,000 of net income. The stock dividend takes out \$20,000, which leaves \$650,000. It ends at \$590,000, so Grizzly declared \$60,000 of cash dividends.
 - **What was paid.** Grizzly owed its shareholders \$20,000 at the start, declared \$60,000, and still owed \$5,000 at the end. It paid **\$75,000**, a financing outflow.
+
+<Picture name="paper-dividend" />
 
 A stock dividend belongs in the T account because it reduces retained earnings, but it never becomes a cash flow. Left out, it would have made the cash dividends \$20,000 too high.
 
@@ -1033,7 +1077,9 @@ The \$60,000 conversion is disclosed as a noncash financing activity. The \$8,00
 
 The method works on real balance sheets, and there the cash flow statement tells you whether you got it right.
 
-<RealExample logos="ulta-beauty" title="What Ulta paid for its stores, to the thousand" />
+<RealExample logos="ulta-beauty" title="What Ulta paid for its stores, to the thousand">
+
+<Picture name="beauty-shop" />
 
 Ulta Beauty's property and equipment, net, went from \$1,182,335 thousand to \$1,239,295 thousand in fiscal 2024, a rise of only \$57 million. Depreciation of \$266,736 thousand came out of the account (depreciation and amortization of \$267,042 thousand, less the \$306 thousand that was for intangible assets), and so did \$11,566 thousand of losses on stores and equipment that it scrapped. (The statement shows no cash from selling equipment, so the loss stands for the whole carrying amount of what went out.) To end where it did, the account needed \$335,262 thousand of additions. What it had bought and not yet paid for fell from \$61,757 thousand to \$22,561 thousand, so it paid \$39,196 thousand more than it bought. That makes \$374,458 thousand of cash paid, and its cash flow statement reports capital expenditures of \$374,458 thousand ([balance sheets](https://www.sec.gov/Archives/edgar/data/1403568/000155837025003810/R2.htm) and [statements of cash flows](https://www.sec.gov/Archives/edgar/data/1403568/000155837025003810/R5.htm), Form 10-K for fiscal 2024).
 
@@ -1056,15 +1102,23 @@ tacct Bought, not paid for yet
 - right (total) End | 22,561
 ```
 
-<RealExample logos="coca-cola" title="Coca-Cola's dividends, from three numbers" />
+</RealExample>
+
+<RealExample logos="coca-cola" title="Coca-Cola's dividends, from three numbers">
 
 Coca-Cola's retained earnings, which it calls reinvested earnings, went from \$76,054 million to \$80,382 million in 2025. Net income attributable to its shareowners was \$13,107 million. So \$76,054 + \$13,107 - \$80,382 = \$8,779 million went out, and the cash flow statement reports dividends of \$8,779 million. The method works for 2024, too: \$73,782 + \$10,631 - \$76,054 = \$8,359 million, the dividends that the statement reports for that year. No second step is needed, because the dividends declared in the year were also paid in it. Use the net income that belongs to the company's own shareholders: the consolidated figure, \$13,137 million, includes the part that belongs to the other owners of its subsidiaries ([balance sheets](https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/R5.htm) and [statements of cash flows](https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/R7.htm), Form 10-K for 2025).
+
+</RealExample>
 
 ---
 
 ## Supplemental Disclosures {/* #supplemental-disclosures */}
 
+<Picture name="bond" />
+
 Even under the indirect method, the entity must disclose **cash paid for interest** (net of amounts capitalized) and **cash paid for income taxes**, because the indirect method buries them inside net income. To find cash paid for interest, start with interest expense, remove the noncash part (subtract amortization of a bond discount, add amortization of a premium), and adjust for the change in interest payable (subtract an increase, add a decrease). Interest that was capitalized into the cost of an asset is left out of the disclosure, because the cash paid for it is part of the asset's cost, an investing outflow. Under ASU 2023-09, the income tax note also breaks income taxes paid down by federal, state, and foreign jurisdictions; see the [notes to financial statements](./notes-to-financial-statements.md) chapter. The entity also discloses its policy for deciding which investments are cash equivalents and, when restricted cash is reported separately, the nature of the restrictions.
+
+<Picture name="stock-for-warehouse" />
 
 **Significant noncash investing and financing activities** are **excluded** from the statement itself because no cash changed hands, but they must be disclosed in a supplemental schedule or in the notes. Common examples are converting bonds or preferred stock into common stock, acquiring an asset with a finance lease, issuing stock for land or other assets, and exchanging one noncash asset for another.
 
@@ -1147,6 +1201,8 @@ Significant noncash investing and financing activities are left out of the state
 
 ### Computing Income Taxes Paid {/* #computing-income-taxes-paid */}
 
+<Picture name="tax-return" />
+
 Income taxes paid must be disclosed under the indirect method and are a line of their own under the direct method. They are found the way interest paid is: start with income tax expense, remove the part that used no cash, and adjust for the change in what is owed. Deferred tax expense uses no cash, so an increase in a deferred tax liability is subtracted, and an increase in a deferred tax asset, which reduced tax expense without bringing in cash, is added. Tax expense not yet paid stays in income taxes payable, so an increase in income taxes payable is subtracted and a decrease is added. Prepaid income taxes work the other way: an increase means more cash went out than the expense shows, so it is added. Using Δ for the increase in each balance, as in the direct method formulas:
 
 $$
@@ -1164,9 +1220,11 @@ Dr. Income tax expense[x]    90,000
     Cr. Deferred tax liability[l] 20,000
 ```
 
-<RealExample logos="ross-stores" title="Within $1 million of the tax that Ross paid" />
+<RealExample logos="ross-stores" title="Within $1 million of the tax that Ross paid">
 
 Ross Stores reported \$697.1 million of income tax expense for fiscal 2025. Its deferred tax liability rose by \$74.4 million and its income taxes payable by \$18.1 million, \$92.5 million together, so the method gives \$604.6 million of taxes paid. The company reports \$605.6 million, net of refunds. On a real balance sheet, the answer often lands close rather than exactly on the reported number, because small tax balances can sit in other lines ([statements of earnings](https://www.sec.gov/Archives/edgar/data/745732/000074573226000006/R3.htm), [balance sheets](https://www.sec.gov/Archives/edgar/data/745732/000074573226000006/R5.htm), and [statements of cash flows](https://www.sec.gov/Archives/edgar/data/745732/000074573226000006/R9.htm), Form 10-K for fiscal 2025).
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00124">
 
@@ -1188,6 +1246,8 @@ Income taxes paid = \$150,000 - (-\$12,000) - \$25,000 = \$137,000. Put another 
 ---
 
 ## Practice Problem {/* #practice-problem */}
+
+<Picture name="theater" />
 
 Cub Entertainment provides the following data for the year:
 

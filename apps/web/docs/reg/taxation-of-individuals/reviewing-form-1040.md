@@ -5,6 +5,8 @@ description: "Review exercises for Form 1040: find the errors in income, deducti
 
 # Review Exercise: Form 1040
 
+<Picture name="magnifier" />
+
 The individual chapters teach you to compute gross income, adjusted gross income (AGI), taxable income, and the losses an individual may deduct. The REG blueprint then asks you to check someone else's computation. Under Area IV, Federal Taxation of Individuals, three topics end with the same pair of tasks, all at the **Analysis** skill level. For gross income they read:
 
 > "Review Form 1040 - U.S. Individual Income Tax Return and supporting documentation, including any source data used to create the return, to determine the completeness and accuracy of the gross income reported."
@@ -12,6 +14,8 @@ The individual chapters teach you to compute gross income, adjusted gross income
 > "Review and resolve discrepancies identified by automated diagnostic and validation checks to ensure the completeness and accuracy of the gross income reported on Form 1040 - U.S. Individual Income Tax Return based on the source data used to prepare the form."
 
 The blueprint repeats the pair for "the accuracy of the adjusted gross income and taxable income reported" and for "the accuracy of the losses reported" and "the loss limitations reported." A task-based simulation can hand you a stack of Forms W-2, 1099, and K-1, a draft return, and a list of software messages, and ask what is wrong.
+
+<Picture name="laptop-messages" />
 
 This chapter works two exercises for tax year 2026, each with source data, a draft return, the software's messages, and a worked solution: a married couple whose return tests gross income, AGI, and taxable income, and a single taxpayer whose return tests losses. A shorter example then covers mistakes that no message points to, and a checklist and exam tips close the chapter. The exercises apply the method and the placement rules in [How to Review Form 1040](./how-to-review-form-1040.md): [how to work a diagnostic message](./how-to-review-form-1040.md#how-to-work-a-diagnostic-message), [where each common item goes on the 2026 return](./how-to-review-form-1040.md#where-items-go-on-the-2026-form-1040), and the information returns behind the most common errors, so read that chapter first. The rules themselves are taught in [Gross Income](./gross-income.md), [Adjustments and Deductions](./adjustments-and-deductions.md), [Pass-Through Entity Reporting](./pass-through-entity-reporting.md), and [Loss Limitations](./loss-limitations.md). This chapter's companion for entity returns is [Review Exercise: Forms 1120-S and 1065](../taxation-of-entities/reviewing-forms-1120-s-and-1065.md).
 
@@ -44,6 +48,8 @@ Nina and Owen are married, file jointly, and are both 45, with no dependents. Ow
 | Form 5498-SA, Owen's HSA: 2026 contributions | \$7,000 |
 | Form 5498, Nina's traditional IRA: 2026 contributions | \$7,500 |
 | Form 1098: mortgage interest | \$24,000 |
+
+<Picture name="filing-cabinet" />
 
 Notes from the client file:
 
@@ -102,21 +108,29 @@ Before reading the solution, work each message: find its cause in the source dat
 
 ### Solution {/* #solution */}
 
+<Picture name="w2" />
+
 **Message 1: municipal bond interest reported as taxable.** Box 8 of Form 1099-INT reports interest on state and local bonds, which §103 excludes. Move the \$6,000 from Schedule B to line 2a, leaving \$3,000 on line 2b. Line 2a is not part of total income, but it is still reported, because it counts in provisional income for taxing Social Security benefits. Gross income **decreases \$6,000**.
 
 **Message 2: life insurance proceeds included.** Proceeds paid because of the insured's death are excluded under §101, and the Form 1040 instructions list them as nontaxable income that does not belong on line 8z. The missing information return is the clue: an insurer reports any taxable part, such as interest on proceeds paid in installments, on Form 1099-INT or 1099-R. Nina received a lump sum, so remove the \$200,000. Gross income **decreases \$200,000**. The \$30,000 gift from Owen's mother is excluded under §102, and the draft correctly leaves it off.
 
 **Message 3: punitive damages omitted.** The preparer treated the whole \$70,000 settlement as damages for a physical injury. The \$50,000 of compensatory damages for Owen's broken leg is excluded under §104(a)(2), but the \$20,000 of **punitive damages is taxable** even in a physical injury case, which is why Arctic Freight Co. issued a Form 1099-MISC. Enter the form and report the \$20,000 on Schedule 1, line 8z. Gross income **increases \$20,000**.
 
+<Picture name="cash" />
+
 **Message 4: guaranteed payments omitted.** Box 14, code A is box 1 plus the guaranteed payments: \$260,000 + \$160,000 = \$420,000. The preparer entered only box 1. A guaranteed payment is ordinary income to the partner, reported on Schedule E with the box 1 amount as nonpassive income, and a payment for services is also self-employment income (see [Pass-Through Entity Reporting](./pass-through-entity-reporting.md#guaranteed-payments)). Add \$160,000 to Schedule E, so Schedule 1, line 5 becomes \$420,000, and to Schedule SE. Gross income **increases \$160,000**. The \$200,000 of distributions in box 19 is a different thing: a withdrawal that reduces Nina's basis, not income.
 
 The fix also raises the deduction for half of self-employment tax. Nina's net earnings become \$420,000 × 92.35% = \$387,870. The 12.4% Social Security portion was already capped at the \$184,500 wage base on the draft (\$22,878; Owen's wages do not count against Nina's base), so only the 2.9% Medicare portion grows, to \$11,248. Self-employment tax rises from \$29,841 to \$34,126, and the deduction on Schedule 1, line 15 from \$14,921 to \$17,063, so adjustments **increase \$2,142**. The extra self-employment tax, the additional Medicare tax, and the net investment income tax change the tax but not taxable income, so this exercise leaves them aside (see [Other Individual Taxes](./other-individual-taxes.md)).
+
+<Picture name="two-savers" />
 
 **Message 5: HSA employer contributions deducted again.** Employer contributions, including any pretax contributions made through a cafeteria plan, are reported in box 12 with code W and are already excluded from box 1. Deducting them again counts the same \$4,000 twice. Only the \$3,000 Owen deposited himself is deductible, and total contributions of \$7,000 are within the 2026 family limit of \$8,750. Schedule 1, line 13 falls to \$3,000, so adjustments **decrease \$4,000**.
 
 With messages 1 to 5 fixed, total income is \$658,500, adjustments are \$20,063, and **AGI is \$638,437**. Only now can the deductions that depend on AGI be checked.
 
 **Message 6: SALT deduction not phased down.** The couple paid \$50,000 of state and local taxes (\$11,000 withheld, \$25,000 of estimated payments, and \$14,000 of real estate taxes). The \$40,400 cap for 2026 shrinks by 30% of MAGI (here, AGI) over \$505,000, but not below \$10,000. The reduction is 30% × (\$638,437 - \$505,000) = \$40,031, which would leave \$369, so the \$10,000 floor applies. Line 5e is **\$10,000**, and itemized deductions **decrease \$30,400**. The new AGI also moves the charitable floor: 0.5% of AGI is \$3,192 instead of \$3,313, so line 13 rises to \$11,808. Medical expenses stay at zero, correctly, because \$8,000 is far below the 7.5% floor of \$47,883. Itemized deductions of \$45,808 still beat the \$32,200 standard deduction, and the overall limit for the 37% bracket cannot apply with AGI below the \$768,700 start of the joint 37% bracket.
+
+<Picture name="marked-return" />
 
 **Message 7: QBI deduction is zero.** No change. Honeycomb & Hollow LLP is an accounting practice, a specified service trade or business (SSTB), and taxable income before the QBI deduction (\$592,629, and \$586,492 on the draft) is above \$553,500, the top of the 2026 joint phase-in range. Above that point, SSTB income produces no deduction (see [Adjustments and Deductions](./adjustments-and-deductions.md#qualified-business-income-qbi-deduction)), and Nina's guaranteed payments would not be QBI in any case. Clear the message with a note.
 
@@ -138,6 +152,8 @@ The corrections pull in opposite directions:
 | Schedule A, line 13, gifts to charity | \$11,687 | \$121 | \$11,808 |
 | Line 12e, itemized deductions | \$76,087 | (\$30,279) | \$45,808 |
 | **Line 15, taxable income** | **\$586,492** | **\$6,137** | **\$592,629** |
+
+<Picture name="scale" />
 
 Look at how little the totals moved. The draft included \$206,000 of excluded items (the municipal interest and the life insurance) and left out \$180,000 of taxable items (the punitive damages and the guaranteed payments), so total income was off by only \$26,000. A reviewer who compared total income with last year's would have seen nothing wrong; only tracing each line to its source found the errors. And AGI fell by \$24,142 while taxable income rose by \$6,137, because the SALT phase-down took back more than the AGI corrections gave.
 
@@ -265,19 +281,27 @@ As before, work each message yourself before reading on.
 
 Messages 1 to 4 all concern Schedule D, so fix them together and then look at the total.
 
+<Picture name="shares" />
+
 **Message 1: wash sale loss deducted.** Avery sold Panda Industries at a \$4,000 loss on November 10 and bought the same stock on November 24, within 30 days, so the loss is **disallowed** (see [Loss Limitations](./loss-limitations.md#wash-sales-1091)). Report the sale on Form 8949, Part I, box A, with code W and a \$4,000 adjustment that brings the result to zero. Because Schedule D, line 1a is only for sales with no adjustments, the Polar and Panda sales both move to Form 8949 and line 1b, which shows a \$6,000 gain. The loss is deferred, not lost: Avery's basis in the replacement shares is \$6,500 + \$4,000 = **\$10,500**, and their holding period includes the time she held the shares she sold.
 
 **Message 2: personal-use loss deducted.** A boat used for recreation is personal-use property, and a loss on its sale is **never deductible**. The Form 8949 instructions say such a loss generally should not be reported at all, so delete the entry. (A gain would have been a taxable capital gain, and a sale reported on Form 1099-K would be entered with code L and an adjustment that brings the loss to zero.)
 
 **Message 3: carryover entered with the wrong character.** A capital loss carryover keeps its character. The 2025 worksheet shows a \$20,000 long-term carryover, so it belongs on line 14, not line 6.
 
+<Picture name="share-drop" />
+
 **Message 4: net capital loss deducted beyond the limit.** The preparer typed the line 16 loss onto Form 1040, line 7a, bypassing the \$3,000 limit on line 21. With messages 1 to 3 fixed, Schedule D shows a net short-term gain of \$6,000 and a net long-term loss of \$12,000 + \$20,000 = \$32,000, a **net capital loss of \$26,000**. Avery deducts **\$3,000**, and the other \$23,000 carries to 2027, all long-term, because the short-term group ended with a gain. Line 7a goes from a \$41,000 loss to a \$3,000 loss, which **increases AGI by \$38,000**.
 
 Now notice what messages 1 to 3 did to 2026 taxable income: nothing. Once the \$3,000 limit binds, the wash sale, the boat, and the carryover line change only what carries forward. Fixing line 7a alone would have left a 2027 carryover of \$38,000 (\$15,000 short-term and \$23,000 long-term) instead of \$23,000, all long-term. Fixing everything but the carryover line would have left the right total with \$11,000 of it labeled short-term, to be netted next year against short-term gains taxed at ordinary rates. A loss review is not finished at taxable income.
 
+<Picture name="receipts" />
+
 **Message 5: hobby expenses deducted.** The presumption of a profit motive needs a profit in 3 of the last 5 years, and Avery has had none. The other factors point the same way: no separate account or business plan, informal records, a salary to absorb the losses, and an activity she pursues for enjoyment (see [Loss Limitations](./loss-limitations.md#hobby-losses-183)). It is a hobby. Remove Schedule C and report the \$6,000 of sales on Schedule 1, line 8j, as income from an activity not engaged in for profit; the \$9,500 of expenses is **not deductible at all**. Removing the \$3,500 loss and adding \$6,000 of income **increases AGI by \$9,500**. Hobby income is not self-employment income, so no Schedule SE is needed. Facts showing a profit motive (a business plan, a separate account, a record of profits) would have made it a business; the message only tells you to look.
 
 **Message 6: S corporation loss beyond basis.** Avery's basis is her **stock basis of \$20,000 plus debt basis of \$10,000** from the loan she made directly to the corporation. Her guarantee of the bank line adds nothing, because a shareholder gets debt basis only from his or her own loans to the corporation (see [S Corporation](../taxation-of-entities/s-corporation.md#losses-limited-to-stock-and-debt-basis)). She deducts **\$30,000**, which reduces her stock basis and then her debt basis to zero, and the other **\$20,000 is suspended** until she has basis again. Attach Form 7203, check column (e), and report \$30,000 in column (i) of Schedule E. AGI **increases \$20,000**. A note for next year: with debt basis at zero, a repayment of the loan before basis is restored would be taxable gain.
+
+<Picture name="calendar" />
 
 **Message 7: material participation.** No change. Avery works about 2,000 hours a year in the business, more than the 500 hours of the first material participation test, so the loss is nonpassive and Form 8582 is not needed. The cash she invested and the money she lent are both at risk, and \$30,000 is far below the 2026 excess business loss threshold of \$256,000 for a single filer, so the \$30,000 clears all four hurdles in [Loss Limitations](./loss-limitations.md#pass-through-losses-the-four-hurdles). TCP covers the at-risk and passive rules in more depth in [Passive Activity and At-Risk Loss Limitations](../../tcp/passive-activity-and-at-risk-loss-limitations/passive-activity-and-at-risk-loss-limitations.md). Clear the message with a note documenting her hours.
 
@@ -358,6 +382,8 @@ The first hurdle is basis: \$12,000 of stock basis plus \$8,000 of debt basis fr
 
 Every mistake in Avery's return came with a message. In practice, some mistakes raise none, because software checks what was typed in against other things that were typed in. It cannot know what was left out.
 
+<Picture name="horse-computer" />
+
 A 1993 return shows how far that can go. A man in California took \$125,000 out of his IRAs and reported \$13,400 of it. The return also left out a \$64,054 gain on the sale of a home, took some deductions twice, and deducted \$11,000 for buying a horse, for which only \$393 of depreciation was allowed. He said that the return was complicated and that he had used tax software. In 2000, the [Tax Court](https://static.case.law/tc/114/html/0259-01.html) upheld a negligence penalty on the errors that he had conceded: "Tax preparation software is only as good as the information one puts into it."
 
 The same can happen with a loss. A broker has to report a wash sale in box 1g of Form 1099-B only when the sale and the purchase are in the **same account** and are of the same security. If the client sells at one broker and buys back at another, box 1g may be blank, the software has nothing to compare, and the loss is still disallowed. So for every loss on stock, ask whether the client bought the same stock within 30 days before or after the sale, in **any** account, including an IRA or a spouse's account.
@@ -398,6 +424,8 @@ A loss on stock is disallowed when the taxpayer buys substantially identical sto
 
 ### Losses That Depend on Each Other {/* #losses-that-depend-on-each-other */}
 
+<Picture name="clement-box" />
+
 Some limits depend on AGI, or on a loss that another limit has already cut. Then the order of the review matters:
 
 1. **Schedule D first.** It gives the capital loss that goes into AGI.
@@ -414,6 +442,8 @@ Some limits depend on AGI, or on a loss that another limit has already cut. Then
 > - **A cottage.** He owns it, approves its tenants, and sets the rent. It lost \$18,000.
 >
 > The draft deducts \$3,000 on line 7a of Form 1040, the whole \$14,000, and the whole \$18,000, so its AGI is \$88,000.
+
+<Picture name="clement-moves" />
 
 **1. Schedule D.** Three of its lines are wrong, and only two of them would raise a message:
 
@@ -459,6 +489,8 @@ stack max=14000 His share of the loss: $14,000
 big His deduction for 2026 is $0
 ```
 
+<Picture name="clement-cottage" />
+
 **3. The cottage.** Clement actively participates, so he may use the \$25,000 allowance. Modified AGI leaves out passive losses, but it does include the capital loss: \$123,000 - \$3,000 = \$120,000. The allowance is \$25,000 - 50% × \$20,000 = **\$15,000**, and the other **\$3,000** waits.
 
 The draft had treated the orchard's loss as nonpassive and subtracted it first. That gave modified AGI of \$106,000 and an allowance of \$22,000, which let in the whole \$18,000. One wrong loss had let in part of another, and nobody would find that by checking the cottage's own papers. Leaving out the \$3,000 capital loss is a mistake too, in the other direction: at \$123,000, the allowance would be only \$13,500.
@@ -498,6 +530,8 @@ As a last check, account for every loss in the papers. Together, they come to \$
 | Added to the basis of his new shares | 2,000 | His record of the 100 shares |
 | Never deductible | 20,000 | Form 8949, with code L |
 | **Total** | **\$67,000** | |
+
+<Picture name="orchard" />
 
 Now change one fact. Say that Clement worked 600 hours in the orchard in 2026. More than 500 hours is material participation, for a limited partner too, so the \$8,000 that clears basis is no longer passive, and he deducts it. It also lowers his modified AGI, to \$112,000. The allowance rises to \$25,000 - 50% × \$12,000 = \$19,000, and the whole \$18,000 loss on the cottage gets through. His AGI would be \$123,000 - \$3,000 - \$8,000 - \$18,000 = **\$94,000**. The \$6,000 over his basis would still wait.
 

@@ -5,6 +5,8 @@ description: "Notes and bonds payable: present value, discounts and premiums, ef
 
 # Long-Term Liabilities and Bonds Payable
 
+<Picture name="bond" />
+
 A **long-term liability** is an obligation the entity does not expect to settle within one year or the operating cycle, whichever is longer. Notes and bonds payable are the main examples, and they are where FAR tests long-term debt most heavily: you will price a bond, build an amortization schedule, compute interest expense with discounts, premiums, and issue costs, check whether a borrower has met its debt covenants, and account for debt that is changed, restructured, or retired early. Everything rests on one idea, present value, so the chapter starts there and then moves from notes, to bonds, to what happens when the terms of debt change.
 
 ## Time Value of Money Review {/* #time-value-of-money-review */}
@@ -20,6 +22,8 @@ $$
 $$
 
 Here $FV$ is the future value, $PMT$ is the periodic payment, $r$ is the interest rate per period, and $n$ is the number of periods. A bond combines the two: its price is the PV of the face value (a single sum) plus the PV of the interest payments (an annuity).
+
+<Picture name="first-payment" />
 
 Each payment is divided by $1 + r$ once for every period it is away, so the later it comes, the less it is worth today. At 10%, \$100,000 due in one year is worth \$90,909 today, \$100,000 due in two years is worth \$82,645, and \$100,000 due in three years is worth \$75,131. A company that promises all three payments records a liability for their total, \$248,685, not for \$300,000:
 
@@ -98,6 +102,8 @@ bridge h=360 $
 - (total) When it is due | 50000
 ```
 
+<Picture name="truck-deal" />
+
 A note given in exchange for property, goods, or services follows the same idea. When the note bears no interest, or a rate that is unreasonably low, the note and the asset are recorded at the **fair value of the property, goods, or services** or at the **market value of the note**, whichever is more clearly determinable. A cash price for the asset is usually the clearer measure. Only when neither amount can be determined does the buyer impute an interest rate, one close to what an independent lender would charge it, and record the present value of the note. Grizzly Inc. gives a 2-year, \$60,000 noninterest-bearing note for a truck with a cash price of \$50,000. The truck and the note are recorded at \$50,000, and the \$10,000 discount is amortized to interest expense over the two years using the effective interest method:
 
 ```journal
@@ -133,6 +139,8 @@ Dr. Discount on notes payable[cl] 32,000
 ### Installment Notes {/* #installment-notes */}
 
 Many notes are repaid in equal installments, like a car loan or a mortgage, rather than in one payment at maturity. Each installment is part interest and part principal. The interest part is the note's carrying amount at the start of the period times the market rate at issuance, and the rest of the payment reduces the principal. Because the balance falls with every payment, the interest part of each installment shrinks and the principal part grows.
+
+<Picture name="payment-parts" />
 
 The same split decides classification. At each balance sheet date, the principal to be repaid within the next year is a current liability, and the rest of the note is noncurrent. The current portion is the principal part of the next installment, not the whole installment: the interest in it has not been incurred yet, so it is not yet a liability.
 
@@ -252,6 +260,8 @@ The stated rate and the face amount fix the cash Polar pays: \$500,000 × 9% = \
 
 ### Bond Pricing {/* #bond-pricing */}
 
+<Picture name="many-lenders" />
+
 A bond's issue price is the PV of its face value plus the PV of its interest payments, both discounted at the **market rate**.
 
 Grizzly Inc. issues \$500,000 of 5-year, 8% bonds with semiannual interest payments when the market rate is 10%.
@@ -329,6 +339,8 @@ chart h=540 x=0..10 y=440..560:20 $ xt="0 Issued, 10 Maturity" right=190
 small Carrying value, in thousands of dollars
 ```
 
+<Picture name="lawyer" />
+
 **Debt issue costs** (legal, accounting, and underwriting fees) are presented as a **direct deduction** from the carrying amount of the debt, just like a discount, not as a deferred asset. They are amortized to interest expense over the life of the debt using the effective interest method, so they raise the effective rate of the borrowing. If Grizzly Inc. pays \$12,000 of fees to issue its bonds, it records:
 
 ```journal
@@ -338,9 +350,11 @@ Dr. Debt issue costs[cl]       12,000
 
 The bonds' net carrying amount is then \$449,391 (\$461,391 - \$12,000). The effective rate becomes the rate that discounts the bond payments to that amount, about 5.33% per half-year instead of 5%, so first-period interest expense would be about \$23,960 (\$449,391 × 5.332%) rather than the \$23,070 computed below. To keep the numbers simple, the rest of the Grizzly example ignores issue costs.
 
-<RealExample logos="apple" title="A bond discount, and the banks' fee" />
+<RealExample logos="apple" title="A bond discount, and the banks' fee">
 
 Bond prices are quoted as a percentage of face value. On April 30, 2013, Apple sold \$3 billion of 30-year bonds [at 99.418% of face](https://www.sec.gov/Archives/edgar/data/320193/000119312513191849/d527270d424b2.htm), or about \$2,982.5 million, so the discount was about \$17.5 million. The banks that sold the bonds kept \$21 million more, which left Apple with about \$2,961.5 million. The banks' fee is called an "underwriting discount", but it is an issue cost, not part of the bond discount. Under current GAAP, both are deducted from the debt.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00423">
 
@@ -458,6 +472,8 @@ Because the carrying amount of a discount bond rises each year, so does its inte
 
 ### Bonds Issued with Detachable Warrants {/* #bonds-issued-with-detachable-warrants */}
 
+<Picture name="warrant-loose" />
+
 Some bonds are sold with **stock warrants**, which give the holder the right to buy the issuer's common stock at a fixed price for a set period. The warrants make the bonds more attractive, so the issuer can pay a lower coupon. When the warrants are **detachable**, they can be traded apart from the bonds, so the issuer has really sold two securities: bonds, which are a liability, and warrants, which are usually equity. The proceeds are split between them in proportion to their **relative fair values** at the issue date, the fair value of the bonds without the warrants and the fair value of the warrants. The amount allocated to the warrants is credited to additional paid-in capital. The difference between the amount allocated to the bonds and their face value is a discount or premium, amortized like any other.
 
 When the warrants are **nondetachable**, the holder must surrender the bonds to exercise them, so the two cannot be held apart. Such bonds are treated like convertible bonds: all of the proceeds are recorded as debt, and nothing is allocated to equity.
@@ -518,6 +534,8 @@ Warrants that can be exercised only by surrendering the bonds cannot be held or 
 ---
 
 ## Bonds Issued Between Interest Dates {/* #bonds-issued-between-interest-dates */}
+
+<Picture name="bond-sale" />
 
 When bonds are issued between interest payment dates, the buyer pays the issuer **accrued interest** from the last interest date to the issue date. The issuer then pays a full interest payment on the next interest date, so the buyer gets its money back and ends up with interest only for the time it actually held the bond.
 
@@ -620,6 +638,8 @@ Year 1 interest expense is \$12,000 + \$8,000 = \$20,000, and the \$8,000 is rep
 
 ## Debt Covenants {/* #debt-covenants */}
 
+<Picture name="height-bar" />
+
 Lenders protect themselves with **covenants**, which are conditions written into the debt agreement. Some limit what the borrower may do (for example, pay dividends above a set amount). Others require the borrower to maintain financial ratios, such as a minimum current ratio or a maximum debt-to-equity ratio. Violating a covenant is a **technical default**, even if every payment has been made on time.
 
 Checking compliance is a calculation exercise: compute each ratio using the **definitions in the agreement**, which may differ from textbook definitions, and compare it with the required level.
@@ -632,12 +652,14 @@ Bear Co.'s loan agreement requires a current ratio of at least 1.5, a debt-to-eq
 | Debt-to-equity | \$1,800,000 ÷ \$1,000,000 | 1.8 | No more than 2.0 | Yes |
 | Times interest earned | \$300,000 ÷ \$120,000 | 2.5 | At least 3.0 | No |
 
+<Picture name="alarm-loan" />
+
 Bear Co. has violated the interest coverage covenant. A violation matters for classification when it makes the debt **callable** by the lender. In that case the entire debt is reclassified as a **current liability**, unless one of two exceptions applies:
 
 1. **Waiver.** Before the financial statements are issued (or available to be issued), the lender waives or loses its right to demand repayment for more than one year from the balance sheet date.
 2. **Grace period.** The agreement gives the borrower a grace period to cure the violation, and it is probable that the borrower will cure it within that period.
 
-<RealExample logos="irobot" title="A waiver that did not last long enough" />
+<RealExample logos="irobot" title="A waiver that did not last long enough">
 
 A waiver of a few weeks is not enough. In March 2025, the auditor's report on iRobot, which makes the Roomba, raised doubt about its ability to continue as a going concern, and that broke a covenant of its term loan. The lenders waived the breach, but only until May 6, 2025. In its next balance sheet, at March 29, 2025, iRobot [moved the whole loan to current liabilities](https://www.sec.gov/Archives/edgar/data/1159167/000115916725000051/irbt-20250329.htm), and the total of its current liabilities went from about \$218 million three months earlier to about \$428 million:
 
@@ -652,6 +674,8 @@ timeline 0..18 pad=100
 - span gray 0..12 Ends in here: the loan is __current__
 - span green 12..18 Ends in here: __noncurrent__
 ```
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00429">
 
@@ -704,6 +728,8 @@ fork
 ```
 
 ### Troubled Debt Restructuring {/* #troubled-debt-restructuring */}
+
+<Picture name="melted" />
 
 A **troubled debt restructuring (TDR)** occurs when the creditor, because of the debtor's **financial difficulty**, grants a **concession** it would not otherwise consider. Both elements are required. Signs of financial difficulty include a current or probable default, bankruptcy proceedings, substantial doubt about the debtor's ability to continue as a going concern, and an inability to obtain funds elsewhere at market rates. A concession exists when the debtor's effective borrowing rate on the restructured debt is **lower** than the effective rate on the old debt. The debtor accounts for a TDR under ASC 470-60, and the method depends on how the debt is settled or changed.
 
@@ -771,6 +797,8 @@ If the debtor issues equity instead, it records the shares at fair value. The di
 
 #### Modification of Terms {/* #modification-of-terms */}
 
+<Picture name="pen-change" />
+
 When the terms are modified, the debtor compares the **total undiscounted future cash payments** under the new terms with the **carrying amount** of the debt (including accrued interest):
 
 - **Future payments exceed the carrying amount:** no gain is recognized. The debtor computes a new effective interest rate that equates the future payments with the carrying amount and applies it prospectively.
@@ -828,6 +856,8 @@ Dr. Interest payable[l] 80,000
 
 A restructuring often mixes the methods: the creditor accepts an asset or shares for part of the debt and modifies the terms of the rest. The debtor takes two steps, in order. First, it reduces the carrying amount of the debt by the **fair value** of the assets transferred or equity granted, after adjusting any transferred asset to fair value and recognizing the gain or loss on disposition. This step produces no gain on restructuring. Second, it applies the modification-of-terms test to the carrying amount that remains: a gain on restructuring is recognized only if that remaining amount exceeds the total undiscounted future payments under the new terms.
 
+<Picture name="empty-lot" />
+
 Bear Co. owes a \$600,000 note plus \$40,000 of accrued interest. Because Bear is in financial difficulty, the lender accepts land with a carrying amount of \$170,000 and a fair value of \$200,000, forgives the accrued interest, and reduces the remaining principal to \$380,000, due in two years with 5% interest paid annually. The land reduces the \$640,000 carrying amount of the debt to \$440,000. Future payments are \$380,000 + 2 × \$19,000 = \$418,000, less than \$440,000, so Bear recognizes a \$22,000 gain on restructuring, in addition to the \$30,000 gain on the land:
 
 ```journal
@@ -882,9 +912,13 @@ If the change is not a TDR, ASC 470-50 asks whether the new terms are **substant
 
 For example, if the remaining cash flows on Grizzly Inc.'s note have a present value of \$1,000,000 and the cash flows under the proposed new terms have a present value of \$880,000 (both at the original rate), the 12% difference makes the change an extinguishment.
 
-<RealExample logos="amc" title="A theater chain's debt exchange" />
+<RealExample logos="amc" title="A theater chain's debt exchange">
+
+<Picture name="cinema" />
 
 One exchange can have both answers. In 2020, the movie theater chain AMC exchanged old notes for new ones due in 2026 and [judged the change lender by lender](https://www.sec.gov/Archives/edgar/data/1411579/000155837022002577/R17.htm). For about \$1.8 billion of the old notes, AMC was in financial difficulty and the lenders granted a concession, so that part was a troubled debt restructuring. The other \$235 million or so was not, and its cash flows changed by less than 10% in present value, so that part was a modification. AMC recognized no gain on either. In the restructuring, about \$1.3 billion of new notes took the place of the \$1.8 billion, but a smaller principal is not a gain by itself.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00435">
 
@@ -955,6 +989,8 @@ Dr. Loss on extinguishment[lo] 20,000
 </MultipleChoice>
 
 ### Retirements Between Interest Dates and Partial Retirements {/* #retirements-between-interest-dates-and-partial-retirements */}
+
+<Picture name="buys-back" />
 
 Bonds are often called or bought back between interest dates. Before measuring the gain or loss, the issuer brings the bonds up to date: it records interest expense and amortizes the discount, premium, and issue costs from the last interest date to the retirement date, so the carrying amount is current. Holders who give up their bonds between interest dates are also paid the interest accrued since the last interest date. That payment settles interest payable. It is not part of the reacquisition price, so it does not enter the gain or loss.
 
@@ -1027,6 +1063,8 @@ Dr. Premium on bonds payable[l] 9,000
 
 A liability comes off the balance sheet only when it is **extinguished**, and ASC 405-20 recognizes two ways that can happen: the debtor pays the creditor and is relieved of the obligation, or the debtor is legally released from being the primary obligor, by the creditor or by a court. Buying back its own bonds counts as paying the creditor, even if the debtor holds them as treasury bonds rather than canceling them.
 
+<Picture name="locked-box" />
+
 An **in-substance defeasance** does neither. The debtor places cash or risk-free securities, such as U.S. Treasury securities, in an irrevocable trust whose earnings and principal will pay the interest and principal on the debt as they come due. In economic terms the debt is covered, but the creditor has not been paid and has not released the debtor. So the debt stays on the balance sheet, the trust's assets stay among the debtor's assets, and no gain or loss is recognized. The same is true when a buyer of the debtor's business agrees to make the payments but the creditor does not release the debtor.
 
 Polar Co. deposits \$530,000 of Treasury securities in an irrevocable trust dedicated to paying its \$500,000 of bonds, whose carrying amount is \$490,000. Polar continues to report bonds payable of \$490,000, reports the securities in the trust as a noncurrent asset, and records no gain or loss.
@@ -1052,11 +1090,17 @@ A liability is extinguished only when the debtor pays the creditor and is reliev
 
 ## Convertible Bonds and Induced Conversions {/* #convertible-bonds-and-induced-conversions */}
 
+<Picture name="bond-machine" />
+
 **Convertible bonds** let the holder exchange the bonds for a fixed number of the issuer's common shares. For most convertible debt, the issuer records the entire proceeds as a single liability, exactly like ordinary bonds. (The main exceptions are a conversion feature that must be separated as a derivative and debt issued at a substantial premium.) When holders convert under the original terms, the issuer moves the carrying amount of the debt, including any unamortized discount or premium, into equity. **No gain or loss** is recognized.
 
-<RealExample logos="gamestop" title="Convertible notes that pay no interest" />
+<RealExample logos="gamestop" title="Convertible notes that pay no interest">
 
 Investors accept a lower rate in return for the right to convert, sometimes no interest at all. In 2025, GameStop borrowed \$4.2 billion with convertible notes that [pay no regular interest](https://www.sec.gov/Archives/edgar/data/1326380/000132638026000013/R22.htm). Its [balance sheet](https://www.sec.gov/Archives/edgar/data/1326380/000132638026000013/R3.htm) at January 31, 2026, shows about \$4.16 billion of long-term debt: all of the money borrowed, less only the unamortized issue costs. None of it went to equity for the right to convert.
+
+</RealExample>
+
+<Picture name="far/8.5/extra-share" />
 
 Sometimes an issuer wants holders to convert early, so it sweetens the deal for a limited time, for example by offering more shares than the original terms require. This is an **induced conversion**. The issuer recognizes an **expense** equal to the fair value of all securities and other consideration transferred in excess of the fair value of the securities issuable under the original conversion terms, measured on the date the holder accepts the offer.
 

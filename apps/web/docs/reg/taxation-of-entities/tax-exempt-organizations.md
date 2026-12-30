@@ -5,6 +5,8 @@ description: "Section 501(c)(3) and other exempt organizations, and Section 527 
 
 # Tax-Exempt Organizations
 
+<Picture name="town-fair" />
+
 The Internal Revenue Code exempts many kinds of organizations from federal income tax, most of them under one of the 29 paragraphs of §501(c). The exemption usually covers income related to the organization's exempt purpose; income from an unrelated business can still be taxed. What separates the types, for exam purposes, is what each one does, what restrictions come with its exemption, and whether a donor can deduct a contribution to it.
 
 The REG blueprint asks candidates to recall the different types of tax-exempt organizations, so this chapter is organized by type. It starts with the most important one, the §501(c)(3) charity and its split into public charities and private foundations, then covers the other common §501(c) organizations and §527 political organizations. The detailed rules for obtaining exemption and for unrelated business income are TCP topics.
@@ -68,6 +70,8 @@ A §501(c)(3) organization may not participate in any political campaign for or 
 </MultipleChoice>
 
 ### Public charities {/* #public-charities */}
+
+<Picture name="donation" />
 
 A **public charity** either receives broad support from the public or government, or directly carries on charitable activity. Churches, schools, hospitals and medical research organizations, organizations that support government units, and organizations that receive a substantial part of their support from the general public all qualify.
 
@@ -141,6 +145,8 @@ A **private foundation** is a §501(c)(3) organization that is not a public char
 | **Taxable expenditures** (§4945) | Lobbying, political spending, and certain grants are penalized |
 
 The Gates Foundation calls itself a private foundation. Each year it has to pay out an amount for charity that is based on the size of its assets, and it owes the 1.39% excise tax on its net investment income. Beside it is Gates Philanthropy Partners, which uses donors' gifts to fund grants that fit the foundation's mission. That one is a public charity, with neither the payout nor the tax ([2025 guide to its tax returns](https://docs.gatesfoundation.org/documents/9.0_guide_to_financials%20and%20tax%20returns_may%202025.pdf)).
+
+<Picture name="gift" />
 
 Donors to a private nonoperating foundation face **lower deduction limits**: generally **30%** of AGI for cash (versus 60% for a public charity) and **20%** for capital gain property (versus 30%), and gifts of appreciated property other than publicly traded stock are generally deductible only at basis.
 
@@ -283,9 +289,11 @@ Starting in 2026, the §4968 tax applies to a private college with at least 3,00
 
 Unlike a §501(c)(3) charity, a §501(c)(4) organization may lobby without limit as long as its primary activity is promoting social welfare.
 
-<RealExample logos="aarp" title="A social welfare organization that lobbies" />
+<RealExample logos="aarp" title="A social welfare organization that lobbies">
 
 AARP, the large membership group for older Americans, [says that it is](https://www.aarp.org/about-aarp/irs-definition/) a social welfare organization under §501(c)(4). It lobbies Congress and the states, and it says that such an organization may do so when the lobbying fits its social mission.
+
+</RealExample>
 
 A question to ask about any of these groups is whom it serves. A charity serves the public. The others mostly serve a community, or their own members:
 
@@ -308,9 +316,11 @@ Contributions to §501(c)(4), (5), (6), and (7) organizations are generally **no
 
 > **Example:** Polar Co. pays \$15,000 of annual dues to the National Association of Widget Manufacturers, a §501(c)(6) business league. The dues are not a charitable contribution, but they are deductible as an **ordinary and necessary business expense**, except for any part the association spends on lobbying.
 
-<RealExample logos="nfl" title="A tax-exempt office, and 32 teams that paid" />
+<RealExample logos="nfl" title="A tax-exempt office, and 32 teams that paid">
 
 So exempt does not mean charitable. The National Football League's office was exempt from income tax from 1942 until 2015, when [it gave the exemption up](https://www.pbs.org/newshour/nation/national-football-league-surrenders-tax-exempt-status). [Section 501(c)(6)](https://www.law.cornell.edu/uscode/text/26/501) names "professional football leagues" beside business leagues and chambers of commerce, all of which serve their members. The exemption never covered the league's 32 teams, which paid tax on their income.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-REG-00854">
 
@@ -330,6 +340,8 @@ Dues to a §501(c)(6) business league are not charitable contributions, but they
 </MultipleChoice>
 
 ### Other recipients of deductible gifts {/* #other-recipients-of-deductible-gifts */}
+
+<Picture name="statehouse" />
 
 The charitable deduction follows §170(c), not §501(c), so the list of organizations that can receive deductible gifts is not the same as the list of exempt organizations. Besides §501(c)(3) organizations, the Code allows a deduction for gifts to:
 
@@ -362,6 +374,8 @@ The charitable deduction covers gifts to the organizations listed in §170(c): �
 ---
 
 ## Section 527 Political Organizations {/* #section-527-political-organizations */}
+
+<Picture name="campaign-stage" />
 
 A **§527 political organization** is a party, committee, fund, or similar group operated primarily to influence the selection, nomination, election, or appointment of individuals to public office.
 

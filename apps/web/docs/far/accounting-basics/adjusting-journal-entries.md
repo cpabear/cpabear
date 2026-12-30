@@ -5,6 +5,8 @@ description: "Adjusting journal entries for accruals and deferrals, with example
 
 # Adjusting Journal Entries
 
+<Picture name="receipts" />
+
 During the year, most entries are triggered by cash: a customer pays, a supplier is paid, payroll goes out. At period-end, though, some revenues have been earned and some expenses incurred without any cash moving yet, and some cash that already moved relates partly to the next period. **Adjusting journal entries** fix that timing so the statements are on the accrual basis, with revenues and expenses in the period they belong to. This chapter covers the four types of adjustment, shows what goes wrong when one is missed, and distinguishes adjustments from corrections of errors.
 
 Three features make adjusting entries easy to spot. They are recorded at period-end, before the financial statements are issued. They do not involve cash. And each one touches one income statement account and one balance sheet account.
@@ -47,6 +49,8 @@ Dr. Wages expense[x]            12,000
 ```
 
 #### Interest on a Note {/* #interest-on-a-note */}
+
+<Picture name="calendar" />
 
 Interest is the most common accrual, because it builds up with the passage of time whether or not a payment is due. A borrower accrues interest expense and interest payable for the time that has passed since interest was last paid; the lender records the mirror image, interest receivable and interest income. The amount is the principal times the annual rate times the fraction of a year that has passed:
 
@@ -128,9 +132,13 @@ stack max=36000 The subscription sold on October 1: $36,000
 - gray 27000 $27,000 ;; Still owed: a liability
 ```
 
-<RealExample logos="netflix" title="Monthly fees billed before the month starts" />
+<RealExample logos="netflix" title="Monthly fees billed before the month starts">
+
+<Picture name="movie-night" />
 
 Netflix has the same liability every month, because it bills its members before each month starts. At the end of 2025, it had billed about \$1.8 billion that it had not earned yet, mostly monthly fees. That is about two weeks of its revenue for the year (we worked it out). It reports the amount as deferred revenue, a current liability, and expected most of it to become revenue within the next month ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/R6.htm)).
+
+</RealExample>
 
 ### Deferred Expense {/* #deferred-expense */}
 
@@ -206,9 +214,13 @@ Dr. Depreciation expense[x] 2,250
 | Collected before earned | Liability decreases (unearned revenue) | Revenue increases |
 | Paid before incurred | Asset decreases (prepaid) | Expense increases |
 
-<RealExample logos="american-airlines" title="Tickets, wages, and planes at one airline" />
+<RealExample logos="american-airlines" title="Tickets, wages, and planes at one airline">
+
+<Picture name="plane" />
 
 An airline has most of these at once. At the end of 2025, the balance sheet of American Airlines Group had about \$7.2 billion of "air traffic liability," for tickets sold for flights that had not left yet, and about \$2.1 billion of accrued salaries and wages, which its people had earned and it had not paid yet. Costs that it had paid ahead were in another line, prepaid expenses and other, of about \$0.8 billion. And accumulated depreciation and amortization was about \$25.2 billion, the part of its planes and equipment that had already gone to expense ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/6201/000000620126000014/R5.htm)).
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00894">
 
@@ -232,6 +244,8 @@ Each adjustment touches one income statement account and one balance sheet accou
 Because each adjustment touches both statements, a missing adjusting entry misstates both. Return to Bear Co., which paid \$24,000 for annual insurance on July 1. If Bear Co. makes no adjusting entry on December 31, prepaid insurance is overstated by \$12,000 and insurance expense is understated by \$12,000, so pretax income is overstated by \$12,000.
 
 When you work an adjustment problem, start by asking whether cash or performance came first. If performance came first, you are accruing a receivable or a payable. If cash came first, you are reducing an unearned revenue liability or a prepaid asset.
+
+<Picture name="refile" />
 
 The direction of a deferral adjustment also depends on how the cash was first recorded. Some companies post a prepayment straight to expense, or a customer's advance straight to revenue, and adjust at year-end. The adjustment then runs the other way: it moves the part not yet used or earned back to the balance sheet. Had Bear Co. debited the \$24,000 to insurance expense on July 1, its December 31 entry would debit prepaid insurance and credit insurance expense for \$12,000. The adjusted balances are the same either way, but a missed adjustment now has the opposite effect: prepaid insurance is understated by \$12,000, and pretax income is understated by \$12,000.
 
@@ -280,6 +294,8 @@ Omitting it overstates Year 1 revenue and net income by \$12,000 and understates
 ### Counterbalancing Errors {/* #counterbalancing-errors */}
 
 A missed accrual or deferral does not stay wrong forever. It is a **counterbalancing error**: the misstatement of one year's income reverses in the next, because the cash or the earned revenue eventually lands in the following year's accounts.
+
+<Picture name="dominoes" />
 
 Suppose Panda Industries forgets to accrue the \$12,000 of wages its employees earned in the last week of Year 1. Year 1 wages expense is \$12,000 too low, so Year 1 net income and retained earnings are \$12,000 too high, and wages payable are \$12,000 too low. In January, Panda pays the wages and, with no payable to reduce, debits the whole \$12,000 to wages expense. Now Year 2 net income is \$12,000 too low. Over the two years the errors cancel, so retained earnings at the end of Year 2 are right, and so is the balance sheet at that date, provided Panda accrues correctly at the end of Year 2.
 
@@ -334,9 +350,13 @@ The missed accrual is a counterbalancing error. In Year 1, interest expense is u
 
 An adjusting entry updates timing. A **correcting entry** fixes an error, such as a payment posted to the wrong account. Correcting entries may involve cash and may touch two balance sheet accounts or two income statement accounts; adjusting entries do not. Errors discovered after the statements are issued are corrected under the error correction rules covered in the accounting changes chapter.
 
-<RealExample logos="macys" title="False accruals, corrected year by year" />
+<RealExample logos="macys" title="False accruals, corrected year by year">
+
+<Picture name="packages" />
 
 Entries that look like ordinary adjustments can need correcting, too. In November 2024, Macy's found that one employee had hidden about \$151 million of delivery expense over about three years with what it called "erroneous accounting accrual entries." The expense was missing from the years it belonged to, so income was too high and liabilities were too low. Macy's went back and corrected each year, and its net income for fiscal 2023 went from \$105 million to \$45 million ([Form 8-K of December 11, 2024](https://www.sec.gov/Archives/edgar/data/794367/000162828024050691/m-20241211xexx991.htm)).
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00897">
 

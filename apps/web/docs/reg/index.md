@@ -8,6 +8,8 @@ description: "Study for the REG CPA exam: a free textbook on every topic of the 
 
 # Regulation (REG)
 
+<Picture name="test-center" />
+
 The **Taxation and Regulation (REG)** section of the CPA Exam tests the rules a newly licensed CPA works with every day: the ethics of tax practice, the business law behind ordinary commercial deals, and federal income tax for individuals and entities. It is really two subjects in one. When you analyze a contract or an agency relationship, you think like a lawyer. When you compute basis, characterize a gain, or reconcile book income to taxable income, you think like a tax preparer and reviewer.
 
 This page explains what the 2027 blueprint covers, how this part of the book is organized, and how to approach your study.
@@ -73,6 +75,8 @@ The REG blueprint lists a few assumptions that shape how this book teaches tax:
 - **Wages exclude tips and overtime.** Unless a question says otherwise, references to an individual's wages or compensation do not include overtime or tips.
 - **Current year, current law.** Absent other facts, assume transactions happened in the current year and apply the most recent tax law that is eligible for testing.
 
+<Picture name="calendar" />
+
 When does a new law become eligible? Under the AICPA's policy on new pronouncements, a change to the Internal Revenue Code or Treasury regulations is eligible for testing in the calendar quarter that begins six months after the later of its effective date or its enactment date. A change to other federal law follows the same six-month rule from its effective date, and a change to a uniform act, such as the UCC, becomes eligible in the calendar quarter that begins one year after a majority of jurisdictions adopt it. Once a change is eligible, the rule it replaced is no longer tested. OBBBA, enacted July 4, 2025, got a special rule: every provision with a 2024 or 2025 effective date (which the AICPA reads to include provisions effective on enactment and for tax years beginning after December 31, 2025) became eligible on July 1, 2026, and its other provisions follow the normal six-month rule.
 
 The same rule decides which year's inflation-indexed amounts you will see. A REG question supplies any indexed amount it needs, such as a standard deduction or a phase-out threshold, so you do not have to memorize them. The IRS published most of the 2027 amounts in Rev. Proc. 2026-35 on November 5, 2026. They apply to tax years beginning in 2027, so they become eligible in the quarter that begins July 1, 2027, which, because of the July 1-11 testing pause, means from July 12, 2027. Exams from January 1 through June 30, 2027 use the 2026 amounts. That is why, wherever this book states an indexed figure, it gives both years, such as the Section 179 limit of \$2,560,000 for 2026 and \$2,640,000 for 2027.
@@ -82,6 +86,8 @@ The same rule decides which year's inflation-indexed amounts you will see. A REG
 ## How This Section Is Organized {/* #how-this-section-is-organized */}
 
 ### Ethics, Professional Responsibilities, and Federal Tax Procedures {/* #ethics-professional-responsibilities-and-federal-tax-procedures */}
+
+<Picture name="preparer" />
 
 These chapters cover the rules of the game: who may practice before the IRS and what **Treasury Department Circular 230** requires of them, who counts as a tax return preparer and which penalties apply, how state boards of accountancy license and discipline CPAs, how audits, appeals, and tax litigation work, when a return position must be disclosed, which penalties taxpayers face, and how much weight each source of tax authority carries. The last chapter covers a preparer's common law liability and the limited privilege for tax advice.
 
@@ -107,6 +113,8 @@ Business law questions test whether you can spot the legal issue in a short fact
 The **Uniform Commercial Code (UCC) Article 2** governs the sale of goods and relaxes several common law contract rules. For example, an acceptance that adds terms can still form a contract. Knowing where the UCC departs from common law is one of the most reliable ways to pick up points in Area II.
 
 ### Federal Taxation of Property Transactions {/* #federal-taxation-of-property-transactions */}
+
+<Picture name="house" />
 
 These chapters cover **basis** (purchased, gifted, inherited, and converted property, stock acquired in a wash sale, and intangibles such as start-up costs), the **character** of gains and losses, including digital assets, and **cost recovery** under MACRS, Section 179, bonus depreciation, and Section 197 amortization. [How to Review a Depreciation Schedule](./property-transactions/how-to-review-a-depreciation-schedule.md) gives the review method and a quick reference, and [Review Exercise: Depreciation Schedule](./property-transactions/reviewing-a-depreciation-schedule.md) applies the cost recovery rules to a draft 2026 schedule, working through the software's messages on conventions, bonus depreciation, Section 179, listed property, and amortization. Dispositions of business property (Sections 1231, 1245, and 1250), like-kind exchanges, and installment sales are tested in TCP rather than REG.
 
@@ -150,6 +158,8 @@ svg h=770
 
 ### Federal Taxation of Entities {/* #federal-taxation-of-entities */}
 
+<Picture name="partners" />
+
 Entity taxation asks how each business form is taxed and how income reaches its owners. You will reconcile book income to taxable income on Schedule M-1 or M-3, compute a C corporation's taxable income (including the dividends-received deduction, NOL and capital loss limits, the business interest limit, and state apportionment), determine an S corporation's or partnership's ordinary income and separately stated items, track an owner's basis, and recall how LLCs are classified and which organizations are tax-exempt.
 
 The choice of entity drives the total tax burden. When Kodiak Inc., a C corporation, distributes \$50,000 of dividends, the profits behind them were taxed once at the corporate level and are taxed again to the shareholders. If Kodiak were an S corporation, the same profits would pass through and be taxed only once, at the shareholder level.
@@ -176,6 +186,8 @@ The REG blueprint lists the sources it draws on. These are the ones you will mee
 ---
 
 ## Study Guide {/* #study-guide */}
+
+<Picture name="study-table" />
 
 REG rewards a structured plan because its two halves, law and tax, use different reasoning skills.
 

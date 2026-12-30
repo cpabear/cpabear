@@ -1,0 +1,20 @@
+/* The box ends under the picture or under the text, whichever reaches further
+   down, so nothing after it moves aside. */
+.beside {
+  container-type: inline-size;
+  margin-bottom: var(--ifm-leading);
+}
+
+.beside > :last-child {
+  margin-bottom: 0;
+}
+
+/* The picture grows with the reader's text size, and takes about a fifth of
+   a column that is too narrow for that, as on a phone or beside Ask AI. */
+.beside > img {
+  --size: min(1em, 3.25cqi);
+  float: right;
+  width: calc(var(--wide) * var(--size));
+  height: auto;
+  margin: 0.4em 0 0.6em calc(1.6 * var(--size));
+}

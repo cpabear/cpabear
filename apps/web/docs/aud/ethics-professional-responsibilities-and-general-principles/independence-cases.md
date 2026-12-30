@@ -5,6 +5,8 @@ description: "Independence cases answered side by side under AICPA, SEC, PCAOB, 
 
 # Independence Cases
 
+<Picture name="our-team" />
+
 On the exam, independence rarely comes as a definition. It comes as a short story: a tax partner, a cousin, a car loan, a client's unpaid bill. You decide whether the firm is still independent, and often the answer depends on one word in the facts. Two earlier chapters teach the rules: the [Code of Professional Conduct](/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#independence) for the AICPA's, and [SEC, PCAOB, and Other Independence Rules](/textbook/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules) for the regulators'. This chapter puts them to work on 19 cases. It opens with a way to take a case apart, then groups the cases by the kind of tie between the auditor and the client: shares, loans and business deals, family and jobs, fees and gifts, services, and lawsuits.
 
 In every case, the firm is Honeycomb & Hollow LLP, and the client is one whose financial statements it audits. Most cases are answered twice, as if the client were a **private company**, under the AICPA Code alone, and as if it were an **issuer**, under the SEC's and the PCAOB's rules on top of the Code. Two of them are about a retirement plan and a county, which bring in the Department of Labor (DOL) and the Government Accountability Office (GAO).
@@ -12,6 +14,8 @@ In every case, the firm is Honeycomb & Hollow LLP, and the client is one whose f
 ---
 
 ## How to Work an Independence Question {/* #how-to-work-an-independence-question */}
+
+<Picture name="audit" />
 
 Take the facts in the same order every time. Most wrong answers come from skipping one of these questions, usually the second or the third.
 
@@ -84,6 +88,8 @@ First find the covered member, then look at the interest. Off the audit team, th
 
 ### A Fund That Holds the Client {/* #a-fund-that-holds-the-client */}
 
+<Picture name="coins" />
+
 An audit manager on the Panda Industries audit has \$60,000 in a retirement account. It is invested in a large, diversified index fund, and 1% of the fund's assets are Panda shares.
 
 - **The manager's share of Panda:** \$60,000 × 1% = **\$600**, held through the fund.
@@ -135,6 +141,8 @@ A person who invests in a mutual fund has an indirect interest in the companies 
 
 ### The Partner Who Is a Trustee {/* #the-partner-who-is-a-trustee */}
 
+<Picture name="will" />
+
 A tax partner in the lead partner's office is the trustee of a family trust for her late uncle's children. She gets nothing from the trust. It owns shares of Grizzly Inc., an audit client of the firm, and as trustee she decides what the trust buys and sells.
 
 - **Private client (AICPA):** Not independent. Being named as a trustee is not a problem in itself. Serving as one is, if the covered member can make the investment decisions, alone or with others. It is also a problem if the trust owns more than 10% of the client, or has more than 10% of its own assets in the client.
@@ -162,6 +170,8 @@ Being named as a trustee does not impair independence in itself. Under the AICPA
 </MultipleChoice>
 
 ### Shares Sold Before the Engagement {/* #shares-sold-before-the-engagement */}
+
+<Picture name="shares" />
 
 Kodiak Corp. changes auditors, and asks Honeycomb & Hollow to audit its Year 2 statements. A partner in the office that will lead the audit owned Kodiak shares for most of Year 2. He sells all of them on November 10, Year 2. The firm signs the engagement letter on December 1 and starts work on December 5.
 
@@ -194,6 +204,8 @@ The SEC's rules cover the year under audit as well as the engagement, so shares 
 If the client owes the auditor money, or the reverse, the two share a risk. In this group, the SEC's exceptions are narrower than the AICPA's, so watch what kind of client you have.
 
 ### Two Mortgages {/* #two-mortgages */}
+
+<Picture name="house" />
 
 Bear Bank is a new audit client. A partner who will be on the team borrowed from it four years ago, on normal terms, to buy two places: the house she lives in and a cabin on a lake. Each loan is worth less than the property, and she has never missed a payment.
 
@@ -256,6 +268,8 @@ Under the SEC's rules, a covered person's deposits at an audit client may not ex
 
 ### The Cabin Shared With the CFO {/* #the-cabin-shared-with-the-cfo */}
 
+<Picture name="shared-cabin" />
+
 The lead partner on the Honey Entertainment audit and Honey's CFO have been friends since college. Together they buy a cabin and rent it out on weekends. Each puts in \$20,000, which is not material to the partner.
 
 - **Private client (AICPA):** The rule on **joint closely held investments** does not impair independence here. It applies to an investment that a covered member controls together with the client, one of its officers or directors, or an owner with significant influence, and only if it is **material** to the covered member. The Code names a shared vacation home as an example, even one just for the owners' own use. The friendship still creates a familiarity threat, which the firm evaluates under the conceptual framework.
@@ -282,14 +296,18 @@ Under the SEC's rules, the firm and its covered persons may have no direct busin
 
 ### The Lender That Owns the Client's Shares {/* #the-lender-that-owns-the-clients-shares */}
 
+<Picture name="bank" />
+
 Honeycomb & Hollow has a line of credit from Glacier Bank, which is not a client. Glacier Bank holds 12% of Panda Industries' shares in its own name, for customers who have accounts with it. Panda is an audit client.
 
 - **Private client (AICPA):** Independent. A loan from an owner of the client impairs independence only if the owner's beneficial interest gives it **significant influence** over the client. Glacier Bank only holds the shares for others.
 - **Issuer (SEC):** Independent, for the same reason. The SEC asks whether the lender is a **beneficial owner** of the client's shares, known through reasonable inquiry, with significant influence over the client.
 
-<RealExample logos="fidelity" title="A loan rule that caught the wrong lenders" />
+<RealExample logos="fidelity" title="A loan rule that caught the wrong lenders">
 
 The SEC's answer used to be different. Under its old rule, a firm was not independent if its lender owned more than 10% of the client's shares, even if the lender only held them on paper for its customers. Fund shares are often held that way. In 2016, Fidelity's fund manager had to ask the SEC's staff whether its funds could go on using auditors that the rule had caught, and [the staff agreed](https://www.sec.gov/divisions/investment/noaction/2016/fidelity-management-research-company-062016.htm), under conditions and for a limited time. In 2019, the SEC [replaced the 10% line](https://www.sec.gov/news/press-release/2019-98) with the test above, because a loan matters when the lender could use it to lean on the auditor.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-02120">
 
@@ -315,6 +333,8 @@ A firm's loan from an owner of its audit client matters when that owner could us
 People marry, change jobs, and join boards. The rules ask what the job is, how close the relative is, and whether the person can touch the audit.
 
 ### A Sister in the Accounting Department {/* #a-sister-in-the-accounting-department */}
+
+<Picture name="exhibits" />
 
 The sister of an audit manager on the team works for the client, Grizzly Inc. She supervises the accounts receivable of its four smallest branches, calculates their allowance for credit losses, which goes straight into Grizzly's books, and reports to the controller. The amounts are immaterial to Grizzly. She owns no shares.
 
@@ -343,6 +363,8 @@ A brother is a close relative, called a close family member by the SEC, and the 
 </MultipleChoice>
 
 ### A Job Offer in the Middle of the Audit {/* #a-job-offer-in-the-middle-of-the-audit */}
+
+<Picture name="consultant" />
 
 In January, Year 4, during the audit of Polar Inc.'s Year 3 statements, Polar offers the audit manager on the team the job of controller. She tells the firm the same day and stops all work for Polar. The firm reviews what she has done. In April, she accepts, and she starts in May, Year 4. Polar's Year 3 annual report was filed on March 1, Year 4.
 
@@ -381,6 +403,8 @@ A former member of the audit team may not take a financial reporting oversight r
 </MultipleChoice>
 
 ### The Client's Accountant Joins the Firm {/* #the-clients-accountant-joins-the-firm */}
+
+<Picture name="handshake" />
 
 Until August, Year 2, an accountant worked for Bear Co. In September, Honeycomb & Hollow hires them. The accountant sells their Bear shares and moves their savings out of Bear's retirement plan before they start.
 
@@ -440,6 +464,8 @@ An unpaid bill makes the auditor a creditor, and a present makes the auditor a g
 
 ### Last Year's Bill {/* #last-years-bill */}
 
+<Picture name="calendar" />
+
 Panda Industries still owes the firm \$60,000 for tax work done in June, Year 2. The amount is significant to the firm. The audit of Panda's Year 2 statements begins in October, Year 2, and the report is planned for February 15, Year 3.
 
 - **Private client (AICPA):** The test comes on the **date of the report**. By then, the work will be about eight months old, less than the one year at which a significant unpaid fee cannot be accepted without safeguards. The firm still judges whether an amount this large threatens its independence, and may need a safeguard such as a payment schedule.
@@ -478,6 +504,8 @@ An unpaid fee makes the auditor a creditor of its client. The SEC's staff says t
 
 ### A Watch and a Ball Game {/* #a-watch-and-a-ball-game */}
 
+<Picture name="gift-watch" />
+
 After the audit report is signed, Honey Entertainment's CFO gives the engagement partner a \$900 watch. The CFO also takes the audit manager to a baseball game, in ordinary seats, where they talk about the coming year. The firm will audit Honey again.
 
 - **The watch (AICPA):** Not independent. A gift to a team member has to be **clearly insignificant** to the person who gets it, and a \$900 watch is not. The Code treats a present from someone in a key position at the client as a present from the client. That the report was already signed does not help, because the engagement continues from year to year.
@@ -510,6 +538,8 @@ The AICPA Code looks at gifts in both directions. A gift to the audit team from 
 Most questions about services are about bookkeeping, payroll, systems, and valuations, which the two earlier chapters set side by side for [a private and a public client](/textbook/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#the-same-service-for-a-private-and-a-public-client). These three turn on something else: who gets the service, and whose rules come on top of the Code.
 
 ### The CFO's Own Tax Return {/* #the-cfos-own-tax-return */}
+
+<Picture name="tax-return" />
 
 Grizzly Inc.'s CFO asks the firm to prepare the CFO's personal income tax return, and will pay for it.
 
@@ -603,6 +633,8 @@ Each of these happens at Honey Entertainment, an audit client, during the engage
 | Honey's CEO is upset about a finding and says, "I should sue you people." There is no lawyer and no claim, and the firm concludes that a suit is not probable. | A threat to evaluate, but this rule does not impair independence |
 | The CEO writes that Honey will sue because the audit missed a theft, and has hired a law firm. The firm concludes that a suit is probable. | Impairs, before anything is filed |
 
+<Picture name="quarrel" />
+
 **Why:** Two facts decide these cases: whether the claim is about the **audit work**, and, before a suit is filed, whether the firm concludes that it is **probable**. Independence can come back once the parties have reached a final resolution and the matter no longer affects their relationship.
 
 **For an issuer,** the SEC's rule has no separate test for lawsuits. The firm applies the general standard, which asks whether a reasonable investor would conclude that the auditor can still be objective and impartial, and whether auditor and client have conflicting interests. The AICPA's tests still apply as well.
@@ -628,13 +660,17 @@ Two facts decide whether a dispute with an audit client impairs independence und
 
 Some cases have no clean answer. In this one, the client and the auditor looked at the same lawsuit and disagreed.
 
-<RealExample logos="mcdonalds, pwc" title="The auditor, the prize game, and the lawsuit" />
+<RealExample logos="mcdonalds, pwc" title="The auditor, the prize game, and the lawsuit">
 
 Simon Worldwide's main business was running promotions for McDonald's, such as its Monopoly game. In 2001, it came out that one of Simon's own people had stolen [winning game pieces](https://www.sec.gov/Archives/edgar/data/63908/000104746903008450/a2105107z10-k.htm). PwC audited Simon, a public company. According to Simon, it also had a second job, overseeing how the high-value pieces were handed out. PwC signed its audit report on March 26, 2002. Three days later, Simon's subsidiary sued PwC, among others, over the second job.
+
+<Picture name="prize-cup" />
 
 On April 17, PwC resigned and withdrew its report. In [Simon's filing](https://www.sec.gov/Archives/edgar/data/0000864264/000095013502002119/b42892swe8-k.txt), the firm gave as its reason that "it believed the lawsuit impaired its independence in connection with the audit". Simon answered that it "does not believe that PWC's independence was impaired". Each side had an argument. The suit was not about the audit, which points one way. It was brought by the client itself, over a loss that had ended its main business, which points the other. None of the filings linked here mentions a ruling on it. The company had to hire another auditor, and settled with PwC [in 2008](https://www.sec.gov/Archives/edgar/data/864264/000095013509002106/b73489sse10vk.htm), and its claims were never proved.
 
 So on the exam, a lawsuit in the facts is only the start. Ask what the suit is about, who brought it, and how large it is, and then look for the choice that answers all three.
+
+</RealExample>
 
 ---
 

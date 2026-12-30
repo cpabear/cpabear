@@ -1,16 +1,21 @@
-// Remark plugin for the headings of the examples about real companies: what
-// the example shows, and the companies' logos, the same files that the videos
-// show (videos/logos). A chapter writes one on a line of its own, over the
-// paragraph that tells the example:
+// Remark plugin for the examples about real companies, each with a title that
+// says what it shows, and with the companies' logos, the same files that the
+// videos show (videos/logos). A chapter writes the tags on lines of their own,
+// around the paragraphs that tell the example:
 //
-//   <RealExample logos="costco, kay-jewelers" title="Food in 26 days, diamonds in 172" />
+//   <RealExample logos="costco, kay-jewelers" title="Food in 26 days, diamonds in 172">
+//
+//   What counts as a good number depends on what a company sells. ...
+//
+//   </RealExample>
 //
 // Each name is a file's in videos/logos. The plugin finds the files and works
 // out how tall each is, as the slides do, so that a long name and a square
 // mark take about the same room, and hands both to src/components/RealExample,
 // with each owner's name from the table in videos/logos/README.md, for the
-// note beside the logo. The build fails on a name with no logo or no owner, and
-// on a title that is missing, too long, or ends with a period.
+// note beside the logo. The build fails on a name with no logo or no owner, on
+// a title that is missing, too long, or ends with a period, and on an example
+// with nothing in it.
 // plugins/drawings.ts takes the files along.
 
 import { existsSync, readFileSync } from "node:fs";
@@ -32,9 +37,9 @@ type Node = {
 /** A logo as the page draws it: whose it is, its address, and its size in ems. */
 export type Logo = { owner: string; src: string; wide: number; tall: number };
 
-/** The tag, on its line in a chapter. */
-const TAG = /^<RealExample logos="([^"]*)" title="[^"]*" \/>$/gm;
-/** The most characters a title may have, to fit on one line beside a logo. */
+/** The opening tag, on its line in a chapter. */
+const TAG = /^<RealExample logos="([^"]*)" title="[^"]*">$/gm;
+/** The most characters a title may have, to fit on one line. */
 const TITLE_MAX = 60;
 /** How much room a logo takes, in square ems, and the least and the most it
  *  may be tall, in ems. */
@@ -99,6 +104,7 @@ export default function remarkRealExamples() {
             throw new Error(`the title "${title}" has ${title.length} characters, and may have ${TITLE_MAX}`);
           }
           if (title.endsWith(".")) throw new Error(`the title "${title}" ends with a period`);
+          if (!node.children?.length) throw new Error(`the example "${title}" is empty: </RealExample> goes after its paragraphs`);
           node.attributes = [
             { type: "mdxJsxAttribute", name: "title", value: title },
             { type: "mdxJsxAttribute", name: "logos", value: JSON.stringify(namesOf(list).map(logoFor)) },

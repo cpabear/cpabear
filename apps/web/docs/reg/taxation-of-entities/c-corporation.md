@@ -5,6 +5,8 @@ description: "C corporation tax: taxable income, the dividends-received deductio
 
 # C Corporation
 
+<Picture name="office" />
+
 A **C corporation** is a separate legal and taxable entity. It pays tax on its own income at a flat 21% rate, and its shareholders are taxed again when profits are distributed as dividends. For REG, the core skill is computing a C corporation's taxable income: the deductions with special limits, the treatment of capital losses and NOLs, the dividends-received deduction, and the credits that reduce the tax. This chapter covers those computations first, then the tax, credits, and estimated payments, and closes with a brief look at distributions and other corporate topics that are tested mainly in TCP.
 
 ## Core legal and tax profile {/* #core-legal-and-tax-profile */}
@@ -53,15 +55,21 @@ A C corporation must use the accrual method unless it meets the gross receipts t
 
 ### Compensation {/* #compensation */}
 
+<Picture name="boss" />
+
 Compensation is deductible if it is **reasonable** in amount and paid for services actually performed. Three limits are commonly tested:
 
 - **Public company pay over \$1 million.** A publicly held corporation cannot deduct more than \$1,000,000 a year of pay to a **covered employee**: the CEO, the CFO, the three other highest-paid officers, and anyone who was a covered employee in any year after 2016. Starting in 2026, pay from every member of the corporation's controlled group counts toward the limit. For tax years beginning after 2026, the next five highest-paid employees are added. Unlike the others, those five are picked again each year and do not stay covered. That change is expected to be eligible for testing starting July 1, 2027.
 - **Accrued bonuses.** An accrual-method corporation may deduct a bonus accrued at year end only if it is paid within **2½ months** after the year ends. If Bear Co. accrues a \$50,000 bonus for a vice president on December 31, 2026, it must pay the bonus by **March 15, 2027** to deduct it for 2026.
 - **Related parties.** An accrual-method corporation cannot deduct an amount owed to a related cash-method person, such as a shareholder who owns more than 50% of the stock, until the year that person includes it in income.
 
-<RealExample logos="netflix" title="Bonuses that became salary" />
+<RealExample logos="netflix" title="Bonuses that became salary">
+
+<Picture name="movie-night" />
 
 The \$1 million limit covers bonuses as well as salary. Bonuses tied to performance used to be exempt, and Netflix had built its cash bonus plan around that exemption. The tax reform of December 2017 ended it. The same month, Netflix [announced](https://www.sec.gov/Archives/edgar/data/1065280/000106528017000281/nflx2018.htm) that all cash pay for its top executives in 2018 would be salary. Calling part of the pay a bonus no longer saved the deduction.
+
+</RealExample>
 
 Compensation that the IRS finds **unreasonably high** for a shareholder-employee is recharacterized as a nondeductible **dividend**.
 
@@ -115,6 +123,8 @@ For tax, bad debts are deducted under the direct write-off method, when a specif
 
 #### Worthless stock and bonds {/* #worthless-stock-and-bonds */}
 
+<Picture name="share-drop" />
+
 The bad debt deduction covers loans and receivables. When the asset that becomes worthless is a **security** (stock, or a bond or note issued by a corporation in registered form or with interest coupons), the rules for capital assets apply instead. A security held as a capital asset that becomes wholly worthless during the year is treated as sold for \$0 on the **last day** of the tax year, so the loss is a capital loss, usable only against capital gains, with the holding period running to year end. A security that is only partly worthless produces no deduction until it is sold or becomes wholly worthless.
 
 Corporations have one important exception. Stock or securities of an **affiliated** corporation, one in which the taxpayer owns at least 80% of the voting power and value and that earns more than 90% of its gross receipts from sources other than passive income such as interest, dividends, rents, and royalties, produce an **ordinary** loss when they become worthless. A parent that writes off a failed operating subsidiary therefore deducts the loss in full, while a corporation that holds a small stake as an investment has a capital loss.
@@ -156,6 +166,8 @@ $$
 \text{Deductible Business Interest} = \text{Business Interest Income} + 30\% \times \text{Adjusted Taxable Income (ATI)}
 $$
 
+<Picture name="loan" />
+
 **ATI** is taxable income computed **without** business interest expense and income, NOL deductions, and, for tax years beginning after 2024, **depreciation, amortization, and depletion**. In other words, ATI is roughly EBITDA. Interest disallowed in one year carries forward **indefinitely**. Corporations that meet the gross receipts test described above are exempt.
 
 > **Example:** Panda Industries has \$500,000 of business interest expense, \$20,000 of business interest income, and ATI of \$1,200,000, computed before \$300,000 of depreciation. The limit is \$20,000 + (30% × \$1,200,000) = **\$380,000**, and the remaining \$120,000 carries forward. Because ATI is computed before depreciation, the \$300,000 of depreciation does not reduce the limit.
@@ -191,6 +203,8 @@ A corporation may deduct charitable contributions up to **10%** of its taxable i
 | Accrual-method timing | A contribution authorized by the board during the year may be deducted that year if it is paid by the **15th day of the 4th month** after year end |
 
 > **Example:** In 2026, Kodiak Inc. has modified taxable income of \$800,000 and gives \$50,000 to charity. The floor is 1% × \$800,000 = \$8,000, and the cap is 10% × \$800,000 = \$80,000. Kodiak deducts \$50,000 - \$8,000 = **\$42,000**. Because its contributions did not exceed the cap, the \$8,000 below the floor does not carry forward; it is a permanent book-tax difference.
+
+<Picture name="donation-jar" />
 
 What happens to the first \$8,000 depends on how large the gift is. If Kodiak gave only \$5,000, the whole gift would be under the floor, and lost for good. If it gave \$100,000, it would deduct the \$72,000 between the floor and the cap and carry forward the other \$28,000. That is the \$20,000 over the cap and the \$8,000 under the floor, which is not lost this time, because the gift went over the cap.
 
@@ -244,6 +258,8 @@ cards h=200
 - ![painting-sale] A painting put to // an unrelated use ;; Its basis
 - ![foundation-grant] A gift to a private // nonoperating // foundation ;; Its basis, unless it is publicly traded stock
 ```
+
+<Picture name="soup-table" />
 
 C corporations get one more rule. Inventory given to a public charity that uses it solely for the care of the ill, the needy, or infants, with a written statement from the charity confirming that use, qualifies for an **enhanced** amount: basis plus half of the appreciation, but never more than twice the basis. Only C corporations may use this rule for general inventory.
 
@@ -330,9 +346,13 @@ A corporation that receives dividends from a domestic corporation may deduct par
 | 20% to less than 80% | **65%** |
 | 80% or more (affiliated group) | **100%** |
 
-<RealExample logos="berkshire-hathaway, coca-cola" title="One owner, above and below 20%" />
+<RealExample logos="berkshire-hathaway, coca-cola" title="One owner, above and below 20%">
+
+<Picture name="stake" />
 
 One owner can be on both sides of the 20% line. At the end of 2025, Berkshire Hathaway owned 9.3% of Coca-Cola and 22.1% of American Express, according to its [2025 shareholder letter](https://www.berkshirehathaway.com/letters/2025ltr.pdf). By the table, dividends from Coca-Cola are in the 50% row, and dividends from American Express are in the 65% row. What Berkshire itself deducts can differ, because it holds the shares through subsidiaries, many of them insurance companies, which have extra rules.
+
+</RealExample>
 
 **Taxable income limit.** The 50% and 65% deductions cannot exceed that same percentage of taxable income computed without the DRD, the NOL deduction, and any capital loss carryback. The limit does **not** apply if taking the full DRD creates or increases a net operating loss.
 
@@ -390,6 +410,8 @@ Taxable income before the DRD is \$500,000 - \$520,000 + \$200,000 = \$180,000. 
 
 #### Dividends that do not qualify {/* #dividends-that-do-not-qualify */}
 
+<Picture name="grain-co-op" />
+
 The DRD is meant for dividends paid out of income that another domestic corporation has already been taxed on, and for shareholders who have held the stock for more than a moment. Some dividends fail the first test. A **real estate investment trust** (REIT) deducts the dividends it pays, so its dividends never qualify, and dividends from a corporation that is exempt from tax, such as a tax-exempt farmers' cooperative, do not qualify either. A **mutual fund's** dividends qualify only to the extent the fund itself received qualifying dividends, as the fund reports; a bond fund's dividends, paid out of interest, do not qualify at all.
 
 The **holding period** test stops a corporation from buying stock just before a dividend and selling it just after, collecting a mostly deductible dividend and a capital loss on the sale. The stock must be held **more than 45 days** during the 91-day period that begins 45 days before the ex-dividend date (more than 90 days of a 181-day period for certain preferred stock). A dividend that fails the test is fully taxable.
@@ -444,6 +466,8 @@ The DRD keeps income that one domestic corporation has already been taxed on fro
 
 ### Organizational and start-up costs {/* #organizational-and-start-up-costs */}
 
+<Picture name="opening" />
+
 A corporation may deduct up to **\$5,000** of organizational expenditures and, separately, up to **\$5,000** of start-up costs in the year it begins business. Each \$5,000 is reduced by the amount by which that category exceeds \$50,000, and the rest is amortized over **180 months**. The full rules are in [Determination of Basis](../property-transactions/determination-of-basis.md#organizational-and-start-up-costs). Costs of issuing stock, such as underwriting commissions, are neither: they reduce paid-in capital and are never deductible.
 
 > **Example:** Salmon Entertainment Inc. incurs \$4,200 of organizational expenditures and \$48,000 of start-up costs before it opens. It deducts all \$4,200 of organizational expenditures in its first year. For start-up costs, it deducts \$5,000 and amortizes the remaining \$43,000 over 180 months.
@@ -488,6 +512,8 @@ For business property that is damaged but not destroyed, the loss before reimbur
 
 ### Research and experimental expenditures {/* #research-and-experimental-expenditures */}
 
+<Picture name="globe" />
+
 For tax years beginning after 2024, a corporation may again deduct **domestic** research and experimental expenditures in the year it pays or incurs them (§174A, added by OBBBA), or elect to amortize them over at least 60 months. **Foreign** research costs must still be amortized over 15 years. The details, including the transition rules for costs capitalized in 2022 through 2024, are in [Cost Recovery, Depreciation, and Amortization](../property-transactions/cost-recovery-depreciation-and-amortization.md#research-and-experimental-expenditures).
 
 ### Net operating losses {/* #net-operating-losses */}
@@ -523,11 +549,15 @@ A corporation's net capital loss cannot offset ordinary income, so taxable incom
 
 #### Using NOLs from before 2018 and after 2017 {/* #using-nols-from-before-2018-and-after-2017 */}
 
+<Picture name="two-kinds" />
+
 An NOL from a tax year beginning before 2018 can be carried forward for 20 years, so a corporation may still hold one alongside newer NOLs. The two kinds are used in a set order, under different limits. The older NOLs are deducted first, in full, up to taxable income. The newer NOLs are then limited to 80% of taxable income **after** the older NOLs are deducted, not 80% of the whole. The deduction for the year is the pre-2018 NOLs plus the lesser of the post-2017 NOLs and 80% of the taxable income that remains.
 
-<RealExample logos="uber" title="Losses that expire, and losses that do not" />
+<RealExample logos="uber" title="Losses that expire, and losses that do not">
 
 At the end of 2025, Uber had both kinds: \$43 million of federal NOLs that begin to expire in 2031 and another \$4.1 billion that "have an unlimited carryover period," according to its [2025 Form 10-K](https://www.sec.gov/Archives/edgar/data/1543151/000154315126000015/R19.htm). The year in which each loss arose decides which rules it follows.
+
+</RealExample>
 
 > **Example:** Bear Co. has \$60,000 left from a 2015 NOL and a \$300,000 NOL from 2022. Its 2026 taxable income before the NOL deduction is \$260,000. It deducts the \$60,000 first, then 80% × (\$260,000 - \$60,000) = \$160,000 of the 2022 NOL, for a total of \$220,000. Taxable income is \$40,000, and \$140,000 of the 2022 NOL carries forward. Applying 80% to the whole \$260,000 would allow only \$208,000.
 
@@ -560,6 +590,8 @@ The pre-2018 NOL is deducted first and without the 80% limit: \$400,000 - \$50,0
 
 #### An NOL carryforward and the charitable limit {/* #an-nol-carryforward-and-the-charitable-limit */}
 
+<Picture name="library-gift" />
+
 An NOL carryforward does more than reduce taxable income. It also shrinks the base for the charitable floor and cap. The law leaves only an NOL **carryback** out of that base, so a carryforward comes off first, and the 1% and the 10% apply to what is left. The DRD still stays out.
 
 The two deductions meet at the other end too, because the 80% limit on a post-2017 NOL is measured on taxable income **after** the charitable deduction. If the NOL is smaller than that limit, it is deducted in full, and the steps below work in order. If the limit binds, each deduction depends on the other, and the two amounts have to be solved for together, a job for tax software.
@@ -575,6 +607,8 @@ The two deductions meet at the other end too, because the 80% limit on a post-20
 > Measured on \$400,000 instead, the charitable deduction would come to \$36,000, which is \$9,000 too much.
 
 ### Putting it together {/* #putting-it-together */}
+
+<Picture name="sock-on-shoe" />
 
 The limits interact, so apply them in order: compute taxable income before the charitable deduction and the DRD, then apply the charitable floor and cap, then compute the DRD, testing its limit against taxable income **after** the charitable deduction. An NOL carryforward, if any, is deducted last, but first take it out of the base for the charitable floor and cap, as shown [above](#an-nol-carryforward-and-the-charitable-limit).
 
@@ -664,6 +698,8 @@ The general business credit cannot exceed net income tax minus 25% of the part o
 
 #### The alternative simplified credit {/* #the-alternative-simplified-credit */}
 
+<Picture name="robot-test" />
+
 Most corporations compute the research credit under the **alternative simplified credit** (ASC), because it needs only the last four years of records. The credit is **14%** of the current year's qualified research expenses (QREs) above a base equal to **50%** of the average QREs for the three preceding tax years. If the corporation had no QREs in any one of those three years, the credit is instead **6%** of the current year's QREs. QREs are mainly wages, supplies, and part of the payments to contractors for research conducted in the United States. The research credit is part of the general business credit, so the amount computed here is then subject to that credit's annual limit.
 
 > **Example:** Bear Co. has QREs of \$400,000 in 2026, and \$200,000, \$240,000, and \$280,000 in 2023 through 2025. The three-year average is \$240,000, so the base is \$120,000, and the credit is 14% × (\$400,000 - \$120,000) = \$39,200.
@@ -727,6 +763,8 @@ The credit is the lesser of the foreign income tax paid and the limit: \$210,000
 </MultipleChoice>
 
 ### Estimated tax payments {/* #estimated-tax-payments */}
+
+<Picture name="four-envelopes" />
 
 A corporation that expects to owe **\$500 or more** of tax must pay estimated tax in four installments, due on the 15th day of the **4th, 6th, 9th, and 12th months** of the tax year (April 15, June 15, September 15, and December 15 for a calendar-year corporation).
 
@@ -798,6 +836,8 @@ Each installment must be at least 25% of the lesser of 100% of the current year'
 
 ### Distributions {/* #distributions */}
 
+<Picture name="shareholders" />
+
 A nonliquidating distribution to shareholders is taxed in three tiers:
 
 1. **Dividend** to the extent of the corporation's current and accumulated **earnings and profits (E&P)**
@@ -868,6 +908,8 @@ Dana and Lee transfer property for stock and together control Sun Bear (at least
 </MultipleChoice>
 
 ### Penalty taxes {/* #penalty-taxes */}
+
+<Picture name="cash-chest" />
 
 Two corporate penalty taxes exist mainly to stop shareholders from using a corporation to avoid dividend tax: the **accumulated earnings tax**, a 20% tax on earnings kept beyond the reasonable needs of the business, and the **personal holding company tax**, a 20% tax on the undistributed passive income of a closely held corporation. Neither is named in the 2027 REG blueprint, so recognizing what each targets is enough.
 

@@ -5,6 +5,8 @@ description: "Group audits under SAS 149: scoping by risk, component materiality
 
 # Group Audits
 
+<Picture name="office" />
+
 A **group audit** is an audit of financial statements that include the financial information of more than one **component**, such as subsidiaries, divisions, or branches. The **group engagement partner** is responsible for the group audit and for the auditor's report on the group financial statements.
 
 **SAS 149** revised AU-C 600 for audits of group financial statements for periods ending on or after December 15, 2026. SAS 149 is eligible for testing starting January 1, 2027. A 2026 candidate was tested on the earlier AU-C 600, which built the audit around "significant components" and kept component auditors outside the group engagement team.
@@ -52,11 +54,15 @@ Misstatements that are small in each component can add up to a material amount f
 
 ## Planning a Group Audit {/* #planning-a-group-audit */}
 
+<Picture name="chocolate-shop" />
+
 One group is the example from here on. Moon Bear Chocolate Inc., a nonissuer, makes chocolate at a factory in Ohio and sells some of it in 40 shops of its own. In May of Year 1, it bought a company in Ecuador that buys cocoa beans from farmers, stores them, and exports them. One office in Ohio, the service center, pays the suppliers and the employees of the whole group. Moon Bear also owns 30% of Acorn Cartons, which makes its boxes and has an auditor of its own. Honeycomb & Hollow LLP is the group auditor for the year ended December 31, Year 1.
 
 ### What Counts as a Component {/* #what-counts-as-a-component */}
 
 **Group financial statements** include the financial information of more than one entity or business unit through a **consolidation process**. That covers the consolidation of subsidiaries, the equity method, combined statements of entities under common control or common management, and the adding up of branches or divisions that keep their own records. A group audit does not need a second audit firm, either: a firm that audits a parent and its only subsidiary by itself still follows AU-C 600.
+
+<Picture name="pay-window" />
 
 A **component** is an entity, a business unit, a function, a business activity, or some combination of them, that the **group auditor determines** for the purpose of planning and performing the audit. The list is the auditor's decision, and it need not match the client's organization chart:
 
@@ -112,6 +118,8 @@ Group financial statements include the financial information of more than one en
 
 Before accepting or continuing a group audit, the group engagement partner determines whether the group auditor can reasonably expect to obtain **sufficient appropriate audit evidence** for an opinion on the whole group. That can be harder to conclude when referred-to auditors will audit a large part of the group.
 
+<Picture name="locked-files" />
+
 In the terms of the engagement, group management agrees to give the engagement team three things: access to all the information it knows of that is relevant to the group financial statements, any further information the team asks for, and **unrestricted access to people within the group** whom the team needs to question.
 
 What happens when access is blocked depends on who blocks it:
@@ -159,6 +167,8 @@ A restriction outside management's control is a problem to work around before it
 
 ### Scoping by Risk {/* #scoping-by-risk */}
 
+<Picture name="audit" />
+
 **Scoping** decides which components get audit work, and what kind. Under SAS 149, it starts from the risks of material misstatement of the group financial statements. Size still matters, since a large balance can hold a large misstatement, but it is one factor among several. The group auditor considers:
 
 - **Events and conditions at the component:** whether it is newly formed or acquired, has changed significantly, has significant transactions with related parties or unusual transactions, or shows abnormal fluctuations in the group auditor's analytical procedures
@@ -179,7 +189,9 @@ For Moon Bear, the risks lead Honeycomb & Hollow to a plan that the sizes alone 
 
 The shops bring in five times the revenue of Moon Bear Ecuador and get less attention, because their risks are low and alike. Ecuador gets a firm of its own, because the business is new, its inventory is large for the group, and existence is a real question.
 
-<RealExample logos="unilever" title="584 components, and audit work at 42 of them" />
+<RealExample logos="unilever" title="584 components, and audit work at 42 of them">
+
+<Picture name="soap-jar" />
 
 [KPMG's report on Unilever for 2025](https://www.unilever.com/files/unilever-annual-report-and-accounts-2025.pdf), dated March 4, 2026, prints its scoping. KPMG divided the maker of Dove soap and Hellmann's mayonnaise into 584 components and did audit work at 42: 2 because of their size, 10 because of a particular risk, such as customer rebates or indirect tax in Brazil, and 30 more because of other risks. Component auditors worked on all 42. Materiality for the group was 500 million euros, and each component got a lower amount, from 5 million to 340 million euros. The group auditor visited component teams in countries such as India, the United States, and China and inspected their work papers. The audit followed the international standards used in the United Kingdom, not the AICPA's, but the international standard on group audits was revised along the same lines as SAS 149, and before it.
 
@@ -198,6 +210,8 @@ svg w=760 h=640
 <text class="ax" x="0" y="566">2 for their size, 10 for a particular risk,</text>
 <text class="ax" x="0" y="610">and 30 for other risks</text>
 ```
+
+</RealExample>
 
 Many small components can add up to a material amount, so the group auditor does not forget the ones that get no work of their own. It may test them centrally, perform substantive analytical procedures on their combined numbers, or visit a few, changing which ones from year to year. That **element of unpredictability** helps with the risk of fraud.
 
@@ -275,6 +289,8 @@ In AU-C 600's words, **aggregation risk** is the probability that uncorrected an
 | The group auditor sets a **threshold for communicating misstatements**, no higher than what is clearly trivial to the group | That the amounts must add up to group performance materiality. They are not slices of it, and their total may be **higher** |
 | The group auditor communicates both amounts to the component auditor | That an amount is needed for a component whose auditor the report refers to. That auditor sets its own |
 
+<Picture name="coin-grate" />
+
 The more the numbers are split across components, the lower the amount goes. A component that makes up most of the group can have an amount closer to the group's, and a component where the auditor expects more or larger misstatements, because of unusual risks or its record in earlier audits, gets a lower one.
 
 **Example:** Moon Bear has revenue of \$80,000,000, and Honeycomb & Hollow sets materiality for the group at 1% of it.
@@ -342,6 +358,8 @@ Component performance materiality is a tool for work that is done for the group 
 
 Either way, the other firm must be independent and competent. The first way takes direction, supervision, and review, as [Carrying Out the Group Audit](#carrying-out-the-group-audit) shows. The second, making reference, is a choice, not an obligation, and it is available only when conditions are met. Generally, the referred-to auditor must have audited the component's financial statements under GAAS or PCAOB standards and issued a report that is not restricted, and the component's statements must use the same financial reporting framework as the group (or the group auditor must evaluate the adjustments). The report may name the referred-to auditor only with its permission and when its report is presented with the group auditor's report.
 
+<Picture name="passport" />
+
 **Example:** Cub Entertainment's group audit includes a foreign subsidiary, Polar Studios. The group engagement partner uses a component auditor in that country, who becomes part of the engagement team. The partner evaluates the firm's competence and independence, sets component performance materiality below group performance materiality, sends written instructions, and reviews the component auditor's key workpapers. Cub Entertainment's domestic distribution subsidiary is audited by a different firm, which issues its own audit report on the subsidiary. The partner confirms that the conditions for making reference are met and decides to make reference. That firm is a referred-to auditor: it is not on the engagement team, and the group report refers to its audit.
 
 ```drawing
@@ -379,9 +397,11 @@ svg w=760 h=880
 
 **For an issuer,** the PCAOB has the same two ways: the auditor that signs supervises the other auditors who take part in the audit (AS 1201), or it **divides responsibility** by making reference to the audit of another accounting firm (AS 1206).
 
-<RealExample logos="booking" title="A second firm that the report does not mention" />
+<RealExample logos="booking" title="A second firm that the report does not mention">
 
 Supervised auditors go unmentioned in an issuer's report, but not in the PCAOB's records. Deloitte's U.S. firm signed [Booking Holdings' report for 2025](https://www.sec.gov/Archives/edgar/data/1075531/000107553126000009/bkng-20251231.htm), which mentions no other auditor. For an issuer, the firm that signs also files Form AP with the PCAOB, and [the form for that audit](https://pcaobus.org/resources/auditorsearch) says that Deloitte's Dutch firm did between 40% and 50% of the total audit hours. The Dutch auditors worked under the firm that signed, so it takes responsibility for all of the work.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-00592">
 
@@ -419,6 +439,8 @@ Making reference is a choice, available only when conditions are met. Generally,
 
 ### Making Reference: The Conditions in Full {/* #making-reference-conditions-in-full */}
 
+<Picture name="aud/8.11/two-reports" />
+
 Before the group engagement partner makes reference to another firm's audit, AU-C 600 requires all of this to be true:
 
 1. **Ethics and independence.** The referred-to auditor understands and will comply with the ethical requirements that apply to the group audit, including independence.
@@ -429,6 +451,8 @@ Before the group engagement partner makes reference to another firm's audit, AU-
 6. **The framework.** If the component uses a different financial reporting framework, its criteria for all material items must be similar to the group's, and the group auditor must be able to get enough evidence on the conversion adjustments without being involved in the component's audit. AU-C 600 expects that to be rare.
 
 An audit under other standards, such as the international ones, can still qualify if the firm performed the additional procedures needed to meet the relevant requirements of GAAS. The group report then names the standards that were used and says that the additional procedures were performed. If the framework is different, the group report names it and says that the group auditor takes responsibility for evaluating the adjustments.
+
+<Picture name="phonecall" />
 
 The choice is made **component by component**, and making reference still takes some work. The group auditor:
 
@@ -477,6 +501,8 @@ Making reference takes less work than supervising a component auditor, but it ta
 
 ### An Investee With Its Own Auditor {/* #an-investee-with-its-own-auditor */}
 
+<Picture name="shares" />
+
 The group does not control an investee under the equity method, so the group auditor may have no right to walk in and test anything. But the investee often has audited financial statements. Under SAS 149, the overall group audit strategy includes deciding whether to use those statements **as audit evidence** about the investee's results.
 
 If the group auditor intends to do so, it:
@@ -486,6 +512,8 @@ If the group auditor intends to do so, it:
 - Obtains evidence on any material **difference between the carrying amount** of the investment and the group's share of the investee's equity, and whether the framework allows it
 
 If that is not enough, the group auditor can look into the other firm's professional reputation, talk with it about its procedures and results, read its audit plan and working papers, ask group management about the investee's results, or read the investee's interim statements. When the conditions are met, making reference to the investee's auditor is also possible.
+
+<Picture name="box-maker" />
 
 **Example:** Moon Bear carries its 30% of Acorn Cartons at \$2,400,000. Acorn's audited balance sheet at December 31, Year 1, shows equity of \$7,000,000, so Moon Bear's share is \$7,000,000 × 30% = \$2,100,000. The auditor's report on Acorn is unmodified, and the year-ends match. But the investment is **\$300,000** higher than the share of equity. Honeycomb & Hollow finds that Moon Bear paid that much more than its share of Acorn's book value because Acorn owns land worth more than its cost. It checks the price paid and the land's appraisal, and concludes that U.S. GAAP allows the difference.
 
@@ -592,6 +620,8 @@ Communication starts at planning and runs through the audit. If the component au
 
 The group auditor checks that the financial information the component auditor worked on is the **same information** that went into the consolidation. Work on a trial balance that was changed afterward is not evidence about the final numbers.
 
+<Picture name="ecuador-store" />
+
 **Example:** Honeycomb & Hollow's instructions to the auditor in Ecuador fit on one page. The work is inventory: attend the count on December 31, choose the lots to count, and trace the counts to the list. Performance materiality for the component is \$250,000, and misstatements above \$40,000 are reported. One related party is known, a farm that belongs to the warehouse manager's family. The report is due on February 10.
 
 <MultipleChoice id="MCQ-AUD-02069">
@@ -637,6 +667,8 @@ Every component can be right and the group still wrong, because the consolidatio
 - **Is anyone leaning on the numbers?** It evaluates whether management's judgments show signs of bias, and it responds to the risk of fraud. A late adjustment at headquarters is an easy place to move earnings.
 - **Do the policies and dates match?** If a component uses other accounting policies or another year-end, the group auditor evaluates whether its numbers were adjusted properly.
 - **Is the group's business with itself out?** Sales between members of the group, the balances they owe each other, and the profit on goods that have not yet left the group must be eliminated.
+
+<Picture name="warehouse" />
 
 **Example:** Since May, Moon Bear Ecuador has sold beans to the factory at a price that includes a gross profit of 20%. On December 31, the factory still holds \$600,000 of them, unused. To the group, those beans have only moved from one of its warehouses to another, so the profit on them has not been earned: \$600,000 × 20% = \$120,000. Moon Bear's spreadsheet eliminates the sales between the two companies but not this profit, so the group's inventory and profit are both overstated by **\$120,000**. Each company's own books are right, so only a test of the consolidation finds it.
 
@@ -747,6 +779,8 @@ At the end of the audit, the group auditor adds up all of the uncorrected missta
 
 ### Documenting the Group Audit {/* #documenting-the-group-audit */}
 
+<Picture name="three-folders" />
+
 An experienced auditor with no connection to the audit should be able to understand the work done, the evidence obtained, and the conclusions reached. For a group audit, the file also includes:
 
 - Significant restrictions on access to people or information, and how they were dealt with
@@ -757,6 +791,8 @@ An experienced auditor with no connection to the audit should be able to underst
 - For a referred-to auditor, the component's financial statements, the firm's report on them, the basis for making reference, and the communications with the firm
 
 The component auditor's own working papers ordinarily do not have to be copied into the group auditor's file.
+
+<Picture name="board" />
 
 The group auditor also gives **those charged with governance** of the group an overview of the work at the components, how it plans to be involved in the component auditors' work, and the basis for any decision to make reference. Later, it tells them about any concern over the quality of a component auditor's work, any limit on the audit such as blocked access, and fraud involving group or component management.
 
@@ -782,6 +818,8 @@ An experienced auditor with no connection to the audit should be able to underst
 Before involving a component auditor, the group engagement partner determines whether it understands and will comply with the ethical requirements that apply to the group audit, including independence, and whether it has the competence and capabilities the work calls for. The two kinds of shortfall are handled differently.
 
 A lack of independence cannot be cured by more involvement. If a component auditor is not independent under the requirements that apply to the group audit, and the ethics rules offer no satisfactory way to address the breach, the group auditor cannot use its work, and it cannot make reference to that firm's audit either. It obtains the evidence on the component another way, with its own team or with a different component auditor that is independent.
+
+<Picture name="visits-store" />
 
 Concerns about competence depend on how serious they are. Serious concerns also rule out using the component auditor's work. Less serious concerns, such as a firm with little experience in the component's industry, can often be overcome by more involvement: more detailed instructions, more frequent communication, visits to the component auditor, and review of more of its working papers. The group auditor can also perform more of the procedures itself.
 
@@ -835,6 +873,8 @@ The group auditor evaluates whether each component auditor has the competence an
 
 A firm can be independent, competent, and still hand in work that does not hold up. If the group auditor concludes that a component auditor's work is **not adequate for its purposes**, it determines what additional procedures are needed and who performs them, the component auditor or the group auditor itself. The group auditor cannot accept the work and mention its weakness in the report, and it cannot turn the component auditor into a referred-to auditor to get out of the problem. A referred-to auditor is one that audited the component's financial statements and issued its own report.
 
+<Picture name="picks-lots" />
+
 **Example:** On February 10, the component auditor in Ecuador reports no misstatements in Moon Bear Ecuador's cocoa beans, which are on the books at \$2,700,000, or 4,500 sacks at \$600. The conclusion is clean, but a senior manager at Honeycomb & Hollow reviews the working papers and sees that the warehouse manager chose the 40 lots that were counted and also filled in the count sheets. Someone who wants to hide missing sacks would do exactly that, so the count is not evidence that the beans exist.
 
 Honeycomb decides on a new count, with its own staff there and lots that its own staff choose. Working back from the date of the new count to December 31, it finds that only 3,600 sacks were in the warehouse at year-end:
@@ -869,9 +909,13 @@ stack max=950000 With the new count: $820,000 | phone: stack max=1000000 With th
 
 Without the review, Honeycomb would have compared \$280,000 with \$800,000 and stopped. With it, the total is material, although no single misstatement is. Honeycomb asks management to correct all three. It also asks who took the beans, because missing inventory and count sheets filled in by the person responsible for it are signs of possible fraud, and it tells those charged with governance.
 
-<RealExample logos="deloitte" title="The clients picked the samples" />
+<RealExample logos="deloitte" title="The clients picked the samples">
+
+<Picture name="checklist" />
 
 Deloitte's U.S. firm audits American companies that do business in China, and it had Deloitte's firm in China perform the audit work on those parts. In [an order of September 29, 2022](https://www.sec.gov/files/litigation/admin/2022/34-95938.pdf), the SEC found that people at the Chinese firm had asked clients to choose the items to be tested and to fill in the documents that showed the testing, "creating the risk that clients could strategically choose only supported samples." It found this in 12 audits, 9 of them component audits for the U.S. firm. In one of the 9, it happened at least 21 times, across 18 accounts. The Chinese firm agreed to pay \$20 million, without admitting or denying the findings. The testing was performed again, and it turned up no material misstatements. These were audits of issuers under PCAOB standards, before SAS 149, but the lesson carries over: a sample that the client picks is evidence of very little.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-02076">
 
@@ -908,6 +952,8 @@ The auditor, not the client, chooses the items to test. If the person who is res
 </MultipleChoice>
 
 ## Group Audits Under AICPA and PCAOB Standards {/* #group-audits-under-aicpa-and-pcaob-standards */}
+
+<Picture name="law-books" />
 
 For issuers, the PCAOB has no single standard on group audits. The rules are spread over **AS 2101** (planning), **AS 2105** (materiality), **AS 1201** (supervision), and **AS 1206** (dividing responsibility). The amendments that brought them to their present form apply to audits of fiscal years ending on or after December 15, 2024. The approach is much the same as SAS 149's, with different words and a few firmer rules.
 

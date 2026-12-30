@@ -5,6 +5,8 @@ description: "Materiality for the statements as a whole, performance materiality
 
 # Materiality
 
+<Picture name="measure" />
+
 Materiality is the auditor's measure of what matters. An audit is designed to find misstatements that could change a user's decisions, not every error in the books, so the auditor needs a way to say how large a misstatement must be before it counts. That judgment shapes nearly everything else: which accounts get attention, how many items are tested, and whether the opinion must be modified. This chapter defines materiality, shows how the auditor sets it for the financial statements as a whole and for particular items, explains performance materiality and tolerable misstatement, and covers revising materiality as the audit proceeds. The AICPA standard is AU-C 320; the PCAOB standard is AS 2105.
 
 ---
@@ -12,6 +14,8 @@ Materiality is the auditor's measure of what matters. An audit is designed to fi
 ## What Materiality Means {/* #what-materiality-means */}
 
 Misstatements, including omissions, are **material** if there is a **substantial likelihood** that, individually or in the aggregate, they would **influence the judgment** made by a reasonable user based on the financial statements. PCAOB standards express the same idea in the language of the U.S. securities laws: a fact is material if there is a substantial likelihood that a reasonable investor would view it as significantly altering the total mix of information available.
+
+<Picture name="shareholders" />
 
 A few features of the concept matter for the exam:
 
@@ -59,9 +63,13 @@ bridge h=380 $
 - (total) green Corrected loss | -20000
 ```
 
-<RealExample logos="rollins" title="Earnings that came up one penny short" />
+<RealExample logos="rollins" title="Earnings that came up one penny short">
+
+<Picture name="termites" />
 
 One penny a share can be enough. The [SEC found](https://www.sec.gov/litigation/admin/2022/33-11052.pdf) in 2022 that Rollins, which owns the pest control company Orkin, was heading for earnings of \$0.14 a share in the first quarter of 2016, when analysts expected \$0.15. On the last day of closing its books, it cut its reserve for termite claims by \$1.3 million, and two other reserves too, without adequate support, and it reported \$0.15. By size, \$1.3 million was about 2.5% of the quarter's income before taxes (we worked it out from the [Form 10-Q](https://www.sec.gov/Archives/edgar/data/0000084839/000155278116001596/e00254_rol-10q.htm)). Rollins paid \$8 million to settle, without admitting or denying the findings.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-00220">
 
@@ -98,7 +106,7 @@ The auditor chooses the benchmark and percentage with the **primary users** in m
 
 **Example:** Polar Foundation, a not-for-profit with total expenses of \$10 million, uses total expenses as its benchmark. Applying 1% gives overall materiality of \$100,000.
 
-<RealExample logos="tesco" title="Materiality at a British supermarket chain" />
+<RealExample logos="tesco" title="Materiality at a British supermarket chain">
 
 Auditors' reports in the United States usually do not say what materiality was, but those on Britain's listed companies do. For the year ended February 28, 2026, the auditor of Tesco, a British supermarket chain, set it at £125 million. The benchmark was Tesco's adjusted profit before tax of £2,638 million, which leaves out unusual items, and the percentage was 4.74% ([annual report for 2026](https://reports.ticker.app/2138002P5RNKC5W2JZ46/2026-05-14/2138002P5RNKC5W2JZ46-2026-02-28-T01_html.md)). That audit followed International Standards on Auditing (UK), not the AICPA's or the PCAOB's, but the arithmetic is the same.
 
@@ -113,6 +121,8 @@ stack max=2638 Adjusted profit before tax, fiscal 2026: £2,638 million
 - green 125 £125 million ;; Materiality: 4.74% of it
 - gray 2513
 ```
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-00221">
 
@@ -141,6 +151,8 @@ The auditor chooses the benchmark and percentage with the primary users in mind.
 </MultipleChoice>
 
 ### Materiality for Particular Items {/* #materiality-for-particular-items */}
+
+<Picture name="ceo-truck" />
 
 Sometimes users care about certain amounts or disclosures at a level **below** overall materiality, such as related party transactions, executive compensation, or a key disclosure in a regulated industry. The auditor then sets a lower **materiality level for those particular classes of transactions, account balances, or disclosures**, and a performance materiality for each that is lower still. PCAOB AS 2105 has the same requirement for issuers: the auditor sets a separate, lower materiality level for any account or disclosure where smaller misstatements would influence a reasonable investor.
 
@@ -185,6 +197,8 @@ Sometimes users care about particular amounts or disclosures at a level below ov
 ### Normalized and Annualized Benchmarks {/* #normalized-and-annualized-benchmarks */}
 
 Choosing a benchmark is half the decision; the other half is choosing the figure to apply the percentage to. Materiality is set during planning, before the year's results are final, so the auditor works from the relevant financial data available: prior years' results, results for the year to date, and budgets or forecasts, adjusted for significant changes in the entity's circumstances (such as an acquisition) and in its industry or the economy.
+
+<Picture name="burned-bakery" />
 
 Two adjustments come up often. When results are available for only part of the year, the auditor **annualizes** them, or uses the budget, so that materiality reflects a full year. And when the current year's earnings are exceptionally high or low because of an unusual event, the auditor may conclude that a **normalized** figure, such as pretax income excluding a one-time item or an average of recent years, better reflects what users focus on.
 
@@ -239,6 +253,8 @@ Materiality is based on relevant financial data, adjusted for significant change
 
 ## Performance Materiality {/* #performance-materiality */}
 
+<Picture name="fish-scale" />
+
 If every procedure were designed only to catch misstatements as large as overall materiality, several smaller misstatements, each just under that amount, could slip through and add up to a material total. **Performance materiality** prevents this. It is the amount (or amounts) set **below** overall materiality to reduce to an appropriately low level the probability that **uncorrected and undetected misstatements, in total,** exceed materiality.
 
 Suppose that overall materiality is \$500,000 and that every test is designed to find misstatements of that size. Three misstatements of \$200,000 each could then go unnoticed. None of them is material by itself, but together they overstate income by \$600,000:
@@ -273,9 +289,13 @@ stack max=500000 Overall materiality: $500,000
 
 Performance materiality is used to **plan and perform** procedures. Overall materiality is used at the end to **evaluate** whether the uncorrected misstatements, taken together, are material.
 
-<RealExample logos="marks-and-spencer" title="Lower profit, and more work done by hand" />
+<RealExample logos="marks-and-spencer" title="Lower profit, and more work done by hand">
+
+<Picture name="bookkeeper" />
 
 The two amounts can move for different reasons. Marks & Spencer, the British retailer whose systems went offline in April 2025 (see [Planning the Audit](./planning-the-audit.md)), shows both. For the year ended March 28, 2026, its auditor set materiality at £33.5 million, down from £37.0 million the year before, because profit was lower. It also lowered performance materiality from 65% to 55% of that, because more of the work was done by hand and errors were more likely ([annual report for 2026](https://corporate.marksandspencer.com/sites/marksandspencer/files/marksandspencer/annual-report/m-and-s-annual-report-and-financial-statements-2026.pdf)). These were British audits, and their standards use the term performance materiality too.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-00225">
 
@@ -332,6 +352,8 @@ The auditor sets an amount below which misstatements are clearly trivial, meanin
 
 ### Materiality in an Integrated Audit {/* #materiality-in-an-integrated-audit */}
 
+<Picture name="report" />
+
 In an integrated audit of an issuer, the auditor gives two opinions, one on the financial statements and one on internal control over financial reporting, but it does not set two materialities. AS 2201 requires the auditor, in planning the audit of internal control, to use the same materiality considerations it would use in planning the audit of the company's annual financial statements. The logic is simple: internal control over financial reporting matters because it prevents or detects material misstatements in those statements, so the yardstick is the same.
 
 The same yardstick runs through the control work. The auditor identifies significant accounts and disclosures, those with a reasonable possibility of containing a material misstatement, using that materiality, and it applies the same idea of materiality when it judges whether a control deficiency is a material weakness.
@@ -358,6 +380,8 @@ In an integrated audit, the auditor uses one set of materiality considerations. 
 ---
 
 ## Revising Materiality During the Audit {/* #revising-materiality-during-the-audit */}
+
+<Picture name="trend" />
 
 Materiality is set early, often from estimated or interim figures, so it may need to change. The auditor revises materiality whenever information comes to light that would have led to a **different amount** had it been known at the start. Common reasons are:
 
@@ -424,6 +448,8 @@ Materiality is often set from estimated or interim figures, so the auditor revis
 </MultipleChoice>
 
 ### Documenting Materiality {/* #documenting-materiality */}
+
+<Picture name="audit" />
 
 Materiality rests on judgment, so the working papers have to show what the auditor decided and why. AU-C 320 requires the auditor to document the following amounts and the factors considered in determining each one:
 

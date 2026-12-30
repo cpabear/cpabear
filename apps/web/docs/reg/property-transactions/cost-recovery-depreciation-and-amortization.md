@@ -7,6 +7,8 @@ description: "MACRS, conventions, bonus depreciation, Section 179, listed proper
 
 ## Introduction {/* #introduction */}
 
+<Picture name="factory-machine" />
+
 A business that buys an asset lasting more than a year generally cannot deduct the cost right away. It recovers the cost over time through **depreciation** (for tangible property) or **amortization** (for intangibles). For most tangible property, the rules come from the **Modified Accelerated Cost Recovery System (MACRS)**. Two provisions let a business deduct much more in the first year: **bonus depreciation** and the **Section 179** election. Both were expanded by the One Big Beautiful Bill Act (OBBBA) in 2025, so they matter more on the exam than ever.
 
 This chapter covers MACRS recovery periods, methods, and conventions; then bonus depreciation and Section 179 and how they fit together; then listed property, amortization of intangibles, and research expenditures. The blueprint also tests reviewing a depreciation schedule against its source data, which has two chapters of its own, [How to Review a Depreciation Schedule](./how-to-review-a-depreciation-schedule.md) and [Review Exercise: Depreciation Schedule](./reviewing-a-depreciation-schedule.md).
@@ -34,9 +36,11 @@ Land is never depreciable.
 
 > **Example:** Polar Co. buys office furniture for \$70,000 and a warehouse for \$500,000. The furniture is 7-year property, and the warehouse is 39-year property.
 
-<RealExample logos="amazon" title="Useful lives in the books, not in the tax law" />
+<RealExample logos="amazon" title="Useful lives in the books, not in the tax law">
 
 The class comes from the law, not from how long the taxpayer expects an asset to last. Financial statements work the other way. On January 1, 2024, Amazon decided that its servers would last six years rather than five, which cut its depreciation for 2024 by \$3.2 billion. A year later, it went back to five years for some of them, because technology was moving faster, and that added \$1.4 billion to its depreciation for 2025. Those are the numbers in its financial statements, from its [2024](https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm) and [2025](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm) annual reports. For tax, a computer is 5-year property whatever its owner expects.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-REG-00314">
 
@@ -56,6 +60,8 @@ MACRS assigns each asset a recovery period by its class. A building leased to bu
 </MultipleChoice>
 
 #### Residential or Nonresidential: The 80% Test {/* #residential-or-nonresidential-the-80-test */}
+
+<Picture name="shop-flats" />
 
 Many buildings mix homes and businesses, such as a building with shops on the ground floor and apartments above. MACRS does not split such a building between two classes. It puts the whole building in one class, based on where the rent comes from.
 
@@ -123,6 +129,8 @@ Fences and sidewalks are land improvements, 15-year property, which MACRS deprec
 
 #### Depreciation After the First Year {/* #depreciation-after-the-first-year */}
 
+<Picture name="big-copier" />
+
 After the first year, a declining balance method applies its rate to the basis **not yet recovered** at the start of each year, so the deductions shrink as the asset ages. MACRS switches to straight-line, spreading the remaining basis evenly over the remaining recovery period, when that gives a larger deduction. And because the half-year convention allows only half a year at the start, the last half year falls in an extra tax year: 5-year property is depreciated over six tax years, and 7-year property over eight.
 
 Suppose Bear Co. places a \$10,000 machine, 5-year property, in service in 2026, elects out of bonus depreciation, and uses the half-year convention. The 200% declining balance rate is 40%:
@@ -183,6 +191,8 @@ The table rates apply to the unadjusted basis: cost less any Section 179 deducti
 </MultipleChoice>
 
 ### The Alternative Depreciation System {/* #the-alternative-depreciation-system */}
+
+<Picture name="hourglass" />
 
 **ADS** uses the **straight-line method** over longer recovery periods. It is **required** for listed property used 50% or less for business, property used mainly outside the United States, property financed with tax-exempt bonds, and the buildings and QIP of a real property business that elects out of the business interest limit. A taxpayer may also elect it for any class of property. ADS is also used to compute earnings and profits.
 
@@ -255,6 +265,8 @@ A taxpayer may elect ADS for any class of property. The election covers all of t
 
 #### One Asset Under Both Systems {/* #one-asset-under-both-systems */}
 
+<Picture name="canada-shop" />
+
 Ursa Pies Inc. sells pies from its own shops. In 2026 it buys two identical sets of ovens for \$90,000 each and puts one in a shop in Ohio and the other in a shop in Canada. Equipment used in retail trade is 5-year property, with an ADS period of 9 years. The half-year convention applies, and Ursa elects out of bonus depreciation for its 5-year property.
 
 - **Ohio:** regular MACRS. The first year is \$90,000 × 20% = \$18,000.
@@ -318,6 +330,8 @@ The default for every asset except 27.5- and 39-year real property, which uses t
 
 ### Mid-Quarter Convention {/* #mid-quarter-convention */}
 
+<Picture name="last-minute" />
+
 The mid-quarter convention replaces the half-year convention for **all** property placed in service during the year, other than 27.5- and 39-year real property, if **more than 40%** of the year's depreciable basis in that property was placed in service in the **last quarter**. Each asset is then treated as placed in service at the midpoint of its quarter, so an asset placed in service in the first quarter gets 10.5 months of depreciation, and one placed in service in the fourth quarter gets only 1.5 months. Cost expensed under Section 179 comes off before the 40% test, but cost deducted as bonus depreciation stays in it.
 
 ```drawing
@@ -376,6 +390,8 @@ The mid-quarter convention applies only if more than 40% of the year's depreciab
 
 An asset enters the 40% test in the quarter in which it is **placed in service**, not the one in which it was ordered, paid for, or delivered. Property is placed in service when it is **ready and available** for the job it was bought to do.
 
+<Picture name="cabin-table" />
+
 On December 30, 2003, an insurance salesman took ownership of a \$22 million jet in Portland, Oregon, and flew in it the same day to Seattle, to Chicago, and back. A few days later the plane went to a plant in Illinois for a conference table and larger screens, which took until the end of January 2004. He deducted almost \$11.2 million of bonus depreciation, then 50% of the cost, for 2003. The IRS agreed to the deduction, but for 2004. In 2013 the Tax Court agreed with the IRS, because he had testified that his business needed the table and the screens ([Brown v. Commissioner, T.C. Memo. 2013-275](https://dawson.ustaxcourt.gov/case-detail/1097-07), entry 106 on the court's docket). The case was about bonus depreciation, but the same date decides an asset's quarter for the 40% test.
 
 Property can also be ready without being in use yet. Stine, a chain of building supply stores, had finished two new stores by December 31, 2008. It was allowed to put in shelves and goods, but not yet to let customers in. In 2015 a federal judge in Louisiana held that the stores were in service in 2008, because "whether a building is open for business is of no moment" ([Stine, LLC v. United States](https://cases.justia.com/federal/district-courts/louisiana/lawdce/2:2013cv03224/134839/43/0.pdf)). That is one trial court's decision, and the IRS has said that it [will not follow it](https://www.irs.gov/irb/2017-15_IRB) elsewhere. A store building stays out of the 40% test, so the case helps only with the question of when property is ready.
@@ -409,6 +425,8 @@ Ursa Pies Inc., a calendar-year company, makes six purchases in 2026. All but th
 | July | Building for its second shop | 900,000 | No: 39-year property |
 | August | Freezers | 20,000 | Yes |
 | November | Kitchen equipment for the second shop | 120,000 | Yes |
+
+<Picture name="food-truck" />
 
 The property in the test cost \$240,000, and \$120,000 ÷ \$240,000 = **50%** of it was placed in service in the last quarter. That is more than 40%, so the mid-quarter convention applies to all four purchases. Counting the food truck by mistake would give \$120,000 ÷ \$320,000 = 37.5% and the wrong convention. Land, software, and purchased goodwill stay out of the test too, because MACRS does not cover them.
 
@@ -541,6 +559,8 @@ stack max=240000 Kitchen
 | Section 179 | 40,000 | 40,000 |
 | **Total for 2026** | **\$80,000** | **\$66,000** |
 
+<Picture name="second-kitchen" />
+
 On the November equipment, the same \$40,000 election is worth \$14,000 more in the first year. The share there is exactly 40%, and the test asks for **more than** 40%, so the half-year convention applies: \$200,000 × 20% = \$40,000. An election of \$39,000 would not be enough, since \$81,000 ÷ \$201,000 is 40.3%. On the February ovens, the mid-quarter convention stays: \$20,000 × 35% + \$40,000 × 25% + \$20,000 × 15% + \$120,000 × 5% = \$26,000. The \$14,000 is a matter of timing, because each plan deducts the full \$240,000 in the end.
 
 <MultipleChoice id="MCQ-REG-01423">
@@ -563,6 +583,8 @@ Cost expensed under Section 179 comes off before the 40% test, from the last qua
 #### Later Years, and a Sale {/* #later-years-and-a-sale */}
 
 An asset keeps its convention until it is disposed of, whatever convention applies to the purchases of later years. With no Section 179 election, Ursa's four purchases have \$240,000 - \$40,000 = \$200,000 of basis left after 2026, so the 2027 deduction is \$200,000 × 40% = **\$80,000**. The half-year convention would have given \$240,000 × 32% = \$76,800, so \$3,200 of the \$8,000 that the mid-quarter convention held back comes in the second year, and the rest later. The IRS tables give the same \$80,000, with a second-year rate for each quarter: 26%, 30%, 34%, and 38%.
+
+<Picture name="delivery-truck" />
 
 In the year of a sale, a mid-quarter asset is treated as sold in the **middle of the quarter** in which it is sold. The third-year table rate for property placed in service in the second quarter is 18%, so a full year of depreciation on the delivery truck for 2028 is \$40,000 × 18% = \$7,200. If Ursa sells the truck during 2028, it deducts only part of that:
 
@@ -616,6 +638,8 @@ An asset that takes 100% [bonus depreciation](#bonus-depreciation) has no basis 
 - **The taxpayer elects out.** A business that expects more income in later years may prefer to spread its deductions. A question that needs this fact says so.
 - **The property gets no bonus depreciation, or only part.** It was bought from a related party, the taxpayer had used it before, it must use ADS, or a contract for it was signed before January 20, 2025, which leaves 20% in 2026.
 
+<Picture name="desk" />
+
 Cost deducted as bonus depreciation stays in the test, so it can change the convention for other property. Say that a company claims bonus depreciation on \$300,000 of furniture placed in service in November and elects out for \$200,000 of 5-year property placed in service in February. The last quarter holds \$300,000 ÷ \$500,000 = 60%, so the 5-year property gets the mid-quarter rate of 35%, not 20%.
 
 Companies plan around this test. In an ordinary year they have to live with the result, but in November 2001 the IRS allowed an exception. After September 11 of that year, many businesses could not put equipment to use when they had planned to. The IRS let those whose third quarter included that day use the half-year convention for the whole year, and later those whose fourth quarter did. Its notice explained: "Many taxpayers time the acquisition and placing in service of property within a taxable year to avoid application of the mid-quarter convention" ([Notice 2001-70](https://www.irs.gov/pub/irs-drop/n-01-70.pdf) and [Notice 2001-74](https://www.irs.gov/pub/irs-drop/n-01-74.pdf)). The relief covered that tax year only.
@@ -638,6 +662,8 @@ Cost expensed under Section 179 is left out of the 40% test, but cost deducted a
 </MultipleChoice>
 
 ### Mid-Month Convention {/* #mid-month-convention */}
+
+<Picture name="office" />
 
 Real property (27.5-year and 39-year) uses the **mid-month** convention: the property is treated as placed in service, or disposed of, in the middle of the month.
 
@@ -677,6 +703,8 @@ An office building is 39-year nonresidential real property, depreciated straight
 ### The Rule {/* #the-rule */}
 
 **Bonus depreciation** (§168(k)), also called the special depreciation allowance, lets a business deduct a percentage of an eligible asset's cost in the year it is placed in service, before regular MACRS depreciation. OBBBA restored a **permanent 100%** rate for property **acquired after January 19, 2025**. Property counts as acquired before that date if a written binding contract for it was entered into before January 20, 2025.
+
+<Picture name="harvester" />
 
 Property acquired **before** January 20, 2025 stays on the old phase-down schedule: 40% if placed in service in 2025, 20% in 2026, and nothing after that. For the first tax year ending after January 19, 2025, a taxpayer may also elect a reduced 40% rate on property acquired after January 19, 2025.
 
@@ -722,13 +750,17 @@ Property is treated as acquired before January 20, 2025, if a written binding co
 - Off-the-shelf computer software
 - **Used** property, if the taxpayer did not use it before and did not buy it from a related party
 
+<Picture name="factory" />
+
 Buildings themselves (27.5-year and 39-year property) are not eligible. OBBBA added a separate, elective 100% allowance for **qualified production property**: the part of a new nonresidential building used as an integral part of manufacturing, production, or refining, if construction begins after January 19, 2025 and before 2029 and the building is placed in service before 2031. Offices and other non-production space in the building do not qualify, and the deduction is recaptured if the use changes within 10 years. Qualified production property is also treated as §1245 property, so on a sale the deduction is recaptured as ordinary income, not just the excess over straight-line.
 
 Bonus depreciation has **no dollar limit** and **no taxable income limit**, so it can create or increase a net operating loss.
 
-<RealExample logos="amazon" title="The year the 100% rate came back" />
+<RealExample logos="amazon" title="The year the 100% rate came back">
 
 With no limit, bonus depreciation matters most to the companies that buy the most. Amazon paid \$12.3 billion of income taxes worldwide, after refunds, in 2024 and \$8.3 billion in 2025, the year the 100% rate came back, and its [2025 annual report](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm) says that the new law "significantly decreased our cash taxes in 2025." The law changed other rules too, so bonus depreciation is not the whole of the difference.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-REG-00323">
 
@@ -762,6 +794,8 @@ Bonus depreciation covers MACRS property with a recovery period of 20 years or l
 ## Section 179 Expensing {/* #section-179-expensing */}
 
 ### The Election {/* #the-election */}
+
+<Picture name="machine-row" />
 
 **Section 179** lets a taxpayer elect to **expense** the cost of eligible property in the year it is placed in service instead of depreciating it. Unlike bonus depreciation, it is chosen asset by asset, and it is subject to two limits.
 
@@ -858,6 +892,8 @@ Section 179 applies two limits in turn. The dollar limit comes first: \$4,300,00
 
 #### Wages and the Business Income Limit {/* #wages-and-the-business-income-limit */}
 
+<Picture name="farmer" />
+
 For an individual, the business income limit is broader than its name suggests. It counts the taxable income from every trade or business the individual actively conducts, figured before the Section 179 deduction itself, and it also counts **wages and salary** the individual earns as an employee, because working as an employee is treated as actively conducting a trade or business. Investment income, such as dividends and interest on savings, does not count. Married taxpayers filing a joint return combine their business income and wages.
 
 > **Example:** Jordan runs a landscaping business as a sole proprietor and also works part-time as an employee of Polar Co. In 2026, his business earns \$30,000 before any Section 179 deduction, he earns \$45,000 of wages, and he receives \$5,000 of dividends. He places \$100,000 of equipment in service and elects to expense all of it under Section 179. His business income limit is \$30,000 + \$45,000 = \$75,000, so he deducts **\$75,000** and carries \$25,000 forward. The dividends do not count.
@@ -923,12 +959,16 @@ The provisions apply in order: Section 179 first (\$100,000), then bonus depreci
 
 ## Listed Property and Vehicles {/* #listed-property-and-vehicles */}
 
+<Picture name="smallcar" />
+
 **Listed property** is property that lends itself to personal use, mainly **passenger automobiles** and other vehicles. Two rules apply:
 
 1. If business use is **50% or less**, the taxpayer must use **ADS straight-line** depreciation and may not claim Section 179 or bonus depreciation. If business use later drops to 50% or less, excess depreciation claimed in earlier years is recaptured as income. Whatever the business use, only the business-use percentage of the cost is depreciated.
 2. **Passenger automobiles** are subject to annual dollar caps on depreciation (often called the luxury auto limits), including a higher first-year cap when bonus depreciation is claimed. The caps are indexed each year, so an exam question will give them.
 
 A sport utility vehicle with a gross vehicle weight rating of more than **6,000 pounds** is not a passenger automobile, so the annual caps do not apply. Its Section 179 deduction, however, is limited to a separate indexed amount (\$32,000 for 2026, \$33,100 for 2027).
+
+<Picture name="farmtruck" />
 
 The separate limit has a history. The annual caps leave out heavy vehicles because Congress had working trucks in mind, such as those used in farming and construction, but big sport utility vehicles can weigh as much. In 2003, a new law raised the Section 179 limit from \$25,000 to \$100,000, so a business could deduct the whole cost of most of them at once. Critics called it the ["SUV tax loophole"](https://www.everycrsreport.com/files/20050321_RL32173_8dbfd41bdc36d1eb83051569f956b01aa31667a4.html). In October 2004, Congress put a limit of \$25,000 on heavy sport utility vehicles.
 
@@ -958,6 +998,8 @@ Two more rules apply when listed property is used partly for personal purposes.
 First, the passenger automobile caps are set for a car used 100% for business, so each year's cap is **multiplied by the business-use percentage**. The deduction is the smaller of the depreciation figured on the business portion of the cost and the reduced cap.
 
 > **Example:** Taylor, a sole proprietor, buys a \$50,000 car in 2026 and uses it 60% for business. Assume the first-year cap with bonus depreciation is \$20,000. Bonus depreciation on the business portion would be \$50,000 × 60% = \$30,000, but the cap drops to \$20,000 × 60% = \$12,000, so Taylor deducts **\$12,000**.
+
+<Picture name="familytrip" />
 
 Second, when business use falls to **50% or less** in a later year, the taxpayer must **recapture excess depreciation**: all the depreciation claimed on the property in earlier years, including bonus depreciation and Section 179, minus the ADS straight-line depreciation that would have been allowed for those years. The excess is ordinary income in the first year business use is 50% or less, and the property is depreciated under ADS from then on.
 
@@ -1022,6 +1064,8 @@ When business use of listed property falls to 50% or less, the taxpayer includes
 ## Amortization of Intangibles {/* #amortization-of-intangibles */}
 
 ### Section 197 Intangibles {/* #section-197-intangibles */}
+
+<Picture name="customer-cards" />
 
 Most intangibles acquired in the purchase of a business are **Section 197 intangibles**, amortized **straight-line over 15 years** (180 months) beginning in the month of acquisition. They include:
 
@@ -1170,6 +1214,8 @@ A patent or copyright is a Section 197 intangible, amortized over 15 years, when
 
 #### When One Item Is Dropped Early {/* #when-one-item-is-dropped-early */}
 
+<Picture name="radio-studio" />
+
 In September 2029, after 36 months, Kodiak Media stops using the station's custom software and replaces it. An intangible gets no amortization for the month in which it is given up, so the software's last month is August.
 
 - **Amortized so far:** \$90,000 ÷ 180 × 36 = \$18,000.
@@ -1187,6 +1233,8 @@ stack max=90000 The custom software: $90,000
 ```
 
 A loss is allowed when the last of the intangibles from the purchase goes, or when an intangible was bought on its own and is sold or given up as a whole. Losing a few customers from a purchased list is not enough.
+
+<Picture name="leaving" />
 
 A **covenant not to compete** has a stricter rule. It is not treated as worthless until the buyer's entire interest in the business is gone, even if the promise ended years earlier and even if it was the only intangible that came with the purchase. In 2002, one of the founders of Recovery Group, a consulting firm, left. The company bought back that founder's 23% of the stock for \$255,908 and paid \$400,000 for a promise not to compete for one year. It deducted the \$400,000 over those 12 months. The IRS said 15 years, and the Tax Court and, in 2011, the federal appeals court in Boston agreed, because the promise came with the purchase of an interest in a business, and stock is enough ([Recovery Group, Inc. v. Commissioner](https://static.case.law/f3d/652/html/0122-01.html)). That makes \$400,000 ÷ 15 = \$26,667 a year, not \$400,000 in one.
 
@@ -1228,13 +1276,19 @@ A covenant not to compete entered into in connection with buying an interest in 
 
 Before Section 197, a buyer could write off an intangible only if it could show how long the intangible would last, and goodwill could not be written off at all. So buyers put as much of the price as they could on things with a short life, and the IRS fought them over it.
 
-<RealExample logos="milwaukee-brewers" title="A team that was almost all players" />
+<RealExample logos="milwaukee-brewers" title="A team that was almost all players">
+
+<Picture name="baseball" />
 
 On April 1, 1970, a group led by Bud Selig bought the Seattle Pilots, a bankrupt baseball team, for \$10.8 million. Six days later the team played its first game as the Milwaukee Brewers. The contract put \$10.2 million of the price on 149 players, \$500,000 on the franchise, and \$100,000 on equipment and supplies. The players' contracts were written off over five years, about \$2 million a year, and the franchise not at all. The IRS said that the players were worth nothing. In 1984 a federal appeals court let the \$10.2 million stand ([Selig v. United States](https://static.case.law/f2d/740/html/0572-01.html)).
 
 Congress ended most of these fights in 1993 by giving nearly every purchased intangible the same 15 years. Sports teams were left out at first and came in for teams bought after October 22, 2004. Under today's rule, the players and the franchise would both take 15 years: \$10.7 million ÷ 15, or about \$713,000 a year, however the price was split between them.
 
+</RealExample>
+
 #### What a Company Builds Itself {/* #what-a-company-builds-itself */}
+
+<Picture name="megaphone" />
 
 A company amortizes the goodwill it buys, not the goodwill it earns. What it spends to build a good name, such as wages and advertising, is generally deducted as it is paid, so there is no cost left to amortize. The costs of a patent that it develops, including the lawyers' fees to get the patent, are research costs, under the rules below.
 
@@ -1280,6 +1334,8 @@ A license or permit from a government generally takes 15 years, even when the ta
 
 ### Research and Experimental Expenditures {/* #research-and-experimental-expenditures */}
 
+<Picture name="lab" />
+
 Starting with tax years beginning after 2024, **domestic** research and experimental expenditures, including software development costs, can again be **deducted currently** under new §174A. A taxpayer may instead elect to capitalize them and amortize them over at least 60 months. **Foreign** research costs must still be amortized over **15 years**, starting at the **midpoint** of the tax year in which they are paid or incurred, so the first year gets half a year's amortization. A taxpayer that capitalized domestic research costs in 2022 through 2024, as the law then required (over 5 years, also from the midpoint of the year), may deduct the unamortized balance in its first tax year beginning after 2024 or spread it over two years. A business that claims the research credit must coordinate it with the deduction.
 
 > **Example:** In 2026, Grizzly Inc. incurs \$450,000 of research costs at its U.S. laboratory and \$150,000 for research performed in Canada. It deducts the \$450,000 of domestic costs in 2026. The foreign costs are amortized at \$150,000 ÷ 15 = \$10,000 a year, and the first year gets half of that, \$5,000, for a 2026 deduction of **\$455,000**.
@@ -1310,6 +1366,8 @@ In 2026 Kodiak Media Inc. develops an app for its radio stations. It pays \$300,
 | Deduct the costs now, the general rule | All of it | \$300,000 |
 | Elect 60 months, from the month of first benefit | \$300,000 ÷ 60 × 3 | 15,000 |
 | Elect 10 years, from the year of the costs | \$300,000 ÷ 10 | 30,000 |
+
+<Picture name="app-phone" />
 
 The 60-month election can also be for a longer period, and it is made by the due date of the return, including extensions. It then applies to later years too, unless the IRS approves a change.
 
@@ -1409,6 +1467,8 @@ A franchise is a Section 197 intangible, amortized straight-line over 15 years, 
 ---
 
 ## Reviewing a Depreciation Schedule {/* #reviewing-a-depreciation-schedule */}
+
+<Picture name="two-forms" />
 
 The blueprint asks candidates to review a depreciation and amortization schedule against its source data and to resolve the discrepancies that tax software flags. A reviewer ties each addition to its invoice and placed-in-service date, checks every class, convention, and election against the rules in this chapter, and agrees the schedule to Form 4562 and the return. [How to Review a Depreciation Schedule](./how-to-review-a-depreciation-schedule.md) walks through that review, and [Review Exercise: Depreciation Schedule](./reviewing-a-depreciation-schedule.md) works a full exercise with planted errors, software messages, and a worked solution.
 

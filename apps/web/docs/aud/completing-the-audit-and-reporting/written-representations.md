@@ -5,6 +5,8 @@ description: "Management's representation letter: who signs, what it must say, i
 
 # Written Representations
 
+<Picture name="letter-desk" />
+
 Near the end of the audit, the auditor asks management to put in writing what it has said throughout the engagement: that it is responsible for the financial statements, that it has given the auditor everything relevant, that it knows of no fraud beyond what it has disclosed, and more. This **management representation letter** does not prove much on its own, but it puts management formally on record, and a refusal to sign it is one of the clearest warning signs an auditor can get. This chapter covers the purpose of written representations, who provides them, which ones are required, their date, and what happens when representations are doubtful or refused.
 
 For nonissuers, the standard is **AU-C 580**; for issuers, **AS 2805**.
@@ -31,9 +33,13 @@ table Management writes | The auditor still
 - We will hold this // bond to maturity | Looks at what it did // with earlier bonds
 ```
 
-<RealExample logos="dell" title="A signed letter that the SEC called false" />
+<RealExample logos="dell" title="A signed letter that the SEC called false">
+
+<Picture name="cookie-tin" />
 
 A signed letter can turn out to be wrong. In February 2003, Dell's letter to its auditor said that there were no material accounts "that have not been properly recorded in the accounting records underlying the consolidated financial statements." The [SEC's complaint](https://www.sec.gov/files/litigation/complaints/2010/comp21634-davis.pdf) of August 2010 called the letter's representations false, and said that Dell kept "cookie jar" reserves, extra liabilities that it could release to lift its profit in a bad quarter. In 2007, Dell had restated fiscal 2003 through 2006. It [settled](https://www.sec.gov/enforcement-litigation/litigation-releases/lr-21599) in 2010 and did not admit or deny the SEC's allegations.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-00849">
 
@@ -115,6 +121,8 @@ Some representations are required on every audit. They fall into a few groups.
 - it has provided the auditor with all relevant information and access, as agreed; and
 - all transactions have been recorded and are reflected in the financial statements.
 
+<Picture name="tip-box" />
+
 **Fraud and noncompliance.** Management represents that it:
 
 - acknowledges its responsibility for internal control to prevent and detect fraud;
@@ -175,6 +183,8 @@ The summary attached to the letter lists the misstatements the auditor accumulat
 
 Whether an item is a misstatement is the auditor's judgment, not management's. The auditor considers management's reasons, and unless they show that the item is not a misstatement after all, the auditor still includes it when it evaluates whether uncorrected misstatements are material, individually and in the aggregate. It also communicates the uncorrected misstatements to those charged with governance, as usual.
 
+<Picture name="warranty-fix" />
+
 **Example:** Kodiak Partners' summary lists four uncorrected misstatements totaling \$90,000, against materiality of \$200,000. Management agrees with three of them but argues that a \$40,000 understatement of its warranty liability is not a misstatement, because its own estimate is reasonable. The letter keeps the item on the summary and adds management's reasons for disagreeing. The auditor is not persuaded, evaluates all \$90,000, and concludes that the uncorrected misstatements are not material.
 
 ```drawing
@@ -214,6 +224,8 @@ When the auditor of an issuer audits internal control over financial reporting t
 - it did not use the auditor's procedures as part of the basis for its own assessment;
 - it has disclosed to the auditor all deficiencies in the design or operation of internal control that it identified, separately identifying those it believes are significant deficiencies or material weaknesses; and
 - it has described any fraud resulting in a material misstatement, and any other fraud involving senior management or other employees with significant roles in internal control.
+
+<Picture name="leaving" />
 
 Management also states whether deficiencies communicated in earlier years have been resolved and whether internal control changed significantly after year-end.
 
@@ -258,6 +270,8 @@ Failing to obtain the written representations AS 2201 requires, including manage
 ---
 
 ## Date and Periods Covered {/* #date-and-periods-covered */}
+
+<Picture name="calendar" />
 
 The representation letter is dated **as of the date of the auditor's report**, not the balance sheet date. That is the date through which the auditor performs subsequent events procedures, so management's representations need to cover the same period. A letter dated earlier leaves a gap, and the auditor would need an updated letter.
 
@@ -316,6 +330,8 @@ Under AU-C 580, the representation letter is dated as of the date of the auditor
 
 ### Doubts About Reliability {/* #doubts-about-reliability */}
 
+<Picture name="invoice" />
+
 If the auditor has concerns about the competence, integrity, or ethical values of management, or if a written representation is **inconsistent with other evidence**, the auditor performs procedures to resolve the matter. If it remains unresolved, the auditor reconsiders the assessment of management's integrity and the effect on the reliability of all representations and other evidence, and determines the possible effect on the opinion.
 
 Suppose that Panda Industries' letter says that every related party has been disclosed. Then the auditor learns from an invoice file that one of Panda's suppliers belongs to the CEO's sister, which nobody had mentioned. The immediate families of management are related parties, so the letter and the file disagree. The auditor cannot settle the matter by believing the letter. It asks management to identify every transaction with the supplier, tests those transactions, and considers whether the rest of the letter can be relied on.
@@ -353,6 +369,8 @@ Written representations are necessary but not sufficient evidence, and one that 
 ### Refusal to Provide Representations {/* #refusal-to-provide-representations */}
 
 If management does not provide one or more requested representations, the auditor discusses the matter with management, reevaluates management's integrity and the effect on the reliability of other representations and evidence, and determines the effect on the opinion.
+
+<Picture name="one-refuses" />
 
 The consequences depend on which representations are involved. If management will not provide the representations about **its responsibilities** (preparing the financial statements, maintaining internal control, providing information and access, and recording all transactions), or if the auditor concludes that those representations are unreliable because of serious doubts about management's integrity, the auditor **disclaims an opinion or withdraws** from the engagement. Without those representations, the foundation of the audit is missing. If management refuses some other representation, the auditor evaluates its importance; the result may be a qualified opinion or a disclaimer. AS 2805 reaches a similar result for issuers: a refusal is a scope limitation that precludes an unqualified opinion and is ordinarily sufficient to cause the auditor to disclaim or withdraw, although, depending on the representation and the circumstances, the auditor may conclude that a qualified opinion is appropriate.
 
@@ -395,6 +413,8 @@ Under AU-C 580, the representations about management's responsibilities are the 
 ---
 
 ## Other Engagements {/* #other-engagements */}
+
+<Picture name="letter" />
 
 Written representations are not limited to audits. Accountants obtain them in **reviews** of financial statements under the SSARSs and in **reviews of interim financial information**, and practitioners obtain them from the responsible party in attestation **examinations and reviews**. The content follows the same logic: management takes responsibility for the subject matter and confirms that it has provided all relevant information. Compilations and preparation engagements, which provide no assurance, do not require a representation letter.
 

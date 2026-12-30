@@ -5,6 +5,8 @@ description: "Why internal control has limits, how management overrides it, and 
 
 # Limitations of Controls and Management Override
 
+<Picture name="answer-keys" />
+
 Even an excellent system of internal control can fail. People make mistakes, employees can work together to get around a control, and the managers who designed the controls can simply decide not to follow them. That last limitation, **management override**, is serious enough that auditing standards treat it as a risk of material misstatement due to fraud on every audit, with specific procedures the auditor must always perform. This chapter explains the inherent limitations of internal control and how they affect the risk of material misstatement, then turns to management override: why it is always presumed, how it typically happens, the required audit procedures, and how it shapes the audit strategy and documentation.
 
 The governing standards are **AU-C 240** for nonissuers and **AS 2401** for issuers. The Auditing Standards Board has approved **SAS 151**, which will replace AU-C 240 for audits of periods ending on or after December 15, 2028. It is not eligible for testing before January 1, 2029, so study the current AU-C 240.
@@ -12,6 +14,8 @@ The governing standards are **AU-C 240** for nonissuers and **AS 2401** for issu
 ---
 
 ## Inherent Limitations of Internal Control {/* #inherent-limitations-of-internal-control */}
+
+<Picture name="sticky-notes" />
 
 Internal control can provide only **reasonable assurance**, because every system has limitations that no amount of design can remove:
 
@@ -70,6 +74,8 @@ Limitations in internal control raise the **risk of material misstatement**, and
 | **Financial statement level** | Pervasive weaknesses, such as management override or a weak tone at the top, can affect many accounts and assertions at once |
 | **Assertion level** | Specific weaknesses, such as inadequate segregation of duties in the revenue cycle, raise the risk for particular assertions, such as occurrence of revenue |
 
+<Picture name="boss" />
+
 In assessing the effect, the auditor considers whether compensating controls exist, how significant the weakness is to the financial statements, how likely it is to lead to a misstatement, and whether it creates an **opportunity for fraud**. When the control environment itself is weak (for example, when management shows disregard for controls or for ethics), the auditor treats it as a pervasive risk, because a poor tone at the top undermines every other component.
 
 **Example:** Bear Co.'s CFO alone selects the method, chooses the assumptions, and approves the final amount of the warranty liability, with no review by anyone else. The absence of oversight creates an opportunity for management to bias the estimate, so the auditor assesses a higher risk of material misstatement for the **valuation** of the warranty liability.
@@ -98,6 +104,8 @@ Limitations in internal control raise the risk of material misstatement at two l
 **Management override** is management's ability to manipulate accounting records and prepare fraudulent financial statements by overriding controls that otherwise appear to be operating effectively. It cannot be prevented by the control system, because management sits above the system.
 
 AU-C 240 and AS 2401 recognize that the risk of management override is present in **every entity**. Although its level varies from entity to entity, the risk is a risk of material misstatement due to fraud and therefore a **significant risk**. Unlike the presumed fraud risk in revenue recognition, which the auditor may conclude does not apply in particular circumstances, the risk of management override cannot be set aside. Several reasons explain why the standards take this position: management controls the system and knows its weaknesses, override can happen at any time and in unpredictable ways, and the major frauds of recent decades have almost always involved it.
+
+<Picture name="around-gate" />
 
 Management override is different from a control deficiency. A deficiency means a control is poorly designed or not operating. Override means the control works for everyone else, and management deliberately goes around it.
 
@@ -142,6 +150,8 @@ Management override is different from a control deficiency. A deficiency means a
 Not every departure from a prescribed control is override. COSO distinguishes **management override**, the overruling of prescribed policies or procedures for an illegitimate purpose (personal gain, or making the entity's financial condition or compliance status look better than it is), from **management intervention**, a departure from prescribed policies or procedures for a legitimate purpose. Intervention is often necessary, because routine controls are built for routine transactions, and a nonrecurring or nonstandard transaction might be handled badly if the system were left to process it alone.
 
 What separates the two is the purpose, and the way the departure is handled usually reveals it. Legitimate intervention is done in the open: the reason is documented, the action is approved by someone with the authority to approve it, and the people who should know about it are told. Override is usually concealed, comes with little or no explanation, often falls near the end of a period, and is aimed at a reported result or a personal benefit.
+
+<Picture name="courthouse" />
 
 **Example:** A court orders Bear Co. to pay a \$250,000 settlement within two days, but the normal disbursement cycle takes a week. The CFO approves a manual wire transfer outside the usual process, documents the court order and the reason for the exception, and reports it to the audit committee. That is intervention. Had the CFO instead told the accounting staff to leave the settlement out of the year's records and to tell no one, it would be override.
 
@@ -198,9 +208,11 @@ Management may record fictitious or unsupported journal entries, often near the 
 
 **Example:** At the CFO's direction, a Grizzly Industries accountant records a \$2.4 million entry on December 31, debiting accounts receivable and crediting revenue. The entry has no invoice, customer order, or shipping record behind it. Its only purpose is to reach the annual revenue target.
 
-<RealExample logos="adm" title="Rebates inside the company, to reach a target" />
+<RealExample logos="adm" title="Rebates inside the company, to reach a target">
 
 Adjustments that start from a target also happen inside a company. Archer-Daniels-Midland (ADM) had told investors that its Nutrition business would grow fast, and some managers' bonuses depended on it. In January 2026, the [SEC found](https://www.sec.gov/files/litigation/admin/2026/33-11403.pdf) that when Nutrition was about to miss, executives had ADM's other businesses give it rebates and lower prices, some on sales already on the books, "to arrive at a pre-determined financial objective." ADM reported that Nutrition's operating profit grew 20% in 2021. Without the adjustment, it would have been 17%. The changes moved profit between ADM's own businesses and did not change its total. ADM settled without admitting or denying the findings.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-00321">
 
@@ -280,6 +292,8 @@ Bias often shows up as a pattern rather than in a single estimate: each estimate
 
 ### Significant Unusual Transactions {/* #significant-unusual-transactions */}
 
+<Picture name="empty-front" />
+
 Management may enter into transactions outside the normal course of business, or otherwise unusual, that achieve a reporting result or hide the substance of what happened. Warning signs include an overly complex structure, little discussion with the board, more attention to the accounting result than to the economics, and counterparties that are related parties or have little substance.
 
 **Example:** In December, Ursa Security sells its headquarters building to an entity controlled by the CEO's brother-in-law, at a price well above market value. The sale produces a large gain that offsets the year's operating losses, and there is no apparent business reason for it.
@@ -304,6 +318,8 @@ Significant unusual transactions are outside the normal course of business or ot
 ### Other Override Techniques {/* #other-override-techniques */}
 
 The three methods above are the ones the required procedures target, but AU-C 240 lists other techniques management can use to override controls. Management can **omit, advance, or delay** the recognition of transactions and events that occurred during the period, for example by keeping the books open after year-end so that January shipments are recorded as December sales, or by holding December vendor invoices until January. It can **conceal or fail to disclose** facts that affect the amounts recorded, such as a side agreement that lets a customer return goods it cannot resell. And it can enter into complex transactions structured to misrepresent the entity's financial position or performance, or alter the records and terms of significant and unusual transactions.
+
+<Picture name="side-letter" />
 
 Each technique calls for a response aimed at it. Timing manipulation is tested through cutoff procedures: comparing the shipping dates of sales recorded in the last days of the year with the dates they were recorded, reviewing returns and credit memos issued after year-end, and examining payments made after year-end for liabilities that belonged in the old year. Side agreements are hard to find in the entity's own records, because keeping them out of the records is the point. So the auditor goes outside the entity, confirming the relevant terms of significant sales directly with customers, including the absence of side agreements, and asks people outside accounting, such as sales staff, about unusual terms.
 
@@ -351,6 +367,8 @@ Because the risk of management override exists on every audit, AU-C 240 and AS 2
 
 ### 1. Test the Appropriateness of Journal Entries and Other Adjustments {/* #1-test-the-appropriateness-of-journal-entries-and-other-adjustments */}
 
+<Picture name="books-close" />
+
 The auditor:
 
 - obtains an understanding of the financial reporting process and the controls over journal entries and other adjustments;
@@ -390,9 +408,13 @@ Journal entry testing works best when management cannot predict it. Varying the 
 
 :::
 
-<RealExample logos="healthsouth" title="Why small entries need testing too" />
+<RealExample logos="healthsouth" title="Why small entries need testing too">
+
+<Picture name="fake-equipment" />
 
 HealthSouth, which ran surgery and rehabilitation centers, shows what a predictable test invites. In a [complaint filed in March 2003](https://www.sec.gov/litigation/complaints/comphealths.htm), the SEC alleged that the company had overstated its earnings by at least \$1.4 billion since 1999, with made-up journal entries. Many of them, it said, put fake property and equipment on the books of one center after another, in a different amount at each. The people who made the entries allegedly knew that the auditors asked only about additions above a certain dollar amount, and were "careful not to exceed the threshold." An auditor who also tests some small entries, and changes the selection from year to year, leaves no such safe place. The company has long been under other management and is now called Encompass Health.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-00326">
 
@@ -466,6 +488,8 @@ The population for journal entry testing is wider than the general ledger. Conso
 
 ### 2. Review Accounting Estimates for Bias {/* #2-review-accounting-estimates-for-bias */}
 
+<Picture name="telescope" />
+
 The auditor evaluates whether the judgments and decisions management made in developing significant estimates indicate possible bias, even if each estimate is individually reasonable. If they do, the auditor reevaluates the estimates taken as a whole. The auditor also performs a **retrospective review**, comparing the judgments and assumptions behind significant estimates in the prior year's financial statements with how things actually turned out.
 
 The retrospective review is not a second look at last year's audit. An estimate made with the information available at the time can turn out differently without having been wrong, so a single difference does not mean the prior-year statements were misstated. What the review looks for is a pattern, such as estimates that consistently turn out too low, that suggests management is shading its current estimates as well.
@@ -490,6 +514,8 @@ AU-C 240 requires a retrospective review of the judgments and assumptions behind
 </MultipleChoice>
 
 ### 3. Evaluate the Business Rationale for Significant Unusual Transactions {/* #3-evaluate-the-business-rationale-for-significant-unusual-transactions */}
+
+<Picture name="review-talk" />
 
 For significant transactions outside the normal course of business or that otherwise seem unusual, the auditor evaluates whether the business rationale (or its absence) suggests that the transactions were entered into to engage in fraudulent financial reporting or to conceal misappropriation of assets. The auditor considers whether the terms are consistent with arm's-length dealing and whether related parties or entities with little substance are involved.
 
@@ -566,6 +592,8 @@ For a significant unusual transaction, the auditor evaluates whether the busines
 ---
 
 ## Effect on the Overall Audit Strategy {/* #effect-on-the-overall-audit-strategy */}
+
+<Picture name="search" />
 
 The three required procedures are a floor, not a ceiling. When the risk of override is higher than usual, for example because of new management, intense pressure to meet targets, or weak oversight by the board, the auditor adjusts the **nature, timing, and extent** of procedures.
 

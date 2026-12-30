@@ -5,6 +5,8 @@ description: "A worked not-for-profit statement of financial position, from the 
 
 # Worked Example: NFP Statement of Financial Position
 
+<Picture name="nature-center" />
+
 A not-for-profit's statement of financial position looks like a business balance sheet with one important change: where a business reports owners' equity, a nongovernmental not-for-profit entity (NFP) reports **net assets**, split by whether donors have restricted them. The FAR blueprint asks you to prepare one from a trial balance and supporting documents, adjust it to correct errors, and spot amounts that disagree with the source records, which is the shape of a task-based simulation. This chapter works one from start to finish: a short recap of what the statement must show, a trial balance and eight supporting documents for a wildlife sanctuary, an adjusting entry for each error, the finished statement and its liquidity note, and the checks and traps that catch candidates. The underlying rules are in [Not-for-Profit Accounting](./not-for-profit-accounting.md).
 
 ---
@@ -16,7 +18,7 @@ The statement of financial position (ASC 958-210, as amended by ASU 2016-14) giv
 - **Net assets without donor restrictions**, including any amounts the governing board has designated for a purpose. A board designation is an internal decision the board can reverse, so it never moves resources into the restricted class. Designations may be shown on the face of the statement or in the notes.
 - **Net assets with donor restrictions**, including purpose restrictions, time restrictions (such as the implied time restriction on a pledge due in a later period), and perpetual endowments. The nature and amounts of the restrictions are disclosed on the face or in the notes.
 
-<RealExample logos="wikipedia, american-heart-association" title="With and without donor restrictions" />
+<RealExample logos="wikipedia, american-heart-association" title="With and without donor restrictions">
 
 The mix depends on the donors. On June 30, 2026, the Wikimedia Foundation, the nonprofit behind Wikipedia, had [about \$329 million of net assets](https://upload.wikimedia.org/wikipedia/foundation/b/b3/Wikimedia_Foundation_FY26_Audit_Report_Final.pdf), nearly all of it without donor restrictions. The American Heart Association had [about \$1.59 billion](https://www.heart.org/-/media/Annual-Report/2025-2026-Annual-Report-Files/FY_25_26_American_Heart_Association_Audited_Financial_Statements.pdf?sc_lang=en), and more than half of it came with donor restrictions. The percentages are our own arithmetic:
 
@@ -31,6 +33,10 @@ stack max=100 The American Heart Association
 - gray 43 43% ;; Without donor restrictions
 - green 57 57% ;; With donor restrictions
 ```
+
+</RealExample>
+
+<Picture name="cash" />
 
 Liquidity shows up in two places. The statement or its notes show how near each asset is to cash and each liability to payment: most NFPs sequence assets and liabilities in that order, and some classify them as current and noncurrent instead. Cash and other assets that donors have limited to long-term purposes, such as an endowment gift, are kept apart from cash available for current use. Then every NFP discloses, in the notes (ASC 958-210-50), qualitative information on how it manages its liquid resources and quantitative information on the financial assets available to meet cash needs for general expenditures within one year of the balance sheet date.
 
@@ -83,6 +89,8 @@ Grizzly Wildlife Fund runs a sanctuary that rescues and rehabilitates injured be
 | Fundraising expense | 110,000 | |
 | **Totals** | **\$4,789,000** | **\$4,789,000** |
 
+<Picture name="level-but-wrong" />
+
 A balanced trial balance proves only that debits equal credits. The year-end file holds eight documents, and each one reveals a problem:
 
 1. **Pledge agreement.** On December 31, 2026, Panda Industries signed an unconditional pledge of \$300,000 toward a new bear enclosure, payable \$100,000 on each December 31 from 2027 through 2029. The bookkeeper debited pledges receivable and credited contributions with donor restrictions for \$300,000. The controller expects 5% of the pledge to go uncollected and discounts pledges at 5%. The present value factors at 5% are 0.9524, 0.9070, and 0.8638 for one, two, and three years, or 2.7232 in total.
@@ -93,6 +101,8 @@ A balanced trial balance proves only that debits equal credits. The year-end fil
 6. **Gift agreement.** On December 22, the Ursa Family Trust gave \$200,000 in cash to establish a permanent endowment, with the investment return to be used for animal care. The cash sits in Grizzly's bank account awaiting investment, and the bookkeeper credited contributions without donor restrictions.
 7. **Equipment invoice.** A \$50,000 gift received in 2025, still included in net assets with donor restrictions, was restricted to buying a digital X-ray unit. In September 2026 Grizzly bought one for \$58,000 and placed it in service. The bookkeeper recorded the purchase but no release of the restriction.
 8. **Board minutes.** In June the board designated \$150,000 of investments as a reserve for buying more land. The bookkeeper recorded the designation by debiting net assets without donor restrictions and crediting net assets with donor restrictions.
+
+<Picture name="jar-tagged" />
 
 Apart from these items, net assets with donor restrictions consist of \$20,000 left from a gift for the rescue program and a \$40,000 gift for education programs received in 2026. Both are unspent and held in cash.
 
@@ -180,6 +190,8 @@ An unconditional promise collected over several years is measured at the present
 </MultipleChoice>
 
 #### Pledges Due Within One Year {/* #pledges-due-within-one-year */}
+
+<Picture name="pledge-promise" />
 
 Discounting matters for a pledge collected over several years. For a pledge the NFP expects to collect within one year, the standards allow a simpler measure: **net realizable value**, the amount the NFP expects to collect, without discounting, because for so short a period that amount is a reasonable estimate of fair value. The allowance for uncollectible amounts still applies; only the discount is dropped.
 
@@ -290,6 +302,8 @@ Kodiak's promise contains both a **barrier** (accreditation by a set date) and a
 Dr. Contributions without donor restrictions[r] 60,000
     Cr. Refundable advance[l] 60,000
 ```
+
+<Picture name="far/15.8/art-museum" />
 
 A conditional promise can be large and still not be on the books. In its 2025 fiscal year, the Art Institute of Chicago was promised \$75.0 million for the future construction of its campus, if it meets certain targets. Until it does, none of that is revenue. The note in its [June 30, 2026, financial statements](https://www.artic.edu/files/08b5946c-3681-4e37-bb18-c39f30c16606/2026TheArtInstituteofChicago1FS.pdf) tells readers about promises like this one, which "have not yet been recorded as revenue, since the donor-imposed conditions have not yet been met." That is the same treatment as Kodiak's unpaid \$60,000: nothing in the statements, and a description in the notes.
 
@@ -407,6 +421,8 @@ Dues that buy benefits of roughly equal value are an exchange transaction under 
 
 #### Dues That Exceed the Value of Benefits {/* #dues-that-exceed-the-value-of-benefits */}
 
+<Picture name="far/15.6/members-gate" />
+
 Grizzly's dues buy benefits worth about what members pay, so they are entirely an exchange. Many NFPs also sell higher levels of membership whose price is well above the value of what members receive. Those dues are part exchange and part contribution, and the NFP splits them. The part equal to the fair value of the benefits is exchange revenue, earned over the membership period under ASC 606. The excess is a contribution, recognized when it is received, and it is without donor restrictions unless the member restricts it.
 
 Suppose Bruin Community Foundation sells a patron membership for \$500 a year whose benefits are worth about \$100. When 40 patrons join on July 1, Year 1, Bruin receives \$20,000:
@@ -438,6 +454,8 @@ Dues worth more than the benefits they buy are part exchange and part contributi
 </MultipleChoice>
 
 ### 6. Perpetual Endowment {/* #6-perpetual-endowment */}
+
+<Picture name="coin-sprout" />
 
 A gift that the donor requires to be held in perpetuity is a contribution with donor restrictions in the year it is received, however the cash is later invested (ASC 958-605 and ASC 958-205). Two entries fix the error. The first moves the revenue to the right class. The second separates the cash, because cash that a donor has limited to a long-term purpose may not be reported with cash available for current use (ASC 958-210-45).
 
@@ -490,6 +508,8 @@ A perpetual endowment gift is a contribution with donor restrictions when it is 
 #### Term Endowments {/* #term-endowments */}
 
 Not every endowment is permanent. In a **term endowment**, the donor requires the gift to be invested for a stated period, or until a stated event, after which the principal may be spent, either for any purpose or for one the donor names. Until the term ends, the gift is in net assets with donor restrictions. Like a permanent endowment, it is kept apart from cash available for current use and left out of the financial assets available for general expenditures, and its investment return stays with donor restrictions until the board appropriates it for spending.
+
+<Picture name="calendar" />
 
 When the term ends, the restriction on the principal expires. The principal is released to net assets without donor restrictions, unless the donor named a purpose for it, in which case it stays restricted until it is spent for that purpose. Suppose a donor gives Bruin Community Foundation \$100,000 on January 1, Year 1, to be invested for five years, after which Bruin may use it for any purpose. Bruin reports a \$100,000 contribution with donor restrictions in Year 1 and releases the \$100,000 on January 1, Year 6, when the five years are up.
 
@@ -546,6 +566,8 @@ A purpose restriction expires when the NFP spends the money for the purpose. For
 
 #### When the Donor Says How Long {/* #when-the-donor-says-how-long */}
 
+<Picture name="nature-truck" />
+
 The placed-in-service rule applies only when the donor is silent about how long the asset must be used. If the donor requires the asset, or an asset bought with the gift, to be used for a stated period, the restriction does not expire when the asset goes into service. It expires over the period the donor named, so the NFP releases part of it each year. When that period matches the asset's useful life, each year's release equals the year's depreciation on the restricted amount, so the depreciation, an expense of the without donor restrictions class, is matched by an equal release.
 
 Suppose the donor of the X-ray gift had required Grizzly to use the unit in its rescue program for its whole ten-year useful life. Grizzly would release \$5,000 a year, a tenth of the \$50,000 gift, starting with the few months the unit was in service in 2026. Entry 7 would release only those months' share instead of all \$50,000, and most of the gift would still be in net assets with donor restrictions at December 31, 2026.
@@ -580,6 +602,8 @@ A gift of a long-lived asset that the donor requires to be used for a stated per
 </MultipleChoice>
 
 #### When Other Money Paid the Bill {/* #when-other-money-paid-the-bill */}
+
+<Picture name="check" />
 
 The invoice in entry 7 was easy to match with its gift. Often there is no such match, because the NFP paid the bill from its general account while the gift sat in an account of its own. The restriction can still be met. When an NFP incurs an expense for a purpose, and net assets with and without donor restrictions are both available for that purpose, the expense meets the donor's restriction, up to the amount of the expense (ASC 958-205-45-11). Which bank account paid does not matter. There are two limits:
 
@@ -772,6 +796,8 @@ Grizzly sequences assets by nearness to cash and liabilities by nearness to paym
 | **Total net assets** | **2,646,704** |
 | **Total liabilities and net assets** | **\$3,227,704** |
 
+<Picture name="forest-lot" />
+
 Land, buildings, and equipment are \$430,000 of land (including the donated acres) plus \$1,400,000 of buildings and equipment, less \$480,000 of accumulated depreciation. If Grizzly classified its statement as current and noncurrent instead, the present value of the 2027 installment it expects to collect (\$95,000 × 0.9524 = \$90,478) would be a current asset and the other \$168,226 of the pledge noncurrent.
 
 The notes describe the donor restrictions behind the \$518,704:
@@ -832,6 +858,8 @@ stack max=3227704 Total assets: $3,227,704
 - gray 668704 $668,704 ;; Limited by donors // or by the board
 - (hatch) 1365000 $1,365,000 ;; Not financial assets: // property and prepaid expenses
 ```
+
+<Picture name="university" />
 
 The gap can be far wider. On June 30, 2026, Yale University had \$69.5 billion of assets and an endowment of \$53.3 billion. Donors had restricted \$43.2 billion of the endowment. The other \$10.1 billion was money that Yale's own board had chosen to treat as endowment, and nearly all of it is reported without donor restrictions. The liquidity note in [its audited statements](https://your.yale.edu/media/4641/download?inline) puts the financial assets available for general expenditures within one year at \$4.7 billion.
 
@@ -904,11 +932,15 @@ The note starts from financial assets: \$250,000 + \$30,000 + \$40,000 + \$100,0
 
 ## Checks and Common Traps {/* #checks-and-common-traps */}
 
+<Picture name="magnifier" />
+
 **Make everything tie.** Total assets must equal total liabilities plus total net assets (\$3,227,704). The restriction detail in the notes must add to net assets with donor restrictions, and the liquidity table must start from the financial assets on the face of the statement. On a simulation, a mismatch between any two of these is usually the discrepancy you are meant to find.
 
 **Board-designated is still without donor restrictions.** A board vote, however formal, is an internal limit. If an answer choice puts a quasi-endowment or a building reserve in net assets with donor restrictions, it is wrong. The reverse error matters just as much: a donor's endowment gift recorded as unrestricted overstates resources the board can spend.
 
 **Report total net assets.** An NFP has no owners' equity, retained earnings, or other comprehensive income. The statement must show each class and the total, and unrealized gains on investments run through the statement of activities.
+
+<Picture name="hurdles" />
 
 **Conditional is not the same as restricted.** A condition needs a barrier plus a right of return or release, and cash received before the barrier is met is a refundable advance, a liability. A restriction only limits how or when the money is used; it changes the class of net assets but not the timing of the revenue. Panda's pledge is unconditional and restricted; Kodiak's grant is conditional and, once earned, unrestricted.
 

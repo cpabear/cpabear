@@ -5,6 +5,8 @@ description: "The ten types of accounts, from assets to contra-equity, with thei
 
 # Types of Accounts
 
+<Picture name="ledger" />
+
 Every transaction a business makes, from selling a product to paying a utility bill, is recorded in accounts. To keep that data organized, accountants classify every account into one of ten types: asset, contra-asset, liability, contra-liability, equity, contra-equity, revenue, expense, gain, and loss. For the Financial Accounting and Reporting (FAR) section of the CPA Exam, you need to know which type each line of a journal entry belongs to, because the type tells you the account's normal balance and which financial statement it appears on. This chapter walks through the balance sheet types first, then the income statement types, and ends with a table of normal balances.
 
 ---
@@ -21,6 +23,8 @@ A cash sale increases an asset (Cash) and a revenue account:
 Dr. Cash[a] 1,000
     Cr. Sales Revenue[r] 1,000
 ```
+
+<Picture name="coffeetruck" />
 
 The words mean only left and right. A **debit** (Dr.) is an amount on the left side of an account, and a **credit** (Cr.) is an amount on the right side. An asset goes up on the left. Suppose Grizzly Inc. opens a coffee truck. Its owners pay \$10,000 for stock, a bank lends it \$6,000, and it pays \$8,000 for the truck. Drawn as a T, its Cash account has the money that came in on the left and the money that went out on the right:
 
@@ -41,9 +45,11 @@ tacct Cash
 
 A **contra-asset** account has a credit balance, the opposite of an asset, and reduces the carrying amount of a related asset. **Accumulated Depreciation** holds the total depreciation recorded to date on an asset such as Equipment. The **Allowance for Credit Losses** (often called the allowance for doubtful accounts) holds the estimated amount of Accounts Receivable that the company does not expect to collect. Keeping these amounts in separate accounts lets the balance sheet show both the original amount and the reduction.
 
-<RealExample logos="wells-fargo" title="A bank's loans, less its allowance" />
+<RealExample logos="wells-fargo" title="A bank's loans, less its allowance">
 
 Wells Fargo's balance sheet does this on a large scale. At the end of 2025, its loans came to about \$986 billion. On the next line the bank subtracts an allowance for loan losses of about \$14 billion, the part it does not expect to collect, and it reports net loans of about \$972 billion ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/72971/000007297126000133/R5.htm)).
+
+</RealExample>
 
 ### Liabilities {/* #liabilities */}
 
@@ -116,6 +122,8 @@ $$
 \text{Assets} = \text{Liabilities} + \text{Equity}
 $$
 
+<Picture name="scale" />
+
 Each total is measured net of its contra accounts: assets after accumulated depreciation and the allowance for credit losses, liabilities after any discount, and equity after treasury stock. Every transaction keeps the equation in balance, because every journal entry has equal debits and credits. Borrowing \$10,000 from a bank raises assets and liabilities by \$10,000; paying a supplier lowers both; buying equipment for cash swaps one asset for another and changes no total.
 
 Go back to Grizzly Inc.'s coffee truck. Its cash and its truck are \$16,000 of assets, and the other side of the equation says where they came from:
@@ -178,6 +186,8 @@ By the accounting equation, equity rose by the increase in assets less the incre
 
 #### Contra-Revenue Accounts {/* #contra-revenue-accounts */}
 
+<Picture name="coffee-line" />
+
 Revenue can have contra accounts as well. A **contra-revenue** account has a debit balance and reduces a revenue account, so the records keep both the gross amount billed and the reductions from it. The usual examples are **Sales Returns and Allowances**, for goods customers send back and price reductions they accept for damaged or wrong goods, and **Sales Discounts**, for reductions customers earn by paying early. The income statement reports **net sales**: gross sales less returns, allowances, and discounts.
 
 When a customer agrees to keep a damaged \$2,000 shipment in exchange for a \$300 price reduction, Bear Co. issues a credit memo and records:
@@ -222,6 +232,8 @@ Contra-revenue accounts have debit balances and reduce gross sales to net sales:
 An **expense** is a cost of carrying out those central operations. Examples include **Salaries Expense**, **Rent Expense**, **Utilities Expense**, and **Cost of Goods Sold** (the cost of the inventory that was sold).
 
 ### Gains and Losses {/* #gains-and-losses */}
+
+<Picture name="old-coffeetruck" />
 
 **Gains** and **losses** are increases and decreases in equity from peripheral or incidental transactions, events outside the company's primary business. The classic example is selling a used asset. If a company sells a delivery van with a book value of \$6,000 for \$8,000, it records a \$2,000 gain. If it sells the same van for \$5,000, it records a \$1,000 loss. Other examples include amounts received or paid to settle a lawsuit and impairment losses (write-downs of assets whose carrying amounts are no longer recoverable).
 
@@ -304,6 +316,8 @@ Only a short list of items goes to OCI: here, the \$4,000 unrealized gain on ava
 
 ### Closing Entries {/* #closing-entries */}
 
+<Picture name="wipe-board" />
+
 Revenue, expense, gain, and loss accounts measure one year's performance, so each starts the year at zero. They are **temporary** (or nominal) accounts. At year-end, **closing entries** move their balances into retained earnings: each revenue and gain account is debited for its balance, each expense and loss account (and each contra-revenue account) is credited for its balance, and the difference, the year's net income, lands in retained earnings. Many companies route these entries through a clearing account, **Income Summary**, whose balance after closing equals net income, and then close it to retained earnings. Dividends (or, in a partnership or proprietorship, drawings) are temporary too, but they are closed directly to retained earnings or the owners' capital accounts, never through income summary, because they are distributions to owners, not part of income.
 
 Balance sheet accounts, including contra accounts such as accumulated depreciation and treasury stock, are **permanent** (or real) accounts. Their balances carry into the next year.
@@ -357,6 +371,8 @@ Each account type has a **normal balance**: the side (debit or credit) that incr
 | Gain | Credit | Income statement |
 | Loss | Debit | Income statement |
 
+<Picture name="teacher" />
+
 You do not have to memorize the table, because the accounting equation explains it. Assets are on the left of the equals sign, so they go up on the left, with a debit. Liabilities and equity are on the right of it, so they go up on the right, with a credit. Revenues and gains make equity larger, so they go up on the same side as equity. Expenses and losses make it smaller, so they go up on the other side. And a contra account goes up on the opposite side from the account it reduces.
 
 ```drawing
@@ -404,9 +420,11 @@ buckets h=190
   - It goes up with __a credit__
 ```
 
-<RealExample logos="wells-fargo" title="What a bank owes its depositors" />
+<RealExample logos="wells-fargo" title="What a bank owes its depositors">
 
 Deposits are the largest thing Wells Fargo owes. They were about \$1.43 trillion of its \$1.97 trillion of liabilities at the end of 2025 ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/72971/000007297126000133/R5.htm)).
+
+</RealExample>
 
 This classification is the foundation for the rest of FAR. Once you know the type of every account in an entry, you know how each one increases and decreases and where it appears in the financial statements. That lets you reason through journal entries instead of memorizing them.
 

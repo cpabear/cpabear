@@ -5,6 +5,8 @@ description: "Interim reviews: inquiry and analytical procedures, the review rep
 
 # Review of Interim Financial Information
 
+<Picture name="one-quarter" />
+
 Public companies report every quarter, and many private companies give quarterly statements to lenders or owners. Auditing each quarter would be slow and expensive, so the auditor of the annual statements is often engaged to **review** the interim financial information instead. A review provides **limited assurance**: the auditor does not give an opinion, but reports whether anything came to light suggesting the information needs material changes. This chapter covers the standards and when they apply, the procedures, the communications and report, modifications to the report, the link to the annual audit, and the differences between the AICPA and PCAOB standards.
 
 ---
@@ -81,6 +83,8 @@ A review of interim financial information is substantially narrower than an audi
 
 ### Agreeing on the Terms of the Review {/* #agreeing-on-the-terms-of-the-review */}
 
+<Picture name="signing" />
+
 Because a review is so much narrower than an audit, the auditor establishes an understanding with management, and with those charged with governance when appropriate, about the terms of the engagement, and documents it in writing, usually in an engagement letter. The understanding covers the objective of the engagement, management's responsibilities, the auditor's responsibilities, and the limitations of the engagement.
 
 The limitations are the part most likely to be misunderstood. A review does not provide a basis for expressing an opinion on the interim information, and it is not designed to provide assurance on internal control or to identify significant deficiencies or material weaknesses. The auditor is still responsible for communicating any significant deficiencies or material weaknesses that come to its attention, to management and those charged with governance. Management, for its part, is responsible for the interim information, for internal control over financial reporting, for making its records and personnel available, and for providing written representations.
@@ -110,6 +114,8 @@ The auditor establishes an understanding with management about the objective of 
 
 The review rests on an **understanding of the entity and its environment, including its internal control** over both annual and interim financial reporting. The auditor uses that understanding, largely carried over from the annual audit and updated for changes, to identify the kinds of misstatements that could occur and to choose the procedures. This is a key difference from a review of financial statements under the SSARSs, where the accountant is not required to understand internal control.
 
+<Picture name="exhibits" />
+
 The core procedures are:
 
 - **Analytical procedures**, comparing the interim information with the corresponding prior interim period and the immediately preceding period, with budgets or forecasts, and with expected relationships among accounts (such as gross margin or the ratio of payroll expense to headcount), and investigating unexpected results.
@@ -121,7 +127,9 @@ The core procedures are:
 
 **Example:** While reviewing Bear Co.'s third-quarter information, the auditor notices that the gross margin fell from 42% in the third quarter of last year to 28%. That is far outside what the auditor expected, so the auditor asks management why. Management explains that Bear Co. wrote down a product line it discontinued in August. The auditor reads the board minutes approving the discontinuance and agrees the write-down to the accounting records, and the explanation holds up.
 
-<RealExample logos="delta" title="Higher revenue, and lower operating income" />
+<RealExample logos="delta" title="Higher revenue, and lower operating income">
+
+<Picture name="plane" />
 
 Delta Air Lines gives a real quarter to compare. From July through September 2026, its revenue rose 21% over the same quarter of 2025, but its operating income fell 14% (we worked them out from its [Form 10-Q](https://www.sec.gov/Archives/edgar/data/27904/000002790426000038/dal-20260930.htm)). The biggest jump in its costs was fuel, from \$2.6 billion to \$4.4 billion, and a reviewer would ask about that. The filing includes the auditor's review report, dated nine days after the quarter ended. Its conclusion has the usual words: "we are not aware of any material modifications that should be made."
 
@@ -136,6 +144,8 @@ columns h=420 $ stacked
 - July to September 2026 | $1.5 | $18.7
 small Billions of dollars. Delta, Form 10-Q, third quarter of 2026
 ```
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-01094">
 
@@ -174,6 +184,8 @@ A review under AU-C 930 is performed by the entity's auditor and rests on an und
 ### Evaluating Management's Answers {/* #evaluating-managements-answers */}
 
 Inquiry is the heart of a review, but the auditor does not simply record what management says. The auditor is **not required to corroborate** management's responses with other evidence, which would turn the review into an audit. It does consider whether the responses are **reasonable and consistent** with the results of the other review procedures and with what it knows about the entity's business and its internal control. An answer that fits the analytical results and the auditor's knowledge can be accepted; one that conflicts with them cannot.
+
+<Picture name="review-talk" />
 
 When the auditor becomes aware of information that leads it to believe the interim information may not conform with the applicable framework in all material respects, it makes **additional inquiries or performs other procedures** it considers appropriate, enough to give it a basis for reporting whether it is aware of any material modifications that should be made. These procedures may go beyond the usual inquiry and analysis, such as reading a contract or correspondence with lawyers, because the auditor cannot issue a review report over a problem it has seen and not resolved.
 
@@ -255,6 +267,8 @@ Under AU-C 930, when the auditor believes a material modification should be made
 ---
 
 ## The Review Report {/* #the-review-report */}
+
+<Picture name="report" />
 
 The review report includes:
 
@@ -354,6 +368,8 @@ The auditor evaluates uncorrected misstatements individually and in the aggregat
 
 ### An Incomplete Review {/* #an-incomplete-review */}
 
+<Picture name="shrug" />
+
 A review is not modified for a scope limitation the way an audit opinion is. If the auditor cannot complete the review, for example because management will not answer key inquiries or provide written representations, the review is incomplete and the auditor **does not issue a review report**. The auditor communicates the reasons to management and those charged with governance.
 
 With the rule for a departure from the framework, that makes two questions about the report:
@@ -416,6 +432,8 @@ Under either set of standards, the report may also emphasize another matter, suc
 ---
 
 ## Relationship to the Annual Audit {/* #relationship-to-the-annual-audit */}
+
+<Picture name="audit" />
 
 The review and the annual audit feed each other. The auditor's knowledge from the audit shapes the review procedures, and what the auditor learns in each quarterly review, such as misstatements found, control deficiencies, unusual transactions, or worsening going concern conditions, goes into the risk assessment for the year-end audit. The review is not a partial audit, though. Quarterly reviews do not reduce the evidence the auditor needs at year-end except to the extent the auditor uses what was learned to plan the audit.
 
@@ -485,6 +503,8 @@ The SEC requires an issuer's interim statements in each Form 10-Q to be reviewed
 </MultipleChoice>
 
 ### Other Information in the Form 10-Q {/* #other-information-in-the-form-10-q */}
+
+<Picture name="notes-check" />
 
 A Form 10-Q holds more than the interim financial statements. Management's discussion and analysis (MD&A) and other items surround them, and an MD&A that contradicts the reviewed statements would mislead the readers the review is meant to serve. Under AS 4105, the auditor **reads the other information** in documents that contain the reviewed interim financial information and considers whether that information, or the manner of its presentation, is materially inconsistent with the interim financial information.
 

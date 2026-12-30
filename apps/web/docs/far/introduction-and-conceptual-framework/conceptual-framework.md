@@ -5,6 +5,8 @@ description: "The FASB Conceptual Framework: qualitative characteristics, elemen
 
 # Conceptual Framework for Financial Reporting
 
+<Picture name="old-contract" />
+
 The **FASB Conceptual Framework** is the set of objectives and fundamental concepts that the Financial Accounting Standards Board (FASB) uses to develop accounting standards. Think of it as the constitution of financial reporting: it does not prescribe specific rules, but every topic in the Accounting Standards Codification (ASC) is built on it, and preparers can use it to reason through transactions that no standard addresses. On the exam, the framework shows up in direct definition questions and, more quietly, as the logic behind classification answers. This chapter follows the framework's own order: the objective of reporting, the qualities that make information useful, the elements, recognition and measurement, and finally the assumptions and principles that sit underneath them.
 
 ## The Concepts Statements {/* #the-concepts-statements */}
@@ -20,6 +22,8 @@ The framework is set out in **Statements of Financial Accounting Concepts (SFACs
 | Chapter 6 (July 2024) | Measurement | SFAC No. 5 and SFAC No. 7 |
 
 Two further chapters address presentation (Chapter 7) and notes to financial statements (Chapter 8).
+
+<Picture name="law-books" />
 
 Concepts Statements are **not** authoritative GAAP (generally accepted accounting principles). The FASB has also removed references to them from the Codification itself (ASU 2024-02), which underlines that they guide standard setting rather than govern individual transactions. When no Codification topic addresses a transaction, an entity first looks for guidance on similar transactions within authoritative GAAP, and only then considers nonauthoritative sources such as the Concepts Statements, widely followed industry practice, and textbooks (ASC 105-10-05-2). Even then, a Concepts Statement helps the entity reason; it does not become GAAP. The Concepts Statements are still testable: the FAR blueprint lists the FASB Concepts Statements among its references.
 
@@ -58,6 +62,8 @@ The objective of general purpose financial reporting (Chapter 1) is to provide *
 
 To make those decisions, users need to assess the entity's prospects for future net cash inflows and how well management has discharged its stewardship of the entity's resources. That in turn requires information about the entity's economic resources and the claims against them (financial position) and about changes in those resources and claims (financial performance).
 
+<Picture name="banker" />
+
 The key word is **decision-usefulness**, and the key audience is **capital providers**: investors and creditors, not managers, regulators, or the general public. Exam questions often offer one of those other groups as a distractor.
 
 Consider Polar Co., which is deciding whether to extend a \$500,000 line of credit to Panda Industries. Polar will look at whether Panda has enough assets to cover its existing obligations, whether its revenue trends suggest it can repay, and whether its operating cash flow is positive and stable. That is exactly the kind of decision the framework is designed to support.
@@ -84,6 +90,8 @@ The objective of general purpose financial reporting is to provide financial inf
 Chapter 1 is just as clear about what general purpose financial reports cannot do, and some exam questions turn on these limits.
 
 First, the reports do not and cannot provide all of the information that investors, lenders, and other creditors need. Users also have to consider information from other sources, such as general economic conditions, political events, and the outlook for the industry and the company.
+
+<Picture name="share-price" />
 
 Second, the reports are **not designed to show the value of the reporting entity**. They provide information that helps users estimate that value. Many assets are reported at cost or depreciated cost rather than at current prices, and some sources of value, such as a reputation built up over many years or a skilled workforce, are not recognized at all. So the equity on a balance sheet rarely matches the market value of the entity's shares, and a gap between the two is not a sign of an error.
 
@@ -145,6 +153,8 @@ graph LR
 
 ### Relevance {/* #relevance */}
 
+<Picture name="telescope" />
+
 Information is **relevant** if it can make a difference in a user's decision. It does so by having **predictive value** (it helps users form expectations about future outcomes), **confirmatory value** (it gives feedback on earlier evaluations), or both.
 
 **Materiality** is discussed alongside relevance, because both turn on what makes a difference to a decision maker, but the two can be distinguished: relevance is about what type of information is useful, while materiality is entity specific. Under Chapter 3 as amended in 2018, an omission or misstatement is material if, in light of the surrounding circumstances, its size makes it probable that the judgment of a reasonable person relying on the report would have been changed or influenced by including or correcting it. Because materiality depends on the entity's own circumstances, there is no universal dollar threshold: an amount that is material for a small company like Kodiak Partners may be immaterial for a large public company.
@@ -168,11 +178,15 @@ An omission or misstatement is material if, in light of the surrounding circumst
 
 ### Faithful Representation {/* #faithful-representation */}
 
+<Picture name="half-story" />
+
 Information **faithfully represents** an economic phenomenon when it is **complete** (it includes everything a user needs to understand the phenomenon), **neutral** (it is free from bias in selection or presentation), and **free from error** (the description has no errors or omissions). Free from error does not mean perfectly precise. An estimate can be free from error if it is clearly described as an estimate and the process used to make it was applied without error.
 
-<RealExample logos="under-armour" title="Orders moved forward, and nothing said" />
+<RealExample logos="under-armour" title="Orders moved forward, and nothing said">
 
 An SEC case shows why "complete" is on the list. In 2021, the [SEC found](https://www.sec.gov/news/press-release/2021-78) that, from the third quarter of 2015 through the end of 2016, Under Armour had asked customers to take orders early that they had wanted in the next quarter. It had moved about \$408 million of orders forward this way over six quarters. It kept telling investors why its sales were growing, and it did not tell them about this. The SEC found that leaving it out was misleading, and Under Armour paid \$9 million without admitting or denying the findings. The SEC's order made [no finding](https://www.sec.gov/files/litigation/admin/2021/33-10940.pdf) that the revenue was recorded wrongly. The problem was what a reader was not told.
+
+</RealExample>
 
 "Faithful representation" replaced the older term "reliability" when Chapter 3 was issued in 2010. Expect the newer term on the exam.
 
@@ -195,9 +209,13 @@ Faithful representation has three components: complete, neutral, and free from e
 
 #### Neutrality and Conservatism {/* #neutrality-and-conservatism */}
 
+<Picture name="too-careful" />
+
 Older study materials often present **conservatism** (also called prudence) as a guiding principle: when in doubt, choose the estimate that reports lower assets and lower income. The current framework does not include conservatism or prudence among the qualitative characteristics, and it does not treat it as a constraint either. The FASB's reasoning is that a deliberate tilt toward understatement is still a bias, so including conservatism would be inconsistent with neutrality. An understatement also tends to reverse: assets or income understated this year usually mean income overstated in a later year, when the item is used up, sold, or settled.
 
 That does not make every GAAP rule symmetrical. Some standards treat gains and losses differently on purpose. A loss contingency is accrued when a loss is probable and can be reasonably estimated, but a gain contingency is usually not recognized until it is realized, and inventory is written down below cost but never written up above it. Those are choices the FASB made in specific standards. They are not a general license for preparers to lean toward the lower number.
+
+<Picture name="tilted-scale" />
 
 For example, suppose Grizzly Inc.'s best estimate of its warranty obligation at year-end is \$100,000. If its controller records \$150,000 "to be safe," this year's income is understated by \$50,000, and a later year's income will be overstated by the same amount when the excess turns out not to be needed. Neutral reporting records the best estimate.
 
@@ -289,9 +307,13 @@ buckets h=190
   - They are __harder to compare__
 ```
 
-<RealExample logos="hershey, mondelez" title="LIFO at Hershey, average cost at Mondelez" />
+<RealExample logos="hershey, mondelez" title="LIFO at Hershey, average cost at Mondelez">
+
+<Picture name="chocolate-line" />
 
 Two chocolate makers give a reader the same work. For about 72% of its inventories at the end of 2025, Hershey assumed that the newest costs are sold first ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/47111/000162828026008586/R10.htm)). Mondelez, the maker of Oreo and Toblerone, uses the average cost ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/1103982/000162828026005345/R10.htm)). GAAP allows both. When the price of cocoa jumps, though, the two methods give a different cost for the same bar, so a reader checks the notes before comparing the two companies.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-FAR-00020">
 
@@ -366,6 +388,8 @@ SFAC No. 8 defines an asset as a present right of an entity to an economic benef
 </MultipleChoice>
 
 #### When an Obligation Is Present {/* #when-an-obligation-is-present */}
+
+<Picture name="contract" />
 
 The word **present** in the asset and liability definitions does a lot of work. A liability exists only if, at the balance sheet date, the entity already has an obligation to transfer an economic benefit, usually because of something that has already happened: goods or services received, money borrowed, cash collected in advance, a dividend declared. A plan, a budget, or an expectation of future spending is not enough, because the entity can still change course and avoid the outflow. The same test applies to assets: hoping that a new advertising campaign will bring in sales is not a present right to an economic benefit.
 
@@ -464,6 +488,8 @@ Comprehensive income is the change in equity from nonowner sources: \$950,000 - 
 
 ## Recognition and Derecognition {/* #recognition-and-derecognition */}
 
+<Picture name="report" />
+
 **Recognition** means depicting an item in the financial statements in both words and numbers, with the amount included in the statement totals. Disclosing an amount in the notes is not a substitute for recognizing it.
 
 Chapter 5, issued in August 2023, sets out **three recognition criteria**. An item is recognized when:
@@ -509,6 +535,8 @@ SFAC No. 8 lists three recognition criteria: the item meets the definition of an
 ---
 
 ## Measurement {/* #measurement */}
+
+<Picture name="scale" />
 
 Chapter 6, issued in July 2024, says that measurement is anchored in **prices**. When an exchange takes place, the price is an entry price to one party and an exit price to the other:
 
@@ -598,6 +626,8 @@ Four assumptions underlie financial reporting under GAAP.
 
 **Economic entity.** The activities of the business are separate from those of its owners and other entities. Bear Co.'s financial statements do not include its CEO's personal expenses.
 
+<Picture name="factory" />
+
 **Going concern.** The entity is assumed to continue operating long enough to carry out its existing commitments. This assumption justifies reporting assets at cost rather than at liquidation value. Under ASC 205-40, management must evaluate whether there is **substantial doubt** about the entity's ability to continue as a going concern within one year after the date the financial statements are issued (or available to be issued). If substantial doubt exists, management considers whether its plans alleviate it. Disclosure is required either way. If the plans alleviate the doubt, the entity discloses the conditions and the plans. If they do not, the entity must also state that there is substantial doubt.
 
 **Monetary unit.** Financial statements are expressed in a stable monetary unit, such as U.S. dollars, and ignore changes in purchasing power. A \$100,000 building purchased in 2000 is still reported at its \$100,000 cost less accumulated depreciation.
@@ -639,6 +669,8 @@ The monetary unit assumption treats the dollar as a stable unit of measure. That
 </MultipleChoice>
 
 ### Evaluating Substantial Doubt {/* #evaluating-substantial-doubt */}
+
+<Picture name="hourglass" />
 
 ASC 205-40 gives the going concern evaluation a defined threshold and a defined horizon. **Substantial doubt** exists when conditions and events, considered in the aggregate, indicate that it is **probable** that the entity will be unable to meet its obligations as they become due within **one year after the date the financial statements are issued** (or available to be issued). Probable means likely to occur, as in the contingencies guidance. Management makes this evaluation for every annual and interim reporting period.
 
@@ -700,6 +732,8 @@ Management's plans can alleviate substantial doubt only if it is probable both t
 ### Economic Entity Versus Legal Entity {/* #economic-entity-versus-legal-entity */}
 
 The economic entity assumption draws a boundary around an economic unit, and that boundary does not always match the legal one.
+
+<Picture name="two-wallets" />
 
 It can be narrower than the legal person. A **sole proprietorship** has no legal existence apart from its owner, who is personally liable for its debts, yet for accounting it is a separate entity. When the owner uses business cash for personal costs, the payment is a **withdrawal** (often recorded in a drawing account), a distribution to the owner rather than a business expense. It reduces the owner's capital, not net income. Likewise, an asset the owner moves into the business is an investment by the owner, not revenue or a gain.
 
@@ -765,6 +799,8 @@ Dr. Equipment[a]               80,000
 ```
 
 ### Revenue Recognition (ASC 606) {/* #revenue-recognition-asc-606 */}
+
+<Picture name="packages" />
 
 Revenue is recognized when (or as) the entity satisfies a **performance obligation** by transferring a promised good or service to a customer. ASC 606 applies a five-step model:
 
@@ -841,6 +877,8 @@ Financial statements should include all information needed to keep them from bei
 ---
 
 ## Accrual Basis vs. Cash Basis {/* #accrual-basis-vs-cash-basis */}
+
+<Picture name="cash" />
 
 Under the **accrual basis**, which GAAP requires, transactions are recognized when the economic event occurs, regardless of when cash changes hands. Revenue is recognized when a performance obligation is satisfied, and expenses are recognized when incurred. Under the **cash basis**, revenue is recognized when cash is received and expenses when cash is paid.
 
