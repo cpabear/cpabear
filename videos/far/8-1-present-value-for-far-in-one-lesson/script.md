@@ -326,7 +326,7 @@ A loan or a bond can have two rates, and [ti1] only one of them discounts the pa
 buckets h=200
 - @one ![cash] One amount
   - @w1 A note with __@w1+0.4 no interest__
-  - @w2 The cost to __@w2+0.4 clean up a site__
+  - @w2 The cost to __@w2+0.4 retire or dismantle an asset__ // at the end of its life
 - @eq ![four-envelopes] Equal payments
   - @w3 __@w3+0.2 A car loan__
   - @w4 __@w4+0.2 Rent__ on a lease
@@ -341,7 +341,7 @@ list plain
 - @ad Value each part, // and __@ad2* add them__
 ```
 
-You'll use this again and again, and it always comes down to [ti1] one amount, [ti2] equal payments, or both. [one] [w1] A note that pays no interest is one amount, at the end. [w2] So is an asset retirement obligation, like the cost to clean up a site, years from now. [eq] [w3] A car loan is equal payments. [w4] So is the rent on a lease, as long as it doesn't change. [w5] And a bond is [w5b] both. [fa] The face value is one amount, at the end, [cp] and the interest is an annuity. [ad] Find the present value of each part, and [ad2] add them.
+You'll use this again and again, and it always comes down to [ti1] one amount, [ti2] equal payments, or both. [one] [w1] A note that pays no interest is one amount, at the end. [w2] So is an asset retirement obligation, like the cost to retire or dismantle an asset at the end of its life, years from now. [eq] [w3] A car loan is equal payments. [w4] So is the rent on a lease, as long as it doesn't change. [w5] And a bond is [w5b] both. [fa] The face value is one amount, at the end, [cp] and the interest is an annuity. [ad] Find the present value of each part, and [ad2] add them.
 
 ## The whole thing on one screen (recap)
 

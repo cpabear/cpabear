@@ -159,6 +159,8 @@ Expenses are reported by **function**:
 | **Supporting services: management and general** | Accounting, human resources, the executive office |
 | **Supporting services: fundraising** | Donor solicitation, special events, grant writing |
 
+Many natural expenses, such as salaries, occupancy, and depreciation, benefit more than one function and must be allocated across program and supporting services on a reasonable and consistent basis (for example, salaries based on estimates of time and effort, and occupancy or depreciation based on square footage). Under **ASC 958-720-50-1(d)**, every NFP must disclose in its notes a description of the **methods used to allocate costs** among program and supporting functions.
+
 <MultipleChoice id="MCQ-FAR-00714">
 
 Grizzly Wildlife Fund, a nongovernmental, not-for-profit entity, rescues and cares for injured bears and teaches the public about them. Its Year 1 expenses included:
@@ -701,17 +703,17 @@ The restriction is only implied, so it gives way to what the donor says. If the 
 
 <Picture name="dog-shot" />
 
-A pledge can also have a purpose. A donor who promises money in later years for a vaccination program has set two restrictions, a date and a purpose, and the release waits until **the last one** has ended (ASC 958-205-45-9). The date comes first, because Bear Haven cannot spend money on a purpose before the money is available. Suppose a donor promises \$60,000 on January 1, Year 1, for vaccinations, payable on December 31, Year 1, and Bear Haven spends \$80,000 of its own cash on vaccinations during Year 1. That spending releases nothing: the pledge was not yet due. If Bear Haven spends at least \$60,000 on vaccinations in Year 2, the \$60,000 is released in Year 2.
+A pledge can also have a purpose. A donor who promises money in later years for a vaccination program has set two restrictions, a date and a purpose, and the release waits until **the last one** has ended (ASC 958-205-45-9). The date comes first, because Bear Haven cannot spend money on a purpose before the money is available. Suppose a donor promises \$60,000 on December 31, Year 1, for vaccinations, payable on December 31, Year 2 (a future period, which creates an implied time restriction under ASC 958-605-45-5), and Bear Haven spends \$80,000 of its own cash on vaccinations during Year 2 before December 31. That spending releases nothing: the pledge was not yet due. On December 31, Year 2, the time restriction expires, and if Bear Haven spends at least \$60,000 on vaccinations in Year 3, the \$60,000 is released in Year 3.
 
 A pledge to buy or build a long-lived asset is an exception. The donor's own words count for more than an implied date, so the pledge is generally released when the asset is placed in service, even if some payments are not due yet (ASC 958-205-45-10A).
 
 ```drawing
 # The release waits for the last restriction
-text: A timeline of Year 1 and Year 2 for a $60,000 pledge for vaccinations. The $80,000 spent during Year 1 is too early, so it releases nothing. The pledge is due on December 31, Year 1, which meets the time restriction. The $60,000 spent during Year 2 meets the purpose, and the pledge is released.
+text: A timeline of Year 2 and Year 3 for a $60,000 pledge made on December 31, Year 1, for vaccinations. The $80,000 spent during Year 2 is too early, so it releases nothing. The pledge is due on December 31, Year 2, which meets the time restriction. The $60,000 spent during Year 3 meets the purpose, and the pledge is released.
 slide: far/15.3/change/4
 timeline 0..12 pad=0
-- year gray 0..6 Year 1
-- year gray 6..12 Year 2
+- year gray 0..6 Year 2
+- year gray 6..12 Year 3
 - 3 $80,000 spent ;; Too early: __=yellow no release__
 - 6 ^ The pledge is due ;; Time is met
 - 9 $60,000 spent ;; __Released__
@@ -961,9 +963,13 @@ Dr. Inventory (donated supplies)[a] 15,000
     Cr. Contribution revenue (donated materials)[r] 15,000
 ```
 
-Contributed nonfinancial assets (gifts in kind) are presented as a **separate line item** in the statement of activities, apart from contributions of cash and other financial assets, and the notes disaggregate them by category.
+Contributed nonfinancial assets (gifts in kind) are presented as a **separate line item** in the statement of activities, apart from contributions of cash and other financial assets. Under **ASU 2020-07** (ASC 958-605-50-1A), the notes must also provide three mandatory disclosures:
 
-Fair value has to come from the right **market**, one where the goods can be sold, and the notes describe the valuation techniques and inputs for each category. In the example in ASU 2020-07 (ASC 958-605-55-70V), an NFP values donated food, clothing, and household goods at wholesale prices for similar products in the United States. It also receives medicines that cannot legally be sold in the United States, and it values those at wholesale prices in the countries where they can be sold, not at U.S. prices.
+1. **Disaggregation by category and use:** Break down contributed nonfinancial assets by category (such as food, medicines, clothing, services, or use of facilities) and state qualitatively whether each category was **monetized** (sold) or **utilized** during the period. For categories that were utilized, describe the **programs or other activities** in which the assets were used.
+2. **Monetization policy:** State the NFP's **policy (if any)** about monetizing rather than utilizing contributed nonfinancial assets.
+3. **Donor restrictions, valuation techniques, and principal market:** Describe any **donor-imposed restrictions** on the contributed nonfinancial assets, the **valuation techniques and inputs** used to determine fair value at initial recognition, and the **principal market** (or most advantageous market) used to measure fair value if a donor-imposed restriction prohibits the NFP from selling or using the assets in that market.
+
+Fair value has to come from the right **market**, one where the goods can be sold. In the example in ASU 2020-07 (ASC 958-605-55-70V), an NFP values donated food, clothing, and household goods at wholesale prices for similar products in the United States. It also receives medicines that cannot legally be sold in the United States, and it values those at wholesale prices in the countries where they can be sold, not at U.S. prices.
 
 ```drawing
 # The price comes from a market where the goods can be sold
@@ -1399,9 +1405,9 @@ An approval for a later period counts when that period begins. If the board appr
 
 A board that took out the whole return every year would leave a fund that buys less and less as prices rise. So many boards set a spending rate, below the return that they expect.
 
-<RealExample logos="american-heart-association, yale, moma" title="Three boards, and three spending rates">
+<RealExample logos="yale, moma" title="Two boards, and two spending rates">
 
-In their statements for the year ended June 30, 2026, the [American Heart Association](https://www.heart.org/-/media/Annual-Report/2025-2026-Annual-Report-Files/FY_25_26_American_Heart_Association_Audited_Financial_Statements.pdf?sc_lang=en) says that it appropriates at most 4% of each endowment's average fair value over the prior five years, [Yale University](https://your.yale.edu/media/4641/download?inline) aims for 5.25% over the long term, and the [Museum of Modern Art](https://production-gcp.moma.org/docs/about/MoMAFY_26.pdf) limits its spending to 5.75% of market value.
+In their statements for the year ended June 30, 2026, [Yale University](https://your.yale.edu/media/4641/download?inline) sets a target spending rate of 5.25% over the long term, and the [Museum of Modern Art](https://production-gcp.moma.org/docs/about/MoMAFY_26.pdf) limits its draw to a maximum of 5.75% of market value (basing 25% of each year's draw on 5% of market value and 75% on the prior year's draw adjusted for inflation).
 
 </RealExample>
 
@@ -1791,6 +1797,121 @@ What amount should Polar report as the change in net assets without donor restri
 All expenses are reported in the without donor restrictions column, so the release of restrictions for the lecture series is added there: \$500,000 + \$30,000 + \$90,000 - \$420,000 - \$80,000 - \$40,000 = \$80,000. Net assets with donor restrictions change by \$150,000 + \$20,000 - \$90,000 = \$80,000, so total net assets increase by \$160,000. The board designation changes neither figure.
 
 </MultipleChoice>
+
+---
+
+## Reviewing and Correcting a Draft Statement of Activities {/* #reviewing-and-correcting-a-draft-statement-of-activities */}
+
+On FAR, you may receive a draft Statement of Activities beside supporting documents and be asked to correct line items, net asset classifications, and totals. Work through each supporting item to see whether it changes total net assets, shifts amounts between net asset classes, or only reclassifies lines within the same class.
+
+**Grizzly Wildlife Fund** (a nongovernmental NFP) prepared the following draft Statement of Activities for the year ended December 31, Year 2:
+
+```statement
+Grizzly Wildlife Fund
+Draft Statement of Activities
+Year Ended December 31, Year 2
+
+| Without donor restrictions | With donor restrictions | Total
+Revenues, gains, and other support:
+  Contributions | $600,000 | $350,000 | $950,000
+  Special event revenue | 80,000 | - | 80,000
+  Investment return | 50,000 | 25,000 | 75,000
+  Net assets released from restrictions | - | - | -
+---
+    Total revenues, gains, and other support | 730,000 | 375,000 | 1,105,000
+
+Expenses:
+  Program services | (490,000) | - | (490,000)
+  Management and general | (110,000) | - | (110,000)
+  Fundraising | (95,000) | - | (95,000)
+  Costs of direct benefits to donors | - | - | -
+---
+    Total expenses | (695,000) | - | (695,000)
+---
+Change in net assets | $35,000 | $375,000 | $410,000
+===
+```
+
+A review of four supporting files reveals four errors in the draft:
+
+1. **Conditional grant advance in revenue:** In December, Year 2, a foundation advanced \$70,000 under a grant requiring Grizzly to rehabilitate 50 injured bears in Year 3, with any unspent amount returned if the target is not met. No bears were rehabilitated under the grant in Year 2. The draft included the \$70,000 in contributions with donor restrictions. Because the grant has both a barrier and a right of return, it is a conditional contribution and must be reported as a refundable advance liability until the barrier is overcome:
+
+```journal
+Dr. Contributions (with donor restrictions)[r] 70,000
+    Cr. Refundable advance[l] 70,000
+```
+
+2. **External investment fees reported as an expense:** Grizzly paid \$12,000 to an outside investment adviser for its unrestricted portfolio. The draft reported investment return gross at \$50,000 and included the \$12,000 fee in management and general expense. Under ASC 958-220-45-14, investment return must be reported net of external and direct internal investment expenses (\$50,000 - \$12,000 = \$38,000), which leaves the change in net assets unchanged:
+
+```journal
+Dr. Investment return (without donor restrictions)[r] 12,000
+    Cr. Management and general expense[x] 12,000
+```
+
+3. **Missing release from restrictions:** During Year 2, Grizzly spent \$90,000 on bear rescue activities (already included in program services expense) that satisfied a donor-restricted gift received in Year 1. The draft omitted the reclassification between columns. Releasing the restriction increases net assets without donor restrictions by \$90,000 and decreases net assets with donor restrictions by \$90,000, leaving total net assets unchanged:
+
+```journal
+Dr. Net assets with donor restrictions[e] 90,000
+    Cr. Net assets without donor restrictions[e] 90,000
+```
+
+4. **Fundraising gala revenue and direct donor benefits misclassified:** Grizzly sold 400 gala tickets at \$200 each (\$80,000) and recorded all \$80,000 as special event revenue. The dinner each guest received had a fair value of \$60 per ticket (\$24,000) and cost Grizzly \$50 per plate (\$20,000), which the draft included in fundraising expense. Only the \$24,000 fair value of the dinner is exchange (special event) revenue; the remaining \$56,000 (400 × \$140) is contribution revenue without donor restrictions. The \$20,000 catering cost is reported as costs of direct benefits to donors rather than fundraising expense:
+
+```journal
+Dr. Special event revenue[r] 56,000
+    Cr. Contributions (without donor restrictions)[r] 56,000
+```
+
+```journal
+Dr. Costs of direct benefits to donors[x] 20,000
+    Cr. Fundraising expense[x] 20,000
+```
+
+Posting these entries produces the corrected Statement of Activities:
+
+```statement
+Grizzly Wildlife Fund
+Corrected Statement of Activities
+Year Ended December 31, Year 2
+
+| Without donor restrictions | With donor restrictions | Total
+Revenues, gains, and other support:
+  Contributions | $656,000 | $280,000 | $936,000
+  Special event revenue | 24,000 | - | 24,000
+  Investment return, net | 38,000 | 25,000 | 63,000
+  Net assets released from restrictions | 90,000 | (90,000) | -
+---
+    Total revenues, gains, and other support | 808,000 | 215,000 | 1,023,000
+
+Expenses:
+  Program services | (490,000) | - | (490,000)
+  Management and general | (98,000) | - | (98,000)
+  Fundraising | (75,000) | - | (75,000)
+  Costs of direct benefits to donors | (20,000) | - | (20,000)
+---
+    Total expenses | (683,000) | - | (683,000)
+---
+Change in net assets | $125,000 | $215,000 | $340,000
+===
+```
+
+Only item 1 (removing the conditional advance) changes total net assets, reducing it by \$70,000 from \$410,000 to \$340,000. Item 3 shifts \$90,000 from with donor restrictions to without donor restrictions, and items 2 and 4 correct line-item presentation without changing either column's bottom line.
+
+---
+
+## Reviewing and Adjusting NFP Notes {/* #reviewing-and-adjusting-nfp-notes */}
+
+FAR also tests reviewing draft NFP footnotes against supporting schedules to spot omitted or misstated disclosures. Below are three draft note excerpts for **Grizzly Wildlife Fund** at December 31, Year 2, alongside what the supporting schedules show.
+
+| Note Topic | Draft Note Excerpt | Supporting Schedule Facts | Required Correction |
+|---|---|---|---|
+| **Liquidity and availability** (ASC 958-210-50-1A) | "Grizzly holds \$450,000 of cash and receivables at December 31, Year 2." | Financial assets of \$450,000 include \$280,000 cash, \$110,000 pledges due within one year, and \$60,000 pledges due in 2-3 years. Of the cash, \$90,000 is donor-restricted for a new animal clinic and \$50,000 is a board-designated operating reserve. Grizzly also holds a \$100,000 committed bank line of credit. | Add a **quantitative reconciliation** showing financial assets available for general expenditures within one year: \$450,000 - \$60,000 (due after one year) - \$90,000 (donor-restricted for capital) - \$50,000 (board-designated) = **\$250,000**. Add a **qualitative disclosure** explaining how Grizzly manages liquidity, including the \$100,000 line of credit and the board's power to undesignate the \$50,000 reserve if needed. |
+| **Underwater endowments** (ASC 958-205-50-2) | "Grizzly's two donor-restricted endowments have a combined fair value of \$1,020,000 against combined original gifts of \$1,000,000, so no underwater disclosure is required." | Research Fund: original gift \$600,000, fair value \$540,000 (deficiency of \$60,000). Habitat Fund: original gift \$400,000, fair value \$480,000. Board policy prohibits spending from underwater funds unless required by the donor. | Remove the netting. Gains in the Habitat Fund cannot offset the Research Fund's deficiency. Disclose in aggregate for underwater funds: **fair value (\$540,000)**, **original gift amount (\$600,000)**, **aggregate deficiency (\$60,000)** reported in net assets with donor restrictions, and the board's **spending policy** for underwater funds. |
+| **Contributed nonfinancial assets (GIK)** (ASU 2020-07 / ASC 958-605-50-1A) | "Grizzly received \$85,000 of donated goods and space during Year 2, recorded at fair value." | Veterinary medicines (\$45,000, unrestricted, utilized in Wildlife Rescue, valued at U.S. wholesale prices) and donated warehouse space (\$40,000, donor-restricted for rescue equipment storage, utilized in Wildlife Rescue, valued at local market rents per square foot). Grizzly's policy is to utilize rather than monetize gifts in kind. | Add all three mandatory ASU 2020-07 disclosures: (1) **disaggregation by category** (\$45,000 veterinary medicines and \$40,000 warehouse space), stating that both were **utilized** in the Wildlife Rescue program; (2) Grizzly's **monetization policy** (utilizes rather than sells); and (3) **donor restrictions** (unrestricted medicines; equipment storage restriction on space), **valuation techniques and inputs** (U.S. wholesale prices; local market rents per square foot), and principal market where applicable. |
+
+If the draft notes also omitted how shared costs (such as salaries, occupancy, and depreciation) were split across program services, management and general, and fundraising, add the **functional expense allocation method disclosure** required by ASC 958-720-50-1(d).
+
+---
 
 ## Review Questions {/* #review-questions */}
 

@@ -46,7 +46,7 @@ A [ti1] contingency is something that has already happened, and may still cost a
 ## What is on the screen (view)
 
 ```screen
-# __@ti1 Loxley Coatings__ has a note to check
+# __@ti1 Loxley Coatings Inc.__ has a note to check
 [left 38]
 image paint-plant 1:1 w=500
 [right]
@@ -76,16 +76,16 @@ shot choices.png w=1240
 - @del (until@rest) box 24,376,1522,58 ;; 2
 - @rest box 24,438,1522,184 ;; 3
 --- @ent
-# Five entries, and __@all=yellow every one is wrong__
-doc Entries at December 31, Year 2 ;; Loxley Coatings
-- @a Kessock Marine, a shipyard's lawsuit | __@a2 650,000 loss__
+# Three entries covering five matters: __@all=yellow all wrong__
+doc Entries at December 31, Year 2 ;; Loxley Coatings Inc.
+- @a Kessock Marine Inc., a shipyard's lawsuit | __@a2 650,000 loss__
 - @b Fines from the state | __@b2 250,000 loss__
 - @c Ollinger, a former manager's lawsuit | __@c2 100,000 loss__
-- @d Torrance Mills, an award from a jury | __@d2 600,000 gain__
-- @e Marrow Lane Resins, a guarantee | __@e2 40,000 expense__
+- @d Torrance Mills Co., an award from a jury | __@d2 600,000 gain__
+- @e Marrow Lane Resins LLC, a guarantee | __@e2 40,000 expense__
 ```
 
-[lox] Loxley Coatings makes [lox2] industrial paint. [who] In this simulation, [ti1] you work there. You're [who2] the assistant controller, and you're checking a draft of Note 12, the one on contingencies. [when] The statements for Year 2 go out [when2] on March 13, Year 3. [shot] Here it is, in our practice exam view. It's linked below the video. [exh] There are three exhibits. [open] Read [ti2] this letter from Loxley's lawyers first. The other two are a memo from the controller, and the entries. [task] Part 1 is the draft. [pass] The underlined passages are the ones to check, and there are [eight] eight. [close] Click one, and you get a list. [orig] Keep the original, [del] delete it, [rest] or [ti3] replace it. Not every passage is wrong. [ent] Part 2 is about the entries behind the note. Loxley recorded five. [a] For Kessock, a shipyard that sued, [a2] $650,000. [b] For fines, [b2] $250,000. [c] For Ollinger, a former manager, [c2] $100,000. [d] For an award from a jury, a gain of [d2] $600,000. [e] And for a guarantee, [e2] $40,000. [all] Every one of them is wrong.
+[lox] Loxley Coatings makes [lox2] industrial paint. [who] In this simulation, [ti1] you work there. You're [who2] the assistant controller, and you're checking a draft of Note 12, the one on contingencies. [when] The statements for Year 2 go out [when2] on March 13, Year 3. [shot] Here it is, in our practice exam view. It's linked below the video. [exh] There are three exhibits. [open] Read [ti2] this letter from Loxley's lawyers first. The other two are a memo from the controller, and the entries. [task] Part 1 is the draft. [pass] The underlined passages are the ones to check, and there are [eight] eight. [close] Click one, and you get a list. [orig] Keep the original, [del] delete it, [rest] or [ti3] replace it. Not every passage is wrong. [ent] Part 2 is about the entries behind the note. Loxley recorded three entries covering five matters: one combined entry for the three losses, one for the jury award, and one for the guarantee. [a] For Kessock, a shipyard that sued, [a2] $650,000. [b] For fines, [b2] $250,000. [c] For Ollinger, a former manager, [c2] $100,000. [d] For an award from a jury, a gain of [d2] $600,000. [e] And for a guarantee, [e2] $40,000. [all] All five are wrong.
 
 ## Two questions for each loss (letter)
 
@@ -110,15 +110,15 @@ table A loss is... | Can you estimate it? | What to do
 image lawyer 1:1 w=440
 [right]
 table The loss | Likely? | How much?
-- @l1 Kessock Marine | __@l1b Probable__ | $400,000 to // $900,000
+- @l1 Kessock Marine Inc. | __@l1b Probable__ | $400,000 to // $900,000
 - @l2 State fines | __@l2b Probable__ | __@l2c=yellow No estimate__
 - @l3 Ollinger | __@l3b=yellow Reasonably // possible__ | $100,000 to // $250,000
 --- @oth
 # The other three __@ti4 have rules of their own__
 cards h=230
-- @o1 ![judge] __@o1b Torrance Mills__ ;; A gain, not a loss
+- @o1 ![judge] __@o1b Torrance Mills Co.__ ;; A gain, not a loss
 - @o2 ![primer-rack] __@o2b Primer batch__ ;; Nobody has made a claim
-- @o3 ![vera] __@o3b Marrow Lane Resins__ ;; A guarantee
+- @o3 ![vera] __@o3b Marrow Lane Resins LLC__ ;; A guarantee
 ```
 
 [ti0] Don't start with the draft. [t0] It [t0b] sounds sure of itself, and it's wrong. [t1] Start with the letter, because it has [t1b] what the lawyers know. [two] Then ask two questions about each loss. [ti1] How likely is it, [ti2] and how much could it be? [r1] If a loss is probable, and you can estimate it, [r1b] accrue it. [r2] If it's probable, but you can't estimate it, only [r2b] disclose it. [r3] If it's reasonably possible, [r3b] disclose it, too. [r4] And if the chance is remote, there's usually [r4b] nothing to do. [lst] So go through [ti3] the letter. [l1] Kessock is [l1b] probable, with a range. [l2] The fines are [l2b] probable, but the lawyers [l2c] can't estimate them. [l3] And Ollinger is only [l3b] reasonably possible. [oth] That leaves three that [ti4] have rules of their own. [o1] For [o1b] Torrance, it's a gain. [o2] For [o2b] the primer batch, nobody has made a claim. [o3] And [o3b] Marrow Lane is a guarantee.
@@ -126,11 +126,11 @@ cards h=230
 ## The low end of the range (kessock)
 
 ```screen
-# Kessock Marine says that __@ti1 the paint failed__
+# Kessock Marine Inc. says that __@ti1 the paint failed__
 [left 38]
 image ship-hull 1:1 w=500
 [right]
-big @k0 A shipyard that used // Loxley Coatings' paint
+big @k0 A shipyard that used // Loxley Coatings Inc.'s paint
 list plain
 - @k1 It wants $2,500,000: // __@k1b=yellow a demand, not an estimate__
 - @k2 The lawyers estimate // __@k2b $400,000 to $900,000__
@@ -142,14 +142,14 @@ stack max=900000 The lawyers' range goes up to __@rng+0.8 $900,000__
 text @mid The draft took the middle, $650,000: __@midb=yellow* no rule allows that__
 --- @fx
 # Change the middle __@ti4 to the minimum__
-doc Note 12: Kessock Marine
+doc Note 12: Kessock Marine Inc.
 - @p1 ~~@cut The Company has accrued $650,000, the midpoint of that range.~~
 - @p1 The Company has accrued __@fix $400,000, the minimum amount__ in that range.
 table Part 1 | Draft | Correct
 - @a1 Passage 1 | $650,000 | __@a1b* $400,000__
 --- @nx
 # Fix one sentence, then __@ti3 read the next one__
-doc Note 12: Kessock Marine
+doc Note 12: Kessock Marine Inc.
 - @p2 It is reasonably possible that the loss will exceed the amount accrued // by __@p2b up to $500,000__.
 eq @k5 $900,000 | @k6 - $400,000 | @keep = ((@keep2 $500,000))
 table Part 1 | Draft | Correct
@@ -165,7 +165,7 @@ table Part 1 | Draft | Correct
 [left 38]
 image dirty-water 1:1 w=500
 [right]
-big @f1 Dirty water from // Loxley Coatings' plant
+big @f1 Dirty water from // Loxley Coatings Inc.'s plant
 list plain
 - @f2 Will there be fines? __@f2b Probably__
 - @f3 How much? The lawyers // __@f3b=yellow cannot say yet__
@@ -219,13 +219,13 @@ The third loss is Ollinger, a sales manager. [tl] [o1] Loxley dismissed Ollinger
 ## A win that has to wait (torrance)
 
 ```screen
-# A jury __@ti1 awarded $600,000__ to Loxley Coatings
+# A jury __@ti1 awarded $600,000__ to Loxley Coatings Inc.
 [left 38]
 image jury 1:1 w=520
 [right]
-big @t1 Torrance Mills used // Loxley Coatings' patent
+big @t1 Torrance Mills Co. used // Loxley Coatings Inc.'s patent
 list plain
-- @t2 Torrance Mills __@t2b=yellow has appealed__
+- @t2 Torrance Mills Co. __@t2b=yellow has appealed__
 - @t3 The lawyers think that the appeal will fail
 - @t4 Until it is over, __@t4b nobody gets paid__
 --- @lg
@@ -284,7 +284,7 @@ This one is easy to miss. [p1] In December, Loxley found that [ti1] a batch of p
 [left 38]
 image loan 1:1 w=460
 [right]
-big @g0 $2,000,000, if // Marrow Lane Resins cannot pay
+big @g0 $2,000,000, if // Marrow Lane Resins LLC cannot pay
 list plain
 - @g1 A guarantee is usually __@g1b a liability // from the first day__, at fair value
 - @g2 The draft recorded __@g2b=yellow $40,000__, // the fee that a bank would charge
@@ -293,7 +293,7 @@ list plain
 [left 40]
 image vera 1:1 w=500 | @ver Vera Corrigal
 [right]
-big @cc Loxley Coatings and // Marrow Lane Resins are // under __@ccb* common control__
+big @cc Loxley Coatings Inc. and // Marrow Lane Resins LLC are // under __@ccb* common control__
 list plain
 - @ex1 So record __@ex1b no liability__
 - @ex2 But __@ex2b disclose the guarantee__
@@ -321,7 +321,7 @@ Last, the guarantee. [g0] Loxley promised to pay [ti1] Marrow Lane's bank loan, 
 ```screen
 # Compare what was recorded __@ti1 with what should be__
 table The losses | Recorded | Should be | Take out
-- @e1 Kessock Marine | 650,000 | 400,000 | __@e1b 250,000__
+- @e1 Kessock Marine Inc. | 650,000 | 400,000 | __@e1b 250,000__
 - @e2 State fines | 250,000 | 0 | __@e2b 250,000__
 - @e3 Ollinger | 100,000 | 0 | __@e3b 100,000__
 - @e4 (total) Total | $1,000,000 | $400,000 | ((@e4b $600,000))
@@ -346,13 +346,13 @@ text @j8 It is $600,000 again, but __@j8b* a different matter__
 --- @prf
 # Does the note now __@ti4 match the books__?
 table | The note | The books
-- @n1 Kessock Marine | $400,000 | __@n1b $400,000__
-- @n2 Fines, Ollinger, Torrance Mills | $0 | __@n2b $0__
-- @n3 Marrow Lane Resins | $0 | __@n3b=yellow $40,000__
+- @n1 Kessock Marine Inc. | $400,000 | __@n1b $400,000__
+- @n2 Fines, Ollinger, Torrance Mills Co. | $0 | __@n2b $0__
+- @n3 Marrow Lane Resins LLC | $0 | __@n3b=yellow $40,000__
 text @n4 The simulation does not ask, but // __@n4b* that entry should be reversed, too__
 --- @inc
 # The total __@ti5=yellow looked almost right__
-statement Loxley Coatings ;; Effect on Year 2 income | Draft | Corrected
+statement Loxley Coatings Inc. ;; Effect on Year 2 income | Draft | Corrected
 - @i1 Litigation expense | $(1,000,000) | $(400,000)
 - @i2 Gain on litigation | 600,000 | -
 - @i3 Guarantee expense | (40,000) | -

@@ -54,7 +54,7 @@ strip 1
 stairs
 - @q1 Is it a __@q1c component__ // of the company? | @q1+1.2 No > Continuing
 - @q2 Is selling it // a strategic shift? | @q2+1.2 No > Continuing
-- @q3 By year-end, sold // or held for sale? | @q3+1.2 No > Continuing, and a note
+- @q3 By year-end, sold // or held for sale? | @q3+1.2 No > Continuing
 - @fn (end) Discontinued // operations
 --- @comp
 # A component can be __@ti2 told apart__
@@ -70,7 +70,7 @@ list plain
 stairs
 - @q1 Is it a component // of the company? | @q1+1.2 No > Continuing
 - @q2 Is selling it // a __@q2c strategic shift__? | @q2+1.2 No > Continuing
-- @q3 By year-end, sold // or held for sale? | @q3+1.2 No > Continuing, and a note
+- @q3 By year-end, sold // or held for sale? | @q3+1.2 No > Continuing
 - @fn (end) Discontinued // operations
 --- @shift
 # A strategic shift, with a major effect
@@ -83,7 +83,7 @@ cards h=240
 stairs
 - @q1 Is it a component // of the company? | @q1+1.2 No > Continuing
 - @q2 Is selling it // a strategic shift? | @q2+1.2 No > Continuing
-- @q3 __@q3y* By year-end__, sold // or __@q3c held for sale__? | @q3+1.2 No > Continuing, and a note
+- @q3 __@q3y* By year-end__, sold // or __@q3c held for sale__? | @q3+1.2 No > Continuing
 - @fn (end) Discontinued // operations
 --- @six
 # Held for sale: __@ti3 all six tests__ must be met
@@ -99,7 +99,7 @@ cards h=165
 stairs
 - @q1 Is it a component // of the company? | @q1+1.2 No > Continuing
 - @q2 Is selling it // a strategic shift? | @q2+1.2 No > Continuing
-- @q3 By year-end, sold // or held for sale? | @q3+1.2 No > Continuing, and a note
+- @q3 By year-end, sold // or held for sale? | @q3+1.2 No > Continuing
 - @fn (end) Discontinued // operations
 - @sep (note) Reported separately
 ```

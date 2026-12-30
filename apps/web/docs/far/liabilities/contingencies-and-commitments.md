@@ -979,13 +979,23 @@ Dr. Cash[a] 27,000
 
 Each year Bear Co. reduces the liability by \$9,000 (debit guarantee liability, credit guarantee fee income), and it discloses the \$900,000 maximum potential payment.
 
+**Dual-liability mechanics under ASC 460 and CECL (ASC 326).** For a financial guarantee in the scope of ASC 326 (a guarantee of a debt instrument not carried at fair value through net income), the guarantor measures and accounts for the two components **separately** rather than combining them into a single liability. At inception, the guarantor recognizes the **ASC 460 noncontingent stand-ready liability** at fair value (here, \$27,000) and **also** separately assesses and recognizes an **ASC 326 (CECL) contingent credit-loss liability** for lifetime expected credit losses over the contractual period of the guarantee. Suppose at inception Bear Co. estimates lifetime expected credit losses of \$4,500 on the \$900,000 loan; in addition to the \$27,000 stand-ready liability above, Bear separately records:
+
+```journal
+At inception
+Dr. Credit loss expense[x] 4,500
+    Cr. Liability for credit losses on guarantees[l] 4,500
+```
+
+The ASC 460 stand-ready liability is amortized to income as Bear is released from risk, while the ASC 326 credit-loss liability is remeasured each reporting period through credit loss expense as expected credit losses change. (For guarantees outside ASC 326, such as performance guarantees, the contingent obligation instead follows ASC 450 and is recognized only when a loss is probable and reasonably estimable.)
+
 <RealExample logos="ford" title="The most it could pay, and what is on the books">
 
 The two numbers can be very far apart. At December 31, 2025, the most that Ford could have had to pay on its financial guarantees was \$5.4 billion, and the liability on its books for guarantees and limited indemnities was \$92 million ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/37996/000003799626000015/R133.htm)).
 
 </RealExample>
 
-**Exceptions to recognition, not to disclosure.** A parent's guarantee of its subsidiary's debt, a subsidiary's guarantee of its parent's debt, and guarantees between companies under common control are disclosed but not recognized. Product warranties are a kind of guarantee too, but they follow the warranty rules in [Commitments and Warranties](./commitments-and-warranties.md#warranties).
+**Exceptions to recognition, not to disclosure.** In **standalone** financial statements, a parent's guarantee of its subsidiary's debt, a subsidiary's guarantee of its parent's debt, and guarantees between companies under common control are excepted from ASC 460's recognition requirement, though they must still be disclosed. (In consolidated financial statements, intercompany guarantees between a parent and its consolidated subsidiary are eliminated.) Product warranties are a kind of guarantee too, but they follow the warranty rules in [Commitments and Warranties](./commitments-and-warranties.md#warranties).
 
 <MultipleChoice id="MCQ-FAR-00374">
 
@@ -1254,7 +1264,7 @@ The decision framework ends in "no entry or disclosure" for a remote loss, with 
 | Loss remote | No | No, except guarantees |
 | Unasserted claim | Only if assertion and loss are both probable, and estimable | If assertion is probable and loss at least reasonably possible |
 | Insurance or other recovery | Separate asset when probable, up to the loss | Reported gross |
-| Guarantee of another's debt | Stand-ready liability at fair value; not for parent and subsidiary | Always: nature, term, maximum payments, carrying amount |
+| Guarantee of another's debt | Stand-ready liability at fair value (ASC 460) plus separate CECL credit-loss liability (ASC 326) for financial guarantees; recognition exception in standalone statements for parent-subsidiary and common-control guarantees | Always: nature, term, maximum payments, carrying amount |
 | Gain contingency | No, until realized | May disclose, without misleading |
 | General business risk | No | No |
 | Loss event after year-end | No | Yes, if omission would mislead |

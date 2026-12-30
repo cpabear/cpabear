@@ -105,7 +105,7 @@ A good or service is **distinct** if both conditions are met:
 
 Bear Co. sells a software license and provides 2 years of post-contract customer support (PCS). The software functions without the PCS. These are **two** performance obligations because the license is distinct from the PCS.
 
-Shipping and handling deserves a note. Shipping performed **before** the customer obtains control is a fulfillment cost, not a performance obligation. Shipping performed **after** control transfers is a promised service, but the entity may elect to treat it as a fulfillment cost as well.
+Shipping and handling deserves a note. Shipping performed **before** the customer obtains control is a fulfillment cost, not a performance obligation. Shipping performed **after** control transfers is a separate performance obligation, unless the entity makes a policy election to account for it as a fulfillment activity. When that election is made, the entity recognizes the full transaction price when control of the goods transfers and **accrues the estimated shipping and handling cost** at that same time so the cost is matched with the revenue.
 
 <MultipleChoice id="MCQ-FAR-00509">
 
@@ -185,6 +185,13 @@ stack max=220500 Paid before delivery: revenue of $220,500
 - green 200000 $200,000 ;; The cash received
 - green 20500 $20,500 ;; Interest expense
 ```
+
+Not every gap between payment and delivery requires a financing adjustment. Under ASC 606, a contract does **not** have a significant financing component (or no adjustment is needed) in four situations:
+
+- **One-year practical expedient:** At contract inception, the entity expects the period between customer payment and transfer of the promised good or service to be **one year or less**.
+- **Customer controls the timing of transfer:** The customer paid in advance, and the timing of when the good or service transfers is at the **customer's discretion** (such as a prepaid phone card or customer loyalty points).
+- **Substantial variable consideration:** A substantial portion of the consideration is variable, and its amount or timing varies based on a **future event** that is not substantially within the control of the customer or the entity (such as a sales-based royalty).
+- **Non-financing purpose:** The difference between the promised consideration and the cash selling price arises for reasons **other than** financing, such as **retainage** withheld on a construction contract to protect the customer if the contractor fails to finish the work, and the difference is proportional to that reason.
 
 <MultipleChoice id="MCQ-FAR-00511">
 
@@ -909,6 +916,35 @@ Costs of a significant inefficiency that the price did not allow for do not show
 
 </MultipleChoice>
 
+#### Loss Contracts (ASC 605-35) {/* #loss-contracts-asc-605-35 */}
+
+ASC 606 does not contain general loss-contract guidance, so U.S. GAAP retained **ASC 605-35** for **construction-type and production-type contracts** (such as buildings, bridges, ships, and custom-built industrial equipment). When total estimated contract costs exceed total contract revenue, the entity must recognize the **entire expected contract loss immediately** in the period the loss becomes evident, regardless of the percentage complete and whether revenue is recognized over time or at a point in time.
+
+For an over-time contract, cost-to-cost entries already reflect the percentage of the loss corresponding to work completed to date. An additional loss accrual is required for the remaining uncompleted portion so that cumulative profit or loss on the contract equals the full expected loss.
+
+**Example.** Bear Co. has a \$5,000,000 fixed-price contract to build a bridge, accounted for over time using the cost-to-cost method.
+
+- **Year 1:** Bear incurs \$1,600,000 of costs and estimates \$2,400,000 to complete (total estimated cost \$4,000,000). Progress is 40% (\$1,600,000 ÷ \$4,000,000), so Bear recognizes \$2,000,000 of revenue, \$1,600,000 of construction expense, and **\$400,000 of gross profit**.
+- **Year 2:** Bear incurs \$1,520,000 of costs (costs to date of \$3,120,000) and revises estimated costs to complete to \$2,080,000, raising total estimated cost to **\$5,200,000**. The contract is now expected to lose **\$200,000** overall (\$5,000,000 - \$5,200,000).
+- **Cost-to-cost portion:** Progress is 60% (\$3,120,000 ÷ \$5,200,000), giving cumulative revenue of \$3,000,000 and Year 2 revenue of \$1,000,000 (\$3,000,000 - \$2,000,000). Year 2 revenue (\$1,000,000) minus Year 2 costs incurred (\$1,520,000) already produces a \$520,000 Year 2 loss, which reverses Year 1's \$400,000 profit and records \$120,000 (60%) of the \$200,000 expected contract loss.
+- **Additional loss provision:** To recognize the remaining 40% of the expected loss immediately, Bear accrues **\$80,000**, bringing total Year 2 contract loss to **\$600,000** (\$400,000 reversal of Year 1 profit plus \$200,000 total expected loss):
+
+```journal
+Dec 31, Year 2
+Dr. Loss on long-term contract[lo]     80,000
+    Cr. Provision for loss on contract[l]  80,000
+```
+
+Cumulative gross profit across Years 1 and 2 is now (\$200,000) (\$400,000 - \$600,000), matching the full expected loss. In Year 3, if Bear incurs the estimated \$2,080,000 to finish the bridge, it recognizes the final \$2,000,000 of revenue, records \$2,080,000 of construction costs, and reverses the \$80,000 liability:
+
+```journal
+Year 3
+Dr. Provision for loss on contract[l]  80,000
+    Cr. Construction expense[x]            80,000
+```
+
+Year 3 reports **\$0** gross profit or loss because the entire contract loss was recognized in Year 2. (Some companies charge the Year 2 accrual directly to Construction expense or Contract costs rather than a separate Loss on long-term contract line; both produce the same operating income and balance sheet provision.)
+
 ### Satisfaction at a Point in Time {/* #satisfaction-at-a-point-in-time */}
 
 If none of the over-time criteria are met, revenue is recognized at the **point in time** when control transfers. Indicators of transfer include a present right to payment, the customer's legal title, physical possession, the significant risks and rewards of ownership, and the customer's acceptance of the asset.
@@ -1024,6 +1060,8 @@ Dr. Contract liability[l]       2,500
 The liability runs down with the service. If the 12 months begin on October 1, Cub has earned three of them by December 31, \$7,500, and its balance sheet shows a contract liability of \$22,500 for the nine months still to come.
 
 A contract asset arises when the entity has performed but its right to be paid still depends on something other than the passage of time, most often on delivering something else in the same contract. When that condition is met, and only time stands between the entity and payment, the contract asset becomes a receivable.
+
+Like accounts receivable, contract assets are tested for expected credit losses (CECL) under ASC 326. Under **ASU 2025-05**, current contract assets arising from ASC 606 contracts qualify for the same CECL practical expedient as current trade receivables: entities may assume conditions at the balance sheet date persist over the asset's remaining life (and nonpublic entities may also elect to reflect subsequent cash collections before financial statements are available to be issued; see [Trade Receivables](/textbook/far/assets/cash-and-receivables#trade-receivables)).
 
 <MultipleChoice id="MCQ-FAR-00524">
 
@@ -1197,6 +1235,8 @@ Both a contract asset and a receivable arise when the company performs before th
 On a long-term contract accounted for over time, revenue is recognized as work progresses, while the customer is billed on a schedule in the contract. The two rarely match, so at each balance sheet date the company compares them, one contract at a time.
 
 Amounts billed that the customer must now pay are **receivables**, whatever the progress on the work, and they leave the balance sheet as the customer pays. For the rest, each contract is presented **net**: if cumulative revenue exceeds cumulative billings, the difference is a **contract asset** (work done but not yet billed); if cumulative billings exceed cumulative revenue, the difference is a **contract liability** (billed ahead of the work). A company with several contracts does not offset a contract asset on one contract against a contract liability on another; it reports the total of the contract assets and the total of the contract liabilities separately.
+
+In traditional construction accounting, you will often see these same balances tracked through two accounts: **Construction in Progress (CIP)**, which accumulates construction costs incurred plus recognized gross profit (less any recognized losses, equaling cumulative revenue on a profitable contract), and **Billings on Construction** (a contra account accumulating progress billings). On the balance sheet, the two accounts are netted for each contract: when **CIP exceeds Billings on Construction**, the net debit balance is reported as a **contract asset** ("costs and estimated earnings in excess of billings"); when **Billings on Construction exceeds CIP**, the net credit balance is reported as a **contract liability** ("billings in excess of costs and estimated earnings").
 
 Polar Co. has two contracts at December 31, Year 1:
 
@@ -1528,13 +1568,15 @@ Retainage has no rule of its own, so the usual question decides: is anything oth
 
 ## Costs to Obtain and Fulfill a Contract {/* #costs-to-obtain-and-fulfill-a-contract */}
 
-**Incremental costs of obtaining a contract**, costs the entity would not have incurred if it had not won the contract, such as sales commissions, are capitalized as an asset if the entity expects to recover them. Costs that would be incurred whether or not the contract is obtained, such as legal fees for drafting a bid, are expensed as incurred. As a practical expedient, incremental costs may be expensed immediately if the amortization period would be **one year or less**.
+Under **ASC 340-40**, **incremental costs of obtaining a contract** (costs the entity would not have incurred if it had not won the contract, such as sales commissions) are capitalized as an asset if the entity expects to recover them. Costs that would be incurred whether or not the contract is obtained, such as legal fees for drafting a bid, are expensed as incurred. As a practical expedient, an entity may expense incremental costs of obtaining a contract immediately if the amortization period would be **one year or less**.
 
 **Costs to fulfill a contract** that are not covered by another standard (such as inventory or property, plant, and equipment) are capitalized only when all three of the following are met:
 
 1. The costs relate directly to a specific contract (or anticipated contract)
 2. The costs generate or enhance resources used to satisfy performance obligations in the future
 3. The costs are expected to be recovered
+
+The **one-year practical expedient applies only to incremental costs to obtain a contract**; it **never** applies to costs to fulfill a contract. Fulfillment costs that meet all three criteria must be capitalized and amortized even if the contract lasts one year or less.
 
 <Picture name="commission-win" />
 
@@ -1572,6 +1614,28 @@ On January 1, Year 1, Panda Industries won a contract to provide a service evenl
 Only incremental costs of obtaining a contract, costs Panda would not have incurred without it, are capitalized, so the commission qualifies and the \$6,000 of legal and travel costs, which Panda would have spent anyway, is expensed. The commission is amortized over the period of service it relates to, which includes the expected renewal because renewals earn no commission of their own: \$24,000 ÷ 4 = \$6,000 a year. At December 31, Year 1, the asset is \$24,000 - \$6,000 = \$18,000.
 
 </MultipleChoice>
+
+### Impairment of Capitalized Contract Costs {/* #impairment-of-capitalized-contract-costs */}
+
+Under ASC 340-40, capitalized costs to obtain or fulfill a contract are impaired when their carrying amount exceeds the net cash flows the entity still expects to earn from the related goods or services:
+
+$$\text{Recoverable limit} = \text{Remaining consideration expected} - \text{Remaining direct costs to fulfill}$$
+
+The remaining consideration includes any anticipated renewals to which the capitalized cost relates, and the remaining direct costs are those direct costs of providing the related goods or services that have not yet been recognized as expenses.
+
+**Example.** Continuing with Bear Co.'s 3-year service contract above, at December 31, Year 1, Bear's capitalized contract acquisition costs have a carrying amount of **\$8,000** (\$12,000 initial commission less \$4,000 Year 1 amortization). Because of a price concession and rising labor costs, Bear now expects to receive **\$50,000** of remaining consideration over Years 2 and 3, while its remaining direct costs to provide those services are estimated at **\$45,000**.
+
+- **Recoverable limit:** \$50,000 - \$45,000 = **\$5,000**
+- **Carrying amount:** \$8,000
+- **Impairment loss:** \$8,000 - \$5,000 = **\$3,000**
+
+```journal
+Dec 31, Year 1
+Dr. Impairment loss[lo]                  3,000
+    Cr. Contract acquisition costs[a]        3,000
+```
+
+Bear writes the asset down to \$5,000 and amortizes that remaining balance over Years 2 and 3 (\$2,500 per year). Under U.S. GAAP, an impairment loss on capitalized contract costs is **never reversed**, even if the contract's expected profitability later improves.
 
 ---
 
@@ -1719,7 +1783,7 @@ Delivery to a consignee is not a sale: Bear keeps control of the units, Polar ma
 
 <Picture name="warranty-fix" />
 
-An **assurance-type warranty** (assuring the product works as agreed) is not a separate performance obligation; its expected cost is accrued as a liability at the point of sale. A **service-type warranty** (sold separately, or providing a service beyond assurance) is a separate performance obligation, so part of the transaction price is allocated to it and recognized over the coverage period. A warranty is more likely to be a service-type warranty if it is **not** required by law, its coverage period is **long**, or it promises **specified tasks** beyond fixing defects. The journal entries for both kinds are shown in [Commitments and Warranties](../liabilities/commitments-and-warranties.md#warranties).
+An **assurance-type warranty** (assuring the product works as agreed) is not a separate performance obligation; its expected cost is accrued as a liability at the point of sale. A **service-type warranty** (sold separately, or providing a service beyond assurance) is a separate performance obligation, so part of the transaction price is allocated to it and recognized over the coverage period. A warranty is more likely to be a service-type warranty if it is **not** required by law, its coverage period is **long**, or it promises **specified tasks** beyond fixing defects. If a warranty includes both an assurance component and a service component and the entity cannot reasonably account for them separately, ASC 606 requires accounting for **both together as a single performance obligation**. The journal entries for both kinds are shown in [Commitments and Warranties](../liabilities/commitments-and-warranties.md#warranties).
 
 Polar Co. sells a laptop for \$1,200 with a standard 1-year warranty (assurance-type) and offers an optional 2-year extended warranty for \$150 (service-type). The \$1,200 is recognized at the point of sale, along with an accrual for estimated costs under the standard warranty. The \$150 is recognized ratably over the 2-year extended period.
 
@@ -1855,6 +1919,11 @@ Functional property is useful on its own, so the licensor satisfies its promise 
 
 A license fee based on the customer's later **sales or usage**, a royalty, follows its own rule. The licensor does not estimate future royalties as variable consideration. It recognizes royalty revenue when the later of two events occurs: the customer's sale or usage, or the satisfaction (in whole or in part) of the performance obligation the royalty relates to.
 
+Two license rules frequently appear on the exam:
+
+- **Minimum guaranteed royalties:** The sales- or usage-based royalty exception applies only to the variable portion. A **minimum guaranteed royalty** is fixed consideration, not subject to the sales- or usage-based royalty constraint; it is included in the transaction price and recognized according to the license's transfer pattern (at a point in time for functional IP, or over time for symbolic IP).
+- **License renewals:** Even for a functional IP license, revenue for a **renewal** of an existing license cannot be recognized earlier than the **beginning of the renewal period**, even if the parties agree to the renewal before the current term expires.
+
 Bear Co. licenses its logo to a clothing maker for five years for \$100,000 upfront plus a 5% royalty on sales of clothing that bears the logo. The logo is symbolic, so the \$100,000 is recognized at \$20,000 a year. In Year 1 the maker sells \$400,000 of logo clothing, so Bear also recognizes \$20,000 of royalties, for \$40,000 of license revenue. Had Bear instead licensed functional software for \$100,000, it would have recognized the whole fee when the license began.
 
 ```drawing
@@ -1960,7 +2029,7 @@ Lockheed Martin works on many long contracts at once, so its balance sheet has a
 
 **The names may differ.** A company does not have to use the words "contract asset" and "contract liability". Many call a contract liability deferred revenue, and a contractor may write "revenue in excess of billings" and "billings in excess of revenue". But if a contract asset goes by another name, the statements must give readers enough information to tell it from a receivable, because it carries a risk that a receivable does not: the company still has something to do, or something still has to happen, before the money is due.
 
-**Both assets can go bad.** Receivables and contract assets are both tested for expected credit losses under ASC 326, as [Cash and Receivables](../assets/cash-and-receivables.md#the-allowance-for-credit-losses-cecl) explains, and the credit losses on contracts with customers are disclosed. A contract liability needs no such test, because the customer is not the one who owes.
+**Both assets can go bad.** Receivables and contract assets are both tested for expected credit losses under ASC 326, as [Cash and Receivables](../assets/cash-and-receivables.md#the-allowance-for-credit-losses-cecl) explains, and the credit losses on contracts with customers are disclosed. Under **ASU 2025-05**, current contract assets arising under ASC 606 also qualify for the CECL practical expedient alongside current trade receivables (see [Trade Receivables](/textbook/far/assets/cash-and-receivables#trade-receivables)). A contract liability needs no such test, because the customer is not the one who owes.
 
 **What the notes say.** The company gives the opening and closing balances of receivables, contract assets, and contract liabilities, unless the statements already show them. A public business entity also discloses how much of the year's revenue was in the opening contract liability, explains how the timing of its work compares with the timing of its payments, and explains the significant changes in the balances, such as a cumulative catch-up from a new cost estimate. [Notes to Financial Statements](../financial-statement-presentation/notes-to-financial-statements.md#revenue-from-contracts-with-customers) works through an example.
 
@@ -2013,6 +2082,24 @@ Polar Co. has many long-term construction contracts. In its balance sheet, it re
 A company may choose its own names for contract assets and contract liabilities, and contractors often use names built on billings. The condition is that readers get enough information to tell a contract asset from a receivable. The difference matters because a receivable waits only for time, while a contract asset also depends on something else, such as more work by the company. The totals of contract assets and contract liabilities are still reported separately.
 
 </MultipleChoice>
+
+---
+
+## Summary {/* #summary */}
+
+| Topic | Key Rule |
+|---|---|
+| Step 1: Identify the contract | Five criteria required (approval, identifiable rights, payment terms, commercial substance, probable collection); otherwise, cash received is a liability |
+| Contract modifications | Separate contract if distinct goods/services at SSP; otherwise prospective if remaining items are distinct, or cumulative catch-up if not distinct |
+| Step 2: Performance obligations | Promise to transfer a distinct good or service; shipping after control transfers can be elected as a fulfillment activity, accruing estimated shipping cost when revenue is recognized |
+| Step 3: Transaction price | Estimate variable consideration (expected value or most likely amount) subject to the constraint (probable no significant reversal); adjust for significant financing unless an exception applies (1-year expedient, customer controls timing, substantial variable consideration, or non-financing purpose like retainage) |
+| Step 4: Allocate transaction price | Allocate by relative standalone selling prices; changes in transaction price use inception SSPs, recognizing shares for satisfied obligations immediately |
+| Step 5: Over-time vs. point-in-time | Over time if any of 3 criteria is met (simultaneous consumption, customer controls asset as created/enhanced, or no alternative use plus enforceable right to payment); otherwise point in time when control transfers |
+| Loss contracts (ASC 605-35) | For construction-type and production-type contracts, recognize the **entire expected loss immediately** regardless of percentage complete |
+| Contract assets, receivables, and liabilities | Unconditional right (only time) = receivable; conditional right = contract asset (current ASC 606 contract assets qualify for the ASU 2025-05 CECL expedient); advance payment/amount due = contract liability; net per contract (CIP vs. Billings on Construction), never across contracts |
+| Contract costs (ASC 340-40) | Capitalize recoverable incremental costs to obtain (1-year practical expedient applies **only** to costs to obtain, never to costs to fulfill) and qualifying fulfillment costs; impair when carrying amount exceeds remaining expected consideration minus remaining direct costs (no reversals) |
+| Principal vs. agent | Principal controls good/service before transfer (gross revenue); agent arranges for another party (net fee/commission) |
+| Special arrangements | Repurchase forwards/calls = lease or financing; bill-and-hold requires all 4 criteria; consignor recognizes revenue on end-customer sale; inseparable assurance/service warranties = one performance obligation; right of return records refund liability and recovery asset; functional IP = point in time, symbolic IP = over time, minimum guaranteed royalties = fixed consideration, renewals no earlier than renewal period start; nonrefundable upfront fees recognized over service period |
 
 ## Review Questions {/* #review-questions */}
 

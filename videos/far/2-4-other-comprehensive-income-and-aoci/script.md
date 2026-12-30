@@ -177,30 +177,32 @@ table Before tax | Year 1 | Year 2 | Both years
 - (total) @w3 Comprehensive income | $8,000 | $11,000 | @w3b __@w3c=yellow* $19,000__
 text @w4 Polar Co. only made __@w4b $11,000__
 --- @fix
-# So OCI __@ti3 gives the $8,000 back__
+# So OCI __@ti3 takes the gain back out__
 [left 38]
 image carry-coins 1:1 w=500
 [right]
 big @r1 A __@r1b* reclassification adjustment__
 list plain
-- @r2 It takes the old gain __@r2b out of AOCI__
-- @r3 The gain is now __@r3b in net income__
+- @r2 First, Year 2's $3,000 gain goes __@r2b into OCI__
+- @r3 Then all $11,000 moves __@r3b out to net income__
 --- @rj
-# The old gain comes __@ti4 out of OCI__
+# Year 2 goes in, and __@ti4 all $11,000 comes out__
 journal June 30, Year 2
-- @e1 Dr __@e1b* Reclassification adjustment (OCI)__ | 8,000
-- @e2 Cr __@e2b Fair value adjustment__ | 8,000
-text @e3 The $2,000 of tax __@e3b comes back out, too__
+- @e1 Dr __@e1b Fair value adjustment__ | 3,000
+- @e1c Cr __@e1d Unrealized gain (OCI)__ | 3,000
+- @e2 Dr __@e2b* Reclassification adjustment (OCI)__ | 11,000
+- @e2c Cr __@e2d Fair value adjustment__ | 11,000
+text @e3 Net in OCI: ($8,000), and __@e3b $2,000 of tax__ comes back out, too
 --- @once
 # Now it is counted __@ti5 only once__
 table Before tax | Year 1 | Year 2 | Both years
 - Net income | $0 | $11,000 | $11,000
 - @n2 OCI | 8,000 | @n2 ((@n2b=black (8,000))) | @n2c ((@n2d=black 0))
 - (total) @n3 Comprehensive income | $8,000 | ((@n3b=black $3,000)) | @n3c ((@n3d $11,000))
-text @n4 Or in two steps: $3,000 into OCI, then __@n4a $11,000 out__, __@n4b* still minus $8,000__
+text @n4 Inside Year 2's OCI: __@n4a +$3,000 holding gain__, __@n4b* ($11,000) reclassified__
 ```
 
-On June 30, Year 2, Polar Co. [ti1] sells the bond. [s1] It gets [s1b] $61,000. [s2] It paid [s2b] $50,000, [s3] so the whole gain is [s3b] $11,000, and all of it goes in net income. [twice] There's just one problem. Part of that gain [ti2] was counted already. [w1] Net income has [w1b] $11,000 in Year 2, [w2] but OCI had [w2b] $8,000 of it in Year 1. [w3] Over both years, comprehensive income [w3b] would come to [w3c] $19,000, [w4] and Polar Co. only made [w4b] $11,000. [fix] So in Year 2, OCI [ti3] gives the $8,000 back. [r1] That's called [r1b] a reclassification adjustment. [r2] It takes the old gain [r2b] out of AOCI, [r3] because now it's [r3b] in net income. [rj] In the entry, [e1] debit [e1b] OCI for $8,000, and that takes the gain [ti4] out. [e2] Credit [e2b] the fair value adjustment, since the bond is gone. [e3] And the $2,000 of tax [e3b] comes back out, too. [once] Now look at the same table. [n2] In Year 2, OCI is [n2b] negative $8,000, [n2c] so over both years, it's [n2d] zero. [n3] Year 2 has only the new gain, [n3b] $3,000. [n3c] And both years together have [n3d] $11,000, counted [ti5] only once. [n4] A question may show Year 2's OCI in two steps: the new $3,000 goes in, and then [n4a] all $11,000 comes out. That's [n4b] still negative $8,000.
+On June 30, Year 2, Polar Co. [ti1] sells the bond. [s1] It gets [s1b] $61,000. [s2] It paid [s2b] $50,000, [s3] so the whole gain is [s3b] $11,000, and all of it goes in net income. [twice] There's just one problem. Part of that gain [ti2] was counted already. [w1] Net income has [w1b] $11,000 in Year 2, [w2] but OCI had [w2b] $8,000 of it in Year 1. [w3] Over both years, comprehensive income [w3b] would come to [w3c] $19,000, [w4] and Polar Co. only made [w4b] $11,000. [fix] So in Year 2, OCI [ti3] takes the gain back out. [r1] That's called [r1b] a reclassification adjustment. [r2] First, the bond's $3,000 gain in Year 2 goes [r2b] into OCI, bringing it up to the $61,000 sale price. [r3] Then the whole $11,000 realized gain moves [r3b] out to net income. [rj] Here are both steps together. [e1] Debit [e1b] the fair value adjustment [e1c] and credit [e1d] OCI for $3,000. [e2] Then debit [e2b] the reclassification adjustment in OCI for $11,000, so [ti4] all $11,000 comes out, [e2c] and credit [e2d] the fair value adjustment, clearing the bond to zero. [e3] Together, OCI drops by $8,000 before tax, and [e3b] the $2,000 of deferred tax comes back out, too. [once] Now look at the same table. [n2] In Year 2, net OCI is [n2b] negative $8,000, [n2c] so over both years, it's [n2d] zero. [n3] Year 2 has only the new gain, [n3b] $3,000. [n3c] And both years together have [n3d] $11,000, counted [ti5] only once. [n4] Inside Year 2's OCI, you see both parts: [n4a] the $3,000 holding gain, and [n4b] the $11,000 reclassified out.
 
 ## Pension amounts leave slowly (pension)
 
@@ -242,7 +244,8 @@ A bond's gain comes back all at once. Pension amounts [ti1] take longer. At the 
 statement Polar Co. ;; Statement of comprehensive income | Year 2
 - @v1 __@v1b Net income__ | $200,000
 - @v2 (label) Other comprehensive income, __@v2b* net of tax__ |
-- @v3 > __@v3b Gain on the bond, moved to net income__ | (6,000)
+- @v3 > __@v3b Holding gain on the bond__ | 2,250
+- @v3c > __@v3d Reclassification of realized gain__ | (8,250)
 - @v4 > __@v4b Foreign currency translation__ | 30,000
 - @v5 > __@v5b Prior service cost__ | (15,000)
 - @v6 (total) __@v6b Other comprehensive income__ | ((@v6c 9,000))
@@ -251,7 +254,7 @@ statement Polar Co. ;; Statement of comprehensive income | Year 2
 # AOCI is __@ti2 the running total__
 bridge h=400 max=36000 $
 - @z1 (start) __@z1c January 1__ | ((@z1b=black 6,000))
-- @z2 The bond | -6,000
+- @z2 The bond, // net | -6,000
 - @z3 Translation | +30,000
 - @z4 Prior service cost | -15,000
 - @z5 (total) __@z5c December 31__ | ((@z5b 15,000))
@@ -272,7 +275,7 @@ buckets h=190
 note @d3 __@d3b=yellow* Not allowed__ ;; Showing OCI only in the statement of changes in equity
 ```
 
-Now we can put together [ti1] Polar Co.'s Year 2. [v1] It starts with [v1b] net income, $200,000. [v2] Then comes other comprehensive income, with every item [v2b] net of tax. [v3] There's [v3b] the bond's gain, going back out, $6,000. [v4] There's [v4b] a translation gain on the French subsidiary, $30,000. [v5] And there's [v5b] the prior service cost, $15,000 after tax. [v6] So [v6b] other comprehensive income is [v6c] $9,000, [v7] and [v7b] the bottom line is [v7c] $209,000. [run] On the balance sheet, AOCI is [ti2] the running total. [z1] It [z1c] started the year at [z1b] $6,000, from the bond. [z2] That went out, [z3] the translation gain came in, [z4] and the pension cost came off. [z5] It [z5c] ends the year at [z5b] $15,000. [chk] You can also [ti3] check comprehensive income from equity, and a question may ask for it that way. [h1] Polar's equity went up by [h1b] $259,000. [h2] Take out [h2b] $100,000 of [h2c] new stock, [h3] add back [h3b] $50,000 of [h3c] dividends, [h4] and you're at [h4b] $209,000 again. [fmt] There are [ti4] two ways to present all this. [d1] It can be [d1b] one long statement, [d2] or [d2b] two in a row, where the second one [d2c] starts with net income. [d3] What's [d3b] not allowed is showing OCI only in the statement of changes in equity.
+Now we can put together [ti1] Polar Co.'s Year 2. [v1] It starts with [v1b] net income, $200,000. [v2] Then comes other comprehensive income, with every item [v2b] net of tax. [v3] For the bond, there's [v3b] Year 2's $2,250 holding gain after tax, [v3c] and [v3d] the $8,250 reclassification of the realized gain moved to net income. Together, they net to minus $6,000. [v4] There's [v4b] a translation gain on the French subsidiary, $30,000. [v5] And there's [v5b] the prior service cost, $15,000 after tax. [v6] So [v6b] other comprehensive income is [v6c] $9,000, [v7] and [v7b] the bottom line is [v7c] $209,000. [run] On the balance sheet, AOCI is [ti2] the running total. [z1] It [z1c] started the year at [z1b] $6,000, from the bond. [z2] The bond's net minus $6,000 clears that out, [z3] the translation gain comes in, [z4] and the pension cost comes off. [z5] It [z5c] ends the year at [z5b] $15,000. [chk] You can also [ti3] check comprehensive income from equity, and a question may ask for it that way. [h1] Polar's equity went up by [h1b] $259,000. [h2] Take out [h2b] $100,000 of [h2c] new stock, [h3] add back [h3b] $50,000 of [h3c] dividends, [h4] and you're at [h4b] $209,000 again. [fmt] There are [ti4] two ways to present all this. [d1] It can be [d1b] one long statement, [d2] or [d2b] two in a row, where the second one [d2c] starts with net income. [d3] What's [d3b] not allowed is showing OCI only in the statement of changes in equity.
 
 ## A share of someone else's OCI (share)
 
@@ -313,4 +316,4 @@ Here's all of it on one screen. [r1] What goes in OCI [r1b] spells [z1] {PUFI|pu
 
 ## Where to go next (outro)
 
-That's other comprehensive income. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on this topic. [next] In the next video, the bond gets sold, and a gain that has been in AOCI all year finally reaches net income. [date] See you there.
+That's other comprehensive income. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation on this topic. [next] In the next video, we'll track multi-year OCI in detail, walking through reclassification adjustments for both gains and losses, side-by-side statements, and an investee's OCI. [date] See you there.

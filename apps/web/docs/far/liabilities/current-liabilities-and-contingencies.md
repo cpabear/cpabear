@@ -227,7 +227,7 @@ Dr. Inventory[a] 50,000
 ```journal
 Dr. Accounts payable[l] 50,000
     Cr. Cash[a] 49,000
-    Cr. Purchase discounts[ca] 1,000
+    Cr. Inventory[a] 1,000
 ```
 
 **If paid after 10 days (discount lapsed):**
@@ -236,6 +236,8 @@ Dr. Accounts payable[l] 50,000
 Dr. Accounts payable[l] 50,000
     Cr. Cash[a] 50,000
 ```
+
+Under a periodic inventory system, the purchase instead debits Purchases (an expense account) and taking the discount credits Purchase discounts (a contra-expense account) rather than reducing Inventory directly.
 
 </TabItem>
 <TabItem value="net" label="Net Method">
@@ -1015,7 +1017,17 @@ When a company closes a plant or exits a business line, it is tempting to book a
 
 The **minimum retention period** cannot exceed the legal notification period, or 60 days if there is no legal requirement. If employees must work beyond it to receive their termination benefits, the cost is measured at the communication date and recognized **ratably** over the future service period.
 
-ASC 420 covers only **one-time** benefits. Severance paid under an ongoing benefit plan or an established practice of paying severance is accounted for under ASC 712 instead: it is accrued when the payment is probable and the amount can be reasonably estimated, even before specific employees are notified.
+A one-time termination benefit plan reaches its **communication date** only when all four criteria under ASC 420-10-25-4 are met and communicated to affected employees:
+
+1. Management having the authority to approve the action commits to a plan of termination.
+2. The plan identifies the number of employees to be terminated, their job classifications or functions and their locations, and the expected completion date.
+3. The plan establishes the terms of the benefit arrangement in sufficient detail for employees to determine the type and amount of benefits they will receive if they are involuntarily terminated.
+4. Actions required to complete the plan indicate that it is unlikely that significant changes to the plan will be made or that the plan will be withdrawn.
+
+ASC 420 covers only involuntary **one-time** termination benefits. Two other kinds of termination benefits fall under **ASC 712** instead:
+
+- **Ongoing benefit plans or established practices:** severance paid under an ongoing plan or an established practice is accrued when payment is probable and the amount can be reasonably estimated, even before specific employees are notified.
+- **Voluntary (special) termination benefits:** benefits offered for a short window to encourage voluntary departures (such as an early-retirement offer) are recognized only when the employee **accepts** the offer and the amount can be reasonably estimated, not when management announces the offer.
 
 Grizzly Inc. announces a plant closure on November 15 and communicates a one-time termination package of \$500,000 to affected employees. They will be terminated on December 31, which is within the minimum retention period, so the full cost is recognized when the plan is communicated:
 
@@ -1048,6 +1060,8 @@ $$
 $$
 
 Leases are handled differently. Under ASC 842, a lessee already reports a liability for an operating lease. When it stops using leased property, it tests the right-of-use asset for impairment instead of recording a separate ASC 420 liability.
+
+**Non-accruable exit costs.** Many costs linked to a restructuring relate to future operations rather than a present obligation and **cannot be accrued** when the plan is approved or communicated. Expected **future operating losses** before a plant closes are recognized only as they occur. Costs to **relocate** or **retrain** continuing employees, costs to move equipment or close facilities, and **consulting or professional fees** are likewise expensed only as incurred.
 
 <RealExample logos="meta" title="One restructuring, three kinds of cost">
 
@@ -1149,7 +1163,7 @@ Dr. Oil platform (ARC)[a] 1,559,024
     Cr. Asset retirement obligation[l] 1,559,024
 ```
 
-After initial recognition, two things happen each period. The liability grows through **accretion expense** (interest on the obligation), and the asset retirement cost is **depreciated** over the asset's useful life.
+After initial recognition, two things happen each period. The liability grows through **accretion expense** (classified under ASC 410-20-35-5 as an operating expense, not interest expense), and the asset retirement cost is **depreciated** over the asset's useful life.
 
 **Year 1 accretion expense:**
 
@@ -1186,7 +1200,7 @@ chart h=560 x=0..20 y=0..5000:1000 $ xt="0 Day one, 5 Year 5, 10 Year 10, 15 Yea
 - line dark 0,1559 20,0 at=2.2,430 ;; The added cost: down to $0
 small In thousands of dollars
 [phone]
-chart h=560 x=0..20 y=0..5000:1000 $ xt="1 Day one, 10 Year 10, 20 Year 20"
+chart h=560 x=0..20 y=0..5000:1000 $ xt="0 Day one, 10 Year 10, 20 Year 20"
 - line green 0,1559 1,1653 2,1752 3,1857 4,1968 5,2086 6,2212 7,2344 8,2485 9,2634 10,2792 11,2959 12,3137 13,3325 14,3525 15,3736 16,3960 17,4198 18,4450 19,4717 20,5000 at=3,3500 ;; The liability
 - line dark 0,1559 20,0 at=0.6,420 ;; The added cost
 small In thousands of dollars
@@ -1350,6 +1364,21 @@ A conditional asset retirement obligation is recognized when its fair value can 
 ## Contingencies and Commitments {/* #contingencies-and-commitments */}
 
 Some obligations are uncertain. A lawsuit may or may not be lost, a guaranteed loan may or may not go unpaid, and products already sold will need some repairs under warranty. These **contingencies** are accrued only when a loss is probable and can be reasonably estimated, and otherwise are disclosed or ignored depending on how likely the loss is, while **commitments** such as noncancelable purchase contracts are generally disclosed but not recorded. The rules are in [Contingencies](./contingencies-and-commitments.md), and warranties, premium offers, and a review exercise based on year-end supporting documents are in [Commitments and Warranties](./commitments-and-warranties.md).
+
+---
+
+## Summary {/* #summary */}
+
+| Topic | Key Rule |
+|---|---|
+| **Current vs. noncurrent classification** | Current if due within one year or the operating cycle, whichever is longer; short-term debt stays noncurrent only with intent and demonstrated ability to refinance long-term before issuance |
+| **Trade accounts payable** | Record gross (reducing Inventory on early payment under perpetual) or net (expensing missed discounts as Purchase discounts lost); reconcile subledger to GL for cutoff and vendor debit balances |
+| **Notes, dividends, and accrued liabilities** | Accrue interest through year-end; dividends become a liability on the declaration date; accrue earned wages, bonuses, and taxes in the period incurred |
+| **Sales and payroll taxes** | Sales taxes and employee withholdings are liabilities, not revenue or expense; employer FICA and unemployment taxes are payroll tax expense |
+| **Compensated absences** | Accrue vacation when earned, vested or accumulating, probable, and estimable; sick pay is accrued only if vested (otherwise optional when accumulating) |
+| **Self-insurance** | No accrual for future uninsured losses; accrue only losses from events that have already occurred (including IBNR claims) |
+| **Exit or disposal activities (ASC 420)** | Recognize one-time termination benefits at communication date (or ratably if service exceeds 60-day minimum retention); voluntary benefits (ASC 712) at employee acceptance; future operating losses, relocation, and consulting only when incurred |
+| **Asset retirement obligations (ASC 410-20)** | Recognize initial PV at credit-adjusted risk-free rate as ARO liability and capitalize ARC; record accretion as operating expense (ASC 410-20-35-5) and depreciate ARC; upward revisions use current rate, downward revisions use original rate |
 
 ## Review Questions {/* #review-questions */}
 

@@ -313,7 +313,7 @@ small T-Mobile's Form 10-K for 2025
 logo t-mobile
 stack max=1219 T-Mobile's contract liabilities, start of 2025: __@u1 $1.22 billion__
 - @u2 green 1173 __@u2b* $1.17 billion__ ;; Became revenue in 2025
-- @u3 (hatch) 46 __$0.05__ ;; Did not
+- @u3 (hatch) 46 $0.05 ;; Did not
 list plain
 - @u4 The notes also give __@u4b the opening and closing balances__
 - @u5 Contract assets, like receivables, // are tested for __@u5b=yellow credit losses__

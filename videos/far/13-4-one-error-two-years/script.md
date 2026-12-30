@@ -226,6 +226,7 @@ table Before closing Year 2 | Debit | Credit
 - @u1 Skis, $10,000 | Retained earnings | __@u1b Inventory__
 - @u2 Wages, $6,000 | Retained earnings | __@u2b Wages expense__
 - @u3 Lessons, $15,000 | Retained earnings | __@u3b Lesson revenue__
+small Periodic inventory system (skis entry adjusts Year 2 beginning inventory)
 --- @y2m
 # The machine __@ti4 comes back__
 journal Before closing Year 2
@@ -254,7 +255,7 @@ list plain
 - @z3 Material, and in the report? // __@z3b* Restate for all four__
 ```
 
-So how do you correct them? Say that they're all material. [s0] Then it depends on [ti1] when you find them. [s1] It could be while [s1b] Year 1 is still open, [s2] during [s2b] Year 2, [s3] or in [s3b] Year 3. [s4] It's one error, with [s4b] three answers. [y1e] Take the skis. If Year 1 is [ti2] still open, nothing is in retained earnings yet. So fix the accounts that are wrong. [t1] Debit [t1b] cost of goods sold, because it's too low, [t2] and credit [t2b] inventory, because it's too high. [y2e] In Year 2, last year's income is already in [ti3] retained earnings, so that's where the debits go. [u1] For the skis, credit [u1b] inventory. [u2] For the wages, credit [u2b] wages expense, because Year 2 paid for Year 1's work. [u3] For the lessons, credit [u3b] revenue, because Year 2 did the teaching. [y2m] And the machine [ti4] comes back. [v1] Debit [v1b] the machine for its full cost. [v2] Credit [v2b] accumulated depreciation for Year 1, [v3] and credit [v3b] retained earnings for the $30,000 that Year 1 was missing. [v4] Then Year 2 takes [v4b] its own $10,000. [y3e] In Year 3, [ti5] only the machine needs an entry. [w1] It comes back, [w2] now with two years of depreciation, [w3] and retained earnings get $20,000. [w4] The other three need [w4b] no entry. [res] But that [ti6] doesn't mean no work. [z1] Retained earnings are [z1b] right. [z2] But the income of Years 1 and 2 is [z2b] still wrong. [z3] The errors are material, so if the report shows those years, [z3b] restate them, for all four.
+So how do you correct them? Say that they're all material. [s0] Then it depends on [ti1] when you find them. [s1] It could be while [s1b] Year 1 is still open, [s2] during [s2b] Year 2, [s3] or in [s3b] Year 3. [s4] It's one error, with [s4b] three answers. [y1e] Take the skis. If Year 1 is [ti2] still open, nothing is in retained earnings yet. So fix the accounts that are wrong. [t1] Debit [t1b] cost of goods sold, because it's too low, [t2] and credit [t2b] inventory, because it's too high. [y2e] In Year 2, last year's income is already in [ti3] retained earnings, so that's where the debits go. [u1] For the skis, assuming a periodic inventory system, credit [u1b] inventory to fix Year 2's beginning balance. [u2] For the wages, credit [u2b] wages expense, because Year 2 paid for Year 1's work. [u3] For the lessons, credit [u3b] revenue, because Year 2 did the teaching. [y2m] And the machine [ti4] comes back. [v1] Debit [v1b] the machine for its full cost. [v2] Credit [v2b] accumulated depreciation for Year 1, [v3] and credit [v3b] retained earnings for the $30,000 that Year 1 was missing. [v4] Then Year 2 takes [v4b] its own $10,000. [y3e] In Year 3, [ti5] only the machine needs an entry. [w1] It comes back, [w2] now with two years of depreciation, [w3] and retained earnings get $20,000. [w4] The other three need [w4b] no entry. [res] But that [ti6] doesn't mean no work. [z1] Retained earnings are [z1b] right. [z2] But the income of Years 1 and 2 is [z2b] still wrong. [z3] The errors are material, so if the report shows those years, [z3b] restate them, for all four.
 
 ## Put the taxes back in (tax)
 
@@ -274,9 +275,10 @@ journal Before closing Year 2
 - @y1 Dr __@y1b* Retained earnings__ | 7,500
 - @y2 Dr __@y2b Income tax refund receivable__ | 2,500
 - @y3 Cr __@y3b Inventory__ | 10,000
+small Periodic inventory system
 ```
 
-What about taxes? Go back to the skis, and say that the tax return had [ti1] the same mistake. [x1] Year 1's income was [x1b] $10,000 too high. [x2] So at 25%, Polar paid [x2b] $2,500 too much, [x3] and it can [x3b] claim that back. [txe] Here's the entry in Year 2. [y1] Retained earnings lose [y1b] only $7,500, [ti2] net of tax. [y2] The other $2,500 is [y2b] a refund that Polar will get. [y3] And [y3b] inventory still comes down by the full $10,000.
+What about taxes? Go back to the skis, and say that the tax return had [ti1] the same mistake. [x1] Year 1's income was [x1b] $10,000 too high. [x2] So at 25%, Polar paid [x2b] $2,500 too much, [x3] and it can [x3b] claim that back. [txe] Here's the entry in Year 2 under a periodic inventory system. [y1] Retained earnings lose [y1b] only $7,500, [ti2] net of tax. [y2] The other $2,500 is [y2b] a refund that Polar will get. [y3] And [y3b] inventory still comes down by the full $10,000.
 
 ## A new error every quarter (mart)
 

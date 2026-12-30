@@ -58,7 +58,7 @@ statement Bear Co. ;; Draft list of cash, December 31, Year 1
 - @l3 Money market fund | 10,000
 - @l4 Treasury bill, bought in December | 10,000
 - @l5 Treasury bill, bought in August | 14,000
-- @l6 Savings, tied to a loan | 15,000
+- @l6 Savings, tied to a 3-year loan | 15,000
 - @l7 Customer's check, for January 15 | 3,000
 - @l8 Checking, Second Bank | (5,000)
 - @l9 (total) Total | ((@l10 $100,000))
@@ -66,7 +66,7 @@ statement Bear Co. ;; Draft list of cash, December 31, Year 1
 image new-chest 1:1 w=420
 ```
 
-[ski] Bear Company makes [ski2] skis. [dec] It's [dec1] December 31, and [new] its new bookkeeper writes down [ti1] everything that looks like cash. [l1] There's the checking account at First Bank, with $52,500. [l2] There's $500 in the petty cash box. [l3] There's a money market fund, and two Treasury bills, [l4] one that Bear bought in December and [l5] one from August. [l6] There's a savings account that's tied to a bank loan. [l7] There's a customer's check that's dated January 15. [l8] And the account at Second Bank is $5,000 below zero. [l9] It all adds up to [l10] $100,000. That's a nice round number, but it's wrong. [wr2] Four of these eight lines don't belong. Let's go through them.
+[ski] Bear Company makes [ski2] skis. [dec] It's [dec1] December 31, and [new] its new bookkeeper writes down [ti1] everything that looks like cash. [l1] There's the checking account at First Bank, with $52,500. [l2] There's $500 in the petty cash box. [l3] There's a money market fund, and two Treasury bills, [l4] one that Bear bought in December and [l5] one from August. [l6] There's a savings account that's tied to a three-year bank loan. [l7] There's a customer's check that's dated January 15. [l8] And the account at Second Bank is $5,000 below zero. [l9] It all adds up to [l10] $100,000. That's a nice round number, but it's wrong. [wr2] Four of these eight lines don't belong. Let's go through them.
 
 ## What cash is (cash)
 
@@ -231,7 +231,7 @@ stack max=1132 h=90 Cash and cash equivalents
 - @ly1 gray 1132 __@ly1+0.5 $1.1 billion__
 stack max=1132 h=90 Restricted cash, on a line of its own
 - @ly2 green 705 __@ly2+0.5 $705 million__
-text @ly3 Most of it is held as "__@ly4=line collateral for insurance purposes__"
+text @ly3 Most of it is held as // "__@ly4=line collateral for insurance purposes__"
 small Rounded, from Lyft's Form 10-K for 2025
 --- @sv
 # Bear Co. __@ti2 has to leave $15,000__ in the bank
@@ -240,7 +240,7 @@ image locked-jar 1:1 w=480
 [right]
 big @sv1 A compensating balance
 list plain
-- @sv2 It stays in the bank // __@sv3 until the loan is paid__
+- @sv2 It stays in the bank // __@sv3 for the loan's three years__
 - @sv4 Off the cash line, and onto // __@sv5* a line of its own__
 --- @cn
 # Current or noncurrent? Ask __@cn0 what it is for__
@@ -250,7 +250,7 @@ cards h=250
 text @cn5 Even if it is spent __@cn6 in six months__, it turns into __@cn7 a long-term asset__
 ```
 
-Some cash belongs to you, but [ti1] you aren't free to spend it. That's called restricted cash. At the end of 2025, Lyft had about [ly1] $1.1 billion of cash and cash equivalents. And it had another [ly2] $705 million on a separate line, for restricted cash. [ly3] Most of that was held as [ly4] collateral for insurance. [sv] Bear has some too. A bank lent it money, and until the loan is paid, Bear [ti2] has to leave $15,000 in a savings account there. That's called [sv1] a compensating balance. [sv2] The money's stuck [sv3] until the loan is gone. [sv4] So it comes off the cash line, and gets [sv5] a line of its own. [cn] Is that line current or noncurrent? Look at [cn0] what the money's for, and when it'll be used. [cn1] If it's for bills that are due next year, [cn2] it's current. [cn3] If it's for a new factory, [cn4] it's noncurrent. [cn5] And that's true even if Bear pays the builder [cn6] in six months, because the money is about to turn into [cn7] a long-term asset.
+Some cash belongs to you, but [ti1] you aren't free to spend it. That's called restricted cash. At the end of 2025, Lyft had about [ly1] $1.1 billion of cash and cash equivalents. And it had another [ly2] $705 million on a separate line, for restricted cash. [ly3] Most of that was held as [ly4] collateral for insurance. [sv] Bear has some too. A bank gave it a three-year loan, and until that loan is paid, Bear [ti2] has to leave $15,000 in a savings account there. That's called [sv1] a compensating balance. [sv2] The money's stuck [sv3] for those three years. [sv4] So it comes off the cash line, and gets [sv5] a line of its own. [cn] Is that line current or noncurrent? Look at [cn0] what the money's for, and when it'll be used. [cn1] If it's for bills that are due next year, [cn2] it's current. [cn3] If it's for a new factory, [cn4] it's noncurrent. [cn5] And that's true even if Bear pays the builder [cn6] in six months, because the money is about to turn into [cn7] a long-term asset.
 
 ## An account below zero (over)
 
@@ -271,11 +271,11 @@ table | Cash in the bank | Owed to a bank
 --- @sb
 # There is __@sb0 one exception__
 cards h=250
-- @sb1 ![bank] __@sb1+0.4 Two accounts at one bank__ ;; Can be shown // as one number
+- @sb1 ![bank] __@sb1+0.4 Same bank, right of setoff__ ;; Offset against an // unrestricted balance
 - @sb2 ![two-wallets] __@sb2+0.3 Accounts at two banks__ ;; Stay apart
 ```
 
-The last one is the account at Second Bank. [ov] Bear wrote checks for [ov1] $5,000 more than it had there, and [ov2] the bank [ov3] paid them anyway. [ov4] So now Bear [ov5] owes the bank $5,000. That's [ti1] a debt, and it goes with the current liabilities. [two] The bookkeeper just took it off the First Bank balance. [t1] So the list shows $47,500 in the bank, and it [ti2] hides the debt. [t2] It says Bear owes nothing. [t3] Done right, there's $52,500 of cash, and [t4] $5,000 that Bear owes. [sb] There's [sb0] one exception. If Bear had another account, with money in it, [sb1] at the same bank, it could show the two as one number. [sb2] But First Bank and Second Bank are two different banks.
+The last one is the account at Second Bank. [ov] Bear wrote checks for [ov1] $5,000 more than it had there, and [ov2] the bank [ov3] paid them anyway. [ov4] So now Bear [ov5] owes the bank $5,000. That's [ti1] a debt, and it goes with the current liabilities. [two] The bookkeeper just took it off the First Bank balance. [t1] So the list shows $47,500 in the bank, and it [ti2] hides the debt. [t2] It says Bear owes nothing. [t3] Done right, there's $52,500 of cash, and [t4] $5,000 that Bear owes. [sb] There's [sb0] one exception. If Bear had another account with an unrestricted balance [sb1] at the same bank, and a legal right of setoff, it could show the two as one number. [sb2] But First Bank and Second Bank are two different banks.
 
 ## The corrected balance sheet (total)
 

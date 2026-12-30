@@ -262,14 +262,14 @@ small American Museum of Natural History, audited financial statements, June 30,
 image dog-shot 1:1 w=500
 [right]
 table A pledge for vaccinations |
-- @u1 Promised, January 1 | $60,000
-- @u2 Due | __@u2b December 31__
-- @u3 Spent in Year 1, // from other cash | __@u3b $80,000__
+- @u1 Promised, December 31, Year 1 | $60,000
+- @u2 Due | __@u2b December 31, Year 2__
+- @u3 Spent in Year 2, // from other cash | __@u3b $80,000__
 --- @wt
 # The release waits for __@ti3 the last restriction__
 timeline 0..12 pad=0
-- @z1 year gray 0..6 Year 1
-- @z1 year gray 6..12 Year 2
+- @z1 year gray 0..6 Year 2
+- @z1 year gray 6..12 Year 3
 - @z2 3 $80,000 spent ;; Too early: __@z2b=yellow* no release__
 - @z3 6 ^ The pledge is due ;; __@z3b Time is met__
 - @z4 9 $60,000 spent ;; __@z4b* Released__
@@ -292,7 +292,7 @@ buckets h=250
   - @xa __@xab* Expenses only go here__
 ```
 
-Now change one fact at a time. What if [ti1] interest rates go up next year? [i1] The shelter chose 5% on [i1b] the day of the promise, [i2] and a new rate [i2b] doesn't change that. [dq] The museum from the beginning [ti8] does the same. [dq1] It sets the rate in [dq1b] the year of the gift, and its rates are "not [dq2] subsequently adjusted." [pu] What if a gift [ti2] has a purpose too? [u1] On January 1, Year 1, a donor promises $60,000 for vaccinations, [u2] due on [u2b] December 31. [u3] During that year, the shelter spends [u3b] $80,000 of its own cash on vaccinations. Does that release the gift? [wt] [z1] No. [z2] That money was spent before the pledge was due, so there's [z2b] no release. [z3] On December 31, [z3b] the time is met. [z4] And when the shelter spends $60,000 on vaccinations in Year 2, [z4b] the gift is released. [ti3] So wait for the last restriction to end. [z5] And a purpose is only met with money that's [z5b] there to spend. [cl] Last one. Right after the Year 3 payment, Polar Inc. [ti4] closes, and now only half of the money will come. [x5] The pledge was worth $245,093. [x6] Half of that is $122,547, [x7] so the shelter has lost [x7b] $122,546. [x8] It's a loss, and [x8c] not an expense. [x9] The pledge is still in the column with donor restrictions, so [x9b] the loss goes there too. [xa] And expenses only go in [xab] the other column.
+Now change one fact at a time. What if [ti1] interest rates go up next year? [i1] The shelter chose 5% on [i1b] the day of the promise, [i2] and a new rate [i2b] doesn't change that. [dq] The museum from the beginning [ti8] does the same. [dq1] It sets the rate in [dq1b] the year of the gift, and its rates are "not [dq2] subsequently adjusted." [pu] What if a gift [ti2] has a purpose too? [u1] On December 31, Year 1, a donor promises $60,000 for vaccinations, [u2] due on [u2b] December 31, Year 2. [u3] During Year 2, the shelter spends [u3b] $80,000 of its own cash on vaccinations. Does that release the gift? [wt] [z1] No. [z2] That money was spent before the pledge was due, so there's [z2b] no release. [z3] On December 31, Year 2, [z3b] the time is met. [z4] And when the shelter spends $60,000 on vaccinations in Year 3, [z4b] the gift is released. [ti3] So wait for the last restriction to end. [z5] And a purpose is only met with money that's [z5b] there to spend. [cl] Last one. Right after the Year 3 payment, Polar Inc. [ti4] closes, and now only half of the money will come. [x5] The pledge was worth $245,093. [x6] Half of that is $122,547, [x7] so the shelter has lost [x7b] $122,546. [x8] It's a loss, and [x8c] not an expense. [x9] The pledge is still in the column with donor restrictions, so [x9b] the loss goes there too. [xa] And expenses only go in [xab] the other column.
 
 ## The note, by due date (note)
 

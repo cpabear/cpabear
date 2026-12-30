@@ -259,6 +259,8 @@ Dr. Interest expense[x]            70,000
     Cr. Interest payable[l]           105,000
 ```
 
+When construction spans more than one year, **prior-year capitalized interest becomes part of the next year's beginning accumulated expenditures**, just like compounding interest. If Kodiak continues building the warehouse throughout Year 2, its January 1, Year 2, accumulated expenditures are **\$635,000**: the \$600,000 of Year 1 construction payments plus the \$35,000 of interest capitalized in Year 1. That full \$635,000 carries a 12/12 weight in Year 2. If Kodiak makes one additional \$200,000 expenditure on July 1, Year 2 (weighted at 6/12, or \$100,000), Year 2 WAAE is \$735,000 (\$635,000 + \$100,000).
+
 <MultipleChoice id="MCQ-FAR-00236">
 
 Grizzly Inc. built a plant for its own use from January 1 to December 31, Year 2, spending \$600,000 on January 1, \$900,000 on May 1, and \$480,000 on September 1. On January 1, it borrowed \$500,000 at 9% specifically for the plant. Its only other debt, outstanding all year, was a \$2,000,000, 7% note and a \$1,000,000, 10% bond. What amount of interest should Grizzly capitalize for Year 2?
@@ -401,6 +403,62 @@ A machine bought with a noninterest-bearing note is recorded at the present valu
 
 </MultipleChoice>
 
+### Nonmonetary Exchanges {/* #nonmonetary-exchanges */}
+
+Companies sometimes trade one nonmonetary asset for another, with or without cash (**boot**) to equalize the values. Under **ASC 845**, the accounting turns on whether the exchange has **commercial substance**: whether the company's future cash flows are expected to change significantly in risk, timing, or amount (or in entity-specific value relative to the fair values exchanged) as a result of the trade.
+
+| Type of exchange | New asset recorded at | Gain or loss recognized |
+|---|---|---|
+| **Has commercial substance** | Fair value of asset given up + cash paid (or - cash received), or fair value of asset received if more clearly evident | Recognize **full gain or loss** immediately |
+| **Lacks commercial substance: loss** | Fair value of asset given up + cash paid (or - cash received) | Recognize **full loss** immediately |
+| **Lacks commercial substance: gain, no boot received** (including boot paid) | Book value of asset given up + cash paid (equivalently, fair value received minus deferred gain) | **Defer entire gain** |
+| **Lacks commercial substance: gain, boot received < 25%** of total consideration | Fair value of asset received minus deferred gain (equivalently, book value given up - boot received + recognized gain) | Recognize **partial gain** in proportion to boot received |
+| **Boot is 25% or more** of total consideration (monetary exchange for **both** parties) | Fair value (same as commercial substance) | Recognize **full gain or loss** immediately |
+
+**Commercial substance.** Bear Co. trades old equipment (cost \$100,000, accumulated depreciation \$60,000, book value \$40,000, fair value \$52,000) plus \$8,000 in cash for new equipment with a fair value of \$60,000. The new equipment changes Bear's production capacity and expected future cash flows significantly, so the exchange has commercial substance. Bear records the new equipment at \$60,000 (\$52,000 + \$8,000) and recognizes the full \$12,000 gain (\$52,000 - \$40,000):
+
+```journal
+Dr. Equipment (new)[a]             60,000
+Dr. Accumulated depreciation[ca]   60,000
+    Cr. Equipment (old)[a]            100,000
+    Cr. Cash[a]                         8,000
+    Cr. Gain on exchange[g]            12,000
+```
+
+**Lacks commercial substance (gain, boot paid).** Suppose the same exchange lacked commercial substance (for example, trading delivery trucks with similar remaining lives and cash flow profiles, with boot paid of \$8,000 ÷ \$60,000 = 13.3%, below the 25% threshold). Bear defers the entire \$12,000 gain and records the new equipment at carryover basis plus cash paid (\$40,000 + \$8,000 = \$48,000, which also equals \$60,000 fair value minus the \$12,000 deferred gain):
+
+```journal
+Dr. Equipment (new)[a]             48,000
+Dr. Accumulated depreciation[ca]   60,000
+    Cr. Equipment (old)[a]            100,000
+    Cr. Cash[a]                         8,000
+```
+
+If the old equipment's fair value had been below its \$40,000 book value (say \$34,000), Bear would recognize the full \$6,000 loss immediately even without commercial substance, because assets are not carried above fair value.
+
+**Lacks commercial substance (gain, boot received < 25%).** When a company receives boot in an exchange lacking commercial substance, it has effectively sold a fraction of its asset for cash and recognizes that same fraction of the gain:
+
+$$
+\text{Recognized gain} = \text{Total gain} \times \frac{\text{Boot received}}{\text{Boot received} + \text{Fair value of asset received}}
+$$
+
+Grizzly Inc. trades an old machine (cost \$120,000, accumulated depreciation \$70,000, book value \$50,000, fair value \$80,000) for a similar machine worth \$70,000 plus \$10,000 in cash. The exchange lacks commercial substance:
+
+- **Total gain:** \$80,000 - \$50,000 = \$30,000.
+- **Boot percentage:** \$10,000 ÷ (\$10,000 + \$70,000) = 12.5% (below 25%).
+- **Recognized gain:** \$30,000 × 12.5% = **\$3,750** (deferring the other \$26,250).
+- **New machine basis:** \$70,000 fair value - \$26,250 deferred gain = **\$43,750** (or \$50,000 book value - \$10,000 cash + \$3,750 gain).
+
+```journal
+Dr. Cash[a]                        10,000
+Dr. Equipment (new)[a]             43,750
+Dr. Accumulated depreciation[ca]   70,000
+    Cr. Equipment (old)[a]            120,000
+    Cr. Gain on exchange[g]             3,750
+```
+
+Had the cash boot been \$20,000 or more (at least 25% of the \$80,000 total consideration), ASC 845 would treat the entire deal as a **monetary transaction** for both the payer and the receiver of boot, requiring both parties to measure the new asset at fair value and recognize the full gain or loss immediately.
+
 ## Costs After Acquisition {/* #costs-after-acquisition */}
 
 <Picture name="track-work" />
@@ -538,6 +596,16 @@ small Book value, in thousands of dollars
 
 Assets are rarely bought on January 1. When one is placed in service during the year, the usual approach is to depreciate it to the nearest month: the first year gets a full year's charge times the fraction of the year the asset was in service. Under the declining balance method, every later year then applies the rate to the book value at the start of that year, just as before. If Panda had bought the equipment on July 1, Year 1, DDB depreciation would be \$20,000 for Year 1 (\$100,000 × 40% × 6/12) and \$32,000 for Year 2 ((\$100,000 - \$20,000) × 40%).
 
+Under **sum-of-the-years'-digits (SYD)**, partial-year depreciation splits each full **asset year's** charge across the calendar years it spans. For the same July 1, Year 1, purchase of Panda's equipment (\$90,000 depreciable base, asset-year charges of \$30,000, \$24,000, \$18,000, \$12,000, and \$6,000):
+
+- **Calendar Year 1 (6 months of Asset Year 1):** \$30,000 × 6/12 = **\$15,000**.
+- **Calendar Year 2 (remaining 6 months of Asset Year 1 + first 6 months of Asset Year 2):** (\$30,000 × 6/12) + (\$24,000 × 6/12) = \$15,000 + \$12,000 = **\$27,000**.
+- **Calendar Year 3 (remaining 6 months of Asset Year 2 + first 6 months of Asset Year 3):** (\$24,000 × 6/12) + (\$18,000 × 6/12) = \$12,000 + \$9,000 = **\$21,000**.
+
+This pattern continues through the first six months of Calendar Year 6 (\$6,000 × 6/12 = \$3,000), so total depreciation still equals \$90,000.
+
+**Changes in depreciation method, useful life, or salvage value.** Revising an asset's useful life or salvage value is a change in accounting estimate, and switching depreciation methods (such as moving from DDB to straight-line) is treated under ASC 250 as a **change in accounting estimate effected by a change in accounting principle**. All three are applied **prospectively**, spreading the current carrying amount (less any revised salvage value) over the remaining useful life with no prior-period restatement (see [Changes in Accounting Estimate](/textbook/far/special-topics-and-transactions/accounting-changes-and-error-corrections#changes-in-accounting-estimate)).
+
 <MultipleChoice id="MCQ-FAR-00243">
 
 On April 1, Year 1, Kodiak Corp. bought a machine for \$120,000. The machine has an estimated useful life of five years and a salvage value of \$12,000. Kodiak uses the double-declining-balance method and computes depreciation for partial years to the nearest month. What amount should Kodiak report as depreciation expense for the year ended December 31, Year 2?
@@ -672,7 +740,7 @@ columns h=400 $
 small The cash flows are undiscounted
 ```
 
-The \$500,000 carrying amount becomes the asset's new cost basis, and depreciation continues over the remaining useful life. For assets held for use, impairment losses are **never reversed** under U.S. GAAP, even if fair value later recovers.
+The \$500,000 carrying amount becomes the asset's new cost basis, and depreciation continues over the remaining useful life. Impairment losses on assets held for use are reported in **income from continuing operations**, within **operating income** if the company presents an operating subtotal on its income statement (ASC 360-10-45-4). For assets held for use, impairment losses are **never reversed** under U.S. GAAP, even if fair value later recovers.
 
 <RealExample logos="kroger" title="Automated warehouses written down to fair value">
 
@@ -1006,7 +1074,7 @@ cards h=180
 - ![locked-files] Not likely // to change
 ```
 
-An asset held for sale is measured at the **lower of its carrying amount or fair value less costs to sell**, and it is presented separately on the balance sheet. Depreciation stops once the asset is classified as held for sale.
+An asset held for sale is measured at the **lower of its carrying amount or fair value less costs to sell**, and it is presented separately on the balance sheet. When a **disposal group** is held for sale, its assets and its liabilities must be presented **separately** in the asset and liability sections of the balance sheet; they are **never netted** and presented as a single amount (ASC 360-10-45-14). Depreciation stops once the asset is classified as held for sale. Write-down losses, subsequent gains from recoveries, and gains or losses on disposal are reported in **income from continuing operations**, within **operating income** if the company presents an operating subtotal (ASC 360-10-45-5), unless the disposal group qualifies as a discontinued operation.
 
 | Feature | Held for Use | Held for Sale |
 |---------|-------------|-------------------|
@@ -1132,16 +1200,21 @@ After its impairment, [Polar Co.'s ice cream plant](#a-plants-loss-shared-step-b
 
 - **Fair value less costs to sell.** \$1,100,000 - \$75,000 = \$1,025,000.
 - **Loss.** \$1,125,000 - \$1,025,000 = **\$100,000**, one amount for the whole group.
-- **Balance sheet.** One line, plant held for sale, at \$1,025,000.
+- **Balance sheet.** One line, plant held for sale, at \$1,025,000. (Had the disposal group included liabilities, those liabilities would be presented separately on the liability side of the balance sheet, never netted against the assets.)
 - **Depreciation.** None in Year 3, although the plant is still making ice cream.
+
+Suppose the building, machines, and trucks originally cost \$1,350,000, \$900,000, and \$450,000, so after prior depreciation, the Year 1 impairment, and Year 2 depreciation, their accumulated depreciation balances are \$780,000, \$540,000, and \$255,000 (giving the carrying amounts of \$570,000, \$360,000, and \$195,000). Reclassifying the disposal group to held for sale removes both the gross asset cost and the accumulated depreciation of each asset:
 
 ```journal
 Dec 31, Year 2
-Dr. Plant held for sale[a] 1,025,000
-Dr. Loss on write-down of plant held for sale[lo] 100,000
-Cr. Building, net[a] 570,000
-Cr. Machines, net[a] 360,000
-Cr. Trucks, net[a] 195,000
+Dr. Plant held for sale[a]                         1,025,000
+Dr. Loss on write-down of plant held for sale[lo]    100,000
+Dr. Accumulated depreciation, building[ca]           780,000
+Dr. Accumulated depreciation, machines[ca]           540,000
+Dr. Accumulated depreciation, trucks[ca]             255,000
+    Cr. Building[a]                                    1,350,000
+    Cr. Machines[a]                                      900,000
+    Cr. Trucks[a]                                        450,000
 ```
 
 On December 31, Year 3, the plant has not been sold, and Polar decides to keep it. For each asset, compare what its carrying amount would be with the depreciation that was skipped in Year 3 and its fair value on the day of the decision, and take the lower:
@@ -1269,7 +1342,7 @@ stack max=50 What the buyer pays: $20,000
 - green 5 $5,000 ;; Gain
 ```
 
-A fully depreciated asset that is scrapped with no proceeds produces no gain or loss; the entry simply removes the cost and the accumulated depreciation.
+A fully depreciated asset that is scrapped with no proceeds produces no gain or loss; the entry simply removes the cost and the accumulated depreciation. Gains and losses on disposals of PP&E are reported in **income from continuing operations**, within **operating income** if the company presents an operating subtotal (ASC 360-10-45-5), unless the disposal qualifies as a discontinued operation.
 
 <Picture name="burned-machine" />
 
@@ -1389,6 +1462,7 @@ Roll each column forward. Cost: \$900,000 + \$150,000 - disposals = \$980,000, s
 | Initial measurement            | Historical cost (all costs to ready for use)    |
 | Land                           | Never depreciated                               |
 | Basket purchase                | Allocate by relative fair value                 |
+| Nonmonetary exchanges (ASC 845) | Commercial substance or boot ≥ 25%: fair value, full gain/loss; lacking commercial substance: recognize losses, defer gains (partial gain if boot received < 25%) |
 | Capitalized interest           | WAAE × interest rate; capped at actual interest |
 | Ordinary repairs               | Expense                                         |
 | Improvements and extraordinary repairs | Capitalize                              |

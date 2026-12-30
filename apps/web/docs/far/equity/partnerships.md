@@ -844,6 +844,27 @@ Cash after the sale and the payment of liabilities is \$20,000 + \$80,000 - \$40
 
 </MultipleChoice>
 
+#### Right of Offset for Partner Loans {/* #right-of-offset-for-partner-loans */}
+
+If a partnership owes a loan payable to a partner who has a capital deficiency during liquidation, the legal doctrine of **right of offset** applies. After outside creditors are paid, the partnership offsets the loan payable to that partner against the partner's capital deficit before asking the partner to contribute cash or reallocating any remaining deficit to the solvent partners.
+
+Suppose Kodiak Partners has \$35,000 of cash left after paying outside creditors, owes Panda a \$5,000 loan, and has capital balances of Bear \$25,000, Polar \$17,000, and Panda (\$12,000). Bear, Polar, and Panda share profits and losses 50:30:20, and Panda cannot contribute personal cash. Before reallocating any loss to Bear and Polar, Kodiak exercises the right of offset to reduce Panda's deficiency from \$12,000 to \$7,000:
+
+```journal
+Dr. Loan Payable to Panda[l]    5,000
+    Cr. Panda, Capital[e]           5,000
+```
+
+Bear and Polar then absorb only the remaining \$7,000 deficiency in their 5:3 relative profit-and-loss ratio (\$4,375 to Bear and \$2,625 to Polar):
+
+```journal
+Dr. Bear, Capital[e]            4,375
+Dr. Polar, Capital[e]           2,625
+    Cr. Panda, Capital[e]           7,000
+```
+
+The \$35,000 of cash is distributed to Bear (\$20,625) and Polar (\$14,375), rather than paying \$5,000 to Panda on the loan and forcing Bear and Polar to absorb the entire \$12,000 deficiency. In an installment liquidation (below), a partner's loan payable is likewise combined with that partner's capital balance when computing safe payments.
+
 ### Installment Liquidations {/* #installment-liquidations */}
 
 <Picture name="hourglass" />
@@ -882,6 +903,90 @@ Assume the remaining assets bring nothing and the withheld cash is spent: a pote
 Bear and Polar absorb Panda's potential deficiency in their relative 40:40 ratio, equally. The safe payments total the \$60,000 distributed.
 
 </MultipleChoice>
+
+---
+
+## Limited Liability Companies (LLCs) and S Corporations {/* #limited-liability-companies-llcs-and-s-corporations */}
+
+Partnerships are not the only pass-through entities on the FAR exam. The blueprint tests capital account activity across pass-through entities, including **limited liability companies (LLCs)** and **S corporations**. Both pass taxable income through to their owners, so neither generally recognizes federal income tax expense on its financial statements, yet their equity structures under U.S. GAAP look quite different.
+
+### Limited Liability Companies (LLCs) {/* #limited-liability-companies-llcs */}
+
+An **LLC** combines the limited liability protection of a corporation with the flexible governance and pass-through taxation of a partnership. Its owners are called **members**, and its governing document is an **operating agreement**.
+
+Under **ASC 272 (Limited Liability Entities)**, the equity section of an LLC's balance sheet is titled **Members' equity** and is presented as a **single equity section** (unlike a corporation, it does not separate contributed capital from retained earnings on the face of the balance sheet). Internally and in the statement of changes in members' equity, the LLC tracks each member's capital activity using the same entries as a partnership:
+
+- **Member contributions** increase members' equity at the fair value of assets contributed, net of any liabilities assumed by the LLC.
+- **Net income or loss** is closed to members' equity and allocated among the members according to the operating agreement (which may specify preferred returns, management allowances, or different allocation tiers).
+- **Member draws (distributions)** reduce members' equity and are not expenses of the LLC.
+
+Suppose Bear and Polar form Glacier Ventures LLC, contributing \$100,000 and \$60,000 in cash, and the operating agreement allocates Year 1 net income of \$40,000 equally while Bear takes a \$15,000 distribution:
+
+```journal
+Dr. Cash[a]                         160,000
+    Cr. Bear, Member Capital[e]         100,000
+    Cr. Polar, Member Capital[e]         60,000
+```
+
+```journal
+Dec 31, Year 1
+Dr. Income Summary[clr]              40,000
+    Cr. Bear, Member Capital[e]          20,000
+    Cr. Polar, Member Capital[e]         20,000
+```
+
+```journal
+Dec 31, Year 1
+Dr. Bear, Member Capital[e]          15,000
+    Cr. Cash[a]                          15,000
+```
+
+At year-end, the balance sheet reports total **Members' equity** of \$185,000 (Bear \$105,000 and Polar \$80,000).
+
+ASC 272 requires specific disclosures for LLCs:
+
+1. **Limitation on members' liability:** the fact that members have limited liability (commonly noted in the financial statement headings or footnotes, along with "LLC" in the entity's name).
+2. **Classes of members' equity:** a description of the different classes of members (if more than one exists) and the rights, preferences, and privileges of each class.
+3. **Finite life:** if the LLC has a stated termination date, the date it will cease to exist.
+
+### S Corporations {/* #s-corporations */}
+
+An **S corporation** is a legal corporation that has made a valid Subchapter S election for federal income tax purposes. Like a partnership, its income and losses pass through to its owners (shareholders), so its GAAP income statement generally reports no federal income tax expense (though certain state taxes or entity-level built-in gains taxes can apply).
+
+Because an S corporation is legally a corporation, its GAAP balance sheet reports **corporate stockholders' equity** (**Common Stock**, **Additional Paid-in Capital**, **Retained Earnings**, **AOCI**, and **Treasury Stock**), not individual partner capital accounts. Two rules distinguish S corporation equity transactions from both C corporations and partnerships:
+
+- **Single class of stock and pro-rata distributions:** To maintain S corporation status under tax law, the corporation may have only **one class of stock** (differences in voting rights alone are allowed, provided all shares carry identical rights to distributions and liquidation proceeds). Because of this rule, S corporations cannot make special profit allocations like a partnership or LLC; dividends and distributions must be paid **pro rata** according to share ownership and reduce **Retained Earnings** (debit Retained Earnings, credit Cash).
+- **GAAP Retained Earnings vs. Tax Accumulated Adjustments Account (AAA):** On the GAAP balance sheet, cumulative undistributed GAAP net income is reported in **Retained Earnings**. On its federal tax return (Form 1120-S), an S corporation separately tracks an **Accumulated Adjustments Account (AAA)**, which is a tax-basis account measuring cumulative undistributed S corporation taxable income already taxed to shareholders (ensuring distributions up to AAA are generally tax-free returns of previously taxed income rather than taxable dividends from prior C corporation earnings). Because of book-tax differences such as depreciation timing, tax-exempt interest, and nondeductible expenses, GAAP Retained Earnings and tax AAA rarely equal each other, and AAA does not appear on the GAAP balance sheet.
+
+### Comparing Pass-Through Entities {/* #comparing-pass-through-entities */}
+
+| Feature | General / Limited Partnership | Limited Liability Company (LLC) | S Corporation |
+|---|---|---|---|
+| **Owners** | Partners (general and limited) | Members | Shareholders |
+| **Owner liability** | Unlimited for general partners; limited for limited partners | Limited for all members | Limited for all shareholders |
+| **GAAP equity presentation** | Partners' capital accounts | Single equity section titled **Members' equity** (ASC 272) | Corporate **Stockholders' equity** (Common Stock, APIC, Retained Earnings) |
+| **Profit and loss allocation** | Per partnership agreement (equal if silent) | Per operating agreement | Strictly **pro rata** by share ownership (one class of stock) |
+| **Distributions** | Partner drawings closed to capital accounts | Member draws/distributions reducing members' equity | Pro-rata distributions reducing Retained Earnings |
+| **Federal income tax** | Pass-through (no entity-level federal tax) | Pass-through if taxed as a partnership (no entity-level federal tax) | Pass-through (no entity-level federal tax); tax AAA tracked separately from GAAP Retained Earnings |
+
+---
+
+## Summary {/* #summary */}
+
+| Topic | Key Rule |
+|---|---|
+| Capital accounts and taxation | Capital increases for contributions and allocated income, decreases for drawings and losses; no entity-level federal income tax |
+| Loans from partners | Reported as a **liability**; interest paid to the lending partner is **interest expense**, not an income allocation |
+| Formation and bonus at formation | Record contributed assets at **fair value**, net of assumed liabilities; under the bonus method, total capital equals identifiable net assets contributed |
+| Dividing profits and losses | Follow the partnership agreement (equal if silent; profit ratio governs losses if silent on losses); salary and interest allowances are steps in dividing net income, not expenses |
+| Drawings | Distributions closed to capital at year-end; they do not affect net income or its allocation |
+| Admitting a new partner | Private purchase from a partner transfers book value only; contribution to the partnership uses the **bonus method** (no goodwill, capital reallocated in P&L ratio) or **goodwill method** (records implied goodwill) |
+| Revaluation before admission | Adjust assets to fair value and allocate gain or loss to existing partners in their P&L ratio before admitting the new partner |
+| Withdrawal of a partner | Difference between payout and capital balance is absorbed by remaining partners under the bonus method, or used to record implied goodwill |
+| Liquidation and capital deficiencies | Sell noncash assets, allocate gains/losses in P&L ratio, pay outside creditors, distribute remaining cash by **capital balances**; uncollectible deficits are absorbed by solvent partners in their relative P&L ratio |
+| Right of offset | Offset a **loan payable to a deficient partner** against that partner's capital deficit before reallocating any remaining deficit to solvent partners |
+| Installment liquidations | Compute **safe payments** assuming all remaining noncash assets are worthless, withheld cash is spent, and any resulting deficit is uncollectible |
+| LLCs (ASC 272) and S corporations | LLCs report a single **Members' equity** section and disclose limited liability, classes of members, and finite life; S corporations use corporate **Stockholders' equity**, pay pro-rata distributions, and track tax **AAA** separately from GAAP Retained Earnings |
 
 ## Review Questions {/* #review-questions */}
 

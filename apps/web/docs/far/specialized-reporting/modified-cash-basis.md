@@ -139,7 +139,34 @@ Kodiak Partners, a consulting firm, prepares modified cash basis statements. It 
 | Partners' capital (\$20,000 + \$84,000) | 104,000 |
 | **Total liabilities and partners' capital** | **\$154,000** |
 
-Under the pure cash basis, the \$30,000 equipment purchase would have been an expense, and the \$50,000 loan would have been one of the year's receipts, with no liability on the balance sheet. The modifications make the statements more useful without requiring full accrual accounting.
+Under the pure cash basis, the \$30,000 equipment purchase would be a disbursement and the \$50,000 bank note would be a receipt, with no equipment asset and no note payable on the balance sheet equivalent. Here is how Kodiak Partners' same activity looks as a prepared **pure cash basis** statement:
+
+```statement
+Kodiak Partners
+Statement of Cash Receipts and Disbursements
+Year Ended December 31, Year 1
+
+| Amount
+Cash receipts:
+  Collections from clients | $240,000
+  Proceeds from bank note | 50,000
+---
+    Total cash receipts | 290,000
+
+Cash disbursements:
+  Salaries and rent | 150,000
+  Purchase of equipment | 30,000
+---
+    Total cash disbursements | 180,000
+---
+Excess of cash receipts over disbursements | 110,000
+Cash balance, January 1, Year 1 | 20,000
+---
+Cash balance, December 31, Year 1 | $130,000
+===
+```
+
+On the pure cash basis, Kodiak's balance sheet equivalent (*Statement of Assets and Liabilities Arising from Cash Transactions*) reports only cash of \$130,000 and partners' capital of \$130,000. Comparing that \$110,000 cash excess with the \$84,000 modified cash basis excess shows how modifications make the statements more useful without requiring full accrual accounting.
 
 <MultipleChoice id="MCQ-FAR-00802">
 
@@ -601,6 +628,98 @@ Grizzly Inc., an accrual-method taxpayer, prepares its financial statements on t
 Income tax basis statements follow the tax return, and tax law deducts a lawsuit loss only when the liability is fixed and paid. Grizzly reports no loss in Year 2, when it had only an estimate, and reports the \$75,000 it paid in Year 3. Under GAAP, by contrast, it would accrue the probable loss in Year 2, at the \$75,000 settlement amount, because the settlement came before the Year 2 statements were issued.
 
 </MultipleChoice>
+
+### Example: Preparing Income Tax Basis Financial Statements {/* #example-preparing-income-tax-basis-financial-statements */}
+
+**Cub Services, Inc.**, a C corporation that files its federal income tax return on the accrual method (21% tax rate), prepares financial statements on the **income tax basis** for Year 2. It began Year 2 with \$100,000 of common stock and \$120,000 of retained earnings, and paid \$20,000 of cash dividends during the year. Its Year 2 activity includes:
+
+- **Service revenue (accrual basis):** \$600,000.
+- **Operating expenses (salaries, rent, and utilities):** \$380,000.
+- **Depreciation:** \$55,000 under accelerated MACRS on the tax return (compared with \$30,000 straight-line under GAAP). Cumulative MACRS accumulated depreciation on its \$250,000 of equipment is \$110,000 at December 31, Year 2.
+- **Credit losses:** \$5,000 of specific customer accounts written off during Year 2. (Under GAAP, Cub would have recorded a \$12,000 credit loss provision and an allowance; the income tax basis keeps no allowance and reports gross accounts receivable of \$65,000.)
+- **Tax-exempt municipal bond interest:** \$12,000 earned on \$200,000 of municipal bonds held at cost.
+- **Nondeductible fine:** \$4,000 paid to a state regulator.
+- **Income taxes:** Taxable income on Form 1120 is \$600,000 - \$380,000 - \$55,000 - \$5,000 = \$160,000, producing current federal income tax of \$33,600 (\$160,000 × 21%). Cub made \$25,000 of estimated tax payments during Year 2, leaving \$8,600 payable at year-end. There are no deferred taxes.
+
+```statement
+Cub Services, Inc.
+Statement of Revenues, Expenses, and Retained Earnings - Income Tax Basis
+Year Ended December 31, Year 2
+
+| Amount
+Revenues:
+  Service revenue | $600,000
+
+Expenses:
+  Salaries, rent, and other operating expenses | 380,000
+  Depreciation (MACRS) | 55,000
+  Bad debt write-offs | 5,000
+---
+    Total operating expenses | 440,000
+---
+Operating income (taxable income) | 160,000
+
+Other income (nontaxable) and nondeductible expenses:
+  Tax-exempt municipal bond interest | 12,000
+  Nondeductible regulatory fine | (4,000)
+---
+Income before income taxes | 168,000
+Provision for income taxes (current) | (33,600)
+---
+Net income - income tax basis | 134,400
+Retained earnings, January 1, Year 2 | 120,000
+Less: dividends paid | (20,000)
+---
+Retained earnings, December 31, Year 2 | $234,400
+===
+```
+
+```statement
+Cub Services, Inc.
+Statement of Assets, Liabilities, and Equity - Income Tax Basis
+December 31, Year 2
+
+| Amount
+# Assets
+Cash | $148,000
+Accounts receivable | 65,000
+Municipal bonds, at cost | 200,000
+Equipment, at cost | 250,000
+Less: accumulated depreciation (MACRS) | (110,000)
+---
+  Total assets | $553,000
+===
+# Liabilities and Stockholders' Equity
+Accounts payable | $40,000
+Income taxes payable | 8,600
+Long-term note payable | 170,000
+---
+  Total liabilities | 218,600
+
+Stockholders' equity:
+  Common stock | 100,000
+  Retained earnings | 234,400
+---
+    Total stockholders' equity | 334,400
+---
+  Total liabilities and stockholders' equity | $553,000
+===
+```
+
+Notice five tax-basis features on the face of these statements: (1) both titles identify the income tax basis; (2) accounts receivable carries no allowance for expected credit losses; (3) equipment reflects accelerated MACRS depreciation; (4) no deferred tax asset, deferred tax liability, or deferred tax expense appears anywhere; and (5) tax-exempt municipal bond interest and the nondeductible fine are still reported (shown separately here) so every transaction flows into retained earnings and the balance sheet equivalent balances. No statement of cash flows is required.
+
+---
+
+## Regulatory and Contractual Bases {/* #regulatory-and-contractual-bases */}
+
+Two additional special purpose frameworks under AU-C Section 800 address external regulators or specific contracts rather than general-purpose investors:
+
+- **Regulatory basis:** A basis of accounting required by a governmental regulatory agency. Two common examples are **insurance statutory accounting principles (SAP)**, prescribed by state insurance regulators to focus on policyholder solvency, and **bank regulatory reports (Call Reports)** filed with federal banking agencies such as the FDIC, OCC, and Federal Reserve. Under insurance SAP, for instance, a *Statement of Admitted Assets, Liabilities, and Surplus - Statutory Basis* excludes "nonadmitted assets" (such as office furniture and certain overdue receivables) and generally expenses policy acquisition costs immediately rather than deferring and amortizing them as GAAP does.
+- **Contractual basis:** A basis of accounting an entity uses to comply with an agreement between the entity and one or more third parties. Two common examples are a **loan covenant financial schedule** (such as a *Schedule of Tangible Net Worth - Contractual Basis* prepared under a credit agreement that excludes unrealized fair value gains and losses or carries debt at face value) and a **royalty-agreement schedule** (such as a *Schedule of Gross Receipts - Contractual Basis* prepared for a licensor or landlord using the contract's own timing rules and exclusions rather than ASC 606).
+
+As with the cash and income tax bases, statements prepared on a regulatory or contractual basis must use titles that identify the basis rather than unmodified GAAP titles, and their notes must describe the basis of accounting and how it differs from GAAP.
+
+---
 
 ## Review Questions {/* #review-questions */}
 

@@ -117,8 +117,9 @@ svg h=300 w=620
 statement Grizzly Inc. ;; Income Statement | January
 - @j1 Revenue, 6 at $1,000 | ((@j1b $6,000))
 - @j2 Cost of goods sold | ((@j2b=black (3,600)))
+- @j2g (total) Gross profit | $2,400
 - @j3 Commission expense, 10% | ((@j3b=black (600)))
-- @j4 (total) Profit | ((@j4b $1,800))
+- @j4 (double) Operating profit | ((@j4b $1,800))
 --- @ce
 # What Grizzly Inc. records __@ti4 for the six bikes__
 journal January
@@ -130,11 +131,12 @@ text @ce4 The cost of the six bikes __@ce4b leaves inventory__, too: $3,600
 # What if it called this __@ti3=yellow a sale in December__?
 table December's statements | Would be
 - @b1 Revenue | __@b1b=yellow $10,000 too high__
-- @b2 Profit | __@b2b=yellow $4,000 too high__
+- @b2 Gross profit | __@b2b=yellow $4,000 too high__
+- @b2n Operating profit, after commission | __@b2nb=yellow $3,000 too high__
 - @b3 Inventory | __@b3b=yellow $6,000 too low__
 ```
 
-So why aren't the bikes in the shop sold? [c1] Because the shop [c1b] doesn't control them. [c2] Grizzly controls each bike [c2b] until a customer buys it. [c3] Grizzly can [c3b] take the bikes back, or send them to another shop. [c4] And the shop doesn't [c4b] have to pay for a bike that it hasn't sold. That's called [ti1] a consignment, and sending the bikes to the shop isn't a sale. [cn] On the exam, the shop is called [cnb] the consignee, and Grizzly is [cnc] the consignor. [jan] In January, the shop [ti2] sells six of them. [j1] Now Grizzly records [j1b] $6,000 of revenue, [j2] and what those six bikes cost it, [j2b] $600 each. [j3] The shop keeps a 10% commission, [j3b] $600. That's an expense, and it doesn't come off the revenue, because Grizzly is the principal here. [j4] The profit is [j4b] $1,800, and the other four bikes stay in Grizzly's inventory. [ce] Here's the entry for [ti4] those six. [ce1] The shop [ce1b] owes Grizzly $5,400, [ce2] because it keeps [ce2b] its $600. [ce3] And the credit is [ce3b] the full $6,000 of revenue, even if the shop hasn't paid yet. [ce4] The cost of the bikes [ce4b] leaves inventory, too. [bad] What if Grizzly had called it [ti3] a sale in December, when the bikes left? [b1] December's revenue would be [b1b] $10,000 too high, [b2] its profit [b2b] $4,000 too high, [b3] and its inventory [b3b] $6,000 too low.
+So why aren't the bikes in the shop sold? [c1] Because the shop [c1b] doesn't control them. [c2] Grizzly controls each bike [c2b] until a customer buys it. [c3] Grizzly can [c3b] take the bikes back, or send them to another shop. [c4] And the shop doesn't [c4b] have to pay for a bike that it hasn't sold. That's called [ti1] a consignment, and sending the bikes to the shop isn't a sale. [cn] On the exam, the shop is called [cnb] the consignee, and Grizzly is [cnc] the consignor. [jan] In January, the shop [ti2] sells six of them. [j1] Now Grizzly records [j1b] $6,000 of revenue, [j2] and what those six bikes cost it, [j2b] $600 each, [j2g] for $2,400 of gross profit. [j3] The shop keeps a 10% commission, [j3b] $600. That's an expense, and it doesn't come off the revenue, because Grizzly is the principal here. [j4] So operating profit is [j4b] $1,800, and the other four bikes stay in Grizzly's inventory. [ce] Here's the entry for [ti4] those six. [ce1] The shop [ce1b] owes Grizzly $5,400, [ce2] because it keeps [ce2b] its $600. [ce3] And the credit is [ce3b] the full $6,000 of revenue, even if the shop hasn't paid yet. [ce4] The cost of the bikes [ce4b] leaves inventory, too. [bad] What if Grizzly had called it [ti3] a sale in December, when the bikes left? [b1] December's revenue would be [b1b] $10,000 too high, [b2] its gross profit [b2b] $4,000 too high, [b2n] or [b2nb] $3,000 after the 10% commission, [b3] and its inventory [b3b] $6,000 too low.
 
 ## Shipped, but not sold (bristol)
 

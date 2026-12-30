@@ -291,7 +291,7 @@ buckets h=200
   - @h1b Their own tax: __@h1c $79,800__
 - @h2 ![canoe-rental] Discontinued operations
   - @h2b Shown __@h2c* net of tax__
-- @h3 ![shares] Other comprehensive income
+- @h3 ![bond] Other comprehensive income
   - @h3b Shown __@h3c* net of tax__
 ```
 

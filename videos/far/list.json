@@ -170,6 +170,7 @@
     "minutes": 10,
     "visual": "A draft balance sheet beside its support, corrected line by line",
     "question": "MCQ-FAR-01562",
+    "simulation": "TBS-FAR-00051",
     "chapter": "Balance Sheet",
     "sources": [
       "/textbook/far/financial-statement-presentation/balance-sheet#offsetting-assets-and-liabilities",
@@ -635,6 +636,7 @@
     "minutes": 10,
     "visual": "One bond on two lines, amortized cost and fair value, over three years",
     "question": "MCQ-FAR-01547",
+    "simulation": "TBS-FAR-00030",
     "chapter": "Investments",
     "sources": [
       "/textbook/far/assets/investments#available-for-sale-bonds-bought-at-a-discount-or-premium",
@@ -691,6 +693,7 @@
     "minutes": 10,
     "visual": "Two columns, finite and indefinite, with the test for each",
     "question": "MCQ-FAR-00288",
+    "simulation": "TBS-FAR-00063",
     "chapter": "Intangible Assets",
     "sources": [
       "/textbook/far/assets/intangible-assets#recognizing-intangible-assets"
@@ -760,6 +763,7 @@
     "minutes": 9,
     "visual": "Two-by-two: likelihood against whether it can be estimated",
     "question": "MCQ-FAR-01201",
+    "simulation": "TBS-FAR-00043",
     "chapter": "Contingencies",
     "sources": [
       "/textbook/far/liabilities/contingencies-and-commitments#three-likelihood-categories"
@@ -1409,6 +1413,7 @@
     "minutes": 10,
     "visual": "Two years of statements, before and after the change",
     "question": "MCQ-FAR-01536",
+    "simulation": "TBS-FAR-00066",
     "chapter": "Accounting Changes and Error Corrections",
     "sources": [
       "/textbook/far/special-topics-and-transactions/accounting-changes-and-error-corrections#changes-in-accounting-principle",
@@ -1466,6 +1471,7 @@
     "minutes": 10,
     "visual": "A timeline from year-end to the day the statements are out, with ten events on it",
     "question": "MCQ-FAR-01511",
+    "simulation": "TBS-FAR-00070",
     "chapter": "Subsequent Events",
     "sources": [
       "/textbook/far/special-topics-and-transactions/subsequent-events#classifying-events-in-practice",
@@ -1494,6 +1500,7 @@
     "minutes": 10,
     "visual": "One asset priced in two markets, and one piece of land with two uses",
     "question": "MCQ-FAR-01496",
+    "simulation": "TBS-FAR-00069",
     "chapter": "Fair Value Measurement",
     "sources": [
       "/textbook/far/special-topics-and-transactions/fair-value-measurement#principal-market-vs-most-advantageous-market",
@@ -1676,6 +1683,7 @@
     "minutes": 10,
     "visual": "One fund with its gift, its returns, and its spending in layers",
     "question": "MCQ-FAR-01523",
+    "simulation": "TBS-FAR-00011",
     "chapter": "Not-for-Profit Accounting",
     "sources": [
       "/textbook/far/specialized-reporting/not-for-profit-accounting#investments",

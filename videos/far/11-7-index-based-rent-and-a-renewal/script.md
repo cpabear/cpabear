@@ -173,7 +173,7 @@ table | Year 1 | Year 2
 - @r1 After the payment | $1,039,532 | @r4 $801,904
 - @r2 Interest at 6% | 62,372 | @r5 48,114
 - (total) @r3 December 31 | __@r3+0.4=black $1,101,904__ | ((@r6 $850,018))
-text @r3b Then pay __@r3b+0.4 $300,000__ on January 1
+text @r3b $309,000 paid January 1; __@r3c $300,000__ reduces liability
 --- @tr
 # What are __@ti3=yellow the traps__ here?
 [left 38]
@@ -184,7 +184,7 @@ list plain
 - @x2 7% is __@x2+0.6=yellow the new rate__, // and it's too early for that, too
 ```
 
-Now go to the last day of Year 2, just before the plan changes. Three payments [ti1] are left. [e0] Years 1 and 2 are paid, [e1] and the next payment is due tomorrow. So it's an annuity due again. [e2] Multiply $300,000 by 2.833393, [e3] and the liability is $850,018. [ro] You can also [ti2] get there year by year. [r1] Start with $1,039,532, [r2] and add a year of interest at 6%. [r3] That's $1,101,904. [r3b] Then Halden pays $300,000 on January 1, [r4] and $801,904 is left. [r5] Add another year of interest, [r6] and it's $850,018. [tr] What are [ti3] the traps here? [x1] $318,000 is the new rent, and it's too early for that. [x2] 7% is the new rate, and it's too early for that, too.
+Now go to the last day of Year 2, just before the plan changes. Three payments [ti1] are left. [e0] Years 1 and 2 are paid, [e1] and the next payment is due tomorrow. So it's an annuity due again. [e2] Multiply $300,000 by 2.833393, [e3] and the liability is $850,018. [ro] You can also [ti2] get there year by year. [r1] Start with $1,039,532, [r2] and add a year of interest at 6%. [r3] That's $1,101,904. [r3b] On January 1, Halden pays $309,000, but only the [r3c] $300,000 base rent reduces the liability, and the $9,000 increase is expensed. [r4] That leaves $801,904. [r5] Add another year of interest, [r6] and it's $850,018. [tr] What are [ti3] the traps here? [x1] $318,000 is the new rent, and it's too early for that. [x2] 7% is the new rate, and it's too early for that, too.
 
 ## The liability after the new plan (after)
 

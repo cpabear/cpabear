@@ -115,7 +115,7 @@ That lease had no options. When there is one, it can [y1] change the number of y
 ```screen
 # Five kinds of payment __@p1* go in__
 cards h=165
-- @p2 ![calendar] __@p2+0.4 Fixed rent__ ;; Less cash you // will get back
+- @p2 ![calendar] __@p2+0.4 Fixed rent__ ;; Less incentives // receivable later
 - @p3 ![grocery-aisle] __@p3+0.4 Index rent__ ;; At the index // on day one
 - @p4 ![keys] __@p4+0.4 A price to buy__ ;; If you are // sure to buy
 - @p5 ![leaving] __@p5+0.4 A penalty__ ;; If you expect // to leave
@@ -148,7 +148,7 @@ text @s4 Nobody owes it // __@s5* until the sales are made__
 small @s3 From Chipotle's Form 10-K for 2025
 ```
 
-Next, the payments. Five kinds [p1] go in. [p2] Fixed rent, less any cash that the owner has promised you. [p3] Rent that's tied to an index, such as consumer prices, at what the index is on day one. [p4] The price of an option to buy, if you're reasonably certain to use it. [p5] The penalty for leaving, if you expect to leave. [p6] And what you expect to owe on a guarantee. [i0] The index is worth a closer look. Say it goes up 5% in the second year. [i2] $20,000 of the rent was already in the liability. [i3] There's $1,000 more, [i1] [i4] and it's [i5] an expense of that year. [i6] The liability [i7] doesn't change for it. [u0] And one kind of variable rent [u1] stays out: rent that depends on use or sales. [u2] If Panda also pays 10 cents a mile, [u3] none of that is in the liability. [u4] It's an expense [u5] as the miles are driven. [s0] Chipotle does the same with [s1] rent based on sales. [s2] At some restaurants, it pays [s3] a percentage of gross sales above a certain level. [s4] Nothing's owed [s5] until the sales are made, so it isn't in the $5.1 billion.
+Next, the payments. Five kinds [p1] go in. [p2] Fixed rent, less any lease incentives receivable after commencement, which reduce both the liability and the asset. [p3] Rent that's tied to an index, such as consumer prices, at what the index is on day one. [p4] The price of an option to buy, if you're reasonably certain to use it. [p5] The penalty for leaving, if you expect to leave. [p6] And what you expect to owe on a guarantee. [i0] The index is worth a closer look. Say it goes up 5% in the second year. [i2] $20,000 of the rent was already in the liability. [i3] There's $1,000 more, [i1] [i4] and it's [i5] an expense of that year. [i6] The liability [i7] doesn't change for it. [u0] And one kind of variable rent [u1] stays out: rent that depends on use or sales. [u2] If Panda also pays 10 cents a mile, [u3] none of that is in the liability. [u4] It's an expense [u5] as the miles are driven. [s0] Chipotle does the same with [s1] rent based on sales. [s2] At some restaurants, it pays [s3] a percentage of gross sales above a certain level. [s4] Nothing's owed [s5] until the sales are made, so it isn't in the $5.1 billion.
 
 ## The guarantee, once more (guar)
 
@@ -268,7 +268,7 @@ bridge h=420 $
 - @s2 (start) The // liability | 69302
 - @s3 Paid on // day one | +20000
 - @s4 The // broker | +3000
-- @s5 Lease // incentive | -5000
+- @s5 Incentive // received | -5000
 - @s6 (total) The // asset | ((@s6+0.6 87302))
 --- @j0
 # The entry has __@j1 three lines__
@@ -291,10 +291,10 @@ table | The liability | The asset
 - @q2 Payments still to come | __@q2+0.4 Yes__ | Yes
 - @q3 The payment on day one | __@q3b=yellow No__ | @q4 Yes
 - @q3+0.4 The broker | No | @q4+0.4 Yes
-- @q3+0.8 The lease incentive | No | @q5 __@q5+0.3 Taken off__
+- @q3+0.8 Incentive received day one | No | @q5 __@q5+0.3 Taken off__
 ```
 
-Now build the asset. [s1] It starts from the liability, [s2] $69,302. [s3] Add the $20,000 that Panda paid on day one, [s4] and the $3,000 for the broker. [s5] Then take off a lease incentive: Kodiak paid Panda $5,000 to sign. [s6] The right-of-use asset is $87,302. [j0] So the entry has [j1] three lines. [j2] Debit the asset for all of it. [j3] Credit the liability for what's still to pay. [j4] And credit cash for $18,000. [j5] That's [j6] the rent and the broker, less the cash that came in. [b0] Now the two lines on the balance sheet [b1] don't match. [b2] The asset is $87,302, [b3] and the liability is $69,302. [b4] The gap is the [b5] $18,000 of cash. [q0] So on the exam, check [q1] which one the question wants. [q2] The payments still to come are in both. [q3] The other three [q3b] never touch the liability. [q4] In the asset, you add the first payment and the broker, [q5] and take off the incentive.
+Now build the asset. [s1] It starts from the liability, [s2] $69,302. [s3] Add the $20,000 that Panda paid on day one, [s4] and the $3,000 for the broker. [s5] Then take off a lease incentive received on day one: Kodiak paid Panda $5,000 to sign. [s6] The right-of-use asset is $87,302. [j0] So the entry has [j1] three lines. [j2] Debit the asset for all of it. [j3] Credit the liability for what's still to pay. [j4] And credit cash for $18,000. [j5] That's [j6] the rent and the broker, less the cash that came in. [b0] Now the two lines on the balance sheet [b1] don't match. [b2] The asset is $87,302, [b3] and the liability is $69,302. [b4] The gap is the [b5] $18,000 of cash. [q0] So on the exam, check [q1] which one the question wants. [q2] The payments still to come are in both, net of any incentive receivable after commencement. [q3] The other three [q3b] never touch the liability. [q4] In the asset, you add the first payment and the broker, [q5] and take off an incentive received at or before commencement.
 
 ## The whole thing on one screen (recap)
 

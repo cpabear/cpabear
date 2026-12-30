@@ -27,7 +27,7 @@ bridge h=400 $
 small In millions, at August 31, 2026, from WD-40 Company's Form 10-K for fiscal 2026
 ```
 
-When a company needs software, it can [ti1] buy it, or rent it. [bu] It can buy a copy, [bu2] and then the software is [bu3] its own to run. [re] Or it can pay to use it over the internet, [re2] and then the software stays on [re3] the vendor's computers. Which one it is decides what goes on the balance sheet, and for how long. [wd] The company that makes {WD-40|W D forty} rents some of its software, so it doesn't own that software. And yet it has [ti2] an asset for it. [w1] It put $18.4 million of setup costs on its balance sheet. [w2] It has amortized $5.6 million, [w3] so $12.8 million [w3b] is still an asset. How can you have an asset for something that you rent? [title] In this video, we'll see how to tell [own] a purchase from a rental, and [stages] which costs of the project are assets. Then we'll do the same project twice, [buy pack] once when a company buys, [rent term] and once when it rents. At the end, we'll put [books cash] the two side by side.
+When a company needs software, it can [ti1] buy it, or rent it. [bu] Buy a copy, [bu2] and the software is [bu3] yours to run. [re] Or rent it over the internet, [re2] where it stays on [re3] the vendor's computers. That choice decides what goes on the balance sheet, and for how long. [wd] The company that makes {WD-40|W D forty} rents some of its software, yet it has [ti2] an asset for it. [w1] It capitalized $18.4 million of setup costs, [w2] amortized $5.6 million, [w3] and still carries $12.8 million [w3b] as an asset. How do you hold an asset for software you rent? [title] In this video, we'll tell [own] a purchase from a rental, and sort [stages] which setup costs are assets. We'll work the same project [buy pack] bought and [rent term] rented, compare [books] the statements, see [impair] impairment and abandonment, and check [cash] cash flows.
 
 ## Did it buy software, or a service? (own)
 
@@ -116,26 +116,9 @@ journal December 31, Year 1
 - @a01 Dr __@a01b Amortization expense__ | 6,000
 - @a02 Cr __@a02b Accumulated amortization__ (software) | 6,000
 eq @a03 $90,000 - $6,000 | @a04 = ((@a04+0.1 **$84,000**)) on the balance sheet
---- @avn
-# Software can __@ti3=yellow lose its value__, too
-[left 40]
-image sample-case 1:1 w=460
-[right]
-big Avon, the beauty company
-list plain
-- @a1 2009: starts work on // __@a1b a new ordering system__
-- @a2 2013: tries it in Canada, // with "significant business disruption"
-- @a3 December 2013: __@a3b stops, and writes off // $117 million__
-small From Avon's Form 8-K of December 2013
---- @tst
-# The test is __@ti5 the same as for a machine__
-fork
-- @x1 Has __@x1b something changed__? ;; Avon stopped the rollout | @x1n No > No test
-- @x2 Will the cash cover // what is on the books? ;; Add it up, with no discounting | @x2n Yes > No loss
-- @x3 (end) Write it down to __@x3b* fair value__
 ```
 
-Say that Black Bear buys. Then the setup is [ti1] part of what the software cost. [e1] $60,000, plus $30,000, [e2] is $90,000. [j1] Debit [j1b] software, which is an intangible asset, [j2] and credit cash. [clk] It should last five years. When does the clock start? [k0] Not when Black Bear pays, in January. [k1] While it's being set up, nobody can use it. [k2] So it starts on [k2b] September 1, when it's [ti2] ready to use. [k3] That leaves four months in Year 1. [k4] $90,000 over 60 months, times 4, [k5] is $6,000. [ae] [a01] So debit [a01b] amortization expense [ti4] for those four months, [a02] and credit [a02b] accumulated amortization. [a03] That leaves [a04] $84,000 on the balance sheet. [avn] And software can [ti3] lose its value before the whole company uses it. [a1] In 2009, Avon, the beauty company, started work on [a1b] a new system for its orders. [a2] Four years later, it tried the system in Canada, and that caused, in its own words, "significant business disruption." [a3] So it [a3b] stopped, and it wrote off $117 million of software. [tst] The test is [ti5] the same as for a machine. [x1] First, [x1b] has something changed? [x1n] If it hasn't, there's no test. [x2] Then, will the cash cover what's on the books? [x2n] If it will, there's no loss. [x3] If it won't, write it down to [x3b] fair value.
+Say Black Bear buys. Then the setup is [ti1] part of what the software cost. [e1] $60,000 plus $30,000 [e2] is $90,000. [j1] Debit [j1b] software, an intangible asset, [j2] and credit cash. [clk] It should last five years. When does the clock start? [k0] Not in January when Black Bear pays. [k1] While it's being set up, nobody can use it. [k2] Amortization starts [k2b] September 1, when it's [ti2] ready to use. [k3] That leaves four months in Year 1. [k4] $90,000 over 60 months, times 4, [k5] is $6,000. [ae] [a01] Debit [a01b] amortization expense [ti4] for four months, [a02] and credit [a02b] accumulated amortization. [a03] That leaves [a04] $84,000 on the balance sheet.
 
 ## One price for three things (pack)
 
@@ -251,7 +234,38 @@ columns h=440 $
 - @b2 gray Prepaid setup costs // (if it rents) | ((@b2b=black 27,000))
 ```
 
-Now put them side by side, at the end of Year 1. [i1] If Black Bear buys, it has $6,000 of [ti1] amortization. [i2] If it rents, it has $23,000 of hosting expense. That's [i2b] the $20,000 fee, plus $3,000 of setup. [i3] The training is $4,000 both times, [i5] and the $5,000 was in the year before. [i4] So in Year 1, buying is [i4b] $10,000 of expense, and renting is [i4c] $27,000. [bs] And [ti2] on the balance sheet? [b1] If it buys, it shows $84,000 of software, [b1b] and that's $90,000, less $6,000. [b2] If it rents, it shows [b2b] $27,000 of setup costs, and no software at all.
+Now put them side by side, at the end of Year 1. [i1] If Black Bear buys, it has $6,000 of [ti1] amortization. [i2] If it rents, it has $23,000 of hosting expense: [i2b] the $20,000 fee plus $3,000 of setup. [i3] Training is $4,000 both ways, [i5] and the $5,000 was in the year before. [i4] Total Year 1 expense is [i4b] $10,000 bought, or [i4c] $27,000 rented. [bs] [ti2] On the balance sheet, [b1] buying shows $84,000 of software, [b1b] $90,000 less $6,000; [b2] renting shows [b2b] $27,000 of setup costs and no software.
+
+## When a system is impaired (impair)
+
+```screen
+# Software and cloud setup can __@ti1=yellow lose value__
+[left 40]
+image sample-case 1:1 w=460
+[right]
+big Avon, the beauty company
+list plain
+- @a1 2009: starts work on // __@a1b a new ordering system__
+- @a2 2013: tries it in Canada, // with "significant business disruption"
+- @a3 December 2013: __@a3b stops, and writes off // $117 million__
+small Internal-use software, from Avon's Form 8-K of December 2013
+--- @tst
+# Both follow __@ti2 the long-lived asset test__
+fork
+- @x1 Is there a __@x1b trigger__? ;; No substantive service, big cost overruns, or probable abandonment | @x1n No > No test
+- @x2 Do undiscounted cash flows // cover carrying amount? | @x2n Yes > No loss
+- @x3 (end) Write down to __@x3b* fair value__
+--- @abn
+# Abandoned: presumed __@ti3=yellow zero fair value__
+journal December 31, Year 1
+- @ab1 Dr __@ab1b* Impairment loss__ | 27,000
+- @ab2 Cr __@ab2b Prepaid hosting implementation costs__ | 27,000
+list plain
+- @ab3 Same full write-off if a project is // __@ab3b abandoned before go-live__
+- @ab4 Applies to __@ab4b bought software__ and // cloud modules alike
+```
+
+Both bought software and capitalized cloud setup can [ti1] lose value. [a1] In 2009, Avon started [a1b] a new internal-use ordering system. [a2] After "significant business disruption" in Canada, [a3] Avon [a3b] stopped the rollout in 2013 and wrote off $117 million of software. [tst] Purchased software and cloud setup costs follow [ti2] the same long-lived asset test. [x1] Watch for [x1b] a trigger: no substantive service potential, big cost overruns, or probable abandonment. [x1n] No trigger, no test. [x2] If held for use, compare undiscounted cash flows with carrying amount. [x2n] Enough cash, no loss. [x3] Otherwise, write down to [x3b] fair value, with no later reversal. [abn] If a system is abandoned, fair value is presumed [ti3] zero. Say Black Bear abandons its rented cloud system at year-end: [ab1] debit [ab1b] impairment loss for $27,000, [ab2] and credit [ab2b] prepaid hosting implementation costs. [ab3] The same full write-off hits a project [ab3b] abandoned before go-live, [ab4] for [ab4b] bought software or a cloud module alike.
 
 ## The same cash, on two different lines (cash)
 
@@ -278,7 +292,7 @@ table On the exam | Setup costs are an asset
 - @v2 From 2028 | @v2 Once the money is __@v2b committed__, // and it will __@v2c probably work__
 ```
 
-There's one more place where they differ: [ti1] the cash flow statement. [c1] If Black Bear buys, [c1b] $90,000 is investing, like buying a machine. [c3] The setup is in there, too, because it's [c3b] part of what the software cost. [c2] Only [c2b] the training is operating. [cr] [d1] If it rents, the fee is operating, because it pays for a service. [d2] And here's the trap. The [d2b] $30,000 of setup is an asset, so it looks like investing. But [ti3] it isn't. It follows the fee, [d3] [d4] so [d4b] everything is operating. [nw] There's also a new standard, and [ti2] in 2028, it takes the three stages out of the rule. [v1] The exam tests the stages [v1b] through 2027. [v2] After that, setup costs become an asset once management [v2b] commits the money, and the project will [v2c] probably be finished and work.
+One more difference: [ti1] the cash flow statement. [c1] If Black Bear buys, [c1b] $90,000 is investing, [c3] including setup as [c3b] part of software cost; [c2] only [c2b] training is operating. [cr] [d1] If it rents, the fee is operating. [d2] Even though [d2b] $30,000 of setup is an asset, [ti3] it's not investing; it follows the fee, [d3] [d4] so [d4b] everything is operating. [nw] Also note a coming change [ti2] in 2028 removing the three stages. [v1] The exam tests the stages [v1b] through 2027. [v2] Starting in 2028, capitalization begins once management [v2b] commits funding and completion is [v2c] probable without significant development uncertainty.
 
 ## The whole thing on one screen (recap)
 
@@ -288,12 +302,12 @@ recap
 - @z1 :download: Can you take it // and run it? | Yes: __@z1b* software__. No: __@z1c a service__
 - @z2 :wrench: Setup costs | __@z2b* An asset__, both times
 - @z3 :graduation-cap: Choosing, training, // and old data | __@z3b=yellow* An expense__, both times
-- @z4 :shopping-cart: Bought | Spread over __@z4b* its useful life__
-- @z5 :cloud: Rented | Spread over __@z5b* the contract__, with the renewals
+- @z4 :calendar: Amortization | Bought: __@z4b* useful life__. // Rented: __@z4c* contract + renewals__
+- @z5 :triangle-alert: Impaired or abandoned | Write down to __@z5b* fair value__ // (__@z5c=yellow* zero__ if abandoned)
 - @z6 :banknote: Cash | Bought: investing. Rented: __@z6b* operating__
 ```
 
-Here it is on one screen. [z1] If you can take the software and run it, it's [z1b] software. If not, it's [z1c] a service. [z2] Setup costs are [z2b] an asset both times. [z3] Choosing, training, and moving old data are [z3b] expenses both times. [z4] If you bought it, spread the cost over [z4b] its useful life. [z5] If you rent it, spread the setup over [z5b] the contract, and count the renewals that you're reasonably certain of. Both start when it's ready. [z6] And if you rent it, all of the cash is [z6b] operating.
+Here it is on one screen. [z1] If you can take and run it, it's [z1b] software; otherwise [z1c] a service. [z2] Setup costs are [z2b] an asset both ways. [z3] Choosing, training, and old data are [z3b] expenses. [z4] Amortize bought software over [z4b] its useful life, and rented setup over [z4c] the contract plus reasonably certain renewals, starting when ready. [z5] Test both for impairment to [z5b] fair value, or [z5c] zero if abandoned. [z6] And if rented, all cash is [z6b] operating.
 
 ## Where to go next (outro)
 

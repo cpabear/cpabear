@@ -235,7 +235,8 @@ image box-shelf 1:1 w=490
 table If the credit loss is | $8,000 | $14,000
 - @q1 The gap | $12,000 | @q1 $12,000
 - @q2 Allowance | 8,000 | ((@q2c 12,000))
-- @q3 Left for AOCI | (4,000) | ((@q3b=black 0))
+- @q3 Ending AOCI | (4,000) | ((@q3b=black 0))
+- @q4 Year 3 OCI | (3,000) | ((@q4b +$1,000))
 --- @rev
 strip done 3
 # If the price recovers, it can __@ti2 go back down__
@@ -248,7 +249,7 @@ list plain
 - @r5 A gain past amortized cost goes __@r5b* in OCI__
 ```
 
-There's a limit, though. Say that the cash was so uncertain that the credit loss came to $14,000. [q1] The gap is still only $12,000. [q2] So the allowance isn't $14,000. It [ti1] stops at [q2c] $12,000, because Kodiak could sell the bond today and lose no more than that. [q3] And then there's [q3b] nothing left for AOCI. [rev] The allowance is worked out again every year, so it can also [ti2] go back down. [r1] Say that the price recovers, and the gap is only [r1b] $5,000. [r2] Then the allowance can be [r2b] $5,000 at most, [r3] and at least [r3c] $3,000 comes back through net income. [r4] But the allowance never goes [r4b] below zero. [r5] A gain past amortized cost goes [r5b] in OCI.
+There's a limit, though. Say the credit loss came to $14,000. [q1] The gap is still $12,000, [q2] so the allowance [ti1] stops at [q2c] $12,000, since Kodiak could sell today and lose no more than that. [q3] Ending AOCI is [q3b] zero. [q4] Because AOCI held a $1,000 loss from Year 2, Year 3 OCI records a [q4b] plus $1,000 reversal to clear AOCI back to zero. [rev] The allowance is re-estimated each year, so it can also [ti2] go back down. [r1] If the price recovers and the gap shrinks to [r1b] $5,000, [r2] the allowance caps at [r2b] $5,000, [r3] and at least [r3c] $3,000 reverses through net income. [r4] It never goes [r4b] below zero; [r5] any gain past amortized cost goes [r5b] in OCI.
 
 ## Year 3 on the statements (both)
 

@@ -25,7 +25,7 @@ logo under-armour
 [left 38]
 image plane 1:1 w=480
 [right]
-big @u1 The other side is an entity that // __@u1+1.2 its own CEO controls__
+big @u1 Controlled by its own // __@u1+0.8 chief executive officer (CEO)__
 list plain
 - @u2 Lease payments: __@u2+0.5* $1.6 million__ // in fiscal 2026
 - @u3 How do its readers know? // __@u4+0.3 A note says so__
@@ -38,12 +38,12 @@ cards h=230
 - @v3 ![receipts] __@v3+0.3 It has support__ ;; Somebody can prove it
 ```
 
-[ti1] What are the notes to the financial statements for? [n1] They come after the statements, and explain them. [n2] They say how the numbers were made, [n3] and they tell you what the numbers don't show. [ua] Take [ti2] Under Armour. [u1] It leases an aircraft from an entity that its own CEO controls. [u2] In fiscal 2026, the lease payments were $1.6 million. [u3] How do its readers know? [u4] A note says so. [ev] People depend on these notes, so you check [ti3] three things in every sentence. [v1] It has to belong in that note. [v2] Every word has to be right. [v3] And somebody has to be able to prove it. [title] In this video, we'll review two draft notes, one passage at a time. We'll see [view] what's on the screen, and check [estimates equivalents inventory] three accounting policies. Then we'll look at [keep] two passages to leave alone, [purchases cuts control] and at the deals with related parties. At the end, [missing] we'll look for what the draft left out.
+[ti1] What are the notes to the financial statements for? [n1] They come after the statements, and explain them. [n2] They say how the numbers were made, [n3] and they tell you what the numbers don't show. [ua] Take [ti2] Under Armour. [u1] It leases an aircraft from an entity that its own chief executive officer, or CEO, controls. [u2] In fiscal 2026, the lease payments were $1.6 million. [u3] How do its readers know? [u4] A note says so. [ev] People depend on these notes, so you check [ti3] three things in every sentence. [v1] It has to belong in that note. [v2] Every word has to be right. [v3] And somebody has to be able to prove it. [title] In this video, we'll review two draft notes, one passage at a time. We'll see [view] what's on the screen, and check [estimates equivalents inventory] three accounting policies. Then we'll look at [keep] two passages to leave alone, [purchases cuts control] and at the deals with related parties. At the end, [missing] we'll look for what the draft left out.
 
 ## What is on the screen (view)
 
 ```screen
-# __@ti1 Ashgrove Specialty Foods__ has a draft
+# __@ti1 Ashgrove Specialty Foods Inc.__ has a draft
 [left 38]
 image soup-pot 1:1 w=500
 [right]
@@ -228,8 +228,8 @@ image martin 1:1 w=520 | @m1 Martin Ostrander
 [right]
 tree
 - @m2 The CEO owns
-  - @m3 70% of Ashgrove Specialty Foods
-  - @m4 All of Cedar Hollow Packaging
+  - @m3 70% of Ashgrove Specialty Foods Inc.
+  - @m4 All of Cedar Hollow Packaging LLC
   - @m5 85% of Brookfield Kitchens
 --- @ne
 # What does the note __@ti2 have to say__?
@@ -245,14 +245,14 @@ list numbers
 text @x5 Not here: __@x6=yellow normal pay__, like the CEO's salary
 --- @ta
 # What was bought, and __@ti3 what was paid__?
-tacct Owed to Cedar Hollow Packaging
+tacct Owed to Cedar Hollow Packaging LLC
 - @y1 right Purchases | ((@y1+0.8=black 1,860,000))
 - @y2 left Paid | ((@y2+0.8=black 1,712,000))
 - @y3 right (total) Ending | ((@y3+0.6 148,000))
 --- @y4
 # The draft has __@y4+0.5=yellow the wrong amount__
 [left 50]
-doc Note 9, draft ;; Cedar Hollow Packaging
+doc Note 9, draft ;; Cedar Hollow Packaging LLC
 - @y4+0.8 Payments were $1,712,000
 - @y5 __@y5+0.4=yellow No amounts were due__
 [right]
@@ -287,9 +287,9 @@ buckets h=200
 [left 38]
 image delivery-truck 1:1 w=480
 [right]
-big @g1 The company owns // __@g1+3.4 all of Ashgrove Logistics__
+big @g1 The company owns // __@g1+3.4 all of Ashgrove Logistics LLC__
 table Deliveries | Amount
-- @g2 Ashgrove Logistics' revenue | $2,100,000
+- @g2 Ashgrove Logistics LLC's revenue | $2,100,000
 - @g3 The company's expense | (2,100,000)
 - (total) @g4 Consolidated | ((@g4+0.4 $0))
 --- @g5
@@ -297,7 +297,7 @@ table Deliveries | Amount
 buckets h=210
 - @g5+0.3 ![three-folders] The consolidated statements
   - @g7 Nothing is left, so __@g7+0.7* delete it__
-- @g6 ![delivery-truck] Ashgrove Logistics' own
+- @g6 ![delivery-truck] Ashgrove Logistics LLC's own
   - @g8 There, it would be __@g8+0.5 disclosed__
 ```
 
@@ -319,7 +319,7 @@ list plain
 # One person can decide __@ti2 who gets the order__
 tree
 - @f1 A grocery chain wants soup
-  - @f2 Ashgrove Specialty Foods ;; He owns 70%
+  - @f2 Ashgrove Specialty Foods Inc. ;; He owns 70%
   - @f3 Brookfield Kitchens ;; He owns 85%
 text @f4 That can change the company's results // __@f4+1* without any transaction__
 --- @an
@@ -344,9 +344,9 @@ The last passage is about Martin's third company, [ti1] Brookfield Kitchens. [o1
 ```screen
 # Read __@ti1 the email__ again
 table In the email | Where it goes
-- @j1 Cedar Hollow Packaging | Note 9: __@j1+0.7 purchases, amount owed__
+- @j1 Cedar Hollow Packaging LLC | Note 9: __@j1+0.7 purchases, amount owed__
 - @j2 Brookfield Kitchens | Note 9: __@j2+0.6 the control__
-- @j3 Ashgrove Logistics | Eliminated
+- @j3 Ashgrove Logistics LLC | Eliminated
 - @j4 Inventory amounts | Note 4
 - @j5 Harlan Farms: __@j6 45%__ of the tomatoes | __@j5+0.9=yellow Nowhere yet__
 --- @hf

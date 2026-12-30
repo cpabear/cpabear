@@ -307,6 +307,20 @@ timeline pad=0 0..8
 - @w5 5.6 w=400 January 2 ;; Into payroll
 - @w4 span gray 3..5.6
 text @w6 On December 31, cash is __@w6b $4,000 too low__
+--- @fx
+# Together, cash is __@ti6=yellow $5,000 too high__
+[left 48]
+table December 31 | Effect on cash
+- @fx1 Transfer 2, in both | +$9,000
+- @fx2 Transfer 3, in neither | (4,000)
+- @fx3 (total) Net overstatement | ((@fx3b $5,000))
+[right]
+journal Move both late sides into December
+- @fx4 Dr __@fx4b Cash, payroll account__ | 4,000
+- @fx5 Dr __@fx5b Cash transfer clearing__ | 5,000
+- @fx6 Cr __@fx6b Cash, main account__ | 9,000
+[full]
+text @fx7 Cash drops by __@fx7b* $5,000__, and both transfers land in Year 1
 --- @ac
 # Acreage's cash __@ti4=yellow did not stay__
 [left 38]
@@ -331,7 +345,7 @@ list plain
 small Acreage's own records, in millions, December 31, 2019. It settled without admitting or denying the findings.
 ```
 
-Around year-end, list every transfer with [ti1] four dates: when it went out and when it came in, in the books and at the bank. [v4] Look at [v4b] the books' two dates first. [v1] In the first transfer, [v1b] both are in December, so cash is right. [v2] The second one goes out [v5] on January 2, [v3] and the third comes in [v6] on January 2. [wn] Where's the second transfer on December 31? [w1] It's already in payroll, [w2] and it hasn't left the main account. [ti2] It's in both, [w3] so cash is [w3b] $9,000 too high. [wm] The third one is the other way around. [w4] It has left the main account, [w5] and it isn't in payroll yet. [ti3] It's in neither, [w6] so cash is [w6b] $4,000 too low. [ac] Sometimes, every date is right. The SEC found that the cannabis company Acreage got [a1] [a1b] about $4.2 million from a related business [a2] on December 26, 2019, [a2b] and [a3] eight days later, [ti4] [a3b] it went back. [a4] It called that [a4b] a round-trip transfer of cash. [cc] In Acreage's own records, cash at year-end went from [c1] $26.5 million [c2] to [ti5] $30.7 million. [c3] Employees spoke up, and it never reached [c3b] the published statements. [c4] So always look at [c4b] January, too.
+Around year-end, list every transfer with [ti1] four dates: when it went out and when it came in, in the books and at the bank. [v4] Look at [v4b] the books' two dates first. [v1] In the first transfer, [v1b] both are in December, so cash is right. [v2] The second one goes out [v5] on January 2, [v3] and the third comes in [v6] on January 2. [wn] Where's the second transfer on December 31? [w1] It's already in payroll, [w2] and it hasn't left the main account. [ti2] It's in both, [w3] so cash is [w3b] $9,000 too high. [wm] The third one is the other way around. [w4] It has left the main account, [w5] and it isn't in payroll yet. [ti3] It's in neither, [w6] so cash is [w6b] $4,000 too low. [fx] Together, [fx1] $9,000 too high [fx2] and $4,000 too low leave December 31 cash [ti6] [fx3] [fx3b] $5,000 too high. To fix it, move the late side of each transfer into December: [fx4] debit [fx4b] payroll cash for $4,000, [fx6] credit [fx6b] the main account for $9,000, [fx5] and clear [fx5b] the $5,000 transfer clearing balance. [fx7] Total cash drops by [fx7b] $5,000, and both transfers land in Year 1. [ac] Sometimes, every date is right. The SEC found that the cannabis company Acreage got [a1] [a1b] about $4.2 million from a related business [a2] on December 26, 2019, [a2b] and [a3] eight days later, [ti4] [a3b] it went back. [a4] The SEC called that [a4b] a round-trip transfer of cash. [cc] In Acreage's own records, cash at year-end went from [c1] $26.5 million [c2] to [ti5] $30.7 million. [c3] Employees spoke up, and that inflated figure never reached [c3b] the published statements. [c4] So always look at [c4b] January, too.
 
 ## The whole thing on one screen (recap)
 

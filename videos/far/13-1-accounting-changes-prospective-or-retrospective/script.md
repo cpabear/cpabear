@@ -211,7 +211,7 @@ stack max=20000 During Year 2
 - @t4 green 7500 __@t4b $7,500__ ;; Out of net income
 --- @sta
 # Year 2, __@ti2 as if it had always been this way__
-statement Grizzly Inc. ;; Year 2 | First reported | Restated
+statement Grizzly Inc. ;; Year 2 | First reported | As adjusted
 - @u1 __@u1b Income before income taxes__ | $80,000 | $70,000
 - @u2 __@u2+0.2 Income tax expense__ | (20,000) | (17,500)
 - @u3 (double) __@u3b Net income__ | $60,000 | ((@u3c $52,500))
@@ -221,7 +221,7 @@ statement Grizzly Inc. ;; Year 2 | First reported | Restated
 # One entry brings __@ti3 the books__ up to date
 journal January 1, Year 3
 - @x1 Dr __@x1b Retained earnings__ | 22,500
-- @x2 Dr __@x2b Deferred income taxes__ | 7,500
+- @x2 Dr __@x2b Deferred tax asset__ | 7,500
 - @x3 Cr __@x3b Inventory__ | 30,000
 text @x4 The whole $30,000, and __@x4b=yellow* none of it in Year 3's income__
 --- @wh2
@@ -230,11 +230,11 @@ logo whirlpool
 stack max=114 Inventory: $114 million higher
 - @y1 gray 28 __@y1b $28 million__ ;; Deferred income taxes
 - @y2 green 86 __@y2b $86 million__ ;; Into retained earnings
-text @y3 From the years __@y3b before 2019__
+text @y3 Cumulative effect __@y3b through December 31, 2020__
 small At December 31, 2020. Whirlpool's Form 10-Q for the first quarter of 2021.
 ```
 
-Both amounts are [ti1] net of tax. [t1] At 25%, [t1b] $5,000 of the first part is tax, [t2] so [t2b] $15,000 comes out of retained earnings. [t3] Take the tax out of the second part, too, [t4] and Year 2's net income drops by [t4b] $7,500. [sta] So this is Year 2 [ti2] as if Grizzly had always used weighted average. [u1] [u1b] Income before taxes is $10,000 lower. [u2] The tax expense is lower, too, [u3] and [u3b] net income goes from $60,000 to [u3c] $52,500. [u4] And [u4b] retained earnings start the year at [u4c] $385,000, not $400,000. [u5] So they end it at [u5c] $437,500, not [u5d] $460,000. That's $22,500 less. [jou] That's also what [ti3] the books need on January 1, Year 3. [x1] Debit [x1b] retained earnings for the $22,500, because it's all from past years. [x2] Debit [x2b] deferred taxes for the tax, [x3] and credit [x3b] inventory for the $30,000. [x4] None of it [x4b] goes in Year 3's income. [wh2] Whirlpool [ti4] did the same math, going up. Its inventory rose by $114 million. [y1] Of that, [y1b] $28 million was tax, [y2] and about [y2b] $86 million went into retained earnings. [y3] It came from the years [y3b] before 2019.
+Both amounts are [ti1] net of tax. [t1] At 25%, [t1b] $5,000 of the first part is tax, [t2] so [t2b] $15,000 comes out of retained earnings. [t3] Take the tax out of the second part, too, [t4] and Year 2's net income drops by [t4b] $7,500. [sta] So this is Year 2 [ti2] as if Grizzly had always used weighted average. [u1] [u1b] Income before taxes is $10,000 lower. [u2] The tax expense is lower, too, [u3] and [u3b] net income goes from $60,000 to [u3c] $52,500. [u4] And [u4b] retained earnings start the year at [u4c] $385,000, not $400,000. [u5] So they end it at [u5c] $437,500, not [u5d] $460,000. That's $22,500 less. [jou] That's also what [ti3] the books need on January 1, Year 3. [x1] Debit [x1b] retained earnings for the $22,500, because it's all from past years. [x2] Debit the [x2b] deferred tax asset for the tax, [x3] and credit [x3b] inventory for the $30,000. [x4] None of it [x4b] goes in Year 3's income. [wh2] Whirlpool [ti4] did the same math, going up. Its inventory rose by $114 million. [y1] Of that, [y1b] $28 million was tax, [y2] and about [y2b] $86 million went into retained earnings. [y3] That was the cumulative effect [y3b] through December 31, 2020, after net earnings dipped $16 million in 2019 and $6 million in 2020, because larger increases had built up before 2019.
 
 ## When you can't go back (limits)
 
@@ -254,7 +254,7 @@ list plain
 fork
 - @h1 Is the total effect on the past known? | @h2 No > __@h2b* Go forward only__
 - @h3 And the effect on each year shown? | @h4 No > __@h4b* Adjust opening balances__
-- @h5 (end) Restate every year shown
+- @h5 (end) Adjust every year shown
 --- @lif
 # A change __@ti3 to LIFO__ goes forward
 [left 38]
@@ -275,7 +275,7 @@ buckets h=190
   - @in3 __@in3b* In the year of the change__
 ```
 
-What if Grizzly [ti1] can't find its old records? [o1] A company may skip going back only if it's [o1b] impracticable. [o2] That means [o2b] every reasonable effort has failed. [o3] Or it would have to guess [o3b] what management intended back then. [o4] Or it would need big estimates, and nobody can separate what was [o4b] known then from what came out later. [o5] Cost and trouble [o5b] aren't enough. [far] Even then, go back [ti2] as far as you can. [h1] If nobody knows the total effect on the past, [h2] [h2b] go forward only. [h3] If the total is known, but not the effect on each year, [h4] [h4b] adjust the opening balances. [h5] And if you know both, restate every year in the report. [lif] The usual example is a change [ti3] to LIFO. [l1] The old layers usually [l1b] can't be rebuilt, [l2] so the beginning inventory becomes [l2b] the first layer. [l3] But a change [l3b] from LIFO goes back, like Whirlpool's. [bon] And one thing never goes back. [di] The [dib] direct effects do: [di2] the inventory, the cost of goods sold, and the tax. [di3] [di3b] But say that Grizzly paid a bonus based on its profit. [in] [in2] With less profit, the bonus would've been smaller. That's [inb] an indirect effect, [ti4] so the old years keep it. [in3] It belongs in [in3b] the year of the change.
+What if Grizzly [ti1] can't find its old records? [o1] A company may skip going back only if it's [o1b] impracticable. [o2] That means [o2b] every reasonable effort has failed. [o3] Or it would have to guess [o3b] what management intended back then. [o4] Or it would need big estimates, and nobody can separate what was [o4b] known then from what came out later. [o5] Cost and trouble [o5b] aren't enough. [far] Even then, go back [ti2] as far as you can. [h1] If nobody knows the total effect on the past, [h2] [h2b] go forward only. [h3] If the total is known, but not the effect on each year, [h4] [h4b] adjust the opening balances. [h5] And if you know both, retrospectively adjust every year in the report. [lif] The usual example is a change [ti3] to LIFO. [l1] The old layers usually [l1b] can't be rebuilt, [l2] so the beginning inventory becomes [l2b] the first layer. [l3] But a change [l3b] from LIFO goes back, like Whirlpool's. [bon] And one thing never goes back. [di] The [dib] direct effects do: [di2] the inventory, the cost of goods sold, and the tax. [di3] [di3b] But say that Grizzly paid a bonus based on its profit. [in] [in2] With less profit, the bonus would've been smaller. That's [inb] an indirect effect, [ti4] so the old years keep it. [in3] It belongs in [in3b] the year of the change.
 
 ## A different reporting entity (entity)
 
@@ -288,7 +288,7 @@ big @n1 A change in __@n1b* reporting entity__
 list plain
 - @n2 Consolidated statements // __@n2b replace separate ones__
 - @n3 Or the group has // __@n3b different subsidiaries__
-- @n7 __@n7b* Restate every year shown__
+- @n7 __@n7b* Adjust every year shown__
 --- @no
 # Two things only __@ti2=yellow look like it__
 buckets h=230
@@ -298,7 +298,7 @@ buckets h=230
   - @n9 The equity method starts // __@n9b* on the day it applies__
 ```
 
-One more kind of change goes back. The statements can cover [ti1] a different group of companies than before. [n1] That's a change in [n1b] reporting entity. [n2] Say that consolidated statements [n2b] replace separate ones, [n3] or that the group now has [n3b] different subsidiaries. [n7] Then [n7b] restate every year shown, as if it had always been that group. [no] But two things only [ti2] look like it. [n5] One is when a company [n5b] buys a business. [n6] The new results come in [n6b] from the day of the purchase. [n8] The other is when its share of another company [n8b] grows to 25%, and now it needs the equity method. [n9] That starts [n9b] on that day, too. In both cases, nothing earlier changes.
+One more kind of change goes back. The statements can cover [ti1] a different group of companies than before. [n1] That's a change in [n1b] reporting entity. [n2] Say that consolidated statements [n2b] replace separate ones, [n3] or that the group now has [n3b] different subsidiaries. [n7] Then [n7b] retrospectively adjust every year shown, as if it had always been that group. [no] But two things only [ti2] look like it. [n5] One is when a company [n5b] buys a business. [n6] The new results come in [n6b] from the day of the purchase. [n8] The other is when its share of another company [n8b] grows to 25%, and now it needs the equity method. [n9] That starts [n9b] on that day, too. In both cases, nothing earlier changes.
 
 ## What the notes have to say (notes)
 
@@ -321,7 +321,7 @@ image hourglass 1:1 w=450
 list plain
 - @k5 It affects __@k5b* several future years__
 - @k6 Or its effect is __@k6b* material__
-- @k7 The usual update to an allowance // for credit losses __@k7b=yellow does not__
+- @k7 The usual update to an allowance // for credit losses __@k7b=yellow does not__, unless material
 --- @all
 # A change of method has to __@ti2 say why__
 table | The notes give
@@ -331,7 +331,7 @@ table | The notes give
 - @y4 A new entity | The reason, and the effect on __@y4b* every year shown__
 ```
 
-A reader has to know that something changed. [k1] So the truck gets [ti1] a note. It says that [k1b] the useful life changed, [k2] and that Year 3's depreciation is $5,000 higher. [k3] After tax, net income is [k3b] $3,750 lower. [k4] It gives the effect [k4b] per share, too. [whe] Does [ti3] every new estimate need one? No. [k5] It does when it affects [k5b] several future years, like the truck, [k6] or when the effect is [k6b] material. [k7] The usual update to an allowance for credit losses [k7b] doesn't. [all] [y1] So for an estimate, it's [y1b] this year's effect. [y2] For a depreciation method, add why the new one is [y2b] preferable. [ti2] [y3] A new principle needs that, too, with the effect on [y3b] every year in the report. [y4] And so does [y4b] a new entity, with the reason for it.
+A reader has to know that something changed. [k1] So the truck gets [ti1] a note. It says that [k1b] the useful life changed, [k2] and that Year 3's depreciation is $5,000 higher. [k3] After tax, net income is [k3b] $3,750 lower. [k4] It gives the effect [k4b] per share, too. [whe] Does [ti3] every new estimate need one? No. [k5] It does when it affects [k5b] several future years, like the truck, [k6] or when the effect is [k6b] material. [k7] The usual update to an allowance for credit losses [k7b] doesn't, unless the effect is material. [all] [y1] So for an estimate, it's [y1b] this year's effect. [y2] For a depreciation method, add why the new one is [y2b] preferable. [ti2] [y3] A new principle needs that, too, with the effect on [y3b] every year in the report. [y4] And so does [y4b] a new entity, with the reason for it.
 
 ## The whole thing on one screen (recap)
 
@@ -343,11 +343,11 @@ recap
 - @r3 :package: A new principle | __@r3b* Back__, net of tax
 - @r4 :layers: A change to LIFO | __@r4b* Forward__
 - @r5 :building-2: A new reporting entity | __@r5b* Back__
-- @r6 :triangle-alert: From the cash basis to accrual | __@r6b=yellow* Back, as an error__
+- @r6 :banknote: Indirect effects (like a bonus) | __@r6b=yellow* Year of the change__, not back
 ```
 
-Here it is on one screen. [r1] A new estimate goes [r1b] forward: what's left, over the years that are left. [r2] A new depreciation method goes [r2b] forward, too, with the reason. [r3] A new principle goes [r3b] back, net of tax, to the start of the earliest year in the report. [r4] A change to LIFO goes [r4b] forward. [r5] A new reporting entity goes [r5b] back. [r6] And here's a last one that people miss. A company that leaves the cash basis for accrual goes [r6b] back, but as an error. The cash basis was never GAAP.
+Here it is on one screen. [r1] A new estimate goes [r1b] forward: what's left, over the years that are left. [r2] A new depreciation method goes [r2b] forward, too, with the reason. [r3] A new principle goes [r3b] back, net of tax, to the start of the earliest year in the report. [r4] A change to LIFO goes [r4b] forward. [r5] A new reporting entity goes [r5b] back. [r6] And indirect effects of a principle change, such as a profit-based bonus, stay in the [r6b] year of the change and never go back.
 
 ## Where to go next (outro)
 
-So when a company changes something, ask one question first. Did it learn something new, or did it choose a new method? [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you classify a whole list of changes. [next] In the next video, a company leaves LIFO for FIFO, and we'll restate its old statements, entry and all. [date] See you there.
+So when a company changes something, ask one question first. Did it learn something new, or did it choose a new method? [links] The full chapter is free on cpabear.com, along with practice questions, and a simulation where you classify a whole list of changes. [next] In the next video, a company leaves LIFO for FIFO, and we'll retrospectively adjust its old statements, entry and all. [date] See you there.

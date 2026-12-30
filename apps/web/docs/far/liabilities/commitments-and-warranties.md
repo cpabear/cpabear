@@ -129,6 +129,8 @@ There is one important exception to not recording commitments. When the market p
 
 The loss is recognized only to the extent it is not protected. When firm, noncancelable sales contracts will recover the cost of some of the committed goods, those goods have lost no value to the buyer, and only the unprotected quantity is written down.
 
+Once a loss on a firm purchase commitment has been accrued, **subsequent pre-delivery market price recoveries are not reversed** under U.S. GAAP. Consistent with the lower of cost and net realizable value rule for inventory, the write-down establishes a new cost basis for the committed goods: if market prices rebound before delivery, the buyer records no recovery gain and still brings the goods onto its books at the written-down amount when they arrive.
+
 ```drawing
 # When a purchase commitment brings a loss before delivery
 text: Three questions, in order. Is the contract firm and noncancelable? Is the market price below the contract price? Are some of the goods not covered by firm sales contracts? If the answer to any of them is no, there is no loss to record. With three yes answers, the buyer records the loss on the goods that are not covered.
@@ -1011,21 +1013,21 @@ A guarantee has two parts. The obligation to stand ready was recorded at the fee
 
 <Picture name="paper-stack" />
 
-Grizzly Inc. is a calendar-year private company that makes e-bikes and scooters. Its 2026 financial statements will be available to be issued on March 12, 2027, and Honeycomb & Hollow LLP is its auditor. A staff accountant drafted the year-end entries for contingencies and commitments and the commitments and contingencies note. You are the controller reviewing them. Pretax income in the draft is \$4,000,000.
+Grizzly Inc. is a calendar-year private company that makes e-bikes and scooters. Its Year 2 financial statements will be available to be issued on March 12, Year 3, and Honeycomb & Hollow LLP is its auditor. A staff accountant drafted the year-end entries for contingencies and commitments and the commitments and contingencies note. You are the controller reviewing them. Pretax income in the draft is \$4,000,000.
 
 ### Supporting Documents {/* #supporting-documents */}
 
-1. **Lawyer's response letter.** Burrow & Briar LLP, Grizzly's outside counsel, replied directly to the auditor, with an effective date of March 5, 2027:
-   - *Hollis v. Grizzly Inc.* The plaintiff was injured on June 14, 2026, when the folding latch on a Grizzly scooter failed, and sued in September 2026 for \$2,000,000. Counsel: "An unfavorable outcome is probable. We estimate the loss at \$400,000 to \$1,000,000, and no amount within that range is a better estimate than any other."
-   - *Kodiak Cycle Works v. Grizzly Inc.* Filed in November 2026, alleging that Grizzly's motor mount infringes a patent, and seeking \$1,500,000. Counsel: "An unfavorable outcome is reasonably possible but not probable. If the outcome is unfavorable, we estimate the loss at \$300,000 to \$900,000."
+1. **Lawyer's response letter.** Burrow & Briar LLP, Grizzly's outside counsel, replied directly to the auditor, with an effective date of March 5, Year 3:
+   - *Hollis v. Grizzly Inc.* The plaintiff was injured on June 14, Year 2, when the folding latch on a Grizzly scooter failed, and sued in September, Year 2, for \$2,000,000. Counsel: "An unfavorable outcome is probable. We estimate the loss at \$400,000 to \$1,000,000, and no amount within that range is a better estimate than any other."
+   - *Kodiak Cycle Works v. Grizzly Inc.* Filed in November, Year 2, alleging that Grizzly's motor mount infringes a patent, and seeking \$1,500,000. Counsel: "An unfavorable outcome is reasonably possible but not probable. If the outcome is unfavorable, we estimate the loss at \$300,000 to \$900,000."
    - Counsel states that management's list of pending and threatened litigation is complete and confirms its understanding about unasserted claims.
-2. **Board minutes, December 15, 2026.** Management reported that tariffs on imported frames may rise in 2027, and the board "directed the controller to record a reserve of \$500,000 for future tariff costs." The board also approved a \$3,000,000 contract with Ursa Automation for a new assembly line, to be installed in 2027. Grizzly signed the contract on December 20 and paid a \$200,000 deposit, recorded as construction in progress.
-3. **Supply contract.** Under a 2025 contract with Sun Bear Battery Co., Grizzly must buy at least 20,000 battery packs a year from 2026 through 2029 at \$90 a pack, and must pay for any shortfall. Sun Bear financed a production line dedicated to Grizzly's packs on the strength of the contract. Grizzly bought 20,000 packs in 2026, its production plans call for more than 20,000 a year, and comparable packs cost \$95 at December 31, 2026.
-4. **Loan guarantee.** On July 1, 2026, Grizzly guaranteed a \$2,000,000 bank loan of Cub Cycles LLC, an independent dealer that Grizzly does not own, for the loan's three-year term ending June 30, 2029. Cub Cycles paid Grizzly an arm's-length fee of \$60,000. Cub Cycles is current on its payments, Grizzly's credit review rates a default as remote and the expected credit loss as immaterial, and Grizzly can recover from Cub Cycles anything it pays.
-5. **Warranty claims data.** Every e-bike carries a two-year assurance-type warranty. Claims over the past three years have run at 4% of units sold, at an average of \$250 per claim, and 2026 claims show no change. Grizzly sold 12,000 e-bikes in 2026. The warranty liability was \$80,000 on January 1, 2026, and Grizzly paid \$95,000 of claims in 2026 (\$55,000 on 2025 sales and \$40,000 on 2026 sales).
-6. **Environmental notice.** On January 18, 2027, the state Department of Environmental Quality named Grizzly a responsible party for solvent contamination of groundwater at its former Riverside plant, which Grizzly operated from 2005 to 2019. An engineering firm estimates remediation at \$600,000 to \$900,000 over 2027 to 2029, with \$750,000 as the most likely cost.
-7. **Insurance policy.** Grizzly's product liability policy with Den Mutual Insurance Co. covers bodily injury and property damage caused by its products, with a \$250,000 deductible per occurrence and a \$5,000,000 limit. It excludes patent and other intellectual property claims and pollution. On February 2, 2027, Den Mutual accepted coverage of the Hollis claim in writing.
-8. **Gain contingency.** Grizzly sued Spectacled Frame Co. over defective frames delivered in 2025. On December 8, 2026, a jury awarded Grizzly \$500,000. Spectacled appealed on January 6, 2027, and Burrow & Briar believes the award is likely to be upheld.
+2. **Board minutes, December 15, Year 2.** Management reported that tariffs on imported frames may rise in Year 3, and the board "directed the controller to record a reserve of \$500,000 for future tariff costs." The board also approved a \$3,000,000 contract with Ursa Automation for a new assembly line, to be installed in Year 3. Grizzly signed the contract on December 20 and paid a \$200,000 deposit, recorded as construction in progress.
+3. **Supply contract.** Under a Year 1 contract with Sun Bear Battery Co., Grizzly must buy at least 20,000 battery packs a year from Year 2 through Year 5 at \$90 a pack, and must pay for any shortfall. Sun Bear financed a production line dedicated to Grizzly's packs on the strength of the contract. Grizzly bought 20,000 packs in Year 2, its production plans call for more than 20,000 a year, and comparable packs cost \$95 at December 31, Year 2.
+4. **Loan guarantee.** On July 1, Year 2, Grizzly guaranteed a \$2,000,000 bank loan of Cub Cycles LLC, an independent dealer that Grizzly does not own, for the loan's three-year term ending June 30, Year 5. Cub Cycles paid Grizzly an arm's-length fee of \$60,000. Cub Cycles is current on its payments, Grizzly's credit review rates a default as remote and the expected credit loss as immaterial, and Grizzly can recover from Cub Cycles anything it pays.
+5. **Warranty claims data.** Every e-bike carries a two-year assurance-type warranty. Claims over the past three years have run at 4% of units sold, at an average of \$250 per claim, and Year 2 claims show no change. Grizzly sold 12,000 e-bikes in Year 2. The warranty liability was \$80,000 on January 1, Year 2, and Grizzly paid \$95,000 of claims in Year 2 (\$55,000 on Year 1 sales and \$40,000 on Year 2 sales).
+6. **Environmental notice.** On January 18, Year 3, the state Department of Environmental Quality named Grizzly a responsible party for solvent contamination of groundwater at its former Riverside plant, which Grizzly operated for years before closing it prior to Year 1. An engineering firm estimates remediation at \$600,000 to \$900,000 over Year 3 to Year 5, with \$750,000 as the most likely cost.
+7. **Insurance policy.** Grizzly's product liability policy with Den Mutual Insurance Co. covers bodily injury and property damage caused by its products, with a \$250,000 deductible per occurrence and a \$5,000,000 limit. It excludes patent and other intellectual property claims and pollution. On February 2, Year 3, Den Mutual accepted coverage of the Hollis claim in writing.
+8. **Gain contingency.** Grizzly sued Spectacled Frame Co. over defective frames delivered in Year 1. On December 8, Year 2, a jury awarded Grizzly \$500,000. Spectacled appealed on January 6, Year 3, and Burrow & Briar believes the award is likely to be upheld.
 
 ### Draft Accrual List {/* #draft-accrual-list */}
 
@@ -1037,7 +1039,7 @@ The staff accountant's year-end list shows each item, its entry, and what the dr
 | Kodiak patent suit | None | Reasonably possible loss of \$300,000 to \$900,000 |
 | Tariffs | Tariff expense and "reserve for tariffs," \$500,000 | Describes the reserve |
 | Assembly line | None | Remaining commitment of \$2,800,000 |
-| Battery contract | None | Total minimum purchases of \$7,200,000 through 2029 |
+| Battery contract | None | Total minimum purchases of \$7,200,000 through Year 5 |
 | Guarantee | \$60,000 fee credited to other income | Omitted, because default is remote |
 | Warranties | Claims paid of \$95,000 expensed; liability left at \$80,000 | "Warranty costs are expensed as claims are paid" |
 | Environmental | None, because the notice came after year-end | Subsequent event, cost \$600,000 to \$900,000 |
@@ -1047,10 +1049,10 @@ Before reading the solution, decide for each document whether Grizzly should acc
 
 ### Solution {/* #solution */}
 
-**1. Hollis suit and the insurance policy (documents 1 and 7): accrue \$400,000, recognize a \$150,000 recovery, and report both.** The accident happened in June 2026, so the condition existed at year-end. Counsel calls the loss probable and gives a range with no best estimate, so Grizzly accrues the minimum, \$400,000, and discloses a reasonably possible additional loss of up to \$600,000. The insurer's written acceptance makes a recovery probable. The recovery is limited to the loss recognized less the deductible: \$400,000 - \$250,000 = \$150,000. The draft netted the two and accrued only the \$250,000 deductible. Pretax income was right, but liabilities and assets were each understated by \$150,000, and the note said nothing about the range. The correcting entry:
+**1. Hollis suit and the insurance policy (documents 1 and 7): accrue \$400,000, recognize a \$150,000 recovery, and report both.** The accident happened in June, Year 2, so the condition existed at year-end. Counsel calls the loss probable and gives a range with no best estimate, so Grizzly accrues the minimum, \$400,000, and discloses a reasonably possible additional loss of up to \$600,000. The insurer's written acceptance makes a recovery probable. The recovery is limited to the loss recognized less the deductible: \$400,000 - \$250,000 = \$150,000. The draft netted the two and accrued only the \$250,000 deductible. Pretax income was right, but liabilities and assets were each understated by \$150,000, and the note said nothing about the range. The correcting entry:
 
 ```journal
-Dec 31, 2026
+Dec 31, Year 2
 Dr. Insurance receivable[a] 150,000
     Cr. Litigation liability[l] 150,000
 ```
@@ -1062,7 +1064,7 @@ After the correction, Grizzly reports a \$400,000 liability and a separate \$150
 **3. Tariff reserve (document 2): neither.** Higher tariffs next year are a general business risk. No condition existed at year-end that obligates Grizzly to anyone, so nothing is accrued or disclosed, whatever the board directs. The draft's entry is reversed:
 
 ```journal
-Dec 31, 2026
+Dec 31, Year 2
 Dr. Reserve for tariffs[l] 500,000
     Cr. Tariff expense[x] 500,000
 ```
@@ -1073,58 +1075,58 @@ If the board wants the risk visible, it can appropriate \$500,000 of retained ea
 
 **4. Assembly line (document 2): disclose only. Right as drafted.** A signed contract to acquire plant is an unexecuted commitment. The \$200,000 deposit is already recorded as an asset, so the note discloses the remaining \$2,800,000 (\$3,000,000 - \$200,000).
 
-**5. Battery contract (document 3): disclose only.** The contract is noncancelable, supports the supplier's financing of a dedicated line, and has three years left, so it is an unconditional purchase obligation that must be disclosed. There is no loss to record: the \$95 market price is above the \$90 contract price, and Grizzly will use every pack. The draft's \$7,200,000 counts all four years, including 2026, which is complete. The fixed and determinable portion at December 31, 2026, is \$1,800,000 (20,000 × \$90) for each of 2027, 2028, and 2029, or \$5,400,000 in total, and the note must also give 2026 purchases of \$1,800,000.
+**5. Battery contract (document 3): disclose only.** The contract is noncancelable, supports the supplier's financing of a dedicated line, and has three years left, so it is an unconditional purchase obligation that must be disclosed. There is no loss to record: the \$95 market price is above the \$90 contract price, and Grizzly will use every pack. The draft's \$7,200,000 counts all four years, including Year 2, which is complete. The fixed and determinable portion at December 31, Year 2, is \$1,800,000 (20,000 × \$90) for each of Year 3, Year 4, and Year 5, or \$5,400,000 in total, and the note must also give Year 2 purchases of \$1,800,000.
 
-**6. Loan guarantee (document 4): recognize a \$50,000 liability and disclose.** A guarantee of an unrelated company's loan is in the scope of ASC 460, so Grizzly recognizes the \$60,000 arm's-length fee as a guarantee liability at inception and reduces it as it is released from risk. Six of the 36 months have passed, so \$10,000 (\$60,000 × 6/36) is earned in 2026 and \$50,000 remains. A remote chance of default does not excuse the disclosure; it is exactly the case the remote-guarantee rule covers. The draft took the whole fee into income:
+**6. Loan guarantee (document 4): recognize a \$50,000 liability and disclose.** A guarantee of an unrelated company's loan is in the scope of ASC 460, so Grizzly recognizes the \$60,000 arm's-length fee as a guarantee liability at inception and reduces it as it is released from risk. Six of the 36 months have passed, so \$10,000 (\$60,000 × 6/36) is earned in Year 2 and \$50,000 remains. A remote chance of default does not excuse the disclosure; it is exactly the case the remote-guarantee rule covers. The draft took the whole fee into income:
 
 ```journal
-Dec 31, 2026
+Dec 31, Year 2
 Dr. Other income[r] 50,000
     Cr. Guarantee liability[l] 50,000
 ```
 
-**7. Warranties (document 5): accrue.** The warranty cost belongs to the year of sale. Expected claims on 2026 sales are 12,000 × 4% × \$250 = \$120,000. The claims paid (\$95,000) should have been charged against the liability, not to expense:
+**7. Warranties (document 5): accrue.** The warranty cost belongs to the year of sale. Expected claims on Year 2 sales are 12,000 × 4% × \$250 = \$120,000. The claims paid (\$95,000) should have been charged against the liability, not to expense:
 
 | Warranty liability | Amount |
 |---|---:|
-| Balance, January 1, 2026 | \$80,000 |
-| Accrual for 2026 sales | 120,000 |
+| Balance, January 1, Year 2 | \$80,000 |
+| Accrual for Year 2 sales | 120,000 |
 | Claims paid | (95,000) |
-| **Balance, December 31, 2026** | **\$105,000** |
+| **Balance, December 31, Year 2** | **\$105,000** |
 
-As a check, the ending balance is the \$25,000 still expected on 2025 sales (\$80,000 - \$55,000) plus the \$80,000 still expected on 2026 sales (\$120,000 - \$40,000). The draft shows \$95,000 of expense and an \$80,000 liability, so both are \$25,000 short:
+As a check, the ending balance is the \$25,000 still expected on Year 1 sales (\$80,000 - \$55,000) plus the \$80,000 still expected on Year 2 sales (\$120,000 - \$40,000). The draft shows \$95,000 of expense and an \$80,000 liability, so both are \$25,000 short:
 
 ```journal
-Dec 31, 2026
+Dec 31, Year 2
 Dr. Warranty expense[x] 25,000
     Cr. Warranty liability[l] 25,000
 ```
 
 <Picture name="factory" />
 
-**8. Environmental notice (document 6): accrue \$750,000.** The notice arrived in January, but the contamination happened while Grizzly ran the plant, years before the balance sheet date. The notice is evidence, received before the statements are available to be issued, about a condition that existed at year-end, so it is used in the 2026 statements. Being named a responsible party for a site it operated makes an unfavorable outcome probable, and the engineers' most likely cost is a best estimate, so Grizzly accrues \$750,000 rather than the \$600,000 minimum. The amount is not discounted, because the timing is not fixed. The note adds a reasonably possible additional cost of up to \$150,000 (\$900,000 - \$750,000). The insurance policy's pollution exclusion rules out a recovery.
+**8. Environmental notice (document 6): accrue \$750,000.** The notice arrived in January, but the contamination happened while Grizzly ran the plant, years before the balance sheet date. The notice is evidence, received before the statements are available to be issued, about a condition that existed at year-end, so it is used in the Year 2 statements. Being named a responsible party for a site it operated makes an unfavorable outcome probable, and the engineers' most likely cost is a best estimate, so Grizzly accrues \$750,000 rather than the \$600,000 minimum. The amount is not discounted, because the timing is not fixed. The note adds a reasonably possible additional cost of up to \$150,000 (\$900,000 - \$750,000). The insurance policy's pollution exclusion rules out a recovery.
 
 ```journal
-Dec 31, 2026
+Dec 31, Year 2
 Dr. Environmental remediation expense[x] 750,000
     Cr. Environmental remediation liability[l] 750,000
 ```
 
 ```drawing
 # The notice is new, but the contamination is not
-text: A timeline, not to scale. Grizzly ran the plant from 2005 to 2019. Its year ends on December 31, 2026. The notice comes on January 18, 2027, and the statements are available to be issued on March 12, 2027. The notice arrives before that day, about something that happened years before the year-end, so the loss belongs in 2026.
+text: A timeline, not to scale. Grizzly ran the plant for years before closing it prior to Year 1. Its year ends on December 31, Year 2. The notice comes on January 18, Year 3, and the statements are available to be issued on March 12, Year 3. The notice arrives before that day, about something that happened years before the year-end, so the loss belongs in Year 2.
 slide: far/7.9/ollinger
 timeline pad=0 0..12
-- span green 0.3..3.6 The plant: 2005 to 2019
-- 5.2 w=380 December 31, 2026 ;; The year ends
-- 7.8 w=380 January 18, 2027 ;; The notice arrives
-- 10.5 w=420 March 12, 2027 ;; The statements are // available to be issued
+- span green 0.3..3.6 The plant: prior years
+- 5.2 w=380 December 31, Year 2 ;; The year ends
+- 7.8 w=380 January 18, Year 3 ;; The notice arrives
+- 10.5 w=420 March 12, Year 3 ;; The statements are // available to be issued
 ```
 
 **9. Jury award (document 8): disclose only.** A verdict under appeal is not realized, however confident counsel is. The draft's receivable and gain are reversed, and the note describes the award without implying that it will be collected:
 
 ```journal
-Dec 31, 2026
+Dec 31, Year 2
 Dr. Gain on litigation[g] 500,000
     Cr. Litigation receivable[a] 500,000
 ```
@@ -1174,21 +1176,21 @@ The corrected note:
 
 > **Note 14: Commitments and Contingencies**
 >
-> *Litigation.* The Company is a defendant in *Hollis v. Grizzly Inc.*, a product liability suit arising from a June 2026 scooter accident, which seeks \$2,000,000. Based on the advice of counsel, the Company believes a loss is probable and estimates it at \$400,000 to \$1,000,000, with no amount in that range a better estimate than any other. The Company has accrued \$400,000, and it is reasonably possible that the loss will exceed the accrual by up to \$600,000. The Company's insurer has accepted coverage of the claim above a \$250,000 deductible, and the Company has recorded a receivable of \$150,000 for the expected recovery, presented separately from the liability.
+> *Litigation.* The Company is a defendant in *Hollis v. Grizzly Inc.*, a product liability suit arising from a June, Year 2, scooter accident, which seeks \$2,000,000. Based on the advice of counsel, the Company believes a loss is probable and estimates it at \$400,000 to \$1,000,000, with no amount in that range a better estimate than any other. The Company has accrued \$400,000, and it is reasonably possible that the loss will exceed the accrual by up to \$600,000. The Company's insurer has accepted coverage of the claim above a \$250,000 deductible, and the Company has recorded a receivable of \$150,000 for the expected recovery, presented separately from the liability.
 >
 > The Company is also a defendant in a patent infringement suit brought by Kodiak Cycle Works, which seeks \$1,500,000. Counsel believes an unfavorable outcome is reasonably possible, with a possible loss of \$300,000 to \$900,000. No amount has been accrued.
 >
-> *Environmental matter.* In January 2027, the state Department of Environmental Quality named the Company a responsible party for groundwater contamination at a plant the Company operated from 2005 to 2019. The Company has accrued \$750,000, its best estimate of remediation costs, which it expects to incur from 2027 through 2029. The accrual is not discounted. It is reasonably possible that costs will exceed the accrual by up to \$150,000.
+> *Environmental matter.* In January, Year 3, the state Department of Environmental Quality named the Company a responsible party for groundwater contamination at a plant the Company operated for years before closing it prior to Year 1. The Company has accrued \$750,000, its best estimate of remediation costs, which it expects to incur from Year 3 through Year 5. The accrual is not discounted. It is reasonably possible that costs will exceed the accrual by up to \$150,000.
 >
-> *Guarantee.* In July 2026, the Company guaranteed a \$2,000,000 bank loan of Cub Cycles LLC, an independent dealer, through June 30, 2029, and would be required to pay if Cub Cycles defaults. The maximum potential amount of future payments is \$2,000,000, and the Company would have a claim against Cub Cycles for any amount paid. Cub Cycles is current on the loan. The carrying amount of the guarantee liability is \$50,000.
+> *Guarantee.* In July, Year 2, the Company guaranteed a \$2,000,000 bank loan of Cub Cycles LLC, an independent dealer, through June 30, Year 5, and would be required to pay if Cub Cycles defaults. The maximum potential amount of future payments is \$2,000,000, and the Company would have a claim against Cub Cycles for any amount paid. Cub Cycles is current on the loan. The carrying amount of the guarantee liability is \$50,000.
 >
-> *Product warranties.* The Company warrants its products for two years and accrues the estimated cost of warranty claims when products are sold. The warranty liability was \$80,000 at the beginning of 2026; accruals for warranties issued were \$120,000 and claims paid were \$95,000, leaving \$105,000 at December 31, 2026.
+> *Product warranties.* The Company warrants its products for two years and accrues the estimated cost of warranty claims when products are sold. The warranty liability was \$80,000 at the beginning of Year 2; accruals for warranties issued were \$120,000 and claims paid were \$95,000, leaving \$105,000 at December 31, Year 2.
 >
-> *Purchase obligations.* The Company has an agreement with Sun Bear Battery Co., which financed a production line dedicated to the Company's battery packs, to buy at least 20,000 packs a year at \$90 a pack through 2029, or to pay for any shortfall. The fixed and determinable portion of the obligation is \$1,800,000 for each of 2027, 2028, and 2029, \$5,400,000 in total. Purchases under the agreement were \$1,800,000 in 2026.
+> *Purchase obligations.* The Company has an agreement with Sun Bear Battery Co., which financed a production line dedicated to the Company's battery packs, to buy at least 20,000 packs a year at \$90 a pack through Year 5, or to pay for any shortfall. The fixed and determinable portion of the obligation is \$1,800,000 for each of Year 3, Year 4, and Year 5, \$5,400,000 in total. Purchases under the agreement were \$1,800,000 in Year 2.
 >
-> *Capital commitment.* In December 2026, the Company contracted for a new assembly line to be installed in 2027. The remaining commitment is \$2,800,000.
+> *Capital commitment.* In December, Year 2, the Company contracted for a new assembly line to be installed in Year 3. The remaining commitment is \$2,800,000.
 >
-> *Gain contingency.* In December 2026, a jury awarded the Company \$500,000 in its suit against Spectacled Frame Co. over defective frames. The defendant has appealed. No amount will be recognized until the matter is resolved.
+> *Gain contingency.* In December, Year 2, a jury awarded the Company \$500,000 in its suit against Spectacled Frame Co. over defective frames. The defendant has appealed. No amount will be recognized until the matter is resolved.
 
 The tariff paragraph is gone: a general business risk does not belong in this note.
 

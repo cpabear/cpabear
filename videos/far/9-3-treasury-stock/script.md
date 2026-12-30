@@ -222,7 +222,7 @@ stack max=35000 1,000 shares, bought at $35
 - @q2 green 20000 __@q2b $20,000__ ;; The old APIC, at $20
 - @q3 dark 10000 __@q3b=yellow $10,000__ ;; Retained earnings
 text @q4 They first sold for $25, so __@q4b* $10 a share is extra__
-text @q5 If they had cost less than $25, the difference __@q5b would go to APIC__
+text @q5 Below $25 goes to __@q5b APIC, treasury stock__
 --- @pj
 # So the buyback entry has __@ti3 three debits__
 journal Buys back 1,000 at $35
@@ -230,6 +230,7 @@ journal Buys back 1,000 at $35
 - @r2 Dr APIC, common | __@r2b 20,000__
 - @r3 Dr Retained earnings | __@r3b=yellow 10,000__
 - @r4 Cr Cash | 35,000
+text @r3c Any existing __@r3d* APIC, treasury stock__ // comes out before retained earnings
 --- @again
 # Selling them is like __@ti5 selling new shares__
 journal Sells 400 at $40
@@ -249,7 +250,7 @@ table Polar Co.'s equity | Cost method | Par value method
 - (total) @t5 Total equity | ((@t5b $365,000)) | ((@t5c $365,000))
 ```
 
-There's a second method, called the par value method, and it's rare. [n1] The cost method [n1b] just holds the shares at cost, [n2] and it [n2b] leaves common stock and APIC alone. [n3] The par value method acts as if the shares [ti1] were gone. It holds them [n3b] at par, [n4] and it takes the old APIC [n4b] out right away. [take] Go back to the 1,000 shares that Polar bought for $35. Now the $35,000 comes out of [ti2] three places. [q1] There's [q1b] $5 of par, [q2] and [q2b] $20 of APIC, because they first sold for $25. [q4] The other [q4b] $10 a share is extra, [q3] so $10,000 comes out of [q3b] retained earnings. [q5] If they'd cost less than $25, the difference [q5b] would've gone to APIC instead. [pj] So the entry has [ti3] three debits. [r1] Treasury stock [r1b] at par, [r2] the [r2b] old APIC, [r3] and [r3b] retained earnings. [r4] Credit cash for all of it. [again] And when Polar sells 400 of them, it's [ti5] just like selling new shares. [r5] Debit cash for $16,000. [r6] The par is [r6b] $2,000, [r7] and [r7b] $14,000 is APIC. [r8] The $35 that it paid [r8b] doesn't matter anymore. [r9] So even if it sold them at $30, everything above par [r9b] would go to APIC. [both] Compare the two methods, right after the buyback. [t4] With the cost method, [t4b] one line has all of it. [t1] With the par value method, it's spread over [t1b] treasury stock, [t2] [t2b] APIC, [t3] and [t3b] retained earnings. [t5] Either way, [ti4] total equity is [t5b] [t5c] $365,000.
+There's a second method, called the par value method, and it's rare. [n1] The cost method [n1b] just holds the shares at cost, [n2] and it [n2b] leaves common stock and APIC alone. [n3] The par value method acts as if the shares [ti1] were gone. It holds them [n3b] at par, [n4] and it takes the old APIC [n4b] out right away. [take] Go back to the 1,000 shares that Polar bought for $35. Now the $35,000 comes out of [ti2] three places. [q1] There's [q1b] $5 of par, [q2] and [q2b] $20 of APIC, because they first sold for $25. [q4] The other [q4b] $10 a share is extra. Polar has no balance in APIC from earlier treasury stock deals, [q3] so all $10,000 comes out of [q3b] retained earnings. [q5] If the shares had cost less than $25, the difference would go to [q5b] APIC, treasury stock. [pj] So here, the entry has [ti3] three debits. [r1] Treasury stock [r1b] at par, [r2] the [r2b] old APIC, [r3] and [r3b] retained earnings. [r4] Credit cash for all of it. [r3c] Remember, though: if Polar already had a credit balance in [r3d] APIC, treasury stock, it would reduce that account first before debiting retained earnings. [again] And when Polar sells 400 of them, it's [ti5] just like selling new shares. [r5] Debit cash for $16,000. [r6] The par is [r6b] $2,000, [r7] and [r7b] $14,000 is APIC. [r8] The $35 that it paid [r8b] doesn't matter anymore. [r9] So even if it sold them at $30, everything above par [r9b] would go to APIC. [both] Compare the two methods, right after the buyback. [t4] With the cost method, [t4b] one line has all of it. [t1] With the par value method, it's spread over [t1b] treasury stock, [t2] [t2b] APIC, [t3] and [t3b] retained earnings. [t5] Either way, [ti4] total equity is [t5b] [t5c] $365,000.
 
 ## Canceling the shares (retire)
 
@@ -313,11 +314,11 @@ recap
 - @zb :shopping-cart: Buying, at cost | One line, for __@yb* what it paid__
 - @zc :trending-up: Selling above cost | __@yc* APIC, treasury stock__
 - @zd :trending-down: Selling below cost | That APIC first, then __@yd=yellow* retained earnings__
-- @ze :layers: Par value method | Par, old APIC, and the rest // from __@ye* retained earnings__
+- @ze :layers: Par value method | Par, old APIC, then treasury APIC // and __@ye* retained earnings__
 - @zf :ban: Gain or loss | __@yf=yellow* Never__
 ```
 
-Here's all of it on one screen. [za] Treasury stock isn't an asset. It's [ya] subtracted from equity. [zb] With the cost method, it's one line, for [yb] what the company paid. [zc] Sell it above cost, and the extra goes to [yc] APIC. [zd] Sell it below cost, and use up that APIC first, and then [yd] retained earnings. [ze] The par value method takes out par, the old APIC, and usually some [ye] retained earnings. [zf] And with either method, there's [yf] never a gain or a loss.
+Here's all of it on one screen. [za] Treasury stock isn't an asset. It's [ya] subtracted from equity. [zb] With the cost method, it's one line, for [yb] what the company paid. [zc] Sell it above cost, and the extra goes to [yc] APIC. [zd] Sell it below cost, and use up that APIC first, and then [yd] retained earnings. [ze] The par value method takes out par, the old APIC, and then any APIC from treasury stock before [ye] retained earnings. [zf] And with either method, there's [yf] never a gain or a loss.
 
 ## Where to go next (outro)
 

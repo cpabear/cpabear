@@ -29,7 +29,7 @@ Whether an intangible is recognized depends mainly on how it was obtained:
 
 <Picture name="customer-cards" />
 
-The logic for expensing internally developed intangibles is that their costs are hard to separate from the cost of running the business. Under ASC 350-30, costs of developing, maintaining, or restoring intangibles that are not specifically identifiable, that have indeterminate lives, or that are inherent in a continuing business are expensed as incurred. That is why internally generated **goodwill**, **brands**, and **customer lists** are never capitalized under U.S. generally accepted accounting principles (GAAP). The direct costs of obtaining legal protection for an internally developed intangible, such as the legal and registration fees for a patent, are capitalized. So are the legal costs of successfully defending a patent; if the defense fails, the costs are expensed and the patent is written off.
+The logic for expensing internally developed intangibles is that their costs are hard to separate from the cost of running the business. Under ASC 350-30, costs of developing, maintaining, or restoring intangibles that are not specifically identifiable, that have indeterminate lives, or that are inherent in a continuing business are expensed as incurred. That is why internally generated **goodwill**, **brands**, and **customer lists** are never capitalized under U.S. generally accepted accounting principles (GAAP). The direct costs of obtaining legal protection for an internally developed intangible, such as the legal and registration fees for a patent, are capitalized. So are the legal costs of successfully defending a patent; if the defense fails, the legal costs are expensed, and the patent is written off (or tested for impairment) if the ruling invalidates the patent or impairs its value. Merely failing to prove that a competitor infringed a still-valid patent expenses the legal fees without automatically writing off the patent.
 
 Suppose Bear Co. pays an inventor \$120,000 for a patent and \$5,000 in legal fees to register it. Cub Co. spends \$120,000 in its own lab on a similar invention and \$5,000 in legal fees to patent it. Each has spent \$125,000 and owns a patent, but Bear reports an asset of \$125,000 and Cub one of \$5,000:
 
@@ -481,7 +481,7 @@ WD-40 Company's [Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/d
 
 :::note[Coming change: ASU 2025-06]
 
-ASU 2025-06 removes the project stages from the internal-use software guidance, including for CCA implementation costs. Capitalization will start when management has authorized and committed to funding the project and it is probable that the project will be completed and the software will perform its intended function. ASU 2025-06 is eligible for testing starting January 1, 2028. Through December 31, 2027, the stage model above is the tested rule.
+ASU 2025-06 removes the project stages from the internal-use software guidance, including for CCA implementation costs. Capitalization will start when management has authorized and committed to funding the project and it is probable that the project will be completed and the software will perform its intended function. When **significant development uncertainty** exists (such as novel, unproven features or substantially changing performance requirements), capitalization does not begin until that uncertainty is resolved. ASU 2025-06 is eligible for testing starting January 1, 2028. Through December 31, 2027, the stage model above is the tested rule.
 
 :::
 
@@ -560,6 +560,41 @@ What amount should Polar report as cash outflows for investing activities in its
 Purchased internal-use software is an intangible asset, and cash paid to acquire it is an investing outflow: \$50,000. The payroll system is a hosting arrangement that is a service contract. Its fees, including the prepayment, are operating outflows; so are the capitalized implementation costs, which follow the fees, and the training, which is expensed. Operating outflows for these items total \$48,000 + \$60,000 + \$9,000 = \$117,000.
 
 </MultipleChoice>
+
+## Impairment of Purchased Software and Cloud Computing Arrangements {/* #impairment-of-purchased-software-and-cloud-computing-arrangements */}
+
+Both purchased internal-use software and capitalized implementation costs of a cloud computing service contract are tested for impairment under **ASC 350-40** and the long-lived asset model in **ASC 360-10**. In addition to general long-lived asset triggers, ASC 350-40 identifies specific indicators that software or a cloud implementation project may be impaired:
+
+- The software or hosted system is **not expected to provide substantive service potential**.
+- A **significant change** occurs in the extent or manner in which the software or hosted system is used or expected to be used.
+- A **significant change** is made or will be made to the software or hosted system.
+- Costs of acquiring, modifying, or implementing the software **significantly exceed** the amount originally expected.
+- It becomes **probable that a project in progress will not be completed and placed in service**, or an existing system or module is abandoned or replaced.
+
+How the loss is measured depends on whether the company will keep using the asset or abandon it:
+
+- **Held for use (not abandoned).** Test the software or capitalized implementation costs (often as part of an asset group) under the two-step ASC 360-10 model: if undiscounted expected future cash flows are below the carrying amount, write the asset down to **fair value**. The impairment loss equals carrying amount minus fair value, establishes a new cost basis amortized over the remaining life, and is never reversed.
+- **Abandoned or probable abandonment before completion.** When it is no longer probable that a project in progress will be completed and placed in service, or when an entity abandons a software asset, hosting arrangement, or individual module, the asset is reported at the lower of its carrying amount or **fair value, if any**. ASC 350-40 establishes a **rebuttable presumption** that uncompleted or abandoned software and cloud implementation costs have a **fair value of zero**, so the entire remaining carrying amount is written off immediately as an impairment loss (as in Avon Products' 2013 write-off above).
+
+**Example 1: Purchased software impaired while held for use.** Return to Polar Co.'s warehouse software, capitalized at \$75,000 and amortized straight-line over five years (\$15,000 a year). At December 31, Year 2, accumulated amortization is \$30,000 and the carrying amount is \$45,000. A warehouse redesign leaves the software with limited service potential; expected undiscounted future cash flows are \$30,000 and fair value is \$20,000. Because \$30,000 is below \$45,000, Polar recognizes a \$25,000 impairment loss (\$45,000 - \$20,000) and amortizes the \$20,000 new basis over the remaining three years:
+
+```journal
+Dec 31, Year 2
+Dr. Impairment loss[lo]                           25,000
+    Cr. Accumulated amortization (software)[ca]       25,000
+```
+
+Had Polar abandoned the software instead, fair value would be presumed to be \$0, and Polar would write off the full \$45,000 carrying amount (debiting Accumulated amortization for \$30,000 and Impairment loss for \$45,000, and crediting Software for \$75,000).
+
+**Example 2: Cloud computing implementation costs abandoned.** Return to Kodiak Partners' three-year hosting arrangement, with \$36,000 of capitalized implementation costs amortized at \$12,000 a year. At December 31, Year 1, after one year of amortization, the carrying amount of `Prepaid hosting implementation costs` is \$24,000. On that date, Kodiak abandons the hosted system and switches to a different vendor. With fair value presumed to be zero, Kodiak writes off the remaining \$24,000 immediately:
+
+```journal
+Dec 31, Year 1
+Dr. Impairment loss (hosting implementation costs)[lo]  24,000
+    Cr. Prepaid hosting implementation costs[a]             24,000
+```
+
+If Kodiak had instead abandoned the implementation project before go-live because of major cost overruns and integration failures, it would write off all \$36,000 capitalized to date in the same way.
 
 ## Franchises {/* #franchises */}
 
@@ -748,6 +783,8 @@ Before ASC 350-60, a crypto asset was carried at cost less impairment, so its ca
 <Picture name="digital-art" />
 
 Crypto assets measured at fair value are presented separately from other intangibles on the balance sheet, and their remeasurement gains and losses are presented separately from changes in other intangibles in the income statement. A crypto asset that does **not** meet all six conditions, such as a non-fungible token (NFT), follows the general intangible asset guidance: it is carried at cost less impairment.
+
+**Statement of cash flows classification.** Cash paid to buy crypto assets and cash received from selling them are normally **investing** cash flows, like other intangible assets. Under ASU 2023-08 (ASC 230-10-45-21A), however, if an entity receives crypto assets as **noncash consideration in the ordinary course of business** (for example, from customers for goods or services, or as a contribution for a not-for-profit entity) and converts them **nearly immediately into cash** (within hours or days rather than weeks), the cash received from the sale is classified as an **operating** cash flow.
 
 <MultipleChoice id="MCQ-FAR-00306">
 

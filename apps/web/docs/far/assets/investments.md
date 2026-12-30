@@ -265,6 +265,16 @@ Dr. Credit loss expense[x]               1,200
 
 The bond is then reported at \$95,413, its amortized cost of \$96,613 less the allowance.
 
+Under ASC 326-20, HTM securities that share similar risk characteristics (such as credit rating, industry, or maturity) are evaluated for expected credit losses on a **collective (pooled) basis**; a security is evaluated individually only if it does not share risk characteristics with other assets. Unlike AFS securities, HTM securities have **no fair value floor**: an allowance for lifetime expected credit losses is recognized from acquisition even when fair value exceeds amortized cost. At each subsequent reporting date, if expected credit losses decrease because the issuer's credit quality improves, the allowance is reduced and the recovery is recognized immediately in net income (a credit to credit loss expense), down to a minimum allowance of zero.
+
+| Feature | HTM Debt Securities (ASC 326-20) | AFS Debt Securities (ASC 326-30) |
+|---|---|---|
+| Basis of evaluation | Collective (pooled) for similar risk characteristics; individual only if unique | Individual (security-by-security) |
+| When recognized | From initial acquisition (Day 1) for lifetime expected losses | Only when fair value is below amortized cost |
+| Fair value floor | **None** (allowance can apply even if fair value exceeds amortized cost) | **Yes** (allowance cannot exceed amortized cost minus fair value) |
+| Noncredit decline | Not recognized | Recognized in OCI |
+| Recovery / reversal | Reduce allowance through net income (down to zero) | Reduce allowance through net income (down to zero); direct write-down when intending to sell is not reversed |
+
 <RealExample logos="svb" title="A drop in value shown only in parentheses">
 
 <Picture name="ignore-price" />
@@ -567,14 +577,16 @@ At December 31, Year 2, Grizzly Inc.'s available-for-sale bonds had an amortized
 - \$24,000 loss
   > This measures the loss from amortized cost alone, \$226,000 - \$250,000. The \$14,000 allowance was charged to credit loss expense earlier, and this would count it again.
 
-Amortized cost less the allowance is \$250,000 - \$14,000 = \$236,000, so the loss is \$226,000 - \$236,000 = (\$10,000). The entry removes the bonds and their allowance:
+Amortized cost less the allowance is \$250,000 - \$14,000 = \$236,000, so the loss is \$226,000 - \$236,000 = (\$10,000). The entry removes the bonds, their allowance, and the fair value adjustment, and reclassifies the unrealized loss out of OCI:
 
 ```journal
 Jan 2, Year 3
-Dr. Cash[a]                                   226,000
-Dr. Allowance for credit losses (AFS)[ca]      14,000
-Dr. Loss on sale of investments[lo]            10,000
-    Cr. Investment in AFS securities[a]           250,000
+Dr. Cash[a]                                                        226,000
+Dr. Allowance for credit losses (AFS)[ca]                           14,000
+Dr. Loss on sale of investments[lo]                                 10,000
+    Cr. Investment in AFS securities[a]                                250,000
+Dr. Fair value adjustment (AFS)[a]                                  15,000
+    Cr. Other comprehensive income (reclassification adjustment)[oci]   15,000
 ```
 
 The \$15,000 unrealized loss also leaves accumulated other comprehensive income, so OCI for Year 3 is \$15,000. Together with the \$10,000 loss, comprehensive income is \$5,000, the rise in value since year-end.
@@ -594,13 +606,15 @@ At December 31, Year 1, Polar Co. had available-for-sale bonds, bought at par fo
 - \$25,000
   > This is the whole amount by which fair value is below amortized cost. Polar charged \$10,000 of it to credit loss expense when it recorded the allowance.
 
-When an investor decides to sell an available-for-sale bond, it writes the allowance off against amortized cost and writes the bond down to fair value through net income. Amortized cost less the allowance is \$290,000, so the loss is \$290,000 - \$275,000 = \$15,000:
+When an investor decides to sell an available-for-sale bond, it writes the allowance off against amortized cost, writes the bond down to fair value through net income, and clears the fair value adjustment and accumulated OCI. Amortized cost less the allowance is \$290,000, so the loss is \$290,000 - \$275,000 = \$15,000:
 
 ```journal
 Dec 31, Year 2
-Dr. Allowance for credit losses (AFS)[ca]      10,000
-Dr. Impairment loss on AFS securities[lo]      15,000
-    Cr. Investment in AFS securities[a]            25,000
+Dr. Allowance for credit losses (AFS)[ca]                          10,000
+Dr. Impairment loss on AFS securities[lo]                          15,000
+    Cr. Investment in AFS securities[a]                                25,000
+Dr. Fair value adjustment (AFS)[a]                                 15,000
+    Cr. Other comprehensive income (reclassification adjustment)[oci]  15,000
 ```
 
 The \$15,000 unrealized loss leaves accumulated other comprehensive income at the same time, and the bonds' new amortized cost is \$275,000.
@@ -675,6 +689,30 @@ Dr. Investment in AFS securities[a]       312,000
 
 Had Polar moved the bonds into trading instead, the \$12,000 would have been a gain in net income. Transfers into or out of trading should be rare, because the trading category reflects active buying and selling, and a transfer out of HTM can taint the rest of the portfolio, as described above.
 
+**Transfer from AFS to HTM and AOCI amortization.** When an AFS bond transfers to HTM, its fair value on the transfer date becomes the HTM bond's new amortized cost basis, creating a new discount or premium relative to face value. Any unrealized gain or loss already in AOCI **stays in AOCI** at the transfer date and is amortized over the bond's remaining life as an adjustment of yield, offsetting the amortization of that new discount or premium so the net interest income reflects the bond's original yield and AOCI reaches zero at maturity.
+
+Suppose Bear Co. bought a \$100,000, five-year, 6% bond (annual interest) at par and classified it as AFS. At the end of Year 1, with four years left, market interest rates have risen to 7% and the bond's fair value is \$96,613. Bear has a \$3,387 credit balance in `Fair value adjustment (AFS)` and a \$3,387 unrealized loss in AOCI (with no credit loss). On December 31, Year 1, Bear has the positive intent and ability to hold the bond to maturity and transfers it to HTM:
+
+```journal
+Dec 31, Year 1
+Dr. Investment in HTM securities[a]          96,613
+Dr. Fair value adjustment (AFS)[a]            3,387
+    Cr. Investment in AFS securities[a]         100,000
+```
+
+AOCI is untouched on the transfer date; it still holds the (\$3,387) unrealized loss. In Year 2, Bear amortizes the new \$3,387 discount at the 7% market rate (\$96,613 × 7% = \$6,763, giving \$763 of discount amortization) and amortizes \$763 of the AOCI loss against interest income:
+
+```journal
+Dec 31, Year 2
+Dr. Cash[a]                                   6,000
+Dr. Investment in HTM securities[a]             763
+    Cr. Interest income[r]                        6,763
+Dr. Interest income[r]                          763
+    Cr. OCI (amortization of unrealized loss)[oci]  763
+```
+
+Net Year 2 interest income is \$6,000 (\$6,763 - \$763), matching the bond's original 6% yield. Over the four remaining years, the HTM carrying amount rises from \$96,613 to \$100,000 while the AOCI balance moves in lockstep from (\$3,387) back to \$0 at maturity.
+
 <MultipleChoice id="MCQ-FAR-00269">
 
 On January 1, Year 1, Bear Co. bought corporate bonds for \$410,000 and classified them as held-to-maturity. On December 31, Year 2, when the bonds' amortized cost was \$420,000 and their fair value was \$435,000, Bear transferred them to available-for-sale. It expects no credit losses. What amounts should Bear report in its Year 2 net income and other comprehensive income as a result of the transfer, respectively?
@@ -727,6 +765,30 @@ Dr. Unrealized holding loss (net income)[lo] 9,000
 The rise to \$245,000 by December 31 is a \$4,000 trading gain, so Year 2 net income includes a net loss of \$9,000 - \$4,000 = \$5,000. That is the whole decline from \$250,000 to \$245,000, because none of it reached net income before the transfer.
 
 </MultipleChoice>
+
+### Accrued Interest Purchased Between Interest Dates {/* #accrued-interest-purchased-between-interest-dates */}
+
+When an investor buys a debt security between interest payment dates, the buyer pays the seller the bond's price **plus** the interest accrued since the last interest date (computed on the bond's face value times the stated coupon rate). Accrued interest paid at purchase is **never** added to the bond's cost; it is debited to **Interest receivable** (or debited directly to **Interest income** / **Interest revenue** as an offset against the full coupon collected on the next payment date).
+
+On April 1, Year 1, Bear Co. buys a \$100,000, 6% bond (paying \$3,000 semiannually on January 1 and July 1) at par plus three months of accrued interest (\$100,000 × 6% × 3/12 = \$1,500), paying \$101,500 in cash:
+
+```journal
+Apr 1, Year 1
+Dr. Investment in HTM securities[a]   100,000
+Dr. Interest receivable[a]              1,500
+    Cr. Cash[a]                           101,500
+```
+
+When Bear collects the full \$3,000 coupon on July 1, Year 1, the first \$1,500 settles the receivable and only the \$1,500 earned from April 1 to July 1 is recognized as interest income:
+
+```journal
+Jul 1, Year 1
+Dr. Cash[a]                             3,000
+    Cr. Interest receivable[a]              1,500
+    Cr. Interest income[r]                  1,500
+```
+
+(If Bear instead debited Interest income for \$1,500 on April 1 and credited Interest income for \$3,000 on July 1, net interest income for the period would still be \$1,500.) The same rule applies to trading, AFS, and HTM bonds alike, even when the bond is bought at a discount or premium.
 
 ## Equity Securities {/* #equity-securities */}
 
@@ -1496,6 +1558,34 @@ On January 1, Year 2, Grizzly Inc. paid \$450,000 for 15% of Kodiak Corp.'s voti
 Ownership of 20% to 50% creates a rebuttable presumption of significant influence, but significant influence can also exist below 20%. Representation on the board and technological dependency are two of the indicators, and no larger shareholder blocks Grizzly's influence. Grizzly recognizes 15% of Kodiak's net income (\$60,000) as equity in earnings and reduces the investment by its \$15,000 share of the dividends, for a carrying amount of \$495,000 at December 31, Year 2.
 
 </MultipleChoice>
+
+### Equity Method Impairment and the Fair Value Option {/* #equity-method-impairment-and-the-fair-value-option */}
+
+**Impairment (other-than-temporary decline).** An equity method investment, including any embedded goodwill inside the investment account, is tested as a single unit under **ASC 323-10-35-32**, not under CECL or the ASC 360 undiscounted cash flow test, and its embedded goodwill is not tested separately. Temporary drops in the investee's share price are ignored. If a decline in fair value below the carrying amount is **other than temporary** (evidenced by factors such as a series of operating losses, an inability to sustain earnings capacity, or an inability to recover the carrying amount), the investor writes the investment down to **fair value**, recognizes the impairment loss in **net income**, and establishes a new cost basis that is **never reversed** even if fair value later recovers. For example, if Grizzly Inc.'s equity method investment in Kodiak Corp. has a carrying amount of \$500,000 and suffers an other-than-temporary decline to a fair value of \$380,000:
+
+```journal
+Dr. Impairment loss on equity method investment[lo]  120,000
+    Cr. Investment in Kodiak Corp.[a]                    120,000
+```
+
+**Fair value option (ASC 825).** Even when an investor holds significant influence (such as a 20% to 50% voting stake), it may elect the **fair value option** on an investment-by-investment basis when the investment is first acquired (or when an existing investment first qualifies for the equity method). Once elected, the choice is **irrevocable**. Under the fair value option, the equity method is not applied: the investor reports the investment at **fair value** at each reporting date, recognizes every change in fair value in **net income**, does not record its share of the investee's net income or amortize basis differences, and recognizes **dividends received as dividend income** in net income.
+
+## Statement of Cash Flows Classification {/* #statement-of-cash-flows-classification */}
+
+Under **ASC 230**, cash flows from buying, holding, and selling investments are classified by the category of investment and the nature of the cash flow:
+
+| Cash flow item | Cash flow classification |
+|---|---|
+| Purchases and sales of **trading** securities (acquired for resale in a trading account) | **Operating** |
+| Purchases, sales, and maturities of **AFS** and **HTM** debt securities | **Investing** |
+| Purchases and sales of **non-trading equity securities** and **equity method** investments | **Investing** |
+| **Interest received** and **non-equity-method dividends received** | **Operating** |
+| **Dividends (distributions) received from equity method investees** | **Operating** (return on investment) or **Investing** (return of investment), per accounting policy election below |
+
+For **distributions received from equity method investees**, GAAP (ASC 230-10-45-16) permits an accounting policy election between two approaches, applied consistently:
+
+- **Cumulative earnings approach:** Compare cumulative distributions received with the investor's cumulative equity in earnings. Distributions up to cumulative equity in earnings are presumed to be a return **on** investment (**operating** cash inflow); any excess is a return **of** investment (**investing** cash inflow).
+- **Nature of the distribution approach:** Evaluate each distribution based on the underlying activity of the investee that generated it (for example, a dividend from routine operations is **operating**, while a distribution from the sale of a major plant is **investing**). If the information needed to determine the nature of a specific distribution is not available, the investor defaults to the cumulative earnings approach for that investee.
 
 ## Disclosures {/* #disclosures */}
 

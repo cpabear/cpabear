@@ -20,7 +20,7 @@ The other five, which apply the same tasks to inventory, to property, plant and 
 
 A task-based simulation typically hands you exhibits (a bank statement, journal totals, a count summary, a vendor statement) and a draft schedule, and asks which items need an adjusting entry and for how much.
 
-This page starts with the method all nine tasks share: the rollforward identity, where each line comes from, the reconciliation format, and how to classify a difference so you know whether it calls for an entry. Then come two exercises from the 2026 close: Bear Co.'s bank reconciliation and Polar Co.'s receivables. Each gives the source data, a draft prepared by a staff accountant with errors planted in it, the review findings, the corrected schedules, and the adjusting entries. A review checklist, common traps, a summary, and practice questions close the page. The accounting rules are taught in [Cash and Receivables](../assets/cash-and-receivables.md); this page applies them. The next page applies the same method to Kodiak Partners' inventory and to Grizzly Inc.'s property, plant, and equipment and its payables.
+This page starts with the method all nine tasks share: the rollforward identity, where each line comes from, the reconciliation format, and how to classify a difference so you know whether it calls for an entry. Then come two exercises from the Year 1 close: Bear Co.'s bank reconciliation and Polar Co.'s receivables. Each gives the source data, a draft prepared by a staff accountant with errors planted in it, the review findings, the corrected schedules, and the adjusting entries. A review checklist, common traps, a summary, and practice questions close the page. The accounting rules are taught in [Cash and Receivables](../assets/cash-and-receivables.md); this page applies them. The next page applies the same method to Kodiak Partners' inventory and to Grizzly Inc.'s property, plant, and equipment and its payables.
 
 ---
 
@@ -697,7 +697,7 @@ Bear Co. reconciles its operating account at the end of every month. Which side 
 
 ### Source Data {/* #source-data */}
 
-The November 2026 bank statement and Bear's records show:
+The November, Year 1, bank statement and Bear's records show:
 
 | Item | Amount |
 |---|---:|
@@ -950,6 +950,20 @@ A stale check comes off the outstanding list when it is voided, and the book bal
 
 </MultipleChoice>
 
+### Undelivered (Held) Checks {/* #undelivered-held-checks */}
+
+Another common exam trap is a check written and recorded in the cash disbursements journal before year-end, then kept in the company's safe or desk drawer and mailed in Year 2. Because the check has not left the company's control by December 31, no payment has occurred. An **undelivered (held) check** is **not** an outstanding check: listing it as outstanding would understate both cash and accounts payable at year-end (sometimes used improperly to dress up the current ratio).
+
+Leave the held check off the outstanding check list and reverse the disbursement on the books as of December 31. For example, if Bear Co. wrote and recorded a \$3,200 check to a vendor on December 30, Year 1, but held it in the safe until January 4, Year 2, Bear reverses it at year-end:
+
+```journal
+Dec 31, Year 1
+Dr. Cash[a]                      3,200
+    Cr. Accounts payable[l]          3,200
+```
+
+When Bear actually mails the check on January 4, Year 2, it records the payment in Year 2 (`Dr. Accounts payable`, `Cr. Cash`). By contrast, a check actually mailed on December 31 has left the company's control: it is a valid outstanding check (deducted on the bank side) and needs no book adjustment.
+
 ### Transfers Between Bank Accounts {/* #transfers-between-bank-accounts */}
 
 <Picture name="moves-cash" />
@@ -1066,16 +1080,16 @@ Compare the two dates in the books. Both sides of the \$15,000 transfer are in D
 
 {/* #EX-FAR-00003 */}
 
-Polar Co. sells outdoor equipment to retailers on 30-day terms. It began 2026 with the year-end balances from the [allowance example in Cash and Receivables](../assets/cash-and-receivables.md#recording-the-allowance-write-offs-and-recoveries): gross receivables of \$200,000 and an allowance for credit losses of \$6,000, both agreed to the audited 2025 financial statements. The allowance is measured under the [CECL model](../assets/cash-and-receivables.md#the-allowance-for-credit-losses-cecl) with an aging schedule.
+Polar Co. sells outdoor equipment to retailers on 30-day terms. It began Year 1 with the year-end balances from the [allowance example in Cash and Receivables](../assets/cash-and-receivables.md#recording-the-allowance-write-offs-and-recoveries): gross receivables of \$200,000 and an allowance for credit losses of \$6,000, both agreed to the prior year's audited financial statements. The allowance is measured under the [CECL model](../assets/cash-and-receivables.md#the-allowance-for-credit-losses-cecl) with an aging schedule.
 
 ### Source Data {/* #source-data-1 */}
 
-1. **Sales journal.** Credit sales for 2026 were \$960,000.
-2. **Cash receipts journal.** Receipts for 2026 total \$950,000: collections on account of \$914,000, cash sales of \$30,000, and \$6,000 from the sale of a delivery van. The collections include \$1,000 from Sun Bear Outfitters, whose account was written off in 2025. Polar reinstated the account (debit receivables, credit the allowance) before recording the collection.
-3. **Credit memo register.** Credit memos for 2026 total \$22,000. They include memo CM-418, dated December 20, for \$4,000: an allowance granted to Panda Sports for damaged goods it agreed to keep.
+1. **Sales journal.** Credit sales for Year 1 were \$960,000.
+2. **Cash receipts journal.** Receipts for Year 1 total \$950,000: collections on account of \$914,000, cash sales of \$30,000, and \$6,000 from the sale of a delivery van. The collections include \$1,000 from Sun Bear Outfitters, whose account was written off in the prior year. Polar reinstated the account (debit receivables, credit the allowance) before recording the collection.
+3. **Credit memo register.** Credit memos for Year 1 total \$22,000. They include memo CM-418, dated December 20, for \$4,000: an allowance granted to Panda Sports for damaged goods it agreed to keep.
 4. **Write-offs.** The credit manager approved write-offs of \$8,000.
 5. **General ledger.** The receivables control account shows \$221,600 at December 31. Credit memos posted to it during the year total \$18,000. The allowance has a \$1,000 debit balance before the year-end adjustment.
-6. **Subledger.** The aged trial balance totals \$210,500. The staff accountant ran it on Monday, January 4, 2027, without entering an as-of date, so it includes \$9,000 of customer payments received and applied that day, all against invoices 1-30 days past due. It also lists invoice 7731 to Moon Bear Gear (\$2,500, dated October 20) twice.
+6. **Subledger.** The aged trial balance totals \$210,500. The staff accountant ran it on Monday, January 4, Year 2, without entering an as-of date, so it includes \$9,000 of customer payments received and applied that day, all against invoices 1-30 days past due. It also lists invoice 7731 to Moon Bear Gear (\$2,500, dated October 20) twice.
 7. **Shipping log.** A \$10,000 order for Black Bear Sports (cost \$6,000) shipped FOB shipping point on December 31 and was invoiced and recorded on January 4. Polar relieves inventory when it records an invoice.
 8. **Loss rates.** Polar's aging uses expected loss rates of 1% for current balances, 5% for 1-30 days past due, 10% for 31-90 days, and 30% over 90 days.
 
@@ -1083,7 +1097,7 @@ Polar Co. sells outdoor equipment to retailers on 30-day terms. It began 2026 wi
 
 The rollforward:
 
-| Trade receivables, 2026 | Amount |
+| Trade receivables, Year 1 | Amount |
 |---|---:|
 | Balance, January 1 | \$200,000 |
 | Add: credit sales | 960,000 |
@@ -1205,7 +1219,7 @@ small The bars start at $204,000
 
 <Picture name="shipping-log" />
 
-**A shipment is missing from both records.** The shipping log shows the December 31 shipment to Black Bear Sports. Under FOB shipping point terms, control passed to the customer at shipment, so the sale and receivable [belong in 2026](../special-topics-and-transactions/revenue-recognition.md#satisfaction-at-a-point-in-time). Because it is missing from both the ledger and the subledger, no reconciliation could find it; only the shipping log does. This is a cutoff error, so it needs an entry, for both the revenue and the cost.
+**A shipment is missing from both records.** The shipping log shows the December 31 shipment to Black Bear Sports. Under FOB shipping point terms, control passed to the customer at shipment, so the sale and receivable [belong in Year 1](../special-topics-and-transactions/revenue-recognition.md#satisfaction-at-a-point-in-time). Because it is missing from both the ledger and the subledger, no reconciliation could find it; only the shipping log does. This is a cutoff error, so it needs an entry, for both the revenue and the cost.
 
 **The allowance used the wrong population.** The required allowance must be computed on the corrected aging as of December 31: the January 4 receipts restored to the 1-30 day bucket, the duplicate invoice removed from the 31-90 day bucket, and the Black Bear Sports invoice added to current balances.
 
@@ -1245,7 +1259,7 @@ Under FOB shipping point terms, control passes when the goods ship, so the sale 
 
 ### Corrected Schedules and Entries {/* #corrected-schedules-and-entries */}
 
-| Trade receivables, 2026 | Amount |
+| Trade receivables, Year 1 | Amount |
 |---|---:|
 | Balance, January 1 | \$200,000 |
 | Add: credit sales per sales journal | 960,000 |

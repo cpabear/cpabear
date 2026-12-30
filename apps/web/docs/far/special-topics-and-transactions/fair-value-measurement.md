@@ -744,6 +744,13 @@ The approach comes from the technique: converting future amounts to a single pre
 
 </MultipleChoice>
 
+### Level 1 Adjustments and Bid-Ask Spreads {/* #level-1-adjustments-and-bid-ask-spreads */}
+
+Two pricing rules under ASC 820 frequently appear on the exam alongside the hierarchy:
+
+- **Level 1 adjustment rule:** A quoted price in an active market for an identical asset or liability is the most reliable evidence of fair value and must be used **without adjustment** whenever available. An entity **never** adjusts a Level 1 quoted price for a **blockage factor** (a discount for selling a large block of securities at once). Except in narrow circumstances (such as when a significant event occurs after market close but before the measurement date), **any adjustment to a Level 1 quoted price drops the entire measurement to a lower level** of the hierarchy: **Level 2** if the adjustment uses observable inputs, or **Level 3** if it relies on significant unobservable inputs.
+- **Bid-ask spread:** When an asset or liability has both a bid price (what buyers will pay) and an ask price (what sellers will accept), the entity measures fair value using the **price within the bid-ask spread that is most representative of fair value** in the circumstances, regardless of whether the input is Level 1, Level 2, or Level 3. Using the bid price for asset positions and the ask price for liability positions is permitted but not required. **Mid-market pricing** (the midpoint of the bid-ask spread) or another pricing convention used by market participants is also **permitted as a practical expedient**.
+
 ---
 
 ## Disclosures {/* #disclosures */}

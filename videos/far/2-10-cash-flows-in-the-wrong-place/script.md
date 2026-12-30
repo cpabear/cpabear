@@ -66,12 +66,12 @@ cards h=230
 # For the rest, ask __@ti3 three questions__
 flow
 - @q1 Did any cash come in or go out? | @q1b No > Stays off the statement
-- @q2 Was it for a long-term asset, // an investment, or a loan to others? | @q2b Yes > Investing
+- @q2 Was it for a long-term asset, an investment // not for trading, or a loan to others? | @q2b Yes > Investing
 - @q3 Was it for the owners, or the // principal of money it borrowed? | @q3b Yes > Financing
 - @q4 (end) __@q4b* Operating__
 ```
 
-Kodiak Corp. sells [ti1] snowmobiles. [k1] It had [k1b] $45,000 of cash in January, [k2] and [k2b] $100,000 at the end of December. [k3] So its statement has to explain [k3b] $55,000. [easy] Its everyday business [ti2] is the easy part. [e1] Customers paid for snowmobiles, [e2] and Kodiak paid its suppliers, its people, and its taxes. [e3] That left [e3b] $90,000, and it's all operating. [ask] For everything else, ask [ti3] three questions. [q1] Did any cash come in or go out? [q1b] If not, it stays off the statement. [q2] Was it for a long-term asset, an investment, or a loan to somebody else? [q2b] That's investing. [q3] Was it for the owners, or the principal of money that the company borrowed? [q3b] That's financing. [q4] And everything else is [q4b] operating.
+Kodiak Corp. sells [ti1] snowmobiles. [k1] It had [k1b] $45,000 of cash in January, [k2] and [k2b] $100,000 at the end of December. [k3] So its statement has to explain [k3b] $55,000. [easy] Its everyday business [ti2] is the easy part. [e1] Customers paid for snowmobiles, [e2] and Kodiak paid its suppliers, its people, and its taxes. [e3] That left [e3b] $90,000, and it's all operating. [ask] For everything else, ask [ti3] three questions. [q1] Did any cash come in or go out? [q1b] If not, it stays off the statement. [q2] Was it for a long-term asset, an investment not for trading, or a loan to somebody else? [q2b] That's investing. [q3] Was it for the owners, or the principal of money that the company borrowed? [q3b] That's financing. [q4] And everything else is [q4b] operating.
 
 ## Interest and dividends (money)
 
@@ -108,13 +108,13 @@ strip done 1
 [left 40]
 image inside-walls 1:1 w=460
 [right]
-journal Interest while a shop is built
+journal Example: interest while a shop is built
 - @p2 Dr __@p2b Building__ | 3,000
 - Cr Cash | 3,000
 text @p3 It is part of the cost, so it is __@p3b* investing__
 ```
 
-Start with interest and dividends. [m1] Kodiak paid $12,000 of interest on its loans. [m2] It received $2,000 of interest, [m3] and $5,000 of dividends on shares that it owns. [m4] And it paid $10,000 of dividends to its own shareholders. [ti1] Only one of these four is financing. [feel] Here's [ti2] why people miss them. [f1] Interest paid feels like [f1b] financing, because the loan is. [f2] But it's [f2b] operating. [f3] Interest and dividends received feel like [f3b] investing, because the shares are. [f4] They're [f4b] operating, too. [f5] And dividends paid feel like [f5b] operating, just one more cost. [f6] But they're [f6b] financing. [test] The test is [ti3] net income. [t1] Does it go through net income? [t1b] The interest that Kodiak pays does, [t1c] and so does what it receives. [t1d] That's operating. [t2] A dividend that it pays never does. [t2b] [t2c] It's a share of the profit, handed to the owners, [t2d] so it's financing. [cap] There's one exception. Say that Kodiak were building a shop, and $3,000 of the interest it paid [ti4] became part of the building's cost. [p2] Then the entry debits [p2b] the building, and not interest expense. [p3] That $3,000 is [p3b] investing, like the rest of what the building costs.
+Start with interest and dividends. [m1] Kodiak paid $12,000 of interest on its loans. [m2] It received $2,000 of interest, [m3] and $5,000 of dividends on shares that it owns. [m4] And it paid $10,000 of dividends to its own shareholders. [ti1] Only one of these four is financing. [feel] Here's [ti2] why people miss them. [f1] Interest paid feels like [f1b] financing, because the loan is. [f2] But it's [f2b] operating. [f3] Interest and dividends received feel like [f3b] investing, because the shares are. [f4] They're [f4b] operating, too. [f5] And dividends paid feel like [f5b] operating, just one more cost. [f6] But they're [f6b] financing. [test] The test is [ti3] net income. [t1] Does it go through net income? [t1b] The interest that Kodiak pays does, [t1c] and so does what it receives. [t1d] That's operating. [t2] A dividend that it pays never does. [t2b] [t2c] It's a share of the profit, handed to the owners, [t2d] so it's financing. [cap] There's one exception, separate from Kodiak's Year 2 numbers. Say that in another year, a company were building a shop, and $3,000 of the interest it paid [ti4] became part of the building's cost. [p2] Then the entry debits [p2b] the building, and not interest expense. [p3] That $3,000 is [p3b] investing, like the rest of what the building costs.
 
 ## Three notes (notes)
 
@@ -153,7 +153,7 @@ strip 2
 # What if __@ti4 a bank__ lent the money?
 svg h=330
 <trail y="150" stops="b1 260, b2 790, b3 1320" />
-<g data-at="b1"><picture name="bank" x="260" y="110" width="190" height="190" /><text class="sm" x="260" y="250" text-anchor="middle">The bank lends<tspan x="260" dy="44" hl="b1b">Financing</tspan></text></g>
+<g data-at="b1"><picture name="bank" x="260" y="110" width="190" height="190" /><text class="sm" x="260" y="250" text-anchor="middle">The bank lends</text><text class="sm" x="260" y="294" text-anchor="middle" hl="b1b">Financing</text></g>
 <g data-at="b2"><picture name="snow-factory" x="790" y="110" width="190" height="190" /><text class="sm" x="790" y="250" text-anchor="middle">The factory is paid<tspan x="790" dy="44">Operating</tspan></text></g>
 <g data-at="b3"><picture name="coin-move" x="1320" y="110" width="190" height="190" /><text class="sm" x="1320" y="250" text-anchor="middle">The bank is repaid<tspan x="1320" dy="44">Financing</tspan></text></g>
 --- @doc
@@ -167,7 +167,7 @@ small Caterpillar Inc.'s annual report for 2004, Note 2
 image excavator 1:1 w=380
 ```
 
-Next, [ti1] three notes. [n1] A ski lodge bought snowmobiles on a two-year note, and it paid Kodiak [n1b] $20,000 of principal. [n2] A repair shop signed a note, too, but only because Kodiak lent it [n2b] $30,000. [n3] And Kodiak paid [n3b] $15,000 on a two-year note of its own, to the factory that makes its snowmobiles. [two] Look at the first two entries. [j1] The lodge's payment [j1b] credits note receivable. [j2] The loan to the repair shop [j2b] debits note receivable. It's the same account, so [ti2] the entry can't tell you the section. Ask where the note came from. [j4] The lodge is a customer that bought something, so it's [j4b] operating, however long the note runs. [j5] The repair shop just borrowed money, so that's [j5b] investing. [own] Kodiak's own note is [ti3] the one that people miss the most. [o1] It's a debt, so it feels like [o1b] financing. [o2] But it pays for [o2b] goods that Kodiak buys to sell. [o3] So the principal is [o3b] operating, like a payment to any other supplier. [bank] What if [ti4] a bank had lent the money instead? [b1] Then the loan is financing when it comes in. [b2] Paying the factory is still operating. [b3] And paying back the bank is financing again. [doc] That's what Caterpillar changed, and its reason [ti5] was the same. [d1] It said that the new way "properly classifies [d1b] cash receipts from the sale of inventory [d2] as operating activities."
+Next, [ti1] three notes. [n1] A ski lodge bought snowmobiles on a two-year note, and it paid Kodiak [n1b] $20,000 of principal. [n2] A repair shop signed a note, too, but only because Kodiak lent it [n2b] $30,000. [n3] And Kodiak paid [n3b] $15,000 on a two-year note of its own, to the factory that makes its snowmobiles. [two] Look at the first two entries. [j1] The lodge's payment [j1b] credits note receivable. [j2] The loan to the repair shop [j2b] debits note receivable. It's the same account, so [ti2] the entry can't tell you the section. Ask where the note came from. [j4] The lodge is a customer that bought something, so it's [j4b] operating, however long the note runs. [j5] The repair shop just borrowed money, so that's [j5b] investing. [own] Kodiak's own note is [ti3] the one that people miss the most. [o1] It's a debt, so it feels like [o1b] financing. [o2] But it pays for [o2b] goods that Kodiak buys to sell. [o3] So the principal is [o3b] operating, like a payment to any other supplier. [bank] What if [ti4] a bank had lent the money instead? [b1] Then the loan is [b1b] financing when it comes in. [b2] Paying the factory is still operating. [b3] And paying back the bank is financing again. [doc] That's what Caterpillar changed, and its reason [ti5] was the same. [d1] It said that the new way "properly classifies [d1b] cash receipts from the sale of inventory [d2] as operating activities."
 
 ## Bought now, paid for later (groom)
 
@@ -239,11 +239,11 @@ image stock-for-warehouse 1:1 w=420
 [right]
 journal The warehouse
 - @k1 Dr __@k1b Building__ | 90,000
-- @k2 Cr __@k2b Common stock and APIC__ | 90,000
+- @k2 Cr __@k2b Common stock and // additional paid-in capital__ | 90,000
 text @k3 __@k3b=yellow* No cash line__, so no line // on the statement
 ```
 
-Then there are two buildings. First, Kodiak buys [ti1] a shop. [s1] Debit [s1b] the building for $200,000. [s2] It pays $40,000 [s2b] in cash, [s3] and signs [s3b] a mortgage note to the seller for the other $160,000. [split] So how much of that is investing? [ti2] Only the cash. [h1] [h1b] $40,000 went out. [h2] The [h2b] $160,000 never moved, so it stays off the statement, and it's disclosed. [h3] Later in the year, Kodiak pays $8,000 of the principal, and that's [h3b] financing. [lend] What if [ti3] a bank had lent Kodiak the $160,000, in cash? [l1] Then investing shows the whole [l1b] $200,000 going out, [l2] and financing shows [l2b] $160,000 coming in. [l3] Cash falls by [l3b] $40,000 either way. [l4] It's the same shop, and the same amount of debt, but [l4b] a different statement. [stk] The second building is a warehouse, and its owner takes [ti4] Kodiak's stock for it. [k1] Debit [k1b] the building, [k2] and credit [k2b] common stock and paid-in capital, for $90,000. [k3] There's [k3b] no cash line in that entry, so there's no line on the statement. It goes in the disclosures, too.
+Then there are two buildings. First, Kodiak buys [ti1] a shop. [s1] Debit [s1b] the building for $200,000. [s2] It pays $40,000 [s2b] in cash, [s3] and signs [s3b] a mortgage note to the seller for the other $160,000. [split] So how much of that is investing? [ti2] Only the cash. [h1] [h1b] $40,000 went out. [h2] The [h2b] $160,000 never moved, so it stays off the statement, and it's disclosed. [h3] Later in the year, Kodiak pays $8,000 of the principal, and that's [h3b] financing. [lend] What if [ti3] a bank had lent Kodiak the $160,000, in cash? [l1] Then investing shows the whole [l1b] $200,000 going out, [l2] and financing shows [l2b] $160,000 coming in. [l3] Cash falls by [l3b] $40,000 either way. [l4] It's the same shop, and the same amount of debt, but [l4b] a different statement. [stk] The second building is a warehouse, and its owner takes [ti4] Kodiak's stock for it. [k1] Debit [k1b] the building, [k2] and credit [k2b] common stock and additional paid-in capital, for $90,000. [k3] There's [k3b] no cash line in that entry, so there's no line on the statement. It goes in the disclosures, too.
 
 ## Four odd ones (odd)
 

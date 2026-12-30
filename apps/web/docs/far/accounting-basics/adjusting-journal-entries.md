@@ -136,7 +136,7 @@ stack max=36000 The subscription sold on October 1: $36,000
 
 <Picture name="movie-night" />
 
-Netflix has the same liability every month, because it bills its members before each month starts. At the end of 2025, it had billed about \$1.8 billion that it had not earned yet, mostly monthly fees. That is about two weeks of its revenue for the year (we worked it out). It reports the amount as deferred revenue, a current liability, and expected most of it to become revenue within the next month ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/R6.htm)).
+Netflix has the same liability every month, because it bills its members before each month starts. At the end of 2025, it had billed about \$1.8 billion that it had not earned yet, mostly monthly fees, equal to about two weeks of its annual revenue. It reports the amount as deferred revenue, a current liability, and expected most of it to become revenue within the next month ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/R6.htm)).
 
 </RealExample>
 

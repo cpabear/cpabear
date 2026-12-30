@@ -38,7 +38,7 @@ Core sections can be scheduled year-round. In 2027 the exam moves to a new deliv
 
 ## What the 2027 Blueprint Covers {/* #what-the-2027-blueprint-covers */}
 
-The American Institute of CPAs (AICPA) publishes a blueprint for each section. The **2027 CPA Exam Blueprints** take effect on January 1, 2027, and organize FAR into three content areas:
+The American Institute of CPAs (AICPA) publishes a blueprint for each section. The **2027 CPA Exam Blueprints**, effective January 1, 2027, organize FAR into three content areas:
 
 | Content Area | Description | Approximate Weight |
 |---|---|---|
@@ -59,9 +59,9 @@ The blueprint also weights questions by skill level. FAR tests the first three l
 | Analysis | 35%-45% |
 | Evaluation | Not tested in FAR |
 
-:::note[Testing before January 1, 2027?]
+:::note[What changed for 2027?]
 
-This book still applies. The only 2027 change to FAR adds National Council on Governmental Accounting (NCGA) Statements and Interpretations to the state and local government references. The AICPA says the change does not significantly change what is tested, and the content areas and weights are the same as in 2026.
+The only reference change in the 2027 FAR blueprint adds National Council on Governmental Accounting (NCGA) Statements and Interpretations to the state and local government references. The AICPA says this does not significantly change what is tested, and the content areas and weights are the same as in 2026. Recent FASB updates testable in 2027, including ASU 2023-09 on income tax disclosures, ASU 2024-03 on expense disaggregation, and ASU 2025-05 on short-term credit losses, are covered in their chapters.
 
 :::
 
@@ -150,7 +150,7 @@ The FAR chapters build from foundations to specialized topics. The sidebar group
 | **Equity** | Stockholders' equity, partnerships |
 | **Special Topics and Transactions** | Revenue recognition, leases, income taxes, accounting changes and error corrections, business combinations, consolidated financial statements, foreign currency, subsequent events, fair value measurement |
 | **Specialized Reporting** | Not-for-profit accounting, governmental accounting, modified cash basis, public company reporting, financial ratio analysis |
-| **Accounting Basics** | Types of accounts, adjusting journal entries, reconciliations and rollforwards |
+| **Accounting Basics** | Types of accounts, adjusting journal entries, reconciliations and rollforwards, reconciling inventory, PP&E, and payables |
 
 <Picture name="scale" />
 

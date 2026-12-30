@@ -45,8 +45,12 @@ The test can decide the line for a great deal of money. At the end of 2025, Berk
 | Money market funds | Usually a cash equivalent |
 | Certificates of deposit with an original maturity over three months | Short-term investment, not cash |
 | Post-dated checks and not-sufficient-funds (NSF) checks from customers | Receivable, not cash |
+| Employee IOUs and travel advances | Nontrade receivable (reported separately), not cash |
+| Undelivered (held) checks written before year-end and kept on hand | Add back to cash and reinstate accounts payable (not an outstanding check) |
 | Postage stamps | Prepaid expense |
-| Compensating balances legally restricted under a loan agreement | Restricted cash |
+| Informal (non-legally restricted) compensating balances | Unrestricted cash, with note disclosure |
+| Compensating balances legally restricted under a loan agreement | Restricted cash (current or noncurrent, matching the loan) |
+| Restricted foreign-currency deposits (subject to exchange controls or repatriation limits) | Restricted cash, separate from unrestricted cash |
 
 At December 31, Bear Co. holds a \$40,000 checking balance, \$500 of petty cash, a \$10,000 Treasury bill bought with two months to maturity, a \$20,000 six-month certificate of deposit, a \$1,000 post-dated check from a customer, and \$200 of postage stamps. Bear reports cash and cash equivalents of \$50,500 (\$40,000 + \$500 + \$10,000). The certificate of deposit is a short-term investment, the check is a receivable, and the stamps are a prepaid expense.
 
@@ -82,7 +86,7 @@ Cash equivalents are short-term, highly liquid investments with an original matu
 
 <Picture name="locked-jar" />
 
-**Restricted cash** is set aside for a stated purpose, such as debt service, collateral, or plant expansion. If the restriction is material, report it separately from unrestricted cash, as a current or noncurrent asset depending on what the cash is for and when it will be used. Cash set aside to buy or build a long-term asset, such as a plant, is noncurrent even if it will be spent within a year. In the statement of cash flows, however, restricted cash is included with cash and cash equivalents in the beginning and ending balances.
+**Restricted cash** is set aside for a stated purpose, such as debt service, collateral, or plant expansion, or is subject to legal withdrawal limits (such as a legally restricted compensating balance or foreign-currency deposits blocked by exchange controls). If the restriction is material, report it separately from unrestricted cash, as a current or noncurrent asset depending on what the cash is for and when it will be used. Cash set aside to buy or build a long-term asset, such as a plant, is noncurrent even if it will be spent within a year. By contrast, an **informal compensating balance** (an understanding with a lender to maintain an average balance without a legal restriction on withdrawal) remains inside unrestricted cash and cash equivalents, with the arrangement disclosed in the notes. In the statement of cash flows, restricted cash is included with cash and cash equivalents in the beginning and ending balances.
 
 <RealExample logos="lyft" title="Restricted cash on a line of its own">
 
@@ -90,7 +94,7 @@ Lyft shows both treatments. At the end of 2025, it had about \$1.1 billion of ca
 
 </RealExample>
 
-**Bank overdrafts** are generally reported as **current liabilities**. If an entity has more than one account at the same bank, a negative balance may be offset against a positive balance at that bank. An overdraft may not be netted against an account at a different bank.
+**Bank overdrafts** are generally reported as **current liabilities**. A negative balance may be offset against another account at the same bank only if the positive balance is **unrestricted** and a **legal right of setoff** exists; an overdraft may not be offset against an account at a different bank or against a legally restricted compensating balance at the same bank. On the statement of cash flows, bank overdrafts that are reported as liabilities are in substance short-term bank borrowings, so changes in them are **financing** cash flows.
 
 <MultipleChoice id="MCQ-FAR-00176">
 
@@ -394,6 +398,76 @@ Trade receivables are reported at amortized cost, here the amount billed, less t
 
 </MultipleChoice>
 
+### Sales Returns and Cash Discounts {/* #sales-returns-and-cash-discounts */}
+
+Two adjustments often appear alongside trade receivables: estimated sales returns and customer discounts.
+
+**Estimated sales returns (ASC 606).** When customers have a right to return goods, the seller estimates returns at the time of sale, reduces revenue, and records a **refund liability** (a current liability) along with a **return asset** (for the right to recover the returned goods, less any expected recovery costs). Suppose Bear Co. sells merchandise on account for \$100,000 (cost \$60,000) and estimates that 4% (\$4,000, costing \$2,400) will be returned in saleable condition:
+
+```journal
+Dr. Accounts receivable[a]                   100,000
+    Cr. Sales revenue[r]                          96,000
+    Cr. Refund liability[l]                        4,000
+```
+
+```journal
+Dr. Cost of goods sold[x]                     57,600
+Dr. Return asset (right to recover goods)[a]   2,400
+    Cr. Inventory[a]                              60,000
+```
+
+When a customer actually returns \$3,000 of goods (cost \$1,800) before paying, Bear settles part of the refund liability and moves the goods back into inventory:
+
+```journal
+Dr. Refund liability[l]                        3,000
+    Cr. Accounts receivable[a]                     3,000
+```
+
+```journal
+Dr. Inventory[a]                               1,800
+    Cr. Return asset (right to recover goods)[a]   1,800
+```
+
+**Trade discounts versus cash (sales) discounts.** A **trade discount** is a reduction from list price (for example, a 20% volume discount off a \$10,000 list price, making the invoice price \$8,000). Trade discounts are **never recorded** in the ledger: both the receivable and sales revenue are recorded directly at the \$8,000 invoice price.
+
+A **cash (sales) discount** rewards early payment, written in shorthand such as **2/10, n/30** (a 2% discount if paid within 10 days; otherwise the full invoice is due in 30 days). Suppose Bear sells goods on account for an invoice price of \$10,000 with terms 2/10, n/30 (a \$200 discount if paid early):
+
+**Gross method.** Bear records the receivable and revenue at the full \$10,000 invoice price:
+
+```journal
+At sale (gross method)
+Dr. Accounts receivable[a]     10,000
+    Cr. Sales revenue[r]           10,000
+```
+
+If the customer pays within 10 days, Bear records the \$200 discount in a contra-revenue account:
+
+```journal
+Collected within discount period (gross method)
+Dr. Cash[a]                     9,800
+Dr. Sales discounts[cr]           200
+    Cr. Accounts receivable[a]     10,000
+```
+
+If the customer pays after 10 days, Bear debits Cash and credits Accounts receivable for \$10,000.
+
+**Net method.** Bear records the sale net of the 2% discount (\$9,800), which aligns with ASC 606 variable consideration when customers are expected to take the discount:
+
+```journal
+At sale (net method)
+Dr. Accounts receivable[a]      9,800
+    Cr. Sales revenue[r]            9,800
+```
+
+If the customer pays within 10 days, Bear debits Cash and credits Accounts receivable for \$9,800. If the customer misses the discount period and pays \$10,000 after 10 days, the extra \$200 is recorded as financing-type revenue (sales discounts forfeited):
+
+```journal
+Collected after discount period (net method)
+Dr. Cash[a]                    10,000
+    Cr. Accounts receivable[a]      9,800
+    Cr. Sales discounts forfeited[r]  200
+```
+
 ### Credit Balances and Nontrade Receivables {/* #credit-balances-and-nontrade-receivables */}
 
 <Picture name="paid-too-much" />
@@ -517,7 +591,18 @@ Both approaches estimate losses for pools of receivables that share risk charact
 
 :::note[Practical expedient for current receivables (ASU 2025-05)]
 
-For current accounts receivable and current contract assets that arise under ASC 606, any entity may elect to assume that conditions at the balance sheet date do not change over the asset's remaining life. That removes the need for a forecast, though the entity must still adjust historical loss rates for current conditions, such as a customer known to be in financial distress. An entity other than a public business entity that elects the expedient may also elect to consider cash collected after the balance sheet date but before the statements are available to be issued: balances collected by then need no allowance. This guidance is eligible for testing starting April 1, 2026.
+For current accounts receivable and current contract assets that arise under ASC 606, any entity may elect a **practical expedient** to assume that current conditions at the balance sheet date do not change over the asset's remaining life. That removes the need for a macroeconomic forecast, though the entity must still adjust historical loss rates for current conditions, such as a customer known to be in financial distress.
+
+An entity **other than a public business entity** (a private company or not-for-profit entity) that elects the practical expedient may also make an **accounting policy election** to consider cash collected after the balance sheet date through a date on or before the date the financial statements are available to be issued: balances collected by that cutoff date need no allowance. The subsequent-collections election is available **only** if the entity also elects the practical expedient.
+
+**Required disclosures.** An entity that elects the practical expedient discloses that policy election. A non-PBE that also elects to consider subsequent collections discloses both elections and the **cutoff date** through which subsequent collections were considered (a date on or before the financial statements are available to be issued).
+
+**Worked comparison (PBE vs. non-PBE).** At December 31, Year 2, a company has \$200,000 of current ASC 606 trade accounts receivable and a 3% expected loss rate based on historical experience adjusted for December 31 current conditions. Between January 1 and February 20, Year 3 (the date the statements are available to be issued), customers pay \$140,000 of those year-end receivables, leaving \$60,000 uncollected:
+
+- **Public business entity (practical expedient only):** May assume December 31 conditions persist, but cannot reduce the allowance for subsequent collections. Required allowance = 3% × \$200,000 = **\$6,000**.
+- **Non-PBE (practical expedient + subsequent-collections election, cutoff February 20, Year 3):** No allowance is needed on the \$140,000 collected by February 20. Required allowance = 3% × \$60,000 = **\$1,800**.
+
+This guidance is eligible for testing starting April 1, 2026.
 
 :::
 
@@ -743,7 +828,7 @@ Dr. Notes receivable[a] 50,000
     Cr. Discount on notes receivable[ca] 7,133
 ```
 
-The \$7,133 discount becomes interest income under the effective interest method: \$3,429 in the first year (\$42,867 × 8%) and \$3,704 in the second (\$46,296 × 8%), which brings the carrying amount to \$50,000 at maturity. Recording the full \$50,000 as revenue would overstate sales and understate interest income. When payment is due within one year of the sale, ASC 606 lets the seller skip this discounting as a practical expedient.
+The \$7,133 discount becomes interest income under the effective interest method: \$3,429 in the first year (\$42,867 × 8%) and \$3,704 in the second (\$46,296 × 8%), which brings the carrying amount to \$50,000 at maturity. Recording the full \$50,000 as revenue would overstate sales and understate interest income. When payment is due within one year of the sale, ASC 606 lets the seller skip this discounting as a practical expedient. Long-term notes receivable are financial assets carried at amortized cost subject to the CECL model (ASC 326); because they are not current ASC 606 accounts receivable or contract assets, they are **ineligible** for the ASU 2025-05 practical expedient and non-PBE subsequent-collections election.
 
 ```drawing
 # The note grows to its face amount
@@ -846,7 +931,35 @@ stack max=836 The bank's charge: $836
 
 <Picture name="bank-returns" />
 
-Discounting is a transfer of a receivable, so the sale-or-borrowing test in the next section applies to it. Banks often discount notes **with recourse**: if the maker does not pay at maturity, the company that discounted the note must. When the transfer still qualifies as a sale, the company records its recourse obligation as a liability at fair value, which increases the loss. When it does not qualify, the note stays on the books, and the proceeds are recorded as a borrowing.
+Discounting is a transfer of a receivable, so the sale-or-borrowing test in the next section applies to it. Banks often discount notes **with recourse**: if the maker does not pay at maturity, the company that discounted the note must. When the transfer still qualifies as a sale, the company records its recourse obligation as a liability at fair value, which increases the loss. When it does **not** qualify as a sale (a **secured borrowing**), the note and accrued interest stay on the books, no loss on sale is recorded, and the proceeds are recorded as a borrowing liability:
+
+```journal
+May 1 (Failed sale: secured borrowing)
+Dr. Cash[a]                                   20,064
+    Cr. Liability on discounted note receivable[l] 20,064
+```
+
+Over the remaining four months, Grizzly continues accruing the \$600 of interest income on the note while accruing \$836 of interest expense on the liability (\$20,900 maturity value minus \$20,064 proceeds), spreading the same \$236 net cost over the borrowing term.
+
+**Dishonored notes.** If the maker fails to pay a note at maturity, the note is **dishonored**. For an **undiscounted note** held by Grizzly, the full maturity value (face amount plus total interest earned) is reclassified out of Notes receivable into Accounts receivable (and evaluated for expected credit losses under CECL):
+
+```journal
+Sep 1 (Undiscounted note dishonored at maturity)
+Dr. Accounts receivable[a]        20,900
+    Cr. Notes receivable[a]           20,000
+    Cr. Interest receivable[a]           300
+    Cr. Interest income[r]               600
+```
+
+If a **discounted note sold with recourse** is dishonored at maturity and the bank charges Grizzly the \$20,900 maturity value plus a \$50 protest fee (\$20,950 total), Grizzly pays the bank, extinguishes any recourse liability it recorded at sale (say \$200), and records a receivable from the defaulting maker (evaluating any further expected credit loss under CECL):
+
+```journal
+Sep 1 (Discounted note with recourse dishonored)
+Dr. Accounts receivable[a]        20,950
+Dr. Recourse liability[l]            200
+    Cr. Cash[a]                       20,950
+    Cr. Allowance for credit losses[ca]  200
+```
 
 <MultipleChoice id="MCQ-FAR-00193">
 
@@ -949,7 +1062,7 @@ text: Three questions, in order. Are the receivables out of reach of the seller'
 slide: far/3.6/test/2
 stairs
 - Out of reach // of creditors? | No > Secured borrowing
-- Can the buyer // resell them? | No > Secured borrowing
+- Can the buyer // pledge or resell them? | No > Secured borrowing
 - Has the seller // given up control? | No > Secured borrowing
 - (end) Sale
 ```
@@ -962,25 +1075,58 @@ Two phone companies show the difference on a balance sheet. T-Mobile sells some 
 
 </RealExample>
 
-Two common borrowing arrangements are the simplest. In a **pledge**, the company uses its receivables in general as collateral for a loan. It records only the loan and discloses the pledge. In an **assignment**, specific receivables are assigned to a lender as collateral. The company records the loan, reclassifies the assigned receivables to a separate account (Accounts receivable assigned), and discloses the arrangement. As customers pay the assigned accounts, the company credits Accounts receivable assigned, and the cash it passes on to the lender reduces the note. Panda Industries assigns \$50,000 of receivables to its bank as collateral for a \$40,000 loan, and the bank charges a 1% finance fee, which it keeps from the cash it lends. A fee paid to the lender is a discount on the note: Panda reports the note net of the unamortized fee and amortizes the fee to interest expense over the loan's term.
+Two common borrowing arrangements are the simplest.
+
+In a **pledge**, the company uses its receivables in general as collateral for a loan. It records only the loan and discloses the pledge in the notes, leaving Accounts receivable untouched. If Polar Co. borrows \$30,000 on a bank note secured by a general pledge of \$50,000 of receivables:
 
 ```journal
-Dr. Cash[a] 39,600
-Dr. Discount on notes payable[cl] 400
-    Cr. Notes payable[l] 40,000
+Pledging receivables
+Dr. Cash[a]                      30,000
+    Cr. Notes payable[l]             30,000
+```
+
+In an **assignment**, specific receivables are assigned to a lender as collateral. The company reclassifies the assigned receivables to a separate account, records the loan, and discloses the arrangement. Panda Industries assigns \$50,000 of specific receivables to its bank as collateral for a \$40,000 loan, and the bank keeps a 1% (\$400) finance fee from the proceeds. A fee paid to the lender is a discount on the note, reported as a direct reduction of the note payable and amortized to interest expense over the loan's term:
+
+```journal
+Reclassify assigned receivables
+Dr. Accounts receivable assigned[a] 50,000
+    Cr. Accounts receivable[a]          50,000
+```
+
+```journal
+Record the borrowing
+Dr. Cash[a]                         39,600
+Dr. Discount on notes payable[cl]      400
+    Cr. Notes payable[l]                40,000
+```
+
+As customers pay the assigned accounts, Panda reduces `Accounts receivable assigned` and remits cash plus interest to the bank. If customers pay \$22,000 and Panda remits \$22,000 of principal plus \$300 of interest to the bank:
+
+```journal
+Collection on assigned accounts
+Dr. Cash[a]                         22,000
+    Cr. Accounts receivable assigned[a] 22,000
+```
+
+```journal
+Remittance to lender
+Dr. Notes payable[l]                22,000
+Dr. Interest expense[x]                300
+    Cr. Cash[a]                         22,300
 ```
 
 <Picture name="factor-buys" />
 
-In **factoring**, the company sells receivables to a finance company (the factor). In a factoring **without recourse**, the factor bears the credit risk. In a factoring **with recourse**, the seller must reimburse the factor for accounts that prove uncollectible. A transfer with recourse can still be a sale if the control conditions are met. The seller then records the recourse obligation as a liability at fair value, which increases the loss on the sale.
+In **factoring**, the company transfers receivables to a finance company (the factor). In a factoring **without recourse**, the factor bears the credit risk. In a factoring **with recourse**, the seller must reimburse the factor for accounts that prove uncollectible. A transfer with recourse can still be a sale if all three ASC 860 control conditions are met. The seller then records the recourse obligation as a liability at fair value, which increases the loss on the sale.
 
-Bear Co. factors \$120,000 of receivables without recourse. The factor charges a 2% fee (\$2,400) and holds back 5% (\$6,000) to cover returns and allowances, which it will pay Bear once the accounts are settled:
+Bear Co. factors \$120,000 of receivables without recourse (assuming no existing allowance on those accounts). The factor charges a 2% fee (\$2,400) and holds back 5% (\$6,000) to cover returns and allowances, which it will pay Bear once the accounts are settled:
 
 ```journal
-Dr. Cash[a] 111,600
-Dr. Due from factor[a] 6,000
-Dr. Loss on sale of receivables[lo] 2,400
-    Cr. Accounts receivable[a] 120,000
+Factoring without recourse (sale)
+Dr. Cash[a]                         111,600
+Dr. Due from factor[a]                6,000
+Dr. Loss on sale of receivables[lo]   2,400
+    Cr. Accounts receivable[a]          120,000
 ```
 
 Two amounts keep the cash below \$120,000, but only the fee is a loss. The holdback is still Bear's money:
@@ -1004,7 +1150,37 @@ bridge h=380 max=121000 min=104000 $
 small The columns start at $104,000
 ```
 
-If the same transfer were with recourse and the recourse obligation had a fair value of \$1,500, Bear would also credit a recourse liability for \$1,500, and the loss would be \$3,900.
+Four variations come up regularly on the exam.
+
+**With recourse (sale).** If the transfer still meets all three sale conditions and Bear's recourse obligation has a fair value of \$1,500, Bear also credits Recourse liability for \$1,500, raising Loss on sale of receivables to \$3,900.
+
+**Existing allowance for credit losses.** If the \$120,000 of factored receivables already carried a \$1,000 Allowance for credit losses (carrying amount \$119,000), Bear derecognizes the allowance alongside the receivables, which lowers the loss on sale from \$2,400 to \$1,400:
+
+```journal
+Sale of receivables with existing allowance
+Dr. Cash[a]                         111,600
+Dr. Due from factor[a]                6,000
+Dr. Allowance for credit losses[ca]   1,000
+Dr. Loss on sale of receivables[lo]   1,400
+    Cr. Accounts receivable[a]          120,000
+```
+
+**Settling the holdback.** Once the factored accounts settle, the factor deducts any actual customer returns and allowances from the holdback and pays Bear the rest. If customers return \$1,800 of goods, the factor pays Bear \$4,200 (if Bear had already accrued a refund liability for those returns, it debits Refund liability instead of Sales returns and allowances):
+
+```journal
+Settlement of factor holdback
+Dr. Cash[a]                           4,200
+Dr. Sales returns and allowances[cr]  1,800
+    Cr. Due from factor[a]                6,000
+```
+
+**Failed sale (secured borrowing).** If the transfer fails any ASC 860 sale condition (for example, Bear is obligated to repurchase the receivables), Bear keeps the receivables on its balance sheet, records no loss on sale, and recognizes a secured borrowing liability for the cash received (amortizing the \$2,400 financing cost to interest expense over the borrowing term, just like a discount on a note payable):
+
+```journal
+Failed sale (secured borrowing, net presentation)
+Dr. Cash[a]                         111,600
+    Cr. Secured borrowing[l]            111,600
+```
 
 :::tip[Sale or borrowing?]
 

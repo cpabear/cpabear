@@ -138,7 +138,7 @@ image weigh-dates 1:1 w=500
 [right]
 big @x1b A practical expedient
 list plain
-- @x3 For __@x3b ordinary customer balances__
+- @x3 For __@x3b current accounts receivable and // contract assets__ from customer contracts
 - @x4 Today's conditions are // __@x5* assumed to last__
 - @x6 __@x7=yellow Still adjust__ past losses for them
 --- @v0
@@ -152,7 +152,7 @@ list plain
 - @v6 The looking stops when // __@v7 the statements are ready__
 ```
 
-Two things can change the estimate. First, say that one of those shops owes Bear [p2] $10,000, and it's filed for bankruptcy. It isn't like the others anymore, so it [p1] stands alone. [p3] [p4] Take it out of the schedule, [p5] and estimate its loss [p6] by itself. [p7] If you do that, and also leave it in, [p8] you've counted it twice. [x1] Second, there's a shortcut, called [x1b] a practical expedient. A company may [x2] skip the forecast. [x3] It's for [x3b] ordinary balances that customers owe, the kind that's due within a year. [x4] The company just assumes that the conditions on December 31 [x5] will last. [x6] But it [x7] still has to adjust its past losses to match those conditions. [v0] And a company that uses the shortcut, and isn't public, [v1] can do one thing more. [v2] It can look at which customers paid [v3] after year-end. [v4] If the money's already in, those balances [v5] need no allowance. [v6] It can keep looking until [v7] the statements are ready to go out.
+Two things can change the estimate. First, say that one of those shops owes Bear [p2] $10,000, and it's filed for bankruptcy. It isn't like the others anymore, so it [p1] stands alone. [p3] [p4] Take it out of the schedule, [p5] and estimate its loss [p6] by itself. [p7] If you do that, and also leave it in, [p8] you've counted it twice. [x1] Second, there's a shortcut, called [x1b] a practical expedient. A company may [x2] skip the forecast. [x3] It's only for [x3b] current accounts receivable and current contract assets from revenue contracts with customers, not for loans or other short-term receivables. [x4] The company just assumes that the conditions on December 31 [x5] will last. [x6] But it [x7] still has to adjust its past losses to match those conditions. [v0] And a company that uses the shortcut, and isn't public, [v1] can do one thing more. [v2] It can look at which customers paid [v3] after year-end. [v4] If the money's already in, those balances [v5] need no allowance. [v6] It can keep looking until [v7] the statements are ready to go out.
 
 ## When a shop fails (off)
 

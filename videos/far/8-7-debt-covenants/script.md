@@ -18,37 +18,30 @@ image contract 1:1 w=500
 list plain
 - @h1 Keep the debt low, // or keep enough income
 - @h2 Break it, and the lender // may ask for __@h2b all of the money back__
---- @bb
-# Bed Bath & Beyond __@ti2 broke its loans' terms__
-logo bed-bath-beyond
+--- @ir
+# In March 2025, iRobot __@ti2 broke a loan covenant__
+logo irobot
 [left 38]
-image home-store 1:1 w=500
+image robot-vacuum 1:1 w=500
 [right]
-big @b1 It sold sheets, towels, and dishes
+big @i1 The maker of the Roomba
 list plain
-- @b2 In January 2023, it // __@b2b broke the terms of its loans__
-- @b3 The lenders asked for // __@b3b everything at once__
-small Bed Bath & Beyond's Form 10-Q for the quarter ended November 26, 2022
---- @bs
-# $909 million of its debt __@ti3* became current__
-logo bed-bath-beyond
-columns h=430 $
-- @s1 February 26, 2022 | ((@s1b=black 0))
-- @s2 green November 26, 2022 | ((@s2b 909))
-cap Current portion of long-term debt, in millions
-small From its Form 10-Q for the quarter ended November 26, 2022
---- @dt
-# Look at __@ti4 the dates__
-logo bed-bath-beyond
-timeline 0..12 pad=80 w=380
-- @d1 1 __@d1b November 26, 2022__ ;; Its balance sheet date
-- @d2 6.5 __@d2b January 13, 2023__ ;; Around then, it broke the terms
-- @d3 11 __@d3b After January 25__ ;; Its statements came out
-text @d4 The rule in this video: a promise that is broken // __@d4b* on the balance sheet date__
-small From its Form 10-Q for the quarter ended November 26, 2022, Note 2
+- @i2 Its promise: an auditor's report // with __@i2b no going-concern doubt__
+- @i3 In March 2025, the report __@i3b=yellow raised doubt__
+- @i4 The lenders waived it only __@i4b until May 6__
+small From iRobot's Form 10-Q for the first quarter of 2025, Note 2
+--- @ib
+# On March 29, 2025, the whole loan __@ti3* became current__
+logo irobot
+columns h=300 $
+- @j1 December 28, 2024 | ((@j1b=black 218))
+- @j2 green March 29, 2025 | ((@j2b 428))
+cap Current liabilities, in millions
+text @j3 "Therefore, the Company __@j3b=line reclassified the Term Loan into current liabilities"__
+small Rounded, from iRobot's Form 10-Q for the first quarter of 2025, Note 2
 ```
 
-A debt covenant is a promise that a borrower makes [ti1] to its lender. [h1] It can be to keep its debt low, or to keep enough income. [h2] If the borrower breaks it, the lender may be able to ask for [h2b] all of the money back, even if it never missed a payment. [bb] [b1] Bed Bath and Beyond sold things for the home. [b2] In January 2023, it [ti2] [b2b] broke the terms of its loans, [b3] and the lenders asked for [b3b] everything at once. [bs] Look at what that did to its balance sheet. [s1] In February 2022, the current part of its long-term debt was [s1b] zero. [s2] In November of that year, [s2b] $909 million of its debt [ti3] was current. [dt] But [ti4] look at the dates. [d1] That balance sheet is for [d1b] November 26. [d2] The company broke the terms around [d2b] January 13, about seven weeks later. [d3] Its statements came out [d3b] after that, and they showed the loans as current. [d4] The rule in this video is simpler. It's about a promise that's already broken [d4b] on the balance sheet date. [title] In this video, we'll see [promises cert] what lenders ask for, and check four promises. We'll work out [ebit words] the numbers, the way that the loan agreement defines them. And we'll see [whole waive grace] what a broken promise does to a balance sheet, and what can save it.
+A debt covenant is a promise that a borrower makes [ti1] to its lender. [h1] It can be to keep its debt low, or to keep enough income. [h2] If the borrower breaks it, the lender may be able to ask for [h2b] all of the money back, even if it never missed a payment. [ir] Look at iRobot, [i1] the maker of the Roomba. [i2] Its term loan had a covenant: its auditor's report had to show [i2b] no going-concern doubt. [i3] In March 2025, the report [i3b] raised that doubt, [ti2] breaking the covenant. [i4] The lenders waived the breach, but only [i4b] until May 6. [ib] On its next balance sheet, at March 29, 2025, [ti3] the whole loan moved to current liabilities. [j1] Total current liabilities went from [j1b] $218 million at the end of December [j2] to [j2b] $428 million. [j3] Its note put it plainly: "Therefore, the Company [j3b] reclassified the Term Loan into current liabilities." [title] In this video, we'll see [promises cert] what lenders ask for, and check four promises. We'll work out [ebit words] the numbers, the way that the loan agreement defines them. And we'll see [whole waive grace] what a broken promise does to a balance sheet, and what can save it.
 
 ## What lenders ask for (promises)
 
@@ -255,59 +248,56 @@ list plain
 - @x4 But the bank signs it __@x4b in April__
 - @x5 The statements came out // __@x5b on March 31__
 --- @ir
-# iRobot's waiver was __@ti3=yellow far too short__
+# Why iRobot's waiver __@ti3=yellow was far too short__
 logo irobot
-[left 38]
-image robot-vacuum 1:1 w=500
-[right]
-list plain
-- @i1 Its promise: an auditor's report // __@i1b with no doubt that it can go on__
-- @i2 In March 2025, __@i2b there was doubt__
-- @i3 The lenders' waiver: // only __@i3b until May 6__
-small From iRobot's Form 10-Q for the first quarter of 2025
---- @ib
-# So the whole loan __@ti4* became current__
-logo irobot
-columns h=430 $
-- @j1 December 28, 2024 | ((@j1b=black 218))
-- @j2 green March 29, 2025 | ((@j2b 428))
-cap Current liabilities, in millions
-small Rounded, from iRobot's Form 10-Q for the first quarter of 2025
+timeline 0..18 pad=100
+- @i1 0 w=330 March 29, 2025 ;; Balance sheet date
+- @i2 1.25 ^ w=330 __@i2b=yellow May 6, 2025__ ;; Waiver ends
+- @i3 12 w=330 __@i3b March 29, 2026__ ;; One year later
+- @i4 span gray 0..12 Ends in here: __@i4b=yellow current__
+- @i5 span green 12..18 Ends in here: __@i5b noncurrent__
+small From iRobot's Form 10-Q for the first quarter of 2025, Note 2
+--- @nxt
+# What if covenants are __@ti4 tested again within 12 months__?
+table At future test dates within a year | Classification
+- @k1 __@k1b Probable__ that Bear Co. will comply | @k1c __@k1d* Noncurrent__
+- @k2 __@k2b=yellow Not probable__ (and not waived) | @k2c __@k2d=yellow* Current__
+text @k3 A waiver for Year 1 alone is __@k3b=yellow not enough__ if another breach is coming
 ```
 
-Can Bear keep the loan out of current liabilities? There are two ways, and the first is that the bank [ti1] gives up its right to call the loan. [w1] That's [w1b] a waiver. [w2] It has to come before the statements [w2b] are issued, [w3] and it has to last for [w3b] more than a year from the balance sheet date. [tl] Let's try [ti2] a few of them. [t0] The balance sheet date is [t0b] December 31, Year 1, [t1] and the statements come out on March 31. [t2] So a waiver has to reach [t2b] past the next December 31. [x1] The first one is signed in January, and it runs to October 31. [x1c] That's only 10 months after the balance sheet date, [x1e] so the loan [x1f] is current. [x2] The second runs to June 30, Year 3. [x2c] That's 18 months, [x2e] so the loan [x2f] stays noncurrent. [lt] [x3] The third one runs just as long. [x4] But the bank doesn't sign it until [x4b] April. [x5] The statements came out [x5b] on March 31, so it's [ti5] too late. [ir] iRobot, which makes robot vacuums, had one that was [ti3] far too short. [i1] It had promised that its auditor's report [i1b] wouldn't raise doubt that it could stay in business. [i2] In March 2025, [i2b] the report did. [i3] The lenders gave it a waiver, but only [i3b] until May 6. [ib] So at the end of March, [ti4] the whole loan became current. [j1] Its current liabilities had been [j1b] $218 million at the end of December, [j2] and now they were [j2b] $428 million.
+Can Bear keep the loan out of current liabilities? There are two ways, and the first is that the bank [ti1] gives up its right to call the loan. [w1] That's [w1b] a waiver. [w2] It has to come before the statements [w2b] are issued, [w3] and it has to last for [w3b] more than a year from the balance sheet date. [tl] Let's try [ti2] a few of them. [t0] The balance sheet date is [t0b] December 31, Year 1, [t1] and the statements come out on March 31. [t2] So a waiver has to reach [t2b] past the next December 31. [x1] The first one is signed in January, and it runs to October 31. [x1c] That's only 10 months after the balance sheet date, [x1e] so the loan [x1f] is current. [x2] The second runs to June 30, Year 3. [x2c] That's 18 months, [x2e] so the loan [x2f] stays noncurrent. [lt] [x3] The third one runs just as long. [x4] But the bank doesn't sign it until [x4b] April. [x5] The statements came out [x5b] on March 31, so it's [ti5] too late. [ir] Now look back at why iRobot's waiver [ti3] was far too short. [i1] Its balance sheet date was March 29, 2025. [i2] The waiver ran only to [i2b] May 6, just a few weeks later. [i3] One year out was [i3b] March 29, 2026. [i4] Anything ending before that leaves the loan [i4b] current. [i5] Only a waiver reaching past that date keeps it [i5b] noncurrent. [nxt] One more catch with waivers: what if the loan agreement [ti4] tests covenants again within the next 12 months? [k1] The debt stays [k1c] [k1d] noncurrent only if it's [k1b] probable that Bear will meet those upcoming tests, too. [k2] If it's [k2b] not probable, and those future dates aren't waived, the loan is [k2c] [k2d] current. [k3] A waiver for Year 1 alone [k3b] isn't enough if another breach is coming within the year.
 
 ## Time to fix it (grace)
 
 ```screen
-# The agreement may __@ti1 give it time to fix this__
+# The agreement may __@ti1 give it time to cure the breach__
 [left 38]
 image hourglass 1:1 w=460
 [right]
 big @g1 __@g1b* A grace period__
 list plain
-- @g2 Say, 90 days to pay $200,000 // of the loan and fix this
-- @g3 The bank can't call the loan // __@g3b until they're over__
-- @g4 And it has to be __@g4b* probable__ // that Bear Co. fixes it
+- @g2 Say, 90 days to __@g2b cure the violation__ // before the bank can call the loan
+- @g3 Probable to cure in time: // __@g3b* stays noncurrent__
+- @g4 Not probable to cure in time: // __@g4b=yellow* current__
 --- @pr
-# Will Bear Co. __@ti2 probably fix it__?
+# Will Bear Co. __@ti2 probably cure it in time__?
 buckets h=210
 - @q1 ![land-deal] It has a buyer for its land
-  - @q1b The cash pays the $200,000
+  - @q1b The proceeds cure the breach
   - @q1c The loan: __@q1d* noncurrent__
-- @q2 ![vague] It hopes for a snowy winter
-  - @q2b There is no plan
+- @q2 ![vague] It only hopes for a snowy winter
+  - @q2b No solid plan to cure
   - @q2c The loan: __@q2d=yellow* current__
 --- @map
 # So is the loan __@ti3 current__?
 fork
 - @f1 At year-end, can the bank __@f1b call the loan__? | @f1n No > __@f1c Noncurrent__
 - @f2 Is there __@f2b a waiver__, in time and long enough? | @f2n Yes > __@f2c Noncurrent__
-- @f3 Is there a grace period, and __@f3b a probable fix__? | @f3n Yes > __@f3c Noncurrent__
+- @f3 Is there a grace period, and __@f3b a probable cure__? | @f3n Yes > __@f3c Noncurrent__
 - @f4 (end) All of it is current
 ```
 
-The second way is in the agreement itself. [ti1] It may give the borrower some time to fix the problem. [g1] That's called [g1b] a grace period. [g2] Say that Bear can fix this by paying $200,000 of the loan in 90 days, [g3] and the bank can't call it [g3b] until they're over. [g4] That helps only if it's [g4b] probable that Bear will do it in time. [pr] So [ti2] will it? [q1] Say that Bear has signed a deal to sell some land, [q1b] and the cash will cover the $200,000. Then it's probable, [q1c] and the loan stays [q1d] noncurrent. [q2] But if it only hopes for a snowy winter, [q2b] there's no plan, [q2c] and the loan is [q2d] current. [map] Now we can put [ti3] the whole decision together. [f1] On the balance sheet date, is there a broken promise that lets the bank [f1b] call the loan? [f1n] If not, [f1c] nothing changes. [f2] If so, did the bank [f2b] give up that right in time, for more than a year? [f2n] Then it's [f2c] noncurrent. [f3] Is there a grace period, and [f3b] is a fix probable? [f3n] That's [f3c] noncurrent, too. [f4] If there's no waiver, and no likely fix, all of it is current.
+The second way is in the agreement itself. [ti1] It may give the borrower time to cure the breach. [g1] That's called [g1b] a grace period. [g2] Say the agreement gives Bear 90 days to [g2b] cure the violation before the bank can call the loan. [g3] If it's probable that Bear will cure the violation within that grace period, the loan [g3b] stays noncurrent. [g4] Otherwise, if a cure isn't probable in time, the loan is [g4b] current. [pr] So [ti2] will Bear probably cure it in time? [q1] Say that Bear has signed a deal to sell some land, [q1b] and the cash will let it pay down debt and cure the breach. Then a cure is probable, [q1c] and the loan stays [q1d] noncurrent. [q2] But if it only hopes for a snowy winter, [q2b] there's no solid plan, [q2c] and the loan is [q2d] current. [map] Now we can put [ti3] the whole decision together. [f1] On the balance sheet date, is there a broken promise that lets the bank [f1b] call the loan? [f1n] If not, [f1c] nothing changes. [f2] If so, did the bank [f2b] give up that right in time, for more than a year? [f2n] Then it's [f2c] noncurrent. [f3] Is there a grace period, and [f3b] is a cure probable? [f3n] That's [f3c] noncurrent, too. [f4] If there's no waiver, and no probable cure, all of it is current.
 
 ## The whole thing on one screen (recap)
 
@@ -319,10 +309,10 @@ recap
 - @r3 :calculator: Times interest earned | __@r3b* EBIT__ ÷ interest
 - @r4 :triangle-alert: The bank can call it | __@r4b* The whole loan__ is current
 - @r5 :file-check: A waiver | In time, for __@r5b* more than a year__
-- @r6 :hourglass: A grace period | If a fix is __@r6b* probable__
+- @r6 :hourglass: A grace period | If a cure is __@r6b* probable__
 ```
 
-Here's the whole thing. [r1] A covenant is [r1b] a promise, and breaking it is a default, even if every payment was on time. [r2] Check it with [r2b] the agreement's own definitions. [r3] For times interest earned, start from [r3b] {EBIT|E B I T}. [r4] If the bank can call the loan, [r4b] the whole loan is current. [r5] A waiver saves it if it comes in time, and lasts [r5b] more than a year. [r6] And a grace period saves it if a fix is [r6b] probable.
+Here's the whole thing. [r1] A covenant is [r1b] a promise, and breaking it is a default, even if every payment was on time. [r2] Check it with [r2b] the agreement's own definitions. [r3] For times interest earned, start from [r3b] {EBIT|E B I T}. [r4] If the bank can call the loan, [r4b] the whole loan is current. [r5] A waiver saves it if it comes in time, and lasts [r5b] more than a year. [r6] And a grace period saves it if a cure is [r6b] probable.
 
 ## Where to go next (outro)
 

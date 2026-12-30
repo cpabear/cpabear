@@ -224,12 +224,12 @@ stack max=50000 The missing income
 journal January 1, Year 3
 - @q1 Dr __@q1b Machine__ | 50,000
 - @q2 Cr __@q2b Accumulated depreciation__ | 20,000
-- @q3 Cr __@q3b Deferred income taxes__ | 7,500
+- @q3 Cr __@q3b Deferred tax asset__ | 7,500
 - @q4 Cr __@q4b Retained earnings__ | 22,500
 text @q5 Year 3 records __@q5b its own $10,000__
 ```
 
-Panda bought a machine that bends bamboo. [n1] It cost [n1b] $50,000 on the first day of Year 1, [n2] and it should last [n2b] five years. [n3] But somebody charged all of it to [n3b] repairs expense, [ti1] so it was never on the books as an asset. [n4] Two years later, someone notices. [cmp] [p1] Year 1 took $50,000 of expense, and it should've been $10,000, so income was [p1b] $40,000 too low. [p2] Year 2 took nothing, so its income was [p2b] $10,000 too high. [ti2] They go in two directions, [p3] and together, that's [p3b] $30,000 too low. [wor] So where does [ti4] the $50,000 belong now? [u1] Two years are used up, and that's [u1b] $20,000. [u2] The other [u2b] $30,000 is still an asset. And it's also the income that went missing. [u3] The tax on it is [u3b] $7,500, [u4] which leaves [u4b] $22,500 for retained earnings. [fix] Now put the machine back. [q1] Debit [q1b] the machine for its full cost. [q2] Credit [q2b] accumulated depreciation, because it should be [ti3] two years old by now. [q3] Credit [q3b] deferred taxes, because here, too, the tax return was right. [q4] And credit [q4b] retained earnings, because past income was too low. [q5] From here on, it's normal. Year 3 records [q5b] its own $10,000.
+Panda bought a machine that bends bamboo. [n1] It cost [n1b] $50,000 on the first day of Year 1, [n2] and it should last [n2b] five years. [n3] But somebody charged all of it to [n3b] repairs expense, [ti1] so it was never on the books as an asset. [n4] Two years later, someone notices. [cmp] [p1] Year 1 took $50,000 of expense, and it should've been $10,000, so income was [p1b] $40,000 too low. [p2] Year 2 took nothing, so its income was [p2b] $10,000 too high. [ti2] They go in two directions, [p3] and together, that's [p3b] $30,000 too low. [wor] So where does [ti4] the $50,000 belong now? [u1] Two years are used up, and that's [u1b] $20,000. [u2] The other [u2b] $30,000 is still an asset. And it's also the income that went missing. [u3] The tax on it is [u3b] $7,500, [u4] which leaves [u4b] $22,500 for retained earnings. [fix] Now put the machine back. [q1] Debit [q1b] the machine for its full cost. [q2] Credit [q2b] accumulated depreciation, because it should be [ti3] two years old by now. [q3] Credit the [q3b] deferred tax asset, because here, too, the tax return was right. [q4] And credit [q4b] retained earnings, because past income was too low. [q5] From here on, it's normal. Year 3 records [q5b] its own $10,000.
 
 ## A mistake that is found early (early)
 

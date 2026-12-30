@@ -729,7 +729,10 @@ timeline 0..8 pad=130
 - span gray 2..8 Not recognized in the reissued statements
 ```
 
-**Revised** financial statements, such as statements corrected for an error or restated for the retrospective application of a new standard, are a form of reissued statements. An entity that is not an SEC filer discloses in the revised statements both the date through which subsequent events were evaluated in the original statements and the date through which they were evaluated in the revised statements.
+**Revised** financial statements, such as statements restated to correct an error or retrospectively adjusted for a change in accounting principle, are a form of reissued statements. Under **ASC 855-10-50-5**, disclosure of subsequent-events evaluation dates for reissued or revised financial statements follows the same SEC versus non-SEC split:
+
+- **Non-SEC entities:** When financial statements are revised and reissued, an entity that is not an SEC filer must disclose **both** (1) the date through which subsequent events were evaluated for the **original** financial statements (stating whether that was the issued or available-to-be-issued date) and (2) the date through which subsequent events were evaluated for the **revised or reissued** financial statements. For example, if a private company's original Year 1 statements were available to be issued on March 1, Year 2, and revised statements correcting an error were available to be issued on September 1, Year 2, the revised statements disclose both March 1 and September 1.
+- **SEC filers:** An SEC filer does **not** disclose the date through which subsequent events were evaluated in either its original financial statements or its reissued or revised financial statements.
 
 <MultipleChoice id="MCQ-FAR-00684">
 

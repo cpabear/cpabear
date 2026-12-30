@@ -176,12 +176,12 @@ text @no Here, no contract gives Cub Co. that right: __@no2=yellow* show both__
 --- @ap
 # __@ti4 Apple__ shows both sides
 logo apple
-stack max=69.9
-- @ap1 green 33.2 __@ap1b $33.2 billion__ ;; Owed to Apple by __@ap2 manufacturers that buy parts from it__
-stack max=69.9
-- @ap3 gray 69.9 __@ap3b $69.9 billion__ ;; What Apple owes __@ap4 its suppliers__
+stack max=82.3
+- @ap1 green 39.9 __@ap1b $39.9 billion__ ;; Owed to Apple by __@ap2 manufacturers that buy parts from it__
+stack max=82.3
+- @ap3 gray 82.3 __@ap3b $82.3 billion__ ;; What Apple owes __@ap4 its suppliers__
 text @ap5 Two amounts, on __@ap5+0.4 two sides of the balance sheet__
-small September 27, 2025, from Apple Inc.'s Form 10-K for fiscal 2025
+small September 26, 2026, from Apple Inc.'s Form 10-K for fiscal 2026
 --- @ent
 # Put the $20,000 back, __@ti5 on both sides__
 journal December 31, Year 2
@@ -197,7 +197,7 @@ table Cub Co. | Current assets | Current liabilities | Current ratio
 - @r3 (total) Kodiak Corp. | $430,000 | $200,000 | ((@r3+0.6 2.15))
 ```
 
-The next one is easy to miss. Kodiak sells lampshades to Cub, and it [ti1] buys lamps from Cub, too. [s1] Its statement says that Cub owes it [s2] $55,000. [s3] But the draft has only [s4] $35,000 for Kodiak. [gap] So [ti2] where's the other $20,000? [s6] The bookkeeper took it off, [s7] because Kodiak owes Cub that much for lamps. [net] You can only do that when you have [ti3] a right of setoff, and it takes four things. [n1] The two owe each other amounts that can be determined. [n2] Cub has the right to set one off against the other. [n3] It means to do it. [n4] And the right would hold up in law. [no] No contract gives Cub that right, so [no2] show both. [ap] You can see how that looks at [ti4] Apple. [ap1] In 2025, it had [ap1b] $33 billion coming from [ap2] manufacturers that buy parts from it. [ap3] And it owed [ap3b] $70 billion to [ap4] its suppliers. [ap5] Those are two amounts, on two sides of the balance sheet. [ent] So put Kodiak's $20,000 back [ti5] on both sides. [e1] Debit accounts receivable, [e2] and credit accounts payable. [e3] Now the payable agrees with Kodiak's statement. [both] Look at what these last two corrections did. [b1] We started with 2.35. [b2] Each one added the same amount to both sides, [r3] and now it's 2.15. When a ratio is above 1, [ti6] that always brings it down.
+The next one is easy to miss. Kodiak sells lampshades to Cub, and it [ti1] buys lamps from Cub, too. [s1] Its statement says that Cub owes it [s2] $55,000. [s3] But the draft has only [s4] $35,000 for Kodiak. [gap] So [ti2] where's the other $20,000? [s6] The bookkeeper took it off, [s7] because Kodiak owes Cub that much for lamps. [net] You can only do that when you have [ti3] a right of setoff, and it takes four things. [n1] The two owe each other amounts that can be determined. [n2] Cub has the right to set one off against the other. [n3] It means to do it. [n4] And the right would hold up in law. [no] No contract gives Cub that right, so [no2] show both. [ap] You can see how that looks at [ti4] Apple. [ap1] In 2026, it had [ap1b] $39.9 billion coming from [ap2] manufacturers that buy parts from it. [ap3] And it owed [ap3b] $82.3 billion to [ap4] its suppliers. [ap5] Those are two amounts, on two sides of the balance sheet. [ent] So put Kodiak's $20,000 back [ti5] on both sides. [e1] Debit accounts receivable, [e2] and credit accounts payable. [e3] Now the payable agrees with Kodiak's statement. [both] Look at what these last two corrections did. [b1] We started with 2.35. [b2] Each one added the same amount to both sides, [r3] and now it's 2.15. When a ratio is above 1, [ti6] that always brings it down.
 
 ## An empty lot (lot)
 

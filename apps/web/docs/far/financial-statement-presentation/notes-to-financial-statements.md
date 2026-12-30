@@ -181,13 +181,13 @@ The \$130,000 in the note should also match depreciation expense in the income s
 
 <Picture name="loan" />
 
-The debt note describes each significant borrowing (its interest rate, maturity, collateral, and covenants) and shows the combined **maturities of long-term debt for each of the five years** after the balance sheet date (ASC 470). If Polar Inc. owes \$500,000 on a note payable in five equal annual installments, its note shows \$100,000 maturing in each of the next five years, and the balance sheet should show \$100,000 as current. A lessee gives a similar **maturity analysis** of its lease liabilities (ASC 842): the undiscounted payments for each of the next five years and a total for the years after that, reconciled to the discounted lease liability on the balance sheet. The difference between the two totals is the interest still to be recognized.
+The debt note describes each significant borrowing (its interest rate, maturity, collateral, and covenants) and shows the combined **maturities of long-term debt for each of the five years** after the balance sheet date (ASC 470). If Polar Co. owes \$500,000 on a note payable in five equal annual installments, its note shows \$100,000 maturing in each of the next five years, and the balance sheet should show \$100,000 as current. A lessee gives a similar **maturity analysis** of its lease liabilities (ASC 842): the undiscounted payments for each of the next five years and a total for the years after that, reconciled to the discounted lease liability on the balance sheet. The difference between the two totals is the interest still to be recognized. Under ASC 842-20-50-4, a lessee also discloses its **weighted-average remaining lease term** and **weighted-average discount rate**, reported separately for finance leases and operating leases.
 
 Suppose that Polar's truck lease calls for \$100,000 of payments over the next five years, and that its lease liability is \$87,000:
 
 ```drawing
 # The lease payments add up to more than the liability
-text: A bar of Polar Inc.'s $100,000 of undiscounted lease payments. The lease liability on the balance sheet is $87,000 of it, and the other $13,000 is interest still to be recognized.
+text: A bar of Polar Co.'s $100,000 of undiscounted lease payments. The lease liability on the balance sheet is $87,000 of it, and the other $13,000 is interest still to be recognized.
 slide: far/2.15/accts/4
 stack max=100000 Undiscounted payments: $100,000
 - green 87000 $87,000 ;; Lease liability, on the balance sheet
@@ -355,6 +355,14 @@ A loss contingency is accrued when it is probable and reasonably estimable. When
 
 </MultipleChoice>
 
+### Commitments (ASC 440) {/* #commitments-asc-440 */}
+
+Unlike a contingency, a **commitment** is an existing contractual obligation to make future outlays, even though no liability is yet recognized on the balance sheet. ASC 440-10-50 requires disclosure of material commitments so readers can see future cash demands:
+
+- **Noncancelable purchase commitments and unconditional purchase obligations.** An entity discloses firm, noncancelable agreements to buy goods or services (such as a multi-year supply contract or a take-or-pay contract), including the nature and term of the obligation and the aggregate payments due for each of the next five years if the obligation is not recorded on the balance sheet. If market prices fall below a firm noncancelable purchase price and a loss is expected, the loss is accrued immediately under ASC 330 (see [Inventory](../assets/inventory.md)).
+- **Unused lines of credit and letters of credit.** Entities disclose the terms and amounts of unused bank credit lines (including commitment fees and any restrictions) and unused letters of credit, which signal both liquidity and off-balance-sheet obligations.
+- **Sinking fund requirements (ASC 470-10-50-1).** Alongside the five-year debt maturity schedule, an entity must disclose the combined aggregate amount of **sinking fund requirements** (mandatory cash deposits set aside to retire bonds or other long-term debt) for each of the five years following the balance sheet date.
+
 ### Income Taxes (ASU 2023-09) {/* #income-taxes-asu-2023-09 */}
 
 The income tax note explains the gap between the statutory rate and the company's **effective tax rate** (income tax expense divided by pretax income), and where the cash paid for taxes went. ASU 2023-09 expanded it substantially. It has been eligible for testing since January 1, 2025.
@@ -383,7 +391,15 @@ stack max=2166 Income taxes paid: $2,166 million
 
 <Picture name="government" />
 
-**Public business entities** must also present a tabular **rate reconciliation**, in both percentages and dollar amounts, from the tax computed at the statutory rate to reported income tax expense. It uses eight required categories: state and local income tax (net of the federal effect), foreign tax effects, the effect of changes in tax laws or rates enacted in the current period, the effect of cross-border tax laws, tax credits, changes in valuation allowances, nontaxable or nondeductible items, and changes in unrecognized tax benefits. Any reconciling item equal to at least **5% of pretax income times the statutory rate** must be shown separately by its nature, including an item that falls outside the eight categories; smaller items outside the categories are grouped as other adjustments. Other entities describe the significant reconciling items qualitatively instead of in a table.
+**Public business entities** must also present a tabular **rate reconciliation**, in both percentages and dollar amounts, from the tax computed at the statutory rate to reported income tax expense (ASC 740-10-50-12A). The table uses eight required categories, with specific disaggregation rules using a **5% threshold** (5% of pretax income from continuing operations multiplied by the applicable statutory rate):
+
+- **Foreign tax effects:** Disaggregated separately by **both jurisdiction and nature** for any individual jurisdiction or item meeting the 5% threshold.
+- **Cross-border tax laws, tax credits, nontaxable or nondeductible items, and items outside the eight categories:** Disaggregated separately by **nature** at the 5% threshold; smaller items outside the eight categories are grouped as other adjustments.
+- **State and local income tax (net of federal effect):** Presented as a category total, accompanied by a qualitative description of the states and local jurisdictions that make up the majority (more than 50%) of the category's effect.
+- **Changes in unrecognized tax benefits:** May be presented on an aggregated basis across all jurisdictions rather than disaggregated by jurisdiction or nature.
+- **Changes in tax laws or rates enacted in the current period** and **changes in valuation allowances:** Each is presented in its own required category.
+
+Entities that are **not** public business entities do not present the table; instead, they provide **qualitative disclosures** about the nature and effect of specific categories of reconciling items and individual jurisdictions that cause a significant difference between the statutory rate and the effective tax rate.
 
 Bear Co., a public business entity, has pretax income of \$1,000,000 and a 21% federal statutory rate, so the 5% threshold is \$10,500 (5% × \$210,000):
 
@@ -438,7 +454,16 @@ The current requirements call for every entity to disclose income taxes paid (by
 
 <Picture name="receipts" />
 
-Starting with annual periods beginning after December 15, 2026, a **public business entity** must add a tabular note that breaks each relevant income statement expense caption into purchases of inventory, employee compensation, depreciation, intangible asset amortization, and depletion, with a qualitative description of what remains, plus total selling expenses and the entity's definition of them. The face of the income statement does not change. ASU 2024-03 is eligible for testing starting January 1, 2027; the [income statement](./income-statement.md) chapter shows an example.
+Under ASU 2024-03 (*Disaggregation of Income Statement Expenses*, or DISEC), a **public business entity** must present a tabular note breaking out the natural expense components inside each relevant expense caption in continuing operations, without changing the face of the income statement:
+
+| Required disclosure in the note | Details |
+| --- | --- |
+| Five required natural categories (for each relevant expense caption) | Purchases of inventory, employee compensation, depreciation, intangible asset amortization, and depreciation, depletion, and amortization (DD&A) recognized for oil- and gas-producing activities (or other depletion) |
+| Integration of other GAAP disclosures | Certain expenses already required to be disclosed in other notes (such as warranty expense, impairment losses, and exit or restructuring costs) must also be included in the same caption table |
+| Qualitative description of remaining amounts | Describe the nature of any residual costs in each caption that are not quantitatively broken out |
+| Total selling expenses | Disclose total selling expenses in annual and interim periods, and in annual periods disclose how the entity defines selling expenses |
+
+As clarified by ASU 2025-01, these disclosures are effective for **annual reporting periods beginning after December 15, 2026**, and for **interim periods within annual reporting periods beginning after December 15, 2027**. Private companies and not-for-profit entities are exempt. ASU 2024-03 is eligible for testing starting January 1, 2027; the [income statement](./income-statement.md#expense-disaggregation-disclosures-asu-2024-03) chapter shows a worked example.
 
 ### Segments {/* #segments */}
 
@@ -570,7 +595,7 @@ ASC 275 requires four kinds of disclosure that help readers judge how exposed th
 
 **Significant estimates.** When it is **reasonably possible** that an estimate will change in the near term (within one year) and the effect would be **material**, the entity discloses the nature of the uncertainty. Common examples are the allowance for credit losses, inventory obsolescence, warranty obligations, valuation allowances for deferred tax assets, Level 3 fair values, and litigation accruals.
 
-**Concentrations.** An entity discloses concentrations that make it vulnerable to a severe near-term impact, such as one customer providing a large share of revenue, a single-source supplier for a key component, operations concentrated in one region, or a workforce covered by one union contract. Concentrations of credit risk on financial instruments are disclosed under ASC 825.
+**Concentrations.** An entity discloses concentrations that make it vulnerable to a severe near-term impact, such as one customer providing a large share of revenue, a single-source supplier for a key component, operations concentrated in one region, or a workforce covered by one union contract. Concentrations of credit risk on financial instruments are disclosed under ASC 825, such as cash deposits held at a single financial institution in excess of the \$250,000 Federal Deposit Insurance Corporation (FDIC) insured limit.
 
 > **Note 11: Concentrations**
 >
@@ -704,7 +729,7 @@ Management's plans alleviate substantial doubt only if it is probable that they 
 
 ## Subsequent Events (ASC 855) {/* #subsequent-events-asc-855 */}
 
-Subsequent events occur **after the balance sheet date** but **before the financial statements are issued** (or available to be issued). An entity that is not an SEC filer also discloses the date through which it evaluated them. The key question is whether the condition **existed at the balance sheet date**:
+Subsequent events occur **after the balance sheet date** but **before the financial statements are issued** (or available to be issued). Under ASC 855-10-50-1, an entity that is not an SEC filer must disclose both the **date through which subsequent events were evaluated** and **whether that date is the date the financial statements were issued or the date they were available to be issued**. The key question is whether the condition **existed at the balance sheet date**:
 
 | Type | Description | Treatment |
 | --- | --- | --- |
@@ -775,6 +800,12 @@ doc Note 3 ;; Inventories
 ```
 
 Here the statements are wrong, so Bruin debits cost of goods sold and credits inventory for \$20,000. Describing the write-down in a note does not take the place of recording it.
+
+Even after the numbers agree, read the words in the notes against the supporting schedules and the statements. Reviewing Bruin Co.'s draft turns up three more errors:
+
+- **Policy conflict.** Note 1 states that Bruin costs inventory using FIFO, but the supporting inventory schedule uses average cost. Either the inventory calculation must be corrected to FIFO or, if Bruin actually changed methods, the change must be accounted for as a change in accounting principle and Note 1 updated.
+- **Omitted concentration.** One hotel chain accounts for 40% of Bruin's chair sales, yet the notes say nothing about it. Under ASC 275, losing a customer is always treated as at least reasonably possible, so a customer concentration that could cause a severe near-term impact must be disclosed.
+- **Classification conflict.** The debt note states that Bruin broke a loan covenant and the bank can demand repayment now, while the balance sheet still reports the loan as noncurrent. Both can be right only if Bruin obtained a qualifying waiver covering more than one year from the balance sheet date, and the note would have to describe that waiver; otherwise the loan must be reclassified as current.
 
 :::warning[Common exam traps]
 

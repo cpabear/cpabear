@@ -9,6 +9,10 @@ description: "The acquisition method for FAR: goodwill, bargain purchases, nonco
 
 A **business combination** occurs when one company, the **acquirer**, obtains control of a business. FAR tests consolidated financial statements, and every consolidation of an acquired subsidiary starts from numbers set on the acquisition date: the fair value of what was acquired, the noncontrolling interest, and goodwill. This chapter covers those foundations and the elimination entry they produce, which the [Consolidated Financial Statements](./consolidated-financial-statements.md) chapter then builds on. The topic as a whole, including business versus asset acquisitions, the consideration transferred, contingent consideration, and measurement period adjustments, is tested in the BAR section and covered in depth in the BAR [Business Combinations](../../bar/technical-accounting-combinations-and-reporting/business-combinations.md) chapter.
 
+:::note[FAR vs. BAR scope]
+Detailed ASC 805 acquisition-method accounting, including bargain purchases, measurement period adjustments, in-process research and development (IPR&D), acquisition-related costs, contingent consideration, and goodwill impairment testing, is tested on the **BAR** exam. **FAR** tests consolidation procedures (Blueprint Area I.A.6) that build on acquisition-date fair values, goodwill, and noncontrolling interests. Read this chapter as the foundation for [Consolidated Financial Statements](./consolidated-financial-statements.md), and consult BAR's [Business Combinations](../../bar/technical-accounting-combinations-and-reporting/business-combinations.md) if you are preparing for BAR.
+:::
+
 ## The Acquisition Method {/* #the-acquisition-method */}
 
 Under Accounting Standards Codification (ASC) 805, every business combination is accounted for using the **acquisition method**. (The older pooling-of-interests method is no longer permitted.) The acquirer:

@@ -29,7 +29,7 @@ The accounting follows three dates:
 2. **Balance sheet date:** adjust **monetary items** (cash, receivables, and payables denominated in the foreign currency) to the current spot rate. The change is a **transaction gain or loss** in net income.
 3. **Settlement date:** record the cash at the spot rate on that date. Any further change since the last balance sheet date is another transaction gain or loss.
 
-Nonmonetary items, such as inventory or equipment bought with foreign currency, stay at the historical dollar amount. Only the receivable or payable is exposed to rate changes.
+Nonmonetary items, such as inventory, equipment, **prepaid expenses**, and **unearned revenue (customer advances)**, stay at the historical dollar amount recorded at the transaction-date spot rate and are **not remeasured** at subsequent balance-sheet dates. Only monetary items (cash, receivables, and payables to be settled in a fixed number of foreign currency units) are exposed to rate changes. For example, if Bear Co. pays €10,000 in advance for a foreign insurance policy or collects a €10,000 nonrefundable customer advance when the spot rate is \$1.10/€, the resulting \$11,000 prepaid expense or unearned revenue liability stays anchored to the \$1.10 historical rate as it is amortized into expense or recognized as revenue, with no foreign currency gain or loss at year-end.
 
 <MultipleChoice id="MCQ-FAR-00659">
 

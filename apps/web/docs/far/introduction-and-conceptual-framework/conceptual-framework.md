@@ -21,7 +21,7 @@ The framework is set out in **Statements of Financial Accounting Concepts (SFACs
 | Chapter 5 (August 2023) | Recognition and derecognition | The recognition guidance in SFAC No. 5 |
 | Chapter 6 (July 2024) | Measurement | SFAC No. 5 and SFAC No. 7 |
 
-Two further chapters address presentation (Chapter 7) and notes to financial statements (Chapter 8).
+Three further chapters address the reporting entity (Chapter 2, June 2023), presentation (Chapter 7, December 2021), and notes to financial statements (Chapter 8, August 2018), summarized later in this chapter.
 
 <Picture name="law-books" />
 
@@ -630,7 +630,7 @@ Four assumptions underlie financial reporting under GAAP.
 
 **Going concern.** The entity is assumed to continue operating long enough to carry out its existing commitments. This assumption justifies reporting assets at cost rather than at liquidation value. Under ASC 205-40, management must evaluate whether there is **substantial doubt** about the entity's ability to continue as a going concern within one year after the date the financial statements are issued (or available to be issued). If substantial doubt exists, management considers whether its plans alleviate it. Disclosure is required either way. If the plans alleviate the doubt, the entity discloses the conditions and the plans. If they do not, the entity must also state that there is substantial doubt.
 
-**Monetary unit.** Financial statements are expressed in a stable monetary unit, such as U.S. dollars, and ignore changes in purchasing power. A \$100,000 building purchased in 2000 is still reported at its \$100,000 cost less accumulated depreciation.
+**Monetary unit.** Financial statements are expressed in a stable monetary unit, such as U.S. dollars, and ignore changes in purchasing power. A \$100,000 building purchased twenty years ago is still reported at its \$100,000 cost less accumulated depreciation.
 
 **Periodicity.** The life of a business can be divided into artificial time periods (months, quarters, years). This assumption makes interim and annual reporting possible.
 
@@ -961,6 +961,18 @@ Accrual-basis revenue is cash collected plus the increase in accounts receivable
 
 ---
 
+## Reporting Entity, Presentation, and Notes {/* #reporting-entity-presentation-and-notes */}
+
+Three additional chapters of SFAC No. 8 guide how the FASB draws boundaries around an entity, organizes items on the face of the statements, and decides what belongs in the notes.
+
+**Chapter 2: The Reporting Entity (June 2023).** A **reporting entity** is a circumscribed area of economic activities that can be represented by general purpose financial reports useful to existing and potential investors, lenders, and other resource providers. Chapter 2 identifies three features of a reporting entity: economic activities have been conducted, those activities can be distinguished from those of other entities, and the financial information in general purpose reports faithfully represents those activities and is useful in making resource-allocation decisions. A reporting entity does not have to be a single legal entity. It can be a portion of a legal entity (such as a division or branch), a single legal entity, or two or more entities combined in consolidated or combined financial statements. When one entity controls another, consolidated financial statements are generally most likely to provide useful information, while combined financial statements may be appropriate for entities under common control.
+
+**Chapter 7: Presentation (December 2021).** Presentation governs how recognized items are grouped into line items, subtotals, and totals on the face of the financial statements so users can assess the amount, timing, and uncertainty of future net cash flows. Chapter 7 directs the FASB to group items with similar characteristics into homogeneous lines and separate items that respond differently to economic events, such as operating versus nonoperating items, recurring versus unusual or infrequent items, and current versus noncurrent balances. Useful presentation balances summarization against keeping detail that matters to users, and shows clear relationships across statements (such as linking net income to equity and operating cash flows).
+
+**Chapter 8: Notes to Financial Statements (August 2018).** Notes explain and supplement recognized line items, provide information about unrecognized items (such as loss contingencies and commitments), and describe events or conditions affecting the entity's prospects for future cash flows. Two guardrails matter on FAR. First, **disclosure is not a substitute for recognition**: an item that meets the recognition criteria must be recorded on the face of the statements, not merely described in a note. Second, notes focus on past events, current conditions, and existing plans or assumptions underlying recognized amounts; they generally exclude general economic or industry information available outside the entity and speculative predictions about matters outside management's knowledge or control.
+
+---
+
 ## Summary {/* #summary */}
 
 | Concept                   | Key Points |
@@ -971,6 +983,7 @@ Accrual-basis revenue is cash collected plus the increase in accounts receivable
 | **Elements**              | Assets, liabilities, equity, revenues, expenses, gains, losses, comprehensive income, investments by owners, distributions to owners |
 | **Recognition**           | Meets an element definition, is measurable with a relevant attribute, and can be faithfully represented (Chapter 5) |
 | **Measurement**           | Entry price system (cost, then allocation) or exit price system (remeasurement each period) (Chapter 6) |
+| **Entity, presentation, and notes** | Reporting entity boundary (Chapter 2), homogeneous grouping and subtotals (Chapter 7), and notes supplementing, never replacing, recognition (Chapter 8) |
 | **Assumptions**           | Economic entity, going concern, monetary unit, periodicity |
 | **Principles**            | Historical cost, revenue recognition, matching (expense recognition), full disclosure |
 | **Constraint**            | Cost-benefit |

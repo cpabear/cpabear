@@ -480,6 +480,87 @@ Large stock dividends are recorded at par value, not market value. A stock split
 
 ---
 
+## Checking a Draft Statement of Changes in Equity Against Its Support {/* #checking-a-draft-statement-of-changes-in-equity-against-its-support */}
+
+On the exam, you may be given a draft statement of changes in stockholders' equity alongside board minutes, share ledgers, and investment schedules and asked to identify errors, prepare correcting journal entries, and recompute the ending balances. Check three things for every transaction: whether it belongs in equity at all, which column it affects, and whether any required reclassification or declaration was omitted.
+
+Polar Co. has \$1 par common stock, uses the cost method for treasury stock, and has a 25% income tax rate. At January 1, Year 2, it had 52,000 shares issued and 3,000 shares in treasury (bought at \$12 per share). A staff accountant prepared the following draft for Year 2:
+
+```statement
+Polar Co.
+Statement of Changes in Stockholders' Equity (Draft)
+Year Ended December 31, Year 2
+
+| Common Stock | APIC | Retained Earnings | AOCI | Treasury Stock | Total
+Balance, Jan. 1, Year 2 | $52,000 | $248,000 | $320,000 | $18,000 | $(36,000) | $602,000
+Net income | | | 140,000 | | | 140,000
+OCI: unrealized AFS gain (net of tax) | | | | 12,000 | | 12,000
+Reissuance of treasury stock | | | 5,000 | | 12,000 | 17,000
+5% stock dividend | 2,500 | | (2,500) | | | -
+| --- | --- | --- | --- | --- | ---
+Balance, Dec. 31, Year 2 | $54,500 | $248,000 | $462,500 | $30,000 | $(24,000) | $771,000
+===
+```
+
+Comparing the draft with the supporting records turns up four errors:
+
+1. **Treasury stock reissuance (April 10, Year 2).** Polar reissued 1,000 treasury shares (cost \$12 each) for \$17 per share (\$17,000 cash). The staff removed the \$12,000 cost from treasury stock but credited the \$5,000 excess over cost to retained earnings instead of APIC. Under the cost method, proceeds above cost always increase APIC, never retained earnings.
+2. **Small stock dividend (August 15, Year 2).** Polar declared and distributed a 5% stock dividend on the 50,000 shares then outstanding (52,000 issued minus 2,000 remaining in treasury = 50,000, so 2,500 new shares) when the market price was \$14 per share. The staff recorded the dividend at par (\$2,500) instead of fair value (2,500 × \$14 = \$35,000), leaving \$32,500 in retained earnings that belongs in APIC.
+3. **Omitted cash dividend declaration (December 20, Year 2).** Board minutes show a \$30,000 cash dividend declared on December 20, payable January 15, Year 3. The staff omitted it because no cash had been paid. Retained earnings decreases on the declaration date.
+4. **Omitted AOCI reclassification.** During Year 2, Polar sold available-for-sale (AFS) debt securities on which an \$8,000 pretax unrealized gain (\$6,000 net of 25% tax, with a \$2,000 deferred tax liability) had previously been recognized in OCI. Net income of \$140,000 properly includes the realized gain and its tax, and the \$12,000 unrealized gain in OCI is for other bonds still held at year-end, but the staff forgot to reclassify the realized gain out of AOCI, leaving the \$6,000 counted twice in equity.
+
+Polar records the four correcting entries as of December 31, Year 2:
+
+```journal
+Dec 31, Year 2 (1. Reclassify excess on treasury stock reissuance)
+Dr. Retained earnings[e]                 5,000
+    Cr. Additional paid-in capital[e]        5,000
+```
+
+```journal
+Dec 31, Year 2 (2. Adjust small stock dividend to fair value)
+Dr. Retained earnings[e]                32,500
+    Cr. Additional paid-in capital[e]       32,500
+```
+
+```journal
+Dec 31, Year 2 (3. Record declared cash dividend)
+Dr. Retained earnings[e]                30,000
+    Cr. Dividends payable[l]                30,000
+```
+
+```journal
+Dec 31, Year 2 (4. Reclassify realized AFS gain out of OCI and reverse DTL)
+Dr. OCI (reclassification adjustment)[oci]  8,000
+Dr. Deferred tax liability[l]               2,000
+    Cr. Fair value adjustment (AFS)[a]          8,000
+    Cr. Income tax benefit, OCI[oci]            2,000
+```
+
+The first two corrections move \$37,500 from retained earnings to APIC without changing total equity. The omitted dividend (\$30,000) and the omitted net-of-tax reclassification (\$6,000) reduce total equity by \$36,000, from \$771,000 to \$735,000:
+
+```statement
+Polar Co.
+Statement of Changes in Stockholders' Equity (Corrected)
+Year Ended December 31, Year 2
+
+| Common Stock | APIC | Retained Earnings | AOCI | Treasury Stock | Total
+Balance, Jan. 1, Year 2 | $52,000 | $248,000 | $320,000 | $18,000 | $(36,000) | $602,000
+Net income | | | 140,000 | | | 140,000
+OCI: unrealized AFS gain (net of tax) | | | | 12,000 | | 12,000
+OCI: reclassification of realized AFS gain (net of tax) | | | | (6,000) | | (6,000)
+Reissuance of treasury stock | | 5,000 | | | 12,000 | 17,000
+5% stock dividend | 2,500 | 32,500 | (35,000) | | | -
+Cash dividends declared | | | (30,000) | | | (30,000)
+| --- | --- | --- | --- | --- | ---
+Balance, Dec. 31, Year 2 | $54,500 | $285,500 | $395,000 | $24,000 | $(24,000) | $735,000
+===
+```
+
+Every column foots vertically to its December 31 balance, and the bottom row cross-foots to \$735,000 (\$54,500 + \$285,500 + \$395,000 + \$24,000 - \$24,000).
+
+---
+
 ## Practice Problem {/* #practice-problem */}
 
 Cub Entertainment provides the following information for the year ended December 31:

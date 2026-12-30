@@ -151,18 +151,18 @@ columns h=350 $
 - @x1 green End of Year 1 | ((@x1b 385000))
 text @xq Some of that $85,000 is new lamps, and __@xq2 some is just new prices__
 --- @ix
-# The __@ix0* price index__ tells them apart
+# The __@ix0* price index__ prices the whole pool twice
 [left 38]
 image price-list 1:1 w=460
 [right]
-table What the same lamp costs |
-- @ix3 In the base year | ((@ix3b=black $20))
-- @ix4 At the end of Year 1 | ((@ix4b=black $22))
-- @ix5 (total) Index: $22 over $20 | ((@ix1 1.10))
-text @ix6 So prices went up __@ix2* 10%__
+big @ix3 Double-extension formula
+eq @ix4 Current-year cost ÷ base-year cost | @ix5 = ((@ix1 1.10))
+list plain
+- @ix3b Price __@ix4b the entire ending pool__ both ways
+- @ix6 Across Polar Co.'s pool, prices rose __@ix2* 10%__
 ```
 
-That's easy enough with one kind of lamp. [gro] But a supermarket sells [tp] thousands of products, and each one would need [gro2] layers of its own. That's [ti1] thousands of layers. [pub] Publix uses [pub2] dollar-value LIFO for [pub3] 83% of its inventories. [idea] Here's the idea. [i1] LIFO by the unit has [i1b] a layer for every product, [i1c] and it counts [i1d] units. [i2] Dollar-value LIFO puts them [i2b] all in [ti2] one pool, [i2c] and measures it [i2d] in dollars. [prob] But dollars have a problem. Say Polar has hundreds of kinds of lamps now, [ag] and it changes to dollar-value LIFO. So we'll [ag2] start again at Year 1. [x0] Its pool starts out at $300,000. [x1] A year later, at the new prices, it's [x1b] $385,000. Does it have more lamps, or [ti3] did the prices go up? [xq] It's probably [xq2] some of each. [ix] The [ix0] price index can tell them apart. [ix3] Take a lamp that cost [ix3b] $20 in the base year. [ix4] Now it costs [ix4b] $22. [ix5] Divide the two, and the index is [ix1] 1.10. [ix6] So prices went up [ix2] 10%.
+That's easy enough with one kind of lamp. [gro] But a supermarket sells [tp] thousands of products, and each one would need [gro2] layers of its own. That's [ti1] thousands of layers. [pub] Publix uses [pub2] dollar-value LIFO for [pub3] 83% of its inventories. [idea] Here's the idea. [i1] LIFO by the unit has [i1b] a layer for every product, [i1c] and it counts [i1d] units. [i2] Dollar-value LIFO puts them [i2b] all in [ti2] one pool, [i2c] and measures it [i2d] in dollars. [prob] But dollars have a problem. Say Polar has hundreds of kinds of lamps now, [ag] and it changes to dollar-value LIFO. So we'll [ag2] start again at Year 1. [x0] Its pool starts out at $300,000. [x1] A year later, at the new prices, it's [x1b] $385,000. Does it have more lamps, or [ti3] did the prices go up? [xq] It's probably [xq2] some of each. [ix] The [ix0] price index tells them apart, and one lamp's price ratio isn't enough for a whole pool. [ix3] Companies use the double-extension formula: [ix3b] price [ix4b] the entire ending pool at current-year cost and at base-year cost. [ix4] Divide ending inventory at current-year cost by ending inventory at base-year cost. [ix5] Say that equals [ix1] 1.10 for Polar's pool. [ix6] Across the pool, prices rose [ix2] 10%. On the exam, you're usually given that index.
 
 ## Year 1, in three steps (one)
 
@@ -281,9 +281,10 @@ Year 3 is the one to be careful with. [u1] At year-end prices, the pool goes fro
 ```screen
 # The LIFO reserve is __@ti1 the gap__
 bridge h=430 $
-- @r0 (start) Year 3, at // year-end prices | ((@r0b=black 459000))
+- @r0 (start) Year 3, at // year-end cost | ((@r0b=black 459000))
 - @r1 LIFO // reserve | -115000
 - @r2 (total) At LIFO | ((@r2b=black 344000))
+small Assuming year-end current cost equals FIFO cost
 --- @pr2
 # Publix's gap is __@ti4 almost a billion dollars__
 logo publix
@@ -309,7 +310,7 @@ text @tx1 But if a company uses LIFO // __@tx2 on its tax return__, it must use 
 text @tx4 This is __@tx5* the LIFO conformity rule__
 ```
 
-[r0] Go back to the end of Year 3. At that day's prices, Polar's lamps were [r0b] $459,000. [r2] But on its balance sheet, they were [r2b] $344,000. [r1] The $115,000 between them is [ti1] the LIFO reserve. LIFO companies usually disclose it. [pr2] Take Publix. [pr4] It says that under FIFO, its inventories would be [pr3] $989 million higher, so its gap is [ti4] almost a billion dollars. [pr5] Add that back, and you can compare it with [pr6] a company that uses FIFO. [cg] The reserve also tells you about cost. [w1] A year earlier, Polar's was $65,000, [w2] and now it's $115,000. [w3] So in Year 3, LIFO put [w3b] $50,000 more into cost of goods sold than FIFO would have. [ti2] Use the change. [w4] The whole [w5] $115,000 built up over all three years. [tax] So why does anybody want LIFO? [tx0] Because when prices rise, less profit means [tx0b] less tax. [tx1] But there's a catch. If you use it [tx2] on your tax return, [ti3] you have to use it [tx3] in your financial statements, too. [tx4] That's [tx5] the LIFO conformity rule.
+[r0] Go back to the end of Year 3. Assuming year-end current cost equals FIFO cost, Polar's lamps under FIFO were [r0b] $459,000. [r2] But on its LIFO balance sheet, they were [r2b] $344,000. [r1] The $115,000 between them is [ti1] the LIFO reserve. LIFO companies usually disclose it. [pr2] Take Publix. [pr4] It says that under FIFO, its inventories would be [pr3] $989 million higher, so its gap is [ti4] almost a billion dollars. [pr5] Add that back, and you can compare it with [pr6] a company that uses FIFO. [cg] The reserve also tells you about cost. [w1] A year earlier, Polar's was $65,000, [w2] and now it's $115,000. [w3] So in Year 3, LIFO put [w3b] $50,000 more into cost of goods sold than FIFO would have. [ti2] Use the change. [w4] The whole [w5] $115,000 built up over all three years. [tax] So why does anybody want LIFO? [tx0] Because when prices rise, less profit means [tx0b] less tax. [tx1] But there's a catch. If you use it [tx2] on your tax return, [ti3] you have to use it [tx3] in your financial statements, too. [tx4] That's [tx5] the LIFO conformity rule.
 
 ## The whole thing on one screen (recap)
 
