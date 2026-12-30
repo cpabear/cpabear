@@ -64,6 +64,40 @@ What the videos may say about real companies, courts, and official figures. Each
 
 No published IRS Office of Professional Responsibility case about failing to tell a client of an error was found.
 
+## 1.3 Conflicts, fees, records, and written advice
+
+### The CPA who said that California is not in the United States: a fee tied to the refund (no logo)
+- What happened: From 1999, a CPA filed returns for clients who lived and worked in California. The returns called their pay "foreign earned income", on the claim that California was not part of the United States. The CPA charged a fee based on the refund that each client expected, and told IRS agents that it was a "little flat fee". The CPA pleaded guilty to a tax crime in 2009. In 2013, a judge disbarred the CPA from practice before the IRS.
+- What it shows: Under Circular 230, a fee based on the refund shown on an original return is a contingent fee, and it is banned. The judge listed the fee as a violation of its own (section 10.27), beside the false returns, the lack of due diligence, and the lie about the fee.
+- Figures: at least 52 returns, for tax years 1998 through 2002. Disbarred by a decision of March 1, 2013, effective April 1, 2013.
+- Quote, exact: "California was not part of the United States"
+- For the slide's source line: Office of Professional Responsibility, Complaint No. IRS 2012-00006, decision of March 1, 2013
+- Careful: The IRS blacked out the CPA's name, so say "a CPA" and "they". The CPA did not answer the complaint, so the facts count as admitted by default. The disbarment rests on many violations, not on the fee alone. The decision doesn't give the fee's percentage. It came before Ridgely v. Lew (2014), which the chapter already tells: that court stopped the IRS from enforcing the ban for refund claims filed after the original return and before an audit. These were original returns, and the ban on them is still in Circular 230.
+- Source: https://www.irs.gov/pub/opr-taxpros/2012-00006-decision-by-default-ocr-redacted-final.pdf (opened, yes); list with the effective date: https://www.irs.gov/tax-professionals/final-agency-decisions (opened, yes)
+
+### Nat King Cole's widow, her ex-husband, and one lawyer for both: a conflict of interest (no logo)
+- What happened: Nat King Cole's longtime lawyer kept working for his widow, Maria Cole, after the singer died. She married again in 1969, and divorced in 1978. The same lawyer represented both of them against the IRS over their taxes for the marriage years. Both were held liable. The ex-husband then said that the shared lawyer had never raised defenses that would have cut his bill, such as that he was an innocent spouse. In 1992, an appeals court sent the case back for a hearing on that.
+- What it shows: The conflict in the chapter's rule: representing one client may be directly adverse to another. What helps one spouse (innocent spouse relief) leaves the other with the bill. Under Circular 230, each client has to give informed consent, confirmed in writing.
+- Figures: He was held liable for $135,302 of tax and a $6,765 penalty for 1970, and together with her for more than $300,000 for 1971 through 1975.
+- Quote, exact: "By this time, the marriage was clearly over."
+- For the slide's source line: Devore v. Commissioner, federal appeals court (Ninth Circuit), 1992
+- Careful: The conflict is what he claimed. The court didn't find that he was harmed. It ordered a hearing on whether he was, and on whether he had a good reason for not hiring a lawyer of his own. We did not find how that ended. The case is about a lawyer in the Tax Court, not discipline under Circular 230, so say "the same conflict". A second lawyer joined in 1987, and the first died that year. Don't name the husband or the lawyer.
+- Source: https://static.case.law/f2d/963/cases/0280-01.json (963 F.2d 280, 9th Cir., May 6, 1992; opened, yes)
+
+### KPMG's opinion letters: written advice built on false facts (logo: kpmg)
+- What happened: From 1996 through 2003, KPMG sold tax shelters to wealthy people who wanted big losses on paper. Opinion letters said that the clients were investing. In August 2005, KPMG admitted that the letters were false and that the clients' aim was a tax loss. It agreed to pay $456 million.
+- What it shows: Written advice has to rest on reasonable facts. A practitioner can't rely on a client's statement that they know, or should know, is wrong.
+- Figures: $456 million, made of $100 million, $128 million, and $228 million. At least $11 billion of phony losses. At least $2.5 billion of tax evaded, "according to court papers".
+- Quote, exact: "false and fraudulent in numerous respects"
+- For the slide's source line: IRS news release IR-2005-83, August 29, 2005
+- Careful: This was a criminal case with a deferred prosecution agreement, not discipline under Circular 230, and today's written advice rule (section 10.37) came later. The charge would be dropped if KPMG kept the agreement, so never say "convicted". Speak of the firm only: the release says that the people charged are presumed innocent, and we didn't follow their cases. The quote is the release's words for what KPMG admitted. The $456 million wasn't for the letters alone: $100 million was for not registering the shelters. Other videos use KPMG for other facts.
+- Source: https://www.irs.gov/newsroom/kpmg-to-pay-456-million-for-criminal-violations (opened, yes)
+
+Swaps, checked, one line each:
+- A 94% fee: a practitioner charged $161,500 to prepare two amended returns that claimed refunds of $171,707 ($103,283 + $68,424), and the client hadn't paid it all, so the returns were never filed. The judge called the fee "unconscionable", and it counted though it was only charged. The CPA license and enrolled agent status had expired, yet more than 150 fee agreements claimed both. Disbarred effective June 15, 2018. Good for unconscionable fees and for misleading claims about oneself. https://www.irs.gov/pub/opr-taxpros/po70058-2014-00004-decision-on-2nd-appeal-redacted-final.pdf (opened, yes)
+- Ridgely v. Lew, 55 F. Supp. 3d 89 (D.D.C., July 16, 2014): already in the chapter. Quote: "the IRS lacks statutory authority to regulate the preparation and filing of Ordinary Refund Claims". https://static.case.law/f-supp-3d/55/cases/0089-01.json (opened, yes)
+- No case found for returning a client's records. None of the IRS's published decisions that we could search turns on it.
+
 ## 1.4 Preparer penalties
 ### The meals that were free (no logo)
 - What happened: A CPA who specialized in tax returns for ship crews deducted the cost of their meals. Their employers had given them the meals for free. In 2000, the Tax Court ruled against two of the CPA's clients. The CPA stopped for ocean crews for a while, then claimed it again, and claimed it for tugboat and barge crews too. In 2009, a federal appeals court upheld an order of 2007 that barred the CPA for good from preparing returns with that deduction, and made the CPA tell the clients that the advice was wrong.
@@ -90,6 +124,36 @@ No published IRS Office of Professional Responsibility case about failing to tel
 - Source: https://www.sec.gov/Archives/edgar/data/1528930/000117184319007928/exh_991.htm (opened, yes)
 
 Dropped: the 2007 suits over Jackson Hewitt franchises. The Justice Department's pages refuse automated requests, and the suits were settled, so nothing was decided.
+
+## 1.5 Who counts as a preparer
+
+### "Returns he never saw or touched": still the preparer (no logo)
+- What happened: A lawyer who was also a CPA, and a former IRS special agent, prepared the returns of three partnerships for 1979 through 1981. Each partner got a Schedule K-1 and copied one number from it, a big deduction, onto their own return. The IRS fined the lawyer as the preparer of the partners' returns. The lawyer said that you can't prepare returns that you never saw. In 1992, an appeals court said that you can.
+- What it shows: A nonsigning preparer. Whoever decides an entry that is a substantial portion of a return has prepared that part, whoever fills in the form. The rule for partnerships is still in the regulation: the K-1's entry has to be directly reflected on the partner's return, and be a substantial portion of it.
+- Figures: The partnerships paid $90,000, $80,000, and $86,250 (ours: $256,250 in all). The deductions rested on a cost of $21 million, of which only $250,000 had to be paid no matter what.
+- Quote, exact: "returns he never saw or touched"
+- For the slide's source line: Goulding v. United States, federal appeals court (Seventh Circuit), 1992
+- Careful: The quoted words are the court's summary of the lawyer's argument, not its holding. The payments were for work as the partnerships' lawyer. The penalty was for negligence, under an older version of section 6694, so don't state its amount as today's. Today's test for a nonsigning preparer leaves out an entry under $10,000, or one under $400,000 that is also under 20% of gross income (adjusted gross income for a person). The case used older, lower amounts. Don't name the lawyer aloud.
+- Source: https://static.case.law/f2d/957/cases/1420-01.json (957 F.2d 1420, 7th Cir., Mar. 18, 1992; opened, yes); today's rule: https://www.law.cornell.edu/cfr/text/26/301.7701-15 (paragraph (b)(3); opened, yes)
+
+### The ghost preparer who used to work at the IRS (no logo)
+- What happened: A former IRS employee ran a tax business in San Antonio. They prepared 61 false returns, for 13 clients and one undercover agent, and signed none of them. The returns showed business losses that weren't real, and the 13 clients didn't know. In January 2026, the IRS announced a sentence of 24 months in prison and a $150,000 fine.
+- What it shows: A ghost preparer is paid to prepare a return and doesn't sign it or give a PTIN, so the return looks as if the taxpayer did it. Being paid to prepare the whole return makes someone the signing preparer, whether they sign or not.
+- Figures: 61 returns for tax years 2016 through 2021; $579,682 of lost tax (ours: about $9,500 a return).
+- Quote, exact: "He made his fraud look like his clients prepared the returns"
+- For the slide's source line: IRS Criminal Investigation, news release, January 8, 2026
+- Careful: The prison sentence was for false returns, a crime, not for the missing signature. The small penalties for no signature and no PTIN are separate, and the release mentions none. The preparer pleaded guilty to one count; the 61 returns are "according to court documents". They left the IRS in 1996, long before these returns. Don't name them. The quote is an IRS agent's.
+- Source: https://www.irs.gov/compliance/criminal-investigation/former-irs-employee-sentenced-to-federal-prison-for-preparing-false-tax-returns (opened, yes)
+
+### Ernst & Whinney's "movable partitions": is an adviser a preparer? (logo: ey, the firm that it became part of)
+- What happened: In the early 1980s, the accounting firm Ernst & Whinney sold studies that looked for tax credits in new buildings. The credit was for equipment, not for the building. The IRS sued, and said that the studies called doors "movable partitions-wood" and a piece of roof "equipment support". The firm said that it only gave advice, and prepared no returns. In 1984, an appeals court let the case go on.
+- What it shows: Advice can make someone a preparer. If it goes straight to an entry on the return, and the entry is a substantial portion, the adviser may have prepared it. It has to be decided return by return.
+- Quote, exact: "Referring to a door (non-qualified property) as a "movable partition" is much like claiming six dependents instead of two."
+- For the slide's source line: United States v. Ernst & Whinney, federal appeals court (Eleventh Circuit), 1984
+- Careful: These are the IRS's claims, taken as true because the firm had asked to have the case thrown out. The court didn't decide that the firm was a preparer or did wrong, and we didn't find the outcome. Say "the IRS said". That tax credit is gone, repealed in 1986 (from memory, not checked). EY has another fact in 1.6, so leave this out if one firm twice in a unit is too much.
+- Source: https://static.case.law/f2d/735/cases/1296-01.json (735 F.2d 1296, 11th Cir., July 6, 1984; opened, yes)
+
+Swap, for "the software did it": a Houston preparer opened accounts for clients in tax software, so each client seemed to have filed alone. 14 months in prison, and $244,824 to be paid back. IRS release of October 30, 2026: https://www.irs.gov/compliance/criminal-investigation/ghost-preparer-sentenced-for-role-in-tax-return-scheme (opened, yes)
 
 ## 1.6 State boards: license, permit, and discipline
 ### Arthur Andersen loses its Texas license (no logo found)
@@ -392,6 +456,36 @@ No Section 7216 prosecution could be confirmed from a primary source.
 - Careful: A child was hurt, so no jokes. The court ordered a new trial and did not award money.
 - Source: https://static.case.law/ny/231/cases/0301-01.json (231 N.Y. 301; opened, yes)
 
+## 3.3 Who is bound? Six cases
+
+### The heckled Orioles pitcher: an employer and a thrown ball (logo: baltimore-orioles)
+- What happened: In September 1975, an Orioles pitcher warmed up in the bullpen at Fenway Park in Boston. Fans in the bleachers heckled him for three innings. He turned and threw the ball toward them at more than 80 miles an hour. It went through a wire fence and hit a fan. The trial judge ended the fan's claim that this was a battery. In 1981, an appeals court brought it back, against the pitcher and the team.
+- What it shows: Respondeat superior can reach an intentional act, if it is close enough to the job. Here a jury could find that the heckling was getting in the way of the pitcher's work, and that the throw was an answer to it. A throw to settle an old score would be the employee's own affair.
+- Figures: more than 80 miles an hour; an angle of 90 degrees from the way he had been throwing.
+- Quote, exact: "Constant heckling by fans at a baseball park would be, within the meaning of Miller, conduct."
+- For the slide's source line: Manning v. Grimsley, federal appeals court (First Circuit), 1981
+- Careful: The court ordered a new trial. It didn't hold the team liable, and we didn't find how it ended, so say "could be liable". A jury had already cleared both on negligence. The rule used is Massachusetts law. The quote needs its case (Miller), so telling it in our words may be better. Name neither the fan nor the pitcher.
+- Source: https://static.case.law/f2d/643/cases/0020-01.json (643 F.2d 20, 1st Cir., Feb. 27, 1981; opened, yes)
+
+### The fake furniture salesman: who creates apparent authority? (no logo)
+- What happened: In August 1956, a shopper in a New Jersey furniture store was helped by a tall man in a light gray suit. He took her order for bedroom furniture and $168.50 in cash. The furniture never came. The store had no record of the sale, and said that the man didn't work there. She won at first. In 1957, an appeals court took the win away, and gave her another chance on a different ground.
+- What it shows: Apparent authority comes from what the principal does, not from what the supposed agent says or does. But a store that carelessly lets an impostor act as its salesperson may not be allowed to deny it (agency by estoppel).
+- Figures: $168.50.
+- Quote, exact: "Assuredly the law cannot permit apparent authority to be established by the mere proof that a mountebank in fact exercised it."
+- For the slide's source line: Hoddeson v. Koos Bros., New Jersey appeals court, 1957
+- Careful: The court sent it back for a new trial. It didn't find that the store was careless, and we didn't find the outcome. A mountebank is a con artist, so say so. Don't name the shopper.
+- Source: https://static.case.law/nj-super/47/cases/0224-01.json (47 N.J. Super. 224, App. Div., Oct. 30, 1957; opened, yes)
+
+### The secret buyer of paving blocks: an undisclosed principal (no logo)
+- What happened: A paving company wanted asphalt blocks from a competitor, and thought that the competitor might not quote it a price. So it sent someone else to buy them in his own name. The blocks were bad, and the company sued. The seller said that it would never have sold to a competitor. In 1914, New York's highest court held the seller to the deal.
+- What it shows: An undisclosed principal can enforce the contract. The agent who signed in his own name is liable on it too, since the seller thought that it was dealing with him.
+- Quote, exact: "he is liable as principal to the same extent as if he had not been acting for another"
+- For the slide's source line: Kelly Asphalt Block Co. v. Barber Asphalt Paving Co., New York's highest court, 1914
+- Careful: The seller never asked who the buyer was, and nobody lied. The seller did know that the agent had an interest in the paving company's business. The court left open what happens if the agent had lied. The opinion is Judge Cardozo's. "He" in the quote is the agent. 3.2 has Disney's secret land buying in Florida, which shows the same idea, so keep this one short, or use the swap below.
+- Source: https://static.case.law/ny/211/cases/0068-01.json (211 N.Y. 68, Apr. 14, 1914; opened, yes)
+
+Swap, for detours and frolics: Clover v. Snowbird Ski Resort (Utah Supreme Court, 1991; logo Snowbird, new). In December 1985, a resort's chef skied up to check on a restaurant for his boss, took four more runs, then headed down to start his shift and hit another skier. The court let a jury decide whether he was back on the job. She was severely hurt, so no jokes. https://static.case.law/p2d/808/cases/1037-01.json (808 P.2d 1037; opened, yes). Riley v. Standard Oil, the spare under 3.2, is the other choice. We found no strong case with a company's independent contractor.
+
 ## 3.4 Offer and acceptance, by mail
 ### Pepsi and the Harrier jet (logo: pepsi)
 - What happened: In 1996, a Pepsi commercial offered prizes for Pepsi Points and ended with a fighter jet: "HARRIER FIGHTER 7,000,000 PEPSI POINTS". Points could also be bought for ten cents each. A man sent in 15 points, an order form, and a check for $700,008.50, and asked for the jet. Pepsi sent the check back. In 1999, a federal court in New York ruled for Pepsi, and in 2000 the appeals court agreed.
@@ -477,6 +571,37 @@ No Section 7216 prosecution could be confirmed from a primary source.
 - For the slide's source line: Leonard v. Pepsico, federal court in New York, 1999
 - Careful: One line at most, since 3.4 tells the story.
 - Source: as in 3.4 (opened, yes)
+
+## 3.7 Strangers with rights in the contract
+
+### The souvenir shop that sued the referee: an incidental beneficiary (no logo)
+- What happened: In March 1982, a referee called a late foul, and the free throws gave Purdue a last-minute win over Iowa in college basketball. A shop in Iowa City sold Iowa souvenirs, and the loss ended its hopes of selling champions' goods. It asked for $175,000 from the referee, partly as a beneficiary of the referee's contract with the Big Ten. In 1984, an Iowa court said no.
+- What it shows: Only an intended beneficiary can enforce a contract. A stranger who would have gained from it by chance is an incidental beneficiary, and has no rights.
+- Figures: $175,000, plus punitive damages.
+- Quote, exact: "Referees are in the business of applying rules for the carrying out of athletic contests, not in the work of creating a marketplace for others."
+- For the slide's source line: Bain v. Gillispie, Iowa Court of Appeals, 1984
+- Careful: The shop's claim was an answer to the referee's own suit over T-shirts that it sold about the referee. That suit wasn't decided here. The shirts showed a rope around the referee's neck, so leave them out. Nobody produced the contract: the court said "if a contract did exist". Don't say that the call was wrong. Name neither the referee nor the owners.
+- Source: https://static.case.law/nw2d/357/cases/0047-01.json (357 N.W.2d 47, Sept. 6, 1984; opened, yes)
+
+### The soda machines in the pizza shops: assignment and delegation (no logo)
+- What happened: Pizza shops in Maryland had contracts with a small company, Virginia Coffee Service, for cold drink machines in six places. In December 1967, a bigger company, Macke, bought Virginia's assets and took over the contracts. The shops tried to get out. They said that they had picked Virginia for its personal service. In 1970, Maryland's highest court said that the contracts moved to Macke.
+- What it shows: Rights can be assigned and duties delegated without the other side's consent, unless the duties are personal. Keeping a drink machine filled is not.
+- Figures: six contracts.
+- Quote, exact: "Rare genius and extraordinary skill are not transferable"
+- For the slide's source line: Macke Co. v. Pizza of Gaithersburg, Maryland's highest court, 1970
+- Careful: The quoted words come from an old California case that the court quotes, about a contract to grade a street in San Francisco. The same passage says "All painters do not paint portraits like Sir Joshua Reynolds". The contracts didn't forbid assignment. Macke bought the business and could do the work as well.
+- Source: https://static.case.law/md/259/cases/0479-01.json (259 Md. 479, Nov. 10, 1970; opened, yes)
+
+### The ice house across the road: parol evidence (no logo)
+- What happened: In the fall of 1923, a buyer liked a farm but not the ice house across the road. The sellers promised aloud to take it down by the next spring. The written contract, for $8,400, said nothing about it. The ice house stayed. In 1928, New York's highest court said that the promise couldn't be enforced.
+- What it shows: The parol evidence rule. Once the parties put their final deal in writing, an earlier oral promise that would naturally be in it is kept out.
+- Figures: $8,400.
+- Quote, exact: "She found the ice house objectionable."
+- For the slide's source line: Mitchill v. Lath, New York's highest court, 1928
+- Careful: The court accepted that the promise was made, so this isn't about lying. Two of the seven judges disagreed, on how the rule applies here. An oral promise that wouldn't naturally be in the writing can still come in. Don't name the buyer or the sellers.
+- Source: https://static.case.law/ny/247/cases/0377-01.json (247 N.Y. 377, Feb. 14, 1928; opened, yes)
+
+Swap, a sports contract that could be assigned: Munchak Corp. v. Cunningham (4th Cir., 1972). The basketball star Billy Cunningham signed with the Carolina Cougars. The team was sold, and he said that his contract couldn't be handed to the new owner without his consent. The court said that it could: the contract barred a move to another club, not a new owner of the same one. It is an exception to the rule that personal services can't be assigned, so it takes more explaining than the drink machines. The main fight was about other things. https://static.case.law/f2d/457/cases/0721-01.json (457 F.2d 721; opened, yes)
 
 ## 3.8 When a contract is finished
 ### The Gap and its rent in 2020 (logo: gap)
@@ -607,6 +732,36 @@ Dropped: Twitter v. Musk (it never came to a decision, and it is about a living 
 - For the slide's source line: Denny v. Ford Motor Co., New York Court of Appeals, 1995
 - Careful: The driver was badly hurt: no jokes, and do not name her aloud. The judges were split.
 - Source: https://static.case.law/ny-2d/87/cases/0248-01.json (87 N.Y.2d 248; opened, yes)
+
+## 3.13 What a seller or a buyer can do about a breach
+
+### McDonald's and the cash register that kept failing: adequate assurance (logo: mcdonalds)
+- What happened: In 1968, McDonald's tried AMF's new computerized cash register in its busiest restaurant, and 23 more were ordered. The first one kept breaking down, and it was taken out in April 1969. McDonald's asked AMF to hold off making the rest until the two agreed on how reliable they had to be. AMF's offer would have let each register fail for 90 hours a year. McDonald's canceled. In 1976, an appeals court said that it could.
+- What it shows: With reasonable grounds for insecurity, a party can demand adequate assurance of performance. If none comes in a reasonable time (at most 30 days), the other side has repudiated, and the buyer can cancel.
+- Figures: 23 registers (16 for McDonald's own restaurants and 7 for its licensees); 90 hours a year; $20,385.28 for the first one.
+- Quote, exact: "McDonald's clearly had "reasonable grounds for insecurity""
+- For the slide's source line: AMF v. McDonald's, federal appeals court (Seventh Circuit), 1976
+- Careful: The Code says that the demand should be in writing. McDonald's never wrote one, and the court excused it because AMF plainly understood. Teach "in writing" for the exam. The first one had never worked well, even before the 23 were ordered, so don't say that it started to fail later. Seven of the 23 were licensees' orders. Other videos use McDonald's for other facts (a sapphire in 3.1, coffee in 8.4).
+- Source: https://static.case.law/f2d/536/cases/1167-01.json (536 F.2d 1167, 7th Cir., June 22, 1976; opened, yes)
+
+### The boat that sold twice: a lost-volume seller (no logo)
+- What happened: Two buyers ordered a new boat from a dealer and put down $4,250. Six days later, their lawyer called it off. About four months later, the dealer sold the same boat to someone else for the same price. The buyers wanted their deposit back, since the dealer seemed to have lost nothing. In 1972, New York's highest court let the dealer keep its lost profit.
+- What it shows: A lost-volume seller. A dealer that can get all the boats it can sell would have made two sales, not one. Contract price less resale price gives $0, so the Code gives it the profit on the lost sale instead.
+- Figures: price $12,587.40; lost profit $2,579 + incidental costs $674 = $3,253 kept; $4,250 - $3,253 = $997 returned (ours).
+- Quote, exact: "the dealer would have made two sales instead of one"
+- For the slide's source line: Neri v. Retail Marine Corp., New York's highest court, 1972
+- Careful: They canceled because one of them faced surgery, so no jokes, and no need to say it. The quoted words come from a law professor's example about cars, which the court quotes. The rule needs a seller with enough supply, not a one-of-a-kind item. The court refused the dealer's $1,250 of lawyer's fees. The chapter's table of a seller's remedies doesn't name this measure, so add it there if the video tells it.
+- Source: https://static.case.law/ny-2d/30/cases/0393-01.json (30 N.Y.2d 393, June 1, 1972; opened, yes)
+
+### Lettuce at 9 cents a pound: a buyer covers (no logo)
+- What happened: A California grower agreed to sell a buyer 14 truckloads of lettuce a week at 9 cents a pound. In the spring of 1991, the price of lettuce shot up. The grower stopped delivering and sold to others, for an extra profit of $800,000 or more. The buyer bought lettuce on the open market, and sued for the difference. In 1995, a California appeals court let it have all of it.
+- What it shows: Cover. A buyer can buy substitute goods in good faith and recover the cost of cover less the contract price. It doesn't matter that the buyer passed most of the extra cost on to its own customers.
+- Figures: $655,960.22 of damages, less $233,000 that the buyer owed for lettuce it had already received = $422,960.22. The grower's profit was "between $800,000 and $1.1 million".
+- For the slide's source line: KGM Harvesting Co. v. Fresh Network, California appeals court, 1995
+- Careful: The lettuce went to a company that shreds it for Burger King, Taco Bell, and Pizza Hut. That is a nice detail, but those chains weren't in the case, so show no logos. The buyer had passed on all but $70,000 of its extra cost. The grower didn't have too little lettuce: it sold elsewhere for more.
+- Source: https://static.case.law/cal-app-4th/36/cases/0376-01.json (36 Cal. App. 4th 376, June 30, 1995; opened, yes)
+
+No case found for stopping goods in transit. Rejection has none of its own here either.
 
 ## 4.1 Co-sureties
 ### Own 20% and you usually sign: the SBA's guarantee (no logo)
@@ -937,6 +1092,35 @@ Amazon and Whole Foods: dropped. Amazon says that goodwill is "generally not ded
 
 No company fits.
 
+## 6.7 Three years of capital losses
+
+### She claimed her worthless stock in two years, and got neither (no logo)
+- What happened: In 1929 an investor paid $32,440 for 1,100 shares of Hartman Corporation, which sold furniture, carpets, and household goods. Receivers took it over in 1932, and it stopped operating in May 1933. She and other stockholders sued its directors. She claimed the loss for 1934. The IRS said that the stock was not worthless in 1934. The lawsuit was settled in 1937, and her share was $12,500. So she claimed the rest of her cost, $19,940, for 1937. The IRS said no again: this time, the stock was already worthless before 1937. In 1945 the Supreme Court agreed with the IRS.
+- What it shows: a worthless stock is a loss of one year only, the year it became worthless. That is a question of fact, and what the owner believed does not decide it. A company that has stopped, with debts far above its assets, is the kind of fact that counts.
+- Figures: $32,440 cost; $12,500 settlement; $32,440 - $12,500 = $19,940 claimed for 1937 (the opinion's own subtraction). In 1934 the receivers reported claims of $707,430.67 against $39,593.13 in cash. She had claimed $32,302 for 1934.
+- Quote, exact: "a flexible, practical one, varying according to the circumstances of each case" (the standard for the year of the loss)
+- For the slide's source line: Boehm v. Commissioner, U.S. Supreme Court, 1945
+- Careful: Say "an investor" or "a stockholder". The Court did not say which earlier year was right, only that it was not 1937. She did not appeal the 1934 answer, as far as the opinion shows. The law was an older one: it does not show today's rule that the stock counts as sold on the last day of the year, or that the loss is a capital loss. The question "which year?" is the same today. Today's law gives 7 years, not 3, to claim a refund for a worthless security or a bad debt (26 U.S.C. 6511(d)(1), opened), which would help somebody who picked the wrong year.
+- Source: https://static.case.law/us/326/cases/0287-01.json (326 U.S. 287; opened, yes) and https://www.law.cornell.edu/uscode/text/26/6511 (opened, yes)
+
+### Five "loans" to family and friends, and no bad debt (no logo)
+- What happened: On a 2010 return, a bridge and tunnel worker deducted five nonbusiness bad debts: loans to a daughter, a son, a brother, and two friends. There were no loan papers for the family, and no letters asking for the money back. One friend had signed a note, but it was dated March 28, 2011, after the tax year was over, and it said that the friend "will be borrowing" the money. In 2015 the Tax Court allowed none of the five.
+- What it shows: a bad debt needs a real debt first. Money given to family is presumed to be a gift, unless you can show that you expected to be repaid and meant to collect. Then the debt has to be wholly worthless in that year.
+- Figures: daughter $5,000, son $2,000, brother $4,000, friends $6,500 and $3,400. Ours: $20,900 in all, $11,000 of it to family.
+- Quote, exact: "A transfer between family members is presumed for tax purposes to be a gift."
+- For the slide's source line: Boneparte v. Commissioner, U.S. Tax Court, 2015 (T.C. Memo. 2015-128)
+- Careful: Name nobody: "a bridge and tunnel worker". The note was for $7,000, and the deduction was $6,500, so do not say that they match. The friend was paying the money back in 2011, by the bank records. The presumption is about family, not friends; for the friends, the taxpayer simply did not prove a debt. The rest of the case is about gambling losses. The decision was entered in August 2015, and the docket lists no notice of appeal. The rule still stands.
+- Source: dawson.ustaxcourt.gov, docket 2452-14, opinion of July 13, 2015 (opened, yes)
+
+### Spare: he paid to save his job, he said (no logo)
+- What happened: The president and 44% owner of a family construction company worked there six to eight hours a week for $12,000 a year. In 1962 the company bid too low on two projects, could not finish them, and later went into receivership. He had to pay its bonding company $162,104.57, and he lost $158,814.49 that he had lent the company. He deducted the loans as a nonbusiness bad debt and the payment to the bonding company as a business bad debt. He said that he had promised it only to protect his job. In 1972 the Supreme Court ruled for the government.
+- What it shows: a bad debt is a business bad debt only when the main ("dominant") reason for it was the person's business, or job. An owner who props up his own company is mostly protecting an investment, so the debt is nonbusiness: a short-term capital loss, with the $3,000 limit.
+- Figures: about $162,000 and $159,000; a $12,000 salary; $38,900 paid for his shares.
+- Quote, exact: "the taxpayer's explanation falls of its own weight"
+- For the slide's source line: United States v. Generes, U.S. Supreme Court, 1972
+- Careful: Say "the president of a family construction company". He had won before a jury and on appeal, and the Supreme Court reversed. Only the $162,104.57 was in dispute. The rule still stands. (The page has a curly apostrophe in the quote.)
+- Source: https://static.case.law/us/405/cases/0093-01.json (405 U.S. 93; opened, yes)
+
 ## 6.8 Selling a home
 
 ### $250,000, then and now (an official figure, no logo)
@@ -993,6 +1177,34 @@ No company fits.
 - Careful: It was a forecast, so say "expected". The release gives the law as the reason, and never says "bonus depreciation". So use Amazon if the voice needs that link.
 - Source: https://sec.gov/Archives/edgar/data/732717/000073271725000076/t-2qx2025exhibit991.htm (opened, yes)
 
+## 7.3 When fourth-quarter purchases change the year
+
+### The $22 million plane that flew on December 30 (no logo)
+- What happened: On December 30, 2003, an insurance salesman took ownership of a $22 million Bombardier Challenger jet in Portland, Oregon. The same day he flew in it to Seattle, to Chicago, and back. A few days later the plane went to a plant in Illinois for a conference table and bigger screens, which took until the end of January 2004. He deducted almost $11.2 million of bonus depreciation for 2003. The IRS said: 2004. In 2013 the Tax Court agreed with the IRS, because he had testified that his business needed the table and the screens.
+- What it shows: property counts in the year it is placed in service, which means ready and available for the job it was bought for. Paying for it, owning it, or even flying it once is not enough. The same date decides which quarter it falls in for the 40% test.
+- Figures: $22 million price; almost $11.2 million deducted; screens from 17 to 20 inches; more than $500,000 for the work, as quoted.
+- Quote, exact: "We have to figure out what exactly it means to put a plane "in service.""
+- For the slide's source line: Brown v. Commissioner, U.S. Tax Court, 2013 (T.C. Memo. 2013-275)
+- Careful: Say "an insurance salesman". The IRS agreed that he could take the deduction for 2004, so the fight was over the year alone. The court rejected a fraud penalty on this deduction and upheld the 20% penalty for a substantial understatement. Leave out the other issues in the file, which were settled. Do not say what the flights were for: the court doubted part of it. The deduction was the 50% bonus depreciation of 2003; bonus is 100% now for property acquired after January 19, 2025, and "placed in service" is the same question. The case is about bonus depreciation, not the mid-quarter convention. It turned on his own words at the trial, so do not say that any later work on an asset moves its date. The docket lists a decision agreed on in January 2018, and no notice of appeal.
+- Source: dawson.ustaxcourt.gov, docket 1097-07, opinion of December 3, 2013 (opened, yes)
+
+### After September 11, the IRS switched the 40% test off (no logo)
+- What happened: After the attacks of September 11, 2001, many businesses could not buy equipment and put it to use when they had planned to. Bought in the last quarter instead, it could trip the 40% test, and the IRS heard that some would rather put off the purchase. In November 2001 the IRS let businesses whose third quarter included that day use the half-year convention for the whole year. They wrote "Election Pursuant to Notice 2001-70" across the top of Form 4562. A second notice soon gave the choice to those whose fourth quarter included the day too.
+- What it shows: more than 40% of the year's basis in the last three months changes the convention for all of the year's personal property, not only for the late purchases. The test is so well known that businesses plan around it.
+- Quote, exact: "Many taxpayers time the acquisition and placing in service of property within a taxable year to avoid application of the mid-quarter convention."
+- For the slide's source line: IRS Notice 2001-70 (November 2001) and Notice 2001-74
+- Careful: That relief was for the tax year that included September 11, 2001, only. Nothing like it applies in an ordinary year. Keep the tone plain. The notice names no company.
+- Source: https://www.irs.gov/pub/irs-drop/n-01-70.pdf and https://www.irs.gov/pub/irs-drop/n-01-74.pdf (both opened, yes)
+
+### Spare: two stores with full shelves and no customers (no logo; Stine's would be new)
+- What happened: Stine sells home building materials in Louisiana. On December 31, 2008, two of its new stores were built. Their certificates of occupancy let it put in shelves, racks, and goods, but not customers, and the stores were not open. The IRS said that the buildings were not in service in 2008, and asked for $2,164,486 of tax. In 2015 a federal judge ruled for Stine.
+- What it shows: "placed in service" means ready for its job, not open for business.
+- Figures: two stores; $2,164,486.
+- Quote, exact: "whether a building is open for business is of no moment"
+- For the slide's source line: Stine, LLC v. United States, federal court in western Louisiana, 2015
+- Careful: One trial judge, on motions, with no trial. The IRS announced in 2017 that it does not agree and will not follow the case elsewhere (Internal Revenue Bulletin 2017-15). The 50% deduction was for the area hit by the 2005 hurricanes, and is gone. A store building is 39-year real property, which is left out of the 40% test and uses the mid-month convention: use this case for "placed in service" only. Pairs well with the plane: used but not ready, and ready but not used.
+- Source: https://cases.justia.com/federal/district-courts/louisiana/lawdce/2:2013cv03224/134839/43/0.pdf and https://www.irs.gov/irb/2017-15_IRB (both opened, yes)
+
 ## 7.4 A car used for work and for home
 
 ### The Broadway star who kept no records (no logo)
@@ -1017,6 +1229,27 @@ No company fits.
 - Careful: Many pages still show only the 72.5 cents. The chapter on depreciation doesn't teach this rate, so it is a side note at most. The rate already includes depreciation, so nobody takes both. The rate for 2027 wasn't out on December 28, 2026.
 - Source: https://www.irs.gov/tax-professionals/standard-mileage-rates (opened, yes)
 
+## 7.5 Amortize it over 15 years, or not at all
+
+### The Milwaukee Brewers: 149 players and a franchise (logo: milwaukee-brewers)
+- What happened: On April 1, 1970, Bud Selig's group bought the Seattle Pilots, a bankrupt baseball team, for $10.8 million. Six days later the team played its first game as the Milwaukee Brewers. The contract put $10.2 million on the 149 players, $500,000 on the franchise, and $100,000 on equipment and supplies. The players' contracts could be written off over five years. The franchise could not be written off at all, because nobody could say how long it would last. The IRS said that the players were worth zero. In 1984 a federal appeals court let the $10.2 million stand.
+- What it shows: why Section 197 exists. Before 1993, a buyer could amortize an intangible only if it had a life that could be measured, so every purchase was a fight over how much was goodwill. Now goodwill, franchises, licenses, customer lists, and covenants bought with a business all take the same 15 years, and the split among them matters much less.
+- Figures: $10.2 million + $0.5 million + $0.1 million = $10.8 million. Ours: $10.2 million over 5 years is about $2 million a year. Under today's 15 years, players and franchise together ($10.7 million) would be about $713,000 a year.
+- Quote, exact: "You take $500,000 here and $500,000 there, and pretty soon you are talking about real money." (a footnote, on the franchise's share). Also: "There should be joy somewhere in Milwaukee"
+- For the slide's source line: Selig v. United States, federal appeals court in Chicago, 1984
+- Careful: The old law, before Section 197 (1993). Section 197 at first left out sports franchises and what came with them; a law of October 2004 took that exception away, for teams bought after October 22, 2004 (notes to 26 U.S.C. 197, opened). Say "would be" for today's figures. Bud Selig is a public figure (he was the plaintiff, and an owner of the team), so the name is fine. The court did not say that the split was the true one, only that the trial judge had not clearly erred. Show no team logo as if the team endorsed anything.
+- Source: https://static.case.law/f2d/740/cases/0572-01.json (740 F.2d 572) and https://www.law.cornell.edu/uscode/text/26/197 (both opened, yes)
+
+### A one-year promise, written off over 15 (no logo)
+- What happened: In 2002 one of the founders of Recovery Group, a consulting firm, left. The firm bought back the founder's 23% of the stock for $255,908, and paid $400,000 more for a promise not to compete for one year. It deducted the $400,000 over those twelve months. The IRS said 15 years. The Tax Court and, in 2011, the federal appeals court in Boston agreed.
+- What it shows: a covenant not to compete made with the purchase of a business, or of a share in one, takes 15 years, even if the promise runs out after one.
+- Figures: $400,000 / 15 = $26,667 a year, which is what the IRS allowed for 2003. For 2002 it allowed $11,111: five months, August to December ($26,667 x 5/12).
+- For the slide's source line: Recovery Group, Inc. v. Commissioner, federal appeals court in Boston, 2011
+- Careful: Say "one of its founders". The argument in court was whether 23% of the stock was enough for the rule; the court said that any stock is. The law is the same today.
+- Source: https://static.case.law/f3d/652/cases/0122-01.json (652 F.3d 122; opened, yes)
+
+Not looked for further: a case on research costs under Sections 174 and 174A. The rules of 2025 are too new for one.
+
 ## 7.6 Simulation: review a depreciation schedule
 
 ### Waste Management's garbage trucks (logo: wm)
@@ -1026,6 +1259,19 @@ No company fits.
 - For the slide's source line: SEC release 2002-44, March 2002
 - Careful: Say "the SEC said". Name no person. Four of them settled in 2005 without admitting or denying it. The $1.7 billion is for everything, not only for the trucks. These were the company's financial statements, not its tax return: under MACRS there's no salvage value, and nobody picks the years. The company is called WM today, and this is from the 1990s, so say "in the 1990s". One or two sentences in the hook is enough, since the simulation has a lot to do.
 - Source: https://www.sec.gov/newsroom/press-releases/2002-44-waste-management-founder-five-other-former-top-officers-sued-massive-fraud (opened, yes) and https://www.sec.gov/enforcement-litigation/litigation-releases/lr-19351 (opened, yes)
+
+## 7.7 Clear the messages on a depreciation schedule
+
+**No real case.** What was found is about the tax law, not about a schedule and its messages, and the made-up client's invoices will do the work.
+
+### Spare, only if the script wants one line on "allowed or allowable" (no logo)
+- What happened: A hotel company wrote off its carpets and equipment too fast for eleven years, and the IRS let the returns stand. In 1938 the IRS slowed the rates down and took all of the old depreciation off the basis. The hotel wanted some of it back, because for six of those years it had losses and the extra depreciation had saved it no tax. In 1943 the Supreme Court said no.
+- What it shows: last year's depreciation comes off the basis, whether or not it was the right amount, and a year that was skipped comes off too.
+- Figures: carpets 15% a year became 8%, other equipment 10% became 5%.
+- Quote, exact: "the depreciation basis is reduced by the amount "allowable" each year whether or not it is claimed"
+- For the slide's source line: Virginian Hotel Corp. v. Helvering, U.S. Supreme Court, 1943
+- Careful: Use the quote and not the hotel's result. Congress has since changed the part about years with no tax benefit: depreciation above the allowable amount now comes off the basis only so far as it saved tax, and never less than the allowable amount (26 U.S.C. 1016(a)(2), opened). It says nothing about Form 3115 or an amended return.
+- Source: https://static.case.law/us/319/cases/0523-01.json (319 U.S. 523) and https://www.law.cornell.edu/uscode/text/26/1016 (both opened, yes)
 
 ## 8.1 Wages and fringe benefits
 
@@ -1401,6 +1647,56 @@ No company fits.
 - Careful: the $100,000 and $150,000 of the phaseout are not indexed.
 - Source: https://www.irs.gov/pub/irs-pdf/p4801.pdf (opened, yes)
 
+## 9.10 When losses are bigger than income
+
+### A loss from 1999, deducted in 2014, and no proof (no logo)
+- What happened: A CPA in Miami, who also ran restaurants, reported losses of about $1.5 million for 1999 and $0.4 million for 2000. She carried them on, year after year. On her 2008 return, the amount carried on was about $5.7 million. For 2014 she deducted $4.2 million, and for 2015 $4.1 million, and reported no tax. When the IRS challenged it, she relied mostly on her old returns and her own worksheets. In 2022 the Tax Court allowed nothing, and an appeals court agreed in 2024.
+- What it shows: a net operating loss is carried until it is used, and has to be proved in the year that you use it: how big the loss was, and how much of it the years between used up. A return that shows it is not proof, and neither is an old audit that changed nothing. Keep the records as long as the loss lasts.
+- Figures: $1,498,512 + $371,663 = $1,870,175 from the two years; $5,747,514 on the 2008 return; $4,220,639 deducted for 2014 and $4,149,326 for 2015. Tax owed $21,477 and $18,864, and 20% penalties of $4,295 and $3,773. Rounded for a slide: 1.5 + 0.4 = 1.9.
+- Quote, exact: "The tax return signed under penalties of perjury is merely a statement of the petitioner's claim." (the appeals court, quoting an older Tax Court case; the page has a curly apostrophe)
+- For the slide's source line: Amos v. Commissioner, U.S. Tax Court, 2022; affirmed by the federal appeals court in Atlanta, 2024
+- Careful: Say "a CPA in Miami", and do not name the restaurant chain, which had nothing to do with it. The courts did not find that the losses never happened, or why the amount grew: she did not prove it. These losses are from before 2018, so the 80% limit does not apply to them, and they would have run out after 20 years. A loss from 2018 or later has no end date and is limited to 80%, which makes the records matter for longer. The appeals court's opinion is unpublished.
+- Source: dawson.ustaxcourt.gov, docket 4331-18, opinion of November 10, 2022 (T.C. Memo. 2022-109), and https://media.ca11.uscourts.gov/opinions/unpub/files/202310532.pdf (both opened, yes)
+
+### How many people carry a loss (no logo)
+- What happened: On returns for 2023, about 1 million people deducted a net operating loss from another year, about $156 billion in all. About 46,000 had to add back an excess business loss, about $67 billion.
+- What it shows: the two steps of the lesson at work. The excess business loss limit catches few people with very big losses (about $1.4 million each), and what it adds back becomes a net operating loss for the next year. The net operating loss deduction is far more common.
+- Figures: 1,019,019 returns and $156,376,479 thousand (Schedule 1, line 8a); 46,343 returns and $66,921,564 thousand (line 8p). Ours: about $153,000 a return, and about $1.44 million a return.
+- For the slide's source line: IRS Publication 4801, tax year 2023
+- Careful: Estimates from a sample: say "about". 9.8 uses the same publication for the number of Forms 461 (46,256 with an excess loss), almost the same count from another form, so give the dollars as the news, and not the count. "Returns", not "people", to be exact. The limit has changed since 2023: the threshold went down for 2026 under the law of July 2025. The average is not typical, since a few huge losses pull it up.
+- Source: https://www.irs.gov/pub/irs-pdf/p4801.pdf (opened, yes)
+
+## 9.11 Vacation homes and hobbies
+
+### The Palm Springs home that the Bolton method is named for (no logo)
+- What happened: In 1976 a couple rented out their vacation home in Palm Springs, California, for 91 days, used it for 30, and left it empty for 244. The rent was $2,700. Interest and property taxes were $3,475, and upkeep was $2,693. The IRS put 91/121 of the interest and taxes against the rent, which left almost nothing for upkeep. The couple used 91/365, since interest and taxes run every day of the year. The Tax Court in 1981, and an appeals court in 1982, agreed with the couple.
+- What it shows: the order of deductions for a home that is also a residence. Interest and taxes come off the rent first, then upkeep, then depreciation, and never below zero. A smaller share of interest and taxes leaves more room for the rest, and the interest and taxes that are left can go on Schedule A.
+- Figures: 91 + 30 + 244 = 365. IRS: 91/121 is about 75%, $2,606 of interest and taxes, so $2,700 - $2,606 = $94 of room for upkeep. The couple: 91/365 is about 25%, $868, so $2,700 - $868 = $1,832 of room. The tax in dispute was $859.
+- Quote, exact: "exasperatingly convoluted provisions" (the Tax Court, on Section 280A)
+- For the slide's source line: Bolton v. Commissioner, U.S. Tax Court, 1981; affirmed by the federal appeals court in San Francisco, 1982
+- Careful: Say "a couple"; "the Bolton method" is the usual name and is fine. The IRS has kept its own way: Publication 527 for 2025 still divides expenses by the days of each use, which is the 91/121 kind of share, and does not mention the case. So say "the IRS's way and the courts' way". The chapter does not teach the method yet, or name it. Upkeep itself is split by 91/121 under both (75% of $2,693 is $2,020, of which $1,832 fit). The appeals court's opinion says "80 days" of personal use, a slip: the Tax Court's 30 is right, and so adds up. Limits on Schedule A for interest and taxes are different today. The rule still stands.
+- Source: https://static.case.law/tc/77/cases/0104-01.json (77 T.C. 104) and https://static.case.law/f2d/694/cases/0556-01.json (694 F.2d 556), and https://www.irs.gov/pub/irs-pdf/p527.pdf (all opened, yes)
+
+### Meetings at home, for up to $3,000 a month (no logo)
+- What happened: Three owners of a group of gyms in Louisiana had their company rent their own homes for its monthly business meetings. Each home was rented for fewer than 15 days a year, so the owners left the rent out of their income. The company deducted $290,900 over three years. In 2023 the Tax Court said that a fair rent was $500 a meeting, and allowed $16,500.
+- What it shows: the rule on fewer than 15 days leaves the rent out of the owner's income. It does not make any price a business expense for the one who pays.
+- Figures: $96,400 for 2015, $113,500 for 2016, and $81,000 for 2017 = $290,900. Allowed: $6,000 + $6,000 + $4,500 = $16,500 (the sums are ours).
+- Quote, exact: "$500 allowed per month is actually generous"
+- For the slide's source line: Sinopoli v. Commissioner, U.S. Tax Court, 2023 (T.C. Memo. 2023-105)
+- Careful: Say "the owners of a group of gyms". The gyms were Planet Fitness franchises: do not show or name the chain, which was not in the case (FAR's Planet Fitness entry is about something else). The court did not say that the owners had to report the rent. What they lost was the company's deduction, which raised their own income because it was an S corporation. The IRS asked for no penalties.
+- Source: https://bradfordtaxinstitute.com/Endnotes/TC_Memo_2023-105.pdf (a copy of the court's opinion; opened, yes)
+
+### Augusta in Masters week (no logo)
+- What happened: Each April the Masters golf tournament fills Augusta, Georgia, and people there rent out their homes for the week. In 2019, the suggested price for a five-bedroom house was $9,000 to $11,000. A home that is rented for fewer than 15 days in the year, and is also the owner's residence, brings no taxable income at all. People call it the Augusta rule.
+- What it shows: the 14-day rule works both ways. The rent is not income, and the costs of renting are not deductible.
+- Figures: $9,000 to $11,000 a week (2019, five bedrooms); up to $25,000 for eight to ten bedrooms.
+- Quote, exact: "don't report any of the rental income and don't deduct any expenses as rental expenses" (IRS Topic 415)
+- For the slide's source line: IRS Topic no. 415; prices from the Tax Foundation, April 2019
+- Careful: The story that Augusta's homeowners got Congress to write the rule is a legend. The Tax Foundation itself says "legend has it", and nothing official was found for it, so say "the story goes" or leave it out. The rule came with the Tax Reform Act of 1976, for the whole country. The prices are 2019's and only suggested ones, from the Masters Housing Bureau. Fewer than 15 days means 14 at most. The owner must also use the home as a residence. Show no Masters logo. State tax may differ.
+- Source: https://www.irs.gov/taxtopics/tc415, https://www.law.cornell.edu/uscode/text/26/280A, and https://taxfoundation.org/blog/augusta-exemption-masters-tax-rental-income/ (all opened, yes)
+
+For hobbies, nothing new: 6.9 has the Stuller horses, and a fourth story here would crowd the lesson.
+
 ## 10.1 How the tax is stacked
 
 ### The first Form 1040, for 1913 (no logo)
@@ -1489,6 +1785,47 @@ No company fits.
 - Source: https://www.irs.gov/pub/irs-pdf/p55b.pdf (opened, yes)
 - No case, and none is needed.
 
+## 10.7 Match the return to its W-2s and 1099s
+
+### What goes unreported when nobody sends a form (no logo)
+- What happened: The IRS estimates how much income people leave off or get wrong, by how well it can see it. Wages, which have a Form W-2 and withholding: 1%. Income with "substantial" information reporting but no withholding: 6%. Income with little or no information reporting, such as a sole proprietor's: 55%.
+- What it shows: why a reviewer ticks every W-2 and 1099 to the return first, and then asks about the income that came with no form.
+- Figures: 1%, 6%, and 55% of the income, tax years 2014 to 2016.
+- Quote, exact: "compliance is higher when amounts are subject to information reporting and even higher when also subject to withholding"
+- For the slide's source line: IRS Publication 5869 (October 2024)
+- Careful: Estimates, for 2014 to 2016, and percentages of income, not of people. "Misreported" covers mistakes as well as cheating. A fourth group (some information reporting) is in the IRS's chart, and its figure was not read: do not call these three the whole list. Look for a newer edition before recording.
+- Source: https://www.irs.gov/pub/irs-pdf/p5869.pdf and https://www.irs.gov/pub/irs-pdf/p5364.pdf (both opened, yes)
+
+### 4.5 billion forms, and almost a million cases (no logo)
+- What happened: In fiscal year 2025 the IRS received about 4.5 billion information returns. Its Automated Underreporter Program compares them with people's returns. It closed about 987,000 cases in which it had sent a notice, and assessed about $5.9 billion more in tax and interest.
+- What it shows: the IRS compares the forms with the return, item by item. A form that you missed can come back later as a notice (the CP2000 of the chapter), with interest.
+- Figures: 4,474,519,835 forms, 93.9% of them electronic; 987,460 cases; $5,897,835 thousand; 1,428 full-time positions. Ours: about $6,000 a case.
+- For the slide's source line: IRS Data Book, 2025, Table 3-8
+- Careful: Fiscal year 2025 (October 2024 to September 2025), and the cases are about earlier years' returns. The table does not name the CP2000. The $6,000 is an average over all of the closed cases, and includes interest. 10.6 uses Table 3-9 (math errors) of the same book: another table and another program.
+- Source: https://www.irs.gov/pub/irs-pdf/p55b.pdf (opened, yes)
+
+### The painter and the wrong 1099 (no logo)
+- What happened: A house painter in El Paso reported $10,800 from one contractor for 1984. The contractor's Form 1099 said $35,305. The painter agreed that some had been missed, $3,125, and no more. The contractor could show checks for $13,925, and said that the rest was cash, with nothing to prove it. The IRS taxed the painter on the whole gap, because of the form. In 1991 a federal appeals court said that the form alone was not enough.
+- What it shows: an information return can be wrong. When it does not match, find out which one is right: ask for a corrected form, report the right amount, and keep the proof.
+- Figures: $35,305 - $10,800 = $24,505, the gap. $10,800 + $3,125 = $13,925, exactly the checks. $35,305 - $13,925 = $21,380 said to be cash.
+- Quote, exact: "In this case we find that the notice of deficiency lacks any "ligaments of fact.""
+- For the slide's source line: Portillo v. Commissioner, federal appeals court in New Orleans, 1991
+- Careful: Say "a house painter". Do not say that the contractor lied: the court said only that the IRS had not checked. Do not make it sound like a 1099 can be ignored. The painter still had $3,125 to add, and lost on $7,462 of supplies with no invoices, with a negligence penalty on that. One appeals court (Texas, Louisiana, Mississippi). Congress later wrote a rule of its own: in court, if a taxpayer reasonably disputes a form and has cooperated fully, the IRS must bring more than the form (26 U.S.C. 6201(d), opened).
+- Source: https://static.case.law/f2d/932/cases/1128-01.json (932 F.2d 1128) and https://www.law.cornell.edu/uscode/text/26/6201 (both opened, yes)
+
+## 10.8 Check the losses on a draft return
+
+### "I used tax software" (no logo)
+- What happened: A man in California took $125,000 out of his IRAs in 1993 and reported $13,400 of it. The return also left out a gain of $64,054 on the sale of a home, took some deductions twice, and deducted $11,000 for buying a horse. He said that the return was complicated, and that he had used tax software. In 2000 the Tax Court upheld a penalty for negligence on the errors that he had admitted.
+- What it shows: software checks what was typed in, and not whether it is right or complete. No messages does not mean no mistakes. A reviewer goes back to the documents.
+- Figures: $125,000 taken out, $13,400 reported. The horse: $11,000 deducted, and $393 of depreciation allowed in its place.
+- Quote, exact: "Tax preparation software is only as good as the information one puts into it."
+- For the slide's source line: Bunney v. Commissioner, U.S. Tax Court, 2000
+- Careful: Say "a man". The case is about income and deductions, not about losses, so use it for the software messages and not for the loss rules. He had moved $111,600 to his former wife for her share of their house, and argued that half of the IRA money was hers: he lost on the tax, but there was no penalty on that half. So do not say that he hid the IRA money. The penalty rule still stands.
+- Source: https://static.case.law/tc/114/cases/0259-01.json (114 T.C. 259; opened, yes)
+
+For the losses themselves, no real case: the draft return's own lines are better.
+
 ## 11.1 Permanent or temporary
 
 ### Facebook's $5 billion FTC settlement, the gap that never closes (logo: facebook)
@@ -1507,6 +1844,28 @@ No company fits.
 - For the slide's source line: Delta Air Lines, Form 10-K for 2025
 - Careful: these are deferred tax liabilities before deferred tax assets are taken off. The net amount was $3,443 million. The $7.8 billion is tax, not depreciation.
 - Source: https://www.sec.gov/Archives/edgar/data/27904/000002790426000013/R85.htm  (opened, yes)
+
+## 11.2 Differences that take a second look
+
+### Tesla's $78 million options: a small cost in the books, a huge one for tax (logo: tesla)
+- What happened: In 2012, Tesla gave its chief executive a ten-part option award. The books valued it once, at $78.1 million, on the day it was granted. Tesla's stock then soared. In 2021, the year before the options were to expire, the chief executive exercised most of them. The stock was then worth about $23.5 billion more than the price paid for it.
+- What it shows: The books expense an option at its fair value on the grant date and never look back. The tax side looks at the spread on the day of exercise. When the stock soars, the two never meet, and the extra tax benefit gets a line of its own in the tax note: Tesla's 2021 tax rate reconciliation shows $7.1 billion of excess tax benefits from stock pay.
+- Figures: Grant-date fair value $78,110,730, for 5,274,901 options at $31.17 a share (26,374,505 options after a later 5-for-1 split). Exercised in 2021: 22,862,050 shares, with a "value realized on exercise" of $23,452,910,176, more than 300 times the grant value (ours). Tesla's 2021 tax note, in millions: tax at 21% $1,332; excess tax benefits from stock-based compensation $(7,123); increase in the valuation allowance $6,165; total tax expense $699.
+- Quote, exact: "Excess tax benefits related to stock based compensation"
+- For the slide's source line: Tesla, 2013 proxy statement; Form 10-K/A and Form 10-K for 2021
+- Careful: Never say "Tesla deducted $23.5 billion". The filings don't give the deduction for this award, and they don't call the 2012 options nonqualified (a later proxy does so for the 2018 award). The $7.1 billion covers all employees' stock pay, not only the chief executive's. It is an amount of tax, not a deduction. Most of it did not cut the 2021 tax expense: the loss carryforwards that it made were mostly offset by the valuation allowance, so show the $6,165 beside it, or don't show the $699. The $78.1 million is for all ten parts, of which nine had vested, and 22.9 million of the 26.4 million options were exercised in 2021. Section 162(m) caps deductions for top executives' pay. Under today's rules it can apply to option gains as well (our knowledge; not checked at a source here), so don't use this as an example of what a company could deduct for a chief executive in 2027. Other videos use Tesla for other facts (FAR 2.11, 2.14, 4.1, AUD 13.2).
+- Source: https://ir.tesla.com/_flysystem/s3/sec/000119312513158904/d506419ddef14a.html (2013 proxy; opened, yes); https://ir.tesla.com/_flysystem/s3/sec/000156459022016871/tsla-10ka_20211231-gen.pdf (10-K/A for 2021, option exercises; opened, yes); https://www.sec.gov/Archives/edgar/data/1318605/000095017022000796/R106.htm (10-K for 2021, rate reconciliation; opened, yes)
+
+### Berkshire Hathaway: $212 billion of gains in the books, and none taxed yet (logo: berkshire-hathaway)
+- What happened: At the end of 2025, Berkshire's stocks had cost $85.4 billion and were worth $297.8 billion. The $212.4 billion of growth is already in its books. The tax waits until it sells, so the balance sheet carries a deferred tax liability for it.
+- What it shows: Investments at fair value: unrealized gains go into book income each year, and taxable income gets them only on a sale. The difference is temporary, and it makes a deferred tax liability.
+- Figures: In millions, December 31, 2025: cost basis $85,389 + net unrealized gains $212,389 = fair value $297,778. Deferred tax liability for investments, "including unrealized appreciation": $48,411 of $96,874 in all, or half (ours). One stock to show alone, from the chairman's letter: Coca-Cola, cost $1,299 million, market value $27,964 million.
+- Quote, exact: "Investments, including unrealized appreciation"
+- For the slide's source line: Berkshire Hathaway, 2025 annual report, notes on equity securities and income taxes
+- Careful: The $48.4 billion covers all of its investments, not only these stocks, and it is not a bill that is due. The cost basis is the books' figure; the report doesn't give the tax basis. Don't use American Express: Berkshire owns 22.1% of it and still carries it at fair value, which confuses the 20% rule. Same company, other facts: REG 11.7 has its Coca-Cola dividends, FAR 6.7 Occidental, and FAR 12.7 the 2017 tax cut.
+- Source: https://www.berkshirehathaway.com/2025ar/2025ar.pdf (opened, yes)
+
+For equity method earnings against dividends, FAR 6.6 already tells Coca-Cola's ($2,031 million of equity income, $993 million of dividends). For goodwill that is never deductible, `reg/cases.md` 6.5 has Microsoft and LinkedIn as a simpler choice that could be taken over.
 
 ## 11.3 From book income to taxable income: Schedule M-1
 
@@ -1527,6 +1886,34 @@ No company fits.
 - For the slide's source line: Amazon, Form 10-K for 2018
 - Careful: as above. Use one of the two years, not both.
 - Source: https://www.sec.gov/Archives/edgar/data/1018724/000101872419000004/R17.htm  (opened, yes)
+
+## 11.4 Find the differences in a trial balance
+
+### The Kentucky Derby's gala: one account, and what it was spent on (logo: churchill-downs)
+- What happened: Churchill Downs runs the Kentucky Derby. In 1994 and 1995 it deducted the full cost of its "Sport of Kings" gala, a winner's party, and a press tent with coffee and donuts. Its argument: we sell entertainment, so this is our product. The IRS allowed half. In 2002, an appeals court agreed with the IRS.
+- What it shows: The account's name doesn't decide. You look at what the money bought. The guests hadn't paid, and the public couldn't buy a ticket, so it was entertainment, and part of the cost is a permanent difference.
+- Figures: 1994 Derby events: gala $114,375 + winner's party $17,500 = $131,875. 1995: gala $85,571 + press tent $7,803 = $93,374. Half of the 1994 amount is $65,937.50 (ours).
+- For the slide's source line: Churchill Downs, Inc. v. Commissioner, 6th Cir., 2002
+- Careful: The law has changed, which is worth a line. Then, entertainment was 50% deductible. Since 2018, it is 0%, and only food and drink bought or billed apart from it can still be 50%. So say "half, under the law then". The appeals court affirmed the Tax Court. Leave out the case's Breeders' Cup events: the total printed in the opinion doesn't match its items.
+- Source: https://static.case.law/f3d/307/cases/0423-01.json (307 F.3d 423, October 8, 2002; opened, yes)
+
+### AAA's yearly dues: cash received, not yet earned (logo: aaa)
+- What happened: Members of the American Automobile Association paid a year's dues in advance. For 1952 and 1953, AAA put in income only the months that fell in each year, as good accounting said to, on its books and on its return. The Supreme Court agreed with the IRS: for tax, the dues counted when the cash came in. AAA couldn't know when, or if, a member would call.
+- What it shows: Deferred revenue. When you see the account, ask when the return takes the cash. The books and the return can both be right and still differ.
+- Figures: Tax years 1952 and 1953. Five justices to four.
+- Quote, exact: "such services are rendered solely upon a member's demand"
+- For the slide's source line: American Automobile Association v. United States, U.S. Supreme Court, 1961
+- Careful: Old law, so tell it as where the rule comes from. Today an accrual taxpayer can elect to put off part of an advance payment, by one year at most (section 451(c), which the chapter teaches). And membership organizations such as AAA got an election of their own to spread prepaid dues (section 456), so don't say that AAA pays tax this way now. "Couldn't know when, or if" is our wording of the Court's point.
+- Source: https://static.case.law/us/367/cases/0687-01.json (367 U.S. 687, June 19, 1961; opened, yes); section 456: https://www.law.cornell.edu/uscode/text/26/456 (opened, yes)
+
+### The toolmaker's spare parts: an estimate needs support (no logo)
+- What happened: In 1964, Thor Power Tool wrote down some 44,000 spare parts and other items, most of them to scrap value, because it thought it had too many. It kept them on the shelf and kept selling them at full price. The write-down was fine for the books. In 1979, the Supreme Court refused it on the return. The IRS had allowed Thor's write-down of other goods, which it scrapped or sold at reduced prices.
+- What it shows: The books take estimates. The return wants an event: a sale, a scrapping, a write-off. The same case cut back Thor's addition to its bad debt reserve.
+- Figures: Write-down refused: $22,090 + $744,030 + $160,832 = $926,952. Write-down allowed for goods scrapped or sold cheaply: about $3 million.
+- Quote, exact: "The primary goal of the income tax system, in contrast, is the equitable collection of revenue"
+- For the slide's source line: Thor Power Tool Co. v. Commissioner, U.S. Supreme Court, 1979
+- Careful: The inventory rule still stands. The bad debt part is old law: the reserve method it argued about is gone for most taxpayers, and only specific write-offs count now, as the chapter says. Inventory isn't in the chapter's trial balance table, so use this for the idea, or as a spare.
+- Source: https://static.case.law/us/439/cases/0522-01.json (439 U.S. 522, January 16, 1979, unanimous; opened, yes)
 
 ## 11.5 Simulation: review a draft Schedule M-1
 
@@ -1707,9 +2094,43 @@ None. Nothing real is short enough to help here. If a line is wanted, point back
 - Careful: the filing says "subject to some possible exceptions".
 - Source: as above  (opened, yes)
 
+## 12.6 When partnership debt changes a partner's basis
+
+### The Chicago Cubs: a 5% partner with most of the debt (logo: chicago-cubs)
+- What happened: In 2009, Tribune put the Chicago Cubs into a new partnership with the Ricketts family. Tribune kept 5% and the family had 95%. The partnership borrowed, and paid Tribune $705 million in cash. Tribune guaranteed the debt. Its Schedule K-1 gave it 5% of the ordinary (nonrecourse) debt, but all of the debt it had guaranteed. In 2021, the Tax Court accepted that for the $425 million from the banks. That part of the cash wasn't taxed.
+- What it shows: Two ways to share debt. Nonrecourse debt follows profits: 5% and 95%. Recourse debt goes to the partner who bears the loss if the partnership can't pay, here the guarantor. A share of debt counts as cash put in, so it can cover cash taken out.
+- Figures: Bank (senior) debt $425,000,000 + the family's loan $248,750,000 = $673,750,000, all on Tribune's K-1 as recourse. Nonrecourse: Tribune $6,143,915 and the family $116,734,376, which is exactly 5% and 95% (ours). Cash paid to Tribune on the closing date: $704,872,594 (later adjusted).
+- Quote, exact: "the fact that having to fulfill that guaranty is remote is not sufficient to disregard it"
+- For the slide's source line: Tribune Media Co. v. Commissioner, T.C. Memo. 2021-122
+- Careful: **On appeal, so say "the Tax Court held" and "both sides appealed".** The case was argued in the Seventh Circuit on February 15, 2024. The report for September 30, 2026 of Nexstar, which bought Tribune in 2019, still expects a ruling "in the fourth quarter of 2026 or the first half of 2027". Check again before the video is recorded. Tribune lost on the family's $248.75 million: the court called it equity, not debt, so only the bank debt counted. The K-1 is what the partnership reported, not what the court approved in full. The case is about the disguised sale rules (section 707), which the lesson doesn't teach: both sides agreed that it was one, and the court refused the exception for the part of the cash that came from the family's loan. So use it for who gets the share of debt, and don't say that the deal was tax free. (The Tax Court's final decision, in October 2022, still found no tax due for 2009, by the company's account.) The guaranty was of collection, not of payment. The section 752 regulations on guaranties have been tightened since 2009 (our knowledge; not checked at a source here).
+- Source: https://tpcases.com/wp-content/uploads/US-Tax-Court-TC-MEMO-2021-122.htm (a full copy of the opinion, October 26, 2021; opened, yes); status of the appeal: https://www.sec.gov/Archives/edgar/data/1142417/000119312526449939/R19.htm (Nexstar, 10-Q for September 30, 2026, note 10; opened, yes); the 2022 decision: https://www.nexstar.tv/wp-content/uploads/2026/05/NXST-2025-Annual-Report.pdf (opened, yes)
+
+### Enterprise Products: new owners join, and the old ones "receive" cash (logo: enterprise-products)
+- What happened: Enterprise runs pipelines, and it is a partnership with units that trade on the New York Stock Exchange. Its 2026 filing warns its owners: when it issues new units, each old owner's share of the debt shrinks, and the law treats that as cash paid to them. No cash moves.
+- What it shows: The lesson's new-partner step, in a real document. A smaller share of the partnership's liabilities is a deemed cash distribution. It lowers basis, and it is taxed only if it is more than the basis.
+- Figures: none in the passage.
+- Quote, exact: "A decrease in a unitholder's percentage interest in us because of our issuance of additional common units will decrease his share of our nonrecourse liabilities, and thus will result in a corresponding deemed distribution of cash."
+- For the slide's source line: Enterprise Products Partners, Form S-3, August 21, 2026
+- Careful: The quote is long, so show its end alone: "a corresponding deemed distribution of cash". It is a warning about what can happen, not a report that someone was taxed. This is the same company as in REG 12.2, 12.4, and 12.5, with another fact, and a fourth video may be too many.
+- Source: https://www.sec.gov/Archives/edgar/data/0001061219/000119312526361233/d150739ds3.htm (opened, yes)
+
+Not used: Commissioner v. Tufts is told in TCP 7.6. Crane v. Commissioner was about one owner, not a partner.
+
 ## 12.7 Simulation: review a draft Form 1065
 
 None. Nothing real is short enough to help here.
+
+## 12.8 Clear the messages on a draft Form 1065
+
+No real case: a draft return's messages stay between the preparer and the software, and we found no public story of one. One set of IRS figures could open the lesson or close it.
+
+### What an unfinished Form 1065 costs (no logo)
+- What happened: For tax year 2024, the IRS counted 4.7 million partnership returns with 32.5 million partners. About 96% were filed electronically. A partnership pays no income tax on its profit, but a late return costs money for each partner, each month. So does a return that leaves out required information.
+- What it shows: Why a message that blocks e-filing has to be cleared before the due date.
+- Figures: 4,747,894 returns and 32,480,282 partners for 2024. 4,556,392 e-filed, or 96% (ours). For a return due in 2027, $260 for each partner, for each month or part of a month, up to 12 months. For Grizzly Partners' three partners: $780 a month (ours).
+- For the slide's source line: IRS Publication 5035 (December 2026); Rev. Proc. 2025-32; section 6698
+- Careful: The chapter's questions say "assume the late filing penalty is $250". The real amount for 2026 returns is $260, so either keep the lesson's figure as an assumption or name the source. The penalty isn't due with reasonable cause. The IRS counts are estimates from a sample, so say "about". REG 9.7 already tells how many K-1s there are.
+- Source: https://www.irs.gov/pub/irs-pdf/p5035.pdf (opened, yes); https://www.irs.gov/pub/irs-soi/soi-a-copa-id2602.pdf (opened, yes); https://www.irs.gov/pub/irs-drop/rp-25-32.pdf (section .55; opened, yes); https://www.law.cornell.edu/uscode/text/26/6698 (opened, yes)
 
 ## 12.9 How an LLC is taxed
 
@@ -1766,6 +2187,18 @@ Google LLC was dropped: only press reports, not a filing, turned up for its chan
 
 None. No real case is as simple as the video's own example.
 
+## 13.4 Separately stated or not? Twenty items
+
+No real case: a classification drill has no story, and we didn't find a well-known fight over one item. These IRS figures could go beside a few of the twenty cards.
+
+### What S corporations really put on Schedule K (no logo)
+- What happened: For tax year 2023, the IRS counted 5.4 million S corporation returns, and which lines of Schedule K they used. Nearly all had ordinary business income or loss. About one in five also passed through interest, about one in five gifts to charity, and about one in nine a Section 179 deduction.
+- What it shows: Everything that isn't separately stated lands in one line, which nearly every return has. The separately stated items are the ones that owners have to treat by their own limits.
+- Figures: 5,440,879 returns. Ordinary business income or loss 5,211,556 (96%). Interest 1,144,013 (21%). Charitable contributions 1,170,984 (22%), $13.2 billion. Section 179 598,437 (11%), $52.1 billion. Net section 1231 gain or loss 240,889 (4%). Nondeductible expenses 2,955,391 (54%). Percentages are ours.
+- For the slide's source line: IRS, Publication 5108 (September 2026), S corporation returns for tax year 2023
+- Careful: Estimates from a sample, so "about". Counts are returns with an amount on the line. For partnerships, the figures are for another year (2024, Publication 5035): 4,747,894 returns; ordinary business income or loss 2,700,508 (57%); rental real estate 2,142,487 (45%); guaranteed payments 291,616 (6%), a line that S corporations don't have. If both are shown, give both years.
+- Source: https://www.irs.gov/pub/irs-pdf/p5108.pdf (opened, yes); https://www.irs.gov/pub/irs-pdf/p5035.pdf (opened, yes)
+
 ## 13.5 Stock basis, in order
 
 ### What shareholders find hardest (no logo)
@@ -1786,6 +2219,25 @@ None. No real case is as simple as the video's own example.
 - For the slide's source line: Maloof v. Commissioner, federal appeals court in Cincinnati, 2006
 - Careful: a private person in a published opinion. Say no more about him than this, and "the owner" is better than the name except in the source line. One older case (Selfe, 1985) went the other way on unusual facts. The chapter follows the general rule. "Tax" here means the deficiencies that the court upheld.
 - Source: https://www.opn.ca6.uscourts.gov/opinions.pdf/06a0278p-06.pdf  (opened, yes, read in full)
+
+## 13.7 A shareholder's basis over three years
+
+### Two owners who lent on December 31 and were repaid on January 3 (no logo)
+- What happened: Two owners of an Alabama S corporation had no stock basis at all. In 1997, each lent it $500,000, with no written note. Losses in 1997 and 1998 used up that basis. In January 1999, the company paid the loans back. On December 31, 1999, each lent $800,000, and was repaid on January 3, 2000. On December 29, 2000, each lent $1.1 million. The IRS taxed the repayments. In 2005, the Tax Court ruled for the owners: on an open account, a year's loans and repayments are added up at the end of the year.
+- What it shows: The lesson's three years, for real. Losses go against debt basis once stock basis is zero. A repayment of a loan with reduced basis is gain. And a loan on open account is one running balance, at least up to a limit.
+- Figures: One owner, as the IRS worked it out. Loan $500,000 - 1997 loss $203,002 - 1998 loss $296,998 = $0 of basis, so the $500,000 repayment is all gain. Next loan $800,000 - 1999 loss $413,944 = $386,056 of basis, so the $800,000 repayment has $413,944 of gain. Under the court's way, neither was gain.
+- Quote, exact: "the advances in 1999 and 2000 shielded petitioners from the realization of gain upon the repayments during those years"
+- For the slide's source line: Brooks v. Commissioner, T.C. Memo. 2005-204
+- Careful: **The rule changed because of this case, so it isn't a plan for 2027.** Since a 2008 regulation (T.D. 9428, which names Brooks), only a balance of $25,000 or less at the end of the year is open account debt. Above that, from the next year on, the loan is treated like one with a written note, and December's loan can't cover January's repayment. Don't name the owners; one had died before the decision. They held 51% and 49%, and the figures here are for the 51% owner. Under the court's way, less basis was left for the 1999 loss: the owners claimed $300,000 of it. The opinion says "gain" and we saw nothing in it on capital or ordinary. The older rule for loans that are separate is Cornelius v. Commissioner (5th Cir. 1974), which Brooks describes; we didn't open Cornelius itself. REG 9.8, 13.5, and 13.6 have other basis cases.
+- Source: https://law.onecle.com/tax/2005/br2ooks.tcm.wpd01.html through wpd17.html (the opinion, a page at a time, filed August 25, 2005; opened, yes); https://www.govinfo.gov/content/pkg/FR-2008-10-20/pdf/E8-24926.pdf (the 2008 regulation; opened, yes); current text: https://www.ecfr.gov/current/title-26/section-1.1367-2 (read through eCFR's data service, as of December 1, 2026; opened, yes)
+
+### How often owners are paid back (no logo; a figure, only if the script wants one line)
+- What happened: For tax year 2023, about 154,000 S corporation returns reported repayments of loans from shareholders.
+- What it shows: The repayment line is on Schedule K (line 16e) for a reason: the owner has to check the loan's basis.
+- Figures: 153,877 returns, about 3% of 5,440,879 (ours). $13.55 billion, or about $88,000 a return on average (ours).
+- For the slide's source line: IRS, Publication 5108 (September 2026), tax year 2023
+- Careful: Estimates from a sample. The figure doesn't say how many of those loans had reduced basis.
+- Source: https://www.irs.gov/pub/irs-pdf/p5108.pdf (opened, yes)
 
 ## 13.8 The accumulated adjustments account and distributions
 

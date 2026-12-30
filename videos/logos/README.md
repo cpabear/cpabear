@@ -18,6 +18,7 @@ The note beside a logo in the textbook names its owner: the build reads it from 
 |---|---|---|
 | `1-800-flowers.svg` | 1-800-Flowers.com | logotyp.us |
 | `3m.svg` | 3M | logotyp.us |
+| `aaa.svg` | AAA (American Automobile Association) | logotyp.us |
 | `aarp.svg` | AARP | aarp.org |
 | `adelphia.svg` | Adelphia Communications (gone since 2006) | worldvectorlogo.com |
 | `adm.svg` | ADM (Archer-Daniels-Midland) | Wikimedia Commons |
@@ -34,6 +35,7 @@ The note beside a logo in the textbook names its owner: the build reads it from 
 | `asda.svg` | Asda | The Simple Icons set, in the color it gives for the company |
 | `att.svg` | AT&T | logotyp.us |
 | `aws.svg` | Amazon Web Services | The SVG Logos set (gilbarbara/logos) |
+| `baltimore-orioles.svg` | Baltimore Orioles | logotyp.us |
 | `bank-of-america.svg` | Bank of America | logotyp.us |
 | `bdo.svg` | BDO USA | bdo.com, without the word "USA" at its right |
 | `bed-bath-beyond.svg` | Bed Bath & Beyond | logotyp.us |
@@ -48,8 +50,10 @@ The note beside a logo in the textbook names its owner: the build reads it from 
 | `charles-schwab.svg` | Charles Schwab | logotyp.us |
 | `charter.svg` | Charter Communications | logotyp.us |
 | `chevron.svg` | Chevron | logotyp.us |
+| `chicago-cubs.svg` | Chicago Cubs | logotyp.us |
 | `chipotle.svg` | Chipotle Mexican Grill | logotyp.us |
 | `chrysler.svg` | Chrysler (Stellantis) | logotyp.us |
+| `churchill-downs.svg` | Churchill Downs | worldvectorlogo.com |
 | `cintas.svg` | Cintas | Wikimedia Commons |
 | `cisco.svg` | Cisco | logotyp.us |
 | `citigroup.svg` | Citi (Citigroup) | logotyp.us |
@@ -149,6 +153,7 @@ The note beside a logo in the textbook names its owner: the build reads it from 
 | `meta.svg` | Meta | The SVG Logos set (gilbarbara/logos) |
 | `mgm-resorts.svg` | MGM Resorts International | companieslogo.com |
 | `microsoft.svg` | Microsoft | The SVG Logos set (gilbarbara/logos) |
+| `milwaukee-brewers.svg` | Milwaukee Brewers | logotyp.us |
 | `moma.svg` | The Museum of Modern Art | logotyp.us |
 | `mondelez.svg` | Mondelez International | logotyp.us |
 | `monsanto.svg` | Monsanto (Bayer) | Wikipedia |
