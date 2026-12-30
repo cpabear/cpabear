@@ -14,6 +14,14 @@
   background: var(--line);
 }
 
+/* More space under the line that ends an example than over its label, where
+   there is room for it. An example right after another keeps close to it. */
+@media (min-width: 997px) {
+  .example:not(:has(+ .example)) {
+    margin-bottom: 5em;
+  }
+}
+
 /* The label of an example right after another ends the first one too. */
 .example:has(+ .example)::after {
   display: none;
