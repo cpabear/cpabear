@@ -9,10 +9,10 @@
   margin-bottom: 0;
 }
 
-/* The picture grows with the reader's text size, and takes about a quarter of
+/* The picture grows with the reader's text size, and takes about a fifth of
    a column that is too narrow for that, as on a phone or beside Ask AI. */
 .beside > img {
-  --size: min(1em, 2.75cqi);
+  --size: min(1em, 3.25cqi);
   float: right;
   width: calc(var(--wide) * var(--size));
   height: auto;

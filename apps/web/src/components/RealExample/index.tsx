@@ -35,9 +35,10 @@ function Note({ owner }: { owner: string }): ReactNode {
 /**
  * An example about a real company: a label on a line that fades out, as over a
  * practice question, what the example shows, the companies' logos in a row
- * under it, the paragraphs that tell it, and a line that ends it. A chapter
- * writes <RealExample logos="costco" title="..."> around the paragraphs, and
- * plugins/remark-real-examples.ts finds the logos' files, sizes, and owners.
+ * under it, the paragraphs that tell it, and more space than usual to end it.
+ * A chapter writes <RealExample logos="costco" title="..."> around the
+ * paragraphs, and plugins/remark-real-examples.ts finds the logos' files,
+ * sizes, and owners.
  *
  * Each logo has a note beside it. The paragraphs name each company, so a
  * screen reader skips the logos themselves.

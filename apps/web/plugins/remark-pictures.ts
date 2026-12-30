@@ -36,9 +36,9 @@ export const PICTURE_TAG = /^<Picture name="([^"]*)" \/>$/gm;
 
 /** How much room a picture takes, in square ems, and the most that it may be
  *  wide and tall, in ems. */
-const ROOM = 75;
-const WIDEST = 9.5;
-const TALLEST = 9;
+const ROOM = 38;
+const WIDEST = 7;
+const TALLEST = 6.5;
 /** How many words of the chapter's text stand beside an em of picture, on a
  *  desktop, and the part of a picture's height that text has to fill. */
 const WORDS = 8;
