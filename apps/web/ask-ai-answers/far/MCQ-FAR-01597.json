@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01597",
+  "hash": "6be6c83a761d",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01597.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is ($50,000), because Polar has finished its work on the Year 1 plans, so the whole cut in their estimated commissions belongs in Year 2's revenue.\n\n**($50,000).** This is the answer: $200,000 for the plans sold in Year 2, less $250,000. Negative revenue looks strange, but it only says that the bad news about old sales was bigger than the year's new sales.\n\n**$0.** This nets the two amounts and then stops at zero. There is no such floor. If Polar reported $0, $50,000 of the cut would appear nowhere, and its asset for the commissions would be too high.\n\n**$150,000.** This spreads the $250,000 over the five years of the plans, $50,000 a year, and subtracts one year of it. The plans run for five years, but Polar's job ended when each customer signed up. Spreading works only when the seller still has something to do.\n\n**$200,000.** This keeps the cut out of Year 2, as if Year 1 had been wrong. Year 1's estimate used the facts available then. New information led to the lower amount, so it is a change in estimate, and Year 1's statements stand.\n\nIt is also tempting to call the $250,000 a credit loss. It is not one: no customer has failed to pay what it owes. Polar expects to be entitled to less, which is a matter of price and so of revenue.",
+      "followups": [
+        "What entry records the $250,000 cut?",
+        "What if Polar had known the facts in Year 1?",
+        "How does the constraint limit these commissions at first?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01597.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens when an estimate of the price changes after the work is finished.\n\nSome sellers finish their work long before they know what they will be paid. A commission that depends on how long a customer stays is an example. The seller recognizes revenue when it does the work, at its best estimate, held down by the constraint so that a significant reversal is unlikely.\n\nLater the estimate moves. Where the change goes depends on one thing: how much of the work is done.\n\n- **All done:** the whole change is revenue, or a reduction of revenue, in the period of the change.\n- **Partly done:** the part for finished work is recognized now, and the rest follows the remaining work.\n\nNothing puts a floor under the reduction. If the cut on old sales is larger than the revenue on new ones, the line is negative.\n\nTwo neighbors are easy to confuse with this. An **error** exists when the seller ignored facts it had, and it is corrected by restating the earlier year. A **credit loss** exists when a customer cannot pay an amount it owes, and it is an expense. Polar has neither. New information changed what it expects to be entitled to, so the $250,000 reduces Year 2's revenue. See [Obligations That Are Partly Done](/textbook/far/special-topics-and-transactions/revenue-recognition#obligations-that-are-partly-done).",
+      "followups": [
+        "How do I tell a price change from a credit loss?",
+        "What must be disclosed about revenue from earlier periods?",
+        "Would an increase in the estimate also go to Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01597.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find when Polar satisfies its obligation.** Its work is complete when a customer signs up, so the Year 1 plans were finished in Year 1.\n2. **Record the year's new commissions.** Plans sold in Year 2: $200,000.\n3. **Place the change in estimate.** It concerns finished work, so nothing is left to spread it over. All $250,000 reduces revenue in Year 2, when the estimate changed.\n4. **Combine.** $200,000 - $250,000 = ($50,000).\n5. **Leave Year 1 alone.** New information caused the change, so it is not an error.\n\nThe slip to avoid is dividing by the plans' five-year term, which gives $200,000 - $50,000 = $150,000. The term belongs to the customers' plans. Ask how long the seller has to work, not how long the product lasts.",
+      "followups": [
+        "What if Polar also had to service the plans for five years?",
+        "How much revenue in total did the Year 1 plans bring in?",
+        "What appears on the balance sheet after the cut?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01597.mcq-explain-choices": 1,
+    "MCQ-FAR-01597.mcq-concept": 1,
+    "MCQ-FAR-01597.mcq-steps": 1
+  }
+}

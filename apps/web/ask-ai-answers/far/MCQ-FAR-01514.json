@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01514",
+  "hash": "4694677a6a76",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01514.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,015,000: add the $40,000 of food that Bruin holds, and take off the $25,000 promise that is not yet an asset.\n\n**$1,945,000.** This makes the two right corrections and then takes off the county's $70,000 too. The revenue is wrong, so it is tempting to reverse the whole entry. But the cash is in Bruin's bank account. The correction debits contribution revenue and credits a refundable advance, so liabilities rise and assets do not change.\n\n**$1,975,000.** This is $2,000,000 - $25,000. It leaves out the food, perhaps because no cash moved or because the food has not been given out. Neither matters. A gift of food with no conditions is recognized at fair value when it is received, and what is on hand at year-end is inventory.\n\n**$2,015,000.** This is the answer: $2,000,000 + $40,000 - $25,000. The first correction adds an asset that was missing, and the second removes one that does not exist yet.\n\n**$2,040,000.** This is $2,000,000 + $40,000. It leaves the clinic promise in pledges receivable. The donor will pay only if Bruin opens a clinic in Year 2 and owes nothing if it does not. A promise like that is conditional, so Bruin describes it in the notes and records nothing.",
+      "followups": [
+        "How do the corrections change total net assets?",
+        "When does the county's advance become revenue?",
+        "What if the grocer's food had been given out by year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01514.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to check a draft against the papers behind it, and which corrections reach total assets.\n\nA draft can add up and still be wrong. The safest check runs from the papers to the draft: read each one, ask what it proves, and find its line. That is the only way to catch something that was left out, because a missing item leaves no wrong line to notice.\n\nEach paper here tests a different rule for a not-for-profit entity (NFP):\n\n- **An unconditional gift of goods** is recognized at fair value when it is received, as an asset and as contributions of nonfinancial assets.\n- **A conditional promise** has a barrier, and the donor is released if the NFP does not overcome it. Until then, there is no receivable and no revenue, only a note.\n- **Cash received under a condition** is a real asset. What it is not is revenue. The NFP owes it back until it does what was asked, so it is a refundable advance, a liability.\n\nThe last two are easy to blend. In both, the revenue waits. The difference is whether the NFP already holds the money.\n\nSo the food adds $40,000 of assets, the promise takes off $25,000, and the advance moves $70,000 from revenue to liabilities. Total assets are $2,015,000. See [Worked Example: A Food Bank's Draft and Six Papers](/textbook/far/specialized-reporting/nfp-statement-of-financial-position#a-food-banks-draft-and-six-papers).",
+      "followups": [
+        "Which corrections change only the class of net assets?",
+        "What entry records the donated food?",
+        "What makes a promise conditional rather than restricted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01514.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Food.** It was received on December 29 with no limits, so it is an asset at its fair value. It was not recorded: add $40,000.\n2. **Clinic promise.** The donor pays only if Bruin opens a clinic, so the promise is conditional. Nothing has been received, and the draft shows a receivable: subtract $25,000.\n3. **County advance.** Bruin must return the money for any meals it does not serve. The cash is still Bruin's asset. The correction is on the other side, from revenue to a refundable advance: no change in assets.\n4. **Add up.** $2,000,000 + $40,000 - $25,000 = $2,015,000.\n\nFor each paper, ask first whether Bruin has the thing itself. It has the food and the county's cash, and it does not have the clinic money.\n\nThe slip to avoid is subtracting the $70,000 because its revenue was wrong. That gives $1,945,000.",
+      "followups": [
+        "What are the corrections to total liabilities?",
+        "How would a restricted, unconditional promise be reported?",
+        "What if the clinic had opened in December?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01514.mcq-explain-choices": 1,
+    "MCQ-FAR-01514.mcq-concept": 1,
+    "MCQ-FAR-01514.mcq-steps": 1
+  }
+}

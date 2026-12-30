@@ -1,0 +1,34 @@
+{
+  "wrong-tray": {
+    "shape": "square",
+    "bears": ["brown"],
+    "shows": "A brown bear in a green vest stands behind a low wooden desk with three open trays in a row on it: a green one, a white one, and a gray one. It drops a small bundle of green banknotes into the gray tray at the right, while it looks at the green tray at the left with a puzzled face and scratches its head with the other paw. Nothing is above or behind the bear's head. No words, numbers, or signs."
+  },
+  "sled-shop": {
+    "shape": "square",
+    "bears": ["polar"],
+    "shows": "A small snowmobile store with a snowy green roof, open at the front like a stage set, on a snowy tile. Three shiny snowmobiles stand in a row on its floor, one green, one charcoal, and one white, and a polar bear in a green winter vest stands beside them with one paw on a seat. No sign, no words, and no brand marks."
+  },
+  "lodge-sleds": {
+    "shape": "square",
+    "bears": ["brown", "panda"],
+    "shows": "In front of a small log ski lodge with a snowy green roof, a brown bear in a thick gray sweater, the innkeeper, hands a white paper with plain gray lines and a looping gray signature to a giant panda in a green winter jacket. Two new green snowmobiles stand beside them in the snow. The two bears face each other, side on. No sign and no words.",
+    "heads": [[0.21, 0.29], [0.6, 0.32]]
+  },
+  "snow-factory": {
+    "shape": "square",
+    "bears": [],
+    "shows": "A wide light gray factory with a saw-tooth roof and one big open green door, on a tile of snow. Two new green snowmobiles come out of the door, one behind the other, on a short gray conveyor belt. No bears, no sign, and no words."
+  },
+  "snow-groomer": {
+    "shape": "square",
+    "bears": ["panda"],
+    "shows": "One big green snow groomer with wide black tracks, a gray blade at its front, and a closed cab with large windows, seen from the front and to one side on a gentle white slope. Behind it lies a strip of freshly combed snow with neat straight ridges. A giant panda in a gray winter hat sits in the cab and drives. No words and no brand marks."
+  },
+  "stock-for-warehouse": {
+    "shape": "square",
+    "bears": ["brown", "polar"],
+    "shows": "In front of a plain gray warehouse with a wide green roll-up door, a polar bear in a gray coat, its owner, holds out one large silver door key. A brown bear in a green jacket holds out one large white stock certificate with a green border, plain gray lines, and a round green seal. They stand facing each other, side on, about to trade. No sign, no words, and no money.",
+    "heads": [[0.21, 0.28], [0.75, 0.29]]
+  }
+}

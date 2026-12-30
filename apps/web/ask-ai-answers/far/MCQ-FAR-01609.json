@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-FAR-01609",
+  "hash": "5341d0f8d798",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01609.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the amount held for 45 days after an owner accepted the building, because time alone will make it due.\n\n**An amount held until Grizzly repairs faults that the owner has listed.** The building may look finished, but Grizzly still has work to do before the owner must pay. The repairs are its own performance, the clearest kind of condition.\n\n**An amount held until other contractors on the site finish their work.** Grizzly has nothing left to do here, which makes this choice tempting. The test is not whether Grizzly is finished. It is whether anything other than time could keep the money from becoming due, and other contractors could be late or never finish.\n\n**An amount held until the finished building passes a fire inspection.** Passing may be likely, but it is not certain. An inspection has two possible outcomes, and the calendar decides neither of them. How likely a condition is to be met does not turn a conditional right into an unconditional one.\n\n**An amount held for 45 days after an owner accepted the building.** This is the answer. The acceptance has happened, so the last real condition is met. On the 45th day the money is due whatever else happens, just as on an ordinary invoice.\n\nThe first three amounts are not lost or hidden. Each is part of its contract's net balance until its condition is met, and then it moves to receivables.",
+      "followups": [
+        "What does Grizzly record when an inspection is passed?",
+        "What if the 45 days end after more than one year?",
+        "How is conditional retainage netted with overbilling?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01609.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the difference between a contract asset and a receivable works for retainage.\n\nConstruction customers often hold back a small part of each bill. It gives the contractor a reason to come back and finish the last details. The accounting question is whether the contractor already has a firm right to the money or only a hope that depends on something.\n\nThe standard on revenue does not mention retainage, so the general rule decides. A right to payment is **unconditional** when only the passage of time is required before the payment is due. Anything else makes it **conditional**:\n\n- more work by the contractor, such as repairs\n- a decision by someone else, such as an inspector or the owner\n- an event outside the contract, such as another contractor's progress\n\nTwo things do not matter. One is **billing**: retainage is billed from the start, and it still may not be due. The other is **probability**: a condition that will almost surely be met is still a condition.\n\nThe answer can change during one contract. Retainage usually starts out as part of the contract asset or contract liability. When the owner accepts the building and only a waiting period is left, it becomes a receivable.\n\nOf Grizzly's four amounts, only one has passed that point: the owner has accepted, and 45 days are all that is left. See [Retainage](/textbook/far/special-topics-and-transactions/revenue-recognition#retainage).",
+      "followups": [
+        "What does a contractor disclose about retainage receivables?",
+        "Why does the difference matter to a lender?",
+        "Does the wait of 45 days require discounting?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01609.mcq-explain-choices": 1,
+    "MCQ-FAR-01609.mcq-concept": 1
+  }
+}

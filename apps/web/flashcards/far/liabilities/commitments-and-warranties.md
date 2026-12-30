@@ -54,6 +54,18 @@ Amounts disclosed at end of Year 1?
 
 Year 1 is complete, so it is not part of the remaining obligation. The note gives Year 1's purchases separately.
 
+## supplier-financing-unknown
+title: Supplier's financing unknown
+section: unconditional-purchase-obligations
+
+Take-or-pay contract: must the buyer look into the supplier's financing?
+
+???
+
+**No.** When the buyer would not otherwise know whether the supplier used the contract to get a loan, it does not have to investigate.
+
+When it does know, and the contract is noncancelable with more than a year left, the notes disclose the obligation.
+
 ## partly-protected-purchase-commitment
 title: Loss on a purchase commitment
 section: losses-on-firm-purchase-commitments
@@ -306,3 +318,66 @@ Lawyer cannot evaluate a claim: accrue, disclose, or neither?
 ???
 
 **Disclose**, and say that an estimate cannot be made. The lawyer's words do not mean the loss is probable, so nothing is accrued, but they do not mean it is remote either.
+
+## board-authorizes-a-guarantee
+title: Guarantee the board authorized
+section: the-words-that-decide
+
+Board authorizes a guarantee in December, unsigned at year-end: any liability?
+
+???
+
+**No.** Authorizing is permission to make a promise, not the promise. The obligation begins when the company **signs**.
+
+If it signs before the statements are issued, a significant guarantee is disclosed as an event after year-end.
+
+## promises-in-loan-papers
+title: Promises in loan papers
+section: the-words-that-decide
+
+Loan already on the books: other promises to disclose
+
+???
+
+- Assets **pledged** as security for the loan
+- Unused **letters of credit**
+- Promises to **reduce debt**, to keep a certain amount of **working capital**, or to **limit dividends**
+
+## partly-finished-building
+title: Building partly finished
+section: a-file-of-seven-papers
+
+\$1,000,000 construction contract. \$400,000 of work done by year-end, \$250,000 paid.
+
+Payable and commitment?
+
+???
+
+**Payable \$150,000; commitment \$600,000.**
+
+- Finished work not yet paid for is owed: \$400,000 - \$250,000.
+- Work still to be done goes in the note: \$1,000,000 - \$400,000.
+
+## cancelable-purchase-order
+title: Order that can be canceled
+section: a-file-of-seven-papers
+
+Purchase order cancelable for free, market price drops: record a loss?
+
+???
+
+**No.** The buyer can walk away, so the order is not a firm commitment. Before delivery, a loss is recorded only on a **firm, noncancelable** commitment, and only for goods that no firm sales contract protects.
+
+## old-commitment-new-entry
+title: Old commitment, new entry
+section: read-the-old-papers-again
+
+Commitment only disclosed last year: what makes it an entry this year?
+
+???
+
+New facts, though no word of the contract has changed:
+
+- The market price falls below the price of a firm order: a **loss**.
+- The builder finishes more work: a **payable**.
+- The borrower on a guaranteed loan fails: a **credit loss**.

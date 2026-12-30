@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-FAR-01557",
+  "hash": "efed6b352efe",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01557.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Adding accumulated depreciation to the cost of equipment.\" A draft goes out of balance only when an error changes one side of it and not the other, and a wrong sign does exactly that.\n\n**Leaving a loan's next installment in noncurrent liabilities.** The installment is in the wrong group, but it is still among the liabilities. Current liabilities are too low, noncurrent liabilities are too high by the same amount, and the total is right. Only the loan agreement, which gives the due dates, would reveal the error.\n\n**Adding accumulated depreciation to the cost of equipment.** This is the answer. Accumulated depreciation has a credit balance in the trial balance, so it is subtracted from the asset. When it is added, total assets are too high by twice its balance: once for the amount that should have come off, and once for the amount that went on. Liabilities and equity do not move, so the two totals differ.\n\n**Subtracting a customer's credit balance from other receivables.** Polar owes this customer money, so the balance is a liability. Netting it makes receivables too low, and leaves liabilities too low by the same amount. The totals agree, and a debt is hidden.\n\n**Reporting the company's own repurchased shares as an investment.** The shares are treasury stock, which should reduce equity. Shown as an asset, they make assets and equity too high by the same cost, so the draft balances at the wrong total.\n\nAll three wrong choices are real errors. A balanced draft just gives no sign of them.",
+      "followups": [
+        "How would I find the hidden liability to the customer?",
+        "What if accumulated depreciation were left out entirely?",
+        "Does a trial balance that balances prove more?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01557.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what it proves when a balance sheet balances, which is less than it seems.\n\nAssets equal liabilities plus stockholders' equity, so every error falls into one of two groups:\n\n- **Errors that change one side alone.** A wrong sign, an account left out, or a mistake in adding changes one total and not the other. The draft does not balance, and its preparer knows at once that something is wrong.\n- **Errors that change both sides equally, or neither.** An item in the wrong section of the same side changes no total. An amount netted on one side that belongs on the other changes both totals by the same amount, and so does a deduction from equity shown as an asset. The draft balances, and nothing warns the reader.\n\nThe second group does more harm. It can change working capital or the current ratio, which lenders read first, and leave no trace in the totals.\n\nTo find those errors, agree each line to the document behind it and ask three questions. Is the amount the one that the document shows? Is it shown gross, with nothing netted out of sight? Is it in the right section, and on the right side of the one-year line?\n\nHere, adding accumulated depreciation instead of subtracting it changes assets alone, so the totals differ. The other three errors leave them equal. See [Checking a Draft against Its Support](/textbook/far/financial-statement-presentation/balance-sheet#checking-a-draft-against-its-support).",
+      "followups": [
+        "Which documents support each line of a balance sheet?",
+        "Can an error change net income and still balance?",
+        "Why is a customer's credit balance a liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01557.mcq-explain-choices": 1,
+    "MCQ-FAR-01557.mcq-concept": 1
+  }
+}

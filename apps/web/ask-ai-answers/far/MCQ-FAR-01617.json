@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01617",
+  "hash": "002239be1bf8",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01617.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $150,000. Grizzly now has a smaller part of a larger company, and that part is worth more in net assets than what it had before.\n\n**$0.** It seems natural that a company that sold nothing has no gain. But GAAP looks at what happened to Grizzly's interest: it went from 30% to 25% while money came in. That is treated as if Grizzly had sold a part of its interest.\n\n**$150,000.** This is the answer: 25% × $3,000,000 = $750,000, less the $600,000 carrying amount.\n\n**$250,000.** This is Grizzly's 25% of the new $1,000,000. That is one of two effects. The other is that Grizzly gave up 5% of the original $2,000,000, which is $100,000. $250,000 - $100,000 = $150,000.\n\n**$300,000.** This is 30% × $3,000,000 = $900,000, less $600,000. It uses the old percentage. Cub now has 120,000 shares, and Grizzly's 30,000 are 25% of them.\n\nThe gain comes from the price. Before the sale, each share had $2,000,000 ÷ 100,000 = $20 of net assets behind it. The new investors paid $50. After the sale, each share has $3,000,000 ÷ 120,000 = $25 behind it, so Grizzly's 30,000 shares gained $5 each. If the new shares had been sold for less than $20, Grizzly would have had a loss.\n\nGrizzly keeps significant influence, so it stays with the equity method, now at 25%.",
+      "followups": [
+        "What if Cub had sold the shares for $15 each?",
+        "What if Grizzly had bought 30% of the new shares?",
+        "What if Grizzly had lost significant influence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01617.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what an equity method investor does when the investee sells new shares to other people.\n\nAn investor's percentage can change without any act of its own. When the investee issues shares to others, the investor has the same number of shares out of a larger total, so its percentage falls. At the same time, the investee receives money, so its net assets rise. The two pull in opposite directions.\n\nGAAP treats this as if the investor had **sold a proportionate part of its interest**. The gain or loss goes to net income. It is the difference between\n\n- the investor's share of the investee's net assets after the issue, at its **new** percentage; and\n- its carrying amount before the issue.\n\nWhether it is a gain or a loss depends on the price of the new shares. If they sell for more than the net assets behind each old share, the new investors are paying for a part of what the old ones already had, and the old ones gain. If they sell for less, the old investors lose.\n\nThis short method works here because Grizzly's carrying amount is exactly its share of Cub's net assets. If it included goodwill or another excess, a part of that would be treated as sold too.\n\nThe investor then asks whether it still has significant influence. Grizzly does, so it goes on with the equity method at its new percentage. If it did not, the method would stop that day.\n\nSee [The Day the Equity Method Stops](/textbook/far/assets/investments#the-day-the-equity-method-stops).",
+      "followups": [
+        "How does a buyback by the investee affect the investor?",
+        "Why does the gain go to net income?",
+        "How would goodwill in the carrying amount change this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01617.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find Cub's net assets after the sale.** $2,000,000 + (20,000 × $50) = $3,000,000.\n2. **Find Grizzly's new percentage.** 30,000 ÷ (100,000 + 20,000) = 25%.\n3. **Find its new share of the net assets.** 25% × $3,000,000 = $750,000.\n4. **Compare it with the carrying amount.** $750,000 - $600,000 = **$150,000**, a gain in net income.\n5. **Record it.**\n\n```journal\nDec 31, Year 5\nDr. Investment in Cub Entertainment[a] 150,000\nCr. Gain on change in ownership interest[g] 150,000\n```\n\n6. **Check it per share.** Net assets per share went from $20 to $25, and 30,000 × $5 = $150,000.\n\nThe slip to avoid is changing only one of the two numbers. The net assets go up **and** the percentage goes down, so use both new amounts together.",
+      "followups": [
+        "What if Cub had sold 50,000 new shares instead?",
+        "What if Grizzly's carrying amount were $660,000?",
+        "What share of Year 6 income will Grizzly record?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01617.mcq-explain-choices": 1,
+    "MCQ-FAR-01617.mcq-concept": 1,
+    "MCQ-FAR-01617.mcq-steps": 1
+  }
+}

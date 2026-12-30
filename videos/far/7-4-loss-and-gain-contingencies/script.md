@@ -317,4 +317,4 @@ Here's the whole thing. [o1] If a loss is probable, and you can estimate it, [o1
 
 ## Where to go next (outro)
 
-When you see a lawsuit, don't start with what somebody is asking for. Start with what already happened, and how likely the loss is. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] In the next video, we'll look at promises: contracts to buy things, guarantees, warranties, and free gifts. [date] See you there.
+When you see a lawsuit, don't start with what somebody is asking for. Start with what already happened, and how likely the loss is. [links] The full chapter is free on cpabear.com, along with practice questions on all of this. [next] In the next video, we'll look at cleanup costs, the insurance that may pay for them, and claims that nobody has made yet. [date] See you there.

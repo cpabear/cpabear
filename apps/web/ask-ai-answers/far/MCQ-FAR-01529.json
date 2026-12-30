@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01529",
+  "hash": "3254e706666c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01529.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $144,000: the $300,000 loan, less $6,000 of debt issue costs, less the $150,000 that Bear had borrowed on the zero-coupon bonds.\n\n**$94,000.** This puts the whole $200,000 paid at maturity in financing: $300,000 - $6,000 - $200,000. Paying off bonds usually is financing, so it is an easy mistake. But Bear received only $150,000 for these bonds. The other $50,000 is the interest that built up over their life, and interest paid is operating.\n\n**$135,000.** This also subtracts the $9,000 of interest on the bank loan: $144,000 - $9,000. The interest belongs to the debt, but U.S. GAAP treats paying it as a cost of operations. Only borrowing and repaying principal, and the costs of arranging or retiring debt, are financing.\n\n**$144,000.** This is the answer: $300,000 - $6,000 - $150,000. All three amounts are about raising or repaying borrowed money.\n\n**$150,000.** This leaves out the $6,000 of lawyers' fees: $300,000 - $150,000. Legal fees are often operating, which makes this tempting. These were paid to get the loan, so they are debt issue costs, a financing outflow.\n\nAltogether, Bear's cash rose by $85,000 from these four items: $144,000 from financing, less $59,000 of interest in operating activities ($50,000 + $9,000).",
+      "followups": [
+        "How would the bonds' interest appear before they matured?",
+        "Are the loan and its fees shown as one line?",
+        "Where would a prepayment penalty go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01529.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the line between the principal of a debt and the cost of using the money. Borrowing and repaying principal are financing. Interest paid is operating, because U.S. GAAP treats it as a cost of running the business.\n\nTwo items blur that line:\n\n- **Debt issue costs** are fees to lawyers, accountants, and underwriters for arranging the debt. They are paid to get the money, not to use it over time, so they are financing. They have a line of their own, since cash flows are reported gross.\n- **Zero-coupon bonds** pay no interest until they mature. They are issued for less than their face amount, and the investors earn the difference. So the single payment at maturity holds two things. The part equal to what the company received is principal, a financing outflow. The rest is all of the interest since the bonds were issued, an operating outflow.\n\nBear received $150,000 for its bonds and paid $200,000, so $50,000 is interest. If the whole payment went to financing, interest on these bonds would never reach operating activities at all, and Bear's operating cash flows would look better than they were over the bonds' life.\n\nOrdinary bonds do not need this split, because the company pays interest on them along the way. See [Classifications That Are Easy to Get Wrong](/textbook/far/financial-statement-presentation/statement-of-cash-flows#classifications-that-are-easy-to-get-wrong).",
+      "followups": [
+        "Why is interest paid operating under U.S. GAAP?",
+        "How does amortizing a bond discount affect operating activities?",
+        "Where do bond extinguishment costs go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01529.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Record the cash borrowed.** The five-year bank loan brings in $300,000, a financing inflow.\n2. **Take out the cost of borrowing it.** The $6,000 of lawyers' fees is a debt issue cost, a financing outflow. $300,000 - $6,000 = $294,000.\n3. **Split the payment on the zero-coupon bonds.** Bear had received $150,000 for them, so that much is principal. The other $200,000 - $150,000 = $50,000 is interest, which is operating.\n4. **Subtract the principal.** $294,000 - $150,000 = $144,000.\n5. **Leave out the interest on the loan.** The $9,000 is operating.\n\nNet cash provided by financing activities is $144,000.\n\nThe slip to watch for is in step 3. \"Payment at maturity\" sounds like principal, and subtracting all $200,000 gives $94,000. Whenever bonds pay no interest until they mature, look for the amount they were issued for.",
+      "followups": [
+        "What are Bear's operating outflows from these items?",
+        "What if the bonds had paid interest every year?",
+        "What if Bear had retired the bonds early?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01529.mcq-explain-choices": 1,
+    "MCQ-FAR-01529.mcq-concept": 1,
+    "MCQ-FAR-01529.mcq-steps": 1
+  }
+}

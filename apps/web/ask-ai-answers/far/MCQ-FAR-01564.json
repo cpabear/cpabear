@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01564",
+  "hash": "ada76faf2e6e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01564.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $344,000 of gross profit and $160,000 of operating income. Two expenses are on the wrong lines, and each correction changes only the subtotals between the old line and the new one.\n\n**$320,000; $160,000.** This moves the interest and leaves the $24,000 of freight in cost of goods sold. The operating income is right, because the freight is deducted before that subtotal either way. The gross profit is not. Shipping goods to customers is a cost of selling them, not of getting them ready for sale.\n\n**$344,000; $142,000.** This moves the freight and leaves the interest among the operating expenses. Interest is the price of borrowing money. It depends on how Grizzly pays for its business, not on how well the business runs, so it comes after operating income.\n\n**$344,000; $160,000.** This is the answer. Gross profit is $320,000 + $24,000 = $344,000. Operating income is $142,000 + $18,000 = $160,000.\n\n**$344,000; $184,000.** This takes the freight out of cost of goods sold and never puts it back: $344,000 - $90,000 - $70,000. The $24,000 is still an expense. It belongs in selling expenses, which become $114,000, so operating income gains nothing from the move.\n\nIncome before income taxes is $142,000 before and after. The draft called that figure operating income, because it had already deducted the interest.",
+      "followups": [
+        "Would freight-in belong in cost of goods sold?",
+        "What if the draft had left the freight out entirely?",
+        "Which other items come below operating income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01564.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where expenses go on a multiple-step income statement, and what a move from one line to another changes.\n\nThe statement has subtotals because each one answers a different question:\n\n- **Gross profit.** What does the company earn on the goods themselves? Only net sales and the cost of the goods go into it. Freight on goods coming in is part of that cost. Freight on goods going out to customers is not. It is a selling expense.\n- **Operating income.** What does the business earn from running? Selling and administrative expenses come off here.\n- **Income before income taxes.** What is left after everything but tax? Interest is deducted on the way to this figure. It is a cost of borrowing, so two equally good businesses with different debts can be compared one line higher.\n\nAn expense on the wrong line distorts every subtotal between that line and the right one, and nothing else. Freight-out that sits in cost of goods sold makes gross profit too low and leaves operating income alone. Interest that sits in operating expenses makes operating income too low and leaves income before income taxes alone.\n\nFor Grizzly, the freight raises gross profit by $24,000 to $344,000, and the interest raises operating income by $18,000 to $160,000. See [Which Line](/textbook/far/financial-statement-presentation/income-statement#which-line).",
+      "followups": [
+        "Where does a gain on the sale of equipment go?",
+        "Does a single-step statement have this problem?",
+        "How do these errors affect the gross margin?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01564.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Move the freight out of cost of goods sold.** $480,000 - $24,000 = $456,000.\n2. **Recompute gross profit.** $800,000 - $456,000 = **$344,000**.\n3. **Add the freight to selling expenses.** Shipping goods to customers is a selling expense: $90,000 + $24,000 = $114,000.\n4. **Take the interest out of operating expenses.** It goes below operating income, as a cost of borrowing.\n5. **Recompute operating income.** $344,000 - $114,000 - $70,000 = **$160,000**.\n6. **Check the bottom line.** $160,000 - $18,000 = $142,000 of income before income taxes. Moving expenses cannot change this figure, and it equals the draft's last line, which had deducted all of them.\n\nThe easy slip is to do step 1 and skip step 3. The freight then vanishes from the statement, and operating income comes out at $184,000, too high by $24,000. Each time you take an amount off one line, write down the line that it goes to before you add anything up.",
+      "followups": [
+        "What is net income at a 25% tax rate?",
+        "What entry moves the freight?",
+        "What is Grizzly's corrected gross margin?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01564.mcq-explain-choices": 1,
+    "MCQ-FAR-01564.mcq-concept": 1,
+    "MCQ-FAR-01564.mcq-steps": 1
+  }
+}

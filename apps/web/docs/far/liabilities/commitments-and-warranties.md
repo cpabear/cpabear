@@ -25,7 +25,7 @@ Southwest Airlines had promised to buy a lot of airplanes. At December 31, 2025,
 ```drawing
 # Southwest's note says how much, and when
 text: Columns of what Southwest had promised to pay for airplanes at December 31, 2025, in billions of dollars: $4.2 in 2026, $2.7 in 2027, $2.7 in 2028, $2.5 in 2029, $1.5 in 2030, and $1.2 in 2031, or $14.8 in all.
-slide: far/7.5/commit/3
+slide: far/7.6/commit/3
 columns h=320 $
 - 2026 | 4.2
 - 2027 | 2.7
@@ -73,6 +73,12 @@ Under a **take-or-pay** or **throughput** contract, the buyer must pay for a min
 
 The note gives the nature and term of the obligation, the **fixed and determinable portion** at the balance sheet date in total and for each of the next five years, the nature of any variable components, and the amounts purchased under the obligation in each year for which an income statement is presented.
 
+The buyer cannot always see the second feature. It does not have to investigate whether its supplier used the contract to get a loan when it would not otherwise know.
+
+<RealExample logos="chevron" title="Paying for a pipeline, used or not" />
+
+Chevron has long contracts for things such as pipelines and storage, and under some of them it pays whether or not it uses them. Its notes for 2025 list "throughput and take-or-pay agreements, some of which may relate to suppliers' financing arrangements." At the end of the year, it still had to pay \$1.3 billion in 2026, \$1.6 billion in 2027, \$1.8 billion in 2028, \$1.8 billion in 2029, \$1.7 billion in 2030, and \$11.1 billion after that ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/R33.htm), in a table that is in millions of dollars, though the page linked here does not say so). The note prints no total. By our own addition, the five years come to \$8.2 billion and the whole to \$19.3 billion, so the five yearly amounts alone would leave out more than half of it.
+
 <MultipleChoice id="MCQ-FAR-00392">
 
 Under a noncancelable take-or-pay contract that Polar Co. used to finance its plant, Kodiak Corp. must buy at least 10,000 units a year from Polar for six years, Year 1 through Year 6, at \$50 a unit. Kodiak bought 12,000 units in each of Year 1 and Year 2 and expects to keep doing so. The market price is \$56. What total amount should Kodiak disclose as the fixed and determinable portion of the obligation at December 31, Year 2?
@@ -116,7 +122,7 @@ The loss is recognized only to the extent it is not protected. When firm, noncan
 ```drawing
 # When a purchase commitment brings a loss before delivery
 text: Three questions, in order. Is the contract firm and noncancelable? Is the market price below the contract price? Are some of the goods not covered by firm sales contracts? If the answer to any of them is no, there is no loss to record. With three yes answers, the buyer records the loss on the goods that are not covered.
-slide: far/7.5/drop/4
+slide: far/7.6/drop/4
 stairs
 - Is it firm and // noncancelable? | No > No loss
 - Is the market price // below the contract? | No > No loss, and no gain
@@ -246,7 +252,7 @@ Revenue recognition (ASC 606) sorts warranties into two kinds. An **assurance-ty
 ```drawing
 # Does it come with the product, or is it something more?
 text: Two kinds of warranty. An assurance-type warranty comes with the product and only promises that it works, so its cost is an expense at the sale. A service-type warranty is bought separately or gives more than that, so it brings revenue over the years that it covers.
-slide: far/7.5/warranty
+slide: far/7.6/warranty
 buckets h=210
 - ![kettle-repair] Assurance-type
   - It only promises that the product works
@@ -386,7 +392,7 @@ Ford's note has the same lines. It accrues the expected cost of its warranties a
 ```drawing
 # Ford's older vehicles have a line of their own
 text: A running total of Ford's warranty liability in 2025, in billions of dollars. It starts at $14.0 billion. Payments take off $5.7 billion, warranties issued in the year add $6.7 billion, higher estimates for older vehicles add $2.3 billion, and other changes take off $0.1 billion. It ends at $17.2 billion.
-slide: far/7.5/change/3
+slide: far/7.6/change/3
 svg h=502
 <g><column x="37" y="119" width="207" height="261" class="gray" /><text x="140" y="101" text-anchor="middle" font-weight="500">$14.0</text><text x="140" y="438" text-anchor="middle">Start</text></g>
 <g><g transform="translate(0 345) scale(1 -1)"><column x="317" y="119" width="207" height="107" class="gray" /></g><text x="420" y="101" text-anchor="middle" font-weight="500">-$5.7</text><text x="420" y="438" text-anchor="middle">Paid</text></g>
@@ -538,7 +544,7 @@ Total Year 1 premium expense is \$24,000 (\$16,000 + \$8,000), which equals the 
 ```drawing
 # Some of the toys are still owed
 text: A bar of the $24,000 of premium expense in Year 1. The 8,000 toys already sent cost $16,000. The 4,000 toys still expected to be redeemed cost $8,000, which is the liability at December 31.
-slide: far/7.5/gifts/2
+slide: far/7.6/gifts/2
 stack max=24000 Premium expense in Year 1: $24,000
 - gray 16000 $16,000 ;; 8,000 toys already sent
 - green 8000 $8,000 ;; 4,000 toys still owed
@@ -732,6 +738,237 @@ Read each document for its part. The lawyer's letter makes the loss probable wit
 
 </MultipleChoice>
 
+### The Words That Decide {/* #the-words-that-decide */}
+
+No contract says "write a note about me." A few words in it decide, and they answer two questions. First, is the company bound to anything? An offer that it has not accepted, or an order that it can cancel for free, binds it to nothing. Second, does it already owe something, or has it already lost something? If so, there is an amount to record. If not, the promise is only a commitment, and belongs in the notes when it is significant.
+
+One paper can lead to both. The part that has already happened gets an entry, and the part that is only promised goes in the note.
+
+| Words in the paper | What they mean | Where it goes |
+|---|---|---|
+| "whether or not it takes delivery" | Take-or-pay: the minimum is due even with no goods | A note, with the fixed amounts by year |
+| "this order may not be canceled" | A firm order: compare its price with the market price | A liability for a loss; otherwise, a note if it is significant |
+| "the buyer may cancel at any time without charge" | Not a firm order | Neither |
+| "work completed to date" | The builder has done part of its side | A liability for finished work not yet paid for, and a note for the rest |
+| "the board authorizes a guarantee" | Permission to make a promise, not the promise | Neither, until the guarantee is signed |
+| "we guarantee payment if the borrower does not pay" | The company stands ready to pay from the day it signs | A liability at fair value, and a note with the maximum |
+| "available for use on March 1" | The lease has not begun | A note until March 1 |
+| "pledged as security for the loan" | A lender can take the asset | A note, beside the loan that is already on the books |
+| "we are pleased to offer" | One side has made a proposal | Neither, until the company accepts |
+
+Loan papers and a bank's letter often hold promises that are easy to miss, because the loan itself is on the books. ASC 440 requires disclosure of unused letters of credit, of assets pledged as security for loans, and of promises to reduce debt, to keep a certain amount of working capital, or to limit dividends. It requires the same for commitments to acquire plant and for cumulative preferred dividends in arrears.
+
+<MultipleChoice id="MCQ-FAR-01569">
+
+Bear Co. is reviewing papers for its December 31, Year 1, balance sheet. It has recorded no amount for any of them. Which of the following requires Bear to record a liability at that date?
+
+- [o] An engineer's certificate of finished work that Bear has not yet paid for
+  > The builder has done this part of its side of the contract, so Bear owes for it. Only the work still to be done remains a commitment.
+- Board minutes that authorize a guarantee of a supplier's loan, not yet signed
+  > The board has given permission to make a promise. Bear is not bound to the bank until it signs, so there is no liability.
+- A signed contract for machines at less than the market price, due in March
+  > Neither side has performed, and the price is favorable, so there is no loss to record. The contract is a commitment, disclosed if it is significant.
+- A signed lease of a store that the landlord will make available on March 1
+  > A lease goes on the books on the day the asset is available for use. Until then it is only disclosed, if it creates significant rights and obligations.
+
+Two questions decide each paper: is the company bound, and does it already owe or has it already lost something? The unsigned guarantee fails the first. The machines and the lease pass the first and fail the second, so at most they lead to a note. For the finished work, both answers are yes: Bear records construction in progress and a payable for it.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-FAR-01570">
+
+Polar Co.'s controller is drafting the note on commitments for the December 31, Year 1, financial statements. Polar has a bank loan that is already on its balance sheet. Each of the following matters involves a large amount. Which of them must Polar disclose?
+
+- A purchase order that Polar may cancel at any time without charge
+  > An order that Polar can walk away from for free commits it to nothing, so there is no commitment to disclose, however large the order.
+- A supplier's written offer of new machines that Polar has not accepted
+  > An offer binds only the side that makes it, if anyone. Polar has no commitment until it accepts.
+- A plant expansion that Polar's board plans to discuss in Year 2
+  > A plan for a discussion is not a promise to anybody. A commitment to acquire plant would be disclosed once Polar was bound to it.
+- [o] A promise to the bank to keep a set amount of working capital
+  > Loan papers often hold promises like this one. The loan is on the books, but the promise is not, so the notes have to tell readers about it.
+
+U.S. GAAP requires disclosure of several commitments that are easy to miss because the related loan is already on the balance sheet: unused letters of credit, assets pledged as security for loans, and promises to reduce debt, to keep a certain amount of working capital, or to limit dividends. The other three matters do not bind Polar. It can cancel the order, has not accepted the offer, and has not decided on the expansion.
+
+</MultipleChoice>
+
+### A File of Seven Papers {/* #a-file-of-seven-papers */}
+
+Honey Bear Foods buys honey and sells it in jars. Its year ends on December 31, Year 1, and it will issue its statements in March. The file has seven papers:
+
+1. **Supply contract.** A glass company built a furnace for Honey Bear's jars, with a bank loan that rests on this contract. Honey Bear pays for 1,000,000 jars a year at \$0.30 each, "whether or not it takes delivery," and cannot cancel. Five years are left. In Year 1, it bought \$340,000 of jars.
+2. **Purchase order.** 100,000 pounds of honey at \$2.50 a pound, for delivery in February. The order "may not be canceled." On December 31, the same honey costs \$2.20 a pound. Firm sales contracts, which will recover the full cost, cover 40,000 of the pounds.
+3. **Board minutes, December 10.** The board "authorizes a guarantee" of a \$500,000 bank loan to a bee farm that Honey Bear does not own.
+4. **Letter from the bank.** It confirms three things at December 31: Honey Bear signed the guarantee that day, for two years, and received an arm's-length fee of \$12,000; its packing plant is "pledged as security" for its own \$700,000 loan; and it has a letter of credit of \$60,000 that nobody has used.
+5. **Construction contract.** A new storeroom for \$900,000. The engineer's certificate puts "work completed to date" at \$360,000 on December 31. Honey Bear has paid \$270,000.
+6. **Lease.** A warehouse for five years at \$60,000 a year, signed in November and "available for use on March 1," Year 2.
+7. **Offer.** A machine maker is "pleased to offer" a filling machine for \$250,000. Nobody at Honey Bear has signed it.
+
+The amounts, one paper at a time:
+
+- **Jars:** 1,000,000 × \$0.30 = \$300,000 a year, so five years come to **\$1,500,000**. That it expects to buy more changes nothing.
+- **Honey:** the \$0.30 drop in price matters only for the 60,000 pounds with no buyer, so the loss is 60,000 × \$0.30 = **\$18,000**.
+- **Guarantee:** the minutes alone would lead to no entry. The bank's letter shows that the guarantee was signed, so the **\$12,000** fee is a liability, and the note gives the \$500,000 maximum. Any credit loss that it expects on the farm's loan would be a liability of its own, and here that is too small to matter.
+- **Storeroom:** \$360,000 - \$270,000 = **\$90,000** is owed for finished work, and \$900,000 - \$360,000 = **\$540,000** of work is still to come.
+
+| Paper | On the balance sheet | In the notes |
+|---|---|---|
+| Jars | Nothing | \$300,000 a year, \$1,500,000 in all |
+| Honey | Liability, \$18,000 | The firm order and its loss |
+| Guarantee | Liability, \$12,000 | Maximum of \$500,000 |
+| Pledged plant, letter of credit | Nothing new | Both |
+| Storeroom | Payable, \$90,000 | \$540,000 still to be done |
+| Lease | Nothing until March 1 | The lease and its payments |
+| Offer | Nothing | Nothing |
+
+The entries:
+
+```journal
+Dec 31, Year 1
+Dr. Estimated loss on purchase commitment[lo] 18,000
+    Cr. Estimated liability on purchase commitment[l] 18,000
+```
+
+```journal
+Dec 31, Year 1
+Dr. Cash[a] 12,000
+    Cr. Guarantee liability[l] 12,000
+```
+
+```journal
+Dec 31, Year 1
+Dr. Construction in progress[a] 90,000
+    Cr. Accounts payable[l] 90,000
+```
+
+Together they add \$120,000 of liabilities, but only \$18,000 of loss. The other two have something on the asset side.
+
+The note as it reads at the end:
+
+> **Note 9: Commitments and Guarantees**
+>
+> *Jars.* The Company must pay for at least 1,000,000 jars a year at \$0.30 each through Year 6, whether or not it takes delivery, under a contract that helped its supplier finance a furnace. The fixed payments are \$300,000 in each of Years 2 through 6, or \$1,500,000 in total. Purchases under the contract were \$340,000 in Year 1.
+>
+> *Honey.* The Company has a firm order for 100,000 pounds of honey at a total price of \$250,000, for delivery in February, Year 2. It has recorded a loss of \$18,000 because the market price has fallen below the price of the order.
+>
+> *Storeroom.* The Company has a contract to build a storeroom for \$900,000. Work costing \$540,000 has not been done yet.
+>
+> *Lease.* In November, Year 1, the Company signed a five-year lease of a warehouse at \$60,000 a year. The lease will begin on March 1, Year 2, and is not on the balance sheet.
+>
+> *Guarantee.* The Company has guaranteed a bee farm's bank loan through December 31, Year 3, and must pay if the farm does not. The most it could have to pay is \$500,000. The liability recorded for the guarantee is \$12,000.
+>
+> *Pledged plant and letter of credit.* The Company's packing plant is security for its bank loan of \$700,000. A letter of credit of \$60,000 is unused.
+
+Change one fact in a paper, and the answer can move:
+
+| What if | Answer at December 31, Year 1 |
+|---|---|
+| The market price of the honey is \$2.80 | No entry: a commitment priced below the market gives no gain |
+| Honey Bear may cancel the honey order for free | No loss: it can walk away |
+| The guarantee was signed on January 15, Year 2 | No liability. If it is significant, the note describes it as an [event after year-end](../special-topics-and-transactions/subsequent-events.md#type-ii-nonrecognized-subsequent-events) |
+| Work completed is \$270,000, all paid | No payable, and a note for \$630,000 |
+| The landlord hands over the warehouse on December 31 | A right-of-use asset and a lease liability |
+| Honey Bear signed the offer on December 30 | A commitment of \$250,000, in the note |
+
+<MultipleChoice id="MCQ-FAR-01571">
+
+Kodiak Corp. is reviewing three papers for its December 31, Year 1, financial statements:
+
+| Paper | Facts at December 31, Year 1 |
+|---|---|
+| Construction contract | \$2,000,000 warehouse; the engineer certifies \$700,000 of work completed to date; Kodiak has paid \$550,000 |
+| Guarantee agreement | Signed that day for a supplier's \$600,000 bank loan; an arm's-length fee of \$20,000 received that day; expected credit loss immaterial |
+| Purchase order | Noncancelable, for 5,000 parts at \$16 each; the market price is \$12; firm sales contracts recover the full cost of 2,000 of the parts |
+
+Kodiak has recorded only the \$550,000 of construction payments. By what amounts should recording the rest increase its total liabilities and decrease its pretax income, respectively?
+
+- \$32,000; \$12,000
+  > This leaves out the \$150,000 of finished work not yet paid for. The builder has performed that part, so it is a payable, not only a commitment.
+- [o] \$182,000; \$12,000
+  > The liabilities are \$150,000 for finished work, the \$20,000 guarantee fee, and the \$12,000 loss on the parts with no buyer. Only the loss reduces income.
+- \$182,000; \$32,000
+  > This charges the guarantee to expense. Kodiak received a \$20,000 fee for it, so the other side of the liability is cash.
+- \$190,000; \$20,000
+  > This takes the \$4 drop in price on all 5,000 parts. Firm sales contracts protect 2,000 of them, so the loss is on the other 3,000.
+
+Take the papers one at a time, and ask what stands on the other side of each liability:
+
+| Paper | Liability | Other side of the entry |
+|---|---:|---|
+| Finished work: \$700,000 - \$550,000 | \$150,000 | Construction in progress |
+| Guarantee: the fee received | 20,000 | Cash |
+| Purchase order: 3,000 × (\$16 - \$12) | 12,000 | Loss |
+| **Total** | **\$182,000** | |
+
+The \$1,300,000 of work still to be done and the \$600,000 maximum payment under the guarantee go in the notes.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-FAR-01572">
+
+On December 12, Year 1, Panda Industries' board authorized a guarantee of a supplier's \$800,000 bank loan. Panda signed the guarantee on January 20, Year 2, for an arm's-length fee of \$16,000, and will issue its Year 1 statements on March 5, Year 2. The guarantee is significant. How should Panda report it in those statements?
+
+- Recognize a \$16,000 liability, and disclose the maximum payment
+  > This would be right if Panda had signed by December 31. The obligation to stand ready begins when the guarantee is signed, in Year 2.
+- Recognize an \$800,000 liability, because the board approved it
+  > The board's vote binds Panda to nothing. Even a signed guarantee is recorded at its fair value, here the fee, and not at the maximum payment.
+- [o] Recognize no liability, and disclose it as an event after year-end
+  > At December 31, Panda had only permission to make a promise. Signing in January, before the statements are issued, is a significant event of Year 2, so the note describes it.
+- Neither recognize nor disclose it, because Panda signed it in Year 2
+  > It is right that nothing is recognized. But a significant event between year-end and the day the statements are issued is disclosed.
+
+Authorizing is not signing. At December 31, Year 1, Panda was free to change its mind, so no obligation existed and no liability is recognized. It signed in January, before it issued the statements. That new obligation did not exist at year-end, so it is a nonrecognized subsequent event, which Panda describes in the notes because it is significant. Panda records the \$16,000 fee as a guarantee liability in Year 2.
+
+</MultipleChoice>
+
+### Read the Old Papers Again {/* #read-the-old-papers-again */}
+
+A paper that led only to a note last year may lead to an entry this year, though no word in it has changed. A market price can fall below the price of a firm order, a builder can finish more work, or a company whose promises you guaranteed can fail. So last year's papers go back on the pile every year.
+
+<RealExample logos="general-motors" title="A promise of 1999, and the bill in 2005" />
+
+In 1999, the old General Motors, the company that went bankrupt in 2009, spun off its parts maker, Delphi. It promised three unions that it would cover certain pensions and retiree health benefits of the workers who moved if Delphi ever failed to pay them. In October 2005, Delphi filed for bankruptcy. General Motors said that month that a loss was not probable, but could reach \$10 billion to \$11 billion ([Form 8-K](https://www.sec.gov/Archives/edgar/data/40730/000095012405005691/k98971e8vk.htm)). By the time it closed its books for 2005, it had recorded \$5.5 billion for what Delphi's bankruptcy might cost it, including under the promises to the unions, and it gave a range of \$5.5 billion to \$12 billion ([Form 10-K for 2005](https://www.sec.gov/Archives/edgar/data/40730/000095012406001534/k03376e10vk.htm)). Under a rule that came after 1999, a guarantee of another company's bank loan, like the one for the bee farm, has a liability at fair value from its first day.
+
+<MultipleChoice id="MCQ-FAR-01573">
+
+In October, Year 1, Grizzly Inc. signed a noncancelable contract to buy 20,000 units at \$15 each, half for delivery in October, Year 2, and half in February, Year 3. No firm sales contracts cover the units. The market price was \$16 at December 31, Year 1, and \$13 at December 31, Year 2. What amounts should Grizzly report as loss on the purchase commitment for Year 1 and for Year 2, respectively?
+
+- \$0; \$0
+  > This treats the contract in Year 2 as it was treated in Year 1. Its words have not changed, but the market price is now below the contract price.
+- [o] \$0; \$20,000
+  > In Year 1 the price was favorable, so there was no loss. At the end of Year 2, the 10,000 units still to come will cost \$2 more than the market price.
+- \$0; \$30,000
+  > This measures the drop from last year's \$16 market price. The \$1 advantage at the end of Year 1 was never recorded, so the loss is measured from the \$15 contract price.
+- \$0; \$40,000
+  > This counts all 20,000 units. The first 10,000 were delivered in October, Year 2, so they are inventory and no longer part of the commitment.
+
+A firm commitment is tested again at the end of each year. At December 31, Year 1, the \$15 contract price is below the \$16 market price, so Grizzly records nothing, not even a gain. At December 31, Year 2, only 10,000 units are undelivered, and the loss on them is 10,000 × (\$15 - \$13) = \$20,000:
+
+```journal
+Dec 31, Year 2
+Dr. Estimated loss on purchase commitment[lo] 20,000
+    Cr. Estimated liability on purchase commitment[l] 20,000
+```
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-FAR-01574">
+
+In Year 1, Polar Co. guaranteed an unrelated dealer's \$900,000 bank loan for an arm's-length fee, which it reported as a liability. Default was then remote. In November, Year 2, the dealer filed for bankruptcy. Polar expects to pay the bank \$600,000 and to recover none of it. How should Polar report the expected payment?
+
+- [o] Recognize it as a liability and as a loss of Year 2
+  > The dealer's failure is an event of Year 2, and it makes the payment expected. Polar recognizes the credit loss then, although the bank has not yet asked for the money.
+- Restate Year 1 to recognize it as a loss of that year
+  > Default was remote when Polar issued its Year 1 statements, so they had no error. News that arrives later belongs to the later year.
+- Disclose it, with no loss until the bank demands payment
+  > The loss does not wait for a demand. Polar recognizes the credit loss as soon as it expects one.
+- Disclose it only, because the guarantee's terms are the same
+  > The words of the agreement have not changed, but the facts have. A guarantee is reviewed at the end of each year with the borrower's condition at that time.
+
+A guarantee has two parts. The obligation to stand ready was recorded at the fee when Polar signed. The obligation to pay is a credit loss, measured by what Polar expects to pay, and it changes with the borrower's condition. In Year 1 Polar expected to pay little or nothing. After the bankruptcy it expects to pay \$600,000, so it recognizes that loss and liability in Year 2 without restating Year 1.
+
+</MultipleChoice>
+
 ---
 
 ## Exercise: Grizzly Inc. {/* #exercise-grizzly-inc */}
@@ -836,7 +1073,7 @@ Dr. Environmental remediation expense[x] 750,000
 ```drawing
 # The notice is new, but the contamination is not
 text: A timeline, not to scale. Grizzly ran the plant from 2005 to 2019. Its year ends on December 31, 2026. The notice comes on January 18, 2027, and the statements are available to be issued on March 12, 2027. The notice arrives before that day, about something that happened years before the year-end, so the loss belongs in 2026.
-slide: far/7.7/ollinger
+slide: far/7.9/ollinger
 timeline pad=0 0..12
 - span green 0.3..3.6 The plant: 2005 to 2019
 - 5.2 w=380 December 31, 2026 ;; The year ends

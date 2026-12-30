@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01616",
+  "hash": "e7031045194c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01616.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $130,000. Two things bring a gain on the same day: Kodiak sells 15,000 shares, and the 10,000 that it keeps go from the equity method to fair value.\n\n**$40,000.** This is the gain on the shares kept, 10,000 × ($24 - $20). It leaves out the shares that Kodiak sold, which is where most of the gain is.\n\n**$90,000.** This is the gain on the shares sold, 15,000 × ($26 - $20). It is the whole answer if the investor keeps significant influence, because the shares kept then stay at their equity method amount. Kodiak lost its influence, so they are now an equity security with a quoted price.\n\n**$100,000.** This is 25,000 × ($24 - $20), the whole stake at the quoted price. The gain on a sale comes from what the buyer paid, and this buyer paid $26.\n\n**$130,000.** This is the answer: $90,000 + $40,000.\n\nThe two prices can both be right. A buyer of a large block may pay more than the market price. The $26 is what Kodiak received for the shares sold. For the shares kept, a quoted price in an active market is the best evidence of fair value, so $24 is used.\n\nThe question also says that no accumulated OCI is involved. If there were some, the part for the shares sold would have joined the gain, and the part for the shares kept would have been offset against their carrying amount.",
+      "followups": [
+        "What if Kodiak had kept significant influence?",
+        "What if Panda's shares had no quoted price?",
+        "What does Kodiak report for the 10,000 shares next year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01616.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens on the day an investor loses significant influence by selling shares.\n\nThe equity method is for an investor that can take part in the investee's decisions. When that ends, the investor stops recording its share of the investee's income on the same day. Nothing before that day is restated. The old carrying amount is split between the shares sold and the shares kept.\n\n- **Shares sold.** The gain or loss is the proceeds less their carrying amount.\n- **Shares kept.** They are now an ordinary equity security. Their equity method amount becomes their starting basis, and the first measurement follows at once. With a quoted price, they go to fair value, and the difference is in net income. With no quoted price, under the measurement alternative, they move only if there is an observable price for them.\n\nThe second gain may look strange, since nothing was done with those shares. The reason is that the measurement changed. Under the equity method, the account followed Panda's income and dividends and ignored the stock price. The gap between the two had been building for years, and on the day of the change it goes to net income all at once.\n\nFrom then on, the shares follow the market: changes in fair value and dividends go to net income.\n\nSee [The Day the Equity Method Stops](/textbook/far/assets/investments#the-day-the-equity-method-stops).",
+      "followups": [
+        "Can an investor lose influence without selling shares?",
+        "What happens to related accumulated OCI?",
+        "Is a loss possible on the shares kept?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01616.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the carrying amount per share.** $500,000 ÷ 25,000 = $20.\n2. **Find the gain on the shares sold.** Proceeds of 15,000 × $26 = $390,000, less 15,000 × $20 = $300,000: $90,000.\n3. **Ask what happens to the rest.** Kodiak has lost significant influence, and Panda is listed. The other 10,000 shares go to fair value on the same day.\n4. **Find the gain on the shares kept.** 10,000 × $24 = $240,000, less 10,000 × $20 = $200,000: $40,000.\n5. **Add.** $90,000 + $40,000 = **$130,000**.\n\nUse each price where it belongs: the $26 that the buyer paid for the shares sold, and the $24 quoted price for the shares kept. The slip to avoid is stopping at step 2. The words \"lost significant influence\" are what add the other two steps.",
+      "followups": [
+        "What entries record these two gains?",
+        "What if the quoted price had been $18?",
+        "What if Kodiak had sold all 25,000 shares?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01616.mcq-explain-choices": 1,
+    "MCQ-FAR-01616.mcq-concept": 1,
+    "MCQ-FAR-01616.mcq-steps": 1
+  }
+}

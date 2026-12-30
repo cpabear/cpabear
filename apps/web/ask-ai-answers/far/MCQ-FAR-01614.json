@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01614",
+  "hash": "828550939263",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01614.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $90,000. On the day the equity method starts, Panda's whole 30% is measured at $540,000, and its share of Sloth Bear's net assets is $450,000.\n\n**$30,000.** This adds the two prices that Panda paid, $120,000 + $360,000 = $480,000, and subtracts $450,000. The old shares do not stay at their cost. Panda has just paid $18,000 for each 1% of the same stock, and that is an observable price for the first 10% as well.\n\n**$60,000.** This looks at the new shares alone: $360,000 - 20% × $1,500,000. The equity method does not treat the two purchases as separate layers here. The old shares were an ordinary equity security until July 1, so the excess is measured once, for the whole stake, on that day.\n\n**$90,000.** This is the answer: $540,000 - $450,000.\n\n**$240,000.** This compares the whole $540,000 with 20% of the net assets, $300,000. The two sides have to match. If the old shares are in the $540,000, their 10% belongs in the share of net assets too.\n\nAll of the excess is goodwill because the net assets' fair value equals their book value. If Sloth Bear had owned land or equipment worth more than its book value, part of the excess would have gone there first. Equity method goodwill is not a separate asset. It sits inside the investment account and is not amortized.",
+      "followups": [
+        "What gain does Panda record on the old shares?",
+        "What if Sloth Bear's equipment were worth $100,000 more?",
+        "How is equity method goodwill tested for impairment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01614.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what an investor measures on the day it gains significant influence over a company whose shares it already owns.\n\nUntil that day, the old shares are an equity security. They have their own rules: fair value through net income or, for shares with no quoted price, cost adjusted for observable prices. The equity method starts only when influence starts, and nothing before it is restated.\n\nSo on that day, two things happen, in this order:\n\n- **The old shares are brought up to date.** Shares under the measurement alternative move when there is an observable price for the same stock. The price of the new shares is one. Here, $360,000 for 20% makes the old 10% worth $180,000, and the $60,000 rise goes to net income.\n- **The excess is measured for the whole stake.** The opening balance is the old shares at that amount plus the cost of the new ones, $540,000. It is compared with the investor's whole share of the investee's net assets on that same day, 30%.\n\nThe excess goes first to assets whose fair value differs from their book value, and the rest is goodwill. The first kind reduces the investor's income as the assets are used up. Goodwill does not, because it is not amortized.\n\nThe date matters. What Sloth Bear's net assets were worth in Year 2, when Panda bought the first shares, plays no part.\n\nSee [The Day the Equity Method Starts](/textbook/far/assets/investments#the-day-the-equity-method-starts).",
+      "followups": [
+        "What if influence came without a purchase?",
+        "Why are earlier years not restated?",
+        "What if the shares had a quoted price?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01614.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the price per 1%.** $360,000 ÷ 20 = $18,000.\n2. **Bring the old shares to it.** 10 × $18,000 = $180,000. The $180,000 - $120,000 = $60,000 rise is a gain in net income.\n3. **Add the new shares.** $180,000 + $360,000 = $540,000, the opening equity method balance.\n4. **Find Panda's share of the net assets.** 30% × $1,500,000 = $450,000.\n5. **Take the excess.** $540,000 - $450,000 = **$90,000**.\n6. **Decide what it is.** Fair value equals book value, so there is no asset to give a part of it to. All of it is goodwill.\n\nA quick check: the price values 100% of Sloth Bear at $1,800,000, which is $300,000 more than its net assets, and 30% × $300,000 = $90,000.\n\nThe slip to avoid is adding the two costs. $120,000 was the right amount only until there was a new price.",
+      "followups": [
+        "Which entry records the purchase on July 1?",
+        "What if the new 20% had cost $300,000?",
+        "What if the net assets' book value were $1,200,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01614.mcq-explain-choices": 1,
+    "MCQ-FAR-01614.mcq-concept": 1,
+    "MCQ-FAR-01614.mcq-steps": 1
+  }
+}

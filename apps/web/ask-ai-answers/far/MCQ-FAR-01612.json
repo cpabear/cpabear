@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01612",
+  "hash": "ef9e12c0306c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01612.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000. The loss uses up the common stock and the preferred stock first, and only its last $30,000 reaches the loan.\n\n**$10,000.** This puts the loan right after the common stock: $90,000 - ($150,000 - $70,000). The order goes the other way. If Polar closed, its lenders would be paid before its preferred stockholders. So the preferred stock is the weaker investment, and it absorbs losses first.\n\n**$30,000.** This is the part of the loss that reaches the loan, $150,000 - $70,000 - $50,000. The question asks what is left of the loan after that.\n\n**$60,000.** This is the answer: $90,000 - $30,000.\n\n**$90,000.** This stops when the stock is used up. That is right for an investor that owns nothing but stock. Bear also lent Polar money, and Polar's losses put that money at risk too, so Bear goes on to the loan.\n\nBear records the whole $150,000 as equity in losses of Polar. It has $210,000 invested in all, so nothing is left unrecorded. If the loss had been $230,000, the loan would have gone to zero, and the last $20,000 would only have been tracked outside the books, because Bear guaranteed nothing.\n\nThe question says \"before any allowance for credit losses\" because the equity method comes first. Bear then tests the $60,000 that is left for expected credit losses.",
+      "followups": [
+        "What happens to the loan when profits return?",
+        "What if Bear had guaranteed some of Polar's debts?",
+        "What entry records the $150,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01612.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how far an equity method investor's losses go when it has more than common stock at risk.\n\nThe equity method makes an investor's results follow the investee's. For common stock alone, losses stop at zero, because a stockholder cannot lose more than it put in. An investor that also owns the investee's preferred stock or bonds, or has lent it money, can lose more than its stock. So the losses go on to those other investments.\n\nThey go in the order in which the investments would lose their value if the investee closed:\n\n- **Common stock** is paid last, so it absorbs losses first.\n- **Preferred stock** comes next.\n- **Debt securities, loans, and advances** are paid before any stock, so they absorb losses last.\n\nThe investor stops when all of them are at zero, unless it guaranteed the investee's debts, committed to more support, or can be sure of a quick return to profit.\n\nOne detail is taken care of in the question. Past the common stock, the investor's share is not simply its common stock percentage. It depends on how much of each layer the investor holds. That is why the question gives Bear's share of the loss as an amount.\n\nWhen profits return, the order is reversed: the loan is restored before the stock.\n\nSee [Losses Beyond the Common Stock](/textbook/far/assets/investments#losses-beyond-the-common-stock).",
+      "followups": [
+        "How is the investor's share of each layer found?",
+        "Why is the loan tested for credit losses afterward?",
+        "What happens to losses that go past every investment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01612.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Put the investments in order.** Paid last goes first: common stock, preferred stock, loan.\n2. **Take the common stock to zero.** $150,000 - $70,000 = $80,000 of loss left.\n3. **Take the preferred stock to zero.** $80,000 - $50,000 = $30,000 left.\n4. **Reduce the loan by the rest.** $90,000 - $30,000 = **$60,000**.\n5. **Record it.**\n\n```journal\nDec 31, Year 3\nDr. Equity in losses of investee[lo] 150,000\nCr. Investment in Polar common stock[a] 70,000\nCr. Investment in Polar preferred stock[a] 50,000\nCr. Loan to Polar[a] 30,000\n```\n\n6. **Check.** $70,000 + $50,000 + $90,000 - $150,000 = $60,000, and all of it is the loan.\n\nThe 30% is not needed, because Bear's share of the loss is given as an amount. The slip to avoid is answering $30,000, which is the reduction and not the balance.",
+      "followups": [
+        "What if the loss had been $100,000?",
+        "What if the loss had been $230,000?",
+        "What if Bear owned no preferred stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01612.mcq-explain-choices": 1,
+    "MCQ-FAR-01612.mcq-concept": 1,
+    "MCQ-FAR-01612.mcq-steps": 1
+  }
+}

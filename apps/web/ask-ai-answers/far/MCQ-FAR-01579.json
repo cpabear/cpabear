@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01579",
+  "hash": "4e0c524e863b",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01579.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $90,000: Grizzly's 30% of the $300,000 of study costs that are still to be paid. The study is the only part of the cleanup that can be estimated so far, so it is what Grizzly accrues.\n\n**$0.** This waits until the whole cleanup can be estimated. It is tempting, since the largest cost is unknown. But the state has named Grizzly, so a loss is presumed probable, and part of that loss has a known amount. Grizzly records the part that it can estimate and says in the notes that more will follow.\n\n**$90,000.** This is the answer: 30% × ($400,000 - $100,000). All three companies are able to pay, so Grizzly takes on nobody else's share.\n\n**$120,000.** This is Grizzly's 30% of the full $400,000. That is its cost for the study, but not what it owes at year-end. It has already paid 30% × $100,000 = $30,000. A liability is what is left to pay, while the expense of Year 1 is the whole $120,000.\n\n**$300,000.** This is the whole unpaid cost of the study. The government may be able to collect everything from any one company, which makes the full amount look like Grizzly's risk. But each company accrues its own share, plus its part of what others will not pay. Here the others can pay, so there is nothing to add.",
+      "followups": [
+        "What if one of the other companies were insolvent?",
+        "When must Grizzly accrue the cleanup itself?",
+        "What would Grizzly's note say about the unknown cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01579.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an estimate of a cleanup grows, and what a company records while most of the cost is still unknown.\n\n**The rule.** A loss that is probable is accrued as soon as it can be reasonably estimated. An estimate does not have to be complete. When only part of the cost can be estimated, that part is the minimum loss, and it is accrued.\n\n**What that means for a cleanup.** The work comes in stages, and so do the amounts:\n\n1. **At the start,** often only the study of the site can be estimated. The company accrues its share of the study.\n2. **When the study that compares the ways to clean up is substantially complete,** the company should accrue at least a minimum for the whole cleanup. It cannot wait until every share and every recovery has been settled.\n3. **After that,** the estimate changes as the work goes on. Each change is a change in estimate, in the period when it happens.\n\n**Whose cost.** A company accrues its own share, plus its part of any amount that other responsible companies or the government will not pay.\n\n**What is left to pay.** The liability is the unpaid part. Payments already made have reduced it.\n\nGrizzly is at the first stage. Its share of the study is known, some of it is paid, and the others can pay their own. So its liability is 30% of the $300,000 that remains. See [What Goes Into the Estimate](/textbook/far/liabilities/contingencies-and-commitments#what-goes-into-the-estimate).",
+      "followups": [
+        "Is it an error if the later cost is much higher?",
+        "What costs besides the study go into a cleanup estimate?",
+        "What if the study's cost were only a range?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01579.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Is a loss probable?** The state has named Grizzly as responsible for the site, so a loss is presumed to be probable.\n2. **What can be estimated?** Only the study. The cost of the cleanup itself goes in the notes, with a statement that it cannot be estimated yet.\n3. **Find what is still unpaid.** $400,000 - $100,000 = $300,000.\n4. **Take Grizzly's share.** 30% × $300,000 = $90,000.\n5. **Add the shares of others who cannot pay.** All of them can, so add $0.\n6. **Check it another way.** Grizzly's share of the whole study is 30% × $400,000 = $120,000. It has paid 30% × $100,000 = $30,000. That leaves $120,000 - $30,000 = $90,000.\n\nAn easy slip is to stop at $120,000. That is Grizzly's expense for the study in Year 1. The question asks for the liability at the end of the year, which is what Grizzly has not paid yet.",
+      "followups": [
+        "What entries did Grizzly record in Year 1?",
+        "What if only Grizzly had paid the first $100,000?",
+        "How would a 20% insolvent share change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01579.mcq-explain-choices": 1,
+    "MCQ-FAR-01579.mcq-concept": 1,
+    "MCQ-FAR-01579.mcq-steps": 1
+  }
+}

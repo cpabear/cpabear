@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01521",
+  "hash": "2b6b0bc09c3a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01521.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $800,000: four payments of $200,000 fall due more than one year and no more than five years after December 31, Year 1.\n\n**$527,000.** This takes the $70,000 allowance and the $203,000 discount off the group. The amounts by due date show what donors have promised. The note, or the statement itself, shows the deductions on lines of their own, for all of the pledges together.\n\n**$800,000.** This is right. The payments of June 30 of Years 3, 4, 5, and 6 come 1.5 to 4.5 years after the balance sheet date.\n\n**$1,000,000.** This counts five payments, one for each of the next five years. The first of them, on June 30, Year 2, is only six months away, so it belongs to the group due within one year. The second group starts where the first one ends.\n\n**$1,100,000.** This adds the $300,000 matching promise because it is payable in Year 4. The date is not what matters. That donor owes nothing unless Polar raises the matching gifts, so the promise is conditional, and Polar has no receivable to sort by date. It describes the promise and its condition in a separate disclosure.\n\nThe two payments of Years 7 and 8, $400,000, are in the third group, more than five years. The three groups add up to the $1,400,000 that the donor promised.",
+      "followups": [
+        "What does the note show for the net receivable?",
+        "What does an NFP disclose about conditional promises?",
+        "What if a payment falls exactly five years out?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01521.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what an NFP tells readers about the pledges behind one net amount on its statement of financial position.\n\nA net receivable hides two things that a lender or a donor wants to know: when the cash will come, and how much was taken off to get to the net. So the notes sort the unconditional promises by due date, counted from the balance sheet date:\n\n- due **within one year**,\n- due **in one to five years**, and\n- due **in more than five years**.\n\n**The amounts are gross.** They are what donors promised. The allowance for uncollectible pledges and the discount to present value are shown separately, and subtracting them from the total gives the net receivable. For Polar, that is $1,400,000 - $70,000 - $203,000 = $1,127,000.\n\n**Only unconditional promises are in the groups.** A conditional promise is not an asset yet. The NFP discloses it on its own, with the amount promised and a description of the condition. The test is whether a barrier stands between the NFP and the money, along with the donor's right to be released, not how far away the payment is.\n\nFor Polar, the unconditional payments fall into groups of $200,000, $800,000, and $400,000. The matching promise joins them only once Polar has raised the $300,000 that the donor asks for.\n\nSee [The Note on Pledges](/textbook/far/specialized-reporting/not-for-profit-accounting#the-note-on-pledges).",
+      "followups": [
+        "Are pledges due within one year discounted?",
+        "How does this note relate to the liquidity note?",
+        "Does a donor's purpose change the groups?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01521.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Set aside the conditional promise.** The $300,000 is payable only if Polar raises matching gifts, so it is not in these groups.\n2. **List the unconditional payments.** June 30 of Years 2 through 8 is seven payments of $200,000, or $1,400,000.\n3. **Count time from December 31, Year 1.**\n   - Year 2: six months away, within one year.\n   - Years 3, 4, 5, and 6: 1.5 to 4.5 years away, in one to five years.\n   - Years 7 and 8: 5.5 and 6.5 years away, more than five years.\n4. **Add up the middle group.** 4 × $200,000 = **$800,000**.\n5. **Leave the deductions out.** The allowance and the discount come off the $1,400,000 total, not off each group.\n\nThe easy slip is to count the next five payments. The first one is due within a year and has a group of its own, so the middle group has four.",
+      "followups": [
+        "What are the groups one year later?",
+        "What if the payments were due each December 31?",
+        "What if the match were raised by year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01521.mcq-explain-choices": 1,
+    "MCQ-FAR-01521.mcq-concept": 1,
+    "MCQ-FAR-01521.mcq-steps": 1
+  }
+}

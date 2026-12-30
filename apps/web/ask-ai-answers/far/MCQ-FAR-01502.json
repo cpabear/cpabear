@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01502",
+  "hash": "b5bc6df0cc5d",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01502.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $240,000. The fund's net asset value is ($66,000,000 - $6,000,000) ÷ 1,000,000 = $60 a unit, and Cub holds 4,000 units.\n\n**$176,000.** This uses what the fund paid for its investments: ($50,000,000 - $6,000,000) ÷ 1,000,000 = $44, and 4,000 × $44 = $176,000. The liabilities are handled correctly. But net asset value stands in for fair value only because the fund carries its investments at fair value, so their cost plays no part.\n\n**$208,000.** This is what Cub paid, 4,000 × $52. Holding the units at cost would leave out everything that has happened to the fund since. Under the expedient, the investment is remeasured at each balance sheet date.\n\n**$240,000.** This is the answer: 4,000 × $60. It is $32,000 more than Cub paid, and that increase is an unrealized gain, reported in net income as the value changes.\n\n**$264,000.** This forgets the $6,000,000 that the fund owes: $66,000,000 ÷ 1,000,000 = $66, and 4,000 × $66 = $264,000. A unit is a share in what is left after the fund's debts are paid. The liabilities come first, so they reduce what each unit is worth.\n\nTwo amounts in the stem are there to test the definition: the cost of the fund's investments, and the price of Cub's units. Neither says what the units are worth on December 31, Year 2.",
+      "followups": [
+        "In which level would Cub classify this investment?",
+        "What if the units were listed at $57?",
+        "What if Cub chose not to use the expedient?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01502.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what net asset value is, and what an investor does with it.\n\n**What it is.** Net asset value (NAV) per unit is the fund's assets less its liabilities, divided by its units. The assets are at **fair value**, because the fund carries its investments that way. A unit is a small share of what would be left if the fund sold everything at those values and paid what it owes.\n\n**Why an investor may use it.** A private fund's units have no quoted price. Estimating one would mean valuing everything that the fund holds, with less information than the fund has. So an investor may use NAV in place of its own estimate, as a practical expedient.\n\n**What it replaces.** The investment is reported at the investor's units times the current NAV. What the investor paid does not matter after that, and neither does what the fund paid for its own investments. Changes in NAV are gains and losses in the investor's income.\n\n**Where it is shown.** The amount is on the balance sheet with the other investments. In the note on fair value, it stands on a line of its own, outside Levels 1, 2, and 3.\n\nFor Cub's fund, net assets are $66,000,000 - $6,000,000 = $60,000,000, or $60 for each of 1,000,000 units. Cub reports 4,000 × $60 = $240,000. See [Reporting a Fund at Net Asset Value](/textbook/far/special-topics-and-transactions/fair-value-measurement#reporting-a-fund-at-net-asset-value).",
+      "followups": [
+        "Which funds qualify for the expedient?",
+        "Why is the investment outside the hierarchy?",
+        "What does the note say about a fund like this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01502.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Take the fund's assets at fair value.** Its investments are worth $66,000,000. Pass over their cost of $50,000,000.\n2. **Subtract what the fund owes.** $66,000,000 - $6,000,000 = $60,000,000 of net assets.\n3. **Divide by the fund's units.** $60,000,000 ÷ 1,000,000 = $60 a unit. That is net asset value.\n4. **Multiply by Cub's units.** 4,000 × $60 = **$240,000**.\n5. **Check it against what Cub paid.** 4,000 × $52 = $208,000, so Cub has an unrealized gain of $240,000 - $208,000 = $32,000 since it bought the units. A gain fits, because the fund's investments are worth more than they cost.\n\nThe step that is easiest to skip is the second. \"Net\" means after liabilities, and leaving them out gives $66 a unit and $264,000. The other trap is to stop at the $208,000, a price from the past.",
+      "followups": [
+        "What if the fund issued more units at $60?",
+        "How would a drop in the fund's investments reach Cub?",
+        "What if the fund's liabilities doubled?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01502.mcq-explain-choices": 1,
+    "MCQ-FAR-01502.mcq-concept": 1,
+    "MCQ-FAR-01502.mcq-steps": 1
+  }
+}

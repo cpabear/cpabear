@@ -194,6 +194,53 @@
       }
     },
     {
+      "question": "far-commitments-and-warranties.supplier-financing-unknown",
+      "hash": "0394ae7caf0c",
+      "answers": [
+        {
+          "id": "far-commitments-and-warranties.supplier-financing-unknown.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A take-or-pay contract has two readers. The buyer sees a supply of goods. The supplier's bank may see something else: a steady stream of payments that makes it safe to lend. When the contract helped the supplier to finance the plant that makes the goods, the buyer has special disclosures to give.\n\n**What makes the disclosure necessary.** The contract is noncancelable, or nearly so, it was negotiated as part of arranging that financing, and more than one year of it is left. Then the notes give its nature and term, and the fixed amounts in total and for each of the next five years.\n\n**Why the buyer may not know.** The loan is between the supplier and its bank. Nobody has to tell the customer.\n\n**What the rule asks.** The buyer uses what it knows, such as a clause that names the lender or talks held while the plant was being planned. If it has no such knowledge, it does not have to go and ask. A duty to examine every supplier's borrowing would cost a great deal and would often fail, since the supplier need not answer.\n\n**What the rule does not excuse.** It covers only the link to financing. The buyer still has to know its own contract: whether it can cancel, how much it must pay, and for how long. A significant commitment is disclosed even when this special rule does not apply. And if the market price falls below a firm contract's price, there may be a loss to record.",
+          "followups": [
+            "Which amounts does the disclosure leave out?",
+            "What if the buyer learns of the loan later?",
+            "Does the buyer ever record this obligation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-commitments-and-warranties.supplier-financing-unknown.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. has two noncancelable take-or-pay contracts, each with six years left and a minimum of $400,000 a year.\n\n1. **The bottle maker.** While its factory was being planned, its bank asked Bear to sign first, and the contract mentions the loan. Bear knows about the financing. The contract is an unconditional purchase obligation, so the note gives $400,000 for each of the next five years and $2,400,000 in total.\n2. **The label maker.** Nobody has said anything about a loan, and nothing in the contract hints at one. Bear does not have to call the label maker's bank. The special disclosures do not apply, though Bear describes the contract as a commitment if it is significant.\n\n**Change one fact.** During a price negotiation in Year 2, the label maker shows Bear the loan agreement for its presses, which rests on Bear's contract. Bear now knows. It cannot treat the matter as unknown any longer, so its Year 2 notes give the fixed amounts for this contract too.",
+          "followups": [
+            "What if the contract had only ten months left?",
+            "What if Bear buys more than the minimum?",
+            "How would a contract that Bear can cancel differ?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-commitments-and-warranties.supplier-financing-unknown.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A rule that nobody can follow protects nobody. This one draws a line that a company can really keep to: disclose what you know, and do not guess about what you were never told.\n\nThe part that does harm is the opposite case, a buyer that knows and says nothing. Suppose Koala Co. helped a supplier to get a loan by promising to pay $3,000,000 a year for ten years. Its controller tells the auditor that the supplier's financing is \"the supplier's business,\" and the notes give no amounts.\n\nAn investor who studies Koala's statements sees modest debt and plenty of cash. The investor does not see $30,000,000 that must be paid even if Koala stops needing the goods. Then demand for Koala's product falls by half. Koala cannot cut its costs, because the payments go on. The share price falls, and the investor learns about the contract from a newspaper.\n\nFor Koala, the promise worked much like a loan of its own: fixed payments, for years, that somebody's bank relied on. That is why the fixed amounts are worth a note. \"We did not know\" is a fair answer when it is true. Here the contract itself, and Koala's part in the talks, show that it was not.",
+          "followups": [
+            "How does an auditor find a take-or-pay clause?",
+            "Why is the obligation disclosed and not recorded?",
+            "What must the note say about each year's payments?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-commitments-and-warranties.supplier-financing-unknown.card-detail": 1,
+        "far-commitments-and-warranties.supplier-financing-unknown.card-example": 1,
+        "far-commitments-and-warranties.supplier-financing-unknown.card-matters": 1
+      }
+    },
+    {
       "question": "far-commitments-and-warranties.partly-protected-purchase-commitment",
       "hash": "620a1613c44e",
       "answers": [
@@ -1007,6 +1054,241 @@
         "far-commitments-and-warranties.lawyer-unable-to-evaluate.card-example": 2,
         "far-commitments-and-warranties.lawyer-unable-to-evaluate.card-matters": 2,
         "far-commitments-and-warranties.lawyer-unable-to-evaluate.card-detail": 2
+      }
+    },
+    {
+      "question": "far-commitments-and-warranties.board-authorizes-a-guarantee",
+      "hash": "3313a850effc",
+      "answers": [
+        {
+          "id": "far-commitments-and-warranties.board-authorizes-a-guarantee.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A board's vote points inward. It tells the company's own managers what they may do. A signature points outward. It gives somebody else, here a lender, a promise that they can enforce. Only the second one creates an obligation.\n\n**Before the signature.** The board could change its mind the next morning, and the lender would have no claim. So there is nothing to recognize, whatever the size of the loan.\n\n**After the signature.** The company must stand ready to pay for the whole term. That is a liability from the first day, at fair value, which is usually the fee charged. It does not matter that a default is remote. The notes give the most that the company could have to pay.\n\n**In between.** If the company signs after year-end but before it issues its statements, the obligation is new in the next year. It is a nonrecognized subsequent event. The year-end balance sheet stays the same, and a significant guarantee is described in the notes.\n\n**What to do with the minutes.** They are a clue and not an answer. When you find an authorization, look for the agreement itself or a letter from the bank, and check the date. The guarantee may have been signed a day later, still inside the year.\n\nThe same reasoning applies to other approvals. A board that authorizes a new building has not yet promised anything to a builder.",
+          "followups": [
+            "What if the company had already told the bank yes?",
+            "How is a guarantee's fair value found without a fee?",
+            "Which other board decisions create liabilities by themselves?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-commitments-and-warranties.board-authorizes-a-guarantee.card-example.v1",
+          "preset": "card-example",
+          "text": "On December 5, Year 1, Grizzly Inc.'s board authorizes a guarantee of a dealer's $400,000 bank loan. Grizzly's statements will be issued on March 1, Year 2.\n\n1. **At December 31,** nobody has signed. Grizzly has no obligation, so it recognizes nothing.\n2. **On January 14, Year 2,** Grizzly signs, for an arm's-length fee of $10,000. In Year 2 it records:\n\n```journal\nJan 14, Year 2\nDr. Cash[a] 10,000\nCr. Guarantee liability[l] 10,000\n```\n\n3. **In the Year 1 notes,** Grizzly describes the new guarantee as an event after year-end, if it is significant.\n\n**Change one fact.** The bank's letter shows that Grizzly signed on December 28, Year 1. The obligation to stand ready existed at year-end. The $10,000 liability now belongs in the Year 1 balance sheet, and the notes give the $400,000 maximum. The board's minutes read the same in both cases. The date on the agreement made the difference.",
+          "followups": [
+            "What if Grizzly charged no fee for the guarantee?",
+            "What if the dealer defaults in February?",
+            "How does the $10,000 become income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-commitments-and-warranties.board-authorizes-a-guarantee.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Reading an authorization as a promise, or a promise as only an authorization, gives the wrong picture of who stands behind a debt.\n\nTake Polar Inc., whose controller finds the December minutes, decides that \"nothing was signed,\" and closes the file without asking anyone. In truth, the treasurer signed the guarantee of a customer's $5,000,000 loan on December 20 and told nobody in accounting.\n\nPolar's statements show no liability and no note. A few months later, a bank reviews Polar's request for a loan of its own. It sees no guarantees, lends $4,000,000, and sets a low interest rate. Then the customer fails, and Polar must pay the first bank $5,000,000. Polar cannot repay both. The second bank would have charged more, or not lent at all, had it known.\n\nThe other mistake is milder but still costly. If Polar recorded every guarantee that its board ever allowed, its balance sheet would show obligations that no lender could enforce, and it might look too risky to lend to.\n\nSo the minutes should lead to a question: was it signed, and when? One call to the treasurer, or a letter to the bank, answers it.",
+          "followups": [
+            "How do auditors confirm guarantees with a bank?",
+            "Is an omitted guarantee an error that requires restatement?",
+            "Who in a company should track signed guarantees?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-commitments-and-warranties.board-authorizes-a-guarantee.card-detail": 1,
+        "far-commitments-and-warranties.board-authorizes-a-guarantee.card-example": 1,
+        "far-commitments-and-warranties.board-authorizes-a-guarantee.card-matters": 1
+      }
+    },
+    {
+      "question": "far-commitments-and-warranties.promises-in-loan-papers",
+      "hash": "d55a488fb3f6",
+      "answers": [
+        {
+          "id": "far-commitments-and-warranties.promises-in-loan-papers.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A loan's balance tells readers how much a company owes. It does not tell them what the company gave up to get the money. U.S. GAAP asks for that in the notes.\n\n- **Pledged assets.** If the company fails, the lender can take them before other creditors get anything. A building on the balance sheet may already be spoken for.\n- **Unused letters of credit.** A bank has promised to pay a third party, such as a supplier abroad, on the company's behalf. If the bank pays, the company owes it. Until then, nothing is recorded.\n- **Promises to reduce debt.** The company has agreed to pay down what it owes by certain dates or amounts, so that cash is not free for other uses.\n- **Promises about working capital.** If it falls below the agreed amount, the company has broken the agreement, and the lender may be able to ask for its money early.\n- **Limits on dividends.** Shareholders may see large profits and still get nothing, because the lender has a say.\n\nThese are commitments and not liabilities. The company is bound by them, but it owes no extra amount today. That is why they appear only in the notes.\n\nThey come from the loan agreement and the bank's letter, not from the ledger. Someone has to read those papers. The same standard also asks for commitments to acquire plant and for cumulative preferred dividends in arrears.",
+          "followups": [
+            "When does a broken promise make a loan current?",
+            "How is a letter of credit different from a loan?",
+            "Where else in the statements do pledged assets matter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-commitments-and-warranties.promises-in-loan-papers.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. has a $2,000,000 bank loan on its balance sheet at December 31, Year 1. The controller reads the loan agreement and a letter from the bank, and marks four things:\n\n1. \"Secured by the lakeside warehouse.\" A **pledged asset**: disclose it, with the loan.\n2. \"Working capital of at least $300,000 at each quarter-end.\" A **promise**: disclose it.\n3. \"Dividends may not exceed half of net income.\" A **limit**: disclose it.\n4. \"Letter of credit of $75,000 for a furniture supplier, unused.\" Disclose it. Nothing is owed yet.\n\nNone of the four changes the balance sheet. The loan stays at $2,000,000, and the notes now say what stands behind it.\n\n**Change one fact.** The furniture supplier drew on the letter of credit on December 30, and the bank paid the $75,000. Polar now owes the bank that amount, so it is a liability and no longer only a disclosure. The other three stay in the notes.",
+          "followups": [
+            "What if working capital had fallen to $200,000?",
+            "What other papers from a bank should be read?",
+            "What entry records the $75,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-commitments-and-warranties.promises-in-loan-papers.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two companies can each owe $3,000,000 and be in very different positions. The promises in their loan papers are often the difference, and the balance sheet does not show it.\n\nSuppose Cub Entertainment owes $3,000,000, due in Year 6. Its loan agreement says that working capital must stay above $1,000,000. At year-end it is $1,050,000. The controller lists the loan and leaves the promise out of the notes.\n\nA supplier reads the statements, sees nothing due for years, and ships $500,000 of goods on credit. In spring, one slow month takes working capital to $900,000. The bank now has the right to ask for the $3,000,000 at once. Cub cannot pay it, and it cannot pay the supplier either.\n\nWith the note, the supplier could have compared $1,050,000 with $1,000,000 and seen how thin the margin was. It might have asked for payment in advance.\n\nShareholders are hurt in a similar way when a limit on dividends goes unmentioned. They may buy the shares for an income that the lender does not allow.\n\nThe promise costs nothing on the day it is made, which is why it is easy to leave out. What it can cost later is the reason to tell people about it.",
+          "followups": [
+            "What if Cub had broken the promise at year-end?",
+            "Can a bank waive a broken promise?",
+            "What does the balance sheet show after a broken promise?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-commitments-and-warranties.promises-in-loan-papers.card-detail": 1,
+        "far-commitments-and-warranties.promises-in-loan-papers.card-example": 1,
+        "far-commitments-and-warranties.promises-in-loan-papers.card-matters": 1
+      }
+    },
+    {
+      "question": "far-commitments-and-warranties.partly-finished-building",
+      "hash": "50e353242148",
+      "answers": [
+        {
+          "id": "far-commitments-and-warranties.partly-finished-building.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A construction contract is a promise on both sides, and it turns into real debts bit by bit. At any date, the price falls into three parts:\n\n- **Done and paid for:** $250,000. It is already in construction in progress, and nobody owes anything for it.\n- **Done and not paid for:** $150,000. The builder has kept its side of this part, so the company owes the money. It is a payable.\n- **Not done yet:** $600,000. Neither side has performed. This is the commitment, and it goes in the notes.\n\nTogether they make up the $1,000,000 contract price, which is a useful check.\n\n**Where the line falls.** Work done is what turns a promise into a liability, not the date of an invoice or of a payment. An architect's or engineer's certificate of \"work completed to date\" often gives the figure. If the builder's bill comes in January for work done in December, the payable still belongs to December.\n\n**Where the other side goes.** The payable is matched by an asset, construction in progress, so income does not change.\n\n**Which amount the note gives.** The part still to be performed. The full contract price would count again what is already on the books. Subtracting only the payments, $1,000,000 - $250,000 = $750,000, would count the $150,000 twice, once as a payable and once as a commitment.",
+          "followups": [
+            "What if the company had paid more than the work done?",
+            "What if the contract could be canceled for a fee?",
+            "How is an amount held back from the builder treated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-commitments-and-warranties.partly-finished-building.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find what the company owes now.** Work done less payments made: $400,000 - $250,000 = **$150,000**. The builder has earned this, so it is a payable even if no bill has come.\n2. **Record it.** The building so far is an asset:\n\n```journal\nDec 31\nDr. Construction in progress[a] 150,000\nCr. Accounts payable[l] 150,000\n```\n\n3. **Find what is still only a promise.** Contract price less work done: $1,000,000 - $400,000 = **$600,000**. Disclose it as a commitment.\n4. **Check that nothing is missing or counted twice.** Paid $250,000 + owed $150,000 + still to be done $600,000 = $1,000,000.\n\nThe mistake that is easiest to make is in step 3: subtracting the payments instead of the work. That gives $750,000, which still includes the $150,000 that is now a payable. Use the payments to find the liability, and the work done to find the commitment.",
+          "followups": [
+            "What if the work done were only $250,000?",
+            "What if the company had recorded nothing but the payments?",
+            "How does the $600,000 appear in the note?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-commitments-and-warranties.partly-finished-building.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Buildings take months or years, so a year-end almost always falls in the middle of one. The split tells readers how much cash is due soon, and how much more is on its way.\n\nSuppose Panda Industries is building a $12,000,000 warehouse. At December 31, $7,000,000 of work is done, and it has paid $5,000,000. The controller treats the contract as \"a commitment\" and waits for the builder's next bill.\n\nThe balance sheet is missing a $2,000,000 payable, and the warehouse is $2,000,000 too small. Income is right, so nobody notices. But Panda's working capital looks $2,000,000 better than it is. A bank that lends only to companies with at least $1,000,000 of working capital sees $1,800,000 and approves a loan. The true figure is negative $200,000.\n\nWhen the builder is paid in January, the cash that the bank counted on is gone.\n\nThe note can mislead in its own way. If it gives $12,000,000, readers think that Panda has far more to pay than it does. If it says nothing, they do not know that another $5,000,000 is coming. With both parts right, a reader can plan for each: $2,000,000 now, and $5,000,000 as the work goes on.",
+          "followups": [
+            "How do auditors check the work completed at year-end?",
+            "Is interest on the construction loan added to the cost?",
+            "What if the builder stops work halfway?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-commitments-and-warranties.partly-finished-building.card-detail": 1,
+        "far-commitments-and-warranties.partly-finished-building.card-steps": 1,
+        "far-commitments-and-warranties.partly-finished-building.card-matters": 1
+      }
+    },
+    {
+      "question": "far-commitments-and-warranties.cancelable-purchase-order",
+      "hash": "92186ff79e66",
+      "answers": [
+        {
+          "id": "far-commitments-and-warranties.cancelable-purchase-order.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A drop in price only hurts a buyer who has to pay the old price. If the order can be canceled for free, the buyer cancels it and orders again at the new price. Nothing has been lost, so nothing is recorded.\n\n**What makes an order firm.** The buyer cannot get out of it, or can do so only at a cost large enough that it will go through with the purchase. Look for words such as \"may not be canceled.\" A right to cancel \"at any time without charge\" makes it a plan and not an obligation.\n\n**When a cost to cancel exists.** The buyer has something at stake after all. It would choose the cheaper way out, paying the fee or taking the goods, so its loss is not more than the fee.\n\n**What protects a firm order.** Firm sales contracts that will recover the cost. The buyer still pays the old price, but its customer has already agreed to cover it. Only the units with no such buyer count in the loss.\n\n**What the order needs in the notes.** A cancelable order needs no disclosure as a commitment, because there is none. A firm one is disclosed when it is significant, and so is a recorded loss.\n\nThis is easy to mix up with the test for inventory. Goods that have arrived are measured at the lower of cost and net realizable value. An order concerns goods that have not.",
+          "followups": [
+            "How is the loss on a firm order recorded?",
+            "What if the order can be canceled only until January?",
+            "What if the market price rises again before delivery?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-commitments-and-warranties.cancelable-purchase-order.card-example.v1",
+          "preset": "card-example",
+          "text": "At December 31, Year 1, Kodiak Corp. has an order for 8,000 lamps at $25 each, for delivery in March. The market price has fallen to $21. None of the lamps has a buyer yet.\n\n1. **Read the terms.** \"The buyer may cancel at any time before shipment without charge.\"\n2. **Ask whether Kodiak is bound.** It is not. It can cancel today and reorder at $21.\n3. **Result.** No loss, no liability, and no commitment to disclose.\n\n**Change one fact.** The order says that it \"may not be canceled.\" Kodiak must now pay $25 for lamps that it could buy for $21. The loss is 8,000 × ($25 - $21) = **$32,000**, recorded before the lamps arrive:\n\n```journal\nDec 31, Year 1\nDr. Estimated loss on purchase commitment[lo] 32,000\nCr. Estimated liability on purchase commitment[l] 32,000\n```\n\nThe price, the number of lamps, and the market are the same in both cases. One sentence in the order is worth $32,000.",
+          "followups": [
+            "What if a hotel had already agreed to buy 3,000 lamps?",
+            "At what cost do the lamps go into inventory?",
+            "What if canceling costs $5,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-commitments-and-warranties.cancelable-purchase-order.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A loss recorded for an order that the company can drop is a loss that never happened. It also gives a manager an easy way to move profit between years.\n\nSuppose Black Bear Inc. has had a very good Year 1. It has a $600,000 purchase order that it may cancel for free, and the market price of the goods has dropped by a fifth. Its controller records a \"loss on purchase commitment\" of $120,000.\n\nIn January, Black Bear cancels the order, as it always could. The $120,000 liability has nobody to be paid to, so it is reversed into income. Year 1 now looks $120,000 worse, and Year 2 looks $120,000 better, though nothing was lost or gained in either.\n\nA shareholder who sold at the end of Year 1, on the weaker profit, got less than the shares were worth. A bonus paid on Year 2's \"growth\" rewarded a bookkeeping entry.\n\nThe opposite slip is just as real. If a firm order is treated as if it could be canceled, a true loss stays hidden until the goods arrive.\n\nEverything turns on one clause, which is often in small print on the back of the order. So the clause has to be read before the prices are compared.",
+          "followups": [
+            "How would an auditor test this loss?",
+            "Where does a purchase commitment loss appear in income?",
+            "Is a cancelable order ever disclosed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-commitments-and-warranties.cancelable-purchase-order.card-detail": 1,
+        "far-commitments-and-warranties.cancelable-purchase-order.card-example": 1,
+        "far-commitments-and-warranties.cancelable-purchase-order.card-matters": 1
+      }
+    },
+    {
+      "question": "far-commitments-and-warranties.old-commitment-new-entry",
+      "hash": "4aa52940b9d3",
+      "answers": [
+        {
+          "id": "far-commitments-and-warranties.old-commitment-new-entry.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A commitment stays out of the accounts for a reason: neither side has performed, and nothing has been lost. The entry comes when that reason stops being true. Three things can do it.\n\n**A loss appears.** A firm order was at or below the market price last year, so a note was enough. This year, the market price is lower than the contract price. The buyer records a loss for the units still undelivered, unless firm sales contracts protect them.\n\n**The other side performs.** A builder had not started last year. This year, some of the work is finished. The company records the finished work as an asset, and owes whatever part of it is unpaid.\n\n**A borrower gets into trouble.** The company guaranteed another company's loan. The fee for that may be on the books already, but the most that the company could have to pay was only in the notes. Once it expects to pay some of that, it recognizes a credit loss.\n\n**Which year bears it.** The year in which the facts change. Last year's statements were right for what was known, so they are not restated. That would take an error, such as a price list that nobody looked at.\n\nIt can also go the other way. A commitment can end, or shrink as goods are delivered. The note then gives only what is left.",
+          "followups": [
+            "What if a loss is recorded and the price recovers?",
+            "Can a commitment ever lead to a gain?",
+            "How do deliveries change what the note discloses?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-commitments-and-warranties.old-commitment-new-entry.card-example.v1",
+          "preset": "card-example",
+          "text": "At the end of Year 1, Sloth Security had two commitments, both only in its notes. At the end of Year 2, the controller reads them again.\n\n1. **Cameras.** A noncancelable order for 6,000 cameras at $50, for delivery in Year 3. The market price was $52 a year ago and is $47 now. No firm sales contracts cover them. Loss: 6,000 × ($50 - $47) = **$18,000**, recorded in Year 2 with a liability.\n2. **Office building.** A $3,000,000 contract, not started a year ago. Now $800,000 of work is done, and Sloth has paid $650,000. It records a payable of $800,000 - $650,000 = **$150,000** and discloses the other $2,200,000.\n\nNeither contract has a new word in it.\n\n**Change one fact.** The cameras' market price is $51 instead of $47. It fell during Year 2, but it is still above Sloth's $50 price. There is no loss, and the order stays in the notes for another year. A falling price alone is not enough. It has to pass below the contract price.",
+          "followups": [
+            "What if 2,000 cameras had firm sales contracts?",
+            "What if the cameras arrive before year-end?",
+            "Would the building payable reduce Sloth's income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-commitments-and-warranties.old-commitment-new-entry.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Files from last year feel finished. Somebody read them, wrote a note, and the auditors agreed. That is how a loss can sit in plain sight for a whole year.\n\nSuppose Bear Co. has a firm order for steel at a total price of $4,000,000, signed in Year 1, when that was a good price. During Year 2 the market falls by 30%. Bear's staff copy last year's note, change the dates, and move on. The note is correct, and the order is described perfectly. The $1,200,000 loss is nowhere.\n\nBear reports a Year 2 profit of $900,000 and pays a dividend from it. In truth, it lost $300,000. The steel arrives in Year 3 and costs far more than it can be sold for, so a new manager takes the blame for a price that fell on somebody else's watch.\n\nMeanwhile, buyers of Bear's shares have paid for a profitable company, and the bank has renewed a loan that it might have refused.\n\nThe cure takes an afternoon. List every contract in last year's notes. For each, ask what has happened to the price, the work, and the other party since then. The words of the contract are the one thing that does not need to be checked twice.",
+          "followups": [
+            "How would Bear correct Year 2 after issuing it?",
+            "What new facts matter for an old guarantee?",
+            "Which market price is used at year-end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-commitments-and-warranties.old-commitment-new-entry.card-detail": 1,
+        "far-commitments-and-warranties.old-commitment-new-entry.card-example": 1,
+        "far-commitments-and-warranties.old-commitment-new-entry.card-matters": 1
       }
     }
   ]

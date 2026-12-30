@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01551",
+  "hash": "9febe97c300c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01551.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $4,000. Bear got back exactly what the bonds had cost, so nothing was gained or lost, and the last of the unrealized loss reverses through OCI.\n\n**$0; $4,000.** This is the answer. At December 31, Year 2, the bonds were $196,000 - $200,000 = $4,000 below amortized cost, and that loss was in accumulated OCI. On the last day they are worth their $200,000 face amount, so the loss is gone.\n\n**$0; $9,000.** This is right about net income. For OCI, it reverses the whole loss that arose in Year 1. But the loss had already shrunk. Fair value rose from $191,000 to $196,000 in Year 2, so $5,000 was in Year 2's OCI.\n\n**$4,000; ($4,000).** This treats the payment like a sale at a gain, with a reclassification adjustment. There is no gain to reclassify. A bond's gain is counted from amortized cost, and Bear received $200,000 for bonds with an amortized cost of $200,000. The sign gives it away too: Bear had a loss waiting in OCI, not a gain.\n\n**$4,000; $0.** This counts from the $196,000 on the last balance sheet. That is how a trading security works, because its earlier loss was in net income. Here the earlier loss was in OCI, so the recovery goes there as well.\n\nOver the three years, OCI is ($9,000), $5,000, and $4,000, which adds up to zero.",
+      "followups": [
+        "What if Bear had sold the bonds for $196,000?",
+        "What if the issuer had paid only $190,000?",
+        "How would held-to-maturity bonds look over these years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01551.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens to an unrealized loss when an available-for-sale bond is simply held until it is paid.\n\nA bond promises a fixed amount on a fixed day. When market rates rise, buyers pay less for that promise, so fair value falls. But each year that passes brings the payment closer, and on the last day the bond is worth exactly what the borrower pays. Amortized cost arrives at the same amount. So the gap between the two closes by itself, whatever happened to rates along the way.\n\nThree results follow:\n\n- **Net income has only interest.** The investor receives its amortized cost, so there is no gain or loss at maturity.\n- **OCI adds up to zero over the bond's life.** Each loss that went in comes back out through OCI. Here, ($9,000) + $5,000 + $4,000 = $0.\n- **Nothing is reclassified.** A reclassification adjustment moves a realized gain or loss to net income, and none was realized.\n\nThis is the reason that unrealized losses on such bonds are kept out of net income: they matter to an investor only if it sells early. It also shows the two conditions. The borrower has to pay in full, since a credit loss is a real loss that belongs in net income. And the investor has to be able to wait. One that is forced to sell while rates are high turns the unrealized loss into a real one.\n\nSee [A Gap That Closes by Itself](/textbook/far/assets/investments#a-gap-that-closes-by-itself).",
+      "followups": [
+        "Why do bond prices fall when market rates rise?",
+        "What if Bear needed cash and sold in Year 2?",
+        "What if the bonds had been bought at a discount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01551.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the realized gain or loss.** Bear bought the bonds at par, so amortized cost is $200,000. It received $200,000: $200,000 - $200,000 = **$0** in net income.\n2. **Find what is left in accumulated OCI.** At December 31, Year 2: $196,000 - $200,000 = ($4,000).\n3. **Bring it to zero.** The bonds are gone, so the balance has to be $0. OCI for Year 3 is **$4,000**.\n4. **Decide where it goes.** No loss was realized, so there is no reclassification. The $4,000 is a holding gain in OCI, the rise in fair value from $196,000 to $200,000.\n5. **Check all three years.** ($9,000) + $5,000 + $4,000 = $0.\n\nThe slip to avoid is to look for a gain because cash came in above the carrying amount. For an available-for-sale bond, compare the cash with amortized cost.",
+      "followups": [
+        "What was OCI in Year 2?",
+        "What would trading bonds report in Year 3?",
+        "What entry records the payment at maturity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01551.mcq-explain-choices": 1,
+    "MCQ-FAR-01551.mcq-concept": 1,
+    "MCQ-FAR-01551.mcq-steps": 1
+  }
+}

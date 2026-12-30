@@ -34,7 +34,7 @@ Suppose Bear Co. pays an inventor \$120,000 for a patent and \$5,000 in legal fe
 ```drawing
 # The same $125,000, but not the same asset
 text: Two bars of $125,000. All of what Bear Co. paid, $120,000 to the inventor and $5,000 of legal fees, is an asset. Of what Cub Co. spent, the $120,000 of lab work is an expense, and only the $5,000 of legal fees is an asset.
-slide: far/6.6/source/2
+slide: far/6.8/source/2
 stack max=125000 Bear Co. bought its patent
 - green 125000 $125,000 ;; Asset: the price and the legal fees
 stack max=125000 Cub Co. developed its own
@@ -213,7 +213,7 @@ Dr. Impairment loss[lo]               35,000
 ```drawing
 # Cash flows decide if there is a loss, and fair value decides how much
 text: Three columns for Grizzly's patent. The carrying amount is $80,000, the undiscounted cash flows are $60,000, and the fair value is $45,000. The cash flows are below the carrying amount, so there is a loss, and it is $80,000 less $45,000, or $35,000.
-slide: far/6.6/fail
+slide: far/6.8/fail
 columns h=400 $
 - gray Carrying amount | 80000
 - dark Undiscounted // cash flows | 60000
@@ -278,7 +278,7 @@ An indefinite-lived intangible skips the recoverability test, so the same number
 ```drawing
 # The same numbers, with and without a loss
 text: Two assets, each with a carrying amount of $80,000, undiscounted cash flows of $90,000, and a fair value of $70,000. The patent has a finite life, so its cash flows are compared first, and because they cover the carrying amount, there is no loss. The trademark has an indefinite life, so its carrying amount is compared with fair value at once, and the loss is $10,000.
-slide: far/6.6/test/3
+slide: far/6.8/test/3
 buckets h=190
 - ![umbrella-patent] Patent, finite life
   - Cash flows of $90,000 // cover the $80,000
@@ -383,7 +383,7 @@ Many companies no longer install software at all. They pay a vendor a subscripti
 ```drawing
 # Is it a software license or a service?
 text: Two questions, in order. Can the customer take possession of the software at any time without significant penalty? If not, it is a service contract. Is it feasible to run the software on its own or a third party's hardware? If not, it is a service contract. With two yes answers, the arrangement includes a software license.
-slide: far/6.7/own/2
+slide: far/6.9/own/2
 stairs
 - Can you take it, // without penalty? | No > Service contract
 - Could you run it // somewhere else? | No > Service contract
@@ -405,7 +405,7 @@ Kodiak Partners signs a three-year hosting arrangement that is a service contrac
 ```drawing
 # Only the middle stage creates an asset
 text: The three stages of Kodiak's project. Evaluating vendors, $6,000, is an expense. Configuring and testing the software, $36,000, is an asset. Training the staff, $4,000, is an expense.
-slide: far/6.7/stages/2
+slide: far/6.9/stages/2
 cards h=230
 - ![magnifier] Evaluate vendors ;; $6,000: expense
 - ![system-setup] Configure and test ;; $36,000: __asset__
@@ -431,7 +431,7 @@ The \$12,000 assumes that the software is ready on the first day and that the te
 ```drawing
 # From the day it is ready to the end of the renewal
 text: A timeline of four years. The arrangement begins on January 1, Year 1. The software is ready on September 1, Year 1. The three-year contract ends after Year 3, and the renewal ends after Year 4. The costs are amortized over the 40 months from September 1, Year 1, to the end of Year 4.
-slide: far/6.7/term
+slide: far/6.9/term
 timeline 0..48 pad=0
 - year gray 0..12 Year 1
 - year gray 12..24 Year 2
@@ -565,7 +565,7 @@ Over a 20-year franchise term, annual amortization is \$2,156 (\$43,121 ÷ 20). 
 ```drawing
 # The $50,000 fee is part franchise and part interest
 text: A bar of the $50,000 initial fee in three parts. The $10,000 paid at signing and the $33,121 present value of the next four payments are the cost of the franchise, $43,121, which is amortized over 20 years. The other $6,879 is interest expense over four years.
-slide: far/6.6/pay/2
+slide: far/6.8/pay/2
 stack max=50000 The $50,000 initial fee
 - dark 10000 $10,000 ;; Paid at signing
 - green 33121 $33,121 ;; Present value of // the next four payments
@@ -640,7 +640,7 @@ Polar Co. expenses production costs the first time the advertising takes place. 
 ```drawing
 # Airtime after December 31 belongs to Year 2
 text: A timeline from November of Year 1 to February of Year 2. The commercial first airs in December, when its $45,000 of production costs is expensed. The $20,000 of airtime for December is also a Year 1 expense. The $40,000 of airtime for January and February is prepaid at December 31 and becomes an expense of Year 2.
-slide: far/6.6/sort/4
+slide: far/6.8/sort/4
 timeline pad=0 0..4
 - year gray 0..1 November
 - year gray 1..2 December

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01505",
+  "hash": "d380266a3221",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01505.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000. Buying the bonds back at their carrying amount brings no gain, but the part of the earlier decrease that came from Polar's own credit now moves from accumulated other comprehensive income (AOCI) to net income.\n\n**$0.** This gets the purchase right: Polar paid $1,900,000 for a liability carried at $1,900,000. It misses the amount that is still waiting in AOCI. When the liability is gone, that amount has to go somewhere, and it goes to net income.\n\n**$40,000.** This is the answer. In Year 1, Polar kept this part of the decrease out of net income, because it came from Polar's own weaker credit. Buying the bonds back settles the debt for good, so the gain is no longer one that could reverse.\n\n**$60,000.** This is the part from market interest rates. Polar reported it in Year 1 net income, when it happened. Reporting it again in Year 2 would count it twice.\n\n**$100,000.** This is the face amount less the price: $2,000,000 - $1,900,000. It would be the gain if the bonds had been carried at amortized cost. Under the fair value option, the liability was already down to $1,900,000, and the $100,000 had been recorded in Year 1, in two places.\n\nOver the two years, net income gets $60,000 + $40,000 = $100,000, the same total as with bonds at amortized cost. Only the timing differs.",
+      "followups": [
+        "What if Polar had paid $1,920,000 for the bonds?",
+        "What happens to AOCI if Polar keeps the bonds?",
+        "Does the move to net income change total equity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01505.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens to a gain that was kept out of net income once the debt behind it is gone.\n\n**While the bonds are outstanding.** Under the fair value option, a liability is carried at fair value. The change goes to net income, except the part caused by the issuer's own credit, which goes to other comprehensive income (OCI) and builds up in accumulated OCI. The reason is that such a gain is not real yet. Polar still owes the full amount, and if it keeps the bonds until they are due, the gain disappears.\n\n**When the bonds are extinguished.** Two things happen:\n\n- **The liability comes off** at its carrying amount. Any difference between that and the price paid is a gain or loss in net income.\n- **The amount in accumulated OCI from this liability moves to net income.** The debt is settled for less than its face amount, so the gain can no longer reverse.\n\nMoving an amount from accumulated OCI to net income is called reclassification. It does not change total equity. It only shows the gain in earnings at last.\n\nPolar's bonds were carried at $1,900,000, and Polar paid the same, so the first step gives $0. The second gives $40,000. The $60,000 from market interest rates was in net income already. See [One Bond, With and Without the Option](/textbook/far/special-topics-and-transactions/fair-value-measurement#one-bond-with-and-without-the-option).",
+      "followups": [
+        "Which other OCI items are reclassified to net income?",
+        "How does this differ from bonds at amortized cost?",
+        "Why is own credit kept out of net income at first?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01505.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the carrying amount.** Polar chose the fair value option, so the bonds are at $1,900,000 on December 31, Year 1, not at face value.\n2. **Compare it with the price.** $1,900,000 - $1,900,000 = $0. The purchase itself brings no gain or loss.\n3. **Look back at Year 1.** Of the $100,000 decrease, $60,000 from market interest rates went to net income. The $40,000 from Polar's own credit went to other comprehensive income and is waiting in accumulated other comprehensive income.\n4. **Move the waiting amount.** The liability is gone, so the $40,000 goes to net income in Year 2.\n5. **Add up the gain.** $0 + $40,000 = **$40,000**.\n\nThe slip to avoid is comparing the price with the $2,000,000 face amount, which gives $100,000. That is the habit from bonds at amortized cost. Ask first how the bonds were carried, and then whether anything is still waiting in accumulated other comprehensive income.",
+      "followups": [
+        "What if Polar bought back only half of the bonds?",
+        "What if the waiting amount were a loss?",
+        "What entry records the purchase?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01505.mcq-explain-choices": 1,
+    "MCQ-FAR-01505.mcq-concept": 1,
+    "MCQ-FAR-01505.mcq-steps": 1
+  }
+}

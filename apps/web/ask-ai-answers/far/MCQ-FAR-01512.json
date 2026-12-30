@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01512",
+  "hash": "3f2362449151",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01512.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $25,000, because an expense for the donor's purpose meets the restriction only as far as Bruin itself bore the cost.\n\n**$0.** This follows the cash. The donor's $50,000 never left its account, so it seems that nothing was used. But a restriction limits how an amount is used, and it is not tied to particular dollars in the bank. Bruin had tutoring expenses and a gift for tutoring in the same year, so the restriction is met.\n\n**$25,000.** This is the answer: $70,000 - $45,000. The state grant reimbursed $45,000 of the costs. The remaining $25,000 came out of Bruin's own resources and was spent on what the donor wanted. The other half of the gift stays in net assets with donor restrictions.\n\n**$45,000.** This turns the rule around. These are the costs that the state paid, and they are the ones that do not count. If they did, one bill would be paid for twice, once by the state and once by the donor.\n\n**$50,000.** This compares the gift with all $70,000 of expenses, sees that the expenses are larger, and releases the whole gift. The comparison is the right idea with the wrong amount. Take out what another outside source paid first, and only then compare the rest with the gift.",
+      "followups": [
+        "What if the state grant had covered only $10,000?",
+        "Where does the release appear in the statement of activities?",
+        "Is the state grant itself a contribution?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01512.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a donor's restriction is met if the bill was paid with other money.\n\nDonors care about what is done, and not about which bank account does it. A donor who gives for tutoring wants tutoring to happen. So when a not-for-profit entity (NFP) has an expense for a purpose, and has both restricted and unrestricted resources available for that purpose, the expense meets the donor's restriction, up to the amount of the expense. The NFP does not choose to save the gift for later. If it could, it might report the same activity in whichever class looked better.\n\nTwo situations stop the release:\n\n- **Another specific outside source paid.** An expense that is directly attributable to a grant or contract covering those same costs has already been provided for. Counting it again would use one expense to satisfy two funders.\n- **The gift is for a later time.** Resources with a time restriction are not available until that time comes.\n\nAn expense for a different purpose never releases the gift.\n\nBruin's gift had no time limit, and the purpose matches, so only the first point matters here. The state covered $45,000 of the $70,000. The $25,000 that Bruin bore meets that much of the restriction, and $25,000 of the gift is still restricted at year-end. See [When Other Money Paid the Bill](/textbook/far/specialized-reporting/nfp-statement-of-financial-position#when-other-money-paid-the-bill).",
+      "followups": [
+        "When is a gift for buying equipment released?",
+        "Can a gift be reported as unrestricted from the start?",
+        "Who decides when an endowment's return is released?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01512.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Match the purpose.** The gift is for tutoring, and the $70,000 of expenses are for tutoring.\n2. **Check the time.** The donor named no later period, so the gift is available in Year 1.\n3. **Take out what another outside source paid.** The state grant reimbursed $45,000: $70,000 - $45,000 = $25,000.\n4. **Compare with the gift.** The release is the smaller of the $25,000 of remaining expenses and the $50,000 gift: $25,000.\n5. **Find what is left.** $50,000 - $25,000 = $25,000 stays in net assets with donor restrictions.\n\nThe account that paid the bill is not part of any step. The question mentions it so that you have to decide whether it matters.\n\nThe slip to avoid is skipping step 3. Comparing the gift with the full $70,000 releases all $50,000.",
+      "followups": [
+        "What if the gift had been only $20,000?",
+        "What entry records the release?",
+        "What if the donor had named Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01512.mcq-explain-choices": 1,
+    "MCQ-FAR-01512.mcq-concept": 1,
+    "MCQ-FAR-01512.mcq-steps": 1
+  }
+}

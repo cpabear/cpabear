@@ -816,6 +816,288 @@
         "far-balance-sheet.setoff-without-intent.card-matters": 2,
         "far-balance-sheet.setoff-without-intent.card-detail": 2
       }
+    },
+    {
+      "question": "far-balance-sheet.errors-that-still-balance",
+      "hash": "af5867102627",
+      "answers": [
+        {
+          "id": "far-balance-sheet.errors-that-still-balance.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A balance sheet balances when total assets equal total liabilities plus equity. That tests two totals. It says nothing about the lines that lead to them.\n\n**Why these errors stay hidden.** Moving an item within the liabilities, or within the assets, changes no total. Netting an amount takes the same sum off both sides. Either way, the two totals still match.\n\n**Three more that do the same:**\n\n- The company's own shares listed as an investment. Assets and equity are both too high.\n- A refund due from a vendor, buried in accounts payable. Assets and liabilities are both too low.\n- Cash that can only buy a building, left in current assets. Only the subtotal is wrong.\n\n**What does break the balance.** An error on one side alone: a contra account added instead of subtracted, an account left out, or a mistake in adding.\n\n**How the hidden ones are found.** Someone agrees each line to a document outside the ledger, such as a bank letter, an aging, a vendor's statement, or a loan agreement, and asks whether the amount is right, whether anything has been netted, and whether the line is in the right place.\n\n**A close relative.** A trial balance has the same limit. Its debits can equal its credits when an entry went to the wrong account or was never made. In both cases, agreement is only where the checking starts.",
+          "followups": [
+            "Which document shows a loan's next installment?",
+            "Do these errors change net income?",
+            "What does agreeing a line to its support mean?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-balance-sheet.errors-that-still-balance.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Inc.'s draft shows assets of $700,000, liabilities of $300,000, and equity of $400,000, so it balances. Its loan agreement and its aging tell a different story.\n\n1. **The loan.** Koala has a $90,000 bank loan in noncurrent liabilities, and $30,000 of it is due in June. Moving the $30,000 raises current liabilities. Total liabilities stay at $300,000.\n2. **The aging.** A customer who paid twice is owed $10,000, which the draft subtracts from receivables. Undoing that makes assets $710,000 and liabilities $310,000.\n3. **The result.** $710,000 = $310,000 + $400,000. The draft balanced before, and it balances now, with current liabilities $40,000 higher.\n\n**Change one fact.** Suppose the bookkeeper had also added a $6,000 allowance for credit losses to receivables instead of subtracting it. Assets would be too high by $12,000, twice the allowance, with no change on the other side. That error would have shown itself at once, before anyone opened the loan agreement.",
+          "followups": [
+            "Why is the difference twice the allowance?",
+            "What happens to Koala's working capital?",
+            "Which other papers should Koala check?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-balance-sheet.errors-that-still-balance.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"It balances\" is a comforting thing to say, and people stop checking when they hear it.\n\nSuppose Sloth Security's controller sends a draft to the bank on Friday. The two totals agree at $2,000,000, and nobody compares the lines with the papers behind them. Current assets are $600,000 and current liabilities $300,000, so the ratio is 2.0, and the bank renews a loan on the strength of it.\n\nIn March, the auditors read the agreement for another loan. An installment of $100,000 is due in August, and the draft had it in noncurrent liabilities. The real ratio was $600,000 ÷ $400,000 = 1.5. The totals had been right all along.\n\nThe bank now wonders what else is wrong. It may shorten the loan, ask for collateral, or raise the rate, and Sloth has to find $100,000 for August that its cash plan never mentioned.\n\nAn hour with the loan agreement on Friday would have prevented all of it. That is why reviewers work line by line, from the documents to the draft, even when there is no difference to explain.",
+          "followups": [
+            "What should a reviewer check first?",
+            "Can a balanced draft be out of line with GAAP?",
+            "How would the correct ratio affect a covenant?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-balance-sheet.errors-that-still-balance.card-detail": 1,
+        "far-balance-sheet.errors-that-still-balance.card-example": 1,
+        "far-balance-sheet.errors-that-still-balance.card-matters": 1
+      }
+    },
+    {
+      "question": "far-balance-sheet.ratio-with-restricted-cash",
+      "hash": "62de4e8a0a37",
+      "answers": [
+        {
+          "id": "far-balance-sheet.ratio-with-restricted-cash.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Take the restricted cash out before you compute anything. Current assets are meant to show what a company can use for the debts of the coming year, and this $60,000 can only turn into a machine.\n\n**Purpose decides, not timing.** The machine arrives in two months, so the one-year test seems to be met. But that test asks whether an asset will become cash, be sold, or be used up in operations. Money that becomes a machine does none of these. It moves from one long-lived asset to another.\n\n**Where it goes.** On a line of its own, called restricted cash, among the noncurrent assets. It is not part of property, plant, and equipment until the machine is bought.\n\n**When restricted cash is current.** If the money is set aside to pay something current, such as next month's interest, it will be used on a current liability, and it stays in current assets, still shown separately.\n\n**What stays the same.** Total assets do not change, and neither do liabilities, equity, or net income. Only the subtotal and the measures built on it move. Working capital falls by the full $60,000, from $180,000 to $120,000.\n\n**A trap in another statement.** The statement of cash flows adds restricted cash to cash and cash equivalents. So the same $60,000 is outside current assets on one statement and inside ending cash on another, and both are right.",
+          "followups": [
+            "Does a sinking fund for bonds work the same way?",
+            "What if the company simply planned to buy the machine?",
+            "How is restricted cash disclosed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-balance-sheet.ratio-with-restricted-cash.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Remove the restricted cash.** The $60,000 can only buy a machine, a noncurrent asset, so it does not belong in current assets: $300,000 - $60,000 = $240,000.\n2. **Leave current liabilities alone.** The restriction creates no new debt, and the machine has not been delivered: $120,000.\n3. **Divide.** $240,000 ÷ $120,000 = **2.0**.\n4. **Check the direction.** Current assets fell and nothing else moved, so the ratio should be lower than the draft's $300,000 ÷ $120,000 = 2.5. It is.\n\nThe easy mistake is to stop at 2.5, because two months is well inside a year. A second one is to treat the $60,000 as if it had already been paid to someone who is owed money, and to take it off both sides. That gives $240,000 ÷ $60,000 = 4.0, a ratio that went up, when the company has less that it can use than it first seemed. If your corrected ratio rises after you take out restricted cash, look again at current liabilities.",
+          "followups": [
+            "What is the corrected working capital?",
+            "What if the cash were held to pay interest due soon?",
+            "What is the ratio once the machine is bought?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-balance-sheet.ratio-with-restricted-cash.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company can be short of cash with plenty of it in the bank. Keeping restricted cash apart shows when that is so.\n\nSuppose Panda Industries has $80,000 in its accounts, and $60,000 of it may be used only for a new machine. Its draft balance sheet has one line, \"Cash, $80,000.\" A supplier looks at it, sees that Panda owes $50,000 for goods, and ships another $40,000 on credit.\n\nPanda can spend only $20,000. When the first $50,000 falls due, it pays the supplier part of it and asks for time. The money for the machine is still there, untouched, and the lender will not release it for anything else.\n\nWith two lines, \"Cash, $20,000\" and \"Restricted cash, $60,000\" further down, the supplier would have seen the gap and asked for payment before shipping.\n\nThe company can mislead itself, too. An owner who reads $80,000 may agree to a pay raise or a dividend that the free $20,000 cannot cover. If the owner then dips into the restricted account, Panda breaks its agreement with the lender, and a shortage of cash turns into a default.",
+          "followups": [
+            "What happens if restricted cash is spent on something else?",
+            "Who can place a restriction on cash?",
+            "Would the statement of cash flows show the $60,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-balance-sheet.ratio-with-restricted-cash.card-detail": 1,
+        "far-balance-sheet.ratio-with-restricted-cash.card-steps": 1,
+        "far-balance-sheet.ratio-with-restricted-cash.card-matters": 1
+      }
+    },
+    {
+      "question": "far-balance-sheet.moving-customer-credits",
+      "hash": "131e2cf7fb91",
+      "answers": [
+        {
+          "id": "far-balance-sheet.moving-customer-credits.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A customer's credit balance means that the company owes the customer, because the customer paid twice, paid too much, or returned goods after paying. While it sits inside receivables, it makes two lines too low: what customers owe, and what the company owes.\n\n**Why working capital holds.** It is a difference. Add the same amount to both numbers, and the difference is what it was.\n\n**Why the ratio moves.** It is a division. Adding equal amounts to both parts pulls the result toward 1.0. A ratio above 1.0 falls, one below 1.0 rises, and one of exactly 1.0 stays.\n\n**Why the fix is needed at all.** One customer's overpayment does not reduce what the others owe. The company still has to collect every receivable in full, and it still has to refund the overpayment or ship goods for it.\n\n**The mirror image.** A vendor that was paid twice owes the company a refund. That debit balance, hidden in accounts payable, moves to receivables, with the same effect on both measures.\n\n**What it is confused with.** Paying a current liability in cash also changes both totals by the same amount, but it subtracts. So it pushes a ratio above 1.0 higher. Undoing a netting adds, and does the opposite. When you see equal changes on both sides, ask first whether they are additions or subtractions.",
+          "followups": [
+            "Is a customer's advance payment treated the same way?",
+            "What entry moves a credit balance to liabilities?",
+            "When may two balances be netted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-balance-sheet.moving-customer-credits.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc.'s draft shows current assets of $400,000 and current liabilities of $200,000. Its receivables ledger has $40,000 of credit balances from customers who returned goods after paying.\n\n1. **Before.** Working capital is $200,000, and the current ratio is 2.0.\n2. **The move.** Receivables rise by $40,000, and a new current liability of $40,000 appears: $440,000 and $240,000.\n3. **After.** Working capital is $440,000 - $240,000 = **$200,000**, the same as before. The ratio is $440,000 ÷ $240,000, or about **1.83**.\n\n**Change one fact.** Suppose Grizzly's current assets were only $150,000. Its working capital is a deficit of $50,000, and its ratio is 0.75. After the move, the totals are $190,000 and $240,000. The deficit is still $50,000, but the ratio **rises** to about 0.79. The same correction lowers a strong company's ratio and raises a weak one's, because in both cases it pulls the ratio toward 1.0.",
+          "followups": [
+            "What if the ratio were exactly 1.0?",
+            "Does the allowance for credit losses change?",
+            "What is Grizzly's ratio if it refunds the $40,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-balance-sheet.moving-customer-credits.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A netted credit balance hides a promise to pay. It also makes the current ratio look better than it is, and loan agreements are written around that ratio.\n\nSuppose Cub Entertainment must keep a current ratio of at least 1.8. Its draft shows current assets of $360,000 and current liabilities of $195,000, a ratio of about 1.85, and its owner tells the bank that all is well. Receivables are net of $30,000 of credit balances, mostly refunds for canceled shows.\n\nWith the refunds on their own line, the figures are $390,000 and $225,000, and the ratio is about 1.73. Cub has broken the covenant. If the bank finds out from the auditors, it learns two things at once: that the ratio is too low, and that Cub did not know.\n\nThe customers matter as well. Refunds that appear nowhere as a debt are easy to forget. State laws make a company hand over amounts that go unclaimed for years, so a forgotten credit balance can become a legal problem too.\n\nNone of this touches net income or working capital, so neither would have raised a question.",
+          "followups": [
+            "How often should a company review its credit balances?",
+            "What happens to a loan when its covenant is broken?",
+            "Would a right of setoff change this?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-balance-sheet.moving-customer-credits.card-detail": 1,
+        "far-balance-sheet.moving-customer-credits.card-example": 1,
+        "far-balance-sheet.moving-customer-credits.card-matters": 1
+      }
+    },
+    {
+      "question": "far-balance-sheet.land-and-its-use",
+      "hash": "c7b5e0bba37f",
+      "answers": [
+        {
+          "id": "far-balance-sheet.land-and-its-use.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The caption is about work, not about land. Property, plant, and equipment is meant to show what a company has invested in the property that it runs its business with, so a lot that does no work is left out.\n\n**In use.** The land under a store, a yard for materials, or a lot where trucks park all count. Nothing has to be built on the land. What matters is that the business uses it.\n\n**Held for a better price.** The company hopes to gain from the land itself, the way it would from a security. The lot is still a noncurrent asset, because no sale is planned within a year. It just sits outside property, plant, and equipment.\n\n**Held for sale.** This is a formal status with six criteria: a committed plan, an asset that is ready to sell, an active search for a buyer, a probable sale within a year, a reasonable price, and little chance that the plan will change. Miss one, and the lot is not held for sale.\n\n**Why the last line matters.** Held for sale changes the measurement as well as the place. The asset is reported at the lower of its carrying amount or its fair value less costs to sell. Land that is only waiting for a better price is not measured that way.\n\n**The trap.** \"We will sell it someday\" sounds like held for sale. Without a plan and a search for a buyer, it is only a hope.",
+          "followups": [
+            "What are all six held-for-sale criteria?",
+            "Is vacant land depreciated?",
+            "What if the company later builds on the lot?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-balance-sheet.land-and-its-use.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. runs a lumber business and owns three pieces of land:\n\n- the yard where it stores lumber, $250,000\n- an empty field that it bought because the town is growing, $180,000\n- a former yard, $90,000, which it is actively marketing and which meets all six held-for-sale criteria\n\n1. **The yard** is used every day, so it is property, plant, and equipment: **$250,000**.\n2. **The field** does nothing for the lumber business. It stays among the noncurrent assets, outside property, plant, and equipment.\n3. **The former yard** has a line of its own, as an asset held for sale. If its fair value less costs to sell were $80,000, it would be written down by $10,000.\n\n**Change one fact.** Kodiak runs out of room and starts to store lumber in the field. Now the business uses it, so the $180,000 moves to property, plant, and equipment, which becomes $430,000. Nothing was bought or sold, and the field is the same field. Only its use has changed.",
+          "followups": [
+            "Does the field's cost change when it moves?",
+            "What if Kodiak stopped marketing the former yard?",
+            "Is the loss of $10,000 part of operating income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-balance-sheet.land-and-its-use.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Readers divide by property, plant, and equipment to judge how hard a company's property works. Land that does no work spoils the answer.\n\nSuppose Grizzly Inc. has sales of $6,000,000 and uses property of $2,000,000. Each dollar of property brings in $3.00 of sales. Grizzly also owns $1,000,000 of empty land that it hopes to sell at a profit.\n\n- **Land left out:** $6,000,000 ÷ $2,000,000 = 3.0.\n- **Land included:** $6,000,000 ÷ $3,000,000 = 2.0.\n\nA competitor turns its property over 2.5 times. With the wrong caption, an investor decides that Grizzly wastes its plants and buys the competitor's stock instead. In fact, Grizzly's plants do better.\n\nThe mistake also hides a risk. An investor who sees $3,000,000 of plants and stores expects them to earn something every year. A third of that amount earns nothing and depends on what somebody will pay for land. Investors in a manufacturer may not want to bet on land at all, and with the lot shown apart, they can see that they would.",
+          "followups": [
+            "Which ratio compares sales with fixed assets?",
+            "Should Grizzly disclose anything about the land?",
+            "What if part of the land were rented out?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-balance-sheet.land-and-its-use.card-detail": 1,
+        "far-balance-sheet.land-and-its-use.card-example": 1,
+        "far-balance-sheet.land-and-its-use.card-matters": 1
+      }
+    },
+    {
+      "question": "far-balance-sheet.own-shares-in-assets",
+      "hash": "19f917f66185",
+      "answers": [
+        {
+          "id": "far-balance-sheet.own-shares-in-assets.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Both totals fall by the $20,000 that the shares cost, because the draft counted them where nothing exists.\n\n**Why they are not an asset.** An asset is a right to an economic benefit. Shares of another company give that: a claim on its earnings and its property. A company's own shares are a claim on itself. If it owed itself a dividend, no money would come in.\n\n**What the purchase really was.** The company paid $20,000 to some of its owners, and those owners left. Cash went down, and so did the owners' stake. That is why treasury stock is subtracted from equity instead of appearing among the assets.\n\n**Why no gain or loss.** Dealing with owners is not a way of earning income. If the shares rise in price, nothing is recorded. If they are reissued for more than they cost, the difference goes to additional paid-in capital.\n\n**What stays the same.** Liabilities are $200,000 before and after. So are current assets and working capital, if the shares sat among the long-term investments. Net income does not change.\n\n**What changes for a reader.** Any measure that uses equity or total assets. Debt compared with equity goes from about 0.67 ($200,000 ÷ $300,000) to about 0.71 ($200,000 ÷ $280,000).\n\n**Where the error comes from.** A broker's statement lists the shares with other securities, at a price, and a bookkeeper copies them into investments.",
+          "followups": [
+            "What if the shares were later retired?",
+            "Do treasury shares receive dividends?",
+            "How is treasury stock shown under the cost method?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-balance-sheet.own-shares-in-assets.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Correct the assets.** The shares are not an asset, so take out their cost: $500,000 - $20,000 = **$480,000**.\n2. **Correct the equity.** The same amount is treasury stock, a deduction from equity: $300,000 - $20,000 = **$280,000**.\n3. **Leave the liabilities alone.** They were $500,000 - $300,000 = $200,000, and the company owes no more or less than before.\n4. **Check that it balances.** $200,000 + $280,000 = $480,000, the corrected assets.\n\nThe easy mistake is to take the $20,000 off assets and stop. The balance sheet then shows $480,000 on one side and $500,000 on the other. A second one is to replace the lost asset with an expense. It would make the balance sheet balance, because the loss would lower retained earnings, but it would also cut net income by $20,000, and a company has no loss from buying its own shares.",
+          "followups": [
+            "What entry makes this correction?",
+            "What if the shares were carried at market value?",
+            "What is equity if the shares are reissued for $26,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-balance-sheet.own-shares-in-assets.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An asset is something that lenders count on if things go badly. A company's own shares are worth the least at just that moment.\n\nSuppose Polar Inc. asks for a loan. Its draft shows assets of $900,000, liabilities of $540,000, and equity of $360,000. The assets include $100,000 of its own shares, under \"Investments.\" The bank's limit is $1.75 of liabilities for each dollar of equity.\n\n- **As drafted:** $540,000 ÷ $360,000 = 1.5, inside the limit.\n- **As it should be:** $540,000 ÷ $260,000 = about 2.08, over it.\n\nThe bank lends. Two years later, Polar cannot pay, and the bank looks for things to sell. The \"investment\" is a claim on a failing company, which is Polar itself. It brings in nothing.\n\nThe $100,000 had left the company on the day it bought the shares, when the sellers took the cash. A draft that keeps showing it as an asset tells the bank that the money is still there. Shown as treasury stock, it says what happened: the owners took $100,000 out, and less is left to protect the lender.",
+          "followups": [
+            "Why do companies buy back their own shares?",
+            "Does a buyback change earnings per share?",
+            "What would the bank see in the statement of cash flows?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-balance-sheet.own-shares-in-assets.card-detail": 1,
+        "far-balance-sheet.own-shares-in-assets.card-steps": 1,
+        "far-balance-sheet.own-shares-in-assets.card-matters": 1
+      }
+    },
+    {
+      "question": "far-balance-sheet.covenant-tested-last",
+      "hash": "d2311eac17a7",
+      "answers": [
+        {
+          "id": "far-balance-sheet.covenant-tested-last.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The loan has two parts, and they become current for two different reasons. The order matters because the first part can cause the second.\n\n**The next installment** is current because it is due within a year. That is true of any long-term debt, with or without a covenant.\n\n**The rest** becomes current only if the lender can call it at the balance sheet date. Here that depends on the current ratio, and the installment is part of the ratio. Classify it first, and the ratio drops from about 2.14 to 1.875.\n\n**Why the whole loan moves.** The due dates in the agreement no longer protect the borrower. The lender could ask for all of it, so readers have to see all of it as a claim on current assets, however patient the lender may be.\n\n**What would have kept the $80,000 noncurrent:**\n\n- a waiver of the lender's right for more than one year from the balance sheet date, or\n- a grace period in the agreement, when it is probable that the borrower will cure the violation within it.\n\n**Other corrections count too.** Restricted cash in current assets, or a liability netted against a receivable, also inflates the ratio. So test the covenant after everything else is right.\n\n**What it is confused with.** A subjective acceleration clause, which rests on the lender's judgment, sets no measurable test. It makes long-term debt current when acceleration is probable.",
+          "followups": [
+            "What if the waiver covered only six months?",
+            "Is the ratio tested again after the loan moves?",
+            "What does the borrower disclose about a violation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-balance-sheet.covenant-tested-last.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Move the next installment.** It is due within a year, whatever the ratio is: $140,000 + $20,000 = $160,000.\n2. **Test the covenant with it.** $300,000 ÷ $160,000 = 1.875, which is under 2.0. The covenant is broken, so the lender may call the loan.\n3. **Move the rest.** $100,000 - $20,000 = $80,000 is callable now, so it is current: $160,000 + $80,000 = **$240,000**.\n4. **Check the total.** Other current liabilities of $140,000 plus the whole $100,000 loan also give $240,000.\n\nThe easy mistake is to test the ratio at the start. $300,000 ÷ $140,000 is about 2.14, which passes, and moving the installment afterward gives $160,000 as a final answer. Another is to move the $80,000 and forget the installment, which gives $220,000. If either one tempts you, ask what the lender could collect within the coming year. The answer is every dollar of the loan.",
+          "followups": [
+            "What is the ratio after the whole loan moves?",
+            "What current assets would have kept the covenant?",
+            "What if the lender had granted a two-year waiver?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-balance-sheet.covenant-tested-last.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A violation that nobody has noticed is worse than one that everybody knows about, because there is still time to fix the second kind.\n\nSuppose Bear Co. must keep a current ratio of 2.0 and tests it in early January from its first draft: $500,000 ÷ $240,000, about 2.08. It tells its bank that all is well. Nobody has moved the $40,000 loan installment that is due in the summer. With it, the ratio is $500,000 ÷ $280,000, about 1.79.\n\nThe auditors find the error in March, a week before the statements are due. The whole loan of $400,000 is now current. Bear needs a waiver that runs for more than a year, and it has to ask a bank that it misinformed in January, with a few days left. The bank can name its price: a fee, a higher rate, or collateral.\n\nHad Bear classified the installment first, it would have known in January, with two months to talk. It might even have seen the problem coming in December and paid down some payables, which raises a ratio that is above 1.0, before the year ended.",
+          "followups": [
+            "Can a waiver granted in March still help?",
+            "How does paying payables raise the ratio?",
+            "Could a broken covenant raise doubt about going concern?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-balance-sheet.covenant-tested-last.card-detail": 1,
+        "far-balance-sheet.covenant-tested-last.card-steps": 1,
+        "far-balance-sheet.covenant-tested-last.card-matters": 1
+      }
     }
   ]
 }

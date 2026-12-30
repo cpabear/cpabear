@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01538",
+  "hash": "76bd55b506e4",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01538.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $210,000, the amount Bear had already reported. A new inventory method moves costs between two accounts in the books, and it moves no cash.\n\n**$178,000.** This is $210,000 - $32,000. The larger increase in inventory is a real adjustment in the operating section, but it is not the only line that changes. Net income starts $24,000 higher, and $8,000 more of deferred tax is added back.\n\n**$202,000.** This is $210,000 + $24,000 - $32,000. It leaves out the deferred tax. FIFO raises Year 2 income tax expense by $8,000, but Bear did not pay that tax in Year 2. The indirect method adds back an expense that took no cash.\n\n**$210,000.** This is the answer. The three changes cancel: $24,000 + $8,000 - $32,000 = $0. FIFO keeps $32,000 of cost in inventory instead of cost of goods sold. That raises pretax income by $32,000, which splits into $24,000 of net income and $8,000 of tax, and the larger increase in inventory takes all of it out again.\n\n**$234,000.** This is $210,000 + $24,000, as if a higher net income had brought in cash. No customer paid Bear more, and no supplier was paid less. The profit is higher only because of where the cost sits, and the adjustments under the indirect method are there to take out differences of that kind.",
+      "followups": [
+        "What would change under the direct method?",
+        "When does the $8,000 of tax reach the cash flow statement?",
+        "Which lines of Bear's Year 2 balance sheet change?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01538.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests whether an accounting change can change cash that has already moved. It cannot. A statement of cash flows reports money paid and received. The choice between LIFO and FIFO only decides which costs sit in inventory and which have gone to cost of goods sold. The supplier was paid the same amount either way.\n\nThe indirect method starts from net income, though, and net income does change. So the adjustments have to undo it:\n\n- Net income is higher by the cost that stays in inventory, less the tax on it.\n- The increase in inventory, which is subtracted, is larger by the whole cost.\n- The tax is deferred, not paid, so the increase in the deferred tax liability, which is added back, is larger by the tax.\n\nTogether they add to zero. In Bear's case they are $24,000, $32,000, and $8,000.\n\nTwo cautions go with the rule. The lines inside the operating section still change, so the Year 2 statement is presented again even though its total is the same. And a change of method can affect the tax that a company pays later. A company that gives up LIFO for its financial statements generally has to give it up on its tax return as well. That cash is reported in the years in which the tax is paid, not in the earlier years. See [The Earlier Years as Adjusted](/textbook/far/special-topics-and-transactions/accounting-changes-and-error-corrections#the-earlier-years-as-adjusted).",
+      "followups": [
+        "Would a change in depreciation method change cash flow?",
+        "Why is an increase in inventory subtracted?",
+        "What is the LIFO conformity rule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01538.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start from the reported amount.** Net cash provided by operating activities was $210,000 on LIFO.\n2. **Add the higher net income.** The indirect method starts from net income, which is $24,000 higher: $210,000 + $24,000 = $234,000.\n3. **Add the larger increase in the deferred tax liability.** This is tax expense that Bear did not pay in Year 2, so it is added back: $234,000 + $8,000 = $242,000.\n4. **Subtract the larger increase in inventory.** An increase in an operating asset is subtracted: $242,000 - $32,000 = $210,000.\n5. **Check that the pieces fit.** The extra net income and the extra tax make $24,000 + $8,000 = $32,000 of extra pretax income, which is exactly the cost that moved into inventory.\n\nA quicker way is to ask whether any money changed hands because of the new method. None did, so the total cannot change.\n\nThe slip to avoid is forgetting the deferred tax, which leaves $202,000.",
+      "followups": [
+        "What if Bear had paid the extra tax in Year 2?",
+        "What would a change from FIFO to weighted-average do here?",
+        "Do investing or financing cash flows change?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01538.mcq-explain-choices": 1,
+    "MCQ-FAR-01538.mcq-concept": 1,
+    "MCQ-FAR-01538.mcq-steps": 1
+  }
+}

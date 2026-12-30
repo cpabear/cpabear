@@ -482,6 +482,241 @@
       }
     },
     {
+      "question": "far-reconciliations-and-rollforwards.proof-of-cash-two-columns",
+      "hash": "e19aa0fb37b8",
+      "answers": [
+        {
+          "id": "far-reconciliations-and-rollforwards.proof-of-cash-two-columns.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A proof of cash has a sum that runs across every row: beginning balance plus receipts less disbursements equals ending balance. A row of adjustments has to add up as well. So an item that changes one column must change another to keep the sum true.\n\n**Last month's item, settled this month.** At the start of the month, one record already had it and the other did not, so the beginning balance needs a change. During the month the late record caught up, so its flow includes something that belongs to last month, and that flow needs a change too. By the end the records agree, and the ending balance needs nothing.\n\n**This month's item.** The records agreed at the start. During the month one of them recorded something that the other has not, so a flow and the ending balance differ.\n\n**Last month's item, still open.** Nothing happened to it this month. Both balances differ by its amount, and the flows are untouched.\n\n**What this is useful for.** It works backward too. If a finished schedule does not agree, the pair of columns that is off tells you when the cause arose and on which side of cash to look.\n\n**A pattern outside the rule.** If receipts and disbursements are off and both balances agree, money came and went within the month, or someone put an item in the wrong flow.\n\nIt is easy to adjust the ending balance and forget the other column, as in an ordinary bank reconciliation.",
+          "followups": [
+            "Which columns does a service charge change?",
+            "What if three columns are off?",
+            "Why do deposits in transit and outstanding checks have different signs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.proof-of-cash-two-columns.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala Co. prepares a proof of cash for December. Three items need adjusting.\n\n1. **A $500 check written in November that the bank paid in December.** Last month's item, settled now. On the bank's side, $500 comes off the beginning balance and $500 comes out of December's disbursements.\n2. **A $1,200 deposit recorded on December 31 that the bank credited in January.** This month's item. On the bank's side, $1,200 is added to receipts and to the ending balance.\n3. **An $800 check written in October that is still unpaid.** Still open. On the bank's side, $800 comes off the beginning and the ending balances.\n\n**Test one row.** For the first item: -$500 + $0 - (-$500) = $0, so the ending balance does not change.\n\n**Change one fact.** The bank still has not paid the $500 check at December 31. It moves to the third group. December's disbursements need no adjustment for it, and the $500 now comes off the ending balance as well as the beginning one.",
+          "followups": [
+            "How would a bank error in December be shown?",
+            "What if the $1,200 deposit was credited December 31?",
+            "Which of these items needs a journal entry?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.proof-of-cash-two-columns.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone who knows the pairs can find an error in minutes. Someone who does not may search a whole month of transactions in the wrong place.\n\nSuppose Kodiak Co.'s proof of cash for June does not agree. The beginning balance and disbursements are each off by $2,700, and the other two columns agree. An assistant sees a problem with payments and starts comparing every June check with the bank statement. There are 900 of them, and each one is right.\n\nThe pair already gave the answer. Beginning balance and one flow means last month's item. The cause is in the list of checks outstanding at May 31, which left out one check for $2,700. The bank paid it in June. A look at a single page would have found it.\n\nThe cost is more than lost time. After two days without a result, the assistant decides that the books must have missed a payment and records a $2,700 expense. Kodiak's books were right all along. The entry puts a false expense in its income and takes $2,700 off its cash, and now the ending balances, which had agreed, differ too. All of it comes from a list that was one line short.",
+          "followups": [
+            "Which pair points to this month's receipts?",
+            "Why is a plug worse than an open difference?",
+            "Where would an error in May's books show up?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-reconciliations-and-rollforwards.proof-of-cash-two-columns.card-detail": 1,
+        "far-reconciliations-and-rollforwards.proof-of-cash-two-columns.card-example": 1,
+        "far-reconciliations-and-rollforwards.proof-of-cash-two-columns.card-matters": 1
+      }
+    },
+    {
+      "question": "far-reconciliations-and-rollforwards.proof-of-cash-outstanding-checks",
+      "hash": "77b8a0948f55",
+      "answers": [
+        {
+          "id": "far-reconciliations-and-rollforwards.proof-of-cash-outstanding-checks.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The bank counts a check when it pays it, and the company counts it when it writes it. A proof of cash restates the bank's month as if the bank had counted every check on the company's date.\n\n**This month's outstanding checks.** The company wrote them this month, so they belong in this month's payments. The bank's total lacks them, and they are added. The bank's ending balance still holds the money, so it is subtracted there.\n\n**Last month's outstanding checks.** These are the reverse. The bank paid them this month, so its total includes payments that belong to last month, and they come out. At the start of the month the bank still held the money, so they also come off the beginning balance.\n\n**A way to check the signs.** Beginning plus receipts less disbursements must equal ending. Adding $1,000 to disbursements takes $1,000 off the ending balance. Taking $1,000 out of disbursements goes with $1,000 off the beginning balance, and the ending balance stays where it was.\n\n**What they are confused with.** Deposits in transit work the same way by date, but the signs differ. This month's are added to receipts **and** added to the ending balance, because more coming in leaves more.\n\n**What does not belong in the lists:** a certified check, because the bank has already taken the money out, and any charge that starts at the bank, such as a service charge.\n\nNone of these adjustments needs an entry. The books already have the checks.",
+          "followups": [
+            "What if a check is outstanding at both dates?",
+            "How do I roll the list of outstanding checks forward?",
+            "Where does a voided check go?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.proof-of-cash-outstanding-checks.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries' bank paid $50,000 in December. Outstanding checks were $4,000 at November 30 and $7,000 at December 31. The bank's balance at December 31 is $30,000, and there are no other items.\n\n1. **Take out November's checks.** The bank paid them in December: $50,000 - $4,000 = $46,000.\n2. **Add December's checks.** Panda wrote them in December: $46,000 + $7,000 = **$53,000**, December's payments.\n3. **Adjust the ending balance.** Only December's checks matter there: $30,000 - $7,000 = **$23,000**.\n\nNovember's $4,000 does not touch the ending balance, because the bank has already paid those checks.\n\n**Change one fact.** The bank paid $5,000 of the $7,000 on December 31 after all. December's outstanding checks are now $2,000, the bank's own total is $55,000, and its balance is $25,000. The corrected payments are still $55,000 - $4,000 + $2,000 = $53,000, and the corrected balance is still $25,000 - $2,000 = $23,000. When the bank gets to a check changes the bank's figures. It does not change what Panda paid.",
+          "followups": [
+            "What would the beginning balance adjustment be?",
+            "What if the bank also charged a $50 fee?",
+            "How do deposits in transit change this schedule?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.proof-of-cash-outstanding-checks.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The direction of these adjustments decides whether a real difference is seen or hidden.\n\nSuppose Bear Co. had $10,000 of outstanding checks at the start of June and $16,000 at the end. The bank's payments for June are $80,000. Bear's own June payments should be $80,000 - $10,000 + $16,000 = $86,000.\n\nA new accountant reverses the lists and gets $74,000. The books show $86,000. Now there is a $12,000 gap that does not exist, and the accountant spends days looking for payments that the bank \"missed\". At last the books' payments are cut to match, and $12,000 of June's bills look unpaid. Bear pays several suppliers twice.\n\nThe same mistake can work the other way. Suppose the books really are wrong: the bank made $12,000 of payments in June that nobody recorded, so the books show $74,000. With the lists reversed, the disbursements column agrees. It points away from the payments, and the payments are where the money went.\n\nA column that agrees is evidence that the month's payments are right. It is evidence only if each list went in the right direction.",
+          "followups": [
+            "How can I check the signs before I finish?",
+            "What does an error in the opening list look like?",
+            "Why does a difference of twice an item suggest a sign error?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-reconciliations-and-rollforwards.proof-of-cash-outstanding-checks.card-detail": 1,
+        "far-reconciliations-and-rollforwards.proof-of-cash-outstanding-checks.card-example": 1,
+        "far-reconciliations-and-rollforwards.proof-of-cash-outstanding-checks.card-matters": 1
+      }
+    },
+    {
+      "question": "far-reconciliations-and-rollforwards.corrected-book-disbursements",
+      "hash": "26ba10b3811f",
+      "answers": [
+        {
+          "id": "far-reconciliations-and-rollforwards.corrected-book-disbursements.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The books' side of a proof of cash asks what the books would show for the month if every payment had been recorded once and at the right amount. Three kinds of correction get there.\n\n**Payments that started at the bank.** The company learns of a bank fee from the statement, after the bank has taken it. It is a real payment of the month, so it is added.\n\n**A customer's returned check.** This one is less obvious, since it feels like a receipt that failed. It goes in disbursements because the bank's own total has it there, as a charge to the account. If the books took it off their receipts, the ending balance would still be right, but two columns would not match the bank's.\n\n**Errors in the books.** A check recorded twice makes payments too high, so the extra copy comes out. A check recorded at too low an amount would add the difference.\n\n**What is not here.** Outstanding checks. The books already have them, so they are adjusted on the bank's side.\n\n**The link to the entry.** Unlike the bank's items, each of these needs a journal entry. The fee is an expense, the returned check goes back to accounts receivable, and the check recorded twice puts back the payable that it had wrongly reduced.\n\nThe most useful check comes at the end. The corrected total must equal the bank's corrected total, reached from the bank's own figures.",
+          "followups": [
+            "What is the journal entry for these three items?",
+            "How do the same items change the ending balance?",
+            "What if the check had been recorded at the wrong amount?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.corrected-book-disbursements.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with the books.** Recorded disbursements are $55,000.\n2. **Add the bank fee.** The bank took $300 that the books do not have: $55,000 + $300 = $55,300.\n3. **Add the returned check.** The bank charged the customer's $900 check back to the account, so it is a payment in the bank's total: $55,300 + $900 = $56,200.\n4. **Take out the second copy.** One $600 check is in the books twice, so payments are $600 too high: $56,200 - $600 = **$55,600**.\n\n**The net change** is $300 + $900 - $600 = $600 more in payments. The books' ending balance moves the other way, down by $600.\n\nWatch the direction of the last item. The other two are added, and it is easy to add all three, which gives $56,800. Recording a payment twice overstates payments, so the correction lowers them. A second slip is to subtract the returned check from receipts, which leaves disbursements at $54,700, short of the bank's figure.",
+          "followups": [
+            "What if the books had missed a $600 check instead?",
+            "How would the bank's column reach $55,600?",
+            "Which accounts does the correcting entry use?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.corrected-book-disbursements.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The total of a month's payments is used for more than cash, so an error in it spreads.\n\nSuppose the owner of Cub Co. watches spending through the disbursements total. In June the books show $55,000. They leave out a customer's returned $900 check and a $300 bank fee, and they count a $600 check to a supplier twice.\n\nEach of the three does its own harm. The returned check matters most: the customer still owes $900, and until somebody records it, nobody will ask for the money. The customer may be in trouble, and the weeks right after the check came back are the best time to collect. The fee is a cost that never reached the income statement. The second $600 makes a supplier's account look paid when a bill for $600 is still open, so the supplier's next reminder will come as a surprise.\n\nThe net error is only $600 in $55,600, about 1%. Someone who looks at the total alone would let it go. A proof of cash asks for each item by name, and that is how the $900 is found while it can still be collected.",
+          "followups": [
+            "Why does a returned check go back to receivables?",
+            "Can small errors offset each other completely?",
+            "How often should a company prepare a proof of cash?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-reconciliations-and-rollforwards.corrected-book-disbursements.card-detail": 1,
+        "far-reconciliations-and-rollforwards.corrected-book-disbursements.card-steps": 1,
+        "far-reconciliations-and-rollforwards.corrected-book-disbursements.card-matters": 1
+      }
+    },
+    {
+      "question": "far-reconciliations-and-rollforwards.transfer-between-own-accounts",
+      "hash": "90b48ff793c2",
+      "answers": [
+        {
+          "id": "far-reconciliations-and-rollforwards.transfer-between-own-accounts.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A company with several bank accounts moves cash among them all the time. The books treat the accounts one by one, and the financial statements treat them as one amount, so the same transfer looks different at each level.\n\n**At the level of one account,** a transfer is real. The paying account has a payment, and the receiving account has a receipt. Each has to be recorded, or that account will not agree with its own bank statement.\n\n**At the level of the company,** nothing happened. No customer paid and no supplier was paid, so there is no revenue and no expense. The statement of cash flows explains why the company's cash as a whole changed, and a transfer does not change it.\n\n**In a combined schedule,** the transfer would be counted once as a receipt and once as a payment. The two cancel in the balance, but they swell both flows. That is why both are taken out.\n\n**When a transfer does cause an error.** Total cash goes wrong if only one side is recorded, or if the two sides fall in different periods. Recording the receipt first counts the cash twice, and recording the payment first leaves it out.\n\n**What it is confused with.** Money moved to or from **another** company is not a transfer in this sense, even if the other company has the same owner. It is a loan, an investment, or a distribution, and a cash flow in the company's own statements.",
+          "followups": [
+            "What if the money goes to a subsidiary?",
+            "Is moving cash into a Treasury bill a cash flow?",
+            "How does an unrecorded transfer show up in a reconciliation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.transfer-between-own-accounts.card-example.v1",
+          "preset": "card-example",
+          "text": "Sloth Security has $40,000 in its main account and $10,000 in its payroll account, $50,000 in all. In June it moves $15,000 to payroll. Customers pay in $90,000 to the main account, and employees are paid $20,000 from the payroll account.\n\n1. **Main account.** Receipts $90,000, payments $15,000: $40,000 + $90,000 - $15,000 = $115,000.\n2. **Payroll account.** Receipts $15,000, payments $20,000: $10,000 + $15,000 - $20,000 = $5,000.\n3. **Add the accounts.** Receipts would be $105,000 and payments $35,000, although customers paid only $90,000.\n4. **Take the transfer out of both.** Receipts $90,000, payments $20,000: $50,000 + $90,000 - $20,000 = **$120,000**, which is $115,000 + $5,000.\n\n**Change one fact.** The main account's books miss the $15,000 payment, but the payroll account's books have the receipt. Main now shows $130,000, and the total is $135,000. Cash is $15,000 too high, because one side alone was recorded.",
+          "followups": [
+            "What entry records the transfer?",
+            "What if both sides were missing from the books?",
+            "How would the transfer look if the check had not cleared?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.transfer-between-own-accounts.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Treating transfers as if they were business with outsiders makes a company look larger or busier than it is.\n\nSuppose Panda Industries sweeps its store accounts into one main account every night. Over a year customers pay $5 million, and all of it is transferred once. A lender asks for total deposits as a sign of how much business Panda does. Someone adds up the deposits on all of the bank statements and answers $10 million.\n\nThe lender sets the size of a loan by that figure. Panda's real receipts are half of it, so the loan is too large for the cash that can repay it. Nobody lied about any single deposit. Each one is on a bank statement.\n\nThe opposite error is quieter. If a bookkeeper records the payment side of a transfer as an expense, because money left the account, profit is too low by the full amount, and the receiving account shows cash with no explanation. Someone may then record that as revenue. Income ends up right by accident, with both sales and expenses overstated, and margins that mislead whoever compares Panda with its competitors.",
+          "followups": [
+            "How do I spot transfers on a bank statement?",
+            "Do transfers affect the current ratio?",
+            "What is a round-trip transfer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-reconciliations-and-rollforwards.transfer-between-own-accounts.card-detail": 1,
+        "far-reconciliations-and-rollforwards.transfer-between-own-accounts.card-example": 1,
+        "far-reconciliations-and-rollforwards.transfer-between-own-accounts.card-matters": 1
+      }
+    },
+    {
+      "question": "far-reconciliations-and-rollforwards.cash-missing-from-both-records",
+      "hash": "832540a72f74",
+      "answers": [
+        {
+          "id": "far-reconciliations-and-rollforwards.cash-missing-from-both-records.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A proof of cash is a comparison between two records, the bank's and the books'. Its power and its limit both come from that.\n\n**What it adds to a bank reconciliation.** A reconciliation compares two balances on one date. Money that goes out and comes back before that date leaves the balances alone. The proof of cash also compares the month's receipts and payments, so a movement that only the bank recorded shows up in both of them, even when it cancels in the balance.\n\n**What it needs in order to work.** One of the two records must have the item and the other must lack it. Then there is a difference, and the column says where to look.\n\n**Why pocketed sales escape.** The cash never reached the bank, so the bank has nothing. The sale was never entered, so the books have nothing. Both are wrong by the same amount, and they agree.\n\n**What can find those sales** comes from outside the two records: inventory that is short, prenumbered receipts with a number missing, a customer who asks about an order, or a gross margin that falls for no clear reason. Better still is a control that stops it, such as two people opening the mail or a register that prints a receipt for each customer.\n\n**Do not read too much into the pattern.** Receipts and payments that are off by the same amount can come from an honest error that the bank made and corrected within the month.",
+          "followups": [
+            "Which controls keep cash sales from being pocketed?",
+            "What does lapping look like in these records?",
+            "How is a proof of cash laid out?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.cash-missing-from-both-records.card-example.v1",
+          "preset": "card-example",
+          "text": "In June, two things go wrong at Bruin Co. A manager takes $4,000 from the bank account on June 3 and returns it on June 24. A cashier keeps $1,500 of cash sales and records nothing.\n\n1. **Bank reconciliation at June 30.** Both balances are $25,000. It finds neither.\n2. **Proof of cash, receipts.** The bank has $64,000 and the books $60,000. The $4,000 difference is the money that came back.\n3. **Proof of cash, disbursements.** The bank has $59,000 and the books $55,000. The $4,000 difference is the money that went out.\n4. **The cashier's $1,500.** The bank never received it, and the books never recorded it. No column shows it.\n\n**Change one fact.** The cashier records the $1,500 of sales as usual and still keeps the cash. Now the books have $1,500 of receipts that the bank lacks, and the ending balances differ by $1,500, so even the bank reconciliation shows it. The cashier might list it as a deposit in transit, but that deposit will never reach the bank.",
+          "followups": [
+            "How soon should a real deposit in transit reach the bank?",
+            "What if the manager returned only $3,000?",
+            "Who should prepare the proof of cash?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.cash-missing-from-both-records.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A schedule in which every column agrees feels like proof that the cash is safe. It proves only that two records say the same thing.\n\nSuppose a chain of coffee shops, run by Cub Co., prepares a proof of cash for each shop every month. All of them agree, and the owner takes comfort in that. In one shop, the manager rings up about 95% of the sales and keeps the cash from the rest, roughly $1,000 a month.\n\nThe owner looks at the wrong evidence for two years. By then $24,000 is gone. The shop's reported profit is lower than it should be, so the owner raises prices there, loses customers, and thinks about closing a shop that in fact earns as much as the others. The tax return is wrong too, because revenue was left out.\n\nWhat would have told the owner sooner was a number from outside the cash records: the shop used far more coffee and cups for each dollar of sales than the other shops did. Knowing what a tool cannot see tells you what to put beside it.",
+          "followups": [
+            "What is an analytical procedure?",
+            "Why should one person not handle cash and record it?",
+            "Which theft would a bank reconciliation find?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-reconciliations-and-rollforwards.cash-missing-from-both-records.card-detail": 1,
+        "far-reconciliations-and-rollforwards.cash-missing-from-both-records.card-example": 1,
+        "far-reconciliations-and-rollforwards.cash-missing-from-both-records.card-matters": 1
+      }
+    },
+    {
       "question": "far-reconciliations-and-rollforwards.intercompany-cash-in-transit",
       "hash": "53882eca6569",
       "answers": [
@@ -911,6 +1146,53 @@
         "far-reconciliations-and-rollforwards.transfer-recorded-in-two-periods.card-example": 2,
         "far-reconciliations-and-rollforwards.transfer-recorded-in-two-periods.card-matters": 3,
         "far-reconciliations-and-rollforwards.transfer-recorded-in-two-periods.card-detail": 1
+      }
+    },
+    {
+      "question": "far-reconciliations-and-rollforwards.transfer-dates-books-and-banks",
+      "hash": "32eafef4db28",
+      "answers": [
+        {
+          "id": "far-reconciliations-and-rollforwards.transfer-dates-books-and-banks.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each transfer between a company's own accounts has four dates: paid and received in the books, and paid and received at the banks. The two pairs answer different questions.\n\n**The books' pair answers: is total cash right?** The balance sheet comes from the books, so only their dates can make it wrong. If both sides fall in December, or both in January, the cash is counted once. If the receipt is in December and the payment in January, it is counted in both accounts, and cash is overstated. If the payment is in December and the receipt in January, it is in neither, and cash is understated.\n\n**The banks' pair answers: what goes on the reconciliations?** Suppose the books have both sides in December. If the paying bank pays in January, the transfer is an outstanding check in that account. If the receiving bank credits it in January, it is a deposit in transit in the other. These are timing items, and they need no entry.\n\n**The correction** always concerns the side that the books recorded late. It is recorded in December.\n\n**Why the list runs into January.** The late side of every error is in January. A list that ends on December 31 shows one half of the transfer and no sign that anything is wrong.\n\nIt is easy to see January dates in the bank columns and call the transfer an error. Late bank dates are normal, and late book dates are not.",
+          "followups": [
+            "How does kiting use these dates?",
+            "What if a transfer is missing from the schedule?",
+            "Which entry corrects a receipt recorded late?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.transfer-dates-books-and-banks.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. moves $8,000 from its main account to its payroll account at the end of Year 1:\n\n| | Paid | Received |\n|---|---|---|\n| Books | December 30 | December 30 |\n| Banks | January 3 | January 2 |\n\n1. **Books' dates.** Both are in December, so total cash is right.\n2. **The paying bank's date.** January 3, so the $8,000 is an outstanding check in the main account's reconciliation.\n3. **The receiving bank's date.** January 2, so it is a deposit in transit in the payroll account's.\n4. **Entries.** None.\n\n**Change one fact.** The books recorded the payment on January 2, and everything else is the same. Now the $8,000 is in both accounts at December 31, and cash is $8,000 too high. Nothing about the banks has changed. Kodiak records the payment as of December 31, and the main account's reconciliation then lists the check as outstanding.",
+          "followups": [
+            "What if the receiving bank had credited it on December 31?",
+            "What if the books recorded only the receipt late?",
+            "How would total cash look at January 5?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-reconciliations-and-rollforwards.transfer-dates-books-and-banks.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Mixing up the two pairs of dates leads to one of two bad results: an error that nobody corrects, or a correction that creates an error.\n\nTake the second. Suppose Bear Co. moved $30,000 between accounts on December 31 and recorded both sides that day. The banks processed it on January 3. A reviewer sees the January dates, decides that the transfer belongs to January, and reverses the receipt in December's books. The payment stays. Now the $30,000 is in neither account, and cash is $30,000 too low.\n\nBear has a loan that requires $200,000 of cash at year-end. It had $210,000, and the books now say $180,000. It reports a breach that never happened. The bank may demand repayment, and long-term debt may have to be shown as current.\n\nThe first kind of result does the opposite. If a transfer was received in December's books and paid in January's, and somebody says \"banks are always slow\", the double count stays. Then a company that is short of cash can report that it kept its promise to the lender, and the lender learns the truth too late to act on it.",
+          "followups": [
+            "When does breaking a loan's terms make the debt current?",
+            "How far into January should the schedule go?",
+            "Who should review transfers between accounts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-reconciliations-and-rollforwards.transfer-dates-books-and-banks.card-detail": 1,
+        "far-reconciliations-and-rollforwards.transfer-dates-books-and-banks.card-example": 1,
+        "far-reconciliations-and-rollforwards.transfer-dates-books-and-banks.card-matters": 1
       }
     },
     {

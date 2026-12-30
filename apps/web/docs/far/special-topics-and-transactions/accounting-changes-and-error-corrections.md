@@ -323,6 +323,234 @@ Dr. Retained earnings[e] 30,000
 
 </MultipleChoice>
 
+### A Worked Change from LIFO to FIFO {/* #a-worked-change-from-lifo-to-fifo */}
+
+Kodiak Corp. buys and sells coffee beans, and it has always used last-in, first-out (LIFO). On January 1, Year 4, it changes to FIFO, which it can justify as preferable because its oldest beans are the first to leave. Its tax rate is 25%, and its Year 4 report also presents Years 3 and 2. Its records give the inventory under both methods:
+
+| December 31 | LIFO | FIFO | Difference |
+|---|---:|---:|---:|
+| Year 1 | \$300,000 | \$380,000 | \$80,000 |
+| Year 2 | 310,000 | 430,000 | 120,000 |
+| Year 3 | 340,000 | 440,000 | 100,000 |
+
+Two rules put each part of the difference in the right year. The **difference at a date** belongs on that date's balance sheet, since it has built up over all the years before. The **change in the difference during a year** is that year's effect on cost of goods sold, because one year's ending inventory is the next year's beginning inventory. In Year 2, the higher FIFO beginning inventory adds \$80,000 to cost of goods sold, and the higher ending inventory takes \$120,000 away, so the cost is \$40,000 lower:
+
+- **Before Year 2:** the difference was \$80,000. Net of tax, \$80,000 × 75% = **\$60,000** goes into retained earnings at January 1, Year 2, the beginning of the earliest period presented.
+- **Year 2:** the difference grew by \$40,000, so cost of goods sold is lower, and net income is higher by \$40,000 × 75% = **\$30,000**.
+- **Year 3:** coffee got cheaper, and the difference shrank by \$20,000, so cost of goods sold is higher, and net income is lower by \$20,000 × 75% = **\$15,000**.
+
+```drawing
+# A year gets the change in the difference
+text: The difference between FIFO and LIFO inventory at three year-ends. It is $80,000 at the end of Year 1, $120,000 at the end of Year 2, and $100,000 at the end of Year 3. Year 2's part is the increase of $40,000, and Year 3's part is the decrease of $20,000.
+slide: far/13.2/split
+svg h=350
+<trail y="250" stops="230, 790, 1350" />
+<g text-anchor="middle">
+<text x="230" y="170">$80,000</text>
+<text x="790" y="170">$120,000</text>
+<text x="1350" y="170">$100,000</text>
+<text x="230" y="318" class="sm">End of Year 1</text>
+<text x="790" y="318" class="sm">End of Year 2</text>
+<text x="1350" y="318" class="sm">End of Year 3</text>
+<text x="510" y="60" class="sm">Year 2's part</text>
+<text x="1070" y="60" class="sm">Year 3's part</text>
+<text x="510" y="108">+$40,000</text>
+<text x="1070" y="108">-$20,000</text>
+</g>
+[phone]
+svg h=350
+<trail y="250" stops="110, 410, 710" />
+<g text-anchor="middle">
+<text x="110" y="180">$80,000</text>
+<text x="410" y="180">$120,000</text>
+<text x="710" y="180">$100,000</text>
+<text x="110" y="318" class="sm">Year 1</text>
+<text x="410" y="318" class="sm">Year 2</text>
+<text x="710" y="318" class="sm">Year 3</text>
+<text x="260" y="40" class="sm">Year 2's part</text>
+<text x="560" y="40" class="sm">Year 3's part</text>
+<text x="260" y="92">+$40,000</text>
+<text x="560" y="92">-$20,000</text>
+</g>
+small The difference at the end of each year
+```
+
+One entry brings the books up to date. Its credit to retained earnings is the sum of the three parts, \$60,000 + \$30,000 - \$15,000 = \$75,000:
+
+```journal
+Jan 1, Year 4
+Dr. Inventory[a] 100,000
+    Cr. Deferred tax liability[l] 25,000
+    Cr. Retained earnings[e] 75,000
+```
+
+The tax is a deferred tax liability because, on that date, the inventory still has its lower LIFO cost for tax purposes, so the extra \$100,000 has not been taxed yet. It will be. Under the [LIFO conformity rule](../assets/inventory.md#lifo-layers-and-dollar-value-lifo), a company that gives up LIFO in its financial statements has to give it up on its tax return too, and the tax law generally spreads the difference over four years of taxable income. None of the \$100,000 is income of Year 4 in the statements.
+
+<MultipleChoice id="MCQ-FAR-01536">
+
+On January 1, Year 3, Grizzly Inc. changed its inventory method from LIFO to FIFO, which it can justify as preferable. Its inventory on that date was \$240,000 under LIFO and would have been \$300,000 under FIFO. The \$60,000 difference will be included in Grizzly's taxable income over the next four years. The tax rate is 25%. What entry should Grizzly record on January 1, Year 3?
+
+- Debit inventory \$60,000; credit retained earnings \$60,000
+  > This leaves out the tax. The higher inventory will be taxed in later years, so only \$45,000 of the increase belongs to retained earnings.
+- Debit inventory \$60,000; credit deferred tax liability \$15,000 and cost of goods sold \$45,000
+  > This runs the effect of earlier years through Year 3 income. The cumulative effect of a change in principle goes to retained earnings.
+- Debit inventory \$60,000; credit income taxes payable \$15,000 and retained earnings \$45,000
+  > Income taxes payable is for tax already owed on taxable income to date. None of the \$60,000 has been in taxable income yet, so its tax is deferred.
+- [o] Debit inventory \$60,000; credit deferred tax liability \$15,000 and retained earnings \$45,000
+  > The books now carry inventory at \$60,000 more than its tax basis, which gives a \$15,000 deferred tax liability. The rest is the after-tax effect on earlier years.
+
+A change from LIFO to FIFO is applied retrospectively, so the books are brought to the balances they would have had if FIFO had always been used. Inventory rises by \$300,000 - \$240,000 = \$60,000. That amount has not been taxed yet, so \$60,000 × 25% = \$15,000 is a deferred tax liability, and the other \$45,000 is income of earlier years, which goes to retained earnings:
+
+```journal
+Jan 1, Year 3
+Dr. Inventory[a] 60,000
+    Cr. Deferred tax liability[l] 15,000
+    Cr. Retained earnings[e] 45,000
+```
+
+</MultipleChoice>
+
+#### The Earlier Years as Adjusted {/* #the-earlier-years-as-adjusted */}
+
+The income statements of Years 2 and 3 are presented again, as if Kodiak had always used FIFO. Cost of goods sold, income tax expense, and the totals change. Sales and operating expenses do not:
+
+```statement
+Kodiak Corp.
+Income Statement, Year 2
+
+| As Reported (LIFO) | As Adjusted (FIFO)
+Sales | $1,000,000 | $1,000,000
+Cost of goods sold | (600,000) | (560,000)
+Operating expenses | (240,000) | (240,000)
+---
+Income before income taxes | 160,000 | 200,000
+Income tax expense | (40,000) | (50,000)
+---
+Net income | $120,000 | $150,000
+===
+```
+
+```statement
+Kodiak Corp.
+Income Statement, Year 3
+
+| As Reported (LIFO) | As Adjusted (FIFO)
+Sales | $1,060,000 | $1,060,000
+Cost of goods sold | (620,000) | (640,000)
+Operating expenses | (240,000) | (240,000)
+---
+Income before income taxes | 200,000 | 180,000
+Income tax expense | (50,000) | (45,000)
+---
+Net income | $150,000 | $135,000
+===
+```
+
+On LIFO, net income rose from Year 2 to Year 3. On FIFO, it fell. That is why both years have to change: a report with one year on each method would show a trend that is not there. It also shows that FIFO does not always give the higher income. It does while the difference between the methods grows, as it usually does when prices rise. In a year when the difference shrinks, FIFO income is the lower of the two.
+
+```drawing
+# Was Year 3 better than Year 2?
+text: Kodiak Corp.'s net income under both methods. On LIFO, it rises from $120,000 in Year 2 to $150,000 in Year 3. On FIFO, it falls from $150,000 to $135,000.
+slide: far/13.2/again/3
+[left 50]
+cap On LIFO: yes
+columns h=360 $ max=150000
+- gray Year 2 | 120000
+- green Year 3 | 150000
+[right]
+cap On FIFO: no
+columns h=360 $ max=150000
+- gray Year 2 | 150000
+- green Year 3 | 135000
+```
+
+The statement of retained earnings shows the adjustment once, at the start of Year 2. Kodiak paid dividends of \$20,000 each year:
+
+```statement
+Kodiak Corp.
+Statements of Retained Earnings
+
+| Year 3 | Year 2
+Balance, January 1, as previously reported | | $500,000
+Cumulative effect of the change to FIFO, net of tax | | 60,000
+---
+Balance, January 1, as adjusted | $690,000 | 560,000
+Net income, as adjusted | 135,000 | 150,000
+Dividends | (20,000) | (20,000)
+---
+Balance, December 31 | $805,000 | $690,000
+===
+```
+
+On LIFO, retained earnings at December 31, Year 3, was \$730,000. The \$805,000 is \$75,000 more, the amount of the January 1, Year 4, entry.
+
+The amount of the opening adjustment depends on the years in the report. If Kodiak presented only Years 4 and 3, the earliest balance would be January 1, Year 3, and the adjustment would take in Year 2's effect as well: \$120,000 × 75% = \$90,000.
+
+The change moves no cash. In Year 2's operating section, net income is \$30,000 higher, the deferred tax liability grows by \$10,000, and the increase in inventory is \$50,000 instead of \$10,000. Net cash provided by operating activities is \$110,000 under either method, if everything else was settled in cash.
+
+<RealExample logos="herman-miller" title="Inventory up $15.0 million, equity up $10.9 million" />
+
+MillerKnoll, which makes the Herman Miller chairs, moved the part of its inventory that was still on LIFO, about 9% of the total, to FIFO in the last quarter of its fiscal 2022. Its reason was that "FIFO more closely resembles the physical flow of inventory being used in production" ([Form 10-K for fiscal 2022](https://www.sec.gov/Archives/edgar/data/66382/000006638222000046/R9.htm)). It adjusted the two earlier years in its report. For fiscal 2021, in millions:
+
+| Line | As reported | Change | As adjusted |
+|---|---:|---:|---:|
+| Cost of sales | \$1,515.9 | (1.9) | \$1,514.0 |
+| Income tax expense | 47.9 | 0.4 | 48.3 |
+| Net earnings | 178.8 | 1.5 | 180.3 |
+| Inventories, May 29, 2021 | 213.6 | 15.0 | 228.6 |
+| Other liabilities, for the tax | 128.2 | 4.1 | 132.3 |
+| Retained earnings, May 29, 2021 | 808.4 | 10.9 | 819.3 |
+
+The changes tie to one another. In the year, \$1.9 million less cost and \$0.4 million more tax make \$1.5 million more net earnings. At its end, \$15.0 million more inventory less \$4.1 million of tax is \$10.9 million more retained earnings. And that \$10.9 million is the \$9.0 million that equity gained from the years before fiscal 2020, the \$0.4 million of fiscal 2020, and the \$1.5 million of fiscal 2021. In fiscal 2022, a year of fast-rising prices, the change was worth \$8.4 million more. The net loss for its own shareholders was \$27.1 million, and the note shows that on LIFO it would have been \$35.5 million.
+
+```drawing
+# MillerKnoll's $10.9 million, year by year
+text: The increase in MillerKnoll's equity from the change to FIFO, in millions. $9.0 million from the years before fiscal 2020, $0.4 million from fiscal 2020, and $1.5 million from fiscal 2021 make $10.9 million at May 29, 2021.
+slide: far/13.2/mk/5
+bridge h=400 $
+- (start) Before // fiscal 2020 | 9.0
+- Fiscal // 2020 | +0.4
+- Fiscal // 2021 | +1.5
+- (total) May 29, // 2021 | 10.9
+small In millions, after tax
+```
+
+The same change can take income down. Wolverine World Wide, the company behind Merrell and Saucony shoes, moved part of its inventory from LIFO to FIFO in the third quarter of 2025. Its net earnings for the first nine months of 2024 went from \$26.2 million to \$25.0 million, although its retained earnings at the end of 2023 went up by \$8.3 million ([Form 10-Q for the third quarter of 2025](https://www.sec.gov/Archives/edgar/data/110471/000162828025049956/www-20250927.htm)).
+
+<MultipleChoice id="MCQ-FAR-01537">
+
+On January 1, Year 4, Panda Industries changed from LIFO to FIFO. FIFO inventory would have been higher by \$50,000 at December 31, Year 1, \$90,000 at December 31, Year 2, and \$65,000 at December 31, Year 3. Panda had reported Year 3 cost of goods sold of \$700,000. Its tax rate is 25%. What amount should Panda report as Year 3 cost of goods sold in its Year 3 and Year 4 comparative statements?
+
+- \$635,000
+  > This takes the whole \$65,000 difference at December 31, Year 3, off Year 3's cost. That difference built up over all the years so far, and Year 3 gets only its own part.
+- \$675,000
+  > This has the right \$25,000 in the wrong direction. FIFO lowers a year's cost when the difference grows. In Year 3 it shrank, so the cost is higher.
+- \$718,750
+  > This adds the \$25,000 net of tax. Cost of goods sold is a pretax line, and the tax effect goes to income tax expense.
+- [o] \$725,000
+  > FIFO's higher beginning inventory adds \$90,000 to Year 3's cost, and its higher ending inventory takes \$65,000 away, for a net increase of \$25,000.
+
+A year's cost of goods sold changes by the change in the inventory difference during that year. Beginning inventory is added in cost of goods sold, so \$90,000 more of it raises the cost, and ending inventory is subtracted, so \$65,000 more of it lowers the cost. Year 3 cost of goods sold is \$700,000 + \$90,000 - \$65,000 = \$725,000. The \$50,000 difference at December 31, Year 1, would matter only for Year 2.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-FAR-01538">
+
+On January 1, Year 3, Bear Co. changed from LIFO to FIFO. For Year 2, FIFO gives \$24,000 more net income than LIFO, a \$32,000 larger increase in inventory, and an \$8,000 larger increase in the deferred tax liability. Under the indirect method, Bear had reported Year 2 net cash provided by operating activities of \$210,000. What amount should its restated Year 2 statement of cash flows report?
+
+- \$178,000
+  > This subtracts the larger increase in inventory and stops there. Net income and the deferred tax adjustment change too, and the three offset one another.
+- \$202,000
+  > This adds the higher net income and subtracts the larger increase in inventory but leaves out the deferred tax. Tax expense that is not paid is added back.
+- [o] \$210,000
+  > The change moves no cash. The \$24,000 of net income and \$8,000 of deferred tax are offset by the \$32,000 larger increase in inventory.
+- \$234,000
+  > This adds the higher net income without its adjustments. None of the \$24,000 was collected in cash.
+
+An inventory method decides how costs are divided between inventory and cost of goods sold. It changes no payment to a supplier, no receipt from a customer, and no tax that Bear paid in Year 2, so cash flows stay as they were. In the operating section, net income is \$24,000 higher, the deferred tax added back is \$8,000 higher, and the increase in inventory subtracted is \$32,000 higher: \$210,000 + \$24,000 + \$8,000 - \$32,000 = \$210,000.
+
+</MultipleChoice>
+
 ---
 
 ## Changes in Reporting Entity {/* #changes-in-reporting-entity */}
@@ -357,7 +585,7 @@ An **error** in previously issued financial statements can come from a mathemati
 ```drawing
 # Three ways for issued statements to be wrong
 text: Three sources of an error in issued statements. A mathematical mistake, a mistake in applying GAAP, and a fact that existed and was overlooked or misused.
-slide: far/13.2/counts
+slide: far/13.3/counts
 cards h=250
 - ![receipts] A mathematical // mistake
 - ![law-books] A mistake in // applying GAAP
@@ -437,7 +665,7 @@ If Polar discovers the error after the Year 2 books are closed, no entry is need
 ```drawing
 # Retained earnings is off for a year, and then it is right again
 text: A timeline of Polar's understated inventory. Retained earnings is $10,000 too low from the end of Year 1 until the Year 2 books are closed. An error found in that time needs an entry. From Year 3 on, retained earnings is right again, and an error found then needs no entry.
-slide: far/13.2/turn/3
+slide: far/13.3/turn/3
 timeline 0..3 pad=0
 - year gray 0..1 Year 1
 - year gray 1..2 Year 2
@@ -550,7 +778,7 @@ Bear then records \$12,000 of depreciation for Year 3. If Bear also presented Ye
 ```drawing
 # Left alone, the error would take five years to reverse
 text: Pairs of columns for five years, the expense that Bear's books would show without a correction beside the depreciation they should show. Year 1 has $60,000 where it should have $12,000. Years 2 to 5 have nothing where each should have $12,000. Both add up to $60,000.
-slide: far/13.2/asset/2
+slide: far/13.3/asset/2
 columns h=420 $
 - (legend) gray On the books, if nobody finds the error
 - (legend) green What should be there
@@ -604,6 +832,219 @@ Restatement presents each period as if the truck had been capitalized from the s
 
 </MultipleChoice>
 
+### Four Errors Traced Through Two Years {/* #four-errors-traced-through-two-years */}
+
+Two questions follow an error from one year into the next: which way did it move each year's income, and what is still wrong on the balance sheet at the end of each year? Polar Co. runs a ski shop. It reported net income of \$100,000 for Year 1 and \$120,000 for Year 2, and its Year 1 books had four errors (ignore income taxes for now):
+
+- **Ending inventory too high.** Some skis were counted twice on December 31, Year 1, for \$10,000.
+- **An accrued expense left out.** The shop's workers earned \$6,000 in the last week of Year 1. Polar recorded the wages as an expense when it paid them in January, Year 2.
+- **A customer's advance recorded as revenue.** In December, customers paid \$15,000 for ski lessons in January. Polar recorded it all as revenue in Year 1.
+- **An asset charged to expense.** On January 1, Year 1, Polar bought a machine that makes snow for its practice hill for \$40,000, with a four-year life and no salvage value, and charged it to repairs expense. Depreciation should have been \$10,000 a year.
+
+| Too high, or (too low) | Net income, Year 1 | Net income, Year 2 | Retained earnings, end of Year 1 | Retained earnings, end of Year 2 |
+|---|---:|---:|---:|---:|
+| Skis counted twice | \$10,000 | (\$10,000) | \$10,000 | \$0 |
+| Wages left out | 6,000 | (6,000) | 6,000 | 0 |
+| Lessons paid in advance | 15,000 | (15,000) | 15,000 | 0 |
+| Machine in expense | (30,000) | 10,000 | (30,000) | (20,000) |
+| **All four** | **\$1,000** | **(\$21,000)** | **\$1,000** | **(\$20,000)** |
+
+Correct net income is \$99,000 for Year 1 and \$141,000 for Year 2. Year 1 looks almost right as reported, but only because the machine hides the other three errors. Its balance sheet is wrong on four lines: inventory is \$10,000 too high, the machine is missing at \$30,000, and wages payable and unearned revenue are \$6,000 and \$15,000 too low.
+
+The first three errors fix themselves in Year 2, since the same dollars that were wrong in one direction come back in the other. The machine moves back by only \$10,000 a year. Left alone, retained earnings would be too low by \$30,000 at the end of Year 1, \$20,000 at the end of Year 2, and \$10,000 at the end of Year 3, and right at the end of Year 4.
+
+The skis show how one count reaches two years. At the end of Year 1, it is subtracted from the goods that Polar could sell, so a count that is too high leaves too little in cost of goods sold. On the next day, it is the beginning inventory of Year 2, and it leaves too much:
+
+| | Year 1, recorded | Year 1, correct | Year 2, recorded | Year 2, correct |
+|---|---:|---:|---:|---:|
+| Beginning inventory | \$40,000 | \$40,000 | \$60,000 | \$50,000 |
+| Purchases | 260,000 | 260,000 | 270,000 | 270,000 |
+| Ending inventory | (60,000) | (50,000) | (70,000) | (70,000) |
+| **Cost of goods sold** | **\$240,000** | **\$250,000** | **\$260,000** | **\$250,000** |
+
+The direction of a counterbalancing error is easy to turn around on an exam. These two groups are mirror images:
+
+| Income too high first, then too low | Income too low first, then too high |
+|---|---|
+| Ending inventory too high | Ending inventory too low |
+| Accrued expense left out | Accrued revenue left out |
+| Customer's advance recorded as revenue | Prepaid cost charged to expense |
+
+For inventory, ending inventory and net income are wrong in the same direction, and beginning inventory and net income in opposite directions.
+
+<MultipleChoice id="MCQ-FAR-01539">
+
+In December, Year 1, Bear Co. collected \$36,000 from customers for training that it provided in February, Year 2, and recorded the whole amount as Year 1 revenue. It never corrected the error. Ignoring income taxes, what was the effect on Bear's working capital at December 31, Year 1, and on its Year 2 net income, respectively?
+
+- No effect; understated
+  > Cash is right, but the balance sheet is not. Bear owed its customers \$36,000 of training at year-end, a current liability that it did not record.
+- [o] Overstated; understated
+  > The missing unearned revenue makes current liabilities \$36,000 too low, so working capital is too high. The revenue earned in February is missing from Year 2.
+- Overstated; no effect
+  > This stops the error at the end of Year 1. Bear earned the \$36,000 in Year 2, whose revenue leaves it out.
+- Understated; overstated
+  > Both directions are turned around. This is what happens when a prepaid cost is charged to expense: a current asset is missing first, and then a year goes without its expense.
+
+Cash collected before the service is given is unearned revenue, a liability. Bear recorded revenue instead, so Year 1 revenue was \$36,000 too high and current liabilities at December 31, Year 1, were \$36,000 too low, which overstates working capital. Bear earned the \$36,000 in February, Year 2, but had nothing left to record, so Year 2 net income is \$36,000 too low. By the end of Year 2, the two years offset each other in retained earnings.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-FAR-01540">
+
+Panda Industries made the following errors in its Year 1 books and did not find them until after it had closed its Year 2 books. Panda uses straight-line depreciation. Ignore income taxes.
+
+| Error in Year 1 | Amount |
+|---|---:|
+| Inventory at December 31 counted too low | \$12,000 |
+| December commissions not accrued, but charged to expense when paid in Year 2 | 8,000 |
+| Equipment bought January 1, with a five-year life and no salvage value, charged to repairs expense | 60,000 |
+
+By what amount was Panda's retained earnings at December 31, Year 2, understated?
+
+- [o] \$36,000
+  > Only the equipment is still wrong. Its carrying amount should be \$60,000 less two years of depreciation at \$12,000, and the books show nothing.
+- \$40,000
+  > This adds the \$12,000 inventory error and subtracts the \$8,000 of commissions, as if neither had reversed. Both corrected themselves in Year 2.
+- \$48,000
+  > This is the equipment's effect at the end of Year 1, after one year of depreciation. By the end of Year 2, a second \$12,000 has narrowed the gap.
+- \$60,000
+  > This restores the equipment's full cost and ignores the \$24,000 of depreciation that Years 1 and 2 should have had.
+
+Sort the errors by whether they reverse within two years. The low inventory count made Year 1 income \$12,000 too low and Year 2 income \$12,000 too high. The missing commissions made Year 1 income \$8,000 too high and Year 2 income \$8,000 too low. Both are gone from retained earnings once Year 2 is closed. The equipment made Year 1 income \$48,000 too low (\$60,000 of expense instead of \$12,000) and Year 2 income \$12,000 too high, so retained earnings at December 31, Year 2, is still \$36,000 too low.
+
+</MultipleChoice>
+
+#### The Entry Depends on When the Error Is Found {/* #the-entry-depends-on-when-the-error-is-found */}
+
+**Before Year 1's books are closed,** nothing has reached retained earnings, so each entry corrects Year 1's own accounts: cost of goods sold, wages expense, lesson revenue, and repairs expense. For the skis:
+
+```journal
+Year 1, before closing
+Dr. Cost of goods sold[x] 10,000
+    Cr. Inventory[a] 10,000
+```
+
+**In Year 2, before its books are closed,** Year 1's income is already in retained earnings, so the entries go there. The other side sets Year 2 right: it takes out the extra beginning inventory and the wages that belong to Year 1, and puts in the revenue from the lessons given in January.
+
+```journal
+Year 2, before closing
+Dr. Retained earnings[e] 10,000
+    Cr. Inventory[a] 10,000
+```
+
+```journal
+Year 2, before closing
+Dr. Retained earnings[e] 6,000
+    Cr. Wages expense[x] 6,000
+```
+
+```journal
+Year 2, before closing
+Dr. Retained earnings[e] 15,000
+    Cr. Lesson revenue[r] 15,000
+```
+
+```journal
+Year 2, before closing
+Dr. Machine[a] 40,000
+    Cr. Accumulated depreciation[ca] 10,000
+    Cr. Retained earnings[e] 30,000
+```
+
+Year 2 then records its own \$10,000 of depreciation.
+
+**In Year 3, after Year 2's books are closed,** the first three errors need no entry. The machine still does, with one more year of depreciation behind it:
+
+```journal
+Jan 1, Year 3
+Dr. Machine[a] 40,000
+    Cr. Accumulated depreciation[ca] 20,000
+    Cr. Retained earnings[e] 20,000
+```
+
+Having no entry does not mean that nothing is left to correct. If the errors are material, the statements of Years 1 and 2 are restated wherever they are presented, for the errors that fixed themselves as well.
+
+**With income taxes,** each correction is net of tax. Suppose that the skis were counted twice in the tax return as well, at a rate of 25%. Polar then paid \$2,500 too much tax for Year 1, and an entry made in Year 2 claims it back:
+
+```journal
+Year 2, before closing
+Dr. Retained earnings[e] 7,500
+Dr. Income tax refund receivable[a] 2,500
+    Cr. Inventory[a] 10,000
+```
+
+<MultipleChoice id="MCQ-FAR-01541">
+
+In November, Year 2, before closing its Year 2 books, Bear Co. discovered that it had not accrued \$20,000 of wages for the last week of Year 1, which it charged to wages expense when it paid them in January. Its Year 1 tax return, which it will amend, has the same error. The tax rate is 25%. By what amounts should Bear reduce its retained earnings at January 1, Year 2, and its Year 2 wages expense, respectively?
+
+- \$0; \$0
+  > This treats the error as already reversed. It reverses only when the Year 2 books are closed. Until then, retained earnings and Year 2 wages expense are both wrong.
+- \$15,000; \$0
+  > This corrects Year 1 but leaves the same wages in Year 2 expense, so they would be charged against income twice.
+- [o] \$15,000; \$20,000
+  > Year 1 income was too high by \$20,000 less \$5,000 of tax that Bear will recover, and the full \$20,000 comes out of Year 2's wages.
+- \$20,000; \$20,000
+  > This ignores the tax. Bear paid \$5,000 too much for Year 1 and can claim it back, so retained earnings falls by only \$15,000.
+
+Year 1's income is already in retained earnings, so its part of the correction goes there, net of tax. Leaving out the wages overstated Year 1 pretax income by \$20,000, and Bear paid \$20,000 × 25% = \$5,000 too much tax, which it recovers by amending the return. Year 2's books are still open, so the wages come out of Year 2 expense directly, before tax:
+
+```journal
+Year 2, before closing
+Dr. Retained earnings[e] 15,000
+Dr. Income tax refund receivable[a] 5,000
+    Cr. Wages expense[x] 20,000
+```
+
+</MultipleChoice>
+
+#### When a New Error Comes in Each Year {/* #when-a-new-error-comes-in-each-year */}
+
+A method that is applied wrongly makes a new error every year while the last one turns around. A year's income is then off by the **change** in the error. Suppose that Polar's inventory is \$10,000 too high at the end of Year 1 and \$4,000 too high at the end of Year 2. Year 2's net income is \$4,000 - \$10,000 = \$6,000 too low, and its ending retained earnings is \$4,000 too high, the error still in inventory at that date.
+
+Stein Mart, a discount clothing chain, shows the pattern quarter by quarter. When it cut a price for good, it should have lowered the inventory at once, but for some markdowns it waited until the item sold, so its inventory was too high in between. For the four quarters of fiscal 2011, the SEC found that this error made its pretax income too high by \$3,051,000, too low by \$1,904,000, too high by \$975,000, and too low by \$2,817,000. The whole year was too low by only \$696,000. Stein Mart restated in 2013, and settled with the SEC in 2015 without admitting or denying the findings ([SEC order](https://www.sec.gov/litigation/admin/2015/34-75958.pdf)).
+
+```drawing
+# Stein Mart's pretax income, off in every quarter
+text: What the SEC found for the quarters of Stein Mart's fiscal 2011. Pretax income was $3,051,000 too high in the first quarter, $1,904,000 too low in the second, $975,000 too high in the third, and $2,817,000 too low in the fourth. For the whole year, it was $696,000 too low.
+slide: far/13.4/mart/3
+svg h=430
+<line x1="960" x2="960" y1="8" y2="330" stroke="var(--quiet)" stroke-width="2" />
+<text x="0" y="46">First quarter</text><bar x="972" y="10" width="275" height="50" class="green" /><text x="1268" y="46">$3,051,000 too high</text>
+<text x="0" y="128">Second quarter</text><bar x="777" y="92" width="171" height="50" class="gray" /><text x="756" y="128" text-anchor="end">$1,904,000 too low</text>
+<text x="0" y="210">Third quarter</text><bar x="972" y="174" width="88" height="50" class="green" /><text x="1081" y="210">$975,000 too high</text>
+<text x="0" y="292">Fourth quarter</text><bar x="695" y="256" width="253" height="50" class="gray" /><text x="674" y="292" text-anchor="end">$2,817,000 too low</text>
+<text x="0" y="400" font-weight="500">The whole year</text><text x="674" y="400" text-anchor="end">$696,000 too low</text>
+small SEC order, September 22, 2015
+[phone]
+svg h=640
+<line x1="410" x2="410" y1="8" y2="516" stroke="var(--quiet)" stroke-width="2" />
+<text x="0" y="40">First quarter</text><bar x="422" y="60" width="275" height="46" class="green" /><text x="820" y="40" text-anchor="end">$3,051,000 too high</text>
+<text x="0" y="170">Second quarter</text><bar x="227" y="190" width="171" height="46" class="gray" /><text x="820" y="170" text-anchor="end">$1,904,000 too low</text>
+<text x="0" y="300">Third quarter</text><bar x="422" y="320" width="88" height="46" class="green" /><text x="820" y="300" text-anchor="end">$975,000 too high</text>
+<text x="0" y="430">Fourth quarter</text><bar x="145" y="450" width="253" height="46" class="gray" /><text x="820" y="430" text-anchor="end">$2,817,000 too low</text>
+<text x="0" y="590" font-weight="500">The whole year</text><text x="820" y="590" text-anchor="end">$696,000 too low</text>
+small SEC order, September 22, 2015
+```
+
+Two years can also move in opposite directions by a lot. Tandy Leather, which sells leather and tools for leathercraft, corrected its inventory and other errors in 2021. Its net income for 2017 went from \$4.45 million to \$2.48 million, and for 2018 from \$1.96 million to \$4.40 million ([SEC order](https://www.sec.gov/litigation/admin/2021/34-92455.pdf), which it settled without admitting or denying the findings). The two years together changed much less, from about \$6.4 million to \$6.9 million. A reader who compared the two years as first reported saw income fall by more than half, when it had risen.
+
+<MultipleChoice id="MCQ-FAR-01542">
+
+Grizzly Inc. never accrues the wages that its employees have earned but not been paid at year-end. It charges them to expense when it pays them in January. The unrecorded wages were \$14,000 at the end of Year 1, \$22,000 at the end of Year 2, and \$17,000 at the end of Year 3. Grizzly reported Year 3 net income of \$300,000. Ignoring income taxes, what is its correct Year 3 net income?
+
+- \$283,000
+  > This subtracts the wages left out at the end of Year 3 but leaves Year 2's \$22,000 in Year 3 expense, where it does not belong.
+- \$295,000
+  > This has the right \$5,000 in the wrong direction. Year 3 was charged with \$22,000 of old wages and missed only \$17,000 of its own, so its income was too low.
+- [o] \$305,000
+  > Year 3 expense includes \$22,000 that belongs to Year 2 and leaves out \$17,000 of its own, so it is \$5,000 too high and income is \$5,000 too low.
+- \$322,000
+  > This removes Year 2's wages from Year 3 expense but does not add the \$17,000 that employees had earned by the end of Year 3.
+
+Each year-end brings a new error while the last one reverses, so a year's income is off by the change in the error. In Year 3, the wages paid in January overstate expense by \$22,000, and the wages left out in December understate it by \$17,000. Correct net income is \$300,000 + \$22,000 - \$17,000 = \$305,000. The \$14,000 at the end of Year 1 affected only Years 1 and 2. Retained earnings at December 31, Year 3, is off by the \$17,000 that is still missing from liabilities.
+
+</MultipleChoice>
+
 ---
 
 ## Disclosures {/* #disclosures */}
@@ -632,6 +1073,66 @@ Panda Industries made each of the following changes in Year 2. For which of them
   > An error correction restates the prior periods and discloses the nature of the error. There is no new method to justify.
 
 Preferability is the test for a voluntary change in accounting principle, so the disclosure of why the new principle is preferable goes with every change in principle, including one effected through a change in estimate. A change in depreciation method is that hybrid: Panda applies it prospectively and discloses its effect on income, as for a change in estimate, and also discloses the nature of and reason for the change, including why the new method is preferable. Pure changes in estimate and error corrections have no new method to justify.
+
+</MultipleChoice>
+
+### The Note for a Change in Principle {/* #the-note-for-a-change-in-principle */}
+
+The note in the year of the change has three parts: what changed and why the new principle is preferable, the effect on each line that it touched, and the cumulative effect on opening retained earnings. For Kodiak Corp., which [changed from LIFO to FIFO](#a-worked-change-from-lifo-to-fifo) on January 1, Year 4, and has 100,000 shares outstanding, the income statement lines of the second part look like this:
+
+```statement
+Kodiak Corp.
+Note 2: Effect of the Change from LIFO to FIFO
+Increase (Decrease)
+
+| Year 4 | Year 3 | Year 2
+Cost of goods sold | $(60,000) | $20,000 | $(40,000)
+Income tax expense | 15,000 | (5,000) | 10,000
+Net income | 45,000 | (15,000) | 30,000
+Basic earnings per share | 0.45 | (0.15) | 0.30
+```
+
+The first column is the one that people forget. Kodiak reports Year 4 on FIFO, but the note gives the effect of the change on the current period too, so Kodiak has to work out what Year 4 would have been on LIFO, one last time. At December 31, Year 4, its inventory is \$510,000 on FIFO and would have been \$350,000 on LIFO. That difference of \$160,000 is \$60,000 more than a year earlier. So Year 4's net income is \$210,000, and it would have been \$165,000 on LIFO.
+
+The second part covers the balance sheet lines as well, at the end of each year. At December 31, Year 4, for example, the change makes inventory \$160,000 higher and retained earnings \$120,000 higher (\$160,000 × 75%).
+
+The note then says that retained earnings at January 1, Year 2, the beginning of the earliest period presented, increased by \$60,000. Three more points:
+
+- The statements of later years need not repeat these disclosures.
+- If the change has no material effect this year but is reasonably certain to have one later, the nature of the change and the reason for it are still disclosed.
+- A company that files with the Securities and Exchange Commission (SEC) and changes a principle by choice generally also files a letter from its auditor that says whether the new principle is preferable. A change that a new FASB standard requires needs no letter.
+
+<MultipleChoice id="MCQ-FAR-01543">
+
+On January 1, Year 4, Grizzly Inc. changed from LIFO to FIFO. FIFO inventory was higher than LIFO inventory would have been by \$70,000 at December 31, Year 3, and by \$110,000 at December 31, Year 4. Grizzly reported Year 4 net income of \$400,000 on FIFO, and its tax rate is 25%. What increase in Year 4 net income, if any, should Grizzly disclose in its notes as the effect of the change?
+
+- \$0
+  > This assumes that the change affects only earlier years, since Year 4 was reported on FIFO from the start. The note gives the effect on the current period too, compared with what LIFO would have shown.
+- [o] \$30,000
+  > The difference grew by \$40,000 during Year 4, so cost of goods sold is \$40,000 lower than it would have been on LIFO, and net income is \$40,000 × 75% higher.
+- \$40,000
+  > This is the effect on pretax income. The effect on net income is after the \$10,000 of tax.
+- \$82,500
+  > This is the whole \$110,000 difference, net of tax. It is the effect on retained earnings at December 31, Year 4, which includes the years before Year 4.
+
+In the year of a change in principle, the notes give its effect on net income for the current period as well as for each earlier period presented. So Grizzly works out Year 4 on LIFO one last time. A year's effect is the change in the inventory difference during the year: \$110,000 - \$70,000 = \$40,000 less cost of goods sold, or \$40,000 × (1 - 0.25) = \$30,000 more net income. On LIFO, Year 4 net income would have been \$370,000.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-FAR-01544">
+
+In Year 2, Panda Industries voluntarily changed an accounting principle. The change had no material effect on its Year 2 or earlier financial statements, but it is reasonably certain to have a material effect on later ones. What, if anything, should Panda disclose about the change in its Year 2 financial statements?
+
+- [o] The nature of the change and the reason for making it
+  > A change that is reasonably certain to matter later is described in the year it is made, even though it has no material effect yet.
+- Nothing until the first year in which its effect is material
+  > This would leave readers to find a new principle at work in a later year with no notice of when or why it was adopted. The description belongs in the statements for the year of the change.
+- An estimate of its effect on net income in each later year
+  > The notes report the effect on the periods presented, not a forecast. For later years, it is enough that a material effect is reasonably certain.
+- Its effect on each line of its Year 1 and Year 2 statements
+  > The amounts are for a change with a material effect on the periods presented. This change has none in Year 1 or Year 2.
+
+The notes for a change in principle normally describe the change, justify it, and give its effect on each period presented. When the effect is not material in the year of the change, there are no amounts worth giving. But if a material effect later is reasonably certain, the nature of the change and the reason for it, including why the new principle is preferable, are still disclosed in the statements for the year of the change.
 
 </MultipleChoice>
 

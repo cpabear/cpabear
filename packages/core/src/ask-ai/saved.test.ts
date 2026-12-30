@@ -60,6 +60,15 @@ describe("the marks on an answer that explains each choice", () => {
     expect(choiceMarks(text, choices.slice(1))).toBeNull();
   });
 
+  it("tell apart two choices with the same words in another order", () => {
+    const text = "Compare the two.\n\n**Lower; higher.** Turned around.\n\n**Higher; lower.** This is the answer.";
+    const choices = [
+      { text: "Higher; lower", correct: true },
+      { text: "Lower; higher", correct: false },
+    ];
+    expect(choiceMarks(text, choices)).toEqual({ "Lower; higher.": "wrong", "Higher; lower.": "right" });
+  });
+
   it("allow a label with an asterisk in its code", () => {
     const text = "Count the rows.\n\n**`COUNT(*)`.** Every row.\n\n**`COUNT(Discount)`.** Skips NULLs.";
     const choices = [

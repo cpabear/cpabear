@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01526",
+  "hash": "9aff62bcaba0",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01526.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $65,000: the Scholarships fund is $40,000 short, and the Music fund is $25,000 short of the level that its donor requires.\n\n**$20,000.** This lets the Library fund's $45,000 excess cover part of the other shortfalls. Each donor made a separate gift with its own terms, and one donor's gain is not there to rescue another's fund. The note adds up only the funds that are underwater.\n\n**$55,000.** This compares the Music fund with its $200,000 gift, which gives $15,000. When a donor requires a different level to be kept, that level takes the gift's place. Here it is $210,000, so the shortfall is $25,000.\n\n**$65,000.** This is right: ($500,000 - $460,000) + ($210,000 - $185,000). For the two funds together, the note shows a fair value of $645,000, amounts to be kept of $710,000, and the $65,000 difference.\n\n**$95,000.** This adds the General fund, which is $30,000 below what the board set aside. It looks the same in the table, but no donor or law says that $400,000 has to be kept. The board could spend the fund tomorrow. Its fall in value is an ordinary investment loss in net assets without donor restrictions.\n\nThe $65,000 is only disclosed. It is not a liability, and nothing is moved between the classes to cover it, because the losses are already part of net assets with donor restrictions.",
+      "followups": [
+        "What else does the endowment note include?",
+        "What if the Library fund fell to $290,000?",
+        "May Koala still spend from the Scholarships fund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01526.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what \"underwater\" means and how the shortfalls are added up for the notes.\n\nAn endowment is **underwater** when its fair value is less than the amount that has to be kept. That amount is the original gift, unless the donor or the law requires a different level. A donor may ask, for example, that the gift be raised for inflation, so the level can be more than was given.\n\nThree points follow from that meaning:\n\n- **It is tested fund by fund.** Each gift has its own terms and its own fair value. A fund above its level is left out, and its excess does not reduce anyone else's shortfall.\n- **It applies to donors' funds.** A board-designated endowment has no level to keep, since the board may spend it whenever it likes. It can lose value without being underwater.\n- **It is disclosed in total.** For all of the underwater funds together, the notes give the fair value, the original gifts or required levels, and the difference. They also give the policy on spending from such funds and what was done under it.\n\nWhy tell readers? The shortfall is already inside net assets with donor restrictions, where a good year in one fund can hide a bad one in another. Koala's three donor funds are worth $990,000 in all, close to the amounts to be kept, and yet two of them are $65,000 short.\n\nSee [The Note on Endowments](/textbook/far/specialized-reporting/not-for-profit-accounting#the-note-on-endowments).",
+      "followups": [
+        "What causes an endowment to go underwater?",
+        "Where are the losses reported?",
+        "How is the board-designated fund disclosed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01526.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Leave out the board's fund.** The General fund has no donor, so there is no amount that it has to keep.\n2. **Find the measure for each donor fund.** It is the original gift, unless the donor requires another level: Scholarships $500,000, Library $300,000, Music $210,000.\n3. **Compare each with its fair value.**\n   - Scholarships: $500,000 - $460,000 = $40,000 short.\n   - Library: $345,000 is above $300,000, so it is not underwater.\n   - Music: $210,000 - $185,000 = $25,000 short.\n4. **Add the shortfalls.** $40,000 + $25,000 = **$65,000**.\n\nThe easy slip is to add up the three donor funds first and compare the totals, $1,010,000 and $990,000. That gives $20,000, because the Library fund's gain hides part of the problem. Test each fund, then add.",
+      "followups": [
+        "What if the Music donor had set no level?",
+        "What would the note show if Koala spent $10,000 more?",
+        "What if all three donor funds were short?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01526.mcq-explain-choices": 1,
+    "MCQ-FAR-01526.mcq-concept": 1,
+    "MCQ-FAR-01526.mcq-steps": 1
+  }
+}

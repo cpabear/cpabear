@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01543",
+  "hash": "7991d7fa4816",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01543.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. The notes give the effect of the change on the current year too, and a year's effect is the change in the inventory difference during that year, net of tax.\n\n**$0.** This assumes that the change matters only for the years before it. Year 4 was indeed kept on FIFO from the first day, so nothing in it is adjusted. But the note answers another question: how would this year have looked under the old method? Without that, a reader cannot tell how much of Year 4's income came from the new method.\n\n**$30,000.** This is the answer. During Year 4 the difference grew from $70,000 to $110,000. FIFO therefore left $40,000 less in cost of goods sold than LIFO would have. After tax at 25%, net income is $30,000 higher.\n\n**$40,000.** This is the effect before tax. It would be right for cost of goods sold, which the note also shows. Net income rises by less, because the extra income brings $10,000 of extra tax expense.\n\n**$82,500.** This is $110,000 × 75%, the effect of every year through Year 4. It belongs with the balance sheet, as the increase in retained earnings at December 31, Year 4. Of that, $70,000 × 75% = $52,500 had built up before Year 4 began.",
+      "followups": [
+        "What would the note say about earnings per share?",
+        "What else does the note have to disclose?",
+        "What if the difference had shrunk during Year 4?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01543.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the disclosure of a change in accounting principle in the year it is made. The statements put every year on the new method, so the reader sees no break. The note exists to show what the change did, and it does so for **each period presented, the current one included**.\n\nFor the current year, that takes extra work. The company kept its books on the new method all year, so it has to work out the year on the old method one last time. The effect is the difference between the two. For an inventory method:\n\n- The effect on cost of goods sold is the change in the inventory difference during the year.\n- The effect on net income is that amount net of tax.\n- The effect on retained earnings at a year-end is the whole difference at that date, net of tax.\n\nMixing up the last two is easy, because both use the same pair of figures. A question about income wants the change. A question about a balance wants the total.\n\nPer-share amounts are given for the same periods. So is the cumulative effect on retained earnings at the beginning of the earliest period presented. The note also says what changed, why, and why the new principle is preferable.\n\nStatements of later years need not repeat any of this, so the comparison with the old method is made once. See [The Note for a Change in Principle](/textbook/far/special-topics-and-transactions/accounting-changes-and-error-corrections#the-note-for-a-change-in-principle).",
+      "followups": [
+        "Does a change in estimate need the same note?",
+        "What if a new accounting standard required the change?",
+        "How are the earlier years' effects worked out?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01543.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Read what is asked.** The question wants the effect on Year 4 **net income**, so it needs one year's part, after tax.\n2. **Find the difference at the start and the end of Year 4.** It was $70,000 at December 31, Year 3, and $110,000 at December 31, Year 4.\n3. **Take the change.** $110,000 - $70,000 = $40,000. FIFO kept $40,000 more cost in inventory during Year 4, so cost of goods sold is $40,000 lower than on LIFO.\n4. **Take off the tax.** $40,000 × (1 - 0.25) = $30,000.\n5. **Set the direction.** Lower cost means higher income, so the change increased net income by $30,000. On LIFO, it would have been $400,000 - $30,000 = $370,000.\n\nThe slip to avoid is applying the tax rate to the whole $110,000, which gives $82,500. That is the effect on retained earnings at the end of Year 4, and it includes $52,500 from before Year 4.",
+      "followups": [
+        "What is the effect on Year 4 income tax expense?",
+        "How would I find Year 3's effect?",
+        "Why does Grizzly's reported income stay at $400,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01543.mcq-explain-choices": 1,
+    "MCQ-FAR-01543.mcq-concept": 1,
+    "MCQ-FAR-01543.mcq-steps": 1
+  }
+}

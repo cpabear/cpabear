@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-FAR-01507",
+  "hash": "76a71054b39a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01507.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the customer that had been losing money and customers since July, Year 1, because its trouble was already there at December 31.\n\n**A customer's only factory was ruined by a flood on January 20, Year 2.** On December 31 the factory was standing and the customer could pay. The choice is tempting because the loss is large and the statements are not out yet. But the flood tells Polar nothing about year-end, so the loss belongs to Year 2. Polar describes it in a note if leaving it out would mislead readers.\n\n**A customer lost its largest contract to a rival on February 2, Year 2.** The contract was still in force at year-end. A careful look at this customer on December 31 would have found it there. Losing it is a new event, and so is the higher risk that follows.\n\n**A customer borrowed heavily on February 5, Year 2, to buy a competitor.** More debt can make a customer less able to pay. But the debt did not exist at year-end, so any rise in expected losses goes into Year 2.\n\n**A customer had been losing money and customers since July, Year 1.** This is the answer. The facts were months old at year-end. Polar learned of them late, but before it issued its statements, so they go into the December 31 allowance. The customer's record of paying on time does not change that. A failing company can keep paying its bills for a while as its cash runs down.",
+      "followups": [
+        "How much should Polar add to the allowance?",
+        "What if Polar had learned this after issuing its statements?",
+        "What would a note about the flood say?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01507.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which news about customers reaches back into the year-end allowance for credit losses.\n\nThe allowance answers one question: of the amounts owed on December 31, how much does the company not expect to collect, judging by how things stood that day? News that arrives later matters only if it helps answer that question.\n\n**News that counts.** A fact about a customer that already existed at the balance sheet date goes into the allowance if the company learns of it before the statements are issued (or available to be issued). Falling sales, losses, and late payments to other suppliers are examples. The date the company hears about them does not matter.\n\n**News that does not count.** A change in expected losses that comes from something new after year-end goes into the new year. The company discloses it if leaving it out would make the statements misleading.\n\nExpected credit losses make this harder to see, because the estimate looks ahead by design. It includes the losses a company can reasonably foresee over the life of the receivable. Still, it is what could be foreseen at the balance sheet date. A January flood was not part of that picture.\n\nSo the test is the same one that applies to a customer's bankruptcy or a lawsuit: when did the cause arise? Of Polar's four customers, only one had a cause that dates from Year 1. See [Type II: Nonrecognized Subsequent Events](/textbook/far/special-topics-and-transactions/subsequent-events#type-ii-nonrecognized-subsequent-events).",
+      "followups": [
+        "How does this test apply to a customer's bankruptcy?",
+        "What entry records a higher year-end allowance?",
+        "Which subsequent events are disclosed but not recorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01507.mcq-explain-choices": 1,
+    "MCQ-FAR-01507.mcq-concept": 1
+  }
+}

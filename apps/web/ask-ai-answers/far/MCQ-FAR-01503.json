@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-FAR-01503",
+  "hash": "2ae066ccce5c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01503.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the election for one of two identical notes payable. The fair value option is chosen one instrument at a time, but always for all of the instrument.\n\n**For the interest rate risk of a note payable, but not for its credit risk.** This splits one note into its risks. The option does not allow that. An election covers the note's whole fair value. The two causes are separated only afterward, in reporting the change: the part that comes from Kodiak's own credit goes to other comprehensive income.\n\n**For the first of two advances on a construction loan that form a single balance.** Once several advances on one contract become part of one larger balance, there is no longer a separate first advance to measure. The option applies to the whole balance.\n\n**For its 30% equity method stake in Cub, but not for its eligible loan to Cub.** An investment that would otherwise be on the equity method is an exception to choosing item by item. The election covers all of the investor's eligible interests in that company, so the loan comes with the shares.\n\n**For one of two identical notes payable that it issued on the same day.** This is the answer. Each note is an instrument of its own. Nothing requires Kodiak to treat them alike, so one may be at fair value and the other at amortized cost.\n\nThe balance sheet has to keep the two notes' amounts apart, since they are measured in different ways.",
+      "followups": [
+        "When may Kodiak make these elections?",
+        "Can Kodiak cancel an election later?",
+        "What happens to a note's issue costs under the option?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01503.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how much one election of the fair value option covers.\n\n**The basic rule.** An entity elects the option for **one instrument, and all of it**. Both halves matter.\n\n- **One instrument.** The entity may choose fair value for one loan and not for an identical one, or for only some of the bonds in a single issue. It needs no policy that treats them alike.\n- **All of it.** It may not choose fair value for part of a loan, such as its interest rate risk or some of its payments.\n\n**When one election has to cover more.** In three cases, items are so closely tied that measuring only one of them would mislead:\n\n- Several advances on one contract, as with a line of credit, that become part of one larger balance: the whole balance\n- An investment that would otherwise be on the equity method: all of the investor's eligible interests in that company\n- An insurance contract: every claim and obligation under it\n\n**Timing.** The election is made at set events, usually when the item is first recognized, and it cannot be taken back.\n\nTwo of Kodiak's plans run into the exceptions, and one tries to split a note. Choosing one of two identical notes breaks no rule, so that is the election that Kodiak may make. See [What One Election Covers](/textbook/far/special-topics-and-transactions/fair-value-measurement#what-one-election-covers).",
+      "followups": [
+        "Why would a company elect the option for only one note?",
+        "Which items cannot use the option at all?",
+        "Where do changes in fair value go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01503.mcq-explain-choices": 1,
+    "MCQ-FAR-01503.mcq-concept": 1
+  }
+}

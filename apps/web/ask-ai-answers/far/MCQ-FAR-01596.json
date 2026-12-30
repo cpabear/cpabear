@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01596",
+  "hash": "73ca2fece848",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01596.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $52,500: the delivered machine's whole share of the bonus, plus the share of the maintenance already provided.\n\n**$45,000.** This is the machine's 75%. It stops too early, because the maintenance is not all in the future. Kodiak has already provided 18 months of it, and the bonus makes each of those months worth more than Kodiak recorded.\n\n**$47,500.** This adds six months of maintenance, $2,500, to the machine's share. It counts only the months of Year 2, perhaps to keep Year 1 as it was. Year 1 does stay as it was, but that is why its 12 months belong in the catch-up: the $5,000 for them has to be recognized somewhere, and it goes in the period of the change.\n\n**$52,500.** This is the answer. The machine gets $45,000 and the maintenance $15,000. All of the first and 18/36 of the second are for work already done: $45,000 + $7,500 = $52,500.\n\n**$60,000.** This recognizes the bonus as soon as it is earned. Meeting the target settles how much Kodiak will receive, but not whether it has done all the work that the money pays for. The other $7,500 is for 18 months of maintenance that the customer has not received, so it is recognized at about $417 a month.\n\nThe standalone selling prices do the splitting here: $240,000 and $80,000 out of $320,000.",
+      "followups": [
+        "What entry does Kodiak make on June 30, Year 2?",
+        "How much of the bonus is recognized in all of Year 2?",
+        "What if the bonus depended only on the machine?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01596.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a change in the transaction price is recognized when one obligation is finished and another is only partly done.\n\nA bonus that depends on uncertain results stays out of the price while including it could lead to a significant reversal of revenue. When the doubt goes away, the price rises. The increase is handled in two steps.\n\n**First, allocate it.** It is shared on the same basis as at the start of the contract, using the original standalone selling prices.\n\n**Then look at how much of each obligation is done.**\n\n- Finished: its share is revenue now.\n- Not started: its share waits.\n- Partly done: its share is divided. The part for work already performed is revenue now, and the rest follows the remaining work.\n\nThe third case is a **cumulative catch-up**. It puts revenue to date where it would be if the bonus had been in the price from the beginning. The whole correction goes in the current period, and earlier years are not restated, because nothing in them was wrong given what was known then.\n\nHere the machine is finished and the maintenance is half done, so Kodiak recognizes all of the machine's $45,000 and half of the maintenance's $15,000. If the bonus had related specifically to one obligation, it might have gone entirely to that one instead. See [Obligations That Are Partly Done](/textbook/far/special-topics-and-transactions/revenue-recognition#obligations-that-are-partly-done).",
+      "followups": [
+        "Why are the original standalone selling prices used?",
+        "Would a penalty work the same way?",
+        "When does the constraint let a bonus into the price?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01596.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the inception shares.** Machine: $240,000 ÷ $320,000 = 75%. Maintenance: $80,000 ÷ $320,000 = 25%.\n2. **Allocate the bonus.** Machine: 75% × $60,000 = $45,000. Maintenance: 25% × $60,000 = $15,000.\n3. **Check the machine.** It was delivered on January 1, Year 1, so its $45,000 is revenue now.\n4. **Check the maintenance.** From January 1, Year 1, to June 30, Year 2, is 18 of 36 months. 18/36 × $15,000 = $7,500 is revenue now.\n5. **Add.** $45,000 + $7,500 = $52,500.\n6. **Confirm what is left.** $60,000 - $52,500 = $7,500, for the last 18 months.\n\nThe slip to avoid is counting only the current year's months in step 4. A catch-up covers all the work since the contract began, so Year 1's 12 months count too.",
+      "followups": [
+        "What if the target were met at the end of Year 2?",
+        "What if the bonus fell to $40,000?",
+        "What if only the maintenance affected the bonus?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01596.mcq-explain-choices": 1,
+    "MCQ-FAR-01596.mcq-concept": 1,
+    "MCQ-FAR-01596.mcq-steps": 1
+  }
+}

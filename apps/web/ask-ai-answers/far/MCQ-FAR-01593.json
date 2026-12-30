@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01593",
+  "hash": "e4d0c9ff2a41",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01593.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000. The building and the equipment will be sold together, so they are measured as one unit: $900,000 against fair value less costs to sell of $840,000.\n\n**$40,000.** This is $900,000 - $860,000. It treats the assets as one unit, which is right, but it compares them with fair value alone. That is the measure for assets held for use. Kodiak expects to end up with the price less $20,000 of selling costs, so those costs come off.\n\n**$60,000.** This is the answer: $860,000 - $20,000 = $840,000, and $900,000 - $840,000 = $60,000.\n\n**$90,000.** This looks at the equipment alone: $300,000 - $210,000. The building is worth $50,000 more than its carrying amount, and measuring each asset by itself would ignore that. A buyer pays one price for both, so the building's extra value offsets part of the equipment's shortfall. The costs to sell are missing here as well.\n\n**$110,000.** This is the equipment's $90,000 plus the $20,000 of costs to sell. It counts the costs but still measures asset by asset. The building's $50,000 brings it back to $60,000: $110,000 - $50,000.\n\nAfter the write-down, Kodiak reports the group at $840,000, apart from its other assets, and stops depreciating both.",
+      "followups": [
+        "What if the group's fair value rises next year?",
+        "How would each asset be measured if Kodiak kept them?",
+        "What if fair value less costs to sell were $950,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01593.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Assets that a company will dispose of together in one transaction are called a **disposal group**. This question is about what gets measured: the group, or each asset in it.\n\n**The group is one unit.** A buyer will pay one price for all of it, and that price is what the company will recover. So the carrying amount of the whole group is compared with the fair value of the whole group, less costs to sell. Values above and below carrying amount inside the group offset each other.\n\n**Lower of two amounts.** The group is carried at the lower of its carrying amount or its fair value less costs to sell. If the second is lower, the difference is a loss at once, before any sale. If it is higher, nothing is recorded, since a gain waits for the sale.\n\n**Why costs to sell come off.** An asset held for sale will be recovered only through the sale, so what counts is what the company keeps. An asset held for use is written down to fair value with no such deduction.\n\n**What comes with the classification.** Depreciation stops, and the group is presented separately on the balance sheet.\n\n**When the plan changes,** the unit changes too. If the company keeps the assets, each long-lived asset is measured by itself.\n\nKodiak's group is carried at $900,000 and would bring in $840,000, so the loss is $60,000. See [A Group That Goes Back to Held for Use](/textbook/far/assets/property-plant-and-equipment#a-group-that-goes-back-to-held-for-use).",
+      "followups": [
+        "Which six criteria must the group meet?",
+        "Can liabilities be part of a disposal group?",
+        "When is a disposal group a discontinued operation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01593.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Choose the unit.** The assets will be sold together in one transaction, so measure the group and not each asset.\n2. **Find the group's carrying amount.** $600,000 + $300,000 = $900,000.\n3. **Find fair value less costs to sell.** $650,000 + $210,000 = $860,000, and $860,000 - $20,000 = $840,000.\n4. **Take the lower amount.** $840,000 is less than $900,000, so the group is written down.\n5. **Find the loss.** $900,000 - $840,000 = **$60,000**.\n\nA slip to watch for is measuring asset by asset, because the table lists them that way. The equipment alone shows a $90,000 shortfall. The building's $50,000 of extra value counts here, since both go to one buyer for one price. A second slip is to forget the $20,000 of costs to sell, which gives $40,000.",
+      "followups": [
+        "What if the two assets were sold to different buyers?",
+        "What is the journal entry for the classification?",
+        "What amount is reported if fair value recovers to $900,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01593.mcq-explain-choices": 1,
+    "MCQ-FAR-01593.mcq-concept": 1,
+    "MCQ-FAR-01593.mcq-steps": 1
+  }
+}

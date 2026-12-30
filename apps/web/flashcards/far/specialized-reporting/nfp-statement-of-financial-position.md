@@ -138,6 +138,27 @@ Released in Year 2?
 
 **\$10,000** = \$80,000 ÷ 8 years. When the donor says how long the asset must be used, the restriction expires over that period, not all at once when the asset is placed in service.
 
+## gift-and-the-general-account
+title: Bill paid from general cash
+section: when-other-money-paid-the-bill
+
+NFP pays for a donor's purpose from general cash: restriction met?
+
+???
+
+**Yes, up to the amount of the expense.** When an NFP has net assets with and without donor restrictions for the same purpose, an expense for that purpose meets the donor's restriction. Which bank account paid does not matter.
+
+## expense-with-no-release
+title: Expense with no release
+section: when-other-money-paid-the-bill
+
+NFP expense for a gift's purpose: two cases with no release
+
+???
+
+1. **Another specific outside source** covers that expense, such as a grant that pays for the same costs.
+2. The gift is for a **later time** that has not come yet.
+
 ## board-designation-correction
 title: Correcting a board designation
 section: 8-board-designation
@@ -209,3 +230,25 @@ Accretion entry for the year?
 Dr. Discount on pledges receivable[ca] 10,000
 Cr. Contributions with donor restrictions[r] 10,000
 ```
+
+## cash-for-a-building
+title: Cash given for a building
+section: a-food-banks-draft-and-six-papers
+
+NFP cash that a donor limits to a building: with cash and cash equivalents?
+
+???
+
+**No.** It goes on a line of its own, such as cash restricted to a new building, apart from cash available for current use. Moving it there changes the line, not net assets.
+
+## proof-of-a-restriction
+title: Proof of a donor restriction
+section: a-food-banks-draft-and-six-papers
+
+NFP: which paper proves a donor's restriction?
+
+???
+
+**The donor's own**, such as a gift letter or a grant agreement.
+
+A bank letter proves only that the cash is there, whatever the account is called. Board minutes prove a designation, which the board can undo.

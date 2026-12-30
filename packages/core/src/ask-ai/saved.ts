@@ -142,15 +142,32 @@ function words(text: string): string[] {
     .match(/[a-z0-9%§]+(?:[.,][0-9]+)*/g) ?? [];
 }
 
-/** How much of a label's words appear in a choice, from 0 to 1. Labels are
- *  often the choice shortened ("Probable, with a range." for "A loss is
- *  probable, with a range of $80,000 to $200,000"), so the label's words
- *  are counted, not the choice's. */
+/** How well a label fits a choice, from 0 for no word in common to a little
+ *  over 1. Labels are often the choice shortened ("Probable, with a range."
+ *  for "A loss is probable, with a range of $80,000 to $200,000"), so it is
+ *  the share of the label's words that the choice has, not the other way
+ *  around. The order of the words then decides between two choices that have
+ *  the same ones ("Higher; lower" and "Lower; higher"). */
 function overlap(label: string, choice: string): number {
   const labelWords = words(label);
   if (!labelWords.length) return 0;
-  const choiceWords = new Set(words(choice));
-  return labelWords.filter((word) => choiceWords.has(word)).length / labelWords.length;
+  const choiceWords = words(choice);
+  const shared = labelWords.filter((word) => choiceWords.includes(word)).length;
+  return (shared + inOrder(labelWords, choiceWords) / 100) / labelWords.length;
+}
+
+/** How many words two lists have in common in the same order (their longest
+ *  common subsequence). */
+function inOrder(a: string[], b: string[]): number {
+  let row = new Array<number>(b.length + 1).fill(0);
+  for (const word of a) {
+    const next = [0];
+    b.forEach((other, at) => {
+      next.push(word === other ? row[at] + 1 : Math.max(row[at + 1], next[at]));
+    });
+    row = next;
+  }
+  return row[b.length];
 }
 
 function permutations(n: number): number[][] {
@@ -164,10 +181,9 @@ function permutations(n: number): number[][] {
  * Matches the bold labels of an answer that explains each choice to the
  * question's choices, and marks each label right or wrong from the
  * question's own answer key, so the panel can color them. Each label goes to
- * a different choice, the pairing whose labels share the most words with
- * their choices. Null when the answer does not have one label a choice, or a
- * label shares no word with its choice, so an answer that cannot be matched
- * is shown as written.
+ * a different choice, the pairing whose labels fit their choices best. Null
+ * when the answer does not have one label a choice, or a label shares no word
+ * with its choice, so an answer that cannot be matched is shown as written.
  */
 export function choiceMarks(
   text: string,

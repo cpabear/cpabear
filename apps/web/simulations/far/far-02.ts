@@ -244,7 +244,7 @@ export const simulations: TbsQuestion[] = [
           cell("The pledge from Ruth Okafor received on October 15, Year 2"),
           activityLine(
             "Contributions with donor restrictions",
-            "An unconditional promise is revenue when it is made. The pledge is for general operations, but it is payable on April 30, Year 3, a later period, so it carries an implied time restriction: $75,000 of contributions with donor restrictions, released when it is collected.",
+            "An unconditional promise is revenue when it is made. The pledge is for general operations, but it is payable on April 30, Year 3, a later period, so it carries an implied time restriction: $75,000 of contributions with donor restrictions, released when the payment is due.",
           ),
         ],
         [
@@ -442,7 +442,7 @@ export const simulations: TbsQuestion[] = [
           ),
           num(
             40000,
-            "The other $40,000 is not due until September 30, Year 2, in the next fiscal year, and nothing in the letter ties it to this year's activities. Like any promise payable in a later period, it carries an implied time restriction until it is collected: $40,000 with donor restrictions.",
+            "The other $40,000 is not due until September 30, Year 2, in the next fiscal year, and nothing in the letter ties it to this year's activities. Like any promise payable in a later period, it carries an implied time restriction until it is due: $40,000 with donor restrictions.",
           ),
         ],
         [
@@ -1143,7 +1143,7 @@ export const simulations: TbsQuestion[] = [
           cell("Pledges of $70,000 for general operations, due by March 31, Year 4"),
           liquidityTreatment(
             "Included as available for general expenditures",
-            "The pledges carry an implied time restriction, but it ends when they are collected within the year, and the donors set no purpose other than general operations. Under the policy they are available, even though they are in net assets with donor restrictions today.",
+            "The pledges carry an implied time restriction, but it ends when they are due within the year, and the donors set no purpose other than general operations. Under the policy they are available, even though they are in net assets with donor restrictions today.",
           ),
         ],
         [

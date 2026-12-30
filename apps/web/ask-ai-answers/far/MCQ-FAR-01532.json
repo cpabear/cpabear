@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01532",
+  "hash": "0e0f412e680e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01532.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $45,000: the equipment sold had a carrying amount of $37,000, and Polar sold it at a gain of $8,000.\n\n**$29,000.** This subtracts the gain: $37,000 - $8,000. A gain means that the buyer paid more than the carrying amount. Subtracting would be right for a loss of $8,000.\n\n**$37,000.** This is the carrying amount: $90,000 of cost less $53,000 of accumulated depreciation. Equipment sold for exactly its carrying amount would bring no gain at all, and Polar reported one of $8,000.\n\n**$45,000.** This is the answer: $37,000 + $8,000. The accounts give the cost and the accumulated depreciation of what was sold, and the gain links the carrying amount to the cash.\n\n**$98,000.** This adds the gain to the original cost: $90,000 + $8,000. It skips the second account. The equipment had already lost $53,000 of its cost to depreciation, and gains are measured from what is left on the books, not from what was paid for the equipment years ago.\n\nThe $155,000 of purchases is needed to find the cost of what was sold, and the $88,000 of depreciation expense is needed to find its accumulated depreciation. In the statement, the purchases are an investing outflow on their own line, and the depreciation and the gain are both adjustments to net income in operating activities.",
+      "followups": [
+        "How is the $90,000 of cost worked out?",
+        "What entry did Polar make for the sale?",
+        "What if the equipment had been sold at a loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01532.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a sale of equipment passes through two accounts. Equipment sits in one account at its original cost, and the depreciation taken on it so far sits in another. When equipment is sold, both have to be cleared:\n\n- **The cost account** goes up with purchases and down with the **full original cost** of what was sold. Depreciation expense never touches it.\n- **Accumulated depreciation** goes up with the year's depreciation expense and down with the depreciation **already recorded on what was sold**.\n\nEach account has its two balances and one unknown, the part that the sale removed. Solve for both, and the difference is the carrying amount. The gain or loss then leads to the cash, since proceeds = carrying amount + gain, or carrying amount - loss.\n\nIn Polar's accounts, the sale removed $90,000 of cost and $53,000 of accumulated depreciation, so $37,000 was left. With the $8,000 gain, the cash was $45,000.\n\nThe same relationships solve for anything else that a question leaves out: the purchases, the depreciation expense, or the gain. The net method, with one account for cost less accumulated depreciation, works too, and is shorter when the question gives only net balances. See [Cash Paid for Equipment](/textbook/far/financial-statement-presentation/statement-of-cash-flows#cash-paid-for-equipment).",
+      "followups": [
+        "How would I solve this with one net account?",
+        "What does an impairment loss do to these accounts?",
+        "Why are the full proceeds in investing activities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01532.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the cost of what was sold.** The cost account started at $840,000, gained $155,000 of purchases, and ended at $905,000. $840,000 + $155,000 - $905,000 = $90,000 left with the sale.\n2. **Find its accumulated depreciation.** That account started at $310,000, gained $88,000 of expense, and ended at $345,000. $310,000 + $88,000 - $345,000 = $53,000 left with the sale.\n3. **Find the carrying amount.** $90,000 - $53,000 = $37,000.\n4. **Add the gain.** Polar received more than the carrying amount: $37,000 + $8,000 = $45,000.\n\nPolar reports $45,000 of proceeds as an investing inflow.\n\nOne slip to watch for is to compare the two balances and stop. Accumulated depreciation rose by only $35,000, but that is not the depreciation expense. The expense was $88,000, and the $53,000 difference is what the sale took out.",
+      "followups": [
+        "What if depreciation expense were the missing amount?",
+        "How do I check the answer with an entry?",
+        "What appears in operating activities for this sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01532.mcq-explain-choices": 1,
+    "MCQ-FAR-01532.mcq-concept": 1,
+    "MCQ-FAR-01532.mcq-steps": 1
+  }
+}

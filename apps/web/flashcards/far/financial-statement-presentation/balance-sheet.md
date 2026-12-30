@@ -211,3 +211,86 @@ Bear reports?
 ???
 
 **A \$60,000 receivable and a \$25,000 payable.** Without the intent to set off, the amounts stay gross, even though the same two parties owe each other.
+
+## errors-that-still-balance
+title: Errors in a balanced draft
+section: checking-a-draft-against-its-support
+
+Errors that a balanced draft can still hide
+
+???
+
+- **Items in the wrong section**, such as a loan's next installment left in noncurrent liabilities.
+- **Amounts netted out of sight**, such as a customer's credit balance inside receivables.
+
+Each changes both totals by the same amount, or neither, so the draft still balances.
+
+## ratio-with-restricted-cash
+title: Current ratio and restricted cash
+section: cash-that-is-set-aside
+
+Current assets \$300,000, including \$60,000 restricted to buying a machine in two months. Current liabilities \$120,000.
+
+Corrected current ratio?
+
+???
+
+**2.0** = (\$300,000 - \$60,000) ÷ \$120,000.
+
+Cash that can only buy a noncurrent asset is noncurrent too, even when it will be spent within a year.
+
+## moving-customer-credits
+title: Moving customer credit balances
+section: receivables-and-payables-shown-net
+
+Customers' credit balances moved to liabilities: working capital and current ratio?
+
+???
+
+**Working capital stays the same. A current ratio above 1.0 falls.**
+
+The move adds the same amount to current assets and to current liabilities.
+
+## land-and-its-use
+title: Where land goes
+section: land-that-is-not-in-use
+
+Vacant lot held for a better price: property, plant, and equipment?
+
+???
+
+**No.** Property, plant, and equipment is property that the company **uses in its operations**.
+
+What the company is doing with the land decides, not what the land is. Land that meets all six held-for-sale criteria has a line of its own.
+
+## own-shares-in-assets
+title: Own shares listed as an asset
+section: treasury-stock-and-reserves
+
+Draft: total assets \$500,000, including \$20,000 of the company's own shares, and equity \$300,000.
+
+Corrected totals?
+
+???
+
+**Assets \$480,000 and equity \$280,000.** A company cannot own itself, so the \$20,000 is treasury stock, which is subtracted from equity.
+
+Income does not change, because a company has no gain or loss on its own shares.
+
+## covenant-tested-last
+title: Covenant and the next installment
+section: the-loan-last
+
+Current assets \$300,000, other current liabilities \$140,000. \$100,000 loan, \$20,000 due next year, all callable at a ratio under 2.0.
+
+Current liabilities?
+
+???
+
+**\$240,000.**
+
+1. Add the next installment: \$140,000 + \$20,000 = \$160,000.
+2. Test the ratio: \$300,000 ÷ \$160,000 = 1.875. The covenant is broken.
+3. Add the rest of the loan: \$160,000 + \$80,000 = \$240,000.
+
+Tested without the installment, the ratio would seem to pass, at 2.14.

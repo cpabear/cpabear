@@ -107,7 +107,7 @@ Pictures are the owner's favorite part, and they keep a tired viewer watching. *
 ## Drawings with rules of their own
 
 - **Something on its way** (goods on a truck, a payment, a message between two parties) uses `<road y="80" from="170" to="1510" around="840" data-at="cue" />` in an `svg`: moving chevrons at the middle of the icons, with room around what stands on the road. FAR 4.1, scenes `hook` and `buy`, is the model. Icons on a road are about 72 across, with labels in 32px gray. When a board has two roads, each heading sits close to its own, with a `<wave>` between the two.
-- **A building with things in it** (a warehouse, a shop) is `<building ... />` in an `svg`: a plain gray shape with a roof, never an outline. What is inside keeps one size in every building on the board. FAR 10.7 is the model.
+- **A building with things in it** (a warehouse, a shop) is `<building ... />` in an `svg`: a plain gray shape with a roof, never an outline. What is inside keeps one size in every building on the board. FAR 10.10 is the model.
 - **Steps in an order** use `<trail>` in an `svg`, with an `<icon>` over each stop and a line for each word of its label. Dates use `timeline`. No long thin arrows across a board: for a direction, `<arrow>`. AUD 7.2, scene `chain`, is the model. Nothing else may touch or sit close to the trail.
 - **A drawn paper** keeps at least 28px above and 36px below each pair of skeleton lines.
 - **Made-up web and email addresses** end in `.example`.

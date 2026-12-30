@@ -672,6 +672,288 @@
         "far-comprehensive-income.afs-sale-reclassification.card-matters": 3,
         "far-comprehensive-income.afs-sale-reclassification.card-detail": 1
       }
+    },
+    {
+      "question": "far-comprehensive-income.oci-in-the-year-of-sale",
+      "hash": "0f69e633ec36",
+      "answers": [
+        {
+          "id": "far-comprehensive-income.oci-in-the-year-of-sale.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A sale puts two amounts in OCI, and each has its own job.\n\n**The holding loss, ($2,000).** The last balance sheet showed the bonds at $56,000. They were worth $54,000 on the day of the sale. That $2,000 is this year's change in value, and an available-for-sale bond sends its change in value to OCI, right up to the last day.\n\n**The reclassification adjustment, ($4,000).** The bonds cost $50,000 and brought $54,000, so net income reports a $4,000 gain. That gain had already been in OCI. It comes out now, so comprehensive income does not count it twice.\n\n**Why the total is always the opening balance.** Accumulated OCI held $6,000 for these bonds. After the sale, the company has no bonds, so it can have no unrealized gain on them. OCI for the year has to be ($6,000), whether the buyer pays $54,000 or any other price. A higher price only makes the holding loss smaller and the reclassified gain larger.\n\n**What it is confused with.** Net income is the part that depends on the price. It reports the $4,000 gain from cost, not the $2,000 loss since year-end. Comprehensive income has both: $4,000 - $6,000 = ($2,000), the value lost this year.\n\nSome companies skip the last holding loss and reclassify the opening $6,000 in one step. The total is the same.\n\nIf part of the bonds were kept, the total would no longer clear the opening balance. The gain on the bonds kept would stay.",
+          "followups": [
+            "What if the bonds had been sold for $58,000?",
+            "How is each of the two amounts taxed?",
+            "What entries record the sale?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-comprehensive-income.oci-in-the-year-of-sale.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find this year's change in value.** The bonds go from last year-end's fair value to the sale price: $54,000 - $56,000 = ($2,000). It goes to OCI as a holding loss.\n2. **Find the realized gain.** The bonds were bought at par, so amortized cost is $50,000: $54,000 - $50,000 = $4,000. It goes to net income.\n3. **Take that gain out of OCI.** The reclassification adjustment is ($4,000).\n4. **Add the two OCI amounts.** ($2,000) + ($4,000) = **($6,000)**.\n5. **Check against the opening balance.** Accumulated OCI had $56,000 - $50,000 = $6,000. $6,000 - $6,000 = $0, which is right, because the bonds are gone.\n\nAn easy mistake is to report only one of the two amounts, ($2,000) or ($4,000). Another is to take the opening $6,000 as the gain in net income. The buyer paid $54,000, so only $4,000 was realized, and the other $2,000 was lost before the sale.",
+          "followups": [
+            "What if the bonds had been sold for $49,000?",
+            "What is comprehensive income for the year?",
+            "What if only half of the bonds were sold?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-comprehensive-income.oci-in-the-year-of-sale.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Net income and OCI have to share one gain without losing any of it or counting any of it twice. The year of the sale is where that can go wrong.\n\nSuppose Bear Co. has bonds a hundred times the size of the card's. They cost $5,000,000, were worth $5,600,000 at last year-end, and are sold for $5,400,000. Net income reports a $400,000 gain. OCI should be ($600,000).\n\n- **If Bear records only the holding loss,** OCI is ($200,000). Comprehensive income is $400,000 - $200,000 = a $200,000 gain, in a year when the bonds lost $200,000. And accumulated OCI still shows a $400,000 gain on bonds that Bear no longer owns.\n- **If Bear records only the reclassification,** OCI is ($400,000), and comprehensive income is zero. The $200,000 fall is reported nowhere, and accumulated OCI keeps $200,000 that will never be realized.\n\nEither way, equity on the balance sheet holds a gain with nothing behind it. A bank that measures Bear's debt against its equity sees a stronger company than there is.\n\nThe leftover does not go away by itself, either. Next year's rollforward starts from it, and someone will have to explain a balance with no bonds behind it. Checking that the balance is zero after the last bond is sold catches both mistakes.",
+          "followups": [
+            "How do companies disclose amounts reclassified out of accumulated OCI?",
+            "Does a sale at year-end's fair value change comprehensive income?",
+            "What happens to deferred tax when the bonds are sold?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-comprehensive-income.oci-in-the-year-of-sale.card-detail": 1,
+        "far-comprehensive-income.oci-in-the-year-of-sale.card-steps": 1,
+        "far-comprehensive-income.oci-in-the-year-of-sale.card-matters": 1
+      }
+    },
+    {
+      "question": "far-comprehensive-income.afs-sale-two-measures",
+      "hash": "0a545b9cfaf2",
+      "answers": [
+        {
+          "id": "far-comprehensive-income.afs-sale-two-measures.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The two totals answer different questions, so they start counting from different places.\n\n**Net income asks what the company made on the bond from start to finish.** The answer is the sale price minus amortized cost. All of it is reported in the year of the sale, because that is when it became certain.\n\n**Comprehensive income asks what changed this year.** Last year's gain was in last year's comprehensive income. So this year counts only the move from the last balance sheet to the sale price.\n\n**OCI is what links them.** It takes in this year's change in value and gives up the gain that went to net income. The result is that net income plus OCI equals this year's change.\n\n**Over the bond's life, the two agree.** Added up over all the years, they are the same. OCI only decides which year reports each part.\n\n**The signs can differ.** A bond that rose a lot last year and fell a little this year gives a gain in net income and a loss in comprehensive income. Both are right.\n\n**What this is confused with.** A trading bond counts from the last balance sheet in net income too, because its earlier gain was already there. So the first thing to check is the category. The trap for an available-for-sale bond is to take the sale price minus the carrying amount as the gain in net income.",
+          "followups": [
+            "How does OCI make the two totals agree?",
+            "What does a trading bond report when it is sold?",
+            "What if the bond was bought this year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-comprehensive-income.afs-sale-two-measures.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. bought available-for-sale bonds at par for $80,000. They were worth $95,000 at last year-end, and Bear sells them this year for $90,000. There was no credit loss, and taxes are ignored.\n\n1. **Net income:** $90,000 - $80,000 = a **$10,000 gain**, counted from amortized cost.\n2. **This year's change in value:** $90,000 - $95,000 = ($5,000).\n3. **OCI:** the ($5,000) change and a ($10,000) reclassification adjustment, ($15,000) in all.\n4. **Comprehensive income:** $10,000 - $15,000 = a **$5,000 loss**, the same as step 2.\n\nLast year's comprehensive income had the $15,000 gain. The two years add up to $15,000 - $5,000 = $10,000, which is what Bear made.\n\n**Change one fact.** The buyer pays $76,000 instead.\n\n- Net income has a loss of $4,000 ($76,000 - $80,000).\n- The change in value this year is $76,000 - $95,000 = ($19,000), so comprehensive income is a loss of $19,000.\n- OCI is still ($15,000): a ($19,000) holding loss, and $4,000 added back for the loss that went to net income.\n\nBoth totals moved by the $14,000 difference in price. OCI did not move at all.",
+          "followups": [
+            "What if the bonds had been bought at a discount?",
+            "What if Bear had bought the bonds this year?",
+            "Which journal entries record the sale at $90,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-comprehensive-income.afs-sale-two-measures.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A reader who looks at net income alone can take an old gain for this year's work. The two measures together show what happened when.\n\nSuppose Grizzly Inc. holds bonds that cost $2,000,000. They were worth $2,500,000 at last year-end. This year they fall to $2,200,000, and Grizzly sells them. Net income reports a $200,000 gain. Comprehensive income reports a $300,000 loss.\n\n- **If Grizzly counts the gain from last year-end,** it reports a $300,000 loss in net income. That is wrong by $500,000. Its managers would look as if they had lost money on bonds that were sold for more than they cost.\n- **If Grizzly leaves this year's fall out of comprehensive income,** readers never learn that $300,000 of value went away during the year.\n\nThe choice of **when** to sell is the other reason. A company with old gains waiting in accumulated OCI can sell a bond in a bad quarter and lift its net income. Comprehensive income does not rise, because the gain was counted when it arose. A lender who compares the two totals can see that the profit came from an old gain and not from the business.\n\nOne number tells what the bond made over its life, and the other what it did this year.",
+          "followups": [
+            "Where do companies report amounts reclassified out of accumulated OCI?",
+            "Can a company do this with held-to-maturity bonds?",
+            "Does selling an old gain change total equity?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-comprehensive-income.afs-sale-two-measures.card-detail": 1,
+        "far-comprehensive-income.afs-sale-two-measures.card-example": 1,
+        "far-comprehensive-income.afs-sale-two-measures.card-matters": 1
+      }
+    },
+    {
+      "question": "far-comprehensive-income.reclassifying-a-loss",
+      "hash": "958b123aeebc",
+      "answers": [
+        {
+          "id": "far-comprehensive-income.reclassifying-a-loss.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A loss works like a gain with the signs turned around, and the sign is where it is easy to slip.\n\n**When the loss arises,** it lowers OCI. The bond is still held, so net income does not change. Comprehensive income falls, and accumulated OCI has a loss waiting in it.\n\n**When the loss is realized,** three things happen in the same period:\n\n- **Net income** takes the loss, because the company has now locked it in.\n- **OCI** goes up by the same amount. The loss was sitting there and has to leave, and taking away a negative amount is an increase.\n- **Comprehensive income** is net income plus OCI, so the two cancel.\n\n**An increase in OCI is not good news here.** Nothing got better. The loss only moved from one part of equity to another: retained earnings go down, and accumulated OCI goes up. Total equity stays the same.\n\n**It is not only for bonds.** Amortizing a pension plan's prior service cost follows the same pattern. The cost lowered OCI when the plan was amended. Each year's amortization raises pension expense and raises OCI.\n\n**What it is confused with.** A bond can also gain or lose value in the year before it is sold. That change is new, so it does affect comprehensive income. Only the reclassification itself leaves it alone.\n\nTo get the sign right, ask what the item did to OCI when it went in. The reclassification does the opposite.",
+          "followups": [
+            "How does amortizing prior service cost affect comprehensive income?",
+            "What entry reclassifies a realized loss?",
+            "When does a credit loss go to net income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-comprehensive-income.reclassifying-a-loss.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Co. bought available-for-sale bonds at par for $70,000. They were worth $62,000 at last year-end, with no credit loss, so accumulated OCI had an $8,000 loss. This year Polar sells them for $62,000. Taxes are ignored.\n\n1. **Net income:** $62,000 - $70,000 = an **$8,000 loss**.\n2. **OCI:** the $8,000 loss leaves, so OCI is **+$8,000**.\n3. **Comprehensive income:** ($8,000) + $8,000 = **$0**. The loss was in last year's comprehensive income.\n\n```journal\nDr. Cash[a] 62,000\nDr. Loss on sale of securities[lo] 8,000\nCr. AFS debt securities[a] 70,000\nDr. Fair value adjustment (AFS)[a] 8,000\nCr. OCI (reclassification adjustment)[oci] 8,000\n```\n\n**Change one fact.** The bonds recover a little, and Polar sells them for $65,000.\n\n- Net income has a loss of $5,000.\n- OCI has a $3,000 holding gain for this year, and $5,000 for the loss that leaves: $8,000 in all.\n- Comprehensive income is ($5,000) + $8,000 = $3,000.\n\nThat $3,000 is the rise in value this year. The reclassification itself still adds nothing to comprehensive income. It takes $5,000 from net income and gives $5,000 to OCI.",
+          "followups": [
+            "What if Polar had sold only half of the bonds?",
+            "What if $2,000 of the decline had been a credit loss?",
+            "How would a 25% tax rate change the amounts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-comprehensive-income.reclassifying-a-loss.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A loss that moves into net income looks like bad news from this year. Often it is old news, and the matching increase in OCI is what says so.\n\nSuppose Panda Industries has bonds that lost $600,000 two years ago, when interest rates went up. The loss has been in accumulated OCI since then. Panda sells the bonds this year for the amount on its last balance sheet. Net income falls by $600,000, and OCI rises by $600,000.\n\n- **If the accountant turns the sign around,** OCI falls by $600,000 instead. Comprehensive income shows a loss of $1,200,000 in a year when the bonds' value did not change. Accumulated OCI ends with a $1,200,000 loss on bonds that are gone, and equity is too low by that amount.\n- **If the reclassification is left out,** comprehensive income shows a loss of $600,000. The same loss was in the total two years ago, so readers count it twice.\n\nA lender that requires a minimum level of equity could then call Panda's loan over a loss that had already been counted.\n\nA large loss on a sale, matched by the same increase in OCI, also tells readers that the damage was done earlier. What is new is the decision to sell.",
+          "followups": [
+            "Does reclassifying a loss change total equity?",
+            "Why would a company sell bonds at a loss?",
+            "Where is the reclassification disclosed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-comprehensive-income.reclassifying-a-loss.card-detail": 1,
+        "far-comprehensive-income.reclassifying-a-loss.card-example": 1,
+        "far-comprehensive-income.reclassifying-a-loss.card-matters": 1
+      }
+    },
+    {
+      "question": "far-comprehensive-income.part-of-an-afs-holding-sold",
+      "hash": "09649c2b9398",
+      "answers": [
+        {
+          "id": "far-comprehensive-income.part-of-an-afs-holding-sold.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Accumulated OCI for a holding of bonds is really many small amounts, one for each bond. Selling some of the bonds takes out only their amounts.\n\n**Why the rest stays.** A gain or loss is realized when a bond is sold. The bonds that are kept can still rise or fall, so their gain or loss is not certain yet. It waits in accumulated OCI as before.\n\n**How to find the part that leaves.** If the bonds are all alike, bought together at one price, it is the same fraction as the fraction sold. If they were bought at different times or prices, use the cost of the bonds that were in fact sold. Two bonds with the same fair value can have very different gains.\n\n**The bonds that are kept** are still remeasured at year-end. The change goes to OCI beside the reclassification adjustment, so OCI for the year can have both.\n\n**A check.** At year-end, accumulated OCI should equal fair value minus amortized cost for the bonds still held, when there is no allowance or tax.\n\n**One exception.** Selling some bonds may show that the company also intends to sell others that are below cost, before they recover. For those, the whole gap goes to net income at the reporting date, even though they have not been sold.\n\nThe trap is to clear the whole balance because \"the bonds were sold\". Look for words such as \"one-third of\" or \"the remaining bonds\" before you move the full amount.",
+          "followups": [
+            "What if the bonds were bought at different prices?",
+            "Does the sale affect how the remaining bonds are classified?",
+            "What happens when the remaining bonds mature?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-comprehensive-income.part-of-an-afs-holding-sold.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Corp. bought 100 identical bonds at par for $100,000 and classified them as available-for-sale. At last year-end, they were worth $110,000, so accumulated OCI had a $10,000 gain. This year Kodiak sells 30 of them for $33,000. The other 70 are worth $79,000 at year-end. Taxes are ignored.\n\n1. **Realized gain:** $33,000 - $30,000 = **$3,000**, in net income.\n2. **Reclassification:** the same $3,000, or 30% of $10,000, leaves OCI.\n3. **Bonds kept:** $79,000 - (70% × $110,000) = a $2,000 holding gain in OCI.\n4. **OCI for the year:** ($3,000) + $2,000 = ($1,000).\n5. **Accumulated OCI:** $10,000 - $1,000 = **$9,000**, which is $79,000 - $70,000.\n\n**Change one fact.** Kodiak bought the bonds in two lots at different prices. The 30 that it sold have an amortized cost of $32,500, and the other 70 have $67,500.\n\nNow the realized gain is $33,000 - $32,500 = $500, so only $500 leaves accumulated OCI. The other $9,500 of the opening gain belongs to the bonds that Kodiak kept. The fraction sold is the same 30%, but it no longer gives the answer.",
+          "followups": [
+            "What would happen if Kodiak sold all 100 bonds?",
+            "What if the 30 bonds had been sold at a loss?",
+            "Which entries record the sale of the 30 bonds?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-comprehensive-income.part-of-an-afs-holding-sold.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Clearing the whole balance after a partial sale puts gains or losses in net income that have not happened.\n\nSuppose Bear Co. has available-for-sale bonds that cost $4,000,000 and are carried at $3,500,000. The $500,000 loss is in accumulated OCI. Bear sells one-tenth of them for $350,000. The loss realized is $50,000.\n\n- **If Bear moves the full $500,000 to net income,** its profit is $450,000 too low. The remaining bonds still show a fair value below cost, but accumulated OCI says that there is no unrealized loss. The balance sheet and the notes no longer agree.\n- **With a gain, the same mistake flatters the company.** Bear could sell one bond out of ten and report the gain on all ten.\n\nThe second case is the one that worries auditors. A manager whose bonus depends on net income could \"release\" a large gain with a very small sale. Shareholders would pay the bonus on gains that can still disappear.\n\nLeaving the rest in accumulated OCI also gives readers something useful. It tells them how much is still waiting: what net income would gain or lose if the company had to sell everything today. For a bank that may need cash quickly, that number can matter more than the profit for the year.",
+          "followups": [
+            "Why can an unrealized loss matter to a bank's customers?",
+            "What do the notes disclose about available-for-sale bonds?",
+            "When does a loss reach net income without a sale?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-comprehensive-income.part-of-an-afs-holding-sold.card-detail": 1,
+        "far-comprehensive-income.part-of-an-afs-holding-sold.card-example": 1,
+        "far-comprehensive-income.part-of-an-afs-holding-sold.card-matters": 1
+      }
+    },
+    {
+      "question": "far-comprehensive-income.equity-method-sale-two-parts",
+      "hash": "ef5e0085f11f",
+      "answers": [
+        {
+          "id": "far-comprehensive-income.equity-method-sale-two-parts.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An equity method investor keeps its share of the investee's results in two places. A sale has to empty both of them for the shares that are sold.\n\n**The investment account.** It holds the cost of the shares, plus the investor's share of the investee's net income and OCI, less its dividends. Bring it up to the date of the sale first. Then compare the proceeds with the part that belongs to the shares sold.\n\n**Accumulated OCI.** The investor's share of the investee's OCI was recorded here, not in net income. Until the sale, it has never been in earnings. The sale realizes it, so the matching part is reclassified.\n\n**Why both are needed.** A share of the investee's OCI gain raised the investment account when it was recorded. That makes the first part of the gain smaller. Reclassifying the OCI gain gives the amount back, so the total gain is the same as if the OCI had never been recorded.\n\n**The fraction.** Use the shares sold divided by the shares the investor owned. Selling half of a 40% stake is one-half, not 20%.\n\n**What stays.** If the investor still has significant influence, the rest remains in accumulated OCI. If not, the rest is offset against the carrying amount of the shares kept.\n\n**What it is confused with.** An investor's own OCI items, such as gains on its own available-for-sale bonds, have nothing to do with this sale. They stay where they are.",
+          "followups": [
+            "What if the investor sells all of its shares?",
+            "How does the investor record its share of the investee's OCI?",
+            "Why must the account be brought up to the sale date?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-comprehensive-income.equity-method-sale-two-parts.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. owns 30,000 shares of a paper company, carried at $600,000 under the equity method. Grizzly's accumulated OCI includes a $24,000 gain, its share of the paper company's translation gains. Grizzly sells 10,000 of its shares for $215,000 and keeps significant influence. Taxes are ignored.\n\n1. **Fraction sold:** 10,000 ÷ 30,000 = 1/3.\n2. **Carrying amount of those shares:** 1/3 × $600,000 = $200,000.\n3. **First part:** $215,000 - $200,000 = $15,000.\n4. **Second part:** 1/3 × $24,000 = $8,000, moved from accumulated OCI.\n5. **Gain in net income:** $15,000 + $8,000 = **$23,000**.\n\n```journal\nDr. Cash[a] 215,000\nDr. OCI (reclassification adjustment)[oci] 8,000\nCr. Investment in investee[a] 200,000\nCr. Gain on sale of investment[g] 23,000\n```\n\n**Change one fact.** The $24,000 is a loss instead of a gain.\n\nThe second part becomes ($8,000), and the gain is $15,000 - $8,000 = $7,000. In the entry, OCI is credited for $8,000 instead of debited. If Grizzly had sold for $205,000, the first part would be only $5,000, and the sale would show a $3,000 loss, although the price was above the carrying amount.",
+          "followups": [
+            "What stays in accumulated OCI after this sale?",
+            "What if Grizzly had lost significant influence?",
+            "What is a translation gain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-comprehensive-income.equity-method-sale-two-parts.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An amount in accumulated OCI has never been in net income. If the sale does not move it, it may never get there, and the gain on the sale is wrong.\n\nSuppose Polar Co. sells its entire 25% stake in a shipping company for $5,000,000. The investment is carried at $4,600,000. Polar's accumulated OCI has a $700,000 loss, its share of the shipping company's translation losses.\n\n- **If Polar looks only at the carrying amount,** it reports a $400,000 gain.\n- **Done correctly,** the gain of $400,000 meets a $700,000 loss, and Polar reports a **$300,000 loss**.\n\nThe difference turns a loss into a profit. The translation losses had already pushed the carrying amount down by $700,000, which is why the price looked good beside it. Measured against what Polar put in and earned, the investment lost money.\n\nA second problem stays on the balance sheet. The $700,000 loss sits in accumulated OCI for a company that Polar no longer owns. No later event will ever take it out, so equity goes on showing a loss with nothing behind it.\n\nPolar's board might pay a dividend from the false gain. An auditor who tests the sale will ask for the accumulated OCI by investee, not only for the investment account.",
+          "followups": [
+            "Which investee OCI items could an investor have in its equity?",
+            "What is the entry when the investee reports OCI?",
+            "How does the sale affect comprehensive income?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-comprehensive-income.equity-method-sale-two-parts.card-detail": 1,
+        "far-comprehensive-income.equity-method-sale-two-parts.card-example": 1,
+        "far-comprehensive-income.equity-method-sale-two-parts.card-matters": 1
+      }
+    },
+    {
+      "question": "far-comprehensive-income.aoci-on-shares-kept",
+      "hash": "6a5ae1b9c253",
+      "answers": [
+        {
+          "id": "far-comprehensive-income.aoci-on-shares-kept.card-detail.v1",
+          "preset": "card-detail",
+          "text": "When significant influence ends, so does the investor's reason to carry a share of the investee's OCI in its own equity. The balance cannot stay, so the question is where it goes.\n\n**Why it is not income.** Income on a sale comes from the shares that were sold. The investor still owns the others, so nothing on them has been realized.\n\n**Why it goes against the carrying amount.** When the investor recorded its share of an OCI gain, it debited the investment and credited OCI. The offset turns that entry around for the shares it keeps: debit OCI, credit the investment. An accumulated gain lowers their carrying amount. An accumulated loss raises it.\n\n**What comes next.** The shares are now ordinary equity securities. If they have a quoted price, they go to fair value at once, with the difference in net income. A lower carrying amount means a larger first gain. So the amount does reach net income in the end, as part of a change in fair value.\n\n**How it differs from keeping influence.** There, the equity method goes on, and the rest of the balance waits in accumulated OCI until more shares are sold.\n\n**Influence can also end without a sale,** such as when the investee issues many new shares to others. The balance has to leave in that case too.\n\nThe trap is to send the whole balance to net income because the equity method has stopped. Split it first: sold and kept.",
+          "followups": [
+            "Which entry records the offset?",
+            "What if the shares kept have no quoted price?",
+            "Why does the balance stay when influence remains?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-comprehensive-income.aoci-on-shares-kept.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries owns 25% of a cement maker, carried at $500,000 under the equity method. Its accumulated OCI has a $20,000 gain, its share of the cement maker's OCI. Panda sells three-fifths of its shares for $330,000, keeps 10%, and loses significant influence. Taxes are ignored.\n\n1. **Shares sold:** carrying amount 3/5 × $500,000 = $300,000. Gain: $330,000 - $300,000 = $30,000.\n2. **Their part of accumulated OCI:** 3/5 × $20,000 = $12,000, added to the gain. Net income has **$42,000** from the sale.\n3. **Shares kept:** carrying amount $200,000. Their part of accumulated OCI is $8,000.\n\n```journal\nDr. OCI (offset on shares kept)[oci] 8,000\nCr. Investment in investee[a] 8,000\n```\n\n4. **New carrying amount:** $200,000 - $8,000 = **$192,000**.\n5. **First fair value:** the sale price makes the 10% worth $220,000, so net income also has a gain of $220,000 - $192,000 = $28,000.\n\n**Change one fact.** Panda keeps its board seat and still has significant influence.\n\nStep 3 changes. The $8,000 stays in accumulated OCI, the shares stay at $200,000, and the equity method goes on. There is no gain on the shares kept.",
+          "followups": [
+            "What if the accumulated amount were a loss?",
+            "What if Panda sold its remaining 10% next year?",
+            "How is significant influence judged at 10%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-comprehensive-income.aoci-on-shares-kept.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The offset looks like a small technical step. It decides whether a company books income on shares that it did not sell, and whether its equity still shows amounts from a company that it no longer influences.\n\nSuppose Kodiak Corp. owns 22% of a private software company. It loses its board seats, and its influence with them, but sells no shares. Its accumulated OCI has a $900,000 gain, its share of the software company's OCI. From now on, Kodiak carries the shares at cost, adjusted for observable prices.\n\n- **If Kodiak sends the $900,000 to net income,** profit is $900,000 too high. Kodiak has sold nothing.\n- **If Kodiak leaves it in accumulated OCI,** its equity goes on showing a gain from another company's bonds or currencies. Kodiak no longer gets the information to update it, so the number slowly loses its meaning.\n- **With the offset,** the shares are carried $900,000 lower, and the gain appears only when a sale or an observable price supports it.\n\nA lender should not be told that Kodiak earned $900,000 because its relationship with another company changed. That change brings in no cash. If anything, Kodiak is worse off, since it lost its voice in the business.",
+          "followups": [
+            "What does carrying shares at adjusted cost mean?",
+            "How does an investor lose significant influence?",
+            "Is the offset different for listed shares?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-comprehensive-income.aoci-on-shares-kept.card-detail": 1,
+        "far-comprehensive-income.aoci-on-shares-kept.card-example": 1,
+        "far-comprehensive-income.aoci-on-shares-kept.card-matters": 1
+      }
     }
   ]
 }

@@ -188,6 +188,60 @@ Retrospective impracticable: can vs. cannot determine cumulative effect
 - **It can:** apply the new principle to the opening balances of the earliest period for which that is practicable, with the offset to retained earnings at that date. Earlier periods are not restated.
 - **It cannot:** apply the new principle prospectively from the earliest date practicable.
 
+## lifo-to-fifo-entry
+title: LIFO to FIFO entry
+section: a-worked-change-from-lifo-to-fifo
+
+LIFO to FIFO on January 1, Year 3. Inventory \$40,000 higher; tax rate 25%.
+
+Entry?
+
+???
+
+```journal
+Dr. Inventory[a] 40,000
+Cr. Deferred tax liability[l] 10,000
+Cr. Retained earnings[e] 30,000
+```
+
+The tax is **deferred**, because the inventory still has its lower LIFO cost for tax purposes on that date.
+
+## one-year-share-of-difference
+title: One year's part of the change
+section: a-worked-change-from-lifo-to-fifo
+
+FIFO above LIFO by \$30,000 at the start of Year 2 and \$50,000 at its end. Tax rate 25%.
+
+Change to FIFO: effect on Year 2 net income?
+
+???
+
+**\$15,000 higher.** A year gets only the **change** in the difference: \$20,000 × (1 - 25%).
+
+The \$30,000 already there belongs to earlier years, so it goes to retained earnings at January 1, Year 2, net of tax.
+
+## when-fifo-lowers-income
+title: Income on FIFO and on LIFO
+section: the-earlier-years-as-adjusted
+
+LIFO to FIFO: which years' income goes down?
+
+???
+
+Years in which the difference between FIFO and LIFO inventory **shrinks**. FIFO's higher beginning inventory adds more to cost of goods sold than its higher ending inventory takes away.
+
+While the difference grows, as it usually does when prices rise, FIFO income is the higher one.
+
+## method-change-cash-flow
+title: Method change and cash flows
+section: the-earlier-years-as-adjusted
+
+Inventory method change: effect on restated operating cash flow
+
+???
+
+**None.** The change moves no cash. Net income is different, and the changes in inventory and deferred taxes offset it in the operating section.
+
 ## reporting-entity-change
 title: Reporting entity change
 section: changes-in-reporting-entity
@@ -382,6 +436,61 @@ Cr. Retained earnings[e] 30,000
 
 Two years of depreciation at \$10,000 should have been recorded, so retained earnings is understated by \$50,000 - \$20,000. Year 3 depreciation is then recorded as usual.
 
+## customer-advance-as-revenue
+title: Customer's advance as revenue
+section: four-errors-traced-through-two-years
+
+Customer's advance recorded as revenue in Year 1, earned in Year 2: effects
+
+???
+
+- **Year 1:** net income too high, and liabilities too low, since unearned revenue is missing.
+- **Year 2:** net income too low.
+- **Retained earnings:** too high at the end of Year 1, right at the end of Year 2.
+
+## directions-of-counterbalancing
+title: Directions of two-year errors
+section: four-errors-traced-through-two-years
+
+Income too high in Year 1, then too low: three errors
+
+???
+
+1. **Ending inventory** too high
+2. **Accrued expense** left out
+3. **Customer's advance** recorded as revenue
+
+The mirror images make income too low first: ending inventory too low, accrued revenue left out, and a prepaid cost charged to expense.
+
+## accrued-expense-found-next-year
+title: Missed accrual found next year
+section: the-entry-depends-on-when-the-error-is-found
+
+\$7,000 of Year 1 wages never accrued, expensed when paid in Year 2. Found before Year 2 closes; ignore taxes.
+
+Entry?
+
+???
+
+```journal
+Dr. Retained earnings[e] 7,000
+Cr. Wages expense[x] 7,000
+```
+
+Year 1's income is already in retained earnings. The credit takes the wages out of Year 2, where they do not belong.
+
+## same-error-every-year
+title: Same error every year
+section: when-a-new-error-comes-in-each-year
+
+Same accrual missed every year: how far off is one year's income?
+
+???
+
+By the **change** in the error during the year, since last year's error reverses as this year's comes in.
+
+Ending retained earnings is off by the whole error still on the balance sheet at that date, before tax.
+
 ## principle-change-disclosures
 title: Disclosing a change in principle
 section: disclosures
@@ -394,3 +503,25 @@ Change in principle: what the notes disclose
 2. How it was applied
 3. Its effect on income from continuing operations, net income, other affected lines, and **per-share amounts** for each period presented
 4. The **cumulative effect** on opening retained earnings
+
+## note-effect-on-current-year
+title: Current year in the note
+section: the-note-for-a-change-in-principle
+
+Change in principle: does the note cover the year of the change?
+
+???
+
+**Yes.** That year is already on the new principle, so the company also works out what it would have been on the old one. The note gives the difference, along with the effect on each earlier year presented.
+
+## auditor-preferability-letter
+title: Preferability letter
+section: the-note-for-a-change-in-principle
+
+Preferability letter: who files it, and when?
+
+???
+
+A company that files with the **SEC**, generally when it changes a principle **by choice**. The letter is from its auditor and says whether the new principle is preferable.
+
+A change that a new FASB standard requires needs no letter.

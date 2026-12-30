@@ -453,7 +453,7 @@ Say that Bear Co. sells \$3,000 of skis on credit to a shop in June of Year 1, a
 ```drawing
 # Waiting puts the loss in the wrong year
 text: A timeline of two years. Bear Co. makes the sale in June of Year 1, and the shop closes in November of Year 2. With an allowance, the expected loss is recorded in Year 1, with the sale. With direct write-off, the loss is recorded in Year 2.
-slide: far/3.3/early/2
+slide: far/3.4/early/2
 timeline pad=0 0..24
 - year gray 0..12 Year 1
 - year gray 12..24 Year 2
@@ -566,7 +566,7 @@ Before the adjustment, always check which side the allowance's balance is on. Ha
 ```drawing
 # From a debit balance, it takes more expense to get there
 text: Two bars that end at the $6,000 credit balance the aging requires. From a $1,000 credit balance, the expense is $5,000. From a $1,000 debit balance, on the other side of zero, it is $7,000.
-slide: far/3.3/debit/2
+slide: far/3.4/debit/2
 svg h=440
 <g><line x1="300" y1="60" x2="300" y2="270" style="stroke:var(--line);stroke-width:3" /><line x1="300" y1="336" x2="300" y2="430" style="stroke:var(--line);stroke-width:3" /><text x="300" y="36" text-anchor="middle" style="fill:var(--quiet)">Zero</text></g>
 <g><line x1="1420" y1="60" x2="1420" y2="430" style="stroke:var(--line);stroke-width:3" /><text x="1420" y="36" text-anchor="middle" style="fill:var(--quiet)">Required: $6,000</text></g>
@@ -716,7 +716,7 @@ The \$7,133 discount becomes interest income under the effective interest method
 ```drawing
 # The note grows to its face amount
 text: The carrying amount of Sloth Security's note. It starts at $42,867 at the sale, grows by $3,429 of interest in the first year and $3,704 in the second, and reaches $50,000 at maturity.
-slide: far/3.4/grow
+slide: far/3.5/grow
 bridge h=340 max=51000 min=38000 $
 - (start) At the sale | 42867
 - Interest, // year 1 | +3429
@@ -798,7 +798,7 @@ Why a loss, when the note still pays interest? In its last four months, the note
 ```drawing
 # The bank charges more than the note will still earn
 text: A timeline from March 1 to September 1. Grizzly Inc. earns $300 of interest in the first two months. It takes the $20,000 note to the bank on May 1, and the bank waits four months for the $20,900. Under it, a bar of the bank's $836 charge: $600 is the interest that the note still earns, and $236 is Grizzly's loss.
-slide: far/3.4/bank/2
+slide: far/3.5/bank/2
 timeline pad=0 0..6
 - 0 w=330 March 1 ;; $20,000 note
 - 2 w=330 May 1 ;; To the bank
@@ -845,7 +845,7 @@ When a note received in a sale states no interest or an unreasonably low rate, t
 ```drawing
 # Which amount is the sale?
 text: Three questions about a note from a sale. Is its rate below the market rate? If not, the sale is the face amount. Is it due more than a year after the sale? If not, the face amount is allowed. Is the goods' cash price unknown? If the goods have an established one, that is the sale. If all three answers are yes, the sale is the note's present value.
-slide: far/3.4/price/4
+slide: far/3.5/price/4
 fork
 - Is the rate below the market rate? | No > Face amount
 - Is it due more than a year after the sale? | No > Face amount is allowed
@@ -908,7 +908,7 @@ Under ASC 860, a transfer is a **sale** only if the transferor gives up control.
 ```drawing
 # Three yeses make it a sale
 text: Three questions, in order. Are the receivables out of reach of the seller's creditors? Can the buyer pledge or exchange them? Has the seller given up effective control? A no to any of them makes the transfer a secured borrowing. Three yeses make it a sale.
-slide: far/3.5/test/2
+slide: far/3.6/test/2
 stairs
 - Out of reach // of creditors? | No > Secured borrowing
 - Can the buyer // resell them? | No > Secured borrowing
@@ -944,7 +944,7 @@ Two amounts keep the cash below \$120,000, but only the fee is a loss. The holdb
 ```drawing
 # Where the $120,000 goes
 text: From $120,000 of receivables, the factor keeps a 2% fee of $2,400, which is Bear Co.'s loss, and holds back 5%, or $6,000, which it will pay later. Bear gets $111,600 in cash today.
-slide: far/3.5/factor/2
+slide: far/3.6/factor/2
 bridge h=380 max=121000 min=104000 $
 - (start) Receivables | 120000
 - Fee: // a loss | -2400

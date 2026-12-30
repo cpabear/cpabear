@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01618",
+  "hash": "155ea53b4444",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01618.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $55,000. Bear's $100,000 share of Polar's income goes back in the opposite order from the losses, and the common stock is last in line.\n\n**$55,000.** This is the answer. The first $15,000 covers the losses that Bear never recorded. The next $30,000 brings the loan back to its full amount. The other $55,000 goes to the common stock.\n\n**$70,000.** This restores the loan and gives the rest to the stock: $100,000 - $30,000. It forgets the $15,000. Those losses belong to Bear, although it did not record them. It would be wrong to record all of the profits after leaving out some of the losses.\n\n**$85,000.** This covers the $15,000 and gives all the rest to the stock. $85,000 is what Bear records as equity in earnings, but not all of it goes to one account. Polar still owes Bear the $30,000, so the loan is restored before the stock.\n\n**$100,000.** This is the ordinary equity method, 40% × $250,000 added to an investment of zero. It would be right if the losses had stopped exactly at zero and there had been no loan.\n\nPolar repaid none of the loan and paid no dividends, so nothing else moves either account. A dividend would have reduced the stock, and a repayment would have reduced the loan.",
+      "followups": [
+        "What income does Bear report for Year 5?",
+        "What if Polar had earned only $100,000?",
+        "What if Polar had repaid the loan in Year 5?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01618.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an investment comes back after losses have gone past zero.\n\nOn the way down, an investor's share of the losses reduces its common stock first, then its other investments in the investee, such as a loan. When all of them are at zero, it stops recording and only keeps track of the rest.\n\nOn the way up, everything runs in the opposite order:\n\n- **The losses that were never recorded** are covered first. The investor records no income for this part. It makes up for losses that it did not report.\n- **The loan** comes next. The investor restores it up to the amount that the losses took away.\n- **The common stock** comes last, because it was the first to go.\n\nThe order makes sense if you think about who gets paid. A lender is paid before a stockholder. So the first profits after a bad period make the loan good again, and only what is left adds value to the stock.\n\nThe income follows from this. Bear's share of Polar's income is $100,000, but its equity in earnings is $85,000: $30,000 on the loan and $55,000 on the stock. Over all the years together, the income and losses that Bear reports equal its share of Polar's results.\n\nIf Polar had earned less, the stock might have stayed at zero for another year, even though Polar was profitable.\n\nSee [Losses Beyond the Common Stock](/textbook/far/assets/investments#losses-beyond-the-common-stock).",
+      "followups": [
+        "When would the stock have stayed at zero?",
+        "How would preferred stock fit into this order?",
+        "Is the restored loan tested for credit losses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01618.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find Bear's share of the income.** 40% × $250,000 = $100,000.\n2. **Cover the unrecorded losses.** $100,000 - $15,000 = $85,000. There is no entry for the $15,000.\n3. **Restore the loan.** $85,000 - $30,000 = $55,000.\n4. **Put the rest in the common stock.** $0 + $55,000 = **$55,000**.\n5. **Record it.**\n\n```journal\nDec 31, Year 5\nDr. Loan to Polar[a] 30,000\nDr. Investment in Polar common stock[a] 55,000\nCr. Equity in earnings of investee[r] 85,000\n```\n\n6. **Check.** $15,000 + $30,000 + $55,000 = $100,000.\n\nThe slip to avoid is giving the stock everything that is left after step 2. Before you add to the stock, ask what else the losses had reduced. The loan was the last to go down, so it is the first to come back.",
+      "followups": [
+        "What if the loan had been reduced only to $10,000?",
+        "What if Polar had also paid a dividend?",
+        "What does Bear record if Polar loses money in Year 6?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01618.mcq-explain-choices": 1,
+    "MCQ-FAR-01618.mcq-concept": 1,
+    "MCQ-FAR-01618.mcq-steps": 1
+  }
+}

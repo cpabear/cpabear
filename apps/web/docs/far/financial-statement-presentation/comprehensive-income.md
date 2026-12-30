@@ -163,7 +163,7 @@ Dr. Cash[a]                              12,000
     Cr. Investment in Polar[a]               12,000
 ```
 
-Bear's net income includes \$60,000 (30% × \$200,000), its OCI includes \$15,000 (30% × \$50,000), and the investment account rises by \$63,000. The \$15,000 then sits in Bear's accumulated other comprehensive income alongside its own OCI items.
+Bear's net income includes \$60,000 (30% × \$200,000), its OCI includes \$15,000 (30% × \$50,000), and the investment account rises by \$63,000. The \$15,000 then sits in Bear's accumulated other comprehensive income alongside its own OCI items, until Bear sells some or all of its shares (see [When the Investor Sells Its Shares](#when-the-investor-sells-its-shares)).
 
 <MultipleChoice id="MCQ-FAR-00071">
 
@@ -523,6 +523,195 @@ Net income includes the \$13,000 realized gain, so comprehensive income from the
 
 </MultipleChoice>
 
+### A Gain That Changes Before the Sale {/* #a-gain-that-changes-before-the-sale */}
+
+Kodiak sold its securities for the amount on its last balance sheet. More often, the value has moved again since then, and the year of the sale has two amounts in OCI: the holding gain or loss that arose this year, up to the date of sale, and the reclassification adjustment for the whole realized gain.
+
+In January of Year 1, Bear Co. buys AFS bonds at par for \$200,000. Their fair value is \$220,000 at December 31, Year 1, so Bear reports a \$20,000 holding gain in Year 1 OCI. On September 30, Year 2, their value is down to \$212,000, and Bear sells them. None of the change is a credit loss. Before tax, Year 2 has these amounts:
+
+- **Realized gain, in net income:** \$212,000 - \$200,000 = **\$12,000**. It is counted from amortized cost, not from the \$220,000 on last year's balance sheet.
+- **Holding loss that arose in Year 2, in OCI:** \$212,000 - \$220,000 = (\$8,000).
+- **Reclassification adjustment, in OCI:** (\$12,000), the gain that is now in net income.
+- **Total OCI for Year 2:** (\$8,000) + (\$12,000) = **(\$20,000)**.
+
+The (\$20,000) takes out exactly what Year 1 put in, so AOCI for these bonds returns to zero. It would be (\$20,000) at any other price, too, because only net income depends on the price:
+
+| Sold for | Net income | Holding gain (loss) | Reclassified | OCI |
+|---:|---:|---:|---:|---:|
+| \$225,000 | \$25,000 | \$5,000 | (\$25,000) | (\$20,000) |
+| 212,000 | 12,000 | (8,000) | (12,000) | (20,000) |
+| 195,000 | (5,000) | (25,000) | 5,000 | (20,000) |
+
+Bear records the sale in this order:
+
+```journal
+Sep 30, Year 2
+Dr. OCI (holding loss)[oci]                      8,000
+    Cr. Fair value adjustment (AFS)[a]               8,000
+Dr. Cash[a]                                    212,000
+    Cr. AFS debt securities[a]                     200,000
+    Cr. Realized gain on sale of securities[g]      12,000
+Dr. OCI (reclassification adjustment)[oci]      12,000
+    Cr. Fair value adjustment (AFS)[a]              12,000
+```
+
+```drawing
+# The gain is counted from the cost
+text: The value of Bear's bonds. They cost $200,000, were worth $220,000 at the end of Year 1, and were sold in Year 2 for $212,000, which is $8,000 less than at the end of Year 1 and $12,000 more than the cost.
+slide: far/2.5/sale
+chart h=540 x=0..26 y=190000..230000:10000 $ xt="0 Bought, 12 End of Year 1, 21 Sold in Year 2"
+- hline gray 200000
+- line green 0,200000 12,220000 21,212000
+- dot green 21,212000 at=17.4,207000 ;; $212,000
+- span 21,220000 21,212000 dx=0 anchor=start ;; $8,000 less
+- span 21,212000 21,200000 dx=0 anchor=start ;; $12,000 more
+[phone]
+chart h=560 x=0..21 y=195000..225000:10000 $ xt="12 Year 1, 21 Sold" right=275
+- hline gray 200000
+- line green 0,200000 12,220000 21,212000
+- dot green 21,212000
+- span 21,220000 21,212000 dx=0 anchor=start ;; $8,000 less
+- span 21,212000 21,200000 dx=0 anchor=start ;; $12,000 more
+small Bought for $200,000, and sold for $212,000
+```
+
+Compared with last year's balance sheet, the bonds lost \$8,000. That is the right answer for Year 2 comprehensive income (\$12,000 - \$20,000) and the wrong one for net income, which reports a \$12,000 gain.
+
+Some entities leave out the first entry and reclassify only what was in AOCI at the start of the year, here the \$20,000. The realized gain, total OCI, and ending AOCI are the same either way. An entity chooses one method and applies it consistently.
+
+Each OCI amount also has its own tax. At a 25% rate:
+
+| Year 2 | Before tax | Tax (25%) | Net of tax |
+|---|---:|---:|---:|
+| Holding loss that arose this year | (\$8,000) | \$2,000 | (\$6,000) |
+| Reclassification adjustment | (12,000) | 3,000 | (9,000) |
+| **Other comprehensive loss** | **(\$20,000)** | **\$5,000** | **(\$15,000)** |
+
+Year 1 left Bear with a \$5,000 deferred tax liability (\$20,000 × 25%). The \$5,000 of tax in the table removes it:
+
+```journal
+Sep 30, Year 2
+Dr. Deferred tax liability[l]          5,000
+    Cr. OCI (tax effect)[oci]              5,000
+```
+
+The tax on the realized gain, \$12,000 × 25% = \$3,000, is part of income tax expense, because the gain is part of net income. If Bear earns \$100,000 before tax each year from everything else, its statements show the bonds in three places:
+
+```statement
+Bear Co.
+Statements of Comprehensive Income
+For the Years Ended December 31, Year 2 and Year 1
+
+| Year 2 | Year 1
+Income before the gain and income tax | $100,000 | $100,000
+Realized gain on sale of AFS securities | 12,000 | -
+---
+Income before income tax | 112,000 | 100,000
+Income tax expense | (28,000) | (25,000)
+---
+Net income | 84,000 | 75,000
+Other comprehensive income (loss), net of tax:
+  Holding gain (loss) arising during the year | (6,000) | 15,000
+  Reclassification adjustment for gain in net income | (9,000) | -
+---
+    Other comprehensive income (loss) | (15,000) | 15,000
+Comprehensive income | $69,000 | $90,000
+===
+```
+
+Over the two years, net income is \$84,000 + \$75,000 = \$159,000, and comprehensive income is \$69,000 + \$90,000 = \$159,000. Once a gain has been reclassified, the two totals agree. OCI changed only the year in which each part of the gain was first reported.
+
+```drawing
+# Over both years, the totals agree
+text: Two bars of the same length. Net income is $75,000 in Year 1 and $84,000 in Year 2. Comprehensive income is $90,000 in Year 1 and $69,000 in Year 2. Each adds up to $159,000.
+slide: far/2.5/statement/3
+stack max=159000 Net income: $159,000
+- gray 75000 $75,000 ;; Year 1
+- green 84000 $84,000 ;; Year 2
+stack max=159000 Comprehensive income: $159,000
+- gray 90000 $90,000 ;; Year 1
+- green 69000 $69,000 ;; Year 2
+```
+
+<MultipleChoice id="MCQ-FAR-01552">
+
+On March 1, Year 1, Polar Co. bought available-for-sale bonds at par for \$360,000. Their fair value was \$390,000 at December 31, Year 1. On August 31, Year 2, right after an interest payment, Polar sold the bonds for \$376,000. It held no other securities, and none of the changes in value was a credit loss. Ignore income taxes. What amount should Polar report as other comprehensive income (loss) for Year 2?
+
+- [o] (\$30,000)
+  > The \$14,000 holding loss up to the sale (\$376,000 - \$390,000) and the \$16,000 reclassification of the realized gain both reduce OCI.
+- (\$16,000)
+  > This is the reclassification adjustment alone. The bonds also lost \$14,000 of value in Year 2 before the sale, and that holding loss goes through OCI first.
+- (\$14,000)
+  > This is the holding loss alone. The \$16,000 realized gain is now in net income, so it also has to come out of OCI, or comprehensive income would count it twice.
+- \$2,000
+  > This adds the \$16,000 reclassification adjustment to the \$14,000 holding loss instead of subtracting it. Taking a gain out of OCI reduces OCI.
+
+| Year 2 other comprehensive income | Amount |
+|---|---:|
+| Holding loss up to the sale (\$376,000 - \$390,000) | (\$14,000) |
+| Reclassification of the realized gain (\$376,000 - \$360,000) | (16,000) |
+| **Other comprehensive loss** | **(\$30,000)** |
+
+The \$30,000 is the gain that Polar put in OCI in Year 1, so accumulated other comprehensive income for the bonds returns to zero. Net income includes the \$16,000 realized gain, and comprehensive income from the change in the bonds' value is \$16,000 - \$30,000 = (\$14,000), the value lost in Year 2.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-FAR-01553">
+
+Grizzly Inc. bought available-for-sale bonds at par for \$600,000 in Year 1. Their fair value was \$640,000 at December 31, Year 1, and Grizzly sold them in Year 2 for \$625,000. The bonds had no credit losses. Ignoring income taxes, what effect would a sale price \$10,000 higher have had on Grizzly's Year 2 net income and other comprehensive income, respectively?
+
+- Increase; increase
+  > This counts the extra \$10,000 twice. It makes the holding loss in OCI smaller, but it also makes the gain reclassified out of OCI larger by the same amount.
+- [o] Increase; no effect
+  > The realized gain in net income rises by \$10,000. In OCI, a smaller holding loss and a larger reclassification adjustment cancel out.
+- Increase; decrease
+  > This counts only the larger reclassification adjustment. The bonds would also have lost \$10,000 less before the sale, and that is part of the year's OCI too.
+- No effect; increase
+  > This treats the extra \$10,000 as still unrealized. Once the bonds are sold, the whole gain over amortized cost is in net income.
+
+At \$625,000, the realized gain is \$25,000, and OCI is a \$15,000 holding loss and a \$25,000 reclassification adjustment, (\$40,000) in all. At \$635,000, the gain is \$35,000, and OCI is a \$5,000 holding loss and a \$35,000 reclassification adjustment, which is again (\$40,000). At any price, the sale takes out of accumulated other comprehensive income exactly the \$40,000 that was there at the start of the year.
+
+</MultipleChoice>
+
+### When a Loss Comes Back {/* #when-a-loss-comes-back */}
+
+A loss goes through the same steps with the signs turned around. It lowers OCI in the year that it arises. When it is realized, it lowers net income, and the reclassification adjustment **increases** OCI by the same amount. If bonds that cost \$50,000 are carried at \$44,000, with no credit loss, and sold for \$44,000, net income has a \$6,000 loss, OCI has a \$6,000 increase, and comprehensive income does not change in the year of the sale.
+
+When only part of a holding is sold, only the gain or loss on that part is reclassified. The rest stays in AOCI.
+
+<RealExample logos="truist" title="An old loss reaches net income" />
+
+Truist, a large bank, shows both points. When interest rates rose in 2022, its AFS bonds lost value, and the losses went to OCI. By the end of 2023, AOCI held a loss of \$8.8 billion on AFS securities, net of tax. In 2024, the bank sold \$27.7 billion of its lower-yielding bonds. For the year as a whole, \$6.2 billion of losses moved from AOCI to net income, or \$4.7 billion after tax ([Form 10-K for 2024](https://filecache.investorroom.com/mr5ir_truist/997/download/TFC%20Form%2010-K%20-%202024%20-%20Final.pdf), Note 13). Its bonds lost another \$0.5 billion after tax during the year, and it kept many of them, so AOCI still held a \$4.6 billion loss at year-end:
+
+```drawing
+# Truist still had a loss in AOCI
+text: Truist's AOCI for available-for-sale securities in 2024, in billions, after tax. A loss of $8.8 billion at the end of 2023, new losses of $0.5 billion, and $4.7 billion moved to net income leave a loss of $4.6 billion at the end of 2024.
+slide: far/2.5/loss/2
+bridge h=420 $
+- (start) End of // 2023 | -8.8
+- New // losses | -0.5
+- Moved to // net income | +4.7
+- (total) End of // 2024 | -4.6
+small In billions, rounded and after tax
+```
+
+<MultipleChoice id="MCQ-FAR-01554">
+
+At December 31, Year 1, Panda Industries carried available-for-sale bonds, bought at par for \$500,000, at their fair value of \$460,000, with the \$40,000 loss in accumulated other comprehensive income. On January 2, Year 2, Panda sold one-fourth of the bonds for \$115,000. The rest had a fair value of \$351,000 at December 31, Year 2, with no credit losses. Ignore income taxes. What amount should Panda report as other comprehensive income (loss) for Year 2?
+
+- (\$4,000)
+  > This subtracts the \$10,000 reclassification adjustment from the \$6,000 holding gain. Taking a loss out of OCI, where it was counted before, increases OCI.
+- \$6,000
+  > This is only the holding gain on the bonds that Panda kept. The \$10,000 loss on the bonds sold is now in net income, so it also has to leave OCI.
+- [o] \$16,000
+  > One-fourth of the \$40,000 loss is reclassified to net income, which adds \$10,000 to OCI, and the bonds kept rose by \$6,000.
+- \$46,000
+  > This reclassifies the whole \$40,000 loss. Only the loss on the bonds sold has been realized, so the rest stays in AOCI.
+
+The bonds sold cost \$125,000 (1/4 × \$500,000) and brought \$115,000, so net income has a \$10,000 loss. The same loss was in Year 1 OCI, so a reclassification adjustment adds \$10,000 to Year 2 OCI. The bonds kept went from \$345,000 (3/4 × \$460,000) to \$351,000, a \$6,000 holding gain: \$10,000 + \$6,000 = \$16,000. Accumulated other comprehensive income goes from a \$40,000 loss to a \$24,000 loss, the amount by which the remaining bonds' \$375,000 cost exceeds their fair value.
+
+</MultipleChoice>
+
 ### Reclassifying Pension Amounts {/* #reclassifying-pension-amounts */}
 
 An AFS gain is reclassified all at once, when the securities are sold. Pension amounts leave AOCI gradually. Prior service cost and net actuarial gains and losses enter OCI in the year they arise. Prior service cost is then amortized into pension expense over later years, and net actuarial gains and losses are amortized once they grow large enough. How those amounts are measured is a BAR topic; for FAR, what matters is the OCI side.
@@ -601,6 +790,74 @@ In Year 2, Polar Co. amortized \$18,000 of prior service cost from accumulated o
   > This records only the OCI side. Amortization moves the cost into pension expense, which reduces net income by the same amount that OCI rises.
 
 Pension expense rises by \$18,000, so net income falls by \$18,000. The reclassification adjustment adds \$18,000 to OCI, so comprehensive income, net income plus OCI, is unchanged. The prior service cost was part of comprehensive income in the year of the plan amendment, and counting it again would count it twice.
+
+</MultipleChoice>
+
+### When the Investor Sells Its Shares {/* #when-the-investor-sells-its-shares */}
+
+An equity method investor's share of its investee's OCI waits in the investor's AOCI, too. It is reclassified when the investor sells its shares, so the gain or loss in net income has two parts: the proceeds less the carrying amount of the shares sold, and the same fraction of the amount in AOCI.
+
+Go back to Bear's 30% of Polar Co., with \$15,000 of Polar's OCI in Bear's AOCI (see [An Equity Method Investee's OCI](#an-equity-method-investees-oci)). Suppose that a few years later, the investment is carried at \$450,000 and the \$15,000 is still there. Bear sells one-third of its shares for \$170,000 and keeps 20% of Polar, with significant influence. Ignoring income taxes:
+
+- **Gain over the carrying amount:** \$170,000 - (1/3 × \$450,000) = \$20,000.
+- **Bear's share of Polar's OCI, from AOCI:** 1/3 × \$15,000 = \$5,000.
+- **Gain in net income:** \$20,000 + \$5,000 = **\$25,000**.
+
+```journal
+Dr. Cash[a]                                    170,000
+    Cr. Investment in Polar[a]                     150,000
+    Cr. Gain on sale of investment[g]               20,000
+Dr. OCI (reclassification adjustment)[oci]       5,000
+    Cr. Gain on sale of investment[g]                5,000
+```
+
+Bear continues the equity method on the remaining \$300,000, and \$10,000 stays in AOCI.
+
+If the sale had ended Bear's significant influence, the part of AOCI that goes with the shares sold would still go to net income, but the rest would not. It is offset against the carrying amount of the shares that Bear keeps (ASC 323-10-35-39). Had Bear sold two-thirds of its shares and lost its influence, \$10,000 of the \$15,000 would go to net income, and the other \$5,000 would reduce the carrying amount of the remaining shares from \$150,000 to \$145,000, before they are measured under ASC 321.
+
+When the investor's share of OCI has been a loss, the reclassification makes the gain smaller. Altria Group, which makes Marlboro cigarettes, uses the equity method for its shares of the brewer Anheuser-Busch InBev. In March 2024, it sold some of them for \$408 million more than their carrying amount. But \$243 million of losses, mostly its share of the brewer's OCI, came out of AOCI with them, so the gain was \$165 million, before transaction costs ([Form 10-K for 2024](https://s204.q4cdn.com/505541855/files/doc_downloads/2025/05/2024-FORM-10-K-Q4-2024-FINAL-120pm-2-26-25-IR-version.pdf), Notes 8 and 15).
+
+<MultipleChoice id="MCQ-FAR-01555">
+
+Kodiak Corp. owns 40% of Cub Entertainment's common stock and uses the equity method. On December 31, Year 4, the investment was carried at \$960,000, and Kodiak's accumulated other comprehensive income included a \$20,000 loss, its share of Cub's other comprehensive losses. That day, Kodiak sold one-fourth of its shares for \$275,000 and kept significant influence. Ignore income taxes. What amount should Kodiak report as its gain on the sale?
+
+- \$15,000
+  > This takes the whole \$20,000 loss out of AOCI. Kodiak sold one-fourth of its shares, so only one-fourth of the loss, \$5,000, goes with them.
+- [o] \$30,000
+  > The proceeds exceed the \$240,000 carrying amount of the shares sold by \$35,000, and their \$5,000 share of the loss in AOCI reduces the gain.
+- \$35,000
+  > This leaves out AOCI: \$275,000 - \$240,000. Kodiak's share of Cub's other comprehensive loss is reclassified to net income in proportion to the shares sold.
+- \$40,000
+  > This adds the \$5,000 from AOCI to the \$35,000. That amount is a loss, so moving it into net income makes the gain smaller.
+
+The shares sold carry one-fourth of the investment, \$240,000, so the proceeds exceed their carrying amount by \$35,000. One-fourth of the \$20,000 loss in accumulated other comprehensive income, \$5,000, is reclassified at the same time:
+
+```journal
+Dec 31, Year 4
+Dr. Cash[a]                                    275,000
+    Cr. Investment in Cub[a]                       240,000
+    Cr. OCI (reclassification adjustment)[oci]       5,000
+    Cr. Gain on sale of investment[g]               30,000
+```
+
+The gain is \$35,000 - \$5,000 = \$30,000. Kodiak continues the equity method on the remaining \$720,000, and a \$15,000 loss stays in accumulated other comprehensive income.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-FAR-01556">
+
+Bear Co. uses the equity method for its 30% interest in Panda Industries, and its accumulated other comprehensive income includes its share of Panda's unrealized gains. Bear sells two-thirds of its shares and loses significant influence over Panda. How should Bear account for the part of that accumulated amount that goes with the shares it keeps?
+
+- Include it in the gain or loss on the sale
+  > Only the part that goes with the shares sold is included in the gain or loss. Bear has not sold the other shares, so their part is not income.
+- Leave it in equity until Bear sells those shares as well
+  > This would be right if Bear had kept significant influence. Once the equity method stops, the investee's OCI no longer belongs in Bear's equity.
+- Transfer it directly to retained earnings
+  > Amounts in AOCI do not go straight to retained earnings. They leave through net income or, in this case, through the carrying amount of the shares.
+- [o] Offset it against those shares' carrying amount
+  > When the equity method stops, the investor's remaining share of the investee's OCI is offset against the carrying amount of the shares it keeps.
+
+When an investor loses significant influence, its share of the investee's OCI is split. The part that goes with the shares sold is reclassified to net income as part of the gain or loss on the sale. The part that goes with the shares kept is offset against their carrying amount, so the unrealized gains here reduce it. Those shares are then measured as equity securities, at fair value through net income if their fair value is readily determinable.
 
 </MultipleChoice>
 

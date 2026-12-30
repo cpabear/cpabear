@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-FAR-01568",
+  "hash": "362735ebe25f",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01568.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Adding the tax benefit left out of a discontinued operation's loss.\" It is the only correction that brings in an amount that the draft did not have. The other three move amounts from one line to another.\n\n**Moving freight-out from cost of goods sold to selling expenses.** Gross profit rises, because cost of goods sold falls. Selling expenses rise by the same amount, so operating income and everything below it hold still.\n\n**Moving interest expense from operating expenses to nonoperating expenses.** Operating income rises, because the interest no longer comes off before it. The interest comes off one step later, so income before income taxes and net income do not change.\n\n**Moving an extraordinary loss and its tax effect into continuing operations.** GAAP has no category for extraordinary items, so the correction is needed. It lowers income from continuing operations, which can be a large change. But the loss, less its tax effect, was already in net income at the foot of the statement, and it still is.\n\n**Adding the tax benefit left out of a discontinued operation's loss.** This is the answer. Discontinued operations are reported net of tax. The draft shows the whole loss, so it misses the tax that the loss saves. Once that is added, the loss is smaller and net income is higher.\n\nFor each correction, ask whether an amount was added, removed, or changed. If it only changed places, net income is safe.",
+      "followups": [
+        "Which correction changes operating income?",
+        "Why are discontinued operations shown net of tax?",
+        "Would correcting a sale in the wrong year change net income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01568.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which corrections to an income statement reach the bottom line.\n\nNet income is one long sum. Changing the order of the items in a sum does not change its total. So a correction that only moves an item changes the subtotals between its old line and its new one, and leaves net income alone. That covers a whole family of errors: freight-out in cost of goods sold, interest among the operating expenses, or an unusual loss below income from continuing operations.\n\nNet income changes when the sum gets a new, missing, or different amount:\n\n- **An item that belongs on another statement,** such as a dividend or an unrealized gain on available-for-sale debt securities, is taken out.\n- **An item from another year,** such as a sale shipped in January, is taken out, or a missing expense is put in.\n- **A tax effect is wrong.** Discontinued operations are the one part of the statement that is shown net of tax. A loss reported there before tax is too large by the tax that it saves.\n\nA correct net income does not mean that the draft is harmless. Investors use income from continuing operations to judge next year, and lenders look at operating income. An error can spoil both and leave the last line untouched.\n\nFor Bear, three corrections move items, and the fourth adds a tax benefit, so only the fourth changes net income. See [The Finished Statement](/textbook/far/financial-statement-presentation/income-statement#the-finished-statement).",
+      "followups": [
+        "Can two errors cancel out in net income?",
+        "Why compute income tax expense last?",
+        "What if the discontinued operation had a gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01568.mcq-explain-choices": 1,
+    "MCQ-FAR-01568.mcq-concept": 1
+  }
+}

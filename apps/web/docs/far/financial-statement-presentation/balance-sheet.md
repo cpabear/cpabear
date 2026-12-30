@@ -322,6 +322,10 @@ timeline upright 0..18
 - 13 Waived until February 1, Year 4 ;; Long enough: noncurrent
 ```
 
+<RealExample logos="benihana" title="A waiver that covered only year-end" />
+
+Benihana, the restaurant company, had to change a balance sheet that it had already published. In its annual report for the year ended March 28, 2004, \$18.5 million of its bank debt was in long-term liabilities. It had not met a covenant that quarter, and its bank had waived the violation, but only as of year-end rather than for the year that followed. So Benihana filed the report again, "to restate the classification of bank debt included in the consolidated balance sheet at March 28, 2004" ([Form 10-K/A](https://www.sec.gov/Archives/edgar/data/0000935226/000093522604000068/form10k-a_32804.txt)). Its current liabilities went from about \$24 million to \$42.5 million, while its total liabilities, equity, and net income stayed as they were.
+
 <MultipleChoice id="MCQ-FAR-00092">
 
 At December 31, Year 2, Polar Co. was in violation of a covenant, which made its note due in Year 6 callable. The agreement has no grace period. Before Polar issued its financial statements, the lender waived its right to demand repayment until April 1, Year 4. How should Polar classify the note at year-end with this waiver and with one only until October 1, Year 3, respectively?
@@ -657,6 +661,10 @@ The bank overdraft rule above applies this test: accounts at the same bank may b
 
 Panda Industries sells goods to Polar Co. and also buys services from it. At year-end, Polar owes Panda \$70,000 and Panda owes Polar \$30,000. Their contract gives each the legally enforceable right to settle the two balances net, and Panda intends to do so, so Panda may report a single net receivable of \$40,000. Without the contract right, or if Panda planned to collect and pay separately, it would report a \$70,000 receivable and a \$30,000 payable.
 
+<RealExample logos="apple" title="What suppliers owe Apple has its own line" />
+
+Apple shows both sides. It sells components to some of the manufacturers that build its products, so they owe it money while it owes its suppliers for what they deliver. Its balance sheet at September 27, 2025, reports \$33.2 billion of vendor non-trade receivables in current assets and \$69.9 billion of accounts payable in current liabilities ([Form 10-K for fiscal 2025](https://s2.q4cdn.com/470004039/files/doc_earnings/2025/q4/filing/10K-Q4-2025-as-filed.pdf)). The filing does not say how much of the payables is owed to those same manufacturers, but a reader can see what Apple is to collect and what it has to pay.
+
 <MultipleChoice id="MCQ-FAR-00101">
 
 At December 31, Year 2, Grizzly Inc. has the following balances with other companies, all due within 60 days:
@@ -682,6 +690,361 @@ Grizzly offsets balances whenever GAAP permits. It has a legally enforceable rig
   > This reports every receivable gross: \$80,000 + \$25,000 + \$50,000. Grizzly has an enforceable right to settle with Kodiak net and intends to do so, so those balances may be offset, and Grizzly's policy is to offset them.
 
 A right of setoff requires that each party owe the other determinable amounts, that Grizzly have the right to set off, that it intend to, and that the right be enforceable at law. Only the Kodiak balances meet all four conditions, so they are netted to a \$50,000 receivable. The Cub balances fail the intent condition and stay gross, and the Polar receivable and the Panda payable involve different parties. Total receivables are \$50,000 + \$25,000 + \$50,000 = \$125,000, and total payables are \$40,000 + \$45,000 = \$85,000.
+
+</MultipleChoice>
+
+### Checking a Draft against Its Support {/* #checking-a-draft-against-its-support */}
+
+A simulation may hand you a draft balance sheet and a stack of papers: a bank letter, an aging, a vendor's statement, a loan agreement. You **agree** each line to the paper behind it, and where the paper disagrees with the amount, or shows that the line is in the wrong place, you correct the draft. Ask three questions about each line:
+
+1. Is the amount the one that the paper shows?
+2. Is it shown gross, with nothing netted out of sight?
+3. Is it in the right section, and on the right side of the one-year line?
+
+That a draft balances proves little. Each mistake below leaves assets equal to liabilities plus equity, and none of them changes net income.
+
+Cub Co., which makes lamps, has a new bookkeeper, who prepared this draft from the ledger:
+
+```statement
+Cub Co.
+Balance Sheet (Draft)
+December 31, Year 2
+
+| Draft
+# Assets
+Current assets:
+  Cash | $120,000
+  Accounts receivable, net | 150,000
+  Inventories | 180,000
+---
+    Total current assets | 450,000
+Property, plant, and equipment, net | 400,000
+Investment in own shares | 40,000
+---
+Total assets | $890,000
+===
+
+# Liabilities and Stockholders' Equity
+Current liabilities:
+  Accounts payable | $130,000
+  Accrued liabilities | 40,000
+---
+    Total current liabilities | 170,000
+Bank loan | 150,000
+---
+    Total liabilities | 320,000
+Stockholders' equity:
+  Common stock and additional paid-in capital | 200,000
+  Retained earnings | 370,000
+---
+    Total stockholders' equity | 570,000
+---
+Total liabilities and stockholders' equity | $890,000
+===
+```
+
+The loan agreement requires a current ratio of at least 2.0 at each December 31. In the draft, the ratio is about 2.65 (\$450,000 ÷ \$170,000), so Cub seems to be safe. These are the papers behind the lines:
+
+| Line | Paper | What it shows |
+|---|---|---|
+| Cash | Bank letter | \$70,000 in checking, and \$50,000 in an account that the bank releases only to pay for a paint machine on order |
+| Accounts receivable | Aging | Customers owe \$168,000. Two customers who paid twice have credit balances of \$10,000. The allowance is \$8,000 |
+| Inventories | Count sheet | \$130,000 of finished lamps and \$50,000 of parts |
+| Property | Purchase file | \$90,000 is an empty lot that Cub bought to sell once its price goes up. It is not looking for a buyer yet |
+| Own shares | Broker's statement | The shares are Cub's own, bought back for \$40,000 |
+| Accounts payable | Vendor's statement | Cub owes Kodiak Corp. \$55,000 for lampshades. The draft has \$35,000, after subtracting \$20,000 that Kodiak owes Cub for lamps |
+| Bank loan | Loan agreement | \$30,000 is due each June 30. If the current ratio is below 2.0 at December 31, the bank may call the whole loan, with no grace period |
+
+The count sheet agrees with the draft, so inventories stay as they are. The other six lines need work.
+
+<MultipleChoice id="MCQ-FAR-01557">
+
+Polar Co.'s accountant prepares a draft balance sheet from an adjusted trial balance whose debits equal its credits. Which of the following errors, if it were the only one, would leave the draft's total assets different from its total liabilities and stockholders' equity?
+
+- Leaving a loan's next installment in noncurrent liabilities
+  > This makes current liabilities too low and noncurrent liabilities too high by the same amount. Total liabilities do not change, so the draft still balances.
+- [o] Adding accumulated depreciation to the cost of equipment
+  > Accumulated depreciation has a credit balance, so it is subtracted from the asset. Adding it makes total assets too high by twice its balance, and nothing on the other side changes.
+- Subtracting a customer's credit balance from other receivables
+  > This makes assets and liabilities too low by the same amount, so the two totals still agree, although a liability is hidden.
+- Reporting the company's own repurchased shares as an investment
+  > This makes assets and equity too high by the same amount, the cost of the shares, so the two totals still agree.
+
+A draft stays in balance when an item sits in the wrong section, or when it is netted on one side instead of being shown on the other, because both totals change by the same amount or not at all. Only an error that changes one side alone, such as a wrong sign, leaves the two totals different. So a draft that balances has not been checked: each line still has to be agreed to the document behind it.
+
+</MultipleChoice>
+
+#### Cash That Is Set Aside {/* #cash-that-is-set-aside */}
+
+Cash in current assets is cash that the company can spend on its operations. The \$50,000 can only buy a machine, a noncurrent asset, so it is noncurrent too, even though Cub will pay for the machine in March, Year 3 (see [Restricted Cash and Overdrafts](../assets/cash-and-receivables.md#restricted-cash-and-overdrafts)):
+
+```journal
+Dr. Restricted cash[a] 50,000
+Cr. Cash[a] 50,000
+```
+
+Current assets fall to \$400,000, and the current ratio to 2.35 (\$400,000 ÷ \$170,000).
+
+<MultipleChoice id="MCQ-FAR-01558">
+
+At December 31, Year 2, Grizzly Inc. has \$200,000 in a bank account. Under its loan agreement, the bank will release the money only to pay for a warehouse addition to be finished in May, Year 3. How should Grizzly report the \$200,000 in its December 31, Year 2, classified balance sheet?
+
+- As cash and cash equivalents, because it is on deposit at a bank
+  > Cash in current assets is cash that the company can spend on its operations. Grizzly can spend this money on one thing alone, so it is reported apart from unrestricted cash.
+- As a restricted current asset, because it will be spent within a year
+  > The date of the spending does not decide this. The money will turn into a building rather than pay for operations or current liabilities, so it is not a current asset.
+- As property, plant, and equipment, because it will pay for a building
+  > Money that has not been spent is still cash, however firm the plan for it. Property, plant, and equipment increases as the addition is built.
+- [o] As a restricted noncurrent asset, because it will pay for a building
+  > Cash that can only buy or build a noncurrent asset is noncurrent, even when it will be spent within a year.
+
+Cash that is restricted to buying or building a noncurrent asset is left out of current assets, whenever it will be spent. Grizzly cannot use the \$200,000 to pay suppliers, wages, or other current liabilities, so counting it as current would make Grizzly look more liquid than it is. The amount goes on a separate line for restricted cash among the noncurrent assets.
+
+</MultipleChoice>
+
+#### Receivables and Payables Shown Net {/* #receivables-and-payables-shown-net */}
+
+The aging agrees with the draft in total: \$168,000 - \$10,000 - \$8,000 = \$150,000. But the total hides a liability. Cub owes the two customers who paid twice \$10,000, and that has nothing to do with what the others owe Cub, so a [credit balance](../assets/cash-and-receivables.md#credit-balances-and-nontrade-receivables) goes to current liabilities:
+
+```journal
+Dr. Accounts receivable[a] 10,000
+Cr. Customer credit balances[l] 10,000
+```
+
+The vendor's statement shows a second netting. Cub owes Kodiak \$55,000, and Kodiak owes Cub \$20,000. Nothing in their contracts gives Cub a right of setoff, so each amount goes on its own side:
+
+```journal
+Dr. Accounts receivable[a] 20,000
+Cr. Accounts payable[l] 20,000
+```
+
+Each entry adds the same amount to current assets and current liabilities, so working capital does not change. The current ratio does. Because it is above 1.0, adding the same amount to both sides lowers it, from 2.35 to 2.28 (\$410,000 ÷ \$180,000), and then to 2.15 (\$430,000 ÷ \$200,000).
+
+The mistake also happens the other way around. When a company has overpaid a vendor, that vendor's account in the payables ledger has a [debit balance](../liabilities/current-liabilities-and-contingencies.md#goods-in-transit-and-vendor-debit-balances), which is a receivable and is not netted against what the company owes to its other vendors.
+
+<MultipleChoice id="MCQ-FAR-01559">
+
+Panda Industries' draft balance sheet at December 31, Year 2, shows current assets of \$520,000 and current liabilities of \$220,000. Its receivables are net of \$50,000 that Panda owes to customers who paid twice. Its payables are net of \$30,000 that a supplier owes Panda for goods, although Panda has no right of setoff. What is Panda's current ratio after both items are corrected?
+
+- [o] 2.00
+  > Both corrections add the same amount to each side: (\$520,000 + \$50,000 + \$30,000) ÷ (\$220,000 + \$50,000 + \$30,000) = \$600,000 ÷ \$300,000.
+- 2.11
+  > This corrects only the customers' balances: \$570,000 ÷ \$270,000. With no right of setoff, the \$30,000 that the supplier owes Panda is a receivable, and the payable to that supplier is shown in full.
+- 2.20
+  > This corrects only the supplier's balance: \$550,000 ÷ \$250,000. The \$50,000 owed to customers is a current liability, which one customer's debt to Panda cannot reduce for another.
+- 2.36
+  > This is the draft's own ratio: \$520,000 ÷ \$220,000. Both items hide a liability, so the draft makes Panda look more liquid than it is.
+
+Amounts that Panda owes and amounts that it is owed are shown separately unless a right of setoff exists. Undoing the two nettings raises current assets to \$600,000 and current liabilities to \$300,000. Working capital stays at \$300,000, because each correction adds the same amount to both, but a current ratio above 1.0 falls when that happens, here from about 2.36 to 2.00.
+
+</MultipleChoice>
+
+#### Land That Is Not in Use {/* #land-that-is-not-in-use */}
+
+Property, plant, and equipment is property that a company uses in its operations. Where a piece of land goes depends on what the company is doing with it, not on what it is:
+
+```drawing
+# One piece of land could go to three places
+text: Land that a company works on is property, plant, and equipment. Land that it holds in the hope of a better price is an investment. Land that it is selling, and that meets all six held-for-sale criteria, has a line of its own.
+slide: far/2.7/lot/3
+cards h=250
+- ![lamp-shop] Cub Co. works there ;; Property, plant, // and equipment
+- ![empty-lot] Waiting for a better price ;; __Investments__
+- ![land-deal] Meets all six // held-for-sale criteria ;; A line of its own
+```
+
+Cub's lot is an investment, a noncurrent asset. Cub is not looking for a buyer yet, so the lot does not meet the [held-for-sale criteria](../assets/property-plant-and-equipment.md#assets-held-for-sale), and it is not measured at the lower of its carrying amount or its fair value less costs to sell:
+
+```journal
+Dr. Investment in land[a] 90,000
+Cr. Land[a] 90,000
+```
+
+Both lines are noncurrent, so the current ratio stays at 2.15. Had the lot met the held-for-sale criteria, it would have to be shown on a line of its own (ASC 360-10-45-14). The standard does not say whether that line is current. In practice, it generally is when the sale is probable and the proceeds will be collected within one year, unless they will soon be used to pay off long-term debt, since cash set aside for that is not a current asset either.
+
+<MultipleChoice id="MCQ-FAR-01560">
+
+Bear Co.'s records show the following at December 31, Year 2:
+
+| Item | Carrying amount |
+|---|---:|
+| Headquarters building, net of accumulated depreciation | \$400,000 |
+| Land under the headquarters building | 300,000 |
+| Lot where Bear parks its delivery trucks | 120,000 |
+| Vacant lot that Bear bought to sell once its price rises, for which it is not yet seeking a buyer | 200,000 |
+| Former warehouse that meets all of the criteria to be classified as held for sale | 150,000 |
+
+What amount should Bear report as property, plant, and equipment in its December 31, Year 2, balance sheet?
+
+- \$700,000
+  > This leaves out the parking lot: \$400,000 + \$300,000. Bear uses the lot in its operations every day, so it belongs with property, plant, and equipment, even though no building stands on it.
+- [o] \$820,000
+  > The building, the land under it, and the parking lot, which are the three items that Bear uses in its operations.
+- \$970,000
+  > This adds the former warehouse: \$820,000 + \$150,000. An asset that meets the held-for-sale criteria is presented separately from the property that the company uses.
+- \$1,020,000
+  > This adds the vacant lot: \$820,000 + \$200,000. Land held in the hope of a higher price is not used in operations, so it is not property, plant, and equipment.
+
+Property, plant, and equipment is property that a company uses in its operations: \$400,000 + \$300,000 + \$120,000 = \$820,000. What Bear is doing with each piece of land decides where it goes. The vacant lot is held for a gain, and the former warehouse is held for sale, so each is reported outside property, plant, and equipment.
+
+</MultipleChoice>
+
+#### Treasury Stock and Reserves {/* #treasury-stock-and-reserves */}
+
+A company cannot own itself, so shares that it has bought back are not an investment. They are treasury stock, which is subtracted from equity:
+
+```journal
+Dr. Treasury stock[ce] 40,000
+Cr. Investment in own shares[a] 40,000
+```
+
+Total assets and total equity both fall by \$40,000. Nothing goes to income, because a company has no gain or loss on its own shares.
+
+A **reserve** is another equity item that ends up in the wrong place. Suppose that Cub's board had voted to set aside \$25,000 of retained earnings for slow years, and the bookkeeper had listed a "Reserve for slow years" among the liabilities. Cub owes that money to nobody, so it is not a liability. It is an [appropriation](../equity/stockholders-equity.md#appropriations) of retained earnings, which stays in equity. If the bookkeeper had charged the \$25,000 to expense instead, the entry would be reversed, because a [general business risk](../liabilities/contingencies-and-commitments.md#what-the-notes-disclose) is not a loss that has happened.
+
+<MultipleChoice id="MCQ-FAR-01561">
+
+Kodiak Corp.'s draft balance sheet at December 31, Year 2, reports total assets of \$900,000 and total liabilities of \$340,000. Its assets include \$50,000 of Kodiak's own common shares, bought back at that cost. Its liabilities include a \$30,000 "reserve for general contingencies" that the board set aside from retained earnings, although Kodiak owes it to no one. What amount should Kodiak report as total stockholders' equity?
+
+- \$480,000
+  > This subtracts the reserve as well as the shares: \$560,000 - \$50,000 - \$30,000. Setting aside retained earnings does not reduce equity, so taking the reserve out of liabilities adds to equity.
+- \$510,000
+  > This corrects the shares but leaves the reserve among the liabilities: \$560,000 - \$50,000. Kodiak owes the \$30,000 to no one, so it is not a liability.
+- [o] \$540,000
+  > The draft's equity of \$560,000, less the \$50,000 of treasury stock, plus the \$30,000 of appropriated retained earnings.
+- \$590,000
+  > This corrects the reserve but leaves the shares among the assets: \$560,000 + \$30,000. A company cannot own itself, so its own shares are treasury stock, which is subtracted from equity.
+
+The draft's equity is \$900,000 - \$340,000 = \$560,000. Repurchased shares are treasury stock, a deduction from equity rather than an asset, so equity falls by \$50,000. A reserve that the board sets aside from retained earnings is an appropriation, which stays in equity, so equity rises by \$30,000. Equity is \$540,000, which agrees with corrected assets of \$850,000 less corrected liabilities of \$310,000.
+
+</MultipleChoice>
+
+#### The Loan, Last {/* #the-loan-last */}
+
+Leave a covenant that depends on a ratio until the other lines are right, because each of them can change the answer:
+
+1. **The next installment.** The \$30,000 due on June 30, Year 3, is current. Current liabilities become \$230,000.
+2. **The covenant.** The current ratio is about 1.87 (\$430,000 ÷ \$230,000), below the 2.0 that the agreement requires. Cub has broken the covenant, and the draft's 2.65 had hidden it.
+3. **The bank's rights.** The bank may now call the loan. The agreement gives no grace period, and the bank has waived nothing. So the other \$120,000 is current too, although its last installment is due in Year 7.
+
+```drawing
+# The broken covenant moves the rest of the loan
+text: The $150,000 loan, twice. With only the next installment moved, $30,000 is current and $120,000 is noncurrent, and the current ratio is 1.87. That breaks the covenant, so all $150,000 becomes current, and the ratio is 1.23.
+slide: far/2.7/loan/2
+stack max=150000 After the next installment: a ratio of 1.87
+- green 30000 $30,000 ;; Current
+- gray 120000 $120,000 ;; Noncurrent
+stack max=150000 After the broken covenant: a ratio of 1.23
+- green 150000 $150,000 ;; All of it is current
+```
+
+The whole \$150,000 moves to current liabilities. Total liabilities stay the same, and the current ratio ends at about 1.23 (\$430,000 ÷ \$350,000). If the bank waived its right to call the loan until some time after December 31, Year 3, the \$120,000 would stay noncurrent, and the ratio would be 1.87.
+
+<MultipleChoice id="MCQ-FAR-01562">
+
+At December 31, Year 2, Polar Co. has current assets of \$420,000 and current liabilities of \$250,000, not counting any part of a \$200,000 bank loan. The loan is payable in installments of \$40,000 each September 30. The bank may call it, with no grace period, if Polar's current ratio is below 1.5 at year-end, and it has waived nothing. What amount should Polar report as total current liabilities?
+
+- \$250,000
+  > This leaves the whole loan in noncurrent liabilities. The \$40,000 due on September 30, Year 3, is current whether or not the covenant is met.
+- \$290,000
+  > This stops after moving the next installment: \$250,000 + \$40,000. That move takes the current ratio to about 1.45, below the 1.5 that the bank requires, so the bank may call the rest of the loan too.
+- \$410,000
+  > This moves the part that the bank may call but leaves out the installment due in Year 3: \$250,000 + \$160,000. Both parts of the loan are current.
+- [o] \$450,000
+  > The \$250,000 of other current liabilities and the whole \$200,000 loan, which the bank may call at year-end.
+
+A covenant that depends on the current ratio is tested after the other lines are right, and that includes the loan's own next installment. With it, current liabilities are \$290,000 and the ratio is \$420,000 ÷ \$290,000, or about 1.45. Polar has broken the covenant, there is no grace period or waiver, and the bank may call the loan, so the other \$160,000 is current as well: \$290,000 + \$160,000 = \$450,000. Tested without the installment, the ratio would have been 1.68, and the violation would have gone unseen.
+
+</MultipleChoice>
+
+#### The Corrected Balance Sheet {/* #the-corrected-balance-sheet */}
+
+| After correcting | Current assets | Current liabilities | Current ratio |
+|---|---:|---:|---:|
+| The draft | \$450,000 | \$170,000 | 2.65 |
+| Restricted cash | 400,000 | 170,000 | 2.35 |
+| Customers' credit balances | 410,000 | 180,000 | 2.28 |
+| The supplier's balance | 430,000 | 200,000 | 2.15 |
+| The lot | 430,000 | 200,000 | 2.15 |
+| Treasury stock | 430,000 | 200,000 | 2.15 |
+| **The bank loan** | **\$430,000** | **\$350,000** | **1.23** |
+
+```statement
+Cub Co.
+Balance Sheet
+December 31, Year 2
+
+| Year 2
+# Assets
+Current assets:
+  Cash | $70,000
+  Accounts receivable, net of allowance of $8,000 | 180,000
+  Inventories | 180,000
+---
+    Total current assets | 430,000
+Restricted cash | 50,000
+Investment in land | 90,000
+Property, plant, and equipment, net | 310,000
+---
+Total assets | $880,000
+===
+
+# Liabilities and Stockholders' Equity
+Current liabilities:
+  Accounts payable | $150,000
+  Customer credit balances | 10,000
+  Accrued liabilities | 40,000
+  Bank loan, callable because of a covenant violation | 150,000
+---
+    Total current liabilities | 350,000
+Stockholders' equity:
+  Common stock and additional paid-in capital | 200,000
+  Retained earnings | 370,000
+  Treasury stock, at cost | (40,000)
+---
+    Total stockholders' equity | 530,000
+---
+Total liabilities and stockholders' equity | $880,000
+===
+```
+
+```drawing
+# The current ratio, one correction at a time
+text: A line chart. The current ratio starts at 2.65 in the draft and falls to 2.35 with the cash corrected, 2.28 with the customers, and 2.15 with the supplier. The lot and the treasury stock leave it at 2.15. The loan takes it down to 1.23, below the 2.0 that the bank wants.
+slide: far/2.7/finish/2
+chart h=520 x=0..6.6 y=0..3:1 xt="0 Draft, 1 Cash, 2 Customers, 3 Supplier, 4 Lot, 5 Shares, 6 Loan"
+- hline gray 2 at=1.1,1.72 ;; What the bank wants: 2.0
+- line green 0,2.65 1,2.35 2,2.28 3,2.15 4,2.15 5,2.15 6,1.23
+- dot green 0,2.65
+- dot green 6,1.23
+- note 0.5,2.66 ;; 2.65
+- note 6.35,1.23 ;; 1.23
+[phone]
+chart h=460 x=0..6.8 y=0..3:1 xt="0 Draft, 2 Customers, 4 Lot, 6 Loan"
+- hline gray 2 at=0.6,1.7 ;; What the bank wants: 2.0
+- line green 0,2.65 1,2.35 2,2.28 3,2.15 4,2.15 5,2.15 6,1.23
+- dot green 0,2.65
+- dot green 6,1.23
+- note 1.3,2.53 ;; 2.65
+- note 4.9,1.15 ;; 1.23
+```
+
+Total assets moved by only \$10,000, from \$890,000 to \$880,000, and net income did not move at all. What changed is the answer to the question that a banker asks: working capital is \$80,000, not \$280,000.
+
+<MultipleChoice id="MCQ-FAR-01563">
+
+Bear Co.'s draft balance sheet shows working capital of \$300,000 and a current ratio of 2.0. A review finds four errors in it, each for \$40,000. Considered by itself, which of the following corrections would lower both Bear's working capital and its current ratio?
+
+- Moving Bear's own shares from noncurrent investments to a deduction from equity
+  > This lowers total assets and total equity. Neither line is current, so both measures stay the same.
+- Moving customers' credit balances from receivables to current liabilities
+  > This raises current assets and current liabilities by \$40,000 each. The ratio falls to about 1.88, but working capital does not change.
+- [o] Moving cash that can only buy equipment from current to noncurrent assets
+  > Current assets fall by \$40,000 and current liabilities stay the same, so working capital falls to \$260,000 and the ratio to about 1.87.
+- Moving an appropriation of retained earnings from noncurrent liabilities to equity
+  > This lowers total liabilities and raises equity. Neither line is current, so both measures stay the same.
+
+Working capital of \$300,000 and a ratio of 2.0 mean current assets of \$600,000 and current liabilities of \$300,000. Working capital changes only when a correction changes one of the two by itself, or by a different amount than the other. Taking restricted cash out of current assets does: \$560,000 - \$300,000 = \$260,000, and \$560,000 ÷ \$300,000 is about 1.87. An amount added to both leaves the difference alone and moves only the ratio.
 
 </MultipleChoice>
 

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-FAR-01603",
+  "hash": "7d7f7c5c8f25",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01603.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the goods due in 90 days, because nothing but time stands between Panda and that money.\n\n**Design work that Panda may bill only after it installs the system.** The design is finished and its revenue is recognized. But if Panda never installed the system, the customer would owe nothing for the design. Panda carries the risk of its own performance, which is what the name contract asset tells readers.\n\n**Equipment that must be paid for only once its spare parts arrive too.** This is the same idea with goods instead of services. One delivery is made, and payment waits for another. It becomes a receivable on the day the parts arrive.\n\n**Goods, due in 90 days, that the customer has a right to return.** This is the answer. The right to return makes the choice look conditional, so it deserves a second look. Panda does not have to do anything more to be entitled to payment. A return would lead to a refund, and Panda allows for that separately, with less revenue and a refund liability.\n\n**Building work that Panda may bill once it passes an inspection.** Nobody doubts that the work was done. Still, an inspector could reject it, and then the money would not be due. The outcome of an inspection is a condition other than time.",
+      "followups": [
+        "How are expected returns recorded with the receivable?",
+        "What if a payment is due in 18 months?",
+        "What entry moves a contract asset to receivables?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01603.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what separates two assets that look alike. Both a contract asset and a receivable mean that the company has performed and has not been paid.\n\nA **receivable** is an unconditional right to payment. Unconditional means that only the passage of time is left before the payment is due. A **contract asset** is a right that still depends on something else, such as finishing another part of the contract, reaching a milestone, or passing an inspection.\n\nThe reason for two names is risk. A customer who owes a receivable may fail to pay, which is credit risk. A contract asset has that risk and a second one: the company, or someone else, may not do what the payment depends on. A lender who sees one total could not tell how much of it is already owed.\n\nThree things do **not** decide the question:\n\n- **How long the wait is.** A payment due in 90 days, or in a year, is a receivable if time is all that is left.\n- **Whether a bill was sent.** The right matters, not the paper.\n- **Whether some of it may be refunded.** A possible refund does not make the present right conditional.\n\nThat last point settles this question. The goods may come back, but Panda has a present right to the price of what it delivered. The other three rights can fail for reasons that time alone will not cure. See [One Sale, Four Sets of Payment Terms](/textbook/far/special-topics-and-transactions/revenue-recognition#one-sale-four-sets-of-payment-terms).",
+      "followups": [
+        "Are contract assets tested for credit losses?",
+        "Can one contract have a receivable and a contract asset?",
+        "When does a contract liability arise instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01603.mcq-explain-choices": 1,
+    "MCQ-FAR-01603.mcq-concept": 1
+  }
+}

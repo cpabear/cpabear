@@ -818,6 +818,241 @@
       }
     },
     {
+      "question": "far-not-for-profit-accounting.pledge-payment-year",
+      "hash": "9c6fdfaf9b6d",
+      "answers": [
+        {
+          "id": "far-not-for-profit-accounting.pledge-payment-year.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two things happen to a long pledge in a year when a payment comes in, and each touches the statement of activities in its own way.\n\n**Time passes.** The NFP recorded the pledge at present value, so every year the remaining payments get closer and the pledge gains value at the original rate. That gain is contribution revenue in the pledge's own class. It is not interest income, because the donor promised a gift and did not borrow anything.\n\n**A payment comes due.** The cash replaces part of the receivable, which has no effect on net assets. What does have an effect is the end of the time restriction on that payment. The amount moves from one class to the other as **net assets released from restrictions**. The release appears in both columns with opposite signs, so it adds nothing to the total.\n\n**What the total shows.** The two classes together rise by $18,000 only. The year looks poor on paper and is rich in cash, because the promise was counted as revenue in the year it was made.\n\n**What would change the split.** The pledge is for general use, so the due date is its only restriction. If the donor had named a program, the $90,000 would stay with donor restrictions until it was spent on that program.\n\nDon't confuse the discount with the allowance. The discount comes back as revenue year by year. The allowance is for payments that are not expected to come at all, and it is used up as they fail to arrive.",
+          "followups": [
+            "What are the entries for the year?",
+            "What if part of the payment did not come?",
+            "How is the pledge measured on the first day?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-not-for-profit-accounting.pledge-payment-year.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Compute the discount for the year.** The payment arrives on the last day, so the rate applies to the whole opening balance: $300,000 × 6% = **$18,000**. It is contribution revenue with donor restrictions.\n2. **Find the release.** The payment came due on December 31, and no purpose was named, so its time restriction ends: **$90,000** leaves the class with donor restrictions.\n3. **Combine them for that class.** $18,000 - $90,000 = **($72,000)**.\n4. **Take the other side of the release.** Net assets without donor restrictions rise by **$90,000**.\n5. **Add the classes.** ($72,000) + $90,000 = $18,000, which equals the year's revenue. That is a good check, since the cash itself is not revenue.\n6. **Check the receivable.** $300,000 + $18,000 - $90,000 = $228,000, which is $72,000 less than at the start.\n\nThe mistake to avoid is recording the $90,000 as a contribution without donor restrictions. That class would show the right change, but the class with donor restrictions would still hold $90,000 that is no longer owed, and total revenue would be $90,000 too high.",
+          "followups": [
+            "What is next year's revenue from this pledge?",
+            "What if the payment had come in on January 1?",
+            "What if the donor had named a purpose?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-not-for-profit-accounting.pledge-payment-year.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The revenue from a long pledge comes almost entirely in the year of the promise, and the cash comes later. A reader has to be able to see both, and mixing them up counts a gift twice.\n\nSuppose Koala College records this $90,000 payment as a new contribution. Revenue for the year is $108,000 in place of $18,000. The pledge had already been counted in full, at its present value, when the donor signed it. The college reports a strong year of giving, and its board tells the alumni office that the campaign is working. In fact, no one gave anything new. Over the life of the pledge, the college would report far more revenue than it ever receives.\n\nThe opposite mistake hides money. If the college forgets the release, the $90,000 sits in the class with donor restrictions after its due date. The budget office sees a deficit in the class without donor restrictions and cuts an evening program, while the cash to pay for it is in the bank and free to use.\n\nThe two lines, contribution revenue and net assets released, keep these facts apart: how much was newly given, and how much became free to spend.",
+          "followups": [
+            "How does the release look in each column?",
+            "Why does a year of cash show so little revenue?",
+            "What does the note on pledges add?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-accounting.pledge-payment-year.card-detail": 1,
+        "far-not-for-profit-accounting.pledge-payment-year.card-steps": 1,
+        "far-not-for-profit-accounting.pledge-payment-year.card-matters": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-accounting.pledge-release-date",
+      "hash": "33a15ad33ef5",
+      "answers": [
+        {
+          "id": "far-not-for-profit-accounting.pledge-release-date.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A pledge for general use has no limit that the donor wrote down. It still starts with donor restrictions, because money payable next month or next year cannot pay for today's work. Accountants call that an **implied time restriction**.\n\nA time restriction ends when the time comes. For a pledge, that is the date when the donor has to pay. From then on, the NFP has a right to the money now, and nothing limits what it may do with it. The amount is released: it goes down in the class with donor restrictions and up in the class without.\n\n**What the late payment is.** It is a receivable that has not been collected, like a customer's overdue bill. The asset stays on the statement of financial position until the check arrives. When it does, cash goes up, the receivable goes down, and neither class of net assets changes.\n\n**If the delay means trouble.** The NFP asks whether it will still collect the full amount. If not, it reports the decrease in the class where the receivable now sits, without donor restrictions.\n\nTwo things can change the date. A donor who also named a purpose has set a second restriction, and the release waits for that one too. And a donor who makes clear that the gift is for the current year's activities has set no time restriction, even if the cash comes later.\n\nThe point easiest to confuse with this one is revenue, which came earlier still, on the day of the promise.",
+          "followups": [
+            "What entry records the release?",
+            "What if the donor named a program for the pledge?",
+            "When is a pledge's revenue recognized?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-not-for-profit-accounting.pledge-release-date.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala College has a pledge of $25,000 for general use. The donor promised it in March, Year 1, with payment due on December 20, Year 1. The check arrives on January 8, Year 2.\n\n- **March, Year 1:** the college records a receivable and $25,000 of contribution revenue. If the payment date falls in a later reporting period, the revenue is with donor restrictions. The college's year ends on June 30, so it is.\n- **December 20, Year 1:** the payment is due, and the time restriction ends. The college releases $25,000.\n- **December 31, Year 1:** interim statements show the $25,000 as a receivable, in net assets without donor restrictions.\n- **January 8, Year 2:** cash goes up and the receivable goes down. Net assets do not change.\n\nNow change one fact: the donor agreed to pay on July 15, Year 2. The pledge would still be with donor restrictions in the college's statements for the year ended June 30, Year 2, because the due date has not come. The release would belong to the next year.",
+          "followups": [
+            "What if the check had arrived early?",
+            "What if the donor paid only $20,000?",
+            "How are pledges due within one year measured?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-not-for-profit-accounting.pledge-release-date.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Donors pay late all the time, often because a year-end check is written after the holidays. If the release followed the cash, the donor's mail would decide what an NFP's statements say.\n\nSuppose Grizzly Wildlife Fund has $80,000 of general pledges due in December, and half of them arrive in January. It releases only what it collected. Its class without donor restrictions is $40,000 too low at December 31, and the statement of activities shows a small deficit there where there should be a small surplus. The fund's loan agreement requires a minimum balance in that class. The bank sees the balance below the minimum and asks for a meeting, and the fund agrees to a higher rate to settle the matter. Nothing was wrong except the date of an entry.\n\nThe error also turns up in the next year. The January collections add $40,000 to that year's release, so the two years cannot be compared, and a drop in giving could pass unnoticed.\n\nGoing by the due date avoids all of that. The amounts still unpaid are visible as receivables, where a reader can ask whether they will come in, and the net assets show what the fund is free to use.",
+          "followups": [
+            "Could a late payment also mean a loss?",
+            "How does the liquidity note treat such a receivable?",
+            "Does the same rule hold for restricted grants?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-accounting.pledge-release-date.card-detail": 1,
+        "far-not-for-profit-accounting.pledge-release-date.card-example": 1,
+        "far-not-for-profit-accounting.pledge-release-date.card-matters": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-accounting.pledge-date-and-purpose",
+      "hash": "fffdaddb6644",
+      "answers": [
+        {
+          "id": "far-not-for-profit-accounting.pledge-date-and-purpose.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A donor who promises money next year for a named program has set two limits. One is written down, the program. The other follows from the payment date, since money that is not due cannot be used yet. The pledge is free only when neither limit is left.\n\n**Why the date has to come first.** A purpose is met by spending the donor's money on it. Before the due date, there is no such money to spend. If the NFP runs the program anyway, it is using its own cash, and the donor's gift is still waiting to do its job. So early spending counts for nothing, even when it goes to the right program and is more than the pledge.\n\n**After the date.** The purpose is met dollar by dollar. If the NFP has spent only part of the pledge on the program by year-end, only that part is released.\n\n**The long-lived asset.** Here the donor's words decide alone. A donor who pledges money for a building wants the building, and that is complete when it is placed in service. Waiting for the last payment would keep the gift restricted after its purpose was met. The exception ends if the donor also said how long the asset must be used. Then the release is spread over that period.\n\nThis is all about **classification**. The pledge was revenue when it was made, with donor restrictions, and none of these dates changes that.",
+          "followups": [
+            "What if the donor names a purpose but pays at once?",
+            "How is a gift of cash for a building released?",
+            "What does a release do to total net assets?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-not-for-profit-accounting.pledge-date-and-purpose.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Wildlife Fund has an unconditional pledge of $40,000 for new trail signs, due on July 1, Year 2. From March to June, it spends $15,000 of its own cash on signs. From July to December, it spends another $30,000 on them.\n\n1. **The $15,000** came before the due date. The pledge was not available, so nothing is released.\n2. **On July 1,** the time restriction ends. The purpose has not been met since then, so still nothing is released.\n3. **The $30,000** is spent on signs once the money is available, so $30,000 is released in Year 2.\n4. **What is left:** $40,000 - $30,000 = $10,000 stays with donor restrictions until Grizzly spends it on signs.\n\nNow change the gift: the $40,000 is for building a visitor shelter, and the shelter opens in May, Year 2, before the pledge is due. A shelter is a long-lived asset, so all $40,000 is released in May, when it is placed in service. The July 1 payment then only turns the receivable into cash.",
+          "followups": [
+            "What if the signs were bought after Year 2?",
+            "What if the shelter must be used for ten years?",
+            "How is the $15,000 of early spending reported?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-not-for-profit-accounting.pledge-date-and-purpose.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The class with donor restrictions is a promise to donors: this much of your money has not yet been used as you asked. Releasing a pledge too early breaks that promise quietly.\n\nSuppose a donor pledges Koala College $60,000 for a tutoring center, due next January. This year, the college spends $70,000 of tuition money on the center, and it releases the pledge on the strength of that spending. The statements now say that the donor's gift has been used. In January, the $60,000 arrives, looks like free money, and goes to repaving a parking lot. The donor asks for a report on the tutoring center and learns that none of the gift was spent there after it was paid. The college has to find $60,000 for the center from somewhere else, and the donor may not give again.\n\nWith the release held back, the statements would have warned the college. The $60,000 would still be with donor restrictions in January, marked for the center.\n\nFor a building, too long a wait does harm of another kind. The building is open and in use, and the statements still show the gift as unspent, which makes the college look slower to act on its donors' wishes than it is.",
+          "followups": [
+            "How do the notes describe donor restrictions?",
+            "Can an NFP use its own cash first?",
+            "When is a purpose restriction met?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-accounting.pledge-date-and-purpose.card-detail": 1,
+        "far-not-for-profit-accounting.pledge-date-and-purpose.card-example": 1,
+        "far-not-for-profit-accounting.pledge-date-and-purpose.card-matters": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-accounting.pledge-later-shortfall",
+      "hash": "8db5f833b261",
+      "answers": [
+        {
+          "id": "far-not-for-profit-accounting.pledge-later-shortfall.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The timing decides everything here. An NFP estimates what it will not collect more than once: when it records the pledge, and again at each year-end after that.\n\n**The first estimate is part of measuring the gift.** If a donor group usually pays 90% of what it promises, the NFP received a gift worth 90%. It recognizes that much revenue, and there is no loss, because it never had the rest.\n\n**A later drop is something else.** The NFP had an asset, counted on it, and now has less. Last year's revenue was right on the facts known then, so it is not restated. The decrease is an event of the current year.\n\n**Why \"loss\" and not \"expense.\"** All of an NFP's expenses are reported in the without donor restrictions column. A pledge that is still restricted sits in the other class, so its decrease cannot be an expense there. Losses may appear in either column, so the decrease is called a loss and stays with the pledge. A pledge whose restriction has already ended is in the class without donor restrictions, and so is its decrease.\n\n**How much.** A long pledge is carried at present value, so the loss is measured the same way, with the original discount rate: the carrying amount less the present value of what is still expected.\n\nThe idea to keep apart from this one is the credit loss model for receivables from sales of goods and services. Pledges are outside it.",
+          "followups": [
+            "What entry records the loss?",
+            "What if the pledge later turns out better than expected?",
+            "Which NFP receivables follow the credit loss model?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-not-for-profit-accounting.pledge-later-shortfall.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar University has a pledge of $100,000 for research, made in October, Year 1, and due in September, Year 2. It expected to collect all of it, and with payment due within a year, it recorded no discount. At December 31, Year 1, the donor has closed several stores, and Polar now expects $70,000.\n\nThe pledge is still restricted, by its date and its purpose, so the $30,000 decrease stays in its class:\n\n```journal\nDec 31, Year 1\nDr. Loss on uncollectible pledges (with donor restrictions)[lo] 30,000\nCr. Allowance for uncollectible pledges[ca] 30,000\n```\n\nContribution revenue stays at $100,000. The class with donor restrictions shows the gift and the loss on two lines, for a net increase of $70,000.\n\nNow change one fact: Polar already knew in October that it would probably collect only $70,000. Then its contribution revenue is $70,000 from the start, the allowance is recorded with it, and there is no loss. The class ends the year with the same $70,000, but it tells a different story: a smaller gift, not one that shrank.",
+          "followups": [
+            "What if the donor pays all $100,000 after all?",
+            "What if the pledge had been due in three years?",
+            "What happens when Polar writes off the $30,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-not-for-profit-accounting.pledge-later-shortfall.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A pledge that goes bad is news, and it belongs to the donors' side of the statements. Putting it anywhere else hides one fact and distorts another.\n\nSuppose Bear Valley Hospital learns that $50,000 of a pledge for a new nursery will not come. Its bookkeeper charges bad debt expense, as a business would. The without donor restrictions column is now $50,000 too low, so the hospital's daily operations seem to have cost more than they did. The nursery's column still shows the full pledge. The building committee reads that column, signs a contract for the whole amount, and finds itself $50,000 short when the invoices arrive.\n\nNetting the drop against the year's contribution revenue does harm too. New gifts for the year look $50,000 smaller, and the fundraising staff is asked to explain a decline that never happened.\n\nReported as a loss with donor restrictions, the decrease sits beside the gift that it belongs to. The committee sees at once that the nursery has less to spend, operations are not blamed for it, and a reader can tell the year's giving apart from the trouble with an old promise.",
+          "followups": [
+            "What does the note on pledges say about the allowance?",
+            "What if the hospital had expected the drop from the start?",
+            "How is a loss on endowment investments classified?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-accounting.pledge-later-shortfall.card-detail": 1,
+        "far-not-for-profit-accounting.pledge-later-shortfall.card-example": 1,
+        "far-not-for-profit-accounting.pledge-later-shortfall.card-matters": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-accounting.pledge-note-groups",
+      "hash": "cc3a6dd5393e",
+      "answers": [
+        {
+          "id": "far-not-for-profit-accounting.pledge-note-groups.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The statement of financial position shows one amount for pledges, and that amount answers neither of a reader's questions: when will the money come, and how much was promised in the first place? The note answers both.\n\n**When.** Each payment is sorted by the time from the balance sheet date to its due date, not from the date of the promise. A pledge with several payments is split, so one donor's promise may appear in all three groups. As each year passes, payments move up a group.\n\n**How much.** The groups hold the promised amounts. Two deductions then lead to the net receivable. The allowance covers what is not expected to come. The discount covers the wait for the rest. Keeping them apart tells a reader whether a pledge is worth less because of doubt or because of time. The discount may be shown on the face of the statement in place of the note.\n\n**What stays out.** A conditional promise is not a receivable, so it has no place in the groups, however likely it seems. The NFP describes it separately, with the amount and the condition. It joins the groups only once the condition is met.\n\nThe liquidity note is a different disclosure. It asks what the NFP can spend on general needs within a year. A pledge due in six months for a new building is in this note's first group and is not available for general needs.",
+          "followups": [
+            "What does the liquidity note include?",
+            "How is the discount rate chosen?",
+            "What must be said about conditional promises?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-not-for-profit-accounting.pledge-note-groups.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala College's only pledge is $10,000 a year, due on June 30 of Years 2 through 10: nine payments, $90,000 in all. At December 31, Year 1, the note sorts them:\n\n| Due | Payments | Amount |\n|---|---|---:|\n| Within one year | Year 2 | $10,000 |\n| In one to five years | Years 3 to 6 | 40,000 |\n| In more than five years | Years 7 to 10 | 40,000 |\n\nThe college expects to collect every payment, so the only deduction is the discount. If the payments are worth $72,800 today, the discount is $17,200, and the note ends with $72,800, the amount on the statement of financial position.\n\nNow move one year ahead, to December 31, Year 2, with the first payment collected. The groups are $10,000 (Year 3), $40,000 (Years 4 to 7), and $30,000 (Years 8 to 10), for $80,000 in all. The promise has not changed. Each payment is simply a year closer, and the group of the most distant ones has lost one.",
+          "followups": [
+            "What if another donor's promise had a condition?",
+            "What if the college expected only 90% of each payment?",
+            "Which statement line does the note explain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-not-for-profit-accounting.pledge-note-groups.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two NFPs can report the same net pledges and be in very different positions. The note is where a reader finds out.\n\nSuppose Bruin Community Foundation and Grizzly Wildlife Fund each report $900,000 of pledges. Nearly all of Bruin's are due next spring. Grizzly's run over fifteen years. A bank is asked to lend each of them $500,000 for one year. Without the groups, the two look equally safe, and the bank lends to both. Bruin repays the loan from its pledges. Grizzly collects $60,000 in that year and has to sell investments at a bad time.\n\nThe separate lines for the deductions matter too. If a pledge is far below its promised amount, a reader wants to know why. A large discount only means a long wait. A large allowance means that donors are not paying, and that is a question for the fundraising staff.\n\nLeaving conditional promises out of the groups protects the same reader. Suppose that Grizzly had listed a $400,000 matching promise with the rest. The bank would count on money that comes only if Grizzly first raises as much from others.",
+          "followups": [
+            "What does a conditional promise's disclosure say?",
+            "How do notes describe donor-imposed restrictions?",
+            "Why is a long pledge discounted at all?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-accounting.pledge-note-groups.card-detail": 1,
+        "far-not-for-profit-accounting.pledge-note-groups.card-example": 1,
+        "far-not-for-profit-accounting.pledge-note-groups.card-matters": 1
+      }
+    },
+    {
       "question": "far-not-for-profit-accounting.refundable-advance",
       "hash": "0e608294dea8",
       "answers": [
@@ -1535,6 +1770,288 @@
         "far-not-for-profit-accounting.underwater-endowment.card-steps": 3,
         "far-not-for-profit-accounting.underwater-endowment.card-matters": 3,
         "far-not-for-profit-accounting.underwater-endowment.card-detail": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-accounting.endowment-return-two-steps",
+      "hash": "868680cded59",
+      "answers": [
+        {
+          "id": "far-not-for-profit-accounting.endowment-return-two-steps.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two different people hold a key to this money. The board has one, and the donor has the other.\n\n**The board's key is the appropriation.** An endowment is meant to last, so its return does not become spendable by being earned. The board decides how much may leave the fund this year. In most states, the law on institutional funds treats the return as restricted until the board makes that decision, even if the gift agreement never mentions gains.\n\n**The donor's key is the purpose.** The donor said that the return is for scholarships. An approved amount that is still in the bank has helped no student yet, so it is not released. The awards themselves meet the purpose, one dollar at a time.\n\n**What the unspent part is.** The $8,000 has left the endowment in one sense: the board has approved it for spending. It is still in net assets with donor restrictions, now waiting for a purpose alone. If it goes to scholarships next year, it is released next year, with no new vote needed.\n\n**Which amount decides.** The release can never be more than what has passed both steps. If the college had awarded $35,000 of scholarships, the release from this appropriation would stop at $30,000, and the other $5,000 would come from other resources.\n\nPeople often mix this up with a board-designated endowment. There, no donor holds a key, so nothing is ever released.",
+          "followups": [
+            "What if the board appropriates for next year?",
+            "How is the endowment's return classified when earned?",
+            "What happens to return that is never appropriated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-not-for-profit-accounting.endowment-return-two-steps.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Look for a purpose.** The donor gave the return to scholarships, so an appropriation by itself does not release it.\n2. **Take the amount that passed the first step.** The board appropriated **$30,000**.\n3. **Take the amount that passed the second step.** The NFP spent **$22,000** of that on scholarships.\n4. **Release what has passed both.** That is **$22,000**. It goes down in net assets with donor restrictions and up in net assets without.\n5. **Account for the rest.** $30,000 - $22,000 = **$8,000**. It stays with donor restrictions, and it needs only the spending, not another vote.\n6. **Compare the case with no purpose.** The first step would then be the last one, and all $30,000 would be released.\n\nThe mistake to avoid is stopping at the board's vote. Releasing $30,000 would put $8,000 in net assets without donor restrictions, as if Koala College or any other NFP could spend it on heating bills, while the donor's students are still owed it.",
+          "followups": [
+            "What if $35,000 were spent on scholarships?",
+            "When is the other $8,000 released?",
+            "What entry records the $22,000 release?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-not-for-profit-accounting.endowment-return-two-steps.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An endowment donor gives up control of the money for good. The two steps are what the donor gets in return: a board that thinks before it spends, and a purpose that is honored.\n\nSuppose Polar University releases an appropriation of $30,000 for scholarships as soon as the board votes, though only $22,000 has been awarded. The $8,000 is now in net assets without donor restrictions. In June, the finance office looks for money to cover a gap in the travel budget and finds $8,000 that seems free. It is spent on airfare. No rule was broken on purpose, because the statements themselves said that the money was available. Two students who could have had $4,000 each get nothing.\n\nThe other step can be missed too. If the university releases return as it is earned, a strong year in the market puts a large amount in the spendable class. The board spends it, the next year is weak, and the fund has nothing saved to carry the scholarships through.\n\nDonors notice both. Many ask each year what their endowment earned, what was appropriated, and what it paid for, and the answers should agree with the statements.",
+          "followups": [
+            "How do boards set a spending rate?",
+            "What does the note on endowments show?",
+            "What law governs most endowments?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-accounting.endowment-return-two-steps.card-detail": 1,
+        "far-not-for-profit-accounting.endowment-return-two-steps.card-steps": 1,
+        "far-not-for-profit-accounting.endowment-return-two-steps.card-matters": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-accounting.endowment-spending-next-year",
+      "hash": "72ef46337abd",
+      "answers": [
+        {
+          "id": "far-not-for-profit-accounting.endowment-spending-next-year.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Boards usually approve a budget before the year starts. If the return were released on the day of the vote, it would land in one year, and the costs that it is meant to pay for would land in the next.\n\n**The rule goes by the period, not by the vote.** An approval to spend counts as an appropriation when the board gives it, unless it is for a future period. In that case, the appropriation is considered to happen when the period is reached. A vote in November for a year that starts on January 1 is an appropriation on January 1.\n\n**What the statements show in between.** At December 31, the approved amount is still part of the endowment's return, in net assets with donor restrictions. No liability is recorded. The board has made a plan with the NFP's own fund, and it owes nothing to anybody.\n\n**What happens in the new year.** If the donor named no purpose, the full amount is released when the year begins. If the donor did name one, the appropriation is only the first step, and the amount is released as it is spent on the purpose.\n\nTwo dates are easy to confuse with this one. The date of the vote matters only when it approves spending for the current period. And the date when cash is taken out of the investments never matters: moving money from a brokerage account to a bank account changes no restriction.",
+          "followups": [
+            "What if the board's vote covers two years?",
+            "What releases return that has a donor's purpose?",
+            "Does the approved amount appear in the liquidity note?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-not-for-profit-accounting.endowment-spending-next-year.card-example.v1",
+          "preset": "card-example",
+          "text": "In November, Year 1, the board of Bruin Community Foundation approves spending $24,000 of a permanent endowment's return in Year 2, which starts on January 1. The donor named no purpose for the return.\n\n- **Year 1:** nothing is released. The $24,000 is still in net assets with donor restrictions at December 31, along with the rest of the unspent return.\n- **January 1, Year 2:** the period begins, so the $24,000 is appropriated. No purpose has to be met, and all of it is released:\n\n```journal\nJan 1, Year 2\nDr. Net assets with donor restrictions[e] 24,000\nCr. Net assets without donor restrictions[e] 24,000\n```\n\nNow change one fact: the donor limited the return to reading classes, and Bruin spends $18,000 on them in Year 2. The appropriation still happens on January 1, but it releases nothing by itself. The release for Year 2 is $18,000, as the classes are paid for, and $6,000 stays with donor restrictions at the end of the year.",
+          "followups": [
+            "What if the vote had been for Year 1 itself?",
+            "What if Bruin spent the $24,000 in December, Year 1?",
+            "How would the endowment note show the $24,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-not-for-profit-accounting.endowment-spending-next-year.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The rule keeps a year's support beside the costs that it supports. Without it, a board could move results from one year to another by choosing the date of a meeting.\n\nSuppose Koala College votes in November, Year 1, to use $200,000 of endowment return in its Year 2 budget, and releases it on the day of the vote. Year 1 now shows an extra $200,000 in net assets without donor restrictions. The year looks like a success, and the trustees approve a pay raise on the strength of it. Year 2 then has the costs and none of the release. It shows a deficit of about the same size, and a program is cut to repair it. Over the two years together, nothing was wrong. In each one, the reader was misled.\n\nIt could also be done on purpose. A college that expects to miss a loan's required balance at December 31 could call a meeting and vote next year's spending early.\n\nCounting the appropriation from the day the new year begins takes the date of the meeting out of it. A vote in October, November, or December gives the same statements.",
+          "followups": [
+            "What is a typical endowment spending policy?",
+            "How does the endowment note show appropriations?",
+            "How do readers learn about approved spending?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-accounting.endowment-spending-next-year.card-detail": 1,
+        "far-not-for-profit-accounting.endowment-spending-next-year.card-example": 1,
+        "far-not-for-profit-accounting.endowment-spending-next-year.card-matters": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-accounting.donor-vs-board-endowment",
+      "hash": "023a5f60aeec",
+      "answers": [
+        {
+          "id": "far-not-for-profit-accounting.donor-vs-board-endowment.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Both kinds of fund look the same from outside: money kept invested so that the return can support the organization year after year. The class of net assets asks a different question, which is who decided that it must be kept.\n\n**A donor decided.** The NFP accepted the gift on terms that it cannot change by itself. The gift is restricted for good. The return is restricted for a time, because it belongs to the same fund. It becomes free only when the board appropriates an amount and the NFP meets any purpose that the donor set. Until then, gains and losses alike are reported with donor restrictions.\n\n**The board decided.** The money had no restriction when it came in, and setting it aside added none. The board that made the rule can undo it at the next meeting. So the principal, the return, and any losses are all without donor restrictions. This fund is often called a **quasi-endowment**.\n\n**What follows for spending.** Taking money from the donor's fund shows up as net assets released from restrictions. Taking it from the board's fund shows up nowhere in the statement of activities but in the expense that it pays for.\n\n**One rare mix.** A board may put donor-restricted gifts that it cannot spend soon into its own fund. Those gifts keep the donor's restriction. The label on the fund never removes it.",
+          "followups": [
+            "Can a board-designated endowment be underwater?",
+            "How does the note show the two kinds?",
+            "Is board-designated money available for general expenditures?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-not-for-profit-accounting.donor-vs-board-endowment.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar University has two endowments invested together: $600,000 from a donor, for library books, and $400,000 that the board set aside from its own surplus. In Year 1, both earn 5%.\n\n- **Donor's fund:** $600,000 × 5% = $30,000 of return **with** donor restrictions.\n- **Board's fund:** $400,000 × 5% = $20,000 of return **without** donor restrictions.\n\nThe board then takes $12,000 from each fund, and the university spends all of it on library books.\n\n- From the donor's fund, $12,000 is appropriated and has met the purpose, so **$12,000 is released**.\n- From the board's fund, nothing is released, because the $12,000 was never restricted.\n\nThe book costs, $24,000, are in the without donor restrictions column either way.\n\nNow change one fact: the investments lose 5%. The donor's fund reports a $30,000 loss with donor restrictions, and the board's fund a $20,000 loss without. A loss follows the fund just as a gain does, and neither class makes up the other's.",
+          "followups": [
+            "What are the two funds worth after the spending?",
+            "What if the donor had named no purpose?",
+            "How is the return shown net of expenses?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-not-for-profit-accounting.donor-vs-board-endowment.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A reader wants to know how much an NFP could use tomorrow if it had to. The split between a donor's fund and a board's fund is a large part of the answer.\n\nSuppose Grizzly Wildlife Fund has a $1,000,000 board-designated endowment, and a new treasurer reports it and its return with donor restrictions, because it is \"the endowment.\" The class without donor restrictions is $1,000,000 too low. After a wildfire, the fund needs $300,000 at once. Its managers read the statements, conclude that nearly everything is tied up by donors, and borrow the money at a high rate. The board could have used its own fund after a single vote.\n\nThe opposite mistake is worse. Suppose the return on a donor's endowment is reported as free money. The managers spend it on the wildfire. The donor's fund was for training rangers, and its return had not been appropriated for anything. The fund has now broken the terms of the gift and perhaps state law, and it has to put the money back.\n\nOne mistake costs interest, and the other costs trust. Both begin with the same question left unasked: who said that this money must be kept?",
+          "followups": [
+            "What do the notes say about board designations?",
+            "Does the liquidity note count board-designated funds?",
+            "How is a quasi-endowment created?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-accounting.donor-vs-board-endowment.card-detail": 1,
+        "far-not-for-profit-accounting.donor-vs-board-endowment.card-example": 1,
+        "far-not-for-profit-accounting.donor-vs-board-endowment.card-matters": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-accounting.underwater-recovery",
+      "hash": "69875390f9c8",
+      "answers": [
+        {
+          "id": "far-not-for-profit-accounting.underwater-recovery.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A fund that is worth less than its original gift has a hole in it, and it is natural to ask who pays to fill the hole. Under U.S. GAAP today, nobody does.\n\n**When the fund fell,** the loss was reported in net assets with donor restrictions, all of it. The NFP did not move any of its own net assets over to cover the shortfall. The class simply became smaller, like the fund.\n\n**When the fund rises,** there is nothing to pay back, since no other class ever helped. So the return is not split at the level of the original gift. The first dollars bring the fund up to the gift, the next ones take it above, and all of them came from the donor's money.\n\n**When it can leave.** The part above the gift is return like any other. The board may appropriate it, and it is released then, once any purpose of the donor's is met.\n\n**The old rule** worked differently, and older study materials may still describe it. It charged a shortfall to the unrestricted class, so the first part of a recovery was credited there. A wrong choice in a question can be built on that rule: it splits the return into two classes at the original gift.\n\nOnce the fund is worth at least the original gift, or the level that the donor or the law requires, it is no longer underwater, and it leaves that part of the notes.",
+          "followups": [
+            "How is the loss reported when a fund falls?",
+            "What if only part of the shortfall is recovered?",
+            "When can the board appropriate the return?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-not-for-profit-accounting.underwater-recovery.card-example.v1",
+          "preset": "card-example",
+          "text": "A donor gave Grizzly Wildlife Fund $200,000 as a permanent endowment. At the end of Year 2, it is worth $180,000, so it is $20,000 underwater. In Year 3, it earns a net return of $35,000, and the board appropriates nothing.\n\n1. **New fair value:** $180,000 + $35,000 = $215,000.\n2. **Class of the return:** all $35,000 is with donor restrictions. That covers the $20,000 that refills the fund and the $15,000 above the gift.\n3. **Other class:** no change.\n4. **Underwater?** No longer, since $215,000 is more than $200,000.\n\nNow change one fact: during Year 3, the board also appropriates $10,000, and the donor named no purpose for the return. The return is still $35,000 with donor restrictions. The appropriation then releases $10,000 to the class without donor restrictions, so the restricted class rises by $25,000, and the fund ends the year at $205,000. The release comes from the board's decision, not from the recovery.",
+          "followups": [
+            "What if the return had been only $12,000?",
+            "What if the donor's purpose had not been met?",
+            "What did the notes say at the end of Year 2?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-not-for-profit-accounting.underwater-recovery.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The rule keeps the ups and downs of a donor's fund out of the money that the NFP runs on.\n\nSuppose Koala College has a donor's endowment that is $100,000 underwater. The next year, the markets rise, and the fund earns $150,000. The controller credits the first $100,000 to net assets without donor restrictions, as the old rule did. The college now seems to have $100,000 more to spend on anything. The president announces a new sports program. But the $100,000 is inside the donor's investment account. The board has not appropriated it, and the donor gave the fund for nursing scholarships. The program has no money behind it, and the college finds out when the first bills come.\n\nThe class with donor restrictions is wrong as well. It would show $100,000 less than the fund holds, so the donor's yearly report and the college's statements would disagree.\n\nWhen the loss and the recovery stay in one class, that class always equals the donor's fund, plus whatever other restricted gifts there are. The other class shows what the college has earned and been given for its own use, whatever the markets did.",
+          "followups": [
+            "How is a loss on a board-designated endowment reported?",
+            "How are gains on other investments classified?",
+            "What do donors see in the endowment note?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-accounting.underwater-recovery.card-detail": 1,
+        "far-not-for-profit-accounting.underwater-recovery.card-example": 1,
+        "far-not-for-profit-accounting.underwater-recovery.card-matters": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-accounting.spending-while-underwater",
+      "hash": "142b869a5e50",
+      "answers": [
+        {
+          "id": "far-not-for-profit-accounting.spending-while-underwater.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Many people assume that a permanent endowment has a floor, and that spending stops when the fund falls through it. An older uniform law came close to that rule. The present one, the Uniform Prudent Management of Institutional Funds Act (UPMIFA), does not have a floor. It asks what a careful board would do.\n\n**What the board weighs.** How long the fund should last, its purpose and the organization's, the economy, inflation, the return it expects, the organization's other resources, and its investment policy. A fund slightly under its gift, with good prospects, may bear normal spending. A fund far under it may call for less, or for a pause.\n\n**What limits the board.** The gift agreement comes first. A donor who wrote that the original gift may never be spent into has set a floor for that fund. A state may also have its own version of the act. And a board may adopt a stricter policy than the law requires.\n\n**What GAAP adds.** Accounting rules do not say whether to spend. They say how to report it. The appropriation is released from restrictions in the usual way, and it makes the shortfall bigger. The notes then give the policy, any spending under it that year, and the size of the shortfall.\n\nSo \"underwater\" describes a fund's value, and \"restricted\" describes its use. Neither word means \"frozen.\"",
+          "followups": [
+            "What amounts are disclosed for underwater funds?",
+            "What spending rates do boards choose?",
+            "Does trust law treat spending differently?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-not-for-profit-accounting.spending-while-underwater.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala College holds a donor's permanent endowment for nursing scholarships. The original gift was $300,000, and the fund is now worth $285,000. The gift agreement says nothing about spending when the fund is low, and the state follows UPMIFA.\n\nThe board expects the investments to return about 6% a year, or $17,100, and the college has few other funds for nursing students. It judges that $9,000 is prudent, less than its usual $13,500. The college awards the $9,000.\n\n- **Release:** $9,000 has been appropriated and has met the donor's purpose, so it is released from restrictions.\n- **Fund:** $285,000 - $9,000 = $276,000.\n- **Notes:** the fund is $24,000 underwater, and the college describes its policy and the $9,000 that it appropriated.\n\nNow change one fact: the gift agreement forbids spending while the fund is worth less than $300,000. The donor's rule comes before the board's judgment. The board appropriates nothing, and the scholarships have to be paid for in another way.",
+          "followups": [
+            "What if the board had chosen to spend $13,500?",
+            "What if the fund returns 6% next year?",
+            "Could the board use a quasi-endowment instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-not-for-profit-accounting.spending-while-underwater.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A board with an underwater fund has to choose between two groups: the people whom the fund helps now, and those whom it should help in thirty years. The law leaves the choice to the board, and the notes let others judge it.\n\nSuppose the treasurer of Bear Valley Hospital believes that spending must stop. The fund pays for a clinic for newborns, and it is 2% below its original gift after a bad quarter. The hospital closes the clinic. A year later, the markets have recovered, the nurses have found other jobs, and the clinic takes two more years to reopen. No law had asked for that.\n\nNow suppose the opposite. The board goes on spending its usual amount from a fund that is 40% below the gift, and never discusses it. Each payment takes a larger bite of what is left, and the fund may never recover.\n\nThe required note works against both. The hospital has to state its policy and what it did, so the board must have a policy to begin with. A donor who reads it can see whether the fund is being used, protected, or used up, and can ask about it in time.",
+          "followups": [
+            "What does the act ask a board to weigh?",
+            "How is the shortfall shown in the statements?",
+            "What if the gift agreement sets a floor?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-accounting.spending-while-underwater.card-detail": 1,
+        "far-not-for-profit-accounting.spending-while-underwater.card-example": 1,
+        "far-not-for-profit-accounting.spending-while-underwater.card-matters": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-accounting.underwater-note-amounts",
+      "hash": "4ab1710a5e73",
+      "answers": [
+        {
+          "id": "far-not-for-profit-accounting.underwater-note-amounts.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Net assets with donor restrictions are reported as one amount, and a healthy fund in that amount can hide a weak one. The three amounts bring the weak ones into view.\n\n**Fair value** is what the underwater funds are worth at the balance sheet date.\n\n**The amount to be kept** is what they are measured against. It is usually the original gift, with any later gifts to the same fund. It is a different amount if the donor asked for one, such as a gift adjusted for inflation, or if the law requires one.\n\n**The difference** is the shortfall. It is not a liability, and no entry is made for it. The losses behind it are already in net assets with donor restrictions.\n\n**Fund by fund, then in total.** Each fund is tested alone, against its own terms. Only the funds that fail the test are added up. An NFP with fifty endowments and two weak ones gives three totals for the two.\n\n**Why a board's fund is left out.** Underwater means below a level that someone outside the board requires. A board-designated endowment has no such level, so a drop in its value is only a drop in its value.\n\nThe amounts come with words: the NFP's policy on spending from underwater funds, and what it did under that policy during the year. The amounts say how deep the shortfall is, and the words say what is being done about it.",
+          "followups": [
+            "What else is in the endowment note?",
+            "How is a loss on an endowment recorded?",
+            "What happens in the notes once a fund recovers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-not-for-profit-accounting.underwater-note-amounts.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Valley Hospital has three endowments from donors at December 31, Year 1:\n\n| Fund | Original gift | Fair value |\n|---|---:|---:|\n| Nursing | $100,000 | $90,000 |\n| Research | 250,000 | 235,000 |\n| Children's care | 400,000 | 430,000 |\n\n1. **Test each fund.** Nursing is $10,000 under its gift, and Research is $15,000 under. Children's care is above its gift.\n2. **Add up the two that are underwater.** Fair value: $90,000 + $235,000 = $325,000. Original gifts: $100,000 + $250,000 = $350,000.\n3. **Give the difference:** $25,000.\n\nThe $30,000 excess in the Children's care fund does not offset anything, although the three funds together are worth more than the three gifts.\n\nNow change one fact: the Children's care fund is worth $392,000. It is $8,000 underwater, so it joins the others. The note gives a fair value of $717,000, original gifts of $750,000, and a difference of $33,000.",
+          "followups": [
+            "What if one donor required more than the gift?",
+            "What does the hospital say about its spending policy?",
+            "Which class holds the $25,000 of losses?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-not-for-profit-accounting.underwater-note-amounts.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Endowments are promises made to many different donors, and an average keeps none of them. The note has to show the funds that are in trouble, even in a good year.\n\nSuppose Polar University has forty endowments, worth $20,000,000 against gifts of $18,000,000. Someone in the finance office compares the totals and concludes that nothing is underwater, so the note says nothing. In fact, three funds that were given just before a fall in the market are $400,000 short. The board keeps on spending from them at the usual rate, because nobody has told it otherwise. Five years later, one of the three can no longer pay for the professor whose salary it was given to support, and the donor's family learns of the problem from the newspaper.\n\nWith the note done properly, the $400,000 would have been in front of the board in the first year. It could have lowered the spending from those three funds and left the other thirty-seven alone.\n\nCounting a board-designated fund would mislead as well. Its decline would make the shortfall look larger, though no donor's promise is at stake and the board can use that money as it likes.",
+          "followups": [
+            "How do the statements show all endowment funds together?",
+            "Who decides whether to cut spending?",
+            "What is a board-designated endowment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-accounting.underwater-note-amounts.card-detail": 1,
+        "far-not-for-profit-accounting.underwater-note-amounts.card-example": 1,
+        "far-not-for-profit-accounting.underwater-note-amounts.card-matters": 1
       }
     },
     {

@@ -853,7 +853,7 @@ Three short cases, one for each answer in the title. Each takes one slide.
 - Figures: about $151 million, added up from the fourth quarter of 2021 through the third quarter of 2024.
 - Quote, exact: "the design of the controls did not consider the potential for employee circumvention of these controls"
 - For the slide's source line: Macy's, Inc., Form 8-K, December 11, 2024
-- Careful: the company's own words, not a court's or a regulator's. It said that no past period was materially misstated, and that cash, inventories, and payments to vendors were not affected. So a material weakness does not need a material misstatement, which is worth a line. Say "one employee, who no longer works there"; name nobody. FAR 13.2 uses Macy's for the correction of the error: keep this to the control.
+- Careful: the company's own words, not a court's or a regulator's. It said that no past period was materially misstated, and that cash, inventories, and payments to vendors were not affected. So a material weakness does not need a material misstatement, which is worth a line. Say "one employee, who no longer works there"; name nobody. FAR 13.3 uses Macy's for the correction of the error: keep this to the control.
 - Source: https://www.sec.gov/Archives/edgar/data/794367/000162828024050691/n-20241211.htm (opened, yes)
 - Source, the press release: https://www.sec.gov/Archives/edgar/data/794367/000162828024050691/m-20241211xexx991.htm (opened, yes)
 
@@ -964,7 +964,7 @@ Use the syrup for the count, and the standard costs only if the video spends tim
 - Figures: over 1.1 million clients; over 42 million workers in over 140 countries and territories; one in six U.S. workers; $3.5 trillion.
 - Quote, exact: "we pay one in six workers and moved $3.5 trillion in fiscal year 2026"
 - For the slide's source line: ADP, Form 10-K for the year ended June 30, 2026
-- Careful: the 10-K gives the size and does not talk about a SOC 1 report, so do not source that to it. FAR 10.6 uses ADP for contract costs: a different fact.
+- Careful: the 10-K gives the size and does not talk about a SOC 1 report, so do not source that to it. FAR 10.9 uses ADP for contract costs: a different fact.
 - Source: https://s205.q4cdn.com/887941133/files/content_files/Q4-FY26-Form-10K.pdf (opened, yes)
 
 ### Amazon's cloud publishes its calendar (logo: aws)
@@ -1706,7 +1706,7 @@ Livent, the theater company whose bills were "literally erased" from its books, 
 - Figures: $17,190 million at December 31, 2025, $14,032 million a year before. The two assumptions, in the auditor's words: "the frequency and average cost of claims".
 - Quote, exact: "a high degree of auditor judgment, subjectivity, and effort"
 - For the slide's source line: Ford Motor Company, Form 10-K for 2025, report of the independent auditor
-- Careful: the critical audit matter is about the part for the United States, which is most but not all of the $17,190 million: say "most of it is in the United States" or leave the split out. The amount is net of what suppliers are expected to pay back, and includes recalls. FAR 7.5 shows this account's rollforward, so do not repeat that table; this is about the audit. Unit 13 teaches what a critical audit matter is (with other companies), so one sentence is enough here. PCAOB standards (AS 2501). Nothing was wrong with it: say so.
+- Careful: the critical audit matter is about the part for the United States, which is most but not all of the $17,190 million: say "most of it is in the United States" or leave the split out. The amount is net of what suppliers are expected to pay back, and includes recalls. FAR 7.6 shows this account's rollforward, so do not repeat that table; this is about the audit. Unit 13 teaches what a critical audit matter is (with other companies), so one sentence is enough here. PCAOB standards (AS 2501). Nothing was wrong with it: say so.
 - Source: https://www.sec.gov/Archives/edgar/data/37996/000003799626000015/f-20251231.htm (opened, in part); the audit report and Note 24 were read in a copy of the same filing, https://pdf.dfcfw.com/pdf/H2_AN202603271820805582_1.pdf (opened, yes; report pages 109 and 110, note page 170)
 
 ### Miller Energy: bought for less than $5 million, worth half a billion (logo: kpmg)
@@ -1771,7 +1771,7 @@ Livent, the theater company whose bills were "literally erased" from its books, 
 - Figures: allowance used 11%; collected about 3%, so about 97% was lost (ours). $7 million x 11% = about $0.8 million (ours), which fits "less than $1 million". At the start of October 2013, about $9.3 million of these claims were over a year old. In the restatement, these accounts (which the SEC's order calls subrogation) came to $48 million before tax.
 - Quote, exact: "which implied a 96 percent recovery rate that was substantially above historical recovery rates for billed receivables" (about other, younger claims, set at about 4% in the fall of 2013)
 - For the slide's source line: SEC order against Hertz, December 31, 2018 (Release No. 33-10601)
-- Careful: Settled without admitting or denying. Don't say "fraud". These are claims for damage, not ordinary customer accounts, and the years are before the current expected-loss rules (CECL): the order cites the older rule on probable losses. The point about rates is the same. The order is about Hertz, not its auditor. Issuer, PCAOB rules. FAR 13.2 uses the same order for the restatement and the $16 million penalty: another fact from the same document, so leave those out here. If only one case fits, McKesson is the better known; Hertz is the better test of a loss rate.
+- Careful: Settled without admitting or denying. Don't say "fraud". These are claims for damage, not ordinary customer accounts, and the years are before the current expected-loss rules (CECL): the order cites the older rule on probable losses. The point about rates is the same. The order is about Hertz, not its auditor. Issuer, PCAOB rules. FAR 13.3 uses the same order for the restatement and the $16 million penalty: another fact from the same document, so leave those out here. If only one case fits, McKesson is the better known; Hertz is the better test of a loss rate.
 - Source: https://www.sec.gov/files/litigation/admin/2018/33-10601.pdf (opened, yes; paragraphs 10 to 17)
 
 Not used: Hasbro and Toys "R" Us (2018). News reports only, not opened at the source, and McKesson does the same job.
@@ -1901,7 +1901,7 @@ One short case at most, before the simulation or in the recap.
 - Figures: about $151 million, from the fourth quarter of 2021 through the third quarter of 2024.
 - Quote, exact: "the design of the controls did not consider the potential for employee circumvention of these controls"
 - For the slide's source line: Macy's, Form 8-K, December 11, 2024
-- Careful: Say "one employee", nothing more. The company said that the entries were made on purpose, and that cash and payments to vendors were not affected. FAR 13.2 tells how Macy's corrected its old statements: here, stay with the control. Macy's is an issuer, so the SEC's and the PCAOB's definitions apply. They match the chapter's.
+- Careful: Say "one employee", nothing more. The company said that the entries were made on purpose, and that cash and payments to vendors were not affected. FAR 13.3 tells how Macy's corrected its old statements: here, stay with the control. Macy's is an issuer, so the SEC's and the PCAOB's definitions apply. They match the chapter's.
 - Source: https://www.sec.gov/Archives/edgar/data/794367/000162828024050691/n-20241211.htm (items 2.02 and 8.01) (opened, yes)
 
 ## 12.8 Telling the client that its controls are weak

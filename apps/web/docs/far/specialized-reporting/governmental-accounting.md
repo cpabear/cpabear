@@ -40,7 +40,7 @@ Take one fire truck. On January 1, Year 1, Bear City pays \$200,000 for it from 
 ```drawing
 # One large year in the fund, or ten small ones government-wide
 text: Columns for each year of the $200,000 fire truck. The General Fund reports a $200,000 expenditure in Year 1 and nothing in later years. The government-wide statements report $20,000 of depreciation expense in Year 1 and in each year through Year 10.
-slide: far/15.7/truck/5
+slide: far/15.10/truck/5
 columns h=420 $
 - (legend) gray Expenditure, General Fund
 - (legend) green Depreciation, government-wide
@@ -107,7 +107,7 @@ The government-wide statements use accrual accounting, which has no availability
 ```drawing
 # In the fund, revenue stops 60 days after year-end
 text: A timeline of the current year and the start of the next. The $4,800,000 collected during the year or within 60 days after year-end is General Fund revenue of the current year. The $150,000 collected 61 to 120 days after year-end is a deferred inflow in the General Fund at year-end.
-slide: far/15.7/tax/3
+slide: far/15.10/tax/3
 timeline 8..17.5 pad=0
 - year gray 8..12 The current year
 - year gray 12..17.5 The next year
@@ -197,7 +197,7 @@ Suppose a court orders Bear City in Year 1 to pay \$900,000 to settle a claim, i
 ```drawing
 # The fund reports only the installment that has come due
 text: Two bars of the $900,000 settlement at the end of Year 1. The General Fund reports a $300,000 expenditure, and the $600,000 due in Years 2 and 3 is left out. Government-wide, the $300,000 paid and the $600,000 still owed, a liability, are both part of the $900,000 expense.
-slide: far/15.7/due/2
+slide: far/15.10/due/2
 stack max=900000 The General Fund, Year 1
 - green 300000 $300,000 ;; Expenditure
 - (hatch) 600000 $600,000 ;; Not reported until it is due
@@ -380,7 +380,7 @@ Grizzly County's printing office prints forms and reports for county departments
 ```drawing
 # The county still buys most of the printing
 text: Ten blocks for the printing office's output. The county's own departments buy 70% of it, seven blocks, and the towns and the school district buy 30%, three blocks. The county is the predominant participant, so the office stays in an internal service fund.
-slide: far/15.8/customers/4
+slide: far/15.11/customers/4
 [left 32]
 image print-shop 1:1 w=420
 [right]
@@ -462,7 +462,7 @@ For an activity that is not in the table, two questions narrow the choice to one
 ```drawing
 # Two questions find the category
 text: Two questions, in order. Does the money belong to others, held in trust or in custody? If so, it goes in a fiduciary fund. Is the activity financed mainly by user charges? If so, it goes in a proprietary fund. If neither, it goes in a governmental fund, and the purpose of the money decides which one.
-slide: far/15.8/kinds/3
+slide: far/15.11/kinds/3
 fork
 - Is the money held for others? ;; In trust, or in custody | Yes > Fiduciary fund
 - Do user charges mainly pay for it? | Yes > Proprietary fund
@@ -474,7 +474,7 @@ San Francisco's [annual report](https://api.sf.gov/documents/71081/CCSF_ACFR_FY2
 ```drawing
 # Four of San Francisco's funds
 text: Four activities of the City and County of San Francisco and the fund that reports each. The airport is an enterprise fund. The shop that maintains the city's vehicles is an internal service fund. State gas taxes for streets are in a special revenue fund. The employees' retirement system is a pension trust fund.
-slide: far/15.8/real
+slide: far/15.11/real
 cards h=230
 - ![plane] The airport ;; Enterprise
 - ![motor-pool] The vehicle shop ;; Internal service
@@ -565,7 +565,7 @@ San Francisco shows how far apart the two views can be. On June 30, 2026, its Ge
 ```drawing
 # From San Francisco's fund balances to its net position
 text: A running total in billions of dollars at June 30, 2026. Fund balances of all governmental funds are $7.1 billion. Capital assets add $8.3 billion. Long-term liabilities take off $6.5 billion, pensions $1.3 billion, and retirees' health care $2.0 billion. Other items add $0.8 billion. The net position of governmental activities is $6.4 billion.
-slide: far/15.7/gap/2
+slide: far/15.10/gap/2
 bridge h=420 $
 - (start) Fund // balances | 7.1
 - Capital // assets | +8.3

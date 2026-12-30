@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01523",
+  "hash": "f7d302f3e955",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01523.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $64,000 and $35,000. Only the donor's fund has a restricted return, and only the part spent on ranger training has met the donor's purpose.\n\n**$64,000; $35,000.** This is right. The donor's $800,000 earned 8%, or $64,000, which stays with the fund's restriction. The board appropriated $50,000, and $35,000 of that was spent on ranger training, so $35,000 is released.\n\n**$64,000; $50,000.** This stops at the appropriation. That would be enough if the donor had named no purpose. Here the return is for ranger training, so the $15,000 that has been appropriated and not spent stays with donor restrictions.\n\n**$64,000; $64,000.** This treats the return as released as soon as it is earned. The return first belongs to the donor's fund. It leaves only as the board appropriates it and Grizzly spends it on the donor's purpose, and $14,000 of it has not even had the first step.\n\n**$84,000; $35,000.** This puts the return of both funds in the restricted class: 8% of $1,050,000. The two are invested alike, which makes it tempting to treat them alike. But the $250,000 was unrestricted cash, and setting it aside was the board's own decision, which the board can undo. Only a donor or the law can restrict resources, so that fund's $20,000 return is without donor restrictions.\n\nThe training itself, $35,000, is an expense without donor restrictions, and the release covers it.",
+      "followups": [
+        "What if the board had appropriated from its own fund?",
+        "What are the balances of the two funds at year-end?",
+        "When will the other $15,000 be released?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01523.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the return on an endowment is classified when an NFP has two kinds.\n\n**A donor's endowment** is money that a donor requires the NFP to keep. Its return belongs to the fund, so it is with donor restrictions at first. It is released after two steps: the board appropriates an amount for spending, and the NFP meets the purpose that the donor gave the return, if there is one.\n\n**A board-designated endowment** is the NFP's own money, which the board has decided to keep invested. It is often called a quasi-endowment. The board can change its mind at any time, so the fund and its return are without donor restrictions from the start. Money that is not restricted needs no release, so spending from this fund never appears on that line.\n\nThe investments do not decide the class. Both funds may own the same securities and earn the same 8%. What decides is who set the limit: a donor, or the board.\n\nFor Grizzly, the donor's fund brings $64,000 with donor restrictions, and the board's fund $20,000 without. The release is the smaller of what was appropriated and what met the purpose. Of the $50,000 appropriated, $35,000 went to ranger training, so $35,000 is released and $15,000 waits.\n\nSee [A Donor's Endowment Beside the Board's](/textbook/far/specialized-reporting/not-for-profit-accounting#a-donors-endowment-beside-the-boards).",
+      "followups": [
+        "How is each fund shown in the notes?",
+        "What if the donor's fund had lost 8%?",
+        "Can a board designation ever restrict net assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01523.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the funds.** The $800,000 came from a donor, who requires it to be kept: with donor restrictions. The $250,000 is unrestricted cash that the board set aside: without donor restrictions.\n2. **Compute the restricted return.** $800,000 × 8% = **$64,000**. The board's fund earns $250,000 × 8% = $20,000, which is reported in the other column.\n3. **Test the appropriation.** The board appropriated $50,000 of the donor's return.\n4. **Test the purpose.** The return is for ranger training, and $35,000 was spent on it. Only that part has passed both tests, so the release is **$35,000**.\n5. **Check the donor's fund and its unspent return.** $800,000 + $64,000 - $35,000 = $829,000 stays with donor restrictions.\n\nThe easy slip is to release the full $50,000. Look for a purpose before you stop at the board's vote.",
+      "followups": [
+        "What if the donor had named no purpose?",
+        "What if Grizzly spent $60,000 on ranger training?",
+        "What is the total change in net assets for Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01523.mcq-explain-choices": 1,
+    "MCQ-FAR-01523.mcq-concept": 1,
+    "MCQ-FAR-01523.mcq-steps": 1
+  }
+}

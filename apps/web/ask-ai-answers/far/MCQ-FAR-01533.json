@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01533",
+  "hash": "5f39d94a3a6c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01533.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,000: the whole loan started at $250,000, grew by the $120,000 borrowed, and ended at $320,000, so $50,000 was repaid.\n\n**$40,000.** This assumes that Bear repaid just the current portion that it owed at January 1. That amount is what was due within the year, not proof of what was paid. If Bear had repaid only $40,000, the loan would have ended at $330,000.\n\n**$50,000.** This is the answer: $250,000 + $120,000 - $320,000. Bear paid the $40,000 that was due and $10,000 more.\n\n**$65,000.** This works with the long-term portion alone: $210,000 + $120,000 - $265,000. That line did lose $65,000, but it lost it to the current portion, not to the bank. As principal comes to be due within a year, it moves from one line of the balance sheet to the other, and the move uses no cash.\n\n**$70,000.** This is how much the loan grew, $320,000 - $250,000. It nets the borrowing against the repayments: $120,000 - $50,000. Cash flows are reported gross, so Bear shows both amounts, and the question asks for the repayments.\n\nThe interest is paid monthly and is an operating outflow. It does not go through the loan's balance, so it is not part of the $50,000.",
+      "followups": [
+        "When may borrowings and repayments be shown net?",
+        "What if the loan had been issued at a discount?",
+        "Why does the balance sheet split the loan at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01533.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to find debt repaid when the balance sheet splits one loan over two lines. The current portion is the principal due within a year, and the long-term portion is the rest. The split tells readers when the money is due. It does not make two loans.\n\nEvery year, part of the long-term portion comes due within the next year and is moved to the current line. That entry reduces one line and increases the other by the same amount, with no cash. If you work with the long-term line alone, the move looks like a payment.\n\nSo add the two lines first. Then the loan is one account: opening balance, plus new borrowing, less repayments, equals closing balance. For Bear, $250,000 + $120,000 - repayments = $320,000, and the repayments are $50,000.\n\nTwo things can disturb this. Anything that changes the balance without cash has to go into the account first, such as amortization of a discount or debt converted into stock. Bear's loan has none. And the result is reported gross: $120,000 in and $50,000 out, on separate financing lines. Netting them is allowed only for debt with quick turnover, large amounts, and original maturities of three months or less. See [Dividends and Debt](/textbook/far/financial-statement-presentation/statement-of-cash-flows#dividends-and-debt).",
+      "followups": [
+        "How does debt converted into stock change the account?",
+        "Is principal on a mortgage to the seller financing too?",
+        "What does the current portion mean for liquidity ratios?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01533.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Add the two portions at January 1.** $40,000 + $210,000 = $250,000.\n2. **Add the two portions at December 31.** $55,000 + $265,000 = $320,000.\n3. **Add the new borrowing to the opening balance.** $250,000 + $120,000 = $370,000. The loan would have ended there if Bear had repaid nothing.\n4. **Solve for the repayments.** It ended at $320,000, so Bear repaid $370,000 - $320,000 = $50,000.\n\nFinancing activities show an inflow of $120,000 and an outflow of $50,000.\n\nYou can check the long-term line too. It lost $65,000 to the current portion ($210,000 + $120,000 - $265,000). The current portion started at $40,000, gained that $65,000, and ended at $55,000, so $50,000 was paid.\n\nThe slip that this question invites is to stop at $65,000, because the long-term line looks like the whole loan.",
+      "followups": [
+        "What if Bear had borrowed nothing during Year 2?",
+        "Where would $18,000 of interest paid go?",
+        "What if the current portion had not changed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01533.mcq-explain-choices": 1,
+    "MCQ-FAR-01533.mcq-concept": 1,
+    "MCQ-FAR-01533.mcq-steps": 1
+  }
+}

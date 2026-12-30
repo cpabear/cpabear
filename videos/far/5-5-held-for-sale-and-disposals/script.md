@@ -335,4 +335,4 @@ Here it is on one screen, [ti1] step by step. [p1] An asset is held for sale whe
 
 ## Where to go next (outro)
 
-So when an asset is on its way out, ask what it'll bring in. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll work through a simulation, where the list of fixed assets doesn't match the ledger. [date] See you there.
+So when an asset is on its way out, ask what it'll bring in. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, a whole plant is impaired, not just one machine, and we'll share the loss over its long-lived assets. [date] See you there.

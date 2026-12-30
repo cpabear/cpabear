@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01610",
+  "hash": "0ea6764ff6e4",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01610.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $13,000, because both receivables and contract assets can go uncollected, while contract liabilities cannot.\n\n**$8,000.** This is 2% × $400,000. An allowance is usually pictured beside accounts receivable, so stopping there is natural. But Panda has also done $250,000 of work that customers will have to pay for once a condition is met. Those customers can run into trouble too.\n\n**$10,000.** This nets the contract liabilities first: ($400,000 + $250,000 - $150,000) × 2%. It assumes that customers who paid in advance will make up for customers who do not pay. They are different contracts, since one contract has a single net balance, so the $150,000 protects Panda from nothing.\n\n**$13,000.** This is the answer: 2% × ($400,000 + $250,000). Panda has performed for both amounts and is waiting for its money.\n\n**$16,000.** This applies 2% to $800,000, the sum of all three. A contract liability is work that Panda owes. The customer has already paid, or its payment is already in receivables, so there is nothing left to lose on it.\n\nThe single 2% keeps the arithmetic simple. In practice, Panda could use a different rate for contract assets, which are often collected later than receivables.",
+      "followups": [
+        "What entry records the $13,000 allowance?",
+        "Is the contract asset's other risk part of the allowance?",
+        "What if a contract asset becomes a receivable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01610.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which balances from customer contracts carry credit risk.\n\nThe rules on expected credit losses ask a company to estimate, from the first day it holds an asset, how much of the amount owed to it will not be collected. They cover amounts that arise from revenue, whether or not the right to payment is already unconditional.\n\n- **Receivables** are covered. The customer owes the money and may fail to pay.\n- **Contract assets** are covered too. The company has performed and expects payment once a condition is met. When that day comes, the customer may be unable to pay, just as with a receivable.\n- **Contract liabilities** are not. They arise because the customer paid, or had to pay, before the company performed. The company owes the work.\n\nKeep a contract asset's two risks apart. The allowance is for the **credit** risk, that the customer cannot pay. The risk that the company fails to meet the condition is about its own performance, and it affects the revenue the company can recognize.\n\nKeep credit losses apart from price changes as well. If the company decides to accept less, the price falls and revenue is lower. If the customer cannot pay, the loss is an expense.\n\nPanda applies its 2% to $650,000 and leaves out the $150,000 it owes. See [Contract Balances on the Balance Sheet and in the Notes](/textbook/far/special-topics-and-transactions/revenue-recognition#contract-balances-on-the-balance-sheet-and-in-the-notes).",
+      "followups": [
+        "How is a price concession different from a credit loss?",
+        "When is the allowance first recorded?",
+        "What do the notes disclose about contract balances?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01610.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Take each balance and ask who owes whom.** Accounts receivable, $400,000: customers owe Panda. Contract assets, $250,000: customers will owe Panda when a condition is met. Contract liabilities, $150,000: Panda owes customers.\n2. **Keep the balances that a customer could fail to pay.** $400,000 + $250,000 = $650,000.\n3. **Apply the rate.** 2% × $650,000 = $13,000.\n4. **Check by parts.** Receivables: 2% × $400,000 = $8,000. Contract assets: 2% × $250,000 = $5,000. Together, $13,000.\n\nThe slip to avoid is applying the rate to receivables alone because the word \"allowance\" brings them to mind. That gives $8,000 and leaves $250,000 of assets with no allowance at all.",
+      "followups": [
+        "What if the rate for contract assets were 3%?",
+        "What if last year's allowance was $9,000?",
+        "Where does the credit loss appear in net income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01610.mcq-explain-choices": 1,
+    "MCQ-FAR-01610.mcq-concept": 1,
+    "MCQ-FAR-01610.mcq-steps": 1
+  }
+}

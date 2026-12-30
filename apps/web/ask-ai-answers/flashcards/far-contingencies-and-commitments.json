@@ -626,6 +626,53 @@
       }
     },
     {
+      "question": "far-contingencies-and-commitments.filed-and-unfiled-claims",
+      "hash": "afd01696b078",
+      "answers": [
+        {
+          "id": "far-contingencies-and-commitments.filed-and-unfiled-claims.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A claim is a piece of paper. A loss is what an event has already cost the company. The accounting follows the loss, so the paper is only evidence.\n\n**A filed lawsuit** settles one question: somebody has claimed. It says nothing about who will win or how much will be paid. The company still asks whether the loss is probable and can be estimated. If the loss is only reasonably possible, the suit goes in the notes. If it is remote, it generally goes nowhere.\n\n**A claim that nobody has made** needs one more question at the front: is it probable that someone will make it? If the answer is no, the company stops, and neither accrues nor discloses, even when such a claim would probably succeed. If the answer is yes, it judges the outcome like any other suit.\n\n**What this leads to.** One event can put several matters into different places. A product fault may bring a filed suit that counsel expects to win and a group of customers who have not written yet but surely will. The second may be the only liability.\n\nThe two mistakes run in opposite directions. One is to accrue every filed suit because it looks official. The other is to ignore a likely claim because no letter has come. For both, ask the same thing: what does the company expect to lose because of something that has already happened?",
+          "followups": [
+            "What if counsel cannot say how likely a claim is?",
+            "Is an unlikely claim ever mentioned in the notes?",
+            "What evidence shows that a claim is probable?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-contingencies-and-commitments.filed-and-unfiled-claims.card-example.v1",
+          "preset": "card-example",
+          "text": "A batch of Cub Entertainment's snow globes cracks during December, Year 1. By year-end, two matters are open.\n\n1. **A shop has sued for $40,000.** Counsel thinks a loss is reasonably possible but not probable. Cub discloses the suit and accrues nothing.\n2. **A hotel has not complained yet.** Its lobby floor was ruined, and counsel considers it probable that it will claim and win $25,000. A claim is probable and so is the loss, so Cub accrues **$25,000**.\n\n```journal\nDec 31, Year 1\nDr. Loss from product defects[lo] 25,000\nCr. Estimated liability for product defects[l] 25,000\n```\n\nThe only amount on the balance sheet belongs to the customer who has not said a word.\n\n**Change one fact.** The hotel is closing, and counsel now thinks that it will not bother to claim. Assertion is no longer probable, so Cub accrues nothing and discloses nothing about the hotel, although a claim would still succeed. The shop's suit stays in the notes either way.",
+          "followups": [
+            "What if the shop's suit settles in January for $30,000?",
+            "What if the hotel's loss were between $10,000 and $25,000?",
+            "Would Cub accrue its cost of replacing unsold globes?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-contingencies-and-commitments.filed-and-unfiled-claims.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If only filed claims counted, a company could keep bad news off its books by keeping quiet about it.\n\nSuppose Sloth Security learns in November that a faulty lock let thieves into 200 homes. It expects claims of about $600,000. No homeowner knows yet that the lock was to blame, so the controller waits for letters and records nothing.\n\n- **Year 1** reports a profit that is $600,000 too high, with no word in the notes.\n- **January** brings a loan. The bank reads the Year 1 statements and lends on the strength of them.\n- **March** brings the letters, all 200 of them. Sloth breaks a promise to the bank about its debt within weeks of signing it.\n\nThe bank asks when Sloth knew. The answer, November, is the harm: the statements left out a loss that management could already see.\n\nAccruing every filed suit does damage too. A company with many weak cases against it would report liabilities that it never expects to pay, and readers could not tell those from the real ones. Judging likelihood each time keeps the balance sheet close to what the company will actually lose.",
+          "followups": [
+            "How do auditors look for claims nobody has made?",
+            "What must a company ask its lawyers at year-end?",
+            "When does a product recall create a liability?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-contingencies-and-commitments.filed-and-unfiled-claims.card-detail": 1,
+        "far-contingencies-and-commitments.filed-and-unfiled-claims.card-example": 1,
+        "far-contingencies-and-commitments.filed-and-unfiled-claims.card-matters": 1
+      }
+    },
+    {
       "question": "far-contingencies-and-commitments.insurance-recovery-gross",
       "hash": "c660482727cc",
       "answers": [
@@ -719,6 +766,100 @@
         "far-contingencies-and-commitments.recovery-recognition.card-example": 2,
         "far-contingencies-and-commitments.recovery-recognition.card-matters": 3,
         "far-contingencies-and-commitments.recovery-recognition.card-detail": 1
+      }
+    },
+    {
+      "question": "far-contingencies-and-commitments.recovery-in-dispute",
+      "hash": "3065d5219f8c",
+      "answers": [
+        {
+          "id": "far-contingencies-and-commitments.recovery-in-dispute.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An asset is something the company can expect to get. When the other side says \"we do not owe you,\" that expectation needs more than hope behind it. So the rule starts from a presumption: a disputed recovery is not probable.\n\n**What counts as a dispute.** The insurer denies the claim, says that the policy does not cover it, or is being sued for it. The same goes for a supplier, an earlier owner of a site, or another company that caused part of the damage. The rule is about any recovery, not only insurance.\n\n**What can overcome the presumption.** Strong evidence, such as a clear policy and earlier cases with the same wording that went the policyholder's way. Management's own confidence is not evidence. The other side must also be able to pay.\n\n**What it leaves unchanged.** The loss. It is measured on its own and reported in full, however unfair the insurer's refusal seems.\n\n**What happens later.** If the insurer accepts the claim in a later year, the recovery is recognized then, up to the loss that was recognized. The first year is not restated, because the acceptance is new information.\n\nThis is easy to confuse with a gain contingency, which waits until it is realized. A recovery of a recorded loss has a lower bar. It needs only to be probable, so it can be recorded before the cash comes. A dispute is what usually keeps it from getting that far.",
+          "followups": [
+            "What should the notes say about a disputed recovery?",
+            "What if the insurer accepts part of the claim?",
+            "Why does a gain contingency have a higher bar?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-contingencies-and-commitments.recovery-in-dispute.card-example.v1",
+          "preset": "card-example",
+          "text": "A pipe bursts at Koala Co. in Year 1, and a tenant's claim against Koala is a probable loss of $80,000. Koala's insurer writes that the policy excludes water damage. Koala disagrees and sues.\n\n1. **The loss.** Probable and estimated: accrue $80,000.\n2. **The recovery.** The claim against the insurer is in court, so the recovery is presumed not to be probable. Koala's lawyer thinks the case is about even, which is not strong evidence. No receivable.\n3. **The result.** An $80,000 liability, no asset, and an $80,000 loss in Year 1.\n\n**Change one fact.** Before Koala issues its Year 1 statements, the insurer gives in and agrees in writing to pay $70,000. The pipe burst in Year 1, so the letter is evidence about a loss that existed at year-end. The recovery is now probable:\n\n```journal\nDec 31, Year 1\nDr. Insurance receivable[a] 70,000\nCr. Loss from water damage[lo] 70,000\n```\n\nThe liability stays at $80,000, and the net loss falls to $10,000.",
+          "followups": [
+            "What if the insurer gave in after the statements were issued?",
+            "What happens to Koala's fees for suing the insurer?",
+            "What if the insurer agreed to pay $95,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-contingencies-and-commitments.recovery-in-dispute.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The moment when a recovery is in dispute is also the moment when a company most wants to record it. The loss is fresh, and an asset beside it would make the year look better.\n\nSuppose Panda Industries has a $2,000,000 loss, and its insurer refuses to pay. Panda's managers are certain that they are right, so they record a $2,000,000 receivable and report no net loss. Their bonuses depend on income, and they are paid.\n\nA year later, the court sides with the insurer. Panda writes off the receivable. Three things have gone wrong:\n\n- Year 1's income was $2,000,000 too high, and the loss landed in Year 2, which did nothing to cause it.\n- Anyone who bought Panda's shares in between paid for an asset that was never there.\n- The bonuses were paid out of a profit that did not exist.\n\nThe presumption takes the decision away from the people who are hoping. It asks for evidence that an outsider would accept.\n\nThe caution has a price. If Panda wins, Year 1 will have looked worse than things turned out. But good news that comes late does less harm than a loss that does, and the notes can tell readers about the dispute in the meantime.",
+          "followups": [
+            "What kind of evidence would an auditor accept?",
+            "How would a write-off of the receivable be recorded?",
+            "Why are losses recorded sooner than recoveries?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-contingencies-and-commitments.recovery-in-dispute.card-detail": 1,
+        "far-contingencies-and-commitments.recovery-in-dispute.card-example": 1,
+        "far-contingencies-and-commitments.recovery-in-dispute.card-matters": 1
+      }
+    },
+    {
+      "question": "far-contingencies-and-commitments.recovery-year",
+      "hash": "e92ffe352234",
+      "answers": [
+        {
+          "id": "far-contingencies-and-commitments.recovery-year.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Three dates compete here: the year of the loss, the year of the agreement, and the year of the cash. The agreement wins, because the test for a recovery is whether it is **probable**, and that is the day it became so.\n\n**Why not the year of the loss?** The rule does not pair a recovery with its loss. Each is judged on its own evidence. In Year 1 the loss was probable, but nothing yet showed that the insurer would pay.\n\n**Why not the year of the cash?** Waiting for cash is the test for a gain, which has to be realized. A recovery only gives back a loss that is already on the books, so it needs less. A written agreement from an insurer that can pay is enough.\n\n**How much.** Up to the loss recognized. If the insurer agrees to pay more than that, the extra is a gain contingency, and it waits.\n\n**When Year 1 would change.** The agreement might come early in Year 2, before the Year 1 statements are issued. Then it is evidence about a claim that existed at year-end, and the recovery can go into Year 1. That is why the card says \"late in Year 2.\" Once the statements are out, the agreement is news for the year in which it arrives, and Year 1 is not restated.\n\nSo a company can show a large loss one year and a large credit the next, for one event, with both years right.",
+          "followups": [
+            "What if the insurer agrees but is nearly bankrupt?",
+            "Which line of the income statement shows the recovery?",
+            "What if the insurer agrees to only part of the claim?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-contingencies-and-commitments.recovery-year.card-example.v1",
+          "preset": "card-example",
+          "text": "A crane belonging to Kodiak Corp. damages a bridge in June, Year 1. Kodiak accrues a $300,000 loss. Its insurer spends a year studying the claim.\n\n1. **Year 1.** The insurer has not answered, and nothing shows that a payment is probable. Kodiak reports the full $300,000 loss.\n2. **October, Year 2.** The insurer accepts the claim in writing for $220,000. The recovery is probable, and it is below the $300,000 loss:\n\n```journal\nOct, Year 2\nDr. Insurance receivable[a] 220,000\nCr. Loss from property damage[lo] 220,000\n```\n\n3. **February, Year 3.** The cash arrives. Kodiak debits cash and credits the receivable for $220,000, with no effect on income.\n\n**Change one fact.** The insurer accepts the claim on February 1, Year 2, and Kodiak issues its Year 1 statements on March 10. The acceptance is evidence about a claim that existed at December 31, so the receivable goes into the Year 1 statements. Year 1's net loss is then $80,000, and Year 2 shows nothing.",
+          "followups": [
+            "What if the insurer had denied the claim first?",
+            "How does Kodiak report the liability for the bridge?",
+            "What if the bridge's repair ends up costing more?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-contingencies-and-commitments.recovery-year.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The year in which a recovery is recorded can decide whether a company looks as if it is in trouble or in good health, so the date must rest on something other than choice.\n\nPicture Grizzly Inc., with a $1,000,000 loss in Year 1 and an insurer that has not decided. Grizzly may not break a promise to its bank to keep its yearly profit above $500,000. Without the insurance, its Year 1 profit is $200,000.\n\nIf Grizzly records the recovery in Year 1 because it \"will surely come,\" its profit becomes $1,200,000, and the bank sees nothing wrong. Suppose the insurer then agrees to pay only $300,000. The bank learns a year late that Grizzly had broken its promise, after lending it more.\n\nWaiting too long misleads in the other direction. If the insurer agrees in Year 2 and Grizzly holds the news until the cash comes in Year 3, its Year 2 balance sheet hides an asset that it could collect or borrow against. A buyer of the business would pay too little for it.\n\nTying the date to the evidence, a clear agreement from someone who can pay, leaves neither the managers nor the calendar in charge of the result.",
+          "followups": [
+            "How would the notes explain a large recovery in Year 2?",
+            "What if a recovery is recorded and later disputed?",
+            "Does the timing of the cash matter for cash flows?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-contingencies-and-commitments.recovery-year.card-detail": 1,
+        "far-contingencies-and-commitments.recovery-year.card-example": 1,
+        "far-contingencies-and-commitments.recovery-year.card-matters": 1
       }
     },
     {
@@ -911,6 +1052,194 @@
         "far-contingencies-and-commitments.remediation-vs-aro.card-example": 3,
         "far-contingencies-and-commitments.remediation-vs-aro.card-matters": 3,
         "far-contingencies-and-commitments.remediation-vs-aro.card-detail": 1
+      }
+    },
+    {
+      "question": "far-contingencies-and-commitments.cleanup-legal-fees",
+      "hash": "3dc134a7721d",
+      "answers": [
+        {
+          "id": "far-contingencies-and-commitments.cleanup-legal-fees.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Sort legal fees by what the lawyer's work does for the cleanup, not by whose lawsuit it is.\n\n**Work that moves the cleanup forward is part of its cost.** Before anyone can dig, somebody has to agree with the government on what must be done and with the other companies on who pays. Lawyers do both. These fees are as much a cost of cleaning up as the engineers' study, so they are in the liability.\n\n**Work to get money back is not.** Suing an insurer or an earlier owner of the site changes who bears the cost in the end, but the site gets no cleaner. These fees are expensed as incurred. Once the recovery is probable and on the books, the fees still to come count in measuring what the company will really receive.\n\n**Work on other claims is separate too.** A neighbor who says that the pollution made them ill has a claim of their own, with its own likelihood and amount. U.S. GAAP gives a company a choice for the cost of defending such a suit: expense the fees as incurred, or include an estimate of them in the loss that it accrues. It must follow the same policy from year to year, and disclose it when the amounts are material.\n\nOne law firm may do all three jobs and send one bill. The company has to split it, because each part has a different home.",
+          "followups": [
+            "What costs besides lawyers go into the liability?",
+            "Can a company change its policy for defense costs?",
+            "Is the company's own lawyer's salary included?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-contingencies-and-commitments.cleanup-legal-fees.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. shares a polluted site with two other companies. At December 31, Year 1, its law firm estimates its fees for the coming year:\n\n| Work | Fee | In the cleanup liability? |\n|---|---:|---|\n| Agreeing with the state on what must be cleaned | $30,000 | Yes |\n| Agreeing with the other companies on shares | 20,000 | Yes |\n| Suing Polar's old insurer | 45,000 | No |\n| Defending a neighbor's suit over an illness | 25,000 | No |\n\n1. **Add the first two.** $30,000 + $20,000 = **$50,000** goes into the liability now, with the engineers' and contractors' costs.\n2. **The insurer's suit.** The insurer disputes the claim, so Polar expenses the $45,000 as the lawyers do the work.\n3. **The neighbor's suit.** Polar's policy is to expense defense costs as incurred, so nothing is accrued for the $25,000.\n\n**Change one fact.** Polar's policy is instead to accrue defense costs with the loss, and a loss on the neighbor's suit is probable. The $25,000 is then accrued too, but as part of that suit's liability. The cleanup liability keeps the same $50,000.",
+          "followups": [
+            "What if the insurer had already accepted the claim?",
+            "When would Polar expense the $50,000?",
+            "What if the shares are never agreed on?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-contingencies-and-commitments.cleanup-legal-fees.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A cleanup liability is a promise to readers: this is what it will take to finish the job. Putting the wrong bills in it breaks that promise, and leaving the right ones out does too.\n\nSuppose Bear Co. expects a cleanup to cost $1,000,000. It also expects to spend $400,000 suing its insurer, and it adds that to the liability.\n\n- **This year,** expense is $400,000 too high, for work that no lawyer has done yet.\n- **Next year,** the lawyers do the work, and Bear charges their bills to the liability. The income statement shows no legal cost at all in the year of a major lawsuit.\n\nA lender comparing the two years sees a bad one and a good one. In truth, the second year had a large cost that nobody can see. The lender also overestimates what the cleanup will take, by 40%.\n\nThe opposite slip hurts as well. If Bear leaves out the lawyers who are settling the shares, the liability is too low, and every later bill is a small surprise.\n\nThere is a quieter reason to sort the fees. When Bear lumps lawsuits with soil and water, nobody inside the company notices that chasing the insurer costs $400,000, and nobody asks whether it is worth it.",
+          "followups": [
+            "How would Bear correct the $400,000 it accrued?",
+            "When do the fees reduce the recovery that is recorded?",
+            "What must the notes say about legal cost policy?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-contingencies-and-commitments.cleanup-legal-fees.card-detail": 1,
+        "far-contingencies-and-commitments.cleanup-legal-fees.card-example": 1,
+        "far-contingencies-and-commitments.cleanup-legal-fees.card-matters": 1
+      }
+    },
+    {
+      "question": "far-contingencies-and-commitments.first-amount-for-a-cleanup",
+      "hash": "dea735d91a0f",
+      "answers": [
+        {
+          "id": "far-contingencies-and-commitments.first-amount-for-a-cleanup.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Not knowing everything is different from knowing nothing. Early in a cleanup, the total may be a mystery, but the engineers have quoted a price for studying the site. That price can be estimated, so it is accrued.\n\n**Why the study counts.** It is part of the cleanup's cost, not a step before it. A company named as responsible for a site that it is linked to is presumed to have a probable loss. So the only open question is the amount, and the study is the smallest amount that the loss can be. That makes it the **minimum**.\n\n**Whose share.** The company accrues its own part of the study, plus its part of what an insolvent company will not pay.\n\n**When the next amount is due.** The turning point is the study that compares the ways to clean up. When it is substantially complete, the company knows its choices and their rough prices. From then on, it should accrue at least a minimum for the whole cleanup. Two things are not excuses for waiting: the companies are still arguing about shares, or a claim against an insurer is still open.\n\n**What the notes add.** Until then, they say that more cost will follow and that it cannot be estimated yet.\n\nThis is easy to confuse with a loss that cannot be estimated at all, which is only disclosed. The difference is whether any part has a number.",
+          "followups": [
+            "What if the government pays for the study itself?",
+            "How is the study's cost shown in the income statement?",
+            "What if each cleanup method has a very different price?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-contingencies-and-commitments.first-amount-for-a-cleanup.card-example.v1",
+          "preset": "card-example",
+          "text": "In Year 1, the state names Panda Industries and one other company responsible for an old dump. Each has a 50% share, and both can pay.\n\n1. **December 31, Year 1.** Engineers have started a $240,000 study, and nobody has paid anything yet. The cleanup's cost is unknown. Panda accrues 50% × $240,000 = **$120,000** and says in the notes that more will follow.\n2. **During Year 2.** Panda pays its $120,000, and the liability goes to zero.\n3. **December 31, Year 2.** The study is nearly done. It shows that the cleanup will cost at least $3,000,000. Panda accrues 50% × $3,000,000 = **$1,500,000**, an expense of Year 2.\n\nPanda expects its insurer to pay part, and the insurer has not answered. That does not delay the $1,500,000.\n\n**Change one fact.** At December 31, Year 1, the engineers have not even quoted a price for the study. Now no part of the cost can be estimated. Panda accrues nothing, discloses the matter, and says that it cannot make an estimate.",
+          "followups": [
+            "Is the $1,500,000 a correction of Year 1?",
+            "What if the study shows a range of costs?",
+            "What if the other company goes bankrupt in Year 2?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-contingencies-and-commitments.first-amount-for-a-cleanup.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A cleanup can take ten years, and its full cost is rarely known before the end. If \"we cannot estimate it yet\" were always a good reason to record nothing, many companies would record nothing for most of those ten years.\n\nTake Sloth Security, which is named responsible for a polluted river. In Year 1 it learns that its share of a study will be $500,000, due next year. It records nothing, because \"the total is unknown.\" In Year 2 it pays for the study, which is almost complete and points to a cleanup of at least $8,000,000. Sloth does not record that amount, because it is arguing with two other companies about shares.\n\nIn Year 4 the argument ends, and Sloth records $8,000,000 at once. Its shareholders have had three years of statements that looked healthy. Some bought shares in that time. A supplier gave it long credit terms. All of them could have seen the first $500,000 in Year 1 and the large amount in Year 2.\n\nRecording in stages prevents that cliff. Each year's statements show what is known by then, and the notes say what is not. The amounts will be wrong in detail, since they are estimates. But readers learn early that the problem exists and roughly how large it is.",
+          "followups": [
+            "What does the note say while the cost is unknown?",
+            "How often must a cleanup estimate be updated?",
+            "Would Sloth's delay be an error or a new estimate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-contingencies-and-commitments.first-amount-for-a-cleanup.card-detail": 1,
+        "far-contingencies-and-commitments.first-amount-for-a-cleanup.card-example": 1,
+        "far-contingencies-and-commitments.first-amount-for-a-cleanup.card-matters": 1
+      }
+    },
+    {
+      "question": "far-contingencies-and-commitments.insolvent-party-share",
+      "hash": "9ae9f1ecca42",
+      "answers": [
+        {
+          "id": "far-contingencies-and-commitments.insolvent-party-share.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Responsible companies are usually **jointly and severally liable**, which means that the government can collect the whole cost from any one of them. So when one of them cannot pay, its part does not disappear. It falls on those who can.\n\n**How it is divided.** In proportion to the shares of the companies that pay. Here they hold 100% - 10% = 90%. Grizzly's part of that is 40 out of 90, or about 44.4% of the whole cost.\n\n**Why not simply 40% of the missing part?** The other paying companies hold 50% between them. If Grizzly took 40% of the $90,000 and they took 50%, only 90% of it would be covered, and $9,000 would have nobody to pay it. Dividing by 90 covers all of it.\n\n**What Grizzly does not accrue.** The whole $900,000. It could be asked for that, but it expects the others to pay their own parts. The accrual is what Grizzly expects to bear, not the worst case.\n\n**What would change the result:**\n\n- The government agrees to pay the insolvent company's part. Grizzly then accrues only its own 40%.\n- Another company fails. The divisor shrinks, and Grizzly's part grows.\n- The insolvent company pays something after all. Only the unpaid part is spread.\n\nWhether the others can pay is a judgment about their finances. Grizzly makes it again at each reporting date, and a change is a change in estimate.",
+          "followups": [
+            "What does joint and several liability mean for the notes?",
+            "What if the others' ability to pay is unclear?",
+            "How are shares agreed on in the first place?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-contingencies-and-commitments.insolvent-party-share.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the shares that will pay.** 100% - 10% = 90%.\n2. **Turn Grizzly's share into its part of the total.** 40/90. It takes on that part of every dollar of the cleanup.\n3. **Multiply.** 40/90 × $900,000 = **$400,000**.\n\nTo see where the money goes, do it in two parts:\n\n- Grizzly's own share: 40% × $900,000 = $360,000.\n- The insolvent company's share: 10% × $900,000 = $90,000. Grizzly's part of it is 40/90 × $90,000 = $40,000.\n- Together: $360,000 + $40,000 = $400,000.\n\nThe other companies hold 50%, so they bear 50/90 × $900,000 = $500,000. The two amounts add up to $900,000, so nothing is left without a payer.\n\nThe mistake to avoid is taking 40% of the $90,000, which gives $36,000 and a total of $396,000. Run the same check on it. The others would take 50%, or $45,000, and $9,000 of the $90,000 would belong to nobody. If your shares of the missing part do not add up to 100%, the divisor is wrong.",
+          "followups": [
+            "What if the total cost were a range?",
+            "What if a second company with 20% also failed?",
+            "What entry records Grizzly's accrual?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-contingencies-and-commitments.insolvent-party-share.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company that looks only at its own percentage can be caught out by somebody else's bankruptcy.\n\nSuppose Koala Co. has a 20% share of a $10,000,000 cleanup, and it accrues $2,000,000. A company with a 60% share is already bankrupt. Koala's controller knows this but treats it as the other company's problem.\n\nIt is not. Only 40% of the shares can pay, and Koala holds half of them. Its real part is 20/40 × $10,000,000 = $5,000,000. The statements show a liability that is $3,000,000 too low, and the loss is short by the same amount.\n\nA bank that lends to Koala on those numbers finds out when the government's bills begin to arrive. By then the money is lent, and Koala may be the next company that cannot pay. If it fails, the last ones standing must take on its part too.\n\nThat chain is the reason for reviewing the others' finances every year. The accounting does not ask Koala to assume the worst and record all $10,000,000. It asks what Koala will probably bear, given who can still pay. A percentage from an old agreement answers a different question.",
+          "followups": [
+            "How can a company check whether the others can pay?",
+            "What if the bankrupt company's insurer pays something?",
+            "When would Koala's extra $3,000,000 be an error?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-contingencies-and-commitments.insolvent-party-share.card-detail": 1,
+        "far-contingencies-and-commitments.insolvent-party-share.card-steps": 1,
+        "far-contingencies-and-commitments.insolvent-party-share.card-matters": 1
+      }
+    },
+    {
+      "question": "far-contingencies-and-commitments.cleanup-new-estimate",
+      "hash": "2f42d5fd3e48",
+      "answers": [
+        {
+          "id": "far-contingencies-and-commitments.cleanup-new-estimate.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A cleanup liability always answers one question: how much is still to be paid? At the end of the year, the answer has changed for two reasons, and only one of them is an expense.\n\n**The payments.** They make the liability smaller. The cost was expensed when it was accrued, so paying it is not a second expense. Debit the liability and credit cash.\n\n**The new estimate.** It makes the liability larger, or smaller if the news is good. The difference goes to expense in the year when the estimate changes.\n\n**Why the year that found out bears it.** The first estimate used the best information of its time. Better information later, such as new tests or a longer pumping plan, does not make the old estimate wrong. That is a **change in accounting estimate**. Earlier years are restated only for an **error**, such as ignoring an engineer's report that was in the file when the statements were prepared.\n\n**When the estimate falls.** The same steps give a negative number, and the reduction is a credit to expense.\n\n**What stays out of it.** Insurance collected during the year. If the recovery was already a receivable, the cash changes nothing in income.\n\nThis is the same pattern as a warranty liability: opening balance, less payments, plus expense, equals closing balance. The difference is that a cleanup usually has no new sales to accrue for, so its expense comes from changes in the estimate alone.",
+          "followups": [
+            "How is this different from correcting an error?",
+            "What if an insurer agrees to cover the increase?",
+            "Which part of the liability is current?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-contingencies-and-commitments.cleanup-new-estimate.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Take the opening liability.** $600,000 is what was expected to be paid from January 1 on.\n2. **Subtract this year's payments.** $600,000 - $250,000 = $350,000. If the old estimate had been right, this is what would be left.\n3. **Bring in the new estimate.** $420,000 is now expected still to come.\n4. **Find the difference.** $420,000 - $350,000 = **$70,000**. The liability has to rise by this amount, and the other side is expense.\n\n```journal\nDec 31\nDr. Environmental remediation expense[x] 70,000\nCr. Environmental remediation liability[l] 70,000\n```\n\n5. **Check.** $600,000 - $250,000 + $70,000 = $420,000.\n\nTwo slips give a wrong amount. One is to report the $250,000 paid as the expense, as if the cleanup were on a cash basis. The other is to compare $420,000 with the opening $600,000 and see a gain of $180,000. The $420,000 is a figure after the payments, so it must be compared with a figure after the payments too.",
+          "followups": [
+            "What if the new estimate were $300,000?",
+            "What entry records the $250,000 paid?",
+            "What if $420,000 were the low end of a range?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-contingencies-and-commitments.cleanup-new-estimate.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Cleanups last for years, and their estimates nearly always move. How a company handles the movement decides whether anyone can trust the balance.\n\nSuppose Polar Inc. starts a year with a $900,000 liability and pays $300,000. Its engineers now say that $1,000,000 is still to come. The controller records the payments, sees $600,000 left, and stops. The engineers' letter stays in a drawer because \"the job is not finished.\"\n\nThe liability is $400,000 too low, and so is the year's expense. A buyer who acquires Polar that spring pays a price based on a $600,000 obligation. Three months later, the bills show the truth, and the buyer has paid for $400,000 that is not there.\n\nThe letter also changes the name of the mistake. Had it come after the statements were issued, the $400,000 would be a change in estimate for the next year. But Polar had it when it closed the books. Ignoring information that was available is an **error**, so the issued statements must be restated, which is slow, public, and embarrassing.\n\nA yearly question to the engineers, \"How much is left?\", avoids all of it.",
+          "followups": [
+            "How are the restated amounts presented?",
+            "What does the auditor check in a cleanup estimate?",
+            "What do the notes say about a possible further increase?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-contingencies-and-commitments.cleanup-new-estimate.card-detail": 1,
+        "far-contingencies-and-commitments.cleanup-new-estimate.card-steps": 1,
+        "far-contingencies-and-commitments.cleanup-new-estimate.card-matters": 1
       }
     },
     {

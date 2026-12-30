@@ -45,7 +45,7 @@ Cub Co. begins the year with receivables of \$40,000. Its journals and registers
 ```drawing
 # What flowed through Cub Co.'s receivables
 text: A rollforward of Cub Co.'s receivables. They start the year at $40,000, rise by $120,000 of credit sales, and fall by $105,000 of collections, $3,500 of credit memos, and $2,000 of write-offs, to $49,500 at the end.
-slide: far/3.6/roll
+slide: far/3.7/roll
 bridge h=420 $
 - (start) January 1 | 40000
 - Credit // sales | +120000
@@ -125,7 +125,7 @@ Both halves arrive at the \$49,500 that Cub's rollforward supports. The errors r
 ```drawing
 # A $1,000 difference was hiding $2,000 of errors
 text: Two bars. Cub Co.'s ledger was too high by $1,500, the credit memo that it missed. Its subledger was too high by $500, the invoice keyed twice. The comparison shows only the $1,000 between them.
-slide: far/3.6/halves/4
+slide: far/3.7/halves/4
 stack max=1500 The ledger was too high by
 - green 1500 $1,500 ;; The credit memo it missed
 stack max=1500 The subledger was too high by
@@ -196,7 +196,7 @@ The two timing rows are easy to confuse, because both items cross the balance sh
 ```drawing
 # Both cross year-end, and only one is an error
 text: Two timelines across December 31. The ledger records the check on December 29, when it is mailed, and the bank pays it on January 5, so the ledger is right and needs no entry. The goods ship on December 30, but the ledger records the sale on January 4, in the wrong year, so it needs an entry.
-slide: far/3.6/cutoff/2
+slide: far/3.7/cutoff/2
 cap The check: right year, so no entry
 timeline pad=0 0..10
 - year gray 0..5 Year 1
@@ -260,7 +260,7 @@ An unexplained difference is not an answer; it is work not yet done. A few clues
 ```drawing
 # The size of a difference is a clue
 text: Three clues. A difference equal to one item suggests that the item is in only one of the records. A difference of twice an item suggests that it was added when it should have been subtracted. A difference that divides evenly by 9 suggests two switched digits.
-slide: far/3.6/kinds/2
+slide: far/3.7/kinds/2
 buckets h=190
 - ![check] The same as an item
   - Look for it in // one record only
@@ -373,6 +373,262 @@ In Polar Co.'s proof of cash for December, Year 2, the beginning balance and rec
   > This would throw off the receipts column and the ending balance column. The disbursements column would reconcile.
 
 Each column of a proof of cash reconciles on its own, so the columns that fail show where the error arose. An error in December's disbursements misstates the disbursements column and, because the ending balance is the beginning balance plus receipts less disbursements, the ending balance column by the same \$450. The beginning balance and receipts columns are unaffected.
+
+</MultipleChoice>
+
+#### Each Item Changes Two Columns {/* #each-item-changes-two-columns */}
+
+A proof of cash runs across as well as down. In every row, the opening (or beginning) balance plus the receipts less the disbursements gives the ending balance, and that holds for a row of adjustments too. So no item can change one column alone. It changes two of them, and which two depends on when it arose:
+
+- An item from **last month** that is settled this month changes the opening balance and one of this month's flows.
+- An item from **this month** changes one of the flows and the ending balance.
+- An item from last month that is **still open** changes the opening and ending balances, and neither flow. A check mailed in May that the bank has not paid by June 30 is on both lists of outstanding checks, so its two effects on June's disbursements cancel. An error in May's books that nobody has corrected does the same.
+
+```drawing
+# Which two columns? Ask when it happened
+text: Four columns: opening, receipts, disbursements, and ending. An item from last month that is settled this month changes the opening balance and either receipts or disbursements. A new item of this month changes either receipts or disbursements, and the ending balance.
+slide: far/3.3/rule/3
+svg h=370
+<text x="560" y="44" text-anchor="middle" font-weight="500">Opening</text>
+<text x="860" y="44" text-anchor="middle" font-weight="500">Receipts</text>
+<text x="1180" y="44" text-anchor="middle" font-weight="500">Disbursements</text>
+<text x="1500" y="44" text-anchor="middle" font-weight="500">Ending</text>
+<text x="0" y="164">Last month's item</text>
+<circle cx="560" cy="151" r="28" fill="var(--green)" />
+<circle cx="860" cy="151" r="28" fill="var(--green)" />
+<text x="1020" y="164" text-anchor="middle">or</text>
+<circle cx="1180" cy="151" r="28" fill="var(--green)" />
+<text x="0" y="314">This month's item</text>
+<circle cx="860" cy="301" r="28" fill="var(--green)" />
+<text x="1020" y="314" text-anchor="middle">or</text>
+<circle cx="1180" cy="301" r="28" fill="var(--green)" />
+<circle cx="1500" cy="301" r="28" fill="var(--green)" />
+[phone]
+svg h=420
+<text x="75" y="36" text-anchor="middle" font-weight="500">Opening</text>
+<text x="280" y="36" text-anchor="middle" font-weight="500">Receipts</text>
+<text x="530" y="36" text-anchor="middle" font-weight="500">Disbursements</text>
+<text x="752" y="36" text-anchor="middle" font-weight="500">Ending</text>
+<text x="0" y="130">Last month's item</text>
+<circle cx="75" cy="184" r="24" fill="var(--green)" />
+<circle cx="280" cy="184" r="24" fill="var(--green)" />
+<text x="405" y="197" text-anchor="middle">or</text>
+<circle cx="530" cy="184" r="24" fill="var(--green)" />
+<text x="0" y="320">This month's item</text>
+<circle cx="280" cy="374" r="24" fill="var(--green)" />
+<text x="405" y="387" text-anchor="middle">or</text>
+<circle cx="530" cy="374" r="24" fill="var(--green)" />
+<circle cx="752" cy="374" r="24" fill="var(--green)" />
+```
+
+| Item | Opening | Receipts | Disbursements | Ending |
+|---|---|---|---|---|
+| **Bank's side** | | | | |
+| Last month's deposits in transit | Add | Subtract | | |
+| This month's deposits in transit | | Add | | Add |
+| Last month's outstanding checks | Subtract | | Subtract | |
+| This month's outstanding checks | | | Add | Subtract |
+| Another company's check, charged by the bank in error | | | Subtract | Add |
+| **Books' side** | | | | |
+| Note or interest the bank collected | | Add | | Add |
+| Service charge | | | Add | Subtract |
+| Customer's check returned NSF | | | Add | Subtract |
+| Own check recorded twice | | | Subtract | Add |
+| Transfer to another account, not recorded | | | Add | Subtract |
+
+Two of these are easy to get wrong. Last month's deposits in transit are added to the bank's opening balance but *subtracted* from its receipts, because the bank received them this month although they belong to last month. And this month's outstanding checks are *added* to the bank's disbursements but subtracted from its ending balance, because they are payments of this month that the bank has not made yet. Paying more leaves less, so an amount added to disbursements always lowers the ending balance. In the example that the next section works in full, the bank paid \$58,000 in June and ended the month at \$34,000, and \$8,000 of June's checks were still outstanding:
+
+```drawing
+# This month's checks go up, then down
+text: Two bars for June. The bank paid $58,000. Checks for $8,000 that it has not paid yet are added, for disbursements of $66,000 before any other item. The same $8,000 is taken off the June 30 balance of $34,000, which leaves $26,000 before any other item.
+slide: far/3.3/this/2
+stack max=66000 June's disbursements
+- gray 58000 $58,000 ;; Paid by the bank
+- green 8000 + $8,000 ;; Not yet
+stack max=66000 June 30 balance
+- gray 26000 $26,000 ;; What is left
+- (hatch) 8000 - $8,000
+text When more goes out, __less is left__
+```
+
+A returned check goes in the disbursements column because that is where the bank's own total has it, as a charge to the account. If the books took it off their receipts instead, the ending balance would be right, but the receipts and disbursements columns would not match the bank's.
+
+<MultipleChoice id="MCQ-FAR-01582">
+
+Kodiak Partners is preparing a proof of cash for December, Year 2, that starts from the amounts on its bank statement. Checks for \$6,400 that Kodiak wrote in December had not been paid by the bank at December 31. How should Kodiak adjust the bank's December disbursements and its December 31 balance, respectively, for these checks?
+
+- [o] Add \$6,400; subtract \$6,400
+  > The checks are December payments that the bank has not made yet, so they are added to its disbursements. Once they are paid, less is left, so they come off its ending balance.
+- Add \$6,400; add \$6,400
+  > This changes both columns in the same direction. The payments do belong in December's disbursements, but paying more leaves less, so the ending balance goes down.
+- No adjustment; subtract \$6,400
+  > This is all that a bank reconciliation at December 31 needs. A proof of cash also reconciles the month's payments, and the bank's total for December is missing these checks.
+- Subtract \$6,400; subtract \$6,400
+  > This treats the checks as November's. Checks outstanding at November 30 come out of the bank's December disbursements, because the bank paid them in December although they belong to the month before.
+
+A new item of the month changes one of the month's flows and the ending balance. December's outstanding checks are payments that the books have and the bank's total does not, so Kodiak adds \$6,400 to disbursements. The ending balance is the beginning balance plus receipts less disbursements, so the same \$6,400 comes off the ending balance.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-FAR-01583">
+
+In October, Year 2, Bear Co. mailed a \$900 check that its bank has still not paid at December 31. The check is on Bear's lists of outstanding checks at both November 30 and December 31. In a proof of cash for December, which of the bank's amounts does the check change, on a net basis?
+
+- The ending balance alone
+  > This forgets that the check was already outstanding at November 30. No item can change one column alone, because the beginning balance plus receipts less disbursements has to equal the ending balance.
+- The beginning balance and disbursements
+  > This is the pattern of a check that was outstanding at November 30 and that the bank paid in December. The bank has not paid this one.
+- Disbursements and the ending balance
+  > This is the pattern of a check written in December. Bear wrote this one in October, so it is not one of December's payments.
+- [o] The beginning and ending balances
+  > The check is subtracted from both balances. Its two effects on disbursements, \$900 less as one of November's checks and \$900 more as one of December's, cancel.
+
+An item from an earlier month that is still open changes the beginning and ending balances and neither of the month's flows. The bank did not pay the check in December, and Bear did not write it in December, so December's disbursements are right without it. Both balances per bank are \$900 too high, because the bank still holds money that Bear has already paid out in its books.
+
+</MultipleChoice>
+
+#### A Proof of Cash, Item by Item {/* #a-proof-of-cash-item-by-item */}
+
+Grizzly Inc. runs a bakery. For June, the bank statement and the books of its main account show:
+
+| Main account | May 31 | Receipts | Disbursements | June 30 |
+|---|---:|---:|---:|---:|
+| Bank statement | \$30,000 | \$62,000 | \$58,000 | \$34,000 |
+| Books | 29,000 | 62,000 | 55,800 | 35,200 |
+
+- **Timing.** Deposits in transit were \$4,000 on May 31 and \$6,000 on June 30. Outstanding checks were \$5,000 on May 31 and \$8,000 on June 30.
+- **New to the books.** In June, the bank collected a customer's \$2,000 note, returned another customer's \$800 check, and charged a \$100 fee.
+- **An error.** Grizzly's bookkeeper recorded one \$700 check to a flour supplier twice.
+- **A transfer.** Grizzly moved \$5,000 from this account to its payroll account in June. It is on both bank statements, and the books show neither side of it.
+
+Take the items one at a time, and give each its two effects:
+
+| Main account | May 31 | Receipts | Disbursements | June 30 |
+|---|---:|---:|---:|---:|
+| **Bank statement** | **\$30,000** | **\$62,000** | **\$58,000** | **\$34,000** |
+| May 31 deposits in transit | 4,000 | (4,000) | | |
+| June 30 deposits in transit | | 6,000 | | 6,000 |
+| May 31 outstanding checks | (5,000) | | (5,000) | |
+| June 30 outstanding checks | | | 8,000 | (8,000) |
+| **Bank, corrected** | **\$29,000** | **\$64,000** | **\$61,000** | **\$32,000** |
+| **Books** | **\$29,000** | **\$62,000** | **\$55,800** | **\$35,200** |
+| Note collected | | 2,000 | | 2,000 |
+| Returned check | | | 800 | (800) |
+| Bank fee | | | 100 | (100) |
+| Check recorded twice | | | (700) | 700 |
+| Transfer to payroll | | | 5,000 | (5,000) |
+| **Books, corrected** | **\$29,000** | **\$64,000** | **\$61,000** | **\$32,000** |
+
+All four columns meet, and each corrected row works across: \$29,000 + \$64,000 - \$61,000 = \$32,000. Look back at the first table, too. Before any correction, both receipts totals were \$62,000, and both were wrong by \$2,000: the bank's because of the deposits in transit, and the books' because of the note. Two totals that agree before they are corrected prove nothing.
+
+If the corrected rows do not meet, see which columns are off. One missed item throws two of them off by the same amount, and the pair says where to look:
+
+| Off by the same amount | Where to look |
+|---|---|
+| Opening balance and one of the flows | Last month's deposits in transit and outstanding checks |
+| Opening and ending balances | An item from last month that is still open |
+| Receipts and ending balance | A receipt this month |
+| Disbursements and ending balance | A payment this month |
+| Receipts and disbursements | Money that came and went within the month, or an item in the wrong column |
+
+As in a bank reconciliation, only the books' side needs entries:
+
+```journal
+Jun 30
+Dr. Cash, main account[a] 1,800
+Dr. Accounts receivable[a] 800
+Dr. Bank service charge expense[x] 100
+Cr. Notes receivable[a] 2,000
+Cr. Accounts payable[l] 700
+```
+
+```journal
+Jun 30
+Dr. Cash, payroll account[a] 5,000
+Cr. Cash, main account[a] 5,000
+```
+
+The transfer has another half. In the payroll account's own proof of cash, the same \$5,000 is added to the books' receipts and to the ending balance. Record only one half, and Grizzly's cash is wrong by \$5,000; record both, and its total does not move:
+
+| June 30 | Main | Payroll | Total cash |
+|---|---:|---:|---:|
+| Books, before the entries | \$35,200 | \$3,000 | \$38,200 |
+| Note, returned check, fee, and error | 1,800 | | 1,800 |
+| Transfer | (5,000) | 5,000 | 0 |
+| **Balance sheet** | **\$32,000** | **\$8,000** | **\$40,000** |
+
+A transfer between a company's own accounts is therefore neither revenue nor an expense. It is not a cash flow either, because the [statement of cash flows](../financial-statement-presentation/statement-of-cash-flows.md) explains the change in all of the company's cash together. In a proof of cash that adds up several accounts, take transfers out of both flows, or the company's receipts and payments will look larger than they were.
+
+<MultipleChoice id="MCQ-FAR-01584">
+
+Polar Co.'s bank statement for December, Year 2, shows total disbursements of \$88,000. They include a \$200 service charge that Polar has not recorded and another company's \$1,500 check, which the bank charged to Polar in error. Polar's outstanding checks were \$9,000 at November 30 and \$12,000 at December 31. What corrected amount of December disbursements should Polar's proof of cash show?
+
+- \$83,500
+  > This reverses the two lists of outstanding checks. November's checks were paid by the bank in December and come out, and December's have not been paid yet and go in.
+- \$89,300
+  > This takes out the service charge because the books do not have it. The charge is a real December payment, so it stays in the bank's total, and Polar adds it to its books.
+- [o] \$89,500
+  > The bank's total, less November's outstanding checks, plus December's, less the bank's error: \$88,000 - \$9,000 + \$12,000 - \$1,500.
+- \$91,000
+  > This leaves the other company's check in Polar's payments. The bank made the error, so the \$1,500 comes out of the bank's disbursements and goes back into its ending balance.
+
+Start with what the bank paid and make it December's payments. Take out the \$9,000 of checks that belong to November, add the \$12,000 of December checks that the bank has not paid, and take out the \$1,500 that was never Polar's: \$89,500. Polar's books reach the same amount once the \$200 service charge is added to their disbursements.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-FAR-01585">
+
+In December, Year 2, Grizzly Inc. moved \$20,000 from its operating account to its payroll account. Both banks processed the transfer in December, but Grizzly's books show neither side of it. What effect does recording the transfer have on the operating account's December disbursements per books and on Grizzly's total cash, respectively?
+
+- No effect; no effect
+  > This is right about the total but not about the account. The operating account's bank statement shows a \$20,000 payment, so its books need one too, or its proof of cash will not agree.
+- No effect; decrease
+  > This lowers cash without recording a payment. The payment is what the operating account's books left out, and the payroll account receives the same amount.
+- Increase; decrease
+  > This records only the operating account's half. The payroll account's receipts and balance rise by the same \$20,000, so Grizzly has as much cash as before.
+- [o] Increase; no effect
+  > The operating account paid out \$20,000, and the payroll account took it in. Each account's books change, and the total does not.
+
+In the operating account's proof of cash, the transfer is added to the books' disbursements and subtracted from the ending balance. In the payroll account's, it is added to receipts and to the ending balance. Grizzly's cash has only moved, so the transfer is not revenue, an expense, or a cash flow.
+
+```journal
+Dec 31, Year 2
+Dr. Cash, payroll account[a] 20,000
+    Cr. Cash, operating account[a] 20,000
+```
+
+</MultipleChoice>
+
+#### When the Balance Agrees but the Month Does Not {/* #when-the-balance-agrees-but-the-month-does-not */}
+
+The proof takes longer than a reconciliation of one balance, and this is why it is worth doing. In April, an office worker at Grizzly took \$3,000 out of the account, used it, and put \$3,000 back before the end of the month. Neither movement is in the books. There were no deposits in transit and no outstanding checks at either date:
+
+| April | Opening | Receipts | Disbursements | Ending |
+|---|---:|---:|---:|---:|
+| Bank statement | \$25,000 | \$48,000 | \$45,000 | \$28,000 |
+| Books | 25,000 | 45,000 | 42,000 | 28,000 |
+| **Difference** | **\$0** | **\$3,000** | **\$3,000** | **\$0** |
+
+A bank reconciliation at April 30 compares \$28,000 with \$28,000 and finds nothing. The proof of cash shows \$3,000 of receipts and \$3,000 of payments that the books do not know about. An honest mistake can leave the same pattern, such as a bank error made and put right within the month, so the difference says where to look and not yet what happened.
+
+It has a limit, too. Like any reconciliation, a proof of cash cannot find what is in neither record. Cash sales that someone pocketed before they were recorded or deposited are missing from both sides, and all four columns still agree.
+
+The proof is also only as good as its lists. Deposits in transit have to be deposits that someone can name, and not the number that makes a column agree. The City of Oneida, New York, had a bank reconciliation every month. For one account, though, the deposits in transit were worked out from the difference, as what the state's auditors called a "plug". The auditors found them \$39,361 too high in June 2025, and the city's outside accountant, after going back through the records, told them that the same difference was there every month from January. A real deposit in transit reaches the bank within days. The lists also held \$25,665 of journal entries between the city's own accounts, although no money was on its way to a bank ([audit report 2026M-58](https://www.osc.ny.gov/files/local-government/audits/2026/pdf/oneida-city-2026-58.pdf), September 2026). The report accuses nobody of taking money, and the city disagreed with parts of it.
+
+<MultipleChoice id="MCQ-FAR-01586">
+
+Panda Industries' bank reconciliation at December 31, Year 2, has no unexplained difference. Its controller then prepares a proof of cash for December. Which of the following, if it had happened in December, would the proof of cash reveal even though the reconciliation did not?
+
+- Cash sales that a clerk kept and never recorded or deposited
+  > Neither record has these sales, so nothing disagrees. Finding them takes evidence from outside the two records, such as an inventory count that comes up short.
+- A sale on account in December that was recorded in January
+  > No cash moved, so the sale is not in either cash record. A cutoff test of shipments and invoices would find it.
+- A check that the books recorded at less than the bank paid on it
+  > This would leave the adjusted balance per books higher than the adjusted balance per bank at December 31, so the reconciliation itself would show a difference.
+- [o] Cash taken from the account and put back, with neither recorded
+  > The two movements cancel in the ending balance. In the proof of cash, the bank's receipts and disbursements are both higher than the books' by the same amount.
+
+A bank reconciliation compares two balances on one date, so it cannot see money that left and came back between dates. A proof of cash also compares the month's receipts and disbursements, and both would be off by the same amount. Like any reconciliation, it cannot find what is in neither record.
 
 </MultipleChoice>
 
@@ -699,6 +955,69 @@ Each side of a transfer appears in the reconciliation of its own account. Grizzl
 
 </MultipleChoice>
 
+#### A Schedule of Transfers Around Year-End {/* #a-schedule-of-transfers-around-year-end */}
+
+A company with several accounts can check all of its transfers at once. A **schedule of transfers** lists each one made in the days before and after year-end with four dates: when the money left one account and when it reached the other, by the books and by the banks. This is Grizzly Inc.'s for December 31, Year 1:
+
+| Transfer | Out, books | In, books | Out, bank | In, bank | Cash at year-end |
+|---|---|---|---|---|---|
+| 1: \$6,000 | Dec. 30 | Dec. 30 | Jan. 3 | Jan. 2 | Right |
+| 2: \$9,000 | **Jan. 2** | Dec. 31 | Jan. 4 | Jan. 3 | \$9,000 too high |
+| 3: \$4,000 | Dec. 31 | **Jan. 2** | Jan. 4 | Jan. 3 | \$4,000 too low |
+
+```drawing
+# Where is each transfer on December 31?
+text: Two timelines across year-end. In transfer 2, $9,000 goes into payroll on December 31 and out of the main account on January 2, so on December 31 it is in both accounts, and cash is too high. In transfer 3, $4,000 goes out of the main account on December 31 and into payroll on January 2, so on December 31 it is in neither, and cash is too low.
+slide: far/3.3/years/2
+cap Transfer 2, $9,000: in both, so cash is too high
+timeline pad=0 0..8
+- year gray 0..4 Year 1
+- year gray 4..8 Year 2
+- 3 w=400 December 31 ;; Into payroll
+- 5.6 w=400 January 2 ;; Out of main
+- span green 3..5.6
+cap Transfer 3, $4,000: in neither, so cash is too low
+timeline pad=0 0..8
+- year gray 0..4 Year 1
+- year gray 4..8 Year 2
+- 3 w=400 December 31 ;; Out of main
+- 5.6 w=400 January 2 ;; Into payroll
+- span gray 3..5.6
+```
+
+Read the books' two dates first. When both are on the same side of year-end, as in transfer 1, total cash is right, whatever the banks did. When the money comes in before year-end and goes out after it, as in transfer 2, it is in both accounts on December 31. When it goes out before and comes in after, as in transfer 3, it is in neither. The banks' dates only say which transfers are reconciling items: transfer 1 is an outstanding check in one account and a deposit in transit in the other.
+
+Together, the two mistakes leave Grizzly's cash \$5,000 too high (\$9,000 - \$4,000). The correction moves the late side of each into December: the payment of transfer 2 and the receipt of transfer 3. Because the late side is always in January, a schedule that stops at December 31 would miss both.
+
+A transfer that nobody makes is missing from the schedule altogether. In the City of Fulton, New York, one checking account took in and paid out money for the city's other accounts, which made it necessary to settle up among them. The state's auditors found that in 2024 "Routine transfers between City bank accounts totaling \$5.3 million were not completed." That may explain, they said, why single accounts did not agree with the bank: at the end of 2024, the books of 21 of the city's 22 accounts did not, and as of May 2026 its last completed reconciliations were for December 2022. It could not explain why cash was off by about \$1.0 million for all of the accounts together, since a transfer changes no total. For that, the auditors pointed to collections and payments that had not been recorded properly ([audit report 2026M-87](https://www.osc.ny.gov/files/local-government/audits/2026/pdf/fulton-city-2026-87.pdf), September 2026). They did not accuse anyone of taking money.
+
+Every date can also be right while the balance still gives a wrong picture. The SEC found that on December 26, 2019, a related business sent the cannabis company Acreage Holdings about \$4.2 million, which Acreage had promised to send back, and that the money went back on January 3, 2020. With it, Acreage's internal records showed \$30.7 million of cash at December 31 rather than \$26.5 million. In the SEC's words, Acreage "engaged in a round-trip transfer of cash with an affiliated but unconsolidated entity". Acreage settled without admitting or denying the findings, with a \$225,000 penalty ([order of January 10, 2025](https://www.sec.gov/files/litigation/admin/2025/34-102141.pdf)). The \$30.7 million never reached its published statements, because the entry was reversed after employees raised it. The money really moved, so this is not kiting. What gives it away is January's side of the schedule, and the question of what each transfer was for.
+
+<MultipleChoice id="MCQ-FAR-01587">
+
+Bear Co. made three transfers between its own bank accounts around December 31, Year 2, on the following dates:
+
+| Transfer | Paid, per books | Received, per books | Paid, per bank | Received, per bank |
+|---:|---|---|---|---|
+| \$15,000 | Dec. 31 | Dec. 31 | Jan. 4 | Jan. 2 |
+| 10,000 | Jan. 2 | Dec. 31 | Jan. 5 | Jan. 3 |
+| 7,000 | Dec. 30 | Jan. 2 | Jan. 4 | Jan. 3 |
+
+By what net amount is the total cash in Bear's books overstated at December 31, Year 2?
+
+- [o] \$3,000
+  > The \$10,000 is in both accounts at year-end, and the \$7,000 is in neither: \$10,000 - \$7,000.
+- \$10,000
+  > This misses the \$7,000 transfer. Its payment was recorded in December and its receipt in January, so it is in neither account and offsets part of the overstatement.
+- \$17,000
+  > This adds the two errors as if both overstated cash. A payment recorded before its receipt leaves the cash out of both accounts, which understates it.
+- \$18,000
+  > This also counts the \$15,000 transfer because the banks processed it in January. Bear recorded both sides on December 31, so its total cash is right.
+
+Compare the two dates in the books. Both sides of the \$15,000 transfer are in December, so total cash is right, and the banks' January dates only make it a reconciling item in each account. The \$10,000 came in before year-end and went out after it, so it is counted twice. The \$7,000 went out before year-end and came in after it, so it is not counted at all. Bear corrects the late side of each: the payment of the \$10,000 and the receipt of the \$7,000.
+
+</MultipleChoice>
+
 ---
 
 ## Exercise 2: Polar Co. (Trade Receivables) {/* #exercise-2-polar-co-trade-receivables */}
@@ -996,7 +1315,7 @@ Receivables that are only pledged as collateral for a loan stay in the rollforwa
 ```drawing
 # What comes off receivables without a collection
 text: Three cases. When a customer signs a note, its balance moves to notes receivable. When accounts are sold to a factor, they come off at their face amount. When accounts are only pledged, nothing comes off.
-slide: far/3.6/reduce
+slide: far/3.7/reduce
 buckets h=190
 - ![contract] A customer signs a note
   - The balance moves to // notes receivable

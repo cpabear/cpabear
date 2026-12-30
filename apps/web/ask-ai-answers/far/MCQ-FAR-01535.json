@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01535",
+  "hash": "2210767f1b61",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01535.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000: after the noncash changes, bonds payable would have been $418,000, and it ended at $378,000.\n\n**$32,000.** This leaves out the $8,000 of discount amortization: $470,000 - $60,000 - $378,000. Amortizing a discount increases the net carrying amount of the bonds, because the discount that is subtracted from them gets smaller. Grizzly therefore had to pay $8,000 more to bring the account down to $378,000.\n\n**$40,000.** This is the answer: $470,000 + $8,000 - $60,000 - $378,000. The amortization and the conversion explain part of the change, and cash explains the rest.\n\n**$92,000.** This takes the whole decrease in the account as a payment: $470,000 - $378,000. It assumes that only cash can reduce a liability. Bondholders who converted took common stock instead, and the amortization moved the balance the other way.\n\n**$100,000.** This leaves out the conversion: $470,000 + $8,000 - $378,000. The converted bonds are gone from the balance sheet, so it is easy to count them as paid off. Their $60,000 went into equity, not to the bondholders in cash.\n\nGrizzly retired the bonds at their carrying amount, so there is no gain or loss to adjust for. With one, the cash paid would differ from the amount that left the account.",
+      "followups": [
+        "How is the $60,000 conversion disclosed?",
+        "What if Grizzly had paid more than the carrying amount?",
+        "What does the $8,000 do in operating activities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01535.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to separate cash from everything else that changes a debt account. The change in bonds payable over a year is not the cash paid. It is the sum of several things, and only some of them are cash flows:\n\n| Change in net bonds payable | Direction | Cash? |\n|---|---|---|\n| New bonds issued | Up | Yes |\n| Discount amortized | Up | No |\n| Premium amortized | Down | No |\n| Bonds converted into stock | Down | No |\n| Bonds retired for cash | Down | Yes |\n\nThe amortization catches people because of its direction. Net bonds payable is the face amount less the unamortized discount. As the discount shrinks, the net amount grows toward face. The other side of the entry is interest expense, which is why the indirect method adds the amortization back to net income.\n\nSo put every noncash change into the account first, and only then solve for the payment. Grizzly's account goes up by $8,000 and down by $60,000 without cash, which brings $470,000 to $418,000. The other $40,000 of the way to $378,000 was paid.\n\nThe conversion does not disappear from the financial statements. It is disclosed as a significant noncash financing activity. See [When Another Amount Is Missing](/textbook/far/financial-statement-presentation/statement-of-cash-flows#when-another-amount-is-missing).",
+      "followups": [
+        "How would a premium change the computation?",
+        "Why does amortizing a discount increase interest expense?",
+        "What other financing activities use no cash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01535.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the opening balance.** Bonds payable, net, were $470,000.\n2. **Add the discount amortization.** It raises the net carrying amount with no cash: $470,000 + $8,000 = $478,000.\n3. **Take out the converted bonds.** They became common stock, with no cash: $478,000 - $60,000 = $418,000.\n4. **Check for new bonds.** Grizzly issued none, so nothing else goes in.\n5. **Solve for the payment.** The account ended at $378,000, so $418,000 - $378,000 = $40,000 left it for cash.\n\nGrizzly retired those bonds at their carrying amount, so the $40,000 is also what it paid, a financing outflow.\n\nWatch the sign in step 2. Subtracting the amortization, as you would for a premium, gives $470,000 - $8,000 - $60,000 - $378,000 = $24,000. A discount is amortized upward, toward the face amount.",
+      "followups": [
+        "What if Grizzly had also issued $50,000 of bonds?",
+        "How would a loss on retirement change step 5?",
+        "Where does the conversion appear, if not here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01535.mcq-explain-choices": 1,
+    "MCQ-FAR-01535.mcq-concept": 1,
+    "MCQ-FAR-01535.mcq-steps": 1
+  }
+}

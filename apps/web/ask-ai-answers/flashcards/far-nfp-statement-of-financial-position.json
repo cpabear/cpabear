@@ -200,7 +200,7 @@
         {
           "id": "far-nfp-statement-of-financial-position.condition-met-entry.card-detail.v1",
           "preset": "card-detail",
-          "text": "Until the condition was met, the $40,000 in the bank was not really the organization's. The donor could have asked for it back, so it was a liability. And the $50,000 not yet paid was not recorded at all.\n\nMeeting the condition changes both on the same day. The $40,000 no longer has to be returned, and the donor now owes the other $50,000. So the whole $90,000 is earned at once, although part of the cash will come next month.\n\n**What the entry does to the statement.** Liabilities fall by $40,000, assets rise by $50,000, and net assets rise by $90,000.\n\n**Two separate questions.** People often mix them up:\n\n- **Has the condition been met?** This decides **when** there is revenue.\n- **Is there a restriction?** This decides **which class** it goes in.\n\nAn operating grant names no special purpose, so the revenue is without donor restrictions. A grant for a new clinic would become revenue on the same day, but with donor restrictions until the money was spent on the clinic.\n\n**A restriction can come from timing.** If the $50,000 were due in the next fiscal year, that part would carry an implied time restriction until it was collected. \"Next month\" matters when the condition is met in December.\n\n**What makes it a condition at all** is a barrier to overcome together with the donor's right to get the money back or be released from the promise.",
+          "text": "Until the condition was met, the $40,000 in the bank was not really the organization's. The donor could have asked for it back, so it was a liability. And the $50,000 not yet paid was not recorded at all.\n\nMeeting the condition changes both on the same day. The $40,000 no longer has to be returned, and the donor now owes the other $50,000. So the whole $90,000 is earned at once, although part of the cash will come next month.\n\n**What the entry does to the statement.** Liabilities fall by $40,000, assets rise by $50,000, and net assets rise by $90,000.\n\n**Two separate questions.** People often mix them up:\n\n- **Has the condition been met?** This decides **when** there is revenue.\n- **Is there a restriction?** This decides **which class** it goes in.\n\nAn operating grant names no special purpose, so the revenue is without donor restrictions. A grant for a new clinic would become revenue on the same day, but with donor restrictions until the money was spent on the clinic.\n\n**A restriction can come from timing.** If the $50,000 were due in the next fiscal year, that part would carry an implied time restriction until it was due. \"Next month\" matters when the condition is met in December.\n\n**What makes it a condition at all** is a barrier to overcome together with the donor's right to get the money back or be released from the promise.",
           "followups": [
             "How was the $40,000 recorded when it arrived?",
             "How is an unmet condition disclosed?",
@@ -482,6 +482,100 @@
       }
     },
     {
+      "question": "far-nfp-statement-of-financial-position.gift-and-the-general-account",
+      "hash": "f6db43aa7b73",
+      "answers": [
+        {
+          "id": "far-nfp-statement-of-financial-position.gift-and-the-general-account.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A donor's restriction is a promise about what will be done, and not about which dollars will do it. Once the not-for-profit entity (NFP) has done the thing, the promise is kept.\n\n**Why the bank account does not matter.** Cash is cash. An NFP that leaves the gift in savings and pays the tutor from its checking account has the same result as one that does the reverse. If the account decided, two NFPs that did the same work could report different net assets.\n\n**Why it is not a choice.** An NFP might like to say that it used general money first and is saving the gift. The rule does not allow that. When both kinds of resources are available for the purpose, the expense meets the donor's restriction first.\n\n**The limit on the amount.** The release cannot be more than the expense, or more than the gift. If the gift is larger, the rest stays in net assets with donor restrictions for the next expense.\n\n**What the release does.** It moves the amount from net assets with donor restrictions to net assets without donor restrictions, where the expense is reported. Total net assets do not change because of the release.\n\n**What it is confused with.** Moving the gift from one account to another is not an expense, so it releases nothing. Neither does a board vote to spend it. There has to be an actual cost for the donor's purpose.",
+          "followups": [
+            "When does paying for the purpose not release the gift?",
+            "What entry records the release?",
+            "How is a gift for equipment released?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-nfp-statement-of-financial-position.gift-and-the-general-account.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar University, a not-for-profit entity, receives $30,000 in March for its music program and puts it in savings. During the year, the program's costs are $22,000, all paid from the university's checking account. No grant covers any of them.\n\n1. **Purpose:** the costs are for music, which is what the donor named.\n2. **Amount released:** $22,000, the smaller of the costs and the gift.\n3. **Still restricted:** $30,000 - $22,000 = $8,000.\n\n```journal\nDr. Net assets with donor restrictions[e] 22,000\nCr. Net assets without donor restrictions[e] 22,000\n```\n\nThe savings account still holds $30,000. That is not a problem, because the statement reports $8,000 of restrictions, and not the balance of an account.\n\n**Change one fact.** The program's costs are $36,000. The whole $30,000 is released, and nothing is left in the restricted class for this gift. The other $6,000 is an ordinary expense paid from general resources. It cannot make the release larger, because the donor restricted only $30,000.",
+          "followups": [
+            "What if a state grant paid half of the costs?",
+            "What if Polar received the gift for next year?",
+            "Must Polar move the cash after the release?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-nfp-statement-of-financial-position.gift-and-the-general-account.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Restricted net assets tell readers how much of an organization's money is already spoken for. If releases wait for a bank transfer, that figure grows for no reason.\n\nSuppose Grizzly Wildlife Fund, a not-for-profit entity, gets $200,000 for animal rescue. It spends $180,000 on rescues during the year, all from its general account, and nobody records a release.\n\n- **Net assets with donor restrictions** show $200,000, although only $20,000 of the donor's wish is still to be carried out.\n- **Net assets without donor restrictions** are $180,000 too low, because the rescue expenses are there and the money for them is not. Grizzly looks as if it ran a large loss on its ordinary work.\n- **A foundation** that reads the statement may decide that Grizzly is sitting on rescue money, and turn down its next request.\n- **A lender** may think that the fund cannot cover its costs.\n\nTotal net assets are right in both versions, so a check of the totals finds nothing. Someone has to compare the year's expenses with the list of donors' purposes, even when no money left the donors' accounts.\n\nThe donor loses as well. The report that goes back to them would say that their gift has not been used, when the bears were rescued months ago.",
+          "followups": [
+            "How are releases shown in the statement of activities?",
+            "What does the note on donor restrictions list?",
+            "Can a gift spent in the same year skip the release?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-nfp-statement-of-financial-position.gift-and-the-general-account.card-detail": 1,
+        "far-nfp-statement-of-financial-position.gift-and-the-general-account.card-example": 1,
+        "far-nfp-statement-of-financial-position.gift-and-the-general-account.card-matters": 1
+      }
+    },
+    {
+      "question": "far-nfp-statement-of-financial-position.expense-with-no-release",
+      "hash": "503bad1680b7",
+      "answers": [
+        {
+          "id": "far-nfp-statement-of-financial-position.expense-with-no-release.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An expense for the donor's purpose usually meets the restriction, even when general cash paid the bill. These two cases are the limits on that rule.\n\n**Another outside source covered it.** Suppose that a state grant pays for certain costs, and a donor has also given money for the same purpose. The costs that the grant covers are already paid for. If they released the donor's gift as well, one expense would satisfy two funders, and the donor's money would be free for anything. The source has to be specific and external, tied directly to those costs. The not-for-profit entity's own general money is not such a source, so paying from it does not stop the release.\n\n**The gift is for a later time.** A gift for next year's program carries a time restriction along with its purpose. Until next year comes, the gift is not available, so this year's costs cannot use it.\n\n**Partial cover.** The first limit works dollar by dollar. If a grant covers part of a cost, the part that is left can still release the gift.\n\n**What these are confused with.** A cost for a *different* purpose does not release the gift either, but that is no exception. It never met the basic rule. And a board's decision to pay for something from its own reserve is not an outside source, because the board is part of the organization.",
+          "followups": [
+            "What happens to the gift when the later time comes?",
+            "How is a cost-reimbursement grant recognized?",
+            "Does general cash paying the bill stop the release?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-nfp-statement-of-financial-position.expense-with-no-release.card-example.v1",
+          "preset": "card-example",
+          "text": "Bruin Community Foundation, a not-for-profit entity, holds two gifts at the start of Year 1: $40,000 for its food program and $15,000 for its Year 2 book fair. In Year 1, it has these costs:\n\n- **Food program, $60,000.** A county contract pays $35,000 of it, for those same costs. Bruin bears $60,000 - $35,000 = $25,000 itself, so it releases $25,000 of the food gift. The other $15,000 stays restricted.\n- **Year 1 book fair, $9,000.** The gift is for the Year 2 fair, so nothing is released. All $15,000 stays restricted.\n\nAt the end of Year 1, $15,000 + $15,000 = $30,000 is still in net assets with donor restrictions.\n\n**Change one fact.** The county contract pays for the whole $60,000 of the food program. Bruin has borne none of the cost, so it releases nothing. The donor's $40,000 waits for food costs that the county does not cover. Net assets with donor restrictions are then $40,000 + $15,000 = $55,000.",
+          "followups": [
+            "What if the book fair gift named no year?",
+            "What if the county paid only $5,000?",
+            "When is the $15,000 for the book fair released?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-nfp-statement-of-financial-position.expense-with-no-release.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Without these limits, an organization could collect twice for one cost and call the difference free money.\n\nSuppose Polar University, a not-for-profit entity, runs a $100,000 nursing program. A federal grant pays for all of it. A donor has also given $100,000 for nursing. If Polar releases the donor's gift because it \"had nursing expenses,\" its net assets without donor restrictions rise by $100,000. The statement now says that Polar may spend that amount on anything, such as a parking lot.\n\n- **The donor** gave to add to the program, and nothing was added.\n- **Polar's board** may approve spending that breaks the terms of the gift, because the statement told it that the money was free.\n- **If the donor finds out,** Polar may have to return the gift or go without the next one.\n\nThe time limit guards against a similar problem. Releasing next year's gift this year makes this year look strong. Next year then opens with a program to run and nothing set aside for it.\n\nTotal net assets look the same either way, so nobody will notice from the total. The person who prepares the statement has to ask who else paid for the cost, and which year the donor had in mind.",
+          "followups": [
+            "How can an organization track two funders of one program?",
+            "What papers show who paid for a cost?",
+            "What would Polar disclose about the nursing gift?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-nfp-statement-of-financial-position.expense-with-no-release.card-detail": 1,
+        "far-nfp-statement-of-financial-position.expense-with-no-release.card-example": 1,
+        "far-nfp-statement-of-financial-position.expense-with-no-release.card-matters": 1
+      }
+    },
+    {
       "question": "far-nfp-statement-of-financial-position.board-designation-correction",
       "hash": "a70ecf62ea27",
       "answers": [
@@ -719,6 +813,100 @@
         "far-nfp-statement-of-financial-position.discount-accretion.card-steps": 2,
         "far-nfp-statement-of-financial-position.discount-accretion.card-matters": 2,
         "far-nfp-statement-of-financial-position.discount-accretion.card-detail": 1
+      }
+    },
+    {
+      "question": "far-nfp-statement-of-financial-position.cash-for-a-building",
+      "hash": "548ad591359d",
+      "answers": [
+        {
+          "id": "far-nfp-statement-of-financial-position.cash-for-a-building.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Readers use the cash line to judge whether an organization can pay its bills next month. Money that a donor will allow to be used only for a building cannot pay salaries, however much of it there is. Mixing the two would make the organization look richer in ready cash than it is.\n\n**Which cash is kept apart.** Cash that a donor has limited to a long-term purpose, such as buying or building property, or an endowment that is waiting to be invested. The line usually says what the limit is.\n\n**What does not change.** The gift is still an asset and still a contribution with donor restrictions. Total assets and total net assets are the same. Only the line is different.\n\n**How it is sorted.** Many not-for-profit entities list assets by nearness to cash. This line comes lower down the page, because the money will turn into a building and will not be used for daily costs.\n\n**In the liquidity note,** the amount is taken out of the financial assets available for general expenditures within one year.\n\n**What it is confused with:**\n\n- **Cash for a current purpose,** such as this year's meals. It is restricted, but it will be used in current operations, so the rule about long-term purposes does not reach it.\n- **Cash the board sets aside** for a building. No donor limited it, so it is a board designation, in net assets without donor restrictions.",
+          "followups": [
+            "How does the gift appear in the statement of cash flows?",
+            "When is the restriction on the building gift released?",
+            "Is endowment cash treated the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-nfp-statement-of-financial-position.cash-for-a-building.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Wildlife Fund, a not-for-profit entity, has $640,000 in the bank at December 31. Of that, $400,000 came from a donor who limited it to building an animal hospital. Its bookkeeper shows one line, Cash and cash equivalents, $640,000.\n\nThe corrected statement shows two lines:\n\n- **Cash and cash equivalents:** $640,000 - $400,000 = $240,000\n- **Cash restricted to building an animal hospital:** $400,000\n\n```journal\nDr. Cash restricted to building an animal hospital[a] 400,000\nCr. Cash and cash equivalents[a] 400,000\n```\n\nTotal assets do not change, and the $400,000 was in net assets with donor restrictions before and after.\n\n**Change one fact.** No donor is involved. The $400,000 is general money that Grizzly's board has voted to save for the hospital. The amount is then in net assets without donor restrictions, where Grizzly may label it as board-designated. The rule about donor-limited cash does not apply. The amount is still subtracted in the liquidity note, because the board has put it out of reach for now.",
+          "followups": [
+            "What if the donor's $400,000 were already invested?",
+            "What does Grizzly's liquidity note subtract?",
+            "What happens to this line as building begins?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-nfp-statement-of-financial-position.cash-for-a-building.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A single cash line can make an organization look safe a few weeks before it cannot pay its staff.\n\nSuppose Bruin Community Foundation, a not-for-profit entity, spends about $100,000 a month. It has $900,000 in the bank, and $750,000 of that was given to build a library.\n\n- **With one line,** a board member divides $900,000 by $100,000 and sees nine months of costs. The board puts off its spring fundraising drive and hires two people.\n- **With two lines,** the board sees $900,000 - $750,000 = $150,000 of cash for daily use, or a month and a half. It starts raising money at once.\n\nIf the first board runs short in the spring, the library money is sitting there. Using it \"for now\" to pay salaries would break the donor's terms. The donor could ask for the gift back, and other donors would hear of it.\n\nA bank could be misled as well. It might lend against $900,000 that Bruin cannot use to repay a loan.\n\nThe correction does not change total assets, net assets, or either class, so none of the usual totals will point to it. It shows up only when someone reads the donor's letter and asks which line the money is on.",
+          "followups": [
+            "What does the liquidity note tell the board?",
+            "Where does a line of credit fit in?",
+            "How do most organizations order their assets?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-nfp-statement-of-financial-position.cash-for-a-building.card-detail": 1,
+        "far-nfp-statement-of-financial-position.cash-for-a-building.card-example": 1,
+        "far-nfp-statement-of-financial-position.cash-for-a-building.card-matters": 1
+      }
+    },
+    {
+      "question": "far-nfp-statement-of-financial-position.proof-of-a-restriction",
+      "hash": "efeac948ef54",
+      "answers": [
+        {
+          "id": "far-nfp-statement-of-financial-position.proof-of-a-restriction.card-detail.v1",
+          "preset": "card-detail",
+          "text": "To choose the right paper, ask what has to be proved. The class of net assets depends on one fact: did someone outside the organization limit the use of the money? Only a paper that carries the donor's words can show that.\n\n**What the donor's paper should say.** Look for the purpose, the time, or the requirement to keep the gift forever. Look also for conditions, because a gift that must be returned if a target is missed is not revenue yet. A note that says \"use this wherever it is needed\" sets no limit at all, and it proves that the gift is *not* restricted.\n\n**What the other papers are good for:**\n\n- **A bank letter** shows that the cash exists. The name on an account is chosen by the organization.\n- **Board minutes** show a decision that the board can take back.\n- **Receipts and payroll records** show how much of the limit has been met, which tells you what to release.\n\nA complete file for one gift often needs three of them: the donor's letter for the limit, the bank's letter for the money, and receipts for what has been spent.\n\n**What it is confused with.** An organization's own fundraising letter can matter too. If it asked for money \"for a new kitchen,\" gifts sent in reply may carry that limit, even when the donor wrote nothing. Keep the appeal with the gifts.",
+          "followups": [
+            "How do conditions differ from restrictions?",
+            "Can a law restrict net assets without a donor?",
+            "What proves that a restriction has been met?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-nfp-statement-of-financial-position.proof-of-a-restriction.card-example.v1",
+          "preset": "card-example",
+          "text": "Bruin Community Foundation, a not-for-profit entity, reports $90,000 of net assets with donor restrictions. You check the papers behind each part:\n\n- **$50,000, \"Van Fund.\"** The file has a letter from a donor: \"for the purchase of a delivery van.\" No van has been bought. The amount is supported.\n- **$25,000, \"Repair Fund.\"** The file has only a bank statement and board minutes. No donor limited the money, so it moves to net assets without donor restrictions, as a board designation.\n- **$15,000, summer camp.** A donor's grant agreement names the camp, and payroll records show $11,000 of camp wages. That much is released, and $4,000 is left.\n\nThe restricted class should be $50,000 + $4,000 = $54,000, not $90,000.\n\n**Change one fact.** The Repair Fund file also holds a card from a donor who sent the $25,000 \"to fix the roof,\" and the roof has not been fixed. Now there is a donor's limit that is still in force. The amount stays where it was, and the total is $54,000 + $25,000 = $79,000.",
+          "followups": [
+            "What entry moves the Repair Fund?",
+            "What if the van had been bought in December?",
+            "What does the note on restrictions show?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-nfp-statement-of-financial-position.proof-of-a-restriction.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A label is easy to write and easy to believe. If labels decide the class of net assets, an organization can mislead itself as well as its donors.\n\nSuppose Polar University, a not-for-profit entity, keeps an account called Scholarship Fund with $300,000 in it. The accountant sees the name and reports the amount as donor-restricted. In fact, the university moved general money there years ago.\n\nA budget crisis comes. The board believes that the $300,000 is out of reach, so it closes a clinic to save $250,000 a year. It could have used the money by voting to do so.\n\nNow reverse the facts. The money came from a donor for scholarships, but the letter is lost and the account is called Reserve. The accountant reports it as unrestricted, and the board spends it on heating. The donor's family asks for the list of students who were helped. There is none, and the university has to find $300,000 to make it right.\n\nIn both cases the cash was there and the bank confirmed it to the dollar. The harm came from never reading, or never keeping, the donor's own words. Filing the gift letter on the day the gift arrives costs nothing, and it settles the question for as long as the money lasts.",
+          "followups": [
+            "How does a board undo its own designation?",
+            "What happens when restricted money is misspent?",
+            "How do auditors test donor restrictions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-nfp-statement-of-financial-position.proof-of-a-restriction.card-detail": 1,
+        "far-nfp-statement-of-financial-position.proof-of-a-restriction.card-example": 1,
+        "far-nfp-statement-of-financial-position.proof-of-a-restriction.card-matters": 1
       }
     }
   ]

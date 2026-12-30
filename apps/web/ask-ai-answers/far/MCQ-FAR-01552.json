@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01552",
+  "hash": "a6c9ee29a888",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01552.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is ($30,000). In the year of the sale, OCI takes a $14,000 holding loss up to the sale, and then the $16,000 realized gain is reclassified out of it.\n\n**($30,000).** This is the answer: ($14,000) + ($16,000). In Year 2, the bonds fell from $390,000 to $376,000 before Polar sold them. That loss goes to OCI, like any other change in an available-for-sale bond's value. The sale then puts a gain of $376,000 - $360,000 = $16,000 in net income, so the same $16,000 comes out of OCI.\n\n**($16,000).** This is the reclassification adjustment without the holding loss. It is tempting to think that a sale puts only one amount in OCI. But the bonds were carried at $390,000, and the last $14,000 of change has to be recorded too.\n\n**($14,000).** This is the holding loss without the reclassification adjustment. Polar put a $30,000 gain in OCI in Year 1, and $16,000 of it is now in net income. If that part stayed in OCI as well, comprehensive income would count it twice.\n\n**$2,000.** This adds the $16,000 instead of subtracting it: $16,000 - $14,000. Moving a gain out of OCI reduces OCI. Only the reclassification of a loss increases it.\n\nThere is a quick check. Once the bonds are gone, no unrealized gain on them can be left in accumulated OCI. It held $30,000 at the start of the year, so OCI for the year has to be ($30,000).",
+      "followups": [
+        "Which journal entries does Polar make on August 31?",
+        "What is Polar's comprehensive income from the bonds in Year 2?",
+        "How would a 25% tax rate change the two amounts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01552.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what OCI reports in the year that an available-for-sale bond is sold.\n\nWhile a company holds such a bond, the changes in its fair value go to OCI, because the gain may not last. They wait in accumulated OCI. The sale settles how much was really made. The realized gain, which is the proceeds minus **amortized cost**, goes to net income. Two amounts then go to OCI:\n\n- **The last holding gain or loss.** It brings the bond from its fair value on the last balance sheet to the sale price: $376,000 - $390,000 = ($14,000).\n- **The reclassification adjustment.** The whole realized gain comes out of OCI, because it went in earlier: ($16,000).\n\nThe second amount keeps the gain from being counted twice. Interest aside, both years together show it:\n\n| | Year 1 | Year 2 | Total |\n|---|---:|---:|---:|\n| Net income | $0 | $16,000 | $16,000 |\n| OCI | 30,000 | (30,000) | 0 |\n| Comprehensive income | $30,000 | ($14,000) | $16,000 |\n\nSome companies leave out the last holding loss and reclassify the opening $30,000 in one step. Total OCI is the same.\n\nTwo limits matter in other questions. A credit loss goes to net income through an allowance, not to OCI. And each amount in OCI has its own income tax effect, which this question sets aside.\n\nSee [A Gain That Changes Before the Sale](/textbook/far/financial-statement-presentation/comprehensive-income#a-gain-that-changes-before-the-sale).",
+      "followups": [
+        "Why is the gain counted from amortized cost?",
+        "When does comprehensive income equal net income over time?",
+        "What if part of the decline had been a credit loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01552.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the holding gain or loss up to the sale.** Start from the last balance sheet: $376,000 - $390,000 = ($14,000). It goes to OCI.\n2. **Find the realized gain.** Polar bought the bonds at par, so amortized cost is $360,000: $376,000 - $360,000 = $16,000. It goes to net income.\n3. **Reclassify that gain out of OCI.** The adjustment is ($16,000), the full realized gain.\n4. **Add the two OCI amounts.** ($14,000) + ($16,000) = **($30,000)**.\n5. **Check the balance.** Accumulated OCI had $390,000 - $360,000 = $30,000 from Year 1. $30,000 - $30,000 = $0, as it should be once the bonds are sold.\n\nThe interest payment in August changes nothing here. Because Polar sold right after it, none of the $376,000 is accrued interest.\n\nThe slip to avoid is stopping after one of the two amounts. Both belong in OCI for the year of the sale: first the change in value, then the gain that leaves.",
+      "followups": [
+        "What if Polar had sold the bonds for $395,000?",
+        "What if Polar had sold the bonds for $350,000?",
+        "Where does the $16,000 appear in the income statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01552.mcq-explain-choices": 1,
+    "MCQ-FAR-01552.mcq-concept": 1,
+    "MCQ-FAR-01552.mcq-steps": 1
+  }
+}

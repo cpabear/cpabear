@@ -167,6 +167,19 @@ Accrue at year-end?
 
 If claims were unlikely ever to be made, nothing would be accrued or disclosed.
 
+## filed-and-unfiled-claims
+title: Filed and unfiled claims
+section: one-event-different-answers
+
+Filed lawsuit vs. claim nobody has made: which is accrued?
+
+???
+
+Either one, both, or neither. What counts is **likelihood**, not whether papers have been filed.
+
+- **Filed suit:** accrue only a probable, estimable loss.
+- **Claim not yet made:** the claim itself must be probable too.
+
 ## insurance-recovery-gross
 title: Insurance recovery on a loss
 section: insurance-and-other-recoveries
@@ -192,6 +205,28 @@ Insurance recovery on an accrued loss: when, how much, and netted?
 Recognize it when **probable**, and only **up to the loss recognized**. Any more is a gain contingency.
 
 Report it as a separate **asset**. It does not reduce the liability, because the insurer and the plaintiff are different parties.
+
+## recovery-in-dispute
+title: Recovery in dispute
+section: when-a-recovery-becomes-probable
+
+Insurer disputes the claim: record a receivable?
+
+???
+
+**No, unless strong evidence shows that the recovery is probable.** When a claim for a recovery is disputed or in court, the recovery is presumed not to be probable. The company reports the whole loss, with no asset against it.
+
+## recovery-year
+title: Year of a recovery
+section: when-a-recovery-becomes-probable
+
+Loss accrued in Year 1. Insurer agrees to pay late in Year 2, pays in Year 3.
+
+Recovery recognized when?
+
+???
+
+**Year 2.** The written agreement of an insurer that can pay makes the recovery probable. The loss stays in Year 1, and the cash in Year 3 only settles the receivable.
 
 ## settlement-after-issuance
 title: Settlement after issuance
@@ -243,6 +278,58 @@ Environmental remediation liability vs. ARO
 
 - **Remediation liability:** arises from **improper** operation, such as a leak or spill. The cost is **expensed**.
 - **Asset retirement obligation:** arises from the **normal** operation of a long-lived asset, such as a legal duty to cap a landfill. Its fair value is **added to the asset's cost**.
+
+## cleanup-legal-fees
+title: Legal fees in a cleanup
+section: what-goes-into-the-estimate
+
+Cleanup liability: which legal fees go in?
+
+???
+
+- **In:** deciding what cleanup is required, or how the parties split its cost.
+- **Out:** suing for a recovery. Expense the fees as incurred until the recovery is probable.
+- **Out:** defending other suits. By policy, expense the fees as incurred or accrue them with the loss.
+
+## first-amount-for-a-cleanup
+title: First amount for a cleanup
+section: what-goes-into-the-estimate
+
+Site study just begun, cleanup cost unknown: accrue anything?
+
+???
+
+**Yes:** the company's share of the **study's cost**, as the minimum.
+
+Once the study that compares the ways to clean up is substantially complete, accrue at least a minimum for the **whole cleanup**, even if the shares and recoveries are still in dispute.
+
+## insolvent-party-share
+title: Share of an insolvent party
+section: a-shared-cleanup-from-start-to-finish
+
+\$900,000 cleanup. Grizzly's share is 40%, an insolvent party's 10%. The others can pay.
+
+Grizzly accrues?
+
+???
+
+**\$400,000**, which is 40/90 × \$900,000.
+
+The paying parties hold 90% of the shares and absorb the insolvent party's \$90,000 in proportion: \$360,000 + (40/90 × \$90,000).
+
+## cleanup-new-estimate
+title: New estimate for a cleanup
+section: a-shared-cleanup-from-start-to-finish
+
+\$600,000 cleanup liability on January 1. \$250,000 paid this year; \$420,000 now expected still to come.
+
+Expense for the year?
+
+???
+
+**\$70,000**, which is \$420,000 - (\$600,000 - \$250,000).
+
+The payments reduce the liability. The increase is a change in accounting estimate, so earlier years are not restated.
 
 ## guarantee-inception-liability
 title: Guarantee with remote default

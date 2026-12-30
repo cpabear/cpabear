@@ -379,6 +379,56 @@ Asset with no cash flows of its own: impairment test level
 
 As part of its **asset group**: the lowest level at which cash flows are largely independent of the cash flows of other assets.
 
+## impairment-testing-order
+title: Order of impairment tests
+section: what-belongs-in-the-asset-group
+
+Impairment order: goodwill, inventory, long-lived assets
+
+???
+
+1. **Inventory** and other assets with rules of their own, such as receivables
+2. **Long-lived assets**, as an asset group
+3. **Goodwill**, with its reporting unit
+
+Each loss is recorded before the next test, so the next carrying amount is already right.
+
+## debt-in-an-asset-group
+title: Debt in an asset group
+section: what-belongs-in-the-asset-group
+
+Asset group: is the debt that paid for it included?
+
+???
+
+**Normally not.** How a company pays for its assets should not decide whether they are impaired. For the same reason, interest is left out of the group's cash flows.
+
+**Operating** liabilities, such as accounts payable, usually go in.
+
+## primary-asset
+title: Primary asset
+section: estimating-a-groups-cash-flows
+
+Primary asset of an asset group
+
+???
+
+The asset, among those **depreciated or amortized**, that does the most to bring in the group's cash. It is never land.
+
+Its **remaining life** is the period of the cash flow estimate. The estimate then adds what selling the group at the end would bring in.
+
+## recoverability-cash-flows
+title: Cash flows in the recoverability test
+section: estimating-a-groups-cash-flows
+
+Recoverability test: cash flows counted vs. left out
+
+???
+
+**Counted:** cash from using the group, less the costs of running it and keeping it working, and cash from selling it at the end.
+
+**Left out:** discounting, interest on debt, and the cost of making the group bigger or better, with what that would earn.
+
 ## asset-group-loss-allocation
 title: Allocating an asset group's loss
 section: allocating-an-impairment-loss-to-an-asset-group
@@ -392,6 +442,20 @@ Allocation?
 **Machine A \$70,000; Machine B \$20,000; inventory \$0.**
 
 Only long-lived assets absorb the loss, pro rata by carrying amount: \$60,000 to A and \$30,000 to B. But B cannot go below its \$180,000 fair value, so \$10,000 of its share moves to A.
+
+## impairment-second-round
+title: Second round of a group's loss
+section: a-plants-loss-shared-step-by-step
+
+Trucks reach fair value with \$30,000 of their loss left. After round one: building \$600,000, machines \$400,000.
+
+Split of the \$30,000?
+
+???
+
+**Building \$18,000; machines \$12,000.** The split follows the amounts they have now: 60% and 40%.
+
+Then check the floors again. An asset with a known fair value cannot go below it.
 
 ## held-for-sale-criteria
 title: Held-for-sale criteria
@@ -462,6 +526,32 @@ The **lower** of:
 2. its **fair value** at the date of the decision not to sell.
 
 Any adjustment goes to income from continuing operations.
+
+## disposal-group-unit-of-measurement
+title: Measuring a group held for sale
+section: a-group-that-goes-back-to-held-for-use
+
+Group of assets: measured when held for sale vs. when kept after all
+
+???
+
+**Held for sale:** as **one unit**, at the lower of its carrying amount or fair value less costs to sell.
+
+**Kept after all:** each long-lived asset **on its own**, at the lower of its earlier carrying amount less the missed depreciation, or its fair value.
+
+## group-returned-to-held-for-use
+title: Amount when a group is kept after all
+section: a-group-that-goes-back-to-held-for-use
+
+Kept after all. Building: \$300,000 after missed depreciation, fair value \$320,000. Machines: \$200,000, fair value \$170,000.
+
+Total?
+
+???
+
+**\$470,000**: \$300,000 for the building and \$170,000 for the machines.
+
+Take the lower amount for **each asset**. Comparing the totals, \$500,000 and \$490,000, would leave the machines above their fair value.
 
 ## disposal-gain-or-loss
 title: Disposal gain or loss

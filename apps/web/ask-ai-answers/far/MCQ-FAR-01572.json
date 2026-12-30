@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-FAR-01572",
+  "hash": "f76fcb08286b",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01572.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Panda recognizes no liability in Year 1 and discloses the guarantee as an event after year-end. It was not bound to the bank until it signed on January 20, Year 2.\n\n**Recognize a $16,000 liability, and disclose the maximum payment.** This is how Panda will treat the guarantee in Year 2. It is one year too early here. The obligation to stand ready starts with the signature, and at December 31 there was none.\n\n**Recognize an $800,000 liability, because the board approved it.** This has two mistakes. The board's vote was only permission to make the promise. And even a signed guarantee is not recorded at the most that Panda could pay. It is recorded at fair value, here the $16,000 fee.\n\n**Recognize no liability, and disclose it as an event after year-end.** This is the answer. Panda signed after year-end but before issuing its statements on March 5. A new obligation that arises in that window is a nonrecognized subsequent event, and a significant one is described in the notes.\n\n**Neither recognize nor disclose it, because Panda signed it in Year 2.** The first half is right. But readers will get the statements in March, when Panda already stands behind $800,000 of somebody else's debt. Keeping quiet about that could mislead them, so the notes tell them.",
+      "followups": [
+        "What if Panda had signed on December 31?",
+        "What would the note about the guarantee include?",
+        "What if Panda signs after March 5?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01572.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Two questions of timing decide this one: when did the obligation begin, and when will the statements be issued?\n\n**When the obligation begins.** A guarantee is a promise to pay somebody's debt if they do not. The promise is made when the company signs, or is otherwise legally bound. A board resolution comes earlier. It gives managers permission, and it can be withdrawn without owing the bank anything. So authorizing a guarantee creates no liability.\n\n**What happens after year-end.** Events between the balance sheet date and the day the statements are issued fall into two groups:\n\n- **Recognized:** they give more evidence about a condition that existed at year-end, and the amounts are adjusted.\n- **Nonrecognized:** they concern a condition that arose after year-end. The amounts stay as they are, and a significant event is disclosed so that the statements do not mislead.\n\nThe minutes from December might suggest that the condition existed at year-end. They do not. What existed then was an intention, not an obligation. The obligation is new in January, so the signing belongs to the second group.\n\n**What follows in Year 2.** Panda records the guarantee at its fair value, the $16,000 fee, whether or not a default is likely, and discloses the most that it could have to pay, $800,000. See [The Words That Decide](/textbook/far/liabilities/commitments-and-warranties#the-words-that-decide).",
+      "followups": [
+        "Which other events after year-end are only disclosed?",
+        "How does the guarantee liability become income?",
+        "What if the supplier were Panda's own subsidiary?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01572.mcq-explain-choices": 1,
+    "MCQ-FAR-01572.mcq-concept": 1
+  }
+}

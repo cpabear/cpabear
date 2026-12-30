@@ -325,7 +325,7 @@ These sections have no video of their own. Most are narrow rules, or a second me
 - **Capital:** preferred stock, the marginal cost of capital, adjusting for project risk, projects with unequal lives, the accounting rate of return, Modigliani-Miller, and the pecking order
 - **Working capital and markets:** lockboxes and zero-balance accounts, factoring, just-in-time and ABC inventory, special orders, and cross-price and income elasticity
 - **Intangibles, software, and research:** defensive intangibles, changes between finite and indefinite lives, software in modules, funded research, and advance payments
-- **Revenue and stock compensation:** uninstalled materials, setup fees, principal or agent (FAR 10.7 has it), employee stock purchase plans, repriced options, tax effects, and profits interests
+- **Revenue and stock compensation:** uninstalled materials, setup fees, principal or agent (FAR 10.10 has it), employee stock purchase plans, repriced options, tax effects, and profits interests
 - **Combinations and groups:** reacquired rights, indemnification assets, pushdown accounting, joint venture formations, shared power, hedges of a net investment, and foreign cash flows
 - **Derivatives and leases:** splitting out an embedded derivative beyond how to spot one, the shortcut method, hedges of available-for-sale securities, subleases, variable payments for a lessor, and the buyer-lessor's side
 - **Public companies and plans:** aggregating segments, changes in segments, and the plan notes in detail

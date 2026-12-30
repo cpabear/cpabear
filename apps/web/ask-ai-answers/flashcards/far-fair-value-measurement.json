@@ -386,6 +386,194 @@
       }
     },
     {
+      "question": "far-fair-value-measurement.principal-market-volume",
+      "hash": "0a215cdf80ba",
+      "answers": [
+        {
+          "id": "far-fair-value-measurement.principal-market-volume.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A market's price tells you what buyers at large would pay only if many of them trade there. That is why the count takes in everyone in the market, and why the holder's own share of it does not matter.\n\n**The presumption.** Companies usually sell where most of the trading is, so the rule starts from there: the market where the entity normally sells is presumed to be the principal one. This saves work. It is a starting point and not a choice, so the entity cannot hold on to it once the facts point elsewhere.\n\n**What upsets it.** Evidence that another market has more volume and activity. The evidence may be published trade data, an industry report, or what the entity's own sales staff already know.\n\n**How far to look.** There is a limit at each end. A search of every market in the world is not required. Closing your eyes to information that is within easy reach is not allowed.\n\n**Two things to keep apart.** \"Greatest volume\" is not \"best price\". A principal market may well pay less than a smaller one, and its price is still used. And it is not the market that the entity plans to use for its next sale, since fair value does not follow the entity's plans.\n\nIn an exam question, a sentence such as \"the company sells 90% of its output in Market A\" gives the company's own volume. Look for a second sentence that gives the volume of the whole market.",
+          "followups": [
+            "What if two markets have about the same volume?",
+            "Can the principal market change from year to year?",
+            "Must the entity be able to enter the market?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-fair-value-measurement.principal-market-volume.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. makes salt blocks and measures 1,000 of them at fair value. It sells most of its output in a local market.\n\n| | Local market | National market |\n|---|---:|---:|\n| Kodiak's own sales in a year | 9,000 | 1,000 |\n| All sales in a year | 20,000 | 500,000 |\n| Price | $30 | $27 |\n| Transport | $1 | $2 |\n\n1. **Start with the presumption.** Kodiak normally sells locally.\n2. **Look at the evidence.** An industry report that Kodiak receives shows the volumes in the second row. The national market is 25 times as large.\n3. **Measure there.** ($27 - $2) × 1,000 = **$25,000**.\n\nThe local market would give ($30 - $1) × 1,000 = $29,000, but its better price does not matter.\n\n**Change one fact.** Suppose that no figures on the two markets' volumes exist, and Kodiak could not reasonably get any. Then nothing contradicts the presumption. The local market is the principal market, and fair value is $29,000.",
+          "followups": [
+            "What if Kodiak could not sell in the national market?",
+            "Who decides that a market is large enough?",
+            "What if the report were two years old?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-fair-value-measurement.principal-market-volume.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A price in a small market can be a price that almost nobody pays. If a company may use it just because it sells there, its balance sheet rests on a few trades, and some of those trades are its own.\n\nSuppose Panda Industries holds 40,000 crates of a product. In a small market near its plant, where Panda makes most of the sales, the price is $12. In the main market, open to everyone, it is $9.\n\n- **At the small market's price,** Panda reports 40,000 × $12 = $480,000.\n- **At the principal market's price,** it reports 40,000 × $9 = $360,000.\n\nA bank lends Panda 80% of the reported amount, so the first number brings a loan of $384,000. That is more than the crates would bring in the market where most buyers are. If Panda cannot pay, the bank finds that the small market takes a few hundred crates a month and that the rest go for $9.\n\nThere is a second harm. Where a company makes most of the sales, it has a hand in the price. A rule that counts everyone's volume moves the measurement to a market that no single holder can steer, and makes two companies with the same goods easier to compare.",
+          "followups": [
+            "Would a discount for the large holding be allowed?",
+            "Why does a better price in a small market not count?",
+            "How would transport costs change these amounts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-fair-value-measurement.principal-market-volume.card-detail": 1,
+        "far-fair-value-measurement.principal-market-volume.card-example": 1,
+        "far-fair-value-measurement.principal-market-volume.card-matters": 1
+      }
+    },
+    {
+      "question": "far-fair-value-measurement.principal-market-access",
+      "hash": "82269f44016d",
+      "answers": [
+        {
+          "id": "far-fair-value-measurement.principal-market-access.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Fair value is an exit price, what the holder would receive in a sale. A market that will not admit the holder cannot give it that price, so the search goes on to the markets that will.\n\n**What counts as access.** The question is whether the entity could take part in the market on the measurement date. Membership, a license, or registration as a dealer may decide it. The entity does not have to be ready to sell that very asset on that very day. If the asset is tied up for a while, its holder may still have access to the market.\n\n**The order of the steps.** First leave out the markets that are closed to the entity. Then, among the rest, take the one with the greatest volume and level of activity. If none stands out, there is no principal market, and the entity uses the most advantageous one among those it can enter.\n\n**Why two answers can both be right.** A dealer and an investor may hold the same asset. The dealer trades in a dealer market, and the investor cannot. Each reports a real market's price. The rule allows this difference and does not ask either to adjust for it.\n\n**What it is confused with.** A market that is merely expensive or far away is still open. Its costs do not shut the entity out. Transport comes off the price, and commissions stay out of the measurement.",
+          "followups": [
+            "Does a high commission count as a lack of access?",
+            "What if no principal market is open to the entity?",
+            "Is access judged on the measurement date only?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-fair-value-measurement.principal-market-access.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. and Cub Co. each hold 1,000 of the same permits. Three markets trade them:\n\n| Market | Trades in a year | Price | Open to |\n|---|---:|---:|---|\n| Dealer | 800,000 | $21 | Registered dealers |\n| Public | 300,000 | $19 | Everyone |\n| Auction | 20,000 | $22 | Everyone |\n\nPolar is a registered dealer, and Cub is not.\n\n1. **Polar.** All three markets are open to it, and the dealer market is the largest. Fair value is 1,000 × $21 = **$21,000**.\n2. **Cub.** The dealer market is closed to it. Of the other two, the public market is far larger, so fair value is 1,000 × $19 = **$19,000**. The auction's $22 is a better price in a much smaller market, so it is not used.\n\n**Change one fact.** Cub registers as a dealer in November, before its December 31 year-end. The dealer market is now open to it on the measurement date, and it is the largest. Cub's fair value becomes $21,000, the same as Polar's.",
+          "followups": [
+            "What if Cub registered in January instead?",
+            "When would the auction's price be used?",
+            "Is the auction Cub's most advantageous market?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-fair-value-measurement.principal-market-access.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A price that the company cannot get is not worth anything to the people who read its balance sheet.\n\nSuppose Bear Co. holds 30,000 units of a commodity. On a members-only exchange, the price is $40. Bear is not a member, and in the largest market open to it, the price is $36.\n\nIf Bear uses the exchange's price, it reports 30,000 × $40 = $1,200,000 instead of 30,000 × $36 = $1,080,000. Assets and income are both $120,000 too high. Next year Bear sells the units for $36, and a loss of $120,000 appears. Nothing happened to the market. The loss was there from the start, and the investors who bought Bear's stock in between paid for a gain that did not exist.\n\nThe rule also saves readers from the opposite mistake. An analyst sees two companies report the same commodity at $40 and $36 on the same day, and suspects that one of them is wrong. Neither has to be. If one is a member of the exchange and the other is not, both amounts are right, and the difference says something true: the member can sell for more. Forcing them to agree would hide that.",
+          "followups": [
+            "Would Bear's plan to join the exchange matter?",
+            "How would an auditor test Bear's choice of market?",
+            "Is the difference between two companies disclosed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-fair-value-measurement.principal-market-access.card-detail": 1,
+        "far-fair-value-measurement.principal-market-access.card-example": 1,
+        "far-fair-value-measurement.principal-market-access.card-matters": 1
+      }
+    },
+    {
+      "question": "far-fair-value-measurement.fair-value-vs-nrv",
+      "hash": "123381c0f4e6",
+      "answers": [
+        {
+          "id": "far-fair-value-measurement.fair-value-vs-nrv.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The two measures ask different questions. Fair value asks what the market would pay for the asset. Net realizable value (NRV) asks what the owner would have left after selling it.\n\n**Why transport is in both.** Goods in a warehouse far from their market are worth less to a buyer there than goods that have arrived. Location is part of the asset, so it lowers fair value. The owner also has to pay the freight, so it lowers NRV.\n\n**Why commissions are in one.** A commission says nothing about the goods. It depends on how, and by whom, they are sold. The market's price does not change because one seller pays its broker more. But the owner does have to pay, so NRV takes it off. NRV also takes off any costs to finish the goods.\n\n**Whose view it is.** NRV can rest on the entity's own estimates of its selling price and costs. Fair value has to use market participants' assumptions. That is why NRV, close as it looks, is outside the fair value rules and has no level in the hierarchy.\n\n**When the two meet.** Inventory bought in the normal way is recorded at what it cost, usually well under NRV. Inventory acquired with a business is recorded at fair value, which already includes the profit that the seller would have made. So little or no room is left above NRV, and selling costs alone can bring NRV below the recorded amount.",
+          "followups": [
+            "When does inventory have to be compared with NRV?",
+            "Does fair value take off the cost to finish goods?",
+            "Which measure does LIFO inventory use?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-fair-value-measurement.fair-value-vs-nrv.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. acquires a business on November 1 and gets 500 barrels of oil with it. In the principal market, a barrel sells for $90. Moving one there costs $5, and a broker charges $3.\n\n1. **Record the inventory at fair value.** Take off transport only: $90 - $5 = $85 a barrel, or 500 × $85 = **$42,500**.\n2. **Find net realizable value at December 31.** The price and the costs are the same: $90 - $5 - $3 = $82 a barrel, or 500 × $82 = **$41,000**.\n3. **Compare, under FIFO.** Inventory is reported at the lower amount, so Grizzly writes it down by $42,500 - $41,000 = **$1,500**. That is the $3 broker's fee on 500 barrels.\n\n**Change one fact.** Say that the price rises to $94 by December 31. Net realizable value is now $94 - $5 - $3 = $86, more than the $85 on the books. No write-down is needed, and the barrels stay at $42,500. The rise is not recorded as a gain, since inventory is not written up.",
+          "followups": [
+            "What price would leave no write-down at all?",
+            "What entry records the $1,500?",
+            "What if Grizzly had bought the oil from a supplier?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-fair-value-measurement.fair-value-vs-nrv.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Someone who treats the two as the same number will miss a loss that is already certain.\n\nSuppose Polar Inc. buys a chain of garden shops in December and records its stock at a fair value of $2,000,000. Selling it will cost $150,000 in commissions. At December 31, the market has not moved, and an accountant reasons that fair value was right three weeks ago, so it must still be right. No test is made.\n\nFair value is still right. But the balance sheet does not ask for it any longer. After the purchase, inventory is reported at the lower of cost and net realizable value, and net realizable value is $1,850,000. Assets and income are $150,000 too high.\n\nThe loss then turns up in the next year, as the stock is sold. A manager who took over in January is blamed for poor margins that were settled when the business was bought. A lender that relied on the December balance sheet counted $150,000 that will go to salespeople.\n\nThe opposite confusion is as harmful. Taking commissions off in the first step records the purchase at the wrong amounts, and the cost of selling the stock never shows up as a loss.",
+          "followups": [
+            "Why does the balance sheet stop using fair value?",
+            "Is this write-down disclosed?",
+            "Can the loss be reversed if prices rise?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-fair-value-measurement.fair-value-vs-nrv.card-detail": 1,
+        "far-fair-value-measurement.fair-value-vs-nrv.card-example": 1,
+        "far-fair-value-measurement.fair-value-vs-nrv.card-matters": 1
+      }
+    },
+    {
+      "question": "far-fair-value-measurement.commission-deducted-in-error",
+      "hash": "3b5dc697a901",
+      "answers": [
+        {
+          "id": "far-fair-value-measurement.commission-deducted-in-error.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The mistake is made on the day of the purchase, but it does its damage later, when the goods are sold.\n\n**On the acquisition date.** Fair value takes off transport and leaves commissions alone. If commissions are taken off too, inventory is recorded too low. The price paid for the business does not change, so the missing amount ends up in another asset. Goodwill, which is whatever part of the price the other net assets do not explain, comes out too high.\n\n**When the goods are sold.** The recorded amount moves to cost of goods sold. It is too low, so gross profit and net income are too high. The commission that the company then pays is an expense of that period, as it should be.\n\n**What does not fix itself.** Many inventory errors reverse in the next year. This one does not. Once the goods are gone, inventory is right again, but goodwill is still too high, and it stays that way until it is impaired or, at a private company that has chosen to amortize it, written off over time.\n\n**If the goods are still unsold.** At year-end, inventory is compared with net realizable value, which does take off commissions. The inventory recorded too low already equals that amount if prices have not moved. So no write-down is made, and the error hides a loss that should have been reported.",
+          "followups": [
+            "What if transport costs were left in by mistake?",
+            "Why does goodwill absorb the difference?",
+            "How would the error be corrected if found later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-fair-value-measurement.commission-deducted-in-error.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. acquires a business that owns 1,000 rolls of paper. The market price is $50 a roll, transport costs $4, and commissions cost $6. Kodiak sells all of the rolls later in the year at the same price.\n\n| | Right: $46 a roll | In error: $40 a roll |\n|---|---:|---:|\n| Sales | $50,000 | $50,000 |\n| Cost of goods sold | (46,000) | (40,000) |\n| Transport | (4,000) | (4,000) |\n| Commissions | (6,000) | (6,000) |\n| Result of the sale | ($6,000) | $0 |\n\nThe first column shows a loss of $6,000, which is what it cost to sell the paper. The second shows none. Cost of goods sold is $6,000 too low, so income is **$6,000 too high**, before taxes.\n\n**Change one fact.** Say that only 400 of the rolls are sold by year-end. Then cost of goods sold is too low by 400 × $6 = $2,400, and so income is $2,400 too high from the sale. The other 600 rolls are still on the balance sheet at $40.",
+          "followups": [
+            "Would the 600 unsold rolls need a write-down?",
+            "What happens to goodwill in this example?",
+            "What if Kodiak sold the rolls without a broker?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-fair-value-measurement.commission-deducted-in-error.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An error in the purchase can make a bad acquisition look like a good one.\n\nSuppose Panda Industries buys a lumber dealer. It takes $300,000 of commissions off the fair value of the dealer's stock, sells all of it within the year, and reports $300,000 more income than it should, before taxes. The board sees the business earning a healthy margin in its first months and approves a second purchase of the same kind.\n\nThe margin was never there. The next year, the shops sell stock that Panda bought at ordinary cost, and the results drop. Nothing went wrong in the shops. The first year had been given goods at a price that was too low.\n\nMeanwhile, goodwill is still $300,000 too high. If the business does poorly, that amount comes off as an impairment loss, perhaps years later, with a story about weak markets. So one mistake in measuring inventory gives readers two false signals: a profit that was not earned, and later a loss that has the wrong cause.\n\nAn auditor can catch it with a simple question about each deduction in the measurement. Does this cost move the goods, or does it pay for the sale?",
+          "followups": [
+            "How long can the measurement be adjusted after the purchase?",
+            "Does the error affect cash flows?",
+            "Which other assets absorb errors in a purchase?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-fair-value-measurement.commission-deducted-in-error.card-detail": 1,
+        "far-fair-value-measurement.commission-deducted-in-error.card-example": 1,
+        "far-fair-value-measurement.commission-deducted-in-error.card-matters": 1
+      }
+    },
+    {
       "question": "far-fair-value-measurement.highest-and-best-use",
       "hash": "04f258ba0503",
       "answers": [
@@ -479,6 +667,194 @@
         "far-fair-value-measurement.current-use-vs-best-use.card-example": 2,
         "far-fair-value-measurement.current-use-vs-best-use.card-matters": 3,
         "far-fair-value-measurement.current-use-vs-best-use.card-detail": 1
+      }
+    },
+    {
+      "question": "far-fair-value-measurement.cost-of-conversion",
+      "hash": "24dca86dbc07",
+      "answers": [
+        {
+          "id": "far-fair-value-measurement.cost-of-conversion.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The $1,000,000 is the price of a site that does not exist yet. To get one, a buyer of this property has to take the garage down and clear the ground, so it would pay $180,000 less.\n\n**What to compare.** Put both uses in the same terms: what a buyer would pay today for the property as it stands.\n\n- To run the garage: $700,000. Nothing has to be done first.\n- To build homes: $1,000,000 - $180,000 = $820,000.\n\n**Which costs come off.** Every cost of getting the property ready for the other use, such as demolition, removal of debris, and cleanup of the ground. The costs of making the sale, such as a broker's commission, do not come off. They never enter fair value.\n\n**Conditions for the other use.** It has to be physically possible, legally permissible, and financially feasible. The last one means that it would give buyers the return that they require, after these costs. If homes were not allowed there, and no change was expected, the answer would be $700,000.\n\n**What does not matter.** The owner's plan to keep the garage does not lower the amount. Neither does the property's carrying amount.\n\n**What it is confused with.** The present use is only **presumed** to be the best. That presumption gives way when market participants would pay more for another use, as they would here.",
+          "followups": [
+            "Are the garage's walls worth anything in this measurement?",
+            "What if the site needed a zoning change?",
+            "How would selling costs be treated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-fair-value-measurement.cost-of-conversion.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the value in the present use.** As a garage, the property sells for $700,000.\n2. **Find the value in the other use, before costs.** A cleared site for homes sells for $1,000,000.\n3. **Take off the cost of getting there.** $1,000,000 - $180,000 = $820,000. A buyer of this property has to pay for the demolition and clearing, so it would pay that much less.\n4. **Take the higher amount.** $820,000 is $120,000 more than $700,000, so fair value is **$820,000**.\n5. **Find the turning point.** The other use wins as long as its costs are less than $1,000,000 - $700,000 = $300,000. At $180,000, they are.\n\nAn easy slip is to compare $1,000,000 with $700,000, see that homes win, and answer $1,000,000. The right use was chosen, but the cost of reaching it was left out. Another is to take the $180,000 off the wrong amount: $700,000 - $180,000 = $520,000. Nobody demolishes a building in order to keep using it.",
+          "followups": [
+            "What if clearing the site cost $350,000?",
+            "What if the owner had already torn the garage down?",
+            "Would a $30,000 sales commission change the answer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-fair-value-measurement.cost-of-conversion.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Leaving out the cost of conversion puts money on the balance sheet that the owner still has to spend.\n\nSuppose Panda Industries acquires a business that owns a closed theater. As a theater, the property is worth $400,000. A cleared lot there would sell for $900,000, and clearing it costs $350,000. Its fair value is $900,000 - $350,000 = $550,000.\n\nIf Panda records $900,000:\n\n- **Goodwill is too low.** The theater takes $350,000 of the purchase price that belongs elsewhere.\n- **A lender is misled.** A loan of 70% of the recorded amount is $630,000, more than anyone would pay for the property as it stands.\n- **The loss comes later.** When Panda gets offers of about $550,000, it reports a loss of $350,000 on a property whose value never changed.\n\nThe opposite mistake, keeping the $400,000 because the building is a theater today, hides $150,000 of value. The owners of the business may have been paid too little for it, and a reader cannot tell that the land is the better part of the deal.\n\nComparing the two uses, each after its own costs, keeps out both mistakes.",
+          "followups": [
+            "When is land measured at fair value at all?",
+            "How would the $350,000 be accounted for when spent?",
+            "What evidence would support the clearing costs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-fair-value-measurement.cost-of-conversion.card-detail": 1,
+        "far-fair-value-measurement.cost-of-conversion.card-steps": 1,
+        "far-fair-value-measurement.cost-of-conversion.card-matters": 1
+      }
+    },
+    {
+      "question": "far-fair-value-measurement.expected-zoning-change",
+      "hash": "7a4496c973ec",
+      "answers": [
+        {
+          "id": "far-fair-value-measurement.expected-zoning-change.card-detail.v1",
+          "preset": "card-detail",
+          "text": "\"Legally permissible\" does not mean \"permitted today\". The test takes in the legal limits that market participants would consider in pricing the property, and buyers of land look ahead.\n\n**When it counts.** If buyers believe that the zoning will probably change, they compete for the land on that basis, and its price rises before any vote is held. Fair value has to follow what they would pay, so the future use can set the price.\n\n**How much it counts for.** Less than the price of land that has the zoning already. A buyer takes on the cost of the application, the months of waiting, and the chance of a refusal. The more doubtful the change, the smaller the amount. In the end it is one number: what buyers would pay for this land now.\n\n**When it does not count.** If buyers see no real prospect of a change, they pay nothing for it. The owner's own hopes, or its private talks with the city, do not change that, unless buyers would know of them and act on them.\n\n**The other two tests still apply.** The use has to be physically possible on that land, and it has to be financially feasible, so that it earns enough after the cost of converting the property.\n\n**What it is confused with.** The present use is presumed to be the best one, but only until market or other factors suggest otherwise. An expected change in the zoning is such a factor.",
+          "followups": [
+            "Who has to expect the change, the owner or buyers?",
+            "Which level of the hierarchy would this measurement be?",
+            "What if the change were approved after year-end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-fair-value-measurement.expected-zoning-change.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Entertainment owns an orchard. Buyers would pay $300,000 for it as an orchard. Land nearby that is zoned for warehouses sells for $700,000. Zoning does not allow warehouses on Cub's land, but the city has announced a plan to change that, and buyers would pay $560,000 for the orchard now.\n\n1. **Can the other use count?** Yes. Buyers expect the change and are willing to pay for it.\n2. **What is it worth today?** $560,000. The $140,000 below $700,000 covers the cost of the change and the risk that it falls through.\n3. **Compare.** $560,000 is more than $300,000, so fair value is **$560,000**.\n\n**Change one fact.** Before the measurement date, the city drops its plan, and nobody expects another. Buyers will no longer pay for warehouses that cannot be built. The orchard is the highest and best use again, and fair value is **$300,000**. The warehouse land next door still sells for $700,000, and that no longer matters.",
+          "followups": [
+            "What if the city had approved the change instead?",
+            "What if Cub plans to keep the orchard?",
+            "What if buyers would pay only $280,000 for warehouses?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-fair-value-measurement.expected-zoning-change.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Each of the two easy mistakes gives a wrong amount in a different direction, and an impairment shows both.\n\nSuppose Polar Inc. owns farmland with a carrying amount of $2,000,000. The land fails its recoverability test, so Polar has to write it down to fair value. As a farm, it would sell for $1,200,000. Similar land that is zoned for offices sells for $2,500,000. Buyers expect the zoning to change and would pay $1,900,000 for Polar's land today.\n\n- **Right:** a loss of $2,000,000 - $1,900,000 = $100,000.\n- **Ignoring the expected change:** a loss of $800,000. Income is $700,000 too low, and since the loss on land that a company keeps cannot be reversed, the balance sheet stays too low for as long as Polar owns the land. A lender may call a loan over a loss that the market does not see.\n- **Using the zoned price:** no loss at all, because $2,500,000 is more than the carrying amount. Investors are not told that the land has lost value, and Polar counts on an approval that the city has not given.\n\nThe right amount is the one that a buyer would put on a check now. It takes in both the hope and the risk.",
+          "followups": [
+            "When is a long-lived asset tested for impairment?",
+            "What evidence shows that buyers expect the change?",
+            "What would Polar disclose about this measurement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-fair-value-measurement.expected-zoning-change.card-detail": 1,
+        "far-fair-value-measurement.expected-zoning-change.card-example": 1,
+        "far-fair-value-measurement.expected-zoning-change.card-matters": 1
+      }
+    },
+    {
+      "question": "far-fair-value-measurement.asset-in-combination",
+      "hash": "50e9f253931d",
+      "answers": [
+        {
+          "id": "far-fair-value-measurement.asset-in-combination.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Many machines are worth little without the ones around them. If market participants would use the asset together with others, the price that they would pay reflects that use, so fair value does too.\n\n**Who the buyer is.** Someone who already has the other assets, or can get them. This does not mean that the whole plant is for sale. It only says what kind of buyer to picture: one who can put this asset to work.\n\n**One asset at a time.** The combination is an assumption about use, not about what is measured. The company still finds a separate amount for each machine, records it on its own line, and depreciates it over its own life.\n\n**Why moving and installing add value.** Fair value describes the asset as it is now, and \"installed and running\" is part of that. A buyer who got a similar machine elsewhere would have to pay to bring it in and set it up. So it would pay that much more for this one.\n\n**The opposite sign for goods.** Transport is deducted for goods that must still travel to their market. The question to ask is the same in both cases: where is the asset, compared with where the buyer needs it?\n\n**When it does not apply.** If the asset would bring more on its own, that is its highest and best use, and the price of the asset alone is used. And the whole idea is only for nonfinancial assets, not for stocks, bonds, or debts.",
+          "followups": [
+            "What if no buyer could get the other assets?",
+            "How do two kinds of buyers change the measurement?",
+            "Does the owner have to use the asset this way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-fair-value-measurement.asset-in-combination.card-example.v1",
+          "preset": "card-example",
+          "text": "Cub Entertainment acquires a cinema, and measures its projector at fair value. The best use of the projector is in the cinema, with the screen, the seats, and the sound system.\n\n- A used-equipment dealer would pay $40,000 for it, removed.\n- A similar projector, in the same condition, costs $55,000. Shipping is $2,000, and installation is $8,000.\n\n1. **Picture the buyer.** One who has the rest of a cinema, or can get it.\n2. **Ask what that buyer would pay.** To have a similar projector in place, it would spend $55,000 + $2,000 + $8,000 = $65,000.\n3. **Record the projector alone.** Fair value is **$65,000**. The seats and the screen get amounts of their own.\n\n**Change one fact.** The town has lost its cinema-goers, and nobody would run a cinema in this building again. Now no buyer would use the projector where it is. Its highest and best use is on its own, and fair value is the **$40,000** that it would bring when removed.",
+          "followups": [
+            "Would the dealer's cost to remove it matter?",
+            "What if a similar projector were newer?",
+            "Which level of the hierarchy would this be?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-fair-value-measurement.asset-in-combination.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Pricing working equipment as if it were scrap makes a purchased business look more profitable for years.\n\nSuppose Grizzly Inc. buys a bottling plant. Its equipment is worth $900,000 in place, and $300,000 if each machine were pulled out and sold. Grizzly uses the second number because it is easy to find in dealers' price lists.\n\n- **Goodwill** takes the missing $600,000. A public company does not amortize goodwill, so that amount may never reach income, except as an impairment loss.\n- **Depreciation** is too low. Over ten years, it is $30,000 a year instead of $90,000. Income is $60,000 too high every year, before taxes.\n- **Managers misjudge the plant.** Bottles seem cheap to make, so they set prices that do not cover what the equipment really costs to use up.\n\nA competitor that built the same plant itself reports the full $90,000. An investor who compares the two thinks that Grizzly runs its plant better. The difference is in the bookkeeping.\n\nThe error can also go the other way. If the equipment really would be sold off piece by piece, amounts that assume a running plant record value that no buyer would pay for.",
+          "followups": [
+            "How does goodwill come out of a purchase price?",
+            "Who decides what the highest and best use is?",
+            "Would the same rule apply to an impairment test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-fair-value-measurement.asset-in-combination.card-detail": 1,
+        "far-fair-value-measurement.asset-in-combination.card-example": 1,
+        "far-fair-value-measurement.asset-in-combination.card-matters": 1
+      }
+    },
+    {
+      "question": "far-fair-value-measurement.asset-group-buyers",
+      "hash": "426e0a044bdc",
+      "answers": [
+        {
+          "id": "far-fair-value-measurement.asset-group-buyers.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Fair value is the price in a sale that could take place. When assets are worth the most as a group, that sale is to one buyer, so all of the amounts have to come from the same kind of buyer.\n\n**How to choose the buyers.** Add up what each kind would pay for all of the assets. The kind with the higher total sets the amounts. The comparison is of totals, so one asset with a very high price from the other kind does not decide it.\n\n**Why buyers differ.** A competitor in the same business may already have a sales force or software, so it pays little for another. It may pay more for machines, because it can fill them with orders. An investor from outside needs the software and has no orders. Each amount makes sense for its own buyer.\n\n**The odd result.** An asset can be recorded at far less than someone would pay for it. This does not break the rule that fair value uses the highest and best use. That use was settled for the group, and in this group the asset adds only so much.\n\n**Two mistakes.** One is to take the best amount for each asset, which gives a total that nobody would pay. The other is to take the lowest, out of caution.\n\n**When it does not apply.** If an asset would be worth the most on its own, apart from the group, it is measured that way, and the buyers of the group do not matter to it.",
+          "followups": [
+            "Does this change what the company records for each asset?",
+            "What if one asset is worth more sold separately?",
+            "Do both kinds of buyers have to exist?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-fair-value-measurement.asset-group-buyers.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc. acquires a small brewery's three assets, which are worth the most together. Other breweries and outside investors would pay:\n\n| | Breweries | Investors |\n|---|---:|---:|\n| Tanks | $400,000 | $350,000 |\n| Trucks | 150,000 | 170,000 |\n| Brand | 50,000 | 60,000 |\n| Total | $600,000 | $580,000 |\n\n1. **Compare the totals.** $600,000 is more than $580,000, so the breweries set the amounts.\n2. **Use their column for everything.** Tanks $400,000, trucks $150,000, brand $50,000. Investors would pay more for the trucks and the brand, and that does not matter.\n\n**Change one fact.** Investors would pay $100,000 for the brand. Their total is now $350,000 + $170,000 + $100,000 = $620,000, more than the breweries' $600,000. All three amounts change to the investors': tanks $350,000, trucks $170,000, and brand $100,000. The tanks fall by $50,000, although nobody has changed their mind about the tanks.",
+          "followups": [
+            "What is the total of the best price for each asset?",
+            "What if the trucks were worth $250,000 on their own?",
+            "What happens if Polar paid $650,000 for the brewery?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-fair-value-measurement.asset-group-buyers.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Taking the best price for each asset can turn an ordinary purchase into a gain that nobody earned.\n\nSuppose Bear Co. buys a business for $950,000. The buyers who value the group the most would pay $930,000 for its assets. If Bear picks the higher of two buyers' amounts for each asset, the assets add up to $1,000,000. There are no liabilities.\n\n- **Right:** assets of $930,000 and goodwill of $20,000.\n- **In error:** assets of $1,000,000, which is more than the price. The $50,000 difference is reported as a gain on a bargain purchase, in net income.\n\nBear has reported income for buying something, and it did not get a bargain. It paid more than anyone in the market would have. Shareholders may praise the managers for it, and bonuses may follow.\n\nThe assets are $70,000 too high as well. That amount goes to expense later, through depreciation and amortization, so future years look worse than they are.\n\nA gain on a bargain purchase is rare. Before a company reports one, it has to check again that it has measured everything properly. Mixed buyers are one of the first things to look for.",
+          "followups": [
+            "What is a bargain purchase?",
+            "How is goodwill computed in a purchase?",
+            "How would an auditor test the choice of buyers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-fair-value-measurement.asset-group-buyers.card-detail": 1,
+        "far-fair-value-measurement.asset-group-buyers.card-example": 1,
+        "far-fair-value-measurement.asset-group-buyers.card-matters": 1
       }
     },
     {
@@ -1202,6 +1578,100 @@
       }
     },
     {
+      "question": "far-fair-value-measurement.nav-conditions",
+      "hash": "b5f79639a879",
+      "answers": [
+        {
+          "id": "far-fair-value-measurement.nav-conditions.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Net asset value (NAV) per share is the fund's own figure: what it owns, less what it owes, divided by its shares. The three conditions make sure that this figure is a fair substitute for a price, and that there is no better one.\n\n**No readily determinable fair value.** If the shares trade on an exchange, the quoted price is better evidence, even when it differs from NAV. The same goes for a mutual fund, which publishes a price and deals with investors at it. What is left is mostly private funds: hedge funds, private equity, venture capital, and private real estate funds.\n\n**The fund uses fair value.** NAV can stand in for fair value only if it is built from fair values. An ordinary company's net assets, or a partnership's that holds land at cost, do not qualify.\n\n**The right date.** Private funds often report late. An investor with a December 31 year-end may hold a NAV from September 30. It then considers whether to adjust it for what has happened since, such as a fall in the markets.\n\n**A choice, with limits.** The investor decides fund by fund and applies the choice to its whole position. The exception is units that it will probably sell for an amount other than NAV. Those get an ordinary fair value.\n\n**What it is confused with.** NAV is not net realizable value, which is an inventory measure. And using the expedient is not the same as having a Level 3 measurement: it puts the investment outside the levels.",
+          "followups": [
+            "Which investments usually meet these conditions?",
+            "What if the investor expects to sell its units at a discount?",
+            "How is an investment at NAV disclosed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-fair-value-measurement.nav-conditions.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. has three investments at December 31, all without significant influence.\n\n- **10,000 units of a private equity fund.** The fund carries its investments at fair value. Its NAV at December 31 is $30 a unit.\n- **Shares of a mutual fund** that publishes a daily price of $18 and buys shares back at it.\n- **An interest in a private partnership** that carries a building at cost less depreciation.\n\n1. **Private equity fund:** all three conditions hold. Grizzly may report 10,000 × $30 = **$300,000**.\n2. **Mutual fund:** fails the first condition. Grizzly uses the published $18.\n3. **Partnership:** fails the second. Its net assets are not at fair value, so Grizzly has to estimate a fair value in another way.\n\n**Change one fact.** The private equity fund's latest NAV of $30 is from September 30, and prices of similar companies fell by 10% in the fourth quarter. Grizzly cannot simply use $30. If it estimates that NAV would be $27 at December 31, it reports 10,000 × $27 = **$270,000**.",
+          "followups": [
+            "Must Grizzly use the expedient for the first fund?",
+            "What if the mutual fund's price differed from its NAV?",
+            "Where does each investment go in the hierarchy?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-fair-value-measurement.nav-conditions.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The expedient lets a company put someone else's number on its balance sheet. Without conditions, the number could be old, or could mean something else.\n\nTake the date. Panda Industries has $5,000,000 in a fund, by the fund's report of September 30. In the fourth quarter, the markets that the fund invests in fall by 20%. The next report will not come until February. If Panda uses the September figure in its December 31 balance sheet, its assets are about $1,000,000 too high, and a loss that belongs to this year appears in the next.\n\nA lender with a covenant on net worth sees no breach in December. By the time the loss is reported, Panda has paid a dividend that the covenant would have stopped.\n\nThe other two conditions guard against the same kind of harm:\n\n- If a fund's shares are quoted at $16 and its NAV is $20, a holder can get $16. Reporting $20 counts money that no sale would bring.\n- If a partnership carries its buildings at cost, its NAV may be far below what they are worth, or far above it after a slump.\n\nSo the shortcut saves work without letting go of the question that fair value asks: what is this worth to a buyer on the balance sheet date?",
+          "followups": [
+            "How would Panda estimate the adjustment?",
+            "What would an auditor ask the fund for?",
+            "Does a quoted price always beat NAV?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-fair-value-measurement.nav-conditions.card-detail": 1,
+        "far-fair-value-measurement.nav-conditions.card-example": 1,
+        "far-fair-value-measurement.nav-conditions.card-matters": 1
+      }
+    },
+    {
+      "question": "far-fair-value-measurement.nav-computation",
+      "hash": "e6313b6d7832",
+      "answers": [
+        {
+          "id": "far-fair-value-measurement.nav-computation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each unit is an equal share of what the fund would have left if it sold everything at fair value and paid its debts. That is all that net asset value (NAV) is, and the $50 is that share for one unit.\n\n**Why fair value and not cost.** The fund carries its investments at fair value, so gains and losses are already in the $41,000,000. If you are also given what the fund paid for them, pass over it.\n\n**Why the debts come off.** The fund's lenders are paid before its investors. Liabilities can include loans, fees owed to the manager, and amounts owed to investors who are leaving.\n\n**Why all of the units.** NAV divides by every unit outstanding, 800,000, not by the investor's own. The investor's 3,000 come in at the end.\n\n**What the investor does with it.** It reports $150,000 on its balance sheet. What it paid for the units does not matter, except that the difference is an unrealized gain or loss. At each later date, it repeats the computation with the fund's current figures.\n\n**When it may be used.** The units must have no readily determinable fair value. If they were listed at $47, the investor would report 3,000 × $47 = $141,000, although NAV is $50.\n\n**In the note on fair value,** the $150,000 is on a line of its own. It has no level.",
+          "followups": [
+            "Is an unrealized gain on the units in net income?",
+            "What does the fund's manager fee do to NAV?",
+            "When would the investor adjust the fund's NAV?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-fair-value-measurement.nav-computation.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the fund's net assets.** Take what it owes from what its investments are worth: $41,000,000 - $1,000,000 = $40,000,000.\n2. **Find the value of one unit.** Divide by all of the fund's units: $40,000,000 ÷ 800,000 = $50.\n3. **Multiply by the investor's units.** 3,000 × $50 = **$150,000**.\n4. **Check it another way.** The investor owns 3,000 ÷ 800,000 = 0.375% of the fund, and 0.375% × $40,000,000 = $150,000.\n\nThe mistake to avoid is skipping the liabilities. That gives $41,000,000 ÷ 800,000 = $51.25 a unit, and 3,000 × $51.25 = $153,750. The error looks small here because the fund owes little. For a fund that borrows heavily, it would be large.\n\nAnother slip is to report what the investor paid for the units, if a question gives it. That amount tells you the gain or loss to date, and nothing about the value today.",
+          "followups": [
+            "What if the fund's liabilities were $9,000,000?",
+            "What if the investor paid $46 a unit?",
+            "What if the investments fell by 10%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-fair-value-measurement.nav-computation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A fund's size says little about what its investors own. Many funds borrow to invest, and the computation shows what is left after the lenders.\n\nSuppose Kodiak Co. holds 2% of a fund with investments of $500,000,000 and loans of $300,000,000. Net assets are $200,000,000, so Kodiak's units are worth $4,000,000. If Kodiak leaves out the loans, it reports $10,000,000. Its assets are $6,000,000 too high, and the extra belongs to the fund's banks.\n\nThe debt also makes the units riskier than the investments under them. Say that the investments fall by 20%, to $400,000,000. Net assets fall to $100,000,000, which is half of what they were, and Kodiak's units fall from $4,000,000 to $2,000,000. A treasurer who thinks of the holding as \"2% of a $500,000,000 fund\" expects a loss of 20% and gets one of 50%.\n\nThis affects real decisions. Kodiak may count on the units to pay for a new plant, or pledge them for a loan. Both plans need the net figure. It is also why the notes describe what such a fund invests in and when investors can take their money out: the amount alone does not show how quickly it can change, or how soon it can be turned into cash.",
+          "followups": [
+            "Can an investor see how much a fund has borrowed?",
+            "What are redemption restrictions?",
+            "What else lowers a fund's net asset value?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-fair-value-measurement.nav-computation.card-detail": 1,
+        "far-fair-value-measurement.nav-computation.card-steps": 1,
+        "far-fair-value-measurement.nav-computation.card-matters": 1
+      }
+    },
+    {
       "question": "far-fair-value-measurement.fair-value-option",
       "hash": "428daf7c3116",
       "answers": [
@@ -1343,6 +1813,194 @@
         "far-fair-value-measurement.option-election-dates.card-example": 2,
         "far-fair-value-measurement.option-election-dates.card-matters": 2,
         "far-fair-value-measurement.option-election-dates.card-detail": 1
+      }
+    },
+    {
+      "question": "far-fair-value-measurement.option-all-of-one-instrument",
+      "hash": "0b9714bcdffc",
+      "answers": [
+        {
+          "id": "far-fair-value-measurement.option-all-of-one-instrument.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The option replaces the measure of an instrument. An instrument has one carrying amount, so it is either at fair value or not.\n\n**Why it cannot be split.** If a company could put only some risks of a loan at fair value, the loan's carrying amount would be neither its cost nor its value. A reader could not say what it meant. The company could also pick the risk that had moved its way and leave out the others.\n\n**What it can choose.** It can choose among instruments. Two loans signed on the same day, on the same terms, may be measured differently. So may the bonds of one issue: a company can elect the option for some of them and leave the rest at amortized cost. The loans need not differ in any way.\n\n**What keeps this honest.** The choice is made at set events, usually when the item is first recognized, before anyone knows how prices will move. It cannot be taken back. And the balance sheet shows amounts under the option apart from similar items that are measured in another way.\n\n**What it is confused with.** Hedge accounting does allow a company to single out one risk, such as interest rate risk, or some of the cash flows. It has conditions of its own, such as documentation and an effective hedge. The fair value option asks for none of that, and in return takes the whole instrument.",
+          "followups": [
+            "When does one election have to cover several items?",
+            "Why might a company choose the option for some loans?",
+            "How do the notes explain a partial election?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-fair-value-measurement.option-all-of-one-instrument.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. issues three identical notes payable of $100,000 each on January 1, Year 1. It elects the fair value option for one of them. By December 31, market interest rates have risen, and each note is worth $97,000. Bear's own credit has not changed.\n\n1. **The note under the option:** reported at $97,000, with a gain of $3,000 in net income.\n2. **The other two:** reported at amortized cost, 2 × $100,000 = $200,000, with no gain.\n3. **On the balance sheet:** $97,000 and $200,000, kept apart, for a total of $297,000.\n\nThe notes are identical, and the amounts differ. That is allowed.\n\n**Change one fact.** Bear wants to elect the option only for the first two years of interest payments on one note. It cannot. The payments are part of the note, so the election would have to cover all of them and the principal too. Bear has to choose: the whole note at fair value, or the whole note at amortized cost.",
+          "followups": [
+            "Can Bear elect the option for the second note in Year 2?",
+            "What if part of the $3,000 came from Bear's own credit?",
+            "How is interest on the first note reported?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-fair-value-measurement.option-all-of-one-instrument.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A choice over parts of an instrument would let a company show its good news and hide the bad news in the same loan.\n\nSuppose Panda Industries lends $1,000,000. During the year, two things happen. Market interest rates fall, which makes the loan worth $40,000 more. The borrower gets into trouble, which makes it worth $90,000 less. The loan's fair value is $950,000.\n\n- **Under the rule,** if Panda has chosen the option, it reports a loss of $50,000, the whole change.\n- **If it could elect the option for interest rate risk alone,** it would report a gain of $40,000 on a loan that had lost value. The borrower's trouble would show only through the separate rules on credit losses, perhaps in a smaller amount.\n\nA shareholder who saw the gain would think that the loan was going well.\n\nThe freedom to choose loan by loan does have a price. Two companies with the same loans can report different amounts, and so can one company for two of its own. That is why amounts under the option are shown apart on the balance sheet, and why the notes give the reasons for the choice. Readers can live with a difference that they can see.",
+          "followups": [
+            "How are credit losses reported without the option?",
+            "Which risks does a loan's fair value reflect?",
+            "Can the election be reversed if the loan does badly?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-fair-value-measurement.option-all-of-one-instrument.card-detail": 1,
+        "far-fair-value-measurement.option-all-of-one-instrument.card-example": 1,
+        "far-fair-value-measurement.option-all-of-one-instrument.card-matters": 1
+      }
+    },
+    {
+      "question": "far-fair-value-measurement.option-covers-more",
+      "hash": "ca7be024c339",
+      "answers": [
+        {
+          "id": "far-fair-value-measurement.option-covers-more.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The option is normally chosen one instrument at a time. These three are the cases in which that would cut something in two.\n\n**Several advances on one contract.** A builder draws on a construction loan every month, and a shop draws on a line of credit. When the draws merge into one balance, no single draw has a value of its own any longer. So the option goes on the whole balance. If each advance stayed a separate debt with its own terms, it could be chosen by itself.\n\n**An equity method investment.** An investor with significant influence often has more than shares: it may lend to the company, or guarantee its debts. All of these depend on the same business. If it chooses fair value for the shares, its other eligible interests in that company come with them. The word \"eligible\" matters, because an interest that could not use the option anyway stays out.\n\n**An insurance contract.** An insurer cannot put one kind of claim under a policy at fair value and leave out the rest. The policy is a single promise, with every claim and obligation in it.\n\n**What they have in common.** In each case, a single relationship has several parts that rise and fall together. Measuring only one part would show half of the picture.\n\n**What stays the same.** The election still happens only at set events, still cannot be taken back, and still sends changes in fair value to net income, apart from a liability's own-credit part.",
+          "followups": [
+            "What counts as an eligible interest in a company?",
+            "Does the rule cover a loan to a subsidiary?",
+            "When can an investor elect the option for its shares?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-fair-value-measurement.option-covers-more.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. pays $1,000,000 for 25% of Cub Co., which gives it significant influence, and lends Cub $400,000 on the same day. It elects the fair value option for the shares in place of the equity method. At year-end, the shares are worth $1,100,000. The loan is worth $380,000.\n\n1. **Find what the election covers.** The shares would otherwise be on the equity method, so the election takes in Kodiak's other eligible interests in Cub. The loan is one.\n2. **Measure both.** $1,100,000 + $380,000 = $1,480,000.\n3. **Report both changes in net income.** A gain of $100,000 on the shares and a loss of $20,000 on the loan: $80,000 in all.\n\nKodiak cannot report the gain and keep the loan at $400,000.\n\n**Change one fact.** Kodiak buys only 5% of Cub and has no significant influence. The equity method would not apply, so this exception does not either. The loan is an instrument on its own, and Kodiak may leave it at amortized cost, whatever it does with the shares.",
+          "followups": [
+            "What if Kodiak lent the money a year later?",
+            "What if Kodiak also guaranteed Cub's bank debt?",
+            "How would the equity method treat the $100,000 rise?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-fair-value-measurement.option-covers-more.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An investor knows more about a company that it influences than outsiders do. A free choice among its interests there would let it show the ones that do well.\n\nSuppose Grizzly Inc. owns 40% of a young company and has lent it $3,000,000. The company's product is popular, so the shares have risen by $500,000. But it is short of cash, and a buyer would pay only $2,200,000 for the loan.\n\n- **If Grizzly could choose the shares alone,** it would report a $500,000 gain. The loan would stay at about $3,000,000, less whatever loss Grizzly itself expected on it.\n- **With both at fair value,** it reports a gain of $500,000 and a loss of $800,000, which is a loss of $300,000.\n\nThe two amounts tell different stories about the same company. A bank that reads the first may lend Grizzly money for another investment of the same kind. The second shows that Grizzly's total stake is worth less than a year ago.\n\nThe other two cases protect readers in the same way. A lender could put the first advances on a building at fair value and leave out the later ones, made when the project was in trouble. An insurer could choose only the claims that were getting cheaper.",
+          "followups": [
+            "Why do shares and loans of one company move apart?",
+            "Where is an investment under the option shown?",
+            "What does an investor disclose about its choice?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-fair-value-measurement.option-covers-more.card-detail": 1,
+        "far-fair-value-measurement.option-covers-more.card-example": 1,
+        "far-fair-value-measurement.option-covers-more.card-matters": 1
+      }
+    },
+    {
+      "question": "far-fair-value-measurement.option-issue-costs",
+      "hash": "4b1833d107a8",
+      "answers": [
+        {
+          "id": "far-fair-value-measurement.option-issue-costs.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Under the option, the balance sheet shows one thing: what the item would sell or transfer for. Money already spent on lawyers and bankers is not part of that, so there is nowhere to defer it.\n\n**Without the option.** Debt is carried at amortized cost. Issue costs come off the face amount at the start, so the debt begins at what the company really received. Interest expense then includes a part of the costs each year, and the carrying amount climbs to face value by the due date.\n\n**With the option.** The carrying amount is fair value at every date. If a company received $1,000,000 and paid $30,000 in costs, the debt is still worth $1,000,000 to those who hold it. Showing $970,000 would not be a fair value. So the $30,000 goes to expense when it is incurred.\n\n**It works for assets too.** Fees that a lender pays to make or buy a loan are expensed at once if the loan is under the option.\n\n**The total is the same.** Over the life of the debt, the costs reduce income by the same amount either way. The option moves all of it to the start.\n\n**What it is confused with.** A **discount** is not an upfront cost. If bonds are sold below face value, the price received is their fair value on that day, so the discount is part of the measurement and not an expense.",
+          "followups": [
+            "Which costs count as issue costs?",
+            "How are issue costs shown without the option?",
+            "Do upfront costs matter in choosing the option?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-fair-value-measurement.option-issue-costs.card-example.v1",
+          "preset": "card-example",
+          "text": "On January 1, Year 1, Grizzly Inc. issues a five-year, $500,000 note at face value and pays $15,000 to its lawyers and bankers.\n\n**With the fair value option:**\n\n1. The note is recorded at its fair value, $500,000.\n2. The whole $15,000 is an expense of Year 1.\n\n```journal\nJan 1, Year 1\nDr. Cash[a] 485,000\nDr. Debt issue expense[x] 15,000\nCr. Notes payable[l] 500,000\n```\n\n**Without it:** the note starts at $500,000 - $15,000 = $485,000. The $15,000 becomes interest expense over five years, about $3,000 a year if it is spread evenly.\n\nSo Year 1 income is about $12,000 lower with the option, and each of the next four years is about $3,000 higher.\n\n**Change one fact.** Grizzly is the lender instead: it buys a $500,000 note at face value, pays $4,000 in legal fees, and elects the option. The rule is the same. The note is recorded at $500,000, and the $4,000 is an expense at once.",
+          "followups": [
+            "Why is the yearly amount not exactly $3,000?",
+            "What if the note were issued for $490,000?",
+            "Where do the costs go in the cash flow statement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-fair-value-measurement.option-issue-costs.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company that forgets this rule overstates its income in the year when it borrows, and then puts an amount on its balance sheet that is neither cost nor fair value.\n\nSuppose Polar Inc. issues $20,000,000 of ten-year notes, elects the fair value option, and pays $600,000 of costs. Its accountant follows the usual method for debt: the notes start at $19,400,000, and $60,000 of the costs goes to expense in the first year.\n\nAt year-end, the notes are worth $20,000,000, the same as on the day they were issued. Two things can happen next:\n\n- **Nobody remeasures the notes.** They stay at $19,460,000, and income is $540,000 too high.\n- **They are brought to fair value.** The other $540,000 then shows up as a loss from a change in fair value. Income is right in total, but the reason is false. Readers look for a fall in interest rates, or a better credit rating, that never came.\n\nThe rule also matters before the notes are issued. A manager who chooses the option should expect the first year to bear all of the costs. If a covenant sets a minimum for that year's income, $600,000 in one year instead of $60,000 may be enough to break it. The cash cost is the same either way.",
+          "followups": [
+            "Do the costs affect the tax return in the same way?",
+            "How do issue costs affect the effective interest rate?",
+            "What else goes to income under the option?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-fair-value-measurement.option-issue-costs.card-detail": 1,
+        "far-fair-value-measurement.option-issue-costs.card-example": 1,
+        "far-fair-value-measurement.option-issue-costs.card-matters": 1
+      }
+    },
+    {
+      "question": "far-fair-value-measurement.option-debt-bought-back",
+      "hash": "26c9f82bf129",
+      "answers": [
+        {
+          "id": "far-fair-value-measurement.option-debt-bought-back.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two amounts are settled when debt under the fair value option is bought back: the liability on the balance sheet, and the gains or losses from own credit that have been waiting in accumulated other comprehensive income (AOCI).\n\n**Why they were waiting.** When a company's credit weakens, its debt is worth less, and the liability falls. Reporting that as income would reward the company for its own trouble. It also might not last, because the company still owes the full amount. So that part goes to other comprehensive income.\n\n**Why they move now.** Buying the debt back ends the obligation. If the company paid less than it had promised, it really has kept the difference. The reason for holding the gain apart is gone, so it goes to net income.\n\n**The other part.** The change that came from market interest rates was reported in net income year by year. Nothing is left to do with it, and counting it again is a mistake.\n\n**If the price differs.** If the company pays more or less than the carrying amount, the difference is a loss or a gain in net income, in addition to the amount from AOCI.\n\n**If the debt runs to its due date,** its fair value climbs back to face value. The changes from own credit reverse in AOCI over that time, so little or nothing is left to move at the end.\n\nA waiting loss moves in the same way as a waiting gain.",
+          "followups": [
+            "Does this move change total stockholders' equity?",
+            "What if only part of the debt is bought back?",
+            "How is the own-credit part measured each year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-fair-value-measurement.option-debt-bought-back.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries has an $800,000 note payable under the fair value option. At December 31, Year 1, it is carried at $770,000. Of the $30,000 decrease, $20,000 came from market interest rates and went to net income. The other $10,000 came from Panda's own credit and is in accumulated other comprehensive income (AOCI). On January 1, Year 2, Panda buys the note back for $770,000.\n\n1. **Take off the liability.** Panda pays exactly the carrying amount, so there is no gain or loss on the purchase.\n2. **Move the waiting amount.** $10,000 goes from AOCI to net income.\n\n```journal\nJan 1, Year 2\nDr. Notes payable[l] 770,000\nDr. Other comprehensive income, own credit risk[oci] 10,000\nCr. Cash[a] 770,000\nCr. Gain on note, own credit risk[g] 10,000\n```\n\n**Change one fact.** Panda pays $773,000. It now loses $773,000 - $770,000 = $3,000 on the purchase, and still moves the $10,000. Year 2 net income has a gain of $7,000 in all.",
+          "followups": [
+            "What if the $10,000 were a loss in AOCI?",
+            "What would the gain be at amortized cost?",
+            "What if Panda paid the note at its due date?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-fair-value-measurement.option-debt-bought-back.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If the amount is not moved, it stays in equity for good, as a gain on a debt that no longer exists.\n\nSuppose Kodiak Co. went through a bad year, and its bonds under the option lost $2,000,000 of value because of its own credit. That amount went to other comprehensive income. The next year, Kodiak buys the bonds back at their low price. An accountant sees that the price equals the carrying amount, records no gain, and stops.\n\n- **Net income is $2,000,000 too low** in the year of the purchase. Kodiak really did settle its debt for that much less than it owed, and its income never says so.\n- **Accumulated other comprehensive income keeps $2,000,000** that will never reverse. A reader who looks there for gains and losses still to come is misled every year.\n\nTotal equity is right, so the balance sheet still balances, and nothing draws attention to the mistake.\n\nComparisons suffer too. A competitor with the same bonds at amortized cost would report its whole gain in the year when it bought them back. With the move, both companies have the same total in net income over the life of the bonds, although in different years. Without it, Kodiak's gain is missing from net income forever.",
+          "followups": [
+            "How would an auditor find an amount left behind?",
+            "Where is the reclassification disclosed?",
+            "Why does total equity not show the mistake?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-fair-value-measurement.option-debt-bought-back.card-detail": 1,
+        "far-fair-value-measurement.option-debt-bought-back.card-example": 1,
+        "far-fair-value-measurement.option-debt-bought-back.card-matters": 1
       }
     }
   ]

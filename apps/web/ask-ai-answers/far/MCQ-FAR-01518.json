@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01518",
+  "hash": "560333065675",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01518.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Only the $40,000 is released in Year 2: that pledge had no restriction except its date, and the ranger pledge still has a purpose to meet after its due date.\n\n**$0.** This waits until January 12, Year 3, when the first pledge was paid. An implied time restriction ends when a payment is due, not when the check arrives. From December 15, Year 2, the $40,000 is a receivable that Grizzly may use as it likes, so the release belongs to Year 2.\n\n**$40,000.** This is right. The first pledge came due in Year 2 and names no purpose. The second pledge also came due in Year 2, but a due date meets only one of its two restrictions.\n\n**$60,000.** This follows the cash: it releases the pledge that was collected in Year 2 and leaves out the one that was not. Collection decides neither release. The first depends on a due date, and the second on a due date and a purpose.\n\n**$100,000.** This lets the $75,000 of earlier spending meet the ranger program's restriction. It is tempting, because the spending was on the right program, in the right year, and more than the pledge. But the pledged money was not available until December 31, Year 2, so Grizzly paid for that work with its own cash. The $60,000 is still there to be spent, as the donor wanted.\n\nIn Year 3, up to $60,000 is released as Grizzly spends that much on the ranger program.",
+      "followups": [
+        "What if the ranger pledge had been due in June?",
+        "Does the late payment affect revenue in Year 3?",
+        "How are these pledges shown at December 31, Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01518.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a restriction on a pledge ends.\n\nA donor's restriction can be a date, a purpose, or both. A pledge that is payable later carries an **implied time restriction**, even if the donor names no use: money that has not come due cannot pay for this year's work. Net assets are released when the restriction ends, and three rules decide when that is.\n\n**The date is the due date.** An implied time restriction generally ends when the payment is due, not when it is collected. A late payment is a collection problem, not a restriction. Grizzly's $40,000 is released on December 15, Year 2.\n\n**With two restrictions, the last one decides.** A pledge for a program, due on a stated date, is released only when both the date and the purpose have been met.\n\n**The date comes first.** An NFP cannot spend money on a purpose before the money is available. So the $75,000 that Grizzly spent before December 31 meets nothing, even though it went to the same program. The $60,000 waits for spending in Year 3.\n\nTwo situations fall outside these rules. If the donor makes clear that a pledge is meant for the current year's activities, there is no time restriction at all. And a pledge to build or buy a long-lived asset is generally released when the asset is placed in service, whatever the payment dates.\n\nSee [When the Time Restriction on a Pledge Ends](/textbook/far/specialized-reporting/not-for-profit-accounting#when-the-time-restriction-on-a-pledge-ends).",
+      "followups": [
+        "How would a donor show that a pledge is for this year?",
+        "What if the donor of the $40,000 never pays?",
+        "What entry records a release?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01518.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List each pledge's restrictions.** The $40,000 pledge has one, its due date. The $60,000 pledge has two, its due date and the ranger program.\n2. **Test the first pledge.** It was due December 15, Year 2, so its restriction ended in Year 2. The late cash changes nothing: release **$40,000**.\n3. **Test the second pledge's date.** It was due December 31, Year 2, so the date is met on the last day of the year.\n4. **Test its purpose.** Spending counts only from the due date on. The $75,000 was spent from February to October, before the money was available, so none of it counts: release **$0**.\n5. **Add them.** $40,000 + $0 = **$40,000**.\n\nThe easy slip is to match the $75,000 with the $60,000 because both concern the ranger program, which gives $100,000. Put the dates in order first: due date, then spending.",
+      "followups": [
+        "What if Grizzly spent $25,000 on the program in Year 3?",
+        "What if both pledges had been collected on time?",
+        "What if the $75,000 had been spent in January, Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01518.mcq-explain-choices": 1,
+    "MCQ-FAR-01518.mcq-concept": 1,
+    "MCQ-FAR-01518.mcq-steps": 1
+  }
+}

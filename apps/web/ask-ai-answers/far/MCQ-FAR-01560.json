@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01560",
+  "hash": "74a5a3fca0c6",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01560.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $820,000: the headquarters building, the land under it, and the parking lot. Property, plant, and equipment is property that Bear uses in its operations, and those are the three items that it uses.\n\n**$700,000.** This counts only the building and the land under it: $400,000 + $300,000. The parking lot may look idle because nothing is built on it. Bear's delivery trucks stand there every day, so the lot is in use and belongs with the rest.\n\n**$820,000.** This is the answer: $400,000 + $300,000 + $120,000.\n\n**$970,000.** This adds the former warehouse: $820,000 + $150,000. It was property, plant, and equipment while Bear worked in it. Now it meets all of the held-for-sale criteria, so it is presented separately from the property that Bear goes on using. The change of plan moves it, although the building is the same.\n\n**$1,020,000.** This adds the vacant lot: $820,000 + $200,000. It is tempting to put all land in one place. But Bear bought this lot to sell once its price rises and does nothing with it in the meantime. Property that is not used in operations is not property, plant, and equipment.\n\nThe vacant lot is not held for sale either. Bear is not yet seeking a buyer, and an active search for one is among the criteria. So the lot is still a noncurrent asset at $200,000, outside property, plant, and equipment, and the lower of carrying amount or fair value less costs to sell does not apply to it.",
+      "followups": [
+        "What are the six held-for-sale criteria?",
+        "What if Bear started parking trucks on the vacant lot?",
+        "At what amount is the former warehouse reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01560.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a point that is easy to miss: land and buildings are classified by what the company is doing with them, not by what they are.\n\nThe caption \"property, plant, and equipment\" makes a statement about use. It tells readers how much the company has invested in the property that it works with, so that they can compare that amount with the sales it produces. An empty lot or a building that is up for sale would blur the comparison.\n\nSo sort each piece of property by its use:\n\n- **Used in operations.** Offices, stores, warehouses, the land under them, and lots for parking or storage are property, plant, and equipment. Nothing has to be built on the land.\n- **Held in the hope of a better price.** This property is not used in operations, so it is not property, plant, and equipment. It is still a noncurrent asset.\n- **Held for sale.** Property that meets all six criteria is presented on a line of its own, at the lower of its carrying amount or its fair value less costs to sell, and it is no longer depreciated.\n\nWanting to sell someday does not meet the criteria. They call for a committed plan, an active search for a buyer, and a probable sale within a year, among other things.\n\nFor Bear, the building, the land under it, and the parking lot are in use: $400,000 + $300,000 + $120,000 = $820,000. See [Land That Is Not in Use](/textbook/far/financial-statement-presentation/balance-sheet#land-that-is-not-in-use).",
+      "followups": [
+        "Is land ever depreciated?",
+        "Can an asset held for sale be a current asset?",
+        "What if a company stops using a building but keeps it?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01560.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Write the test.** Property, plant, and equipment is property that Bear uses in its operations.\n2. **Headquarters building.** In use, reported net of accumulated depreciation: $400,000.\n3. **Land under it.** In use, and not depreciated: $300,000.\n4. **Parking lot.** In use, since the delivery trucks stand there: $120,000.\n5. **Vacant lot.** Held for a higher price, not used in operations: leave out the $200,000.\n6. **Former warehouse.** Meets all of the held-for-sale criteria, so it is presented separately: leave out the $150,000.\n7. **Add.** $400,000 + $300,000 + $120,000 = **$820,000**.\n\nThe easy slip is to add everything that is land or a building, which gives $1,170,000. Two of the choices make half of that mistake: $970,000 includes the warehouse, and $1,020,000 includes the vacant lot. Go down the list and ask of each item, \"What is Bear doing with it?\"",
+      "followups": [
+        "What if the warehouse met only five of the criteria?",
+        "What are Bear's total noncurrent assets here?",
+        "When does depreciation on the warehouse stop?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01560.mcq-explain-choices": 1,
+    "MCQ-FAR-01560.mcq-concept": 1,
+    "MCQ-FAR-01560.mcq-steps": 1
+  }
+}

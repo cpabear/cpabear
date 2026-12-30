@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01590",
+  "hash": "ca3f23cc624c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01590.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,200,000: eight years of using the plant as it is, plus the cash from selling it at the end.\n\nIn every choice, the plant's yearly net cash from operations is $500,000 - $380,000 = $120,000.\n\n**$960,000.** This is $120,000 × 8, the cash from use alone. After eight years the machines are worn out, but the building has 17 years left, and the plant can be sold. The $240,000 is part of what Bear will recover.\n\n**$1,040,000.** This takes the $20,000 of interest off each year: $100,000 × 8 + $240,000. Interest is a real payment, so leaving it out feels wrong. But it depends on how Bear chose to pay for the plant, not on what the plant can earn. A plant bought with a loan is not more impaired than the same plant bought with cash.\n\n**$1,200,000.** This is the answer: $120,000 × 8 + $240,000. The replacements stay in the $380,000, because without them the plant would not keep earning.\n\n**$1,420,000.** This adds the expansion: $160,000 × 8 - $100,000 + $240,000. The test asks whether the plant that Bear has can pay back its carrying amount. A bigger plant is a different one, so its cost and its extra earnings are both left out.\n\nBear compares the $1,200,000 with the plant's carrying amount. If the carrying amount is higher, the loss is measured with fair value.",
+      "followups": [
+        "What if the plant's carrying amount is $1,150,000?",
+        "Why are these cash flows not discounted?",
+        "Why does the building's 25 years not count?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01590.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The recoverability test asks a simple question: will this group of assets, as it stands, bring in at least what it is carried at? The rules for the estimate follow from that question.\n\n**Undiscounted.** The first step is only a screen for trouble, so cash is added up as it comes. Fair value, which does take the time value of money into account, is used in the second step to measure a loss.\n\n**From use and from sale.** A company recovers an asset by using it and by selling what is left. Both count.\n\n**What is taken off.** The costs of running the group and of keeping it working, such as replacing parts that wear out sooner.\n\n**What is left out.** Interest, since how the assets were paid for should not decide whether they are impaired. And any plan to make the group bigger or better, both its cost and what it would earn, since the test is about the group as it is.\n\n**For how long.** The remaining life of the **primary asset**, the depreciable or amortizable asset that does the most to bring in the group's cash. If other assets last longer, the estimate assumes a sale of the group at that date.\n\nFor Bear, that means eight years at $120,000 and a sale for $240,000, or $1,200,000. The interest, the expansion, and the building's longer life all stay out of the yearly amounts. See [Estimating a Group's Cash Flows](/textbook/far/assets/property-plant-and-equipment#estimating-a-groups-cash-flows).",
+      "followups": [
+        "How is the primary asset chosen?",
+        "What happens if the test fails?",
+        "Whose assumptions does the estimate use?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01590.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the period.** It is the remaining life of the primary asset, the machines: eight years. The building's 25 years do not set it.\n2. **Find the yearly cash from use.** $500,000 - $380,000 = $120,000. The replacements are already in the $380,000, and they belong there.\n3. **Leave out what does not count.** The $20,000 of interest, the $100,000 expansion, and the $40,000 a year that it would add.\n4. **Add up the years.** $120,000 × 8 = $960,000, with no discounting.\n5. **Add the sale at the end.** $960,000 + $240,000 = **$1,200,000**.\n\nIt is easy to stop at step 4 with $960,000. When something in the group will still have value at the end of the period, look for the amount that a sale would bring. Another slip is to subtract the interest because it is a cash payment, which gives $1,040,000.",
+      "followups": [
+        "What carrying amount would make this plant fail the test?",
+        "What if the machines had only six years left?",
+        "How would the loss be measured if the test fails?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01590.mcq-explain-choices": 1,
+    "MCQ-FAR-01590.mcq-concept": 1,
+    "MCQ-FAR-01590.mcq-steps": 1
+  }
+}

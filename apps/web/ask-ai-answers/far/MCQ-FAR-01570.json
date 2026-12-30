@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-FAR-01570",
+  "hash": "82461e702937",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01570.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Polar must disclose its promise to the bank about working capital. It is already bound by it, and nothing on the balance sheet shows that the promise exists.\n\n**A purchase order that Polar may cancel at any time without charge.** The amount is large, which makes it look important. But Polar can end the order on any day and owe nothing. It has not committed itself to buy, so there is no commitment to describe.\n\n**A supplier's written offer of new machines that Polar has not accepted.** An offer is one side's proposal. The supplier may be waiting for an answer, but Polar has promised nothing. If Polar accepts before year-end, the purchase becomes a commitment to acquire equipment, and it is disclosed.\n\n**A plant expansion that Polar's board plans to discuss in Year 2.** Plans and discussions are not promises. The board could decide against the expansion and owe nobody an explanation. A signed construction contract would be different.\n\n**A promise to the bank to keep a set amount of working capital.** This is the answer. Readers can see the loan on the balance sheet, but not the condition attached to it. If Polar's working capital falls too low, the bank may be able to demand its money early. So U.S. GAAP requires the promise to be disclosed, along with others that loan papers often hold.",
+      "followups": [
+        "What happens to the loan if Polar breaks the promise?",
+        "Which other promises in loan papers are disclosed?",
+        "What if Polar had to pay a fee to cancel?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01570.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which promises belong in the notes even though no amount is recorded for them.\n\n**The idea.** The notes describe obligations that limit what a company can do with its future cash or assets. For that, the company must be **bound**. An order that it can cancel for free, an offer that it has not accepted, and a plan that the board has not decided on do not bind it.\n\n**The promises that are easy to miss.** When a loan is on the balance sheet, a reader may think that the whole story is there. U.S. GAAP requires disclosure of commitments that come with borrowing, or sit beside it:\n\n- unused letters of credit\n- assets pledged as security for loans\n- promises to reduce debt, to keep a certain amount of working capital, or to limit dividends\n\nIt requires the same for commitments to acquire plant and for cumulative preferred dividends in arrears.\n\n**The reason.** Each one changes what readers can expect. A pledged building may not be there for other creditors. A limit on dividends matters to shareholders. A promise about working capital can turn a long-term loan into one that is due now, if it is broken.\n\n**Applying it.** Three of Polar's matters fail the first test, so their size does not matter. The promise to the bank passes it, and the loan's own balance does not reveal it. See [The Words That Decide](/textbook/far/liabilities/commitments-and-warranties#the-words-that-decide).",
+      "followups": [
+        "Why are preferred dividends in arrears not a liability?",
+        "What is a letter of credit, and why disclose it?",
+        "How does a broken loan promise affect classification?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01570.mcq-explain-choices": 1,
+    "MCQ-FAR-01570.mcq-concept": 1
+  }
+}

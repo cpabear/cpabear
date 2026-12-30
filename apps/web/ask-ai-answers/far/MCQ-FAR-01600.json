@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01600",
+  "hash": "4e2a8153a4ba",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01600.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $18,000, because the cut is a contract modification that lowers only the price of the maintenance still to come.\n\n**$6,000.** This is a normal year of maintenance, $30,000, less the whole $24,000. The cut was agreed in Year 2, so it is tempting to charge it there. But the customer gave up nothing for Year 2 in particular. The new price covers both years left.\n\n**$8,000.** This shares the $24,000 over the whole original contract. The machine's 75%, or $18,000, would come off at once, along with $2,000 for Year 1's maintenance and $2,000 for Year 2's: $30,000 - $22,000 = $8,000. That would fit a discount promised in the contract or one Panda usually gives. Here neither is true.\n\n**$14,000.** This reworks the maintenance from the beginning: ($90,000 - $24,000) × 2/3 = $44,000 to date, less Year 1's $30,000. A catch-up like that is for work that is not distinct from what was already done, such as one building. Each month of maintenance is distinct.\n\n**$18,000.** This is the answer. Before the cut, $60,000 of maintenance was still to be earned. After it, $36,000 is, over two years: $18,000 a year.\n\nIn every version, Panda ends up with $336,000 in total. The only question is which years take the $24,000.",
+      "followups": [
+        "What revenue does Panda recognize in Year 3?",
+        "What if Panda often gave cuts like this one?",
+        "What if the machine had not been delivered yet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01600.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a price cut is recorded when it is a new deal, a **contract modification**, and part of the contract is already complete.\n\nFirst, decide what kind of change it is. Three facts point to a modification: the contract had no term for it, Panda rarely gives cuts, and the reason, the customer's budget, has nothing to do with Panda's work.\n\nSecond, decide which of the three treatments applies.\n\n- **Separate contract:** only when distinct goods or services are added at their standalone selling price. Nothing was added here.\n- **Prospective:** when what remains is distinct from what was transferred. The old contract is treated as ended, and the consideration not yet recognized, as adjusted, is spread over what remains.\n- **Cumulative catch-up:** when what remains is not distinct, so the whole job is remeasured.\n\nMonthly maintenance is a series of distinct services, so the months to come are distinct from the machine and from the months already provided. The treatment is prospective.\n\nThat fits the economics. The customer has already received the machine and a year of service on the old terms, and Panda agreed to charge less from now on. So the $60,000 left becomes $36,000, and past revenue does not move.\n\nHad the same $24,000 been a penalty written into the contract, most of it would have come off revenue at once. See [A Changed Price or a New Deal](/textbook/far/special-topics-and-transactions/revenue-recognition#a-changed-price-or-a-new-deal).",
+      "followups": [
+        "Why does the machine's revenue stay the same?",
+        "What makes a series of services distinct?",
+        "What if the customer had also ordered more maintenance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01600.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the maintenance's share of the price.** $360,000 - $270,000 = $90,000, or $30,000 a year.\n2. **Find what Year 1 recognized.** The machine's $270,000 plus $30,000 of maintenance: $300,000.\n3. **Classify the cut.** It was not in the contract, Panda rarely gives cuts, and the cause is the customer's budget. It is a modification, and the months left are distinct, so it is prospective.\n4. **Find what is left to recognize.** $360,000 - $300,000 = $60,000 before the cut, and $60,000 - $24,000 = $36,000 after it.\n5. **Spread it over the time left.** $36,000 ÷ 2 years = $18,000 for Year 2.\n\nAs a check, $300,000 + $18,000 + $18,000 = $336,000, which is $360,000 - $24,000.\n\nThe slip to avoid is allocating the cut to the machine too. That treats a new deal as part of the first one.",
+      "followups": [
+        "What if the cut had come on July 1, Year 2?",
+        "What if the cut were $24,000 a year?",
+        "How would a penalty in the contract change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01600.mcq-explain-choices": 1,
+    "MCQ-FAR-01600.mcq-concept": 1,
+    "MCQ-FAR-01600.mcq-steps": 1
+  }
+}

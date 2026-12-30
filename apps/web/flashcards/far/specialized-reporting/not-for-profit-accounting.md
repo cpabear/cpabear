@@ -220,6 +220,69 @@ NFP named in a will: when to recognize the gift?
 
 **After the donor dies and the probate court declares the will valid.** Until then it is only an intention to give, because the donor can change the will. The bequest is then an unconditional promise, recognized as a receivable and revenue at fair value even if the estate pays later.
 
+## pledge-payment-year
+title: A pledge in its payment year
+section: a-pledge-paid-over-five-years
+
+NFP general-use pledge: \$300,000 net at January 1, 6% discount rate. A \$90,000 payment comes in when due, December 31.
+
+Change in each net asset class?
+
+???
+
+- **With donor restrictions:** \$300,000 × 6% = \$18,000 of contribution revenue, less the \$90,000 released = **(\$72,000)**
+- **Without donor restrictions:** **\$90,000**, the release
+
+The cash collects a receivable, so it is not new revenue.
+
+## pledge-release-date
+title: End of a pledge's time restriction
+section: when-the-time-restriction-on-a-pledge-ends
+
+NFP general-use pledge due in December, paid in January: released when?
+
+???
+
+**In December, when it is due.** An implied time restriction generally ends on the due date, not when the cash arrives. Until then, the payment is a receivable without donor restrictions.
+
+## pledge-date-and-purpose
+title: Pledge with a date and a purpose
+section: when-the-time-restriction-on-a-pledge-ends
+
+NFP pledge with a due date and a purpose: released when?
+
+???
+
+**When the last of the two is met.** Spending on the purpose before the pledge is due releases nothing, because that money is not available yet.
+
+A pledge to build or buy a long-lived asset differs: it is generally released when the asset is placed in service, even with payments still to come.
+
+## pledge-later-shortfall
+title: Less expected from a recorded pledge
+section: when-less-of-a-pledge-will-come
+
+NFP expects less from a donor-restricted pledge than it recorded: report how?
+
+???
+
+As a **loss in net assets with donor restrictions**. It is not an expense, because every expense goes in the without donor restrictions column.
+
+The first day's estimate is different: it only makes the contribution revenue smaller.
+
+## pledge-note-groups
+title: Note on unconditional promises
+section: the-note-on-pledges
+
+NFP note on unconditional promises: three groups by due date
+
+???
+
+1. Due **within one year**
+2. Due **in one to five years**
+3. Due **in more than five years**
+
+The amounts are what donors promised, before the allowance and the discount, which are shown apart. Conditional promises are disclosed on their own.
+
 ## refundable-advance
 title: Matching pledge paid partly up front
 section: conditional-gifts-received-in-advance
@@ -443,6 +506,82 @@ Net asset class for the loss?
 ???
 
 **With donor restrictions**, \$30,000. The endowment is **underwater** because its fair value is below the original gift (or the amount the donor or law requires to be maintained), and it stays in that class anyway.
+
+## endowment-return-two-steps
+title: Partly spent endowment return
+section: where-an-endowments-return-goes
+
+Endowment return for scholarships: board appropriates \$30,000, NFP spends \$22,000 of it on them.
+
+Released from restrictions?
+
+???
+
+**\$22,000.** When the donor named a purpose, it takes two steps: the board appropriates the return, and the NFP spends it on the purpose. The other \$8,000 stays with donor restrictions.
+
+With no purpose named, the appropriation alone would release all \$30,000.
+
+## endowment-spending-next-year
+title: Approval for a later year
+section: where-an-endowments-return-goes
+
+NFP board approves endowment spending in November for next year: appropriated when?
+
+???
+
+**When next year begins.** An approval for a later period counts as an appropriation only when that period is reached. Until then, the return stays with donor restrictions.
+
+## donor-vs-board-endowment
+title: Return on two kinds of endowment
+section: a-donors-endowment-beside-the-boards
+
+NFP investment return: donor's endowment vs. board-designated endowment
+
+???
+
+**Donor's:** with donor restrictions until the board appropriates it and any donor purpose is met.
+
+**Board-designated:** without donor restrictions from the start, so nothing in it needs a release. The board can undo its own designation.
+
+## underwater-recovery
+title: Recovery of an underwater endowment
+section: a-donors-endowment-beside-the-boards
+
+Underwater NFP endowment recovers: net asset class of the return?
+
+???
+
+**With donor restrictions, all of it:** the part that brings the fund back to the original gift and any part above it. It stays there until the board appropriates it.
+
+The loss was in the same class, so nothing moves between the classes either way.
+
+## spending-while-underwater
+title: Spending while underwater
+section: spending-from-an-underwater-endowment
+
+May an NFP spend from an underwater endowment?
+
+???
+
+**Often yes, if it is prudent.** Many boards read UPMIFA, the state law on institutional funds, to permit it. A donor may set a stricter rule in the gift agreement.
+
+The notes give the NFP's policy on such spending and what it did under it that year.
+
+## underwater-note-amounts
+title: Underwater funds in the notes
+section: the-note-on-endowments
+
+NFP note on underwater endowments: three amounts
+
+???
+
+For all of the underwater funds together:
+
+1. Their **fair value**
+2. The **original gifts**, or the level that the donor or the law requires to be kept
+3. The **difference**
+
+A fund above its gift does not offset the others, and a board-designated fund is left out.
 
 ## patient-service-revenue
 title: Patient-service revenue

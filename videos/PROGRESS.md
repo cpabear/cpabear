@@ -1,24 +1,24 @@
 # Where the series stands
 
-As of December 29, 2026. All 583 scripts are written and checked. What is left is the voice, and the new format for the three sections that do not have it yet.
+As of December 30, 2026. All 605 scripts are written and checked. What is left is the voice, and the new format for the three sections that do not have it yet.
 
-**Wait before you voice any more.** The project's owner wants another format: begin with the topic rather than a made-up case, use real companies, more pictures and more depth, and leave out the question at the end. FAR 2.3, AUD 12.3, and REG 5.1 are the pilot, voiced by Rob (see The next format in [WRITING.md](WRITING.md)). The owner has approved it for REG, FAR, and AUD. **All 100 REG scripts, all 112 FAR scripts, and all 120 AUD scripts are in it now,** each checked by a second reader and with its pictures, and 329 of them wait for Rob: the owner asked for no voice yet. BAR, ISC, and TCP wait for the owner's word. Every script that changes needs a new recording, so the counts below will change too.
+**Wait before you voice any more.** The project's owner wants another format: begin with the topic rather than a made-up case, use real companies, more pictures and more depth, and leave out the question at the end. FAR 2.3, AUD 12.3, and REG 5.1 are the pilot, voiced by Rob (see The next format in [WRITING.md](WRITING.md)). The owner has approved it for REG, FAR, and AUD. **All 100 REG scripts, all 134 FAR scripts, and all 120 AUD scripts are in it now,** each checked by a second reader and with its pictures, and 351 of them wait for Rob: the owner asked for no voice yet. BAR, ISC, and TCP wait for the owner's word. Every script that changes needs a new recording, so the counts below will change too.
 
-**The series is to grow by 246 lessons.** The first 20 are written, all in AUD, and the next are 22 in FAR and 19 in REG. [TODO.md](../TODO.md) has the steps, with links to the plan and the list.
+**The series is to grow by 246 lessons.** The first 42 are written, 20 in AUD and 22 in FAR, and the next are 19 in REG. [TODO.md](../TODO.md) has the steps, with links to the plan and the list.
 
 **FAR's and AUD's recordings by Lauren say the old scripts,** so don't add to them. They are kept in [cpabear/narration](https://github.com/cpabear/narration), and the review page keeps the videos made from them until the new ones are voiced.
 
-In the current design, 503 videos were rendered before the rewrite: 213 with the voice and 290 silent, with captions. The 307 rewritten videos have only been built and checked since, so the renders of those show the old scripts. So have the 22 new ones: AUD 1.4 and 1.5, on assertions, and the 20 lessons of December 29, 2026. The AUD videos after a new one moved to later numbers.
+In the current design, 503 videos were rendered before the rewrite: 213 with the voice and 290 silent, with captions. The 307 rewritten videos have only been built and checked since, so the renders of those show the old scripts. So have the 44 new ones: AUD 1.4 and 1.5, on assertions, and the 42 lessons of December 29 and 30, 2026. The AUD and FAR videos after a new one moved to later numbers.
 
 | Section | Scripts | Voiced | To voice | A few passages again | Credits, about |
 |---|---:|---:|---:|---:|---:|
-| FAR | 112 | 1 | 111 | None | None (Rob: $14) |
+| FAR | 134 | 1 | 133 | None | None (Rob: $16) |
 | AUD | 120 | 1 | 119 | None | None (Rob: $13) |
 | REG | 100 | 1 | 99 | None | None (Rob: $12) |
 | BAR | 94 | 5 | 89 | None | 139,000 |
 | ISC | 78 | 78 | None | None | None |
 | TCP | 79 | 5 | 74 | None | 116,000 |
-| **All** | **583** | **91** | **492** | **None** | **255,000** |
+| **All** | **605** | **91** | **514** | **None** | **255,000** |
 
 The credits are ElevenLabs's, and estimates, at what was charged in December 2026: about 0.22 a character, or 1,500 a video. Until a video is voiced, it is rendered silent, with its captions turned on.
 
@@ -62,7 +62,7 @@ A video whose present words are voiced has a `captions.srt` beside its `script.m
 for d in $(ls -dv videos/{far,aud,reg,bar,isc,tcp}/*/); do [ -f "$d/captions.srt" ] || echo "$d"; done
 ```
 
-### FAR: 111 videos with Rob, about 1,045,000 characters, or $14
+### FAR: 133 videos with Rob, about 1,251,000 characters, or $16
 
 These have `voice: Rob` at their top, so `narrate.py` sends them to Mistral. That is before any retakes, and it passes `ASK_AT`, so ask the project's owner before raising it.
 
@@ -72,20 +72,20 @@ One of them tells a story that isn't over, so look it up again before you voice 
 |---|---:|---|---:|
 | 0. Start here | 1 of 1 | 0.1 | 9,600 |
 | 1. Foundations | 5 of 5 | 1.1, 1.2, 1.3, 1.4, 1.5 | 45,600 |
-| 2. The financial statements | 11 of 12 | 2.1, 2.2, 2.4, 2.5, 2.6, 2.7, 2.8, 2.9, 2.10, 2.11, 2.12 | 103,100 |
-| 3. Cash and receivables | 6 of 6 | 3.1, 3.2, 3.3, 3.4, 3.5, 3.6 | 55,800 |
+| 2. The financial statements | 16 of 17 | 2.1, 2.2, 2.4, 2.5, 2.6, 2.7, 2.8, 2.9, 2.10, 2.11, 2.12, 2.13, 2.14, 2.15, 2.16, 2.17 | 151,100 |
+| 3. Cash and receivables | 7 of 7 | 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7 | 65,200 |
 | 4. Inventory | 6 of 6 | 4.1, 4.2, 4.3, 4.4, 4.5, 4.6 | 55,500 |
-| 5. Property, plant, and equipment | 6 of 6 | 5.1, 5.2, 5.3, 5.4, 5.5, 5.6 | 57,200 |
-| 6. Investments and intangible assets | 7 of 7 | 6.1, 6.2, 6.3, 6.4, 6.5, 6.6, 6.7 | 63,600 |
-| 7. Current liabilities, warranties, and contingencies | 7 of 7 | 7.1, 7.2, 7.3, 7.4, 7.5, 7.6, 7.7 | 66,300 |
+| 5. Property, plant, and equipment | 7 of 7 | 5.1, 5.2, 5.3, 5.4, 5.5, 5.6, 5.7 | 66,700 |
+| 6. Investments and intangible assets | 9 of 9 | 6.1, 6.2, 6.3, 6.4, 6.5, 6.6, 6.7, 6.8, 6.9 | 83,100 |
+| 7. Current liabilities, warranties, and contingencies | 9 of 9 | 7.1, 7.2, 7.3, 7.4, 7.5, 7.6, 7.7, 7.8, 7.9 | 84,800 |
 | 8. Notes and bonds payable | 7 of 7 | 8.1, 8.2, 8.3, 8.4, 8.5, 8.6, 8.7 | 67,400 |
 | 9. Equity and partnerships | 6 of 6 | 9.1, 9.2, 9.3, 9.4, 9.5, 9.6 | 57,200 |
-| 10. Revenue | 9 of 9 | 10.1, 10.2, 10.3, 10.4, 10.5, 10.6, 10.7, 10.8, 10.9 | 84,600 |
+| 10. Revenue | 12 of 12 | 10.1, 10.2, 10.3, 10.4, 10.5, 10.6, 10.7, 10.8, 10.9, 10.10, 10.11, 10.12 | 111,800 |
 | 11. Leases | 7 of 7 | 11.1, 11.2, 11.3, 11.4, 11.5, 11.6, 11.7 | 68,700 |
 | 12. Income taxes | 8 of 8 | 12.1, 12.2, 12.3, 12.4, 12.5, 12.6, 12.7, 12.8 | 76,200 |
-| 13. Accounting changes, subsequent events, and fair value | 4 of 4 | 13.1, 13.2, 13.3, 13.4 | 38,000 |
+| 13. Accounting changes, subsequent events, and fair value | 9 of 9 | 13.1, 13.2, 13.3, 13.4, 13.5, 13.6, 13.7, 13.8, 13.9 | 84,000 |
 | 14. Consolidation and foreign currency | 5 of 5 | 14.1, 14.2, 14.3, 14.4, 14.5 | 48,200 |
-| 15. Not-for-profits and governments | 8 of 8 | 15.1, 15.2, 15.3, 15.4, 15.5, 15.6, 15.7, 15.8 | 73,700 |
+| 15. Not-for-profits and governments | 11 of 11 | 15.1, 15.2, 15.3, 15.4, 15.5, 15.6, 15.7, 15.8, 15.9, 15.10, 15.11 | 101,000 |
 | 16. Public companies, other bases, and ratios | 8 of 8 | 16.1, 16.2, 16.3, 16.4, 16.5, 16.6, 16.7, 16.8 | 74,900 |
 
 ### AUD: 119 videos with Rob, about 1,027,000 characters, or $13

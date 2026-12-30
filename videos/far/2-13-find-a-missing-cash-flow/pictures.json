@@ -1,0 +1,30 @@
+{
+  "jam-gap": {
+    "shape": "square",
+    "bears": ["brown"],
+    "shows": "One long wooden shelf on a plain white wall with five places on it: two glass jars full of dark red jam with green cloth lids at the left, one clearly empty place in the middle with a faint ring of dust where a jar stood, and two more jars at the right. A brown bear in a green apron stands in front, at one side, and points with one paw at the empty place, with a curious face. No words, labels, or numbers.",
+    "heads": [[0.15, 0.06]]
+  },
+  "jar-filler": {
+    "shape": "square",
+    "bears": ["panda"],
+    "shows": "One old gray and green machine for filling jars, with a big round silver funnel on top and a short belt with three empty glass jars under its spout, stands on a flat wooden cart with four small wheels. A giant panda in gray overalls, its buyer, pulls the cart away by its handle toward the left. No words, no price tag, and no money."
+  },
+  "paper-dividend": {
+    "shape": "square",
+    "bears": ["polar"],
+    "shows": "A polar bear in a green sweater stands beside a small mailbox, holds an opened white envelope upside down in one paw and shakes it, and looks a little surprised at the one small white stock certificate with a green border that floats out of it. No banknotes, no coins, and no words.",
+    "heads": [[0.67, 0.04]]
+  },
+  "cut-loan": {
+    "shape": "square",
+    "bears": ["brown"],
+    "shows": "A brown bear in a gray vest and a green tie stands behind a wide wooden table and cuts one long strip of white paper with plain gray lines, a loan, into two parts with a pair of green scissors: a short piece at the left that falls into a small green tray, and the much longer piece at the right that lies in a long gray tray. No words, no numbers, and no arrows.",
+    "heads": [[0.42, 0.04]]
+  },
+  "beauty-shop": {
+    "shape": "square",
+    "bears": ["panda", "polar"],
+    "shows": "A new cosmetics store that is almost ready to open, with its front cut away like a stage set, on a tile. A giant panda in a white hard hat and a green vest screws a white shelf to the wall, and a polar bear in a green apron sets plain bottles, round powder boxes, and lipsticks in green, white, and pale orange on another shelf. One round mirror stands on a small table. No sign, no words, and no brand marks."
+  }
+}

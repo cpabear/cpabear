@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01581",
+  "hash": "848a66fc6b54",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01581.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $240,000, the amount that raises the liability from $600,000, after the payments, to the new estimate of $840,000.\n\n**$40,000.** This compares the new estimate with the opening liability: $840,000 - $800,000. It skips the $200,000 paid during the year. That payment had already brought the liability down to $600,000, so the estimate of what is left has risen by much more than $40,000.\n\n**$90,000.** This finds the $240,000 and then takes off the $150,000 of insurance collected. The recovery did reduce Panda's cost, but in Year 1, when the receivable was recorded. Collecting it exchanges a receivable for cash and brings no income in Year 2.\n\n**$240,000.** This is the answer. Without the new tests, $800,000 - $200,000 = $600,000 would have been left. The engineers now expect $840,000, so Panda records the $240,000 difference as an expense of Year 2.\n\n**$440,000.** This adds the $200,000 of payments to the $240,000. Cash paid for a cleanup looks like an expense of the year. But the $800,000 was expensed when it was accrued, so charging the payments again would count that part of the cost twice.\n\nThe increase comes from new information, the soil tests, so it is a change in accounting estimate. Panda reports it in Year 2 and leaves its Year 1 statements as they were.",
+      "followups": [
+        "What if the new estimate had been only $500,000?",
+        "When would Year 1 have to be restated instead?",
+        "How would more insurance be reported in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01581.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question follows a cleanup liability through its second year. The idea is that an accrual is an estimate, and it is measured again at each reporting date.\n\n**What the liability means.** At any date, it is the company's estimate of what it still has to pay. So at December 31, Year 2, it must equal the remaining cost, $840,000.\n\n**What moves it.** Two things, with different effects on income:\n\n- **Payments** reduce it. They settle a cost that was expensed when it was accrued, so they are not an expense again.\n- **New estimates** raise or lower it. The other side of the entry is expense, in the period when the estimate changes.\n\n**What does not move it.** Insurance. A recovery is a separate asset, recognized when it is probable. Panda did that in Year 1. Collecting the cash later changes one asset into another.\n\n**Why Year 1 stays the same.** The first estimate used the best information available then. The soil tests came in Year 2, so the increase is a change in accounting estimate. Restatement is only for errors, such as overlooking facts that were available at the time.\n\nSo Year 2's expense is whatever amount makes the ending balance right: opening balance, less payments, plus expense, equals the new estimate. That is the same roll-forward used for a warranty liability. See [A Shared Cleanup From Start to Finish](/textbook/far/liabilities/contingencies-and-commitments#a-shared-cleanup-from-start-to-finish).",
+      "followups": [
+        "How is part of the liability classified as current?",
+        "What does a change in estimate require in the notes?",
+        "What if Panda recognized no insurance in Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01581.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the opening liability.** $800,000.\n2. **Subtract what was paid.** $800,000 - $200,000 = $600,000. This is what the books would show without new information.\n3. **Compare it with the new estimate.** $840,000 - $600,000 = $240,000. This is the expense.\n4. **Leave the insurance out.** The $150,000 was already a receivable, so collecting it is a debit to cash and a credit to the receivable.\n\nThe entry for the new estimate:\n\n```journal\nDec 31, Year 2\nDr. Environmental remediation expense[x] 240,000\nCr. Environmental remediation liability[l] 240,000\n```\n\nAs a check, roll the liability forward: $800,000 - $200,000 + $240,000 = $840,000, which matches the engineers' estimate.\n\nAn easy slip is to compare $840,000 with the $800,000 at the start of the year. The $840,000 is what remains after the payments, so compare it with a balance that is also after the payments.",
+      "followups": [
+        "What entry records the $200,000 of payments?",
+        "What if part of the $840,000 is a range?",
+        "How do the payments affect the cash flow statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01581.mcq-explain-choices": 1,
+    "MCQ-FAR-01581.mcq-concept": 1,
+    "MCQ-FAR-01581.mcq-steps": 1
+  }
+}

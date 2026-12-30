@@ -136,8 +136,22 @@
   },
   {
     "number": "2.5",
+    "title": "OCI in its second year",
+    "folder": "2-5-oci-in-its-second-year",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Two years of one bond, in net income, OCI, and AOCI side by side",
+    "question": "MCQ-FAR-01552",
+    "chapter": "Statement of Comprehensive Income",
+    "sources": [
+      "/textbook/far/financial-statement-presentation/comprehensive-income#reclassification-adjustments",
+      "/textbook/far/financial-statement-presentation/comprehensive-income#an-equity-method-investees-oci"
+    ]
+  },
+  {
+    "number": "2.6",
     "title": "The statement of changes in equity",
-    "folder": "2-5-the-statement-of-changes-in-equity",
+    "folder": "2-6-the-statement-of-changes-in-equity",
     "type": "worked problem",
     "minutes": 9,
     "visual": "Grid that fills one transaction at a time",
@@ -149,9 +163,37 @@
     ]
   },
   {
-    "number": "2.6",
+    "number": "2.7",
+    "title": "Find what is wrong with a draft balance sheet",
+    "folder": "2-7-fix-a-draft-balance-sheet",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "A draft balance sheet beside its support, corrected line by line",
+    "question": "MCQ-FAR-01562",
+    "chapter": "Balance Sheet",
+    "sources": [
+      "/textbook/far/financial-statement-presentation/balance-sheet#offsetting-assets-and-liabilities",
+      "/textbook/far/financial-statement-presentation/balance-sheet#noncurrent-assets"
+    ]
+  },
+  {
+    "number": "2.8",
+    "title": "Find what is wrong with a draft income statement",
+    "folder": "2-8-fix-a-draft-income-statement",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "A draft income statement whose items move to their right lines",
+    "question": "MCQ-FAR-01568",
+    "chapter": "Income Statement",
+    "sources": [
+      "/textbook/far/financial-statement-presentation/income-statement#income-from-continuing-operations",
+      "/textbook/far/financial-statement-presentation/income-statement#measuring-and-presenting-the-results"
+    ]
+  },
+  {
+    "number": "2.9",
     "title": "Cash flows 1: operating, investing, or financing?",
-    "folder": "2-6-operating-investing-or-financing",
+    "folder": "2-9-operating-investing-or-financing",
     "type": "lesson",
     "minutes": 9,
     "visual": "Three buckets with the tricky items dropped in last",
@@ -162,9 +204,23 @@
     ]
   },
   {
-    "number": "2.7",
+    "number": "2.10",
+    "title": "The cash flows most people put in the wrong place",
+    "folder": "2-10-cash-flows-in-the-wrong-place",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Three sections, and a stack of tricky items that go one by one",
+    "question": "MCQ-FAR-01529",
+    "chapter": "Statement of Cash Flows",
+    "sources": [
+      "/textbook/far/financial-statement-presentation/statement-of-cash-flows#classifications-that-are-easy-to-get-wrong",
+      "/textbook/far/financial-statement-presentation/statement-of-cash-flows#payables-for-equipment"
+    ]
+  },
+  {
+    "number": "2.11",
     "title": "Cash flows 2: the indirect method",
-    "folder": "2-7-the-indirect-method",
+    "folder": "2-11-the-indirect-method",
     "type": "lesson",
     "minutes": 11,
     "visual": "Net income bridge to operating cash, bar by bar",
@@ -176,9 +232,9 @@
     ]
   },
   {
-    "number": "2.8",
+    "number": "2.12",
     "title": "Cash flows 3: a full statement from two balance sheets",
-    "folder": "2-8-a-full-statement-from-two-balance-sheets",
+    "folder": "2-12-a-full-statement-from-two-balance-sheets",
     "type": "worked problem",
     "minutes": 14,
     "visual": "Spreadsheet with T-accounts for equipment, debt, and retained earnings",
@@ -190,9 +246,23 @@
     ]
   },
   {
-    "number": "2.9",
+    "number": "2.13",
+    "title": "Find a missing cash flow",
+    "folder": "2-13-find-a-missing-cash-flow",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "T accounts with one number missing in each",
+    "question": "MCQ-FAR-01531",
+    "chapter": "Statement of Cash Flows",
+    "sources": [
+      "/textbook/far/financial-statement-presentation/statement-of-cash-flows#the-indirect-method",
+      "/textbook/far/financial-statement-presentation/statement-of-cash-flows#computing-income-taxes-paid"
+    ]
+  },
+  {
+    "number": "2.14",
     "title": "Cash flows 4: the direct method and disclosures",
-    "folder": "2-9-the-direct-method-and-disclosures",
+    "folder": "2-14-the-direct-method-and-disclosures",
     "type": "worked problem",
     "minutes": 8,
     "visual": "Accrual figure to cash figure, one line at a time",
@@ -204,9 +274,9 @@
     ]
   },
   {
-    "number": "2.10",
+    "number": "2.15",
     "title": "The notes: what must be disclosed, and checking them",
-    "folder": "2-10-the-notes-what-must-be-disclosed-and-checking-them",
+    "folder": "2-15-the-notes-what-must-be-disclosed-and-checking-them",
     "type": "lesson",
     "minutes": 9,
     "visual": "Statement line beside its note, mismatches circled",
@@ -217,9 +287,9 @@
     ]
   },
   {
-    "number": "2.11",
+    "number": "2.16",
     "title": "Simulation: correct a draft statement of cash flows",
-    "folder": "2-11-correct-a-draft-statement-of-cash-flows",
+    "folder": "2-16-correct-a-draft-statement-of-cash-flows",
     "type": "simulation",
     "minutes": 14,
     "visual": "The exam view, exhibits first",
@@ -230,9 +300,9 @@
     ]
   },
   {
-    "number": "2.12",
+    "number": "2.17",
     "title": "Simulation: find the errors in a note",
-    "folder": "2-12-find-the-errors-in-a-note",
+    "folder": "2-17-find-the-errors-in-a-note",
     "type": "simulation",
     "minutes": 11,
     "visual": "The exam view, exhibits first",
@@ -273,8 +343,22 @@
   },
   {
     "number": "3.3",
+    "title": "The proof of cash",
+    "folder": "3-3-the-proof-of-cash",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Four columns, for the bank and for the books, that have to meet",
+    "question": "MCQ-FAR-01584",
+    "chapter": "Reconciliations and Rollforwards",
+    "sources": [
+      "/textbook/far/accounting-basics/reconciliations-and-rollforwards#proof-of-cash",
+      "/textbook/far/accounting-basics/reconciliations-and-rollforwards#transfers-between-bank-accounts"
+    ]
+  },
+  {
+    "number": "3.4",
     "title": "The allowance for credit losses (CECL)",
-    "folder": "3-3-the-allowance-for-credit-losses-cecl",
+    "folder": "3-4-the-allowance-for-credit-losses-cecl",
     "type": "worked problem",
     "minutes": 11,
     "visual": "Aging schedule feeding an allowance T-account",
@@ -286,9 +370,9 @@
     ]
   },
   {
-    "number": "3.4",
+    "number": "3.5",
     "title": "Notes receivable, and discounting one at a bank",
-    "folder": "3-4-notes-receivable-and-discounting-one-at-a-bank",
+    "folder": "3-5-notes-receivable-and-discounting-one-at-a-bank",
     "type": "worked problem",
     "minutes": 8,
     "visual": "Timeline: issue, discount date, maturity",
@@ -299,9 +383,9 @@
     ]
   },
   {
-    "number": "3.5",
+    "number": "3.6",
     "title": "Factoring, assigning, and pledging receivables",
-    "folder": "3-5-factoring-assigning-and-pledging-receivables",
+    "folder": "3-6-factoring-assigning-and-pledging-receivables",
     "type": "lesson",
     "minutes": 9,
     "visual": "Sale or loan? Flowchart, then both entries side by side",
@@ -313,9 +397,9 @@
     ]
   },
   {
-    "number": "3.6",
+    "number": "3.7",
     "title": "Receivables rollforward: ledger against subledger",
-    "folder": "3-6-receivables-rollforward-ledger-against-subledger",
+    "folder": "3-7-receivables-rollforward-ledger-against-subledger",
     "type": "worked problem",
     "minutes": 10,
     "visual": "Rollforward bridge from opening to closing balance",
@@ -477,8 +561,22 @@
   },
   {
     "number": "5.6",
+    "title": "Impairing a group of assets",
+    "folder": "5-6-impairing-a-group-of-assets",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "One loss shared over the assets of a plant, then a plan to sell that changes",
+    "question": "MCQ-FAR-01592",
+    "chapter": "Property, Plant, and Equipment",
+    "sources": [
+      "/textbook/far/assets/property-plant-and-equipment#allocating-an-impairment-loss-to-an-asset-group",
+      "/textbook/far/assets/property-plant-and-equipment#changes-to-a-plan-of-sale"
+    ]
+  },
+  {
+    "number": "5.7",
     "title": "Simulation: reconcile the fixed asset register",
-    "folder": "5-6-reconcile-the-fixed-asset-register",
+    "folder": "5-7-reconcile-the-fixed-asset-register",
     "type": "simulation",
     "minutes": 14,
     "visual": "The exam view, exhibits first",
@@ -531,8 +629,22 @@
   },
   {
     "number": "6.4",
+    "title": "An available-for-sale bond, year by year",
+    "folder": "6-4-an-available-for-sale-bond-year-by-year",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "One bond on two lines, amortized cost and fair value, over three years",
+    "question": "MCQ-FAR-01547",
+    "chapter": "Investments",
+    "sources": [
+      "/textbook/far/assets/investments#available-for-sale-bonds-bought-at-a-discount-or-premium",
+      "/textbook/far/assets/investments#available-for-sale-securities"
+    ]
+  },
+  {
+    "number": "6.5",
     "title": "Equity securities and the measurement alternative",
-    "folder": "6-4-equity-securities-and-the-measurement-alternative",
+    "folder": "6-5-equity-securities-and-the-measurement-alternative",
     "type": "lesson",
     "minutes": 8,
     "visual": "Decision tree with a price history for each branch",
@@ -544,9 +656,9 @@
     ]
   },
   {
-    "number": "6.5",
+    "number": "6.6",
     "title": "The equity method",
-    "folder": "6-5-the-equity-method",
+    "folder": "6-6-the-equity-method",
     "type": "worked problem",
     "minutes": 12,
     "visual": "Investment T-account, one event at a time",
@@ -558,9 +670,23 @@
     ]
   },
   {
-    "number": "6.6",
+    "number": "6.7",
+    "title": "Into and out of the equity method",
+    "folder": "6-7-into-and-out-of-the-equity-method",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "One stake that grows, then an investment account that runs down to zero",
+    "question": "MCQ-FAR-01618",
+    "chapter": "Investments",
+    "sources": [
+      "/textbook/far/assets/investments#moving-to-the-equity-method",
+      "/textbook/far/assets/investments#excess-of-cost-over-book-value"
+    ]
+  },
+  {
+    "number": "6.8",
     "title": "Intangible assets: recognize, amortize, impair",
-    "folder": "6-6-intangible-assets-recognize-amortize-impair",
+    "folder": "6-8-intangible-assets-recognize-amortize-impair",
     "type": "lesson",
     "minutes": 10,
     "visual": "Two columns, finite and indefinite, with the test for each",
@@ -571,9 +697,9 @@
     ]
   },
   {
-    "number": "6.7",
+    "number": "6.9",
     "title": "Purchased software and cloud computing costs",
-    "folder": "6-7-purchased-software-and-cloud-computing-costs",
+    "folder": "6-9-purchased-software-and-cloud-computing-costs",
     "type": "worked problem",
     "minutes": 9,
     "visual": "Project timeline: expense, capitalize, expense",
@@ -641,8 +767,22 @@
   },
   {
     "number": "7.5",
+    "title": "Cleanup costs, insurance, and claims nobody has made",
+    "folder": "7-5-cleanup-costs-insurance-and-unasserted-claims",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "A loss and its recovery, each on its own line with its own test",
+    "question": "MCQ-FAR-01580",
+    "chapter": "Contingencies",
+    "sources": [
+      "/textbook/far/liabilities/contingencies-and-commitments#environmental-remediation-liabilities",
+      "/textbook/far/liabilities/contingencies-and-commitments#insurance-and-other-recoveries"
+    ]
+  },
+  {
+    "number": "7.6",
     "title": "Commitments, guarantees, warranties, and premiums",
-    "folder": "7-5-commitments-guarantees-warranties-and-premiums",
+    "folder": "7-6-commitments-guarantees-warranties-and-premiums",
     "type": "worked problem",
     "minutes": 10,
     "visual": "Warranty liability T-account over two years",
@@ -655,9 +795,23 @@
     ]
   },
   {
-    "number": "7.6",
+    "number": "7.7",
+    "title": "Read the contracts for commitments",
+    "folder": "7-7-read-the-contracts-for-commitments",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "A stack of contracts, minutes, and letters, sorted into an accrual, a note, or nothing",
+    "question": "MCQ-FAR-01571",
+    "chapter": "Commitments and Warranties",
+    "sources": [
+      "/textbook/far/liabilities/commitments-and-warranties#reviewing-supporting-documentation",
+      "/textbook/far/liabilities/commitments-and-warranties#unconditional-purchase-obligations"
+    ]
+  },
+  {
+    "number": "7.8",
     "title": "Payables reconciliation and cutoff",
-    "folder": "7-6-payables-reconciliation-and-cutoff",
+    "folder": "7-8-payables-reconciliation-and-cutoff",
     "type": "worked problem",
     "minutes": 9,
     "visual": "Vendor statement matched to the ledger",
@@ -668,9 +822,9 @@
     ]
   },
   {
-    "number": "7.7",
+    "number": "7.9",
     "title": "Simulation: review a draft contingencies note",
-    "folder": "7-7-review-a-draft-contingencies-note",
+    "folder": "7-9-review-a-draft-contingencies-note",
     "type": "simulation",
     "minutes": 12,
     "visual": "The exam view, exhibits first",
@@ -926,8 +1080,50 @@
   },
   {
     "number": "10.6",
+    "title": "When the price changes after the deal",
+    "folder": "10-6-when-the-price-changes-after-the-deal",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "A price change shared over what is done and what is not yet",
+    "question": "MCQ-FAR-01596",
+    "chapter": "Revenue Recognition",
+    "sources": [
+      "/textbook/far/special-topics-and-transactions/revenue-recognition#changes-in-the-transaction-price",
+      "/textbook/far/special-topics-and-transactions/revenue-recognition#allocating-variable-consideration"
+    ]
+  },
+  {
+    "number": "10.7",
+    "title": "A long-term contract, year by year",
+    "folder": "10-7-a-long-term-contract-year-by-year",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Three years of costs, billings, and collections in one schedule",
+    "question": "MCQ-FAR-01604",
+    "chapter": "Revenue Recognition",
+    "sources": [
+      "/textbook/far/special-topics-and-transactions/revenue-recognition#satisfaction-over-time",
+      "/textbook/far/special-topics-and-transactions/revenue-recognition#contract-balances-on-long-term-contracts"
+    ]
+  },
+  {
+    "number": "10.8",
+    "title": "Contract asset, receivable, or contract liability?",
+    "folder": "10-8-contract-asset-receivable-or-contract-liability",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Who has done what, on two sides of one contract",
+    "question": "MCQ-FAR-01602",
+    "chapter": "Revenue Recognition",
+    "sources": [
+      "/textbook/far/special-topics-and-transactions/revenue-recognition#contract-assets-and-contract-liabilities",
+      "/textbook/far/special-topics-and-transactions/revenue-recognition#presentation-and-disclosure"
+    ]
+  },
+  {
+    "number": "10.9",
     "title": "Costs to obtain and fulfill a contract",
-    "folder": "10-6-costs-to-obtain-and-fulfill-a-contract",
+    "folder": "10-9-costs-to-obtain-and-fulfill-a-contract",
     "type": "worked problem",
     "minutes": 7,
     "visual": "Cost sorter: asset or expense, then amortization",
@@ -939,9 +1135,9 @@
     ]
   },
   {
-    "number": "10.7",
+    "number": "10.10",
     "title": "Principal or agent, consignment, bill-and-hold, and repurchase",
-    "folder": "10-7-principal-or-agent-consignment-bill-and-hold-and-repurchase",
+    "folder": "10-10-principal-or-agent-consignment-bill-and-hold-and-repurchase",
     "type": "lesson",
     "minutes": 9,
     "visual": "Who controls the goods? The same picture for each",
@@ -953,9 +1149,9 @@
     ]
   },
   {
-    "number": "10.8",
+    "number": "10.11",
     "title": "Returns, warranties, gift cards, and licenses",
-    "folder": "10-8-returns-warranties-gift-cards-and-licenses",
+    "folder": "10-11-returns-warranties-gift-cards-and-licenses",
     "type": "worked problem",
     "minutes": 10,
     "visual": "100 units sold, with the expected returns grayed out",
@@ -966,9 +1162,9 @@
     ]
   },
   {
-    "number": "10.9",
+    "number": "10.12",
     "title": "Simulation: two long-term contracts and an expected loss",
-    "folder": "10-9-two-long-term-contracts-and-an-expected-loss",
+    "folder": "10-12-two-long-term-contracts-and-an-expected-loss",
     "type": "simulation",
     "minutes": 14,
     "visual": "The exam view, exhibits first",
@@ -1207,8 +1403,22 @@
   },
   {
     "number": "13.2",
+    "title": "From LIFO to FIFO",
+    "folder": "13-2-from-lifo-to-fifo",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Two years of statements, before and after the change",
+    "question": "MCQ-FAR-01536",
+    "chapter": "Accounting Changes and Error Corrections",
+    "sources": [
+      "/textbook/far/special-topics-and-transactions/accounting-changes-and-error-corrections#changes-in-accounting-principle",
+      "/textbook/far/special-topics-and-transactions/accounting-changes-and-error-corrections#disclosures"
+    ]
+  },
+  {
+    "number": "13.3",
     "title": "Correcting errors",
-    "folder": "13-2-correcting-errors",
+    "folder": "13-3-correcting-errors",
     "type": "worked problem",
     "minutes": 12,
     "visual": "Two-year grid with the error traced through income and equity",
@@ -1221,9 +1431,23 @@
     ]
   },
   {
-    "number": "13.3",
+    "number": "13.4",
+    "title": "One error, two years",
+    "folder": "13-4-one-error-two-years",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Four errors traced through two years, some of which fix themselves",
+    "question": "MCQ-FAR-01539",
+    "chapter": "Accounting Changes and Error Corrections",
+    "sources": [
+      "/textbook/far/special-topics-and-transactions/accounting-changes-and-error-corrections#counterbalancing-errors",
+      "/textbook/far/special-topics-and-transactions/accounting-changes-and-error-corrections#correcting-an-asset-charged-to-expense"
+    ]
+  },
+  {
+    "number": "13.5",
     "title": "Subsequent events",
-    "folder": "13-3-subsequent-events",
+    "folder": "13-5-subsequent-events",
     "type": "lesson",
     "minutes": 8,
     "visual": "Timeline: did the condition exist at year-end?",
@@ -1235,9 +1459,23 @@
     ]
   },
   {
-    "number": "13.4",
+    "number": "13.6",
+    "title": "Ten events after year-end",
+    "folder": "13-6-ten-events-after-year-end",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "A timeline from year-end to the day the statements are out, with ten events on it",
+    "question": "MCQ-FAR-01511",
+    "chapter": "Subsequent Events",
+    "sources": [
+      "/textbook/far/special-topics-and-transactions/subsequent-events#classifying-events-in-practice",
+      "/textbook/far/special-topics-and-transactions/subsequent-events#reissued-and-revised-financial-statements"
+    ]
+  },
+  {
+    "number": "13.7",
     "title": "Fair value: markets, approaches, and the three levels",
-    "folder": "13-4-fair-value-markets-approaches-and-the-three-levels",
+    "folder": "13-7-fair-value-markets-approaches-and-the-three-levels",
     "type": "lesson",
     "minutes": 10,
     "visual": "Two markets compared, then the hierarchy pyramid",
@@ -1246,6 +1484,34 @@
     "chapter": "Fair Value Measurement",
     "sources": [
       "/textbook/far/special-topics-and-transactions/fair-value-measurement#what-fair-value-means"
+    ]
+  },
+  {
+    "number": "13.8",
+    "title": "Which market, and which use?",
+    "folder": "13-8-which-market-and-which-use",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "One asset priced in two markets, and one piece of land with two uses",
+    "question": "MCQ-FAR-01496",
+    "chapter": "Fair Value Measurement",
+    "sources": [
+      "/textbook/far/special-topics-and-transactions/fair-value-measurement#principal-market-vs-most-advantageous-market",
+      "/textbook/far/special-topics-and-transactions/fair-value-measurement#highest-and-best-use"
+    ]
+  },
+  {
+    "number": "13.9",
+    "title": "The fair value option, and net asset value",
+    "folder": "13-9-the-fair-value-option-and-net-asset-value",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "One loan with and without the option, and a fund that has no level",
+    "question": "MCQ-FAR-01504",
+    "chapter": "Fair Value Measurement",
+    "sources": [
+      "/textbook/far/special-topics-and-transactions/fair-value-measurement#fair-value-option",
+      "/textbook/far/special-topics-and-transactions/fair-value-measurement#scope-exceptions-and-the-nav-practical-expedient"
     ]
   },
   {
@@ -1348,8 +1614,22 @@
   },
   {
     "number": "15.3",
+    "title": "A pledge paid over five years",
+    "folder": "15-3-a-pledge-paid-over-five-years",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "A pledge, its discount, and its allowance, drawn down year by year",
+    "question": "MCQ-FAR-01516",
+    "chapter": "Not-for-Profit Accounting",
+    "sources": [
+      "/textbook/far/specialized-reporting/not-for-profit-accounting#unconditional-promises-to-give-pledges",
+      "/textbook/far/specialized-reporting/nfp-statement-of-financial-position#1-discount-and-allowance-on-the-multi-year-pledge"
+    ]
+  },
+  {
+    "number": "15.4",
     "title": "Contributed services, gifts in kind, and passing gifts through",
-    "folder": "15-3-contributed-services-gifts-in-kind-and-passing-gifts-through",
+    "folder": "15-4-contributed-services-gifts-in-kind-and-passing-gifts-through",
     "type": "lesson",
     "minutes": 9,
     "visual": "Donor, agent, and beneficiary as three figures",
@@ -1361,9 +1641,9 @@
     ]
   },
   {
-    "number": "15.4",
+    "number": "15.5",
     "title": "The statement of activities and functional expenses",
-    "folder": "15-4-the-statement-of-activities-and-functional-expenses",
+    "folder": "15-5-the-statement-of-activities-and-functional-expenses",
     "type": "worked problem",
     "minutes": 9,
     "visual": "Matrix of expenses by nature and by function",
@@ -1375,9 +1655,9 @@
     ]
   },
   {
-    "number": "15.5",
+    "number": "15.6",
     "title": "A not-for-profit statement of financial position, worked",
-    "folder": "15-5-a-not-for-profit-statement-of-financial-position-worked",
+    "folder": "15-6-a-not-for-profit-statement-of-financial-position-worked",
     "type": "worked problem",
     "minutes": 13,
     "visual": "Trial balance, eight adjustments, finished statement",
@@ -1389,9 +1669,37 @@
     ]
   },
   {
-    "number": "15.6",
+    "number": "15.7",
+    "title": "Endowments and their returns",
+    "folder": "15-7-endowments-and-their-returns",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "One fund with its gift, its returns, and its spending in layers",
+    "question": "MCQ-FAR-01523",
+    "chapter": "Not-for-Profit Accounting",
+    "sources": [
+      "/textbook/far/specialized-reporting/not-for-profit-accounting#investments",
+      "/textbook/far/specialized-reporting/not-for-profit-accounting#underwater-endowments"
+    ]
+  },
+  {
+    "number": "15.8",
+    "title": "Find what is wrong with a not-for-profit's draft",
+    "folder": "15-8-fix-a-not-for-profits-draft",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "A food bank's draft beside its papers, corrected line by line",
+    "question": "MCQ-FAR-01514",
+    "chapter": "Worked Example: NFP Statement of Financial Position",
+    "sources": [
+      "/textbook/far/specialized-reporting/nfp-statement-of-financial-position#checks-and-common-traps",
+      "/textbook/far/specialized-reporting/nfp-statement-of-financial-position#adjusting-entries"
+    ]
+  },
+  {
+    "number": "15.9",
     "title": "Not-for-profit cash flows",
-    "folder": "15-6-not-for-profit-cash-flows",
+    "folder": "15-9-not-for-profit-cash-flows",
     "type": "worked problem",
     "minutes": 7,
     "visual": "Restricted gifts routed to operating or financing",
@@ -1403,9 +1711,9 @@
     ]
   },
   {
-    "number": "15.7",
+    "number": "15.10",
     "title": "Governments 1: measurement focus and basis of accounting",
-    "folder": "15-7-measurement-focus-and-basis-of-accounting",
+    "folder": "15-10-measurement-focus-and-basis-of-accounting",
     "type": "lesson",
     "minutes": 9,
     "visual": "One truck purchase shown in both sets of statements",
@@ -1417,9 +1725,9 @@
     ]
   },
   {
-    "number": "15.8",
+    "number": "15.11",
     "title": "Governments 2: choosing the right fund",
-    "folder": "15-8-choosing-the-right-fund",
+    "folder": "15-11-choosing-the-right-fund",
     "type": "lesson",
     "minutes": 9,
     "visual": "A city map with each activity's fund",

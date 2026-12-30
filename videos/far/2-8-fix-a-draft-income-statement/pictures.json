@@ -1,0 +1,5 @@
+{
+  "storm-warehouse": {"shape": "square", "shows": "A wide gray warehouse with a low green roof on a tile, after a storm: a large piece of the roof is torn off and leans against the wall, a fallen tree branch lies across the corner, and through the hole you can see a few rolled green tents and brown cardboard boxes, with a small puddle in front. No bears, no words."},
+  "shops-sold": {"shape": "square", "shows": "On the left, a brown bear in a green jacket hands a large silver key to a giant panda in a gray winter coat, on the right. Between and behind them stands a small wooden ski shop with a snowy green roof and three pairs of plain skis leaning beside its door. Both smile. No sign and no words.", "heads": [[0.28, 0.26], [0.74, 0.27]]},
+  "tent-buyer": {"shape": "square", "shows": "A polar bear in a gray suit jacket and a green tie bends down in front of one small open green and white tent on a tile of grass, and looks at it closely through a round magnifying glass. No words and no numbers.", "heads": [[0.49, 0.03]]}
+}

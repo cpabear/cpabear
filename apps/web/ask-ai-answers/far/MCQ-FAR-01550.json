@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01550",
+  "hash": "ea657dd21572",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01550.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $15,000. Once Polar has decided to sell, the whole $25,000 gap belongs in net income, and $10,000 of it has already been there as a credit loss.\n\n**$0.** This waits for a sale. The decision is enough. An investor that intends to sell cannot say that the price will recover while it waits, so the loss is recognized at the next reporting date.\n\n**$10,000.** This treats writing off the allowance as a new loss. The allowance was created by an expense in an earlier period. Writing it off only moves it: the allowance goes away, and amortized cost goes down by the same amount. Net income is not touched.\n\n**$15,000.** This is the answer: ($300,000 - $10,000) - $275,000. It is also the amount that was waiting in accumulated OCI, because fair value has not moved since last year-end.\n\n**$25,000.** This is the whole gap, $300,000 - $275,000. It would be right if the bonds had no allowance. Polar charged $10,000 of it to credit loss expense earlier, so this counts that part twice.\n\nAccumulated OCI gives up its $15,000 loss at the same time, so OCI for Year 2 is $15,000, and comprehensive income is zero. That fits, since the bonds were worth the same at both year-ends. The bonds start over with an amortized cost of $275,000. If Polar sells them later for more, the difference is a gain, and the write-down itself is never reversed.",
+      "followups": [
+        "What if fair value had fallen to $270,000 by year-end?",
+        "What will the sale add to Year 3 net income?",
+        "Which entries does Polar record at December 31, Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01550.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a decision to sell does to an available-for-sale bond that is worth less than its amortized cost.\n\nAs long as the investor can wait, a decline is split. The credit loss is in net income through an allowance, and the rest waits in accumulated OCI, because it may reverse as the bond moves back toward its face amount.\n\nA decision to sell takes away the reason to wait. The investor will accept today's price, or something near it, so the whole gap is a loss now. The rule covers two cases: the investor **intends to sell** the bond, or it is **more likely than not that it will be required to sell** before the bond recovers its amortized cost. The loss is recognized at the reporting date, even if the bond is sold later.\n\nFor a bond with an allowance, three things happen:\n\n- The allowance is written off against amortized cost, with no effect on income.\n- The rest of the gap, here $15,000, goes to net income as an impairment loss.\n- Accumulated OCI is cleared, because that loss is now in net income.\n\nFair value becomes the new amortized cost basis. There is no allowance any more, and a later rise in price does not reverse the write-down. It shows up as a gain only when the bond is sold.\n\nSee [Selling a Bond That Has an Allowance](/textbook/far/assets/investments#selling-a-bond-that-has-an-allowance).",
+      "followups": [
+        "What counts as being required to sell?",
+        "What if Polar changes its mind and keeps the bonds?",
+        "How does an allowance work without a plan to sell?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01550.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Ask whether Polar can still wait.** It decided in November to sell, so the split between net income and OCI ends.\n2. **Write off the allowance.** $300,000 - $10,000 = $290,000. This has no effect on income, because the $10,000 was an expense earlier.\n3. **Write the bonds down to fair value.** $290,000 - $275,000 = **$15,000**, an impairment loss in Year 2 net income.\n4. **Clear accumulated OCI.** The $15,000 unrealized loss there comes out, so OCI for Year 2 is $15,000.\n5. **Check.** ($15,000) + $15,000 = $0. Fair value was $275,000 at the end of Year 1 as well ($300,000 - $10,000 - $15,000), so no value changed in Year 2.\n\nThe slip to avoid is $25,000. When an allowance is in the question, part of the decline has already been in net income.",
+      "followups": [
+        "What if Polar had decided to sell in January, Year 3?",
+        "What if the bonds had been bought at a discount?",
+        "What gain results if the bonds later sell for $280,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01550.mcq-explain-choices": 1,
+    "MCQ-FAR-01550.mcq-concept": 1,
+    "MCQ-FAR-01550.mcq-steps": 1
+  }
+}

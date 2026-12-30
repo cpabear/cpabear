@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-FAR-01556",
+  "hash": "083c23da75ad",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01556.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to offset it against those shares' carrying amount. Bear no longer uses the equity method, so its share of Panda's OCI cannot stay in Bear's equity, and the shares it kept have not produced any income.\n\n**Include it in the gain or loss on the sale.** This is right only for the part that goes with the two-thirds that Bear sold. The gain on a sale covers the shares that were sold. Bear still owns the other third, so nothing on those shares has been realized.\n\n**Leave it in equity until Bear sells those shares as well.** This is what Bear would do if it had kept significant influence, and that makes the choice tempting. Here the equity method stops on the day of the sale, and the amounts that the method put in accumulated OCI leave with it.\n\n**Transfer it directly to retained earnings.** Amounts in accumulated OCI do not move straight to retained earnings when an investment changes its method. They reach retained earnings only by passing through net income.\n\n**Offset it against those shares' carrying amount.** This is the answer. Bear increased the investment account when it recorded its share of Panda's unrealized gains, with the other side in OCI. For the shares it keeps, Bear undoes that: it debits OCI and credits the investment, so the carrying amount goes down. Those shares are then measured as equity securities. If Panda's stock has a quoted price, they go to fair value, with the change in net income.",
+      "followups": [
+        "What if Bear's share of Panda's OCI had been a loss?",
+        "How is the gain on the two-thirds that Bear sold measured?",
+        "Does the offset change Bear's net income later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01556.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens to an investor's share of its investee's OCI on the day the equity method stops.\n\nUnder the equity method, the investor records its share of the investee's OCI in its own OCI, and the total waits in accumulated OCI. When significant influence ends, the investor no longer accounts for a part of the investee's equity, so the balance cannot stay. After a sale, it is split in two:\n\n- **The part that goes with the shares sold** is realized. It is reclassified to net income as part of the gain or loss on the sale.\n- **The part that goes with the shares kept** is not realized. It is offset against the carrying amount of those shares. An accumulated gain lowers the carrying amount, and an accumulated loss raises it.\n\nSuppose that Bear's balance were a gain of $30,000. Selling two-thirds of the shares would send $20,000 to net income, and the other $10,000 would reduce the carrying amount of the third that Bear keeps.\n\nThe shares kept are then equity securities. If their fair value is readily determinable, they go to fair value right away, with the change in net income. The lower carrying amount makes that change larger, so the $10,000 does reach net income in the end.\n\nCompare a sale after which influence remains. The equity method goes on, and the rest of the balance stays in accumulated OCI.\n\nSee [When the Investor Sells Its Shares](/textbook/far/financial-statement-presentation/comprehensive-income#when-the-investor-sells-its-shares).",
+      "followups": [
+        "What if Bear lost influence without selling any shares?",
+        "Which entry records the offset?",
+        "What if Bear had kept 20% and its board seat?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01556.mcq-explain-choices": 1,
+    "MCQ-FAR-01556.mcq-concept": 1
+  }
+}

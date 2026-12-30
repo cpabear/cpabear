@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-FAR-01576",
+  "hash": "b1ce3e7a7557",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01576.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Panda accrues $400,000 and discloses the rest of the range. The state's claim is probable, and the site is Panda's own, so the loss is presumed to be probable.\n\n**Accrue $400,000, and disclose the possible additional loss.** This is the answer. No amount in the range is a better estimate than any other, so Panda accrues the minimum. It then discloses that the loss could be up to $300,000 more ($700,000 - $400,000).\n\n**Accrue $550,000, the middle of the engineers' range.** The middle looks like a fair compromise, but it is not an estimate that anyone has made. When engineers say that no amount is better than another, the minimum is the only amount that Panda knows it will lose.\n\n**Disclose the $400,000 to $700,000 range, with no accrual.** This would suit a loss that is only reasonably possible. It is tempting here because counsel spoke only about the state's demand and did not call the loss itself probable. Counsel does not have to. For a polluted site that the company is linked to, a probable claim is enough for the loss to be presumed probable.\n\n**Neither accrue nor disclose it until the state makes a claim.** Waiting would be right if a claim were unlikely. Here Panda must tell the state in January, and the state will probably act. The drums were leaking before the end of Year 1, so the condition behind the loss already existed. The state's letter would only confirm it.",
+      "followups": [
+        "What if engineers had no estimate at all?",
+        "Could Panda discount the $400,000 to present value?",
+        "What if the drums started leaking in January?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01576.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a presumption that applies to claims over polluted sites.\n\n**The usual rule.** A loss is accrued when it is probable and can be reasonably estimated. For a claim that nobody has made, the company first asks whether a claim is probable, and then whether a loss is.\n\n**What is different here.** For cleanup costs, the second question answers itself. The loss is presumed to be probable when two things are true:\n\n1. A claim has been made, or it is probable that one will be.\n2. The company is linked to the site. It owned or operated the site, or it sent or carried hazardous waste there.\n\n**The reason.** Environmental laws hold owners, operators, and those who sent waste responsible for a cleanup, often without having to prove that they were careless. Once the government comes to a company with such a link, it is hard to end up paying nothing.\n\n**The amount.** The ordinary rules decide it: the best estimate, or the minimum of the range when no amount is better, with the possible additional loss in the notes.\n\n**The timing.** The pollution is the condition that matters, not the letter about it. Panda's drums were leaking in December, it has to report them, and the state will probably act, so the loss belongs to Year 1. A company cannot keep a known leak off its books by pointing out that nobody has complained. See [Environmental Remediation Liabilities](/textbook/far/liabilities/contingencies-and-commitments#environmental-remediation-liabilities).",
+      "followups": [
+        "What if Panda had only sent waste to the site?",
+        "Does the presumption apply to a neighbor's lawsuit?",
+        "Is the cleanup cost expensed or added to the land?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01576.mcq-explain-choices": 1,
+    "MCQ-FAR-01576.mcq-concept": 1
+  }
+}

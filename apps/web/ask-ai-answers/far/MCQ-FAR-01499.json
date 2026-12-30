@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01499",
+  "hash": "fb4d5ee080e6",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01499.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000 for the billing software and $640,000 for the oven. Bakeries would pay the most for the whole group, so their amounts are used for every asset in it.\n\n**$30,000; $560,000.** This takes the lower amount in each row, as if fair value called for caution. It does not. It also mixes two buyers: $30,000 is from the bakeries and $560,000 from the investment funds.\n\n**$30,000; $640,000.** This is the answer. Bakeries would pay $640,000 + $210,000 + $30,000 = $880,000 for the group. The funds would pay $560,000 + $180,000 + $110,000 = $850,000. The bakeries' total is higher, so the software and the oven both take the bakeries' amounts.\n\n**$110,000; $560,000.** This uses one kind of buyer throughout, which is right, but the wrong kind. The funds would pay more for the software because they have none of their own. That does not decide the matter. The total for the group does, and theirs is $30,000 lower.\n\n**$110,000; $640,000.** This takes the best amount in each row. It is tempting, because fair value looks for the use that is worth the most. But no single buyer would pay $110,000 for the software and $640,000 for the oven. The best amounts for all three assets add up to $960,000, which nobody would pay for the group.\n\nThe software is worth little to a bakery only because a bakery already has software. That is how buyers of this group would see it, so that is its fair value here.",
+      "followups": [
+        "What fair value would the slicing machine get?",
+        "What if the funds would pay $150,000 for the software?",
+        "Why are the three assets not recorded as one?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01499.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how fair value works for assets that are worth the most together.\n\n**The idea.** The highest and best use of a nonfinancial asset may be to use it with other assets. Then its fair value assumes a buyer who has those other assets, or can get them. When different kinds of buyers would pay different amounts, the question becomes: which buyer?\n\n**The rule.** The buyers are chosen for the **group**, not asset by asset. Find those to whom the whole group is worth the most, and use what they would pay for every asset in it. The amounts for all of the assets then rest on the same assumption about who is buying.\n\n**Why not the best price for each asset?** Fair value is the price in a sale that could take place. Adding up the best amounts from different buyers describes a sale to no one.\n\n**Each asset is still recorded by itself.** The group decides whose amounts count. It does not merge the assets into one.\n\nThe result can look strange. An investment fund would pay $110,000 for the software, but its fair value is $30,000. Bakeries already have such software, and they are the buyers who would pay the most for the group: $880,000, against $850,000 from the funds. So Panda reports the software at $30,000 and the oven at $640,000. See [Assets That Are Worth More Together](/textbook/far/special-topics-and-transactions/fair-value-measurement#assets-that-are-worth-more-together).",
+      "followups": [
+        "What if the assets were worth more sold separately?",
+        "Does this rule apply to financial assets?",
+        "Why would buyers pay different amounts for one asset?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01499.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Read how the assets are used.** Their highest and best use is as a group, so the buyers are chosen for the group.\n2. **Add up what bakeries would pay.** $640,000 + $210,000 + $30,000 = $880,000.\n3. **Add up what investment funds would pay.** $560,000 + $180,000 + $110,000 = $850,000.\n4. **Pick the buyers.** $880,000 is more than $850,000, so the bakeries' amounts count, for every asset.\n5. **Read down their column.** Billing software: $30,000. Oven: $640,000.\n6. **Keep the order asked.** Software first, then the oven: **$30,000; $640,000**.\n\nThe slip to avoid is reading across the rows. A row shows who would pay more for one asset, and for the software that is the funds. The answer needs the totals of the columns, which the table does not show, so work them out before you look at any single asset.",
+      "followups": [
+        "What if both groups of buyers had the same total?",
+        "What total would Panda record for the three assets?",
+        "What if bakeries had no billing software?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01499.mcq-explain-choices": 1,
+    "MCQ-FAR-01499.mcq-concept": 1,
+    "MCQ-FAR-01499.mcq-steps": 1
+  }
+}

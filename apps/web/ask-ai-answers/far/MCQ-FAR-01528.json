@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-FAR-01528",
+  "hash": "4402a7ea5819",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01528.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is operating; financing: principal paid to the supplier pays for goods bought to sell, and principal paid to the bank repays borrowed money.\n\n**Operating; financing.** This is the answer. The supplier sold Grizzly inventory and waited two years for its money, so Grizzly is still paying for goods when it pays the note. The bank never sold Grizzly anything. It lent cash, and Grizzly is giving that cash back.\n\n**Financing; financing.** This is tempting because both papers say \"note payable\" and both run for two years. A long term does make the supplier's note look like debt. But cash paid to suppliers for goods to resell is operating whether the note is short-term or long-term.\n\n**Operating; operating.** This follows the bank's money to the inventory it bought. That purchase was a cash flow of its own: Grizzly paid the other supplier in Year 1, an operating outflow. Paying the bank in Year 3 is a different event, the repayment of a loan. Calling it operating would count the cost of the inventory in operating activities twice.\n\n**Investing; financing.** The bank's part is right. The supplier's part treats inventory like equipment, where the cash paid at the purchase is investing. Inventory is bought to be sold, so paying for it belongs with the other costs of running the business. Ask what the other party gave Grizzly: goods for resale, a long-term asset, or cash.\n\nInterest on either note is operating, so only the principal needs this test.",
+      "followups": [
+        "Where does the bank loan appear in Year 1?",
+        "What if the supplier's note had been for equipment?",
+        "How is a note received from a customer classified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01528.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to classify principal paid on a note. The word \"note\" does not decide it, and neither does the length of the term. What matters is what the company got from the other party.\n\n- **Goods for resale, or materials to make them.** The company got inventory and is paying for it late. The principal is an operating outflow, whether the note is short-term or long-term.\n- **Cash.** The company borrowed. The loan is a financing inflow, and its principal is a financing outflow when it is repaid.\n- **A long-term asset, such as a machine.** When the seller finances the purchase over a longer term, the later principal payments are financing outflows, repayments of debt.\n\nIn every case, the interest is operating.\n\nGrizzly bought inventory in both ways, and the two look alike by the end of Year 3: it has the goods, and both notes are paid. The path through the statement is not the same. With the supplier's note, there is one cash flow, the operating outflow in Year 3. With the bank's note, there are three: financing in and operating out in Year 1, then financing out in Year 3.\n\nThe rule has a mirror image. Collecting a note that a customer signed for goods is operating, whatever its term, while collecting a loan made to someone else is investing. See [Receivables From Customers Versus Loans](/textbook/far/financial-statement-presentation/statement-of-cash-flows#receivables-from-customers-versus-loans).",
+      "followups": [
+        "Why is a seller's note for equipment treated differently?",
+        "Is buying inventory on a note a noncash activity?",
+        "How would pledged receivables be classified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01528.mcq-explain-choices": 1,
+    "MCQ-FAR-01528.mcq-concept": 1
+  }
+}

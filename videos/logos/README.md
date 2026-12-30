@@ -16,6 +16,7 @@ The note beside a logo in the textbook names its owner: the build reads it from 
 
 | File | Owner | From |
 |---|---|---|
+| `1-800-flowers.svg` | 1-800-Flowers.com | logotyp.us |
 | `3m.svg` | 3M | logotyp.us |
 | `aarp.svg` | AARP | aarp.org |
 | `adelphia.svg` | Adelphia Communications (gone since 2006) | worldvectorlogo.com |
@@ -36,6 +37,7 @@ The note beside a logo in the textbook names its owner: the build reads it from 
 | `bank-of-america.svg` | Bank of America | logotyp.us |
 | `bdo.svg` | BDO USA | bdo.com, without the word "USA" at its right |
 | `bed-bath-beyond.svg` | Bed Bath & Beyond | logotyp.us |
+| `benihana.webp` | Benihana | benihana.com |
 | `berkshire-hathaway.svg` | Berkshire Hathaway | logotyp.us |
 | `boeing.svg` | Boeing | logotyp.us |
 | `booking.svg` | Booking.com (Booking Holdings) | logotyp.us |
@@ -72,6 +74,8 @@ The note beside a logo in the textbook names its owner: the build reads it from 
 | `dropbox.svg` | Dropbox | companieslogo.com |
 | `duke-energy.svg` | Duke Energy | logotyp.us |
 | `dynegy.svg` | Dynegy (Vistra) | worldvectorlogo.com (matches the one on Wikipedia) |
+| `eli-lilly.svg` | Eli Lilly | logotyp.us |
+| `embraer.svg` | Embraer | logotyp.us |
 | `energy-transfer.svg` | Energy Transfer | energytransfer.com |
 | `enterprise-products.svg` | Enterprise Products Partners | enterpriseproducts.com |
 | `equifax.svg` | Equifax | logotyp.us |
@@ -103,6 +107,7 @@ The note beside a logo in the textbook names its owner: the build reads it from 
 | `healthcare-services-group.svg` | Healthcare Services Group | companieslogo.com |
 | `healthsouth.svg` | HealthSouth (now Encompass Health) | HealthSouth's annual report for 2014 |
 | `herbalife.webp` | Herbalife | herbalife.com, with its white background made clear |
+| `herman-miller.svg` | MillerKnoll (Herman Miller) | logotyp.us |
 | `hershey.svg` | The Hershey Company | thehersheycompany.com (its white logo, in the colors of the site's color version) |
 | `hertz.svg` | Hertz | logotyp.us |
 | `home-depot.svg` | The Home Depot | logotyp.us |
@@ -159,9 +164,12 @@ The note beside a logo in the textbook names its owner: the build reads it from 
 | `nfl.svg` | National Football League | logotyp.us |
 | `nike.svg` | Nike | logotyp.us |
 | `norfolk-southern.svg` | Norfolk Southern | companieslogo.com |
+| `northrop-grumman.svg` | Northrop Grumman | logotyp.us |
 | `norwegian-cruise-line.svg` | Norwegian Cruise Line, an earlier logo | worldvectorlogo.com |
 | `nvidia.svg` | NVIDIA | The SVG Logos set (gilbarbara/logos) |
+| `occidental-petroleum.svg` | Occidental Petroleum | oxy.com |
 | `olive-garden.svg` | Olive Garden (Darden Restaurants) | darden.com |
+| `open-lending.svg` | Open Lending | openlending.com |
 | `oracle.svg` | Oracle | The SVG Logos set (gilbarbara/logos) |
 | `palantir.svg` | Palantir | The Simple Icons set, in the color it gives for the company |
 | `papa-johns.svg` | Papa Johns | Wikimedia Commons |
@@ -177,6 +185,7 @@ The note beside a logo in the textbook names its owner: the build reads it from 
 | `pwc.svg` | PwC | pwc.com (the logo since 2025) |
 | `ralph-lauren.svg` | Ralph Lauren | Wikimedia Commons |
 | `rollins.svg` | Rollins (Orkin) | companieslogo.com |
+| `ross-stores.svg` | Ross Stores | logotyp.us |
 | `royal-caribbean-group.svg` | Royal Caribbean Group | royalcaribbeangroup.com |
 | `rsm.webp` | RSM US | rsmus.com |
 | `salesforce.svg` | Salesforce | The SVG Logos set (gilbarbara/logos) |
@@ -205,10 +214,12 @@ The note beside a logo in the textbook names its owner: the build reads it from 
 | `trafigura.svg` | Trafigura | companieslogo.com |
 | `travelers.svg` | Travelers | travelers.com |
 | `trex.webp` | Trex | companieslogo.com |
+| `truist.svg` | Truist | logotyp.us |
 | `tupperware.svg` | Tupperware, its logo before the green one | worldvectorlogo.com |
 | `ty.webp` | Ty | ty.com |
 | `tyson-foods.svg` | Tyson Foods | logotyp.us |
 | `uber.svg` | Uber | The Simple Icons set, in the color it gives for the company |
+| `ulta-beauty.svg` | Ulta Beauty | logotyp.us |
 | `under-armour.svg` | Under Armour | logotyp.us |
 | `unilever.svg` | Unilever | companieslogo.com |
 | `union-pacific.svg` | Union Pacific | up.com |
@@ -230,6 +241,7 @@ The note beside a logo in the textbook names its owner: the build reads it from 
 | `worldcom.svg` | WorldCom (Verizon) | worldvectorlogo.com |
 | `wrigley.svg` | Wrigley (Mars) | worldvectorlogo.com |
 | `wwe.svg` | WWE | logotyp.us |
+| `yale.svg` | Yale University | logotyp.us |
 
 ## Adding one
 

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01542",
+  "hash": "cd8348f9744a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01542.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $305,000. Year 3 was charged with $22,000 of Year 2's wages and missed $17,000 of its own, so its expense was $5,000 too high.\n\n**$283,000.** This is $300,000 - $17,000. Adding the wages that were left out in December is right, but it is only one of two corrections. The January payment for Year 2's wages is still in Year 3 expense, where it does not belong.\n\n**$295,000.** This is $300,000 - $5,000, the right amount in the wrong direction. It comes from thinking that a missing accrual always makes income too high. The one at the end of the year does. The one at the start of the year has the opposite effect, and here it is the larger.\n\n**$305,000.** This is the answer. Taking out the old wages raises income by $22,000, and adding the new ones lowers it by $17,000: $300,000 + $22,000 - $17,000.\n\n**$322,000.** This is $300,000 + $22,000. It takes Year 2's wages out of Year 3 but gives Year 3 nothing for the $17,000 its own employees had earned by December 31.\n\nThe $14,000 at the end of Year 1 changes nothing here. It made Year 1 income too high, and Year 2 income too low when it was paid, and then it was over.",
+      "followups": [
+        "By how much was Year 2 net income misstated?",
+        "What is wrong on Grizzly's Year 3 balance sheet?",
+        "What entry corrects the books in Year 4?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01542.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens when the same error is made every year. A single missed accrual reverses in the next year and is gone. When the practice goes on, each year has two errors at once: the old one reversing and a new one coming in.\n\nThey pull in opposite directions. For wages that are earned in one year and paid in the next:\n\n- The amount missed at the **start** of the year was charged to this year when it was paid. Expense is too high, and income is too low.\n- The amount missed at the **end** of the year is not in expense yet. Expense is too low, and income is too high.\n\nSo a year's income is off by the change in the error, not by its size. If the amount missed grows, income is too high. If it shrinks, as Grizzly's did from $22,000 to $17,000, income is too low. If it stays the same, income is right by coincidence.\n\nThe balance sheet has no such offset. At the end of Year 3, wages payable is $17,000 too low, and retained earnings is $17,000 too high, the whole of the newest error. That is why steady income figures do not show that the accounting is right.\n\nThe same reasoning fits any item that crosses the year-end, such as inventory, unearned revenue, or prepaid costs. Only the directions differ. See [When a New Error Comes in Each Year](/textbook/far/special-topics-and-transactions/accounting-changes-and-error-corrections#when-a-new-error-comes-in-each-year).",
+      "followups": [
+        "How would this work for ending inventory counted too high?",
+        "Is a small effect on income enough to call it immaterial?",
+        "Which years are restated when Grizzly corrects this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01542.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the errors that touch Year 3.** The $22,000 missed at the end of Year 2 was paid, and charged to expense, in January of Year 3. The $17,000 missed at the end of Year 3 is not in Year 3 expense.\n2. **Take out the wages that are not Year 3's.** Expense falls by $22,000, so income rises: $300,000 + $22,000 = $322,000.\n3. **Put in the wages that are.** Employees earned the $17,000 in Year 3, so income falls: $322,000 - $17,000 = $305,000.\n4. **Check with the change.** The amount missed shrank by $22,000 - $17,000 = $5,000. A shrinking missed expense makes reported income too low by that amount, and $305,000 is $5,000 above $300,000.\n\nLeave out the $14,000. It was paid in Year 2, so it affected only Years 1 and 2.\n\nThe slip to avoid is correcting only the year-end that the question names last. That gives $283,000.",
+      "followups": [
+        "How would I correct Year 2's income the same way?",
+        "What if the wages missed at each year-end were equal?",
+        "What if Grizzly had missed interest revenue instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01542.mcq-explain-choices": 1,
+    "MCQ-FAR-01542.mcq-concept": 1,
+    "MCQ-FAR-01542.mcq-steps": 1
+  }
+}

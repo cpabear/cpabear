@@ -26,7 +26,7 @@ Take a barrel of maple syrup that Bear Co. owns. Sold today in a rush, it would 
 ```drawing
 # One barrel of syrup and four values
 text: Four columns for the same barrel of maple syrup. Sold today in a rush, $60. Sold in an orderly sale in the market, $100, which is its fair value. The price of buying another one, $118. Its worth in Bear's own candy, $125.
-slide: far/13.4/means
+slide: far/13.7/means
 columns h=380 $ max=125
 - gray Sold in a rush | 60
 - green Orderly sale | 100
@@ -150,7 +150,7 @@ So Market B gives two numbers, one for each question:
 ```drawing
 # Two questions, two numbers for Market B
 text: A table for Market B. To choose the market, both costs come off the price of $103, the $1 of transport and the $1 of transaction costs, which leaves $101. To measure fair value, only the transport comes off, which leaves $102.
-slide: far/13.4/market
+slide: far/13.7/market
 table Market B | To choose the market | To measure fair value
 - Price | $103 | $103
 - Transport costs | (1) | (1)
@@ -160,7 +160,7 @@ table Market B | To choose the market | To measure fair value
 table Market B | To choose | To measure
 - Price | $103 | $103
 - Transport | (1) | (1)
-- Transaction costs | (1) | __=yellow None__
+- Transaction costs | (1) | None
 - (total) What is left | $101 | $102
 ```
 
@@ -189,6 +189,117 @@ Polar has a principal market, so it measures fair value there without looking fo
 
 </MultipleChoice>
 
+### Finding the Principal Market {/* #finding-the-principal-market */}
+
+"The greatest volume" is the volume of the whole market, not the entity's own. A company that sells nearly all of its goods in a small market may still have a larger one as its principal market. Three points settle most cases:
+
+- **No endless search.** The entity does not have to look at every possible market, but it cannot ignore information that it could reasonably get. Unless there is evidence to the contrary, the market where it normally sells is presumed to be the principal market or, if there is none, the most advantageous one.
+- **Access counts.** The entity has to be able to enter the market on the measurement date, although it need not be able to sell that very asset on that day. If the largest market is open only to its members, an outsider uses the largest market that it can enter.
+- **Each entity has its own.** Because access differs, two companies that hold the same asset can have different principal markets, and so report different fair values on the same day.
+
+Two funds show how close the answers can be, and still differ. The iShares Bitcoin Trust and the VanEck Bitcoin ETF both held bitcoin at the end of 2025, and each used the price in its own principal market at 11:59 p.m. Eastern time on December 31. One got \$87,463.03 and the other \$87,432, about \$31 apart. For the 770,792 bitcoin that the iShares trust held, \$31 a coin comes to about \$24 million (Forms 10-K for 2025 of [iShares](https://www.ishares.com/us/literature/annual-filings/ibit-1231.pdf) and [VanEck](https://www.vaneck.com/us/en/investments/bitcoin-etf-hodl/hodl-10k-2025-december-31.pdf)). A third fund, the Grayscale Bitcoin Trust, names its market. It ranks markets once a year by twelve months of trading volume, and it went from Coinbase's price at the end of 2024 to Crypto.com's at the end of 2025 ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/1588489/000119312526071956/R15.htm)).
+
+<MultipleChoice id="MCQ-FAR-01494">
+
+Polar Co. holds lumber that it measures at fair value. It sells 80% of its lumber in a regional market, where it is the largest seller. Published trade data show that a national market, which Polar can also enter, has ten times the volume. Which of the following is Polar's principal market?
+
+- [o] The national market, because it has the greatest volume of trading in lumber
+  > The principal market is the one with the greatest volume and level of activity for the asset. That is the volume of all buyers and sellers in the market, and Polar can enter the national market.
+- The regional market, because Polar sells most of its own lumber there
+  > This goes by Polar's own volume instead of the market's. The market where an entity normally sells is presumed to be the principal one only when there is no evidence to the contrary, and the trade data are such evidence.
+- Whichever market would leave Polar more after transport and transaction costs
+  > This describes the most advantageous market, which is used only when there is no principal market.
+- The regional market, until Polar has searched every market where lumber is sold
+  > An entity need not search every possible market, but it cannot ignore information that it could reasonably get, such as published trade data.
+
+The principal market is the market with the greatest volume and level of activity for the asset, counting everyone who trades there, among the markets that the entity can enter. Polar's 80% says where Polar sells, not where the most lumber is traded. That habit supports a presumption, which published data showing a market ten times larger overcome. So Polar measures the lumber's fair value with the national market's price, less the cost to transport the lumber there.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-FAR-01495">
+
+At December 31, Year 1, Bear Co. and Panda Industries each hold units of the same commodity, which both measure at fair value. Most trading in it takes place on a members-only exchange, at \$50 a unit. Bear is a member, and Panda is not. The largest market open to Panda is a dealer market, at \$48. Neither company would have transport costs. What fair value per unit should Bear and Panda report, respectively?
+
+- \$48; \$48
+  > This gives Bear the price of the market that both companies can enter. Bear can enter the exchange, which has the greatest volume, so the exchange is its principal market.
+- \$49; \$49
+  > This averages the two prices. Fair value uses the price in one market, the entity's own principal market, and never a blend of several.
+- [o] \$50; \$48
+  > Each company uses its own principal market, the largest one that it can enter: the exchange for Bear and the dealer market for Panda.
+- \$50; \$50
+  > This gives Panda the price of the largest market of all. Panda is not a member of the exchange, so it cannot use a price at which it could not sell.
+
+The principal market is judged from the point of view of the entity that holds the asset, and the entity has to be able to enter it on the measurement date. Bear can sell on the exchange, where most trading takes place, so it uses \$50. Panda cannot, so its principal market is the largest one open to it, the dealer market at \$48. Two companies can therefore report different fair values for the same asset on the same day, and both are right.
+
+</MultipleChoice>
+
+### Coffee Beans in Three Markets {/* #coffee-beans-in-three-markets */}
+
+Kodiak Corp. buys a small coffee company, and what it gets goes on its books at fair value on that day. That includes 1,000 sacks of coffee beans, which trade in three markets:
+
+| One sack | Port | City | Hill |
+|---|---:|---:|---:|
+| Sacks traded in a year | 900,000 | 400,000 | 150,000 |
+| Open to Kodiak? | No, members only | Yes | Yes |
+| Price | \$330 | \$310 | \$325 |
+| Transport | | (15) | (10) |
+| Commission | | (8) | (25) |
+| What Kodiak would keep | | \$287 | \$290 |
+
+1. **Pick the market.** Port is the largest, but Kodiak cannot sell there. Of the other two, City has by far the most trading, so it is Kodiak's principal market. Hill would leave Kodiak with more, and that does not matter.
+2. **Measure the price there.** \$310 - \$15 of transport = \$295 a sack. The commission stays out.
+3. **Multiply.** 1,000 × \$295 = **\$295,000**, the beans' amount in inventory on the balance sheet.
+
+What if City and Hill traded about the same amount, so that neither was the principal market? Then Kodiak would use the most advantageous one. After all costs, Hill leaves \$290 and City \$287, so it is Hill, and the beans' fair value is 1,000 × (\$325 - \$10) = \$315,000.
+
+A commission belongs to the sale, not to the beans. Suppose Kodiak sells them all in City later that year, at the same prices. The first column has the right fair value, and the second has the common error, the commission taken off too:
+
+| Sold in City | Beans recorded at \$295,000 | Beans recorded at \$287,000 |
+|---|---:|---:|
+| Sales | \$310,000 | \$310,000 |
+| Cost of goods sold | (295,000) | (287,000) |
+| Transport | (15,000) | (15,000) |
+| Commission | (8,000) | (8,000) |
+| Loss on the sale | (\$8,000) | \$0 |
+
+In the first column, the loss is the commission and nothing else: the cost of selling. In the second, inventory was \$8,000 too low, so cost of goods sold is \$8,000 too low, and the year looks \$8,000 better than it was.
+
+If the beans were still unsold at year-end, the loss would not wait for the sale. Their net realizable value is \$310 - \$15 - \$8 = \$287 a sack, so under FIFO or average cost Kodiak would write them down by \$8,000 (see [Lower of Cost and Net Realizable Value](/textbook/far/assets/inventory#lower-of-cost-and-net-realizable-value)).
+
+<MultipleChoice id="MCQ-FAR-01496">
+
+Grizzly Inc. acquired Kodiak Corp. on March 1, Year 1. In measuring the fair value of Kodiak's grain, Grizzly deducted transport costs and sales commissions from the market price. It sold all of the grain in Year 1 and expensed the commissions it paid. What effect did the error have on Grizzly's Year 1 income before income taxes?
+
+- None, because the error affected only amounts on the balance sheet
+  > The grain's recorded amount stays on the balance sheet only until the grain is sold. Then it becomes cost of goods sold, so the error reached Year 1's income.
+- None, because the grain was acquired and sold in the same year
+  > Nothing in the year makes up for the error. The other side of it is in goodwill, which was recorded too high and is still on the balance sheet.
+- Understated, because the commissions reduced income twice
+  > The commissions reduced income once, when Grizzly paid them. Deducting them from the grain's value did not reduce income. It lowered the cost that income later had to bear.
+- [o] Overstated, because cost of goods sold was too low
+  > The grain was recorded too low by the commissions, so cost of goods sold was too low when the grain was sold, and income was too high by the same amount.
+
+Transport costs are deducted in measuring fair value, because location is a characteristic of the grain. Commissions are transaction costs, which belong to the sale, so they are not. Deducting them recorded the inventory too low. Its recorded amount becomes cost of goods sold when the grain is sold, so cost of goods sold was understated and Year 1 income overstated. In effect, the year escaped the cost of selling the grain.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-FAR-01497">
+
+On October 1, Year 1, Panda Industries acquired a business and recorded its 2,000 units of inventory at fair value. At October 1 and December 31, Year 1, the units' principal market shows a price of \$70, transport costs of \$4, and a sales commission of \$6 per unit. Panda uses the FIFO method and still holds all of the units at year-end. What amount of inventory write-down, if any, should Panda report for Year 1?
+
+- \$0
+  > This assumes that no write-down is needed because the market price did not change. Net realizable value also takes off the \$6 commission, which fair value left in, so it is below the recorded amount.
+- \$8,000
+  > This is the transport cost: \$4 × 2,000. Fair value and net realizable value both take off transport, so it does not make them differ.
+- [o] \$12,000
+  > The units were recorded at \$70 - \$4 = \$66 each, and their net realizable value is \$70 - \$4 - \$6 = \$60, so the write-down is \$6 × 2,000.
+- \$20,000
+  > This compares net realizable value with the \$70 market price: \$10 × 2,000. The units were recorded at fair value, \$66, which had already taken off the \$4 of transport.
+
+Inventory acquired in a business combination is recorded at fair value: the principal market's price less transport, \$70 - \$4 = \$66 a unit. The commission is a transaction cost, so it is not deducted. At year-end, inventory under FIFO is reported at the lower of cost and net realizable value. Net realizable value takes off every cost of selling, the commission included: \$70 - \$4 - \$6 = \$60. The write-down is (\$66 - \$60) × 2,000 = \$12,000.
+
+</MultipleChoice>
+
 ---
 
 ## Highest and Best Use {/* #highest-and-best-use */}
@@ -200,7 +311,7 @@ Grizzly Inc. owns land that it uses as a parking lot. As a parking lot, the land
 ```drawing
 # The same land, worth more to others
 text: Two uses of Grizzly's land. As a parking lot, which is what Grizzly plans, it would sell for $2,000,000. As a development site for homes, market participants would pay $3,000,000, and that is its fair value.
-slide: far/13.4/plans
+slide: far/13.7/plans
 buckets h=250
 - ![parking-lot] Grizzly keeps its parking lot
   - Worth $2,000,000
@@ -224,6 +335,135 @@ Grizzly Inc. owns land with a warehouse, carried at \$900,000, that it plans to 
   > Office use is not legally permissible under the current zoning, and no change is expected, so market participants would not pay for it.
 
 Fair value of a nonfinancial asset assumes its highest and best use by market participants: the use that is physically possible, legally permissible, and financially feasible and that produces the highest value. The office site fails the legal test. Of the permitted uses, residential development is worth \$2,000,000 - \$200,000 = \$1,800,000, more than the \$1,500,000 in current use, so fair value is \$1,800,000. Grizzly's plan to keep the warehouse and the property's carrying amount do not affect the measurement.
+
+</MultipleChoice>
+
+### Comparing Two Uses of Land {/* #comparing-two-uses-of-land */}
+
+To find the highest and best use, compare what buyers would pay for the property as it stands, with everything on it, and what they would pay for a site that is ready for the other use, **less** every cost of getting there. The higher amount is fair value.
+
+The coffee company that Kodiak Corp. bought also owns a warehouse across town, on land where homes could be built:
+
+| | Keep the warehouse | Build homes |
+|---|---:|---:|
+| What buyers would pay, once it is ready | \$900,000 | \$1,400,000 |
+| Tearing the warehouse down | | (250,000) |
+| Other costs to clear the site | | (50,000) |
+| Value in this use | \$900,000 | \$1,100,000 |
+
+Kodiak records the property at **\$1,100,000**. The other use has to pass three tests before it can set the price. The last one, **financially feasible**, means that the use would earn enough, after the cost of converting the property to it, to give buyers the return that they would require:
+
+```drawing
+# When does another use set the price?
+text: Three questions about another use, in order. Is it physically possible? Is it legally permissible? Is it financially feasible? If the answer to any of them is no, keep the present use. If all three are yes, use the other use if it is worth more.
+slide: far/13.8/change
+stairs
+- Is it physically // possible? | No > Keep the present use
+- Is it legally // permissible? | No > Keep the present use
+- Is it financially // feasible? | No > Keep the present use
+- (end) Use it, if it // is __worth more__
+```
+
+Now change one fact at a time:
+
+- **The law does not allow homes there.** That use does not count, so fair value is \$900,000.
+- **Homes would need a change in the zoning, and buyers expect it.** The use can count, but buyers would pay less than \$1,100,000, for the cost of the change and the risk that it is turned down.
+- **Tearing down and clearing cost \$600,000 in all.** Homes are worth only \$800,000 then, so the best use is the warehouse, at \$900,000.
+- **Kodiak plans to keep using the warehouse.** Nothing changes. Fair value is still \$1,100,000, because an owner's own plan does not count.
+
+The buyer who pays the most may want land for something else entirely. Churchill Downs, a company that runs racetracks, owned one on 326 acres in Arlington Heights, Illinois. In February 2023 it sold the property for \$197.2 million, more than twice its carrying amount of \$82.0 million, and the buyer was a football team, the Chicago Bears ([Form 10-K for 2023](https://www.sec.gov/Archives/edgar/data/20212/000002021224000055/R12.htm)). Neither number is a fair value measurement: one is the price of a sale, and the other comes from what the track had cost. The filing does not say what the land was worth as a racetrack.
+
+<MultipleChoice id="MCQ-FAR-01498">
+
+Grizzly Inc. owns farmland that market participants would buy for \$600,000 to farm. Similar land where zoning allows stores sells for \$1,000,000. Zoning does not allow stores on Grizzly's land, but market participants expect that to change, and they would pay \$850,000 for the land now, given the cost and risk of getting the change. Grizzly will keep farming the land, which it values at \$900,000 to its own operations. What is the land's fair value?
+
+- \$600,000
+  > This leaves out stores because zoning does not allow them yet. A use that needs a change in zoning can count when market participants expect the change and would pay for the chance of it.
+- [o] \$850,000
+  > This is what market participants would pay for the land now, with the expected change in zoning, its cost, and the risk that it is refused all in their price.
+- \$900,000
+  > This is the land's value to Grizzly's own operations. Fair value uses market participants' assumptions, not the entity's plans or its own estimate of value.
+- \$1,000,000
+  > This is the price of land that already has the zoning. Buyers would pay less for Grizzly's land, because the change still costs money and may be refused.
+
+The highest and best use has to be legally permissible, but that takes in the legal limits as market participants see them. If they expect the zoning to change, a use that needs the change can set the price, at what they would pay today. The \$850,000 that they would pay is more than the \$600,000 for farming, so it is the land's fair value. It is below \$1,000,000 because of the cost and risk of getting the change.
+
+</MultipleChoice>
+
+### Assets That Are Worth More Together {/* #assets-that-are-worth-more-together */}
+
+Equipment is often worth more beside the assets it works with than on its own. When that is its highest and best use, fair value assumes that the buyer already has those other assets, or can get them. Each asset is still measured and recorded by itself, as its own [unit of account](#unit-of-account), at what such a buyer would pay for that one asset.
+
+The coffee company's plant has a roaster. Pulled out and sold as a used machine, it would bring \$200,000. A coffee company that had the rest of the plant would pay \$500,000 for it, in place and ready to run, so its fair value is \$500,000. That amount includes what it costs to bring a roaster there and install it, because a buyer would have to pay those costs too. The beans' transport cost came off because the beans still had to go to their market. The roaster is already where it will be used.
+
+Sometimes different kinds of buyers would pay different amounts for each asset. Then find the buyers to whom **the group** is worth the most, and use their amounts for every asset in it. Two kinds of buyers want Kodiak's plant. Coffee companies have ordering software already, and investors do not:
+
+| | Coffee companies would pay | Investors would pay |
+|---|---:|---:|
+| Roaster | \$500,000 | \$430,000 |
+| Packing machine | 300,000 | 260,000 |
+| Ordering software | 20,000 | 90,000 |
+| The group | \$820,000 | \$780,000 |
+
+The group is worth more to coffee companies, so their amounts count for all three assets. The software's fair value is **\$20,000**, although an investor would pay \$90,000 for it. The best price in each row adds up to \$890,000, and nobody would pay that.
+
+Here are Kodiak's five assets from this purchase, each on a line of its own:
+
+```statement
+Kodiak Corp.
+Assets from the Coffee Company
+At fair value on the day of the purchase
+
+| Fair value
+Inventory (coffee beans) | $295,000
+Warehouse property | 1,100,000
+Roaster | 500,000
+Packing machine | 300,000
+Software | 20,000
+---
+  Total | $2,215,000
+===
+```
+
+<MultipleChoice id="MCQ-FAR-01499">
+
+Panda Industries acquired three assets of a bakery. Their highest and best use is together, as a group. Bakeries, which have billing software already, and investment funds, which do not, would pay the following for each asset as part of the group:
+
+| | Bakeries | Investment funds |
+|---|---:|---:|
+| Oven | \$640,000 | \$560,000 |
+| Slicing machine | 210,000 | 180,000 |
+| Billing software | 30,000 | 110,000 |
+
+What fair values should Panda report for the billing software and the oven, respectively?
+
+- \$30,000; \$560,000
+  > This takes the lower price for each asset, as if fair value called for caution. Both amounts have to come from one kind of buyer, the kind to whom the group is worth the most.
+- [o] \$30,000; \$640,000
+  > The group is worth \$880,000 to bakeries and \$850,000 to investment funds, so the bakeries' prices are used for every asset in it.
+- \$110,000; \$560,000
+  > These are the investment funds' prices. The funds would pay more for the software, but only \$850,000 for the whole group, against the bakeries' \$880,000.
+- \$110,000; \$640,000
+  > This takes the best price for each asset. The two prices come from different kinds of buyers, and nobody would pay both of them for the group.
+
+When assets are worth the most as a group, first find the buyers who would pay the most for the whole group: bakeries, at \$640,000 + \$210,000 + \$30,000 = \$880,000, against \$560,000 + \$180,000 + \$110,000 = \$850,000 for investment funds. Then use those buyers' prices for every asset in the group. Each asset is still recorded by itself: the software at \$30,000, although a fund would pay \$110,000 for it, and the oven at \$640,000.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-FAR-01500">
+
+Polar Co. measures the fair value of a used press, whose highest and best use is in its production line. Market participants with the rest of such a line could buy a similar press in the same condition for \$180,000, and then pay \$8,000 to bring it in and \$22,000 to install it. Removed from the line, Polar's press would bring \$150,000 from a dealer. What is its fair value?
+
+- \$150,000
+  > This is the price of the press on its own, out of the line. Its highest and best use is with the line's other equipment, so fair value assumes a buyer who would use it there.
+- \$172,000
+  > This deducts the cost of transport, \$180,000 - \$8,000, as for goods that still have to go to their market. The press is already where it will be used, so transport adds to what a buyer would pay for it.
+- \$180,000
+  > This is the price of a similar press that still has to be moved and installed. Polar's press is in place and ready to run, which saves a buyer those costs.
+- [o] \$210,000
+  > A buyer would have to spend this much to have a similar press in place and ready to run: \$180,000 + \$8,000 + \$22,000.
+
+A nonfinancial asset may be worth the most in combination with other assets. Its fair value then assumes that the buyer has those assets, or can get them, and measures this one asset in place. The buyer's other choice is a similar press for \$180,000, plus \$8,000 to bring it in and \$22,000 to install it, so it would pay up to \$210,000 for Polar's press, installed and ready to run. The dealer's \$150,000 is for a press on its own.
 
 </MultipleChoice>
 
@@ -265,7 +505,7 @@ ASC 820 describes three approaches for measuring fair value. The entity uses whi
 ```drawing
 # Three approaches, three questions
 text: Three approaches. The market approach asks what similar items sell for. The cost approach asks what it would cost to replace the asset. The income approach asks what future cash is worth today.
-slide: far/13.4/ways
+slide: far/13.7/ways
 cards h=230
 - ![market-stall] Market approach ;; What do similar // ones sell for?
 - ![syrup-filler] Cost approach ;; What would it // cost to replace?
@@ -518,6 +758,90 @@ The inputs, not the valuation technique, decide the level, and the whole measure
 
 </MultipleChoice>
 
+### Reporting a Fund at Net Asset Value {/* #reporting-a-fund-at-net-asset-value */}
+
+A fund's net asset value per share is what it owns, less what it owes, divided by its shares or units. An investor may use it in place of its own estimate when:
+
+- **The fund has no readily determinable fair value.** Its units have no price on an exchange, and no published price at which investors buy and sell. A mutual fund fails this test, because it publishes a price per share and deals with investors at that price. Its shares are measured at that price and go in the hierarchy.
+- **The fund carries its own investments at fair value,** as investment companies do.
+- **The NAV is from the investor's own measurement date.** If the fund's last NAV is older, or was not based on fair values, the investor first considers whether it needs an adjustment, for example for what the markets did in the meantime.
+
+The expedient is optional. The investor chooses it one investment at a time and applies it to its whole position, except for units that it will probably sell for some other amount. Units that are not measured with the expedient get a fair value like any other investment's, and a level in the hierarchy.
+
+Bear Co. paid \$100,000 for 2,000 units of Summit Fund, a private fund over which it has no significant influence. At December 31, Year 1:
+
+- **The fund:** investments at a fair value of \$53,000,000, less liabilities of \$2,000,000, leave net assets of \$51,000,000. With 1,000,000 units, NAV is **\$51** a unit.
+- **Bear's balance sheet:** 2,000 × \$51 = **\$102,000**.
+- **Bear's income statement:** an unrealized gain of \$2,000.
+
+In the note on fair value, the fund stands on a line of its own, below the three levels, so that the total agrees with the balance sheet:
+
+```statement
+Bear Co.
+Investments at Fair Value
+December 31, Year 1
+
+| Fair value
+Level 1: listed shares | $300,000
+Level 2: corporate bonds | 150,000
+Level 3: shares of a private company | 50,000
+---
+  Total in the three levels | 500,000
+Fund measured at net asset value | 102,000
+---
+  Investments on the balance sheet | $602,000
+===
+```
+
+The note also says what a level would not: what the fund invests in, when investors can take their money out, and how much more Bear has promised to put in.
+
+<RealExample logos="yale" title="Most of a university's investments have no level" />
+
+At June 30, 2026, Yale University had about \$59.3 billion of investments. Only about \$9.0 billion of it was in Levels 1, 2, and 3. The other \$50.3 billion, about 85%, was measured at net asset value, including about \$15.3 billion of venture capital and \$11.5 billion of leveraged buyouts. Yale shows it on a line of its own, "not part of a leveling category" ([audited financial statements for the year](https://your.yale.edu/media/4641/download?inline)).
+
+```drawing
+# Yale's investments, in the levels and outside them
+text: A bar of Yale's $59.3 billion of investments at June 30, 2026, in two parts. $9.0 billion is in Levels 1, 2, and 3. $50.3 billion is measured at net asset value, outside the levels.
+slide: far/13.9/fund/5
+stack max=59.3 $59.3 billion of investments, June 30, 2026
+- gray 9.0 $9.0 billion ;; In the levels
+- green 50.3 __$50.3 billion__ ;; At net asset value
+```
+
+<MultipleChoice id="MCQ-FAR-01501">
+
+Bear Co. holds each of the following investments and has no significant influence over any of them. Which of them may Bear measure at net asset value per share as a practical expedient?
+
+- [o] Units of a private equity fund that carries its investments at fair value
+  > The fund is private, so its units have no published price, and it carries its investments at fair value, so its net asset value is based on fair values. Bear may use it.
+- Shares of a mutual fund that sells and redeems them at a price it publishes daily
+  > A published price at which investors buy and sell is a readily determinable fair value. The shares are measured at that price, and the expedient is not available.
+- Listed shares of a closed-end fund that trade below their net asset value
+  > Shares listed on an exchange have a readily determinable fair value, their quoted price. Bear uses that price even though net asset value is higher.
+- An interest in a private partnership that carries its land at historical cost
+  > A net asset value that rests on historical cost is not based on fair values. The expedient is for investments in funds that carry their own investments at fair value.
+
+Net asset value per share may stand in for fair value when two conditions hold: the investment has no readily determinable fair value, and the fund carries its own investments at fair value, as investment companies do. Only the private equity fund meets both. The mutual fund and the closed-end fund have prices that anyone can see, and the partnership's net assets are not measured at fair value. The expedient is optional, and Bear chooses it investment by investment.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-FAR-01502">
+
+Cub Entertainment bought 4,000 units of a private fund for \$52 each and measures them at net asset value per unit as a practical expedient. At December 31, Year 2, the fund has 1,000,000 units outstanding, investments with a cost of \$50,000,000 and a fair value of \$66,000,000, and liabilities of \$6,000,000. What amount should Cub report for its investment in its December 31, Year 2, balance sheet?
+
+- \$176,000
+  > This uses the cost of the fund's investments: (\$50,000,000 - \$6,000,000) ÷ 1,000,000 = \$44, times 4,000 units. Net asset value has to be based on the investments' fair value.
+- \$208,000
+  > This is what Cub paid: 4,000 × \$52. The investment is remeasured at each balance sheet date at the fund's current net asset value.
+- [o] \$240,000
+  > Net asset value is (\$66,000,000 - \$6,000,000) ÷ 1,000,000 = \$60 a unit, and 4,000 × \$60 = \$240,000.
+- \$264,000
+  > This leaves out the fund's liabilities: \$66,000,000 ÷ 1,000,000 = \$66, times 4,000 units. Net asset value is what the fund owns less what it owes.
+
+A fund's net asset value per unit is the fair value of what it owns, less what it owes, divided by its units: \$66,000,000 - \$6,000,000 = \$60,000,000, and \$60,000,000 ÷ 1,000,000 = \$60. Cub's 4,000 units are reported at 4,000 × \$60 = \$240,000. In its note on fair value, Cub shows this amount on a line of its own, outside Levels 1, 2, and 3, so that the total agrees with the balance sheet.
+
+</MultipleChoice>
+
 ---
 
 ## Fair Value Option {/* #fair-value-option */}
@@ -542,7 +866,7 @@ Suppose instead that \$5,000 of the \$20,000 decline came from Cub's own weaker 
 ```drawing
 # The cause of the decline decides where the gain goes
 text: A bar of the $20,000 decline in the note's fair value, in two parts. $15,000 comes from market interest rates and goes to net income. $5,000 comes from Cub's own credit and goes to OCI.
-slide: far/13.4/debt/5
+slide: far/13.7/debt/5
 stack max=20000 The note's value falls by $20,000
 - gray 15000 $15,000: market interest rates ;; In net income
 - green 5000 $5,000: Cub's own credit ;; In __OCI__
@@ -590,6 +914,32 @@ The option cannot be elected whenever the entity likes. It is chosen at specific
 
 Polar Co. buys 25% of Kodiak Corp. and gains significant influence. On that date it may elect the fair value option for the investment instead of the equity method. If it does not, it cannot switch to fair value a year later because Kodiak's shares have risen.
 
+```drawing
+# When the option is open, and when it is closed
+text: A timeline of two years. On January 1, Year 1, a company makes an investment, and it can choose the option. On January 1, Year 2, the price has gone up, and it is too late to choose. On July 1, Year 2, the accounting for the investment changes, and the company has one more chance to choose.
+slide: far/13.9/when
+timeline 0..8 pad=0
+- year green 0..4 Year 1
+- year gray 4..8 Year 2
+- 0 w=330 January 1 ;; The company makes an investment
+- 4 w=330 January 1 ;; Its price has gone up
+- 6 w=330 July 1 ;; Its accounting changes
+buckets
+- The first day
+  - __Can choose__
+- A year later
+  - __=yellow Too late__
+- A new event
+  - __One more chance__
+[phone]
+timeline 0..8 pad=0
+- year green 0..4 Year 1
+- year gray 4..8 Year 2
+- 0 January 1: __can choose__ ;; The company makes an investment
+- 4 January 1: __=yellow too late__ ;; Its price has gone up
+- 6 July 1: __one more chance__ ;; Its accounting changes
+```
+
 <MultipleChoice id="MCQ-FAR-00704">
 
 Bear Co. is considering the fair value option for each of the following items, which it would elect when it first recognizes the item. For which of them may Bear elect the option?
@@ -621,6 +971,138 @@ In Year 1, Bear Co. bought 10% of Polar Co.'s voting stock and measured it at fa
   > The option is elected only at specified events, not on any date the entity chooses, and it is irrevocable once made.
 
 The fair value option is elected item by item at specified events: when an item is first recognized, when an eligible firm commitment is made, and when the accounting for an investment changes, such as when it first becomes subject to the equity method. Bear gained significant influence on July 1, Year 3, so it may elect the option for the investment on that date. If it does, the election is irrevocable, and changes in fair value continue to be reported in earnings.
+
+</MultipleChoice>
+
+### What One Election Covers {/* #what-one-election-covers */}
+
+An election covers **one instrument, and all of it**. An entity cannot choose fair value for part of a loan, such as its interest rate risk or some of its payments. But it can choose it for one loan and not for an identical one, or for only some of the bonds in a single issue. There are exceptions, where the election has to cover more:
+
+- **Several advances on one contract,** as with a line of credit or a construction loan, that become part of one larger balance. The option applies to the whole balance.
+- **An investment that would otherwise be on the equity method.** The option applies to all of the investor's eligible interests in that company, including a loan to it.
+- **An insurance contract.** The option applies to every claim and obligation under it.
+
+Two more points follow from carrying an item at fair value. Fees and other upfront costs of the item are **expensed as incurred**, not deferred. And the balance sheet keeps these amounts apart from similar items that are measured another way, on a line of their own or in parentheses.
+
+<MultipleChoice id="MCQ-FAR-01503">
+
+Kodiak Corp. is considering the fair value option for several of its financial instruments, on the date when each is first eligible. Which of the following elections may Kodiak make?
+
+- For the interest rate risk of a note payable, but not for its credit risk
+  > An election covers all of an instrument. An entity cannot choose fair value for one of its risks or for some of its payments.
+- For the first of two advances on a construction loan that form a single balance
+  > When several advances on one contract become part of one larger balance, the option applies to the whole balance, not to one advance.
+- For its 30% equity method stake in Cub, but not for its eligible loan to Cub
+  > An election for an investment that would otherwise be on the equity method covers all of the investor's eligible interests in that company, the loan included.
+- [o] For one of two identical notes payable that it issued on the same day
+  > The option is chosen instrument by instrument, so Kodiak may elect it for one note and leave an identical one at amortized cost.
+
+The fair value option is elected for one instrument at a time, and for all of that instrument. So an entity may treat two identical notes differently, but it may not split one note into parts. In a few cases, one election has to cover more: a single balance made up of several advances, all of the eligible interests in a company that would otherwise be on the equity method, and every claim and obligation under an insurance contract.
+
+</MultipleChoice>
+
+### One Bond, With and Without the Option {/* #one-bond-with-and-without-the-option */}
+
+On January 1, Year 1, Grizzly Inc. issues \$1,000,000 of five-year, 6% bonds at face value, with interest due every December 31. At December 31, Year 1, the bonds trade at 96, so their fair value is \$960,000. Of the \$40,000 decrease, \$30,000 comes from higher market interest rates and \$10,000 from Grizzly's own weaker credit. Leaving taxes aside:
+
+| Year 1 | Without the option | With the option |
+|---|---:|---:|
+| Bonds payable, December 31 | \$1,000,000 | \$960,000 |
+| Interest expense | (\$60,000) | (\$60,000) |
+| Gain from market interest rates | | 30,000 |
+| Effect on net income | (60,000) | (30,000) |
+| OCI, from Grizzly's own credit | | 10,000 |
+| Effect on comprehensive income | (\$60,000) | (\$20,000) |
+
+With the option, Grizzly pays the same interest, and then records the change in fair value:
+
+```journal
+Dec 31, Year 1
+Dr. Bonds payable[l] 40,000
+    Cr. Unrealized gain (fair value option)[g] 30,000
+    Cr. Other comprehensive income, own credit risk[oci] 10,000
+```
+
+- **Issue costs.** Suppose the bonds also cost \$20,000 to issue. With the option, the whole \$20,000 is an expense in Year 1. Without it, the \$20,000 reduces the bonds' carrying amount and becomes interest expense over the five years.
+- **Splitting the change.** One accepted way is to work out how much of the change comes from a market rate, such as a risk-free or benchmark rate, and treat the rest as the entity's own credit. The entity uses the same method every period.
+- **The other side.** Panda Industries owns \$100,000 of these bonds and has chosen the option for its investment. At 96, they are worth \$96,000, so it has a loss of \$4,000. All of it is in net income, the \$1,000 from Grizzly's weaker credit too. The OCI rule is only for an entity's own liabilities.
+
+The gain does not last. Grizzly still has to pay \$1,000,000 at the end of Year 5, so if it keeps the bonds until then, their fair value climbs back to face value. Leaving the issue costs out again, suppose they are worth \$975,000 at the end of Year 2, \$990,000 at the end of Year 3, and \$995,000 at the end of Year 4. Each increase is a loss. Over the five years the gains and losses add up to zero.
+
+```drawing
+# Grizzly's bonds on the balance sheet over five years
+text: A line chart of the bonds' amount on the balance sheet, in thousands of dollars. Without the option, it stays at $1,000 for all five years. With the option, it falls to $960 at the end of Year 1, and then climbs to $975, $990, $995, and back to $1,000 at the end of Year 5.
+slide: far/13.9/later/2
+chart h=560 x=0..5 y=940..1020:20 $ xt="0 Issued, 1 Year 1, 2 Year 2, 3 Year 3, 4 Year 4, 5 Year 5" right=120
+- line gray 0,1000 5,1000 at=1.1,1012 ;; Without the option
+- line green 0,1000 1,960 2,975 3,990 4,995 5,1000 at=2.6,958 ;; With the option
+- ring 5,1000
+small Bonds payable, in thousands of dollars
+[phone]
+chart h=620 x=0..5 y=940..1020:20 $ xt="0 0, 1 1, 2 2, 3 3, 4 4, 5 5" right=60
+- line gray 0,1000 5,1000 at=0.9,1012 ;; Without the option
+- line green 0,1000 1,960 2,975 3,990 4,995 5,1000 at=2.2,956 ;; With the option
+- ring 5,1000
+small Bonds payable, in thousands of dollars, by the years since they were issued
+```
+
+If Grizzly instead buys all of the bonds back for \$960,000 on January 1, Year 2, the liability is already at that amount, so the purchase itself brings no gain or loss. But when a liability is gone, the amount from its own credit that is waiting in accumulated OCI moves to net income:
+
+```journal
+Jan 1, Year 2
+Dr. Bonds payable[l] 960,000
+    Cr. Cash[a] 960,000
+```
+
+```journal
+Jan 1, Year 2
+Dr. Other comprehensive income, own credit risk[oci] 10,000
+    Cr. Gain on bonds, own credit risk[g] 10,000
+```
+
+<RealExample logos="morgan-stanley" title="When weaker credit counted as revenue" />
+
+In the third quarter of 2011, investors trusted Morgan Stanley's debt less, so the debt that it carried at fair value lost value. Under the rule at the time, the whole decrease counted in earnings. The bank's net revenues of \$9.9 billion included "positive revenue of \$3.4 billion, or \$1.12 per diluted share" from it, and its income from continuing operations was \$1.14 a diluted share ([earnings release of October 19, 2011](https://www.sec.gov/Archives/edgar/data/0000895421/000115752311005775/a50030597_ex991.htm)). ASU 2016-01 then sent that part of the change to OCI. When it happened again in the first quarter of 2020, about \$3.8 billion after tax went to OCI. Net income was \$1.8 billion, and with OCI of \$5.0 billion in all, comprehensive income was \$6.8 billion ([Form 10-Q for the first quarter of 2020](https://www.sec.gov/Archives/edgar/data/895421/000089542120000323/R3.htm)).
+
+<MultipleChoice id="MCQ-FAR-01504">
+
+On January 1, Year 1, Kodiak Corp. issued \$3,000,000 of 5%, ten-year bonds at face value, paid \$40,000 of issue costs, and elected the fair value option for the bonds. Interest is due every December 31. In Year 1, the bonds' fair value fell by \$90,000 because of higher market interest rates and by \$30,000 because of Kodiak's weaker credit. By what amount did the bonds reduce Kodiak's Year 1 income before income taxes?
+
+- \$64,000
+  > This spreads the issue costs over ten years: \$150,000 + \$4,000 - \$90,000. Under the fair value option, issue costs are expensed as incurred.
+- [o] \$100,000
+  > Interest of \$150,000 and all \$40,000 of the issue costs are expenses, and the \$90,000 from market interest rates is a gain in net income: \$150,000 + \$40,000 - \$90,000.
+- \$160,000
+  > This puts the wrong part of the change in net income: \$150,000 + \$40,000 - \$30,000. The \$30,000 from Kodiak's own credit goes to other comprehensive income, and the \$90,000 is the gain.
+- \$190,000
+  > This leaves out the gain: \$150,000 + \$40,000. The part of the change that comes from market interest rates is reported in net income.
+
+Three items reach income before income taxes in Year 1: interest of 5% × \$3,000,000 = \$150,000, issue costs of \$40,000, which are expensed as incurred when the fair value option is elected, and a gain of \$90,000 from higher market interest rates. The net reduction is \$150,000 + \$40,000 - \$90,000 = \$100,000. The \$30,000 decrease that comes from Kodiak's own weaker credit is reported in other comprehensive income.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-FAR-01505">
+
+Polar Co. issued \$2,000,000 of bonds at face value on January 1, Year 1, and elected the fair value option for them. At December 31, Year 1, their fair value was \$1,900,000. Of the \$100,000 decrease, \$40,000 came from Polar's own weaker credit and \$60,000 from higher market interest rates. On January 1, Year 2, Polar bought all of them back for \$1,900,000. What amount of gain, if any, should Polar report in net income for Year 2?
+
+- \$0
+  > Polar paid exactly the liability's carrying amount, so the purchase itself brings no gain. But the amount from its own credit in accumulated other comprehensive income moves to net income when the bonds are gone.
+- [o] \$40,000
+  > When a liability under the fair value option is extinguished, the amount from the entity's own credit that has built up in accumulated other comprehensive income moves to net income.
+- \$60,000
+  > This is the part that came from market interest rates. Polar already reported it in net income in Year 1.
+- \$100,000
+  > This compares the price with the bonds' face amount, as if they were carried at amortized cost: \$2,000,000 - \$1,900,000. Under the option, they were already carried at \$1,900,000.
+
+At December 31, Year 1, the bonds were already carried at their fair value of \$1,900,000. In Year 1, Polar reported \$60,000 of the decrease in net income and \$40,000 in other comprehensive income. Buying the bonds back for \$1,900,000 brings no gain by itself. But the liability is gone, so the \$40,000 that was waiting in accumulated other comprehensive income moves to net income:
+
+```journal
+Jan 1, Year 2
+Dr. Bonds payable[l] 1,900,000
+Dr. Other comprehensive income, own credit risk[oci] 40,000
+    Cr. Cash[a] 1,900,000
+    Cr. Gain on bonds, own credit risk[g] 40,000
+```
 
 </MultipleChoice>
 

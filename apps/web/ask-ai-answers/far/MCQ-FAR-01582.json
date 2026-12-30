@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-FAR-01582",
+  "hash": "e99b6fce0e04",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01582.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to add $6,400 to disbursements and subtract $6,400 from the ending balance. The checks are December payments that the bank has not made yet, and once they are paid, less cash is left.\n\n**Add $6,400; subtract $6,400.** This is the answer. Kodiak's books count the checks in December, when it wrote them. The bank's December total leaves them out, so the proof of cash adds them. The bank's December 31 balance still includes the $6,400, although Kodiak has already paid it out in its books, so the same amount comes off that balance.\n\n**Add $6,400; add $6,400.** The first half is right. The second is tempting because both columns seem to need the missing checks. But a payment lowers a balance. Adding to both would mean that Kodiak paid more and ended with more.\n\n**No adjustment; subtract $6,400.** This is how a bank reconciliation at one date works: it looks at the ending balance alone. A proof of cash also compares the month's payments. If the bank's total is left as it is, the disbursements column will be $6,400 short of the books, and nobody will know why.\n\n**Subtract $6,400; subtract $6,400.** This is the treatment of checks outstanding at November 30 that the bank paid in December. They are in the bank's December total although they belong to November, so they come out of it. December's own checks are missing from that total, so they go in.",
+      "followups": [
+        "How are November's outstanding checks adjusted?",
+        "What happens to these checks in January's proof of cash?",
+        "How do deposits in transit at December 31 change the columns?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    },
+    {
+      "id": "MCQ-FAR-01582.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A proof of cash asks what the bank's figures would be if the bank had recorded everything in the same month as the company did.\n\n**The columns are tied together.** In every row, the beginning balance plus receipts less disbursements equals the ending balance. That holds for a row of adjustments too, so one item always changes two columns.\n\n**Which two depends on when the item arose.** An item that is new this month changes one of the month's flows and the ending balance. An item from last month that is settled this month changes the beginning balance and one of the flows.\n\nFor the timing items on the bank's side, that gives:\n\n| Item | Beginning | Receipts | Disbursements | Ending |\n|---|---|---|---|---|\n| Last month's outstanding checks | Subtract | | Subtract | |\n| This month's outstanding checks | | | Add | Subtract |\n| Last month's deposits in transit | Add | Subtract | | |\n| This month's deposits in transit | | Add | | Add |\n\n**Why the signs differ for checks.** A check is a payment. Adding a payment to disbursements must lower what is left at the end, so an amount added to disbursements always comes off the ending balance.\n\nKodiak's $6,400 of checks were written in December and are unpaid at December 31, so they follow the second row. See [Each Item Changes Two Columns](/textbook/far/accounting-basics/reconciliations-and-rollforwards#each-item-changes-two-columns).",
+      "followups": [
+        "Why do last month's checks come out of disbursements?",
+        "Where does a service charge go in a proof of cash?",
+        "What if a check is outstanding at both dates?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-30"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01582.mcq-explain-choices": 1,
+    "MCQ-FAR-01582.mcq-concept": 1
+  }
+}

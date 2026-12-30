@@ -100,6 +100,50 @@ Asset trades in two markets, neither the principal one. Fair value?
 
 **\$76.** Market B is the most advantageous, with net proceeds of \$75 against \$72 in Market A. Fair value is B's price less transport costs only: \$77 - \$1.
 
+## principal-market-volume
+title: Volume that counts
+section: finding-the-principal-market
+
+Principal market: whose volume counts?
+
+???
+
+The **whole market's**, not the entity's own. The market where the entity normally sells is presumed to be the principal one only **without evidence to the contrary**.
+
+It need not search every possible market, but it cannot ignore information that it could reasonably get.
+
+## principal-market-access
+title: Access to a market
+section: finding-the-principal-market
+
+Largest market open to members only: an outsider's principal market?
+
+???
+
+The **largest market that it can enter** on the measurement date. Because access differs, two entities can report **different fair values** for the same asset on the same day.
+
+## fair-value-vs-nrv
+title: Fair value vs. net realizable value
+section: coffee-beans-in-three-markets
+
+Fair value vs. net realizable value: which costs come off?
+
+???
+
+Both take off **transport**. Only net realizable value also takes off **selling costs**, such as commissions.
+
+So inventory recorded at fair value in a business combination can need a write-down even when its price has not moved.
+
+## commission-deducted-in-error
+title: Commission taken off in error
+section: coffee-beans-in-three-markets
+
+Acquired inventory's fair value wrongly reduced by commissions: effect once it is sold
+
+???
+
+**Cost of goods sold is too low and net income too high**, by the amount of the commissions, before taxes. A commission belongs to the sale, so it is an expense of the period when the inventory is sold.
+
 ## highest-and-best-use
 title: Highest and best use
 section: highest-and-best-use
@@ -123,6 +167,54 @@ Fair value?
 ???
 
 **\$1,100,000**, its value to market participants in its highest and best use. Current use is only presumed to be the best use until market or other factors suggest another use is worth more. Grizzly's plans do not matter.
+
+## cost-of-conversion
+title: Clearing a site for another use
+section: comparing-two-uses-of-land
+
+Property sells for \$700,000 as a garage. As a cleared site for homes: \$1,000,000. Demolition and clearing: \$180,000.
+
+Fair value?
+
+???
+
+**\$820,000**: \$1,000,000 - \$180,000, because it is more than \$700,000.
+
+Every cost of getting to the other use comes off first. If those costs came to more than \$300,000, the garage would be the highest and best use.
+
+## expected-zoning-change
+title: Use that needs a zoning change
+section: comparing-two-uses-of-land
+
+Highest and best use needs a zoning change: does it count?
+
+???
+
+**Yes, if market participants expect the change.** They would pay less than for land that already has the zoning, for the cost of the change and the risk that it is refused.
+
+If no change is expected, the use does not count.
+
+## asset-in-combination
+title: Asset used with others
+section: assets-that-are-worth-more-together
+
+Highest and best use with other assets: what does fair value assume?
+
+???
+
+That the buyer **has the other assets, or can get them**. Each asset is still measured **by itself**, at what such a buyer would pay for it in place. That includes the cost of bringing it there and installing it.
+
+## asset-group-buyers
+title: Two kinds of buyers for a group
+section: assets-that-are-worth-more-together
+
+Two kinds of buyers value a group's assets differently: whose amounts?
+
+???
+
+Those of the buyers to whom **the whole group** is worth the most, for **every asset** in it, even one that others would pay more for.
+
+The best price for each asset does not count, because no one buyer would pay them all.
 
 ## blockage-factor
 title: Blockage factor
@@ -301,6 +393,32 @@ Hedge fund at NAV expedient: where in fair value hierarchy?
 
 **Nowhere.** Investments measured at NAV under the practical expedient are not classified within the hierarchy.
 
+## nav-conditions
+title: When NAV may stand in for fair value
+section: reporting-a-fund-at-net-asset-value
+
+NAV practical expedient: three conditions
+
+???
+
+1. The investment has no **readily determinable fair value**.
+2. The fund carries its own investments at **fair value**.
+3. The NAV is from the investor's **measurement date**, or is adjusted where it needs to be.
+
+It is optional, and chosen investment by investment.
+
+## nav-computation
+title: Fund units at NAV
+section: reporting-a-fund-at-net-asset-value
+
+Private fund: investments at fair value \$41,000,000, liabilities \$1,000,000, 800,000 units.
+
+3,000 units at NAV?
+
+???
+
+**\$150,000.** NAV is (\$41,000,000 - \$1,000,000) ÷ 800,000 = \$50 a unit, and 3,000 × \$50 = \$150,000.
+
 ## fair-value-option
 title: Fair value option
 section: fair-value-option
@@ -342,3 +460,47 @@ Fair value option: three events that allow election
 3. The **accounting for an investment changes**, as when it first becomes subject to the equity method.
 
 It cannot elect the option later because the price has moved.
+
+## option-all-of-one-instrument
+title: Part of an instrument
+section: what-one-election-covers
+
+Fair value option for only part of a loan?
+
+???
+
+**No.** An election covers **all of one instrument**, not one of its risks or some of its payments.
+
+But it can cover one loan and not an identical one, or only some of the bonds in an issue.
+
+## option-covers-more
+title: Elections that reach further
+section: what-one-election-covers
+
+Fair value option: three elections that cover more than one item
+
+???
+
+1. **Several advances on one contract** that form one balance: the whole balance
+2. **An equity method investment:** all of the investor's eligible interests in the company, loans included
+3. **An insurance contract:** every claim and obligation under it
+
+## option-issue-costs
+title: Upfront costs under the option
+section: one-bond-with-and-without-the-option
+
+Fair value option: fees and issue costs
+
+???
+
+**Expensed as incurred**, not deferred. Without the option, a debt's issue costs reduce its carrying amount and become interest expense over its life.
+
+## option-debt-bought-back
+title: Buying back debt at fair value
+section: one-bond-with-and-without-the-option
+
+Fair value option debt bought back: amount in AOCI from own credit
+
+???
+
+It moves to **net income**, because the liability is gone. The purchase itself brings no gain or loss when the price equals the fair value already on the balance sheet.

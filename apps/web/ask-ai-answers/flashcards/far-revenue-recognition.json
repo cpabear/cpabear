@@ -1010,6 +1010,53 @@
       }
     },
     {
+      "question": "far-revenue-recognition.one-month-of-a-series",
+      "hash": "948ea6e40f87",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.one-month-of-a-series.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The two conditions let one month carry its own price change, instead of sharing it with months that had nothing to do with it.\n\n**The starting point.** A contract for monthly service is usually a **series**: distinct services that are nearly the same and pass to the customer in the same way. The whole series counts as one performance obligation. Without a special rule, any credit or bonus would be shared over all of it.\n\n**Condition 1: a specific link.** The terms of the credit must depend on what the seller did in that month. \"Any month with more than two failures costs $300 less\" has that link. \"A refund if the yearly average is poor\" does not, since it depends on every month together.\n\n**Condition 2: a sensible result.** The credit must leave each month at a price that reflects what the seller expects to be entitled to for it. A contract that put nearly all of its price in one month and then called the difference a credit would fail this.\n\n**When a condition fails.** The amount is estimated for the contract as a whole, held back by the constraint if necessary, and recognized with the service over time.\n\n**What it is confused with.** A bundle discount works differently. It is a lower price for buying several things together, known from the start. It goes to all of the items unless observable selling prices tie it to only some of them. Here the amount is uncertain, and what triggers it decides where it goes.",
+          "followups": [
+            "What makes services a series?",
+            "How is a yearly bonus recognized on a monthly contract?",
+            "What is the allocation objective?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-revenue-recognition.one-month-of-a-series.card-example.v1",
+          "preset": "card-example",
+          "text": "Sloth Security guards a warehouse for $5,000 a month under a two-year contract. The contract takes $1,500 off for any month in which a patrol is missed. In June, a patrol is missed.\n\n1. **Is there a specific link?** Yes. The $1,500 depends only on June's patrols.\n2. **Is the result sensible?** Yes. June's price of $3,500 fits a month in which the customer got less protection.\n3. **Record it.** June's revenue is $3,500. May and July stay at $5,000 each.\n\n**Change one fact.** Suppose the contract instead takes $1,500 off if more than five patrols are missed over the whole two years. No single month decides that, so condition 1 fails. Sloth estimates the $1,500 for the contract as a whole. If it expects to lose the money, the price falls from $120,000 to $118,500, and every month brings in $62.50 less. The months already finished are caught up in the period in which the estimate changes.",
+          "followups": [
+            "How would the catch-up for finished months be computed?",
+            "What if the credit were given as free service later?",
+            "Does the same rule cover a monthly bonus?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-revenue-recognition.one-month-of-a-series.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The rule keeps each period's revenue in line with what the customer received in that period.\n\nSuppose Panda Industries runs a call center for a client at $100,000 a month. The contract takes off $40,000 for any month in which callers wait too long. In December, the system fails and Panda loses the $40,000. Its accountant spreads the credit over the 20 months left in the contract, $2,000 a month.\n\n- **December** shows revenue of $98,000 instead of $60,000. The worst month of the year looks almost normal.\n- **The balance sheet** shows $38,000 that the client will never pay.\n- **The next 19 months** each look $2,000 worse than they were, though the service was good.\n\nPanda's lender reads the December statements and sees a steady business. It renews a loan without asking about the failure. If the system fails again in the spring, the new credit will arrive on top of the old one, and nobody will be able to tell from the figures which month went wrong.\n\nThe conditions also stop the opposite mistake. A company could try to push a credit that depends on the whole year into one weak month, so that the others look better. The first condition does not allow it, because the credit has no link to that month alone.",
+          "followups": [
+            "How would an auditor test these monthly credits?",
+            "What happens to the $38,000 on the balance sheet?",
+            "Is the credit an expense or lower revenue?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.one-month-of-a-series.card-detail": 1,
+        "far-revenue-recognition.one-month-of-a-series.card-example": 1,
+        "far-revenue-recognition.one-month-of-a-series.card-matters": 1
+      }
+    },
+    {
       "question": "far-revenue-recognition.transaction-price-change",
       "hash": "492c9f8032b6",
       "answers": [
@@ -1055,6 +1102,194 @@
         "far-revenue-recognition.transaction-price-change.card-steps": 3,
         "far-revenue-recognition.transaction-price-change.card-matters": 2,
         "far-revenue-recognition.transaction-price-change.card-detail": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.bonus-on-a-job-under-way",
+      "hash": "defdbbca15a0",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.bonus-on-a-job-under-way.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The $20,000 joins the price of the whole job, and 35% of the job is already behind the builder. So 35% of the bonus has been earned too, and nothing is gained by waiting.\n\n**Why the bonus was not there earlier.** A bonus is variable consideration. It stays out of the price while including it could lead to a significant reversal of revenue. The builder checks this again at every reporting date.\n\n**Why $7,000 at once.** Progress is measured from the first day of the contract, so revenue to date is always 35% of the latest price. When the price goes up by $20,000, revenue to date has to go up by 35% of it. This is a **cumulative catch-up**.\n\n**Why the other $13,000 waits.** It pays for the 65% of the building that does not exist yet. Being likely to receive money is not the same as having done the work for it.\n\n**Why earlier years stand.** Leaving the bonus out was the proper estimate then. A better estimate now is a change in estimate, and its effect belongs to the present.\n\n**What it is confused with.** On a bundle of goods, a delivered item takes its whole share of a bonus, and an undelivered one takes none for now. A job satisfied over time is in between, so its share is split by progress.\n\nA penalty works in the same way, with the sign turned around: 35% of it would come off revenue now.",
+          "followups": [
+            "When is a bonus likely enough to include?",
+            "What is the debit when the $7,000 is recorded?",
+            "What if the job were 100% complete?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-revenue-recognition.bonus-on-a-job-under-way.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the change in the price.** The bonus adds $20,000 to the transaction price once a significant reversal is no longer likely.\n2. **Find progress to date.** The job is 35% complete, measured from the start of the contract.\n3. **Recognize the part for work done.** $20,000 × 35% = **$7,000**, all in the current period.\n4. **Leave the rest for work to come.** $20,000 - $7,000 = $13,000. If the job is 60% complete at the next year-end, the bonus adds another $20,000 × 25% = $5,000 then.\n\nSay the fixed price is $400,000. Revenue to date goes from 35% × $400,000 = $140,000 to 35% × $420,000 = $147,000. The difference is the same $7,000.\n\nWatch for two mistakes. One records the full $20,000, because the bonus now looks safe. The other spreads all $20,000 over the remaining 65% of the work, which leaves $0 now and pays the builder nothing extra for what it has already built.",
+          "followups": [
+            "What if the estimated costs changed on the same day?",
+            "What if the bonus became unlikely again?",
+            "How much is recognized when the job is finished?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-revenue-recognition.bonus-on-a-job-under-way.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A contractor often learns about a bonus near a year-end, when managers care most about the result. The rule takes the timing out of their hands.\n\nSuppose Kodiak Partners is 30% through a bridge. In December it becomes likely that it will earn a $2,000,000 bonus for finishing early. Kodiak is below its profit target for the year, and it records all $2,000,000.\n\n- **This year,** revenue and profit are $1,400,000 too high. Only 30%, or $600,000, was earned.\n- **The balance sheet** shows a contract asset for work that has not been started.\n- **Next year,** 70% of the bridge is built with no bonus left to recognize, and the job looks less profitable than it is.\n\nKodiak's bank measures its loan terms against the year's profit and leaves the loan in place. A year later, profit falls for no visible reason, and the bank wants its money back at a bad time.\n\nThe opposite mistake also misleads. If Kodiak kept the bonus out until the bridge opened, investors would not hear that a large project was ahead of schedule.\n\nWith the catch-up, the figures say what is true in December: Kodiak has done 30% of the work, and has earned 30% of everything it expects to be paid for it.",
+          "followups": [
+            "How would an auditor check that the bonus is likely?",
+            "What must be disclosed about a cumulative catch-up?",
+            "Could the bonus turn a loss contract into a profit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.bonus-on-a-job-under-way.card-detail": 1,
+        "far-revenue-recognition.bonus-on-a-job-under-way.card-steps": 1,
+        "far-revenue-recognition.bonus-on-a-job-under-way.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.estimate-cut-after-the-work",
+      "hash": "4ab41b0abbeb",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.estimate-cut-after-the-work.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Revenue is recorded when the work is done, even if nobody knows the final price yet. So the news about the price can arrive long after the work, and it needs a period to go in.\n\n**Why this year.** Last year's figure was the best estimate from the facts at hand. The facts changed this year, so this year's statements report the change. That is how all changes in estimates are handled.\n\n**Why all of it.** Spreading a change over future periods works only when the seller still has something to deliver. Here the obligation is satisfied. There is no future work to attach the cut to.\n\n**Why revenue and not an expense.** The seller expects to be entitled to less. That is a change in the price of its work, and the price is what revenue measures.\n\n**Can revenue be negative?** Yes, if the cut on old work is larger than the revenue from new work. The rules set no floor at zero.\n\n**Two things that look the same and are not:**\n\n- **An error.** If the seller already had the facts last year and ignored them, last year's statements were wrong, and a material error is corrected by restating them.\n- **A credit loss.** If the price has not changed but the customer cannot pay it, the shortfall is credit loss expense.\n\nA public company also discloses how much of the year's revenue, up or down, comes from work done in earlier periods.",
+          "followups": [
+            "How do I tell new information from facts that were ignored?",
+            "What if only half of the work were done?",
+            "How does the constraint make large cuts less likely?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-revenue-recognition.estimate-cut-after-the-work.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. finds tenants for office owners. It is paid a share of the first two years' rent, and its work is finished when a lease is signed. In Year 1, it signs leases and records $90,000 as its best estimate. In Year 2, several tenants renegotiate, and Bear now expects $65,000 for those leases. It also records $40,000 for leases signed in Year 2.\n\n1. **Is any work left on the Year 1 leases?** No.\n2. **What is the change?** $90,000 - $65,000 = a $25,000 cut.\n3. **Where does it go?** All of it reduces Year 2's revenue: $40,000 - $25,000 = $15,000.\n4. **What about Year 1?** It stays at $90,000.\n\n**Change one fact.** Suppose Bear knew in Year 1 that those tenants were about to renegotiate, and left it out. Then Year 1's $90,000 was an error. If it is material, Bear restates Year 1 to $65,000, and Year 2 reports the full $40,000. The totals of the two years are the same. What changes is which year carries the bad news, and what readers learn about Bear's estimates.",
+          "followups": [
+            "What if the cut had been $50,000?",
+            "What asset did Bear record in Year 1?",
+            "What if Bear also managed the leases for two years?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-revenue-recognition.estimate-cut-after-the-work.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company that is paid later on the basis of estimates can make almost any year look good, if nobody watches how the estimates turn out.\n\nSuppose Polar Co. earns commissions that depend on how long customers stay. In Year 2, it learns that customers sold in Year 1 are leaving early, and that $600,000 of its recorded commissions will not come. Its new sales bring in $500,000. The finance team does not want to show negative revenue. It decides to spread the $600,000 over four years, starting now.\n\n- **Year 2** shows revenue of $350,000 instead of minus $100,000.\n- **The balance sheet** keeps $450,000 of commissions that Polar does not expect to receive.\n- **Each of the next three years** carries $150,000 of old bad news that has nothing to do with its own sales.\n\nAn investor who sees $350,000 thinks that the business had a weak year. The real message is that the business does not keep its customers, and that last year's growth was partly not there. That investor may buy at a price based on sales that are already gone.\n\nTaking the whole cut at once is painful, but it is honest about when the facts became known. It also gives managers a reason to keep the first estimate careful, because an optimistic one comes back in a single blow.",
+          "followups": [
+            "How does the constraint apply to the first estimate?",
+            "What would an auditor compare to test these estimates?",
+            "How would an increase in the estimate be reported?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.estimate-cut-after-the-work.card-detail": 1,
+        "far-revenue-recognition.estimate-cut-after-the-work.card-example": 1,
+        "far-revenue-recognition.estimate-cut-after-the-work.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.discount-reached-late",
+      "hash": "42dfe36938a6",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.discount-reached-late.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A discount on **all** units reaches back. When the customer qualifies, the first 400 units turn out to have been sold for $27 each, not $30.\n\n**Why $30 was right at first.** A volume discount is variable consideration, so the seller estimates it from the first sale. It did not expect the customer to buy enough, and $30 was its best estimate of the price.\n\n**Why the correction comes now.** The estimate changes when the large order arrives. The first 400 units are already delivered, so their share of the change cannot wait for anything. It comes off revenue in the period of the change. An earlier year would not be restated.\n\n**Why revenue on the new sale looks so low.** It carries two things: 200 units at the new price, and the correction of the old ones. That is $21 a unit on paper, although no unit was sold for $21.\n\n**Why there is a liability.** If the customer was billed $30 for every unit, it has paid, or owes, more than the seller will keep. The difference is not revenue. It is a refund liability until it is credited or paid back.\n\n**What it is confused with.** Some discounts apply only to units bought **after** the limit is passed. Those do not reach back. The first 400 units would stay at $30, although the seller may have to ask whether the cheaper later units give the customer a material right.",
+          "followups": [
+            "How would revenue differ if the discount were expected from the start?",
+            "What entry records the sale of the 200 units?",
+            "When does the refund liability go away?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-revenue-recognition.discount-reached-late.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Price the new units.** 200 × $27 = $5,400.\n2. **Find what was recorded for the old units.** 400 × $30 = $12,000.\n3. **Find what they are worth now.** 400 × $27 = $10,800. The correction is $1,200, or $3 for each unit.\n4. **Combine.** $5,400 - $1,200 = **$4,200** of revenue on this sale.\n5. **Check the total.** All 600 units at $27 bring in $16,200. $12,000 + $4,200 = $16,200.\n6. **Find the refund liability.** If all 600 units were billed at $30, the bills come to $18,000. $18,000 - $16,200 = $1,800, or $3 for each of the 600 units.\n\nWatch for two mistakes. One stops at $5,400, which leaves the first 400 units at a price the customer will not pay. The other takes $3 off only the new units' bills and reports a liability of $600. The discount covers all 600.",
+          "followups": [
+            "What if the first 400 units were sold last year?",
+            "What if the discount covered only the units above 400?",
+            "What if some of the units might be returned?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-revenue-recognition.discount-reached-late.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Discounts that reach back tie together sales made months apart, and a company that records each sale by its own invoice will miss the connection.\n\nSuppose Grizzly Inc. sells tires to a dealer at $100. If the dealer buys more than 10,000 in a year that runs to June 30, the price of every tire drops to $90. By December 31, the dealer has bought 9,000. The sales team knows that it will easily pass 10,000 in the spring. Nobody tells the accountants.\n\n- **Year 1** shows $900,000 of revenue, when Grizzly should expect to keep $810,000.\n- **Liabilities** leave out $90,000 that the dealer will get back.\n- **In the spring,** Grizzly records the first big order and finds that $90,000 of its revenue disappears into a correction.\n\nA buyer that values Grizzly on its Year 1 profit pays for $90,000 that belongs to the dealer. The fault is worse than bad luck. The facts were known inside the company at year-end, so the shortfall is an error in Year 1's statements and not a change in estimate.\n\nThe rule asks for an estimate from the first sale because the people who know what a customer is likely to order are usually not the people who keep the books.",
+          "followups": [
+            "How should a company estimate a customer's yearly volume?",
+            "What would an auditor ask the sales team?",
+            "How do volume rebates affect receivables?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.discount-reached-late.card-detail": 1,
+        "far-revenue-recognition.discount-reached-late.card-steps": 1,
+        "far-revenue-recognition.discount-reached-late.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.price-cut-after-signing",
+      "hash": "b69d5dcc51a1",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.price-cut-after-signing.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The same price cut can come off revenue today or over the months to come, and the reason for it decides.\n\n**A change in the original price.** Some prices are open from the first day, even when the contract shows one figure. The contract may promise a discount or a penalty. The seller may be known for giving way. Or its work may have been poor, so that it is making good on what it already delivered. In each case the seller expected, or should have expected, to keep less for the same goods. The cut is shared over everything the contract covers.\n\n**A modification.** Other cuts come from outside the deal. Market prices drop, or the customer loses part of its budget, and the two sides agree on new terms. Nothing about the goods already delivered has changed, so their revenue is left alone.\n\n**The condition in the second case.** Only distinct goods or services can be separated from what came before. If the seller is halfway through one building, the rest is not distinct, and even a modification leads to a cumulative catch-up.\n\n**What it is confused with.** Signing a new page does not make a cut a modification, and the lack of one does not make it part of the first deal. A cut for poor work may be written up as a formal amendment and still belong to the original price.\n\nA customer who cannot pay is a third case. That is a credit loss, not a price cut.",
+          "followups": [
+            "What makes a seller's price concessions a customary practice?",
+            "When is a modification a separate contract?",
+            "Which treatment hurts current revenue more?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-revenue-recognition.price-cut-after-signing.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. sells a gym 100 exercise bikes at $1,000 each. It has delivered 60 when it agrees to take $8,000 off the total.\n\n**The reason: a rival has started to sell the same bikes for less.** Neither side expected this, and Grizzly rarely gives cuts. It is a contract modification, and the 40 bikes left are distinct.\n\n1. Revenue already recognized, 60 × $1,000 = $60,000, stays.\n2. The 40 bikes were going to bring in $40,000. Now they bring in $32,000.\n3. Each remaining bike is $800 of revenue when it is delivered.\n\n**Change one fact.** The reason is now that 60 bikes arrived with loose pedals, and the $8,000 is to make up for that. The cut is about goods the gym already has, so it is a change in the original price for them. Revenue falls by $8,000 at once, to $52,000, and the last 40 bikes still bring in $1,000 each.\n\nGrizzly collects $92,000 either way. In the first version the cost of the cut shows up over the next deliveries, and in the second it shows up today.",
+          "followups": [
+            "What if the contract itself had promised the $8,000 discount?",
+            "What if Grizzly added 20 bikes instead of cutting the price?",
+            "What does Grizzly record if the gym has already paid?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-revenue-recognition.price-cut-after-signing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The two treatments put the same loss in different years, so a company has a reason to choose the one it likes better.\n\nSuppose Kodiak Corp. has delivered 90% of a $5,000,000 order when the customer complains about breakdowns. Kodiak agrees in December to take $400,000 off. If the cut is for poor quality, most or all of it reduces this year's revenue. If it is a new deal, all of it comes off the last 10%, which ships next year.\n\nKodiak's managers write the agreement as an \"amendment due to market conditions\".\n\n- **This year,** revenue is up to $400,000 too high.\n- **Next year,** the last $500,000 of goods brings in $100,000, and the shipment looks like a loss.\n- **Readers** do not learn that customers have quality problems, which is what they most need to know.\n\nAn auditor who reads only the amendment will agree with it. One who reads the customer's emails will find the breakdowns. That is why the test looks at the reason for the cut and the seller's habits, and not only at the document.\n\nThe mistake can also run the other way. If a cut that really followed a fall in the market is taken all at once, this year looks worse than it was.",
+          "followups": [
+            "What evidence shows the real reason for a cut?",
+            "How does a warranty differ from a price cut for faults?",
+            "Would the customer record the cut the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.price-cut-after-signing.card-detail": 1,
+        "far-revenue-recognition.price-cut-after-signing.card-example": 1,
+        "far-revenue-recognition.price-cut-after-signing.card-matters": 1
       }
     },
     {
@@ -1538,6 +1773,53 @@
       }
     },
     {
+      "question": "far-revenue-recognition.due-before-delivery",
+      "hash": "1bd0285e0cb6",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.due-before-delivery.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A signed contract is normally invisible on the balance sheet until somebody acts. A payment that comes due counts as an act, because it changes what each side owes.\n\n**Before the due date.** The seller has a right to be paid and an obligation to deliver, and the two are tied together. Neither can be used without the other, so there is nothing to record.\n\n**On the due date.** If the customer cannot get out of the contract, the seller may now demand the money, whether or not it has delivered. That is an unconditional right, which is what a receivable is. The seller also owes the goods for that money, so a contract liability of the same amount goes with it.\n\n**Why the right to cancel matters.** A customer who can walk away does not really owe the payment. The seller's right would depend on the customer's choice, so nothing is recorded until cash arrives.\n\n**Why the bill does not matter.** The seller decides when to send a bill. The contract decides when the payment is due.\n\n**Why there is no revenue.** Revenue needs the transfer of control. Here the goods have not moved.\n\n**What it is confused with.** After delivery, the due date stops mattering in this way. A seller that has delivered has a receivable as soon as only time is left, even if the payment is not due for 60 days. The due date creates a receivable only when it comes **before** the seller performs.",
+          "followups": [
+            "What happens to both balances when the customer pays?",
+            "What if only part of the payment is due?",
+            "Is a refundable deposit a contract liability?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-revenue-recognition.due-before-delivery.card-example.v1",
+          "preset": "card-example",
+          "text": "On November 1, Polar Co. agrees to deliver a snow machine in March for $80,000. The resort may not cancel. It must pay $30,000 by December 20 and the rest on delivery. By December 31, Polar has sent a bill for the whole $80,000, the resort has paid nothing, and the machine is still at the factory.\n\n1. **What is due?** $30,000, since December 20.\n2. **Can the resort cancel?** No. Polar has an unconditional right to the $30,000.\n3. **What does Polar record?** A receivable of $30,000 and a contract liability of $30,000.\n4. **What about the other $50,000?** It is not due until delivery, so nothing is recorded, although it has been billed.\n\n**Change one fact.** Suppose the resort may cancel without penalty until February. Then the $30,000 is not something it truly owes at year-end. Polar records nothing, and the balance sheet looks as if no contract had been signed. If the resort pays the $30,000 on January 5, Polar debits cash and credits a contract liability that day.",
+          "followups": [
+            "What entry does Polar make on delivery in March?",
+            "What if the resort pays the $30,000 on December 28?",
+            "What if canceling costs the resort a $10,000 fee?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-revenue-recognition.due-before-delivery.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Bills are easy to print. If a bill alone created a receivable, a company could make its balance sheet bigger in an afternoon.\n\nSuppose Panda Industries signs orders in December for machines that it will deliver in April. It bills its customers $900,000 on December 30, payable in March. Its accounting system turns each bill into a receivable and, on the other side, a contract liability.\n\n- **Total assets** are $900,000 too high, and so are liabilities.\n- **Receivables** look as if customers owed $900,000 for something they had received.\n- **The number of days** it takes to collect appears to jump, though no customer is late.\n\nPanda's bank lends up to 80% of receivables, so Panda can borrow $720,000 more. In January, a customer finds a cheaper supplier and drops its order before any money is due. The bank has lent against a claim that did not exist yet.\n\nThe other side of the rule matters too. If a payment that cannot be avoided is overdue at year-end and Panda leaves it out, readers do not see an amount that the company can demand, or the work it must do in return. Net income is the same in every version, since no revenue is involved. That is why the mistake can go unnoticed by anyone who checks only profit.",
+          "followups": [
+            "How would an auditor find bills sent too early?",
+            "Which ratios change when both sides are overstated?",
+            "Must the company disclose orders it has not recorded?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.due-before-delivery.card-detail": 1,
+        "far-revenue-recognition.due-before-delivery.card-example": 1,
+        "far-revenue-recognition.due-before-delivery.card-matters": 1
+      }
+    },
+    {
       "question": "far-revenue-recognition.long-term-contract-balances",
       "hash": "766d89643336",
       "answers": [
@@ -1583,6 +1865,241 @@
         "far-revenue-recognition.long-term-contract-balances.card-steps": 3,
         "far-revenue-recognition.long-term-contract-balances.card-matters": 3,
         "far-revenue-recognition.long-term-contract-balances.card-detail": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.contract-balance-carried-forward",
+      "hash": "be23370af511",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.contract-balance-carried-forward.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A contract's balance is a running comparison between work done and bills sent. Last year's closing balance is where this year starts.\n\n**What the opening $60,000 means.** At the start of the year, $60,000 of work had been done and not billed. The first $60,000 of this year's bills is for that.\n\n**What the year adds.** Revenue of $400,000 is new work, so $460,000 was waiting to be billed at some point in the year.\n\n**Why it flips to a liability.** The bills came to $500,000. They used up all $460,000, and the last $40,000 is for work the customer has not received yet. A contract asset cannot be negative. When bills pass the work, the balance changes its name and its side of the balance sheet.\n\n**Why collections are left out.** A bill that is due creates a receivable, and cash settles it. This year adds $500,000 - $450,000 = $50,000 to receivables. That is reported on its own line and never netted with the contract liability.\n\n**What it is confused with.** Comparing only this year's revenue and bills gives a $100,000 liability. That works in a contract's first year, when nothing is carried forward. After that, either start from the opening balance, as here, or compare revenue and bills **to date**. Both ways give the same answer.\n\nAll of this assumes that the bills are due. Amounts held back until the work is finished stay in the contract balance.",
+          "followups": [
+            "How does next year's revenue use up the $40,000?",
+            "What entry records the year's bills?",
+            "How does retainage change this computation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-revenue-recognition.contract-balance-carried-forward.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Start with the opening balance.** $60,000 of work done and not yet billed, a contract asset.\n2. **Add the year's revenue.** $60,000 + $400,000 = $460,000 of work that could be billed.\n3. **Subtract the year's bills.** $460,000 - $500,000 = -$40,000. The bills are ahead of the work.\n4. **Name the balance.** Bills ahead of the work are a **contract liability of $40,000**.\n5. **Put the cash where it belongs.** $500,000 billed less $450,000 collected adds $50,000 to accounts receivable.\n\nIf the bills had been $430,000, step 3 would give $30,000, and the balance would still be a contract asset.\n\nWatch for two mistakes. One uses collections in step 3: $460,000 - $450,000 = a $10,000 contract asset. The other forgets step 1: $400,000 - $500,000 = a $100,000 contract liability. Each leaves out something that was true about the contract: an amount already billed, or work already done.",
+          "followups": [
+            "What if the opening balance were a $60,000 contract liability?",
+            "What if a new cost estimate cut the year's revenue?",
+            "What is the balance when the contract is finished?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-revenue-recognition.contract-balance-carried-forward.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The sign of this balance tells a reader who is financing the project, and getting it wrong hides a cash problem.\n\nSuppose Kodiak Partners is building a school. By the end of last year, it had billed and collected $1,000,000 more than the work it had done, and it had already spent that cash on another project. This year, its bills equal its revenue. A clerk compares only this year's two figures, forgets the opening balance, and reports no contract balance at all.\n\n- **Liabilities** leave out $1,000,000 of work that Kodiak owes.\n- **The note on contract balances** says nothing about the customer's advance.\n- **Working capital** looks $1,000,000 better than it is.\n\nThe company that insures Kodiak's performance looks at those figures and agrees to back three more projects. In the spring, Kodiak has to do $1,000,000 of work for which no more cash will come. It cannot pay its subcontractors, and the school stops.\n\nBeing paid ahead of the work is not a bad sign in itself. Many contractors plan for it, since the customer's money pays for materials. But it is an obligation, and the people who lend to a contractor or insure its work watch the balance closely for that reason. A contract liability that grows while cash falls is one of the clearest warnings a builder's statements can give.",
+          "followups": [
+            "How would an auditor test this balance?",
+            "What does a growing contract asset warn about?",
+            "Why aren't balances on different contracts netted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.contract-balance-carried-forward.card-detail": 1,
+        "far-revenue-recognition.contract-balance-carried-forward.card-steps": 1,
+        "far-revenue-recognition.contract-balance-carried-forward.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.cost-increase-left-out",
+      "hash": "b7d857aaa471",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.cost-increase-left-out.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The expected total cost is used twice in cost-to-cost. If it is too low, both uses push the current year's profit up.\n\n**The percentage.** Costs to date are divided by the expected total. A smaller total makes the same spending look like more progress.\n\n**The contract's profit.** The expected total is subtracted from the price. A smaller total makes the job look more profitable. The current year gets too large a share of too large a profit.\n\n**Why later years pay for it.** When the work is finished, profit is the price less the costs actually paid. No estimate can change that. Whatever was recognized too early comes back as a low profit, or a loss, in the years that finish the job.\n\n**Why it is an error.** A change in estimate comes from new information. Here the company had the information and did not use it. The same is true of facts that it should have known. A material error in statements already issued is corrected by restating them, not by catching up in the current year.\n\n**What it is confused with.** An estimate can be wrong without being an error. If steel prices rise in March, last year's estimate was too low, but nobody could have known. That difference goes in the current year.\n\nThe question is always what was known, or could have been known, on the day the statements were prepared, and not how the job turned out.",
+          "followups": [
+            "How do I decide whether an error is material?",
+            "What if the increase would have shown a loss?",
+            "How is an error in an earlier year corrected?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-revenue-recognition.cost-increase-left-out.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Partners has a $2,000,000 contract to build a pier. By December 31, Year 1, it has spent $600,000. Its site manager has reported that total costs will be $1,600,000, but the accountant uses last summer's estimate of $1,200,000.\n\n1. **What Kodiak reports.** Progress is $600,000 ÷ $1,200,000 = 50%. Gross profit is 50% × $800,000 = $400,000.\n2. **What it should report.** Progress is $600,000 ÷ $1,600,000 = 37.5%. Gross profit is 37.5% × $400,000 = $150,000.\n3. **The overstatement.** $250,000 in Year 1.\n4. **The other side.** The pier is finished in Year 2 for $1,600,000, so total profit is $400,000. Year 1 already reported all of it, and Year 2 shows $0 for finishing most of the job.\n\n**Change one fact.** Suppose the site manager first learned of the higher costs in May of Year 2, from a storm in April. Year 1's $400,000 was then a sound estimate. Year 2 still shows $0, but as a change in estimate, and nothing is restated. The figures are the same, and the reason for them is not.",
+          "followups": [
+            "How would Kodiak restate Year 1?",
+            "What if the report had said $2,300,000?",
+            "Is Year 1's revenue also overstated by $250,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-revenue-recognition.cost-increase-left-out.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A contractor's profit rests on a number that only its own people can see, so readers depend on their honesty about it.\n\nSuppose Grizzly Inc. is two years into a stadium. In November, its engineers tell the managers that costs will be $30 million higher. Bonuses depend on the year's profit. The managers ask for \"more analysis\" and keep the old estimate in the statements.\n\n- **This year** shows a healthy profit on work that has turned bad.\n- **Next year** shows a large loss, explained as \"new\" cost pressure.\n- **The timing** hides a decision. Managers were paid for a profit that they knew was not there.\n\nInvestors who bought shares in between paid for the old estimate. When the emails come out, the earlier statements have to be restated. The company then has to explain not only a weak contract but also why anyone should believe its other estimates.\n\nThe loss on the stadium was the same all along. What the delay cost was trust, which affects every contract the company has.\n\nThis is also why an auditor looks at estimates after the fact. One job that ends above its estimate proves little. Ten jobs that all end above their estimates, by amounts that somebody inside had already written down, point to a habit.",
+          "followups": [
+            "What would an auditor review to test cost estimates?",
+            "What does a restatement involve?",
+            "Which controls keep cost estimates up to date?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.cost-increase-left-out.card-detail": 1,
+        "far-revenue-recognition.cost-increase-left-out.card-example": 1,
+        "far-revenue-recognition.cost-increase-left-out.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.years-after-a-contract-loss",
+      "hash": "1f705ad5f3f6",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.years-after-a-contract-loss.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Recording an expected loss brings the future into the present. Once that is done, the future has nothing left to report, unless it turns out differently.\n\n**What was recorded.** In the year the loss was first expected, the company took back any profit from earlier years and recognized the whole loss, including the part for work not yet done. Results to date then equal the contract's final result.\n\n**What later years look like.** The company still works, spends, and recognizes revenue. Its costs are higher than its revenue, as expected. The liability set up for the remaining loss covers the difference, so gross profit is zero.\n\n**If the estimate changes again.** A larger loss adds the increase at once. A smaller loss gives some of it back as profit. If the contract becomes profitable, the rest of the loss is reversed, and a share of the profit is recognized by progress.\n\n**Why losses are treated this way.** A profit is recognized as it is earned. A loss on a contract that the company must finish is already certain enough to matter to anyone reading the statements.\n\n**What it is confused with.** A contract that becomes less profitable, but still makes money, has no such provision. Its earlier profit is trimmed by a cumulative catch-up, and it goes on showing profit in later years.\n\nThe rule applies to construction-type and production-type contracts, whether revenue is recognized over time or at a point in time.",
+          "followups": [
+            "What entry sets up the liability for the remaining loss?",
+            "Where is that liability shown on the balance sheet?",
+            "How is the loss computed when Year 1 showed a profit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-revenue-recognition.years-after-a-contract-loss.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. is building a ferry terminal for $6,000,000. In Year 1, it recognized $300,000 of gross profit. At the end of Year 2, the work is 60% complete, and Grizzly expects total costs of $6,500,000.\n\n1. **Expected loss.** $6,000,000 - $6,500,000 = a $500,000 loss.\n2. **Year 2.** It takes back $300,000 and records $500,000: an $800,000 loss.\n3. **Year 3.** The terminal is finished, and total costs are $6,500,000. Revenue is the last 40%, or $2,400,000. Costs are 40% of $6,500,000, or $2,600,000. The $200,000 difference was already recorded in Year 2, so gross profit is $0.\n\n**Change one fact.** Suppose total costs come in at $6,700,000. The contract loses $700,000, not $500,000. Year 3 reports the extra $200,000 as a loss. Had costs come in at $6,400,000, the contract would have lost only $400,000, and Year 3 would report a $100,000 gross profit. That is not a sign that the work paid. It gives back part of a loss that turned out to be too large.",
+          "followups": [
+            "What if Grizzly expected the loss before starting work?",
+            "How much revenue was recognized by the end of Year 2?",
+            "What if the customer agreed to raise the price?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-revenue-recognition.years-after-a-contract-loss.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The rule makes a company deliver its bad news in one piece, and that gives the later years a clear meaning.\n\nSuppose Kodiak Partners expects to lose $4,000,000 on a hospital that it will finish over the next two years. It decides to recognize the loss as the work is done: $1,000,000 now, and $1,500,000 in each of the next two years.\n\n- **This year** looks $3,000,000 better than it should.\n- **A supplier** sees a small loss and gives Kodiak long credit.\n- **In each later year,** Kodiak explains the loss as if it were new, and investors have to guess how much more is coming.\n\nIf the full $4,000,000 is recorded now, the supplier can decide with the facts in hand. The next two years show zero on the hospital. A loss that appears in one of them really is news: the estimate got worse.\n\nReaders should know how to look at the zeros, too. A year with $20,000,000 of revenue and no gross profit on it is easy to mistake for a year of poor work. It may be work that went exactly as planned, on a contract whose loss was reported earlier. The notes help to explain it, and so does a comparison of the contract's results from its beginning, not only for the year.",
+          "followups": [
+            "How would an auditor test the expected loss?",
+            "What do the notes say about large contract losses?",
+            "Does the loss affect cash when it is recorded?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.years-after-a-contract-loss.card-detail": 1,
+        "far-revenue-recognition.years-after-a-contract-loss.card-example": 1,
+        "far-revenue-recognition.years-after-a-contract-loss.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.retainage-classification",
+      "hash": "cfaeca0fe15c",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.retainage-classification.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Retainage is money that a customer keeps back from each bill, often 5% or 10%, until it is satisfied with the finished work. The name says nothing about where it goes on the balance sheet. The condition for paying it does.\n\n**Only time left.** Suppose the owner has accepted the building and the contract gives it 60 more days to pay. Nothing the contractor or anyone else does can change the outcome. The right is unconditional, so it is a receivable.\n\n**Something else left.** The contractor may still have to finish, to repair faults, or to pass an inspection. The right depends on that event, however likely it is. The retainage then belongs with the contract's other unbilled or unearned amounts, in one net contract asset or contract liability.\n\n**Why billing does not matter.** Contractors usually bill the full amount and show the part held back. The bill records what was agreed. It does not make the money due.\n\n**When it moves.** On the day the last condition is met, the retainage leaves the contract balance and becomes a receivable. The contractor discloses such receivables, and any part that it expects to collect after more than one year.\n\n**What it is confused with.** An ordinary bill that the customer has not paid is a receivable, since it is due. A 90% payment is due now, while the 10% held back is not, even though both are on the same page.",
+          "followups": [
+            "Does the customer record retainage as a liability?",
+            "How is retainage netted with bills ahead of the work?",
+            "Is conditional retainage tested for credit losses?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-revenue-recognition.retainage-classification.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Co. renovates a theater and has billed $800,000. The owner has paid 95% of each bill and holds back 5%, $40,000, until the city approves the fire exits. All of the billed work is done, and nothing else is unbilled.\n\n1. **What does the $40,000 wait for?** The city's approval.\n2. **Is that only time?** No. The city could refuse.\n3. **Where does it go?** It is a **contract asset** of $40,000.\n\nIn February, the city approves the exits, and the contract gives the owner 30 days to pay. Only time is left, so Polar moves the amount:\n\n```journal\nFebruary\nDr. Accounts receivable[a] 40,000\nCr. Contract asset[a] 40,000\n```\n\n**Change one fact.** Suppose the approval came on December 20, before Polar's year-end. At December 31, the owner has 19 days left to pay, and nothing else can stand in the way. The $40,000 is then a **receivable** in the year-end balance sheet. Revenue is $800,000 in both versions. Only the line that holds the last $40,000 is different.",
+          "followups": [
+            "What if the owner found faults after the approval?",
+            "What if Polar had billed ahead of its work?",
+            "What if the 5% were due two years after approval?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-revenue-recognition.retainage-classification.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Retainage builds up slowly, and by the end of a large project it can be most of the contractor's profit. Readers need to know whether that money is owed yet.\n\nSuppose Grizzly Inc. has $3,000,000 of retainage on five buildings. None of them has passed its final inspection. It includes the whole amount in accounts receivable.\n\n- **Its lender** counts $3,000,000 as money that customers must pay soon, and extends a loan against it.\n- **Its own managers** plan to pay suppliers with it in the spring.\n- **Two buildings** fail inspection, and $1,200,000 is held for another year while Grizzly makes repairs.\n\nNothing was wrong with total assets. The mistake was to describe a hope as a debt. With the right name, contract asset, the lender would have asked what the money was waiting for.\n\nThe opposite mistake costs something too. If a building was accepted in October and the money is due in January, leaving it in the contract balance hides cash that is about to arrive, and the owner's delay in paying would not show up as an overdue receivable.\n\nThe split also points an auditor to different evidence. For a receivable, the customer's acceptance and the due date matter. For a contract asset, the question is what is left to do and what might go wrong.",
+          "followups": [
+            "What evidence shows that the owner accepted the work?",
+            "How does retainage affect a contractor's cash flow?",
+            "How is retainage that takes over a year presented?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.retainage-classification.card-detail": 1,
+        "far-revenue-recognition.retainage-classification.card-example": 1,
+        "far-revenue-recognition.retainage-classification.card-matters": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.retainage-net-balance",
+      "hash": "4d7fd458a557",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.retainage-net-balance.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two things are going on in this contract, and they pull in opposite directions.\n\n**The retainage.** The customer keeps $50,000, 10% of the $500,000 billed, until the final inspection. The inspection is more than a matter of time, so this is not a receivable. By itself, it would be an asset that depends on a condition.\n\n**The bills ahead of the work.** The contractor has billed $500,000 for $480,000 of work. By itself, the extra $20,000 would be a contract liability.\n\n**Why they are combined.** A contract gives a company one net position with its customer. Showing $50,000 as an asset and $20,000 as a liability would make both sides of the balance sheet too large for a single agreement.\n\n**Why the shortcut works.** Compare the work done with what the customer has paid or must pay now. That is $480,000 against $450,000. The work is ahead, so it is a contract asset.\n\n**What it is confused with.** On a contract without retainage, revenue is compared with **all** bills. Here that would give a $20,000 contract liability, on the wrong side of the balance sheet. The habit works only when everything billed is due.\n\nTwo limits are worth knowing. Netting never reaches across contracts. And the 90% that is due but not yet paid is a receivable, which stays out of the net balance.",
+          "followups": [
+            "How may the retainage be disclosed?",
+            "What happens after the final inspection?",
+            "What if the customer has not paid the 90%?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-revenue-recognition.retainage-net-balance.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Find the retainage.** 10% × $500,000 = $50,000. It waits for a final inspection, so it is conditional and is not a receivable.\n2. **Find what is due without conditions.** 90% × $500,000 = $450,000.\n3. **Compare the work with it.** $480,000 - $450,000 = $30,000. The work is ahead, so this is a **contract asset of $30,000**.\n4. **Check it from the parts.** Bills ahead of the work: $500,000 - $480,000 = $20,000. Retainage less that amount: $50,000 - $20,000 = $30,000.\n\nThe $450,000 is a receivable until the customer pays it. It does not change the $30,000.\n\nIf revenue to date were only $430,000, step 3 would give -$20,000, a contract liability, even with $50,000 held back.\n\nWatch for two mistakes. One compares revenue with all the bills and reports a $20,000 contract liability. The other reports the $50,000 of retainage alone and forgets that $20,000 of it is for work not yet done.",
+          "followups": [
+            "What if the customer held back 5% instead?",
+            "What if the inspection is passed and 30 days remain?",
+            "What if the contractor had two such contracts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-revenue-recognition.retainage-net-balance.card-matters.v1",
+          "preset": "card-matters",
+          "text": "One net figure for each contract tells readers how far the work is ahead of the money. Figures for the parts can hide it.\n\nSuppose Bear Co. builds ten schools. On each one, it has billed $300,000 ahead of the work, and the customer holds back $400,000 until the school opens. Bear reports $4,000,000 of retainage among its receivables and $3,000,000 of contract liabilities.\n\n- **Assets** are $3,000,000 too high, and so are liabilities. The true position is ten contract assets of $100,000, or $1,000,000.\n- **Receivables** include $4,000,000 that no customer has to pay yet.\n- **A bank** that lends against receivables offers Bear much more than it should.\n\nWhen three schools open late, the retainage does not arrive. Bear has already used the loan. The bank then finds that the money it relied on was never due.\n\nA reader could also be misled in the other direction. Someone who saw $3,000,000 of contract liabilities might think that Bear's customers were financing the work. In fact, Bear is slightly ahead of them on every school.\n\nThe amount held back is still worth knowing, so Bear can give it in parentheses or in a note. The balance shows where each contract stands, and the note shows how much of it depends on finishing.",
+          "followups": [
+            "How does this differ from netting two contracts?",
+            "What evidence would an auditor want for the retainage?",
+            "Does the netting change revenue or profit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.retainage-net-balance.card-detail": 1,
+        "far-revenue-recognition.retainage-net-balance.card-steps": 1,
+        "far-revenue-recognition.retainage-net-balance.card-matters": 1
       }
     },
     {
@@ -2399,6 +2916,53 @@
         "far-revenue-recognition.upfront-fee.card-example": 2,
         "far-revenue-recognition.upfront-fee.card-matters": 2,
         "far-revenue-recognition.upfront-fee.card-detail": 1
+      }
+    },
+    {
+      "question": "far-revenue-recognition.credit-losses-on-contract-balances",
+      "hash": "9e654d5ef91c",
+      "answers": [
+        {
+          "id": "far-revenue-recognition.credit-losses-on-contract-balances.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Expected credit losses are about one risk: that someone who owes the company money will not be able to pay it. So the test follows the direction of the debt.\n\n**Receivables.** The customer owes the money, and only time has to pass. The company estimates how much it will not collect, from the day it records the receivable.\n\n**Contract assets.** The company has done work and will be entitled to payment when a condition is met. The customer could be in trouble by then. That risk exists now, so the allowance does too, even though no bill can be sent yet.\n\n**Contract liabilities.** The customer has paid, or had to pay, before the company performed. The company owes goods or services. There is no amount to collect, so there is nothing to lose on credit.\n\n**The other risk of a contract asset.** The company may fail to meet the condition itself. That is a risk of its own performance. It affects how much revenue it can recognize, and it is not part of the credit loss allowance.\n\n**What it is confused with.** A price cut that the company expects to give is not a credit loss. It lowers the transaction price, and so revenue. Only the customer's **inability to pay** leads to credit loss expense.\n\nThe company discloses the credit losses on its contracts with customers separately from those on its other assets.",
+          "followups": [
+            "How is the allowance for a contract asset estimated?",
+            "What entry records it?",
+            "What happens to it when the contract asset is billed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-revenue-recognition.credit-losses-on-contract-balances.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Partners has two customers at December 31.\n\n- **A hotel** owes $200,000 on bills already due. Kodiak has also done $300,000 of work that it may bill after an inspection in March.\n- **A museum** has paid $100,000 for work that starts in January.\n\n1. **The $200,000.** It is a receivable, so it is tested. If Kodiak expects to lose 3%, the allowance is $6,000.\n2. **The $300,000.** It is a contract asset, so it is tested too. It will be collected later, and Kodiak expects to lose 4%: $12,000.\n3. **The $100,000.** It is a contract liability. Kodiak owes the work, so there is no allowance.\n\nThe total allowance is $18,000.\n\n**Change one fact.** The hotel files for bankruptcy protection before year-end, and Kodiak expects to collect only half of what it is owed. The allowance rises to $100,000 on the receivable and $150,000 on the contract asset. Revenue stays the same, because the price did not change. The museum's $100,000 is untouched, and it does not reduce the hotel's allowance.",
+          "followups": [
+            "What if the bankruptcy happened after year-end?",
+            "What if Kodiak agreed to accept less from the hotel?",
+            "Why might contract assets have a higher loss rate?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-revenue-recognition.credit-losses-on-contract-balances.card-matters.v1",
+          "preset": "card-matters",
+          "text": "On long projects, most of what a customer will pay may sit in contract assets for months. An allowance that covers only receivables can miss the larger part of the risk.\n\nSuppose Grizzly Inc. is building a resort for a single developer. It has $500,000 of receivables and $6,000,000 of contract assets. In the fall, the developer's other projects run out of money. Grizzly raises its allowance on the receivables to $250,000 and leaves the contract assets alone, because \"nothing has been billed\".\n\n- **Net income** is overstated by $3,000,000, if half of the contract assets will also be lost.\n- **The balance sheet** shows $6,000,000 of assets that depend on a developer in trouble.\n- **Investors** read that the problem has been \"fully reserved\".\n\nIn the spring, the developer closes, and Grizzly records the $3,000,000 loss. The facts behind it were known before the statements were prepared.\n\nReasoning from the bill is the root of the mistake. A bill shows when money becomes due. It says nothing about whether the customer will have it. A customer that cannot pay $500,000 today is unlikely to find $6,000,000 in June.\n\nLeaving contract liabilities out matters less for size than for clear thinking. If a company set aside an allowance against work that it owes, it would record a loss that cannot happen.",
+          "followups": [
+            "How would an auditor test the allowance on contract assets?",
+            "Can Grizzly stop work when the developer cannot pay?",
+            "What must be disclosed about a single large customer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-revenue-recognition.credit-losses-on-contract-balances.card-detail": 1,
+        "far-revenue-recognition.credit-losses-on-contract-balances.card-example": 1,
+        "far-revenue-recognition.credit-losses-on-contract-balances.card-matters": 1
       }
     }
   ]
