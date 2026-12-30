@@ -58,20 +58,20 @@ Facebook had a large one in 2019. It recorded \$5.0 billion of expense for its s
 | Permanent Difference | Book Treatment | Tax Treatment | M-1 Adjustment |
 |---|---|---|---|
 | **Tax-exempt interest** (municipal bonds) | Income | Excluded | Subtract |
-| **Life insurance premiums** when the corporation is the beneficiary | Expense | Not deductible (§264) | Add back |
-| **Life insurance proceeds** | Income | Excluded (§101) | Subtract |
-| **Business meals** | 100% expense | Generally 50% deductible (§274) | Add back the nondeductible 50% |
+| **Life insurance premiums** when the corporation is the beneficiary | Expense | Not deductible | Add back |
+| **Life insurance proceeds** | Income | Excluded | Subtract |
+| **Business meals** | 100% expense | Generally 50% deductible | Add back the nondeductible 50% |
 | **Entertainment** | Expense | Not deductible | Add back |
 | **Employer-provided meals** at an on-site eating facility or for the employer's convenience, from 2026 | Expense | Not deductible, with limited exceptions | Add back |
-| **Fines and penalties** paid to a government | Expense | Not deductible (§162(f)) | Add back |
-| **Political contributions and lobbying** | Expense | Not deductible (§162(e)) | Add back |
-| **Interest on debt used to buy or carry tax-exempt bonds** | Expense | Not deductible (§265) | Add back |
-| **Public company pay over \$1 million** to a covered employee | Expense | Not deductible (§162(m)) | Add back the excess |
-| **Federal income tax expense** | Expense | Not deductible (§275) | Add back |
+| **Fines and penalties** paid to a government | Expense | Not deductible | Add back |
+| **Political contributions and lobbying** | Expense | Not deductible | Add back |
+| **Interest on debt used to buy or carry tax-exempt bonds** | Expense | Not deductible | Add back |
+| **Public company pay over \$1 million** to a covered employee | Expense | Not deductible | Add back the excess |
+| **Federal income tax expense** | Expense | Not deductible | Add back |
 
-Under §162(m), a **covered employee** is the chief executive officer, the chief financial officer, one of the three other highest-paid officers, or anyone who was a covered employee in any year after 2016. For tax years beginning after 2026, the year's next five highest-paid employees are covered too (see [C Corporation](./c-corporation.md#compensation)).
+Under the \$1 million executive pay limit, a **covered employee** is the chief executive officer, the chief financial officer, one of the three other highest-paid officers, or anyone who was a covered employee in any year after 2016. For tax years beginning after 2026, the year's next five highest-paid employees are covered too (see [C Corporation](./c-corporation.md#compensation)).
 
-Life insurance proceeds on an **employee** are excluded in full only if the employee was told about the policy and consented in writing before it was issued (§101(j)). Without that notice and consent, the corporation excludes only the premiums it paid, and the rest of the proceeds is generally taxable.
+Life insurance proceeds on an **employee** are excluded in full only if the employee was told about the policy and consented in writing before it was issued. Without that notice and consent, the corporation excludes only the premiums it paid, and the rest of the proceeds is generally taxable.
 
 Four rows of the table are easier to remember as two pairs. The interest that a city bond pays is not taxed, so the interest on a loan that paid for the bond is not deducted. Life insurance that pays the corporation follows the same logic: the proceeds are normally not taxed, so the premiums are not deducted.
 
@@ -99,15 +99,15 @@ The **dividends-received deduction** is also a permanent difference. Because it 
 Bear Co., a calendar-year C corporation, is preparing its 2026 Schedule M-1, which starts with net income per books. Which of the following is a permanent difference that Bear adds to net income per books?
 
 - [o] Interest on a loan used to buy tax-exempt municipal bonds
-  > Section 265 disallows interest on debt incurred to buy or carry tax-exempt bonds. The books deduct it and the return never will, so it is a permanent difference added back on Schedule M-1.
+  > Tax law disallows interest on debt incurred to buy or carry tax-exempt bonds. The books deduct it and the return never will, so it is a permanent difference added back on Schedule M-1.
 - Accrued warranty expense in excess of warranty claims paid
   > This is added back, but it is a temporary difference: the accrued amount becomes deductible when the claims are paid, so it reverses in a later year.
 - Life insurance proceeds received on the death of an officer
-  > The proceeds are a permanent difference, but they work in the other direction. They are income on the books and excluded from taxable income (§101), so Bear subtracts them.
+  > The proceeds are a permanent difference, but they work in the other direction. They are income on the books and excluded from taxable income, so Bear subtracts them.
 - State income tax expense accrued and paid during the year
   > State income tax accrued and paid in the same year is deductible for federal purposes that year, just as the books expense it, so it creates no book-tax difference. Only federal income tax is added back.
 
-A permanent difference is an item the books count and the return never will, or the reverse. Interest on debt that carries tax-exempt bonds is expensed on the books but disallowed by §265, so Bear adds it back, and it never reverses. Warranty accruals are added back too, but they reverse when claims are paid. Life insurance proceeds are permanent but are subtracted. State income tax is deductible and creates no difference.
+A permanent difference is an item the books count and the return never will, or the reverse. Interest on debt that carries tax-exempt bonds is expensed on the books but disallowed for tax purposes, so Bear adds it back, and it never reverses. Warranty accruals are added back too, but they reverse when claims are paid. Life insurance proceeds are permanent but are subtracted. State income tax is deductible and creates no difference.
 
 </MultipleChoice>
 
@@ -134,7 +134,7 @@ What is the total of the permanent differences that Panda adds to net income per
 - \$870,000
   > This adds back all \$30,000 of the meals. Meals with customers remain 50% deductible; only entertainment is wholly nondeductible.
 
-A publicly held corporation may deduct no more than \$1 million a year of pay to each covered employee, and since 2018 the limit covers bonuses and commissions of every kind, so \$800,000 of the chief executive officer's pay is added back. The chief financial officer is a covered employee too, but \$900,000 is under the limit. Premiums on a policy that names the corporation as beneficiary (§264), fines paid to a government (§162(f)), and half of business meals (§274) are also never deductible. The total is \$800,000 + \$15,000 + \$25,000 + \$15,000 = \$855,000. None of these reverses, so none creates deferred tax.
+A publicly held corporation may deduct no more than \$1 million a year of pay to each covered employee, and since 2018 the limit covers bonuses and commissions of every kind, so \$800,000 of the chief executive officer's pay is added back. The chief financial officer is a covered employee too, but \$900,000 is under the limit. Premiums on a policy that names the corporation as beneficiary, fines paid to a government, and half of business meals are also never deductible. The total is \$800,000 + \$15,000 + \$25,000 + \$15,000 = \$855,000. None of these reverses, so none creates deferred tax.
 
 </MultipleChoice>
 
@@ -232,11 +232,11 @@ columns h=330 $
 
 <Picture name="otto" />
 
-Otto's options have a fair value of 4,000 × \$6 = \$24,000, so Kodiak adds back \$8,000 a year. It gets no deduction in 2029, although his spread is \$48,000, as long as he keeps the shares until both of two dates have passed: **two years after the grant** and **one year after the exercise** (§422(a)). The first passed in January 2028, so the second, in January 2030, is the one that matters. If Otto sells before then, Kodiak deducts the ordinary income that he reports, in the year of the sale (§421(b)).
+Otto's options have a fair value of 4,000 × \$6 = \$24,000, so Kodiak adds back \$8,000 a year. It gets no deduction in 2029, although his spread is \$48,000, as long as he keeps the shares until both of two dates have passed: **two years after the grant** and **one year after the exercise**. The first passed in January 2028, so the second, in January 2030, is the one that matters. If Otto sells before then, Kodiak deducts the ordinary income that he reports, in the year of the sale.
 
 <RealExample logos="tesla" title="Options that outgrew their value on the books">
 
-Tesla shows how far apart the grant and the exercise can be. In 2012, it gave its chief executive a ten-part option award, which its [proxy statement](https://ir.tesla.com/_flysystem/s3/sec/000119312513158904/d506419ddef14a.html) valued at \$78.1 million on the grant date. In 2021, the chief executive exercised most of the options, when the shares were worth \$23.5 billion more than the price paid for them ([Form 10-K/A for 2021](https://ir.tesla.com/_flysystem/s3/sec/000156459022016871/tsla-10ka_20211231-gen.pdf)). That is more than 300 times as much. Tesla's filings do not say how much of it was deducted. A public company could not count on deducting a gain like that on options it grants today. It can deduct no more than \$1 million a year of a covered employee's pay (§162(m)), and for tax years after 2017, gains on options no longer escape that limit as performance-based pay.
+Tesla shows how far apart the grant and the exercise can be. In 2012, it gave its chief executive a ten-part option award, which its [proxy statement](https://ir.tesla.com/_flysystem/s3/sec/000119312513158904/d506419ddef14a.html) valued at \$78.1 million on the grant date. In 2021, the chief executive exercised most of the options, when the shares were worth \$23.5 billion more than the price paid for them ([Form 10-K/A for 2021](https://ir.tesla.com/_flysystem/s3/sec/000156459022016871/tsla-10ka_20211231-gen.pdf)). That is more than 300 times as much. Tesla's filings do not say how much of it was deducted. A public company could not count on deducting a gain like that on options it grants today. It can deduct no more than \$1 million a year of a covered employee's pay, and for tax years after 2017, gains on options no longer escape that limit as performance-based pay.
 
 </RealExample>
 
@@ -301,10 +301,10 @@ fork
 | **Warranty expense** | Accrued when products are sold | Deducted when costs are **paid** | **Higher** than book when accruals exceed payments |
 | **Advance payments for goods or services** | Deferred and recognized as earned | Taxed when received, or deferred one year at most if the taxpayer elects | **Higher** than book in the year received |
 | **Rent received in advance** | Recognized over the lease term | Taxable when received | **Higher** than book in the year received |
-| **Installment sales** | Full gain at the time of sale | Gain recognized as payments are received (§453) | **Lower** than book in the year of sale |
+| **Installment sales** | Full gain at the time of sale | Gain recognized as payments are received | **Lower** than book in the year of sale |
 | **Organizational and start-up costs** | Expensed when incurred | \$5,000 deducted, the rest amortized over 180 months | **Higher** than book in the first year |
-| **Foreign research and experimental costs** | Expensed when incurred | Amortized over 15 years (§174) | **Higher** than book in the early years |
-| **Business interest over the §163(j) limit** | Expense | Disallowed now, carried forward indefinitely | **Higher** than book in the year disallowed |
+| **Foreign research and experimental costs** | Expensed when incurred | Amortized over 15 years | **Higher** than book in the early years |
+| **Business interest over the Section 163(j) limit** | Expense | Disallowed now, carried forward indefinitely | **Higher** than book in the year disallowed |
 | **Net capital loss** | Reduces book income | Not deductible this year; carried back 3 years and forward 5 | **Higher** than book in the loss year |
 | **Charitable contributions over the 10% limit** | Expense | Carried forward 5 years | **Higher** than book in the year given |
 | **NOL carryforward** | No book deduction | Deducted in later years, up to 80% of taxable income | **Lower** than book in the carryforward year |
@@ -313,7 +313,7 @@ Starting in 2026, a corporation may deduct charitable contributions only to the 
 
 <Picture name="lab" />
 
-**Domestic** research and experimental costs no longer create a difference for most corporations. For tax years beginning after 2024, §174A lets a corporation deduct them when paid or incurred, as the books expense them. From 2022 through 2024 they had to be capitalized and amortized over 5 years, so a corporation still deducting that older balance has a reversing temporary difference.
+**Domestic** research and experimental costs no longer create a difference for most corporations. For tax years beginning after 2024, OBBBA lets a corporation deduct them when paid or incurred, as the books expense them. From 2022 through 2024 they had to be capitalized and amortized over 5 years, so a corporation still deducting that older balance has a reversing temporary difference.
 
 > **Example:** In 2026, Panda Industries buys equipment for \$100,000 and claims 100% bonus depreciation. For the books, it depreciates the equipment straight-line over 10 years, or \$10,000 a year (assume a full year). Tax depreciation of \$100,000 exceeds book depreciation by \$90,000, so taxable income is \$90,000 lower than book income this year. That temporary difference creates a **deferred tax liability**, which reverses over the next 9 years as Panda records \$10,000 of book depreciation each year with no tax depreciation left to claim.
 
@@ -344,7 +344,7 @@ For a company that keeps buying equipment, the deferred tax can grow large. At t
 
 </RealExample>
 
-**Advance payments** for goods and services have their own timing rule (§451(c)). An accrual-method corporation either includes the whole payment in income when it is received or, under the **deferral method**, includes in the year of receipt the part its financial statements recognize that year and **all** the rest in the next tax year, even if the books spread it over a longer period. Advance rent never qualifies for the deferral; it is taxed when received.
+**Advance payments** for goods and services have their own timing rule. An accrual-method corporation either includes the whole payment in income when it is received or, under the **deferral method**, includes in the year of receipt the part its financial statements recognize that year and **all** the rest in the next tax year, even if the books spread it over a longer period. Advance rent never qualifies for the deferral; it is taxed when received.
 
 For example, in December 2027, Polar Co. receives \$30,000 for services that it will perform evenly over 2028, 2029, and 2030. Its books count \$10,000 a year. Its return counts all \$30,000 in 2027, or, under the deferral method, all \$30,000 in 2028.
 
@@ -375,7 +375,7 @@ On October 1, 2026, Bear Co., an accrual-method, calendar-year C corporation, re
 - \$24,000; \$0
   > This is the full inclusion method, which Bear did not choose, and the rule for advance rent. Under the deferral method, Bear includes only the amount recognized in its financial statements in the year of receipt.
 
-Under the deferral method of §451(c), the year-of-receipt inclusion is the amount recognized in the financial statements for that year, \$24,000 × 3/24 = \$3,000, and the entire remaining \$21,000 is included in the next tax year, although the books will recognize \$12,000 in 2027 and \$9,000 in 2028. The difference is temporary: taxable income exceeds book income by \$9,000 in 2027, which reverses in 2028, so Bear records a deferred tax asset at the end of 2027.
+Under the deferral method for advance payments, the year-of-receipt inclusion is the amount recognized in the financial statements for that year, \$24,000 × 3/24 = \$3,000, and the entire remaining \$21,000 is included in the next tax year, although the books will recognize \$12,000 in 2027 and \$9,000 in 2028. The difference is temporary: taxable income exceeds book income by \$9,000 in 2027, which reverses in 2028, so Bear records a deferred tax asset at the end of 2027.
 
 </MultipleChoice>
 
@@ -596,7 +596,7 @@ An impairment loss on goodwill reduces book income, but the return recovers good
 
 <Picture name="basket-maker" />
 
-The 15 years belong to a purchase of **assets**. When a corporation buys another company's **stock** instead, what it has paid for, in the tax law's eyes, is shares, and Section 197 gives no amortization for the cost of shares (Treas. Reg. §1.197-2(c)(1)). Its consolidated balance sheet still shows goodwill, because the books look through the shares to the business. So that goodwill is on the books and never on the return, and an impairment loss is a **permanent** difference, added back with nothing to reverse it. Example 7 in the IRS's [instructions for Schedule M-3](https://www.irs.gov/pub/irs-pdf/i1120sm3.pdf) reports an impairment charge the same way when the goodwill cannot be amortized for tax. (An election under Section 338 is an exception: it treats a qualifying purchase of stock as a purchase of the assets.)
+The 15 years belong to a purchase of **assets**. When a corporation buys another company's **stock** instead, what it has paid for, in the tax law's eyes, is shares, and Section 197 gives no amortization for the cost of shares. Its consolidated balance sheet still shows goodwill, because the books look through the shares to the business. So that goodwill is on the books and never on the return, and an impairment loss is a **permanent** difference, added back with nothing to reverse it. Example 7 in the IRS's [instructions for Schedule M-3](https://www.irs.gov/pub/irs-pdf/i1120sm3.pdf) reports an impairment charge the same way when the goodwill cannot be amortized for tax. (A special tax election is an exception: it treats a qualifying purchase of stock as a purchase of the target's assets.)
 
 Suppose that Kodiak Inc. buys a basket maker on October 1, 2026, and that \$180,000 of the price is goodwill. Its books do not amortize goodwill, and they record a \$50,000 impairment loss in 2028.
 
@@ -856,6 +856,19 @@ Column (a) holds the \$48,000 of book expense. The tax deduction for business me
 
 </MultipleChoice>
 
+### Schedule M-2: Reconciling Retained Earnings {/* #schedule-m-2 */}
+
+While **Schedule M-1** and **Schedule M-3** bridge book income to **taxable income**, **Schedule M-2 (Analysis of Unappropriated Retained Earnings per Books)** bridges the corporation's **book retained earnings** from the start of the year to the end of the year:
+
+$$\text{Ending Retained Earnings} = \text{Beginning Retained Earnings} + \text{Net Income per Books} + \text{Other Increases} - \text{Distributions} - \text{Other Decreases}$$
+
+- **Net income (loss) per books** is the same financial-statement figure that starts Schedule M-1, **not** taxable income.
+- **Other increases** include items credited directly to unappropriated retained earnings, such as prior-period adjustments or released appropriations.
+- **Distributions** subtract cash dividends, stock dividends, and property distributions declared out of retained earnings.
+- **Other decreases** capture appropriations of retained earnings or other direct charges to unappropriated retained earnings.
+
+> **Example:** Bear Co. begins 2026 with \$600,000 of unappropriated retained earnings, reports \$180,000 of net income per books (its taxable income is \$210,000), pays \$50,000 in cash dividends, and appropriates \$30,000 for plant expansion. On Schedule M-2, ending unappropriated retained earnings is \$600,000 + \$180,000 - \$50,000 - \$30,000 = **\$700,000**. Taxable income plays no part in Schedule M-2.
+
 ---
 
 ## Reviewing a Trial Balance for Book-Tax Differences {/* #reviewing-a-trial-balance-for-book-tax-differences */}
@@ -868,7 +881,7 @@ When you review an adjusted trial balance, certain accounts should prompt you to
 | Bad debt expense and allowance for doubtful accounts | Book expense versus actual write-offs | Temporary |
 | Warranty expense and warranty liability | Accruals versus payments | Temporary |
 | Deferred revenue | Whether advance payments were taxable when received | Temporary |
-| Interest expense | Whether the §163(j) limit applies (temporary) or the debt carries tax-exempt bonds (permanent) | Temporary or permanent |
+| Interest expense | Whether the Section 163(j) limit applies (temporary) or the debt carries tax-exempt bonds (permanent) | Temporary or permanent |
 | Research and development expense | Whether any costs are for foreign research, which is amortized over 15 years | Temporary |
 | Charitable contributions | The 1% floor and 10% cap | Temporary or permanent |
 | Capital gains and losses | Whether a net capital loss must be carried over | Temporary |
@@ -1013,7 +1026,7 @@ stack max=24000 On the return
 
 <Picture name="customer-cards" />
 
-The rule against waiting goes back to cases like the one that the American Automobile Association lost. Its members paid a year's dues in advance, and for 1952 and 1953, AAA counted in each year only the months that fell in it, on its books and on its return. The IRS counted the dues when they were received. In 1961, the [Supreme Court](https://static.case.law/us/367/html/0687-01.html) agreed with the IRS, 5 to 4, partly because AAA's services were "rendered solely upon a member's demand", so an even share for each month did not follow the services. The law is kinder now. Section 451(c) allows the one-year deferral, and a membership organization can elect to spread prepaid dues over the time it owes the services (§456).
+The rule against waiting goes back to cases like the one that the American Automobile Association lost. Its members paid a year's dues in advance, and for 1952 and 1953, AAA counted in each year only the months that fell in it, on its books and on its return. The IRS counted the dues when they were received. In 1961, the [Supreme Court](https://static.case.law/us/367/html/0687-01.html) agreed with the IRS, 5 to 4, partly because AAA's services were "rendered solely upon a member's demand", so an even share for each month did not follow the services. The law is kinder now. Tax law allows the one-year deferral, and a membership organization can elect to spread prepaid dues over the time it owes the services.
 
 </RealExample>
 
@@ -1048,9 +1061,9 @@ An expense account can hold costs that the return treats in different ways. Its 
 | Insurance | Fire insurance on the workshop | 11,000 | 11,000 | 0 |
 | | Life insurance on the president, payable to Sun Bear | 3,000 | 0 | 3,000 |
 
-- **Meals and entertainment.** A party that is primarily for employees, other than highly compensated ones, is deductible in full (§274(e)(4)). The rule that ends the deduction for employer-provided meals from 2026 (§274(o)) is about meals from an on-site eating facility or for the employer's convenience, not about a party like this. Food at an entertainment event counts as entertainment, unless it is bought separately or has a price of its own on the bill. Then it is a meal, and half can be deducted (Treas. Reg. §1.274-11(b)(1)(ii)). Only by chance is the \$9,000 added back half of Sun Bear's account, so never halve the total.
-- **Penalties.** Section 162(f) refuses what is paid to a government, or at its direction, over a violation of a law. A payment to a customer for breaking a contract is not that, so it is an ordinary business expense. Even in a case with a government, a corporation can deduct what it shows to be restitution, or the cost of coming into compliance with the law, if the settlement or court order identifies it that way.
-- **Insurance.** Fire insurance is an ordinary business expense, even though it pays Sun Bear after a fire. For **life** insurance, ask who gets the money. If it is the corporation, the premiums are not deductible (§264).
+- **Meals and entertainment.** A party that is primarily for employees, other than highly compensated ones, is deductible in full. The rule that ends the deduction for employer-provided meals from 2026 is about meals from an on-site eating facility or for the employer's convenience, not about a party like this. Food at an entertainment event counts as entertainment, unless it is bought separately or has a price of its own on the bill. Then it is a meal, and half can be deducted. Only by chance is the \$9,000 added back half of Sun Bear's account, so never halve the total.
+- **Penalties.** Tax law disallows what is paid to a government, or at its direction, over a violation of a law. A payment to a customer for breaking a contract is not that, so it is an ordinary business expense. Even in a case with a government, a corporation can deduct what it shows to be restitution, or the cost of coming into compliance with the law, if the settlement or court order identifies it that way.
+- **Insurance.** Fire insurance is an ordinary business expense, even though it pays Sun Bear after a fire. For **life** insurance, ask who gets the money. If it is the corporation, the premiums are not deductible.
 
 ```drawing
 # Three kinds of cost in one account
@@ -1132,7 +1145,7 @@ What decides is who was paid and why, not the account's name. Amounts paid to a 
 City bonds on the balance sheet should send you to two accounts, interest income and interest expense:
 
 - **Interest income, \$9,000:** \$2,000 from the bank, which is taxed, and \$7,000 from the city bonds, which is not. Subtract \$7,000.
-- **Interest expense, \$24,000:** \$20,000 on the loan for the workshop, which is deducted, and \$4,000 on a loan that Sun Bear took out to buy the bonds, which is not (§265). Add back \$4,000.
+- **Interest expense, \$24,000:** \$20,000 on the loan for the workshop, which is deducted, and \$4,000 on a loan that Sun Bear took out to buy the bonds, which is not deductible. Add back \$4,000.
 
 Two accounts are left. Sun Bear lost \$12,000 on shares and had no capital gains, so none of the loss is deducted this year. It is carried to years that have gains. And it adds back the \$42,000 of federal income tax.
 
@@ -1264,6 +1277,7 @@ Check the starting point first. Grizzly's \$500,000 is before federal income tax
 | **Temporary difference** | Reverses over time; creates a deferred tax asset or liability |
 | **Schedule M-1** | Corporations with total assets under \$10 million |
 | **Schedule M-3** | Corporations with total assets of \$10 million or more; splits temporary and permanent |
+| **Schedule M-2** | Reconciles unappropriated book retained earnings from beginning to end of year |
 | **M-1 formula** | Book income + additions - subtractions = taxable income |
 | **Federal income tax** | Permanent; added back |
 | **State income tax** | Deductible; not a difference |

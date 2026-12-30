@@ -184,13 +184,17 @@ In August, a second letter comes, and this one is [ti1] required by law. It's a 
 
 ```screen
 # Only one court lets you __@ti1 go before you pay__
-buckets h=190
-- @r1 ![calendar] __@r1w* Go first, pay later__
-  - @r2 __@r2w Tax Court__
-  - @r3 Within the 90 days
-- @r4 ![check] __@r4w* Pay first, then sue // for a refund__
-  - @r5 __@r5w District Court__
-  - @r6 __@r6w Court of Federal Claims__
+[left 44]
+image three-courts-fork 3:2 w=620
+[right]
+cap @r1 __@r1w* Go first, pay later__
+list plain
+- @r2 __@r2w Tax Court__
+- @r3 Within the 90 days
+cap @r4 __@r4w* Pay first, then sue for a refund__
+list plain
+- @r5 __@r5w District Court__
+- @r6 __@r6w Court of Federal Claims__
 --- @who
 # And only one court __@ti2 has a jury__
 [left 40]

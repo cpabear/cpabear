@@ -290,6 +290,16 @@ bridge h=370 min=0 max=210000 $
 - @b4 Four payments | -88000
 - @b5! (total) Still owed | ((@b5+0.5 17000))
 text @b6 Due __@b6b* April 15, 2027__ with Form 1120, and there is __@b7b no penalty__
+--- @f7
+# Need more time __@ti3 to file__?
+strip 4
+[left 38]
+image calendar 1:1 w=440
+[right]
+big @f7a __@f7b* Form 7004__: automatic // 6-month extension
+list plain
+- @f7c Extends the time __@f7d* to file__ Form 1120
+- @f7e Does __@f7f=yellow* not__ extend the time to pay
 --- @e0
 # Pay more, and __@ti2 some comes back__
 strip 4
@@ -303,7 +313,7 @@ table If each payment was $30,000 | Amount
 text @e4 The credits __@e4b* do not change__, only the payments
 ```
 
-Now put it all in one line. [b1] The tax is $210,000. [b2] The foreign credit takes off $63,000, [b3] and the research credit takes off $42,000. [b4] The four payments add up to $88,000. [b5] And $17,000 is still owed. [b6] It goes in [ti1] with the return, Form 1120, by [b6b] April 15, 2027. And there's [b7b] no penalty, because Moon Bear paid enough during the year. [e0] Now suppose that Moon Bear had paid $30,000 each time. [e1] The tax after credits is the same $105,000. [e2] But it already sent [e2b] $120,000, [e3] so $15,000 [ti2] comes back. [e4] The credits [e4b] don't change. It just paid too early.
+Now put it all in one line. [b1] The tax is $210,000. [b2] The foreign credit takes off $63,000, [b3] and the research credit takes off $42,000. [b4] The four payments add up to $88,000. [b5] And $17,000 is still owed. [b6] It goes in [ti1] with the return, Form 1120, by [b6b] April 15, 2027. And there's [b7b] no penalty, because Moon Bear paid enough during the year. [f7] Need more time [ti3] to file? [f7a] [f7b] Form 7004 gives an automatic 6-month extension [f7c] [f7d] to file Form 1120, [f7e] but it does [f7f] not extend the time to pay. [e0] Now suppose that Moon Bear had paid $30,000 each time. [e1] The tax after credits is the same $105,000. [e2] But it already sent [e2b] $120,000, [e3] so $15,000 [ti2] comes back. [e4] The credits [e4b] don't change. It just paid too early.
 
 ## When a corporation counts as large (large)
 

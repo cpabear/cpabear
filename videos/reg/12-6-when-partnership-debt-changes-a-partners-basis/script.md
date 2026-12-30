@@ -35,7 +35,7 @@ table On the tax form for 2009 | Tribune's share
 - @k1 The debt that it did not guarantee | ((@k1b=black 5%))
 - @k2 The debt that it guaranteed | ((@k2b 100%))
 text @k3 In 2021, the Tax Court __@k3b agreed about the banks' loans__
-small Tribune Media Co. v. Commissioner, T.C. Memo. 2021-122. Both sides appealed.
+small Tribune Media Co. v. Commissioner, U.S. Tax Court, 2021. Both sides appealed.
 ```
 
 When a partnership's debt changes, [ti1] each partner's basis changes, too. [a1] Your share of the debt counts [a1b] as cash that you put in, even though you didn't. [a2] If your share shrinks, it counts [a2b] as cash paid to you. [a3] And [a3b] no money has to move. [cub] The Chicago Cubs show how far that can go. In 2009, the baseball team went into [ti2] a new partnership. [c1] Its old owner, Tribune, kept [c1b] only 5%. [c2] But it guaranteed [c2b] most of the debt. [k0] So who got the debt, on the tax form? [k1] Of the loans that it didn't guarantee, Tribune had [k1b] 5%, like its share of the profits. [k2] Of the loans that it guaranteed, it had [k2b] all. So on that form, a 5% partner had [ti3] most of the debt. [k3] In 2021, the Tax Court [k3b] agreed about the loans from banks, and both sides appealed. [title] In this video, we'll meet [owners] two partners with a balloon business, and give them [loans] two loans. Then [sign] one of them signs a guarantee, [repay] a loan is paid off, and [barn] a barn comes in with a loan on it. When [join] a third partner joins, the debt is cut again. And we'll see [gain] when any of this is taxed, and [form] where it goes on the tax form.
@@ -129,7 +129,7 @@ image contract 1:1 w=440
 [right]
 text @ir The IRS said that the chance // of having to pay was __@irb=yellow too small__
 big @q1 "...the fact that having to fulfill // that guaranty is remote // __@q1b=line is not sufficient to disregard it__"
-small Tribune Media Co. v. Commissioner, // T.C. Memo. 2021-122. Both sides appealed.
+small Tribune Media Co. v. Commissioner, // U.S. Tax Court, 2021. Both sides appealed.
 --- @wi
 # What if she guarantees __@ti5 the balloon loan__?
 cards h=250

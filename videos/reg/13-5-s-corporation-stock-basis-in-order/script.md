@@ -5,6 +5,7 @@ subtitle: Income goes in first, and losses come out last
 bear: watering-can
 voice: Rob
 spoken: shine
+links: S Corporation: the chapter, its practice questions, and a simulation
 ---
 
 ## What stock basis is for (hook)
@@ -217,10 +218,10 @@ list plain
 - @v1 It has __@v1b no time limit__
 - @v2 It waits until she has __@v2b more basis__
 - @v3 But only while she __@v3b=yellow* owns the stock__
-- @v4 Two __@v4b more limits__ come after basis: // at-risk, and passive activity
+- @v4 Three __@v4b more limits__ come after basis: // at-risk, passive activity, and // excess business loss
 ```
 
-But let's say that Paula keeps her stock. The next spring, a late [ti1] frost kills the blossoms, and there are hardly any apples. [o1] Paula starts 2027 with [o1b] $30,000 of basis. [o2] Her share of the loss is [o2b] $20,000. [o3] And during the year, she took out [o3b] $18,000 in cash. [o4] Together, that's [o4b] $8,000 more than her basis. So here's where the order matters. [law] By law, [ti2] the cash goes first. [l1] It uses [l1b] $18,000, and it's all tax free. [l2] That leaves $12,000 of basis, so she can deduct [l2b] $12,000 of the loss. [l3] The other [l3b] $8,000 of the loss waits. [l4] And she pays [l4b] no tax on the cash. [oth] Now do it in the wrong order, and let [ti3] the loss go first. [m1] It uses [m1b] $20,000. [m2] Only [m2b] $10,000 of the cash is covered, [m3] and the other [m3b] $8,000 is taxed. [m4] That's [m4b] a capital gain that she shouldn't have. On the exam, expect to see it among the choices. [ei] She's $8,000 short [tk] either way. [e5] In the law's order, that falls on [e5b] the loss, and a loss can wait. [e6] In the wrong order, it falls on [e6b] her cash, and that's taxed right away. [e7] So the law's order [e7b] protects her cash. [wait] So what happens to that $8,000 loss? [ti4] It waits. [v0] It's called a suspended loss. [v1] There's [v1b] no time limit. [v2] When she has [v2b] more basis, she can use it, [v3] as long as she still [v3b] owns the stock. [v4] And basis is only the first limit on a loss. The at-risk and passive activity rules [v4b] come after it.
+But let's say that Paula keeps her stock. The next spring, a late [ti1] frost kills the blossoms, and there are hardly any apples. [o1] Paula starts 2027 with [o1b] $30,000 of basis. [o2] Her share of the loss is [o2b] $20,000. [o3] And during the year, she took out [o3b] $18,000 in cash. [o4] Together, that's [o4b] $8,000 more than her basis. So here's where the order matters. [law] By law, [ti2] the cash goes first. [l1] It uses [l1b] $18,000, and it's all tax free. [l2] That leaves $12,000 of basis, so she can deduct [l2b] $12,000 of the loss. [l3] The other [l3b] $8,000 of the loss waits. [l4] And she pays [l4b] no tax on the cash. [oth] Now do it in the wrong order, and let [ti3] the loss go first. [m1] It uses [m1b] $20,000. [m2] Only [m2b] $10,000 of the cash is covered, [m3] and the other [m3b] $8,000 is taxed. [m4] That's [m4b] a capital gain that she shouldn't have. On the exam, expect to see it among the choices. [ei] She's $8,000 short [tk] either way. [e5] In the law's order, that falls on [e5b] the loss, and a loss can wait. [e6] In the wrong order, it falls on [e6b] her cash, and that's taxed right away. [e7] So the law's order [e7b] protects her cash. [wait] So what happens to that $8,000 loss? [ti4] It waits. [v0] It's called a suspended loss. [v1] There's [v1b] no time limit. [v2] When she has [v2b] more basis, she can use it, [v3] as long as she still [v3b] owns the stock. [v4] And basis is only the first limit on a loss. Three [v4b] more limits come after it: at-risk, passive activity, and the excess business loss limit.
 
 ## When there isn't enough basis (short)
 

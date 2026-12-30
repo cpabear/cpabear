@@ -67,6 +67,11 @@ image piggybank 1:1 w=460
 list plain
 - @ea __@ea2 Enrolled actuaries__
 - @era __@era2 Enrolled retirement plan agents__
+--- @aut
+# Which form lets Petra __@ti4 speak for Tilda__?
+table The form | What it lets you do
+- @u1 __@u1w* Form 2848__ // Power of Attorney | __@u1x Represent the client__ and get tax records
+- @u2 __@u2w* Form 8821__ // Tax Information Authorization | __@u2x=yellow View records only__: no representation
 --- @pt
 # Everybody paid to prepare returns needs __@ptw a PTIN__
 columns h=280
@@ -79,7 +84,7 @@ text @np A PTIN does __@np2=yellow* not let anybody represent a client__
 small Rounded, from the IRS's Return Preparer Office statistics, December 1, 2026
 ```
 
-Start with the first one. [ti1] Practice means dealing with the IRS for a client. [c1] It's filing papers with the IRS for them, [c2] writing letters to it, [c3] giving written advice that could affect a filing, [c4] and speaking for them at a meeting or a hearing. [cir] The rules are in [cir2] Treasury {Circular 230|Circular two thirty}. Now look at one office. [til] Tilda sells tea, and the IRS is looking at [ti2] her tax return. [ned] Ned prepared that return, [ned2] and signed it. [pet] Petra sits at the next desk. She's a CPA, but she's [pet2] never seen it. Who can speak for Tilda? [thr] Three kinds of people can represent [unl] any client, on any matter. [k1] One is [k1w] a CPA. [k2] Another is [k2w] an attorney. [k3] And the third is [k3w] an enrolled agent, who passed a special IRS exam, or used to work for the IRS. [pe] So [pe2] Petra can do it. It doesn't matter that she's never seen the return. [ret] The exam may name two more. [ea] [ea2] Enrolled actuaries and [era] [era2] enrolled retirement plan agents can represent clients too, but only [ti3] on retirement plans. [pt] And don't be fooled by [ptw] a {PTIN|P tin}. That's just the number that everybody needs who prepares returns for pay. [np] It [np2] doesn't let them represent anybody. In December 2026, [p0] about [p0w] 909,000 people had one. [p1] About [p1w] 213,000 of them were CPAs, [p2] [p2w] 75,000 were enrolled agents, [p3] and [p3w] 27,000 were attorneys. That's well under half.
+Start with the first one. [ti1] Practice means dealing with the IRS for a client. [c1] It's filing papers with the IRS for them, [c2] writing letters to it, [c3] giving written advice that could affect a filing, [c4] and speaking for them at a meeting or a hearing. [cir] The rules are in [cir2] Treasury {Circular 230|Circular two thirty}. Now look at one office. [til] Tilda sells tea, and the IRS is looking at [ti2] her tax return. [ned] Ned prepared that return, [ned2] and signed it. [pet] Petra sits at the next desk. She's a CPA, but she's [pet2] never seen it. Who can speak for Tilda? [thr] Three kinds of people can represent [unl] any client, on any matter. [k1] One is [k1w] a CPA. [k2] Another is [k2w] an attorney. [k3] And the third is [k3w] an enrolled agent, who passed a special IRS exam, or used to work for the IRS. [pe] So [pe2] Petra can do it. It doesn't matter that she's never seen the return. [ret] The exam may name two more. [ea] [ea2] Enrolled actuaries and [era] [era2] enrolled retirement plan agents can represent clients too, but only [ti3] on retirement plans. [aut] And watch which form Tilda signs so Petra can [ti4] speak for her. [u1] [u1w] Form 2848, a power of attorney, lets an eligible practitioner [u1x] represent her and receive her records, [u2] while [u2w] Form 8821 lets any person or firm [u2x] view her records without representing her. [pt] And don't be fooled by [ptw] a {PTIN|P tin}. That's just the number that everybody needs who prepares returns for pay. [np] It [np2] doesn't let them represent anybody. In December 2026, [p0] about [p0w] 909,000 people had one. [p1] About [p1w] 213,000 of them were CPAs, [p2] [p2w] 75,000 were enrolled agents, [p3] and [p3w] 27,000 were attorneys. That's well under half.
 
 ## The yearly IRS program (part)
 

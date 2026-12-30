@@ -26,7 +26,7 @@ stack @irs max=1000 100 shares that cost $1,000
 - @i1 gray 600 __@i6 $600__ ;; Sold for
 - @i2 (hatch) 400 __@i4 $400__ ;; The loss
 text @mu The IRS __@mu+0.3 made up the example__
-small IRS, Revenue Ruling 2008-5
+small IRS published guidance, 2008
 --- @next
 # The next day, __@ti3 a retirement account__ buys
 [left 40]
@@ -36,7 +36,7 @@ list plain
 - @n1 The same person's __@n1b retirement account__
 - @n2 100 shares of __@n2b the same company__
 - @n3 The $400 loss __@n3b=yellow* never gets deducted__
-small IRS, Revenue Ruling 2008-5
+small IRS published guidance, 2008
 ```
 
 If you sell stock at a loss, and [ti1] buy it right back, [ws] that's a wash sale. [l1] You really did sell [l1b] at a loss. [l2] But you bought the same stock [l2b] right away, so you still own what you owned before. [l3] And the tax law [l3b] won't let you deduct that loss yet. Usually, it only [yet] has to wait. But it can disappear, too. [irs] In 2008, the IRS wrote about [ti2] a loss like this. [mu] It made up the example, to explain the rule. [i1] Somebody sells 100 shares for [i6] $600. They cost $1,000, [i2] so the loss is [i4] $400. [next] The next day, [ti3] a retirement account buys. [n1] It belongs to [n1b] the same person, [n2] and it buys 100 shares of [n2b] the same company. [n3] That makes it a wash sale, and the $400 [n3b] never gets deducted, by anybody. [title] In this video, we'll see [window] the days around a sale, [count] what counts as buying back, and [carry] where the loss goes. We'll [partial] buy back only some of the shares, and [ira] use a retirement account. Then a home becomes a rental, so we'll find [home] the loss that's personal, [dep] its depreciation, and [sell] three prices for the house.

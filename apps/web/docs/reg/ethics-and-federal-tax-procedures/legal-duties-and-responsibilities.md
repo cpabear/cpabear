@@ -124,6 +124,7 @@ A CPA sued by a client typically argues one or more of the following:
 - **No breach:** the work met the standard of a reasonably competent practitioner.
 - **No causation:** the loss came from something other than the CPA's work.
 - **The client's own fault:** the client withheld information or supplied false information. Depending on the state, this reduces or bars recovery (comparative or contributory negligence).
+- **In pari delicto ("in equal fault"):** when senior management of a client company orchestrated the fraud itself, courts may bar the company from recovering against the accountant. In the Colonial Bank litigation, for example, *in pari delicto* barred claims brought by the bank's parent company, even while the FDIC could still sue as receiver for the failed bank.
 - **Statute of limitations:** the claim was filed too late.
 
 The client's own fault can matter as much as the CPA's. Say that a client sends its CPA the wrong sales numbers, the CPA uses them without a question, and the mistake costs the client \$40,000. A court finds the CPA 70% at fault and the client 30%. Under comparative negligence, the rule in most states, the client recovers 70% of its loss. Under contributory negligence, which a few states keep, any fault of its own ends the claim.
@@ -221,11 +222,11 @@ A lender, investor, or buyer who relies on a CPA's work may also suffer a loss. 
 
 | Approach | Who Can Sue the CPA for Negligence |
 |---|---|
-| **Ultramares (privity or near privity)** | Only a third party the CPA knew would rely on the work, for a particular purpose. The narrowest approach |
-| **Restatement (Second) of Torts (foreseen users)** | A person or limited group the CPA knew would receive and rely on the work, even if the CPA did not know their identity, in the transaction the CPA knew about or one much like it. The majority approach |
+| **Ultramares (privity or near privity)** | Only a third party meeting all three modern near-privity prongs: the CPA knew the work was for a particular purpose, knew the specific party intended to rely, and engaged in **linking conduct** showing the CPA understood that reliance. The narrowest approach |
+| **Restatement (Second) of Torts (foreseen users)** | A person or limited group the CPA knew would receive and rely on the work, even if the CPA did not know their identity, in the transaction the CPA knew about or a substantially similar one. The majority approach |
 | **Foreseeable users** | Anyone the CPA could reasonably foresee would rely on the work. The broadest approach, followed by few states |
 
-> **Example:** Kodiak Inc. tells its CPA that it will give its tax returns and financial statements to "a bank" to support a loan application, though it has not chosen the bank. First National Bank lends in reliance on the returns, which contain a negligent error. Under the Restatement approach, the bank is a foreseen user and may sue. Under Ultramares, it may not, because the CPA did not know the bank's identity or that it was the one relying.
+> **Example:** Kodiak Inc. tells its CPA that it will give its tax returns and financial statements to "a bank" to support a loan application, though it has not chosen the bank. First National Bank lends in reliance on the returns, which contain a negligent error. Under the Restatement approach, the bank is a foreseen user and may sue. Under Ultramares, it may not, because the CPA did not know the bank's identity or engage in conduct linking the CPA to that bank.
 
 ```drawing
 # Each approach lets in more people
@@ -247,9 +248,19 @@ svg h=900 w=820
 
 <Picture name="rubber" />
 
-The narrowest approach has its name from a New York case. A rubber importer needed loans, and its accountants, Touche, certified its balance sheet and gave it 32 signed copies to show to others. The importer was in fact broke. Ultramares, a lender that had relied on the balance sheet, lost its money and sued. In 1931, New York's highest court [ruled that a stranger to the accountants could not sue them for ordinary negligence](https://static.case.law/ny/255/html/0170-01.html). To allow it, the court said, could bring "a liability in an indeterminate amount for an indeterminate time to an indeterminate class." The claim for fraud, though, could go on.
+The narrowest approach has its name from a New York case. A rubber importer needed loans, and its accountants, Touche, certified its balance sheet and gave it 32 signed copies to show to others. The importer was in fact broke. Ultramares, a lender that had relied on the balance sheet, lost its money and sued. In 1931, New York's highest court [ruled that a stranger to the accountants could not sue them for ordinary negligence](https://static.case.law/ny/255/html/0170-01.html). To allow it, the court said, could bring "a liability in an indeterminate amount for an indeterminate time to an indeterminate class." Later New York decisions (notably *Credit Alliance*) restated this near-privity test into three prongs: awareness of the particular purpose, a known party intended to rely, and some **linking conduct** by the CPA showing the CPA understood that reliance. The claim for fraud, though, could go on.
 
-For **fraud** or constructive fraud, these limits fall away. A CPA who commits fraud is liable to any third party who reasonably relied on the work and was harmed.
+:::info[Real-world example: Bily v. Arthur Young & Co. (1992)]
+
+After Osborne Computer Corp. failed, investors sued its auditor, Arthur Young, for ordinary negligence. The California Supreme Court rejected open-ended foreseeable-user liability, holding that an auditor owes "no general duty of care" to non-clients for general negligence. Instead, the court limited third-party claims for negligent misrepresentation to the Restatement's intended-user group while leaving intentional fraud claims open to relying third parties.
+
+:::
+
+Three practical limits govern how the **Restatement (Second) of Torts** and **fraud** rules work on exam questions:
+
+- **Timing:** under the Restatement, only what the CPA knew **before delivering the work** counts. Learning later that the client gave copies to another lender does not turn that lender into a foreseen user.
+- **Substantially similar transaction:** the Restatement covers only the transaction the CPA knew about or a substantially similar one. If the CPA knew the client would use the statements to seek an \$80,000 bank loan and the bank instead lends \$90,000, the loan is substantially similar and covered. If an investor uses those same statements to buy the whole business, the transaction is fundamentally different and outside the Restatement.
+- **Reliance still matters for fraud:** for **fraud** or constructive fraud, privity and foreseen-user limits fall away, so a CPA who commits fraud is liable to any third party who reasonably relied on the work and was harmed. Even for fraud, however, a third party who **never read or relied on the CPA's work** has no claim.
 
 :::tip[Exam Tip]
 
@@ -280,13 +291,19 @@ Under the majority Restatement approach, a CPA is liable for negligence to the c
 
 ### Duties to Protect Client Information {/* #duties-to-protect-client-information */}
 
-Tax return information is protected by statute. A preparer may not disclose or use a client's return information without the client's **written consent**, except in situations the regulations allow, such as filing the return, responding to a court order, or sharing it with others in the firm who work on the return. Unauthorized disclosure brings a civil penalty under §6713 and can be a crime under §7216 (see [preparer penalties](./ethics-and-responsibilities-in-tax-practice.md#other-penalties)).
+Tax return information is protected by statute. A preparer may not disclose or use a client's return information without the client's **written consent**, except in situations the regulations allow, such as filing the return, responding to a court order, or sharing it with others in the firm who work on the return. Unauthorized disclosure or use brings a civil penalty and, if knowing or reckless, can be a federal crime (see [preparer penalties](./ethics-and-responsibilities-in-tax-practice.md#other-penalties)).
 
 <Picture name="locked-files" />
 
 Federal privacy law adds an obligation to **safeguard** client data. Tax preparers are treated as financial institutions under the Gramm-Leach-Bliley Act, so they must protect the security and confidentiality of client information and maintain a written information security plan. Under the Federal Trade Commission's Safeguards Rule, a preparer must also notify the FTC within 30 days of discovering a breach that exposes unencrypted information about 500 or more customers.
 
 The AICPA Code of Professional Conduct also bars members from disclosing confidential client information without consent. Its exceptions let a CPA comply with a valid subpoena or summons, respond to an ethics investigation, take part in a peer review, and comply with applicable laws and professional standards.
+
+<RealExample logos="h-r-block" title="H&R Block (2026)">
+
+Privacy duties extend to the technology a tax preparer uses online. In July 2026, H&R Block agreed to pay \$515,000 (including about \$368,000 for customers) to settle claims brought by Los Angeles County alleging that advertising trackers on its website transmitted customers' tax return information to advertising companies without customer consent. Because the case settled, no court decided whether the company violated the law, but the dispute illustrates how digital tracking tools can trigger tax-data disclosure risks.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-REG-00087">
 
@@ -307,17 +324,25 @@ Under the Gramm-Leach-Bliley Act, tax preparers are financial institutions, so t
 
 ### Privileged Communications {/* #privileged-communications */}
 
+**Confidential** and **privileged** are not the same thing, and the exam tests the distinction often. Most of what a client tells a CPA is confidential, but not privileged:
+
+| Feature | Confidential | Privileged |
+|---|---|---|
+| **Whose duty or right** | The CPA's duty not to share client information without consent | The client's legal right to prevent disclosure, even in court |
+| **Response to a summons or court order** | Yields to a valid IRS summons, subpoena, or court order | Blocks a summons, subpoena, or court order if the privilege applies |
+| **Breadth for CPAs** | Broad: covers virtually all client data and return information | Narrow: federal law recognizes no general accountant-client privilege |
+
 A **privilege** lets a client refuse to disclose a communication, even in litigation. Federal law recognizes **no general accountant-client privilege**. What exists is narrower:
 
-- **Federally authorized tax practitioner privilege (IRC §7525).** Tax advice from a CPA, enrolled agent, or attorney is protected to the same extent it would be if it came from an attorney. It applies only in **noncriminal** tax matters before the IRS and in **noncriminal** federal tax proceedings in federal court. It does **not** cover return preparation, and it does **not** cover written communications that promote participation in a tax shelter.
+- **Federally authorized tax practitioner privilege (Section 7525).** Tax advice from a CPA, enrolled agent, or attorney is protected to the same extent it would be if it came from an attorney. It applies only in **noncriminal** tax matters before the IRS and in **noncriminal** federal tax proceedings in federal court. It does **not** cover return preparation, and it does **not** cover written communications that promote participation in a tax shelter.
 - **Attorney-client privilege.** When an attorney engages a CPA to help the attorney give legal advice, the attorney-client privilege may extend to the CPA's work.
 - **State privileges.** Many states have an accountant-client privilege, but it generally does not apply in federal tax matters.
 
-> **Example:** Cub Entertainment asks its CPA how to treat a disputed deduction, and the CPA answers in a memo. In a later IRS examination, the memo is protected under §7525. The worksheets the CPA used to prepare the return are not, and if the IRS opens a criminal investigation, the §7525 privilege does not apply at all.
+> **Example:** Cub Entertainment asks its CPA how to treat a disputed deduction, and the CPA answers in a memo. In a later IRS examination, the memo is protected by the tax practitioner privilege. The worksheets the CPA used to prepare the return are not, and if the IRS opens a criminal investigation, the tax practitioner privilege does not apply at all.
 
 ```drawing
 # What the IRS can see in an examination
-text: The memo to Cub Entertainment is tax advice, so section 7525 protects it in a noncriminal examination. The worksheets were for preparing the return, so the IRS can see them. In a criminal investigation, section 7525 protects neither.
+text: The memo to Cub Entertainment is tax advice, so the tax practitioner privilege protects it in a noncriminal examination. The worksheets were for preparing the return, so the IRS can see them. In a criminal investigation, the tax practitioner privilege protects neither.
 slide: reg/2.9/civil
 buckets h=210
 - ![letter] The memo
@@ -343,13 +368,13 @@ Grizzly Inc. asks its CPA whether a planned sale of one of its divisions can be 
 - [o] The CPA's letter, requested by the IRS in a civil examination
   > Tax advice from a CPA is protected in a noncriminal tax matter before the IRS to the same extent as advice from an attorney.
 - The CPA's letter, requested by prosecutors in a criminal tax case
-  > The §7525 privilege applies only in noncriminal matters. It gives no protection once the matter is a criminal prosecution.
+  > The tax practitioner privilege applies only in noncriminal matters. It gives no protection once the matter is a criminal prosecution.
 - The CPA's letter, requested by a state revenue department in a state audit
-  > Section 7525 covers federal tax matters before the IRS and noncriminal federal tax proceedings. Any protection in a state audit would come from state law.
+  > The tax practitioner privilege covers federal tax matters before the IRS and noncriminal federal tax proceedings. Any protection in a state audit would come from state law.
 - The CPA's return preparation workpapers, requested by the IRS in a civil examination
   > The privilege covers tax advice, not return preparation. Information gathered to prepare a return is meant to be reported to the IRS.
 
-Federal law has no general accountant-client privilege. Section 7525 protects tax advice from a federally authorized tax practitioner, such as a CPA, to the same extent as if it came from an attorney, but only in noncriminal tax matters before the IRS and noncriminal federal tax proceedings in federal court. It does not reach return preparation, criminal cases, or written communications promoting a tax shelter. Only the advice letter, sought in a civil IRS examination, is protected.
+Federal law has no general accountant-client privilege. The federally authorized tax practitioner privilege protects tax advice from a CPA or other authorized practitioner to the same extent as if it came from an attorney, but only in noncriminal tax matters before the IRS and noncriminal federal tax proceedings in federal court. It does not reach return preparation, criminal cases, or written communications promoting a tax shelter. Only the advice letter, sought in a civil IRS examination, is protected.
 
 </MultipleChoice>
 
@@ -380,7 +405,7 @@ Three points decide whether the privilege applies:
 
 - **Who engages the CPA.** The attorney engages the CPA, usually in a separate engagement letter, and the CPA works at the attorney's direction.
 - **What the CPA does.** The CPA helps the attorney give legal advice. If what the client wants is accounting work or the CPA's own advice, such as preparing a return, no privilege applies.
-- **Where it applies.** The attorney-client privilege applies in **criminal** matters as well as civil ones. That is its great advantage over the §7525 privilege, which ends when a matter becomes criminal.
+- **Where it applies.** The attorney-client privilege applies in **criminal** matters as well as civil ones. That is its great advantage over the tax practitioner privilege, which ends when a matter becomes criminal.
 
 This is why a taxpayer who may face a criminal tax investigation is usually advised to hire an attorney first and let the attorney engage a CPA. The CPA who prepares the taxpayer's returns stays outside the arrangement, because return preparation is not legal advice.
 
@@ -389,7 +414,7 @@ This is why a taxpayer who may face a criminal tax investigation is usually advi
 The IRS's Criminal Investigation division is investigating Grizzly Inc. for possible tax evasion, and prosecutors seek four sets of communications. Which of the following is most likely protected from disclosure?
 
 - A tax advice memo its own CPA wrote two years ago about a disputed deduction
-  > Section 7525 protects tax advice only in noncriminal matters, so it gives the memo no protection in a criminal investigation.
+  > The tax practitioner privilege protects tax advice only in noncriminal matters, so it gives the memo no protection in a criminal investigation.
 - The workpapers its CPA used to prepare the returns under investigation
   > Return preparation is not legal advice, and information gathered for a return is meant to be reported to the IRS. No privilege covers it.
 - Its letters to its CPA, in a state that has an accountant-client privilege
@@ -397,13 +422,13 @@ The IRS's Criminal Investigation division is investigating Grizzly Inc. for poss
 - [o] Its statements to a CPA its attorney engaged to help the attorney advise it
   > Under a Kovel arrangement, the attorney-client privilege covers confidential communications with an accountant who helps the attorney give legal advice, and that privilege applies in criminal matters.
 
-Federal law has no general accountant-client privilege, and the §7525 privilege for tax advice ends when a matter becomes criminal. The attorney-client privilege, which does apply in criminal matters, can extend to an accountant whom the attorney engages to help the attorney give legal advice. Grizzly's statements to the CPA its attorney engaged are therefore the most likely to be protected. Return preparation workpapers are not privileged, and a state privilege does not apply in a federal case.
+Federal law has no general accountant-client privilege, and the tax practitioner privilege ends when a matter becomes criminal. The attorney-client privilege, which does apply in criminal matters, can extend to an accountant whom the attorney engages to help the attorney give legal advice. Grizzly's statements to the CPA its attorney engaged are therefore the most likely to be protected. Return preparation workpapers are not privileged, and a state privilege does not apply in a federal case.
 
 </MultipleChoice>
 
 ### Working Papers {/* #working-papers */}
 
-**Working papers** the CPA prepares during an engagement belong to the **CPA**, not the client. The CPA must still keep them confidential and may not release them to others without the client's consent, except as the law requires. The client's own **records**, such as ledgers, source documents, and returns already filed, must be returned on request even if fees are unpaid.
+**Working papers** the CPA prepares during an engagement belong to the **CPA**, not the client. The CPA must still keep them confidential and may not release them to others without the client's consent, except as the law requires. The client's own **records**, such as ledgers, source documents, and returns already filed, must be returned on request even if fees are unpaid (with narrow Circular 230 exceptions for an unpaid return the CPA prepared or a state-law lien; see [Which Papers Belong to the Client](./ethics-and-responsibilities-in-tax-practice.md#which-papers-belong-to-the-client)).
 
 <MultipleChoice id="MCQ-REG-00090">
 
@@ -433,7 +458,9 @@ Owning the working papers does not let a CPA keep them from the IRS. The IRS may
 
 <Picture name="cabinet-guard" />
 
-Privileges that do exist still apply: tax advice protected by §7525 in a noncriminal matter, or communications covered by a Kovel arrangement, can be withheld even when the IRS issues a summons.
+Privileges that do exist still apply: tax advice protected by the tax practitioner privilege in a noncriminal matter, or communications covered by a Kovel arrangement, can be withheld even when the IRS issues a summons.
+
+**Attorney work-product doctrine.** Separate from the attorney-client privilege, federal law provides qualified protection for documents and tangible materials prepared **in anticipation of litigation** by or for a party or its representative, including an attorney (or a CPA working to help prepare for litigation). Routine financial-statement audit workpapers, such as the tax accrual workpapers in *Arthur Young*, are prepared to comply with accounting and securities reporting rules rather than because of anticipated litigation, so they generally do not qualify for attorney work-product protection.
 
 > **Example:** During an examination of Panda Industries, the IRS summons the tax accrual workpapers that Panda's audit firm prepared. Panda objects that the workpapers point the IRS to its weakest tax positions. The firm must still produce them.
 
@@ -448,7 +475,7 @@ The IRS is examining Polar Co.'s current-year return and serves a summons on Pol
 - The auditor may refuse, because the AICPA Code bars disclosure without Polar's consent
   > The AICPA Code lets a member comply with a valid subpoena or summons without the client's consent.
 - The auditor may refuse, because the tax practitioner privilege protects all of a CPA's work for a client in a civil examination
-  > Section 7525 protects tax advice given to a client, not everything a CPA prepares. An auditor's workpapers supporting the financial statements are not that kind of advice.
+  > The tax practitioner privilege protects tax advice given to a client, not everything a CPA prepares. An auditor's workpapers supporting the financial statements are not that kind of advice.
 
 The IRS may summon records and testimony from anyone holding information relevant to a tax liability, including the taxpayer's auditor. In *United States v. Arthur Young & Co.* (1984), the Supreme Court held that no work-product privilege protects an independent auditor's tax accrual workpapers. The auditor's ownership of the workpapers does not matter, and the AICPA Code's confidentiality rule yields to a valid summons. That the workpapers point to Polar's most uncertain positions is not a ground for refusing.
 
@@ -465,9 +492,9 @@ The IRS is investigating whether Derek, a sole proprietor, underreported his inc
 - The CPA must produce them, but only after the government charges Derek with a crime
   > A summons does not depend on a criminal charge. The IRS may summon records relevant to a tax liability while it investigates.
 - The CPA may refuse, because records given to a CPA are covered by the tax practitioner privilege
-  > Section 7525 protects tax advice in noncriminal matters. Bank statements and sales records gathered to prepare returns are not advice.
+  > The tax practitioner privilege protects tax advice in noncriminal matters. Bank statements and sales records gathered to prepare returns are not advice.
 
-The Fifth Amendment privilege against self-incrimination is personal: it protects a person from being compelled to testify against himself, not documents in someone else's hands. In *Couch v. United States* (1973), the Supreme Court held that a taxpayer could not invoke it to block an IRS summons to the accountant who held the taxpayer's records. A summons to Derek's CPA compels nothing from Derek, and §7525 does not cover records gathered to prepare a return, so the CPA must produce them.
+The Fifth Amendment privilege against self-incrimination is personal: it protects a person from being compelled to testify against himself, not documents in someone else's hands. In *Couch v. United States* (1973), the Supreme Court held that a taxpayer could not invoke it to block an IRS summons to the accountant who held the taxpayer's records. A summons to Derek's CPA compels nothing from Derek, and the tax practitioner privilege does not cover records gathered to prepare a return, so the CPA must produce them.
 
 </MultipleChoice>
 
@@ -481,10 +508,12 @@ The Fifth Amendment privilege against self-incrimination is personal: it protect
 | Negligence | Duty, breach, causation, damages; standard is a reasonably competent practitioner |
 | Fraud | Requires scienter; punitive damages possible |
 | Constructive fraud | Gross negligence treated like fraud |
-| Third parties (negligence) | Ultramares (narrow), Restatement (majority), foreseeable users (broad) |
-| Third parties (fraud) | Liable to any reasonably relying third party |
-| Return information | Disclosure or use needs written client consent (§§6713, 7216) |
-| Privilege | No general federal accountant-client privilege; §7525 covers tax advice in noncriminal matters only |
+| Third parties (negligence) | Ultramares (near privity plus linking conduct), Restatement (majority; timing and similar-transaction limits), foreseeable users (broad) |
+| Third parties (fraud) | Liable to any third party who reasonably relied and was harmed |
+| Return information | Disclosure or use needs written client consent (civil and criminal penalties apply) |
+| Confidential vs. privileged | Confidential is the CPA's duty (yields to a summons); privilege is the client's right (blocks a summons) |
+| Privilege | No general federal accountant-client privilege; the tax practitioner privilege covers tax advice in noncriminal matters only |
+| Attorney work product | Qualified protection for materials prepared in anticipation of litigation; does not cover routine audit workpapers |
 | Working papers | Owned by the CPA; client records must be returned |
 
 ## Review Questions {/* #review-questions */}
@@ -555,7 +584,7 @@ Bear Co. is negotiating to sell its business. The buyer asks Bear's CPA for copi
 - The CPA may give the buyer copies, if the buyer signs a confidentiality agreement
   > The consent that matters is the client's. A promise from the buyer does not replace Bear's written consent.
 
-Working papers a CPA prepares during an engagement belong to the CPA, not the client, but the CPA must keep them confidential and may not release them without the client's consent, except as the law requires. Because they contain Bear's return information, giving them to the buyer without Bear's written consent would also expose the CPA to the §6713 civil penalty and possible prosecution under §7216. The CPA may release them only if Bear consents.
+Working papers a CPA prepares during an engagement belong to the CPA, not the client, but the CPA must keep them confidential and may not release them without the client's consent, except as the law requires. Because they contain Bear's return information, giving them to the buyer without Bear's written consent would also expose the CPA to a civil unauthorized-disclosure penalty and possible criminal misdemeanor prosecution. The CPA may release them only if Bear consents.
 
 </MultipleChoice>
 
@@ -564,14 +593,14 @@ Working papers a CPA prepares during an engagement belong to the CPA, not the cl
 During a civil IRS examination of Bear Co.'s current-year return, the IRS asks for four written communications from Bear's CPA to Bear. Which of the following is **not** protected by the federally authorized tax practitioner privilege?
 
 - A memo advising Bear whether a payment to a supplier was deductible
-  > This is tax advice from a CPA in a noncriminal matter before the IRS, which §7525 protects.
+  > This is tax advice from a CPA in a noncriminal matter before the IRS, which the tax practitioner privilege protects.
 - A letter advising Bear how to treat a disputed bonus for tax purposes
-  > Advice on the tax treatment of an item is the core of what §7525 protects in a civil examination.
+  > Advice on the tax treatment of an item is the core of what the tax practitioner privilege protects in a civil examination.
 - [o] A letter urging Bear to invest in a tax shelter the CPA promotes
-  > Section 7525 does not cover written communications that promote participation in a tax shelter.
+  > The tax practitioner privilege does not cover written communications that promote participation in a tax shelter.
 - An email advising Bear on the tax effects of a planned equipment lease
-  > Tax planning advice is protected under §7525 in a noncriminal matter, whatever form the written communication takes.
+  > Tax planning advice is protected by the tax practitioner privilege in a noncriminal matter, whatever form the written communication takes.
 
-Section 7525 protects tax advice from a federally authorized tax practitioner, such as a CPA, to the same extent as advice from an attorney, but only in noncriminal tax matters before the IRS and noncriminal federal tax proceedings. It does not cover return preparation or written communications that promote participation in a tax shelter. The three advice communications are protected in this civil examination; the letter promoting the CPA's tax shelter is not.
+The federally authorized tax practitioner privilege protects tax advice from a CPA or other authorized practitioner to the same extent as advice from an attorney, but only in noncriminal tax matters before the IRS and noncriminal federal tax proceedings. It does not cover return preparation or written communications that promote participation in a tax shelter. The three advice communications are protected in this civil examination; the letter promoting the CPA's tax shelter is not.
 
 </MultipleChoice>

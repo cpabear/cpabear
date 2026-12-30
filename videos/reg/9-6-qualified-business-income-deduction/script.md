@@ -49,6 +49,7 @@ buckets h=200
   - @b2 __@b2b Wages__
   - @b3 A partner's __@b3b guaranteed payments__
   - @b4 __@b4b Capital gains, dividends__, // and most interest
+  - @b5 __@b5b Qualified tips__ deducted separately
 --- @sc
 # What if it were __@ti2 an S corporation__?
 table For 2026 | | QBI?
@@ -65,7 +66,7 @@ bridge h=400 $
 text @l4 20% of it is __@l4b $18,000__
 ```
 
-This is Isla. She makes kayaks, she isn't married, and [ti1] her QBI is $120,000. [a1] [a2] It starts with [a2b] the net profit of a business in the United States. [b1] Some things stay out. [b2] [b2b] Wages do, [b3] and so do a partner's [b3b] guaranteed payments. [b4] Investments stay out, too, such as [b4b] capital gains and dividends. [sc] So what if her business were [ti2] an S corporation? [s1] It has to pay her a fair salary, and [s1b] that isn't QBI. [s2] Her share of the profit [s2b] is. [s3] And the cash that she takes out [s3b] doesn't matter. [s4] The share counts [s4b] even if the company keeps the cash. [ls] What about a loss? If the business loses money, there's no deduction, and the loss [ti3] waits for the next year. [l1] Isla's QBI for 2026 is $120,000. [l2] What if she'd lost [l2b] $30,000 in 2025? [l3] Then only [l3b] $90,000 would be left, [l4] and 20% of that is [l4b] $18,000.
+This is Isla. She makes kayaks, she isn't married, and [ti1] her QBI is $120,000. [a1] [a2] It starts with [a2b] the net profit of a business in the United States. [b1] Some things stay out. [b2] [b2b] Wages do, [b3] and so do a partner's [b3b] guaranteed payments. [b4] Investments stay out, too, such as [b4b] capital gains and dividends. [b5] And any [b5b] qualified tips deducted separately stay out as well. [sc] So what if her business were [ti2] an S corporation? [s1] It has to pay her a fair salary, and [s1b] that isn't QBI. [s2] Her share of the profit [s2b] is. [s3] And the cash that she takes out [s3b] doesn't matter. [s4] The share counts [s4b] even if the company keeps the cash. [ls] What about a loss? If the business loses money, there's no deduction, and the loss [ti3] waits for the next year. [l1] Isla's QBI for 2026 is $120,000. [l2] What if she'd lost [l2b] $30,000 in 2025? [l3] Then only [l3b] $90,000 would be left, [l4] and 20% of that is [l4b] $18,000.
 
 ## The limit for everybody (cap)
 
@@ -137,9 +138,10 @@ table For 2026 | Single | Joint
 - @t2 The range | 75,000 | __@t2b 150,000__
 - @t3 They apply in full above | $276,750 | __@t3b $553,500__
 text @t4 A couple with $478,500 is __@t4a $75,000 over the line__, // so they are __@t4b* half of the way__ into the range
+small @t5 For 2027, the limits start above $208,300 single and $416,600 joint.
 ```
 
-Here's what makes this topic hard. [jo] This is Jonas, a doctor with an office of his own. [j1] He does [j1b] something else, but [ti1] his numbers are the same. [j2] He has the same QBI, [j3] pays the same wages to his workers, [j4] and has the same amount of property. [lo] Now watch their taxable income, and say that other income takes it to at least $140,000. [z1] In 2026, for a single person, the limits start above $201,750. [z3] Below that, [ti4] both of them get [z3b] $24,000, the full 20%. [z6] What they do [z6b] doesn't matter, and neither do the wages. [ch] But as their income keeps going up, [ti2] what they do starts to matter. [z2] Above $276,750, the limits apply in full. [z4] There, Isla still gets a part of her deduction, [z5] and Jonas gets nothing. Between the two lines, it changes a little at a time. [jt] For a married couple who file together, [ti3] both numbers double. [t1] The limits start above [t1b] $403,500, [t2] the range is [t2b] $150,000 wide, [t3] and it ends at [t3b] $553,500. [t4] So a couple with taxable income of $478,500 is [t4a] $75,000 over the line. For a single person, that's the end of the range. For them, it's only [t4b] half of the way.
+Here's what makes this topic hard. [jo] This is Jonas, a doctor with an office of his own. [j1] He does [j1b] something else, but [ti1] his numbers are the same. [j2] He has the same QBI, [j3] pays the same wages to his workers, [j4] and has the same amount of property. [lo] Now watch their taxable income, and say that other income takes it to at least $140,000. [z1] In 2026, for a single person, the limits start above $201,750. [z3] Below that, [ti4] both of them get [z3b] $24,000, the full 20%. [z6] What they do [z6b] doesn't matter, and neither do the wages. [ch] But as their income keeps going up, [ti2] what they do starts to matter. [z2] Above $276,750, the limits apply in full. [z4] There, Isla still gets a part of her deduction, [z5] and Jonas gets nothing. Between the two lines, it changes a little at a time. [jt] For a married couple who file together, [ti3] both numbers double. [t1] The limits start above [t1b] $403,500, [t2] the range is [t2b] $150,000 wide, [t3] and it ends at [t3b] $553,500. [t4] So a couple with taxable income of $478,500 is [t4a] $75,000 over the line. For a single person, that's the end of the range. For them, it's only [t4b] half of the way. [t5] For 2027, those starting thresholds rise to $208,300 single and $416,600 joint.
 
 ## Wages and property (wages)
 

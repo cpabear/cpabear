@@ -20,7 +20,7 @@ The REG blueprint asks candidates to recall these classification options, so thi
 
 ## Default classification rules {/* #default-classification-rules */}
 
-Under the "check-the-box" regulations (Reg. §301.7701-3), a domestic LLC that makes no election is classified by its number of members:
+Under the "check-the-box" regulations, a domestic LLC that makes no election is classified by its number of members:
 
 | Members | Default Classification | Federal Reporting |
 |---|---|---|
@@ -75,11 +75,11 @@ Classification depends on the number of members, not on who they are. A domestic
 
 ### When the number of members changes {/* #when-the-number-of-members-changes */}
 
-Because the default classification turns on the number of members, it changes by itself when that number changes. A single-member LLC that admits a second member becomes a partnership on that date, and an LLC taxed as a partnership becomes a disregarded entity when it is left with one member. No election or form is needed (Reg. §301.7701-3(f)).
+Because the default classification turns on the number of members, it changes by itself when that number changes. A single-member LLC that admits a second member becomes a partnership on that date, and an LLC taxed as a partnership becomes a disregarded entity when it is left with one member. No election or form is needed.
 
 <Picture name="handover" />
 
-How the new member comes in decides whether anyone is taxed on the change (Rev. Rul. 99-5). If the new member contributes cash or property to the LLC, the original owner is treated as contributing all of the LLC's assets to a new partnership, and the new member as contributing the cash or property, so neither recognizes gain or loss under §721. If the new member instead buys part of the owner's interest, the owner is treated as selling that share of each LLC asset, a taxable sale, before both contribute their shares to the partnership.
+How the new member comes in decides whether anyone is taxed on the change. If the new member contributes cash or property to the LLC, the original owner is treated as contributing all of the LLC's assets to a new partnership, and the new member as contributing the cash or property, so neither generally recognizes gain or loss. If the new member instead buys part of the owner's interest, the owner is treated as selling that share of each LLC asset, a taxable sale, before both contribute their shares to the partnership.
 
 ```drawing
 # Who gets the new member's money?
@@ -122,7 +122,7 @@ Taylor is the only member of Cub Catering LLC, a domestic LLC that has never fil
 - On a Form 1065 for all of 2026, as it has two members at year-end
   > Classification changes on the date the second member joins, not for the whole year. Before April 1, Cub Catering was disregarded.
 
-A domestic LLC's default classification follows its number of members, and it changes when that number changes. Cub Catering was disregarded until April 1, so its income through March 31 is reported on Taylor's Schedule C. From April 1 it is a partnership and files Form 1065, with K-1s for Taylor and Riley. Because Riley contributed cash to the LLC rather than buying part of Taylor's interest, Taylor is treated as contributing the LLC's assets to the new partnership, and neither member recognizes gain under §721.
+A domestic LLC's default classification follows its number of members, and it changes when that number changes. Cub Catering was disregarded until April 1, so its income through March 31 is reported on Taylor's Schedule C. From April 1 it is a partnership and files Form 1065, with K-1s for Taylor and Riley. Because Riley contributed cash to the LLC rather than buying part of Taylor's interest, Taylor is treated as contributing the LLC's assets to the new partnership, and neither member recognizes gain.
 
 </MultipleChoice>
 
@@ -244,11 +244,11 @@ An LLC that elects S status must meet every S corporation requirement, with its 
 
 ### Tax effect of changing classification {/* #tax-effect-of-changing-classification */}
 
-An election to change classification is more than new paperwork. The regulations treat the LLC as carrying out a set of transactions on the day the election takes effect, and those deemed transactions decide whether anyone is taxed (Reg. §301.7701-3(g)):
+An election to change classification is more than new paperwork. The regulations treat the LLC as carrying out a set of transactions on the day the election takes effect, and those deemed transactions decide whether anyone is taxed:
 
 | Change | Deemed transactions | Usual result |
 |---|---|---|
-| Partnership to corporation | The partnership contributes all its assets and liabilities to the corporation for stock, then distributes the stock to its members in liquidation | Generally tax free (§§351 and 731) |
+| Partnership to corporation | The partnership contributes all its assets and liabilities to the corporation for stock, then distributes the stock to its members in liquidation | Generally tax free (§351 and partnership liquidation rules) |
 | Disregarded entity to corporation | The owner contributes all of the LLC's assets and liabilities to the corporation for stock | Generally tax free (§351) |
 | Corporation to partnership | The corporation distributes all its assets and liabilities to its members in complete liquidation, and they contribute them to a new partnership | Taxable liquidation |
 | Corporation to disregarded entity | The corporation distributes all its assets and liabilities to its single member in complete liquidation | Taxable liquidation if the member is an individual |
@@ -257,14 +257,14 @@ An election to change classification is more than new paperwork. The regulations
 
 Moving into corporate status is usually tax free, because the members control the corporation they are treated as forming. Moving out is expensive. In a complete liquidation, the corporation recognizes gain as if it had sold its assets at fair market value, and the members recognize gain or loss on their interests, so the appreciation is taxed twice.
 
-> **Example:** Polar Ventures LLC, taxed as a C corporation, elects to be taxed as a partnership effective January 1, 2030. Its assets have a fair market value of \$900,000 and an adjusted basis of \$600,000. Polar Ventures is treated as liquidating, so it recognizes \$300,000 of gain on its final Form 1120, and each member recognizes gain or loss equal to the value received less the basis of his or her interest. The members' deemed contribution of the assets to the new partnership is tax free under §721.
+> **Example:** Polar Ventures LLC, taxed as a C corporation, elects to be taxed as a partnership effective January 1, 2030. Its assets have a fair market value of \$900,000 and an adjusted basis of \$600,000. Polar Ventures is treated as liquidating, so it recognizes \$300,000 of gain on its final Form 1120, and each member recognizes gain or loss equal to the value received less the basis of his or her interest. The members' deemed contribution of the assets to the new partnership is tax free.
 
 <MultipleChoice id="MCQ-REG-00735">
 
 Which of the following changes in classification is generally a taxable event for the LLC and its members?
 
 - A two-member LLC taxed as a partnership elects C corporation status
-  > The partnership is treated as contributing its assets to a corporation for stock and distributing the stock to its members, which is generally tax free under §351 and §731.
+  > The partnership is treated as contributing its assets to a corporation for stock and distributing the stock to its members, which is generally tax free under §351 and partnership liquidation rules.
 - A single-member LLC owned by an individual elects C corporation status
   > The owner is treated as contributing the LLC's assets to a corporation for all of its stock, which is generally tax free under §351.
 - [o] A two-member LLC taxed as a C corporation elects partnership status
@@ -359,6 +359,17 @@ Identify the classification first. With no election, a single-member LLC is a di
 ## Bottom line {/* #bottom-line */}
 
 An LLC is often the most flexible choice for a closely held business. The exam trap is assuming every LLC is taxed the same way. Find the classification first, and the rest of the question follows the rules for that classification.
+
+## Summary {/* #summary */}
+
+| Classification | How Obtained | Federal Return | Owner Pay & Entity Debt in Basis |
+|---|---|---|---|
+| **Disregarded entity** | Default for 1 member | Owner's return (Schedule C, E, or F for individuals; Form 1120 for C corp owner) | Not W-2 wages; individual pays SE tax on net profit; still separate for employment/excise taxes and state-law liability |
+| **Partnership** | Default for 2+ members | **Form 1065** (Schedules K-1) | Guaranteed payments (not W-2); members include shares of LLC debt in outside basis |
+| **C corporation** | Elect on **Form 8832** | **Form 1120** | W-2 wages for working members; double taxation on dividends; no debt in stock basis |
+| **S corporation** | Elect on **Form 2553** (no separate Form 8832 needed; must meet S eligibility and 1-class-of-stock rules) | **Form 1120-S** (Schedules K-1) | Reasonable W-2 wages for working members; flow-through income not SE income; entity debt adds \$0 to basis |
+| **Member count changes** | Default classification switches automatically on the date count changes | Short-period split on change date | Contribution to LLC = generally tax free; purchase from original owner = taxable asset sale; elected corporate status never reverts automatically |
+| **Changing elections** | **60-month lock-in** after an elective change (initial formation election excluded) | Deemed transactions apply | Into corporation = generally tax free (§351); out of corporation = taxable complete liquidation (double tax) |
 
 ## Review Questions {/* #review-questions */}
 

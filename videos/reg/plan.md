@@ -31,9 +31,8 @@ The questions have short stems: a median of 54 words and at most 83, counting an
 | 14. Exempt organizations and states | 4 | 41 |
 | **Total** | **119** | **1,238** |
 
-Four topics leave the book's order, each so that a viewer meets the idea it rests on first:
+Three topics leave the book's order, each so that a viewer meets the idea it rests on first:
 
-- Sales of goods comes right after contracts, since it is taught as what changes when the contract is for goods.
 - The C corporation comes right after book-tax differences, since Schedule M-1 reconciles a corporation's income.
 - Schedule C moves up to the individual videos, beside the self-employment tax. The blueprint tests self-employment expenses with individuals too.
 - The FBAR is taught with records and substantiation, not after the hierarchy of authority.

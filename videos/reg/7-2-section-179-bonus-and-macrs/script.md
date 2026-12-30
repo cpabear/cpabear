@@ -11,6 +11,9 @@ spoken: shine
 
 ```screen
 # __@ti1 Three rules__ share the cost of one machine
+[left 46]
+image obbba-cost-recovery-flow 4:3 w=580
+[right]
 stack max=100 What __@mc the machine cost__
 - @a green 30 __@a+0.4* Section 179__ ;; First
 - @b dark 40 __@b+0.4* Bonus depreciation__ ;; Second
@@ -242,20 +245,20 @@ buckets h=210
 - @by3 ![family] From a parent, // child, or spouse
   - @by3+0.8 __@by3+1.6=yellow Does not count__
 --- @fac
-# One kind of building can get __@ti3 100%__
+# One building gets __@ti3 a separate 100% allowance__
 [left 38]
 image factory 1:1 w=480
 [right]
 big @qpp Where products are made: // __@qn* qualified production property__
 list plain
-- @fa The owner __@fa+0.2* has to elect it__
+- @fa Elective __@fa+0.2* 100% special allowance__, // not regular bonus
 - @fb Construction starts after // January 19, 2025, and __@fb+1.6 before 2029__
 - @fe In use __@fe+0.6 before 2031__
-- @fc __@fc+0.3=yellow The offices__ do not count
+- @fc __@fc+0.3=yellow Offices and retail food__ do not count
 - @fd Use it for something else // within 10 years? __@fd+1.8* Recapture__
 ```
 
-Section 179 doesn't go by years. It has [ti1] a list. [l1] Equipment is on it, if more than half of its use is for business. [l2] So is off-the-shelf software, [l3] and work inside a business building. Then come four things that the building needs: [l4] roofs, [l5] heating and air conditioning, [l6] fire protection and alarms, [l7] and security systems. [buy] And you have to have [ti2] bought the property. [by1] A gift doesn't count, [by2] an inheritance doesn't, [by3] and neither does something that you buy from your parent, your child, or your spouse. [fac] There's also one new exception for buildings. [qpp] The part of a new building where products are made can get [ti3] 100% bonus. It's called [qn] qualified production property. [fa] The owner has to elect it. [fb] Construction has to start after January 19, 2025, and before 2029, [fe] and the building has to be in use before 2031. [fc] Its offices don't count. [fd] And if the building stops being used that way within ten years, the deduction comes back as income.
+Section 179 doesn't go by years. It has [ti1] a list. [l1] Equipment is on it, if more than half of its use is for business. [l2] So is off-the-shelf software, [l3] and work inside a business building. Then come four things that the building needs: [l4] roofs, [l5] heating and air conditioning, [l6] fire protection and alarms, [l7] and security systems. [buy] And you have to have [ti2] bought the property. [by1] A gift doesn't count, [by2] an inheritance doesn't, [by3] and neither does something that you buy from your parent, your child, or your spouse. [fac] There's also a separate rule for manufacturing and production real property. [qpp] The part of a new building where products are made can get [ti3] a separate 100% special depreciation allowance. It's called [qn] qualified production property. [fa] Unlike regular bonus depreciation, the owner has to elect it. [fb] Construction has to start after January 19, 2025, and before 2029, [fe] and the building has to be in use before 2031. [fc] Offices and retail food or beverage spaces don't count. [fd] And if the building stops being used that way within ten years, the deduction comes back as income.
 
 ## When the business makes less (income)
 

@@ -46,7 +46,7 @@ Interest and dividends are both [ti1] money that your money earns. [len] Interes
 [left 40]
 image priya 1:1 w=520 | @pr Priya
 [right]
-table Her __@fm Forms 1099__ | 2025
+table Her __@fm Forms 1099__ | 2026
 - @a Interest from her bank | $1,200
 - @b Interest from the Treasury | 600
 - @c Interest from her city | 500
@@ -86,7 +86,7 @@ buckets h=200
   - @m4 __@m4b=yellow* It can count__ for the // alternative minimum tax (AMT)
 ```
 
-[pr] Priya's a nurse with some savings. In February, she gets six letters. Each one has a [fm] {Form 1099|Form ten ninety-nine}, which says what her money earned in 2025. [a] There's her bank, [b] the Treasury, [c] and a bond from her city. [d] There's a bond from Kodiak, [e] dividends on some shares, [f] and dividends from her credit union. It comes to [ti1] $6,000, but she won't be taxed on all of it. [brw] For interest, ask [ti2] who borrowed the money. [k1] If it's a bank or a company, it's [k1b] taxed. [k2] If it's the U.S. Treasury, it's [k2b] taxed, too. [k3] If it's a state or a city, it's [k3b] tax free. [so] So her bank and the Treasury make [so2] $1,800 that's taxed, and the $500 from her city isn't. [fs] Most states have an income tax, too, and there, it can go [ti5] the other way. [f1] A bank's interest is taxed by both. [f2] The Treasury's is taxed by the federal government, but [f2b] a state can't tax it. [f3] And a city's is [f3b] free of federal tax, but a state [f3c] often taxes it, if the city is in another state. [irs] But tax free doesn't mean it's [ti3] off the return. [i1] For 2023, about [i1b] 6.9 million returns reported this kind of interest, [i2] about [i2b] $66 billion. [i3] It isn't taxed, but people [i3b] still have to report it. [amt] And there's one kind to watch. [m1] If the city borrows to build a bridge, the interest is tax free. [m2] But sometimes, a city borrows money [m2b] for a private company. [m3] That's still free of the regular tax, [m4] but [m4b] it can count for [ti4] the AMT.
+[pr] Priya's a nurse with some savings. In February, she gets six letters. Each one has a [fm] {Form 1099|Form ten ninety-nine}, which says what her money earned in 2026. [a] There's her bank, [b] the Treasury, [c] and a bond from her city. [d] There's a bond from Kodiak, [e] dividends on some shares, [f] and dividends from her credit union. It comes to [ti1] $6,000, but she won't be taxed on all of it. [brw] For interest, ask [ti2] who borrowed the money. [k1] If it's a bank or a company, it's [k1b] taxed. [k2] If it's the U.S. Treasury, it's [k2b] taxed, too. [k3] If it's a state or a city, it's [k3b] tax free. [so] So her bank and the Treasury make [so2] $1,800 that's taxed, and the $500 from her city isn't. [fs] Most states have an income tax, too, and there, it can go [ti5] the other way. [f1] A bank's interest is taxed by both. [f2] The Treasury's is taxed by the federal government, but [f2b] a state can't tax it. [f3] And a city's is [f3b] free of federal tax, but a state [f3c] often taxes it, if the city is in another state. [irs] But tax free doesn't mean it's [ti3] off the return. [i1] For 2023, about [i1b] 6.9 million returns reported this kind of interest, [i2] about [i2b] $66 billion. [i3] It isn't taxed, but people [i3b] still have to report it. [amt] And there's one kind to watch. [m1] If the city borrows to build a bridge, the interest is tax free. [m2] But sometimes, a city borrows money [m2b] for a private company. [m3] That's still free of the regular tax, [m4] but [m4b] it can count for [ti4] the AMT.
 
 ## A bond between two payments (bond)
 
@@ -117,13 +117,13 @@ stack max=2400 What Kodiak Corp. says it paid her: $2,400
 - @s1 gray 400 __@s1b=black $400__ ;; Dev's
 - @s2 green 2000 __@s2b $2,000__ ;; Her income, for ten months
 text @sb On Schedule B, she lists $2,400, then __@sb2 takes off $400__
-text @s3 In 2026, __@s3b all $2,400__ will be hers
+text @s3 In 2027, __@s3b all $2,400__ will be hers
 --- @dv
 # So they __@ti6 share__ the first payment
 [left 40]
 image bond-sale 1:1 w=500 | @dv2-0.4 Priya | @dv3-0.4 Dev
 [right]
-table Interest from the bond | 2025
+table Interest from the bond | 2026
 - @dv2 Priya reports | ((@dv2b $2,000))
 - @dv3 Dev reports | ((@dv3b=black $400))
 text @dv4 For Dev, it is interest, // __@dv4b=yellow* not a part of the price__
@@ -142,7 +142,7 @@ stack max=2400 Kodiak Corp. still says $2,400
 - @w2 green 1800 __@w2b* $1,800__ ;; Nine months: hers
 ```
 
-Now the Kodiak bond, which has something odd about it. [prs] Priya bought it from [dev] Dev [ti1] on March 1. [r1] The price was $40,000. [r2] It pays 6% a year, [r3] so that's [r3b] $200 a month. [r4] But the money only comes [r4b] twice a year. [tl] [jan] In January and February, the bond was still [ti2] Dev's, and it earned him $400. [jan2] Then [mar1] Priya bought it, [mar] and the other ten months are hers. [mar2] But in June, Kodiak pays six months of interest, all of it to [mar3] whoever has the bond. [fix] So on March 1, Priya pays Dev his [fix2] $400 up front, on top of the price. [st] In February, her letter from Kodiak says $2,400. [s1] But the first [s1b] $400 is only [ti3] her own money, coming back. [s2] Her income is the other [s2b] $2,000. [sb] So on Schedule B, she lists all $2,400, and then she [sb2] takes off the $400. [s3] In 2026, she'll own the bond all year, and [s3b] all $2,400 will be hers. [dv] So the two of them [ti6] share that first payment. [dv2] Priya reports [dv2b] $2,000. [dv3] Dev reports [dv3b] $400. [dv4] And for him, it's interest, [dv4b] not a part of the price that he sold the bond for. [trp] The exam has a trap here. [b1] She paid $40,000 for the bond, [b2] and $400 for the interest, [b3] so $40,400 left her bank. [b4] But her basis is [b5] $40,000. [b6] The $400 already [b6b] came off her interest, so don't count it [ti4] twice. [wi] What if she'd bought it a month later, [ti5] on April 1? [w1] Then three months were Dev's, and that's [w1b] $600. [w2] So she'd report [w2b] $1,800.
+Now the Kodiak bond, which has something odd about it. [prs] Priya bought it from [dev] Dev [ti1] on March 1. [r1] The price was $40,000. [r2] It pays 6% a year, [r3] so that's [r3b] $200 a month. [r4] But the money only comes [r4b] twice a year. [tl] [jan] In January and February, the bond was still [ti2] Dev's, and it earned him $400. [jan2] Then [mar1] Priya bought it, [mar] and the other ten months are hers. [mar2] But in June, Kodiak pays six months of interest, all of it to [mar3] whoever has the bond. [fix] So on March 1, Priya pays Dev his [fix2] $400 up front, on top of the price. [st] In February, her letter from Kodiak says $2,400. [s1] But the first [s1b] $400 is only [ti3] her own money, coming back. [s2] Her income is the other [s2b] $2,000. [sb] So on Schedule B, she lists all $2,400, and then she [sb2] takes off the $400. [s3] In 2027, she'll own the bond all year, and [s3b] all $2,400 will be hers. [dv] So the two of them [ti6] share that first payment. [dv2] Priya reports [dv2b] $2,000. [dv3] Dev reports [dv3b] $400. [dv4] And for him, it's interest, [dv4b] not a part of the price that he sold the bond for. [trp] The exam has a trap here. [b1] She paid $40,000 for the bond, [b2] and $400 for the interest, [b3] so $40,400 left her bank. [b4] But her basis is [b5] $40,000. [b6] The $400 already [b6b] came off her interest, so don't count it [ti4] twice. [wi] What if she'd bought it a month later, [ti5] on April 1? [w1] Then three months were Dev's, and that's [w1b] $600. [w2] So she'd report [w2b] $1,800.
 
 ## The days behind the low rate (days)
 
@@ -261,7 +261,7 @@ Priya's rate is 24%. So why doesn't she just put her savings [ti1] in her son's 
 ```screen
 # Six letters go on __@ti1 four lines__
 [left 60]
-doc Form 1040 ;; Priya, 2025
+doc Form 1040 ;; Priya, 2026
 - @a 2a. Tax-exempt interest | 500
 - @b 2b. Taxable interest | 4,000
 - @c 3a. Qualified dividends | 800

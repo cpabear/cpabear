@@ -7,7 +7,7 @@ description: "Capital losses, basis, at-risk, and passive limits, hobby losses, 
 
 <Picture name="share-drop" />
 
-The tax law generally lets taxpayers deduct losses, but it does not let them shelter other income with losses they have not truly borne, with losses from activities they do not run, or with losses from activities that are not really businesses. Several separate regimes enforce that idea: the capital loss limit (§1211), the basis, at-risk, passive activity, and excess business loss rules for business losses (§§704(d), 1366(d), 465, 469, and 461(l)), the hobby loss rules (§183), the wash sale rule (§1091), and the bar on losses from personal-use property.
+The tax law generally lets taxpayers deduct losses, but it does not let them shelter other income with losses they have not truly borne, with losses from activities they do not run, or with losses from activities that are not really businesses. Several separate regimes enforce that idea: the capital loss limit, the basis, at-risk, passive activity, and excess business loss rules for business losses, the hobby loss rules, the wash sale rule, and the bar on losses from personal-use property.
 
 This chapter takes them in that order. The four-step ordering for losses from partnerships and S corporations is one of the highest-yield topics in REG, because a single question can require all four steps. [Review Exercise: Form 1040](./reviewing-form-1040.md) applies these limits to a prepared return.
 
@@ -59,7 +59,7 @@ Netting within each group first: short-term, \$9,000 - \$12,000 = a \$3,000 net 
 
 An individual may deduct up to **\$3,000** of net capital loss against ordinary income each year (**\$1,500** for MFS). The limit is fixed by statute. Any excess carries forward **indefinitely** and keeps its short-term or long-term character; individuals cannot carry capital losses back. In a later year, the carryforward simply joins that year's netting.
 
-When both groups end in a loss, the annual deduction comes out of the **net short-term loss first** (§1212(b)), so the short-term part of the carryforward shrinks before the long-term part does. The carryforward therefore has a short-term part only if the net short-term loss is larger than the year's deduction.
+When both groups end in a loss, the annual deduction comes out of the **net short-term loss first**, so the short-term part of the carryforward shrinks before the long-term part does. The carryforward therefore has a short-term part only if the net short-term loss is larger than the year's deduction.
 
 > **Example:** Jo, who files single, has a net short-term capital loss of \$2,000 and a net long-term capital loss of \$6,000. She deducts \$3,000: the whole \$2,000 short-term loss and \$1,000 of the long-term loss. Her \$5,000 carryforward is all long-term.
 
@@ -154,7 +154,7 @@ A partner's basis includes his share of all partnership liabilities, recourse an
 
 </MultipleChoice>
 
-### Hurdle 2: At Risk (§465) {/* #hurdle-2-at-risk-465 */}
+### Hurdle 2: At Risk {/* #hurdle-2-at-risk-465 */}
 
 <Picture name="loan" />
 
@@ -198,7 +198,7 @@ Rory's basis is the \$30,000 contribution plus the share of all partnership liab
 
 </MultipleChoice>
 
-### Hurdle 3: Passive Activity Losses (§469) {/* #hurdle-3-passive-activity-losses-469 */}
+### Hurdle 3: Passive Activity Losses {/* #hurdle-3-passive-activity-losses-469 */}
 
 A **passive activity** is a trade or business in which the taxpayer does not **materially participate**, plus (generally) any rental activity. Losses from passive activities can offset only **passive income**. Unused passive losses are suspended and carried forward.
 
@@ -392,11 +392,11 @@ A married individual who files separately and lived apart from his or her spouse
 
 </MultipleChoice>
 
-### Hurdle 4: Excess Business Loss (§461(l)) {/* #hurdle-4-excess-business-loss-461l */}
+### Hurdle 4: Excess Business Loss {/* #hurdle-4-excess-business-loss-461l */}
 
 <Picture name="shopkeeper" />
 
-After the first three hurdles, a noncorporate taxpayer's **net business losses** for the year (business deductions minus business income and gains, combined across all businesses; wages do not count as business income) are deductible only up to an indexed threshold. The excess is disallowed for the year and carries forward as part of the taxpayer's **net operating loss**. The One Big Beautiful Bill Act (OBBBA, P.L. 119-21) made this limit permanent (it was already scheduled to run through 2028) and reset the threshold to a lower base starting in 2026. For 2026, the threshold is \$256,000 (\$512,000 MFJ); for 2027, it is \$264,000 (\$528,000 MFJ).
+After the first three hurdles, a noncorporate taxpayer's **net business losses** for the year (business deductions minus business income and gains, combined across all businesses; wages do not count as business income) are deductible only up to an indexed threshold. The excess is disallowed for the year and carries forward as part of the taxpayer's **net operating loss**. The One Big Beautiful Bill Act (OBBBA) made this limit permanent (it was already scheduled to run through 2028) and reset the threshold to a lower base starting in 2026. For 2026, the threshold is \$256,000 (\$512,000 MFJ); for 2027, it is \$264,000 (\$528,000 MFJ).
 
 > **Example:** In 2026, Morgan and Casey file jointly. After the basis, at-risk, and passive limits, Morgan has an \$800,000 net loss from a partnership in which Morgan materially participates, and the couple has no other business income. The excess business loss is \$800,000 - \$512,000 = **\$288,000**. They deduct \$512,000 in 2026, and the \$288,000 becomes an NOL carryforward.
 
@@ -519,7 +519,7 @@ If they file separately, Ivy's return has only her business: \$340,000 - \$256,0
 
 ---
 
-## Hobby Losses (§183) {/* #hobby-losses-183 */}
+## Hobby Losses {/* #hobby-losses-183 */}
 
 <Picture name="honey" />
 
@@ -651,7 +651,7 @@ An activity that starts with losses cannot meet the presumption, a profit in 3 o
 
 ---
 
-## Wash Sales (§1091) {/* #wash-sales-1091 */}
+## Wash Sales {/* #wash-sales-1091 */}
 
 A **wash sale** occurs when a taxpayer sells stock or securities at a loss and acquires **substantially identical** stock or securities within **30 days before or after** the sale, a 61-day window that includes the sale date.
 
@@ -789,7 +789,7 @@ The car and the sailboat are personal-use property: the \$3,000 gain on the sail
 
 <Picture name="beach-house" />
 
-A vacation home that the owner both uses and rents out is partly personal-use property and partly a rental, and §280A keeps the personal side from producing a rental loss. The test is whether the owner **used the home as a residence**: personal use for more than the greater of **14 days** or **10% of the days rented** at a fair rental. Personal use includes days the owner or a family member uses the home and days it is rented to anyone at less than a fair rental, but not days the owner spends working full time on repairs.
+A vacation home that the owner both uses and rents out is partly personal-use property and partly a rental, and the vacation-home rules keep the personal side from producing a rental loss. The test is whether the owner **used the home as a residence**: personal use for more than the greater of **14 days** or **10% of the days rented** at a fair rental. Personal use includes days the owner or a family member uses the home and days it is rented to anyone at less than a fair rental, but not days the owner spends working full time on repairs.
 
 | Use During the Year | Rental Income | Rental Expenses |
 |---|---|---|
@@ -1111,6 +1111,12 @@ stack max=100000 The NOL: $100,000
 - (hatch) 36000 $36,000 ;; Carried to 2027
 ```
 
+<RealExample logos="uber" title="Losses that expire, and losses that do not">
+
+On the same balance sheet, a taxpayer can hold both kinds of NOLs at once. At December 31, 2025, Uber reported \$43 million of pre-2018 federal NOL carryforwards that begin to expire in 2031, alongside \$4.1 billion of post-2017 federal NOL carryforwards that carry forward indefinitely but face the 80% taxable-income cap ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/1543151/000154315126000015/R19.htm)).
+
+</RealExample>
+
 <MultipleChoice id="MCQ-REG-00542">
 
 Lin has a \$90,000 net operating loss carryforward from her sole proprietorship's 2024 loss, none of which she has used. She closed the business in 2025 and now works as an employee. In 2026, her taxable income before any NOL deduction is \$70,000, and she has no QBI deduction. In 2022, before the loss, she had \$40,000 of taxable income. What is Lin's NOL deduction for 2026?
@@ -1132,7 +1138,7 @@ An NOL that arose in 2024 cannot be carried back to 2022 (farming losses aside),
 
 <Picture name="worried" />
 
-An individual's NOL is not simply negative taxable income. Section 172(d) adjusts the computation so that only real business losses carry to other years. The adjustment the exam tests most is for **nonbusiness deductions**, including the standard deduction: they are allowed only up to **nonbusiness income**, such as interest, dividends, and annuities. Any excess is added back. Wages count as business income here, because working as an employee is a trade or business, the opposite of the excess business loss rule, where wages do not count. The computation also allows no deduction for a net capital loss, for an NOL carried from another year, or for the QBI deduction.
+An individual's NOL is not simply negative taxable income. The NOL rules adjust the computation so that only real business losses carry to other years. The adjustment the exam tests most is for **nonbusiness deductions**, including the standard deduction: they are allowed only up to **nonbusiness income**, such as interest, dividends, and annuities. Any excess is added back. Wages count as business income here, because working as an employee is a trade or business, the opposite of the excess business loss rule, where wages do not count. The computation also allows no deduction for a net capital loss, for an NOL carried from another year, or for the QBI deduction.
 
 > **Example:** Remy, who files single, has a \$70,000 loss from his sole proprietorship, \$20,000 of wages, \$3,000 of interest, and a \$16,100 standard deduction. His taxable income is \$20,000 + \$3,000 - \$70,000 - \$16,100, a negative \$63,100. The standard deduction is allowed only up to his \$3,000 of nonbusiness income, so the other \$13,100 is added back, and his NOL is **\$50,000**: the business loss less the wages.
 
@@ -1370,17 +1376,17 @@ The taxpayer has the burden of proving an NOL deduction in the year that uses it
 
 ## Summary {/* #summary */}
 
-| Loss Limitation | IRC Section | Key Rule |
-|---|---|---|
-| Capital losses | §1211 | \$3,000 a year against ordinary income (\$1,500 MFS); indefinite carryforward |
-| Basis | §§704(d), 1366(d) | Losses limited to basis; partners count entity debt, S shareholders count only their own loans |
-| At risk | §465 | Losses limited to amounts at risk; most nonrecourse debt does not count |
-| Passive activities | §469 | Passive losses offset only passive income; \$25,000 rental allowance |
-| Excess business loss | §461(l) | Net business losses above the threshold become an NOL carryforward; now permanent |
-| Hobby losses | §183 | Income taxable, expenses not deductible |
-| Wash sales | §1091 | Loss disallowed and added to replacement basis; stock and securities only |
-| Personal-use property | §165(c) | Losses never deductible (except qualifying casualty losses) |
-| Net operating loss | §172 | 80%-of-taxable-income limit; indefinite carryforward |
+| Loss Limitation | Key Rule |
+|---|---|
+| Capital losses | \$3,000 a year against ordinary income (\$1,500 MFS); indefinite carryforward |
+| Basis | Losses limited to basis; partners count entity debt, S shareholders count only their own loans |
+| At risk | Losses limited to amounts at risk; most nonrecourse debt does not count |
+| Passive activities | Passive losses offset only passive income; \$25,000 rental allowance |
+| Excess business loss | Net business losses above the threshold become an NOL carryforward; now permanent |
+| Hobby losses | Income taxable, expenses not deductible |
+| Wash sales | Loss disallowed and added to replacement basis; stock and securities only |
+| Personal-use property | Losses never deductible (except qualifying casualty losses) |
+| Net operating loss | 80%-of-taxable-income limit; indefinite carryforward |
 
 ---
 

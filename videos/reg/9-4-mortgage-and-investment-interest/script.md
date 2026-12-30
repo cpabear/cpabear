@@ -23,7 +23,7 @@ image builder 1:1 w=460
 [right]
 text @q "... interest on a home equity loan used to // __@q1=line build an addition__ to an existing home // is __@q2=line typically deductible__ ..."
 text @r "... interest on the same loan used to pay // personal living expenses, such as // __@r1=line credit card debts, is not__"
-small IRS, news release IR-2018-32, February 21, 2018
+small IRS news release, February 21, 2018
 --- @num
 # How many people __@ti3 deduct it__?
 table For 2023 | Returns | Interest deducted

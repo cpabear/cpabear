@@ -189,9 +189,18 @@ table The bank files on | Attached on | Perfected on
 - @r2 March 1 | @r2a __@r2a+1.2 March 9__ | __@r2b* March 9__
 - @r1 March 20 | March 9 | __@r1b* March 20__
 - @r3 Never | March 9 | __@r3b=yellow Never__
+--- @whe
+# Where to file a __@ti4 UCC-1__, and how long it lasts
+[left 38]
+image statehouse 1:1 w=470
+[right]
+list plain
+- @org Corporations and LLCs: // __@org2* state of organization__
+- @ind Individuals: // __@ind2* principal residence__
+- @fyr Lasts __@fyr2* 5 years__, // unless renewed
 ```
 
-Attached means that the claim is good against Polar. But who is [ti1] "everybody else"? [w1] It's another lender who wants the same pianos. [w2] It's everybody that Polar owes money to. [w3] And if Polar goes bankrupt, it's the trustee, who collects for all of them. None of them can see an agreement in the bank's drawer. [w4] But they can look up a filing. [when] So say that the bank files [ti2] 11 days later. [t9] The claim attached on March 9, [t20] and the bank files on March 20. [tp] That's the day it's perfected. [tb] The filing doesn't reach back. [early] Could the bank [ti3] file early, before there's any claim? [r2] Yes. Say that it files on March 1. [r2a] There's nothing to perfect yet, so it has to wait for the claim to attach. [r2b] That makes it March 9. [r1] So it's always [r1b] the later of the two dates. [r3] And if the bank never files, it's [r3b] never perfected.
+Attached means that the claim is good against Polar. But who is [ti1] "everybody else"? [w1] It's another lender who wants the same pianos. [w2] It's everybody that Polar owes money to. [w3] And if Polar goes bankrupt, it's the trustee, who collects for all of them. None of them can see an agreement in the bank's drawer. [w4] But they can look up a filing. [when] So say that the bank files [ti2] 11 days later. [t9] The claim attached on March 9, [t20] and the bank files on March 20. [tp] That's the day it's perfected. [tb] The filing doesn't reach back. [early] Could the bank [ti3] file early, before there's any claim? [r2] Yes. Say that it files on March 1. [r2a] There's nothing to perfect yet, so it has to wait for the claim to attach. [r2b] That makes it March 9. [r1] So it's always [r1b] the later of the two dates. [r3] And if the bank never files, it's [r3b] never perfected. [whe] Where do you file a [ti4] {UCC-1|U C C one}? [org] File in the [org2] state of organization for corporations and LLCs, [ind] or the [ind2] principal residence for individuals. [fyr] Each filing lasts [fyr2] five years, unless renewed with a continuation statement.
 
 ## What the filing is worth (worth)
 

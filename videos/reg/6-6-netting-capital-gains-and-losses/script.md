@@ -25,7 +25,7 @@ columns h=360 $
 - @y76 1976 | ((@m76=black 1000))
 - @y77 1977 | ((@m77=black 2000))
 - @y78 green 1978 and after | ((@m78 3000))
-small Tax Reform Act of 1976, section 1401
+small Tax Reform Act of 1976
 --- @infl
 # Prices went up, and __@ti3 the limit did not__
 stack @infl max=15500 The limit, since 1978

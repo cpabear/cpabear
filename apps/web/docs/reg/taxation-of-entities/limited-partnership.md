@@ -24,7 +24,7 @@ Limited partnerships suit ventures in which passive investors want liability pro
 
 ### Formation {/* #formation */}
 
-As with any partnership, contributing cash or property is generally tax free, and contributed property keeps its adjusted basis in the partnership's hands.
+Formation, Form 1065 reporting, separately stated items, BASE outside-basis adjustments, and the excess business loss limit follow the same rules as in [General Partnership](./general-partnership.md#formation-and-basis-rules): contributing cash or property is generally tax free, and contributed property keeps its adjusted basis in the partnership's hands. This chapter focuses on the rules where a limited partner is treated differently from a general partner.
 
 ### Basis and liabilities {/* #basis-and-liabilities */}
 
@@ -77,7 +77,7 @@ Recourse liabilities are allocated to the partners who would bear the loss if th
 
 #### Amount at risk {/* #amount-at-risk */}
 
-A share of nonrecourse debt adds to a limited partner's basis, but it does not always let the partner deduct more loss. After the basis limit, a loss must clear the at-risk limit (§465), and the amount at risk counts only what the partner could actually lose: cash and the adjusted basis of property contributed, plus the partner's share of income, less losses and distributions, plus any debt for which the partner is personally liable. Ordinary nonrecourse debt is not at risk.
+A share of nonrecourse debt adds to a limited partner's basis, but it does not always let the partner deduct more loss. After the basis limit, a loss must clear the at-risk limit, and the amount at risk counts only what the partner could actually lose: cash and the adjusted basis of property contributed, plus the partner's share of income, less losses and distributions, plus any debt for which the partner is personally liable. Ordinary nonrecourse debt is not at risk.
 
 <Picture name="seller-loan" />
 
@@ -124,7 +124,7 @@ Dana's amount at risk starts with her \$40,000 of cash. The bank mortgage is qua
 
 #### When a partner's share of the debt changes {/* #when-a-partners-share-of-the-debt-changes */}
 
-A partner's share of the debt is not settled when the loan is made. It is worked out again whenever something changes, and each change moves basis the way cash would. An increase in a partner's share is treated as money that the partner contributed, and a decrease as money that the partnership distributed (§752(a) and (b)), even though no money moves. So the question after every event is the same: who would have to pay each loan now?
+A partner's share of the debt is not settled when the loan is made. It is worked out again whenever something changes, and each change moves basis the way cash would. An increase in a partner's share is treated as money that the partner contributed, and a decrease as money that the partnership distributed, even though no money moves. So the question after every event is the same: who would have to pay each loan now?
 
 | What happens | Whose basis moves |
 |---|---|
@@ -365,7 +365,7 @@ A limited partner can establish material participation under only three of the s
 
 #### Portfolio income is not passive income {/* #portfolio-income-is-not-passive-income */}
 
-A limited partner's K-1 often shows more than an ordinary loss. Interest, dividends, and royalties that the partnership earns on its investments, and gains on selling investment property, are **portfolio income** (§469(e)(1)). Portfolio income is not passive income, even when it comes from a partnership in which the partner is a passive investor. It is taxed in full, and it cannot absorb passive losses, whether from the same partnership or any other. That is one reason the partnership reports it as a separately stated item rather than netting it into ordinary business income.
+A limited partner's K-1 often shows more than an ordinary loss. Interest, dividends, and royalties that the partnership earns on its investments, and gains on selling investment property, are **portfolio income**. Portfolio income is not passive income, even when it comes from a partnership in which the partner is a passive investor. It is taxed in full, and it cannot absorb passive losses, whether from the same partnership or any other. That is one reason the partnership reports it as a separately stated item rather than netting it into ordinary business income.
 
 > **Example:** Kodiak Partners LP allocates Pat a \$20,000 ordinary loss and \$6,000 of interest income from the bonds it holds. Pat has no other passive income. Pat reports the \$6,000 of interest as income and may deduct none of the loss, so the whole \$20,000 is suspended. Netting the two would have let Pat deduct \$6,000 of passive loss against portfolio income.
 
@@ -400,9 +400,9 @@ Pat does not materially participate in Kodiak, so the \$15,000 loss is passive. 
 
 <Picture name="keys" />
 
-Rental activities are generally passive however much the owner works in them, but the Code softens that rule for small landlords. An individual who owns at least 10% of a rental real estate activity and **actively participates** in it, for example by approving tenants and setting rents, may deduct up to \$25,000 of rental losses a year against nonpassive income such as wages. The allowance phases out as modified AGI rises from \$100,000 to \$150,000. These amounts are fixed by statute.
+Rental activities are generally passive however much the owner works in them, though small landlords who own at least 10% and **actively participate** can deduct up to \$25,000 of rental losses against nonpassive income (phased out between \$100,000 and \$150,000 of modified AGI; see [Loss Limitations](../taxation-of-individuals/loss-limitations.md)).
 
-A limited partner cannot use the allowance. The Code treats no interest as a limited partner as one in which the partner actively participates (§469(i)(6)(C)), whatever the partner's income or involvement, so a limited partner's share of a rental real estate loss offsets only passive income. A general partner who owns at least 10% and takes part in management decisions can qualify.
+A limited partner cannot use the allowance. The tax law treats no interest as a limited partner as one in which the partner actively participates, whatever the partner's income or involvement, so a limited partner's share of a rental real estate loss offsets only passive income. A general partner who owns at least 10% and takes part in management decisions can qualify.
 
 ```drawing
 # Can a partner use the $25,000 allowance?
@@ -423,7 +423,7 @@ small It shrinks as modified AGI goes over $100,000
 Dana, a 25% limited partner in Sun Bear Partners LP, which rents out an apartment building, reviews tenant applications each month. Her share of its 2026 rental loss is \$9,000. Her modified AGI of \$85,000 is all wages, and she has enough basis and amount at risk. Which of the following describes her share of the loss?
 
 - It is deductible against her wages under the \$25,000 rental allowance.
-  > The allowance requires active participation, and the Code treats no interest as a limited partner as one in which the partner actively participates, so Dana cannot use it, whatever her income.
+  > The allowance requires active participation, and the tax law treats no interest as a limited partner as one in which the partner actively participates, so Dana cannot use it, whatever her income.
 - It is deductible against her wages, because she materially participates.
   > Reviewing applications each month falls far short of the 500-hour test, and a rental activity is generally passive however much the owner works in it.
 - It is never deductible, because rental losses are always passive losses.
@@ -431,7 +431,7 @@ Dana, a 25% limited partner in Sun Bear Partners LP, which rents out an apartmen
 - [o] It is suspended until she has passive income or sells the interest.
   > As a limited partner, Dana cannot use the \$25,000 allowance, so the loss offsets only passive income. She has none this year, so the loss carries forward.
 
-Rental real estate losses are passive. An individual who owns at least 10% and actively participates may deduct up to \$25,000 of them against nonpassive income, but §469(i)(6)(C) treats no interest as a limited partner as one in which the partner actively participates. Dana's 25% interest, her work reviewing applications, and her modified AGI below \$100,000 therefore do not help. With no passive income, the \$9,000 is suspended and carries forward until she has passive income or disposes of her entire interest in a fully taxable sale to an unrelated party.
+Rental real estate losses are passive. An individual who owns at least 10% and actively participates may deduct up to \$25,000 of them against nonpassive income, but the tax law treats no interest as a limited partner as one in which the partner actively participates. Dana's 25% interest, her work reviewing applications, and her modified AGI below \$100,000 therefore do not help. With no passive income, the \$9,000 is suspended and carries forward until she has passive income or disposes of her entire interest in a fully taxable sale to an unrelated party.
 
 </MultipleChoice>
 
@@ -439,9 +439,9 @@ Rental real estate losses are passive. An individual who owns at least 10% and a
 
 <Picture name="noodle-bar" />
 
-A limited partner's distributive share of ordinary business income is generally **not** self-employment income (§1402(a)(13)). Guaranteed payments to a limited partner for services actually performed **are** self-employment income. A general partner's distributive share is self-employment income.
+A limited partner's distributive share of ordinary business income is generally **not** self-employment income, and neither is a guaranteed payment for the **use of capital**. Guaranteed payments to a limited partner for **services** actually performed **are** self-employment income. A general partner's distributive share of ordinary business income is self-employment income (see [General Partnership](./general-partnership.md#self-employment-tax)).
 
-The exception is for a partner who is a limited partner in substance, not just in name. The Tax Court and the Fifth Circuit have both held that a partner with state-law limited liability who plays a significant role in running the business is not a "limited partner" for this purpose, so that partner's distributive share can be self-employment income. On the exam, treat a limited partner as a passive investor unless the facts say otherwise.
+The exclusion is for a partner who is a limited partner in substance, not just in name. The Tax Court and the Fifth Circuit have both held that a partner with state-law limited liability who plays a significant role in running the business is not a "limited partner" for this purpose, so that partner's distributive share can be self-employment income. On the exam, treat a limited partner as a passive investor unless the facts say otherwise.
 
 <MultipleChoice id="MCQ-REG-00724">
 
@@ -452,23 +452,23 @@ Pat is a limited partner in Kodiak Partners LP and takes no part in managing it.
 - [o] \$10,000
   > Only the guaranteed payment for services counts. Pat's distributive share of ordinary income is excluded because Pat is a limited partner, and capital gains are never self-employment income.
 - \$40,000
-  > This treats Pat like a general partner, whose distributive share of ordinary business income is self-employment income. Section 1402(a)(13) excludes a limited partner's distributive share.
+  > This treats Pat like a general partner, whose distributive share of ordinary business income is self-employment income. The tax law excludes a limited partner's distributive share from self-employment income.
 - \$44,000
   > This also counts the capital gain. Capital gains are excluded from self-employment income for every partner, general or limited.
 
-Under §1402(a)(13), a limited partner's distributive share of partnership income is not self-employment income, but guaranteed payments for services actually rendered are. Pat's self-employment income is the \$10,000 guaranteed payment. The \$30,000 share of ordinary income is excluded because Pat is a limited partner in substance as well as in name, and the \$4,000 capital gain is excluded for any partner.
+A limited partner's distributive share of partnership income is not self-employment income, but guaranteed payments for services actually rendered are. Pat's self-employment income is the \$10,000 guaranteed payment. The \$30,000 share of ordinary income is excluded because Pat is a limited partner in substance as well as in name, and the \$4,000 capital gain is excluded for any partner.
 
 </MultipleChoice>
 
 ## Distributions {/* #distributions */}
 
-Current and liquidating distributions follow the general partnership rules: no gain unless cash (including a deemed distribution from a drop in the partner's share of liabilities) exceeds outside basis, and basis shifts from the partnership interest to the property distributed.
+Current and liquidating distributions follow the rules in [General Partnership](./general-partnership.md#distributions): no gain unless actual cash plus any deemed cash distribution from a drop in the partner's share of liabilities exceeds outside basis.
 
 ## Advantages and disadvantages {/* #advantages-and-disadvantages */}
 
 | Topic | Limited Partnership |
 | --- | --- |
-| Tax regime | Pass-through taxation |
+| Tax regime | Pass-through taxation (Form 1065) |
 | Liability protection | Strong for limited partners; none for general partners |
 | Investor appeal | Useful for passive investors |
 | Management | Controlled by the general partners |
@@ -476,14 +476,28 @@ Current and liquidating distributions follow the general partnership rules: no g
 
 ## REG quick hits {/* #reg-quick-hits */}
 
-- An LP uses the ordinary partnership tax rules.
-- General partners usually absorb recourse debt; nonrecourse debt is shared by all partners.
-- A limited partner's losses are generally passive.
-- A limited partner's distributive share is generally not subject to SE tax; guaranteed payments for services are.
+- An LP uses the partnership rules in [General Partnership](./general-partnership.md), with four LP-specific exam contrasts.
+- Recourse debt goes to the partner bearing economic risk of loss (usually the general partner); nonrecourse debt is shared by all partners by profit shares.
+- Nonrecourse debt adds to basis, but only **qualified nonrecourse financing** (real estate, commercial/government lender, not seller-financed) adds to amount at risk.
+- A limited partner's losses are presumed passive (only 3 of 7 material participation tests apply) and do not qualify for the \$25,000 rental real estate allowance.
+- A limited partner's distributive share of ordinary income and guaranteed payments for capital are not SE income; guaranteed payments for services are.
 
 ## Bottom line {/* #bottom-line */}
 
-A limited partnership splits ownership into managers and passive capital. On the exam, focus on liability, how partnership debt adds to each partner's basis, the passive loss limits, and the self-employment tax distinction.
+A limited partnership splits ownership into managers and passive capital. On the exam, focus on liability, how recourse and nonrecourse debt move basis and amount at risk, the passive loss limits, and the self-employment tax distinction.
+
+## Summary {/* #summary */}
+
+| Topic | General Partner | Limited Partner |
+|---|---|---|
+| **Personal liability** | Unlimited | Limited to investment |
+| **Recourse debt (basis)** | Allocated to partner bearing economic risk of loss | None, unless personally guaranteed with no right of reimbursement |
+| **Nonrecourse debt (basis)** | Shared by profit shares | Shared by profit shares |
+| **Nonrecourse debt (at risk)** | Only qualified nonrecourse real estate financing | Only qualified nonrecourse real estate financing (no seller notes) |
+| **Debt share changes** | Increase = deemed contribution; decrease = deemed cash distribution | Increase = deemed contribution; decrease = deemed cash distribution |
+| **Material participation** | All 7 tests available | Only 3 tests (more than 500 hours, 5 of prior 10 years, or 3 prior years for personal services) |
+| **\$25,000 rental allowance** | Eligible if at least 10% ownership and active participation | Ineligible (never treated as actively participating) |
+| **Self-employment tax** | Distributive share of ordinary business income + guaranteed payments for services | Guaranteed payments for services only (distributive share and capital payments excluded) |
 
 ## Review Questions {/* #review-questions */}
 
@@ -536,7 +550,7 @@ Pat is a limited partner in Kodiak Partners LP and Sun Bear Partners LP and does
 - \$25,000; \$25,000
   > This treats Pat's distributive share as self-employment income, the rule for a general partner. A limited partner's distributive share is excluded.
 
-Pat does not materially participate in either partnership, so both are passive activities. Kodiak's \$25,000 of ordinary business income is passive income and absorbs \$25,000 of the Sun Bear loss; the other \$15,000 is suspended. The \$7,000 of interest is portfolio income, taxed in full but unable to absorb passive losses, and the wages are nonpassive. As a limited partner, Pat's distributive share is not self-employment income under §1402(a)(13), and interest never is, so Pat has no self-employment income from Kodiak.
+Pat does not materially participate in either partnership, so both are passive activities. Kodiak's \$25,000 of ordinary business income is passive income and absorbs \$25,000 of the Sun Bear loss; the other \$15,000 is suspended. The \$7,000 of interest is portfolio income, taxed in full but unable to absorb passive losses, and the wages are nonpassive. As a limited partner, Pat's distributive share is not self-employment income, and interest never is, so Pat has no self-employment income from Kodiak.
 
 </MultipleChoice>
 

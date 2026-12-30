@@ -106,11 +106,11 @@ table On the day that she can use it |
 table Where they came from | Income?
 - @n1 Staking: she locks up coins to help run the network | __@n1b Yes__
 - @n2 Mining: a computer does the work | __@n2b Yes__
-- @n3 An airdrop, after the coin splits in two | __@n3b Yes__
-text @n4 Use the value when she __@n4b* gains control__ of them
+- @n3 A hard-fork airdrop, after a coin splits | __@n3b Yes__
+text @n4 Value when she __@n4b* gains control__ becomes basis; holding starts next day
 ```
 
-In February 2026, [ti1] one more coin shows up in her wallet. [s0] It's a reward for [s0b] staking. She locked up her coins to help run the network, and the network paid her. [s1] It's worth $300 on the day that she can use it. [s2] So she has [s2b] ordinary income of [s2c] $300, [s3] and [s3b] its basis is $300, too. [nw] It works that way whenever [ti2] new coins come from the network. [n1] For staking, [n1b] it's income. [n2] For mining, [n2b] it's income. [n3] And if a coin splits into two, and she gets some of the new one, [n3b] that's income as well. [n4] Each time, use the value on the day that she [n4b] gains control of it.
+In February 2026, [ti1] one more coin shows up in her wallet. [s0] It's a reward for [s0b] staking. She locked up her coins to help run the network, and the network paid her. [s1] It's worth $300 on the day that she can use it. [s2] So she has [s2b] ordinary income of [s2c] $300, [s3] and [s3b] its basis is $300, too. [nw] It works that way whenever [ti2] new coins come from the network. [n1] For staking, [n1b] it's income. [n2] For mining, [n2b] it's income. [n3] And if a hard fork splits a coin in two and she gets an airdrop of the new one, [n3b] that's ordinary income as well. [n4] Each time, use the value on the day she [n4b] gains control, and her holding period starts the next day.
 
 ## A swap is a sale (swap)
 
@@ -169,12 +169,13 @@ In June, she pays for [ti1] a telescope with 4 more of the first 20. This is the
 
 ```screen
 # In October, she sells __@ti1 10 coins for $4,200__
-buckets h=200
-- @r1 ![wallet] Her own wallet
-  - @r1 8 of the first coins, // and the reward
-- @r2 ![bank] Her account at the broker
-  - @r2 20 coins that she bought
-text @r5 Look only in __@r5b* the place that she sells from__
+[left 46]
+image digital-asset-wallets 3:2 w=580
+[right]
+list plain
+- @r1 Her own wallet: // __@r1b 8 paid coins__ and 1 reward
+- @r2 Her broker account: // __@r2b 20 coins__ she bought
+- @r5 Look only in __@r5b* the wallet or // account__ she sells from
 --- @lot
 # The account holds __@ti3 two sets__
 table When she bought them | Coins | Each | In all
@@ -186,9 +187,15 @@ columns h=350 $ bare lines=2
 - @f1 green May: long-term gain // __@f1b $2,150__ | 2150
 - @f2 gray July: short-term gain // __@f2b $400__ | 400
 text @f3 She can pick, if she __@f3b* names the coins by the time she sells__
+--- @gi
+# What if coins are __@ti4 gifted or inherited__?
+table How she got them | Basis | Holding period
+- @gi1 Gift | __@gi1b* Carryover__ (or lower value for loss) | __@gi1c Tacks__ with donor's basis
+- @gi2 Inheritance | __@gi2b* Value at death__ (step-up or down) | __@gi2c* Always long-term__
+text @gi3 Same basis and holding rules as __@gi3b stock__
 ```
 
-In October, she sells [ti1] 10 coins for $4,200. But which ones? They don't all have the same basis. [r1] There are 9 in her own wallet, with the one from staking, [r2] and 20 in her account at the broker. [r5] She sells from the account, so look only in [r5b] the account. The wallet doesn't count. [lot] The account has [ti3] two sets. [r3] She bought 10 in May 2025, [r3b] at $205, [r4] and 10 more in July 2026, [r4b] at $380. [ff] So which 10 did she sell? Unless she says, it's [ti2] first in, first out. [f1] So it's the May coins, with a basis of $2,050. Her gain is [f1b] $2,150, and it's long-term. [f2] What if she'd picked the July coins? Then it's only [f2b] $400, but it's short-term. [f3] She's allowed to pick, as long as she [f3b] names the coins by the time she sells. Zoe didn't, so it's first in, first out.
+In October, she sells [ti1] 10 coins for $4,200. But which ones? They don't all have the same basis. [r1] There are [r1b] 9 in her own wallet, with the one from staking, [r2] and [r2b] 20 in her account at the broker. [r5] She sells from the account, so look only in [r5b] the account. The wallet doesn't count. [lot] The account has [ti3] two sets. [r3] She bought 10 in May 2025, [r3b] at $205, [r4] and 10 more in July 2026, [r4b] at $380. [ff] So which 10 did she sell? Unless she says, it's [ti2] first in, first out. [f1] So it's the May coins, with a basis of $2,050. Her gain is [f1b] $2,150, and it's long-term. [f2] What if she'd picked the July coins? Then it's only [f2b] $400, but it's short-term. [f3] She's allowed to pick, as long as she [f3b] names the coins by the time she sells. Zoe didn't, so it's first in, first out. [gi] And what if coins are [ti4] gifted or inherited? [gi3] They follow the same rules as [gi3b] stock. [gi1] A gift takes the donor's [gi1b] carryover basis, with the dual-basis rule if fair market value dropped below basis, and the donor's holding period [gi1c] tacks on when carryover basis applies. [gi2] Inherited crypto steps up or down to [gi2b] fair market value at death, and it's [gi2c] always long-term.
 
 ## Selling at a loss (loss)
 

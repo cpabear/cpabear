@@ -215,6 +215,10 @@ An election filed within the first 2 months and 15 days of the year is effective
 
 </MultipleChoice>
 
+### Required tax year {/* #required-tax-year */}
+
+An S corporation must generally use a **calendar year** (ending December 31). It may adopt or retain a fiscal year only if it establishes a valid **business purpose** (such as a natural business year, where at least 25% of gross receipts occur in the last two months of the selected year for three consecutive years) or makes a **fiscal-year election** (limiting deferral to three months or less and making required tax deposits to offset the deferral).
+
 ---
 
 ## Termination of the election {/* #termination-of-the-election */}
@@ -346,11 +350,11 @@ When you review a draft Form 1120-S, look for three kinds of misclassification: 
 
 An S corporation usually pays no federal income tax. The exceptions apply to former C corporations: a **built-in gains tax** on appreciation that existed at conversion and is recognized within five years, and a tax on **excess net passive income** when C corporation E&P remains.
 
-The built-in gains tax looks at what the property was worth on the day of the conversion. Say that Ursa Packaging, until then a C corporation, became an S corporation on January 1, 2025, when land that had cost it \$60,000 was worth \$100,000, and that it sells the land in 2028 for \$130,000:
+The built-in gains tax looks at what the property was worth on the day of the conversion. Say that Den Corp., until then a C corporation, became an S corporation on January 1, 2025, when land that had cost it \$60,000 was worth \$100,000, and that it sells the land in 2028 for \$130,000:
 
 ```drawing
-# Only the gain from the C corporation years is taxed to Ursa
-text: A bar of the $130,000 that Ursa Packaging gets for its land, in three parts. The first $60,000 is what the land cost. The next $40,000 is gain from before 2025, on which Ursa pays the built-in gains tax. The last $30,000 is gain since then, which only its shareholders are taxed on.
+# Only the gain from the C corporation years is taxed to Den Corp.
+text: A bar of the $130,000 that Den Corp. gets for its land, in three parts. The first $60,000 is what the land cost. The next $40,000 is gain from before 2025, on which Den Corp. pays the built-in gains tax. The last $30,000 is gain since then, which only its shareholders are taxed on.
 slide: reg/13.3/tax/2
 stack max=130000 The land, sold in 2028 for $130,000
 - gray 60000 $60,000 ;; What it cost
@@ -407,7 +411,7 @@ An S corporation usually pays no federal income tax, but a former C corporation 
 
 ### QBI deduction {/* #qbi-deduction */}
 
-Shareholders may claim the **§199A QBI deduction** of up to **20%** of the qualified business income that passes through, computed on their own returns. The One Big Beautiful Bill Act (OBBBA, P.L. 119-21) made the deduction permanent. **Reasonable compensation** paid to a shareholder-employee is wages, not QBI. See [Adjustments and Deductions](../taxation-of-individuals/adjustments-and-deductions.md) for the computation.
+Shareholders may claim the **§199A QBI deduction** of up to **20%** of the qualified business income that passes through, computed on their own returns. OBBBA made the deduction permanent. **Reasonable compensation** paid to a shareholder-employee is wages, not QBI. See [Adjustments and Deductions](../taxation-of-individuals/adjustments-and-deductions.md) for the computation.
 
 <MultipleChoice id="MCQ-REG-00784">
 
@@ -428,7 +432,7 @@ The QBI deduction is the lesser of 20% of qualified business income or 20% of ta
 
 ### Fringe benefits for more-than-2% shareholders {/* #fringe-benefits-for-more-than-2-shareholders */}
 
-A shareholder who owns **more than 2%** of the stock is treated like a **partner** for fringe benefit purposes. Health insurance premiums the corporation pays for that shareholder are included in the shareholder's W-2 wages (and the shareholder may then deduct them as self-employed health insurance), and benefits such as group-term life insurance and on-premises meals and lodging are not tax free to that shareholder.
+A shareholder who owns **more than 2%** of the stock is treated like a **partner** for fringe benefit purposes. Health insurance premiums the corporation pays for that shareholder are deductible by the S corporation as compensation and included in **Box 1** of the shareholder's Form W-2. When paid under a plan for employees generally (or a class of employees), the premiums are **exempt from Social Security and Medicare (FICA) taxes** (excluded from W-2 Boxes 3 and 5). The shareholder then claims an **above-the-line self-employed health insurance deduction** in computing AGI, provided the shareholder is not eligible for a subsidized plan from another employer or a spouse's employer. Other benefits, such as group-term life insurance and on-premises meals and lodging, are not tax free to a more-than-2% shareholder.
 
 <MultipleChoice id="MCQ-REG-00785">
 
@@ -451,7 +455,7 @@ Because Maya owns more than 2% of the stock, she is treated like a partner for f
 
 <Picture name="family-staff" />
 
-The 2% test looks through the family and across the whole year. A person is a more-than-2% shareholder if he or she owns, or is treated as owning under the constructive ownership rules of §318, more than 2% of the stock on any day of the year (§1372(b)). Section 318 treats an individual as owning the stock owned by his or her spouse, children, grandchildren, and parents, but not by siblings or grandparents. So the son of a 40% shareholder who works for the corporation is a more-than-2% shareholder even though he owns no stock himself, and the health insurance premiums the corporation pays for him go into his W-2 wages. A shareholder who sold down to 1% in June is still a more-than-2% shareholder for that whole year. An employee who owns exactly 2%, with no relatives who own stock, is not, because the test is more than 2%; his premiums remain a tax-free fringe benefit.
+The 2% test looks through the family and across the whole year. A person is a more-than-2% shareholder if he or she owns, or is treated as owning under the family attribution (constructive ownership) rules, more than 2% of the stock on any day of the year. Those attribution rules treat an individual as owning the stock owned by his or her spouse, children, grandchildren, and parents, but not by siblings or grandparents. So the son of a 40% shareholder who works for the corporation is a more-than-2% shareholder even though he owns no stock himself, and the health insurance premiums the corporation pays for him go into his W-2 wages. A shareholder who sold down to 1% in June is still a more-than-2% shareholder for that whole year. An employee who owns exactly 2%, with no relatives who own stock, is not, because the test is more than 2%; his premiums remain a tax-free fringe benefit.
 
 ```drawing
 # Whose stock counts as yours
@@ -491,7 +495,7 @@ What total amount of these premiums must Polar include in the employees' W-2 wag
 - \$22,000
   > This also includes Nora's premiums. The attribution rules reach a shareholder's spouse, children, grandchildren, and parents, but not her siblings.
 
-A more-than-2% shareholder is anyone who owns, directly or through §318 attribution, more than 2% of the stock on any day of the year. Ana owns 40%. Ben, her son, is treated as owning her shares. Nora, her sister, is not, because §318 does not attribute stock between siblings, and Lee's 2% is not more than 2%. Polar includes Ana's and Ben's premiums, \$16,000, in their W-2 wages; Nora's and Lee's premiums are tax-free fringe benefits.
+A more-than-2% shareholder is anyone who owns, directly or through family attribution, more than 2% of the stock on any day of the year. Ana owns 40%. Ben, her son, is treated as owning her shares. Nora, her sister, is not, because family attribution does not reach siblings, and Lee's 2% is not more than 2%. Polar includes Ana's and Ben's premiums, \$16,000, in their W-2 wages; Nora's and Lee's premiums are tax-free fringe benefits.
 
 </MultipleChoice>
 
@@ -779,7 +783,13 @@ An S corporation shareholder has debt basis only in debt the corporation owes di
 
 ### Losses limited to stock and debt basis {/* #losses-limited-to-stock-and-debt-basis */}
 
-A shareholder can deduct passed-through losses only up to **stock basis plus debt basis**. Losses first reduce stock basis to zero and then reduce debt basis. Any excess is **suspended** and carries forward indefinitely, to be used when basis is restored. When debt basis has been reduced, a later year's **net increase** (its income less its losses and distributions) restores **debt basis first**, before it increases stock basis.
+<Picture name="basis-two-way-tanks" />
+
+A shareholder can deduct passed-through losses only up to **stock basis plus debt basis**. Going down, losses reduce **stock basis first** to zero and then reduce **debt basis**. Any excess is **suspended** and carries forward indefinitely until basis is restored. Going back up, once debt basis has been reduced, a later year's **net increase** (the year's income items less losses, deductions, nondeductible expenses, and distributions) restores **debt basis first**, up to the loan's face amount, before any remainder increases stock basis.
+
+**Shareholder debt basis never makes cash distributions tax free.** Distributions reduce stock basis only. If an S corporation with no accumulated E&P distributes cash that exceeds the shareholder's stock basis, the excess is capital gain even if the shareholder still has debt basis from a direct loan to the corporation.
+
+Clearing the stock and debt basis limit is only the first of four loss hurdles. A passed-through loss must clear all four limits in strict order: **1. basis** (stock plus debt), **2. at-risk**, **3. passive activity**, and **4. excess business loss** (\$256,000 single / \$512,000 MFJ for 2026; \$264,000 / \$528,000 for 2027, made permanent by OBBBA). See [Loss Limitations](../taxation-of-individuals/loss-limitations.md).
 
 > **Example:** Marcus owns 100% of Cub Entertainment, an S corporation. His stock basis is \$10,000, and he has lent the corporation \$15,000, so his debt basis is \$15,000. Cub Entertainment passes through a \$35,000 ordinary loss. Marcus deducts **\$25,000** (his total basis), stock and debt basis both fall to zero, and the remaining **\$10,000** is suspended.
 
@@ -1159,22 +1169,38 @@ An S corporation suits a closely held business that wants liability protection, 
 
 ## REG quick hits {/* #reg-quick-hits */}
 
-- File Form 1120-S; generally no entity-level income tax.
-- Eligibility: domestic corporation, no more than 100 eligible shareholders, one class of stock.
+- File **Form 1120-S** (generally calendar year, due March 15); generally no entity-level income tax.
+- Eligibility: domestic corporation, no more than 100 eligible shareholders, one class of stock (voting differences allowed).
 - Elect on **Form 2553** within 2 months and 15 days of the start of the year; **all shareholders** consent.
 - The election ends by revocation (more than 50% of shares), by losing eligibility, or by excess passive income for 3 years with C corporation E&P.
 - A **5-year wait** applies before re-electing.
-- More-than-2% shareholders are treated as partners for fringe benefits.
+- More-than-2% shareholders (including family attribution) are treated as partners for fringe benefits: health insurance premiums go in W-2 Box 1 (exempt from FICA under a plan for employees generally) and are deductible above the line if eligible.
 - AAA ignores tax-exempt income and can go negative from losses, but not from distributions.
-- With accumulated E&P, distributions come from AAA, then E&P (dividend), then remaining basis, then capital gain.
+- With accumulated E&P, distributions come from AAA, then E&P (dividend), then remaining stock basis, then capital gain.
 - Stock basis order: income, then distributions, then nondeductible expenses, then losses.
-- Debt basis comes **only** from direct shareholder loans; guarantees do not count.
-- Repayment of a loan with reduced debt basis produces gain.
-- Shareholders claim the QBI deduction on their own returns; reasonable compensation is not QBI.
+- Debt basis comes **only** from direct shareholder loans (guarantees do not count), is restored **before** stock basis, and **never** makes cash distributions tax free.
+- Losses face four limits in order: basis (stock + debt), at-risk, passive activity, and excess business loss.
+- Repayment of a loan with reduced debt basis produces gain (capital with a written note, ordinary on open account).
+- Shareholders claim the QBI deduction on their own returns; reasonable compensation is W-2 wages, not QBI.
 
 ## Bottom line {/* #bottom-line */}
 
-An S corporation gives owners corporate liability protection without corporate-level income tax, but the election comes with strict eligibility limits. On REG, know the qualification and election rules, the termination triggers, the AAA computation and distribution ordering, the stock and debt basis rules (especially the direct-loan-only rule for debt basis), and the line between wages and distributions.
+An S corporation gives owners corporate liability protection without corporate-level income tax, but the election comes with strict eligibility limits. On REG, know the qualification and election rules, the termination triggers, the AAA computation and distribution ordering, the stock and debt basis rules (especially the direct-loan-only rule and the rule that debt basis never shelters cash distributions), and the line between wages and distributions.
+
+## Summary {/* #summary */}
+
+| Topic | Key Rule |
+|---|---|
+| **Eligibility** | Domestic corp; max 100 eligible shareholders (U.S. citizens/residents, estates, qualifying trusts, §501(c)(3)/retirement trusts; no partnerships, corps, or nonresident aliens); 1 class of stock (voting differences OK) |
+| **Election & tax year** | **Form 2553** by 15th day of 3rd month (March 15 for calendar year); unanimous consent; generally calendar year unless valid business purpose or fiscal-year election |
+| **Termination** | Revocation (>50% of all shares), disqualifying event (ends that day), or passive investment income >25% of gross receipts for 3 consecutive years with AE&P (ends start of 4th year); 5-year wait to re-elect |
+| **Return & allocations** | **Form 1120-S** (due March 15); items pass through per share, per day (unless closing-of-books election); reasonable W-2 wages for working shareholders; flow-through income not SE income |
+| **>2% shareholder benefits** | Family attribution applies (spouse, children, grandchildren, parents; not siblings/grandparents); health insurance in W-2 Box 1, **exempt from FICA** under a general employee plan, deductible above the line |
+| **Corporate-level taxes** | Former C corps only: **built-in gains tax** (5-year recognition period) and **excess net passive income tax** (with AE&P) |
+| **AAA & distributions** | AAA tracks taxed S earnings (no tax-exempt income; losses can make AAA negative, distributions cannot); with AE&P: 1. AAA, 2. AE&P (dividend), 3. stock basis, 4. capital gain |
+| **Stock basis order** | 1. Add income (including tax-exempt) and contributions; 2. Subtract distributions; 3. Subtract nondeductible expenses; 4. Subtract losses/deductions (never below zero) |
+| **Debt basis & losses** | Direct shareholder loans only (bank guarantees = \$0 until paid); losses reduce stock then debt; net increases restore debt first; **debt basis never shelters distributions**; 4 hurdles: basis, at-risk, passive, excess business loss (\$256k/\$512k for 2026; \$264k/\$528k for 2027) |
+| **Loan repayment & Form 7203** | Reduced-basis repayment triggers gain (capital if written note; ordinary if open account; \$25k year-end open-account netting limit); report basis on **Form 7203** |
 
 ## Review Questions {/* #review-questions */}
 

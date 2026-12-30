@@ -251,10 +251,11 @@ cards h=270
 - @e3 ![dolphin-show] __@e3+0.2 Entertainment__ ;; Taking customers to a show
 --- @ex2
 # Three more that are __@ti4 easy to miss__
-cards h=270
+cards h=250
 - @e4 ![customer-lunch] Business meals ;; __@e4+0.3* Usually half__ of the cost
 - @e5 ![insurance] __@e5+0.2 Insurance premiums__ ;; When the company collects
 - @e6 ![government] __@e6b* Federal income tax__ ;; The tax itself
+text @em Employer-provided convenience meals: __@em2=yellow* 0% deductible from 2026__
 --- @ln
 # One pair to __@ti3 remember together__
 buckets h=230
@@ -264,7 +265,7 @@ buckets h=230
   - @p2b The interest it pays // is __@p2c=yellow* never deducted__
 ```
 
-The list of permanent ones is short, and these are the main ones. First, [ti1] income. [mu] Interest on city bonds is income on the books, and the return doesn't tax it. That's how a town gets a cheaper loan for [mu3] its water tower. [lf] Life insurance that a company collects [lf2] when an officer dies [lf3] is normally tax-free, too. [ex] Then there are [ti2] the expenses that the return won't deduct. [e1] Fines paid to a government. [e2] Lobbying, and political contributions. [e3] And entertainment, like taking customers to a show. [ex2] Three more are [ti4] easy to miss. [e4] Business meals usually lose half of their deduction. [e5] Premiums on an officer's life insurance aren't deductible, when the company is the one who collects. [e6] And neither is [e6b] the federal income tax itself. [ln] One pair [ti3] goes together. [p1] Say that Polar buys city bonds, [p2] and borrows the money to do it. [p1b] The interest that it earns is [p1c] never taxed. [p2b] So the interest that it pays on that loan is [p2c] never deducted.
+The list of permanent ones is short, and these are the main ones. First, [ti1] income. [mu] Interest on city bonds is income on the books, and the return doesn't tax it. That's how a town gets a cheaper loan for [mu3] its water tower. [lf] Life insurance that a company collects [lf2] when an officer dies [lf3] is normally tax-free, too. [ex] Then there are [ti2] the expenses that the return won't deduct. [e1] Fines paid to a government. [e2] Lobbying, and political contributions. [e3] And entertainment, like taking customers to a show. [ex2] Three more are [ti4] easy to miss. [e4] Business meals usually lose half of their deduction. [e5] Premiums on an officer's life insurance aren't deductible, when the company is the one who collects. [e6] And neither is [e6b] the federal income tax itself. [em] And starting in 2026, employer-provided meals for the employer's convenience dropped from 50% to [em2] 0% deductible. [ln] One pair [ti3] goes together. [p1] Say that Polar buys city bonds, [p2] and borrows the money to do it. [p1b] The interest that it earns is [p1c] never taxed. [p2b] So the interest that it pays on that loan is [p2c] never deducted.
 
 ## One account, both kinds (both)
 

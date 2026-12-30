@@ -212,6 +212,7 @@ An LLC doesn't have to keep the default. It can choose, and there are [ti1] two 
 # To be an S corporation, check __@ti1 the members__
 table If this is one of the members | S corporation?
 - @x1 A U.S. citizen, or a resident | __@x1b Yes__
+- @xn A nonresident alien | __@xnb=yellow No__
 - @x2 A corporation | __@x2b=yellow No__
 - @x3 A partnership, or an LLC taxed as one | __@x3b=yellow No__
 --- @ag
@@ -232,7 +233,7 @@ timeline pad=0 2026.6..2033
 text @z4 An election from the LLC's very first day // __@z4b does not start the 60 months__
 ```
 
-But not every LLC can be an S corporation. First, look at [ti1] the members, because they have to pass the same tests as shareholders. [x1] A U.S. citizen or resident? [x1b] Yes. [x2] A corporation? [x2b] No. [x3] And a partnership, or another LLC that's taxed as one? [x3b] No again. [ag] Then read [ti2] the agreement. [x4] In many LLCs, one member gets paid before the others, and [x4b] that's a no. An S corporation can have only one class of stock. [x5] But if only one member votes, [x5b] that's fine. [x6] And what if it breaks one of these rules later? It doesn't become a partnership. It's [x6b] a C corporation from then on. [sx] The next limit is time. After an LLC changes by election, it generally can't change again for [ti3] 60 months. [z1] If the election starts on [z1b] January 1, 2027, [z2] count [z2b] 60 months, [z3] and a new choice can start on [z3b] January 1, 2032. [z4] But if it chose from its very first day, that wasn't a change, so [z4b] the 60 months don't start.
+But not every LLC can be an S corporation. First, look at [ti1] the members, because they have to pass the same tests as shareholders. [x1] A U.S. citizen or resident? [x1b] Yes. [xn] A nonresident alien? [xnb] No. [x2] A corporation? [x2b] No. [x3] And a partnership, or another LLC that's taxed as one? [x3b] No again. [ag] Then read [ti2] the agreement. [x4] In many LLCs, one member gets paid before the others, and [x4b] that's a no. An S corporation can have only one class of stock. [x5] But if only one member votes, [x5b] that's fine. [x6] And what if it breaks one of these rules later? It doesn't become a partnership. It's [x6b] a C corporation from then on. [sx] The next limit is time. After an LLC changes by election, it generally can't change again for [ti3] 60 months. [z1] If the election starts on [z1b] January 1, 2027, [z2] count [z2b] 60 months, [z3] and a new choice can start on [z3b] January 1, 2032. [z4] But if it chose from its very first day, that wasn't a change, so [z4b] the 60 months don't start.
 
 ## Going back is the expensive part (back)
 

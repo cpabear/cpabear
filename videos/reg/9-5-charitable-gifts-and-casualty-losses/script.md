@@ -150,13 +150,13 @@ stack max=40000 The shares: $40,000
 text @v3 It can move __@v3b* for up to 5 years__
 --- @fl
 # From 2026, __@ti4 the first 0.5% of AGI__ is lost
-[left 38]
-image coin-grate 1:1 w=480
+[left 46]
+image charitable-floor-lanes 3:2 w=580
 [right]
 eq @f1 $90,000 × 0.5% | @f2 = ((@f2b $450))
 list plain
 - @f3 Only the gifts __@f3b* above this floor__ count
-- @f4 But when a gift is over its limit, // the $450 __@f4b is carried forward, too__
+- @f4 Over the limit? The $450 __@f4b carries forward, too__
 --- @yr
 # So what does Hazel __@ti5 deduct for 2026__?
 table Hazel's AGI is $90,000 | Counts
@@ -167,9 +167,15 @@ table Hazel's AGI is $90,000 | Counts
 - (total) @y5 All her gifts | __@y5b=black $19,300__
 - @y6 Less the floor | __@y6b=yellow (450)__
 - (total) @y7 Her deduction | ((@y7b $18,850))
+--- @cap35
+# In the 37% bracket, the benefit __@ti7 caps at 35%__
+eq @cp1 37% - 35% | @cp2 = ((@cp2b=yellow 2/37)) reduction
+list plain
+- @cp3 Starting in 2026, applies to __@cp3b all itemized deductions__
+- @cp4 Each dollar saves __@cp4b 35 cents__ instead of 37
 ```
 
-Now, how much can count in one year? That depends on [ti1] who gets the gift. [p1] A public charity is [p1b] a church, a school, or a hospital. [p2] A private foundation usually gets its money from [p2b] one family or one company. [lim] And each kind of gift has [ti2] its own limit, as a share of AGI. [l1] To a public charity, it's [l1b] 60% for cash, [l2] [l2b] 50% for ordinary income property, [l3] and [l3b] 30% for long-term property. For a foundation, it's 30%, 30%, and [l3c] 20%. [fd] There's one more difference. [l4] If Hazel gave the fossil to a foundation, [ti6] it would count at only [l4b] what she paid. [l5] But shares that trade publicly [l5b] still count at today's value. [ov] What if Hazel's shares were worth [ti3] $40,000? [v0] Her AGI is $90,000, and 30% of that is [v1] [v1b] $27,000. [v2] The other [v2b] $13,000 isn't lost. [v3] She can carry it forward [v3b] for up to five years. [fl] Starting in 2026, there's a floor, too. If you itemize, [ti4] the first half of one percent of your AGI doesn't count. [f1] For Hazel, [f2] that's [f2b] $450, [f3] and she deducts only what's [f3b] above it. [f4] If a gift is also over its limit, that part [f4b] is carried forward with the rest. [yr] So what can she [ti5] deduct for 2026? [y1] She gave $5,000 of cash. [y2] The dinner and her costs add [y2b] $300. [y3] The trees count [y3b] at cost, [y4] and the shares [y4b] at today's value. [y5] That's [y5b] $19,300, and it's inside all of the limits. [y6] Take off [y6b] the floor, [y7] and she deducts [y7b] $18,850.
+Now, how much can count in one year? That depends on [ti1] who gets the gift. [p1] A public charity is [p1b] a church, a school, or a hospital. [p2] A private foundation usually gets its money from [p2b] one family or one company. [lim] And each kind of gift has [ti2] its own limit, as a share of AGI. [l1] To a public charity, it's [l1b] 60% for cash, [l2] [l2b] 50% for ordinary income property, [l3] and [l3b] 30% for long-term property. For a foundation, it's 30%, 30%, and [l3c] 20%. [fd] There's one more difference. [l4] If Hazel gave the fossil to a foundation, [ti6] it would count at only [l4b] what she paid. [l5] But shares that trade publicly [l5b] still count at today's value. [ov] What if Hazel's shares were worth [ti3] $40,000? [v0] Her AGI is $90,000, and 30% of that is [v1] [v1b] $27,000. [v2] The other [v2b] $13,000 isn't lost. [v3] She can carry it forward [v3b] for up to five years. [fl] Starting in 2026, there's a floor, too. If you itemize, [ti4] the first half of one percent of your AGI doesn't count. [f1] For Hazel, [f2] that's [f2b] $450, [f3] and she deducts only what's [f3b] above it. [f4] If a gift is also over its limit, that part [f4b] is carried forward with the rest. [yr] So what can she [ti5] deduct for 2026? [y1] She gave $5,000 of cash. [y2] The dinner and her costs add [y2b] $300. [y3] The trees count [y3b] at cost, [y4] and the shares [y4b] at today's value. [y5] That's [y5b] $19,300, and it's inside all of the limits. [y6] Take off [y6b] the floor, [y7] and she deducts [y7b] $18,850. [cap35] One more 2026 rule if you're in the top 37% bracket: the tax benefit of itemized deductions [ti7] caps at 35%. [cp1] That's a [cp2] [cp2b] two thirty-sevenths reduction [cp3] across [cp3b] all itemized deductions, [cp4] so each dollar saves [cp4b] 35 cents instead of 37.
 
 ## What if you don't itemize? (lyle)
 
@@ -187,10 +193,10 @@ list plain
 table Lyle gives | | Counts
 - @g1 Cash to a food bank | $700 | ((@g1b $700))
 - @g2 Clothes to a charity's shop | 200 | __@g2b=yellow 0__
-- @g3 Cash to a donor-advised fund | 500 | __@g3b=yellow 0__
+- @g3 Cash to a donor-advised fund // or supporting organization | 500 | __@g3b=yellow 0__
 ```
 
-What about somebody who doesn't itemize? [ly] Lyle takes [ti1] the standard deduction. [c0] For 2025, his gifts made no difference to his tax. From 2026, he can [c0b] still deduct some of them, [c1] up to [c1b] $1,000, [c2] or [c2b] $2,000 on a joint return. [wh] But it has to be [ti2] cash, and it has to go to [ti3] a public charity. [g1] So the $700 he gives a food bank [g1b] counts. [g2] The clothes [g2b] don't, because they aren't cash. [g3] And a donor-advised fund, which holds the money to give away later, [g3b] doesn't count here either.
+What about somebody who doesn't itemize? [ly] Lyle takes [ti1] the standard deduction. [c0] For 2025, his gifts made no difference to his tax. From 2026, he can [c0b] still deduct some of them, [c1] up to [c1b] $1,000, [c2] or [c2b] $2,000 on a joint return. [wh] But it has to be [ti2] cash, and it has to go to [ti3] a public charity. [g1] So the $700 he gives a food bank [g1b] counts. [g2] The clothes [g2b] don't, because they aren't cash. [g3] And cash to a donor-advised fund or a supporting organization [g3b] doesn't count here either.
 
 ## Which damage counts? (fires)
 

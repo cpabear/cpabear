@@ -123,8 +123,8 @@ Let's start with sales tax. [on] Wayfair sells furniture online, and [ti1] it so
 
 ```screen
 # For income tax, __@ti1 a federal law__ can help
-[left 38]
-image shield 1:1 w=460
+[left 44]
+image pl86272-border 3:2 w=600
 [right]
 big @pl __@pl2* Public Law 86-272__
 list plain
@@ -145,9 +145,19 @@ cards h=165
 - @x3 ![farmland] __@x3b=yellow Land__
 - @x4 ![register] __@x4b=yellow Sales tax__
 - @x5 ![coins] __@x5b=yellow A tax on // gross receipts__
+--- @web
+# What about __@ti4 online activities__?
+buckets h=220
+- @w1 ![laptop] __@w1b* Protected online__
+  - @w2 Static __@w2b FAQs__ and product lists
+  - @w3 Passive __@w3b online order forms__
+- @w4 ![headphones] __@w4b=yellow* Not protected__
+  - @w5 Interactive __@w5b post-sale chat__
+  - @w6 Cookies for __@w6b market research__
+  - @w7 Selling __@w7b=yellow digital goods__
 ```
 
-Now income tax. Here, there may be a tie, and the state still can't tax the business, because [ti1] a federal law protects it. It's [pl] [pl2] Public Law {86-272|eighty-six, two seventy-two}. [net] It stops a state from taxing a business's [net2] net income, [who] if the business only [who2] asks for orders of goods there. [four] Ask three questions, and you need [ti2] three yeses. [q2] Are the orders for [q2b] goods, things that you can touch? The exam says [q2c] tangible personal property. [q3] Is asking for orders [q3b] all that the business does there? The law's word for that is [q3c] soliciting. [q4] And are the orders approved, and the goods shipped, [q4b] from outside the state? [q5] Three yeses, and the state can't tax its income. [out] Now look at [ti3] what's left out. [x1] A business that sells [x1b] services, such as consulting, isn't protected. [x2] Neither is one that sells [x2b] the right to use its patent, [x3] or [x3b] land. And whatever it sells, the law doesn't stop [x4] [x4b] a sales tax, [x5] or [x5b] a tax on gross receipts, which is everything that comes in, before any costs.
+Now income tax. Here, there may be a tie, and the state still can't tax the business, because [ti1] a federal law protects it. It's [pl] [pl2] Public Law {86-272|eighty-six, two seventy-two}. [net] It stops a state from taxing a business's [net2] net income, [who] if the business only [who2] asks for orders of goods there. [four] Ask three questions, and you need [ti2] three yeses. [q2] Are the orders for [q2b] goods, things that you can touch? The exam says [q2c] tangible personal property. [q3] Is asking for orders [q3b] all that the business does there? The law's word for that is [q3c] soliciting. [q4] And are the orders approved, and the goods shipped, [q4b] from outside the state? [q5] Three yeses, and the state can't tax its income. [out] Now look at [ti3] what's left out. [x1] A business that sells [x1b] services, such as consulting, isn't protected. [x2] Neither is one that sells [x2b] the right to use its patent, [x3] or [x3b] land. And whatever it sells, the law doesn't stop [x4] [x4b] a sales tax, [x5] or [x5b] a tax on gross receipts, which is everything that comes in, before any costs. [web] And what about [ti4] online activities? Under modern multistate guidance, [w1] [w1b] static pages stay protected, like [w2] [w2b] frequently asked questions, product lists, and [w3] passive [w3b] online order forms. [w4] Other website activities are [w4b] not protected and can break immunity: [w5] interactive [w5b] post-sale support chat, [w6] cookies that gather non-solicitation data for [w6b] market research, and [w7] selling [w7b] digital goods or streaming, because the law protects only tangible goods.
 
 ## Four trips across the line (trips)
 

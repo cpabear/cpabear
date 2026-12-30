@@ -92,8 +92,8 @@ A customer list is a Section 197 intangible, amortized straight-line over 180 mo
 | 6 | Land, warehouse site | Apr 2026 | \$300,000 | 39-year, HY | \$3,846 |
 | 7 | Office build-out (QIP) | Nov 2026 | \$240,000 | 15-year, HY, 100% bonus | \$240,000 |
 | 8 | Forklift (used) | Jun 2026 | \$40,000 | 7-year, HY | \$5,716 |
-| 9 | Customer list | Jan 2026 | \$180,000 | §197, 180 months | \$12,000 |
-| 10 | Roasting line | Nov 2026 | \$500,000 | 7-year, HY; §179 \$300,000; 20% bonus | \$362,864 |
+| 9 | Customer list | Jan 2026 | \$180,000 | Section 197, 180 months | \$12,000 |
+| 10 | Roasting line | Nov 2026 | \$500,000 | 7-year, HY; Section 179 \$300,000; 20% bonus | \$362,864 |
 | | **Total** | | **\$2,802,000** | | **\$671,677** |
 
 The roasting line's \$362,864 is the \$300,000 Section 179 deduction, a 20% bonus of \$40,000 on the remaining \$200,000, and \$22,864 of MACRS on the last \$160,000.
@@ -200,7 +200,7 @@ A difference between the tax schedule's ending cost and the book register that e
 
 <Picture name="calendar" />
 
-**Message 2: building on the half-year convention.** A nonresidential building is 39-year straight-line property under the [mid-month convention](./cost-recovery-depreciation-and-amortization.md#mid-month-convention), so a building placed in service in April gets 8.5 months in its first year (half of April plus May through December). The 39-year mid-month table in Publication 946 (Table A-7a) gives 1.819% for the fourth month, so \$1,200,000 × 1.819% = **\$21,828**. (Computing \$1,200,000 ÷ 39 × 8.5/12 directly gives \$21,795; software uses the table's rounded rates.) The draft's half-year convention allowed only 6 months, \$1,200,000 ÷ 39 × 6/12 = \$15,385. Depreciation **increases \$6,443**. Fixing a convention error does not always lower the deduction.
+**Message 2: building on the half-year convention.** A nonresidential building is 39-year straight-line property under the [mid-month convention](./cost-recovery-depreciation-and-amortization.md#mid-month-convention), so a building placed in service in April gets 8.5 months in its first year (half of April plus May through December). The IRS 39-year mid-month table gives 1.819% for the fourth month, so \$1,200,000 × 1.819% = **\$21,828**. (Computing \$1,200,000 ÷ 39 × 8.5/12 directly gives \$21,795; software uses the table's rounded rates.) The draft's half-year convention allowed only 6 months, \$1,200,000 ÷ 39 × 6/12 = \$15,385. Depreciation **increases \$6,443**. Fixing a convention error does not always lower the deduction.
 
 **Message 3: the mid-quarter convention.** Recheck the 40% test with the corrected facts. Only four additions count: the building is 39-year real property, the land is not depreciable, the customer list is amortized, and the first three assets were placed in service in earlier years. The build-out counts even though it is part of the building, because QIP is 15-year property, not 39-year real property.
 
@@ -209,7 +209,7 @@ A difference between the tax schedule's ending cost and the book register that e
 | SUV, business portion (\$52,000 × 70%) | First | \$36,400 |
 | Forklift | Second | \$40,000 |
 | Office build-out (QIP) | Fourth | \$240,000 |
-| Roasting line, after the \$300,000 elected under §179 | Fourth | \$200,000 |
+| Roasting line, after the \$300,000 elected under Section 179 | Fourth | \$200,000 |
 | **Total** | | **\$516,400** |
 
 The fourth quarter holds \$440,000 ÷ \$516,400 = **85.2%** of the basis, far more than 40%, so the mid-quarter convention applies to all four assets. (The software's 82.7% used the SUV's full \$52,000; the conclusion is the same.) Bonus depreciation is not subtracted in this test, so the build-out counts at its full \$240,000.
@@ -218,7 +218,7 @@ The convention changes the 2026 deduction only where basis remains after Section
 
 <Picture name="stamp" />
 
-**Message 4: the 20% bonus rate.** No change. The 100% rate applies to property **acquired** after January 19, 2025, and property bought under a written binding contract is acquired when the contract is signed. Note 7 shows a binding contract signed December 10, 2024, so the line stays on the old phase-down schedule and gets 20% when placed in service in 2026. The draft applied the provisions in the [right order](./cost-recovery-depreciation-and-amortization.md#combining-section-179-bonus-and-macrs): Section 179 on \$300,000 first, then 20% of the remaining \$200,000, or \$40,000, then MACRS on \$160,000. The reduced bonus rate is also why Kodiak elected Section 179 for this asset rather than for property that already qualifies for 100%. Clear the message with a workpaper note citing the contract date.
+**Message 4: the 20% bonus rate.** No change. The 100% rate applies to eligible property **acquired and placed in service** after January 19, 2025, and property bought under a written binding contract is acquired when the contract is signed. Note 7 shows a binding contract signed December 10, 2024, so the line stays on the old phase-down schedule and gets 20% when placed in service in 2026. The draft applied the provisions in the [right order](./cost-recovery-depreciation-and-amortization.md#combining-section-179-bonus-and-macrs): Section 179 on \$300,000 first, then 20% of the remaining \$200,000, or \$40,000, then MACRS on \$160,000. The reduced bonus rate is also why Kodiak elected Section 179 for this asset rather than for property that already qualifies for 100%. Clear the message with a workpaper note citing the contract date.
 
 **Message 5: no bonus depreciation on the used forklift.** Used property qualifies for bonus depreciation if the taxpayer did not use it before and did not buy it from a related party. Note 5 shows an unrelated dealer and no prior use by Kodiak, and the forklift was acquired in 2026, so it qualifies for 100%. Because bonus depreciation applies unless the taxpayer elects out for the whole class, and note 8 shows no election out, the allowance is required. The deduction is the full **\$40,000**, against \$5,716 of regular MACRS in the draft. Depreciation **increases \$34,284**.
 
@@ -253,8 +253,8 @@ The corrected schedule, with the roasting line split between its Section 179 ded
 | 7 | Office build-out (QIP) | \$240,000 | \$240,000 | \$0 |
 | 8 | Forklift (used) | \$5,716 | \$40,000 | \$34,284 |
 | 10 | Roasting line, bonus and MACRS | \$62,864 | \$45,712 | (\$17,152) |
-| | **Depreciation other than §179** | **\$359,677** | **\$370,818** | **\$11,141** |
-| 10 | Roasting line, §179 | \$300,000 | \$264,182 | (\$35,818) |
+| | **Depreciation other than Section 179** | **\$359,677** | **\$370,818** | **\$11,141** |
+| 10 | Roasting line, Section 179 | \$300,000 | \$264,182 | (\$35,818) |
 | | **Form 4562, line 22** | **\$659,677** | **\$635,000** | **(\$24,677)** |
 | 9 | Customer list (amortization) | \$12,000 | \$5,000 | (\$7,000) |
 | | **Total deductions** | **\$671,677** | **\$640,000** | **(\$31,677)** |
@@ -383,8 +383,8 @@ A taxpayer elects out of bonus depreciation by class, not asset by asset: Polar'
 |---|---|
 | Land | Never depreciable; split a combined price from the building |
 | Buildings | 39-year straight-line, mid-month convention; no bonus depreciation |
-| Mid-quarter test | More than 40% of the year's basis (other than buildings; after §179, before bonus) in the fourth quarter |
-| Bonus depreciation | Automatic unless elected out by class; 100% if acquired after January 19, 2025; 20% in 2026 if acquired earlier |
+| Mid-quarter test | More than 40% of the year's basis (other than buildings; after Section 179, before bonus) in the fourth quarter |
+| Bonus depreciation | Automatic unless elected out by class; 100% if acquired and placed in service after January 19, 2025; 20% in 2026 if acquired earlier |
 | Section 179 | Limited to business income after all other deductions; excess carries forward |
 | Vehicles | Business use from the log; caps multiplied by business use |
 | Disposals | Half a year's depreciation under the half-year convention |

@@ -7,9 +7,9 @@ description: "What counts in gross income: wages, fringe benefits, interest, ret
 
 <Picture name="coins" />
 
-Gross income is where every individual return begins. IRC §61 defines it as "all income from whatever source derived," so the working rule is simple: an increase in wealth is taxable unless a specific provision excludes it. That is why the exam's gross income questions are mostly about the exceptions.
+Gross income is where every individual return begins. The Internal Revenue Code defines it as "all income from whatever source derived," so the working rule is simple: an increase in wealth is taxable unless a specific provision excludes it. That is why the exam's gross income questions are mostly about the exceptions.
 
-This chapter starts with who must file, then works through the inclusions the exam tests most, the rules for capital gains (including digital assets), the major exclusions, the doctrines that decide whose income it is and when, and the final return in the year of death. It reflects the One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025), whose provisions with 2024 or 2025 effective dates have been eligible for REG testing since July 1, 2026. Filing status and the dependency tests are covered in the next chapter, [Filing Status and Dependency](./filing-status.md). [Review Exercise: Form 1040](./reviewing-form-1040.md) applies these rules to a prepared return and its source documents.
+This chapter starts with who must file, then works through the inclusions the exam tests most, the rules for capital gains (including digital assets), the major exclusions, the doctrines that decide whose income it is and when, and the final return in the year of death. It reflects the One Big Beautiful Bill Act (OBBBA, signed July 4, 2025), whose provisions with effective dates through 2026 have been eligible for REG testing since July 1, 2026. Filing status and the dependency tests are covered in the next chapter, [Filing Status and Dependency](./filing-status.md). [Review Exercise: Form 1040](./reviewing-form-1040.md) applies these rules to a prepared return and its source documents.
 
 ---
 
@@ -56,6 +56,12 @@ The deductions for qualified tips and qualified overtime that apply for 2025 thr
 
 > **Example:** Polar Co. pays its controller a \$120,000 salary and also pays for a \$5,000 country club membership that the controller uses for personal recreation. The controller's gross income is \$125,000.
 
+<RealExample logos="starbucks" title="Pay in company stock is still wages">
+
+Compensation does not have to arrive in cash. Starbucks grants eligible employees, including store staff, restricted stock units called Bean Stock on its [benefits page](https://www.starbucksbenefits.com/en-us/home/stock-savings/bean-stock/); half of the shares vest after one year and the second half after two years. When the shares vest and the employee receives them, their fair market value on that day is taxable W-2 wages and becomes the employee's basis.
+
+</RealExample>
+
 <MultipleChoice id="MCQ-REG-00388">
 
 In 2026, Panda Industries pays Lina, its sales director, a salary of \$90,000 and a year-end bonus of 0.5 bitcoin, worth \$30,000 on the day she receives it. Panda also pays \$4,000 of dues for Lina's personal country club membership. In March 2027, Lina sells the bitcoin for \$33,000. What amount should Lina include in gross income for 2026 from her employment with Panda?
@@ -75,18 +81,18 @@ Compensation for services is gross income in whatever form it is paid. The bitco
 
 ### Fringe Benefits {/* #fringe-benefits */}
 
-A fringe benefit is taxable compensation unless a specific section excludes it. The exclusions the exam uses most are:
+A fringe benefit is taxable compensation unless a specific provision excludes it. The exclusions the exam uses most are:
 
 | Benefit | Exclusion |
 |---|---|
-| Employer-paid health insurance and medical reimbursements (§§105, 106) | Fully excluded |
-| Group-term life insurance (§79) | Cost of the first \$50,000 of coverage |
-| Dependent care assistance (§129) | \$5,000 a year, rising to \$7,500 (\$3,750 MFS) starting in 2026 |
-| Educational assistance (§127) | \$5,250 a year, indexed for inflation starting in 2027 (\$5,400 for 2027), including employer payments on the employee's student loans (made permanent by OBBBA) |
-| Qualified transportation: transit passes and parking (§132(f)) | Indexed monthly limit (\$340 for 2026, \$350 for 2027) |
-| No-additional-cost services, employee discounts, working condition and de minimis fringes (§132) | Excluded |
-| Meals and lodging on the employer's premises for the employer's convenience (§119) | Excluded |
-| Employer contributions to the Trump account of an employee or the employee's dependent (§128) | Up to \$2,500 a year per employee, starting in 2026 |
+| Employer-paid health insurance and medical reimbursements | Fully excluded |
+| Group-term life insurance | Cost of the first \$50,000 of coverage |
+| Dependent care assistance | \$5,000 a year, rising to \$7,500 (\$3,750 MFS) starting in 2026 |
+| Educational assistance | \$5,250 a year, indexed for inflation starting in 2027 (\$5,400 for 2027), including employer payments on the employee's student loans (made permanent by OBBBA) |
+| Qualified transportation: transit passes and parking | Indexed monthly limit (\$340 for 2026, \$350 for 2027) |
+| No-additional-cost services, employee discounts, working condition and de minimis fringes | Excluded |
+| Meals and lodging on the employer's premises for the employer's convenience | Excluded |
+| Employer contributions to the Trump account of an employee or the employee's dependent | Up to \$2,500 a year per employee, starting in 2026 |
 
 OBBBA also permanently ended two exclusions. Bicycle commuting reimbursements are now taxable, and so are moving expense reimbursements, except for members of the Armed Forces and certain intelligence-community employees.
 
@@ -112,13 +118,13 @@ Iris is not a member of the Armed Forces or the intelligence community. What amo
 - \$101,000
   > This applies the old \$5,000 limit on dependent care assistance and includes \$3,000 of it. OBBBA raised the exclusion to \$7,500 starting in 2026.
 
-A fringe benefit is income unless a specific section excludes it. Employer-paid health insurance is fully excluded (§106), and so is the cost of the first \$50,000 of group-term life coverage (§79). Dependent care assistance is excluded up to \$7,500 starting in 2026, so \$500 of the \$8,000 is income. Moving expense reimbursements are taxable for anyone outside the Armed Forces and the intelligence community. Gross income is \$95,000 + \$3,000 + \$500 = \$98,500.
+A fringe benefit is income unless a specific provision excludes it. Employer-paid health insurance is fully excluded, and so is the cost of the first \$50,000 of group-term life coverage. Dependent care assistance is excluded up to \$7,500 starting in 2026, so \$500 of the \$8,000 is income. Moving expense reimbursements are taxable for anyone outside the Armed Forces and the intelligence community. Gross income is \$95,000 + \$3,000 + \$500 = \$98,500.
 
 </MultipleChoice>
 
 #### Group-Term Life Insurance Above \$50,000 {/* #group-term-life-insurance-above-50000 */}
 
-The §79 exclusion covers only the cost of the first \$50,000 of group-term life coverage. The cost of coverage above \$50,000 is taxable wages, but the amount included is not what the employer actually pays for the policy. It comes from the IRS's uniform premium table (Table I in the regulations), which sets a monthly cost for each \$1,000 of coverage based on the employee's age at the end of the year. The employee includes the Table I rate times each \$1,000 of coverage above \$50,000, times the number of months of coverage, less anything the employee paid for the coverage with after-tax dollars.
+The group-term life insurance exclusion covers only the cost of the first \$50,000 of coverage. The cost of coverage above \$50,000 is taxable wages, but the amount included is not what the employer actually pays for the policy. It comes from the IRS's uniform premium table (Table I in the regulations), which sets a monthly cost for each \$1,000 of coverage based on the employee's age at the end of the year. The employee includes the Table I rate times each \$1,000 of coverage above \$50,000, times the number of months of coverage, less anything the employee paid for the coverage with after-tax dollars.
 
 <Picture name="insurance" />
 
@@ -145,11 +151,17 @@ Only the cost of coverage above \$50,000 is income, and the cost is measured wit
 
 #### Qualified Employee Discounts {/* #qualified-employee-discounts */}
 
-An employee discount is excluded under §132 only up to a limit that reflects what the employer gives up. For **merchandise**, the excluded discount cannot exceed the employer's **gross profit percentage** times the price charged to customers, so the employer may sell to employees at its cost but not below it. For **services**, the limit is **20%** of the price charged to customers. Any discount above the limit is taxable wages. The exclusion applies only to property or services the employer offers to customers in the line of business in which the employee works, and never to real estate or to investment property such as stock or gold coins.
+An employee discount is excluded only up to a limit that reflects what the employer gives up. For **merchandise**, the excluded discount cannot exceed the employer's **gross profit percentage** times the price charged to customers, so the employer may sell to employees at its cost but not below it. For **services**, the limit is **20%** of the price charged to customers. Any discount above the limit is taxable wages. The exclusion applies only to property or services the employer offers to customers in the line of business in which the employee works, and never to real estate or to investment property such as stock or gold coins.
 
 <Picture name="empty-seat" />
 
 A **no-additional-cost service** is a separate exclusion with no dollar limit: a service the employer sells to customers in the employee's line of business that costs the employer nothing substantial to provide to the employee, such as a standby airline seat or a hotel room that would otherwise sit empty.
+
+<RealExample logos="american-airlines" title="An empty seat that costs the airline almost nothing">
+
+On its [flight attendant careers FAQ](https://flightattendants.aa.com/faq.html), American Airlines tells applicants: "You and your eligible family members can enjoy free, space-available or reduced-rate fares on domestic American flights." Because a space-available standby seat would otherwise leave empty and costs the airline almost nothing extra, that benefit fits the exclusion for a no-additional-cost service.
+
+</RealExample>
 
 > **Example:** Grizzly Inc., a furniture retailer, earns a 30% gross profit percentage. It sells an employee a sofa priced at \$2,000 for \$1,200, an \$800 discount. The excluded discount is limited to 30% × \$2,000 = \$600, so the employee includes \$200 in wages.
 
@@ -190,7 +202,7 @@ A **guaranteed payment** is a partnership's payment to a partner for services or
 
 ### Interest {/* #interest */}
 
-Interest on bank accounts, certificates of deposit, corporate bonds, and U.S. Treasury obligations is taxable. Interest on **state and local (municipal) bonds** is excluded under §103, although interest on private activity bonds can be an AMT preference. Treasury interest runs the other way at the state level: it is taxable federally but exempt from state income tax.
+Interest on bank accounts, certificates of deposit, corporate bonds, and U.S. Treasury obligations is taxable. Interest on **state and local (municipal) bonds** is excluded from federal gross income, although interest on private activity bonds can be an AMT preference. Treasury interest runs the other way at the state level: it is taxable federally but exempt from state income tax.
 
 <MultipleChoice id="MCQ-REG-00392">
 
@@ -209,13 +221,13 @@ What amount of interest should Omar include in gross income on his 2026 federal 
 - \$2,500
   > This excludes the Treasury interest. Interest on U.S. Treasury obligations is exempt from state income tax, but it is taxable on the federal return.
 - [o] \$4,500
-  > The bank, Treasury, and corporate bond interest is taxable: \$1,500 + \$2,000 + \$1,000. Interest on state and local bonds, including the city's private activity bonds, is excluded under §103.
+  > The bank, Treasury, and corporate bond interest is taxable: \$1,500 + \$2,000 + \$1,000. Interest on state and local bonds, including the city's private activity bonds, is excluded.
 - \$5,300
   > This includes the private activity bond interest. That interest can be an AMT preference, but it is still excluded from gross income for the regular tax.
 - \$8,300
-  > This includes all of the interest. Interest on bonds issued by a state or a city is excluded from gross income under §103.
+  > This includes all of the interest. Interest on bonds issued by a state or a city is excluded from gross income.
 
-Interest on bank deposits, corporate bonds, and U.S. Treasury obligations is taxable on the federal return: \$1,500 + \$2,000 + \$1,000 = \$4,500. Interest on state and local bonds is excluded under §103, and that includes the \$800 on the city's tax-exempt private activity bonds, although that interest may be added back for the AMT. The Treasury interest works the other way: it is exempt from state income tax but fully taxable on the federal return.
+Interest on bank deposits, corporate bonds, and U.S. Treasury obligations is taxable on the federal return: \$1,500 + \$2,000 + \$1,000 = \$4,500. Interest on state and local bonds is excluded from federal gross income, and that includes the \$800 on the city's tax-exempt private activity bonds, although that interest may be added back for the AMT. The Treasury interest works the other way: it is exempt from state income tax but fully taxable on the federal return.
 
 </MultipleChoice>
 
@@ -261,6 +273,12 @@ When a bond is bought between interest dates, the interest accrued before the pu
 <Picture name="shares" />
 
 **Qualified dividends** are taxed at the long-term capital gain rates of 0%, 15%, or 20%. To qualify, the dividend must come from a U.S. corporation (or a qualifying foreign corporation), and the shareholder must have held the stock for more than 60 days during the 121-day period that begins 60 days before the ex-dividend date. Other dividends are taxed at ordinary rates. Some payments called "dividends" are not dividends at all: the "dividends" a credit union, a cooperative bank, or a savings and loan association credits on a deposit or share account are interest, taxed at ordinary rates.
+
+<RealExample logos="coca-cola" title="Sixty-four years of cash dividends">
+
+In February 2026, Coca-Cola's board raised its quarterly cash dividend for the 64th consecutive year, from 51 cents to 53 cents a share (\$2.12 a year at that rate, after paying \$8.8 billion in 2025), according to its [February 19, 2026 news release](https://investors.coca-colacompany.com/_assets/_1df3df91e6951f35952f0bd0d28b0ece/cocacolacompany/news/2026-02-19_Board_of_Directors_of_The_Coca_Cola_Company_1152.pdf). An investor holding 1,000 shares reports \$2,120 of dividend income without selling a share, taxed at the 0%, 15%, or 20% qualified dividend rates only if the shares are held more than 60 days during the 121-day window around each ex-dividend date.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-REG-00394">
 
@@ -471,7 +489,7 @@ An annuitant who dies before recovering the full investment through the exclusio
 
 <Picture name="university" />
 
-A distribution before age 59½ from a traditional IRA or an employer plan such as a 401(k) is ordinary income, and it also bears a **10% additional tax** on the part included in gross income (§72(t)). A return of after-tax basis and a rollover completed within 60 days therefore escape it. Several exceptions apply to both kinds of account, among them death, disability, a series of substantially equal periodic payments, and medical expenses above 7.5% of AGI. Others apply to only one kind, and the exam likes to mix them up:
+A distribution before age 59½ from a traditional IRA or an employer plan such as a 401(k) is ordinary income, and it also bears a **10% additional tax** on the part included in gross income. A return of after-tax basis and a rollover completed within 60 days therefore escape it. Several exceptions apply to both kinds of account, among them death, disability, a series of substantially equal periodic payments, and medical expenses above 7.5% of AGI. Others apply to only one kind, and the exam likes to mix them up:
 
 | Exception | IRA | Employer Plan |
 |---|---|---|
@@ -522,7 +540,7 @@ All three distributions are ordinary income, but the 10% additional tax applies 
 
 **Gambling winnings** are included in full. Gambling losses are deductible only as an itemized deduction, limited to winnings, and starting in 2026 only 90% of losses count.
 
-**Damages** depend on what they compensate. Compensatory damages for a **personal physical injury or physical sickness** are excluded under §104(a)(2). Damages for emotional distress not caused by a physical injury, for lost profits, or for back pay are taxable. **Punitive damages** are always taxable, even in a physical injury case.
+**Damages** depend on what they compensate. Compensatory damages for a **personal physical injury or physical sickness** are excluded from gross income. Damages for emotional distress not caused by a physical injury, for lost profits, or for back pay are taxable. **Punitive damages** are always taxable, even in a physical injury case.
 
 > **Example:** Dana is injured in a car accident and receives \$300,000 of compensatory damages for her injuries plus \$100,000 of punitive damages. She excludes the \$300,000 and includes the \$100,000 in gross income.
 
@@ -574,7 +592,7 @@ What amount should Tara include in gross income for 2026?
 - [o] \$44,000
   > Tara includes the punitive damages (\$25,000), the emotional distress damages (\$15,000), and the unemployment compensation (\$4,000).
 
-Compensatory damages for a personal physical injury are excluded under §104(a)(2), so the \$60,000 for Tara's broken arm is not income. Punitive damages are taxable even in a physical injury case, damages for emotional distress not caused by a physical injury are taxable, and unemployment compensation is fully taxable. Alimony is income only under an instrument executed before 2019, so the payments under her 2020 decree are excluded. Gross income is \$25,000 + \$15,000 + \$4,000 = \$44,000.
+Compensatory damages for a personal physical injury are excluded from gross income, so the \$60,000 for Tara's broken arm is not income. Punitive damages are taxable even in a physical injury case, damages for emotional distress not caused by a physical injury are taxable, and unemployment compensation is fully taxable. Alimony is income only under an instrument executed before 2019, so the payments under her 2020 decree are excluded. Gross income is \$25,000 + \$15,000 + \$4,000 = \$44,000.
 
 </MultipleChoice>
 
@@ -588,7 +606,7 @@ The 2027 REG blueprint names digital assets in its capital gain task. The IRS tr
 
 **Ordinary income when received.** Digital assets paid as wages are W-2 wages, and digital assets paid to an independent contractor are self-employment income on Schedule C. Staking and mining rewards, and new tokens received in a hard-fork airdrop, are ordinary income equal to their fair market value when the taxpayer gains control of them. That value becomes the taxpayer's basis in the units received.
 
-**Capital gain or loss on disposition.** Selling a digital asset for dollars, exchanging it for a different digital asset, or spending it on goods or services is a taxable disposition. The gain or loss is the amount realized minus basis (generally cost plus fees), and it is long-term if the asset was held more than one year. A like-kind exchange is not available, because §1031 applies only to real property. An NFT that represents a collectible can be taxed at the 28% collectibles rate. Buying a digital asset with dollars, holding it, or moving it between one's own wallets is not a taxable event.
+**Capital gain or loss on disposition.** Selling a digital asset for dollars, exchanging it for a different digital asset, or spending it on goods or services is a taxable disposition. The gain or loss is the amount realized minus basis (generally cost plus fees), and it is long-term if the asset was held more than one year. A like-kind exchange is not available, because like-kind exchange treatment applies only to real property. An NFT that represents a collectible can be taxed at the 28% collectibles rate. Buying a digital asset with dollars, holding it, or moving it between one's own wallets is not a taxable event.
 
 ```drawing
 # Selling or spending a digital asset counts, and keeping it does not
@@ -692,13 +710,13 @@ A gift recipient generally takes the donor's basis and holding period. The excep
 
 | Item | Rule |
 |---|---|
-| Municipal bond interest (§103) | Excluded (private activity bond interest may be an AMT preference) |
-| Gifts and inheritances (§102) | The property received is excluded; income it later earns is taxable |
-| Life insurance proceeds paid at death (§101) | Excluded. If the policy was sold for value, proceeds above the buyer's cost and later premiums are taxable. When the proceeds are paid in installments, the amount payable at death is spread evenly over the payments and excluded; the rest of each payment is taxable interest. |
-| Scholarships (§117) | Amounts for tuition, required fees, books, supplies, and equipment are excluded for a degree candidate. Amounts for room and board, or paid for teaching or other services, are taxable. |
-| Damages for physical injury or sickness (§104) | Excluded (punitive damages are not) |
-| Qualified 529 plan distributions (§529) | Excluded when used for qualified education expenses (see below) |
-| HSA distributions for medical expenses (§223) | Excluded |
+| Municipal bond interest | Excluded (private activity bond interest may be an AMT preference) |
+| Gifts and inheritances | The property received is excluded; income it later earns is taxable |
+| Life insurance proceeds paid at death | Excluded. If the policy was sold for value, proceeds above the buyer's cost and later premiums are taxable. When the proceeds are paid in installments, the amount payable at death is spread evenly over the payments and excluded; the rest of each payment is taxable interest. |
+| Scholarships | Amounts for tuition, required fees, books, supplies, and equipment are excluded for a degree candidate. Amounts for room and board, or paid for teaching or other services, are taxable. |
+| Damages for physical injury or sickness | Excluded (punitive damages are not) |
+| Qualified 529 plan distributions | Excluded when used for qualified education expenses (see below) |
+| HSA distributions for medical expenses | Excluded |
 | Qualifying fringe benefits | Excluded within the limits shown above |
 
 For **529 plans**, OBBBA broadened what counts as a qualified expense. Since July 4, 2025, K-12 expenses beyond tuition (curriculum and books, tutoring, standardized test fees, and educational therapies for students with disabilities) and recognized postsecondary credential programs qualify. Starting in 2026, the annual limit on K-12 distributions rises from \$10,000 to \$20,000.
@@ -714,9 +732,9 @@ In 2026, Mia, a full-time degree candidate, receives a scholarship, with no serv
 - \$12,000
   > This also taxes the \$1,000 for books. For a degree candidate, scholarship amounts for tuition, fees, and books, supplies, and equipment required for courses are excluded.
 - \$31,000
-  > This taxes the whole life insurance installment. The death benefit is excluded under §101 even when paid over time; only the interest element is taxable.
+  > This taxes the whole life insurance installment. The death benefit is excluded even when paid over time; only the interest element is taxable.
 
-A scholarship is excluded under §117 only to the extent it pays tuition, required fees, and required books, supplies, and equipment for a degree candidate; the \$9,000 for room and board is income. Life insurance paid because of death is excluded, and when it is paid in installments, the \$100,000 payable at death is spread over the five payments: \$20,000 of each \$22,000 installment is excluded, and \$2,000 is taxable interest. Mia's gross income from these items is \$9,000 + \$2,000 = \$11,000.
+A scholarship is excluded only to the extent it pays tuition, required fees, and required books, supplies, and equipment for a degree candidate; the \$9,000 for room and board is income. Life insurance paid because of death is excluded, and when it is paid in installments, the \$100,000 payable at death is spread over the five payments: \$20,000 of each \$22,000 installment is excluded, and \$2,000 is taxable interest. Mia's gross income from these items is \$9,000 + \$2,000 = \$11,000.
 
 </MultipleChoice>
 
@@ -733,19 +751,19 @@ In 2021, Bruno, an investor, paid Sid, an unrelated individual, \$30,000 for an 
 - \$170,000
   > This subtracts the price Bruno paid but not the \$12,000 of premiums he paid after buying the policy, which are also excluded.
 
-Life insurance proceeds paid at death are normally excluded under §101, but a policy sold for value loses most of that exclusion. The buyer excludes only the amount paid for the policy and the premiums paid after the purchase: \$30,000 + \$12,000 = \$42,000. Bruno includes \$200,000 - \$42,000 = \$158,000. The premiums Sid paid before the sale were Sid's costs, not Bruno's, so they play no part in the computation.
+Life insurance proceeds paid at death are normally excluded, but a policy sold for value loses most of that exclusion. The buyer excludes only the amount paid for the policy and the premiums paid after the purchase: \$30,000 + \$12,000 = \$42,000. Bruno includes \$200,000 - \$42,000 = \$158,000. The premiums Sid paid before the sale were Sid's costs, not Bruno's, so they play no part in the computation.
 
 </MultipleChoice>
 
 ### Gifts and Awards From an Employer {/* #gifts-and-awards-from-an-employer */}
 
-The §102 exclusion for gifts does not reach transfers from an employer to an employee (§102(c)). Whatever the employer calls them, they are compensation, unless another section excludes them. Two sections do.
+The gift exclusion does not reach transfers from an employer to an employee. Whatever the employer calls them, they are compensation, unless a specific exclusion applies. Two exclusions do.
 
 <Picture name="gift-card" />
 
-A **de minimis fringe** (§132(e)) is property or a service so small in value that accounting for it would be unreasonable: a holiday turkey or ham, flowers for a special occasion, occasional theater or sports tickets, or coffee in the break room. Cash and cash equivalents, such as gift cards, never qualify, however small the amount.
+A **de minimis fringe** is property or a service so small in value that accounting for it would be unreasonable: a holiday turkey or ham, flowers for a special occasion, occasional theater or sports tickets, or coffee in the break room. Cash and cash equivalents, such as gift cards, never qualify, however small the amount.
 
-An **employee achievement award** (§74(c)) is excluded if it is tangible personal property given for length of service or for safety achievement as part of a meaningful presentation, such as a dinner or ceremony. The exclusion is limited to \$400 a year per employee, or \$1,600 in total if some of the awards come from a written, nondiscriminatory qualified plan. When the award's value equals its cost, the amount above the limit is income. Cash, gift cards, vacations, meals, lodging, event tickets, and securities are not tangible personal property, so they are always taxable. A length-of-service award does not qualify during the employee's first five years of employment, or if the employee received another one in the same year or any of the four years before. A safety award does not qualify when it goes to a manager, administrator, clerical employee, or professional employee.
+An **employee achievement award** is excluded if it is tangible personal property given for length of service or for safety achievement as part of a meaningful presentation, such as a dinner or ceremony. The exclusion is limited to \$400 a year per employee, or \$1,600 in total if some of the awards come from a written, nondiscriminatory qualified plan. When the award's value equals its cost, the amount above the limit is income. Cash, gift cards, vacations, meals, lodging, event tickets, and securities are not tangible personal property, so they are always taxable. A length-of-service award does not qualify during the employee's first five years of employment, or if the employee received another one in the same year or any of the four years before. A safety award does not qualify when it goes to a manager, administrator, clerical employee, or professional employee.
 
 > **Example:** At a dinner honoring her 20 years with Polar Co., Juno receives a \$350 watch. Polar has no qualified plan. In December she also receives a \$50 gift card and a holiday ham. The watch is an excluded achievement award and the ham is a de minimis fringe, but the gift card is a cash equivalent, so Juno includes \$50.
 
@@ -754,7 +772,7 @@ An **employee achievement award** (§74(c)) is excluded if it is tangible person
 In December 2026, Grizzly Inc. gives each of its employees "holiday gifts" of \$500 in cash, a \$75 grocery store gift card, and a \$40 ham. Ty, a Grizzly employee, receives all three. Ty's aunt also gives him \$2,000 in cash for the holidays. What amount should Ty include in gross income for 2026 from these items?
 
 - \$0
-  > This treats Grizzly's holiday gifts as excluded gifts. Transfers from an employer to an employee are compensation, not gifts, unless another section excludes them.
+  > This treats Grizzly's holiday gifts as excluded gifts. Transfers from an employer to an employee are compensation, not gifts, unless a specific exclusion applies.
 - \$500
   > This treats the gift card as a de minimis fringe like the ham. Gift cards are cash equivalents, which are never de minimis, however small.
 - [o] \$575
@@ -762,7 +780,7 @@ In December 2026, Grizzly Inc. gives each of its employees "holiday gifts" of \$
 - \$615
   > This also taxes the \$40 ham. A holiday ham or turkey of modest value is a classic de minimis fringe and is excluded.
 
-Section 102(c) denies the gift exclusion for transfers from an employer to an employee, so Grizzly's "holiday gifts" are compensation unless a specific exclusion applies. The ham is property of small value and qualifies as a de minimis fringe under §132(e), but cash and the gift card, a cash equivalent, never do. Ty includes \$500 + \$75 = \$575. His aunt's \$2,000 comes from detached generosity, not employment, so it is an excluded gift under §102.
+Transfers from an employer to an employee do not qualify for the gift exclusion, so Grizzly's "holiday gifts" are compensation unless a specific exclusion applies. The ham is property of small value and qualifies as a de minimis fringe, but cash and the gift card, a cash equivalent, never do. Ty includes \$500 + \$75 = \$575. His aunt's \$2,000 comes from detached generosity, not employment, so it is an excluded gift.
 
 </MultipleChoice>
 
@@ -779,7 +797,7 @@ Kodiak Corp. has no qualified plan for employee achievement awards. In 2026, it 
 - [o] Dot, after 10 years, who receives a \$350 watch for length of service
   > The watch is tangible personal property given for length of service after five years, at a ceremony, and within the \$400 limit.
 
-An employee achievement award is excluded under §74(c) when it is tangible personal property given for length of service or safety achievement as part of a meaningful presentation, up to \$400 a year without a qualified plan. Dot's \$350 watch, given after 10 years, meets every condition. Ava's safety award fails because she is a manager, Ben's length-of-service award comes in his first five years, and Cy's \$600 award is excluded only up to \$400.
+An employee achievement award is excluded when it is tangible personal property given for length of service or safety achievement as part of a meaningful presentation, up to \$400 a year without a qualified plan. Dot's \$350 watch, given after 10 years, meets every condition. Ava's safety award fails because she is a manager, Ben's length-of-service award comes in his first five years, and Cy's \$600 award is excluded only up to \$400.
 
 </MultipleChoice>
 
@@ -876,12 +894,12 @@ In a community property state, income earned during the marriage generally belon
 
 ### The Tax Benefit Rule {/* #the-tax-benefit-rule */}
 
-Under §111, recovering an amount that was deducted in an earlier year is income only to the extent the earlier deduction **reduced tax**. The exam usually tests this with a **state income tax refund**.
+Recovering an amount that was deducted in an earlier year is income only to the extent the earlier deduction **reduced tax**. The exam usually tests this with a **state income tax refund**.
 
 - If the taxpayer took the standard deduction in the year the tax was paid, the refund is not taxable, because the tax was never deducted.
 - If the taxpayer itemized, the taxable portion is the **lesser** of the refund or the amount by which the prior year's itemized deductions exceeded the standard deduction.
 
-> **Example:** Two taxpayers each receive an \$800 state income tax refund this year. Assume each was entitled to a \$15,000 standard deduction last year. Taxpayer A itemized \$15,500 last year, \$500 more than the standard deduction, so only **\$500** of the refund is taxable. Taxpayer B itemized \$16,500, a \$1,500 benefit, so the entire **\$800** is taxable.
+> **Example:** Two single taxpayers each receive an \$800 state income tax refund in 2027 for 2026 taxes, when the single standard deduction was \$16,100. Taxpayer A itemized \$16,600 for 2026, \$500 more than the standard deduction, so only **\$500** of the refund is taxable. Taxpayer B itemized \$17,600, a \$1,500 benefit, so the entire **\$800** is taxable.
 
 The SALT cap adds one more step. Tax paid above the cap was never deducted, so the part of a refund that merely reverses that excess is not income. Suppose a taxpayer paid \$45,000 of state and local taxes last year but could deduct only the \$40,400 cap. Of a \$6,000 refund, the first \$4,600 reverses tax that was never deducted, so at most \$1,400 is taxable, and then only to the extent it passes the lesser-of test above.
 
@@ -963,7 +981,7 @@ Before she died on September 30, 2026, Ruth, a single cash-method taxpayer, rece
 - \$98,500
   > This reports everything Ruth earned before death, as an accrual-method taxpayer would. A cash-method decedent's final return includes only what was received before death.
 
-The final return of a cash-method taxpayer covers January 1 through the date of death and includes only income actually or constructively received in that period: \$90,000 + \$2,000 = \$92,000. The \$6,000 paycheck and the \$500 of interest were earned before death but received afterward, so they are income in respect of a decedent, reported by the estate with the same character they would have had to Ruth. The life insurance proceeds are excluded under §101 and are not income to anyone.
+The final return of a cash-method taxpayer covers January 1 through the date of death and includes only income actually or constructively received in that period: \$90,000 + \$2,000 = \$92,000. The \$6,000 paycheck and the \$500 of interest were earned before death but received afterward, so they are income in respect of a decedent, reported by the estate with the same character they would have had to Ruth. The life insurance proceeds are excluded from gross income and are not income to anyone.
 
 </MultipleChoice>
 
@@ -1002,10 +1020,10 @@ An owner of a partnership reports her share of the entity's income whether or no
 
 | Concept | Key Rule |
 |---|---|
-| IRC §61 | Gross income is all income from whatever source derived, unless excluded |
+| Gross income definition | All income from whatever source derived, unless excluded |
 | Filing threshold | Generally the standard deduction for the filing status; \$5 for MFS; \$400 of net SE earnings |
 | Tips and overtime | Included in gross income; any deduction comes later |
-| Fringe benefits | Taxable unless a specific section excludes them |
+| Fringe benefits | Taxable unless a specific provision excludes them |
 | Qualified dividends | Taxed at 0%, 15%, or 20% |
 | Social Security | Up to 85% taxable, based on provisional income |
 | Punitive damages | Always taxable |
@@ -1035,7 +1053,7 @@ For 2026, the standard deduction for a single filer is \$16,100. None of the fol
 - [o] Dru, single, whose \$17,000 of wages includes \$8,000 of qualified tips
   > Tips are included in gross income, so Dru's gross income is \$17,000, above the threshold. The tips deduction comes later and does not reduce gross income.
 
-The filing threshold is measured with gross income, so excluded items do not count toward it, and deductions taken later on the return do not reduce it. Municipal bond interest (§103), a degree candidate's scholarship for tuition (§117), and compensatory damages for a physical injury (§104) are all excluded, leaving Abe, Bo, and Cleo below \$16,100. Dru's qualified tips are wages included in gross income; the deduction for them is subtracted later in computing taxable income. His gross income of \$17,000 exceeds \$16,100, so he must file.
+The filing threshold is measured with gross income, so excluded items do not count toward it, and deductions taken later on the return do not reduce it. Municipal bond interest, a degree candidate's scholarship for tuition, and compensatory damages for a physical injury are all excluded, leaving Abe, Bo, and Cleo below \$16,100. Dru's qualified tips are wages included in gross income; the deduction for them is subtracted later in computing taxable income. His gross income of \$17,000 exceeds \$16,100, so he must file.
 
 </MultipleChoice>
 
@@ -1059,9 +1077,9 @@ What amount should Pia include in gross income for 2026?
 - [o] \$71,050
   > Pia includes her salary, the \$750 of student loan payments above the \$5,250 limit, and the \$300 bicycle commuting reimbursement.
 - \$76,300
-  > This taxes all of the student loan payments. Employer payments on an employee's student loans fall within the §127 exclusion, up to \$5,250 a year.
+  > This taxes all of the student loan payments. Employer payments on an employee's student loans fall within the educational assistance exclusion, up to \$5,250 a year.
 
-An educational assistance program may exclude up to \$5,250 a year, and employer payments on the employee's student loans count toward that limit, so \$6,000 - \$5,250 = \$750 is income. Bicycle commuting reimbursements are taxable since OBBBA. Health insurance premiums are excluded under §106, and meals furnished on the employer's premises for its convenience are excluded under §119. Gross income is \$70,000 + \$750 + \$300 = \$71,050.
+An educational assistance program may exclude up to \$5,250 a year, and employer payments on the employee's student loans count toward that limit, so \$6,000 - \$5,250 = \$750 is income. Bicycle commuting reimbursements are taxable since OBBBA. Health insurance premiums are excluded, and meals furnished on the employer's premises for its convenience are also excluded. Gross income is \$70,000 + \$750 + \$300 = \$71,050.
 
 </MultipleChoice>
 
@@ -1112,7 +1130,7 @@ Uma was injured in a car accident in 2025 and had \$11,000 of medical expenses f
 - \$26,000
   > This includes the whole \$11,000 medical reimbursement. Only the \$5,000 she deducted reduced her tax; the \$6,000 below the floor was never deducted.
 
-Compensatory damages for a personal physical injury are excluded under §104(a)(2), except to the extent they reimburse medical expenses deducted in an earlier year. Under the tax benefit rule, that recovery is income to the extent the deduction reduced tax: Uma deducted \$5,000, and her itemized deductions exceeded the standard deduction by far more, so all \$5,000 is income. Punitive damages are always taxable. Uma includes \$5,000 + \$15,000 = \$20,000.
+Compensatory damages for a personal physical injury are excluded from gross income, except to the extent they reimburse medical expenses deducted in an earlier year. Under the tax benefit rule, that recovery is income to the extent the deduction reduced tax: Uma deducted \$5,000, and her itemized deductions exceeded the standard deduction by far more, so all \$5,000 is income. Punitive damages are always taxable. Uma includes \$5,000 + \$15,000 = \$20,000.
 
 </MultipleChoice>
 
@@ -1140,7 +1158,7 @@ In 2025, Ines's aunt gave her units of a digital asset, bought in 2021 for \$4,0
 - \$0; \$6,000
   > This defers the airdrop until the tokens are sold. Tokens received in a hard-fork airdrop are ordinary income at their fair market value when the taxpayer gains control of them.
 - \$700; \$0
-  > This treats the exchange of one digital asset for another as tax free. An exchange of digital assets is a taxable disposition, and §1031 applies only to real property.
+  > This treats the exchange of one digital asset for another as tax free. An exchange of digital assets is a taxable disposition, and like-kind exchange treatment applies only to real property.
 - \$700; \$1,000
   > This uses the units' \$9,000 value at the date of the gift as Ines's basis. A gift recipient takes the donor's basis when the property is worth more than that basis at the time of the gift.
 - [o] \$700; \$6,000
@@ -1161,7 +1179,7 @@ Lars's mother died in March 2026. From her estate, Lars inherited stock, bought 
 - \$20,000; \$33,000
   > This uses the mother's \$10,000 basis for the stock, the carryover rule for gifts. Inherited property takes a basis equal to its fair market value at the date of death.
 - \$120,000; \$3,000
-  > This includes the life insurance proceeds. Life insurance paid because of the insured's death is excluded under §101.
+  > This includes the life insurance proceeds. Life insurance paid because of the insured's death is excluded from gross income.
 
 Inherited property takes a basis equal to its fair market value at the date of death, and its holding period is automatically long-term, so the stock's sale produces a long-term gain of \$43,000 - \$40,000 = \$3,000 even though Lars held it for only two months. The IRA balance is income in respect of a decedent: it gets no step-up, and the \$20,000 withdrawal is ordinary income to Lars, who received it. The life insurance proceeds are excluded. Lars reports \$20,000 of ordinary income and \$3,000 of long-term capital gain.
 

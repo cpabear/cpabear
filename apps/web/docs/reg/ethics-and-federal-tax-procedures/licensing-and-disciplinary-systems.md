@@ -75,7 +75,7 @@ The AICPA and NASBA approved model legislation for the newer pathway in May 2025
 
 <Picture name="graduate" />
 
-Each board also sets the **credit window** for the exam, the period in which all four sections must be passed. The NASBA model rule is a rolling 30 months, and some boards allow longer.
+Each board also sets the **credit window** for the exam, the period in which all four sections must be passed. The NASBA model rule is a rolling 30 months, and some boards allow longer. In addition to the three Es, most state boards require candidates to pass a **professional ethics exam** (commonly the AICPA's ethics exam or a state-specific exam) before issuing a license.
 
 > **Example:** A staff accountant at Polar Co. has a bachelor's degree with an accounting concentration and has passed all four sections of the CPA Exam. Her state has adopted the newer pathway, which requires two years of experience. Once she completes those two years, she can apply to her state board for a license.
 
@@ -308,7 +308,7 @@ list numbers
 
 <Picture name="dark-office" />
 
-Only the board that issued a license can suspend or revoke it. The AICPA can expel a member, but expulsion does not affect the license, although it may lead the board to open its own investigation.
+Only the board that issued a license can suspend or revoke it. Through the **Joint Ethics Enforcement Program (JEEP)**, the AICPA and participating state CPA societies conduct joint ethics investigations and can admonish, suspend, or expel a member from both organizations at once. Expulsion does not affect the CPA license itself, although it may lead the state board to open its own investigation.
 
 A firm can lose its license in the same way. Arthur Andersen was the auditor of Enron, and in August 2002 the Texas board [revoked the firm's license](https://www.tsbpa.texas.gov/news/texas-board-seeks-disciplinary-action-against-seven-accountants-involved-in-enron-case/) in Texas. It also [fined the firm \$1,000](https://www.accountingtoday.com/news/texas-board-yanks-andersens-license), the most the law allowed at the time. Next to the loss of the license, the fine hardly mattered.
 
@@ -399,11 +399,15 @@ The practice privilege lets a CPA serve clients in other states without a second
 
 ## How State Boards Fit With Other Regulators {/* #how-state-boards-fit-with-other-regulators */}
 
+<Picture name="who-takes-the-license" />
+
+Several bodies can sanction a CPA for the same misconduct, but each controls only the credential or privilege it grants. Only the issuing state board holds the key to the CPA license itself. Voluntary associations such as the AICPA can end membership, while federal agencies such as the SEC, PCAOB, and IRS can bar practice before their own bodies without revoking the underlying state license.
+
 | Regulator | Who It Covers | Primary Authority |
 |---|---|---|
 | **State boards of accountancy** | Every CPA and CPA firm licensed in the jurisdiction | Licensing, CPE, peer review requirements, discipline up to revocation |
 | **AICPA** | Voluntary members only | Professional standards, the Code of Professional Conduct, peer review programs, expulsion from membership |
-| **SEC** | Accountants who practice before the SEC | May suspend or bar an accountant from practicing before the SEC (Rule 102(e)) |
+| **SEC** | Accountants who practice before the SEC | SEC practice sanctions, including suspension or disbarment from practicing before the SEC |
 | **PCAOB** | Firms registered to audit public companies | Auditing standards for public company audits, inspections, sanctions |
 | **IRS Office of Professional Responsibility** | Anyone who practices before the IRS | Circular 230 sanctions, from censure to disbarment |
 
@@ -414,7 +418,7 @@ Priya is a CPA licensed in State A who is not a member of the AICPA. She represe
 - The AICPA: expulsion from membership in the AICPA
   > The AICPA's discipline reaches only its members, and Priya is not one. It could not touch her license in any case.
 - The SEC: revocation of her CPA license for improper professional conduct
-  > Rule 102(e) lets the SEC suspend or bar an accountant from practicing before the SEC. Only the board that issued a license can revoke it.
+  > SEC practice sanctions let the SEC suspend or bar an accountant from practicing before the SEC. Only the board that issued a license can revoke it.
 - [o] The IRS Office of Professional Responsibility: disbarment
   > Giving false information to the IRS is disreputable conduct under Circular 230, and OPR may censure, suspend, or disbar anyone who practices before the IRS.
 - NASBA: suspension of her CPA license in State A
@@ -432,11 +436,11 @@ Each regulator has its own reach. State boards license and discipline every CPA 
 |---|---|
 | Who licenses CPAs | Each of the 55 boards of accountancy, under state law |
 | Model law | The Uniform Accountancy Act, written by NASBA and the AICPA |
-| Licensure pathways | 150 hours plus about 1 year of experience, or (where adopted) a bachelor's degree with an accounting concentration plus 2 years |
+| Licensure pathways | 150 hours plus about 1 year of experience, or (where adopted) a bachelor's degree with an accounting concentration plus 2 years; most boards also require an ethics exam |
 | Credit window | Set by each board; the NASBA model is a rolling 30 months |
 | CPE | Typically 40 hours a year, including ethics |
 | Discipline | From reprimand to revocation, after notice and a hearing |
-| AICPA | Can expel members but cannot revoke a license |
+| AICPA | Can expel members (including jointly with state societies under JEEP) but cannot revoke a license |
 | Mobility | Practice across state lines without a second license, subject to the host board's jurisdiction |
 
 ## Review Questions {/* #review-questions */}
@@ -505,7 +509,7 @@ After an investigation, notice, and a hearing, the State X board of accountancy 
 - With the AICPA, which oversees the state boards' discipline
   > The AICPA is a voluntary professional association. It does not oversee the boards, which are government agencies.
 - With the SEC, which can reinstate a suspended CPA license
-  > The SEC controls practice before the SEC under Rule 102(e). It neither grants nor reinstates state licenses.
+  > The SEC can only impose SEC practice sanctions barring an accountant from practicing before the SEC. It neither grants nor reinstates state licenses.
 
 Discipline begins with a complaint and an investigation. If the board finds grounds, the licensee gets notice and an opportunity for a hearing, and a licensee who disagrees with the board's final decision can generally ask a court to review it. NASBA, the AICPA, and the SEC have no authority over a state's licenses.
 

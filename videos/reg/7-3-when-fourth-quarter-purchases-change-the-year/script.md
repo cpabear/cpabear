@@ -24,7 +24,7 @@ list plain
 image calendar 1:1 w=460
 [right]
 big @q1 "Many taxpayers time the acquisition // and placing in service of property // within a taxable year __@q2=line to avoid application__ // __@q3=line of the mid-quarter convention.__"
-small IRS Notice 2001-70, __@n01 November 2001__
+small IRS guidance, __@n01 November 2001__
 --- @sep
 # There was an exception, __@ti3 for one tax year__
 timeline 0..12 pad=0

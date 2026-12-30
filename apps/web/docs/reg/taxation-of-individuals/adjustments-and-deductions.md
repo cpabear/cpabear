@@ -9,7 +9,7 @@ description: "Adjustments to gross income, HSAs and IRAs, the standard deduction
 
 Deductions are where much of the planning, and much of the exam's arithmetic, happens on an individual return. They come in two layers. **Adjustments** (also called above-the-line deductions) are subtracted from gross income to reach **adjusted gross income (AGI)**, the figure that drives most floors and phase-outs later on the return. **Deductions from AGI** are then subtracted to reach taxable income: the larger of the standard deduction or itemized deductions, plus a group of deductions allowed whether or not the taxpayer itemizes, led by the qualified business income (QBI) deduction.
 
-This chapter follows that order. It reflects the One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025); its provisions with 2024 or 2025 effective dates have been eligible for REG testing since July 1, 2026. Many limits below are indexed for inflation, and the exam does not test indexed amounts, so where one helps it appears once, labeled with its year. [Review Exercise: Form 1040](./reviewing-form-1040.md) applies these rules to a prepared return's AGI and taxable income.
+This chapter follows that order. It reflects the One Big Beautiful Bill Act (OBBBA, signed July 4, 2025); its provisions with effective dates through 2026 (including the 0.5% charitable floor, the non-itemizer cash charitable deduction, and the 35% itemized-deduction cap) have been eligible for REG testing since July 1, 2026. Many limits below are indexed for inflation, and the exam does not test indexed amounts, so where one helps it appears once, labeled with its year. [Review Exercise: Form 1040](./reviewing-form-1040.md) applies these rules to a prepared return's AGI and taxable income.
 
 ---
 
@@ -17,18 +17,18 @@ This chapter follows that order. It reflects the One Big Beautiful Bill Act (OBB
 
 Adjustments are available whether or not the taxpayer itemizes. Because they reduce AGI, they also change the AGI-based limits that come later, and not always in the taxpayer's favor. A lower AGI lowers a floor, such as the 7.5% floor on medical expenses, so more of the expense is deductible. It also lowers a ceiling, such as the percentage limits on charitable gifts, so less of a very large gift may be deductible this year. The adjustments most often tested are:
 
-| Adjustment | IRC Section | Limit |
-|---|---|---|
-| Educator expenses | §62(a)(2)(D) | Indexed cap per educator |
-| Student loan interest | §221 | \$2,500 |
-| HSA contributions | §223 | Indexed annual limit |
-| Moving expenses (Armed Forces and certain intelligence-community employees only) | §217 | Actual costs |
-| Penalty on early withdrawal of savings | §62(a)(9) | Amount forfeited |
-| Alimony (agreements executed before 2019) | §215 | Amount paid |
-| Traditional IRA contributions | §219 | Indexed annual limit |
-| One-half of self-employment tax | §164(f) | 50% of SE tax |
-| Self-employed health insurance | §162(l) | Net SE income from the business |
-| Self-employed retirement plans | §404 | Plan limits |
+| Adjustment | Limit |
+|---|---|
+| Educator expenses | Indexed cap per educator |
+| Student loan interest | \$2,500 |
+| HSA contributions | Indexed annual limit |
+| Moving expenses (Armed Forces and certain intelligence-community employees only) | Actual costs |
+| Penalty on early withdrawal of savings | Amount forfeited |
+| Alimony (agreements executed before 2019) | Amount paid |
+| Traditional IRA contributions | Indexed annual limit |
+| One-half of self-employment tax | 50% of SE tax |
+| Self-employed health insurance | Net SE income from the business |
+| Self-employed retirement plans | Plan limits |
 
 <MultipleChoice id="MCQ-REG-00448">
 
@@ -43,7 +43,7 @@ Which of the following is deductible in arriving at adjusted gross income for 20
 - [o] Interest forfeited on an early withdrawal from a bank CD
   > The penalty on early withdrawal of savings is an adjustment to income, deductible whether or not the taxpayer itemizes.
 
-Adjustments are the deductions §62 allows in computing AGI, and the penalty on early withdrawal of savings, such as interest a bank keeps when a certificate of deposit is cashed early, is one of them. Most employees can never deduct unreimbursed business expenses, moving expenses are allowed only to members of the Armed Forces and certain intelligence-community employees, and alimony under an instrument executed after 2018 is not deductible at all.
+Adjustments are the deductions allowed in computing AGI, and the penalty on early withdrawal of savings, such as interest a bank keeps when a certificate of deposit is cashed early, is one of them. Most employees can never deduct unreimbursed business expenses, moving expenses are allowed only to members of the Armed Forces and certain intelligence-community employees, and alimony under an instrument executed after 2018 is not deductible at all.
 
 </MultipleChoice>
 
@@ -59,7 +59,7 @@ Starting in 2026, OBBBA adds a second layer. Unreimbursed educator expenses abov
 
 > **Example:** Sarah teaches fifth grade and spends \$475 on classroom supplies in 2026. She deducts \$350 as an adjustment to income. If she itemizes, the remaining \$125 is an itemized deduction. If she takes the standard deduction, the \$125 gives her no benefit.
 
-A later law, P.L. 119-111 (September 2026), extends the above-the-line deduction to early childhood educators for 2026 and later years. Under the AICPA's six-month rule, that change should become eligible for testing on April 1, 2027.
+A September 2026 law extends the above-the-line deduction to early childhood educators for 2026 and later years. Under the AICPA's six-month rule, that change should become eligible for testing on April 1, 2027.
 
 <MultipleChoice id="MCQ-REG-00449">
 
@@ -115,9 +115,15 @@ Distributions used for qualified medical expenses are tax free. A distribution u
 
 <Picture name="video-visit" />
 
-OBBBA widened HSA eligibility starting in 2026. Bronze and catastrophic plans bought through an exchange now count as HDHPs, and a direct primary care arrangement no longer disqualifies a taxpayer as long as its fees stay within a monthly cap (its fees are qualified medical expenses). OBBBA also made permanent the rule letting an HDHP cover telehealth before the deductible, for plan years beginning after 2024.
+OBBBA widened HSA eligibility starting in 2026. Bronze and catastrophic plans bought through an exchange now count as HDHPs, and a direct primary care (DPC) arrangement no longer disqualifies a taxpayer as long as its periodic fees do not exceed **\$150 a month** for an individual or **\$300 a month** for more than one person (indexed after 2026); those fees also count as qualified medical expenses. OBBBA also made permanent the rule letting an HDHP cover telehealth before the deductible, for plan years beginning after 2024.
 
 > **Example:** Jamie (age 42, self-only HDHP coverage) contributes \$4,400 to an HSA in 2026 and deducts the full amount. A \$1,200 withdrawal to pay for a dental procedure is tax free. If Jamie instead withdrew \$800 for a vacation, the \$800 would be taxable income plus a \$160 additional tax (20%).
+
+<RealExample logos="microsoft" title="Employer money uses up part of the same limit">
+
+An employer's contribution is excluded from wages, and it still counts against the employee's annual cap. For 2026, Microsoft contributes \$1,000 to the HSA of eligible employees with self-only coverage on its [U.S. employee benefits site](https://usbenefits.microsoft.com/us/en/health-savings-account.html) (amounts vary by level). That \$1,000 is not deductible by the employee and leaves at most \$3,400 of room under the \$4,400 self-only limit.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-REG-00451">
 
@@ -298,7 +304,7 @@ Whether alimony is deductible depends on when the instrument was executed. A dec
 
 <Picture name="piggybank" />
 
-A taxpayer with earned income may contribute to an individual retirement account (IRA) up to an indexed annual limit (\$7,500 for 2026, unchanged for 2027), plus a catch-up contribution at age 50 or older. The limit applies per person, not per account, and traditional and Roth IRAs share it. Traditional contributions count against it first: a taxpayer may put into Roth IRAs only what is left of the limit after the year's traditional IRA contributions, so when the two together run over the limit, the excess sits in the Roth IRA. On a joint return, a nonworking spouse may contribute to a spousal IRA based on the working spouse's earned income.
+A taxpayer with earned income may contribute to an individual retirement account (IRA) up to an indexed annual limit (\$7,500 for 2026, unchanged for 2027), plus an indexed catch-up contribution at age 50 or older (\$1,100 for 2026). The limit applies per person, not per account, and traditional and Roth IRAs share it. Traditional contributions count against it first: a taxpayer may put into Roth IRAs only what is left of the limit after the year's traditional IRA contributions, so when the two together run over the limit, the excess sits in the Roth IRA. On a joint return, a nonworking spouse may contribute to a spousal IRA based on the working spouse's earned income.
 
 | Type | Contributions | Distributions |
 |---|---|---|
@@ -310,7 +316,7 @@ A traditional IRA contribution is fully deductible unless the taxpayer (or spous
 
 > **Example:** Priya (age 35) earns \$70,000 and participates in her employer's 401(k). She contributes \$7,500 to a traditional IRA for 2026. Because she is an active participant, her deduction depends on where her MAGI falls in the phase-out range. If her MAGI is below the range, the full \$7,500 is deductible.
 
-OBBBA also created **Trump accounts** (§530A), a type of traditional IRA for a child under 18. Contributions began July 4, 2026, are limited to \$5,000 a year, and are **not deductible**. An employer may contribute up to \$2,500 a year per employee without the contribution being taxable to the employee (see [Gross Income](./gross-income.md)), and Treasury deposits \$1,000 for each eligible U.S.-citizen child born in 2025 through 2028. No distributions are allowed before the year the child turns 18.
+OBBBA also created **Trump accounts**, a type of traditional IRA for a child under 18. Contributions began July 4, 2026, are limited to \$5,000 a year, and are **not deductible**. An employer may contribute up to \$2,500 a year per employee without the contribution being taxable to the employee (see [Gross Income](./gross-income.md)), and Treasury deposits \$1,000 for each eligible U.S.-citizen child born in 2025 through 2028. No distributions are allowed before the year the child turns 18.
 
 <MultipleChoice id="MCQ-REG-00458">
 
@@ -601,11 +607,11 @@ Ivy deducts state income tax or general sales tax, not both, so she takes the la
 
 ### The SALT Cap {/* #the-salt-cap */}
 
-The combined deduction for state and local income (or sales), real property, and personal property taxes is capped. OBBBA raised the cap from \$10,000 to **\$40,000 for 2025** and **\$40,400 for 2026**. It grows 1% a year through 2029 and drops back to \$10,000 in 2030. An MFS filer gets half. These amounts are written into the statute rather than indexed, so they are fair game on the exam.
+The combined deduction for state and local income (or sales), real property, and personal property taxes is capped. OBBBA raised the cap from \$10,000 to **\$40,000 for 2025**, **\$40,400 for 2026**, and **\$40,804 for 2027** (\$20,000, \$20,200, and \$20,402 for MFS). It grows 1% a year through 2029 and drops back to \$10,000 in 2030. These amounts are written into the statute rather than indexed, so they are fair game on the exam.
 
 <Picture name="statehouse" />
 
-The higher cap phases down for high-income taxpayers. It is reduced by **30% of MAGI above a threshold** (\$500,000 for 2025 and \$505,000 for 2026, also rising 1% a year; half for MFS), but never below \$10,000 (\$5,000 MFS).
+The higher cap phases down for high-income taxpayers. It is reduced by **30% of MAGI above a threshold** (\$500,000 for 2025, \$505,000 for 2026, and \$510,050 for 2027, also rising 1% a year; half for MFS, or \$250,000, \$252,500, and \$255,025), but never below \$10,000 (\$5,000 MFS).
 
 > **Example:** In 2026, Carmen and Ben file jointly with MAGI of \$300,000. They pay \$30,000 of state income tax and \$15,000 of real property tax, a total of \$45,000. Their SALT deduction is limited to **\$40,400**. If their MAGI were \$555,000 instead, the cap would drop by 30% × (\$555,000 - \$505,000) = \$15,000, to \$25,400.
 
@@ -623,7 +629,7 @@ small Up: the most SALT they can deduct. Across: MAGI, in thousands.
 
 :::caution
 
-The cap applies only to taxes claimed as personal itemized deductions. Taxes paid in a trade or business or rental activity are deducted on Schedule C, E, or F with no cap. Many states also let a partnership or S corporation elect to pay state income tax at the entity level (a **pass-through entity tax**, or PTET). The entity deducts that tax in computing its ordinary income, so it never reaches the owners' Schedule A cap. Notice 2020-75 permits this, and OBBBA did not limit it.
+The cap applies only to taxes claimed as personal itemized deductions. Taxes paid in a trade or business or rental activity are deducted on Schedule C, E, or F with no cap. Many states also let a partnership or S corporation elect to pay state income tax at the entity level (a **pass-through entity tax**, or PTET). The entity deducts that tax in computing its ordinary income, so it never reaches the owners' Schedule A cap. IRS guidance permits this, and OBBBA did not limit it.
 
 :::
 
@@ -727,11 +733,13 @@ When a taxpayer makes several kinds of gifts, the limits are applied in a set or
 
 The table has one exception. Long-term capital gain property that is **tangible personal property**, such as a painting, counts only at its basis when the charity puts it to a use unrelated to its exempt purpose.
 
-Three OBBBA changes apply starting in 2026:
+<Picture name="charitable-floor-lanes" />
+
+Starting in 2026, OBBBA splits charitable giving into two distinct paths depending on whether the taxpayer itemizes or takes the standard deduction, and makes three key changes:
 
 1. **The 60% limit for cash is permanent.** It had been scheduled to expire after 2025.
-2. **A 0.5% floor.** Itemized charitable deductions are allowed only to the extent the year's total exceeds 0.5% of AGI. The amount below the floor is lost, unless the year's gifts also exceed one of the percentage limits; then it joins the carryforward.
-3. **A deduction for non-itemizers.** A taxpayer who takes the standard deduction may deduct up to \$1,000 (\$2,000 MFJ) of cash gifts to public charities. Gifts to donor-advised funds and supporting organizations do not qualify.
+2. **A 0.5% floor for itemizers.** Itemized charitable deductions are allowed only to the extent the year's total exceeds 0.5% of AGI. The amount below the floor is lost, unless the year's gifts also exceed one of the percentage limits; then it joins the carryforward.
+3. **A cash deduction for non-itemizers.** A taxpayer who takes the standard deduction may deduct up to \$1,000 (\$2,000 MFJ) of cash gifts to public charities. Gifts to donor-advised funds and supporting organizations do not qualify.
 
 Every gift needs records. A gift of \$250 or more requires a written acknowledgment from the charity, noncash gifts over \$500 are reported on Form 8283, and noncash gifts over \$5,000 (other than publicly traded securities) generally require a qualified appraisal.
 
@@ -927,6 +935,12 @@ Net investment income is investment income, such as taxable interest, nonqualifi
 
 Say that Nate borrows to buy corporate bonds and pays \$11,000 of interest on the loan. His net investment income for the year is \$7,000, so that is all he may deduct, and the other \$4,000 waits.
 
+<RealExample logos="charles-schwab" title="Margin loans that grow with the market">
+
+Borrowing on margin to buy taxable securities is the most common source of investment interest. In its [Form 10-K for 2025](https://content.schwab.com/web/retail/public/about-schwab/SEC_Form10k_2025.pdf), Charles Schwab reported that its customers owed \$83.8 billion of margin loans at the end of 2024 and \$112.3 billion at the end of 2025. When a customer uses a margin loan to buy taxable investments, the interest paid is deductible on Schedule A only up to net investment income, with any excess carried forward indefinitely.
+
+</RealExample>
+
 <MultipleChoice id="MCQ-REG-00478">
 
 In 2026, Theo pays \$12,000 of interest on a margin loan he used to buy taxable stocks and bonds. His investment income for the year is \$5,000 of taxable interest, \$3,000 of qualified dividends, and \$8,000 of net long-term capital gain. He itemizes and does not elect to tax his dividends or gains at ordinary rates. What amount of investment interest may Theo deduct for 2026, and what amount carries forward to 2027, respectively?
@@ -975,7 +989,7 @@ The deductible loss is computed in four steps:
 
 Business casualty losses are not subject to the disaster requirement or to the \$100 and 10% floors.
 
-A separate law, P.L. 119-108 (September 2026), gives more generous treatment to a **qualified disaster loss**: a loss from a major disaster whose incident period began between December 28, 2019 and December 31, 2026. The floor is \$500 per event, there is no 10%-of-AGI floor, and the loss is deductible even by a taxpayer who takes the standard deduction. If Victor's loss qualified, he would deduct \$15,000 - \$500 = \$14,500. Under the AICPA's six-month rule, these rules should become eligible for testing on April 1, 2027.
+A separate September 2026 law gives more generous treatment to a **qualified disaster loss**: a loss from a major disaster whose incident period began between December 28, 2019 and December 31, 2026. The floor is \$500 per event, there is no 10%-of-AGI floor, and the loss is deductible even by a taxpayer who takes the standard deduction. If Victor's loss qualified, he would deduct \$15,000 - \$500 = \$14,500. Under the AICPA's six-month rule, these rules should become eligible for testing on April 1, 2027.
 
 <MultipleChoice id="MCQ-REG-00479">
 
@@ -1090,6 +1104,8 @@ The reduction is 2/37 of the lesser of the itemized deductions or the amount by 
 ---
 
 ## Deductions Available With or Without Itemizing {/* #deductions-available-with-or-without-itemizing */}
+
+<Picture name="schedule-1a-deductions" />
 
 A few deductions are subtracted from AGI in addition to the standard or itemized deduction. They reduce taxable income but not AGI, so they do not help with AGI-based floors and phase-outs. The permanent one is the QBI deduction. OBBBA added four temporary ones for 2025 through 2028: the senior deduction and the deductions for qualified tips, qualified overtime, and car loan interest. All four are claimed on Schedule 1-A, use MAGI (AGI plus certain excluded foreign income) for their phase-outs, and have dollar amounts fixed by statute rather than indexed. (The charitable deduction for non-itemizers, covered above, is different: it is allowed only with the standard deduction.)
 
@@ -1265,9 +1281,9 @@ These two deductions take part of a worker's pay out of taxable income. The pay 
 
 <Picture name="tip-tray" />
 
-**Qualified tips (§224).** A worker may deduct up to **\$25,000** per return of qualified tips: voluntary cash or charged tips, including tip-pool shares, received in an occupation that Treasury lists as customarily receiving tips. The tips must be reported on a Form W-2, a Form 1099, or Form 4137, and they cannot be received in an SSTB. A mandatory service charge is not a tip. A self-employed worker's deduction cannot exceed the net income of the business, and tips deducted this way are not QBI.
+**Qualified tips.** A worker may deduct up to **\$25,000** per return of qualified tips: voluntary cash or charged tips, including tip-pool shares, received in an occupation that Treasury lists as customarily receiving tips. The tips must be reported on a Form W-2, a Form 1099, or Form 4137, and they cannot be received in an SSTB. A mandatory service charge is not a tip. A self-employed worker's deduction cannot exceed the net income of the business, and tips deducted this way are not QBI.
 
-**Qualified overtime (§225).** An employee may deduct up to **\$12,500 (\$25,000 MFJ)** of qualified overtime compensation. Only the premium required by the Fair Labor Standards Act (FLSA) counts: the "half" in time-and-a-half. The regular rate paid for overtime hours does not count, and neither does overtime paid only because of state law, a union contract, or employer policy, or any premium above the FLSA half-time amount. An employee who is exempt from the FLSA overtime rules gets no deduction.
+**Qualified overtime.** An employee may deduct up to **\$12,500 (\$25,000 MFJ)** of qualified overtime compensation. Only the premium required by the Fair Labor Standards Act (FLSA) counts: the "half" in time-and-a-half. The regular rate paid for overtime hours does not count, and neither does overtime paid only because of state law, a union contract, or employer policy, or any premium above the FLSA half-time amount. An employee who is exempt from the FLSA overtime rules gets no deduction.
 
 <Picture name="overtime" />
 
@@ -1326,9 +1342,15 @@ Qualified tips are voluntary, so only the \$17,000 counts; the mandatory service
 
 <Picture name="new-suv" />
 
-For 2025 through 2028, an individual may deduct up to **\$10,000** a year of interest on a loan used to buy a new vehicle for personal use. The loan must be incurred after 2024 and secured by a first lien on the vehicle. The vehicle must be a car, minivan, van, SUV, pickup, or motorcycle under 14,000 pounds, its final assembly must have occurred in the United States, and its original use must begin with the taxpayer. Leases, used vehicles, and commercial vehicles do not qualify, and the vehicle identification number (VIN) must be on the return. The deduction is reduced by \$200 for each \$1,000 (or part of \$1,000) of MAGI over \$100,000 (\$200,000 MFJ).
+For 2025 through 2028, an individual may deduct up to **\$10,000** a year of interest on a loan used to buy a new vehicle for personal use. The loan must be incurred after 2024 and secured by a first lien on the vehicle. The vehicle must be a car, minivan, van, SUV, pickup, or motorcycle under 14,000 pounds, its final assembly must have occurred in the United States, and its original use must begin with the taxpayer. Leases, used vehicles, and commercial vehicles do not qualify, and the vehicle identification number (VIN) must be on the return. The deduction is reduced by \$200 for each \$1,000 (or part of \$1,000) of MAGI over \$100,000 (\$200,000 MFJ). Unlike the senior, tips, and overtime deductions, **married taxpayers filing separately are eligible** for the car loan interest deduction, using the \$100,000 MAGI threshold.
 
 > **Example:** In 2026, Omar, who files single, pays \$4,000 of interest on a loan for a new U.S.-assembled pickup that he uses personally. His MAGI is \$110,000, so the deduction is reduced by 10 × \$200 = \$2,000, leaving **\$2,000**.
+
+<RealExample logos="volkswagen" title="One brand, two assembly lines">
+
+Where the car is assembled decides, not the badge on the hood. Volkswagen assembles its Atlas SUV in [Chattanooga, Tennessee](https://www.volkswagen-newsroom.com/en/volkswagen-group-of-america-chattanooga-4071), and its Jetta sedan in [Puebla, Mexico](https://www.volkswagen-newsroom.com/en/volkswagen-de-mexico-4070). A buyer financing a new personal-use vehicle must check the specific vehicle's VIN to confirm U.S. final assembly: a U.S.-assembled Atlas can qualify for the deduction, while a Mexico-assembled Jetta cannot.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-REG-00489">
 
@@ -1346,6 +1368,31 @@ In 2026, Omar, who files single, has MAGI of \$106,000. He pays \$3,000 of inter
 For 2025 through 2028, interest on a loan to buy a new vehicle for personal use is deductible up to \$10,000 if the loan is secured by a first lien on the vehicle and the vehicle's final assembly occurred in the United States. Used vehicles do not qualify, so the \$700 is nondeductible personal interest. Omar's MAGI is \$6,000 over the \$100,000 threshold, so the \$3,000 is reduced by 6 × \$200 = \$1,200, to \$1,800. He may take the deduction whether or not he itemizes.
 
 </MultipleChoice>
+
+---
+
+## Summary {/* #summary */}
+
+| Category | Deduction | Key Limit or Rule |
+|---|---|---|
+| **Adjustments (for AGI)** | Educator expenses | \$350 cap per K-12 educator (2026-2027); excess (plus coaches) is itemized starting in 2026 |
+| **Adjustments (for AGI)** | Student loan interest | Up to \$2,500; indexed MAGI phase-out; barred for MFS and dependents |
+| **Adjustments (for AGI)** | HSA contributions | \$4,400 self / \$8,750 family (2026); \$4,500 / \$9,000 (2027); +\$1,000 at 55+; DPC capped at \$150/\$300 a month starting in 2026 |
+| **Adjustments (for AGI)** | Traditional IRA | \$7,500 (2026-2027) plus \$1,100 catch-up at 50+ (2026); phase-out if active participant; due by April 15 (no extensions) |
+| **Adjustments (for AGI)** | Self-employed items | 50% of SE tax; 100% of health insurance (no employer plan); SEP up to 20% of net SE earnings after SE tax deduction |
+| **Adjustments (for AGI)** | Alimony and moving | Alimony only under pre-2019 instruments; moving only for Armed Forces and certain intelligence-community personnel |
+| **Standard deduction** | Basic + additional | 2026: \$16,100 Single/MFS, \$24,150 HOH, \$32,200 MFJ/QSS (2027: \$16,600 / \$24,925 / \$33,200); +\$1,650 married / +\$2,050 unmarried per age/blindness condition (2026) |
+| **Itemized (Schedule A)** | Medical expenses | Unreimbursed expenses exceeding 7.5% of AGI |
+| **Itemized (Schedule A)** | State and local taxes (SALT) | Cap of \$40,000 (2025), \$40,400 (2026), \$40,804 (2027) (half MFS); phases down by 30% of MAGI over \$500,000 / \$505,000 / \$510,050 to \$10,000 (\$5,000 MFS) floor |
+| **Itemized (Schedule A)** | Charitable gifts | 60% AGI cash (permanent), 50% ordinary property, 30% LTCG property; 0.5%-of-AGI floor starting in 2026; 5-year carryforward |
+| **Itemized (Schedule A)** | Interest | Acquisition debt up to \$750,000 (\$375,000 MFS); investment interest up to net investment income (indefinite carryforward); personal interest nondeductible |
+| **Itemized (Schedule A)** | Casualty and gambling | Declared disasters only (\$100/event, 10% AGI floor; qualified disaster loss \$500, no 10% floor); 90% of gambling losses capped at winnings starting in 2026 |
+| **Itemized (Schedule A)** | 37% bracket cap (2026+) | Itemized deductions reduced by 2/37 of lesser of itemized deductions or (taxable income + itemized deductions - 37% bracket start) |
+| **Below AGI (standard only)** | Non-itemizer cash charity (2026+) | Up to \$1,000 (\$2,000 MFJ) cash to public charities (no DAFs or supporting organizations) |
+| **Below AGI (with or without itemizing)** | QBI deduction (Section 199A) | Permanent 20%; 2026 threshold \$201,750/\$403,500 (2027: \$208,300/\$416,600); \$75k/\$150k phase-in; \$400 minimum (2026) |
+| **Below AGI (Schedule 1-A, 2025-2028)** | Senior, tips, overtime, car loan interest | Senior \$6,000/person (6% over \$75k/\$150k); tips \$25,000 and overtime \$12,500/\$25,000 (\$100/\$1k over \$150k/\$300k; no MFS); car loan interest \$10,000 (\$200/\$1k over \$100k/\$200k; MFS eligible) |
+
+---
 
 ## Review Questions {/* #review-questions */}
 

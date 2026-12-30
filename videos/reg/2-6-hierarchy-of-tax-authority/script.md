@@ -88,8 +88,8 @@ First, is the thing in front of you the law, or is it only [ti1] about the law? 
 ```screen
 # There are __@ti1 three kinds__
 table A regulation can be | How much it counts
-- @r1 Final | __@r1b* The most__
-- @r2 Temporary | __@r2b Less than a final one__
+- @r1 Final | __@r1b* Binding__
+- @r2 Temporary | __@r2b* Same weight__, for up to 3 years
 - @r3 Proposed | __@r3b=yellow* It binds nobody__
 --- @dra
 # A proposed one is __@ti3=yellow only a draft__
@@ -111,7 +111,7 @@ list ticks
 - (x@d3) @d3 If the Code says something else, // __@d3b=yellow the Code wins__
 ```
 
-When you find a regulation, look at what kind it is. There are [ti1] three. [r1] A final regulation counts [r1b] the most. [r2] A temporary one counts [r2b] a little less. [r3] And a proposed one [r3b] binds nobody. [dra] It's [ti3] only a draft. [e1] The Treasury puts it out, and [e1b] asks for comments. [e2] After that, it may [e2b] change, [e3] or it may [e3b] never become final. So don't build a return on one. [sta] After those two cases, you might think that regulations are weak. They aren't. [ti2] Most final regulations are fine, and they count for a lot. [d1] So just ask if it [d1b] fits the Code. [d2] If it does, [d2b] follow it. [d3] If the Code says something else, [d3b] the Code wins.
+When you find a regulation, look at what kind it is. There are [ti1] three. [r1] A final regulation is [r1b] binding, and counts the most among administrative rules. [r2] A temporary regulation carries [r2b] the same binding weight while it's in force, for up to three years. [r3] And a proposed one [r3b] binds nobody. [dra] It's [ti3] only a draft. [e1] The Treasury puts it out, and [e1b] asks for comments. [e2] After that, it may [e2b] change, [e3] or it may [e3b] never become final. So don't build a return on one. [sta] After those two cases, you might think that regulations are weak. They aren't. [ti2] Most final regulations are fine, and they count for a lot. [d1] So just ask if it [d1b] fits the Code. [d2] If it does, [d2b] follow it. [d3] If the Code says something else, [d3b] the Code wins.
 
 ## When can you use a ruling? (rulings)
 
@@ -189,7 +189,7 @@ cards h=270
 text @u3 Both hotels take their cases to __@u3b the Tax Court__
 --- @tc
 # The Tax Court __@ti2* follows your appeals court__
-svg h=560
+svg h=510
 <g data-at="v1"><text x="0" y="44" font-weight="500">Sun Bear Inc., Miami</text></g>
 <g data-at="v2"><text x="860" y="44" font-weight="500">Black Bear Inc., Denver</text></g>
 <g data-at="v0"><text x="0" y="150" class="ax">Its appeals court</text><text x="0" y="204">Deduct it this year</text><text x="860" y="150" class="ax">Its appeals court</text><text x="860" y="204">Spread it out</text></g>
@@ -197,6 +197,7 @@ svg h=560
 <g data-at="v3+0.4"><text x="0" y="420" class="ax">The Tax Court</text><text x="0" y="474" font-weight="500" hl="v3b*">Deduct it this year</text></g>
 <pointer from="920 240" to="920 350" class="green" data-at="v4" bend="0" />
 <g data-at="v4+0.4"><text x="860" y="420" class="ax">The Tax Court</text><text x="860" y="474" font-weight="500" hl="v4b*">Spread it out</text></g>
+text @gl That is called __@gl2* the Golsen rule__
 --- @oth3
 # Another court __@ti3 can follow another law__
 table If you go to | It follows
@@ -206,7 +207,7 @@ table If you go to | It follows
 text @w4 In the last two, you __@w4b=yellow pay first__, and sue to get it back
 ```
 
-So what if [ti1] two appeals courts disagree? [u1] Say that the one for Miami has said that you can deduct a cost like this one [u1b] this year. [u2] And the one for Denver has said to [u2b] spread it out. [u3] Our two hotels both go to [u3b] the Tax Court, which hears cases from the whole country. Which one does it follow? [tc] It [ti2] follows the appeals court that would hear your appeal. [v0] [v1] For Sun Bear, that's Miami, [v3] so the Tax Court says [v3b] deduct it this year. [v2] For Black Bear, it's Denver, [v4] so it says to [v4b] spread it out. It's the same question, and the same court, with two answers. [oth3] You can choose [ti3] another court, too, if you pay first. [w1] We've seen [w1b] the Tax Court. [w2] A district court follows [w2b] the appeals court above it. [w3] And the Court of Federal Claims doesn't look at Miami or Denver. It has [w3b] an appeals court of its own, the Federal Circuit. [w4] In those last two, you [w4b] pay the tax, and then sue for a refund, as FedEx did.
+So what if [ti1] two appeals courts disagree? [u1] Say that the one for Miami has said that you can deduct a cost like this one [u1b] this year. [u2] And the one for Denver has said to [u2b] spread it out. [u3] Our two hotels both go to [u3b] the Tax Court, which hears cases from the whole country. Which one does it follow? [tc] It [ti2] follows the appeals court that would hear your appeal. [gl] That's called [gl2] the Golsen rule. [v0] [v1] For Sun Bear, that's Miami, [v3] so the Tax Court says [v3b] deduct it this year. [v2] For Black Bear, it's Denver, [v4] so it says to [v4b] spread it out. It's the same question, and the same court, with two answers. [oth3] You can choose [ti3] another court, too, if you pay first. [w1] We've seen [w1b] the Tax Court. [w2] A district court follows [w2b] the appeals court above it. [w3] And the Court of Federal Claims doesn't look at Miami or Denver. It has [w3b] an appeals court of its own, the Federal Circuit. [w4] In those last two, you [w4b] pay the tax, and then sue for a refund, as FedEx did.
 
 ## What is a Tax Court opinion worth? (opinions)
 
