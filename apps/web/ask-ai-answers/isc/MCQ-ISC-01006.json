@@ -1,6 +1,6 @@
 {
   "question": "MCQ-ISC-01006",
-  "hash": "40ce711e4c16",
+  "hash": "c10d657ad0b0",
   "answers": [
     {
       "id": "MCQ-ISC-01006.mcq-explain-choices.v3",
@@ -17,10 +17,10 @@
     {
       "id": "MCQ-ISC-01006.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests how one organization subject to several sources must run each one's breach clock separately.\n\nThe idea: HIPAA, the GDPR, and PCI DSS come from different places, and each sets its own rules for a breach. When one breach touches data covered by more than one, the organization does not pick one set of rules. It meets each one.\n\nThe rules for this breach:\n\n- **GDPR.** The controller notifies the supervisory authority within 72 hours of becoming aware of the breach, unless it is unlikely to result in a risk to individuals. It also tells the individuals without undue delay when the risk is high.\n- **HIPAA.** For a breach of unsecured PHI, a covered entity notifies each affected individual without unreasonable delay and no later than 60 days after discovery, and notifies HHS at the same time when 500 or more people are affected.\n- **PCI DSS** sets no deadline for telling cardholders; its incident response plan covers notifying the payment brands and the acquirer when card data is involved.\n\nApplied to Grizzly Health: it markets telehealth to people in Ireland, so the GDPR covers those 70 patients' data, and it is the controller. Its deadline for the Data Protection Commission is 72 hours after 3:00 p.m. on April 6: 3:00 p.m. on April 9, Year 1. As a covered entity that bills electronically, it must notify all 900 patients under HIPAA by June 5, Year 1, 60 days after discovery. No card data was exposed, so PCI DSS adds nothing here.\n\nThe chapter works through a similar breach in [One Organization Under All Three](/textbook/isc/regulations-standards-and-frameworks#one-organization-under-all-three).",
+      "text": "The question tests how one organization subject to several sources must run each one's breach clock separately.\n\nThe idea: HIPAA, the GDPR, and PCI DSS come from different places, and each sets its own rules for a breach. When one breach touches data covered by more than one, the organization does not pick one set of rules. It meets each one.\n\nThe rules for this breach:\n\n- **GDPR.** The controller notifies the supervisory authority within 72 hours of becoming aware of the breach, unless it is unlikely to result in a risk to individuals. It also tells the individuals without undue delay when the risk is high.\n- **HIPAA.** For a breach of unsecured PHI, a covered entity notifies each affected individual without unreasonable delay and no later than 60 days after discovery, and notifies HHS at the same time when 500 or more people are affected.\n- **PCI DSS** sets no deadline for telling cardholders; its incident response plan covers notifying the payment brands and the acquirer when card data is involved.\n\nApplied to Grizzly Health: it markets telehealth to people in Ireland, so the GDPR covers those 70 patients' data, and it is the controller. Its deadline for the Data Protection Commission is 72 hours after 3:00 p.m. on April 6: 3:00 p.m. on April 9, Year 1. As a covered entity that bills electronically, it must notify all 900 patients under HIPAA by June 5, Year 1, 60 days after discovery. No card data was exposed, so PCI DSS adds nothing here.\n\nSee [One Organization Under All Three](/textbook/isc/regulations-standards-and-frameworks#one-organization-under-all-three).",
       "followups": [
-        "What is Ursa Cloud called under each of the three sources?",
-        "Why does the GDPR apply without an EU office?",
+        "What would a vendor that stores the records have to do?",
+        "Why does the GDPR apply to a U.S. hospital?",
         "What makes PHI unsecured under HIPAA?"
       ],
       "model": "claude-code",

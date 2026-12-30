@@ -1,6 +1,6 @@
 {
   "question": "MCQ-ISC-01199",
-  "hash": "0c8a8b169e38",
+  "hash": "73fd9f6c003c",
   "answers": [
     {
       "id": "MCQ-ISC-01199.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-ISC-01199.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests how to classify a control that does not exist, and whether fixing it partway through the period saves the criterion.\n\nThe idea is simple: a test can only find failures in a control that is there. When nothing addresses a risk, every sample of the existing controls comes back clean, yet the commitment can still fail. That is a design problem, not an operating one.\n\nThe rule: a design deficiency exists when a control needed to meet a criterion is missing, or would not meet it even if performed perfectly. In a Type 2 examination, the conclusion on each criterion covers the whole period, so a control added late covers only the time it was in place.\n\nApplied to Grizzly: the trailer comparison checks each file against itself, so it cannot notice a file that never arrives. Nothing else did until October 1, and in April two files went missing and customers' ledgers were incomplete for days. The missing control is a design deficiency. The new alert operated effectively, but only for October through December, so for nine months PI1.2 had no control over missing files, and it was not met for the period. In a Type 2 report, the qualification reaches the opinions on design and on operating effectiveness for PI1.2.\n\nThe chapter works through the same facts at Polar Inc. in [Case 1: Processing Integrity](/textbook/isc/soc-engagements/soc-2-control-cases#case-1-processing-integrity).",
+      "text": "The question tests how to classify a control that does not exist, and whether fixing it partway through the period saves the criterion.\n\nThe idea is simple: a test can only find failures in a control that is there. When nothing addresses a risk, every sample of the existing controls comes back clean, yet the commitment can still fail. That is a design problem, not an operating one.\n\nThe rule: a design deficiency exists when a control needed to meet a criterion is missing, or would not meet it even if performed perfectly. In a Type 2 examination, the conclusion on each criterion covers the whole period, so a control added late covers only the time it was in place.\n\nApplied to Grizzly: the trailer comparison checks each file against itself, so it cannot notice a file that never arrives. Nothing else did until October 1, and in April two files went missing. The missing control is a design deficiency. The new alert operated effectively, but only for October through December, so for nine months PI1.2 had no control over missing files, and it was not met for the period. In a Type 2 report, the qualification reaches the opinions on design and on operating effectiveness for PI1.2.\n\nSee [Case 1: Processing Integrity](/textbook/isc/soc-engagements/soc-2-control-cases#case-1-processing-integrity).",
       "followups": [
         "What would make the opinion adverse instead of qualified?",
         "How should the description cover the new October alert?",

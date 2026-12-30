@@ -302,7 +302,7 @@ Check: \$950,000 FMV - \$400,000 deferred gain = \$550,000. Because Ursa Securit
 
 <MultipleChoice id="MCQ-TCP-00643">
 
-On October 20, 2026, Bear Co., a calendar-year corporation, transfers a warehouse to a buyer, and a qualified intermediary holds the \$800,000 of proceeds. On November 20, 2026, Bear identifies a replacement office building in writing. Bear's 2026 return is due April 15, 2027, and Bear does not extend it. What is the latest date on which Bear can receive the office building for the exchange to qualify as a like-kind exchange?
+On October 20, 2026, Bear Co., a calendar-year corporation, transfers a warehouse through a qualified intermediary, and on November 20, 2026, it identifies a replacement office building in writing. Bear does not extend its 2026 return, which is due April 15, 2027. What is the latest date on which Bear can receive the building for a like-kind exchange?
 
 - December 4, 2026
   > This is the end of the 45-day identification period. Bear met that deadline on November 20, and receiving the property has its own, later deadline.
@@ -349,7 +349,7 @@ Typically, when the old property sells, a qualified intermediary takes the proce
 
 <MultipleChoice id="MCQ-TCP-00645">
 
-Polar Inc. plans to exchange a warehouse it uses in its business for an office building that is for sale now. Polar has not yet found a buyer for the warehouse, and the building's seller will not wait. In each arrangement below, every required agreement is signed on time, and Polar identifies the warehouse in writing within 45 days. Which arrangement lets Polar defer its gain on the warehouse in a like-kind exchange?
+Polar Inc. wants to exchange a warehouse used in its business for an office building whose seller will not wait until the warehouse is sold. Every required agreement is signed on time, and Polar identifies the warehouse in writing within 45 days. Which of the following arrangements lets Polar defer its gain?
 
 - Polar buys the building itself and sells the warehouse to a buyer 3 months later
   > Polar would own both properties at once. A purchase followed by a separate sale is not an exchange, so the gain on the warehouse is taxable.
@@ -374,7 +374,7 @@ On paper, the taxpayer exchanged with the QI, not with its relative. In substanc
 
 <MultipleChoice id="MCQ-TCP-00646">
 
-Riley owns 70% of the stock of Polar Inc. In 2026, Polar transfers a warehouse it uses in its business (adjusted basis \$300,000) to a qualified intermediary, which sells it to an unrelated buyer for \$750,000. Within the 45-day and 180-day periods, the QI uses \$700,000 of the proceeds to buy an office building from Riley, which Polar will use in its business, and pays Polar the other \$50,000. Riley keeps the cash from her sale. What gain does Polar recognize for 2026, and what is its basis in the office building, respectively?
+Riley owns 70% of the stock of Polar Inc. In 2026, Polar transfers a warehouse used in its business (adjusted basis \$300,000) to a qualified intermediary, which sells it to an unrelated buyer for \$750,000. Within the 45-day and 180-day periods, the QI buys Riley's office building for Polar to use in its business, paying Riley \$700,000 in cash, and pays Polar the other \$50,000. What gain does Polar recognize for 2026, and what is its basis in the office building, respectively?
 
 - \$50,000; \$300,000
   > This treats the exchange as valid and taxes only the \$50,000 of cash boot. Because Riley, a related party, cashed out of the property Polar received, the exchange fails.
@@ -543,7 +543,7 @@ The replacement standard for **condemned business or investment real property** 
 
 <MultipleChoice id="MCQ-TCP-00652">
 
-On August 14, 2026, the state condemned an office building that Grizzly Inc., a calendar-year corporation, held for rental to tenants. The state paid Grizzly an award that day, and Grizzly realized a gain. Grizzly elects to defer the gain under the involuntary conversion rules and plans to buy a warehouse to lease to tenants. What is the last day on which Grizzly can buy the replacement property and defer all of the gain?
+On August 14, 2026, the state condemns an office building that Grizzly Inc., a calendar-year corporation, holds for rental, and pays an award that produces a gain. What is the last day on which Grizzly can buy a rental warehouse and elect to defer all of the gain as an involuntary conversion?
 
 - February 10, 2027
   > This is 180 days after the condemnation, the deadline for receiving property in a deferred §1031 exchange. Section 1033 has its own, longer replacement periods.
@@ -725,7 +725,7 @@ The election to defer is made on the return for the year the gain is realized, o
 
 <MultipleChoice id="MCQ-TCP-00658">
 
-On November 20, 2026, a fire destroys a warehouse that Bear Co., a calendar-year corporation, uses in its business. On February 5, 2027, the insurer pays Bear's claim, and the payment exceeds the warehouse's adjusted basis. Bear elects to defer the gain under the involuntary conversion rules. What is the last day on which Bear can buy a replacement warehouse and defer all of its gain?
+On November 20, 2026, a fire destroys the business warehouse of Bear Co., a calendar-year corporation. On February 5, 2027, its insurer pays more than the warehouse's adjusted basis. What is the last day on which Bear can buy a replacement and elect to defer all of the gain as an involuntary conversion?
 
 - November 20, 2028
   > This counts 2 years from the fire. The period runs from the close of the tax year in which the gain is realized, not from the date of the casualty.
@@ -771,7 +771,7 @@ There is one exception: the rule does not apply to the extent the related person
 
 <MultipleChoice id="MCQ-TCP-00660">
 
-Each of the following taxpayers had property destroyed by fire in 2026 and had no other involuntary conversions that year. Each elects to defer its gain under the involuntary conversion rules and, within the replacement period, buys qualifying replacement property from a related person who has owned it for many years. Which taxpayer can defer its gain?
+Four taxpayers each had property destroyed by fire in 2026 and had no other involuntary conversions that year. Each elects to defer its gain under the involuntary conversion rules and, within the replacement period, buys qualifying replacement property from a related person who has owned it for many years. Which of the following can defer its gain?
 
 - [o] Drew, an individual with a realized gain of \$80,000
   > An individual whose realized gains from involuntary conversions total \$100,000 or less may buy replacement property from a related person.
@@ -850,7 +850,7 @@ Casey's realized gain is \$650,000 - \$200,000 = \$450,000. A destroyed principa
 
 <MultipleChoice id="MCQ-TCP-00663">
 
-In 2023, Jordan exchanged a rental condominium for a rental house in a valid like-kind exchange. Jordan rented out the house until 2024, then moved in and has used it as a principal residence since. Jordan, who is single, plans to sell the house at a gain and claim the exclusion of gain on the sale of a principal residence. Which of the following is a condition for the exclusion?
+In 2023, Jordan exchanged a rental condominium for a rental house in a valid like-kind exchange, rented it out until 2024, and has used it as a principal residence since. If Jordan sells the house at a gain, which of the following is a condition for claiming the exclusion of gain on the sale of a principal residence?
 
 - Jordan must reinvest the proceeds in another home within 2 years
   > This confuses §121 with §1033, which defers gain only when proceeds are reinvested. The §121 exclusion requires no reinvestment.
@@ -1015,7 +1015,7 @@ Bear's realized gain is \$450,000 + \$50,000 - \$300,000 = \$200,000. A lease of
 
 <MultipleChoice id="MCQ-TCP-00668">
 
-On February 1, 2026, in an exchange that qualifies as a like-kind exchange, Morgan exchanges investment land she bought in 2019 for an apartment building, which she will hold for rent, and a pickup truck. On October 1, 2026, Morgan sells the truck at a gain; she still holds the building for rent. When did Morgan's holding periods for the building and for the truck begin, respectively?
+On February 1, 2026, in a like-kind exchange, Morgan exchanges investment land she bought in 2019 for an apartment building, which she holds for rent, and a pickup truck. On October 1, 2026, she sells the truck at a gain. When did Morgan's holding periods for the building and for the truck begin, respectively?
 
 - In 2019; in 2019
   > This tacks the land's holding period onto the truck too. The truck is boot, not like-kind property, and boot property received starts a new holding period.
@@ -1049,7 +1049,7 @@ Kodiak's amount realized is \$700,000 + \$100,000 - \$250,000 - \$50,000 = \$500
 
 <MultipleChoice id="MCQ-TCP-00670">
 
-In March 2026, Casey exchanges a rental building (adjusted basis \$100,000, FMV \$300,000) with her father for his investment land (adjusted basis \$180,000, FMV \$300,000), and both report the exchange as a like-kind exchange. Her father holds the building for rent. In 2027, a fire destroys the building, and her father receives \$320,000 of insurance proceeds. Later in 2027, he buys a replacement rental building for \$290,000 and elects to defer the gain under the involuntary conversion rules. What gain do Casey and her father recognize because of the fire, respectively?
+In March 2026, Casey exchanges a rental building (adjusted basis \$100,000, FMV \$300,000) for her father's investment land (adjusted basis \$180,000, FMV \$300,000) in a like-kind exchange. Her father holds the building for rent until a fire destroys it in 2027. That year, he receives \$320,000 of insurance proceeds, buys a replacement rental building for \$290,000, and elects to defer the gain under the involuntary conversion rules. What gain do Casey and her father recognize because of the fire, respectively?
 
 - \$0; \$0
   > This defers all of the father's gain by comparing the \$290,000 he reinvested with his \$140,000 gain. Gain is recognized to the extent the \$320,000 of proceeds exceeds the cost of the replacement.

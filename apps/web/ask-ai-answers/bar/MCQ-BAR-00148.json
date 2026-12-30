@@ -21,7 +21,7 @@
       "followups": [
         "When do the purchase and use methods give the same total?",
         "What is the standard cost of the material left on hand?",
-        "Where does Panda's $40 difference in March come from?"
+        "What happens when Bear uses the other 500 pounds?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"

@@ -48,7 +48,7 @@ State and local governments follow a similar rule under GASB Statement No. 105 (
 
 <MultipleChoice id="MCQ-FAR-00674">
 
-Cub Entertainment is a privately held company that is not an SEC filer. Its financial statements for the year ended December 31, Year 1, were complete, in a form that complies with GAAP, and approved by its board on March 3, Year 2. Cub sent the statements to its bank on March 17, Year 2. Through what date should Cub evaluate subsequent events, and must it disclose that date in its financial statements, respectively?
+Cub Entertainment is privately held and is not an SEC filer. Its December 31, Year 1, financial statements were complete, in a form that complies with GAAP, and approved by its board on March 3, Year 2, and sent to its bank on March 17, Year 2. Through what date should Cub evaluate subsequent events, and must it disclose that date, respectively?
 
 - March 3, Year 2; no
   > The date is right, but the disclosure rule is the one for SEC filers. An entity that is not an SEC filer discloses the date through which it evaluated subsequent events and states that it is the date the statements were available to be issued.
@@ -65,7 +65,7 @@ Under ASC 855, an SEC filer evaluates subsequent events through the date its fin
 
 <MultipleChoice id="MCQ-FAR-00675">
 
-Polar Co. is an SEC filer with a December 31 year-end. Its board approved its Year 1 financial statements on February 20, Year 2, and Polar filed them with the SEC in its Form 10-K on March 1, Year 2. The statements include a \$90,000 accrued liability for a lawsuit over a customer's injury in November, Year 1. On February 25, Year 2, Polar settled the lawsuit for \$140,000. What amount should Polar report as its liability for the lawsuit in its December 31, Year 1, balance sheet?
+Polar Co., an SEC filer, accrued \$90,000 at December 31, Year 1, for a lawsuit over a customer's injury in November, Year 1. The board approved the Year 1 financial statements on February 20, Year 2. Polar settled the lawsuit for \$140,000 on February 25 and filed the statements in its Form 10-K on March 1, Year 2. What amount should Polar report as its liability for the lawsuit in its December 31, Year 1, balance sheet?
 
 - \$0
   > This treats the whole lawsuit as a Year 2 matter, as if Polar had no obligation until it settled. The injury happened in Year 1, so the obligation existed at the balance sheet date, and the settlement is evidence of its amount.
@@ -103,7 +103,7 @@ Dr. Loss from litigation[lo]  100,000
 
 What matters is when the event behind the claim happened, not when the suit was filed. A December accident that leads to a suit filed in January is still a Type I event.
 
-<Logos of="morgan-stanley" />
+<RealExample logos="morgan-stanley" title="A cost added after the earnings were announced" />
 
 Announcing the year's earnings does not end the evaluation period. Morgan Stanley announced its 2014 earnings on January 20, 2015. On February 25, before it had filed its Form 10-K, it raised its legal reserves by \$2.8 billion, mostly for a settlement with the Department of Justice over old mortgage business. That business was years old at December 31, 2014, so the cost went into 2014. It took \$2.7 billion, or \$1.35 a share, off the income that the company had already announced ([Form 10-K for 2014](https://www.sec.gov/Archives/edgar/data/895421/000119312515071980/R32.htm)).
 
@@ -165,7 +165,7 @@ On January 25, a fire destroys Polar Co.'s main warehouse, an uninsured loss of 
 
 > _Subsequent Event Disclosure:_ On January 25, a fire destroyed the Company's main warehouse, resulting in an estimated uninsured loss of approximately \$2,000,000. This event occurred after the balance sheet date and is not reflected in the accompanying financial statements.
 
-<Logos of="allstate" />
+<RealExample logos="allstate" title="Wildfires just after year-end" />
 
 The size of the loss does not change the answer. In January 2025, wildfires destroyed or damaged thousands of homes and cars in southern California. Allstate, which insured some of them, had ended its year on December 31, 2024, and had not yet issued its statements. It estimated its losses at \$1.07 billion, after expected reinsurance, and disclosed them in a note rather than in its 2024 results ([Form 10-K for 2024](https://www.sec.gov/Archives/edgar/data/899051/000089905125000015/R11.htm)).
 
@@ -192,7 +192,7 @@ buckets h=260
 
 <MultipleChoice id="MCQ-FAR-00677">
 
-At December 31, Year 1, Bear Co. had a \$400,000 taxable temporary difference from depreciation that will reverse by \$100,000 in each of Years 2 through 5. At that date, the enacted income tax rate was 25% for Year 2 and 20% for Year 3 and later years. On February 10, Year 2, before Bear issued its Year 1 financial statements on March 15, Year 2, the legislature enacted a 30% rate for Year 3 and later years. Bear's taxable income for Year 1 was \$600,000. What amount should Bear report as its deferred tax liability in its December 31, Year 1, balance sheet?
+At December 31, Year 1, Bear Co. had a \$400,000 taxable temporary difference that will reverse by \$100,000 in each of Years 2 through 5. Enacted tax rates at that date were 25% for Year 2 and 20% for later years. On February 10, Year 2, before Bear issued its Year 1 financial statements, a 30% rate was enacted for Year 3 and later years. What amount should Bear report as its deferred tax liability in its December 31, Year 1, balance sheet?
 
 - [o] \$85,000
   > The difference is measured at the rates enacted at December 31, Year 1, for the years in which it reverses: \$100,000 × 25% + \$300,000 × 20% = \$85,000.
@@ -203,7 +203,7 @@ At December 31, Year 1, Bear Co. had a \$400,000 taxable temporary difference fr
 - \$120,000
   > This applies the new 30% rate to the whole difference. The law was enacted after the balance sheet date, and even under the new law the Year 2 reversal is taxed at 25%.
 
-Income taxes follow a special subsequent events rule. ASC 740 measures deferred taxes using the tax law enacted at the balance sheet date and recognizes the effect of a new law in the period that includes its enactment date. So the February rate change is a nonrecognized subsequent event: Bear measures the liability at the rates enacted at December 31, Year 1 (\$25,000 + \$60,000 = \$85,000) and discloses the change if it is significant. The effect of the new rate, \$300,000 × 10% = \$30,000, will be part of Bear's Year 2 income tax expense. Bear's taxable income determines its current tax, not its deferred tax liability.
+Income taxes follow a special subsequent events rule. ASC 740 measures deferred taxes using the tax law enacted at the balance sheet date and recognizes the effect of a new law in the period that includes its enactment date. So the February rate change is a nonrecognized subsequent event: Bear measures the liability at the rates enacted at December 31, Year 1 (\$25,000 + \$60,000 = \$85,000) and discloses the change if it is significant. The effect of the new rate, \$300,000 × 10% = \$30,000, will be part of Bear's Year 2 income tax expense.
 
 </MultipleChoice>
 
@@ -277,7 +277,7 @@ A subsequent event is recognized when it gives more evidence about a condition t
 
 <MultipleChoice id="MCQ-FAR-00680">
 
-Panda Industries had 200,000 shares of common stock outstanding throughout Year 1 and no other equity securities. It reported net income of \$660,000 for Year 1 and paid \$66,000 of cash dividends on its common stock during the year. On January 20, Year 2, Panda distributed a 10% stock dividend, and on February 15, Year 2, it sold 30,000 new shares for cash. Panda issued its Year 1 financial statements on March 1, Year 2. What amount should Panda report as basic earnings per share for Year 1?
+Panda Industries had 200,000 shares of common stock, its only equity securities, outstanding throughout Year 1, when it reported net income of \$660,000 and paid dividends of \$66,000. Before issuing its Year 1 financial statements on March 1, Year 2, Panda distributed a 10% stock dividend on January 20 and sold 30,000 new shares for cash on February 15. What amount should Panda report as basic earnings per share for Year 1?
 
 - \$2.64
   > This also counts the 30,000 shares sold in February: \$660,000 ÷ 250,000. Selling shares after year-end is a new financing transaction that brings in resources, so it is disclosed but does not change the Year 1 share count.
@@ -315,7 +315,7 @@ timeline 0..2 pad=0
 
 <MultipleChoice id="MCQ-FAR-00681">
 
-Bear Co.'s Year 1 financial statements will be issued on March 10, Year 2. In its draft statements, Bear accrued a \$50,000 loss for a customer's lawsuit over a product failure in November, Year 1. Bear is also the plaintiff in an unrelated patent suit against a competitor, and at year-end its counsel considered it probable that Bear would win about \$150,000. In February, Year 2, a court ordered Bear to pay the customer \$75,000, and Bear will not appeal. Later in February, the competitor agreed to pay Bear \$200,000 to settle the patent suit. What amounts should Bear report as litigation loss and litigation gain in its Year 1 income statement, respectively?
+In February, Year 2, before Bear Co. issued its Year 1 financial statements, a court ordered it to pay a customer \$75,000 in a lawsuit over a product failure in November, Year 1. Bear will not appeal, and its draft statements accrue \$50,000 for the lawsuit. That month, a competitor agreed to pay Bear \$200,000 to settle a patent suit that Bear's counsel, at year-end, considered a probable win. What amounts should Bear report as litigation loss and litigation gain in its Year 1 income statement, respectively?
 
 - \$50,000; \$0
   > The gain is handled correctly, but the loss is left at the original accrual. The court order is evidence about an obligation that existed at year-end, so Bear raises its Year 1 loss to \$75,000.
@@ -355,7 +355,7 @@ timeline 0..70 pad=0
 
 <MultipleChoice id="MCQ-FAR-00682">
 
-Panda Industries has 100,000 shares of common stock outstanding. It also has cumulative preferred stock on which \$20,000 of dividends were in arrears at December 31, Year 1. On December 10, Year 1, Panda's board declared a common dividend of \$0.50 a share, to shareholders of record on January 2, Year 2, payable January 15, Year 2. On January 20, Year 2, the board declared a common dividend of \$0.75 a share, payable February 25, Year 2. Panda issued its Year 1 financial statements on March 1, Year 2. What amount should Panda report as dividends payable in its December 31, Year 1, balance sheet?
+At December 31, Year 1, Panda Industries has 100,000 shares of common stock outstanding and \$20,000 of cumulative preferred dividends in arrears. Its board declared common dividends of \$0.50 a share on December 10, Year 1, to shareholders of record on January 2, Year 2, and of \$0.75 a share on January 20, Year 2, before the Year 1 statements were issued. What amount should Panda report as dividends payable in its December 31, Year 1, balance sheet?
 
 - \$0
   > This waits for the record date. A cash dividend becomes a liability when the board declares it, so the December dividend is owed at December 31, Year 1.
@@ -380,7 +380,7 @@ Grizzly Inc. owns a warehouse with a carrying amount of \$900,000 at December 31
 
 <MultipleChoice id="MCQ-FAR-00683">
 
-Polar Co. issued its Year 1 financial statements on March 15, Year 2. On February 10, Year 2, Polar's board committed to a plan to sell one of its plants, and all the criteria for classifying it as held for sale were met that day. At December 31, Year 1, the plant's carrying amount was \$600,000, after Year 1 depreciation of \$60,000; its fair value was \$560,000, and the costs to sell it are \$40,000. The plant was not impaired under the test for assets held and used. How should Polar classify the plant, and at what amount should it report the plant, in its December 31, Year 1, balance sheet, respectively?
+On February 10, Year 2, before Polar Co. issued its Year 1 financial statements, its board committed to a plan to sell a plant, which met all the held-for-sale criteria that day. The plant had a carrying amount of \$600,000, a fair value of \$560,000, and costs to sell of \$40,000 at year-end and was not impaired under the test for assets held and used. What classification and amount should Polar report for the plant in its December 31, Year 1, balance sheet, respectively?
 
 - Held for sale; \$520,000
   > This treats the board's February decision as evidence about year-end. Because the held-for-sale criteria were first met after the balance sheet date, the plant stays held and used in the Year 1 statements.
@@ -419,7 +419,7 @@ timeline 0..8 pad=130
 
 <MultipleChoice id="MCQ-FAR-00684">
 
-Grizzly Inc. issued its Year 1 financial statements on March 5, Year 2. They included a \$60,000 accrued liability for a lawsuit over an accident in Year 1, which was Grizzly's best estimate at that time. On June 10, Year 2, Grizzly settled the lawsuit for \$80,000. In September, Year 2, Grizzly reissued its Year 1 financial statements in a registration statement, and no GAAP or regulatory requirement calls for adjusting them. In which period should Grizzly recognize the additional \$20,000 loss?
+Grizzly Inc.'s Year 1 financial statements, issued on March 5, Year 2, included a \$60,000 accrual, its best estimate, for a lawsuit over a Year 1 accident. On June 10, Year 2, Grizzly settled the lawsuit for \$80,000. In September, it reissued the statements, which no GAAP or regulatory requirement calls for adjusting. In which period should Grizzly recognize the additional \$20,000 loss?
 
 - [o] Year 2, the period in which the lawsuit settled
   > The settlement came after the Year 1 statements were first issued, so the reissued statements do not recognize it. The extra \$20,000 is a change in estimate, recognized in Year 2.
@@ -440,7 +440,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-FAR-00685">
 
-Sloth Security is not an SEC filer. Its draft Year 1 financial statements include a \$100,000 accrued liability for a lawsuit over an accident in December, Year 1. On February 25, Year 2, Sloth settled the lawsuit for \$130,000. Its statements were complete, in a form that complies with GAAP, and approved for issuance on March 6, Year 2, and Sloth sent them to its bank on March 15, Year 2. On March 10, Year 2, a customer that owed Sloth \$50,000 filed for bankruptcy because of financial difficulty that existed at year-end; Sloth's allowance for credit losses included nothing for this customer. By what amount should Sloth reduce the pretax income in its draft Year 1 income statement?
+Sloth Security, which is not an SEC filer, accrued \$100,000 in its draft Year 1 financial statements for a lawsuit over an accident in December, Year 1, and settled it for \$130,000 on February 25, Year 2. The statements were complete under GAAP and approved for issuance on March 6, Year 2, and sent to its bank on March 15. On March 10, a customer that owed \$50,000, with no allowance, filed for bankruptcy because of difficulty that existed at year-end. By what amount should Sloth reduce its draft Year 1 pretax income?
 
 - \$0
   > This treats the settlement as a new event because it came after year-end. The accident happened in December, Year 1, so the settlement is evidence about an obligation that existed at the balance sheet date.
@@ -457,7 +457,7 @@ Sloth is not an SEC filer, so its evaluation period ends on March 6, Year 2, whe
 
 <MultipleChoice id="MCQ-FAR-00686">
 
-Kodiak Partners will issue its Year 1 financial statements on March 1, Year 2. On February 5, Year 2, a customer that owed Kodiak \$80,000 at December 31, Year 1, filed for bankruptcy. The customer's financial difficulties began in the third quarter of Year 1, but Kodiak's allowance for credit losses included nothing for this customer. The bankruptcy trustee expects unsecured creditors, including Kodiak, to receive 25% of their claims. Kodiak's other receivables total \$600,000, and their \$30,000 allowance is adequate. By what amount should Kodiak increase its allowance for credit losses at December 31, Year 1?
+On February 5, Year 2, before Kodiak Partners issued its Year 1 financial statements, a customer that owed it \$80,000 at year-end filed for bankruptcy because of difficulties that began in the third quarter of Year 1. The trustee expects unsecured creditors, including Kodiak, to receive 25% of their claims. Kodiak's \$30,000 allowance for credit losses is adequate for its other receivables of \$600,000 but includes nothing for this customer. By what amount should Kodiak increase the allowance at December 31, Year 1?
 
 - \$0
   > This treats the bankruptcy as a new event. The customer's difficulties existed at year-end, so the bankruptcy is evidence that the receivable was already impaired at December 31, Year 1.
@@ -479,7 +479,7 @@ Dr. Credit loss expense[x] 60,000
 
 <MultipleChoice id="MCQ-FAR-00687">
 
-At December 31, Year 3, Bear Co. reported a \$40,000 liability for unrecognized tax benefits from a tax position it took on its Year 1 return, which the taxing authority was examining. On February 15, Year 4, Bear settled the position with the taxing authority by agreeing to pay \$25,000. Bear issued its Year 3 financial statements on March 10, Year 4. What amount should Bear report as its liability for unrecognized tax benefits in its December 31, Year 3, balance sheet?
+At December 31, Year 3, Bear Co. had a \$40,000 liability for unrecognized tax benefits from a Year 1 tax position under examination. On February 15, Year 4, Bear settled the position with the taxing authority for \$25,000, and on March 10, Year 4, it issued its Year 3 financial statements. What amount should Bear report as its liability for unrecognized tax benefits in its December 31, Year 3, balance sheet?
 
 - \$0
   > This treats the position as settled at year-end. At December 31, Year 3, the examination was still open, so the liability stays on the Year 3 balance sheet.
@@ -496,7 +496,7 @@ Although the tax position existed at year-end, ASC 740 requires uncertain tax po
 
 <MultipleChoice id="MCQ-FAR-00688">
 
-Grizzly Inc. will issue its Year 1 financial statements on March 5, Year 2. In February, Year 2, Grizzly learned two things. First, an employee had recorded \$45,000 of fictitious credit sales in December, Year 1, for which no goods were shipped and no cost of goods sold was recorded. Second, the fair value of the equity securities Grizzly holds had fallen \$30,000 since December 31, Year 1, because of a market decline in February. By what amount should Grizzly reduce the pretax income in its draft Year 1 income statement?
+In February, Year 2, before issuing its Year 1 financial statements, Grizzly Inc. learned that an employee had recorded \$45,000 of fictitious credit sales, with no cost of goods sold, in December, Year 1. A market decline that month reduced the fair value of its equity securities \$30,000 below their December 31, Year 1, value. By what amount should Grizzly reduce its draft Year 1 pretax income?
 
 - \$0
   > This treats both discoveries as new events. The fictitious sales were recorded in Year 1, so they misstate the Year 1 statements, and finding them after year-end does not make them a Year 2 matter.
@@ -513,7 +513,7 @@ A fraud that occurred during the reporting period is a condition that existed at
 
 <MultipleChoice id="MCQ-FAR-00689">
 
-Polar Co. is not an SEC filer. Its original Year 1 financial statements were available to be issued on March 3, Year 2. In August, Year 2, Polar found an error in those statements and prepared revised statements, which were available to be issued on August 20, Year 2. Which date or dates should Polar disclose in the revised statements as the dates through which it evaluated subsequent events?
+Polar Co. is not an SEC filer. Its Year 1 financial statements were available to be issued on March 3, Year 2, and revised statements correcting an error were available to be issued on August 20, Year 2. In the revised statements, which date or dates should Polar disclose as those through which it evaluated subsequent events?
 
 - [o] Both March 3, Year 2, and August 20, Year 2
   > An entity that is not an SEC filer discloses, in revised statements, the date through which it evaluated subsequent events for the original statements and the date for the revised statements.

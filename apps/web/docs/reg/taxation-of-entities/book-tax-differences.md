@@ -24,7 +24,7 @@ The test uses total assets on the **last day** of the tax year, as shown on Sche
 
 <MultipleChoice id="MCQ-REG-00649">
 
-Kodiak Inc., a calendar-year C corporation, had total assets of \$10.6 million on January 1, 2026, and \$9.4 million on December 31, 2026. Its total receipts for 2026 were \$14 million, and it filed Schedule M-3 with its 2025 return. Which reconciliation must Kodiak file with its 2026 Form 1120, and why?
+Kodiak Inc., a calendar-year C corporation, had total assets of \$10.6 million on January 1, 2026, and \$9.4 million on December 31, 2026. Its total receipts for 2026 were \$14 million, and it filed Schedule M-3 with its 2025 return. Which of the following reconciliations must Kodiak file with its 2026 Form 1120, and why?
 
 - Schedule M-3, because it filed Schedule M-3 for 2025
   > Filing Schedule M-3 in one year does not commit a corporation to it. The requirement is tested again each year on that year's total assets.
@@ -45,7 +45,7 @@ The Schedule M-3 requirement for Form 1120 turns on total assets at the end of t
 
 A **permanent difference** is an item that is counted for book purposes but never for tax purposes, or the reverse. It never reverses. Permanent differences change the corporation's effective tax rate, but they do **not** create deferred tax assets or liabilities.
 
-<Logos of="facebook" />
+<RealExample logos="facebook" title="A settlement that it did not expect to deduct" />
 
 Facebook had a large one in 2019. It recorded \$5.0 billion of expense for its settlement with the Federal Trade Commission, and said that it did not expect to deduct it. The books had an expense that the return never would, so nothing was left to even out later. Instead, it added 4.5 percentage points to the company's effective tax rate for the year, according to its [2019 Form 10-K](https://www.sec.gov/Archives/edgar/data/1326801/000132680120000013/fb-12312019x10k.htm). (Other items moved the rate too, some up and some down.)
 
@@ -170,7 +170,7 @@ Bear adds back the whole \$90,000 on its 2026 Schedule M-1, because none of the 
 
 <MultipleChoice id="MCQ-REG-00653">
 
-Kodiak Inc., a calendar-year C corporation, granted nonqualified stock options to its officers in January 2024. The options vested over three years, and Kodiak's books recorded \$40,000 of stock option expense in each of 2024, 2025, and 2026. In December 2026, the officers exercised all of the options when the shares were worth \$200,000 more than the exercise price, and Kodiak reported the \$200,000 as wages on their Forms W-2. What net Schedule M-1 adjustment should Kodiak make for the options in 2026?
+In January 2024, Kodiak Inc., a C corporation, granted its officers nonqualified stock options, and its books recorded \$40,000 of expense for them in each of 2024, 2025, and 2026. In December 2026, the officers exercised all of the options when the shares were worth \$200,000 more than the exercise price, and Kodiak reported the \$200,000 as wages on their Forms W-2. What net Schedule M-1 adjustment should Kodiak make for the options in 2026?
 
 - Add \$40,000
   > This adds back the 2026 book expense but takes no deduction for the exercise. A nonqualified option gives the corporation a deduction in the year of exercise equal to the spread the employees report as wages.
@@ -243,7 +243,7 @@ chart h=560 x=0..10 y=0..150000:50000 $ xt="1 2026, 4 2029, 7 2032, 10 2035" rig
 small Depreciation deducted so far
 ```
 
-<Logos of="delta" />
+<RealExample logos="delta" title="Depreciation that puts off tax" />
 
 For a company that keeps buying equipment, the deferred tax can grow large. At the end of 2025, Delta Air Lines reported \$10.4 billion of deferred tax liabilities, before taking off its deferred tax assets, and depreciation accounted for \$7.8 billion of them, about three quarters ([2025 Form 10-K](https://www.sec.gov/Archives/edgar/data/27904/000002790426000013/R85.htm)). The \$7.8 billion is the tax that Delta has put off, not the depreciation itself.
 
@@ -414,7 +414,7 @@ $$\text{Taxable Income} = \text{Book Income} + \text{Additions} - \text{Subtract
 | **Subtract** | Income on the books **not taxable** | Tax-exempt interest, life insurance proceeds |
 | **Subtract** | Deductions on the return **not on the books** | Tax depreciation in excess of book depreciation |
 
-<Logos of="amazon" />
+<RealExample logos="amazon" title="Two different incomes for the same year" />
 
 A large company's annual report shows that its two incomes are different numbers, though not what its taxable income was. For 2025, Amazon reported \$89.5 billion of U.S. income before income taxes and \$1.2 billion of current federal income tax expense. Another \$11.1 billion of federal tax was deferred. Its [2025 annual report](https://s2.q4cdn.com/299287126/files/doc_financials/2026/ar/Amazon-2025-Annual-Report.pdf) says that accelerated depreciation reduces its U.S. taxable income, and that tax credits then reduce the tax itself. (These amounts are from its financial statements, since its tax return is private. A company of that size files Schedule M-3.)
 
@@ -793,7 +793,7 @@ Column (a) holds the \$40,000 book expense, and column (d) holds the \$55,000 de
 
 <MultipleChoice id="MCQ-REG-00671">
 
-While reviewing Grizzly Inc.'s 2026 adjusted trial balance, a preparer notes three accounts. The allowance for doubtful accounts rose from \$20,000 to \$35,000, and \$10,000 of specific accounts were written off during the year. Unearned rent rose from \$0 to \$12,000 for rent collected in December for January 2027. An investment in the stock of a public company, carried at fair value, produced an \$8,000 unrealized gain in 2026 book income. What net amount should the preparer add to net income per books on Schedule M-1 for these items?
+The allowance for doubtful accounts on Grizzly Inc.'s books rose from \$20,000 to \$35,000 during 2026, and \$10,000 of specific accounts were written off. Unearned rent rose from \$0 to \$12,000 for rent collected in December for January 2027. An investment in the stock of a public company, carried at fair value, produced an \$8,000 unrealized gain in book income. What net amount should be added to net income per books on Grizzly's 2026 Schedule M-1 for these items?
 
 - [o] \$19,000
   > Add \$15,000 of bad debt expense above write-offs and \$12,000 of advance rent, and subtract the \$8,000 unrealized gain.

@@ -1,6 +1,6 @@
 {
   "question": "MCQ-ISC-01037",
-  "hash": "97f4f689f56e",
+  "hash": "523470f77f68",
   "answers": [
     {
       "id": "MCQ-ISC-01037.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-ISC-01037.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests why account lockout stops some password attacks and not others.\n\nThe idea: lockout is a counter on each account. After a set number of failures in a set time, the account stops accepting sign-ins. That is a strong defense against an attacker who makes many guesses at one account, and no defense at all against an attacker who makes only a few guesses at each of many accounts.\n\nThe rule: in a brute force or dictionary attack against a live sign-in page, the attacker makes many guesses at one account, so lockout after a few failures stops it. Password spraying is built to get around lockout: one common password against many accounts, then a wait before the next. Each account sees only one or two failures, below the threshold, and in a large organization a few users will have picked the password being tried. The defenses work across accounts: multi-factor authentication, screening new passwords against lists of common and breached passwords, and monitoring for failures spread across many accounts from the same source.\n\nApplied to Kodiak: Attacker 1 runs a dictionary attack at the controller's account and is stopped after 5 guesses. Attacker 2 sprays 8 passwords across 3,000 accounts an hour apart, makes 24,000 guesses, and locks nothing. The chapter's Grizzly example works the same way: 5 guesses against one account, and 20,000 spread across 2,000 accounts.\n\nSee [Password Attacks](/textbook/isc/security/threats-and-attacks#password-attacks).",
+      "text": "The question tests why account lockout stops some password attacks and not others.\n\nThe idea: lockout is a counter on each account. After a set number of failures in a set time, the account stops accepting sign-ins. That is a strong defense against an attacker who makes many guesses at one account, and no defense at all against an attacker who makes only a few guesses at each of many accounts.\n\nThe rule: in a brute force or dictionary attack against a live sign-in page, the attacker makes many guesses at one account, so lockout after a few failures stops it. Password spraying is built to get around lockout: one common password against many accounts, then a wait before the next. Each account sees only one or two failures, below the threshold, and in a large organization a few users will have picked the password being tried. The defenses work across accounts: multi-factor authentication, screening new passwords against lists of common and breached passwords, and monitoring for failures spread across many accounts from the same source.\n\nApplied to Kodiak: Attacker 1 runs a dictionary attack at the controller's account and is stopped after 5 guesses. Attacker 2 sprays 8 passwords across 3,000 accounts an hour apart, makes 24,000 guesses, and locks nothing. \n\nSee [Password Attacks](/textbook/isc/security/threats-and-attacks#password-attacks).",
       "followups": [
         "Why don't complexity rules stop password spraying?",
         "What is an offline password attack?",

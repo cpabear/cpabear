@@ -12,7 +12,9 @@
 // 3. Lints each question: four choices, amounts in ascending order, the
 //    answer not the longest text choice, no calendar years outside REG and
 //    TCP, no unescaped dollar signs, untagged journal lines, or references to
-//    "choice A", or a stem or choice that cites a source by number. Also flags the characters the AI Agent Policy bans, and a
+//    "choice A", or a stem or choice that cites a source by number. Also flags
+//    the characters the AI Agent Policy bans, words that lean on the chapter
+//    ("the chapter's example"), since a question has to stand on its own, and a
 //    question that does not close its section or makes a run of three. The
 //    chapter's review set (a closing "## Review Questions" section with the
 //    ID review-questions) is the one place a longer run is allowed in a
@@ -47,6 +49,12 @@ const ROOT = resolve(fileURLToPath(new URL("..", import.meta.url)));
 
 const BANNED =
   /[—–→←⇒↑↓✓✅✗❌…−‘’“”•●★◆▲ ​  ]|[\u{1F300}-\u{1FAFF}]/u;
+
+// Words that send the reader to the chapter, its examples, or its tables. A
+// link's own words and address are left out before the check. "The two chapters"
+// and "Chapter 7" are bankruptcy's.
+const LEANS_ON_BOOK =
+  /\b(?:(?:[Tt]he|[Tt]his|[Oo]ur) (?:chapter\b(?! \d)|textbook\b|worked example\b|summary table\b|sample (?:database|tables?|data)\b)|this book\b|CPA Bear\b|Exercise \d)/;
 
 function files(args) {
   const out = [];
@@ -207,6 +215,8 @@ for (const file of files(args.length ? args : defaults)) {
       if (/^\s*(Dr|Cr)\. /.test(line) && !/\[[^\][]+\]\s+[$0-9.,]+\s*$/.test(line))
         report(file, n, "journal line without a type code");
       if (/\bchoice [A-D]\b/.test(line)) report(file, n, 'refers to "choice A-D"; the card shows no letters');
+      const leans = line.replace(/\[[^\]]*\]\([^)]*\)/g, "").match(LEANS_ON_BOOK);
+      if (leans) report(file, n, `leans on the chapter ("${leans[0]}"): a question has to stand on its own`);
     });
     // Citations: the stem (before the first choice) and the choices, not the
     // explanations, which may cite by number.

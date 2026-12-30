@@ -1,6 +1,6 @@
 {
   "question": "MCQ-FAR-01203",
-  "hash": "c6027db32b1b",
+  "hash": "d74e3d415fcc",
   "answers": [
     {
       "id": "MCQ-FAR-01203.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-FAR-01203.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests the line between what a contract puts on the books and what it leaves in the notes. A signed contract is a promise to act in the future. While neither party has performed, nothing is recorded. As the builder performs, the work becomes an asset, and whatever Polar owes for it becomes a liability.\n\nThe rule: an unexecuted commitment is generally not recorded. Significant commitments, such as contracts to acquire plant and equipment, are disclosed in the notes, at what remains under the contract rather than the original price, because the part already performed is on the books.\n\nApplied to Polar:\n\n- The builder has completed $1,800,000 of work, recorded as construction in progress.\n- Polar paid $1,500,000 of the billings, so it owes $300,000, a liability.\n- The other $5,000,000 - $1,800,000 = $3,200,000 of work has not been performed, so it is disclosed as Polar's remaining commitment.\n\nThe trap is subtracting only the cash paid from the contract price. That would disclose $3,500,000 and count the $300,000 payable twice: once as a liability and again as a commitment. The chapter's own example has a deposit before any work, where the deposit is the only thing on the books; here the work performed is on the books too.\n\nSee [Commitments](/textbook/far/liabilities/commitments-and-warranties#commitments).",
+      "text": "The question tests the line between what a contract puts on the books and what it leaves in the notes. A signed contract is a promise to act in the future. While neither party has performed, nothing is recorded. As the builder performs, the work becomes an asset, and whatever Polar owes for it becomes a liability.\n\nThe rule: an unexecuted commitment is generally not recorded. Significant commitments, such as contracts to acquire plant and equipment, are disclosed in the notes, at what remains under the contract rather than the original price, because the part already performed is on the books.\n\nApplied to Polar:\n\n- The builder has completed $1,800,000 of work, recorded as construction in progress.\n- Polar paid $1,500,000 of the billings, so it owes $300,000, a liability.\n- The other $5,000,000 - $1,800,000 = $3,200,000 of work has not been performed, so it is disclosed as Polar's remaining commitment.\n\nThe trap is subtracting only the cash paid from the contract price. That would disclose $3,500,000 and count the $300,000 payable twice: once as a liability and again as a commitment. Had Polar only paid a deposit before any work began, the deposit would be the only thing on the books; here the work performed is on the books too.\n\nSee [Commitments](/textbook/far/liabilities/commitments-and-warranties#commitments).",
       "followups": [
         "Is a signed purchase order for inventory ever recorded?",
         "What other commitments must be disclosed in the notes?",

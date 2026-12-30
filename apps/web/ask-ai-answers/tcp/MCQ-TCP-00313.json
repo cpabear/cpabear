@@ -1,6 +1,6 @@
 {
   "question": "MCQ-TCP-00313",
-  "hash": "c379d2132b64",
+  "hash": "43a669fe692a",
   "answers": [
     {
       "id": "MCQ-TCP-00313.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-TCP-00313.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests how intercompany inventory profit rolls from one year to the next.\n\nIn plain English, every year has an opening and a closing deferral, much like opening and closing inventory. Profit deferred at the start of the year is released as the buying member sells those goods, and profit on goods still unsold at year-end is deferred again.\n\nThe rule from the chapter: when one member sells inventory to another, S's profit is deferred until B sells the goods to an outsider. In a two-year question, the second year almost always picks up the first year's deferral.\n\n| 2027 adjustment | Computation | Effect on CTI |\n|---|---|---:|\n| Separate taxable incomes | Includes the full 2027 profit | $900,000 |\n| Release the opening deferral | 40% × $50,000, goods sold in 2027 | 20,000 |\n| Defer the closing amount | 20% × $120,000, goods still held | (24,000) |\n| CTI | | $896,000 |\n\nThe net change, $20,000 - $24,000 = $4,000 less income, is the increase in deferred profit from the start of the year to the end. The 2027 CTI of $896,000 reflects all intercompany profit on goods that reached outside customers in 2027, from either year's sales. See [Inventory](/textbook/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#inventory).",
+      "text": "This question tests how intercompany inventory profit rolls from one year to the next.\n\nIn plain English, every year has an opening and a closing deferral, much like opening and closing inventory. Profit deferred at the start of the year is released as the buying member sells those goods, and profit on goods still unsold at year-end is deferred again.\n\nThe rule: when one member sells inventory to another, S's profit is deferred until B sells the goods to an outsider. In a two-year question, the second year almost always picks up the first year's deferral.\n\n| 2027 adjustment | Computation | Effect on CTI |\n|---|---|---:|\n| Separate taxable incomes | Includes the full 2027 profit | $900,000 |\n| Release the opening deferral | 40% × $50,000, goods sold in 2027 | 20,000 |\n| Defer the closing amount | 20% × $120,000, goods still held | (24,000) |\n| CTI | | $896,000 |\n\nThe net change, $20,000 - $24,000 = $4,000 less income, is the increase in deferred profit from the start of the year to the end. The 2027 CTI of $896,000 reflects all intercompany profit on goods that reached outside customers in 2027, from either year's sales. See [Inventory](/textbook/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#inventory).",
       "followups": [
         "How did the worked case handle 2027 inventory?",
         "Does Sun Bear Sporting's cost of goods sold need adjusting?",

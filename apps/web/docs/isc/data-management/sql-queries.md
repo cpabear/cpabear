@@ -47,7 +47,7 @@ CustomerID is the **primary key** of Customers: it identifies each customer. In 
 
 <MultipleChoice id="MCQ-ISC-00223">
 
-In Bear Co.'s sample tables, invoice 5007 carries CustomerID 199, but the Customers table has no customer 199. Which data integrity rule does this show the database is not enforcing?
+In Bear Co.'s database, invoice 5007 carries CustomerID 199, but the Customers table has no customer 199. Which of the following data integrity rules does this show the database is not enforcing?
 
 - [o] Referential integrity, which requires foreign keys to match
   > CustomerID in Invoices is a foreign key to Customers. Referential integrity requires every foreign key value to match a primary key in the parent table, and 199 matches none.
@@ -56,9 +56,9 @@ In Bear Co.'s sample tables, invoice 5007 carries CustomerID 199, but the Custom
 - Domain integrity, which limits each column to allowed values
   > Domain integrity keeps each value within the column's allowed type and values, such as a status from a fixed list. An invoice that points to a customer who does not exist breaks the link between two related tables.
 - Normalization, which stores each fact in exactly one place
-  > The sample tables are normalized: customer details sit in Customers, not on every invoice. An invoice with no matching customer is an integrity problem, not redundancy.
+  > Normalization prevents redundancy, such as a customer's details repeated on every invoice. An invoice with no matching customer is an integrity problem, not redundancy.
 
-CustomerID is the primary key of Customers and a foreign key in Invoices, linking each invoice to the customer billed. Referential integrity requires every foreign key value to match a primary key in the parent table. A database that enforced it, through a `REFERENCES` constraint, would have refused to save invoice 5007. Because Bear's does not, the queries in this chapter have to reckon with an invoice whose customer cannot be checked for credit or found by an inner join.
+CustomerID is the primary key of Customers and a foreign key in Invoices, linking each invoice to the customer billed. Referential integrity requires every foreign key value to match a primary key in the parent table. A database that enforced it, through a `REFERENCES` constraint, would have refused to save invoice 5007. Because Bear's does not, its reports have to reckon with an invoice whose customer cannot be checked for credit or found by an inner join.
 
 </MultipleChoice>
 
@@ -93,7 +93,20 @@ A few conventions help you read any query:
 
 <MultipleChoice id="MCQ-ISC-00224">
 
-Using Bear Co.'s sample Invoices table, how many rows does this query return?
+Bear Co.'s Invoices table holds these rows:
+
+| InvoiceID | CustomerID | Status |
+|---:|---:|---|
+| 5001 | 101 | Paid |
+| 5002 | 102 | Open |
+| 5003 | 101 | Open |
+| 5004 | 103 | Disputed |
+| 5005 | 102 | Open |
+| 5006 | 104 | Open |
+| 5007 | 199 | Open |
+| 5008 | 103 | Open |
+
+How many rows does this query return?
 
 ```sql
 SELECT DISTINCT CustomerID, Status
@@ -115,7 +128,17 @@ FROM Invoices
 
 <MultipleChoice id="MCQ-ISC-00225">
 
-Using Bear Co.'s sample Customers table, which customer is listed first in the result of this query?
+Bear Co.'s Customers table holds these rows:
+
+| CustomerName | CreditLimit |
+|---|---:|
+| Polar Inc. | 50000 |
+| Grizzly Inc. | 60000 |
+| Panda Industries | 30000 |
+| Kodiak Partners | 20000 |
+| Sun Bear Sporting | NULL |
+
+Which customer is listed first in the result of this query?
 
 ```sql
 SELECT CustomerName, CreditLimit
@@ -155,7 +178,20 @@ When you examine a query for completeness, the rows are lost in steps 1 to 4. Re
 
 <MultipleChoice id="MCQ-ISC-00226">
 
-An analyst wants the customers in Bear Co.'s sample Invoices table whose invoices total more than \$20,000, and writes:
+Bear Co.'s Invoices table holds these rows:
+
+| InvoiceID | CustomerID | Amount |
+|---:|---:|---:|
+| 5001 | 101 | 12000 |
+| 5002 | 102 | 45000 |
+| 5003 | 101 | 18000 |
+| 5004 | 103 | 9500 |
+| 5005 | 102 | 30000 |
+| 5006 | 104 | 7000 |
+| 5007 | 199 | 4000 |
+| 5008 | 103 | 6000 |
+
+An analyst wants the customers whose invoices total more than \$20,000, and writes:
 
 ```sql
 SELECT CustomerID, SUM(Amount) AS Total
@@ -218,7 +254,20 @@ Parentheses fix it. `WHERE (Status = 'Open' OR Status = 'Disputed') AND Amount >
 
 <MultipleChoice id="MCQ-ISC-00227">
 
-An analyst wants the total of the open invoices billed to Polar Inc. (customer 101) and Panda Industries (customer 103) in Bear Co.'s sample Invoices table, and writes:
+Bear Co.'s Invoices table holds these rows:
+
+| InvoiceID | CustomerID | Amount | Status |
+|---:|---:|---:|---|
+| 5001 | 101 | 12000 | Paid |
+| 5002 | 102 | 45000 | Open |
+| 5003 | 101 | 18000 | Open |
+| 5004 | 103 | 9500 | Disputed |
+| 5005 | 102 | 30000 | Open |
+| 5006 | 104 | 7000 | Open |
+| 5007 | 199 | 4000 | Open |
+| 5008 | 103 | 6000 | Open |
+
+An analyst wants the total of the open invoices billed to Polar Inc. (customer 101) and Panda Industries (customer 103), and writes:
 
 ```sql
 SELECT SUM(Amount) AS Total
@@ -304,7 +353,20 @@ WHERE InvoiceDate >= '2026-12-01' AND InvoiceDate < '2027-01-01'
 
 <MultipleChoice id="MCQ-ISC-00229">
 
-An auditor at Bear Co. wants the invoices in the sample Invoices table with amounts from \$7,000 to \$18,000, and runs:
+Bear Co.'s Invoices table holds these rows:
+
+| InvoiceID | Amount | Status |
+|---:|---:|---|
+| 5001 | 12000 | Paid |
+| 5002 | 45000 | Open |
+| 5003 | 18000 | Open |
+| 5004 | 9500 | Disputed |
+| 5005 | 30000 | Open |
+| 5006 | 7000 | Open |
+| 5007 | 4000 | Open |
+| 5008 | 6000 | Open |
+
+An auditor wants the invoices with amounts from \$7,000 to \$18,000, and runs:
 
 ```sql
 SELECT COUNT(*) AS Invoices, SUM(Amount) AS Total
@@ -329,7 +391,20 @@ What total does the query return?
 
 <MultipleChoice id="MCQ-ISC-00230">
 
-In Bear Co.'s sample Invoices table, which `WHERE` clause returns the same rows as `WHERE CustomerID IN (102, 104)`?
+Bear Co.'s Invoices table holds these rows:
+
+| InvoiceID | CustomerID | Amount |
+|---:|---:|---:|
+| 5001 | 101 | 12000 |
+| 5002 | 102 | 45000 |
+| 5003 | 101 | 18000 |
+| 5004 | 103 | 9500 |
+| 5005 | 102 | 30000 |
+| 5006 | 104 | 7000 |
+| 5007 | 199 | 4000 |
+| 5008 | 103 | 6000 |
+
+Which of the following `WHERE` clauses returns the same rows as `WHERE CustomerID IN (102, 104)`?
 
 - `WHERE CustomerID = 102 AND CustomerID = 104`
   > No row can hold two customer IDs at once, so this returns nothing. `IN` stands for equality tests joined by `OR`, not `AND`.
@@ -340,7 +415,7 @@ In Bear Co.'s sample Invoices table, which `WHERE` clause returns the same rows 
 - [o] `WHERE CustomerID = 102 OR CustomerID = 104`
   > `IN` matches any value in its list, so it is shorthand for one equality test per value, joined by `OR`.
 
-`IN (102, 104)` returns invoices 5002 and 5005 for Grizzly Inc. and 5006 for Kodiak Partners, \$82,000 in all. Written out, it is `CustomerID = 102 OR CustomerID = 104`. A range test sweeps in every value between its endpoints, and a `NOT IN` list sweeps in every value not listed, including values nobody expected, such as the orphan customer 199. When the population is a known list of values, `IN` states it exactly.
+`IN (102, 104)` returns invoices 5002 and 5005 for customer 102 and 5006 for customer 104, \$82,000 in all. Written out, it is `CustomerID = 102 OR CustomerID = 104`. A range test sweeps in every value between its endpoints, and a `NOT IN` list sweeps in every value not listed, including values nobody expected, such as customer 199. When the population is a known list of values, `IN` states it exactly.
 
 </MultipleChoice>
 
@@ -356,7 +431,17 @@ The same logic catches `<>`. If some invoices had no Status recorded, `WHERE Sta
 
 <MultipleChoice id="MCQ-ISC-00231">
 
-To list the customers whose credit limit is not more than \$40,000, an analyst runs this query against Bear Co.'s sample Customers table:
+Bear Co.'s Customers table holds these rows:
+
+| CustomerName | CreditLimit |
+|---|---:|
+| Polar Inc. | 50000 |
+| Grizzly Inc. | 60000 |
+| Panda Industries | 30000 |
+| Kodiak Partners | 20000 |
+| Sun Bear Sporting | NULL |
+
+To list the customers whose credit limit is not more than \$40,000, an analyst runs this query:
 
 ```sql
 SELECT CustomerName
@@ -454,7 +539,17 @@ Each row's expression is computed first, and the results are then summed. Line 1
 
 <MultipleChoice id="MCQ-ISC-00234">
 
-Using Bear Co.'s sample Customers table, what does this query return?
+Bear Co.'s Customers table holds these rows:
+
+| CustomerName | State | CreditLimit |
+|---|---|---:|
+| Polar Inc. | IL | 50000 |
+| Grizzly Inc. | NY | 60000 |
+| Panda Industries | CA | 30000 |
+| Kodiak Partners | IL | 20000 |
+| Sun Bear Sporting | TX | NULL |
+
+What does this query return?
 
 ```sql
 SELECT AVG(COALESCE(CreditLimit, 0)) AS AverageLimit
@@ -534,7 +629,20 @@ WHERE Department = 'Sales'
 
 <MultipleChoice id="MCQ-ISC-00236">
 
-Using Bear Co.'s sample Invoices table, what number does this query return?
+Bear Co.'s Invoices table holds these rows, and its Customers table has no customer 199:
+
+| InvoiceID | CustomerID | Amount |
+|---:|---:|---:|
+| 5001 | 101 | 12000 |
+| 5002 | 102 | 45000 |
+| 5003 | 101 | 18000 |
+| 5004 | 103 | 9500 |
+| 5005 | 102 | 30000 |
+| 5006 | 104 | 7000 |
+| 5007 | 199 | 4000 |
+| 5008 | 103 | 6000 |
+
+What number does this query return?
 
 ```sql
 SELECT COUNT(DISTINCT CustomerID) AS Customers
@@ -551,7 +659,7 @@ WHERE Amount < 10000
 - 5
   > This is the number of different customers in the whole table. `WHERE` keeps only invoices under \$10,000, and customers 101 and 102 have none.
 
-`WHERE` runs first and keeps invoices 5004 (\$9,500), 5006 (\$7,000), 5007 (\$4,000), and 5008 (\$6,000). `COUNT(DISTINCT CustomerID)` then counts the different customer IDs among them: 103, 104, and 199, or 3. For the same rows, `COUNT(*)` would return 4. Because the count comes from Invoices alone, the orphan customer 199 is counted even though it has no master record.
+`WHERE` runs first and keeps invoices 5004 (\$9,500), 5006 (\$7,000), 5007 (\$4,000), and 5008 (\$6,000). `COUNT(DISTINCT CustomerID)` then counts the different customer IDs among them: 103, 104, and 199, or 3. For the same rows, `COUNT(*)` would return 4. Because the count comes from Invoices alone, customer 199 is counted even though it has no master record.
 
 </MultipleChoice>
 
@@ -575,7 +683,7 @@ With `GROUP BY`, an empty input gives a different result again: no rows means no
 
 <MultipleChoice id="MCQ-ISC-00237">
 
-Using Bear Co.'s sample Invoices table, what does this query return?
+The largest of the eight invoices in Bear Co.'s Invoices table is for \$45,000. What does this query return?
 
 ```sql
 SELECT COUNT(*) AS Invoices, SUM(Amount) AS Total, MAX(Amount) AS Largest
@@ -592,7 +700,7 @@ WHERE Amount > 50000
 - No rows, because no invoice qualifies
   > That is what happens when the query has a `GROUP BY`, since no rows form no groups. Without one, aggregate functions always return a single row.
 
-The largest invoice in the sample is \$45,000, so `WHERE Amount > 50000` keeps nothing. A query with aggregate functions and no `GROUP BY` still returns one row: `COUNT(*)` reports 0, and `SUM` and `MAX`, which have no values to add or compare, report NULL. A reviewer who sees a blank total should check the count and the filter before concluding that no large invoices exist. Here the result is right, but the same blank would appear if the filter had been mistyped.
+The largest invoice is \$45,000, so `WHERE Amount > 50000` keeps nothing. A query with aggregate functions and no `GROUP BY` still returns one row: `COUNT(*)` reports 0, and `SUM` and `MAX`, which have no values to add or compare, report NULL. A reviewer who sees a blank total should check the count and the filter before concluding that no large invoices exist. Here the result is right, but the same blank would appear if the filter had been mistyped.
 
 </MultipleChoice>
 
@@ -634,7 +742,20 @@ HAVING SUM(Amount) > 20000
 
 <MultipleChoice id="MCQ-ISC-00238">
 
-Using Bear Co.'s sample Invoices table, what does this query return?
+Bear Co.'s Invoices table holds these rows:
+
+| InvoiceID | CustomerID | Amount | Status |
+|---:|---:|---:|---|
+| 5001 | 101 | 12000 | Paid |
+| 5002 | 102 | 45000 | Open |
+| 5003 | 101 | 18000 | Open |
+| 5004 | 103 | 9500 | Disputed |
+| 5005 | 102 | 30000 | Open |
+| 5006 | 104 | 7000 | Open |
+| 5007 | 199 | 4000 | Open |
+| 5008 | 103 | 6000 | Open |
+
+What does this query return?
 
 ```sql
 SELECT CustomerID, COUNT(*) AS OpenInvoices, SUM(Amount) AS Total
@@ -647,7 +768,7 @@ HAVING COUNT(*) > 1
 - [o] One row: customer 102
   > `WHERE` keeps the six open invoices, grouping gives customer 102 two of them and every other customer one, and `HAVING` keeps only customer 102, with \$75,000.
 - Two rows: customers 102 and 103
-  > This counts Panda's disputed invoice 5004 as open. `WHERE` keeps only invoices whose status is Open, so customer 103 has one open invoice, 5008.
+  > This counts customer 103's disputed invoice 5004 as open. `WHERE` keeps only invoices whose status is Open, so customer 103 has one open invoice, 5008.
 - Three rows: customers 101, 102, and 103
   > These three customers each have two invoices in the whole table. `WHERE` removes the paid and disputed invoices before the groups are counted, so 101 and 103 have one open invoice each.
 - Five rows: customers 101, 102, 103, 104, and 199
@@ -783,7 +904,20 @@ How many rows does the result have, and what total does it show for the Over 30 
 
 <MultipleChoice id="MCQ-ISC-00241">
 
-An analyst summarizes Bear Co.'s sample Invoices table:
+Bear Co.'s Invoices table holds these rows:
+
+| InvoiceID | Amount | Status |
+|---:|---:|---|
+| 5001 | 12000 | Paid |
+| 5002 | 45000 | Open |
+| 5003 | 18000 | Open |
+| 5004 | 9500 | Disputed |
+| 5005 | 30000 | Open |
+| 5006 | 7000 | Open |
+| 5007 | 4000 | Open |
+| 5008 | 6000 | Open |
+
+An analyst summarizes them:
 
 ```sql
 SELECT CASE WHEN Status = 'Open' THEN 'Unpaid'
@@ -875,7 +1009,20 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-ISC-00242">
 
-Using Bear Co.'s sample Invoices table, what is the first row of this query's result?
+Bear Co.'s Invoices table holds these rows:
+
+| InvoiceID | CustomerID | Amount |
+|---:|---:|---:|
+| 5001 | 101 | 12000 |
+| 5002 | 102 | 45000 |
+| 5003 | 101 | 18000 |
+| 5004 | 103 | 9500 |
+| 5005 | 102 | 30000 |
+| 5006 | 104 | 7000 |
+| 5007 | 199 | 4000 |
+| 5008 | 103 | 6000 |
+
+What is the first row of this query's result?
 
 ```sql
 SELECT CustomerID, SUM(Amount) AS Total
@@ -885,7 +1032,7 @@ ORDER BY Total DESC
 ```
 
 - [o] Customer 102, with \$75,000
-  > `ORDER BY` runs after `SELECT` has computed and named the totals, so it can sort on the alias. Grizzly Inc.'s \$75,000 is the largest.
+  > `ORDER BY` runs after `SELECT` has computed and named the totals, so it can sort on the alias. Customer 102's \$75,000 is the largest.
 - Customer 199, with \$4,000
   > This is the smallest total, which would come first in an ascending sort. `DESC` puts the largest first.
 - Customer 101, with \$30,000
@@ -899,7 +1046,17 @@ Processing order explains the result. `GROUP BY` forms one group per customer, `
 
 <MultipleChoice id="MCQ-ISC-00243">
 
-Using Bear Co.'s sample Customers table, what does this query return for Customers and Limits, respectively?
+Bear Co.'s Customers table holds these rows:
+
+| CustomerName | CreditLimit |
+|---|---:|
+| Polar Inc. | 50000 |
+| Grizzly Inc. | 60000 |
+| Panda Industries | 30000 |
+| Kodiak Partners | 20000 |
+| Sun Bear Sporting | NULL |
+
+What does this query return for Customers and Limits, respectively?
 
 ```sql
 SELECT COUNT(*) AS Customers, SUM(CreditLimit) AS Limits
@@ -939,7 +1096,20 @@ Kodiak Corp.'s Orders table holds six orders with these statuses: Paid, Open, NU
 
 <MultipleChoice id="MCQ-ISC-00245">
 
-Under standard SQL, which of these queries against Bear Co.'s sample Invoices table fails with an error?
+Bear Co.'s Invoices table holds these rows:
+
+| InvoiceID | CustomerID | Amount | Status |
+|---:|---:|---:|---|
+| 5001 | 101 | 12000 | Paid |
+| 5002 | 102 | 45000 | Open |
+| 5003 | 101 | 18000 | Open |
+| 5004 | 103 | 9500 | Disputed |
+| 5005 | 102 | 30000 | Open |
+| 5006 | 104 | 7000 | Open |
+| 5007 | 199 | 4000 | Open |
+| 5008 | 103 | 6000 | Open |
+
+Under standard SQL, which of these queries fails with an error?
 
 - [o] `SELECT CustomerID, Status, SUM(Amount) FROM Invoices GROUP BY CustomerID`
   > Status is neither in the `GROUP BY` nor inside an aggregate. Customer 101 has a paid and an open invoice, and customer 103 a disputed and an open one, so each of their result rows has no single status to show.
@@ -956,7 +1126,17 @@ Every column in a grouped query's `SELECT` list must either appear in the `GROUP
 
 <MultipleChoice id="MCQ-ISC-00246">
 
-Using Bear Co.'s sample Customers table, what does this query return?
+Bear Co.'s Customers table holds these rows:
+
+| CustomerName | CreditLimit |
+|---|---:|
+| Polar Inc. | 50000 |
+| Grizzly Inc. | 60000 |
+| Panda Industries | 30000 |
+| Kodiak Partners | 20000 |
+| Sun Bear Sporting | NULL |
+
+What does this query return?
 
 ```sql
 SELECT CASE WHEN CreditLimit >= 40000 THEN 'High'

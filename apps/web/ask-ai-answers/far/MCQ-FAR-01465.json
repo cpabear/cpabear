@@ -1,6 +1,6 @@
 {
   "question": "MCQ-FAR-01465",
-  "hash": "8d219122989f",
+  "hash": "3e882cc26504",
   "answers": [
     {
       "id": "MCQ-FAR-01465.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-FAR-01465.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests the corrected bank reconciliation and which items reach the books. In plain English, a bank reconciliation deals with two different records. Errors and timing items on the bank's side are fixed on the bank's side of the schedule, and only items on the books' side become journal entries.\n\nThe rule: in the chapter's corrected reconciliation, Bear records only the book-side items, in one entry: the service charge, the interest, the NSF check, and its own error on a check. The deposit in transit, the outstanding checks, and the bank's error in charging another customer's check stay on the bank side with no entry. The chapter also shows what a plug would have done: understated cash, and left the next reconciliation out of balance when the bank reversed its error.\n\nApplied to Polar:\n\n- The $1,100 check cleared in November, so it comes off the outstanding list: + $1,100 to the adjusted balance per bank.\n- The $400 charge belongs to another customer, so it is added back to the balance per bank: + $400.\n\nTogether, $1,100 + $400 = $1,500, which closes the difference. Neither item changes Polar's books, so none of the $1,500 needs an entry. The $30 service charge is a book-side item and is recorded on its own.\n\nSee [Corrected Reconciliation and Entry](/textbook/far/accounting-basics/reconciliations-and-rollforwards#corrected-reconciliation-and-entry).",
+      "text": "The question tests the corrected bank reconciliation and which items reach the books. In plain English, a bank reconciliation deals with two different records. Errors and timing items on the bank's side are fixed on the bank's side of the schedule, and only items on the books' side become journal entries.\n\nThe rule: only book-side items are recorded, in one entry: a service charge, interest, an NSF check, or the company's own error on a check. Deposits in transit, outstanding checks, and the bank's error in charging another customer's check stay on the bank side with no entry. A plug for the difference would understate cash and leave the next reconciliation out of balance when the bank reversed its error.\n\nApplied to Polar:\n\n- The $1,100 check cleared in November, so it comes off the outstanding list: + $1,100 to the adjusted balance per bank.\n- The $400 charge belongs to another customer, so it is added back to the balance per bank: + $400.\n\nTogether, $1,100 + $400 = $1,500, which closes the difference. Neither item changes Polar's books, so none of the $1,500 needs an entry. The $30 service charge is a book-side item and is recorded on its own.\n\nSee [Corrected Reconciliation and Entry](/textbook/far/accounting-basics/reconciliations-and-rollforwards#corrected-reconciliation-and-entry).",
       "followups": [
         "What entry records an NSF check and a service charge?",
         "How is a book error on a check corrected?",

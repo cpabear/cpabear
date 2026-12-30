@@ -1,11 +1,11 @@
 {
   "question": "MCQ-BAR-00557",
-  "hash": "f83c5648efb0",
+  "hash": "fb03597b9944",
   "answers": [
     {
       "id": "MCQ-BAR-00557.mcq-explain-choices.v1",
       "preset": "mcq-explain-choices",
-      "text": "The answer is decrease; decrease. A shorter expected term leaves less time for the share price to rise above the exercise price, and higher expected dividends, which go to shareholders rather than option holders, lower the expected share price. Both lower the option's fair value.\n\n**Increase; increase.** This reverses both effects. More time and lower dividends are what add value to an option, so less time and higher dividends take value away.\n\n**Increase; decrease.** This gets the dividend right but the term wrong. An option holder gains from upside and has limited downside, so a longer term, which widens the range of possible share prices, adds value. Cutting the term from 6 years to 5 narrows that range and lowers the value.\n\n**Decrease; increase.** This gets the term right but the dividend wrong. Dividends lower the share price when they are paid, and the option holder does not receive them. Raising the expected yield from 1% to 2% lowers the option's value.\n\n**Decrease; decrease.** This is the answer: both changes reduce the estimated fair value.\n\nThe reasons Bear gives for the changes, its employees' exercise history and the board's dividend announcement, explain why the inputs moved. They do not change the direction of the effects.",
+      "text": "The answer is decrease; decrease. A shorter expected term leaves less time for the share price to rise above the exercise price, and higher expected dividends, which go to shareholders rather than option holders, lower the expected share price. Both lower the option's fair value.\n\n**Increase; increase.** This reverses both effects. More time and lower dividends are what add value to an option, so less time and higher dividends take value away.\n\n**Increase; decrease.** This gets the dividend right but the term wrong. An option holder gains from upside and has limited downside, so a longer term, which widens the range of possible share prices, adds value. Cutting the term from 6 years to 5 narrows that range and lowers the value.\n\n**Decrease; increase.** This gets the term right but the dividend wrong. Dividends lower the share price when they are paid, and the option holder does not receive them. Raising the expected yield from 1% to 2% lowers the option's value.\n\n**Decrease; decrease.** This is the answer: both changes reduce the estimated fair value.",
       "followups": [
         "Which inputs increase an option's fair value?",
         "What does a higher risk-free rate do to the value?",

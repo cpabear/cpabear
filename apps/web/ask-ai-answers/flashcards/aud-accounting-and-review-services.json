@@ -578,6 +578,335 @@
       }
     },
     {
+      "question": "aud-accounting-and-review-services.unfamiliar-industry-review",
+      "hash": "fd366638c4fd",
+      "answers": [
+        {
+          "id": "aud-accounting-and-review-services.unfamiliar-industry-review.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A review rests on questions and comparisons, and both need somebody who knows what normal looks like. That is why the standard asks for knowledge of the industry. It does not ask how the accountant came by it, so a first client in a new field is fine.\n\n**What the accountant has to learn.** The accounting principles and practices generally used in the industry come first: when revenue is recognized, how inventory is valued, which costs are capitalized. The accountant also learns about the client itself, its business and its own accounting policies. A policy that nobody else in the industry uses deserves a second look.\n\n**When.** Before the procedures are designed. The knowledge decides which accounts get the most questions and what an expectation should be. Learning it afterward would be too late.\n\n**How much.** Less than in an audit. The understanding does not include internal control. It has to be enough to see where a material misstatement is more likely.\n\nDo not confuse this with independence. A lack of knowledge can be cured by study. A lack of independence cannot, and it rules out the review.\n\nThree wrong answers are easy to pick: that the accountant must decline, that a review needs no such knowledge because its assurance is limited, and that the report should mention the inexperience.",
+          "followups": [
+            "What should the accountant know about the client's own business?",
+            "How does an auditor's understanding go further?",
+            "Where would the accountant look up industry margins?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-accounting-and-review-services.unfamiliar-industry-review.card-example.v1",
+          "preset": "card-example",
+          "text": "A CPA who serves mostly retailers is asked to review Sun Bear Co., a private company that builds docks under contracts of up to two years.\n\n1. **May the CPA accept?** Yes. The CPA is independent and has time to learn the industry before starting.\n2. **What does the CPA learn?** From an AICPA guide on construction and the statements of other builders, the CPA finds that long contracts are often recognized as revenue over time, based on progress.\n3. **How does it help?** The CPA now knows where a mistake is likely. The first questions are about how Sun Bear measures progress, and which contracts were open at year-end.\n\nA shopkeeper's rule, that a sale happens when the goods leave the store, would have led to the wrong questions.\n\n**Change one fact.** The report is due in three days, and the CPA has no time to study anything. Without the understanding, the CPA cannot design the procedures, and should not take the engagement on those terms.",
+          "followups": [
+            "What if Sun Bear's policy is unusual for a builder?",
+            "Which comparisons would suit a builder?",
+            "Would a compilation need the same knowledge?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-accounting-and-review-services.unfamiliar-industry-review.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A question is only as good as the person who hears the answer. An accountant who does not know the industry will accept answers that an expert would laugh at.\n\nSuppose that a CPA reviews Polar Inc., which sells yearly software subscriptions, and has only ever worked with stores. The controller says, \"We book the sale when the customer pays.\" In a store, that is close enough, so the CPA writes it down.\n\nPolar received $600,000 for subscriptions that started on October 1. Only three of the 12 months fall in this year, so revenue is $150,000, and $450,000 belongs to next year. The statements show the whole $600,000. Profit is overstated by $450,000.\n\nNothing in the comparisons raised a doubt, because the CPA did not know what to expect. The review report goes out with an unmodified conclusion, and an investor pays a price based on profit that Polar has not earned.\n\nAn hour with an industry guide would have changed one answer from \"fine\" to \"wait, why?\" That is what the requirement buys.",
+          "followups": [
+            "What entry would correct Polar's revenue?",
+            "Which question would have uncovered the mistake?",
+            "What if the investor learns of the error after the report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-accounting-and-review-services.unfamiliar-industry-review.card-detail": 1,
+        "aud-accounting-and-review-services.unfamiliar-industry-review.card-example": 1,
+        "aud-accounting-and-review-services.unfamiliar-industry-review.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-accounting-and-review-services.review-materiality-vs-audit",
+      "hash": "89a41d661b09",
+      "answers": [
+        {
+          "id": "aud-accounting-and-review-services.review-materiality-vs-audit.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two words are at work here, and they answer different questions. **Materiality** asks how large an error has to be before it changes a user's decision. **Assurance** asks how sure the accountant is that there is no such error.\n\nMoving from an audit to a review changes the second. The accountant does less and promises less. It does not change the first. The banker who reads the statements has the same loan to decide on and the same limits, so the same error would matter.\n\n**Why it gets revised.** The amount is set early, often as a percentage of profit or of another benchmark. New information can show that it was set on the wrong basis:\n\n- a correction changes the profit that was used;\n- actual results turn out very different from the expected ones;\n- the client decides to sell a major part of the business.\n\nWhen that happens, the accountant sets the amount that would have been right at the start. Misstatements that are still uncorrected are judged against the new amount, and the procedures may have to go further.\n\nThe slip to avoid is \"less assurance, so more tolerance\". It sounds logical, but it would let the accountant say \"no material modifications\" about statements with an error that an auditor would call material. The report would then use the same word with two meanings.",
+          "followups": [
+            "What benchmarks are common for materiality?",
+            "Does materiality apply in a compilation?",
+            "What happens to small errors when materiality falls?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-accounting-and-review-services.review-materiality-vs-audit.card-example.v1",
+          "preset": "card-example",
+          "text": "A lender will accept either a review or an audit of Koala Co. this year. Profit is $1,200,000, and the accountant considers 5% of it a fair measure of what would matter to the lender.\n\n1. **For an audit,** materiality would be $1,200,000 × 5% = $60,000.\n2. **For a review,** it is $60,000 as well. The lender would react to a $70,000 error in the same way, whichever report came with the statements.\n3. **What differs** is the work. An auditor would confirm receivables and count inventory. In the review, the accountant asks questions and compares amounts with expectations.\n\n**Change one fact.** During the review, Koala corrects an error that lowers profit to $800,000. The accountant would have used that figure from the start, so materiality becomes $800,000 × 5% = $40,000. A $50,000 misstatement that Koala had left uncorrected was below the first amount and is above the new one. Koala now has to correct it, or the conclusion changes.",
+          "followups": [
+            "What would the conclusion be if Koala refuses?",
+            "Would the accountant have to redo some procedures?",
+            "What if the correction had raised profit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-accounting-and-review-services.review-materiality-vs-audit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The review report promises that the accountant is not aware of any *material* modifications. If \"material\" meant something looser in a review, the reader would have no way to know it, because the report does not say so.\n\nSuppose that the accountant for Grizzly Inc. reasons that a review is \"only limited assurance\" and doubles materiality from $30,000 to $60,000. The review turns up $45,000 of supplier bills that were never recorded. The owner does not want to change the books, and the accountant lets it go, since $45,000 is below $60,000.\n\nGrizzly's bank requires a profit of at least $500,000. The statements show $520,000. With the bills recorded, profit is $520,000 - $45,000 = $475,000, and the loan agreement is broken. The bank relies on the report and leaves the loan in place for another year.\n\nThe error would have mattered to the bank under any service. The accountant knew about it and passed over it because of a rule that does not exist. When Grizzly runs out of cash, the bank will ask why it was never told, and the file will hold the answer.",
+          "followups": [
+            "What should the accountant have done about the $45,000?",
+            "Can a misstatement below materiality still matter?",
+            "Who decides what is material, the client or the accountant?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-accounting-and-review-services.review-materiality-vs-audit.card-detail": 1,
+        "aud-accounting-and-review-services.review-materiality-vs-audit.card-example": 1,
+        "aud-accounting-and-review-services.review-materiality-vs-audit.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-accounting-and-review-services.management-answers-in-a-review",
+      "hash": "aba487ab238a",
+      "answers": [
+        {
+          "id": "aud-accounting-and-review-services.management-answers-in-a-review.card-detail.v1",
+          "preset": "card-detail",
+          "text": "To corroborate an answer means to back it up with other evidence: a contract, a bank statement, a letter from a customer. An auditor has to do that, because inquiry alone does not support reasonable assurance. A review promises less, so its answers may stand on their own if they hold up.\n\n**What \"hold up\" means.** The accountant puts each answer to two tests:\n\n- **Is it reasonable?** A 2% price increase does not explain a 30% rise in sales.\n- **Is it consistent?** It should fit the other procedures, what other people in the company said, and what the accountant knows about the business and its industry.\n\n**What happens if it fails.** The accountant asks again and then performs additional procedures. At that point, looking at documents may be the right step. So the rule is about the starting point and not a ban on evidence.\n\nDo not mix this up with the **representation letter**. The letter repeats management's main answers in writing at the end. It confirms that management said them, and it does not make an unreasonable answer reasonable.\n\nOn the exam, watch for choices at the two extremes: \"corroborate every response\", which describes an audit, and \"accept the responses as given\", which describes no engagement at all. A compilation does not require inquiries in the first place.",
+          "followups": [
+            "When does a review require a test of details?",
+            "Whom does the accountant ask besides the controller?",
+            "What does the accountant write down about an inquiry?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-accounting-and-review-services.management-answers-in-a-review.card-example.v1",
+          "preset": "card-example",
+          "text": "In the review of Sloth Bear Co., a furniture store, freight costs fell from $90,000 to $60,000 although sales did not change. The controller explains, \"We changed carriers in May.\"\n\n1. **Reasonable?** A cheaper carrier can explain lower costs. A drop of a third in the total, after a change in May, means that the new rates are about half of the old ones. That is a lot, but possible.\n2. **Consistent?** The accountant looks at freight by month. It was $7,500 a month through April and $3,750 a month afterward. $7,500 × 4 + $3,750 × 8 = $60,000. The pattern fits the story.\n3. **Result.** Nothing more is needed. The accountant does not have to read the contract with the carrier.\n\n**Change one fact.** Freight was $7,500 a month through August, and then zero. A new carrier in May cannot explain that. Now the answer fails the second test. The accountant asks again and looks for bills from September to December that were never recorded.",
+          "followups": [
+            "What would the unrecorded freight do to profit?",
+            "Would an auditor have read the carrier's contract?",
+            "What if the controller cannot explain the zero months?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-accounting-and-review-services.management-answers-in-a-review.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The standard leaves room between proving an answer and just writing it down. An accountant who drops to the lower end has done nothing that a user would call a review.\n\nTake Bear Co., whose receivables doubled to $800,000 while sales stayed the same. The controller says, \"Our customers are a bit slow this year.\" The accountant notes it and moves on.\n\nTwo weeks earlier, the sales manager had told the same accountant that the largest customer, who owes $350,000, had closed its stores. The two statements cannot both be the whole story. A minute's thought would have led to one more question, and then to the allowance for credit losses, which is far too low.\n\nThe bank lends against receivables of $800,000, of which $350,000 will never be collected. When Bear cannot repay, the accountant's file shows both answers, a few pages apart.\n\nRequiring proof of everything would make a review as costly as an audit, which many small companies do not need. Requiring thought costs little. It is the part that makes the inexpensive service worth buying.",
+          "followups": [
+            "What procedures could follow the conflicting answers?",
+            "How would the missing allowance affect the report?",
+            "Is there any service that needs no inquiries?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-accounting-and-review-services.management-answers-in-a-review.card-detail": 1,
+        "aud-accounting-and-review-services.management-answers-in-a-review.card-example": 1,
+        "aud-accounting-and-review-services.management-answers-in-a-review.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-accounting-and-review-services.steps-before-comparing",
+      "hash": "42d659bae9f9",
+      "answers": [
+        {
+          "id": "aud-accounting-and-review-services.steps-before-comparing.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The four steps all come before the accountant looks at the recorded amount, and each protects the comparison from a different weakness.\n\n1. **Does it suit the item?** Comparisons work for amounts that behave predictably, such as rent, interest, and payroll. They say little about a one-time lawsuit settlement.\n2. **Is the data reliable?** An expectation built on a number that management just made up proves nothing. Prior-year statements, contracts, and headcounts are better.\n3. **What should the amount be?** The expectation has to be precise enough that a material misstatement would stand out. \"Somewhere between $100,000 and $400,000\" is not.\n4. **How far off is acceptable?** The limit is set in advance, with materiality in mind. Set afterward, it tends to land just above whatever difference turned up.\n\nThen the accountant compares. A difference within the limit is accepted. A larger one is investigated, first by asking management.\n\n**Compared with an audit.** The steps are much the same, but the expectation may be less precise, because a review gives limited assurance. It still has to be developed, and it goes into the documentation.\n\nThe common error is to begin with the comparison. Reading this year's column beside last year's, and finding that it \"looks fine\", skips the third and fourth steps.",
+          "followups": [
+            "What makes an expectation more precise?",
+            "Which comparisons does a review have to include?",
+            "What follows when the difference is above the limit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-accounting-and-review-services.steps-before-comparing.card-example.v1",
+          "preset": "card-example",
+          "text": "An accountant reviews Koala Co., which rents out 40 boats.\n\n1. **Suitable?** Yes. Rental revenue depends on the number of boats, the days, and the price.\n2. **Reliable data?** The fleet list, the price list, and the booking calendar come from different people, and they agree with last year's records.\n3. **Expectation.** Boats went out on about 100 days each, at $150 a day: 40 × 100 × $150 = $600,000.\n4. **Acceptable difference.** The accountant sets it at $25,000.\n\nNow the comparison. The books show $615,000. The difference is $15,000, within the limit, so nothing more is needed.\n\n**Change one fact.** The books show $700,000. The difference is $100,000, four times the limit. The accountant asks why. Perhaps deposits for next summer were recorded as revenue. Because the limit was set first, nobody can argue that $100,000 is \"close enough\".",
+          "followups": [
+            "How would deposits for next summer be corrected?",
+            "What if the booking calendar were unreliable?",
+            "Could the same steps be used for repair costs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-accounting-and-review-services.steps-before-comparing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "People are good at explaining numbers they have already seen. An expectation worked out first is the one thing in the file that can contradict the books.\n\nSuppose that an accountant reviews Kodiak Co. and opens the ledger straight away. Payroll is $410,000, last year it was $400,000, and \"a small raise\" seems to cover it. The box is ticked.\n\nA minute with the facts would have told another story. Kodiak hired five people in January at about $40,000 each, so payroll should be near $400,000 + 5 × $40,000 = $600,000. The books are about $190,000 short, because the new employees were paid from an account that the bookkeeper never entered.\n\nExpenses are understated and profit is overstated by about $190,000. Because this year's figure looked so much like last year's, it raised no question at all. A buyer sets the price of the business on that profit, and overpays.\n\nThe missing step also hurts the firm. Reviewers of its work, or a court, will ask what the accountant expected and how large a difference was acceptable. \"It looked right\" answers neither.",
+          "followups": [
+            "What question would the accountant ask first about payroll?",
+            "Why can an unchanged amount be a warning sign?",
+            "What must the review file show about expectations?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-accounting-and-review-services.steps-before-comparing.card-detail": 1,
+        "aud-accounting-and-review-services.steps-before-comparing.card-example": 1,
+        "aud-accounting-and-review-services.steps-before-comparing.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-accounting-and-review-services.review-comparisons",
+      "hash": "c84a7ac8f52f",
+      "answers": [
+        {
+          "id": "aud-accounting-and-review-services.review-comparisons.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each of the four looks at the statements from a different side, so an error that hides from one may show up in another.\n\n- **Prior period.** The simplest comparison. It shows amounts that moved without a reason, and amounts that should have moved and did not.\n- **Plausible relationships.** Some amounts go together: interest with debt, commissions with sales. The most useful partners are often **nonfinancial**, such as the number of employees, beds, or square feet, because they do not come from the ledger.\n- **The accountant's own expectations.** The accountant works out an amount or a ratio from what is known about the business and its industry, and holds the books against it.\n- **Revenue broken down.** A yearly total can look normal while one month or one product does not. Revenue gets this treatment because it is where a misstatement so often does harm.\n\nNone of these is enough without a limit. The accountant decides beforehand how large a difference is acceptable and asks about anything beyond it.\n\nA frequent mix-up is with audit procedures. Comparing payroll with headcount is part of a review. Confirming a balance with a customer or testing who approves a payment is not part of the usual work. And in a compilation, none of the four is required: the accountant reads the statements for obvious material misstatement.",
+          "followups": [
+            "Which nonfinancial data would suit a hotel?",
+            "Why is revenue broken down and not only totaled?",
+            "What if two comparisons point in different directions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-accounting-and-review-services.review-comparisons.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries runs a small hotel with 50 rooms. In its review, the accountant includes all four comparisons.\n\n1. **Prior period.** Repairs are $30,000, against $29,000 last year. No question.\n2. **Plausible relationship.** The hotel has 20 employees at about $35,000 each, so wages should be near $700,000. The books show $695,000. No question.\n3. **Own expectation.** Each room was taken on about 200 nights at $120: 50 × 200 × $120 = $1,200,000 of room revenue. The books show $1,290,000, which is $90,000 more.\n4. **Revenue by month.** Eleven months look like last year. December is $90,000 higher than it should be.\n\nThe third comparison shows that something is off, and the fourth shows where. The accountant asks about December.\n\n**Change one fact.** The extra $90,000 is spread evenly over 12 months, $7,500 each. The fourth comparison would then show little, but the third would still find the difference. That is a reason to use more than one.",
+          "followups": [
+            "What could explain the extra revenue in December?",
+            "How large a difference should the accountant accept here?",
+            "What if the number of occupied nights came from the bookkeeper?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-accounting-and-review-services.review-comparisons.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A single comparison can miss an error that another one would show at once. The list exists so that nobody stops after the easiest.\n\nSuppose that the accountant for Grizzly Inc. compares only the yearly totals with last year. Revenue is $2,000,000, against $1,960,000. That is a rise of about 2%, and it looks healthy.\n\nBy product line, the picture is different. Grizzly's older product fell from $1,960,000 to $1,500,000. The other $500,000 is a \"new product\" recorded in the last week of December, and nothing has been delivered yet. True revenue is $1,500,000, down by about 23%.\n\nThe review report says that the accountant is not aware of any material modifications. Grizzly's landlord signs a ten-year lease for a larger building on the strength of it. Within a year, Grizzly cannot pay the rent.\n\nThe accountant had the split by product in the ledger and never opened it. It would have taken minutes, and it is one of the four comparisons that the standard names.",
+          "followups": [
+            "When should Grizzly recognize revenue from the new product?",
+            "What would the accountant ask about the last week of December?",
+            "Would a comparison with units shipped have helped?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-accounting-and-review-services.review-comparisons.card-detail": 1,
+        "aud-accounting-and-review-services.review-comparisons.card-example": 1,
+        "aud-accounting-and-review-services.review-comparisons.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-accounting-and-review-services.unsettled-difference-in-a-review",
+      "hash": "8917daa33892",
+      "answers": [
+        {
+          "id": "aud-accounting-and-review-services.unsettled-difference-in-a-review.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A review usually ends its questions at the first good answer. This card is about what happens when the answer is not good: it conflicts with other information, or it explains only part of a difference.\n\n**The goal** is one of two conclusions. Either a material misstatement is not likely, or there is one. The accountant keeps working until one of them is reached.\n\n**The means** are open. More questions, to other people, are the lightest. Closer comparisons come next, by month or by product. If that is not enough, the accountant may look at invoices or ask a customer to confirm a balance.\n\n**It is still a review.** Those last steps look like an audit, but they cover one matter. The rest of the statements get the usual inquiry and comparison, so the assurance stays limited and the report does not mention the extra work.\n\n**The three ends.** If a misstatement is not likely, the review goes on. If there is one, management is asked to correct it, and a refusal modifies the conclusion. If neither can be concluded, the evidence is not there, and the accountant withdraws, because a review has no disclaimer.\n\nAn easy mistake is to think that a review forbids confirmations. It does not call for them in the ordinary case. When a possible material misstatement cannot be settled in any other way, one may be just what is needed.",
+          "followups": [
+            "When does a misstatement lead to a qualified conclusion?",
+            "Why does a review have no disclaimer?",
+            "What does the file have to show about the extra work?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-accounting-and-review-services.unsettled-difference-in-a-review.card-example.v1",
+          "preset": "card-example",
+          "text": "In the review of Polar Inc., supplies expense is $140,000. The accountant expected $80,000 and accepts a difference of $10,000. The bookkeeper says, \"Prices went up.\"\n\n1. **Is the answer enough?** No. Prices rose by about 5%, or $4,000. That leaves $56,000 of the $60,000 unexplained.\n2. **Do more.** The accountant asks for supplies by month. June stands out, with one entry of $56,000.\n3. **A test of details.** The accountant looks at the invoice behind it. It is for a new packaging machine that should last eight years.\n4. **Conclusion.** There is a misstatement. Polar records the machine as equipment, and the review goes on.\n\nLooking at one invoice did not turn the engagement into an audit.\n\n**Change one fact.** The June invoice cannot be found, and nobody at Polar knows what the payment was for. If no other procedure can settle it either, and the amount is material, the accountant cannot conclude either way, and withdraws.",
+          "followups": [
+            "What entry would Polar make for the machine?",
+            "What if Polar refuses to make the correction?",
+            "Could the supplier have been asked about the payment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-accounting-and-review-services.unsettled-difference-in-a-review.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The hardest moment in a review is the one after a weak answer. Going on is easy, and the reader will never know that there was a doubt.\n\nTake Kodiak Co., whose inventory rose from $300,000 to $520,000 while its sales fell. The owner says, \"We bought ahead.\" The accountant finds that purchases did not go up, so the answer does not fit. But the bank is waiting for the report, a review \"is not an audit\", and the accountant leaves it there.\n\nAbout $220,000 of the inventory does not exist. It was counted twice, in two warehouses. Assets and profit are overstated by $220,000. The bank renews a loan that is secured by the inventory.\n\nWhen Kodiak fails, the bank recovers far less than it expected. The accountant's file shows an expectation, a difference, an answer, and a note that the answer does not fit. After that, there is nothing. A file like that is worse than an empty one, because it proves that the accountant had seen the problem.\n\nOne more step, such as asking for the two count lists, would have found it.",
+          "followups": [
+            "Which additional procedures would suit Kodiak's inventory?",
+            "What if the owner had refused to show the count lists?",
+            "How would Kodiak correct the double count?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-accounting-and-review-services.unsettled-difference-in-a-review.card-detail": 1,
+        "aud-accounting-and-review-services.unsettled-difference-in-a-review.card-example": 1,
+        "aud-accounting-and-review-services.unsettled-difference-in-a-review.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-accounting-and-review-services.suspected-fraud-in-a-review",
+      "hash": "70552be23f65",
+      "answers": [
+        {
+          "id": "aud-accounting-and-review-services.suspected-fraud-in-a-review.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A review is not designed to find fraud, so the duty here is not to search. It is to speak once a suspicion comes up. That suspicion may start with a comparison, an odd answer, or a remark from an employee.\n\n**Why the level matters.** The news must reach someone who can act on it and who is not part of it. That is why it goes above the people involved.\n\n- A clerk is suspected: the controller or the chief financial officer may be the right level.\n- The chief financial officer is suspected: senior management is involved, so the accountant goes directly to those charged with governance, such as the board.\n- Anyone is suspected, and the fraud makes the statements materially misstated: directly to those charged with governance as well.\n\n**What else the accountant does.** The accountant asks for an assessment of the effect on the statements and works out whether they are materially misstated. That can lead to more procedures, a correction, a modified conclusion, or a withdrawal.\n\nThe same approach holds for a suspected violation of laws or regulations that matters to the statements.\n\nTwo wrong answers sound sensible. One says that nothing has to be done, because the engagement does not cover fraud. The other sends the accountant to the police or the bank first. The first step is inside the company.",
+          "followups": [
+            "What if the owner runs the company alone?",
+            "Does a review include any questions about fraud?",
+            "When should the accountant talk to a lawyer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-accounting-and-review-services.suspected-fraud-in-a-review.card-example.v1",
+          "preset": "card-example",
+          "text": "During the review of Bear Co., the accountant sees that refunds to customers doubled in the last quarter. The cashier's answers do not add up, and the accountant suspects that some refunds went to the cashier's own card. The total may be $4,000, which is far from material.\n\n1. **Who is involved?** A cashier. No one in senior management appears to be.\n2. **Whom to tell?** Senior management above the cashier, here the chief financial officer.\n3. **What to ask?** For management's assessment of the effect on the statements. The CFO finds $4,300 and records a loss.\n\n**Change one fact.** The refunds were approved by the CFO, who shares the money with the cashier. Now senior management is involved. The accountant does not discuss it with the CFO but goes directly to Bear's board, whatever the amount. The accountant also asks how far the CFO's other answers in the review can be relied on.",
+          "followups": [
+            "What if the CFO was to sign the representation letter?",
+            "What if the refunds came to a material amount?",
+            "Would the review report mention the theft?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-accounting-and-review-services.suspected-fraud-in-a-review.card-matters.v1",
+          "preset": "card-matters",
+          "text": "An accountant who says nothing gives the person responsible more time. The company loses money, and the users lose the truth.\n\nSuppose that a CPA reviewing Panda Industries notices payments of $9,000 a month to a vendor that nobody can describe. The CPA suspects that the controller owns it. \"A review is not designed to detect fraud,\" the CPA thinks, and mentions it to the controller, who promises to look into it.\n\nThat one conversation went to the wrong person. The controller tidies up the paperwork, and the payments go on for another two years: 24 × $9,000 = $216,000. Panda's owners learn of it only when the money for a tax payment is missing.\n\nThe owners will not ask whether a review is supposed to find fraud. They will ask why the CPA suspected something and told the only person who already knew. The limited scope of the service explains why a fraud was not found. It does not explain why it was not mentioned.\n\nA short talk with the owners at the time would have ended it in a week.",
+          "followups": [
+            "Who counts as those charged with governance in a small company?",
+            "What questions about fraud does a review include?",
+            "Would the same duty exist in a compilation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-accounting-and-review-services.suspected-fraud-in-a-review.card-detail": 1,
+        "aud-accounting-and-review-services.suspected-fraud-in-a-review.card-example": 1,
+        "aud-accounting-and-review-services.suspected-fraud-in-a-review.card-matters": 1
+      }
+    },
+    {
       "question": "aud-accounting-and-review-services.review-representation-letter",
       "hash": "b0e455f11da6",
       "answers": [
@@ -623,6 +952,53 @@
         "aud-accounting-and-review-services.review-representation-letter.card-example": 2,
         "aud-accounting-and-review-services.review-representation-letter.card-matters": 2,
         "aud-accounting-and-review-services.review-representation-letter.card-detail": 1
+      }
+    },
+    {
+      "question": "aud-accounting-and-review-services.uncorrected-misstatements-in-a-review",
+      "hash": "cafa23d2590a",
+      "answers": [
+        {
+          "id": "aud-accounting-and-review-services.uncorrected-misstatements-in-a-review.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Management may decide that a small error is not worth fixing. The accountant can live with that, under two conditions: the errors stay immaterial when they are added up, and management says so in writing.\n\n**Why together.** A user sees one profit figure, not the errors inside it. Five errors of $8,000 in the same direction are one error of $40,000 to the reader. Errors left over from last year count as well, because many of them still affect this year's opening balances.\n\n**Why alone, too.** Two large errors in opposite directions may cancel out in profit and still leave two accounts badly wrong.\n\n**What the summary does.** It lists the errors that management has seen and chosen to leave. In the letter, management states whether it believes that their effects are immaterial. The list makes that statement specific.\n\n**What follows.** If the errors are immaterial, the conclusion can be unmodified, and the report does not mention them. If they are material together and management still refuses, the conclusion is qualified, or adverse if the effects are pervasive.\n\nDo not send the list to the wrong place. It does not belong in the notes or in the review report, and it has nothing to do with the engagement letter. It goes with the representation letter, which management signs at the end.",
+          "followups": [
+            "What if management will not sign with the summary attached?",
+            "Can a small misstatement be material because of its nature?",
+            "How do last year's errors affect this year's profit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-accounting-and-review-services.uncorrected-misstatements-in-a-review.card-example.v1",
+          "preset": "card-example",
+          "text": "Materiality in the review of Sun Bear Co. is $15,000. Two errors come up that overstate profit: an unrecorded repair bill of $3,000 and a $5,000 mistake in the inventory list. The owner does not want to change either.\n\n1. **Alone.** Both are well below $15,000.\n2. **Together.** $3,000 + $5,000 = $8,000, still below. Nothing was left over from last year.\n3. **In the letter.** A summary of the two errors is attached. The owner states that their effects are believed to be immaterial, individually and in the aggregate.\n4. **The report.** The conclusion is unmodified, and the errors are not mentioned.\n\n**Change one fact.** The accountant then finds $9,000 of wages that were not accrued. The total is $8,000 + $9,000 = $17,000, above $15,000. Sun Bear does not have to correct everything. Recording the wages brings the total back to $8,000. If it corrects nothing, the conclusion is modified.",
+          "followups": [
+            "What if one of the errors understated profit?",
+            "Why not list the errors in the notes?",
+            "What date does the letter with the summary carry?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-accounting-and-review-services.uncorrected-misstatements-in-a-review.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Small errors are easy to wave through one at a time, and nobody notices when the last one crosses the line. Keeping a list and adding it up is the defense.\n\nSuppose that the accountant reviewing Koala Co. sets materiality at $25,000. In March, the bookkeeper mentions an $11,000 bill that was missed. \"Immaterial,\" they agree. A week later, it is $9,000 of revenue recorded too early, and after that, $10,000 of depreciation. Each time, the answer is the same, and nothing is written down.\n\nAll three overstate profit, by $11,000 + $9,000 + $10,000 = $30,000. The statements are materially misstated, and the report says that the accountant is not aware of any material modifications. The accountant was aware of every piece, just not of the sum.\n\nKoala's loan agreement sets a minimum profit. The statements show $4,000 more than the minimum, so the lender sees no reason to act. The true figure is $26,000 below it.\n\nA summary attached to the representation letter would have put the three amounts on one page, in front of both the accountant and the owner.",
+          "followups": [
+            "Which of the three would Koala have to correct?",
+            "What if the errors were in opposite directions?",
+            "Does the review report ever mention immaterial errors?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-accounting-and-review-services.uncorrected-misstatements-in-a-review.card-detail": 1,
+        "aud-accounting-and-review-services.uncorrected-misstatements-in-a-review.card-example": 1,
+        "aud-accounting-and-review-services.uncorrected-misstatements-in-a-review.card-matters": 1
       }
     },
     {
@@ -675,12 +1051,12 @@
     },
     {
       "question": "aud-accounting-and-review-services.uncorrected-departure",
-      "hash": "056d09c98b2c",
+      "hash": "d9150dbdd657",
       "answers": [
         {
           "id": "aud-accounting-and-review-services.uncorrected-departure.card-detail.v1",
           "preset": "card-detail",
-          "text": "The accountant knows that the statements are wrong and management will not fix them, so the report has to say it. How it does so depends on whether the report has a conclusion to change.\n\n**First step, in both.** Ask management to correct the statements. The report changes only if management refuses. Inadequate disclosure counts as a departure too.\n\n**Compilation.** The report gives no conclusion or assurance, so there is nothing to qualify. The accountant adds a separate paragraph that describes the departure. \"Qualified compilation report\" is a wrong answer.\n\n**Review.** The report has a conclusion, so the conclusion changes.\n\n- **Qualified** if the effects are material but limited. The conclusion holds except for that matter.\n- **Adverse** if the effects are material and pervasive, meaning that they run through the statements so widely that an \"except for\" would leave little to rely on.\n\nEither way, a paragraph gives the basis.\n\n**Withdrawal, in both.** If no wording would communicate the problem adequately, the accountant leaves. That might happen when the misstatements appear intended to deceive.\n\nThere is no disclaimer in a review. If the accountant cannot finish the work, no report is issued. That is a different problem from a known error, and an exam question may swap the two: a refusal to correct leads to a modified conclusion, while a refusal to provide evidence leads to no report.",
+          "text": "The accountant knows that the statements are wrong and management will not fix them, so the report has to say it. How it does so depends on whether the report has a conclusion to change.\n\n**First step, in both.** Ask management to correct the statements. The report changes only if management refuses. Inadequate disclosure counts as a departure too.\n\n**Compilation.** The report gives no conclusion or assurance, so there is nothing to qualify. The accountant adds a separate paragraph that describes the departure. \"Qualified compilation report\" is a wrong answer.\n\n**Review.** The report has a conclusion, so the conclusion changes.\n\n- **Qualified** if the effects are material but limited. The conclusion holds except for that matter.\n- **Adverse** if the effects are material and pervasive, meaning that they run through the statements so widely that an \"except for\" would leave little to rely on.\n\nEither way, a paragraph gives the basis.\n\n**Withdrawal.** In a compilation, if a paragraph would not communicate the problem adequately, the accountant leaves. That might happen when the misstatements appear intended to deceive. In a review, an adverse conclusion can say that the statements as a whole are wrong. Withdrawing is allowed there, but the rule does not require it.\n\nThere is no disclaimer in a review. If the accountant cannot finish the work, no report is issued. That is a different problem from a known error, and an exam question may swap the two: a refusal to correct leads to a modified conclusion, while a refusal to provide evidence leads to no report.",
           "followups": [
             "How does a preparation handle a known departure?",
             "What if a departure is discovered after the report date?",
@@ -767,6 +1143,382 @@
         "aud-accounting-and-review-services.incomplete-review.card-example": 2,
         "aud-accounting-and-review-services.incomplete-review.card-matters": 2,
         "aud-accounting-and-review-services.incomplete-review.card-detail": 1
+      }
+    },
+    {
+      "question": "aud-accounting-and-review-services.departure-disclosed-in-a-note",
+      "hash": "91a2eb291316",
+      "answers": [
+        {
+          "id": "aud-accounting-and-review-services.departure-disclosed-in-a-note.card-detail.v1",
+          "preset": "card-detail",
+          "text": "GAAP has two kinds of rules, and a note can satisfy only one of them.\n\n- **Disclosure rules** say what the notes must tell. If a required disclosure is missing, writing it repairs the statements.\n- **Recognition and measurement rules** say what goes in the statements and at what amount. If an amount is wrong, words cannot repair it. Total assets and profit are still wrong, and so is every ratio worked out from them.\n\nSo a review report treats a wrong amount in the same way with or without a note. The accountant asks for a correction. If management refuses, a material departure leads to a qualified conclusion, or to an adverse one if the effects are pervasive too. The note can make the accountant's work easier, because the basis paragraph may take the effects from it.\n\n**Two contrasts to keep in mind.**\n\n- In a **preparation**, a note is enough. There is no report, so the statements themselves have to disclose the departure.\n- An **emphasis-of-matter paragraph** also points to a note, but to one about something that the statements handle properly.\n\nAn exam question may describe the note at length to make the statements sound honest. They may well be honest. The question is whether they follow the framework, and a confession that they do not is no reason to say that they do.",
+          "followups": [
+            "What does the basis paragraph take from the note?",
+            "When is an effect pervasive?",
+            "Does the same rule hold in an audit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-accounting-and-review-services.departure-disclosed-in-a-note.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Co. bought a delivery truck for $90,000 in January and recorded all of it as an expense. The truck will last six years, with no salvage value. Note 5 says, \"The Company expenses its vehicles. GAAP requires them to be capitalized.\"\n\n1. **What should the books show?** Depreciation of $90,000 / 6 = $15,000, and a truck at $75,000.\n2. **What is wrong?** Expenses are $75,000 too high, so profit and assets are $75,000 too low.\n3. **Does Note 5 help?** It is true, but the balance sheet still has no truck.\n4. **The report.** Kodiak will not correct it, and the effect is material but not pervasive. The review conclusion is **qualified**.\n\n**Change one fact.** Kodiak capitalizes and depreciates the truck properly but forgets to disclose its depreciation method. Now the amounts are right and only a disclosure is missing. Adding the note repairs the statements, and the conclusion can be unmodified.",
+          "followups": [
+            "What would the basis paragraph say about the truck?",
+            "How would a preparation handle Kodiak's truck?",
+            "Does it matter that profit is understated, not overstated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-accounting-and-review-services.departure-disclosed-in-a-note.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Many readers never get as far as Note 5. They type the totals into a spreadsheet, and the totals are wrong.\n\nSuppose that Polar Inc. does not record $400,000 of warranty costs that it already owes to its customers. A note says so. The accountant thinks that everything is out in the open and gives an unmodified review conclusion.\n\nA supplier has a rule: it gives 60 days of credit to customers whose equity is at least $500,000. Polar's balance sheet shows $700,000. The clerk who checks the report sees \"not aware of any material modifications\" and approves $250,000 of credit. With the liability, equity would be $300,000, and Polar would have had to pay cash.\n\nThe clerk did read the report. It was the right place to look, and it said that nothing needed changing.\n\nA qualified conclusion would have put the $400,000 on the page that the clerk reads. That is the point of the rule. A company cannot buy a clean conclusion by describing its errors in small print, and the reader does not have to correct the statements alone.",
+          "followups": [
+            "Would these effects be pervasive or only material?",
+            "What entry would record Polar's warranty costs?",
+            "What would a compilation report do about the $400,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-accounting-and-review-services.departure-disclosed-in-a-note.card-detail": 1,
+        "aud-accounting-and-review-services.departure-disclosed-in-a-note.card-example": 1,
+        "aud-accounting-and-review-services.departure-disclosed-in-a-note.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-accounting-and-review-services.departure-amount-unknown",
+      "hash": "c56c479ef722",
+      "answers": [
+        {
+          "id": "aud-accounting-and-review-services.departure-amount-unknown.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A report on a departure from GAAP should answer two questions: what is wrong, and how much does it change? The accountant can always answer the first. The second depends on whether somebody has done the measuring.\n\n**When the effects are given.** Either management has determined them, or the accountant knows them from the procedures performed. If a comparison already showed that 12 months of rent are missing, for example, the amount is known, and the report gives it.\n\n**When they are not.** The report says that management has not determined the effects. That sentence is required, not optional: silence would leave the reader guessing whether the amount is small or simply forgotten.\n\n**Why the accountant does not have to work it out.** The statements are management's. Measuring a pension obligation or ten years of depreciation may take specialists and weeks of work. An accountant who did it for the report would be doing the client's accounting.\n\n**Where it goes.** In a compilation, into the separate paragraph on the departure. In a review, into the basis paragraph for the qualified or adverse conclusion.\n\nKeep this apart from an incomplete review. There, the accountant cannot tell whether the statements are materially misstated, and no report is issued. Here, the accountant knows that they are, and only the exact figure is missing.",
+          "followups": [
+            "How can a departure be material if its amount is unknown?",
+            "What comes before any of this goes in a report?",
+            "Does an audit report follow a similar rule?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-accounting-and-review-services.departure-amount-unknown.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. has never recorded depreciation on its buildings, which cost $5,000,000. Management has no list of when they were bought and will not make one.\n\n1. **The departure.** GAAP requires depreciation. With $5,000,000 of buildings, the effect is clearly material.\n2. **The amount.** Management has not worked it out, and the accountant's procedures did not show it.\n3. **In a compilation,** a separate paragraph says that GAAP requires buildings to be depreciated, that Bear has not recorded depreciation, and that management has not determined the effects.\n4. **In a review,** the basis paragraph says the same things, and the conclusion is modified.\n\nThe accountant does not have to dig through old deeds to work out ten or 20 years of depreciation.\n\n**Change one fact.** Management finds the purchase records and computes that the buildings are overstated by $1,900,000, but still refuses to correct the books. Now the effects are determined, and the report has to give the $1,900,000.",
+          "followups": [
+            "Would the review conclusion be qualified or adverse here?",
+            "What if the accountant had worked out the amount anyway?",
+            "Which accounts does missing depreciation affect?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-accounting-and-review-services.departure-amount-unknown.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A reader who is told that something is wrong will decide how much to worry. The report has to help with that, even if all it can say is \"nobody knows\".\n\nSuppose that a compilation report on Grizzly Inc. says that a lease liability was not recorded, and stops there. A buyer of the company reads it and thinks, \"If it were large, they would have given the number.\" The buyer goes ahead and pays $2,000,000.\n\nThe lease runs for another 12 years at $150,000 a year. That is $1,800,000 of payments that the buyer never expected.\n\nOne more sentence would have changed the conversation: \"Management has not determined the effects of this departure on the financial statements.\" Now the buyer knows that the number is missing because nobody worked it out. The next step is obvious: ask Grizzly for the lease before signing anything.\n\nThe rule protects the accountant too. A guess in the report, say $500,000, would look like a fact, and the buyer might rely on it. Saying plainly who has not done the work keeps the job where it belongs, with management.",
+          "followups": [
+            "What would the report say if Grizzly had measured the lease?",
+            "Why is the liability less than the total of the payments?",
+            "Could the accountant refuse to issue the report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-accounting-and-review-services.departure-amount-unknown.card-detail": 1,
+        "aud-accounting-and-review-services.departure-amount-unknown.card-example": 1,
+        "aud-accounting-and-review-services.departure-amount-unknown.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-accounting-and-review-services.one-note-or-all-missing",
+      "hash": "e8ccd450f85f",
+      "answers": [
+        {
+          "id": "aud-accounting-and-review-services.one-note-or-all-missing.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The rule looks backward until you sit in the reader's chair. Someone who gets statements with no notes can see that they are missing. Someone who gets nine notes cannot see that there should be ten.\n\n**One or more notes missing, the rest included.** The statements claim to be complete and are not. That is a departure from GAAP, like a wrong amount. The accountant asks management to add the note. If management refuses, a separate paragraph of the report describes what is missing, and its effects if they are known.\n\n**Substantially all missing.** Management may choose this in a compilation. It is often done for owners and bankers who know the business and want a quick look. The report says that management made the choice, and it warns that the statements are not designed for people who are not informed about such matters.\n\n**The limit.** If, in the accountant's judgment, the statements without the disclosures would mislead the people who use them, the accountant does not issue the report. The paragraph is a warning label, and some statements are too misleading for a label.\n\n**Compared with the other services.** A preparation may omit substantially all disclosures too, if this is clearly indicated and not meant to mislead. In a review, missing disclosures are inadequate disclosure, and the conclusion is modified. The wrong answer to watch for gives a compilation report a \"qualified\" conclusion.",
+          "followups": [
+            "What exactly does the paragraph on omitted disclosures say?",
+            "How would a note about a pending lawsuit be handled?",
+            "What if management drops all notes to hide one of them?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-accounting-and-review-services.one-note-or-all-missing.card-example.v1",
+          "preset": "card-example",
+          "text": "A CPA compiles the statements of Panda Industries. Panda's largest customer, 60% of its sales, has announced that it will stop buying in June. A draft note says so.\n\n1. **Management deletes that note and keeps the other eight.** One disclosure is missing. If Panda will not put it back, the report gets a separate paragraph that tells the reader about the customer.\n2. **Management drops all nine notes.** The statements are for the owner's own use, and the owner knows about the customer. The report gets the paragraph that management has elected to omit substantially all the disclosures.\n\n**Change one fact.** In the second case, the statements go to someone who wants to buy Panda and has not heard about the customer. Without the note, they would suggest a healthy business. The CPA judges that they would mislead the buyer and issues no report, unless the disclosures are added.\n\nThe missing words are the same in all three. What changes is what the reader can see and already knows.",
+          "followups": [
+            "Would a review allow Panda to drop all nine notes?",
+            "What if a buyer gets the statements later anyway?",
+            "Does the CPA have to look for missing disclosures?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-accounting-and-review-services.one-note-or-all-missing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A single missing note can do more harm than a missing set, because it hides.\n\nSuppose that Koala Co. guarantees a $700,000 loan of its owner's brother, who has stopped paying. Koala's compiled statements come with ten neat notes and nothing about the guarantee. The CPA knows of it. \"No assurance is provided anyway,\" the CPA thinks, \"and management may omit notes in a compilation.\"\n\nA bank officer goes through the notes one by one, finds debts, leases, and taxes, and concludes that nothing else is hanging over the company. The bank lends $300,000. Two months later, the brother's lender turns to Koala for the $700,000.\n\nIf there had been no notes at all, the officer would have asked for them. If the report had had one more paragraph, the officer would have read about the guarantee there. The report did neither.\n\nThe CPA mixed up two rules. The choice to omit disclosures covers substantially all of them, out in the open, and the report says so. It was never a license to remove the one that hurts.",
+          "followups": [
+            "What would the paragraph about the guarantee say?",
+            "Would withdrawing have been possible here?",
+            "Does the lack of assurance ever excuse a known departure?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-accounting-and-review-services.one-note-or-all-missing.card-detail": 1,
+        "aud-accounting-and-review-services.one-note-or-all-missing.card-example": 1,
+        "aud-accounting-and-review-services.one-note-or-all-missing.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-accounting-and-review-services.omitted-disclosures-paragraph",
+      "hash": "ef35f1686e49",
+      "answers": [
+        {
+          "id": "aud-accounting-and-review-services.omitted-disclosures-paragraph.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The three statements follow a line of thought: who decided, what it may mean, and who should be careful.\n\n1. **Management elected to omit them.** This makes it plain that the gap is a choice made by management. It is not an oversight, and it is not the accountant's decision.\n2. **They might influence the user's conclusions.** Notes hold facts that the face of the statements cannot show: loan terms, lawsuits, related parties, accounting policies. A reader should not assume that nothing important is in them.\n3. **The statements are not designed for those who are not informed about such matters.** An owner who knows the loans and the lawsuits can still use them. A stranger should not rely on them alone.\n\n**When the paragraph is used.** Only when substantially all the disclosures are left out in a compilation. If just one or a few are missing, the report describes those by name instead.\n\n**When it is not enough.** If the accountant judges that the statements would mislead their users without the disclosures, no report is issued.\n\nThe paragraph is not a modified conclusion, because a compilation report has none. A preparation has no report either, so there the omission is indicated in the statements themselves, for example in the line on each page that says no assurance is provided. In a review, no such paragraph solves the problem: missing disclosures modify the conclusion.",
+          "followups": [
+            "What kinds of facts do the notes usually hold?",
+            "Does the accountant have to agree with management's reason?",
+            "What if only a few disclosures are kept?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-accounting-and-review-services.omitted-disclosures-paragraph.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co.'s owner wants compiled statements by Friday for a meeting with two partners who help to run the business, and wants no notes. The CPA has no reason to think that the partners would be misled.\n\nThe report has the usual text and one more paragraph:\n\n> Management has elected to omit substantially all the disclosures required by accounting principles generally accepted in the United States of America. If the omitted disclosures were included in the financial statements, they might influence the user's conclusions about the Company's financial position, results of operations, and cash flows. Accordingly, the financial statements are not designed for those who are not informed about such matters.\n\nThe three statements are there in order: the election, the possible influence, and the readers who should be careful.\n\n**Change one fact.** Bear includes nine of its ten notes and leaves out the one on a loan from the owner. This paragraph would now be untrue, since most disclosures are there. In its place, the report describes the missing note about the loan.",
+          "followups": [
+            "Would the paragraph change if the CPA were not independent?",
+            "What if a new investor will read the statements too?",
+            "Can a set without a statement of cash flows be compiled?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-accounting-and-review-services.omitted-disclosures-paragraph.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A blank space tells nobody anything. A reader who sees no notes may think that they got lost, or that there was nothing to say. The paragraph replaces both guesses with a warning.\n\nSuppose that Sloth Bear Co. gives its compiled statements to a landlord. The report should have the paragraph, but the CPA forgot it. The balance sheet shows a loan of $500,000, \"due after one year\". The landlord sees nothing unusual and signs a five-year lease.\n\nThe missing notes would have said that the loan becomes payable at once if Sloth Bear misses a sales target, and that it has already missed two. By spring, the lender wants its $500,000, and the store closes. The landlord loses four years of rent.\n\nWith the paragraph, the landlord would have read that the omitted disclosures \"might influence the user's conclusions\" and that the statements are not meant for people who do not know about such matters. A landlord is just such a person. The natural next step would have been to ask for the notes, or for a full set of statements.\n\nThe paragraph does not fill the gap. It makes sure that the reader knows there is one.",
+          "followups": [
+            "Should the CPA have issued this report at all?",
+            "What does a note on debt usually disclose?",
+            "What should the CPA do on noticing the omission later?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-accounting-and-review-services.omitted-disclosures-paragraph.card-detail": 1,
+        "aud-accounting-and-review-services.omitted-disclosures-paragraph.card-example": 1,
+        "aud-accounting-and-review-services.omitted-disclosures-paragraph.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-accounting-and-review-services.going-concern-in-a-compilation",
+      "hash": "8687fe045723",
+      "answers": [
+        {
+          "id": "aud-accounting-and-review-services.going-concern-in-a-compilation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A compilation has no going concern procedures. The accountant does not test management's evaluation or its plans. But an accountant who learns that the company may not last another year has to think about what the statements say, because GAAP statements assume that it will continue.\n\n**With the other notes.** The statements look complete, so a missing going concern note is a departure from GAAP. The accountant suggests that management add it. If management refuses, the report describes it in a separate paragraph.\n\n**Without notes.** Management elected to omit substantially all disclosures, and this is one of them. The report has the paragraph on that election, and nothing more is required about going concern.\n\n**The limit.** The accountant issues no report on statements without notes if, in the accountant's judgment, they would mislead their users. A going concern problem that the reader does not know about is a strong reason to think that they would, so the question deserves real thought.\n\n**What a review does instead.** It has procedures on the evaluation, the plans, and the note. Remaining doubt that is well disclosed gets a section of its own in the report. An inadequate note leads to a qualified or adverse conclusion. Neither the section nor the conclusion exists in a compilation report, and an exam question may offer both as wrong answers.",
+          "followups": [
+            "Who evaluates going concern, management or the accountant?",
+            "What period does the evaluation cover under GAAP?",
+            "How does a review report on remaining doubt that is disclosed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-accounting-and-review-services.going-concern-in-a-compilation.card-example.v1",
+          "preset": "card-example",
+          "text": "A CPA is compiling the statements of Koala Co. The owner mentions that the bank will not renew a $300,000 loan due in four months, and that Koala has $20,000 in cash. There is substantial doubt.\n\n1. **Koala wants a full set of notes, but not this one.** The CPA suggests adding it, and the owner refuses. The missing note is a departure, and the report describes it in a separate paragraph.\n2. **Koala wants no notes at all, and the statements are for the owner alone.** The owner knows about the loan better than anyone. The report has the paragraph on omitting substantially all disclosures.\n\n**Change one fact.** In the second case, the owner plans to show the statements to a supplier and ask for 90 days of credit. The supplier knows nothing about the loan. The CPA judges that the statements would mislead the supplier, and issues no report unless the disclosure is added.",
+          "followups": [
+            "What would the missing note have to say?",
+            "What if a new lender steps in before the report?",
+            "What would a review report say about Koala's doubt?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-accounting-and-review-services.going-concern-in-a-compilation.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A going concern problem changes what the other numbers mean. A store's shelves are worth $400,000 to a business that goes on, and perhaps $100,000 in a closing sale.\n\nSuppose that a CPA compiles the statements of Polar Inc. with a full set of notes. The CPA hears that Polar will run out of cash in three months. \"A compilation has no going concern procedures,\" the CPA thinks, and says nothing.\n\nA caterer looks at the statements before taking on Polar's staff canteen. The notes cover inventory, debt, and taxes in detail and mention no trouble. The caterer buys $60,000 of kitchen equipment. In May, Polar closes, and the caterer is left with the equipment and three unpaid bills.\n\nThe CPA was right that no procedures were required. But the rule on known departures does not depend on procedures. The CPA knew of the problem and knew that a note was missing from a set that looked complete.\n\nOne paragraph in the report would have reached the caterer in time. It costs the CPA an awkward talk with the client, and it saves the reader from learning the news in May.",
+          "followups": [
+            "What if Polar's statements had come without any notes?",
+            "Would the CPA have been allowed to withdraw?",
+            "How do management's plans affect the disclosure?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-accounting-and-review-services.going-concern-in-a-compilation.card-detail": 1,
+        "aud-accounting-and-review-services.going-concern-in-a-compilation.card-example": 1,
+        "aud-accounting-and-review-services.going-concern-in-a-compilation.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-accounting-and-review-services.no-adverse-compilation-report",
+      "hash": "da6c05c975ff",
+      "answers": [
+        {
+          "id": "aud-accounting-and-review-services.no-adverse-compilation-report.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The sentence sounds like plain honesty, so it is worth seeing why it is not allowed.\n\nA verdict on the statements **as a whole** needs evidence behind it. In a compilation, a negative one would amount to an adverse opinion, which rests on the evidence of an audit. A compilation gathers no such evidence: the accountant reads the statements and verifies nothing. Its report says that no opinion, no conclusion, and no assurance is given. It cannot take that back three lines later.\n\n**What the report may say.** It may describe each departure that the accountant knows about: what GAAP requires, what the company did, and the effects if they are known. That is a fact about one item, not a verdict on the whole.\n\n**What if that is not enough?** The accountant withdraws and provides no further services on those statements.\n\n**Why a review is different.** Its report has a conclusion, based on inquiry and analytical procedures. An **adverse conclusion** says that the statements are not in accordance with the framework, and it is used when the effects are material and pervasive. It is still not an opinion, because the assurance is limited. Withdrawing over a material misstatement is allowed in a review, unless a law or regulation prohibits it, but it is not required.\n\nSo match the word to the service: \"opinion\" for an audit, \"conclusion\" for a review, and neither for a compilation.",
+          "followups": [
+            "What does a paragraph about one departure look like?",
+            "What makes the effects of a misstatement pervasive?",
+            "Can a preparation say that the statements are wrong?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-accounting-and-review-services.no-adverse-compilation-report.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc. counts customer deposits as revenue, records no depreciation, and leaves a $600,000 loan off its balance sheet. The owner will correct nothing.\n\n**In a compilation,** the CPA drafts two versions of a paragraph:\n\n1. \"GAAP requires deposits to be reported as liabilities until the goods are delivered. The Company has reported them as revenue. The effects have not been determined.\" This is allowed. It describes one departure.\n2. \"Because of these matters, the statements as a whole are not in accordance with GAAP.\" This is not allowed. It would amount to an adverse opinion.\n\nThe CPA asks whether three paragraphs like the first would show a reader how unreliable the statements are. If not, the CPA withdraws.\n\n**Change one fact.** The engagement is a review. The CPA may now say it, in an adverse conclusion: based on the review, because of the significance of these matters, the statements are not in accordance with GAAP. Withdrawing is still possible, but nothing forces it.",
+          "followups": [
+            "What if only the deposits were wrong?",
+            "What goes in the basis paragraph of the adverse conclusion?",
+            "Could the CPA prepare Grizzly's statements without a report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-accounting-and-review-services.no-adverse-compilation-report.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A strong sentence in the wrong report can mislead as badly as silence. Readers judge a statement by the work they think is behind it.\n\nSuppose that a CPA compiling Kodiak Co.'s statements writes that they are \"not in accordance with GAAP as a whole\". A lender takes this as the result of an examination: the CPA must have gone through everything and found it wanting. It calls a $1,000,000 loan.\n\nIn fact, the CPA had read the statements once and noticed two errors, both of which Kodiak could have fixed in a week. Nothing else had been checked. Kodiak loses its financing over a verdict that nobody had the evidence for, and turns to its lawyer.\n\nThe opposite mistake is just as real. If the statements truly are wrong from end to end, two short paragraphs make them look better than they are. A reader would think that the rest is fine.\n\nThe rules avoid both. The compilation report describes what the CPA knows, and no more. When that would not show how bad things are, the CPA leaves. A company that needs someone to judge its statements as a whole has to pay for a review or an audit.",
+          "followups": [
+            "What should Kodiak's CPA have written about the two errors?",
+            "How would an adverse conclusion have been supported?",
+            "What does a compilation report say about its own work?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-accounting-and-review-services.no-adverse-compilation-report.card-detail": 1,
+        "aud-accounting-and-review-services.no-adverse-compilation-report.card-example": 1,
+        "aud-accounting-and-review-services.no-adverse-compilation-report.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-accounting-and-review-services.compilation-withdrawal",
+      "hash": "7af099a32960",
+      "answers": [
+        {
+          "id": "aud-accounting-and-review-services.compilation-withdrawal.card-detail.v1",
+          "preset": "card-detail",
+          "text": "In a compilation, the accountant's only tool is a short report. The three reasons are the three ways in which that tool fails.\n\n1. **Nothing to work with.** Management does not provide the records, explanations, or other information needed to finish. The report would say that a compilation was performed when it was not.\n2. **A departure that nobody will tell readers about.** Management will neither correct it nor disclose it, and the accountant decides not to put it in the report. Since the accountant may not stay silent about a known departure, leaving is the only way out.\n3. **A problem too large for a paragraph.** The statements as a whole are wrong, and the report may not say so, because that would amount to an adverse opinion. After withdrawing for this reason, the accountant provides **no further services on those statements**, such as preparing them without a report.\n\nIn each case, the accountant tells management why, and may want to talk to a lawyer.\n\n**What is not on the list.** A lack of independence is not a reason: the report discloses it, and the work goes on. A single departure that a paragraph can explain is not one either. Nor is management's choice to omit substantially all disclosures, unless the statements would mislead their users.\n\nA review has its own list. There, impaired independence does end the engagement, while statements that are wrong as a whole do not have to.",
+          "followups": [
+            "Which reasons lead to withdrawal from a review?",
+            "When is a separate paragraph enough for a departure?",
+            "Why does impaired independence not end a compilation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-accounting-and-review-services.compilation-withdrawal.card-example.v1",
+          "preset": "card-example",
+          "text": "A CPA is compiling the statements of Panda Industries. Three things could go wrong.\n\n1. **Missing information.** The CPA sees $80,000 of payments with no description and asks what they were. Panda refuses to say, though the statements cannot be finished without knowing. The CPA withdraws.\n2. **A departure that stays hidden.** Panda explains that the $80,000 was for equipment and was recorded as repairs. It will not correct or disclose this. If the CPA adds a paragraph about it, the engagement goes on. If the CPA decides not to, the CPA withdraws.\n3. **Too much for paragraphs.** It turns out that Panda has recorded no payables, no depreciation, and no inventory. Paragraphs would not show how little the statements are worth. The CPA withdraws and does no other work on them.\n\n**Change one fact.** The CPA's son becomes Panda's controller in the middle of the work. This is no reason to leave a compilation. The report states that the CPA is not independent. In a review, it would have been the end.",
+          "followups": [
+            "What would the paragraph about the equipment say?",
+            "What if Panda then corrects everything?",
+            "Must the report explain why the CPA is not independent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-accounting-and-review-services.compilation-withdrawal.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A compilation report gives no assurance, but it carries a CPA firm's name, and readers put some trust in that. Withdrawing keeps the name off statements that it should not be on.\n\nSuppose that a CPA compiles the statements of Bear Co. and finds that nearly everything is wrong: sales include next year's orders, and $900,000 of debt is missing. The owner refuses all corrections. The CPA does not want to lose the client and adds two mild paragraphs.\n\nThe owner staples the report to a loan application. The loan officer sees a CPA's letterhead and two \"technical remarks\", and approves $500,000. With the debt included, Bear owed more than it owned.\n\nWhen the loan fails, the first question to the CPA is, \"If you knew, why did you let these statements go out?\" There is no good answer. The fee for the compilation was $3,000.\n\nHad the CPA withdrawn, the officer would have received statements with no report and asked who had looked at them. The CPA would also have refused to retype them as a \"preparation\", since that would have put the same numbers back in the same hands.",
+          "followups": [
+            "When would Bear's departures have fit in paragraphs?",
+            "What would a review report have said here?",
+            "What does the CPA tell the owner when withdrawing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-accounting-and-review-services.compilation-withdrawal.card-detail": 1,
+        "aud-accounting-and-review-services.compilation-withdrawal.card-example": 1,
+        "aud-accounting-and-review-services.compilation-withdrawal.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-accounting-and-review-services.review-withdrawal",
+      "hash": "0c1aeb7f35e0",
+      "answers": [
+        {
+          "id": "aud-accounting-and-review-services.review-withdrawal.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each of the three reasons takes away something that a review conclusion cannot do without.\n\n1. **Evidence.** The accountant could not perform the procedures, or an unusual matter stays unexplained after more work. There is no way to say whether the statements are materially misstated. An audit could disclaim an opinion here. A review has no disclaimer, so there is no report.\n2. **Management's word.** The representation letter is missing, or the accountant doubts management's integrity so much that its representations may not be reliable. The accountant first discusses this with management and, as appropriate, with those charged with governance. If that does not settle it, the accountant leaves.\n3. **Independence.** The conclusion has to come from someone with no stake in it. Disclosing the problem is no cure in a review. A compilation could go on, because its report can say that the accountant is not independent.\n\n**The matter that is not on the list.** Statements that are wrong as a whole feel like the best reason to leave. But the accountant knows what is wrong, and the report can say it: an adverse conclusion states that the statements are not in accordance with the framework. Withdrawing is allowed at that point, unless a law or regulation prohibits it. It is not required.\n\nIn a compilation, the same finding can force a withdrawal. That contrast is the easiest thing to get wrong here.",
+          "followups": [
+            "Why can a compilation report not say that statements are wrong?",
+            "What could settle doubts about management's integrity?",
+            "What should the accountant consider before withdrawing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-accounting-and-review-services.review-withdrawal.card-example.v1",
+          "preset": "card-example",
+          "text": "A CPA is reviewing the statements of Sun Bear Co. for its bank. Here are four turns that the engagement could take.\n\n1. **The records for two months were lost in a fire,** and nothing else can show what was sold. There is not enough evidence, and no way to get it. The CPA withdraws.\n2. **The owner will not sign the representation letter,** even after a long talk. The CPA withdraws.\n3. **The CPA inherits shares of Sun Bear** and does not sell them. Independence is impaired. The CPA withdraws, but could offer a compilation that discloses it.\n4. **Inventory, debt, and revenue are all badly misstated,** and the owner corrects nothing. The CPA can report this with an adverse conclusion. Leaving is allowed, but it is a choice.\n\n**Change one fact.** In the fourth case, only a $12,000 error in inventory is left, which is material but not pervasive. The conclusion is qualified, and the thought of withdrawing hardly comes up.",
+          "followups": [
+            "What would the bank learn from an adverse conclusion?",
+            "What if the letter is signed but covers only one year?",
+            "Could the CPA have accepted the review while owning shares?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-accounting-and-review-services.review-withdrawal.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Leaving at the wrong time and staying at the wrong time both hurt the reader, in different ways.\n\n**Staying too long.** The accountant for Polar Inc. has caught the chief executive in three false answers and does not trust the representation letter. The report goes out anyway, with an unmodified conclusion. It rests on the word of someone whom the accountant did not believe. A lender advances $400,000 on it.\n\n**Leaving too soon.** The accountant for Kodiak Co. finds that revenue and debt are misstated throughout. Upset, the accountant withdraws and gives no reason to anyone outside. Kodiak hands its own statements to an investor and says that \"the review was not finished in time\". The investor never hears what the accountant had found.\n\nAn adverse conclusion would have told the investor that the statements were not in accordance with GAAP, and why. That is why a review allows it, and why withdrawing for this reason is a choice.\n\nThe test in both cases is the same. If the accountant can say something true and useful about the statements, a report serves the reader. If nothing can be said with any basis, no report is the honest answer.",
+          "followups": [
+            "Would the investor have received an adverse report from Kodiak?",
+            "How does a compilation handle statements that are wrong throughout?",
+            "What should the accountant do about the three false answers?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-accounting-and-review-services.review-withdrawal.card-detail": 1,
+        "aud-accounting-and-review-services.review-withdrawal.card-example": 1,
+        "aud-accounting-and-review-services.review-withdrawal.card-matters": 1
       }
     },
     {

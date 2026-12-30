@@ -216,7 +216,7 @@ Often the state imposes the sales tax and shares part of it with its cities. To 
 
 <MultipleChoice id="MCQ-BAR-01184">
 
-Panda City's fiscal year ends December 31, and its availability period for shared revenues is 60 days. The state imposes a sales tax and remits part of it to the city. During Year 2, the state remitted \$1,900,000 to Panda City: \$300,000 for sales made in November and December, Year 1, which Panda had accrued as Year 1 revenue, and \$1,600,000 for sales made in January through October, Year 2. At year-end, the state had not yet reported the city's share of November and December, Year 2, sales. Panda estimated it at \$340,000, and the state remitted that amount on January 25 and February 25, Year 3. What amount should Panda City report as shared sales tax revenue in its Year 2 general fund statement of revenues, expenditures, and changes in fund balance?
+Panda City receives a share of its state's sales tax. During Year 2, the state remitted \$300,000 for November and December, Year 1, sales, which the city had accrued in Year 1, and \$1,600,000 for January through October, Year 2, sales. At December 31, Year 2, the city estimated its share for November and December at \$340,000, which it received on January 25 and February 25, Year 3. Its availability period is 60 days. What amount should Panda City report as shared sales tax revenue in its general fund for Year 2?
 
 - \$1,600,000
   > This leaves out the share of tax on November and December, Year 2, sales. Those sales occurred in Year 2, so the share is Year 2 revenue, estimated because the state had not reported it, and it was received within the 60-day availability period.
@@ -279,7 +279,7 @@ Property taxes are the most heavily tested nonexchange revenue. The rule has two
 
 <MultipleChoice id="MCQ-BAR-01186">
 
-Bear City's fiscal year ends December 31. On November 1, Year 1, it levied \$5,000,000 of property taxes to finance its Year 2 operations and estimated that 2% would be uncollectible. Taxpayers paid \$600,000 of the levy by December 31, Year 1, and \$3,900,000 during Year 2. Bear City expects to collect \$200,000 of the rest within 60 days after December 31, Year 2, and another \$200,000 later in Year 3. What amount should Bear City report as property tax revenue from this levy in its government-wide statement of activities for Year 2?
+On November 1, Year 1, Bear City levied \$5,000,000 of property taxes to finance its Year 2 operations, with 2% estimated to be uncollectible. Taxpayers paid \$600,000 in Year 1 and \$3,900,000 in Year 2, and the city expects \$200,000 within 60 days after December 31, Year 2, and \$200,000 later in Year 3. What amount should Bear City report as property tax revenue from this levy in its government-wide statement of activities for Year 2?
 
 - \$0
   > This recognizes the levy in Year 1, when it was adopted. Property tax revenue belongs to the period for which the taxes are levied, here Year 2, whenever the levy is adopted.
@@ -353,7 +353,7 @@ A shortcut for the modified accrual amount: levy, less estimated uncollectible, 
 
 <MultipleChoice id="MCQ-BAR-01187">
 
-Grizzly County's fiscal year ends June 30. For fiscal Year 2, it levied \$6,000,000 of property taxes and estimated that 2% would be uncollectible. Of the fiscal Year 2 levy, the county collected \$5,400,000 during fiscal Year 2 and \$240,000 from July 1 through August 29, Year 2 (within 60 days after year-end), and it expects to collect the remaining \$240,000 later in fiscal Year 3. In June, Year 2, it also received \$90,000 of taxes levied for fiscal Year 3. What amount should Grizzly report as property tax revenue in its general fund for fiscal Year 2?
+For its fiscal year ended June 30, Year 2, Grizzly County levied \$6,000,000 of property taxes, with 2% estimated to be uncollectible. It collected \$5,400,000 during the year and \$240,000 from July 1 through August 29, within 60 days after year-end, and expects \$240,000 later. In June, Year 2, it also received \$90,000 of taxes levied for fiscal Year 3. What amount should Grizzly report as property tax revenue in its general fund for fiscal Year 2?
 
 - \$5,400,000
   > This counts only cash collected during the year. Under modified accrual, taxes collected within the 60-day availability period after year-end are also revenue of fiscal Year 2.
@@ -374,7 +374,7 @@ Fines are imposed nonexchange revenues. They are recognized when the government 
 
 <MultipleChoice id="MCQ-BAR-01188">
 
-Bear City's municipal court imposed \$800,000 of fines during Year 2, and the city estimates that 25% of them will never be collected. Of the collectible fines, the city collected \$450,000 during Year 2 and expects to collect \$90,000 within its 60-day availability period after year-end and \$60,000 later in Year 3. At year-end, trials of other defendants were still under way, and the city expects the court to impose about \$70,000 of fines on them in Year 3. What amount should Bear City report as fines revenue in its government-wide statement of activities for Year 2?
+Bear City's municipal court imposed \$800,000 of fines during Year 2, of which the city estimates 25% will never be collected. It collected \$450,000 in Year 2 and expects \$90,000 within its 60-day availability period and \$60,000 later in Year 3. It also expects the court to impose \$70,000 of fines in Year 3 in trials under way at year-end. What amount should Bear City report as fines revenue in its government-wide statement of activities for Year 2?
 
 - \$540,000
   > This applies the 60-day availability test, which gives the general fund's amount. The government-wide statements use the accrual basis, so the \$60,000 to be collected later is also Year 2 revenue.
@@ -406,7 +406,7 @@ Taxes collected in November and December reduce the receivable but not the defer
 
 <MultipleChoice id="MCQ-BAR-01189">
 
-Grizzly County's fiscal year ends December 31. On October 1, Year 1, it levied \$6,000,000 of property taxes to finance its Year 2 operations. Under state law, the county's lien on the taxed property attaches on December 1, Year 1. The county expects 2% of the levy to be uncollectible. Taxpayers paid \$900,000 of the levy in December, Year 1. What amount should Grizzly report as deferred inflows of resources for this levy in its December 31, Year 1, government-wide statement of net position?
+On October 1, Year 1, Grizzly County levied \$6,000,000 of property taxes to finance its Year 2 operations, with 2% expected to be uncollectible. The county's lien on the taxed property attached on December 1, Year 1. Taxpayers paid \$900,000 of the levy in December, Year 1. What amount should Grizzly report as deferred inflows of resources for this levy in its December 31, Year 1, government-wide statement of net position?
 
 - \$900,000
   > This defers only the cash collected early, as if the county could record no receivable before Year 2. The lien gave it an enforceable legal claim on December 1, Year 1, so it records the receivable then.
@@ -458,7 +458,7 @@ Cr. Intergovernmental Receivable[a] 700,000
 
 <MultipleChoice id="MCQ-BAR-01190">
 
-Kodiak County was awarded a \$2,000,000 federal grant that reimburses allowable costs of a housing program. The county meets the required recipient characteristics, and the grant has no time requirement. In fiscal Year 1, the federal government advanced \$500,000, and the county incurred no allowable costs. In fiscal Year 2, the county incurred \$1,200,000 of allowable costs, applied the advance against them, and billed the federal government for the other \$700,000. It received \$450,000 of the billing within its 90-day availability period for grants and expects the remaining \$250,000 five months after year-end. What amount should Kodiak report as grant revenue in its fiscal Year 2 special revenue fund statement of revenues, expenditures, and changes in fund balance?
+Kodiak County's \$2,000,000 federal grant reimburses allowable costs of a housing program and has no time requirement. In fiscal Year 1, the county received a \$500,000 advance and incurred no allowable costs. In fiscal Year 2, it incurred \$1,200,000 of allowable costs, applied the advance, and billed the other \$700,000. It received \$450,000 of that within its 90-day availability period and expects \$250,000 five months after year-end. What amount should Kodiak report as grant revenue in its special revenue fund for fiscal Year 2?
 
 - \$450,000
   > This counts only the reimbursements received within the availability period and leaves out the advance, as if it had been revenue of fiscal Year 1. The advance was a liability until the county incurred allowable costs in fiscal Year 2.
@@ -543,7 +543,7 @@ A pass-through grant is revenue of the government that receives it, and its paym
 
 <MultipleChoice id="MCQ-BAR-01193">
 
-Kodiak County School District's fiscal year ends June 30. During fiscal Year 2, the state paid \$900,000 of health insurance premiums directly to an insurer for the district's teachers, and the \$100,000 premium for June, Year 2, was due to the insurer at year-end and paid by the state in July. The district is not legally responsible for these premiums. The district itself paid \$300,000 of premiums for its administrative staff. What amount should the district recognize as revenue for the state's payments in its fiscal Year 2 government-wide statement of activities?
+During its fiscal year ended June 30, Year 2, the state paid an insurer \$900,000 of health insurance premiums for Kodiak County School District's teachers. It paid the \$100,000 premium for June, due at year-end, in July. The district, which is not legally responsible for these premiums, itself paid \$300,000 of premiums for its administrative staff. What amount should the district recognize as revenue for the state's payments in its fiscal Year 2 government-wide statement of activities?
 
 - \$0
   > This leaves the payments out because the district received no cash. Payments a third party makes for the district's employees are on-behalf payments, which the district reports as revenue and expenses.
@@ -594,7 +594,7 @@ Gifts are voluntary nonexchange transactions, recognized when all eligibility re
 
 <MultipleChoice id="MCQ-BAR-01195">
 
-During Year 2, a developer donated land for a park to Grizzly County. The developer had paid \$700,000 for the land years earlier. On the date of the gift, the county would have had to pay \$1,100,000 to acquire equivalent land, and the land could have been sold for \$1,050,000. The county paid \$20,000 of recording fees from its general fund. What amounts should Grizzly report as revenue from the donation in its Year 2 government-wide statement of activities and in its Year 2 general fund statement of revenues, expenditures, and changes in fund balance, respectively?
+During Year 2, a developer donated land for a park to Grizzly County. The developer had paid \$700,000 for it years earlier. At the date of the gift, the county would have had to pay \$1,100,000 for equivalent land, and the land could have been sold for \$1,050,000. The county paid \$20,000 of recording fees from its general fund. What amounts should Grizzly report as Year 2 revenue from the donation in its government-wide statements and its general fund, respectively?
 
 - \$0; \$0
   > This records the land without any revenue. A donated capital asset is a voluntary nonexchange transaction, recognized as revenue in the government-wide statements when it is received.
@@ -727,11 +727,7 @@ Sales tax is derived tax revenue, recognized when the underlying sales occur, ne
 
 <MultipleChoice id="MCQ-BAR-01200">
 
-Kodiak County's fiscal year ends December 31, and its availability period is 60 days after year-end for both property taxes and fines. For Year 2, the county levied \$5,000,000 of property taxes and estimated that 2% would be uncollectible. It collected \$4,500,000 of the levy during Year 2 and expects to collect \$200,000 within 60 days after year-end and the remaining \$200,000 later in Year 3.
-
-During Year 2, the county's courts also imposed \$400,000 of fines, of which the county estimates 20% will be uncollectible. It collected \$250,000 of the fines during Year 2 and expects to collect \$30,000 within 60 days after year-end and \$40,000 later in Year 3.
-
-What total amount of property tax and fines revenue should Kodiak report in its Year 2 general fund statement of revenues, expenditures, and changes in fund balance?
+For Year 2, Kodiak County levied \$5,000,000 of property taxes, with 2% estimated to be uncollectible. It collected \$4,500,000 in Year 2 and expects \$200,000 within its 60-day availability period and \$200,000 later in Year 3. Its courts imposed \$400,000 of fines, with 20% estimated to be uncollectible. It collected \$250,000 in Year 2 and expects \$30,000 within the availability period and \$40,000 later. What total amount of property tax and fines revenue should Kodiak report in its general fund for Year 2?
 
 - [o] \$4,980,000
   > Property taxes collected during Year 2 or within 60 days after it (\$4,700,000) plus fines collected in the same period (\$280,000).

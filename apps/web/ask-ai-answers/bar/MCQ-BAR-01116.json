@@ -21,7 +21,7 @@
       "followups": [
         "What counts as a service unit for other assets?",
         "Must the decline be significant and unexpected?",
-        "How did the Kodiak County jail example work?"
+        "What if the county planned to close the arena instead?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"

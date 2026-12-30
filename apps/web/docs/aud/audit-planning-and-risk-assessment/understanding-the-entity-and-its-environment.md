@@ -23,7 +23,7 @@ The understanding of the entity is the auditor's frame of reference for the whol
 
 <MultipleChoice id="MCQ-AUD-00197">
 
-Kodiak Corp. raised its prices by 6% on January 1, Year 2, and its sales reports show that it sold about the same number of units in Year 2 as in Year 1. Its payroll costs rose 3%. The auditor uses this knowledge to predict that Year 2 revenue should be about 6% higher than Year 1 revenue and then compares the prediction with recorded revenue. Which use of the understanding of the entity does this illustrate?
+Kodiak Corp. raised prices 6% for Year 2 and sold about as many units as in Year 1. The auditor predicts a 6% increase in revenue and compares it with recorded revenue. Which use of the understanding of the entity does this illustrate?
 
 - Designing responses to the assessed risks
   > Responses are the further audit procedures chosen after risks are assessed. Here the auditor is forming a prediction to compare with a recorded amount.
@@ -34,7 +34,7 @@ Kodiak Corp. raised its prices by 6% on January 1, Year 2, and its sales reports
 - Recognizing conditions that suggest going concern doubts
   > Nothing in the facts suggests financial difficulty. A price increase with steady volume points to higher revenue, not to doubt about the entity's survival.
 
-The understanding of the entity is the auditor's frame of reference. It is used to identify and assess risks, design responses, develop expectations for analytical procedures, evaluate estimates and judgments, and recognize conditions that suggest fraud or going concern problems. Here the auditor turns two business facts, a 6% price increase and flat volume, into an expectation that revenue should rise about 6%. A large gap between that expectation and recorded revenue would point to a possible misstatement. The 3% rise in payroll does not bear on the revenue expectation.
+The understanding of the entity is the auditor's frame of reference. It is used to identify and assess risks, design responses, develop expectations for analytical procedures, evaluate estimates and judgments, and recognize conditions that suggest fraud or going concern problems. Here the auditor turns two business facts, a 6% price increase and flat volume, into an expectation that revenue should rise about 6%. A large gap between that expectation and recorded revenue would point to a possible misstatement.
 
 </MultipleChoice>
 
@@ -145,7 +145,7 @@ Real products sit far apart on this scale. In 2014, when the price of gasoline f
 
 <MultipleChoice id="MCQ-AUD-00199">
 
-Bear Co. sells 100,000 units a year of its only product at \$50 per unit, and its variable cost is \$30 per unit. Management's going concern forecast assumes that Bear will raise the price to \$55 next year with no change in units sold. The auditor obtains an industry study that estimates the price elasticity of demand for the product at 2.0. Using that elasticity, what revenue should the auditor expect for next year?
+Management's going concern forecast assumes that Bear Co. can raise its only product's price from \$50 to \$55 and still sell 100,000 units. An industry study estimates the price elasticity of demand at 2.0. Using that elasticity, what revenue should the auditor expect?
 
 - \$4,000,000
   > This applies the 20% drop in units to the old price (80,000 × \$50). The forecast is at the new price of \$55.
@@ -156,13 +156,13 @@ Bear Co. sells 100,000 units a year of its only product at \$50 per unit, and it
 - \$5,500,000
   > This is management's forecast, which assumes no loss of volume. With an elasticity above 1, demand is elastic, and a price increase cuts units sold by a larger percentage.
 
-Price elasticity of demand equals the percentage change in quantity demanded divided by the percentage change in price. The price rises from \$50 to \$55, or 10%, so with an elasticity of 2.0 the quantity demanded falls 20%, from 100,000 to 80,000 units. Expected revenue is 80,000 × \$55 = \$4,400,000, 12% below this year's \$5,000,000 rather than 10% above it. The forecast's assumption is not plausible for a product with elastic demand, and the auditor should challenge it. The variable cost is not needed to compute revenue.
+Price elasticity of demand equals the percentage change in quantity demanded divided by the percentage change in price. The price rises from \$50 to \$55, or 10%, so with an elasticity of 2.0 the quantity demanded falls 20%, from 100,000 to 80,000 units. Expected revenue is 80,000 × \$55 = \$4,400,000, 12% below this year's \$5,000,000 rather than 10% above it. The forecast's assumption is not plausible for a product with elastic demand, and the auditor should challenge it.
 
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00200">
 
-Polar Inc. sells lumber and other building products. Its going concern forecast assumes that demand will recover next year as the economy comes out of a recession. To evaluate that assumption, the auditor wants an economic indicator that tends to change before the economy as a whole does. Which indicator best meets that need?
+Polar Inc. sells lumber and other building products. Its going concern forecast assumes that demand will recover next year as the economy comes out of a recession. To evaluate that assumption, the auditor wants an economic indicator that tends to change before the economy as a whole does. Which of the following indicators best meets that need?
 
 - [o] Building permits issued
   > Building permits are a leading indicator: they rise or fall before construction and the wider economy do, and they bear directly on demand for Polar's products.
@@ -187,7 +187,7 @@ $$\text{Income elasticity of demand} = \frac{\%\ \text{change in quantity demand
 
 It is positive for **normal goods**, which people buy more of as their income rises, and greater than 1 for luxuries, whose sales swing more than income does. It is negative for **inferior goods**, which people buy less of as their income rises, such as store-brand groceries.
 
-<Logos of="winnebago" />
+<RealExample logos="winnebago" title="Motor homes in a recession" />
 
 The recession of 2008 and 2009 shows how far apart two companies can be. Winnebago makes motor homes, which people buy when they have money to spare. Its revenue fell 76% from fiscal 2007 to fiscal 2009 ([Form 10-K for fiscal 2009](https://www.sec.gov/Archives/edgar/data/0000107687/000089710109002143/wgo094796_10k.htm)):
 
@@ -205,7 +205,7 @@ columns h=380 max=1000 lines=1
 - 2009 | 212
 ```
 
-<Logos of="dollar-tree" />
+<RealExample logos="dollar-tree" title="Household basics in the same recession" />
 
 Dollar Tree sells household basics at low prices. In its [fiscal 2009](https://corporate.dollartree.com/_assets/_f62ce33f0e49f98e68424b06444b5b94/dollartreeinfo/db/893/7741/annual_report/2dbd075a-ade5-4e06-9cfa-d66575cb083a.pdf), sales at its existing stores rose 7.2%, and it wrote of "increases in the demand for basic, consumable products". So one economy brought two companies different risks. At Winnebago, they were in unsold inventory and a plant being closed. At Dollar Tree, they were those of fast growth.
 
@@ -219,7 +219,7 @@ It is positive for **substitutes**: when a rival's product gets cheaper, buyers 
 
 <MultipleChoice id="MCQ-AUD-00201">
 
-Grizzly Inc. sells a budget line of frozen meals, which economists classify as an inferior good. An industry study estimates its income elasticity of demand at -0.5. Grizzly sold 2,000,000 units this year at \$4 per unit, and household income is expected to rise 6% next year. Management's forecast assumes that unit sales will grow 6%, in line with income. Using the elasticity, how many units should the auditor expect Grizzly to sell next year?
+Grizzly Inc. sold 2,000,000 budget frozen meals this year, and management forecasts 6% growth in units. Household income is expected to rise 6%, and the meals' income elasticity of demand is -0.5. Using the elasticity, how many units should the auditor expect next year?
 
 - 1,760,000
   > This divides the income change by the elasticity (6% ÷ 0.5 = 12% fewer units). Income elasticity is the percentage change in quantity divided by the percentage change in income, so the quantity change is the income change times the elasticity.
@@ -230,13 +230,13 @@ Grizzly Inc. sells a budget line of frozen meals, which economists classify as a
 - 2,120,000
   > This is management's forecast, which assumes that sales rise with income. For an inferior good, rising income lowers sales.
 
-Income elasticity of demand equals the percentage change in quantity demanded divided by the percentage change in income. It is negative for inferior goods, which buyers replace with better products as their income rises. Here the quantity change is -0.5 × 6% = -3%, so expected sales are 2,000,000 × 0.97 = 1,940,000 units. The forecast's 6% growth is not plausible, and the auditor should challenge it. The \$4 price is not needed to forecast units.
+Income elasticity of demand equals the percentage change in quantity demanded divided by the percentage change in income. It is negative for inferior goods, which buyers replace with better products as their income rises. Here the quantity change is -0.5 × 6% = -3%, so expected sales are 2,000,000 × 0.97 = 1,940,000 units. The forecast's 6% growth is not plausible, and the auditor should challenge it.
 
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00202">
 
-Polar Inc. makes ink cartridges that fit only one brand of printer, made by another company. That company raises its printer prices by 10%. An industry study estimates the cross-price elasticity of demand for Polar's cartridges with respect to the printer price at -0.8, and the price elasticity of demand for the cartridges themselves at 1.2. What change in demand for Polar's cartridges should the auditor expect?
+Polar Inc. makes ink cartridges for one printer brand, whose maker raises printer prices by 10%. The cartridges' cross-price elasticity of demand with the printer is -0.8, and their own price elasticity is 1.2. What change in cartridge demand should the auditor expect?
 
 - [o] A decrease of about 8%, because the products are complements
   > The cross-price elasticity times the price change gives -0.8 × 10% = -8%. The negative sign shows that the products are complements: fewer printers sold means fewer cartridges needed.
@@ -267,7 +267,7 @@ Next the auditor looks at the entity itself. The blueprint groups the internal f
 
 <MultipleChoice id="MCQ-AUD-00203">
 
-Grizzly Inc.'s strategy for Year 2 is to grow sales by 40% by offering 120-day payment terms to new customers with limited credit histories. Grizzly's suppliers have not changed, and its inventory turns over every 30 days. Which risk of material misstatement does this strategy most directly raise?
+Grizzly Inc.'s strategy for Year 2 is to grow sales by 40% by offering 120-day payment terms to new customers with limited credit histories. Grizzly's suppliers have not changed, and its inventory turns over every 30 days. Which of the following risks of material misstatement does this strategy most directly raise?
 
 - Accounts payable overstated for new suppliers
   > Grizzly's suppliers have not changed. The strategy concerns customers and the payment terms Grizzly offers them.
@@ -366,13 +366,13 @@ svg h=880
 
 **Example:** Bear Co. plans to expand into three new countries in Year 2. Its business risks include unfamiliar regulations, currency swings, and the cost of a failed launch. The auditor concentrates on the ones that reach the statements: receivables and payables in foreign currencies that must be remeasured at current exchange rates, new tax filings and the related liabilities, and start-up costs that must be expensed rather than capitalized.
 
-<Logos of="peloton" />
+<RealExample logos="peloton" title="From slow sales to an inventory reserve" />
 
 Peloton, which sells exercise bikes, shows a business risk on its way into the statements. In the year ended June 30, 2022, its revenue fell 11%, but its inventory rose 18%, to about \$1.1 billion. The company added \$222 million to its inventory reserves for "excess inventory we do not expect to sell above cost" ([Form 10-K](https://www.sec.gov/Archives/edgar/data/1639825/000163982522000117/pton-20220630.htm)). The business risk is that people stop buying bikes. The risk of material misstatement is that the bikes in the warehouse are carried at more than they will bring, which is a matter of valuation. An auditor who follows the business sees it before opening the ledger.
 
 <MultipleChoice id="MCQ-AUD-00206">
 
-In discussing business risks with Kodiak Corp.'s management, the auditor learns of four matters. Which of them most likely creates a risk of material misstatement in Kodiak's December 31, Year 2, financial statements?
+In discussing business risks with Kodiak Corp.'s management, the auditor learns of four matters. Which of the following most likely creates a risk of material misstatement in Kodiak's December 31, Year 2, financial statements?
 
 - A competitor may open a store next to Kodiak's largest location in Year 4
   > A possible future event may matter to the business, but it does not affect any amount or disclosure in the Year 2 statements.
@@ -412,7 +412,7 @@ table If a $100,000 bill is | Left out | Recorded
 
 <MultipleChoice id="MCQ-AUD-00207">
 
-Panda Industries' bank loan requires it to keep a current ratio of at least 1.5 at each year-end, or the loan becomes due on demand. Panda's current ratio was 1.52 at the end of Year 1, and its sales fell during Year 2. Panda's plant managers also earn bonuses based on their safety records. Which risk of material misstatement do these performance measures most directly raise for Panda's Year 2 balance sheet?
+Panda Industries' loan becomes due on demand if its year-end current ratio is below 1.5. The ratio was 1.52 at the end of Year 1, and sales fell in Year 2. Which risk of material misstatement does this most directly raise for the Year 2 balance sheet?
 
 - Current assets reported as noncurrent
   > Moving current assets out of the current section would lower the current ratio. The covenant pressures management to raise the ratio, not lower it.
@@ -423,7 +423,7 @@ Panda Industries' bank loan requires it to keep a current ratio of at least 1.5 
 - [o] Current debt reported as long-term
   > Reporting debt that is due within a year as long-term shrinks current liabilities and raises the current ratio, which helps Panda stay above the covenant's 1.5 minimum.
 
-Performance measures, whether internal targets or external ones such as debt covenants, create pressure that may lead management to misstate the statements. With its ratio barely above the 1.5 minimum and sales falling, Panda has an incentive to raise its current ratio, and reporting current debt as long-term does that. The other choices would all lower the ratio. The safety bonuses do not bear on the balance sheet.
+Performance measures, whether internal targets or external ones such as debt covenants, create pressure that may lead management to misstate the statements. With its ratio barely above the 1.5 minimum and sales falling, Panda has an incentive to raise its current ratio, and reporting current debt as long-term does that. The other choices would all lower the ratio.
 
 </MultipleChoice>
 
@@ -515,7 +515,7 @@ Entity-level controls operate across the whole organization: the tone at the top
 
 ## Business Processes and Walkthroughs {/* #business-processes-and-walkthroughs */}
 
-The auditor learns how each significant class of transactions is **initiated**, **authorized**, **recorded**, **processed**, **corrected**, and **reported**, and documents that flow with **flowcharts**, **process diagrams**, or **narratives**. A **walkthrough** follows a single transaction, such as one Bear Co. sale, from the customer's purchase order to the general ledger and the financial statements, using the entity's own documents and systems, to confirm the understanding and to evaluate the design and implementation of the controls along the way. [Business Processes and Walkthroughs](../internal-control/business-processes-and-walkthroughs.md) covers identifying significant processes and data flows and performing and documenting a walkthrough, and [Controls in Business Processes](../internal-control/controls-in-business-processes.md) covers concluding whether transaction-level controls are effectively designed and placed in operation.
+The auditor learns how each significant class of transactions is **initiated**, **authorized**, **recorded**, **processed**, **corrected**, and **reported**, and documents that flow with **flowcharts**, **process diagrams**, or **narratives**. A **walkthrough** follows a single transaction, such as one Bear Co. sale, from the customer's purchase order to the general ledger and the financial statements, using the entity's own documents and systems, to confirm the understanding and to evaluate the design and implementation of the controls along the way. [Business Processes and Walkthroughs](../internal-control/business-processes-and-walkthroughs.md) covers identifying significant processes and data flows and performing and documenting a walkthrough, and [Risk and Control Matrices](../internal-control/risk-and-control-matrices.md) covers concluding whether transaction-level controls are effectively designed and placed in operation.
 
 <MultipleChoice id="MCQ-AUD-00211">
 
@@ -546,7 +546,7 @@ The auditor documents the key elements of the understanding, the sources used, t
 
 <MultipleChoice id="MCQ-AUD-00212">
 
-In gaining an understanding of Polar Inc., the auditor wants to learn which major transactions Polar's board of directors approved during the year, such as a planned acquisition and a new credit facility. Which source is most likely to provide that information?
+In gaining an understanding of Polar Inc., the auditor wants to learn which major transactions Polar's board of directors approved during the year, such as a planned acquisition and a new credit facility. Which of the following sources is most likely to provide that information?
 
 - [o] Minutes of the board's meetings during the year
   > Board minutes record the matters the board discussed and approved, including major transactions such as acquisitions and financing.
@@ -636,7 +636,7 @@ A firm maximizes profit by producing up to the point where marginal revenue equa
 
 <MultipleChoice id="MCQ-AUD-00215">
 
-Kodiak Corp. is an issuer. During Year 2, its board approved a personal loan from Kodiak to its chief financial officer to help him buy a house. Kodiak is not a bank or other lender, and the loan carries a market rate of interest. Which provision of the Sarbanes-Oxley Act of 2002 does the loan most directly violate?
+Kodiak Corp. is an issuer. During Year 2, its board approved a personal loan from Kodiak to its chief financial officer to help him buy a house. Kodiak is not a bank or other lender, and the loan carries a market rate of interest. Which of the following provisions of the Sarbanes-Oxley Act of 2002 does the loan most directly violate?
 
 - Section 302, on officers' certifications
   > Section 302 requires the CEO and CFO to certify each annual and quarterly report. It does not address loans.
@@ -653,7 +653,7 @@ Section 402 of the Sarbanes-Oxley Act generally prohibits issuers from making pe
 
 <MultipleChoice id="MCQ-AUD-00216">
 
-Grizzly Inc. tests goodwill for impairment by estimating the fair value of its reporting unit with a discounted cash flow model. Management used the same 8% discount rate as last year, although yields on the bonds of companies with similar risk rose by about 3 percentage points during the year. Grizzly's own debt carries a fixed interest rate of 6%. Which risk of material misstatement do these facts most directly raise?
+In testing goodwill for impairment, Grizzly Inc. discounted a reporting unit's cash flows at last year's 8% rate, although yields on bonds of similar risk had risen about 3 percentage points. Which risk of material misstatement does this most directly raise?
 
 - [o] Impairment understated, because the discount rate is too low
   > Rising bond yields raise the return investors require, so the discount rate should rise. A rate that is too low overstates the present value of the cash flows and the unit's fair value, which can hide or reduce an impairment.
@@ -670,7 +670,7 @@ Two parts of the understanding combine here. Bond yields are an economic indicat
 
 <MultipleChoice id="MCQ-AUD-00217">
 
-The auditor of Bear Co. needs to evaluate the design of the three-way match that Bear performs before paying vendor invoices and to determine whether the match has been implemented. Bear's written policy has required the match for many years. Which procedure would best accomplish both?
+The auditor of Bear Co. needs to evaluate the design of the three-way match that Bear performs before paying vendor invoices and to determine whether the match has been implemented. Bear's written policy has required the match for many years. Which of the following procedures would best accomplish both?
 
 - An inquiry of the accounts payable clerk who performs the match
   > Inquiry alone is not enough to evaluate design and determine implementation. The auditor must also observe, inspect, or follow a transaction through the process.
@@ -687,7 +687,7 @@ For each identified control, the auditor evaluates its design and determines whe
 
 <MultipleChoice id="MCQ-AUD-00218">
 
-Reading the minutes of Polar Inc.'s December, Year 2, board meeting, the auditor finds that the board approved a plan to close Polar's East plant in March, Year 3, and sell its equipment, carried at \$4,000,000, for scrap. Management had not mentioned the plan in the auditor's inquiries. Which risk of material misstatement does this most directly raise for Polar's Year 2 financial statements?
+Polar Inc.'s board minutes show approval in December, Year 2, of a plan to close a plant in March, Year 3, and sell its equipment, carried at \$4,000,000, for scrap. Which risk of material misstatement does this most directly raise for Year 2?
 
 - [o] Equipment overstated, because an impairment is unrecorded
   > Expecting to dispose of an asset well before the end of its useful life is an indicator that its carrying amount may not be recoverable. Equipment carried at \$4,000,000 and headed for scrap is likely impaired.

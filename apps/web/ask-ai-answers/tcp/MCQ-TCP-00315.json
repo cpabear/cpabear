@@ -1,6 +1,6 @@
 {
   "question": "MCQ-TCP-00315",
-  "hash": "86cc7c66e138",
+  "hash": "71c4eee27942",
   "answers": [
     {
       "id": "MCQ-TCP-00315.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-TCP-00315.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests negative basis in a subsidiary's stock, the **excess loss account**.\n\nIn plain English, when a subsidiary's losses are used on the group's return, the parent has already had the tax benefit of them. Its basis in the subsidiary's stock must fall by the same amount, or the parent could claim the losses a second time as a loss on the stock. If the losses are larger than the parent's investment, basis keeps falling past zero, and that negative amount waits to be recaptured.\n\nThe rules from the chapter:\n\n1. The parent's basis falls by the subsidiary's taxable loss, to the extent the group uses it.\n2. If the negative adjustments exceed the basis, the result is negative basis, an **excess loss account**.\n3. The excess loss account is taken into income if the parent sells the stock or the subsidiary leaves the group.\n\n| Bear Co.'s basis in Kodiak Realty | Amount |\n|---|---:|\n| Start of 2026 | $100,000 |\n| Losses the group used, 2026 and 2027 | (250,000) |\n| End of 2027: excess loss account | ($150,000) |\n\nOn the sale for $50,000, the gain is the amount realized less a negative basis: $50,000 + $150,000 = $200,000. Without the rule, the group would have deducted the losses once against the other members' income and again as a loss on the stock. See [Basis in Subsidiary Stock](/textbook/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#basis-in-subsidiary-stock).",
+      "text": "This question tests negative basis in a subsidiary's stock, the **excess loss account**.\n\nIn plain English, when a subsidiary's losses are used on the group's return, the parent has already had the tax benefit of them. Its basis in the subsidiary's stock must fall by the same amount, or the parent could claim the losses a second time as a loss on the stock. If the losses are larger than the parent's investment, basis keeps falling past zero, and that negative amount waits to be recaptured.\n\nThe rules:\n\n1. The parent's basis falls by the subsidiary's taxable loss, to the extent the group uses it.\n2. If the negative adjustments exceed the basis, the result is negative basis, an **excess loss account**.\n3. The excess loss account is taken into income if the parent sells the stock or the subsidiary leaves the group.\n\n| Bear Co.'s basis in Kodiak Realty | Amount |\n|---|---:|\n| Start of 2026 | $100,000 |\n| Losses the group used, 2026 and 2027 | (250,000) |\n| End of 2027: excess loss account | ($150,000) |\n\nOn the sale for $50,000, the gain is the amount realized less a negative basis: $50,000 + $150,000 = $200,000. Without the rule, the group would have deducted the losses once against the other members' income and again as a loss on the stock. See [Basis in Subsidiary Stock](/textbook/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#basis-in-subsidiary-stock).",
       "followups": [
         "What if part of the loss were still a CNOL?",
         "How do dividends create an excess loss account?",

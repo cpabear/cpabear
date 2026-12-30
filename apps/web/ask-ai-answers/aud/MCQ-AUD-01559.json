@@ -1,6 +1,6 @@
 {
   "question": "MCQ-AUD-01559",
-  "hash": "62102e966d86",
+  "hash": "fbe694b59193",
   "answers": [
     {
       "id": "MCQ-AUD-01559.mcq-explain-choices.v3",
@@ -21,7 +21,7 @@
       "followups": [
         "What counts as a deviation in a test of controls?",
         "Can a nonstatistical sample use attribute sampling?",
-        "Which chapter covers attribute sampling in detail?"
+        "How does variables sampling differ from attribute sampling?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"

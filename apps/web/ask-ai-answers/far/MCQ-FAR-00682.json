@@ -1,6 +1,6 @@
 {
   "question": "MCQ-FAR-00682",
-  "hash": "82374a6bc6bf",
+  "hash": "c30b79bc0597",
   "answers": [
     {
       "id": "MCQ-FAR-00682.mcq-explain-choices.v1",
@@ -31,7 +31,7 @@
       "preset": "mcq-steps",
       "text": "1. **List each dividend with its declaration date.** Common $0.50, declared December 10, Year 1. Common $0.75, declared January 20, Year 2. Preferred arrears, never declared.\n2. **Keep only those declared by December 31, Year 1.** The December 10 dividend qualifies; its record and payment dates in Year 2 do not matter.\n3. **Compute the liability.** 100,000 × $0.50 = $50,000.\n4. **Set aside the rest.** The January dividend, 100,000 × $0.75 = $75,000, is a nonrecognized subsequent event, disclosed if material. The $20,000 of arrears is disclosed, not accrued.\n\nOn the exam, find the declaration date of every dividend in the stem. It is the only date that decides whether a liability exists at year-end.",
       "followups": [
-        "What entry does Panda make on January 15, Year 2?",
+        "What entry does Panda make when it pays the December dividend?",
         "What if the second dividend had been declared on December 28?",
         "How should Panda disclose the January 20 dividend?"
       ],

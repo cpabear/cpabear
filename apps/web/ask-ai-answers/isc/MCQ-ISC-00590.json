@@ -1,6 +1,6 @@
 {
   "question": "MCQ-ISC-00590",
-  "hash": "b3c823c83f11",
+  "hash": "cacdd309e4dc",
   "answers": [
     {
       "id": "MCQ-ISC-00590.mcq-explain-choices.v3",
@@ -21,7 +21,7 @@
       "followups": [
         "Which CSF 2.0 function covers post-incident activity in Revision 3?",
         "Which phase includes preserving evidence?",
-        "What does the chapter's Illini Entertainment example show?"
+        "What should Illini's lessons-learned report cover?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"

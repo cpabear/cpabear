@@ -135,7 +135,7 @@ columns h=340 $
 - Year of the sale | 0
 ```
 
-<Logos of="enterprise-products" />
+<RealExample logos="enterprise-products" title="Losses that wait until the units are sold" />
 
 Enterprise Products, a pipeline partnership whose units trade on the New York Stock Exchange, tells its owners the same in a [2026 registration statement](https://www.sec.gov/Archives/edgar/data/0001061219/000119312526361233/d150739ds3.htm). Losses that they could not use "may be deducted in full" once they sell their entire investment to somebody unrelated in a taxable sale. Until then, the rule for a partnership that trades on an exchange is stricter: its passive losses can offset only later income from that same partnership, and not passive income from anywhere else.
 
@@ -174,7 +174,7 @@ cards h=220
 
 <MultipleChoice id="MCQ-REG-00722">
 
-Pat is a limited partner in Kodiak Partners LP and does not work in its business. Pat's 2026 Schedule K-1 shows a \$15,000 share of ordinary business loss, a \$4,000 share of interest income, and a \$3,000 share of qualified dividends. Pat also has \$5,000 of net income from a rental house, which is passive income, and \$110,000 of wages. Pat has enough basis and amount at risk in Kodiak. What amount of Pat's share of the Kodiak loss is suspended under the passive activity rules for 2026?
+Pat, a limited partner in Kodiak Partners LP, does not work in its business. Pat's 2026 Schedule K-1 shows a \$15,000 ordinary business loss, \$4,000 of interest income, and \$3,000 of qualified dividends. Pat also has \$5,000 of passive net income from a rental house, \$110,000 of wages, and enough basis and amount at risk in Kodiak. What amount of the Kodiak loss is suspended under the passive activity rules for 2026?
 
 - \$0
   > This deducts the whole loss against Pat's wages. Pat does not materially participate in Kodiak, so the loss is passive and offsets only passive income.
@@ -211,7 +211,7 @@ small It shrinks as modified AGI goes over $100,000
 
 <MultipleChoice id="MCQ-REG-00723">
 
-Sun Bear Partners LP owns and rents out an apartment building. Dana, a limited partner with a 25% interest, reviews the applications of prospective tenants each month, and her share of Sun Bear's 2026 rental loss is \$9,000. Her modified AGI is \$85,000, all from wages, she has no passive income, and she has enough basis and amount at risk. Which of the following describes Dana's \$9,000 share of the loss for 2026?
+Dana, a 25% limited partner in Sun Bear Partners LP, which rents out an apartment building, reviews tenant applications each month. Her share of its 2026 rental loss is \$9,000. Her modified AGI of \$85,000 is all wages, and she has enough basis and amount at risk. Which of the following describes her share of the loss?
 
 - It is deductible against her wages under the \$25,000 rental allowance.
   > The allowance requires active participation, and the Code treats no interest as a limited partner as one in which the partner actively participates, so Dana cannot use it, whatever her income.
@@ -280,7 +280,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-REG-00725">
 
-Jordan contributes land with an adjusted basis of \$30,000 and a fair market value of \$70,000 to Sun Bear Partners LP for a 20% interest as a limited partner. The land is not subject to any debt. Sun Bear owes \$100,000 on a nonrecourse mortgage on its building and \$50,000 on a recourse bank loan for which only its general partner is liable, and it shares nonrecourse liabilities in proportion to profit shares. What is Jordan's outside basis immediately after the contribution?
+Jordan contributes unencumbered land with an adjusted basis of \$30,000 and a fair market value of \$70,000 to Sun Bear Partners LP for a 20% interest as a limited partner. Sun Bear owes \$100,000 on a nonrecourse mortgage, which its partners share in proportion to profit shares, and \$50,000 on a recourse loan for which only its general partner is liable. What is Jordan's outside basis immediately after the contribution?
 
 - \$30,000
   > This leaves out partnership liabilities. Every partner's outside basis includes a share of them, and a limited partner shares the nonrecourse mortgage.
@@ -297,7 +297,7 @@ The contribution is tax free, and Jordan's basis starts with the land's \$30,000
 
 <MultipleChoice id="MCQ-REG-00726">
 
-Lee was the general partner of Sun Bear Partners LP from 2016 through 2023 and worked full time in its business, which is not a personal service activity. On January 1, 2024, Lee became a limited partner instead, and since then he has worked about 120 hours a year in the business, less than another individual. Which of the following describes Lee's 2026 share of Sun Bear's ordinary loss?
+Lee, the general partner of Sun Bear Partners LP from 2016 through 2023, worked full time in its business, which is not a personal service activity. Since 2024, he has been a limited partner, working about 120 hours a year, less than another individual. Which of the following describes his share of its 2026 ordinary loss?
 
 - It is passive, because a limited partner's losses are always passive.
   > A limited partner can show material participation under three tests, one of which is material participation in any 5 of the 10 preceding years. Lee meets that one.
@@ -314,7 +314,7 @@ A limited partner materially participates only by working more than 500 hours in
 
 <MultipleChoice id="MCQ-REG-00727">
 
-Pat is a limited partner in Kodiak Partners LP and does no work for it. Pat's 2026 Schedule K-1 from Kodiak shows a \$25,000 share of ordinary business income and a \$7,000 share of interest income. Pat is also a limited partner in Sun Bear Partners LP, does no work for it, and is allocated a \$40,000 ordinary loss from it. Pat has no other passive activities, \$95,000 of wages, and enough basis and amount at risk in both partnerships. What are Pat's 2026 self-employment income from Kodiak and the amount of the Sun Bear loss Pat may deduct, respectively?
+Pat is a limited partner in Kodiak Partners LP and Sun Bear Partners LP and does no work for either. Pat's 2026 Schedules K-1 show \$25,000 of ordinary business income and \$7,000 of interest income from Kodiak and a \$40,000 ordinary loss from Sun Bear. Pat has \$95,000 of wages, no other passive activities, and enough basis and amount at risk. What are Pat's 2026 self-employment income from Kodiak and deductible Sun Bear loss, respectively?
 
 - [o] \$0; \$25,000
   > A limited partner's distributive share is not self-employment income, and Pat's \$25,000 share of Kodiak's income is passive income that absorbs \$25,000 of the passive Sun Bear loss.

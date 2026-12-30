@@ -1,6 +1,6 @@
 {
   "question": "MCQ-BAR-00169",
-  "hash": "656b8f7c02a5",
+  "hash": "321d431bdbf0",
   "answers": [
     {
       "id": "MCQ-BAR-00169.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-BAR-00169.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests the idea that a favorable variance is not always good news.\n\nA variance is labeled favorable whenever actual cost is below standard or budget. That label is arithmetic, not a verdict. A cost can fall because the business found a real saving, or because a manager postponed a cost, cut quality, or traded this month's number for a larger cost later. The chapter lists the common warning signs:\n\n- A favorable materials price variance from lower-grade material, or from buying far ahead of need.\n- A favorable fixed overhead spending variance from deferring maintenance or cutting training.\n- A favorable production volume variance from making more than customers want.\n- A favorable labor efficiency variance from rushing work, followed by returns and warranty claims.\n- A favorable sales price variance paired with a larger unfavorable sales volume variance.\n\nGrizzly's report holds three real savings and one deferral. The supplier's price cut on the same grade, the faster fixture with defects unchanged, and the lower power rate each pay less for the same thing or use less of it with quality intact. Postponed maintenance only moves the cost to a later month, usually a larger one. That is why the fixed overhead spending variance from postponing maintenance is the one most likely to signal a problem.",
+      "text": "This question tests the idea that a favorable variance is not always good news.\n\nA variance is labeled favorable whenever actual cost is below standard or budget. That label is arithmetic, not a verdict. A cost can fall because the business found a real saving, or because a manager postponed a cost, cut quality, or traded this month's number for a larger cost later. These are the common warning signs:\n\n- A favorable materials price variance from lower-grade material, or from buying far ahead of need.\n- A favorable fixed overhead spending variance from deferring maintenance or cutting training.\n- A favorable production volume variance from making more than customers want.\n- A favorable labor efficiency variance from rushing work, followed by returns and warranty claims.\n- A favorable sales price variance paired with a larger unfavorable sales volume variance.\n\nGrizzly's report holds three real savings and one deferral. The supplier's price cut on the same grade, the faster fixture with defects unchanged, and the lower power rate each pay less for the same thing or use less of it with quality intact. Postponed maintenance only moves the cost to a later month, usually a larger one. That is why the fixed overhead spending variance from postponing maintenance is the one most likely to signal a problem.",
       "followups": [
         "How does deferred maintenance show up in later variances?",
         "Why can overproduction create a favorable variance?",

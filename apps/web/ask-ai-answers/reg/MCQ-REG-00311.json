@@ -1,6 +1,6 @@
 {
   "question": "MCQ-REG-00311",
-  "hash": "a77e0301d17c",
+  "hash": "574c029cdcbc",
   "answers": [
     {
       "id": "MCQ-REG-00311.mcq-explain-choices.v1",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-REG-00311.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question links two rules from the chapter: the §1202 exclusion for qualified small business stock, and the netting order among the long-term rate groups.\n\n**The exclusion comes first.** For stock acquired after July 4, 2025, an individual excludes 50% of the gain after 3 years, 75% after 4 years, and 100% after 5 years. The taxable part of a partial exclusion falls in the 28% group. The exclusion is a percentage of the stock's own gain, so compute it before any netting.\n\n**Then the groups are netted.** A net loss in the 0/15/20% group offsets the 28% group first, then the 25% group. The loss absorbs the most heavily taxed gain first.\n\nFor Omar:\n\n- Gain on the stock: $250,000 - $50,000 = $200,000.\n- Holding period: September 2025 to November 2028, about 3 years and 2 months, so the 50% tier.\n- Excluded: 50% × $200,000 = $100,000. Taxable in the 28% group: $100,000.\n- Loss on the public company's shares, held 2 years: $30,000 in the 0/15/20% group.\n- Netting: $100,000 - $30,000 = $70,000 left in the 28% group.\n\nSo $70,000 of Omar's gain is taxed at up to 28%, and nothing remains in the 0/15/20% group.",
+      "text": "This question links two rules: the §1202 exclusion for qualified small business stock, and the netting order among the long-term rate groups.\n\n**The exclusion comes first.** For stock acquired after July 4, 2025, an individual excludes 50% of the gain after 3 years, 75% after 4 years, and 100% after 5 years. The taxable part of a partial exclusion falls in the 28% group. The exclusion is a percentage of the stock's own gain, so compute it before any netting.\n\n**Then the groups are netted.** A net loss in the 0/15/20% group offsets the 28% group first, then the 25% group. The loss absorbs the most heavily taxed gain first.\n\nFor Omar:\n\n- Gain on the stock: $250,000 - $50,000 = $200,000.\n- Holding period: September 2025 to November 2028, about 3 years and 2 months, so the 50% tier.\n- Excluded: 50% × $200,000 = $100,000. Taxable in the 28% group: $100,000.\n- Loss on the public company's shares, held 2 years: $30,000 in the 0/15/20% group.\n- Netting: $100,000 - $30,000 = $70,000 left in the 28% group.\n\nSo $70,000 of Omar's gain is taxed at up to 28%, and nothing remains in the 0/15/20% group.",
       "followups": [
         "Why does the 0/15/20% loss hit the 28% group first?",
         "What if Omar had bought the stock before July 5, 2025?",

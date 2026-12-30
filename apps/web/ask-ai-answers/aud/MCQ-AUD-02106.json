@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02106",
+  "hash": "fba22d473a4e",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02106.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Approving the internal audit plan impairs independence. The plan decides what Cub looks at and what it leaves alone, and that decision belongs to management.\n\n**Approving the plan that sets which areas are audited.** This is the answer. Whoever approves the plan controls the function, even if Cub's own staff does all of the testing. The firm would be running a part of its client's internal control, which it then has to evaluate in the audit.\n\n**Testing the controls over cash that the director selects.** The firm supplies the hands here, and the director supplies the judgment about where to look. That is assistance, and it is what the Code has in mind when it allows internal audit help.\n\n**Suggesting a stronger control over refunds to customers.** A suggestion leaves the choice with Cub. It would be different if the firm decided that the new control must be put in place.\n\n**Reporting the test results to the director for evaluation.** The firm says what it found, such as the number of refunds without approval. The director decides how serious that is and what to do. If the firm reported to Cub's board on management's behalf, it would be speaking as management.\n\nIn three of the choices, someone at Cub decides and the firm carries out or advises. In the first, the firm decides. Having a competent director makes the three acceptable. It does not let the director hand over the decisions.",
+      "followups": [
+        "May the firm perform Cub's monthly control checks?",
+        "What if Cub had no internal audit director?",
+        "Who evaluates the findings from the firm's tests?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02106.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between assisting internal audit and managing it. The AICPA Code allows an auditor to assist a nonissuer's internal audit function, but the function has to remain the client's.\n\nIt does when the client's management:\n\n- names a **competent person** to be in charge, preferably from senior management\n- sets the **scope, risk, and frequency** of the work\n- **evaluates** the findings and decides what to do about them\n\nIt does not when the firm approves the plan, decides which recommendations to carry out, reports to the board on management's behalf, or performs the ongoing monitoring that is part of internal control.\n\nThe reason lies in what internal audit is. It is one of the ways in which a company watches over its own controls. When the external auditor assesses control risk, the internal audit function is among the things assessed. A firm that managed it would be grading itself, and would also have taken a seat on management's side of the table.\n\nAt Cub, the director is competent and in charge, so the firm can carry out tests, report results, and make suggestions. The approval of the plan is the one step that moves control from the director to the firm.\n\nSee [Internal Audit, Finance, and Investment Advice](/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#internal-audit-finance-and-investment-advice).",
+      "followups": [
+        "How do the SEC's rules treat this work?",
+        "What makes someone competent to oversee internal audit?",
+        "Is testing controls for the audit a nonattest service?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02106.mcq-explain-choices": 1,
+    "MCQ-AUD-02106.mcq-concept": 1
+  }
+}

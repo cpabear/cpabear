@@ -1,6 +1,6 @@
 {
   "question": "MCQ-ISC-00255",
-  "hash": "ac79e737ada4",
+  "hash": "7729407c4d88",
   "answers": [
     {
       "id": "MCQ-ISC-00255.mcq-explain-choices.v1",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-ISC-00255.mcq-concept.v1",
       "preset": "mcq-concept",
-      "text": "This question tests when the `NOT IN` NULL trap applies, and when it does not.\n\n`NOT IN` keeps a row when its value differs from every value the subquery returns. If the list holds even one NULL, no value can be known to differ from it, the test is never true, and the result is empty. So the question to ask is narrow: can the column the subquery returns hold a NULL?\n\n| Subquery returns | Can it hold a NULL? | `NOT IN` result |\n|---|---|---|\n| AuthorizedUsers.UserID (the chapter's example) | Yes, one row was saved without one | No rows |\n| Customers.CustomerID (this question) | No, it is the primary key | Works as intended |\n\nHere the subquery returns 101, 102, 103, 104, and 105. The Customers table does hold a NULL, Sun Bear Sporting's credit limit, but that column is not in the list, so it does not matter. Invoice 5007's customer, 199, is not on the list, and every other invoice's customer is, so the query returns one row: invoice 5007. That is the orphan invoice the left join test finds too. See [Subqueries](/textbook/isc/data-management/sql-joins-and-query-review#subqueries).",
+      "text": "This question tests when the `NOT IN` NULL trap applies, and when it does not.\n\n`NOT IN` keeps a row when its value differs from every value the subquery returns. If the list holds even one NULL, no value can be known to differ from it, the test is never true, and the result is empty. So the question to ask is narrow: can the column the subquery returns hold a NULL?\n\n| Subquery returns | Can it hold a NULL? | `NOT IN` result |\n|---|---|---|\n| An optional column with a value missing | Yes | No rows |\n| Customers.CustomerID (this question) | No, it is the primary key | Works as intended |\n\nHere the subquery returns 101, 102, 103, 104, and 105. The Customers table does hold a NULL, Sun Bear Sporting's credit limit, but that column is not in the list, so it does not matter. Invoice 5007's customer, 199, is not on the list, and every other invoice's customer is, so the query returns one row: invoice 5007. A left join with an `IS NULL` test would find the same orphan. See [Subqueries](/textbook/isc/data-management/sql-joins-and-query-review#subqueries).",
       "followups": [
         "Why can a primary key never be NULL?",
         "What would IN return with this same subquery?",

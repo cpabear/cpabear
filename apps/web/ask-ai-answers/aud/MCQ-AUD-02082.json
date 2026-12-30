@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-02082",
+  "hash": "474abf8598c4",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02082.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The group auditor should evaluate $510,000: the subsidiary's $240,000 and the $270,000 of profit that the group has not earned yet. Both raise profit, so they add up.\n\n**$240,000.** This is the component auditor's finding alone. It is a real misstatement, but the group auditor's total includes what it found itself. The consolidation is part of its own work.\n\n**$270,000.** This is the consolidation alone, $900,000 × 30%. It leaves out the overstated inventory at the subsidiary. An overstated ending inventory lowers cost of goods sold, which raises profit.\n\n**$510,000.** This is the answer. $240,000 + $270,000 = $510,000.\n\n**$1,140,000.** This is $240,000 + $900,000. It treats all of the goods as if they should not be there. Kodiak does hold them, and they belong in the group's inventory at what they cost the group, $630,000. Only the profit has to go.\n\nThe two errors come from different places. One is in a subsidiary's books, where a component auditor could find it. The other is in no company's books. Kodiak recorded what it paid, and the selling subsidiary recorded what it charged. It exists only when the two are put together, so only a test of the consolidation brings it out. The total is then compared with materiality for the group.",
+      "followups": [
+        "Which entry would correct the profit on the goods?",
+        "What if the subsidiary had understated its inventory instead?",
+        "Does the 30% apply to cost or to selling price?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02082.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two steps of a group audit: testing the consolidation, and evaluating all of the misstatements together.\n\n**Testing the consolidation.** To the group, goods that one member sold to another have only changed places. Until someone outside buys them, the seller's profit is not earned, and it has to be eliminated from inventory and from profit. The goods here were priced with a 30% gross profit, so $270,000 of the $900,000 is profit that the group may not count.\n\n**Evaluating misstatements.** At the end of the audit, the group auditor collects the uncorrected misstatements from three sources: component auditors, its own team, and the consolidation. It looks at each one, and at the total, against materiality for the **group**. The limits that were set for single components play no part in that.\n\nDirection matters when misstatements are added. Overstated ending inventory makes cost of goods sold too low and profit too high. Unearned profit makes inventory and profit too high. Both go the same way, so the effect on profit is $240,000 + $270,000 = $510,000. If the subsidiary's error had gone the other way, the two would have partly offset in the total, and the auditor would still look at each one by itself.\n\nThe next step is management's. The auditor asks it to correct both, one in the subsidiary's books and one in the consolidation. See [Testing the Consolidation](/textbook/aud/audit-evidence-and-procedures/group-audits#testing-the-consolidation).",
+      "followups": [
+        "When does this unearned profit become real profit?",
+        "Must the auditor ask for correction of immaterial errors?",
+        "How do the two errors affect income taxes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02082.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Take the component auditor's finding.** The subsidiary's inventory is overstated by $240,000. Ending inventory that is too high makes cost of goods sold too low, so profit is overstated by $240,000.\n2. **Find the profit within the group.** Kodiak still holds $900,000 of goods from another subsidiary. The gross profit in the price is 30%: $900,000 × 30% = $270,000. The group has not earned it.\n3. **Check the direction.** Both errors overstate profit, so they add up.\n4. **Add them.** $240,000 + $270,000 = **$510,000**.\n5. **Evaluate the total.** The group auditor compares $510,000 with materiality for the group and asks management to correct both.\n\nThe slip to avoid is taking the $900,000 itself. The goods exist and belong to the group. Only the 30% that a sister company added has to come out, which leaves them at their cost to the group, $630,000.",
+      "followups": [
+        "What if half of the goods had been resold?",
+        "Would a markup on cost change the second step?",
+        "Which statements are affected besides the income statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02082.mcq-explain-choices": 1,
+    "MCQ-AUD-02082.mcq-concept": 1,
+    "MCQ-AUD-02082.mcq-steps": 1
+  }
+}

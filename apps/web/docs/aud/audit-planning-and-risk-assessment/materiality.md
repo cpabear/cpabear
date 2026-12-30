@@ -22,7 +22,7 @@ A few features of the concept matter for the exam:
 
 <MultipleChoice id="MCQ-AUD-00219">
 
-Polar Inc., a nonissuer, has outside shareholders and a bank loan. The loan officer at Polar's bank reads every line of Polar's statements and has told the auditor that she would reconsider the loan if any single expense changed by more than \$5,000. The auditor has set overall materiality at \$150,000, based on 5% of pretax income. From whose viewpoint should the auditor judge materiality?
+The loan officer at Polar Inc.'s bank tells the auditor that she would reconsider Polar's loan if any expense changed by more than \$5,000. The auditor has set overall materiality at \$150,000. From whose viewpoint should the auditor judge materiality?
 
 - Polar's management, because it prepares and is responsible for the statements
   > Management is responsible for the statements, but materiality is judged by the effect of a misstatement on the decisions of the people who use them.
@@ -59,13 +59,13 @@ bridge h=380 $
 - (total) green Corrected loss | -20000
 ```
 
-<Logos of="rollins" />
+<RealExample logos="rollins" title="Earnings that came up one penny short" />
 
 One penny a share can be enough. The [SEC found](https://www.sec.gov/litigation/admin/2022/33-11052.pdf) in 2022 that Rollins, which owns the pest control company Orkin, was heading for earnings of \$0.14 a share in the first quarter of 2016, when analysts expected \$0.15. On the last day of closing its books, it cut its reserve for termite claims by \$1.3 million, and two other reserves too, without adequate support, and it reported \$0.15. By size, \$1.3 million was about 2.5% of the quarter's income before taxes (we worked it out from the [Form 10-Q](https://www.sec.gov/Archives/edgar/data/0000084839/000155278116001596/e00254_rol-10q.htm)). Rollins paid \$8 million to settle, without admitting or denying the findings.
 
 <MultipleChoice id="MCQ-AUD-00220">
 
-Cub Entertainment's loan agreement requires it to maintain a current ratio of at least 1.50. Its draft balance sheet reports current assets of \$3,000,000 and current liabilities of \$2,000,000. The auditor set overall materiality at \$120,000 and has found four uncorrected misstatements, which it evaluates one at a time. Which misstatement is most likely material?
+Cub Entertainment's loan agreement requires it to maintain a current ratio of at least 1.50. Its draft balance sheet reports current assets of \$3,000,000 and current liabilities of \$2,000,000. The auditor set overall materiality at \$120,000 and has found four uncorrected misstatements, which it evaluates one at a time. Which of the following misstatements is most likely material?
 
 - A \$12,000 overstatement of equipment
   > Equipment is a noncurrent asset, so correcting this leaves the current ratio at 1.50, and \$12,000 is far below materiality.
@@ -98,7 +98,7 @@ The auditor chooses the benchmark and percentage with the **primary users** in m
 
 **Example:** Polar Foundation, a not-for-profit with total expenses of \$10 million, uses total expenses as its benchmark. Applying 1% gives overall materiality of \$100,000.
 
-<Logos of="tesco" />
+<RealExample logos="tesco" title="Materiality at a British supermarket chain" />
 
 Auditors' reports in the United States usually do not say what materiality was, but those on Britain's listed companies do. For the year ended February 28, 2026, the auditor of Tesco, a British supermarket chain, set it at £125 million. The benchmark was Tesco's adjusted profit before tax of £2,638 million, which leaves out unusual items, and the percentage was 4.74% ([annual report for 2026](https://reports.ticker.app/2138002P5RNKC5W2JZ46/2026-05-14/2138002P5RNKC5W2JZ46-2026-02-28-T01_html.md)). That audit followed International Standards on Auditing (UK), not the AICPA's or the PCAOB's, but the arithmetic is the same.
 
@@ -203,7 +203,7 @@ eq $3,600,000 | × 5% | = $180,000
 
 <MultipleChoice id="MCQ-AUD-00223">
 
-Planning the audit of Polar Inc., a nonissuer, in October, the auditor has Polar's pretax income of \$3,000,000 for the nine months ended September 30. That amount includes a one-time \$600,000 gain on the sale of a building in March. Polar's business is not seasonal, and its revenue for the nine months was \$45,000,000. The auditor decides to set overall materiality at 5% of annualized pretax income, excluding the one-time gain. What amount should the auditor use?
+Polar Inc., whose business is not seasonal, has pretax income of \$3,000,000 for the nine months ended September 30, including a one-time gain of \$600,000. The auditor sets overall materiality at 5% of annualized pretax income, excluding the gain. What amount should the auditor use?
 
 - \$120,000
   > This removes the gain but does not annualize: 5% × \$2,400,000 covers only nine months.
@@ -214,13 +214,13 @@ Planning the audit of Polar Inc., a nonissuer, in October, the auditor has Polar
 - \$200,000
   > This annualizes the reported \$3,000,000 with the gain included (\$4,000,000). A one-time gain does not recur in the remaining months, and the auditor has decided to exclude it.
 
-Materiality is set from the relevant financial data available at planning, adjusted so that it reflects a full year and what users focus on. Removing the one-time gain leaves \$3,000,000 - \$600,000 = \$2,400,000 for nine months. Annualizing gives \$2,400,000 ÷ 9 × 12 = \$3,200,000, and 5% of that is \$160,000. Revenue is not the benchmark the auditor chose, so it is not used.
+Materiality is set from the relevant financial data available at planning, adjusted so that it reflects a full year and what users focus on. Removing the one-time gain leaves \$3,000,000 - \$600,000 = \$2,400,000 for nine months. Annualizing gives \$2,400,000 ÷ 9 × 12 = \$3,200,000, and 5% of that is \$160,000.
 
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00224">
 
-Honeycomb & Hollow LLP is planning four audits. For which client would it most likely base overall materiality on a normalized amount rather than on the current year's results?
+Honeycomb & Hollow LLP is planning four audits. For which of the following clients would it most likely base overall materiality on a normalized amount rather than on the current year's results?
 
 - [o] A one-time lawsuit settlement has sharply cut this year's pretax income
   > When an unusual event makes the current year's earnings exceptionally low or high, a normalized figure, such as pretax income before the settlement or an average of recent years, may better reflect what users focus on.
@@ -273,13 +273,13 @@ stack max=500000 Overall materiality: $500,000
 
 Performance materiality is used to **plan and perform** procedures. Overall materiality is used at the end to **evaluate** whether the uncorrected misstatements, taken together, are material.
 
-<Logos of="marks-and-spencer" />
+<RealExample logos="marks-and-spencer" title="Lower profit, and more work done by hand" />
 
 The two amounts can move for different reasons. Marks & Spencer, the British retailer whose systems went offline in April 2025 (see [Planning the Audit](./planning-the-audit.md)), shows both. For the year ended March 28, 2026, its auditor set materiality at £33.5 million, down from £37.0 million the year before, because profit was lower. It also lowered performance materiality from 65% to 55% of that, because more of the work was done by hand and errors were more likely ([annual report for 2026](https://corporate.marksandspencer.com/sites/marksandspencer/files/marksandspencer/annual-report/m-and-s-annual-report-and-financial-statements-2026.pdf)). These were British audits, and their standards use the term performance materiality too.
 
 <MultipleChoice id="MCQ-AUD-00225">
 
-Honeycomb & Hollow LLP sets overall materiality for each of four nonissuer clients and then sets performance materiality somewhere between 50% and 75% of that amount. For which client would Honeycomb most likely set performance materiality at the low end of that range?
+Honeycomb & Hollow LLP sets overall materiality for each of four nonissuer clients and then sets performance materiality somewhere between 50% and 75% of that amount. For which of the following clients would Honeycomb most likely set performance materiality at the low end of that range?
 
 - Bear Co., whose prior audits found few misstatements and whose controls are effective
   > Few misstatements in the past and effective controls mean little undetected misstatement is expected, which supports performance materiality at the high end of the range.
@@ -340,7 +340,7 @@ The same yardstick runs through the control work. The auditor identifies signifi
 
 <MultipleChoice id="MCQ-AUD-00227">
 
-Honeycomb & Hollow LLP performs an integrated audit of Polar Inc., an issuer. It sets materiality for the annual financial statements at 5% of annual pretax income, or \$1,200,000, and tolerable misstatement for receivables at \$800,000. Polar's pretax income averages \$6,000,000 a quarter, and Honeycomb also reviews its quarterly financial information. What amount should Honeycomb use as materiality in planning the audit of internal control over financial reporting?
+In an integrated audit of Polar Inc., an issuer, Honeycomb & Hollow LLP sets annual materiality at \$1,200,000, or 5% of pretax income, and tolerable misstatement for receivables at \$800,000. Pretax income averages \$6,000,000 a quarter. What materiality should Honeycomb use in planning the audit of internal control over financial reporting?
 
 - \$0
   > Materiality still applies in the audit of internal control: the auditor uses it to identify significant accounts and to judge whether a deficiency is a material weakness.
@@ -391,7 +391,7 @@ If a question asks when the auditor should revise materiality, the answer is whe
 
 <MultipleChoice id="MCQ-AUD-00228">
 
-Honeycomb & Hollow LLP planned its audit of Grizzly Inc. using overall materiality of 5% of estimated pretax income of \$6,000,000 and performance materiality of 60% of overall materiality. Grizzly's revenue is \$75,000,000. Near the end of fieldwork, a large inventory write-down reduces actual pretax income to \$4,000,000. The auditor concludes that materiality should be based on actual pretax income, using the same percentages. What amount should the auditor now use as performance materiality?
+An auditor set overall materiality for Grizzly Inc. at 5% of estimated pretax income of \$6,000,000 and performance materiality at 60% of overall materiality. Actual pretax income is \$4,000,000, and the auditor revises both amounts using the same percentages. What amount should performance materiality now be?
 
 - [o] \$120,000
   > Revised overall materiality is 5% × \$4,000,000 = \$200,000, and performance materiality is 60% of that.
@@ -402,7 +402,7 @@ Honeycomb & Hollow LLP planned its audit of Grizzly Inc. using overall materiali
 - \$300,000
   > This is the original overall materiality (5% of \$6,000,000), neither revised for actual results nor reduced to performance materiality.
 
-The auditor revises materiality when information comes to light that would have led to a different amount at the start, such as actual results well below the planning estimate. Revised overall materiality is 5% × \$4,000,000 = \$200,000, and performance materiality is 60% × \$200,000 = \$120,000. The lower amounts call for more extensive procedures. Revenue is not the benchmark the auditor chose, so it is not used.
+The auditor revises materiality when information comes to light that would have led to a different amount at the start, such as actual results well below the planning estimate. Revised overall materiality is 5% × \$4,000,000 = \$200,000, and performance materiality is 60% × \$200,000 = \$120,000. The lower amounts call for more extensive procedures.
 
 </MultipleChoice>
 
@@ -438,7 +438,7 @@ The factors matter as much as the numbers. A reviewer should be able to see the 
 
 <MultipleChoice id="MCQ-AUD-00230">
 
-Honeycomb & Hollow LLP is auditing Grizzly Inc., a nonissuer. It set overall materiality at 5% of estimated pretax income and performance materiality at 60% of that amount, because last year's audit found several misstatements. During fieldwork, actual results came in well below the estimate, and Honeycomb lowered both amounts. Which of the following must Honeycomb include in its audit documentation?
+An auditor set overall materiality for Grizzly Inc., a nonissuer, at 5% of estimated pretax income and performance materiality at 60% of that amount, then lowered both when actual results came in below the estimate. Which of the following must the auditor include in the audit documentation?
 
 - [o] The factors it considered in setting performance materiality
   > AU-C 320 requires the auditor to document each materiality amount and the factors considered in determining it, and performance materiality is one of those amounts.
@@ -449,7 +449,7 @@ Honeycomb & Hollow LLP is auditing Grizzly Inc., a nonissuer. It set overall mat
 - The revised materiality only, replacing the amounts set in planning
   > The documentation covers any revision as the audit progressed, so the file keeps the planning amounts alongside the revised ones and the reason for the change.
 
-Because materiality is a matter of judgment, AU-C 320 requires the auditor to document the amounts and the factors considered in determining them: materiality for the financial statements as a whole, materiality for particular items if any, performance materiality, and any revision of these as the audit progressed. For Grizzly, the file shows the 5% benchmark, the 60% performance materiality and the prior-year misstatements that justified it, and both the planning and the revised amounts. Management does not approve materiality, and separate levels are set only for particular items that need them.
+Because materiality is a matter of judgment, AU-C 320 requires the auditor to document the amounts and the factors considered in determining them: materiality for the financial statements as a whole, materiality for particular items if any, performance materiality, and any revision of these as the audit progressed. For Grizzly, the file shows the 5% benchmark, the 60% performance materiality and the reasons for it, and both the planning and the revised amounts. Management does not approve materiality, and separate levels are set only for particular items that need them.
 
 </MultipleChoice>
 
@@ -498,7 +498,7 @@ The auditor chooses the benchmark with the primary users in mind. Pretax income 
 
 <MultipleChoice id="MCQ-AUD-00232">
 
-The auditor of Sloth Security, a nonissuer, sets overall materiality at \$600,000 and performance materiality at 70% of that amount. Sloth's shareholders pay close attention to dealings with its officers, so the auditor also sets a materiality level of \$50,000 for related party transactions and their disclosure, with performance materiality for that level at the same 70%. What amount should the auditor use as performance materiality in designing its procedures on related party transactions?
+The auditor of Sloth Security sets overall materiality at \$600,000 and a materiality level of \$50,000 for related party transactions, with performance materiality at 70% of each. What amount should the auditor use as performance materiality in designing procedures on related party transactions?
 
 - \$15,000
   > This is the cushion between the related party materiality level and its performance materiality (\$50,000 - \$35,000), not the performance materiality itself.
@@ -532,7 +532,7 @@ The PCAOB's terminology differs from the AICPA's. AS 2105 does not use "performa
 
 <MultipleChoice id="MCQ-AUD-00234">
 
-The auditor of Kodiak Corp., a nonissuer, set overall materiality at \$400,000, performance materiality at \$280,000, and the threshold for clearly trivial misstatements at \$15,000. During fieldwork, it finds that Kodiak's controller deliberately understated an accrued liability by \$6,000 so that Kodiak's income would just reach the level that triggers his bonus. Should the auditor accumulate this misstatement for evaluation?
+The auditor of Kodiak Corp. set performance materiality at \$280,000 and the clearly trivial threshold at \$15,000. The controller deliberately understated a liability by \$6,000 so that income would reach the level that triggers his bonus. Should the auditor accumulate this misstatement for evaluation?
 
 - No, because \$6,000 is below the \$15,000 clearly trivial threshold
   > The threshold measures size, but a clearly trivial misstatement must also be inconsequential by its nature. A deliberate misstatement that triggers a bonus is not.

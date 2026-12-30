@@ -1,6 +1,6 @@
 {
   "question": "MCQ-BAR-00504",
-  "hash": "207845e5c5f5",
+  "hash": "bf419758fd60",
   "answers": [
     {
       "id": "MCQ-BAR-00504.mcq-explain-choices.v3",
@@ -29,7 +29,7 @@
     {
       "id": "MCQ-BAR-00504.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Check the contract at inception.** Collection was probable, so the contract met Step 1, and Grizzly recognizes $20,000 a month as it cleans.\n2. **Find the significant change.** On October 1, Polar lost its largest customer and its ability to pay deteriorated sharply. Collection for the remaining services is no longer probable.\n3. **Keep revenue before the change.** January through September: 9 × $20,000 = $180,000. None of it is reversed.\n4. **Stop revenue after the change.** October through December: no revenue, since collection is not probable and Polar paid nothing more.\n5. **Handle the receivable separately.** Owed for July through September: 3 × $20,000 = $60,000. Expected to collect $15,000, so the credit loss expense is $60,000 - $15,000 = $45,000. It does not touch revenue.\n6. **Answer.** Year 1 revenue is $180,000.\n\nThe answer is $180,000.\n\nOn the exam, treat a collectibility change as a line drawn in time: revenue before the line stays, revenue after it stops, and the unpaid receivable gets a credit loss.",
+      "text": "1. **Check the contract at inception.** Collection was probable, so the contract met Step 1, and Grizzly recognizes $20,000 a month as it cleans.\n2. **Find the significant change.** On October 1, Polar's ability to pay deteriorated sharply. Collection for the remaining services is no longer probable.\n3. **Keep revenue before the change.** January through September: 9 × $20,000 = $180,000. None of it is reversed.\n4. **Stop revenue after the change.** October through December: no revenue, since collection is not probable and Polar paid nothing more.\n5. **Handle the receivable separately.** Owed for July through September: 3 × $20,000 = $60,000. Expected to collect $15,000, so the credit loss expense is $60,000 - $15,000 = $45,000. It does not touch revenue.\n6. **Answer.** Year 1 revenue is $180,000.\n\nThe answer is $180,000.\n\nOn the exam, treat a collectibility change as a line drawn in time: revenue before the line stays, revenue after it stops, and the unpaid receivable gets a credit loss.",
       "followups": [
         "What is Grizzly's receivable, net of the allowance, at year-end?",
         "What if Polar's finances recovered in Year 2?",

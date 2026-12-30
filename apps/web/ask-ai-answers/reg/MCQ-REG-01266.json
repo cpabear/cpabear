@@ -1,6 +1,6 @@
 {
   "question": "MCQ-REG-01266",
-  "hash": "e5bf50b09442",
+  "hash": "9a79ef87cb2d",
   "answers": [
     {
       "id": "MCQ-REG-01266.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-REG-01266.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests how a corporation deducts stock that becomes worthless, and the exception for stock of an affiliated subsidiary.\n\nThe idea: stock is a capital asset, so losing it is normally a capital loss, the same as selling it for nothing. But a parent that owns an operating subsidiary is really running that business, so when the subsidiary fails, the law lets the parent deduct the loss like any other business loss.\n\nThe rules, from the chapter:\n\n- A security held as a capital asset that becomes **wholly worthless** is treated as sold for $0 on the **last day** of the tax year. The loss is capital, usable only against capital gains, with any net capital loss carried back 3 years and forward 5.\n- Stock of an **affiliated** corporation produces an **ordinary** loss. Affiliated means the taxpayer owns at least 80% of the voting power and value, and the subsidiary earns more than 90% of its gross receipts from sources other than passive income such as interest, dividends, rents, and royalties.\n\nApplied to Polar: Cub is 100% owned and earns nearly all its receipts from selling goods, so the $300,000 loss is ordinary and fully deductible. Den is only 30% owned, so its $50,000 loss is capital. It offsets the $20,000 capital gain, and the remaining $30,000 is carried back and forward. Taxable income falls by $320,000.\n\nSee [Worthless stock and bonds](/textbook/reg/taxation-of-entities/c-corporation#worthless-stock-and-bonds) for both rules.",
+      "text": "The question tests how a corporation deducts stock that becomes worthless, and the exception for stock of an affiliated subsidiary.\n\nThe idea: stock is a capital asset, so losing it is normally a capital loss, the same as selling it for nothing. But a parent that owns an operating subsidiary is really running that business, so when the subsidiary fails, the law lets the parent deduct the loss like any other business loss.\n\nThe rules:\n\n- A security held as a capital asset that becomes **wholly worthless** is treated as sold for $0 on the **last day** of the tax year. The loss is capital, usable only against capital gains, with any net capital loss carried back 3 years and forward 5.\n- Stock of an **affiliated** corporation produces an **ordinary** loss. Affiliated means the taxpayer owns at least 80% of the voting power and value, and the subsidiary earns more than 90% of its gross receipts from sources other than passive income such as interest, dividends, rents, and royalties.\n\nApplied to Polar: Cub is 100% owned and earns nearly all its receipts from selling goods, so the $300,000 loss is ordinary and fully deductible. Den is only 30% owned, so its $50,000 loss is capital. It offsets the $20,000 capital gain, and the remaining $30,000 is carried back and forward. Taxable income falls by $320,000.\n\nSee [Worthless stock and bonds](/textbook/reg/taxation-of-entities/c-corporation#worthless-stock-and-bonds) for both rules.",
       "followups": [
         "How would a worthless receivable from Den be treated?",
         "What if the Den stock were only partly worthless?",

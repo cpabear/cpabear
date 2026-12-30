@@ -1,6 +1,6 @@
 {
   "question": "MCQ-FAR-00236",
-  "hash": "afbfb1c5ec06",
+  "hash": "4f2d3acc21b2",
   "answers": [
     {
       "id": "MCQ-FAR-00236.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-FAR-00236.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests **capitalized interest** on a constructed asset. When Grizzly builds its own plant, the interest it incurs while building is part of the plant's cost, like the materials and labor. But only **avoidable interest** is capitalized: the interest Grizzly would not have incurred if it had not built the plant.\n\nThe chapter's three steps:\n\n1. **Compute WAAE.** Weight each expenditure by the fraction of the year it was outstanding: $600,000 × 12/12 + $900,000 × 8/12 + $480,000 × 4/12 = $1,360,000.\n2. **Apply the rates.** The rate on specific construction borrowing applies first, up to the amount borrowed: $500,000 × 9% = $45,000. The excess, $860,000, bears the weighted-average rate on other debt, ($140,000 + $100,000) / $3,000,000 = 8%: $68,800.\n3. **Apply the cap.** Capitalized interest can never exceed the interest actually incurred, $285,000 here.\n\nAvoidable interest is $45,000 + $68,800 = $113,800, below the cap, so all of it is capitalized and the rest of the year's interest is expensed:\n\n```journal\nDec 31, Year 2\nDr. Plant under construction[a] 113,800\nDr. Interest expense[x] 171,200\nCr. Interest payable[l] 285,000\n```\n\nWAAE is the heart of it: a payment made on September 1 has tied up money for only four months, so it has caused only four months of interest. See [Constructed Assets and Capitalized Interest](/textbook/far/assets/property-plant-and-equipment#constructed-assets-and-capitalized-interest).",
+      "text": "This question tests **capitalized interest** on a constructed asset. When Grizzly builds its own plant, the interest it incurs while building is part of the plant's cost, like the materials and labor. But only **avoidable interest** is capitalized: the interest Grizzly would not have incurred if it had not built the plant.\n\nThere are three steps:\n\n1. **Compute WAAE.** Weight each expenditure by the fraction of the year it was outstanding: $600,000 × 12/12 + $900,000 × 8/12 + $480,000 × 4/12 = $1,360,000.\n2. **Apply the rates.** The rate on specific construction borrowing applies first, up to the amount borrowed: $500,000 × 9% = $45,000. The excess, $860,000, bears the weighted-average rate on other debt, ($140,000 + $100,000) / $3,000,000 = 8%: $68,800.\n3. **Apply the cap.** Capitalized interest can never exceed the interest actually incurred, $285,000 here.\n\nAvoidable interest is $45,000 + $68,800 = $113,800, below the cap, so all of it is capitalized and the rest of the year's interest is expensed:\n\n```journal\nDec 31, Year 2\nDr. Plant under construction[a] 113,800\nDr. Interest expense[x] 171,200\nCr. Interest payable[l] 285,000\n```\n\nWAAE is the heart of it: a payment made on September 1 has tied up money for only four months, so it has caused only four months of interest. See [Constructed Assets and Capitalized Interest](/textbook/far/assets/property-plant-and-equipment#constructed-assets-and-capitalized-interest).",
       "followups": [
         "Why is the specific loan's rate applied first?",
         "What if the specific loan exceeded WAAE?",

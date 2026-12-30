@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02014",
+  "hash": "45d92aec86c6",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02014.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The date of the sale is left out, because the auditor and management differed only while the auditor was missing a fact. Once it had the contract, before the report was issued, there was nothing left to disagree about.\n\n**The wording of a note, settled when the CFO accepted the auditor's version.** It is tempting to think that a matter settled in the auditor's favor is closed. But a disagreement is communicated whether or not it was resolved. The committee learns that management first wanted to tell readers something else.\n\n**The date of a sale, settled when the auditor obtained a missing contract.** This is the answer. A difference of opinion that rested on incomplete facts or preliminary information, and that ended when the auditor obtained more facts before the report was issued, is not a disagreement under PCAOB standards.\n\n**The size of an allowance, settled when the CEO overruled the CFO.** Here both sides knew the facts and judged them differently. It does not matter which officer gave way, or how. The CFO held a view on a significant estimate that the auditor could not accept, and the committee should know that.\n\n**The scope of the inventory counts, still unsettled when the report was issued.** Disagreements are not only about accounting. Those about the scope of the audit and the wording of the report count too, and an unsettled one is the clearest case for telling the committee.\n\nTo sort such cases, ask what ended the difference. If new facts ended it, leave it out. If one side gave way, or neither did, communicate it.",
+      "followups": [
+        "What if the missing contract arrived after the report was issued?",
+        "Is a disagreement the same as a significant difficulty?",
+        "Must a disagreement with management be communicated in writing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02014.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what counts as a disagreement with management when the client is an issuer.\n\nAn audit committee oversees management, but it does not sit in on the auditor's discussions with management. Disagreements tell it how management approaches its reporting: which numbers it pushed for, and what it gave up only when pressed. So AS 1301 has the auditor communicate disagreements about matters that could be significant to the financial statements or to the auditor's report. They may be about accounting, the scope of the audit, or the wording of the report, and they are communicated **whether or not they were resolved**.\n\nThere is one limit. Every audit is full of first impressions that later turn out to be wrong. The auditor may question an entry in the morning and find the support for it in the afternoon. AS 1301 therefore leaves out a difference of opinion when both of these are true:\n\n1. It rested on incomplete facts or preliminary information.\n2. It was resolved when the auditor obtained more facts, before the report was issued.\n\nTelling the committee about these would bury the real disagreements and say nothing about management.\n\nAt Bear, a missing contract explains the whole difference about the sale's date, so it is left out. The note, the allowance, and the inventory counts were matters of judgment on known facts. Two of them were settled and one was not, and all three go to the audit committee before the report is issued. See [The Issuer's List, in the Order of the Audit](/textbook/aud/completing-the-audit-and-reporting/communications-with-audit-committees#the-issuers-list-in-the-order-of-the-audit).",
+      "followups": [
+        "Do the same rules on disagreements apply to a nonissuer?",
+        "What else does an issuer's audit committee hear during the audit?",
+        "What if new facts settled only part of the difference?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02014.mcq-explain-choices": 1,
+    "MCQ-AUD-02014.mcq-concept": 1
+  }
+}

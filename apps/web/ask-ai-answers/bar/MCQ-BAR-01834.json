@@ -1,6 +1,6 @@
 {
   "question": "MCQ-BAR-01834",
-  "hash": "ac433dd11904",
+  "hash": "2eaa59d7c828",
   "answers": [
     {
       "id": "MCQ-BAR-01834.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-BAR-01834.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests derived tax revenue in a governmental fund. A sales tax belongs to the period of the sales it is levied on, no matter when retailers send the cash. The fund then asks a second question: will the cash arrive soon enough to pay this year's bills?\n\nThe rule: derived tax revenue is recognized when the underlying exchange occurs, net of estimated refunds, and the asset is recognized when the exchange occurs or cash is received, whichever is first. In a governmental fund, the revenue must also be available. Tax that will be collected after the availability period is still recorded as a receivable, with a deferred inflow of resources (unavailable revenue) in place of revenue. Cash received before the underlying sale is a liability.\n\nApplied to Polar County: all the tax on Year 2 sales not yet received, $260,000 + $90,000 = $350,000, is a receivable at year-end. The $260,000 arrives January 20, within 60 days, so it is revenue. The $90,000 arrives April 15, so it is a deferred inflow. The $25,000 paid for January, Year 3, sales is a liability, separate from the receivable. The $2,800,000 remitted during Year 2 is already in cash and plays no part in the year-end balances.\n\nThe chapter's two journal entries in [Derived Tax Revenue: Sales Tax](/textbook/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#derived-tax-revenue-sales-tax) show both cases.",
+      "text": "The question tests derived tax revenue in a governmental fund. A sales tax belongs to the period of the sales it is levied on, no matter when retailers send the cash. The fund then asks a second question: will the cash arrive soon enough to pay this year's bills?\n\nThe rule: derived tax revenue is recognized when the underlying exchange occurs, net of estimated refunds, and the asset is recognized when the exchange occurs or cash is received, whichever is first. In a governmental fund, the revenue must also be available. Tax that will be collected after the availability period is still recorded as a receivable, with a deferred inflow of resources (unavailable revenue) in place of revenue. Cash received before the underlying sale is a liability.\n\nApplied to Polar County: all the tax on Year 2 sales not yet received, $260,000 + $90,000 = $350,000, is a receivable at year-end. The $260,000 arrives January 20, within 60 days, so it is revenue. The $90,000 arrives April 15, so it is a deferred inflow. The $25,000 paid for January, Year 3, sales is a liability, separate from the receivable. The $2,800,000 remitted during Year 2 is already in cash and plays no part in the year-end balances.\n\nSee [Derived Tax Revenue: Sales Tax](/textbook/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#derived-tax-revenue-sales-tax).",
       "followups": [
         "How are expected sales tax refunds handled?",
         "What if the state collected the tax and shared it?",

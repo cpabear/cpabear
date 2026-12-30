@@ -76,7 +76,7 @@ The summary of significant accounting policies gives the framework for the rest 
 
 <MultipleChoice id="MCQ-BAR-00941">
 
-Bear City's summary of significant accounting policies states that its general fund treats revenues as available if they are collected within 60 days after year-end for property taxes and within 90 days for state reimbursement grants. At June 30, Year 2, the end of its fiscal year, the general fund has the following receivables, all for taxes levied for Year 2 or for qualifying costs incurred in Year 2:
+Bear City's general fund treats revenues as available if collected within 60 days after year-end for property taxes and within 90 days for state reimbursement grants. At June 30, Year 2, its fiscal year-end, it has the following receivables, all for Year 2 tax levies or qualifying costs incurred in Year 2:
 
 | Receivable | Collected after year-end | Amount |
 |---|---|--:|
@@ -183,7 +183,7 @@ The notes describe the election in the accounting policies note. The detailed sc
 
 <MultipleChoice id="MCQ-BAR-00944">
 
-Grizzly County uses the modified approach for its road network and has documented that the roads are preserved at or above the condition level it established. In Year 2, it spent \$3,000,000 resurfacing existing roads to keep them at that level and \$5,000,000 adding lanes that increase the network's capacity. Under the depreciation approach, depreciation on the network for Year 2 would have been \$4,000,000. What amount of expense should Grizzly County report for the road network in its Year 2 government-wide statement of activities?
+Grizzly County uses the modified approach for its road network and has documented that the roads are at its established condition level. In Year 2, it spent \$3,000,000 resurfacing roads to keep them at that level and \$5,000,000 adding lanes that increase capacity. Depreciation would have been \$4,000,000. What amount of expense should the county report for the network in its Year 2 government-wide statement of activities?
 
 - \$0
   > This capitalizes the resurfacing as well as the new lanes. Under the modified approach, only additions and improvements are capitalized; spending to preserve the roads is expensed.
@@ -212,7 +212,7 @@ For example, Bear City's history museum holds paintings and artifacts on public 
 
 <MultipleChoice id="MCQ-BAR-00945">
 
-Grizzly County's art museum holds a collection of paintings that it exhibits to the public. The collection is insured, conserved, and kept unencumbered, and county policy requires the proceeds of any sale to be used to buy other works for the collection. The county does not capitalize the collection. What must the county disclose about the collection in the notes to its financial statements?
+Grizzly County does not capitalize its art museum's collection of paintings, which is exhibited to the public, insured, conserved, and kept unencumbered. County policy requires that sale proceeds buy other works for the collection. What must the county disclose about the collection in the notes to its financial statements?
 
 - [o] A description of the collection and why it is not capitalized
   > Because the collection meets all three conditions, the county may choose not to capitalize it, and its notes then describe the collection and the reasons it is not capitalized.
@@ -355,7 +355,7 @@ For example, Bear City has \$20,000,000 of variable-rate bonds, with no principa
 
 <MultipleChoice id="MCQ-BAR-00949">
 
-Grizzly County's governmental activities have \$15,000,000 of variable-rate bonds outstanding at June 30, Year 2, the end of its fiscal year. The rate resets weekly with a market index. It was 2% when the bonds were issued and is 3% at June 30, Year 2, and the county's financial advisor forecasts an average rate of 4% for fiscal Year 3. Interest is paid monthly, and the next principal payment, \$1,000,000, is due on June 30, Year 3. What amount of interest should the county's schedule of debt service requirements to maturity show for fiscal Year 3?
+At June 30, Year 2, its fiscal year-end, Grizzly County has \$15,000,000 of variable-rate bonds outstanding, with the next principal payment, \$1,000,000, due on June 30, Year 3. The rate was 2% at issuance and is now 3%, and the county's financial advisor forecasts an average of 4% for fiscal Year 3. What amount of interest should the schedule of debt service requirements to maturity show for fiscal Year 3?
 
 - \$300,000
   > This uses the 2% rate in effect when the bonds were issued. The schedule uses the rate in effect at the statement date, June 30, Year 2.
@@ -372,7 +372,7 @@ Because a variable rate changes, GASB 38 requires interest requirements for vari
 
 <MultipleChoice id="MCQ-BAR-00950">
 
-In September, Year 1, Bear City issued \$4,000,000 of tax anticipation notes to pay general fund operating costs until property taxes were collected, and it repaid the notes in March, Year 2. The city had no short-term debt outstanding at the beginning or end of its fiscal year ended June 30, Year 2. What, if anything, should Bear City's notes disclose about the tax anticipation notes?
+In September, Year 1, Bear City issued \$4,000,000 of tax anticipation notes to pay operating costs until property taxes were collected. It repaid them in March, Year 2, and had no short-term debt at the beginning or end of its fiscal year ended June 30, Year 2. What, if anything, should its financial statements disclose about the notes?
 
 - Nothing, since no short-term debt is outstanding at year-end
   > GASB 38 requires the schedule of short-term debt activity even if no short-term debt is outstanding at year-end, so that borrowing within the year is not hidden.
@@ -399,7 +399,7 @@ For example, Bear City issues \$30,000,000 of bonds to finance a new factory for
 
 <MultipleChoice id="MCQ-BAR-00951">
 
-Grizzly County issued \$18,000,000 of bonds in its own name to finance a distribution center for Polar Inc. Polar received the proceeds and pays all debt service, and the county's only commitment is to maintain the bonds' tax-exempt status. Polar has made every payment when due, and \$16,000,000 of principal is outstanding at June 30, Year 2. How should Grizzly County report the bonds in its Year 2 financial statements?
+Grizzly County issued \$18,000,000 of bonds in its own name for Polar Inc., which received the proceeds and has made every debt service payment. The county's only commitment is to maintain the bonds' tax-exempt status. At June 30, Year 2, \$16,000,000 is outstanding. How should the county report the bonds in its Year 2 financial statements?
 
 - [o] No liability, with a note giving the outstanding principal
   > A conduit debt obligation is not a liability of the issuer, and with only a limited commitment the county has no reason to report one. Its notes describe the bonds and its commitment and disclose the \$16,000,000 outstanding principal.
@@ -490,7 +490,7 @@ For example, Bear City agrees to abate half of the property taxes on Panda Indus
 
 <MultipleChoice id="MCQ-BAR-00954">
 
-In Year 1, Bear City agreed to abate 40% of the property taxes on Polar Inc.'s new headquarters for eight years, in return for Polar's promise to create 400 jobs in the city. Without the abatement, Polar's property taxes for Year 2 would have been \$1,000,000. Under a state economic development program, the state reimburses the city for one quarter of the taxes it abates. As part of the agreement, the city also committed to build a \$1,500,000 access road to the site. What amount should Bear City disclose as the gross dollar amount by which its Year 2 tax revenues were reduced by the agreement?
+Bear City agreed to abate 40% of Polar Inc.'s property taxes, which would otherwise be \$1,000,000 for Year 2, in return for Polar's promise to create 400 jobs. As part of the agreement, the city will also build a \$1,500,000 access road. The state reimburses the city for one quarter of the taxes it abates. What amount should Bear City disclose as the gross reduction in its Year 2 tax revenues under the agreement?
 
 - \$300,000
   > This nets the state's \$100,000 reimbursement against the abated taxes. The reduction is disclosed gross, and amounts received from other governments are disclosed separately.

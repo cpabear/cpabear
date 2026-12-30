@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02031",
+  "hash": "434c3560051b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02031.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The auditor need do nothing more. The deficiency is below the level of a significant deficiency, management heard about it last year, and it decided to live with it.\n\n**Describe it in this year's letter to the board of directors.** The letter to the board is for significant deficiencies and material weaknesses. Those are repeated each year while they remain. This deficiency was not severe enough to go to the board in the first place, and nothing about it has changed.\n\n**Communicate it to management again, this time in writing.** The auditor may bring it up again, and would have good reason to if Bear had new managers who had not heard of it, or if there were new information. But it is not required, and lesser deficiencies of a nonissuer may be told orally in any case.\n\n**Classify it as a significant deficiency because it was not fixed.** The level depends on how likely a misstatement is and how large it could be. Neither has changed. Declining to fix a minor problem because the fix costs too much is a sensible business decision, and it does not make the problem more severe.\n\n**Nothing, because management knows of it and chose to accept it.** This is the answer. The purpose of telling management was to let it decide, and it has decided. The auditor still considers each year whether the deficiency has grown.",
+      "followups": [
+        "What if this had been a significant deficiency?",
+        "What new information would make the auditor raise it again?",
+        "Would the answer differ in an issuer's integrated audit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02031.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what the auditor of a nonissuer does with a deficiency that was already communicated and is still there.\n\nThe answer depends on how severe the deficiency is.\n\n- **Significant deficiency or material weakness.** It goes in writing to those charged with governance and management **every year that it remains**. The auditor may repeat the description or refer to the earlier letter and its date. It does not matter that the board has accepted the risk.\n- **Any other deficiency.** The auditor **need not repeat it** when it told management in an earlier year and management chose not to fix it, because of cost or for other reasons.\n\nThe difference makes sense. A severe deficiency could lead to a material misstatement or deserves the board's attention, and boards change. The letter keeps it in view. A minor one belongs to management's daily choices. A control that costs more than the loss it prevents may not be worth having, and an auditor that raised it every year would only distract from the matters that count.\n\nThe auditor still uses judgment. It may raise the matter again if management has changed or new information has come to light. And if the deficiency has grown until it is significant, it is no longer a lesser one, so it goes to the board in writing.\n\nAt Bear, none of that has happened. See [When a Deficiency Comes Back the Next Year](/textbook/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#when-a-deficiency-comes-back-the-next-year).",
+      "followups": [
+        "How does the auditor tell a minor deficiency from a significant one?",
+        "Can several minor deficiencies add up to a significant one?",
+        "What if management gives no reason for not fixing it?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02031.mcq-explain-choices": 1,
+    "MCQ-AUD-02031.mcq-concept": 1
+  }
+}

@@ -1,11 +1,11 @@
 {
   "question": "MCQ-FAR-00677",
-  "hash": "2babe84855e3",
+  "hash": "a26a5b4b7964",
   "answers": [
     {
       "id": "MCQ-FAR-00677.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $85,000. Deferred taxes are measured at the tax rates enacted at the balance sheet date for the years in which the difference reverses. A rate change enacted after year-end is a nonrecognized subsequent event.\n\n**$85,000.** This is the answer. The difference reverses $100,000 a year in Years 2 through 5. At December 31, Year 1, the enacted rates were 25% for Year 2 and 20% after that: $100,000 × 25% + $300,000 × 20% = $25,000 + $60,000 = $85,000.\n\n**$100,000.** This applies Year 2's 25% rate to the whole $400,000. Deferred taxes use the enacted rate for each year of reversal, and the rate enacted at year-end for Years 3 through 5 was 20%.\n\n**$115,000.** This applies the 30% rate enacted in February, Year 2, to the reversals in Years 3 through 5: $25,000 + $300,000 × 30% = $25,000 + $90,000. A change in tax law is recognized in the period that includes its enactment date, Year 2, not in the Year 1 statements.\n\n**$120,000.** This applies the new 30% rate to the whole difference: $400,000 × 30%. The law was enacted after the balance sheet date, and even the new law left the Year 2 rate at 25%.\n\nBear's $600,000 of taxable income is there to distract: it determines current tax, not the deferred tax liability.",
+      "text": "The answer is $85,000. Deferred taxes are measured at the tax rates enacted at the balance sheet date for the years in which the difference reverses. A rate change enacted after year-end is a nonrecognized subsequent event.\n\n**$85,000.** This is the answer. The difference reverses $100,000 a year in Years 2 through 5. At December 31, Year 1, the enacted rates were 25% for Year 2 and 20% after that: $100,000 × 25% + $300,000 × 20% = $25,000 + $60,000 = $85,000.\n\n**$100,000.** This applies Year 2's 25% rate to the whole $400,000. Deferred taxes use the enacted rate for each year of reversal, and the rate enacted at year-end for Years 3 through 5 was 20%.\n\n**$115,000.** This applies the 30% rate enacted in February, Year 2, to the reversals in Years 3 through 5: $25,000 + $300,000 × 30% = $25,000 + $90,000. A change in tax law is recognized in the period that includes its enactment date, Year 2, not in the Year 1 statements.\n\n**$120,000.** This applies the new 30% rate to the whole difference: $400,000 × 30%. The law was enacted after the balance sheet date, and even the new law left the Year 2 rate at 25%.",
       "followups": [
         "How does the new rate affect Bear's Year 2 tax expense?",
         "Why isn't the tax law change a recognized event?",
@@ -29,7 +29,7 @@
     {
       "id": "MCQ-FAR-00677.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Schedule the reversals.** $100,000 in each of Years 2, 3, 4, and 5.\n2. **Use the rates enacted at December 31, Year 1.** 25% for Year 2 and 20% for Years 3 through 5. The February, Year 2, law was enacted after the balance sheet date, so it is not used.\n3. **Compute each piece.** Year 2: $100,000 × 25% = $25,000. Years 3 through 5: $300,000 × 20% = $60,000.\n4. **Add.** $25,000 + $60,000 = $85,000.\n\nBear's $600,000 of taxable income is not needed; it sets current tax, not deferred tax.\n\nOn the exam, a tax law change enacted after year-end belongs to the next year, even though the temporary difference existed at year-end. Measure the deferred taxes with the law in place at the balance sheet date.",
+      "text": "1. **Schedule the reversals.** $100,000 in each of Years 2, 3, 4, and 5.\n2. **Use the rates enacted at December 31, Year 1.** 25% for Year 2 and 20% for Years 3 through 5. The February, Year 2, law was enacted after the balance sheet date, so it is not used.\n3. **Compute each piece.** Year 2: $100,000 × 25% = $25,000. Years 3 through 5: $300,000 × 20% = $60,000.\n4. **Add.** $25,000 + $60,000 = $85,000.\n\nOn the exam, a tax law change enacted after year-end belongs to the next year, even though the temporary difference existed at year-end. Measure the deferred taxes with the law in place at the balance sheet date.",
       "followups": [
         "What adjustment will Bear record in Year 2 for the new rate?",
         "What if the new law had also changed the Year 2 rate?",

@@ -22,7 +22,7 @@ The 2027 blueprint task reads: perform procedures to validate the reliability (c
 
 Management bias is often the hardest attribute to evaluate because it can be subtle. Suppose management gives the auditor an extract of "active" customer accounts. The auditor cannot assume the filter did not also drop accounts with disputed balances. The question to ask is whether management had both the **opportunity and the incentive** to shape the data.
 
-<Logos of="jpmorgan-chase" />
+<RealExample logos="jpmorgan-chase" title="A customer list that passed the wrong test" />
 
 A list can pass one of these tests and fail another. In 2021 JPMorgan Chase was about to buy Frank, a startup that helped students with financial aid forms and said that it had more than 4 million customers. An outside firm did what it was asked to do: it counted the rows of the customer list and checked that the fields were filled in, according to the [prosecutors' filing](https://business.cch.com/srd/20250915_US-v-Javice_sentencing_memo_US.pdf). The bank paid \$175 million. The real number of customers, [the SEC said](https://www.sec.gov/newsroom/press-releases/2023-74), was less than 300,000. The rest had been made up. In March 2025 a jury convicted the founder and another executive of fraud. Both appealed.
 
@@ -41,7 +41,7 @@ small In millions
 
 <MultipleChoice id="MCQ-AUD-00465">
 
-To test the warranty liability of Kodiak Corp., the auditor asks for a list of open warranty claims. Kodiak's controller provides a list of "significant" claims, choosing which claims to include based on her own judgment. The controller's bonus depends on Kodiak meeting an earnings target. Which procedure best addresses the reliability concern this list raises?
+To test the warranty liability of Kodiak Corp., the auditor asks for a list of open warranty claims. Kodiak's controller provides a list of "significant" claims, choosing which claims to include based on her own judgment. The controller's bonus depends on Kodiak meeting an earnings target. Which of the following procedures best addresses the reliability concern this list raises?
 
 - [o] Extract all open claims from the system and apply the auditor's own criteria
   > The concern is management bias: the controller had the opportunity (she chose the claims) and an incentive (the bonus). Taking the full population from the system and selecting with the auditor's own criteria removes her influence.
@@ -96,7 +96,7 @@ svg h=470
 
 <MultipleChoice id="MCQ-AUD-00466">
 
-Polar Inc., an issuer, values its investments in traded debt securities using year-end prices that its treasury staff download from a pricing service and store in Polar's investment system. Polar gives the auditor a file of those prices. The auditor has decided not to test Polar's controls over the price data. Under PCAOB auditing standards, which procedure would best determine whether Polar modified the prices?
+The auditor of Polar Inc., an issuer, receives year-end security prices that Polar's staff downloaded from a pricing service and will not test controls over the data. Under PCAOB auditing standards, which of the following procedures would best determine whether Polar modified the prices?
 
 - Agree the prices in the file to those recorded in Polar's investment subledger
   > Agreeing the file to Polar's own records shows that the two are consistent, but both could carry the same altered price.
@@ -143,7 +143,7 @@ The last factor matters most for prices. A pricing service that reports the clos
 
 <MultipleChoice id="MCQ-AUD-00468">
 
-Panda Industries' auditor is evaluating Panda's estimate of the net realizable value of its specialty steel inventory. Four external sources of steel price data are available. Which source would require the most additional evaluation before the auditor relies on it?
+Panda Industries' auditor is evaluating Panda's estimate of the net realizable value of its specialty steel inventory. Four external sources of steel price data are available. Which of the following sources would require the most additional evaluation before the auditor relies on it?
 
 - Futures prices published by a regulated commodities exchange
   > Prices from a regulated exchange are observed, widely used, and outside Panda's influence, so they need little evaluation.
@@ -160,7 +160,7 @@ Information from outside the entity varies in reliability. The auditor considers
 
 <MultipleChoice id="MCQ-AUD-00469">
 
-Polar Inc. holds two investments that it values using prices from the same pricing service: shares of a company listed on a major stock exchange, and corporate bonds that rarely trade. For the bonds, the service uses a model based on prices of similar bonds and its own assumptions. Which procedure is most important before the auditor relies on the bond price?
+Polar Inc. uses a pricing service to value exchange-listed shares and rarely traded corporate bonds. The service prices the bonds with a model based on similar bonds and its own assumptions. Which of the following procedures is most important before the auditor relies on the bond price?
 
 - Agreeing the bond price to the pricing service's published report
   > Agreeing the price to the service's report shows that Polar used the service's figure, not whether the figure is reliable.
@@ -210,7 +210,7 @@ text The two skipped ledgers held 23 entries for $1.8 million
 
 <MultipleChoice id="MCQ-AUD-00470">
 
-For journal entry testing at Grizzly Inc., the auditor receives a report, produced by Grizzly's IT staff, of all manual journal entries over \$25,000 posted during the year. The auditor learns that Grizzly's accountants also post some manual entries through a spreadsheet upload tool, which the system tags as "Interface" rather than "Manual." Which procedure would most likely reveal whether the report left out relevant entries?
+Grizzly Inc. gives the auditor a report of all manual journal entries. Some manual entries are posted through a spreadsheet upload tool, which the system tags as "Interface" rather than "Manual." Which of the following procedures would most likely reveal whether the report left out relevant entries?
 
 - Agree a sample of the listed entries to their supporting documentation
   > Vouching listed entries tests whether they are supported. An entry the report left out never appears on it, so it cannot be selected.
@@ -280,7 +280,7 @@ Auditors use hash totals the same way the entity's own batch controls use them: 
 
 <MultipleChoice id="MCQ-AUD-00472">
 
-To validate an extract of Grizzly Inc.'s 12,500 sales invoices for a revenue analytic, the auditor wants a control total that would reveal whether any invoice in the extract carries a different customer number than it does in Grizzly's billing system. Which control total would best serve this purpose?
+To validate an extract of Grizzly Inc.'s 12,500 sales invoices for a revenue analytic, the auditor wants a control total that would reveal whether any invoice in the extract carries a different customer number than it does in Grizzly's billing system. Which of the following control totals would best serve this purpose?
 
 - [o] The sum of the invoices' customer numbers
   > A hash total of customer numbers changes whenever any customer number changes, so comparing it between the system and the extract reveals an altered field that other totals miss.
@@ -310,7 +310,7 @@ Totals can agree even when individual records are missing and offset by others, 
 
 <MultipleChoice id="MCQ-AUD-00473">
 
-Sloth Security's billing system issues prenumbered invoices. For a revenue analytic, the auditor obtains an extract of the year's 9,600 invoices, and the extract's dollar total agrees to sales revenue in the general ledger. The auditor is concerned that some invoices issued during the year are missing from both the extract and the ledger. Which procedure would best address this concern?
+Sloth Security's auditor obtains an extract of the year's prenumbered invoices, whose total agrees to the general ledger. The auditor is concerned that some invoices are missing from both the extract and the ledger. Which of the following procedures would best address this concern?
 
 - Agreeing a sample of invoices in the extract to shipping documents and contracts
   > This tests the accuracy and occurrence of invoices that are in the extract. An invoice missing from the extract can never be selected.
@@ -355,7 +355,7 @@ text The accrual is $70,000 too low
 
 <MultipleChoice id="MCQ-AUD-00474">
 
-Cub Entertainment calculates its allowance for credit losses in a spreadsheet that applies a loss rate to each aging category. The spreadsheet's \$420,000 total agrees with the allowance recorded in the general ledger, and its aging totals agree with the receivables subledger. Which procedure would provide the best evidence that the spreadsheet's calculation is correct?
+Cub Entertainment calculates its allowance for credit losses in a spreadsheet that applies a loss rate to each aging category. The spreadsheet's \$420,000 total agrees with the allowance recorded in the general ledger, and its aging totals agree with the receivables subledger. Which of the following procedures would provide the best evidence that the spreadsheet's calculation is correct?
 
 - Agreeing the spreadsheet's \$420,000 total to the general ledger again
   > The ledger entry was made from the spreadsheet, so agreement shows only that the spreadsheet's figure was recorded, not that it was computed correctly.
@@ -389,7 +389,7 @@ If ITGCs are **deficient**, the auditor cannot rely on the affected data to the 
 
 <MultipleChoice id="MCQ-AUD-00475">
 
-The auditor of Sloth Security planned to use invoice data from Sloth's billing system in a substantive analytical procedure for revenue. Testing of IT general controls shows that programmers can change the billing program in production without testing or approval, and that several did so during the year. Which response is most appropriate?
+The auditor of Sloth Security planned to use invoice data from Sloth's billing system in a substantive analytical procedure for revenue. Testing of IT general controls shows that programmers can change the billing program in production without testing or approval, and that several did so during the year. Which of the following responses is most appropriate?
 
 - Use the data as planned, since the extract's total agrees to the ledger
   > The ledger is fed by the same billing system, so agreement between the two cannot show that the program changes left the data intact.
@@ -406,7 +406,7 @@ The reliability of system-generated data depends on the IT general controls over
 
 <MultipleChoice id="MCQ-AUD-00476">
 
-Bear Co.'s point-of-sale system sends each day's sales to the general ledger in a nightly batch interface. The auditor learns that the interface sometimes stops partway through a batch, and that no one reviews the batch logs or compares the records sent with the records received. Access to both systems is limited to authorized staff. In which area of IT general controls is this a deficiency?
+A nightly batch interface from Bear Co.'s point-of-sale system to the general ledger sometimes stops partway through, and no one reviews the batch logs. Access to both systems is limited to authorized staff. In which area of IT general controls is this a deficiency?
 
 - Access controls
   > Access controls limit who can create, change, or delete data. Access here is limited to authorized staff, and the problem is not who can reach the data.
@@ -448,7 +448,7 @@ Typical procedures for technology-generated information are:
 
 <MultipleChoice id="MCQ-AUD-00477">
 
-Panda Industries estimates its reserve for obsolete inventory with a machine learning tool licensed from a software vendor. The vendor will not disclose how the model works, and the auditor cannot recalculate or reperform the tool's output. The auditor has tested the item-level sales and inventory data fed into the tool and found them complete and accurate. How should the auditor regard the tool's estimate?
+Panda Industries estimates its reserve for obsolete inventory with a vendor's machine learning tool. The auditor found the input data complete and accurate but cannot reperform the output, and the vendor will not disclose how its model works. How should the auditor regard the estimate?
 
 - As reliable, because the data fed into the tool were tested and found reliable
   > Reliable inputs are necessary but not enough. If the auditor cannot understand or test what the tool does with them, the output is still less reliable.
@@ -459,7 +459,7 @@ Panda Industries estimates its reserve for obsolete inventory with a machine lea
 - As unusable, and disclaim an opinion, because the inventory cannot be audited
   > Opacity limits reliance on the tool, not the audit. The auditor can still develop its own expectation or test the reserve directly, so a scope limitation does not follow.
 
-Information produced with technology is only as reliable as its inputs, its logic, and the controls over it. If the auditor cannot understand or test the model's logic, the output is less reliable, however good the inputs. The typical procedures are to understand the technology, validate the inputs, test the processing, assess the controls, and compare the output with independent expectations, involving specialists for complex models. Because the processing cannot be tested here, the auditor relies on other evidence, such as its own expectation of obsolete inventory built from the tested sales and inventory data.
+Information produced with technology is only as reliable as its inputs, its logic, and the controls over it. If the auditor cannot understand or test the model's logic, the output is less reliable, however good the inputs. The typical procedures are to understand the technology, validate the inputs, test the processing, assess the controls, and compare the output with independent expectations, involving specialists for complex models. Because the processing cannot be tested here, the auditor relies on other evidence, such as its own expectation of obsolete inventory built from the tested data.
 
 </MultipleChoice>
 
@@ -501,7 +501,7 @@ The same thinking applies to the audit team's own tools: evidence produced by th
 
 <MultipleChoice id="MCQ-AUD-00478">
 
-Cub Entertainment uses a generative AI tool to read its customer contracts and produce a schedule of contract terms that management uses to measure revenue. The auditor obtains the schedule directly from the tool's run log and compares it with the schedule management gave the audit team. Which attribute of reliability does this procedure mainly address?
+Cub Entertainment uses a generative AI tool to read its customer contracts and produce a schedule of contract terms that management uses to measure revenue. The auditor obtains the schedule directly from the tool's run log and compares it with the schedule management gave the audit team. Which of the following attributes of reliability does this procedure mainly address?
 
 - Accuracy
   > Accuracy asks whether the terms match the contracts. The auditor tests it by agreeing a sample of extracted terms to the signed contracts, which this comparison does not do.
@@ -518,7 +518,7 @@ Each attribute calls for its own procedure. For an AI-generated schedule, the au
 
 <MultipleChoice id="MCQ-AUD-00479">
 
-The audit team for Polar Inc. uses an AI tool that its own firm has approved to read Polar's 240 lease contracts and list each lease's term and monthly payment. The team will use the list to recalculate Polar's lease liability. Which statement about the tool's output is correct?
+The audit team for Polar Inc. uses an AI tool that its own firm has approved to read Polar's 240 lease contracts and list each lease's term and monthly payment. The team will use the list to recalculate Polar's lease liability. Which of the following statements about the tool's output is correct?
 
 - It needs no testing, because the firm approved the tool before the audit began
   > Approval at the firm level shows the tool is acceptable to use, not that its output on Polar's contracts is right. The team still checks the output before relying on it.
@@ -545,7 +545,7 @@ Second, a reconciliation is only as good as the two **balances** it starts from.
 
 <MultipleChoice id="MCQ-AUD-00480">
 
-Grizzly Inc. reconciles its cash ledger to its bank statements with software that marks a ledger item and a bank item as matched when their amounts differ by less than \$100, and writes the difference off to miscellaneous expense. The year-end reconciliation shows no unmatched items. Which procedure would best address the risk that this setting creates?
+Grizzly Inc. reconciles its cash ledger to its bank statements with software that marks a ledger item and a bank item as matched when their amounts differ by less than \$100, and writes the difference off to miscellaneous expense. The year-end reconciliation shows no unmatched items. Which of the following procedures would best address the risk that this setting creates?
 
 - Agreeing the reconciled book balance to the general ledger cash account
   > The book balance is one side of the reconciliation. Agreeing it to the ledger says nothing about the differences the tolerance cleared.
@@ -562,7 +562,7 @@ Matching rules decide what an automated reconciliation treats as reconciled. A t
 
 <MultipleChoice id="MCQ-AUD-00481">
 
-Bear Co.'s automated reconciliation of its main bank account at December 31, Year 1, shows a bank balance of \$1,240,000, outstanding checks of \$310,000, deposits in transit of \$95,000, and a book balance of \$1,025,000, which agrees with the general ledger. Bear's treasury staff entered the bank balance into the reconciliation. Which procedure would provide the best evidence about the bank balance used in the reconciliation?
+In Bear Co.'s automated year-end bank reconciliation, the book balance agrees with the general ledger, and Bear's treasury staff entered the bank balance. Which of the following procedures would provide the best evidence about the bank balance used in the reconciliation?
 
 - Agreeing it to the copy of the December bank statement in Bear's files
   > A statement that passes through Bear's hands could have been altered. The auditor obtains bank evidence directly.
@@ -573,7 +573,7 @@ Bear Co.'s automated reconciliation of its main bank account at December 31, Yea
 - Tracing the deposits in transit to the January bank statement
   > This tests one reconciling item, which the auditor also does, but it gives no evidence about the bank balance itself.
 
-A reconciliation is only as good as the two balances it starts from. The book balance agrees with the general ledger, but Bear's treasury staff typed in the bank balance, so the auditor agrees it to evidence from the bank that does not pass through Bear's hands, such as a confirmation or a statement the auditor obtains directly. A copy from Bear's files could have been altered, recomputing the arithmetic takes the balance as given, and tracing deposits in transit tests a reconciling item. The auditor also tests the reconciling items and checks the arithmetic: \$1,240,000 - \$310,000 + \$95,000 = \$1,025,000.
+A reconciliation is only as good as the two balances it starts from. The book balance agrees with the general ledger, but Bear's treasury staff typed in the bank balance, so the auditor agrees it to evidence from the bank that does not pass through Bear's hands, such as a confirmation or a statement the auditor obtains directly. A copy from Bear's files could have been altered, recomputing the arithmetic takes the balance as given, and tracing deposits in transit tests a reconciling item. The auditor also tests the reconciling items and checks the arithmetic.
 
 </MultipleChoice>
 
@@ -591,7 +591,7 @@ On the exam, when an answer choice validates the data **before** the analysis is
 
 <MultipleChoice id="MCQ-AUD-00482">
 
-The auditor runs an analytic on Cub Entertainment's merchandise sales by store and month. It shows that 14 of Cub's 60 stores had no sales in March, although all 60 were open, while the other 46 stores show unusually high March sales. The extract's total for the year agrees with merchandise revenue in the general ledger. What should the auditor consider first?
+An analytic shows no March merchandise sales at 14 of Cub Entertainment's 60 stores, all of which were open, and unusually high March sales at the other 46. Annual sales agree with the general ledger. Which of the following should the auditor consider first?
 
 - [o] Whether a data problem, such as miscoded store numbers, explains the result
   > Odd results from an analytic can come from the data rather than the business. Sales missing at some stores and too high at others, with the total intact, point to how sales were coded to stores.
@@ -643,7 +643,7 @@ Each attribute calls for its own procedure. Agreeing records from the data to or
 
 <MultipleChoice id="MCQ-AUD-00484">
 
-For journal entry testing, Kodiak Partners' IT staff extract every entry with a posting date from January 1 through December 31, Year 2. The auditor learns that Kodiak's year-end adjusting entries are posted in mid-January, Year 3, with an effective date of December 31, Year 2. Which reliability problem does this filter create?
+For journal entry testing, Kodiak Partners' IT staff extract every entry with a posting date from January 1 through December 31, Year 2. The auditor learns that Kodiak's year-end adjusting entries are posted in mid-January, Year 3, with an effective date of December 31, Year 2. Which of the following reliability problems does this filter create?
 
 - Inaccuracy, because January postings will show the wrong amounts
   > Nothing suggests the amounts are wrong. The problem is which entries the filter includes.
@@ -660,7 +660,7 @@ When data come from a query, the auditor validates the criteria, including bound
 
 <MultipleChoice id="MCQ-AUD-00485">
 
-Polar Inc. uses a vendor's machine learning tool to estimate its warranty reserve. In the first quarter, the auditor tested the tool's logic by recalculating its output for a sample of products and found it accurate. Testing of IT general controls later shows that Polar's IT staff installed a new version of the model in August without testing or approval. Which response is most appropriate?
+In the first quarter, the auditor tested the vendor's machine learning tool that Polar Inc. uses to estimate its warranty reserve and found it accurate. In August, Polar's IT staff installed a new version of the model without testing or approval. Which of the following responses is most appropriate?
 
 - Rely on the tool for the year, because the first-quarter tests found it accurate
   > The first-quarter tests show how the earlier version worked. An untested change in August means the logic that produced the year-end estimate may be different.
@@ -677,7 +677,7 @@ The reliability of system output depends on the IT general controls over the sys
 
 <MultipleChoice id="MCQ-AUD-00486">
 
-Bear Co. uses a generative AI tool to extract lease terms from its contracts, and its staff may override an extracted term after reviewing the contract. The auditor reviews all 30 overrides made during the year. In 27 of them, staff shortened the lease term, each time reducing the lease liability, and the same manager approved all 30. Which attribute of reliability does this pattern mainly call into question?
+Bear Co.'s staff may override lease terms that a generative AI tool extracts from its contracts. One manager approved all 30 overrides, 27 of which shortened the lease term and reduced the lease liability. Which attribute of reliability does this pattern mainly call into question?
 
 - [o] Management bias
   > Overrides that consistently push the liability in one direction, approved by one person, suggest that management may be shaping the output.
@@ -694,7 +694,7 @@ Susceptibility to management bias is the degree to which management could influe
 
 <MultipleChoice id="MCQ-AUD-00487">
 
-The auditor plans an analytic that compares every one of Grizzly Inc.'s purchase invoices with the related purchase order and receiving report, using extracts from three of Grizzly's systems. Which step should the auditor perform before running the analytic?
+The auditor plans an analytic that compares every one of Grizzly Inc.'s purchase invoices with the related purchase order and receiving report, using extracts from three of Grizzly's systems. Which of the following steps should the auditor perform before running the analytic?
 
 - Selecting a sample of matched invoices to vouch to supporting documents
   > Vouching matched items comes after the analytic and tests its results. It does not show that the extracts are complete and accurate.

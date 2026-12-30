@@ -34,7 +34,7 @@ The two kinds of differences are treated very differently, so the first job in a
 
 <MultipleChoice id="MCQ-FAR-00570">
 
-Kodiak Corp. reported pretax financial income of \$600,000 for Year 1. That amount includes \$50,000 of proceeds from a life insurance policy on an officer who died during the year, and it is after deducting \$8,000 of premiums on life insurance policies on Kodiak's other officers. Kodiak is the beneficiary of all the policies. It has no temporary differences, the enacted tax rate is 21%, and Kodiak made \$100,000 of estimated tax payments during Year 1. What amount should Kodiak report as income tax expense for Year 1?
+Kodiak Corp. reported Year 1 pretax financial income of \$600,000, after including \$50,000 of life insurance proceeds on an officer who died and deducting \$8,000 of premiums on policies on its other officers. Kodiak is the beneficiary of all the policies. It has no temporary differences, the enacted tax rate is 21%, and it made \$100,000 of estimated tax payments. What amount should Kodiak report as income tax expense for Year 1?
 
 - \$17,180
   > This is the tax still owed after the \$100,000 of estimated payments. Income tax expense is the full tax on the year's taxable income, however much of it has been paid.
@@ -137,7 +137,7 @@ An increase in a DTL adds to tax expense. An increase in a DTA reduces it.
 
 <MultipleChoice id="MCQ-FAR-00572">
 
-Bear Co. reported pretax financial income of \$800,000 for Year 1. That amount includes \$40,000 of interest on municipal bonds and a \$10,000 fine paid to a regulator, which is not deductible. Tax depreciation exceeded book depreciation by \$60,000, and warranty expense accrued in the books exceeded the warranty costs Bear paid by \$25,000; warranty costs are deductible when paid. The enacted tax rate is 21%, and Bear made \$120,000 of estimated tax payments during Year 1. What amount should Bear report as income taxes payable at December 31, Year 1?
+Bear Co. reported Year 1 pretax financial income of \$800,000, which includes \$40,000 of municipal bond interest and a nondeductible \$10,000 fine. Tax depreciation exceeded book depreciation by \$60,000, and accrued warranty expense, deductible when paid, exceeded payments by \$25,000. The enacted tax rate is 21%, and Bear made \$120,000 of estimated tax payments. What amount should Bear report as income taxes payable at December 31, Year 1?
 
 - [o] \$34,350
   > Taxable income is \$735,000 (\$800,000 - \$40,000 + \$10,000 - \$60,000 + \$25,000), so current tax is \$154,350, of which Bear has already paid \$120,000.
@@ -256,7 +256,7 @@ chart h=520 x=0..5 y=0..100000:50000 $ xt="1 Year 1, 3 Year 3, 5 Year 5"
 text At the end of Year 2, the gap is __$20,000__
 ```
 
-<Logos of="union-pacific" />
+<RealExample logos="union-pacific" title="Deferred taxes on a railroad's property" />
 
 New equipment keeps opening new gaps, so at a company that owns a great deal of it, the liability can stay large for years. Union Pacific, the railroad, reported about \$14.1 billion of deferred tax liabilities at the end of 2025, and about \$13.3 billion of that was from its property ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/100885/000010088526000037/R76.htm)). That is not a bill the company has received. It is tax on income that its books have already counted and its later returns will.
 
@@ -317,7 +317,7 @@ As with any basis difference, compare the two bases at year-end and apply the en
 
 <MultipleChoice id="MCQ-FAR-00577">
 
-At December 31, Year 2, Panda Industries' ending inventory had a cost of \$600,000 in its books, less a \$50,000 obsolescence reserve; the reserve is deductible for tax only when the goods are scrapped. Under the uniform capitalization rules, Panda also added to that inventory, for tax, \$20,000 of costs that it expensed in its books. Panda uses FIFO for both books and tax, and its Year 2 taxable income was \$800,000. The enacted tax rate is 21% for all years. What amount should Panda report as the deferred tax asset related to inventory at December 31, Year 2?
+At December 31, Year 2, Panda Industries' inventory had a book cost of \$600,000, less a \$50,000 obsolescence reserve that is deductible for tax only when the goods are scrapped. For tax, Panda also capitalized to that inventory \$20,000 of costs that it expensed in its books. The enacted tax rate is 21% for all years. What amount should Panda report as the deferred tax asset related to inventory at December 31, Year 2?
 
 - \$4,200
   > This counts only the capitalized costs. The obsolescence reserve also makes the tax basis higher than the book basis, by another \$50,000.
@@ -328,7 +328,7 @@ At December 31, Year 2, Panda Industries' ending inventory had a cost of \$600,0
 - [o] \$14,700
   > The tax basis of \$620,000 exceeds the book basis of \$550,000 by \$70,000, and \$70,000 × 21% = \$14,700.
 
-The book basis of the inventory is \$600,000 - \$50,000 = \$550,000. The tax basis is \$600,000 + \$20,000 = \$620,000, because the reserve is not deductible yet and the extra costs were capitalized. The \$70,000 excess of tax basis over book basis will be deducted when the goods are sold or scrapped, so Panda reports a deferred tax asset of \$70,000 × 21% = \$14,700. Taxable income affects current tax, not this balance, and both bases use the same FIFO cost flow.
+The book basis of the inventory is \$600,000 - \$50,000 = \$550,000. The tax basis is \$600,000 + \$20,000 = \$620,000, because the reserve is not deductible yet and the extra costs were capitalized. The \$70,000 excess of tax basis over book basis will be deducted when the goods are sold or scrapped, so Panda reports a deferred tax asset of \$70,000 × 21% = \$14,700.
 
 </MultipleChoice>
 
@@ -467,13 +467,13 @@ Dr. Income tax expense[x]      20,000
 
 The DTA is presented net: \$60,000 - \$20,000 = \$40,000. The allowance is reassessed every period. If the evidence later improves, the allowance is reduced, and the reduction lowers income tax expense.
 
-<Logos of="uber" />
+<RealExample logos="uber" title="An allowance released, and a tax benefit" />
 
 Uber shows how much that reduction can matter. After years of losses, it kept a valuation allowance against nearly all of its U.S. deferred tax assets. In 2024, after steady profits in the United States, it released \$6.4 billion of the allowance. Uber's income before income taxes that year was about \$4.1 billion, and its income tax was a benefit of about \$5.8 billion. It reported net income of about \$9.9 billion ([Form 10-K for 2024](https://www.sec.gov/Archives/edgar/data/1543151/000154315125000008/R19.htm)). The release itself brought in no cash.
 
 <MultipleChoice id="MCQ-FAR-00579">
 
-At December 31, Year 1, Grizzly Inc. had a deferred tax asset of \$60,000 and no valuation allowance. At December 31, Year 2, its deferred tax asset is \$100,000, and it has no deferred tax liabilities. Grizzly expects \$30,000 of the deferred tax asset, which relates to a capital loss carryforward, to expire unused, and it is more likely than not that the rest will be realized. Grizzly's current income tax expense for Year 2 is \$50,000. What amount should Grizzly report as total income tax expense for Year 2?
+Grizzly Inc.'s deferred tax asset was \$60,000 at December 31, Year 1, with no valuation allowance, and is \$100,000 at December 31, Year 2. Grizzly expects \$30,000 of it to expire unused, and the rest is more likely than not to be realized. It has no deferred tax liabilities, and its Year 2 current tax expense is \$50,000. What amount should Grizzly report as total income tax expense for Year 2?
 
 - \$10,000
   > This records the \$40,000 increase in the deferred tax asset but no valuation allowance. The \$30,000 that is more likely than not to go unused must be reduced by an allowance, which increases tax expense.
@@ -529,13 +529,13 @@ Dr. Deferred tax liability[l]  28,000
     Cr. Income tax expense[x]          28,000
 ```
 
-<Logos of="berkshire-hathaway, citigroup" />
+<RealExample logos="berkshire-hathaway, citigroup" title="One rate cut, opposite effects" />
 
 The federal rate really did fall from 35% to 21%, in a law enacted on December 22, 2017. The new rate started in 2018, but companies with calendar years recorded its effect in 2017, and the direction depended on what they had. Berkshire Hathaway had large deferred tax liabilities, and the lower rate gave it a tax benefit of about \$29.6 billion ([Form 10-K for 2017](https://www.sec.gov/Archives/edgar/data/1067983/000119312518057033/R24.htm)). Citigroup had large deferred tax assets, and remeasuring them under the new law cost it \$12.4 billion. That was the largest part of a \$22.6 billion charge. On top of the year's other taxes, the charge turned income of \$22.8 billion before taxes into a net loss of \$6.8 billion ([annual report for 2017](https://www.citigroup.com/rcs/citigpa/storage/public/ar17_en.pdf)).
 
 <MultipleChoice id="MCQ-FAR-00580">
 
-At December 31, Year 1, Bear Co. had a cumulative taxable temporary difference of \$60,000 from depreciation and a deferred tax liability of \$12,000, measured at the enacted rate of 20%. During Year 2, a law is enacted that raises the tax rate to 25% for Year 3 and later years; the rate for Year 2 stays at 20%. At December 31, Year 2, the cumulative difference is \$90,000, all of which will reverse in Year 3 or later. Bear's taxable income for Year 2 is \$400,000. What amount should Bear report as deferred income tax expense for Year 2?
+At December 31, Year 1, Bear Co. had a taxable temporary difference of \$60,000 and a deferred tax liability of \$12,000, measured at the enacted rate of 20%. A law enacted in Year 2 raises the rate to 25% for Year 3 and later years. At December 31, Year 2, the cumulative difference is \$90,000, all reversing in Year 3 or later. What amount should Bear report as deferred income tax expense for Year 2?
 
 - \$6,000
   > This measures the year-end liability at the old 20% rate (\$90,000 × 20% = \$18,000). Deferred taxes use the enacted rate for the years the difference reverses, 25%.
@@ -546,7 +546,7 @@ At December 31, Year 1, Bear Co. had a cumulative taxable temporary difference o
 - \$22,500
   > This is the deferred tax liability at year-end. Deferred tax expense is the change in the liability during the year.
 
-Deferred tax expense is the change in the deferred tax balances. At year-end, the liability is the cumulative temporary difference times the enacted rate for the years it reverses: \$90,000 × 25% = \$22,500. It was \$12,000 at the start of the year, so deferred tax expense is \$10,500. Of that, \$7,500 comes from the new \$30,000 of difference and \$3,000 from applying the higher rate to the \$60,000 that existed when the law was enacted; the whole effect of an enacted rate change goes to income tax expense in the period of enactment. Taxable income affects only current tax expense (\$400,000 × 20% = \$80,000).
+Deferred tax expense is the change in the deferred tax balances. At year-end, the liability is the cumulative temporary difference times the enacted rate for the years it reverses: \$90,000 × 25% = \$22,500. It was \$12,000 at the start of the year, so deferred tax expense is \$10,500. Of that, \$7,500 comes from the new \$30,000 of difference and \$3,000 from applying the higher rate to the \$60,000 that existed when the law was enacted; the whole effect of an enacted rate change goes to income tax expense in the period of enactment.
 
 </MultipleChoice>
 
@@ -567,7 +567,7 @@ Kodiak reports a deferred tax liability of \$21,300 at December 31, Year 1. If a
 
 <MultipleChoice id="MCQ-FAR-00581">
 
-At December 31, Year 1, Polar Co. has a \$120,000 warranty liability. Warranty costs are deductible when paid, and Polar expects to pay \$70,000 of the liability in Year 2 and \$50,000 in Year 3. The enacted tax rates are 30% for Year 1, 25% for Year 2, and 20% for Year 3 and later years. Polar's Year 1 taxable income is \$400,000, and no valuation allowance is needed. What amount should Polar report as the deferred tax asset for the warranty liability at December 31, Year 1?
+At December 31, Year 1, Polar Co. has a \$120,000 warranty liability, deductible when paid. It expects to pay \$70,000 in Year 2 and \$50,000 in Year 3. The enacted tax rates are 30% for Year 1, 25% for Year 2, and 20% for Year 3 and later years. No valuation allowance is needed. What amount should Polar report as the deferred tax asset for the liability at December 31, Year 1?
 
 - \$24,000
   > This applies the 20% rate for Year 3 and later to the whole liability. The \$70,000 paid in Year 2 will be deducted at that year's 25% rate.
@@ -578,7 +578,7 @@ At December 31, Year 1, Polar Co. has a \$120,000 warranty liability. Warranty c
 - \$36,000
   > This applies the current 30% rate. Deferred taxes are measured at the enacted rates for the years in which the differences reverse.
 
-The warranty liability will produce deductions as it is paid, so each payment is valued at the rate enacted for the year it is deducted: \$70,000 × 25% + \$50,000 × 20% = \$17,500 + \$10,000 = \$27,500. The 30% rate for Year 1 applies to the year's current tax, \$400,000 × 30% = \$120,000, not to the deferred tax asset.
+The warranty liability will produce deductions as it is paid, so each payment is valued at the rate enacted for the year it is deducted: \$70,000 × 25% + \$50,000 × 20% = \$17,500 + \$10,000 = \$27,500. The 30% rate for Year 1 applies to the year's current tax, not to the deferred tax asset.
 
 </MultipleChoice>
 
@@ -711,7 +711,7 @@ Dr. Income tax expense[x]       6,000
 
 If the position had failed step 1, Polar would recognize no benefit at all and the liability would be the full \$21,000. Both steps use the information available at the balance sheet date. A settlement with the tax authority or other new information that arrives after year-end, even before the statements are issued, is recorded in the period it occurs, not in the year-end statements (see [Subsequent Events](./subsequent-events.md)). Interest and penalties on unrecognized tax benefits are accrued. The company elects, as a policy applied consistently, whether to classify them as income tax expense or as interest and other expense.
 
-<Logos of="microsoft" />
+<RealExample logos="microsoft" title="Ten years of tax returns, still in dispute" />
 
 Positions like this can stay open for years. In September 2023, the IRS told Microsoft that it wants another \$28.9 billion, plus penalties and interest, for the tax years 2004 to 2013. Microsoft disagrees and is contesting it, and as of June 30, 2026, nothing was decided. On that date, Microsoft had about \$25.8 billion of unrecognized tax benefits for all of its uncertain positions together ([Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/R21.htm)). The filing does not say how much of that belongs to this dispute.
 
@@ -771,7 +771,7 @@ Dr. Liability for unrecognized tax benefits[l] 6,000
 
 <MultipleChoice id="MCQ-FAR-00585">
 
-On its Year 1 tax return, Grizzly Inc. took a deduction that reduced its income taxes by \$40,000. Because the position was not more likely than not to be sustained, Grizzly recognized none of the benefit and recorded a \$40,000 liability for unrecognized tax benefits. By Year 4, it had also accrued \$6,000 of interest on the liability, which it classifies as income tax expense under its accounting policy. In Year 4, the statute of limitations for examining the Year 1 return expired without an examination. Grizzly's Year 4 current tax expense is \$300,000, and its deferred tax expense is \$20,000. What amount should Grizzly report as total income tax expense for Year 4?
+Grizzly Inc. has a \$40,000 liability for unrecognized tax benefits from a deduction on its Year 1 tax return and \$6,000 of accrued interest on it, which it classifies as income tax expense. In Year 4, the statute of limitations for the return expired without an examination. Grizzly's Year 4 current tax expense is \$300,000, and its deferred tax expense is \$20,000. What amount should Grizzly report as total income tax expense for Year 4?
 
 - [o] \$274,000
   > Current and deferred tax of \$320,000, less the \$40,000 benefit now recognized and the \$6,000 of accrued interest reversed, both through income tax expense.
@@ -794,7 +794,7 @@ Dr. Interest payable[l] 6,000
 
 <MultipleChoice id="MCQ-FAR-00586">
 
-At December 31, Year 1, Kodiak Corp. recognized the full \$50,000 benefit of a deduction on its Year 1 tax return, concluding that the deduction was highly likely to be sustained. Kodiak issued its Year 1 financial statements in March, Year 2. In September, Year 2, a court ruled against another taxpayer that had taken the same deduction, and Kodiak now concludes that its position is no longer more likely than not to be sustained. How should Kodiak account for the change?
+In its December 31, Year 1, financial statements, issued in March, Year 2, Kodiak Corp. recognized the full \$50,000 benefit of a tax deduction as highly likely to be sustained. In September, Year 2, a court ruled against another taxpayer that had taken the same deduction, and Kodiak's position is no longer more likely than not to be sustained. How should Kodiak account for the change?
 
 - Restate Year 1 to record a \$50,000 liability for unrecognized tax benefits
   > The Year 1 statements measured the position on the information available at December 31, Year 1, so they were not in error. A change in judgment about a tax position is recorded in the period of the new information.
@@ -854,7 +854,7 @@ This simplified formula ignores any dividends-received deduction (DRD). If a DRD
 
 <MultipleChoice id="MCQ-FAR-00588">
 
-Grizzly Inc. owns 30% of Kodiak Corp., a domestic corporation, and accounts for the investment by the equity method. For Year 1, Kodiak reported net income of \$500,000 and paid dividends of \$200,000. Dividends Grizzly receives from Kodiak qualify for a 65% dividends-received deduction, and Grizzly expects to recover its share of Kodiak's undistributed earnings through future dividends. The tax rate is 21%. What amount should Grizzly report as the deferred tax liability for its share of Kodiak's Year 1 undistributed earnings?
+Grizzly Inc. owns 30% of Kodiak Corp., a domestic corporation, and uses the equity method. For Year 1, Kodiak reported net income of \$500,000 and paid dividends of \$200,000. Grizzly expects to recover its share of Kodiak's undistributed earnings through dividends, which qualify for a 65% dividends-received deduction. The tax rate is 21%. What amount should Grizzly report as the deferred tax liability for its share of Kodiak's Year 1 undistributed earnings?
 
 - [o] \$6,615
   > Grizzly's share of undistributed earnings is \$90,000 (30% of \$300,000). Only 35% of it will be taxable after the deduction, so the liability is \$90,000 × 35% × 21%.
@@ -963,7 +963,7 @@ A deferred tax liability arises from a temporary difference that will increase f
 
 <MultipleChoice id="MCQ-FAR-00592">
 
-At January 1, Year 2, Polar Co. had a deferred tax liability of \$21,000 for depreciation and a deferred tax asset of \$4,200 for warranty costs. At December 31, Year 2, its cumulative taxable temporary difference from depreciation was \$150,000, and its accrued warranty liability, deductible when paid, was \$30,000. Polar's taxable income for Year 2 was \$600,000, and the enacted tax rate is 21% for all years. What amount should Polar report as total income tax expense for Year 2?
+At January 1, Year 2, Polar Co. had a deferred tax liability of \$21,000 for depreciation and a deferred tax asset of \$4,200 for warranty costs. At December 31, Year 2, its cumulative taxable difference from depreciation was \$150,000, and its warranty liability, deductible when paid, was \$30,000. Year 2 taxable income was \$600,000, and the enacted tax rate is 21% for all years. What amount should Polar report as total income tax expense for Year 2?
 
 - [o] \$134,400
   > Current tax of \$126,000, plus the \$10,500 increase in the deferred tax liability, less the \$2,100 increase in the deferred tax asset.
@@ -988,7 +988,7 @@ Dr. Deferred tax asset[a] 2,100
 
 <MultipleChoice id="MCQ-FAR-00593">
 
-Bear Co. had a federal net operating loss of \$400,000 in Year 1, its first year of operations, subject to current federal tax law. It has no other temporary differences, no carryback is available, and the tax rate is 21%. Based on its recent losses and its projections, Bear concludes that it is more likely than not that only \$250,000 of the loss carryforward will be used. What amount should Bear report as an income tax benefit for Year 1?
+Bear Co. had a federal net operating loss of \$400,000 in Year 1, its first year of operations. It has no other temporary differences, no carryback is available, and the tax rate is 21%. Based on its projections, Bear concludes that it is more likely than not that only \$250,000 of the loss carryforward will be used. What amount should Bear report as an income tax benefit for Year 1?
 
 - \$31,500
   > This is the valuation allowance, the part of the deferred tax asset not expected to be realized. The benefit is the part that is expected to be realized.
@@ -1012,7 +1012,7 @@ Dr. Deferred tax asset[a] 84,000
 
 <MultipleChoice id="MCQ-FAR-00594">
 
-At December 31, Year 1, Grizzly Inc. had a deferred tax asset of \$50,000 for \$200,000 of deductible temporary differences, measured at the enacted rate of 25%. During Year 2, a law was enacted that lowers the tax rate to 20% for Year 3 and later years; the Year 2 rate stays at 25%. At December 31, Year 2, the deductible differences are still \$200,000, all expected to reverse in Year 3 or later, and no valuation allowance is needed. Grizzly's taxable income for Year 2 is \$500,000. What amount should Grizzly report as total income tax expense for Year 2?
+At December 31, Year 1, Grizzly Inc. had a deferred tax asset of \$50,000 for \$200,000 of deductible temporary differences. A law enacted in Year 2 lowers the tax rate from 25% to 20% for Year 3 and later years, when the differences, still \$200,000 at December 31, Year 2, will reverse. No valuation allowance is needed, and Year 2 taxable income is \$500,000. What amount should Grizzly report as total income tax expense for Year 2?
 
 - \$110,000
   > This applies the new 20% rate to Year 2 taxable income (\$500,000 × 20% = \$100,000) and adds the \$10,000 of deferred tax expense. The lower rate takes effect in Year 3, so Year 2's current tax is still 25%.
@@ -1029,7 +1029,7 @@ Current tax expense is \$500,000 × 25% = \$125,000. The deductible differences 
 
 <MultipleChoice id="MCQ-FAR-00595">
 
-On its Year 1 tax return, Kodiak Corp. took a deduction that reduced its income taxes by \$80,000. Based on the position's technical merits, Kodiak estimates only a 40% likelihood that it would be sustained if examined. Kodiak's tax advisers note that the tax authority examines few returns like Kodiak's, so they think it unlikely that the deduction will ever be challenged. The tax rate is 21%. What amount should Kodiak report as a liability for unrecognized tax benefits at December 31, Year 1?
+On its Year 1 tax return, Kodiak Corp. took a deduction that reduced its income taxes by \$80,000. Based on the position's technical merits, Kodiak estimates only a 40% likelihood that it would be sustained if examined, but its tax advisers think it unlikely ever to be challenged. The tax rate is 21%. What amount should Kodiak report as a liability for unrecognized tax benefits at December 31, Year 1?
 
 - \$0
   > This relies on the low chance of an examination. The recognition test assumes the tax authority will examine the position with full knowledge of all relevant information.

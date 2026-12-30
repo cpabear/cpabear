@@ -1,6 +1,6 @@
 {
   "question": "MCQ-REG-01286",
-  "hash": "56b9d8dc0e38",
+  "hash": "107ecc0ce832",
   "answers": [
     {
       "id": "MCQ-REG-01286.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-REG-01286.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests who counts as a more-than-2% shareholder for fringe benefits. The idea is that the owners of an S corporation should not get the tax-free fringe benefits that ordinary employees get, so a shareholder who owns more than 2% is treated like a partner. To keep owners from getting around the rule by putting stock in a relative's name, the test looks through the family and across the whole year.\n\nThe rule: a person is a more-than-2% shareholder if he or she owns, directly or under the §318 constructive ownership rules, more than 2% of the stock on any day of the year. Section 318 treats an individual as owning the stock owned by his or her spouse, children, grandchildren, and parents, but not by siblings or grandparents. Health insurance premiums the corporation pays for such a shareholder go into W-2 wages.\n\nApplied to Kodiak's four employees:\n\n- **Cal** owned 5% for the first five months, so he is a more-than-2% shareholder for all of 2026.\n- **Dee** is treated as owning her grandson's 10%.\n- **Fay** is treated as owning her husband's 3%, for 4% in all.\n- **Eve** is not treated as owning her grandmother's stock, because §318 does not attribute stock from grandparents, so she owns nothing. Her premiums are a tax-free fringe benefit.\n\nThe chapter explains the test in [Who is a more-than-2% shareholder](/textbook/reg/taxation-of-entities/s-corporation#who-is-a-more-than-2-shareholder).",
+      "text": "The question tests who counts as a more-than-2% shareholder for fringe benefits. The idea is that the owners of an S corporation should not get the tax-free fringe benefits that ordinary employees get, so a shareholder who owns more than 2% is treated like a partner. To keep owners from getting around the rule by putting stock in a relative's name, the test looks through the family and across the whole year.\n\nThe rule: a person is a more-than-2% shareholder if he or she owns, directly or under the §318 constructive ownership rules, more than 2% of the stock on any day of the year. Section 318 treats an individual as owning the stock owned by his or her spouse, children, grandchildren, and parents, but not by siblings or grandparents. Health insurance premiums the corporation pays for such a shareholder go into W-2 wages.\n\nApplied to Kodiak's four employees:\n\n- **Cal** owned 5% for the first five months, so he is a more-than-2% shareholder for all of 2026.\n- **Dee** is treated as owning her grandson's 10%.\n- **Fay** is treated as owning her husband's 3%, for 4% in all.\n- **Eve** is not treated as owning her grandmother's stock, because §318 does not attribute stock from grandparents, so she owns nothing. Her premiums are a tax-free fringe benefit.\n\nSee [Who is a more-than-2% shareholder](/textbook/reg/taxation-of-entities/s-corporation#who-is-a-more-than-2-shareholder).",
       "followups": [
         "What if Eve's mother owned 10% of Kodiak instead?",
         "Is group-term life insurance tax free for Cal?",

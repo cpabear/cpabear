@@ -1,15 +1,15 @@
 {
   "question": "MCQ-TCP-01097",
-  "hash": "11fdbb87cf20",
+  "hash": "06ada1972eba",
   "answers": [
     {
       "id": "MCQ-TCP-01097.mcq-explain-choices.v1",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $56,700. Under the annualized method, the income earned so far is annualized, and a cumulative share of the tax on it is due by each installment: 100% by the fourth, which uses the first 9 months.\n\n**$37,800.** This is 25% × $151,200, treating each installment as a quarter of the annualized tax. The shares in the method are cumulative: by the fourth installment, 100% of the annualized tax must have been paid, less the $94,500 already paid.\n\n**$56,700.** This is the answer. The first 9 months' income of $540,000, times 12/9, is $720,000, and the tax on it is 21% × $720,000 = $151,200. Subtracting the $94,500 already paid leaves $56,700.\n\n**$75,000.** This is the regular installment, 25% of last year's $300,000. Each installment is the lesser of the annualized amount and the regular installment, and the annualized amount is lower here.\n\n**$151,200.** This is the full annualized tax, the cumulative amount due by December 15. The first three installments already covered $94,500 of it.\n\nA closing note: because the annualized amount is still below the regular installment, Kodiak has no earlier reductions to make up. Had its annualized amount passed $75,000, it would have owed the regular installment plus every reduction it took earlier. Any 2026 tax beyond its payments is due with the return.",
+      "text": "The answer is $56,700. Under the annualized method, the income earned so far is annualized, and a cumulative share of the tax on it is due by each installment: 100% by the fourth, which uses the first 9 months.\n\n**$37,800.** This is 25% × $151,200, treating each installment as a quarter of the annualized tax. The shares in the method are cumulative: by the fourth installment, 100% of the annualized tax must have been paid, less the $94,500 already paid.\n\n**$56,700.** This is the answer. The first 9 months' income of $540,000, times 12/9, is $720,000, and the tax on it is 21% × $720,000 = $151,200. Subtracting the $94,500 already paid leaves $56,700.\n\n**$75,000.** This is the regular installment, 25% of last year's $300,000. Each installment is the lesser of the annualized amount and the regular installment, and the annualized amount is lower here.\n\n**$151,200.** This is the full annualized tax, the cumulative amount due by December 15. The first three installments already covered $94,500 of it.\n\nA closing note: because the annualized amount is still below the regular installment, Kodiak does not have to make up the reductions it took in its earlier installments. Had its annualized amount passed $75,000, it would have owed the regular installment plus every reduction it took earlier. Any 2026 tax beyond its payments is due with the return.",
       "followups": [
         "When must Kodiak return to the regular installment?",
         "What other annualization periods can a corporation elect?",
-        "How were the first three installments each $31,500?"
+        "How is each of the first three installments computed?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"

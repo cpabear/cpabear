@@ -96,6 +96,65 @@ Expected deviations above tolerable: test the control?
 
 **No.** The test cannot support reliance, so the auditor assesses control risk at the maximum and does not perform it.
 
+## fixed-percentage-rule
+title: Testing a fixed percentage
+section: why-the-size-of-the-population-hardly-matters
+
+"Test 10% of every population": what is wrong?
+
+???
+
+It tests **too few** items of a small population and **too many** of a large one.
+
+What counts is the **number of items tested**, not their share. The sample shrinks only in a very small population, and by much less than the population does.
+
+## counterparts-in-details
+title: Counterparts in a test of details
+section: the-same-factors-in-a-test-of-details
+
+Attribute sampling's three judgments: counterparts in a test of details
+
+???
+
+- Tolerable deviation rate: **tolerable misstatement**
+- Expected deviation rate: **expected misstatement**
+- Risk of overreliance: **risk of incorrect acceptance**
+
+Each one moves both sample sizes the same way.
+
+## failed-control-and-balance
+title: Failed control and the balance
+section: the-same-factors-in-a-test-of-details
+
+Control fails its test: effect on the sample of the balance
+
+???
+
+**A larger sample.** The auditor assesses a higher risk of material misstatement, accepts a **lower risk of incorrect acceptance**, and so needs more evidence from the test of details.
+
+## lower-performance-materiality
+title: Cut in performance materiality
+section: finding-the-factor-behind-a-fact
+
+Performance materiality reduced: effect on samples of balances
+
+???
+
+**Larger samples.** Tolerable misstatement is set at or below performance materiality, so it comes down too. A smaller tolerable misstatement needs a larger sample.
+
+## two-kinds-of-growth
+title: Two kinds of growth
+section: finding-the-factor-behind-a-fact
+
+Receivables double in dollars vs. in customers: sample of balances
+
+???
+
+With the same tolerable misstatement:
+
+- **Dollars double:** a **larger** sample, because the tolerable amount is now a smaller share of the balance
+- **Only the customers double:** about the **same** size
+
 ## upper-deviation-rate
 title: Upper deviation rate
 section: step-2-determine-the-upper-deviation-rate

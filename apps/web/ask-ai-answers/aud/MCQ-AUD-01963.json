@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01963",
+  "hash": "f35b5bda8d4b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01963.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is comparing recorded and expected rent for each store. Offsetting errors disappear when amounts are added together, so the auditor has to look before they are added.\n\n**Comparing total rent expense with the prior year's total.** This replaces one expected total with another. If one store is $30,000 too high and another $27,000 too low, the total for the 20 stores moves by only $3,000, whatever it is compared with.\n\n**Lowering the threshold for the difference in total rent.** This sounds stricter, and it can catch a smaller net error. But the net error is not the concern. A threshold of $1,000 would send the auditor to look at $3,000 and would give no hint of the two larger amounts behind it.\n\n**Comparing recorded and expected rent for each store.** This is the answer. Each store has a lease, so the auditor knows what its rent for the year should be. Set beside the recorded amount, an error at one store stands alone. Another store's error cannot cancel it.\n\n**Asking the controller whether any errors offset each other.** Inquiry may point the auditor somewhere useful. But a controller who knew of the errors would probably have fixed them, and one who does not know will say no. Either way, the answer is not enough evidence by itself.\n\nLooking store by store costs little here. The same 20 leases that support the total also support each piece of it.",
+      "followups": [
+        "What kinds of errors might offset each other in rent?",
+        "Would comparing by month also help?",
+        "What does the auditor do with each store's difference?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01963.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why the auditor breaks an expectation into pieces, which auditors call **disaggregation**.\n\nA total is a net figure. If an account is $50,000 too high in one place and $46,000 too low in another, the total is off by $4,000. A comparison of totals then reports that nothing much is wrong, although two real errors are sitting in the account. The larger the total, the more such pairs it can hold.\n\nBreaking the account down puts each piece against its own expectation. Useful ways to split it are:\n\n- **by location,** when stores, plants, or offices each have their own costs;\n- **by month,** when errors may fall in different periods; and\n- **by loan, contract, or product,** when each has its own rate or price.\n\nDetail helps in a second way. A piece with one lease or one rate is easier to predict than a mixture, so the expectation is closer to the correct amount and smaller errors stand out.\n\nTwo cautions go with it. The data for each piece has to be reliable, and the threshold still applies to the account as a whole, so small differences in the same direction must be added up.\n\nAt Grizzly, the total for 20 stores is within $3,000. That is good news about the net amount only. Store by store, the auditor can see whether the good match is real or two errors that happen to cancel. See [Building the Expectation in Pieces](/textbook/aud/audit-evidence-and-procedures/analytical-procedures#building-the-expectation-in-pieces).",
+      "followups": [
+        "Do offsetting errors still need to be corrected?",
+        "How detailed should an expectation be?",
+        "Why do small differences have to be added up?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01963.mcq-explain-choices": 1,
+    "MCQ-AUD-01963.mcq-concept": 1
+  }
+}

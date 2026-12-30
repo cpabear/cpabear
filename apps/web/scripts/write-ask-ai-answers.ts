@@ -106,15 +106,15 @@ type Effort = (typeof EFFORTS)[number];
 /** Told to the model with every request, after the system prompt. */
 const SAVED_NOTE = `# This answer is saved
 
-This answer is written once, saved, and shown to every reader who asks this suggested question about this practice question. Readers who get it may not have answered yet, or may have picked any choice: do not mention or guess what they picked or whether they answered, and give the correct answer with its reasoning. The book already shows them a sentence or two about each choice once they answer, so make every sentence count. Do not refer to what is on the reader's screen beyond the question and its section.`;
+This answer is written once, saved, and shown to every reader who asks this suggested question about this practice question. Readers who get it may not have answered yet, or may have picked any choice: do not mention or guess what they picked or whether they answered, and give the correct answer with its reasoning. The book already shows them a sentence or two about each choice once they answer, so make every sentence count. Do not refer to what is on the reader's screen beyond the question. The reader may have met this question in a practice session and never opened the chapter, so the answer must be complete without it: do not mention the chapter, its examples, tables, or exercises, or any company or person who is not in the question. State the rule itself. One link to a section for more reading is welcome, as long as nothing in the answer depends on it.`;
 
 const SAVED_CARD_NOTE = `# This answer is saved
 
-This answer is written once, saved, and shown to every reader who asks this suggested question about this flashcard. They have turned the card over, so they see its question and its answer: add to them rather than repeat them. Do not refer to anything else on the reader's screen.`;
+This answer is written once, saved, and shown to every reader who asks this suggested question about this flashcard. They have turned the card over, so they see its question and its answer: add to them rather than repeat them. Do not refer to anything else on the reader's screen. The reader may never have opened the chapter: do not mention it or its examples.`;
 
 const SAVED_SIMULATION_NOTE = `# This answer is saved
 
-This answer is written once, saved, and shown to every reader who asks this suggested question about this simulation. Readers who get it may not have entered anything yet, or may have finished: do not mention or guess their responses. Unless the suggested question asks for the solution, give no response's answer away. Do not refer to what is on the reader's screen beyond the simulation.`;
+This answer is written once, saved, and shown to every reader who asks this suggested question about this simulation. Readers who get it may not have entered anything yet, or may have finished: do not mention or guess their responses. Unless the suggested question asks for the solution, give no response's answer away. Do not refer to what is on the reader's screen beyond the simulation. The reader may never have opened the chapter: do not mention it or its examples.`;
 
 const NOTES: Record<Question["kind"], string> = {
   "multiple-choice": SAVED_NOTE,

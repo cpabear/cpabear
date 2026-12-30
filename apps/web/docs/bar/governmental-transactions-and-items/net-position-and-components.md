@@ -289,7 +289,7 @@ Net position is restricted when external parties (grantors, creditors, or other 
 
 <MultipleChoice id="MCQ-BAR-01067">
 
-Bear City's governmental activities include a cemetery permanent fund. Under the donor's gift, the city must keep the \$2,000,000 principal intact and spend the earnings on cemetery maintenance; \$150,000 of earnings is unspent at December 31, Year 2. The city council has also designated \$500,000 of general resources as an endowment for the library, a designation it can reverse by resolution. What amounts should Bear report as expendable and as nonexpendable restricted net position, respectively, at December 31, Year 2?
+Bear City's governmental activities include a cemetery permanent fund. The donor requires the city to keep the \$2,000,000 principal intact and to spend the earnings, \$150,000 of which is unspent, on cemetery maintenance. The city council has also designated \$500,000 as a library endowment, a designation it can reverse. What amounts should Bear report as expendable and as nonexpendable restricted net position, respectively?
 
 - \$0; \$2,000,000
   > This leaves out the unspent earnings. The donor restricted them to cemetery maintenance, so they are restricted net position, expendable for that purpose.
@@ -374,7 +374,7 @@ GASB 46 requires governments to disclose the portion of total net position restr
 
 <MultipleChoice id="MCQ-BAR-01070">
 
-In Year 1, Bear City's council adopted an ordinance that imposes a 911 fee on telephone lines and legally requires the proceeds to be spent on emergency communications. In Year 2, the city used part of the fee proceeds to repave streets. It then reevaluated the restriction and, after consulting legal counsel, concluded that no citizen, group, or court could compel it to spend the fee as the ordinance directs. The ordinance has not been repealed. How should Bear City report the \$550,000 of unspent fee resources in its December 31, Year 2, statement of net position?
+An ordinance of Bear City's council imposes a 911 fee and legally requires the proceeds to be spent on emergency communications. After using some of the fee to repave streets, the city concluded with legal counsel that no citizen, group, or court could compel it to follow the ordinance, which has not been repealed. How should the city report \$550,000 of unspent fee resources in its statement of net position?
 
 - As restricted net position, since the ordinance remains in effect
   > A restriction from enabling legislation counts only while it is legally enforceable. The city has concluded that no external party can compel it to honor this one, so the ordinance being on the books is not enough.
@@ -485,7 +485,7 @@ The \$1,200,000 moves from restricted net position to net investment in capital 
 
 <MultipleChoice id="MCQ-BAR-01072">
 
-In Year 2, Polar County received a \$1,500,000 state grant restricted to bridge repairs, with all eligibility requirements met. By December 31, Year 2, it had spent \$900,000 of the grant on bridge improvements that it capitalized as infrastructure, and the rest of the cash was unspent. No liabilities are payable from the grant, and no depreciation has yet been recorded on the improvements. As a result of these transactions, what amounts should Polar report in restricted net position and in net investment in capital assets, respectively, at December 31, Year 2?
+In Year 2, Polar County received a \$1,500,000 state grant restricted to bridge repairs and met all eligibility requirements. By December 31, Year 2, it had spent \$900,000 of the grant on bridge improvements that it capitalized, with no related liabilities and no depreciation recorded yet. As a result, what amounts should Polar report in restricted net position and in net investment in capital assets, respectively, at December 31, Year 2?
 
 - \$0; \$900,000
   > This treats the unspent grant as unrestricted because the revenue has been recognized. The grantor's restriction keeps the \$600,000 still on hand in restricted net position.
@@ -570,7 +570,7 @@ Total net position rises by the \$150,000 gain. Had the land sold for \$250,000,
 
 <MultipleChoice id="MCQ-BAR-01074">
 
-Polar County's governmental activities sold an office building for \$900,000 in cash during Year 2. The building had cost \$2,000,000, its accumulated depreciation at the date of sale was \$1,400,000, and its fair value had been appraised at \$950,000 a year earlier. No debt related to the building was outstanding, and no restriction applies to the proceeds. As a result of the sale, by what amounts do Polar's net investment in capital assets and its unrestricted net position change, respectively?
+Polar County's governmental activities sold an office building for \$900,000 of unrestricted cash. The building had cost \$2,000,000, had accumulated depreciation of \$1,400,000 and no related debt, and had been appraised at \$950,000 a year earlier. As a result of the sale, by what amounts do Polar's net investment in capital assets and its unrestricted net position change, respectively?
 
 - (\$2,000,000); \$900,000
   > This removes the building's cost from net investment in capital assets. The component held the building at its carrying amount, cost less accumulated depreciation, so that is what leaves.
@@ -595,7 +595,7 @@ The restatement appears as an adjustment to beginning net position, displayed fo
 
 <MultipleChoice id="MCQ-BAR-01075">
 
-Bear City's governmental activities reported net position of \$10,000,000 at December 31, Year 1. In Year 2, the city discovered that its Year 1 depreciation had been understated by \$300,000. It also adopted a new GASB standard whose cumulative effect on prior periods decreases net position by \$500,000. Finally, it lengthened the estimated useful lives of its buildings; had the new lives always been used, prior depreciation would have been \$400,000 lower. Bear City presents financial statements for Year 2 only. What amount should Bear City report as beginning net position of governmental activities for Year 2, as restated?
+Bear City's governmental activities reported net position of \$10,000,000 at December 31, Year 1. In Year 2, the city found that Year 1 depreciation had been understated by \$300,000 and adopted a GASB standard whose cumulative effect on prior periods decreases net position by \$500,000. It also lengthened its buildings' estimated useful lives, which would have lowered prior depreciation by \$400,000. In statements for Year 2 only, what amount should the city report as beginning net position, as restated?
 
 - [o] \$9,200,000
   > The error correction (\$300,000) and the change in accounting principle (\$500,000) are both reported retroactively, so both reduce beginning net position.
@@ -822,7 +822,7 @@ Depreciation lowers net investment in capital assets by \$1,500,000, and paying 
 
 <MultipleChoice id="MCQ-BAR-01081">
 
-Bear City's governmental activities reported net position of \$50,000,000 at December 31, Year 1. In Year 2, the Bear City Building Authority, a legally separate organization that had not been part of the city's reporting entity, became a blended component unit; its net position at January 1, Year 2, was \$2,000,000. The city also found that it had left out \$300,000 of grant revenue whose eligibility requirements were met in Year 1. Finally, it revised its estimate of uncollectible fines; with the new estimate, Year 1 revenue would have been \$100,000 lower. What amount should Bear City report as beginning net position of governmental activities for Year 2, as restated and adjusted?
+Bear City's governmental activities reported net position of \$50,000,000 at December 31, Year 1. In Year 2, the Building Authority, with net position of \$2,000,000 at January 1, Year 2, became a blended component unit. The city also found that it had omitted \$300,000 of Year 1 grant revenue and revised its estimate of uncollectible fines, which would have lowered Year 1 revenue by \$100,000. What amount should Bear City report as beginning net position for Year 2, as restated and adjusted?
 
 - \$50,300,000
   > This reports the Building Authority's net position as a Year 2 inflow. A change to the financial reporting entity adjusts beginning balances of the current period.

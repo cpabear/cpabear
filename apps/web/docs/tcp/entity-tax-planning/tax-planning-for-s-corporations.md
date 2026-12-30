@@ -39,7 +39,7 @@ A C corporation that elects S status could otherwise sell its appreciated assets
 
 <MultipleChoice id="MCQ-TCP-00572">
 
-Bear Co. converted from a C corporation to an S corporation on January 1, 2024, with net unrealized built-in gain of \$200,000. In 2025, it recognized \$50,000 of built-in gain on a sale of equipment. In 2026, it sells land it held at conversion for \$350,000; the land's basis is \$200,000, and its FMV at conversion was \$320,000. Also in 2026, it sells a machine it bought in 2025 at a \$20,000 loss. Bear's 2026 taxable income, computed as if it were a C corporation, is \$400,000, and it has no carryforwards from its C corporation years. What is Bear's built-in gains tax for 2026?
+Bear Co. converted from a C corporation to an S corporation on January 1, 2024, with net unrealized built-in gain of \$200,000, of which it recognized \$50,000 in 2025, and no carryforwards. In 2026, it sells land held at conversion (basis \$200,000, FMV at conversion \$320,000) for \$350,000 and, at a \$20,000 loss, a machine bought in 2025. Its 2026 taxable income, computed as if it were a C corporation, is \$400,000. What is Bear's built-in gains tax for 2026?
 
 - \$6,300
   > This taxes the land's \$30,000 of appreciation after conversion. That part of the gain is outside the tax; only the \$120,000 of built-in gain at conversion is taxed.
@@ -101,7 +101,7 @@ The sale falls within the recognition period, which runs from January 1, 2024, t
 
 <MultipleChoice id="MCQ-TCP-00574">
 
-Bear Co. converted from a C corporation to an S corporation on January 1, 2022, so its recognition period runs through December 31, 2026. On December 1, 2026, it sells land it held at conversion, when the land's FMV was \$400,000 and its basis was \$100,000, to an unrelated buyer for \$400,000. The buyer pays \$100,000 at closing and \$300,000, plus adequate interest, in 2027, and Bear reports the gain under the installment method. Bear's NUBIG and its taxable income each year are more than enough to absorb the gain, and it has no carryforwards from its C corporation years. What is Bear's built-in gains tax for 2027?
+Bear Co. converted from a C corporation to an S corporation on January 1, 2022, so its recognition period runs through December 31, 2026. On December 1, 2026, it sells land held at conversion (basis \$100,000, FMV at conversion \$400,000) to an unrelated buyer for \$400,000: \$100,000 at closing and \$300,000, plus adequate interest, in 2027. It uses the installment method and has no carryforwards, and neither its NUBIG nor its taxable income limits the tax. What is Bear's built-in gains tax for 2027?
 
 - \$0
   > This assumes gain received after the recognition period escapes the tax. When the sale takes place within the period, installment gain reported in later years is still built-in gain.
@@ -156,7 +156,7 @@ Both sales fall within the recognition period (2024 through 2028). Land A's \$16
 
 <MultipleChoice id="MCQ-TCP-00576">
 
-Grizzly Inc., a cash-method engineering firm, converted from a C corporation to an S corporation on January 1, 2026, with net unrealized built-in gain of \$150,000. On that date it had \$120,000 of receivables for work done in 2025 and owed \$30,000 of rent for 2025 that it had not paid. In 2026, Grizzly collects all of the receivables, pays the rent, and collects \$200,000 for work done in 2026. It disposes of no other assets it held at conversion. Its 2026 taxable income, computed as if it were a C corporation, is \$250,000, and it has no carryforwards from its C corporation years. What is Grizzly's built-in gains tax for 2026?
+Grizzly Inc., a cash-method engineering firm, converted from a C corporation to an S corporation on January 1, 2026, with net unrealized built-in gain of \$150,000 and no carryforwards. In 2026, it collects \$120,000 of receivables for 2025 work and \$200,000 for 2026 work, pays \$30,000 of rent it owed for 2025, and disposes of no other assets held at conversion. Its 2026 taxable income, computed as if it were a C corporation, is \$250,000. What is Grizzly's built-in gains tax for 2026?
 
 - [o] \$18,900
   > The receivables collected are \$120,000 of recognized built-in gain, and the 2025 rent paid is a \$30,000 recognized built-in loss, so 21% × \$90,000 is taxed.
@@ -187,7 +187,7 @@ The passive income rule applies only to a corporation with **accumulated E&P** f
 
 <MultipleChoice id="MCQ-TCP-00577">
 
-Grizzly Inc., a calendar-year S corporation, has 1,000 shares of stock outstanding: Alex owns 400 shares, Dana owns 200, and Sam owns 400. On March 10, 2027, Grizzly files a revocation of its S election, with the consent of Alex and Dana. Sam does not consent. The revocation does not specify an effective date. On what date, if any, does Grizzly's S election terminate?
+On March 10, 2027, Grizzly Inc., a calendar-year S corporation with 1,000 shares outstanding, files a revocation of its S election that specifies no effective date. Alex (400 shares) and Dana (200 shares) consent to it, but Sam (400 shares) does not. On what date, if any, does Grizzly's S election terminate?
 
 - [o] January 1, 2027
   > Shareholders owning more than 50% of the shares (Alex and Dana, 60%) consented, and a revocation made by the 15th day of the third month of the tax year (March 15) takes effect on the first day of that year.
@@ -210,7 +210,7 @@ An **inadvertent termination**, such as stock passing to an ineligible trust wit
 
 <MultipleChoice id="MCQ-TCP-00578">
 
-Grizzly Inc., a calendar-year S corporation, loses its election on May 1, 2027, when a shareholder sells 5% of Grizzly's outstanding stock to a nonresident alien, the only sale of Grizzly stock in 2027. Grizzly's ordinary income for all of 2027 is \$730,000, of which \$400,000 was earned before May 1. The S short year (January 1 through April 30) has 120 days, and the C short year (May 1 through December 31) has 245 days. Grizzly's shareholders do not elect to close the books on the termination date. What is Grizzly's federal income tax for its C short year?
+Grizzly Inc., a calendar-year S corporation, loses its election on May 1, 2027, when a shareholder sells 5% of its stock, the only sale that year, to a nonresident alien. Its 2027 ordinary income is \$730,000, of which \$400,000 was earned before May 1. The S short year (January 1 through April 30) has 120 days, and the C short year (May 1 through December 31) has 245. The shareholders do not elect to close the books. What is Grizzly's federal income tax for its C short year?
 
 - \$50,400
   > This taxes the income allocated to the 120-day S short year. That income passes through to the shareholders; the corporation pays tax only on the C short year's share.
@@ -238,7 +238,7 @@ Until a corporation's accumulated E&P is gone, it helps to know what the §1375 
 
 <MultipleChoice id="MCQ-TCP-00579">
 
-Panda Industries, an S corporation, has \$50,000 of accumulated E&P from its years as a C corporation. In 2026, its gross receipts are \$400,000, including \$160,000 of interest and dividends. Expenses directly connected with producing the interest and dividends are \$20,000. Its taxable income, computed as if it were a C corporation, is \$150,000. 2026 is the first year Panda's passive investment income has exceeded 25% of its gross receipts. What is Panda's excess net passive income tax for 2026?
+Panda Industries, an S corporation with \$50,000 of accumulated E&P from its C corporation years, has 2026 gross receipts of \$400,000, including \$160,000 of interest and dividends. Expenses directly connected with producing the interest and dividends are \$20,000. Panda's taxable income, computed as if it were a C corporation, is \$150,000. 2026 is the first year its passive investment income exceeds 25% of its gross receipts. What is Panda's excess net passive income tax for 2026?
 
 - [o] \$11,025
   > Net passive income of \$140,000 × (\$160,000 - \$100,000) ÷ \$160,000 is \$52,500 of excess net passive income, taxed at 21%.
@@ -291,7 +291,7 @@ Panda's gross receipts are \$400,000, and 25% of that is \$100,000. The equipmen
 
 <MultipleChoice id="MCQ-TCP-00581">
 
-Grizzly Inc., an S corporation with accumulated E&P from its C corporation years, has \$260,000 of gross receipts from selling its products in 2026 and \$100,000 of interest and dividends. To keep its passive investment income at or below 25% of gross receipts, it sells investment land, a capital asset, in December 2026 for \$400,000. Its basis in the land is \$380,000, and it has no other capital gains or losses. By what amount, if any, does Grizzly's passive investment income for 2026 exceed 25% of its gross receipts?
+In 2026, Grizzly Inc., an S corporation with accumulated E&P from its C corporation years, has \$260,000 of gross receipts from selling its products and \$100,000 of interest and dividends. In December, it sells investment land, a capital asset with a basis of \$380,000, for \$400,000. It has no other capital gains or losses. By what amount, if any, does Grizzly's passive investment income for 2026 exceed 25% of its gross receipts?
 
 - \$0
   > This counts the land's whole \$400,000 sale price in gross receipts. Gross receipts from sales of capital assets other than stock and securities count only to the extent of capital gain net income.
@@ -505,7 +505,7 @@ Each shareholder reports dividend income for the deemed distribution. The divide
 
 <MultipleChoice id="MCQ-TCP-00589">
 
-Kodiak Corp., an S corporation, has two equal shareholders, Morgan and Riley. At the end of 2026, Kodiak has AAA of \$90,000 and accumulated E&P of \$60,000 from its C corporation years, and it has made no distributions during the year. After the year's income and deductions, Morgan's stock basis is \$70,000. With the consent of both shareholders, Kodiak elects to make a deemed dividend of all of its accumulated E&P for 2026. What is Morgan's stock basis at the end of 2026, after the deemed dividend?
+Kodiak Corp., an S corporation owned equally by Morgan and Riley, ends 2026 with AAA of \$90,000 and accumulated E&P of \$60,000, and it has made no distributions. After the year's income and deductions, Morgan's stock basis is \$70,000. With the consent of both shareholders, Kodiak elects to make a deemed dividend of all of its accumulated E&P for 2026. What is Morgan's stock basis at the end of 2026, after the deemed dividend?
 
 - \$40,000
   > This reduces Morgan's basis by her \$30,000 share of the deemed dividend and leaves out the deemed contribution. A dividend out of AE&P is taxed, so it does not reduce basis, and the contribution back increases it.
@@ -536,7 +536,7 @@ A back-to-back loan must have substance: the shareholder must be personally liab
 
 <MultipleChoice id="MCQ-TCP-00590">
 
-For 2026, Polar Inc., an S corporation, allocates a \$120,000 ordinary loss to its sole shareholder, Jordan. At the start of 2026, Jordan's stock basis is \$25,000, and he has no debt basis. During 2026, Jordan borrows \$40,000 from his bank on his own note and lends it to Polar in exchange for Polar's note to him. Polar also borrows \$60,000 from another bank, and Jordan guarantees that loan. Polar has repaid nothing on either loan, and Jordan has paid nothing under the guarantee. Before the at-risk and passive activity rules, what amount of the loss can Jordan deduct for 2026?
+Jordan, the sole shareholder of Polar Inc., an S corporation, starts 2026 with stock basis of \$25,000 and no debt basis. During 2026, he borrows \$40,000 from his bank on his own note, lends it to Polar on Polar's note, and guarantees Polar's \$60,000 loan from another bank, on which he has paid nothing. Polar's 2026 ordinary loss is \$120,000. Before the at-risk and passive activity rules, what amount of the loss can Jordan deduct for 2026?
 
 - \$25,000
   > This allows only stock basis, as if the back-to-back loan were a guarantee. Because Polar owes Jordan, that loan gives him \$40,000 of debt basis.
@@ -584,7 +584,7 @@ The QBI deduction pulls the other way, but only partly. Wages paid to a sharehol
 
 <MultipleChoice id="MCQ-TCP-00592">
 
-Jordan owns all of Polar Inc., an S corporation, and works in it full time. In 2026, Polar earns \$200,000 before paying Jordan, pays him an \$80,000 salary that is reasonable for his work, and pays the 7.65% employer share of FICA on it. Polar has no other items. Jordan's taxable income is below the threshold at which the W-2 wage limit begins to apply, and 20% of his taxable income exceeds 20% of his qualified business income. What is Jordan's 2026 qualified business income (QBI) deduction?
+Jordan owns all of Polar Inc., an S corporation, and works in it full time. In 2026, Polar earns \$200,000 before paying him a reasonable \$80,000 salary and the 7.65% employer share of FICA on it, and it has no other items. Jordan's taxable income is below the threshold for the W-2 wage limit, and 20% of it exceeds 20% of his qualified business income. What is Jordan's 2026 qualified business income (QBI) deduction?
 
 - [o] \$22,776
   > QBI is Polar's ordinary income after the salary and the \$6,120 employer share of FICA, \$113,880, and the deduction is 20% of it.
@@ -601,7 +601,7 @@ Polar's ordinary business income is \$200,000 - \$80,000 - \$6,120 = \$113,880, 
 
 <MultipleChoice id="MCQ-TCP-00593">
 
-Kim owns all of Grizzly Inc., an S corporation that runs a machine shop, which is not a specified service business, and she works in it full time. In 2026, Grizzly earns \$250,000 before paying Kim. It pays her a reasonable \$60,000 salary, its only W-2 wages, plus \$4,590 of employer FICA, and it has no other items. Its qualified property has an unadjusted basis immediately after acquisition (UBIA) of \$800,000. Kim's taxable income is above the range in which the W-2 wage limit phases in, so her deduction cannot exceed the greater of 50% of W-2 wages or 25% of W-2 wages plus 2.5% of UBIA. Twenty percent of her taxable income is more than 20% of her QBI. What is Kim's 2026 QBI deduction?
+In 2026, Grizzly Inc., Kim's wholly owned S corporation, which runs a machine shop, earns \$250,000 before paying her a reasonable \$60,000 salary, its only W-2 wages, and \$4,590 of employer FICA. Its qualified property has an unadjusted basis immediately after acquisition (UBIA) of \$800,000. Kim's taxable income, 20% of which exceeds 20% of her QBI, is above the W-2 wage limit's phase-in range, so her deduction cannot exceed the greater of 50% of W-2 wages or 25% of W-2 wages plus 2.5% of UBIA. What is Kim's 2026 QBI deduction?
 
 - \$15,000
   > This takes 25% of the W-2 wages but leaves out 2.5% of the UBIA, which is part of the same alternative limit.
@@ -626,7 +626,7 @@ An advance without those features is not a loan at all. It is a distribution whe
 
 <MultipleChoice id="MCQ-TCP-00594">
 
-Early in 2026, Alex, the sole shareholder of Bear Co., an S corporation, withdraws \$80,000, which Bear records in its books as a loan to him. There is no note, no interest, no due date, and no collateral, and Alex has repaid nothing and has no plan to. Bear has \$25,000 of accumulated E&P from its C corporation years. At the end of 2026, before distributions, its AAA is \$40,000, and Alex's stock basis is \$150,000. Bear makes no other distributions and no election to change the order of distributions. What amount of dividend income should Alex report for 2026?
+In 2026, Alex, the sole shareholder of Bear Co., an S corporation, withdraws \$80,000, which Bear records as a loan. There is no note, interest, due date, collateral, repayment, or plan to repay. At the end of 2026, before distributions, Bear has AAA of \$40,000 and accumulated E&P of \$25,000, and Alex's stock basis is \$150,000. Bear makes no other distributions and no election to change their order. What amount of dividend income should Alex report for 2026?
 
 - \$0
   > This accepts the label in Bear's books. With no note, interest, due date, or repayments, the withdrawal is not bona fide debt, and it is taxed as a distribution.
@@ -657,7 +657,7 @@ Because the window is short, plan the AAA distributions and any contributions ne
 
 <MultipleChoice id="MCQ-TCP-00595">
 
-Jordan, the sole shareholder of Polar Inc., revoked its S election effective January 1, 2027. Polar's last S year was 2026, and its 2026 Form 1120-S was filed on March 15, 2027, without an extension. At the end of 2026, Jordan's stock basis was zero, he had no debt basis, and he had \$50,000 of suspended losses. On September 1, 2027, Jordan contributes \$20,000 of cash to Polar, and on November 1, 2027, he lends Polar \$25,000. What amount of the suspended losses can Jordan deduct?
+Jordan, the sole shareholder of Polar Inc., revoked its S election effective January 1, 2027. Polar filed its 2026 Form 1120-S on March 15, 2027, without an extension. At the end of 2026, Jordan had no stock or debt basis and \$50,000 of suspended losses. He contributes \$20,000 of cash to Polar on September 1, 2027, and lends it \$25,000 on November 1, 2027. What amount of the suspended losses can Jordan deduct?
 
 - \$0
   > This assumes suspended losses are lost when the election ends. They can be deducted at the end of the post-termination transition period, which runs through December 31, 2027.
@@ -709,7 +709,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-TCP-00596">
 
-Kodiak Corp. converted from a C corporation to an S corporation on January 1, 2024. In 2026, it sells land it held at conversion for \$500,000. The land's adjusted basis is \$200,000, and its FMV at conversion was \$380,000. Kodiak's net unrealized built-in gain and its 2026 taxable income are large enough that neither limits the tax, and it has no carryforwards from its C corporation years. Riley owns all of Kodiak's stock. After taking the built-in gains tax into account, what net amount of gain from the sale does Riley report for 2026?
+Kodiak Corp., wholly owned by Riley, converted from a C corporation to an S corporation on January 1, 2024. In 2026, it sells land held at conversion (adjusted basis \$200,000, FMV at conversion \$380,000) for \$500,000. It has no carryforwards, and neither its net unrealized built-in gain nor its 2026 taxable income limits the built-in gains tax. After taking that tax into account, what net amount of gain from the sale does Riley report for 2026?
 
 - \$120,000
   > This passes through only the \$120,000 of appreciation after conversion, as if the built-in gain stayed with the corporation. The whole gain passes through, and the tax passes through as a loss.
@@ -726,7 +726,7 @@ The land's gain is \$500,000 - \$200,000 = \$300,000, and its recognized built-i
 
 <MultipleChoice id="MCQ-TCP-00597">
 
-Polar Inc. converted from a C corporation to an S corporation on January 1, 2023, with net unrealized built-in gain of \$400,000, and it has recognized no built-in gain or loss since. In 2026, it sells investment land it held at conversion for a \$190,000 capital gain, of which \$150,000 is built-in gain. From its C corporation years, Polar has a \$30,000 capital loss carryforward and a \$5,000 general business credit carryforward. Its 2026 taxable income, computed as if it were a C corporation, is \$300,000. What is Polar's built-in gains tax for 2026?
+Polar Inc. converted from a C corporation to an S corporation on January 1, 2023, with net unrealized built-in gain of \$400,000, none of it recognized since, a \$30,000 capital loss carryforward, and a \$5,000 general business credit carryforward. In 2026, it sells investment land held at conversion for a \$190,000 capital gain, of which \$150,000 is built-in gain. Its 2026 taxable income, computed as if it were a C corporation, is \$300,000. What is Polar's built-in gains tax for 2026?
 
 - [o] \$20,200
   > The capital loss carryforward reduces the \$150,000 of built-in gain to \$120,000, the tax on that is \$25,200, and the credit carryforward reduces the tax to \$20,200.
@@ -743,7 +743,7 @@ The sale is within the recognition period (2023 through 2027), and only the \$15
 
 <MultipleChoice id="MCQ-TCP-00598">
 
-Panda Industries, a calendar-year S corporation, had accumulated E&P from its C corporation years at the end of 2023 and 2024, and its passive investment income exceeded 25% of its gross receipts in both years. In 2025, with the consent of its shareholders, it elected to distribute AE&P first and paid out all of its AE&P, so it had none at the end of 2025. Its passive investment income exceeded 25% of gross receipts again in 2025 and in 2026. On what date, if any, does Panda's S election terminate because of its passive investment income?
+Panda Industries, a calendar-year S corporation, had accumulated E&P (AE&P) at the end of 2023 and 2024. In 2025, it elected to distribute AE&P first and paid out all of it. Its passive investment income exceeded 25% of its gross receipts every year from 2023 through 2026. On what date, if any, does Panda's S election terminate because of its passive investment income?
 
 - December 31, 2025
   > This ends the election on the last day of the third year and counts 2025 as a year with AE&P. Termination takes effect on the first day of the fourth year, and Panda had no AE&P at the end of 2025.
@@ -777,7 +777,7 @@ Kim and Riley together own 100% of Panda after the transfers, so §351 applies. 
 
 <MultipleChoice id="MCQ-TCP-00600">
 
-Bear Co. converted from a C corporation to an S corporation on January 1, 2024, and it has no accumulated E&P and no carryforwards from its C corporation years. In 2026, it distributes land it held at conversion to its sole shareholder, Jordan, whose stock basis before the distribution is \$300,000. The land's FMV is \$200,000 when distributed and was \$150,000 at conversion, and its adjusted basis is \$50,000. Bear's net unrealized built-in gain and 2026 taxable income are large enough that neither limits the tax, and Bear has no other items for 2026. What is Jordan's stock basis at the end of 2026?
+Bear Co. converted from a C corporation to an S corporation on January 1, 2024, with no accumulated E&P or carryforwards. In 2026, it distributes land held at conversion (adjusted basis \$50,000, FMV at conversion \$150,000, current FMV \$200,000) to its sole shareholder, Jordan, whose stock basis before the distribution is \$300,000. Bear has no other 2026 items, and neither its net unrealized built-in gain nor its taxable income limits the built-in gains tax. What is Jordan's stock basis at the end of 2026?
 
 - \$100,000
   > This treats the distribution as producing no gain or tax and reduces basis by the land's FMV. A distribution of appreciated property is taxed as a sale, and the gain passes through and increases basis first.
@@ -811,7 +811,7 @@ The election makes the distribution come first from AE&P: \$30,000 is a dividend
 
 <MultipleChoice id="MCQ-TCP-00602">
 
-At the start of 2026, Kim owns all of the stock of Panda Industries, an S corporation, with a stock basis of \$30,000. She also holds Panda's \$50,000 note for a loan she made in 2025, in which she has a full \$50,000 of debt basis. Panda has a \$60,000 ordinary loss for 2026, which Kim deducts. For 2027, Panda has no income, loss, or distributions, and it repays the full \$50,000 note. What amount of gain does Kim recognize on the repayment?
+At the start of 2026, Kim, the sole shareholder of Panda Industries, an S corporation, has stock basis of \$30,000 and a full \$50,000 of debt basis in the note Panda gave her for a 2025 loan. Panda has a \$60,000 ordinary loss for 2026, which Kim deducts. For 2027, Panda has no income, loss, or distributions, and it repays the full \$50,000 note. What amount of gain does Kim recognize on the repayment?
 
 - \$0
   > This treats the repayment of a loan's principal as never taxable. Losses reduced Kim's debt basis below the face of the note, so repayment produces gain.
@@ -845,7 +845,7 @@ The IRS can treat distributions to an owner-employee as wages to the extent his 
 
 <MultipleChoice id="MCQ-TCP-00604">
 
-Riley is the sole shareholder of Grizzly Inc., whose S election ended by revocation effective January 1, 2027. Grizzly's last S corporation return, for 2026, was filed on March 15, 2027, without an extension. At the end of 2026, Grizzly's AAA was \$70,000, Riley's stock basis was \$90,000, and Grizzly had accumulated E&P from its years before the S election. Grizzly distributes \$50,000 of cash to Riley in June 2027 and \$40,000 of cash in March 2028, and its E&P is more than enough to cover both. What amounts of dividend income does Riley report for 2027 and 2028, respectively?
+Grizzly Inc.'s S election ended by revocation effective January 1, 2027, and it filed its 2026 return on March 15, 2027, without an extension. At the end of 2026, its AAA was \$70,000, and the stock basis of Riley, its sole shareholder, was \$90,000. Grizzly distributes \$50,000 of cash to Riley in June 2027 and \$40,000 in March 2028, and its E&P is more than enough to cover both. What amounts of dividend income does Riley report for 2027 and 2028, respectively?
 
 - \$0; \$0
   > This applies S corporation rules to both distributions, tax-free up to Riley's stock basis. Once the transition period ends, Grizzly's distributions are taxed under the C corporation rules.

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02141",
+  "hash": "daf81fbbdd86",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02141.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The auditor may provide the building cost study, because it serves only the tax return. The results of the other three end up in the financial statements that the auditor tests.\n\n**A building cost study used only for tax depreciation.** This is the answer. The study divides a building's cost into parts with different tax lives. Grizzly's statements use their own depreciation, so the auditors will not rely on the values that their colleagues set.\n\n**The books of a subsidiary that looks immaterial to Grizzly.** Small is not the same as untested. To decide that the subsidiary is immaterial, the auditor has to look at its numbers, and those numbers would be the firm's own work. Amounts that seem small can also grow, or hide something.\n\n**A valuation of a brand that Grizzly acquired in a merger.** The value is recorded as an asset. The auditor has to test it in the year of the merger and look for impairment later.\n\n**An actuarial estimate of the cost of Grizzly's pension plan.** The expense and the liability both come from the estimate. Auditing them would mean checking the firm's own actuary.\n\nFor all four, the starting point is the same: the firm presumes that the audit will reach the results. Only a clear reason to think otherwise lets the service through, and \"used only for tax\" is one. The audit committee still has to preapprove the study.",
+      "followups": [
+        "What if the study also changed the book depreciation?",
+        "Why is materiality not a way out for the subsidiary?",
+        "Does this condition apply to legal services too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02141.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a condition that the SEC attaches to five of its prohibited services: bookkeeping, financial information systems, valuations, actuarial services, and internal audit outsourcing. Each is prohibited **unless it is reasonable to conclude that the results will not be subject to audit procedures** during the audit of the client's statements.\n\nThe condition follows from the threat. These services are prohibited because the auditor would check its own work. If the audit will never reach the work, the threat is absent, and the prohibition has nothing to protect.\n\nBut the SEC does not let the firm assume the convenient answer. The firm starts from the presumption that the results **will** be tested, and needs a good reason to conclude otherwise. Two arguments show the difference:\n\n- \"It is used only for the tax return.\" This can work, because nothing from the study enters the statements.\n- \"It is too small to matter.\" This does not work, because judging what matters is itself a part of the audit.\n\nThe other prohibited services have no such condition. Acting as management, legal services, and expert testimony are barred for other reasons, such as taking the client's side, and those hold whether or not the audit tests anything.\n\nFor Grizzly, the brand and the pension fail at once, since both are on the balance sheet. See [When the Audit Would Not Test the Result](/textbook/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#when-the-audit-would-not-test-the-result).",
+      "followups": [
+        "Which prohibited services have no such condition?",
+        "Who decides whether the results will be tested?",
+        "How does the AICPA Code treat a cost study?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02141.mcq-explain-choices": 1,
+    "MCQ-AUD-02141.mcq-concept": 1
+  }
+}

@@ -1,6 +1,6 @@
 {
   "question": "MCQ-TCP-00127",
-  "hash": "1ec0ef0e5315",
+  "hash": "592d9798e44c",
   "answers": [
     {
       "id": "MCQ-TCP-00127.mcq-explain-choices.v1",
@@ -21,7 +21,7 @@
       "followups": [
         "Why does a net loss from the self-rental stay passive?",
         "Does the rule touch Hayden's rentals to unrelated tenants?",
-        "How did the rule work in Quinn's warehouse example?"
+        "What if Hayden did not work for Panda Industries?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"

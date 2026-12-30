@@ -106,7 +106,7 @@ Cub Entertainment has \$2,000,000 face amount of bonds outstanding, which it mea
 
 <MultipleChoice id="MCQ-FAR-00692">
 
-On December 31, Year 2, Polar Co. has \$5,000,000 face amount of bonds payable outstanding, which it measures at fair value under the fair value option. On that date the bonds trade actively among investors at 96. Polar could retire the bonds early by paying the call price of 103, and the bonds' fair value at December 31, Year 1, was \$4,900,000. Polar's credit standing did not change during Year 2. What amount should Polar report as the fair value of the bonds at December 31, Year 2?
+Polar Co. has \$5,000,000 face amount of bonds payable, which it measures at fair value under the fair value option. At December 31, Year 2, the bonds trade actively among investors at 96, and Polar could call them at 103. Their fair value at December 31, Year 1, was \$4,900,000. What amount should Polar report as the fair value of the bonds at December 31, Year 2?
 
 - [o] \$4,800,000
   > The quoted price of the identical bonds traded as assets in an active market: 96% × \$5,000,000.
@@ -212,7 +212,7 @@ The highest and best use concept does not apply to financial assets or to liabil
 
 <MultipleChoice id="MCQ-FAR-00694">
 
-Grizzly Inc. owns land with a warehouse that it uses in its business; the property's carrying amount is \$900,000. Market participants would pay \$1,500,000 for the property in its current use. Zoning permits residential development, and market participants would pay \$2,000,000 for the land as a vacant residential site; demolishing the warehouse would cost \$200,000. If zoning permitted office towers, the land would sell for \$2,100,000, but no change in zoning is expected. Grizzly plans to keep using the warehouse. What is the fair value of the property?
+Grizzly Inc. owns land with a warehouse, carried at \$900,000, that it plans to keep using. Market participants would pay \$1,500,000 for the property in its current use or \$2,000,000 for the land as a vacant residential site, which zoning permits. Demolishing the warehouse would cost \$200,000. If zoning permitted office towers, the land would sell for \$2,100,000, but no change in zoning is expected. What is the fair value of the property?
 
 - \$1,500,000
   > This values the property in Grizzly's current use. The current use is presumed to be the highest and best use only until market participants would pay more for another use, and here they would pay more for residential development.
@@ -393,7 +393,7 @@ Grizzly Inc. has valued its investment in a private company's shares with market
 
 <MultipleChoice id="MCQ-FAR-00699">
 
-At December 31, Year 2, Polar Co. changed the technique it uses to measure the fair value of its investment in a private company's shares, from market multiples to a discounted cash flow model, because reliable long-term forecasts became available. The new technique gives a fair value \$300,000 lower than the old one would have. How should Polar account for the change?
+In Year 2, because reliable long-term forecasts became available, Polar Co. changed from market multiples to a discounted cash flow model to measure its investment in a private company's shares. The new technique gives a fair value \$300,000 lower than the old one. How should Polar account for the change?
 
 - Retrospectively, as a change in accounting principle
   > Restating prior periods is the treatment for a change in accounting principle. A change in valuation technique is a change in estimate, applied prospectively.
@@ -445,11 +445,11 @@ The level depends on the **inputs**, not on the valuation approach. A DCF model 
 
 :::
 
-<Logos of="travelers" />
+<RealExample logos="travelers" title="An insurer's bonds at Levels 1, 2, and 3" />
 
 One portfolio can have bonds at all three levels. At the end of 2025, Travelers, an insurance company, held about \$89.8 billion of bonds. About \$3.9 billion was at Level 1, nearly all of it in U.S. Treasury bonds. About \$85.6 billion was at Level 2, where a price taken from similar bonds belongs, and that included all \$31.4 billion of its bonds of states and cities. Only about \$0.3 billion, in corporate and other bonds, was at Level 3 ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/86312/000008631226000065/R73.htm)).
 
-<Logos of="google, spacex" />
+<RealExample logos="google, spacex" title="When a private company goes public" />
 
 The level of an item can change as its market does. Alphabet, Google's parent, owned shares of SpaceX while it was a private company, with no quoted price. Alphabet puts private shares that it has remeasured at Level 2 or Level 3. Then SpaceX went public. At June 30, 2026, Alphabet reported about \$94.1 billion of SpaceX shares, all at Level 1, even though most of them were under short-term restrictions on their sale ([Form 10-Q for the second quarter of 2026](https://s206.q4cdn.com/479360582/files/doc_financials/2026/q2/GOOG-10-Q-Q2-2026.pdf)).
 
@@ -503,7 +503,7 @@ Within its scope, ASC 820 offers one practical expedient. For investments in cer
 
 <MultipleChoice id="MCQ-FAR-00702">
 
-Kodiak Corp. measures the following investments at fair value at December 31, Year 1. Which measurement should Kodiak classify within Level 2 of the fair value hierarchy?
+Which of the following fair value measurements at December 31, Year 1, should Kodiak Corp. classify within Level 2 of the fair value hierarchy?
 
 - [o] A corporate bond that rarely trades, priced from yields on similar bonds
   > The bond has no active market of its own, so it is priced from observable inputs other than a quoted price for the identical item: the yields of similar bonds that do trade. Those inputs are Level 2.
@@ -609,7 +609,7 @@ The fair value option is available for most recognized financial assets and fina
 
 <MultipleChoice id="MCQ-FAR-00705">
 
-On January 1, Year 1, Bear Co. bought 10% of the voting stock of Polar Co. and measured it at fair value through net income. On July 1, Year 3, Bear bought another 20%, which gave it significant influence over Polar. Bear would like to measure its whole 30% interest at fair value instead of by the equity method. Which of the following is correct?
+In Year 1, Bear Co. bought 10% of Polar Co.'s voting stock and measured it at fair value through net income. On July 1, Year 3, it bought another 20% and obtained significant influence. Bear prefers to measure its 30% interest at fair value instead of by the equity method. Which of the following is correct?
 
 - Bear may not elect the option, because Polar's shares were first recognized in Year 1
   > The election is not limited to the date an item is first recognized. The date an investment first becomes subject to the equity method is also an election date.
@@ -691,7 +691,7 @@ The income approach converts future amounts, such as cash flows or earnings, to 
 
 <MultipleChoice id="MCQ-FAR-00709">
 
-Bear Co. holds a five-year loan receivable from Panda Industries and elected the fair value option for it. Bear measures the loan by discounting its contractual cash flows at the Treasury yield curve plus the credit spread observed on Panda's actively traded bonds. The measurement also includes a small adjustment, based on Bear's own estimate, for the loan's lower liquidity; that adjustment is not significant to the measurement. Bear's own borrowing rate is 7%. In which level of the fair value hierarchy should Bear classify the measurement?
+Bear Co. elected the fair value option for a loan receivable from Panda Industries. It discounts the contractual cash flows at the Treasury yield curve plus the credit spread on Panda's actively traded bonds, with an insignificant adjustment, based on its own estimate, for the loan's lower liquidity. In which level of the fair value hierarchy should Bear classify the measurement?
 
 - Level 1
   > Level 1 requires an unadjusted quoted price for the identical item in an active market. The loan has no quoted price; Panda's traded bonds are a different instrument, used only for their credit spread.
@@ -702,7 +702,7 @@ Bear Co. holds a five-year loan receivable from Panda Industries and elected the
 - It is not classified in the hierarchy
   > Only investments measured at net asset value per share as a practical expedient fall outside the hierarchy. Items measured under the fair value option are classified like any other fair value measurement.
 
-Bear uses an income approach technique, and the level comes from its inputs. A measurement is classified in its entirety at the lowest level input that is significant to it. The yield curve and the observed credit spread are observable Level 2 inputs; Bear's liquidity adjustment is a Level 3 input, but it is not significant, so the measurement stays in Level 2. Bear's own borrowing rate is entity-specific and is not an input.
+Bear uses an income approach technique, and the level comes from its inputs. A measurement is classified in its entirety at the lowest level input that is significant to it. The yield curve and the observed credit spread are observable Level 2 inputs; Bear's liquidity adjustment is a Level 3 input, but it is not significant, so the measurement stays in Level 2.
 
 </MultipleChoice>
 

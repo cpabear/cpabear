@@ -1,6 +1,6 @@
 {
   "question": "MCQ-FAR-00231",
-  "hash": "8f3d31a2e68f",
+  "hash": "5e9e05140c68",
   "answers": [
     {
       "id": "MCQ-FAR-00231.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-FAR-00231.mcq-concept.v1",
       "preset": "mcq-concept",
-      "text": "This review question tests a count reconciliation under a perpetual system. The perpetual records say what should be on hand, and the physical count says what is. When they differ, first correct the recording errors you can identify, then treat the remaining difference confirmed by the count as shrinkage from theft, breakage, or spoilage, written off, usually to cost of goods sold.\n\n| | Amount |\n|---|---:|\n| Perpetual records | $84,000 |\n| Add: goods received December 30, not recorded | 1,500 |\n| Corrected records | $85,500 |\n| Physical count, including the December 30 goods | (80,500) |\n| Shrinkage | $5,000 |\n\nThe order matters. Had Kodiak written off the whole $3,500 gap between $84,000 and $80,500 as shrinkage, it would have hidden a $1,500 unrecorded purchase and understated both shrinkage and accounts payable. Correcting the receipt first shows that $5,000 of goods is really missing.\n\nThe count, $80,500, is the inventory reported. The entries debit Inventory and credit Accounts payable for $1,500, then debit Cost of goods sold and credit Inventory for $5,000. See [Rollforwards and Count Reconciliations](/textbook/far/assets/inventory#rollforwards-and-count-reconciliations).",
+      "text": "This question tests a count reconciliation under a perpetual system. The perpetual records say what should be on hand, and the physical count says what is. When they differ, first correct the recording errors you can identify, then treat the remaining difference confirmed by the count as shrinkage from theft, breakage, or spoilage, written off, usually to cost of goods sold.\n\n| | Amount |\n|---|---:|\n| Perpetual records | $84,000 |\n| Add: goods received December 30, not recorded | 1,500 |\n| Corrected records | $85,500 |\n| Physical count, including the December 30 goods | (80,500) |\n| Shrinkage | $5,000 |\n\nThe order matters. Had Kodiak written off the whole $3,500 gap between $84,000 and $80,500 as shrinkage, it would have hidden a $1,500 unrecorded purchase and understated both shrinkage and accounts payable. Correcting the receipt first shows that $5,000 of goods is really missing.\n\nThe count, $80,500, is the inventory reported. The entries debit Inventory and credit Accounts payable for $1,500, then debit Cost of goods sold and credit Inventory for $5,000. See [Rollforwards and Count Reconciliations](/textbook/far/assets/inventory#rollforwards-and-count-reconciliations).",
       "followups": [
         "What other errors can explain a count difference?",
         "How do the records, subledger, and count reconcile?",

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02102",
+  "hash": "39da737975bd",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02102.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Changing the vendor's code impairs independence. It makes the firm one of the builders of a system whose output it will audit. The other three set up or explain software that someone else built.\n\n**Loading the package onto the servers that Kodiak names.** Installation puts a finished product in place. The firm changes nothing about how the software calculates or reports, and Kodiak has said where it should go.\n\n**Entering the chart of accounts that Kodiak has chosen.** The vendor's package offers settings to fill in, and Kodiak has made the choice. This is configuration. It would be a problem if the firm decided on its own which accounts Kodiak should have.\n\n**Teaching Kodiak's staff to use the package in a short course.** After the course, Kodiak's people run the system themselves. That is the opposite of the firm running it, which would impair independence.\n\n**Adding a sales report by changing the vendor's code.** This is the answer. The report will show amounts that the firm's own programming selected and added up. When the auditors later rely on it to test revenue, they would be relying on their firm's work. It does not matter that the change is small or that the vendor wrote the rest.\n\nA useful test is to ask whose mistake it would be if the system produced a wrong number. If the firm only installed and configured, the mistake belongs to the vendor or to Kodiak. If the firm wrote code, it may belong to the firm.",
+      "followups": [
+        "What if the vendor writes the new sales report?",
+        "Is a spreadsheet formula treated like code?",
+        "Could the firm build a system that is not financial?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02102.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the AICPA Code divides work on a client's financial system. The dividing line is between building the software and putting to use what someone else built.\n\n| Work on a system that feeds the statements | Effect on independence |\n|---|---|\n| Design or develop it | Impairs |\n| Install a vendor's package | Allowed |\n| Configure it with the client's choices | Allowed |\n| Customize it by changing or adding code | Impairs |\n| Train the client's staff, as a separate project | Allowed |\n| Run it afterward | Impairs |\n\n\"Allowed\" always assumes that the general requirements are met: a capable person at the client oversees the work and makes the decisions.\n\nThe threat behind the table is self-review. An auditor relies on the client's system for reports, totals, and calculations. If the auditor's own firm wrote part of that system, a flaw in it is a flaw in the firm's work, and the audit team may be slow to look for it.\n\nConfiguring and customizing are easy to mix up, because both make the package fit the client. Configuring picks among options that the vendor has already built and tested. Customizing creates something that was not there. Kodiak's chart of accounts is the first, and its new sales report is the second.\n\nSee [Information Systems](/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#information-systems).",
+      "followups": [
+        "What if Kodiak were an issuer?",
+        "Who should approve the settings before the system goes live?",
+        "May the firm help Kodiak choose a vendor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02102.mcq-explain-choices": 1,
+    "MCQ-AUD-02102.mcq-concept": 1
+  }
+}

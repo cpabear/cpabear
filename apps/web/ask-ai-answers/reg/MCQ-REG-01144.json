@@ -1,6 +1,6 @@
 {
   "question": "MCQ-REG-01144",
-  "hash": "07a8f4171283",
+  "hash": "61c0b07d03b1",
   "answers": [
     {
       "id": "MCQ-REG-01144.mcq-explain-choices.v4",
@@ -29,7 +29,7 @@
     {
       "id": "MCQ-REG-01144.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Gather every §1231 item.** Grizzly K-1: $8,000 gain. Kodiak K-1: $20,000 loss. Omar's own land: $4,000 gain.\n2. **Net them on Form 4797.** $8,000 + $4,000 - $20,000 = a net loss of $8,000.\n3. **Characterize the net.** A net §1231 loss is an ordinary loss, deductible in full.\n4. **Check the lookback.** It applies only to a net gain, so it does not matter here, and Omar has no earlier §1231 losses anyway.\n5. **Set aside the ordinary income.** The $35,000 of ordinary business income is not part of the §1231 netting.\n\nOmar deducts an $8,000 ordinary loss. On the exam, list every §1231 item from every source before deciding whether anything is a capital gain.",
+      "text": "1. **Gather every §1231 item.** Grizzly K-1: $8,000 gain. Kodiak K-1: $20,000 loss. Omar's own land: $4,000 gain.\n2. **Net them on Form 4797.** $8,000 + $4,000 - $20,000 = a net loss of $8,000.\n3. **Characterize the net.** A net §1231 loss is an ordinary loss, deductible in full.\n4. **Check the lookback.** It applies only to a net gain, so it does not matter here.\n5. **Set aside the ordinary income.** The $35,000 of ordinary business income is not part of the §1231 netting.\n\nOmar deducts an $8,000 ordinary loss. On the exam, list every §1231 item from every source before deciding whether anything is a capital gain.",
       "followups": [
         "What if the land had sold at a $15,000 gain?",
         "Where does the Grizzly ordinary income go on Form 1040?",

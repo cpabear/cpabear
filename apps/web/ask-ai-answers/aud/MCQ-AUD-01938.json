@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01938",
+  "hash": "e29932f0efad",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01938.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "A review would most likely notice the loan interest that was recorded for only nine months. It is the only one of the four that makes a recorded amount look wrong.\n\n**Cash sales that a clerk kept and never recorded.** Nothing in Grizzly's books shows these sales. Recorded sales may look normal beside last year's, and management cannot tell the accountant about something it does not know. A theft before anything is recorded leaves little for a comparison to find.\n\n**Tools on the books that an employee took home.** The recorded amount is just what the accountant expects: last year's tools, plus purchases, less depreciation. What is wrong is in the workshop, not in the ledger. Someone would have to go and look, and a review does not call for inspecting assets.\n\n**Interest on a year-long loan recorded for nine months.** This is the answer. Interest is one of the easiest amounts to predict: the balance times the rate for a full year. The recorded amount is only 9/12, or 75%, of that. The accountant sees the gap, asks, and learns that three months were never recorded.\n\n**An invoice whose amount a clerk changed before it was paid.** The expense is recorded at the changed amount, and one invoice rarely moves a total enough to stand out. Finding it takes a look at the original document or a question to the supplier. A review does not normally do either.",
+      "followups": [
+        "Would an audit have found the missing tools?",
+        "What does the review report say about these limits?",
+        "Could unrecorded sales ever show up in a review?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01938.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the procedures of a review can and cannot see.\n\nA review rests mainly on **inquiry** and **analytical procedures**. It does not call for an understanding of internal control, an assessment of fraud risk, or tests of the records by inspecting, observing, confirming, or examining source documents. That leaves a simple test for any problem: **does it make a recorded amount look odd, or would management mention it if asked?**\n\n- **Yes:** a review will probably notice it. Missing months, doubled entries, and margins that jump all show up when the amount is compared with an expectation.\n- **No:** a review may well miss it. Transactions that were never recorded, assets that exist only on paper, and documents that were changed can all leave normal-looking amounts.\n\nThis is the meaning of limited assurance. The report says that a review is substantially less in scope than an audit. It gives no assurance that the accountant would become aware of every significant matter that an audit would bring out. An audit does not find everything either, but it looks at assets and documents.\n\nAt Grizzly, a full year of interest is easy to work out from the loan and its rate, and nine months of it falls short by a quarter. The stolen cash, the missing tools, and the changed invoice leave no such gap. See [What a Review Leaves Out](/textbook/aud/attestation-and-review-engagements/accounting-and-review-services#what-a-review-leaves-out).",
+      "followups": [
+        "When would a review include a confirmation?",
+        "What should an accountant do if fraud is suspected?",
+        "Which service should a lender ask for instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01938.mcq-explain-choices": 1,
+    "MCQ-AUD-01938.mcq-concept": 1
+  }
+}

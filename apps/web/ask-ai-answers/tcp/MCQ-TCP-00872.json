@@ -1,6 +1,6 @@
 {
   "question": "MCQ-TCP-00872",
-  "hash": "ad8d02e14198",
+  "hash": "534bda17027c",
   "answers": [
     {
       "id": "MCQ-TCP-00872.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-TCP-00872.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests how a cash-method business's profit is projected, the starting point for the year-end planning in the Bruins' case.\n\n**The idea.** A year-end projection estimates the client's income for the full year, including what will happen in December. For a cash-method sole proprietor, the question for each item is not when the work was done or the bill arrived, but when the cash will move.\n\n**The rule.** A cash-method business reports income when it receives payment and deducts expenses when it pays them. Work finished but not yet collected is not income yet, and a bill received but not paid is not yet a deduction. This is what makes deferral possible: a cash-method owner who waits to invoice moves the income into the next year, but cannot accept payment in December without being taxed on it.\n\n**Applied here.** Lark's profit through November is $50,000. December adds the $30,000 Lark will collect and subtracts the $6,000 Lark will pay, for $74,000. The $12,000 of unbilled work and the $4,000 bill paid in January both land in 2027. In the Bruins' case, Den Cabinetry's 2026 profit is built the same way, and its $40,000 of uninvoiced kitchens is the income the team's deferral moves into 2027.\n\nSee [The Facts](/textbook/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#the-facts).",
+      "text": "The question tests how a cash-method business's profit is projected, the starting point for year-end planning.\n\n**The idea.** A year-end projection estimates the client's income for the full year, including what will happen in December. For a cash-method sole proprietor, the question for each item is not when the work was done or the bill arrived, but when the cash will move.\n\n**The rule.** A cash-method business reports income when it receives payment and deducts expenses when it pays them. Work finished but not yet collected is not income yet, and a bill received but not paid is not yet a deduction. This is what makes deferral possible: a cash-method owner who waits to invoice moves the income into the next year, but cannot accept payment in December without being taxed on it.\n\n**Applied here.** Lark's profit through November is $50,000. December adds the $30,000 Lark will collect and subtracts the $6,000 Lark will pay, for $74,000. The $12,000 of unbilled work and the $4,000 bill paid in January both land in 2027.\n\nSee [Year-End Planning for Investments and Retirement](/textbook/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#the-facts).",
       "followups": [
         "Would accepting a December deposit make it 2026 income?",
         "What risks does delaying the invoices carry?",

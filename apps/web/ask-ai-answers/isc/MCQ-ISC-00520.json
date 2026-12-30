@@ -1,6 +1,6 @@
 {
   "question": "MCQ-ISC-00520",
-  "hash": "f7c3892f04a0",
+  "hash": "3c5173ba5b10",
   "answers": [
     {
       "id": "MCQ-ISC-00520.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-ISC-00520.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests how the starting point of a trace decides what it can find.\n\nThe idea: a procedure has a beginning, the event that should set it off, and an end, the record it should produce. The CPA can follow instances in either direction, but each direction can only find certain problems. A sample drawn from the end of the procedure contains only instances that reached the end, so it can never show an event that the procedure missed.\n\nThe rule, as the chapter puts it:\n\n| Goal | Start from | Follow to | Can find |\n|---|---|---|---|\n| Did every event set off the procedure? | An independent record of the events | The system | Events never processed, and late processing |\n| Is everything in the system supported? | The system's records | Independent support | Records with no valid basis |\n\nApplied to Bear: the CPA wants to know whether the removal procedure catches every departure, including any IT never heard about. That is the first goal. HR's list of departures is the independent record of the triggering events, so the CPA selects from it and follows each departure forward to the system. IT's tickets are the procedure's own output, so a missed departure is invisible in them.\n\nSo the CPA selects from HR's list of employees who left during the year. See [Choosing Where to Start a Trace](/textbook/isc/security/security-testing#choosing-where-to-start-a-trace).",
+      "text": "This question tests how the starting point of a trace decides what it can find.\n\nThe idea: a procedure has a beginning, the event that should set it off, and an end, the record it should produce. The CPA can follow instances in either direction, but each direction can only find certain problems. A sample drawn from the end of the procedure contains only instances that reached the end, so it can never show an event that the procedure missed.\n\nThe rule:\n\n| Goal | Start from | Follow to | Can find |\n|---|---|---|---|\n| Did every event set off the procedure? | An independent record of the events | The system | Events never processed, and late processing |\n| Is everything in the system supported? | The system's records | Independent support | Records with no valid basis |\n\nApplied to Bear: the CPA wants to know whether the removal procedure catches every departure, including any IT never heard about. That is the first goal. HR's list of departures is the independent record of the triggering events, so the CPA selects from it and follows each departure forward to the system. IT's tickets are the procedure's own output, so a missed departure is invisible in them.\n\nSo the CPA selects from HR's list of employees who left during the year. See [Choosing Where to Start a Trace](/textbook/isc/security/security-testing#choosing-where-to-start-a-trace).",
       "followups": [
         "When would the CPA work backward from the system?",
         "Why is HR's list called an independent record?",

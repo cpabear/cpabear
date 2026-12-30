@@ -35,7 +35,7 @@ timeline 0..13.4 pad=0
 
 <MultipleChoice id="MCQ-AUD-01002">
 
-Honeycomb & Hollow LLP audits the financial statements of each of the following companies. For which company does SOX Section 404(b) require the auditor to express an opinion on internal control over financial reporting?
+Honeycomb & Hollow LLP audits the financial statements of each of the following companies. For which of the following companies does SOX Section 404(b) require the auditor to express an opinion on internal control over financial reporting?
 
 - A non-accelerated filer whose shares trade on a national exchange
   > Non-accelerated filers provide management's assessment of ICFR under Section 404(a), but they are exempt from the auditor attestation in Section 404(b).
@@ -121,7 +121,7 @@ The top-down approach begins at the financial statement level and evaluates enti
 
 <MultipleChoice id="MCQ-AUD-01005">
 
-In the integrated audit of Grizzly Industries, an issuer, the auditor has evaluated entity-level controls and identified revenue as a significant account, with occurrence and cutoff as relevant assertions. The auditor now wants to understand the likely sources of misstatement in revenue before selecting the controls to test. Which procedure would the auditor usually perform for this purpose?
+In the integrated audit of Grizzly Industries, an issuer, the auditor has evaluated entity-level controls and identified revenue as a significant account, with occurrence and cutoff as relevant assertions. The auditor now wants to understand the likely sources of misstatement in revenue before selecting the controls to test. Which of the following procedures would the auditor usually perform for this purpose?
 
 - Confirming year-end receivable balances with a sample of customers
   > Confirmations are substantive evidence about receivables. They do not show how sales are initiated, processed, and recorded, or where errors could arise.
@@ -159,7 +159,7 @@ timeline 0..13.6 pad=0
 - span green 10..12 Control tests
 ```
 
-<Logos of="macys" />
+<RealExample logos="macys" title="A weakness fixed by the last day of the year" />
 
 Macy's shows how much one day decides. In the fall of 2024, it found a material weakness. In December, it said that its report on ICFR as of February 3, 2024, and its auditor's opinion on it, ["should no longer be relied upon."](https://www.sec.gov/Archives/edgar/data/794367/000162828024050691/n-20241211.htm) The statements for that year were not withdrawn. Macy's put new controls in place and tested them, and management concluded that the weakness was fixed as of February 1, 2025, the last day of the next fiscal year. So [the auditor's next opinion on ICFR](https://www.sec.gov/Archives/edgar/data/794367/000162828025014315/m-20250201.htm) was clean.
 
@@ -182,7 +182,7 @@ The opinion on ICFR speaks as of year-end, so evidence from interim tests has to
 
 <MultipleChoice id="MCQ-AUD-01007">
 
-In the integrated audit of Bear Co., an issuer with a December 31, Year 2, year-end, the auditor finds in May that Bear's monthly reconciliation of the inventory subledger to the general ledger is not being performed. Had the deficiency still existed at year-end, it would have been a material weakness. In July, Bear replaces it with an automated reconciliation, which the auditor tests in the fourth quarter and finds designed and operating effectively. The auditor identifies no other material weakness. What opinion should the auditor express on internal control over financial reporting (ICFR)?
+The auditor of Bear Co., an issuer with a December 31, Year 2, year-end, finds its only material weakness in May, an unperformed inventory reconciliation. In July, Bear automates it, and fourth-quarter tests show it is effective. What opinion should the auditor express on internal control over financial reporting (ICFR)?
 
 - Adverse, because a material weakness existed during Year 2
   > The ICFR opinion speaks as of year-end, not over the year. By December 31, Year 2, the missed reconciliation had been replaced by an effective control.
@@ -268,7 +268,7 @@ stack max=2500 The size of a missing liability
 
 <MultipleChoice id="MCQ-AUD-01009">
 
-In the integrated audit of Kodiak Partners, an issuer, the auditor finds that Kodiak's year-end procedures for identifying unrecorded liabilities were not performed, and no other control addresses the completeness of liabilities. Accrued liabilities are recorded at \$80,000, and materiality is \$400,000. Kodiak's controller argues that the deficiency cannot be a material weakness because the recorded balance is far below materiality. Which response to the controller is appropriate?
+The auditor of Kodiak Partners, an issuer, finds that no control addressed the completeness of accrued liabilities, recorded at \$80,000. The controller argues that this cannot be a material weakness because the balance is far below materiality of \$400,000. Which response is appropriate?
 
 - Agree, because a misstatement cannot exceed the recorded balance
   > The recorded amount generally caps how much a balance can be overstated, not understated. A completeness deficiency is about liabilities left out, which can exceed the amount recorded.
@@ -285,7 +285,7 @@ In evaluating magnitude, the maximum amount by which an account balance can be o
 
 <MultipleChoice id="MCQ-AUD-01010">
 
-During the integrated audit of Grizzly Industries, an issuer, the auditor finds that the three-way match of purchase orders, receiving reports, and vendor invoices was not performed for most of the year. Management points to a compensating control: each month, the CFO compares total operating expenses with budget and investigates any variance greater than \$3 million. Materiality is \$1 million. How should the auditor treat the CFO's review in evaluating the severity of the deficiency?
+The auditor of Grizzly Industries, an issuer, finds that its three-way match was not performed. Management cites the CFO's monthly review of expense variances greater than \$3 million as a compensating control. Materiality is \$1 million. How should the auditor treat the review in evaluating the deficiency?
 
 - [o] As no mitigation, because it is too imprecise to catch a material misstatement
   > A compensating control mitigates a deficiency only if it operates at a level of precision that would prevent or detect a misstatement that could be material. A review that looks only at variances above \$3 million would miss a \$1 million misstatement.
@@ -373,7 +373,7 @@ A financial statement opinion can be qualified; an ICFR opinion cannot. A materi
 
 <MultipleChoice id="MCQ-AUD-01013">
 
-During the integrated audit of Kodiak Partners, an issuer, management refuses to let the auditor test controls at a subsidiary that accounts for 40% of consolidated revenue, and the auditor cannot obtain sufficient evidence about those controls in any other way. The work completed elsewhere has identified no material weaknesses. How should the auditor report on internal control over financial reporting (ICFR)?
+The management of Kodiak Partners, an issuer, refuses to let the auditor test controls at a subsidiary with 40% of consolidated revenue, and no other evidence about them is available. No material weaknesses were found elsewhere. How should the auditor report on internal control over financial reporting (ICFR)?
 
 - Express a qualified opinion on ICFR that excepts the subsidiary
   > There is no qualified opinion on ICFR. A restriction on the scope of the engagement leads to a disclaimer or to withdrawal.
@@ -396,7 +396,7 @@ A material weakness is not the only reason to change the report. AS 2201 also re
 
 <MultipleChoice id="MCQ-AUD-01014">
 
-Grizzly Industries, an issuer, had a material weakness in its controls over inventory at December 31, Year 2, and the auditor's opinion on internal control over financial reporting (ICFR) is adverse. In its annual report on ICFR, Grizzly's management adds a description of the corrective actions it took in January, Year 3, to fix the weakness. How should the auditor's ICFR report deal with the information about corrective actions?
+Grizzly Industries, an issuer, has a material weakness in inventory controls at December 31, Year 2, and its auditor's opinion on internal control over financial reporting (ICFR) is adverse. Management's ICFR report describes corrective actions taken in January, Year 3. How should the auditor's report deal with this information?
 
 - Express an opinion that the corrective actions are effective
   > The corrective actions came after year-end and were not part of what the auditor audited. AS 2201 does not call for an opinion on them.
@@ -426,7 +426,7 @@ Management's conclusion is as all-or-nothing as the auditor's opinion. Managemen
 
 <MultipleChoice id="MCQ-AUD-01015">
 
-Bear Co., an accelerated filer, has a material weakness in its controls over inventory at December 31, Year 2, which management has identified and which the auditor agrees exists. The financial statements, after expanded substantive procedures, are fairly presented. Which conclusion may management state in its Year 2 report on internal control over financial reporting (ICFR)?
+Bear Co., an accelerated filer, has a material weakness in its controls over inventory at December 31, Year 2, which management has identified and which the auditor agrees exists. The financial statements, after expanded substantive procedures, are fairly presented. Which of the following conclusions may management state in its Year 2 report on internal control over financial reporting (ICFR)?
 
 - ICFR is effective except for the inventory weakness, which is described
   > Management's conclusion is all or nothing. It may not conclude that ICFR is effective, with or without an exception, when a material weakness exists.
@@ -463,7 +463,7 @@ text An open door is a weakness, even if nothing is gone
 | Adverse | Unqualified | Yes, if expanded substantive procedures support it |
 | Adverse | Qualified or adverse | Yes, if a material misstatement remains uncorrected |
 
-<Logos of="wk-kellogg" />
+<RealExample logos="wk-kellogg" title="Fair statements, and controls that were not effective" />
 
 WK Kellogg's 2024 audit ended with the second line of the table. In February 2025, its auditor said that the statements were fairly presented and that ICFR was effective. Then the company found an error and corrected the statements. [The auditor's new report](https://www.sec.gov/Archives/edgar/data/1959348/000162828025038568/klg-20241228.htm), in August 2025, says that the corrected statements "present fairly," but that the company "did not maintain" effective ICFR. One material weakness was enough, in the controls over an account related to inventory variances.
 
@@ -475,7 +475,7 @@ If a question asks whether an adverse opinion on ICFR requires a modified opinio
 
 <MultipleChoice id="MCQ-AUD-01016">
 
-Panda Industries, an issuer and an accelerated filer, has an integrated audit for the year ended December 31, Year 2. The auditor finds that Panda's revenue cutoff controls did not operate in the fourth quarter and that, as a result, revenue was materially overstated. Panda's controls did not detect the overstatement; management corrected it after the auditor reported it. The auditor concludes that a material weakness existed at December 31, Year 2. After expanding its substantive procedures, the auditor concludes that the corrected financial statements are fairly presented. What opinions should the auditor express on the financial statements and on internal control over financial reporting, respectively?
+Failed cutoff controls at Panda Industries, an issuer, let revenue be materially overstated, a material weakness at December 31, Year 2. Management corrects the overstatement, and expanded procedures show that the statements are fairly presented. What opinions should the auditor express on the financial statements and on internal control over financial reporting, respectively?
 
 - [o] Unqualified; adverse
   > The corrected statements are fairly presented, so the financial statement opinion is unqualified. A material weakness at year-end means ICFR was not effective, so the ICFR opinion is adverse.
@@ -537,7 +537,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-AUD-01018">
 
-In planning the integrated audit of Polar Inc., an issuer, the auditor is deciding how much evidence to obtain about each control it has selected for testing. Polar has an internal audit function whose competence and objectivity the auditor has assessed as high. Which approach is consistent with PCAOB auditing standards?
+In planning the integrated audit of Polar Inc., an issuer, the auditor is deciding how much evidence to obtain about each control it has selected for testing. Polar has an internal audit function whose competence and objectivity the auditor has assessed as high. Which of the following approaches is consistent with PCAOB auditing standards?
 
 - Obtain the same amount of evidence for every control selected for testing
   > AS 2201 is risk-based. The evidence the auditor needs for each control depends on the risk associated with it, so it is not the same for every control.
@@ -554,7 +554,7 @@ Under AS 2201's top-down, risk-based approach, the auditor tests the controls th
 
 <MultipleChoice id="MCQ-AUD-01019">
 
-In the integrated audit of Kodiak Partners, an issuer, the auditor identifies a deficiency in the controls over the valuation of inventory, which is material. No compensating control exists. The auditor concludes that a material misstatement of inventory resulting from the deficiency is reasonably possible, though not probable. How should the auditor classify the deficiency, and what opinion should it express on internal control over financial reporting (ICFR), respectively?
+The auditor of Kodiak Partners, an issuer, finds a deficiency in inventory valuation controls. No compensating control exists, and a material misstatement is reasonably possible, though not probable. How should the auditor classify the deficiency, and what opinion should it express on internal control over financial reporting (ICFR), respectively?
 
 - Significant deficiency; unqualified
   > This reads "reasonable possibility" as "probable". A reasonable possibility exists when the likelihood is reasonably possible or probable, so a material misstatement need not be probable for a material weakness.
@@ -571,7 +571,7 @@ A material weakness is a deficiency, or combination of deficiencies, such that t
 
 <MultipleChoice id="MCQ-AUD-01020">
 
-In the integrated audit of Panda Industries, an issuer, the auditor identifies two significant deficiencies and no material weaknesses, and it communicates the significant deficiencies to the audit committee in writing. Panda's audit committee then asks the auditor for a letter stating that no other deficiencies less severe than a material weakness were noted during the audit. What should the auditor do?
+The auditor of Panda Industries, an issuer, finds no material weaknesses and communicates two significant deficiencies to the audit committee in writing. The committee asks for a letter stating that no other deficiencies less severe than a material weakness were noted. What should the auditor do?
 
 - [o] Decline, because the audit does not assure that all lesser deficiencies were found
   > An audit of ICFR does not give the auditor assurance that it has found every deficiency less severe than a material weakness, so AS 2201 does not allow a report stating that no such deficiencies were noted.
@@ -605,7 +605,7 @@ The ICFR report includes a section titled Definition and Limitations of Internal
 
 <MultipleChoice id="MCQ-AUD-01022">
 
-Kodiak Partners, an issuer, has a material weakness in its controls over accrued liabilities at December 31, Year 2. The auditor also finds that accrued liabilities are understated by an amount that is material but not pervasive to the financial statements, and management refuses to correct the misstatement. What opinions should the auditor express on the financial statements and on internal control over financial reporting (ICFR), respectively?
+Kodiak Partners, an issuer, has a material weakness in controls over accrued liabilities at December 31, Year 2, and refuses to correct a material but not pervasive understatement of them. What opinions should the auditor express on the financial statements and on internal control over financial reporting (ICFR), respectively?
 
 - [o] Qualified; adverse
   > The uncorrected misstatement is material but not pervasive, so the financial statement opinion is qualified. The material weakness at year-end makes the ICFR opinion adverse.
@@ -616,6 +616,6 @@ Kodiak Partners, an issuer, has a material weakness in its controls over accrued
 - Qualified; qualified
   > There is no qualified opinion on ICFR. A material weakness makes ICFR ineffective, so the ICFR opinion is adverse.
 
-The two opinions answer different questions. The financial statement opinion depends on whether the statements are fairly presented: an uncorrected misstatement that is material but not pervasive leads to a qualified opinion. The ICFR opinion depends on whether controls were effective as of year-end: a material weakness makes it adverse, and there is no qualified ICFR opinion. An adverse ICFR opinion with a qualified opinion on the statements is one of the combinations the chapter's table shows.
+The two opinions answer different questions. The financial statement opinion depends on whether the statements are fairly presented: an uncorrected misstatement that is material but not pervasive leads to a qualified opinion. The ICFR opinion depends on whether controls were effective as of year-end: a material weakness makes it adverse, and there is no qualified ICFR opinion. So an adverse ICFR opinion can go with a qualified opinion on the statements.
 
 </MultipleChoice>

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01969",
+  "hash": "b72eea823f1a",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01969.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that billing reports need other evidence behind them. The weakness takes away the reason to trust what the system produces, and at this point nothing more has been shown.\n\n**Recorded revenue contains a material misstatement.** The weakness shows how a wrong amount could get into revenue, but nobody has found a wrong invoice. The choice is tempting because the weakness lasted all year and reached every billing program. That makes a misstatement more likely, so the auditor has more work to do. It does not supply the finding.\n\n**Every automated control in billing stopped working.** The programmers could have changed any program, and they may have changed none. A control whose program was left alone worked as designed all year. The trouble is that nobody can yet say which programs were left alone, so the auditor cannot assume it for any of them.\n\n**The auditor's report must include a modified opinion.** The auditor modifies the opinion when the statements are materially misstated or when sufficient appropriate evidence cannot be obtained. Neither is known yet. The auditor can still look for a record of changes, test other controls, or test the invoices directly, and may end with enough evidence for an unmodified opinion.\n\n**Billing reports need other evidence behind them.** This is the answer. A report is the output of a program. When programmers can change programs without approval, the auditor cannot take it for granted that a report includes every invoice or adds them up correctly. So the auditor tests the report, or takes the facts from another source, before using it.",
+      "followups": [
+        "What should the auditor find out first about this weakness?",
+        "Can the auditor still rely on any automated billing control?",
+        "When would this weakness lead to a modified opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01969.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a failed general IT control proves and what it does not.\n\nGeneral IT controls cover who can get into a system, how its programs are changed, and how it is run. They do not check any transaction themselves. Their value is indirect: because they work, the auditor can believe that an automated control did the same thing in December as in January, and that a report includes what it should.\n\nWhen one of them fails, that belief loses its support. **In doubt is not the same as wrong.** The programs may have been changed or left alone, and the invoices may be right or not. The auditor does not know yet and has to find out.\n\nThe work then follows four questions:\n\n1. What depends on the weak control? Every automated control and report in the applications that it covers, and every manual control that uses those reports.\n2. Did the risk occur? A log that the programmers could not edit may show which programs changed.\n3. What other evidence is there? Another control over the same risk, or more substantive testing.\n4. How serious is the deficiency? That depends on what could go wrong, not only on what did.\n\nOnly the results of that work bear on the opinion. At Grizzly, none of it has been done, so the one safe conclusion is that billing reports and automated controls cannot be trusted on their own. See [When a General IT Control Does Not Work](/textbook/aud/internal-control/information-technology-controls#when-a-general-it-control-does-not-work).",
+      "followups": [
+        "Which logs could show whether programs were changed?",
+        "Does this weakness reach manual controls too?",
+        "How does the auditor judge the severity of this weakness?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01969.mcq-explain-choices": 1,
+    "MCQ-AUD-01969.mcq-concept": 1
+  }
+}

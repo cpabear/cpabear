@@ -1,6 +1,6 @@
 {
   "question": "MCQ-TCP-00063",
-  "hash": "19d8738b3a09",
+  "hash": "8186040a5bce",
   "answers": [
     {
       "id": "MCQ-TCP-00063.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-TCP-00063.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests two ideas together: timing a deduction into the higher-rate year, and the 2/37 limit that caps what a deduction saves in the 37% bracket.\n\nStarting in 2026, a taxpayer in the 37% bracket has itemized deductions reduced by 2/37 of the smaller of (1) the itemized deductions or (2) the amount by which taxable income plus itemized deductions exceeds the start of the 37% bracket. When the deductions are the smaller amount, as the question says they are for Kim, every dollar of deduction is cut by 2/37 of a dollar, and what remains saves 37%: 35/37 × 37% = 35%.\n\nSo the limit does not change which year is better. It changes how much better.\n\n| | Gift in 2026 | Gift in 2027 |\n|---|---:|---:|\n| Kim's bracket | 24% | 37% |\n| Deduction after the 2/37 limit | $10,000 | $9,459 |\n| Tax saved | $2,400 | $3,500 |\n\nWaiting until January moves the gift into the year it saves more, by $3,500 - $2,400 = $1,100. Because the limit is permanent, the chapter describes it as changing a deduction's value rather than its timing; the timing here comes from Kim's jump in rate. See [Changing Tax Law](/textbook/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#changing-tax-law).",
+      "text": "This question tests two ideas together: timing a deduction into the higher-rate year, and the 2/37 limit that caps what a deduction saves in the 37% bracket.\n\nStarting in 2026, a taxpayer in the 37% bracket has itemized deductions reduced by 2/37 of the smaller of (1) the itemized deductions or (2) the amount by which taxable income plus itemized deductions exceeds the start of the 37% bracket. When the deductions are the smaller amount, as the question says they are for Kim, every dollar of deduction is cut by 2/37 of a dollar, and what remains saves 37%: 35/37 × 37% = 35%.\n\nSo the limit does not change which year is better. It changes how much better.\n\n| | Gift in 2026 | Gift in 2027 |\n|---|---:|---:|\n| Kim's bracket | 24% | 37% |\n| Deduction after the 2/37 limit | $10,000 | $9,459 |\n| Tax saved | $2,400 | $3,500 |\n\nWaiting until January moves the gift into the year it saves more, by $3,500 - $2,400 = $1,100. Because the limit is permanent, it changes a deduction's value rather than its timing; the timing here comes from Kim's jump in rate. See [Changing Tax Law](/textbook/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#changing-tax-law).",
       "followups": [
         "Does the 0.5% floor change which year is better?",
         "What if Kim's income barely entered the 37% bracket?",

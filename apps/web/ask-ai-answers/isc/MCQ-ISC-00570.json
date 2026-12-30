@@ -1,11 +1,11 @@
 {
   "question": "MCQ-ISC-00570",
-  "hash": "611edd905712",
+  "hash": "2a79ba0b73ef",
   "answers": [
     {
       "id": "MCQ-ISC-00570.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is monitoring and enforcement (P8). P8 covers monitoring compliance with privacy commitments and handling privacy inquiries and complaints, and complaints that are logged but never handled fall squarely under it.\n\n**Notice (P1).** The privacy notice tells people about the entity's privacy practices, perhaps including how to complain. The finding is not about what people were told; it is that complaints received go unhandled, which is a different matter.\n\n**Access (P5).** Access covers people's ability to see and correct their personal information. A request to see or correct data would fall here, but the finding concerns complaints, not access requests.\n\n**Disclosure and notification (P6).** P6 covers disclosing personal information to third parties and notifying people of breaches. No disclosure or breach is at issue.\n\n**Monitoring and enforcement (P8).** This is the answer. Kingfisher's procedure logs complaints, as the policy requires, but names no one to handle them, so none of the 25 complaints logged in Year 2 was assigned, investigated, or answered. Handling complaints is P8's job.\n\nBecause the procedure assigns no one, the finding is a design deficiency rather than an operating deviation: the procedure did exactly what it was built to do, which was only to log. The fact that the form was added in Year 1 is background and does not affect the answer. Kingfisher should name an owner for complaints and set a deadline for answering them.",
+      "text": "The answer is monitoring and enforcement (P8). P8 covers monitoring compliance with privacy commitments and handling privacy inquiries and complaints, and complaints that are logged but never handled fall squarely under it.\n\n**Notice (P1).** The privacy notice tells people about the entity's privacy practices, perhaps including how to complain. The finding is not about what people were told; it is that complaints received go unhandled, which is a different matter.\n\n**Access (P5).** Access covers people's ability to see and correct their personal information. A request to see or correct data would fall here, but the finding concerns complaints, not access requests.\n\n**Disclosure and notification (P6).** P6 covers disclosing personal information to third parties and notifying people of breaches. No disclosure or breach is at issue.\n\n**Monitoring and enforcement (P8).** This is the answer. Kingfisher's procedure logs complaints, as the policy requires, but names no one to handle them, so none of the 25 complaints logged in Year 2 was assigned, investigated, or answered. Handling complaints is P8's job.\n\nBecause the procedure assigns no one, the finding is a design deficiency rather than an operating deviation: the procedure did exactly what it was built to do, which was only to log. Kingfisher should name an owner for complaints and set a deadline for answering them.",
       "followups": [
         "Why is this a design deficiency, not an operating deviation?",
         "What else does P8 require besides handling complaints?",
@@ -21,7 +21,7 @@
       "followups": [
         "What other procedures make good privacy walkthroughs?",
         "Which criterion would an unanswered access request fall under?",
-        "How was the Illini Entertainment walkthrough finding classified?"
+        "How would an auditor test how complaints are handled?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"

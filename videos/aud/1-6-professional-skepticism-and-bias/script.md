@@ -168,7 +168,7 @@ So we ask. The sales manager smiles, [ti1] and has an easy answer. [say] "Oh, th
 ## Why the easy answer feels so good (bias)
 
 ```screen
-# "Two of the three papers __@ti1=yellow agree__"
+# "Two of the three papers __@ti1=yellow agree"__
 [left 38]
 image one-odd-paper 1:1 w=500
 [right]
@@ -221,7 +221,7 @@ cards h=200
 image other-side 1:1 w=500
 [right]
 list plain
-- @sd1 "Say that this sale __@sd1b=yellow isn't real__"
+- @sd1 "Say that this sale __@sd1b=yellow isn't real"__
 - @sd2 "What __@sd2b would we see__, then?"
 - @sd3 A trucker's bill // __@sd3b* with the wrong date on it__
 ```

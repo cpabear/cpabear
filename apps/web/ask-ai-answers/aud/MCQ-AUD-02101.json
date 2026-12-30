@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02101",
+  "hash": "bb5d85ec3a7b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02101.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Storing the only signed leases impairs independence, because Polar's own records are then incomplete without its auditor. In the other three arrangements, Polar still has everything it needs.\n\n**Storing the only signed copies of Polar's leases in the firm's files.** This is the answer. If a landlord questions a rent increase, Polar has to ask its auditor for the document. Safeguarding a company's records is management's job, and the firm has taken it over.\n\n**Receiving copies of Polar's sales invoices as evidence for the audit.** Every audit file is full of copies of the client's documents. The originals are still at Polar, so if the firm lost its file, Polar would lose nothing.\n\n**Exchanging files with Polar through a portal that closes after the audit.** The portal is a way to send documents, like a more secure form of email. It would become hosting if Polar went on using it as the place where its records are kept, long after the engagement had ended.\n\n**Keeping a copy of the depreciation schedule that it prepared for Polar.** This is the firm's own work product. Polar got the schedule too, and its books do not depend on the copy at the firm.\n\nOne question sorts all four: if the audit firm disappeared tomorrow, would the client still have complete records? For the invoices, the portal, and the schedule, yes. For the leases, no.",
+      "followups": [
+        "What if Polar had scanned copies of the leases?",
+        "Can the firm hold Polar's backup files?",
+        "How long may the portal stay open after the audit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02101.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the AICPA Code calls hosting services: having custody or control of an attest client's data, records, or systems. Three kinds of arrangement impair independence:\n\n- The firm is the **only host** of one of the client's systems, whether or not the system is a financial one.\n- The firm keeps data or records that the client **does not have itself**, so that the client's own records are incomplete.\n- The firm is the client's **backup** or disaster recovery provider.\n\nKeeping its own records safe and complete is a responsibility of the client's management. A firm that does it for the client has stepped into management's place, even if it never makes an entry or a decision about the numbers. That is why the rule applies to a drawer of paper leases as well as to a server.\n\nWhat the rule leaves alone is the ordinary traffic of an audit. The firm needs copies as evidence, has to keep its own work, and needs a way to exchange files. None of these takes anything away from the client.\n\nFor Polar, the word that matters is \"only\". Give Polar its own signed set of the leases, and the firm's copies become ordinary audit evidence.\n\nSee [Payroll, Bookkeeping, and Client Records](/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#payroll-bookkeeping-and-client-records).",
+      "followups": [
+        "Is keeping a client's general ledger a hosting service?",
+        "Does it matter if the system is not financial?",
+        "Could good oversight by Polar fix the problem?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02101.mcq-explain-choices": 1,
+    "MCQ-AUD-02101.mcq-concept": 1
+  }
+}

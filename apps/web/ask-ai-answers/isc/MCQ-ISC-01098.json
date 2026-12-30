@@ -1,6 +1,6 @@
 {
   "question": "MCQ-ISC-01098",
-  "hash": "2bfa9f7c37b3",
+  "hash": "4915e4e7d4bd",
   "answers": [
     {
       "id": "MCQ-ISC-01098.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-ISC-01098.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests the SOC 2® privacy criteria, P1 to P8, and which one a finding falls under.\n\nIn plain English, the privacy criteria follow personal information through its life: telling people what you will do with it, getting consent, collecting it, using and keeping it, letting people see it, sharing it, keeping it accurate, and checking that all of this happens. A finding belongs to whichever stage broke down.\n\nThe rule from the chapter:\n\n| Criteria | Topic |\n|---|---|\n| P1 | Notice |\n| P2 | Choice and consent |\n| P3 | Collection |\n| P4 | Use, retention, and disposal |\n| P5 | Access |\n| P6 | Disclosure and notification |\n| P7 | Quality |\n| P8 | Monitoring and enforcement |\n\nP7, quality, requires personal information to be kept accurate, complete, and relevant.\n\nApplied to Bear: it tells customers why it collects income (P1 and P3 are met), uses income only to set credit limits (P4 is met), and lets customers view and correct their data (P5 is met). What fails is accuracy: 60% of the incomes on file are more than five years old, Bear never asks for updates, and the stale figures still set credit limits. That is a quality failure under P7. The practical fix is to ask customers to confirm their incomes from time to time, and before changing a limit.\n\nSee [Privacy (P1-P8)](/textbook/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#privacy-p1-p8).",
+      "text": "The question tests the SOC 2® privacy criteria, P1 to P8, and which one a finding falls under.\n\nIn plain English, the privacy criteria follow personal information through its life: telling people what you will do with it, getting consent, collecting it, using and keeping it, letting people see it, sharing it, keeping it accurate, and checking that all of this happens. A finding belongs to whichever stage broke down.\n\nThe rule:\n\n| Criteria | Topic |\n|---|---|\n| P1 | Notice |\n| P2 | Choice and consent |\n| P3 | Collection |\n| P4 | Use, retention, and disposal |\n| P5 | Access |\n| P6 | Disclosure and notification |\n| P7 | Quality |\n| P8 | Monitoring and enforcement |\n\nP7, quality, requires personal information to be kept accurate, complete, and relevant.\n\nApplied to Bear: it tells customers why it collects income (P1 and P3 are met), uses income only to set credit limits (P4 is met), and lets customers view and correct their data (P5 is met). What fails is accuracy: 60% of the incomes on file are more than five years old, Bear never asks for updates, and the stale figures still set credit limits. That is a quality failure under P7. The practical fix is to ask customers to confirm their incomes from time to time, and before changing a limit.\n\nSee [Privacy (P1-P8)](/textbook/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#privacy-p1-p8).",
       "followups": [
         "What does P2 Choice and consent require?",
         "Which criterion applies if Bear used incomes for marketing?",

@@ -1,6 +1,6 @@
 {
   "question": "MCQ-REG-01230",
-  "hash": "b30bb64168f0",
+  "hash": "0b8c0488ad80",
   "answers": [
     {
       "id": "MCQ-REG-01230.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-REG-01230.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests the regular method for the home office deduction. The idea: when part of a home is used only for the business, the business bears that part of the cost of the home, so the owner deducts that share of what the home actually cost to own and run.\n\nThe rule: the office must be used regularly and exclusively for the business and be the owner's principal place of business. Under the regular method, the owner deducts the business percentage (the office's square feet over the home's) of the actual expenses on Form 8829, in a set order: first the business share of mortgage interest and real estate taxes, then operating expenses such as utilities and insurance, and last depreciation. Operating expenses and depreciation are limited to the business's income left after the other deductions, and any excess carries forward. The simplified method, by contrast, allows a flat $5 a square foot, up to 300 square feet, and leaves all of the interest and taxes for Schedule A.\n\nApplied to Sarah: her office is 250 ÷ 2,500 = 10% of the home. She deducts 10% of the $20,000 of interest and taxes ($2,000), 10% of the $4,200 of utilities and insurance ($420), and the $900 of depreciation on the office. Her business's income is ample, so the limit does not apply, and the deduction is $3,320.\n\nThe chapter compares both methods in [Home office deduction](/textbook/reg/taxation-of-entities/sole-proprietorship#home-office-deduction).",
+      "text": "The question tests the regular method for the home office deduction. The idea: when part of a home is used only for the business, the business bears that part of the cost of the home, so the owner deducts that share of what the home actually cost to own and run.\n\nThe rule: the office must be used regularly and exclusively for the business and be the owner's principal place of business. Under the regular method, the owner deducts the business percentage (the office's square feet over the home's) of the actual expenses on Form 8829, in a set order: first the business share of mortgage interest and real estate taxes, then operating expenses such as utilities and insurance, and last depreciation. Operating expenses and depreciation are limited to the business's income left after the other deductions, and any excess carries forward. The simplified method, by contrast, allows a flat $5 a square foot, up to 300 square feet, and leaves all of the interest and taxes for Schedule A.\n\nApplied to Sarah: her office is 250 ÷ 2,500 = 10% of the home. She deducts 10% of the $20,000 of interest and taxes ($2,000), 10% of the $4,200 of utilities and insurance ($420), and the $900 of depreciation on the office. Her business's income is ample, so the limit does not apply, and the deduction is $3,320.\n\nSee [Home office deduction](/textbook/reg/taxation-of-entities/sole-proprietorship#home-office-deduction).",
       "followups": [
         "What counts as a principal place of business?",
         "What happens to disallowed depreciation under the regular method?",

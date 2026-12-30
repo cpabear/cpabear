@@ -1,6 +1,6 @@
 {
   "question": "MCQ-BAR-00467",
-  "hash": "729e684fc15c",
+  "hash": "6d8d1888aac6",
   "answers": [
     {
       "id": "MCQ-BAR-00467.mcq-explain-choices.v5",
@@ -29,7 +29,7 @@
     {
       "id": "MCQ-BAR-00467.mcq-steps.v4",
       "preset": "mcq-steps",
-      "text": "1. **Ask whether a business was sold.** Cub Outfitters is a business, so goodwill goes with it.\n2. **Ask whether it was integrated.** Panda ran it as a stand-alone business and never integrated it, so the goodwill acquired with it goes with it in full, not a relative fair value share.\n3. **Find that goodwill's current carrying amount.** $600,000 was recognized at acquisition. Panda is a public business entity, so the goodwill was not amortized, and no impairment was recognized: it is still $600,000.\n4. **Compute the carrying amount disposed of.** $2,500,000 + $600,000 = $3,100,000.\n5. **Compute the gain.** $3,200,000 - $3,100,000 = $100,000.\n6. **Check what the unit keeps.** $2,000,000 - $600,000 = $1,400,000 of goodwill.\n\nThe answer is a $100,000 gain.\n\nOn the exam, run through the questions in order: a business or not, integrated or not. Only an integrated business uses the relative fair value percentage the stem gives you.",
+      "text": "1. **Ask whether a business was sold.** Cub Outfitters is a business, so goodwill goes with it.\n2. **Ask whether it was integrated.** Panda never integrated it, so the goodwill acquired with it goes with it in full, not a relative fair value share.\n3. **Find that goodwill's current carrying amount.** $600,000 was recognized at acquisition. Panda is a public business entity, so the goodwill was not amortized, and no impairment was recognized: it is still $600,000.\n4. **Compute the carrying amount disposed of.** $2,500,000 + $600,000 = $3,100,000.\n5. **Compute the gain.** $3,200,000 - $3,100,000 = $100,000.\n6. **Check what the unit keeps.** $2,000,000 - $600,000 = $1,400,000 of goodwill.\n\nThe answer is a $100,000 gain.\n\nOn the exam, run through the questions in order: a business or not, integrated or not. Only an integrated business uses the relative fair value percentage the stem gives you.",
       "followups": [
         "What entry records the sale of Cub Outfitters?",
         "What if Panda had sold only one store's equipment?",

@@ -1,6 +1,6 @@
 {
   "question": "MCQ-BAR-00696",
-  "hash": "dd0691887fb5",
+  "hash": "22e9fac95932",
   "answers": [
     {
       "id": "MCQ-BAR-00696.mcq-explain-choices.v3",
@@ -17,10 +17,10 @@
     {
       "id": "MCQ-BAR-00696.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests how a subsidiary acquired during the year enters the consolidated translation adjustment.\n\nThe idea: the group's results begin on the day it owns the subsidiary. Before April 1, Cub Nordic's income and its exchange rate swings belonged to the sellers. So the acquisition date is the starting point: the net assets acquired, including fair value adjustments and goodwill, are translated at the April 1 spot rate, which becomes their historical rate, and the CTA for Cub Nordic starts at zero on that date.\n\nThe rule, worked as a plug:\n\n| Item | Kronor | Rate | Dollars |\n|---|--:|---|--:|\n| Net assets acquired, April 1 | SEK 10,000,000 | $0.096 spot | $960,000 |\n| Income after April 1 | 900,000 | $0.094 average, April to December | 84,600 |\n| Translation adjustment | | Plug | (63,600) |\n| Net assets, December 31 | SEK 10,900,000 | $0.090 current | $981,000 |\n\nAs a check, the net assets acquired lost $0.006 per krona from April 1 ($60,000), and the income lost $0.004 per krona from its average ($3,600). The SEK 300,000 earned before April 1 is part of the net assets Grizzly paid for, not part of consolidated income. So Grizzly reports a $63,600 translation loss in OCI. The chapter's Polar Iberia example works the same table. See [A Subsidiary Acquired During the Year](/textbook/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#a-subsidiary-acquired-during-the-year).",
+      "text": "This question tests how a subsidiary acquired during the year enters the consolidated translation adjustment.\n\nThe idea: the group's results begin on the day it owns the subsidiary. Before April 1, Cub Nordic's income and its exchange rate swings belonged to the sellers. So the acquisition date is the starting point: the net assets acquired, including fair value adjustments and goodwill, are translated at the April 1 spot rate, which becomes their historical rate, and the CTA for Cub Nordic starts at zero on that date.\n\nThe rule, worked as a plug:\n\n| Item | Kronor | Rate | Dollars |\n|---|--:|---|--:|\n| Net assets acquired, April 1 | SEK 10,000,000 | $0.096 spot | $960,000 |\n| Income after April 1 | 900,000 | $0.094 average, April to December | 84,600 |\n| Translation adjustment | | Plug | (63,600) |\n| Net assets, December 31 | SEK 10,900,000 | $0.090 current | $981,000 |\n\nAs a check, the net assets acquired lost $0.006 per krona from April 1 ($60,000), and the income lost $0.004 per krona from its average ($3,600). The SEK 300,000 earned before April 1 is part of the net assets Grizzly paid for, not part of consolidated income. So Grizzly reports a $63,600 translation loss in OCI. See [A Subsidiary Acquired During the Year](/textbook/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#a-subsidiary-acquired-during-the-year).",
       "followups": [
         "Why does income take $0.094 rather than $0.095?",
-        "How does the Polar Iberia example reach its $41,200 loss?",
+        "How would dividends paid after April 1 change the table?",
         "What if the krona had risen after April 1?"
       ],
       "model": "claude-code",

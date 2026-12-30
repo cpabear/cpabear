@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02077",
+  "hash": "6952b9bfbb5f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02077.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The controller's choice of the customers casts the most doubt. The person who answers for the receivables decided which of them the auditor would see.\n\n**The component auditor mailed the requests from its own office.** This is good practice. The auditor keeps control of the requests from start to finish, so that nobody at the subsidiary can change an address, hold back a letter, or answer for a customer.\n\n**Two customers disagreed with their balances before the tests ended.** Disagreements are what confirmations are for. A customer may have paid on the last day of the year or be disputing an invoice. They become a problem only if nobody finds out the reason.\n\n**The component auditor sent a second request to customers who were silent.** A second request is an ordinary step when customers do not answer. If they still do not, the auditor turns to alternative procedures, such as later cash receipts and shipping documents.\n\n**The subsidiary's controller picked the customers to be confirmed.** This is the answer. Suppose that ten customers in the ledger do not exist. The controller would know which ten, and would not choose them. Every reply would then agree, and the test would say that all is well.\n\nThe danger is that such a test looks better than an honest one. It has replies, no exceptions, and a clean conclusion. So when the group auditor reviews the work, it should ask first how the items were chosen, and by whom, before it reads the results.",
+      "followups": [
+        "What should the group auditor do about the receivables now?",
+        "Is the controller's choice a sign of fraud?",
+        "How should a sample of customers be selected?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02077.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what makes evidence unreliable even when it comes from a competent firm and from outside parties.\n\nA confirmation is strong evidence because it goes from a third party straight to the auditor. But its strength covers only the items that are tested. The auditor uses them to reach a conclusion about the whole balance, and that step works only if the **auditor chose the items**, at random or by its own judgment about risk. If the client chooses, the tested customers no longer speak for the rest.\n\nControl matters at each stage:\n\n- **Selection:** the auditor picks the items.\n- **Sending:** the auditor checks the addresses and mails the requests.\n- **Receiving:** the replies come to the auditor.\n- **Following up:** differences and silence are resolved.\n\nThe component auditor at Cub's subsidiary did well on the last three and gave away the first. That is enough to spoil the result.\n\nFor the group auditor, the work is **not adequate for its purposes**. It decides what more is needed and who does it. A new selection by the auditor is the natural start. It would also ask why the controller made the choice. There may be an innocent explanation, such as an offer of help, but the auditor should consider the risk of fraud, because hiding false balances is what such a choice would allow. See [When the Work Is Not Adequate](/textbook/aud/audit-evidence-and-procedures/group-audits#when-the-work-is-not-adequate).",
+      "followups": [
+        "Can the client ever help with the selection?",
+        "What if the new sample shows false customers?",
+        "How could the group auditor's instructions have prevented this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02077.mcq-explain-choices": 1,
+    "MCQ-AUD-02077.mcq-concept": 1
+  }
+}

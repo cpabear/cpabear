@@ -1,6 +1,6 @@
 {
   "question": "MCQ-BAR-01563",
-  "hash": "b6be1d80fa1e",
+  "hash": "e155e204e89e",
   "answers": [
     {
       "id": "MCQ-BAR-01563.mcq-explain-choices.v1",
@@ -29,7 +29,7 @@
     {
       "id": "MCQ-BAR-01563.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **NCI's percentage.** Bear owns 75% of Polar, so the other owners hold 100% - 75% = 25%.\n2. **Share of net income.** Those owners have a claim on Polar's earnings only: 25% × $320,000 = $80,000.\n3. **Share of other comprehensive loss.** Comprehensive income is divided between the parent and the NCI just as net income is, so the NCI also bears part of the unrealized loss: 25% × $40,000 = $10,000.\n4. **Ending balance.** Income adds to the NCI and the loss reduces it. Polar paid no dividends, which would have reduced it too: $600,000 + $80,000 - $10,000 = **$670,000**.\n5. **Bear's own income.** The $900,000 stays out, because Polar's other owners have no stake in Bear's operations.\n\nThe most common slip is to stop after net income, which gives $680,000. Taking 25% of consolidated comprehensive income, with Bear's own $900,000 in it, gives $895,000. Using 75% gives $810,000.",
+      "text": "1. **NCI's percentage.** Bear owns 75% of Polar, so the other owners hold 100% - 75% = 25%.\n2. **Share of net income.** Those owners have a claim on Polar's earnings only: 25% × $320,000 = $80,000.\n3. **Share of other comprehensive loss.** Comprehensive income is divided between the parent and the NCI just as net income is, so the NCI also bears part of the other comprehensive loss: 25% × $40,000 = $10,000.\n4. **Ending balance.** Income adds to the NCI and the loss reduces it. Polar paid no dividends, which would have reduced it too: $600,000 + $80,000 - $10,000 = **$670,000**.\n5. **Bear's own income.** The $900,000 stays out, because Polar's other owners have no stake in Bear's operations.\n\nThe most common slip is to stop after net income, which gives $680,000. Taking 25% of consolidated comprehensive income, with Bear's own $900,000 in it, gives $895,000. Using 75% gives $810,000.",
       "followups": [
         "What is net income attributable to Bear Co. for Year 2?",
         "How would the NCI appear in Bear's equity section?",

@@ -1,6 +1,6 @@
 {
   "question": "MCQ-REG-01111",
-  "hash": "eb7f299200e6",
+  "hash": "dd1f9c2f52a0",
   "answers": [
     {
       "id": "MCQ-REG-01111.mcq-explain-choices.v4",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-REG-01111.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests the qualifying child tests, which the chapter calls the CARES test.\n\nThe idea: a qualifying child is a young (or disabled) close relative who lives with the taxpayer and is not self-supporting. The tests are:\n\n| Test | Requirement |\n|---|---|\n| Close relative | Child, stepchild, eligible foster child, sibling, step-sibling, half-sibling, or a descendant of any of them |\n| Age | Under 19 at year-end, under 24 and a full-time student, or permanently and totally disabled at any age; younger than the taxpayer unless disabled |\n| Residency | Same main home as the taxpayer for more than half the year |\n| Exempt from gross income test | Any amount of income is allowed |\n| Support | The child does not provide more than half of his or her own support |\n\nApplied to Lori's relatives: her brother is a sibling, and his disability satisfies the age test at 40 and lifts the younger-than-the-taxpayer rule, so he is her qualifying child. Her niece is a close relative of the right age but fails the support test. Her cousin fails the close relative test, because cousins are not on the list. Her son, at 21 and studying only part time, fails the age test.\n\nA relative who fails these tests is not necessarily lost as a dependent. The cousin, for example, lives with Lori all year and could be her qualifying relative.\n\nSee [Qualifying Child: The CARES Test](/textbook/reg/taxation-of-individuals/filing-status#qualifying-child-the-cares-test) for the tiebreaker rules.",
+      "text": "The question tests the qualifying child tests, summed up as CARES.\n\nThe idea: a qualifying child is a young (or disabled) close relative who lives with the taxpayer and is not self-supporting. The tests are:\n\n| Test | Requirement |\n|---|---|\n| Close relative | Child, stepchild, eligible foster child, sibling, step-sibling, half-sibling, or a descendant of any of them |\n| Age | Under 19 at year-end, under 24 and a full-time student, or permanently and totally disabled at any age; younger than the taxpayer unless disabled |\n| Residency | Same main home as the taxpayer for more than half the year |\n| Exempt from gross income test | Any amount of income is allowed |\n| Support | The child does not provide more than half of his or her own support |\n\nApplied to Lori's relatives: her brother is a sibling, and his disability satisfies the age test at 40 and lifts the younger-than-the-taxpayer rule, so he is her qualifying child. Her niece is a close relative of the right age but fails the support test. Her cousin fails the close relative test, because cousins are not on the list. Her son, at 21 and studying only part time, fails the age test.\n\nA relative who fails these tests is not necessarily lost as a dependent. The cousin, for example, lives with Lori all year and could be her qualifying relative.\n\nSee [Qualifying Child: The CARES Test](/textbook/reg/taxation-of-individuals/filing-status#qualifying-child-the-cares-test) for the tiebreaker rules.",
       "followups": [
         "What happens if two taxpayers can claim the same child?",
         "Does time away at college count as living at home?",
@@ -29,7 +29,7 @@
     {
       "id": "MCQ-REG-01111.mcq-remember.v2",
       "preset": "mcq-remember",
-      "text": "Use the chapter's acronym, CARES, for the qualifying child tests:\n\n- **C**lose relative: child, stepchild, eligible foster child, sibling, step-sibling, half-sibling, or a descendant of any of them.\n- **A**ge: under 19, under 24 and a full-time student, or permanently and totally disabled at any age, and younger than the taxpayer unless disabled.\n- **R**esidency: same main home for more than half the year.\n- **E**xempt from the gross income test.\n- **S**upport: the child does not provide more than half of his or her own support.\n\nRun each relative through the letters. The brother passes all five because disability satisfies A. The cousin fails C, the son fails A, and the niece fails S.",
+      "text": "Use the acronym CARES for the qualifying child tests:\n\n- **C**lose relative: child, stepchild, eligible foster child, sibling, step-sibling, half-sibling, or a descendant of any of them.\n- **A**ge: under 19, under 24 and a full-time student, or permanently and totally disabled at any age, and younger than the taxpayer unless disabled.\n- **R**esidency: same main home for more than half the year.\n- **E**xempt from the gross income test.\n- **S**upport: the child does not provide more than half of his or her own support.\n\nRun each relative through the letters. The brother passes all five because disability satisfies A. The cousin fails C, the son fails A, and the niece fails S.",
       "followups": [
         "What are the tests for a qualifying relative?",
         "Could the cousin be Lori's qualifying relative instead?",

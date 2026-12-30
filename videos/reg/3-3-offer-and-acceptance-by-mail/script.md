@@ -174,7 +174,7 @@ buckets h=190
 [left 38]
 image half-fence 1:1 w=500 | @sa Sam
 [right]
-big @say "__@syw Paint my fence__, // and I will pay you __@syp $300__."
+big @say __@syw "Paint my fence__, // and I will pay you __@syp $300__."
 list plain
 - @nop Sam __@npw=yellow does not promise__ anything
 - @acc He accepts by __@acw* painting it__
@@ -267,7 +267,7 @@ cards h=220
 - @w2 ![keys] __@w2w An option contract__ ;; They paid her // to wait
 - @w3 ![signpost] __@w3w They said no first__ ;; And then // they said yes
 --- @say2
-# "Your answer __@ti3 must reach me__"
+# "Your answer __@ti3 must reach me"__
 [left 38]
 image letter 1:1 w=460
 [right]

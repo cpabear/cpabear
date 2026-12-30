@@ -162,7 +162,7 @@ cards h=220
 
 <MultipleChoice id="MCQ-FAR-00134">
 
-During Year 2, Bear Co. converted bonds payable with a face amount of \$500,000 and an unamortized discount of \$20,000 into 20,000 shares of its \$1 par common stock, under the bonds' original conversion terms. The market price of the common stock was \$30 per share on the conversion date. Bear also converted 1,000 shares of its \$100 par preferred stock, originally issued at \$110 per share, into 5,000 shares of common stock. By what amount did the two conversions increase Bear's total stockholders' equity?
+Bear Co. converted bonds payable with a face amount of \$500,000 and an unamortized discount of \$20,000 into 20,000 shares of its \$1 par common stock, then trading at \$30 per share, under the bonds' original terms. It also converted 1,000 shares of its \$100 par preferred stock, issued at \$110 per share, into 5,000 shares of common stock. By what amount did the two conversions increase Bear's total stockholders' equity?
 
 - [o] \$480,000
   > The bonds' \$480,000 carrying amount moves from liabilities into common stock and APIC. The preferred conversion only moves amounts between equity columns.
@@ -179,7 +179,7 @@ The bond conversion credits common stock for \$20,000 (20,000 shares × \$1 par)
 
 <MultipleChoice id="MCQ-FAR-00135">
 
-At January 1, Year 2, Polar Co.'s treasury stock column showed a balance of (\$60,000) for 3,000 shares of its \$1 par common stock, which it had originally issued at \$12 per share and bought back at \$20 per share. Polar uses the cost method. During Year 2, Polar retired 2,000 of the treasury shares and later reissued 500 of the remaining treasury shares at \$25 per share. What balance should Polar report in the treasury stock column at December 31, Year 2?
+At January 1, Year 2, Polar Co.'s treasury stock column showed a balance of (\$60,000) for 3,000 shares of its \$1 par common stock, issued at \$12 and bought back at \$20 per share. Polar uses the cost method. In Year 2, it retired 2,000 of the shares and reissued 500 of the others at \$25 per share. What balance should Polar report in the treasury stock column at December 31, Year 2?
 
 - (\$50,000)
   > This leaves out the retirement: \$60,000 - \$10,000. Retiring treasury shares removes their \$40,000 cost from the treasury stock column.
@@ -236,7 +236,7 @@ stack max=1006000 December 31
 - green 201000 $201,000 ;; Net income and OCI
 ```
 
-<Logos of="ralph-lauren" />
+<RealExample logos="ralph-lauren" title="Where a year's profit went" />
 
 A real company can earn a great deal and add little to its equity. In fiscal 2026, Ralph Lauren earned \$941 million, but its equity rose by only about \$253 million, to \$2.84 billion. It added \$627 million to treasury stock, including shares withheld for its employees' taxes, and it declared \$221 million of dividends, while stock-based compensation and OCI added about \$160 million ([Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/1037038/000162828026037074/R8.htm)). By our arithmetic, the shares and the dividends together took about 90 cents of every dollar that it earned:
 
@@ -300,7 +300,7 @@ When an error from a prior year is corrected, the beginning balance is shown as 
 
 <MultipleChoice id="MCQ-FAR-00137">
 
-Panda Industries reported retained earnings of \$900,000 at December 31, Year 1. During Year 2, Panda discovered that it had failed to record \$40,000 of depreciation expense in Year 1, a material error; its income tax rate is 25%. For Year 2, Panda reported net income of \$300,000 and other comprehensive income of \$12,000. In December, Year 2, it declared a \$60,000 cash dividend payable on January 15, Year 3. During Year 2, it also distributed a 10% stock dividend, recorded at the new shares' fair value of \$80,000, and carried out a two-for-one stock split. What amount should Panda report as retained earnings in its December 31, Year 2, balance sheet?
+Panda Industries reported retained earnings of \$900,000 at December 31, Year 1. In Year 2, it discovered a material error: \$40,000 of Year 1 depreciation was never recorded. Its tax rate is 25%. For Year 2, it reported net income of \$300,000 and other comprehensive income of \$12,000, declared a \$60,000 cash dividend payable in January, Year 3, distributed a stock dividend recorded at its \$80,000 fair value, and split its stock two for one. What amount should Panda report as retained earnings at December 31, Year 2?
 
 - [o] \$1,030,000
   > The restated beginning balance of \$870,000 (\$900,000 less the \$30,000 after-tax correction), plus \$300,000 of net income, less the \$60,000 cash dividend and the \$80,000 stock dividend.
@@ -346,7 +346,7 @@ timeline 0..36 pad=0
 
 <MultipleChoice id="MCQ-FAR-00138">
 
-Grizzly Inc. presents comparative financial statements for Year 2 and Year 3. In Year 3, it discovered that it had understated depreciation expense by \$80,000 in Year 1 and by \$40,000 in Year 2, both material errors. Also in Year 3, Grizzly shortened the estimated useful life of a machine, which increased Year 3 depreciation by \$16,000. Its income tax rate is 25%. By what amount should Grizzly reduce the January 1, Year 2, balance in the retained earnings column of its comparative statement of changes in stockholders' equity?
+In Year 3, Grizzly Inc. discovered material errors: it had understated depreciation by \$80,000 in Year 1 and by \$40,000 in Year 2. It also shortened a machine's estimated useful life, which increased Year 3 depreciation by \$16,000. Its tax rate is 25%. By what amount should Grizzly reduce the January 1, Year 2, balance of retained earnings in its comparative financial statements for Year 2 and Year 3?
 
 - [o] \$60,000
   > The Year 1 error, net of tax: \$80,000 × 75%. It is the only effect that falls before the earliest period presented.
@@ -430,7 +430,7 @@ In consolidated financial statements, NCI is presented within equity, separately
 
 <MultipleChoice id="MCQ-FAR-00141">
 
-Polar Co. owns 80% of Cub Entertainment. On January 1, Year 2, the noncontrolling interest in Cub was \$60,000. For Year 2, Cub reported net income of \$100,000 and other comprehensive income of \$10,000, and it paid cash dividends of \$30,000. Polar's own net income for Year 2, excluding Cub, was \$400,000. There are no fair value adjustments to amortize and no intercompany sales. What amount should Polar report as noncontrolling interest in its December 31, Year 2, consolidated balance sheet?
+Polar Co. owns 80% of Cub Entertainment. The noncontrolling interest was \$60,000 on January 1, Year 2. For Year 2, Polar's own net income was \$400,000, and Cub had net income of \$100,000 and other comprehensive income of \$10,000 and paid dividends of \$30,000. There were no fair value adjustments or intercompany sales. What amount should Polar report as noncontrolling interest in its December 31, Year 2, consolidated balance sheet?
 
 - \$52,000
   > This subtracts all \$30,000 of Cub's dividends: \$60,000 + \$20,000 + \$2,000 - \$30,000. Only the 20% paid to the noncontrolling shareholders (\$6,000) reduces NCI; the \$24,000 paid to Polar is eliminated in consolidation.
@@ -535,7 +535,7 @@ The issuance adds 10,000 × (\$15 - \$1) = \$140,000 to APIC. The stock dividend
 
 <MultipleChoice id="MCQ-FAR-00143">
 
-Kodiak Corp.'s assistant controller prepared the following draft of the retained earnings column of its Year 2 statement of changes in stockholders' equity. During Year 2, Kodiak split its common stock two for one, which doubled its 25,000 shares to 50,000 and reduced the par value from \$2 to \$1 per share. Of the dividends declared, \$12,000 remained unpaid at December 31, Year 2.
+Kodiak Corp. drafted the retained earnings column of its Year 2 statement of changes in stockholders' equity. The net income and dividend amounts are correct, but \$12,000 of the dividends remained unpaid at year-end. A stock split doubled Kodiak's 25,000 shares to 50,000 and reduced the par value from \$2 to \$1 per share.
 
 | Retained earnings | Amount |
 |---|---:|
@@ -546,7 +546,7 @@ Kodiak Corp.'s assistant controller prepared the following draft of the retained
 | Two-for-one stock split | (50,000) |
 | December 31, Year 2 | \$490,000 |
 
-The net income and dividend amounts are correct. What amount should Kodiak report as retained earnings in its December 31, Year 2, balance sheet?
+What amount should Kodiak report as retained earnings in its December 31, Year 2, balance sheet?
 
 - \$470,000
   > This removes the treasury stock excess but keeps the \$50,000 charge for the split: \$490,000 - \$20,000. A stock split changes only the par value and the number of shares, so nothing moves out of retained earnings.
@@ -580,7 +580,7 @@ The AOCI column collects only items of other comprehensive income, such as unrea
 
 <MultipleChoice id="MCQ-FAR-00145">
 
-Grizzly Inc. owns 75% of Cub Entertainment. There are no fair value adjustments to amortize and no intercompany transactions other than dividends. Grizzly's consolidated net income for Year 2 was \$600,000, which includes all of Cub's \$160,000 net income. During Year 2, Grizzly declared dividends of \$100,000 on its own common stock, and Cub paid dividends of \$40,000. At January 1, Year 2, consolidated retained earnings were \$1,000,000 and the noncontrolling interest was \$180,000. What amount should Grizzly report as retained earnings in its December 31, Year 2, consolidated balance sheet?
+Grizzly Inc. owns 75% of Cub Entertainment, with no fair value adjustments and no intercompany transactions other than dividends. At January 1, Year 2, consolidated retained earnings were \$1,000,000 and the noncontrolling interest was \$180,000. Consolidated net income for Year 2 was \$600,000, including all of Cub's \$160,000. Grizzly declared dividends of \$100,000, and Cub paid dividends of \$40,000. What amount should Grizzly report as retained earnings in its December 31, Year 2, consolidated balance sheet?
 
 - \$1,340,000
   > This adds only Grizzly's own \$440,000 of net income (\$600,000 - \$160,000) and leaves out its 75% share of Cub's: \$1,000,000 + \$440,000 - \$100,000. Consolidated retained earnings include the parent's share of the subsidiary's earnings.

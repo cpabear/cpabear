@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01992",
+  "hash": "32c804ff3688",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01992.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,000 overstated. The scrapped machine overstates property by its carrying amount, $9,000, and the new machine that was expensed understates it by $7,000.\n\n**$2,000 overstated.** This is the answer. The first machine is still on the books at $48,000 - $39,000 = $9,000 and should be at zero. The second should be on the books at $7,000 and is not there. The net is $9,000 - $7,000 = $2,000 too high.\n\n**$7,000 understated.** This takes the new machine and leaves out the old one. An auditor who looked only for assets missing from the register would stop here.\n\n**$9,000 overstated.** This takes the old machine and leaves out the new one. An auditor who looked only for recorded assets that are gone would stop here.\n\n**$41,000 overstated.** This is $48,000 - $7,000. It uses the scrapped machine's full cost and forgets that $39,000 of it has already been depreciated. The cost and the accumulated depreciation both come off, so property falls by only $9,000.\n\nThe two errors pull in opposite directions, and the net hides both. A difference of $2,000 looks minor, while property contains an asset that does not exist and leaves out one that does. An auditor would consider each misstatement on its own as well as the net.",
+      "followups": [
+        "What entry removes the scrapped machine?",
+        "Why was no depreciation needed on the new machine?",
+        "What is the net effect of both errors on income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01992.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the two directions of a physical check of property, and how each error affects the balance.\n\nStart from the register, look for each asset on the floor, and you find what is recorded and gone. The scrapped machine is one. Nobody sent a disposal notice, so its cost and accumulated depreciation are still on the books. Property is overstated by its carrying amount, not its cost, because the depreciation taken so far has already reduced the balance. The assertion is existence.\n\nStart from the floor, look for each asset on the register, and you find what is there and not recorded. The new machine is one. Its cost went to repairs expense, so property is understated by $7,000. The assertion is completeness.\n\nNeither walk finds the other's error, so the check has to go both ways. The monthly reconciliation of the register to the general ledger finds neither. Both records hold the scrapped machine, and neither holds the new one, so they agree.\n\nAt Bear Co., the effects are $9,000 too high and $7,000 too low, a net of $2,000 too high. The new machine arrived on the last day of the year, so no depreciation on it was missed.\n\nThe controls that should have stopped these are a disposal form that reaches accounting and a review of large repair invoices. See [From the Request to the Disposal](/textbook/aud/internal-control/controls-in-business-processes#from-the-request-to-the-disposal).",
+      "followups": [
+        "Who should carry out the physical check?",
+        "How does a capitalization policy prevent the second error?",
+        "What if the scrapped machine had been sold for $4,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01992.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the carrying amount of the scrapped machine.** $48,000 - $39,000 = $9,000. That is what it still adds to property.\n2. **Decide its direction.** The machine is gone and brought in nothing, so property should include none of it. Property is $9,000 too high.\n3. **Take the new machine.** It should be in property at its cost of $7,000 and was charged to repairs. Property is $7,000 too low. It arrived on the last day of the year, so there is no depreciation to subtract.\n4. **Net the two.** $9,000 too high - $7,000 too low = $2,000 too high, or overstated.\n\nThe slip to avoid is using the first machine's cost. $48,000 - $7,000 gives $41,000, which ignores the $39,000 of accumulated depreciation that comes off with it. Then check that you used both errors: $9,000 and $7,000 are each the effect of one alone.",
+      "followups": [
+        "What loss should Bear Co. record on the scrapped machine?",
+        "What if the new machine had arrived on January 1?",
+        "How does expensing the machine affect income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01992.mcq-explain-choices": 1,
+    "MCQ-AUD-01992.mcq-concept": 1,
+    "MCQ-AUD-01992.mcq-steps": 1
+  }
+}

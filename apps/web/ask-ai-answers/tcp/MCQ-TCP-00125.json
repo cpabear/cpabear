@@ -1,6 +1,6 @@
 {
   "question": "MCQ-TCP-00125",
-  "hash": "3d5c907988a7",
+  "hash": "6afb8a888f1b",
   "answers": [
     {
       "id": "MCQ-TCP-00125.mcq-explain-choices.v1",
@@ -21,7 +21,7 @@
       "followups": [
         "What if the bakeries were in different states?",
         "When can a grouping be changed in a later year?",
-        "How did grouping help Blair in the chapter's example?"
+        "What if Shea had not grouped the two bakeries?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"

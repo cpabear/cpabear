@@ -312,7 +312,7 @@ Item 10(e) of Regulation S-K does not ban non-GAAP measures in filings; it sets 
 
 <MultipleChoice id="MCQ-BAR-00036">
 
-Panda Industries, a public company, recorded restructuring charges in Year 1 and again in Year 3. In the MD&A section of its Year 3 annual report on Form 10-K, Panda plans to present adjusted operating income, which excludes the Year 3 restructuring charge, with a reconciliation to GAAP operating income and a statement of why the measure is useful to investors. Under the SEC's rules for non-GAAP financial measures in filings, which of the following is permitted?
+Panda Industries recorded restructuring charges in Year 1 and Year 3. In MD&A in its Year 3 Form 10-K, it plans to present adjusted operating income, which excludes the Year 3 charge, with a reconciliation to GAAP operating income and a statement of why the measure is useful. Under the SEC's rules for non-GAAP financial measures, which of the following is permitted?
 
 - [o] Excluding the charge without calling it non-recurring
   > Item 10(e) restricts how such a charge is described, not whether it may be adjusted. Panda may exclude the charge as long as it does not call it non-recurring, infrequent, or unusual and the measure is not otherwise misleading.
@@ -356,7 +356,7 @@ Excluding nonrecurring items consistently means removing gains as well as charge
 
 <MultipleChoice id="MCQ-BAR-00038">
 
-Bear Co., a public company, sells three-year software subscriptions that customers pay for in full at the start. Under GAAP, Bear recognizes subscription revenue ratably over the three years. Bear is drafting the non-GAAP measures for its earnings release, each with a reconciliation to the most directly comparable GAAP measure. Which of the following measures would the SEC staff most likely view as substituting an individually tailored accounting method for GAAP?
+Bear Co., a public company, sells three-year software subscriptions, paid in full at the start, and recognizes the revenue ratably under GAAP. Which of the following reconciled non-GAAP measures would the SEC staff most likely view as substituting an individually tailored accounting method for GAAP?
 
 - [o] Adjusted revenue that counts each subscription as earned when billed
   > This replaces GAAP's ratable recognition with recognition at billing. Changing the pattern of revenue recognition is the C&DIs' first example of tailored accounting.
@@ -381,7 +381,7 @@ For example, if Polar Inc. starts counting a store in same-store sales after 12 
 
 <MultipleChoice id="MCQ-BAR-00039">
 
-Sloth Security, a public company, reports the number of monitored homes as a key performance indicator in MD&A in its annual report on Form 10-K. For Year 3, Sloth began counting homes in a free 30-day trial, which it had excluded in Years 1 and 2. The change raised the Year 3 count by 4%. Under the SEC's guidance on metrics in MD&A, what should Sloth consider doing?
+Sloth Security reports its number of monitored homes in MD&A in its Form 10-K. In Year 3, unlike Years 1 and 2, it included homes in a free trial, raising the count by 4%. Under the SEC's guidance on metrics, which of the following should Sloth consider doing?
 
 - Reconcile the new count to the most directly comparable GAAP measure
   > Reconciliation is an Item 10(e) requirement for non-GAAP financial measures. A count of homes is an operating metric with no comparable GAAP measure.
@@ -513,7 +513,7 @@ Grizzly Industries made 50,000 units in Q1 with 25,000 labor hours and 100,000 p
 
 <MultipleChoice id="MCQ-BAR-00043">
 
-Panda Industries' assembly plant made 24,000 cabinets in each of Year 1 and Year 2. In Year 1 its employees built the cabinet doors; in Year 2 Panda bought finished doors from a supplier instead. Direct labor hours fell from 12,000 to 9,600, and the plant's defect rate was unchanged. Which conclusion about the plant's productivity is best supported?
+Panda Industries' assembly plant made 24,000 cabinets in each of Year 1 and Year 2. In Year 1 its employees built the cabinet doors; in Year 2 Panda bought finished doors from a supplier instead. Direct labor hours fell from 12,000 to 9,600, and the plant's defect rate was unchanged. Which of the following conclusions about the plant's productivity is best supported?
 
 - [o] Labor productivity rose, but purchased doors replaced some of the labor
   > Output per labor hour rose from 2.0 to 2.5 cabinets, but the plant now buys doors its employees used to build. Part or all of the gain reflects substituting a purchased input for labor rather than working faster.
@@ -766,7 +766,7 @@ If GAAP net income is falling while adjusted EBITDA is rising, look closely at t
 
 <MultipleChoice id="MCQ-BAR-00049">
 
-Bear Co. and Cub Entertainment each reported EBITDA of \$20 million for Year 2, and their interest expense was similar. Bear, which runs a fleet of delivery trucks, recorded \$12 million of depreciation and spent \$14 million on new trucks and equipment. Cub recorded \$2 million of depreciation and amortization and spent \$1 million on equipment. Which of the following conclusions is best supported?
+Bear Co., which runs delivery trucks, and Cub Entertainment each reported Year 2 EBITDA of \$20 million and similar interest expense. Depreciation and amortization was \$12 million for Bear and \$2 million for Cub, and capital spending was \$14 million for Bear and \$1 million for Cub. Which of the following conclusions is best supported?
 
 - [o] EBITDA overstates Bear's earning power more than Cub's
   > Bear's trucks wear out at a cost of about \$12 million a year, a real cost that EBITDA leaves out, so Bear's EBITDA is much further from its sustainable earnings.
@@ -806,7 +806,7 @@ EBITDA is not a measure of cash flow, so start by converting it to cash flow fro
 
 <MultipleChoice id="MCQ-BAR-00051">
 
-Grizzly Industries, a public company, plans to present adjusted EBITDA, with a reconciliation to net income, in four places during Year 2. In which of them is Grizzly subject to Regulation G but not to the requirement to present net income with equal or greater prominence?
+Grizzly Industries, a public company, plans to present adjusted EBITDA, with a reconciliation to net income, in four places during Year 2. In which of the following is Grizzly subject to Regulation G but not to the requirement to present net income with equal or greater prominence?
 
 - The MD&A section of its annual report on Form 10-K
   > A Form 10-K is filed with the SEC, so Item 10(e) of Regulation S-K applies, including its prominence requirement.
@@ -848,7 +848,7 @@ Ticket response time is an average over tickets, so the regional averages are we
 
 <MultipleChoice id="MCQ-BAR-00053">
 
-Panda Industries' balanced scorecard sets a target, in its learning and growth perspective, of employee turnover of no more than 15% a year. In the first quarter of Year 2, 12 employees left its plant. Headcount was 150 at the start of the quarter and 170 at the end. If turnover continues at the first-quarter rate, which assessment is best supported?
+Panda Industries' balanced scorecard sets a target for employee turnover of no more than 15% a year. In the first quarter, 12 employees left its plant, and headcount rose from 150 to 170. If turnover continues at the first-quarter rate, which of the following assessments is best supported?
 
 - On track: 7.5% for the quarter is under the 15% target
   > This compares one quarter's turnover with an annual target. At 7.5% a quarter, turnover for the year would be about 30%.
@@ -865,7 +865,7 @@ The turnover rate is separations ÷ average headcount: 12 ÷ ((150 + 170) ÷ 2) 
 
 <MultipleChoice id="MCQ-BAR-00054">
 
-Bear Co. reported net income of \$500,000 and cash flow from operations of \$900,000 for Year 2. It spent \$650,000 on capital expenditures to maintain and expand its delivery fleet and paid \$300,000 of dividends. It has reported similar amounts in each of the last three years. Which conclusion about Bear's dividend is best supported?
+Bear Co. reported net income of \$500,000 and cash flow from operations of \$900,000 for Year 2. It spent \$650,000 on capital expenditures to maintain and expand its delivery fleet and paid \$300,000 of dividends. It has reported similar amounts in each of the last three years. Which of the following conclusions about Bear's dividend is best supported?
 
 - Sustainable, because net income of \$500,000 exceeds it
   > Net income includes noncash revenues and expenses and ignores capital spending. Dividends are paid in cash, so their sustainability is judged against free cash flow.
@@ -882,7 +882,7 @@ Dividend sustainability is judged by comparing free cash flow with the dividend.
 
 <MultipleChoice id="MCQ-BAR-00055">
 
-Bear Co. and Panda Industries each had revenue of \$1,000,000 for Year 2, and each uses identical equipment that cost \$600,000. Bear depreciates its equipment straight-line over 5 years and Panda over 10 years, with no salvage value. Bear reported operating income of \$100,000 and Panda \$160,000, and neither has amortization expense. An analyst benchmarking the two wants to compare their operating performance. Which conclusion is best supported?
+For Year 2, Bear Co. and Panda Industries each had revenue of \$1,000,000, no amortization, and identical \$600,000 equipment with no salvage value. Bear depreciates it straight-line over 5 years, and Panda over 10. Operating income was \$100,000 for Bear and \$160,000 for Panda. Which of the following conclusions is best supported?
 
 - [o] Their EBITDA margins match, so the gap is depreciation policy
   > Adding back depreciation gives EBITDA of \$220,000 for each, a 22% margin. The \$60,000 gap in operating income is the difference in depreciation, \$120,000 against \$60,000.

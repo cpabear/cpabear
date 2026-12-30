@@ -53,7 +53,7 @@ If the auditor responds to a significant risk involving cash or receivables with
 
 <MultipleChoice id="MCQ-AUD-00563">
 
-Polar Inc. is an issuer with a December 31, Year 2, year-end. It holds cash at two banks and invests its excess cash in a money market account with a broker. The auditor has assessed the risk of material misstatement of cash as low. Under PCAOB auditing standards, which procedure would meet the auditor's requirement for these balances?
+Polar Inc. is an issuer with a December 31, Year 2, year-end. It holds cash at two banks and invests its excess cash in a money market account with a broker. The auditor has assessed the risk of material misstatement of cash as low. Under PCAOB auditing standards, which of the following procedures would meet the auditor's requirement for these balances?
 
 - Inspecting the year-end statements that Polar's treasurer downloads and sends to the auditor
   > Statements that pass through Polar's hands do not come directly from the bank or the broker. AS 2310 requires confirmation or the auditor's own direct access to the information the external source holds.
@@ -84,7 +84,7 @@ Say that Koala Stores owes Bear Co. \$42,000 according to Bear's records. The tw
 ```drawing
 # The same balance, asked in two ways
 text: Two confirmation requests from Bear Co. to its customer, Koala Stores. The blank form leaves the amount empty for Koala to fill in, so Koala has to look it up. The formatted form states the $42,000 in Bear's records and asks whether Koala agrees, which it could sign without checking.
-slide: aud/8.4/forms
+slide: aud/8.7/forms
 [left 50]
 doc Blank form ;; To Koala Stores
 - Amount you owed Bear Co. on December 31 | $______
@@ -98,7 +98,7 @@ note More replies, weaker evidence ;; Koala could sign without checking
 
 <MultipleChoice id="MCQ-AUD-00564">
 
-Kodiak Corp.'s auditor is choosing between two forms of positive confirmation for Kodiak's receivables. A blank form asks each customer to fill in the balance it owes; a formatted form shows Kodiak's recorded balance and asks the customer to agree or explain any difference. Compared with the formatted form, how does the blank form affect the reliability of each response and the expected response rate, respectively?
+Kodiak Corp.'s auditor is considering blank positive confirmation forms for receivables. Compared with formatted forms, which show the balance owed, how do blank forms affect the reliability of each response and the expected response rate, respectively?
 
 - Lower; lower
   > A blank form is the more reliable of the two positive forms, because the customer must supply the balance from its own records rather than agree to Kodiak's figure.
@@ -160,7 +160,7 @@ Under PCAOB standards, negative confirmations are never enough on their own.
 
 <MultipleChoice id="MCQ-AUD-00566">
 
-Polar Inc. is an issuer with 4,000 customer accounts, each under \$3,000 and similar in nature. Polar's auditor assessed the risk of material misstatement of receivables as low, tested the billing and cash receipts controls and found them operating effectively, expects very few exceptions, and knows of no reason customers would ignore a request. How may the auditor use negative confirmations for these accounts?
+Polar Inc., an issuer, has 4,000 small, similar receivables with a low assessed risk of misstatement, effective controls, a very low expected exception rate, and no reason to expect customers to ignore requests. How may the auditor use negative confirmations for these accounts?
 
 - As the only substantive procedure, because all four conditions are met
   > The four conditions come from the AICPA standards for nonissuers. AS 2310 never allows negative confirmations to be the only substantive procedure.
@@ -230,7 +230,7 @@ Who receives the request matters as much as what it asks. Responses are more rel
 
 <MultipleChoice id="MCQ-AUD-00568">
 
-Kodiak Corp. recorded \$3,000,000 of sales to a new distributor in the last two weeks of the year, about four times the distributor's usual monthly orders. Kodiak's sales director earns a bonus tied to annual revenue. The auditor has already received a positive confirmation from the distributor's accounts payable department agreeing that it owed Kodiak \$3,000,000 at year-end. Which additional procedure would best address the risk that the sales should not have been recognized?
+Kodiak Corp., whose sales director earns a revenue bonus, recorded unusually large year-end sales to a new distributor, which has confirmed the balance it owes. Which of the following procedures would best address the risk that the sales should not have been recognized?
 
 - [o] Confirming the sale terms, including that no side agreements exist
   > A balance confirmation can agree while a side agreement, such as a right to return unsold goods, makes the revenue premature. Confirming the terms and the absence of side agreements addresses that risk directly.
@@ -277,7 +277,7 @@ A client who insists on mailing the requests, or a response that arrives at the 
 ```drawing
 # The request and the reply never pass through the client
 text: The auditor picks the balances, checks the addresses, and sends the request straight to the bank or customer, which answers from its own records and sends the reply straight back to the auditor. The client may authorize the request, which banks often require, but never sends it.
-slide: aud/8.4/direct
+slide: aud/8.7/direct
 svg h=560
 <g><icon name="briefcase-business" x="210" y="70" size="84" /><text x="210" y="212" text-anchor="middle" font-weight="500">The auditor</text><text x="210" y="262" text-anchor="middle" class="ax">Picks the balances and</text><text x="210" y="308" text-anchor="middle" class="ax">checks the addresses</text></g>
 <g><icon name="landmark" x="1430" y="70" size="84" /><text x="1430" y="212" text-anchor="middle" font-weight="500">The bank or customer</text><text x="1430" y="262" text-anchor="middle" class="ax">Answers from its</text><text x="1430" y="308" text-anchor="middle" class="ax">own records</text></g>
@@ -299,7 +299,7 @@ Peregrine Financial Group, a futures broker that held its customers' money, show
 
 <MultipleChoice id="MCQ-AUD-00570">
 
-While preparing confirmation requests for Grizzly Inc.'s receivables, the auditor notices that Grizzly's customer list gives a post office box in the same city as Grizzly's headquarters as the address of a large new customer, whose balance is \$260,000. Grizzly's controller offers to mail all the requests to save the auditor time. Which action is most appropriate?
+While preparing confirmation requests for Grizzly Inc.'s receivables, the auditor notices that Grizzly's customer list gives a post office box in the same city as Grizzly's headquarters as the address of a large new customer, whose balance is \$260,000. Grizzly's controller offers to mail all the requests to save the auditor time. Which of the following actions is most appropriate?
 
 - [o] Verify the customer's address from a source independent of Grizzly
   > Management could supply an address it controls. Checking the address against a source outside Grizzly keeps the request from being intercepted and the response from being fabricated.
@@ -356,7 +356,7 @@ If the refusal is **unreasonable**, or alternative procedures cannot provide suf
 ```drawing
 # After a refusal, the other evidence decides
 text: Two outcomes after management refuses to allow a confirmation. If alternative procedures give enough evidence, the refusal does not by itself limit the scope of the audit, but an unreasonable one still goes to those charged with governance. If they do not, as at Grizzly, the auditor tells those charged with governance, and the usual result is a scope limitation, with a qualified opinion or a disclaimer.
-slide: aud/8.4/refuse/2
+slide: aud/8.7/refuse/2
 buckets
 - Alternative procedures give enough evidence
   - No scope limitation from the refusal alone
@@ -391,7 +391,7 @@ When management refuses to let the auditor confirm a balance, AU-C 505 requires 
 
 Before relying on a response, the auditor considers whether it really came from the confirming party and reached the auditor directly. A response from an unexpected email address, a reply routed through the client, or signs of alteration call for follow-up, such as contacting the confirming party directly. An **oral** response is not an external confirmation. Restrictive language or a disclaimer in a response may also limit how much the auditor can rely on it.
 
-<Logos of="parmalat, bank-of-america" />
+<RealExample logos="parmalat, bank-of-america" title="A bank confirmation that the SEC called forged" />
 
 A forged reply can look exactly like a real one. In 2003, [the SEC alleged](https://www.sec.gov/litigation/complaints/comp18527.htm) that Parmalat, an Italian dairy company, had reported 3.95 billion euros of cash and securities, about \$4.9 billion, in an account at Bank of America in New York. A subsidiary's auditors, it said, had relied on a confirmation that seemed to come from the bank. According to the complaint, "The accounts and assets did not exist and the purported confirmation had been forged."
 
@@ -425,7 +425,7 @@ When restrictive language raises doubt, the auditor may ask the respondent to cl
 ```drawing
 # One bank protects itself, and the other doubts its answer
 text: Two bank replies about Polar. The first confirms a $2,000,000 loan and says that the information is provided as a courtesy and without liability, which only protects the bank, so the auditor can rely on it. The second confirms a deposit and says that the response may not include all accounts or obligations, which casts doubt on the answer, so the auditor asks the bank to clarify.
-slide: aud/8.5/bank
+slide: aud/8.8/bank
 [left 50]
 doc The first bank ;; Reply to Polar's auditor
 - Loan balance | $2,000,000
@@ -440,7 +440,7 @@ note __=yellow Ask the bank to clarify__ ;; The words are about the answer itsel
 
 <MultipleChoice id="MCQ-AUD-00574">
 
-Grizzly Inc.'s auditor receives four bank confirmation replies, each agreeing with Grizzly's records. Each bank has added a different statement to its reply. Which statement would most likely require the auditor to perform further procedures before relying on the reply?
+Grizzly Inc.'s auditor receives four bank confirmation replies, each agreeing with Grizzly's records. Each bank has added a different statement to its reply. Which of the following statements would most likely require the auditor to perform further procedures before relying on the reply?
 
 - "This information is furnished as a courtesy, without warranty or liability."
   > Language that only limits the bank's legal exposure does not ordinarily make a reply unreliable.
@@ -471,7 +471,7 @@ An **exception** is a response that differs from the entity's records. Not every
 ```drawing
 # Five replies do not match, and two of them are misstatements
 text: The replies of Bear's 30 customers, one dot for each. 25 agree. 3 paid before year-end and the money came in January, a timing difference that the auditor checks in the January cash receipts. 1 returned $12,000 of goods in November, which nobody recorded, so receivables are reduced by $12,000. 1 owes nothing on a $45,000 balance, a fictitious sale, so the auditor expands the fraud procedures.
-slide: aud/8.5/five/4
+slide: aud/8.8/five/4
 svg h=430
 <circle cx="12" cy="25" r="10" fill="var(--ahead)" /><circle cx="40" cy="25" r="10" fill="var(--ahead)" /><circle cx="68" cy="25" r="10" fill="var(--ahead)" /><circle cx="96" cy="25" r="10" fill="var(--ahead)" /><circle cx="124" cy="25" r="10" fill="var(--ahead)" /><circle cx="152" cy="25" r="10" fill="var(--ahead)" /><circle cx="180" cy="25" r="10" fill="var(--ahead)" /><circle cx="208" cy="25" r="10" fill="var(--ahead)" /><circle cx="236" cy="25" r="10" fill="var(--ahead)" /><circle cx="264" cy="25" r="10" fill="var(--ahead)" /><circle cx="292" cy="25" r="10" fill="var(--ahead)" /><circle cx="320" cy="25" r="10" fill="var(--ahead)" /><circle cx="348" cy="25" r="10" fill="var(--ahead)" /><circle cx="12" cy="55" r="10" fill="var(--ahead)" /><circle cx="40" cy="55" r="10" fill="var(--ahead)" /><circle cx="68" cy="55" r="10" fill="var(--ahead)" /><circle cx="96" cy="55" r="10" fill="var(--ahead)" /><circle cx="124" cy="55" r="10" fill="var(--ahead)" /><circle cx="152" cy="55" r="10" fill="var(--ahead)" /><circle cx="180" cy="55" r="10" fill="var(--ahead)" /><circle cx="208" cy="55" r="10" fill="var(--ahead)" /><circle cx="236" cy="55" r="10" fill="var(--ahead)" /><circle cx="264" cy="55" r="10" fill="var(--ahead)" /><circle cx="292" cy="55" r="10" fill="var(--ahead)" /><circle cx="320" cy="55" r="10" fill="var(--ahead)" />
 <text x="430" y="53" font-weight="500" text-anchor="end">25</text><text x="470" y="30">They agree</text><text x="470" y="78" class="ax">No exception</text>
@@ -532,7 +532,7 @@ One exception matters. If the auditor has decided that a response to a positive 
 ```drawing
 # When a positive request gets no reply
 text: Two questions after a positive request goes unanswered. If a second request brings a reply, the auditor evaluates it. If not, and the auditor had decided that a reply is necessary, nothing else will do, and the auditor considers the effect on the audit and the opinion. Otherwise, the auditor performs alternative procedures, of which cash received after year-end is the strongest.
-slide: aud/8.5/koala/2
+slide: aud/8.8/koala/2
 flow
 - Does a second request // bring a reply? | Yes > Evaluate the reply
 - Had the auditor decided that // a reply is necessary? | Yes > Consider the effect on the audit and the opinion
@@ -541,7 +541,7 @@ flow
 
 <MultipleChoice id="MCQ-AUD-00576">
 
-Grizzly Inc.'s auditor sent a positive confirmation request to a customer whose \$48,000 balance at December 31, Year 1, is made up of three invoices. After a second request, the customer still has not replied, and the auditor had not judged a response necessary. Which alternative procedure would provide the best evidence that the receivable existed at year-end?
+Grizzly Inc.'s auditor sent a positive confirmation request to a customer whose \$48,000 balance at December 31, Year 1, is made up of three invoices. After a second request, the customer still has not replied, and the auditor had not judged a response necessary. Which of the following alternative procedures would provide the best evidence that the receivable existed at year-end?
 
 - Agreeing the balance to the aged trial balance and the general ledger
   > Agreeing the balance to Grizzly's own records shows that the records are consistent with each other, not that the customer owes the amount.
@@ -566,7 +566,7 @@ The auditor first finds out why the request failed. It obtains a correct address
 
 <MultipleChoice id="MCQ-AUD-00577">
 
-Panda Industries' auditor mails positive confirmation requests to 40 customers. The post office returns three of them as undeliverable. All three customers were added to Panda's customer list in December, and their balances total \$310,000. Which response is most appropriate?
+Panda Industries' auditor mails positive confirmation requests to 40 customers. The post office returns three of them as undeliverable. All three customers were added to Panda's customer list in December, and their balances total \$310,000. Which of the following responses is most appropriate?
 
 - Treat the three as exceptions and project their total to the population
   > An undelivered request is a nonresponse, not an exception. No customer has reported a difference that could be projected.
@@ -620,7 +620,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-AUD-00578">
 
-Polar Inc. is an issuer whose accounts receivable are material. Most of its customers are government agencies whose policies forbid answering confirmation requests, and no direct access to their records is available. The assessed risk of material misstatement for receivables is moderate, and no significant risk was identified. Under PCAOB auditing standards, which approach meets the auditor's requirement for these receivables?
+Polar Inc., an issuer, has material receivables from government agencies whose policies forbid answering confirmation requests or allowing direct access to their records. The auditor identified no significant risk. Under PCAOB auditing standards, which of the following approaches meets the auditor's requirement for these receivables?
 
 - Sending negative confirmations, since the agencies need to reply only if they disagree
   > Under AS 2310, negative confirmations are never the only substantive procedure, and from agencies that ignore requests, silence would mean nothing.
@@ -637,7 +637,7 @@ AS 2310 requires the auditor of an issuer to confirm receivables or obtain the e
 
 <MultipleChoice id="MCQ-AUD-00579">
 
-To test the completeness of Bear Co.'s accounts payable, the auditor will send confirmation requests to Bear's major suppliers, including several whose recorded balances are zero. Which form of request is most appropriate?
+To test the completeness of Bear Co.'s accounts payable, the auditor will send confirmation requests to Bear's major suppliers, including several whose recorded balances are zero. Which of the following forms of request is most appropriate?
 
 - [o] Positive requests that leave the balance owed blank for the supplier to fill in
   > A blank request asks the supplier to state what Bear owes from its own records, so a liability missing from Bear's records shows up as a difference.
@@ -654,7 +654,7 @@ For payables the risk is understatement, so confirmations test completeness, and
 
 <MultipleChoice id="MCQ-AUD-00580">
 
-Grizzly Inc.'s auditor plans to send its bank and customer confirmation requests through an electronic confirmation platform operated by an intermediary. In evaluating the platform, the auditor learns four facts about it. Which fact would most concern the auditor about the reliability of the responses?
+Grizzly Inc.'s auditor plans to send its bank and customer confirmation requests through an electronic confirmation platform operated by an intermediary. In evaluating the platform, the auditor learns four facts about it. Which of the following facts would most concern the auditor about the reliability of the responses?
 
 - The platform keeps a complete record of every request and response
   > A complete audit trail is one of the platform's strengths. It helps the auditor show what was sent and received.
@@ -671,7 +671,7 @@ Electronic platforms do not remove the auditor's responsibility for confirmation
 
 <MultipleChoice id="MCQ-AUD-00581">
 
-Bear Co.'s management asks the auditor not to confirm the \$1,200,000 balance owed by Bear's largest customer, saying a request would annoy the customer during contract talks. The auditor concludes that the reason is unreasonable, because confirmation requests are routine. Alternative procedures show that the customer paid the full balance in January, and the payment matches the year-end invoices. What should the auditor do?
+Bear Co.'s management asks the auditor not to confirm its largest customer's balance, for a reason the auditor finds unreasonable. Alternative procedures show that the customer paid the full balance in January. Which of the following should the auditor do?
 
 - Express a qualified opinion because of the scope limitation
   > The alternative procedures provided relevant and reliable evidence about the balance, so the refusal has not kept the auditor from obtaining sufficient appropriate evidence.

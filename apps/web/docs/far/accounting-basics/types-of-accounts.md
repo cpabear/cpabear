@@ -41,7 +41,7 @@ tacct Cash
 
 A **contra-asset** account has a credit balance, the opposite of an asset, and reduces the carrying amount of a related asset. **Accumulated Depreciation** holds the total depreciation recorded to date on an asset such as Equipment. The **Allowance for Credit Losses** (often called the allowance for doubtful accounts) holds the estimated amount of Accounts Receivable that the company does not expect to collect. Keeping these amounts in separate accounts lets the balance sheet show both the original amount and the reduction.
 
-<Logos of="wells-fargo" />
+<RealExample logos="wells-fargo" title="A bank's loans, less its allowance" />
 
 Wells Fargo's balance sheet does this on a large scale. At the end of 2025, its loans came to about \$986 billion. On the next line the bank subtracts an allowance for loan losses of about \$14 billion, the part it does not expect to collect, and it reports net loans of about \$972 billion ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/72971/000007297126000133/R5.htm)).
 
@@ -296,7 +296,7 @@ What amount should Grizzly report as other comprehensive income for Year 2?
 - [o] \$7,000
   > The unrealized gain on the available-for-sale debt securities (\$4,000) and the translation gain (\$3,000) are OCI items.
 - \$9,000
-  > This adds the gain on the tow truck. A realized gain on selling equipment is reported in net income, like the gains earlier in this chapter.
+  > This adds the gain on the tow truck. A realized gain on selling equipment is reported in net income.
 
 Only a short list of items goes to OCI: here, the \$4,000 unrealized gain on available-for-sale debt securities and the \$3,000 translation gain, for \$7,000. The \$1,500 loss on the listed equity securities and the \$2,000 gain on the truck are reported in net income.
 
@@ -404,7 +404,7 @@ buckets h=190
   - It goes up with __a credit__
 ```
 
-<Logos of="wells-fargo" />
+<RealExample logos="wells-fargo" title="What a bank owes its depositors" />
 
 Deposits are the largest thing Wells Fargo owes. They were about \$1.43 trillion of its \$1.97 trillion of liabilities at the end of 2025 ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/72971/000007297126000133/R5.htm)).
 

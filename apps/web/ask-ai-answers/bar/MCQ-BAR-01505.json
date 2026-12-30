@@ -1,6 +1,6 @@
 {
   "question": "MCQ-BAR-01505",
-  "hash": "b3b0d251fc66",
+  "hash": "10900d803790",
   "answers": [
     {
       "id": "MCQ-BAR-01505.mcq-explain-choices.v3",
@@ -21,7 +21,7 @@
       "followups": [
         "When is a modification a separate contract?",
         "How does a cumulative catch-up differ from prospective treatment?",
-        "Does paying each year's fee in advance change anything?"
+        "Would paying each year's fee in advance change anything?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"

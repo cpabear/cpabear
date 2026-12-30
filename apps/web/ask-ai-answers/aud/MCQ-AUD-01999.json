@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01999",
+  "hash": "c05d4ffe3e9b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01999.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to have someone outside payroll hold the checks and find out why. The unclaimed check is a clue, and it should go to somebody who had no part in preparing it.\n\n**Have someone outside payroll hold the checks and find out why.** This is the answer. That person can ask the supervisor whether the worker exists, and whether the worker was there that week. If the name belongs to nobody, the scheme ends there, because the check never returns to the person who made it.\n\n**Have the payroll clerk lock the checks in the payroll office's safe.** This protects the checks from everyone except the clerk. If the clerk invented the employee, the safe keeps the check ready to be collected.\n\n**Have the payroll clerk mail each check to the address on file.** For an honest clerk, this is good service. For a dishonest one, it is delivery to an address that the clerk may have entered.\n\n**Have the payroll clerk void the checks at the end of each week.** Voiding looks strict, and it does stop the money. But it also removes the evidence. No one outside payroll hears that there was a check for a person who never came.\n\nThree of the choices leave the checks with the clerk. The place where a check is kept, and for how long, matters less than who has it. The change that helps is one that puts a different person between the clerk and the check.",
+      "followups": [
+        "Who should hand out the paychecks in the first place?",
+        "What control applies when pay is by direct deposit?",
+        "What should happen if nobody ever claims a check?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01999.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what an unclaimed paycheck can mean, and why it must not go back to its author.\n\nA fictitious employee can pass through the whole of payroll if a clerk can add the name. The pay is worked out correctly, the register adds up, and the bank pays what it is told. The scheme has one weak moment when pay is by check: a person has to collect it. Nobody comes, because there is nobody. The check is left over.\n\nIf leftover checks return to the payroll clerk, the weak moment is gone. The clerk who made up the name simply takes the check. If they go to someone outside payroll instead, that person has to ask who the worker is, and there is no good answer.\n\nThe usual design has three parts:\n\n1. Someone with no part in preparing payroll hands out the checks.\n2. Unclaimed checks go to someone outside payroll, such as the treasurer's office, who keeps a record of them.\n3. That person looks into each one and asks a supervisor or human resources about the worker.\n\nMost unclaimed checks are innocent: a worker was ill, or left early. The assertion at risk in the others is occurrence, pay recorded for work that was never done.\n\nKodiak already knows which checks were not claimed. Its weakness is whom it gives them to. See [The Records Behind a Pay Run](/textbook/aud/internal-control/controls-in-business-processes#the-records-behind-a-pay-run).",
+      "followups": [
+        "How does an auditor use a surprise payroll distribution?",
+        "Which control stops a fictitious employee from being added?",
+        "Who should be able to void a paycheck?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01999.mcq-explain-choices": 1,
+    "MCQ-AUD-01999.mcq-concept": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02108",
+  "hash": "9b62811c5e33",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02108.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The firm may testify about what it saw when it tested the costs of the hall. A fact witness takes no side. The other three roles have the firm argue for Honey.\n\n**Testifying as Honey's expert on the profits that it lost.** An expert is hired to give an opinion that helps one party. The firm would be telling a court that Honey is owed money, while it is supposed to be neutral about Honey's statements.\n\n**Advising Honey on the case, then testifying as its expert.** The first half could be acceptable. Advice behind the scenes is called litigation consulting, and it is allowed under the general requirements. Agreeing to be the expert witness changes the answer for the whole arrangement.\n\n**Arguing in court for the damages that Honey has claimed.** This is the role of Honey's lawyer. Representing an attest client in court impairs independence.\n\n**Testifying about what it saw when it tested the costs.** This is the answer. The firm looked at invoices and contracts during the audit and can say what they showed. It gives no opinion about who should win. Because the testimony is about its own audit work, it is not even a nonattest service.\n\nThe subject of the testimony does not decide the question, since all four roles concern the same concert hall. What decides it is whether the firm speaks for Honey or only reports what it knows.",
+      "followups": [
+        "What if the lawyer asks the firm for an opinion?",
+        "Is there any exception for expert witnesses?",
+        "Does testifying break the client's confidentiality?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02108.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the advocacy threat, the risk that an auditor promotes a client's position so far that nobody can believe it is objective. Lawsuits are where the threat is strongest, because a trial is a contest between two sides.\n\nThe AICPA Code sorts the roles by how far the firm takes a side:\n\n- **Fact witness.** The firm reports what it saw or did. This does not impair independence.\n- **Litigation consultant.** The firm advises the client but does not testify. This is allowed under the general requirements for nonattest services.\n- **Expert witness.** The firm gives an opinion in support of the client. This generally impairs independence. The one exception is narrow, for testimony on behalf of a large group in which the firm's attest clients are a small part.\n- **Representative in court.** The firm argues the client's case. This impairs independence.\n\nNo safeguard cures the last two. Using a separate team or having a second partner review the testimony does nothing about the fact that the firm stood up for its client in public.\n\nFor Honey, the auditor's knowledge of the costs makes it a natural witness, and also makes the line easy to cross. \"The invoices came to this amount\" is a fact. \"Honey lost this much profit\" is an opinion.\n\nSee [Lawsuits and Tax Disputes](/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#lawsuits-and-tax-disputes).",
+      "followups": [
+        "What does a litigation consultant actually do?",
+        "Could another firm serve as Honey's expert?",
+        "How do the SEC's rules treat expert testimony?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02108.mcq-explain-choices": 1,
+    "MCQ-AUD-02108.mcq-concept": 1
+  }
+}

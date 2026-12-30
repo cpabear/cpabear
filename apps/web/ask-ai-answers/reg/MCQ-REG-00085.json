@@ -1,13 +1,13 @@
 {
   "question": "MCQ-REG-00085",
-  "hash": "6a90bbf69d19",
+  "hash": "ba44ec672e87",
   "answers": [
     {
       "id": "MCQ-REG-00085.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
       "text": "The answer is that the CPA is liable for the losses that a timely warning to Kodiak would have prevented. A CPA engaged only to prepare a return has no general duty to search for theft, but one who notices signs of a problem during the work must tell the client.\n\n**Not liable, because she was engaged only to prepare the return.** This states the general limit and stops there. A limited engagement means she had no duty to go looking for theft, but it does not let her ignore what she actually saw. Once she noticed large checks to an unknown payee with no supporting invoices, she had a duty to tell Kodiak.\n\n**Not liable, because she recorded the checks in her working papers.** Noting a problem is not telling the client about it. Her working papers did nothing to warn Kodiak. In *1136 Tenants' Corp. v. Max Rothenberg & Co.*, the accountants had noted the missing invoices in their working papers too, and the court still held them liable for not telling the client.\n\n**Liable for the losses that a timely warning to Kodiak would have prevented.** This is the answer. Saying nothing about unexplained checks fell below the standard of a reasonably competent practitioner, which is the breach. Her silence let the office manager keep stealing for six more months, and those thefts are the losses her breach caused.\n\n**Liable for every theft by the office manager, including those before the engagement began.** This overstates the damages. Negligence damages are the losses the breach caused. Thefts that happened before the engagement, or before she could have warned Kodiak, would have happened no matter what she did, so her silence did not cause them.",
       "followups": [
-        "What if nothing in the bank statements had looked unusual?",
+        "What if none of the checks had looked unusual?",
         "Did 1136 Tenants involve a written engagement letter?",
         "Must the CPA investigate the checks herself?"
       ],

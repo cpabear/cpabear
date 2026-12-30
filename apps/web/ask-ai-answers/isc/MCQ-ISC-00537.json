@@ -20,7 +20,7 @@
       "text": "This question tests how a key pair works in asymmetric encryption, and which key to use when the goal is confidentiality.\n\nIn asymmetric encryption, each party has two keys. The public key can be handed to anyone; the private key never leaves its owner. The two are linked by one rule: what one key of the pair encrypts, only the other key of that pair can decrypt. That rule gives two different uses, depending on which key starts the process:\n\n| Goal | Encrypt or sign with | Decrypt or verify with |\n|---|---|---|\n| Confidentiality: only the recipient can read it | Recipient's public key | Recipient's private key |\n| Digital signature: prove who sent it and that it was not changed | Sender's private key | Sender's public key |\n\nBear's goal is confidentiality: only Polar should be able to read the price list. So Bear needs a key whose partner only Polar holds. That is Polar's public key. Bear already has it, since public keys are shared openly, and once the list is encrypted under it, only Polar's private key can open it. Bear's own keys belong to the signature row, and Polar's private key is never in Bear's hands.\n\nThe answer is Polar's public key. See [Symmetric and Asymmetric Encryption](/textbook/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#symmetric-and-asymmetric-encryption).",
       "followups": [
         "Why is asymmetric encryption used mostly for small jobs?",
-        "Which algorithms does the chapter list as asymmetric?",
+        "Which common encryption algorithms are asymmetric?",
         "Does a digital signature keep a message secret?"
       ],
       "model": "claude-code",

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02105",
+  "hash": "f6e180533eef",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02105.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "A loan that is planned to last four months impairs independence. The AICPA Code allows an auditor to lend staff only for a short time, which it presumes to be no more than 30 days.\n\n**The firm charges Polar its usual hourly rate for the work.** This is what a staff augmentation arrangement is: the client directs the person, and the firm bills for the time. An unpaid loan would be stranger, because it would be a favor to the client.\n\n**The accountant works in Polar's own office for three weeks.** Three weeks is 21 days, inside the 30. Working at Polar's desk is to be expected, since Polar's controller has to supervise the person.\n\n**The accountant will take no part in any audit of that year.** This helps. The accountant's entries will be part of that year's records, and someone else at the firm has to test them.\n\n**The loan is planned from the start to last four months.** This is the answer. The exception is for getting through an unexpected gap until the client finds its own solution. In four months, Polar could hire a bookkeeper or use a staffing agency. A loan of that length means that the auditor is filling a regular job at its client.\n\nPolar's other facts are good ones: the illness was sudden, other help would be a real hardship, and a capable controller supervises. But every condition has to be met, so one failure is enough.",
+      "followups": [
+        "What could the loaned accountant not do at Polar?",
+        "What if the bookkeeper stays ill beyond 30 days?",
+        "Could the firm lend someone again next year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02105.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the narrow exception for lending staff to an attest client. As a rule, it impairs independence under the AICPA Code, because the person works under the client's direction and looks like one of its employees.\n\nThe exception applies only if all of these are true:\n\n1. The need comes from an **unexpected situation**, and any other arrangement would be a significant hardship.\n2. The loan is **not expected to happen again**.\n3. It lasts a **short time**, presumed to be no more than 30 days.\n4. The person does nothing that the rules on nonattest services **prohibit**, such as approving payments or acting as CFO.\n5. The person has **no part in an attest engagement** for any period that includes the loan.\n6. A **capable person at the client** supervises the work.\n\nTogether, the conditions describe an emergency. A flood, a sudden illness, or a resignation in the week of the payroll may leave a client with no one to do the work. Its auditor may be the only one who can send somebody by Monday. The conditions on time and on repetition keep the emergency from turning into a habit.\n\nPolar meets the first condition and the last. A plan for four months fails the third, whatever the reason behind it.\n\nSee [Recruiting and Lending Staff](/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#recruiting-and-lending-staff).",
+      "followups": [
+        "Does this exception exist for an issuer?",
+        "What counts as a significant hardship?",
+        "Why must the person stay off the audit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02105.mcq-explain-choices": 1,
+    "MCQ-AUD-02105.mcq-concept": 1
+  }
+}

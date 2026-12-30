@@ -331,7 +331,7 @@ If production demands a rush order that forces purchasing to pay express prices,
 
 <MultipleChoice id="MCQ-BAR-00167">
 
-Black Bear Outfitters' production department finished its weekly schedule late and did not tell purchasing that it needed more fabric until the day before the fabric was due on the line. Purchasing had to buy from a local supplier at express prices, which produced a \$6,000 unfavorable materials price variance. The fabric met specifications, and the market price of fabric did not change. Who should be held responsible for the variance?
+Black Bear Outfitters' production department finished its schedule late, leaving purchasing one day to buy fabric. Purchasing had to pay a local supplier's express prices, and the materials price variance was \$6,000 unfavorable. The fabric met specifications, and its market price did not change. Who should be held responsible for the variance?
 
 - Purchasing, because it placed the order and paid the price
   > Purchasing usually answers for the price variance, but here it had no choice: the late request left only the express supplier. Responsibility follows control.
@@ -381,7 +381,7 @@ Favorable is an arithmetic label. Some favorable variances signal problems:
 
 <MultipleChoice id="MCQ-BAR-00169">
 
-Grizzly Inc.'s March performance report shows four favorable variances, each with the cause its managers gave. Which one most likely signals a problem rather than good performance?
+Grizzly Inc.'s March performance report shows four favorable variances, each with the cause its managers gave. Which of the following most likely signals a problem rather than good performance?
 
 - Materials price, from a supplier's price cut on the same grade
   > A lower price for the same grade of material is a real saving, with no hidden cost in quality or usage.
@@ -463,7 +463,7 @@ The Analysis task asks you to work backward from a business question to the vari
 
 <MultipleChoice id="MCQ-BAR-00172">
 
-Cub Co. rearranged its bunk bed assembly line in June to cut handling time. The same month, a new union contract raised wage rates by \$1.50 an hour. The plant manager wants to know whether the new layout let the crews build beds faster. Which variance answers that question?
+Cub Co. rearranged its bunk bed assembly line in June to cut handling time. The same month, a new union contract raised wage rates by \$1.50 an hour. The plant manager wants to know whether the new layout let the crews build beds faster. Which of the following variances answers that question?
 
 - Labor rate variance
   > The rate variance measures the wage paid per hour, which the union contract changed. It says nothing about how fast the crews worked.
@@ -546,7 +546,7 @@ The answer is no: almost all of the underapplied overhead is a volume effect. Th
 
 <MultipleChoice id="MCQ-BAR-00175">
 
-Polar Inc. budgets fixed manufacturing overhead of \$300,000 a quarter and applies it at \$25 per machine hour, based on a denominator of 12,000 machine hours. In the second quarter, a large customer canceled its orders. The output Polar made allowed 10,800 standard machine hours, the plant ran 11,000 machine hours, and actual fixed overhead was \$296,000. The CFO asks whether the plant manager kept fixed costs under control. Which variance answers the CFO's question, and what is its amount?
+Polar Inc. budgets fixed overhead of \$300,000 a quarter and applies it at \$25 per standard machine hour, based on 12,000 hours. In the second quarter, after a customer canceled its orders, output allowed 10,800 standard hours, the plant ran 11,000 hours, and actual fixed overhead was \$296,000. Which variance shows whether the plant manager kept fixed costs under control, and what is its amount?
 
 - [o] Fixed overhead spending variance of \$4,000 favorable
   > The spending variance compares actual fixed overhead of \$296,000 with the \$300,000 budget. The plant manager spent \$4,000 less than planned.
@@ -676,7 +676,7 @@ The sales price variance is (actual price - budgeted price) × actual quantity, 
 
 <MultipleChoice id="MCQ-BAR-00179">
 
-Black Bear Outfitters' purchasing manager, who earns a bonus for favorable materials price variances, switched to a cheaper grade of plastic resin without consulting production. The new resin cracked more often during molding, and the molding crews spent extra hours reworking parts, which produced an \$8,000 unfavorable labor efficiency variance. Who should be held responsible for the labor efficiency variance?
+Black Bear Outfitters' purchasing manager, who earns a bonus for favorable materials price variances, bought a cheaper grade of resin without consulting production. The resin cracked during molding, and the crews' rework caused an \$8,000 unfavorable labor efficiency variance. Who should be held responsible for the labor efficiency variance?
 
 - The molding supervisors, because they direct the crews' hours
   > Production usually answers for labor efficiency, but here the extra hours came from rework on resin that purchasing chose. Responsibility follows control, and the supervisors did not control the resin.
@@ -693,7 +693,7 @@ A variance is charged to the manager who could have influenced it, which is not 
 
 <MultipleChoice id="MCQ-BAR-00180">
 
-Bear Co. applies fixed manufacturing overhead at \$10 a unit, based on a denominator level of 12,000 units a year. Its plant manager, whose bonus depends on absorption costing operating income, produced 14,000 units in Year 2, although only 11,000 were sold and demand is not expected to grow. Bear had no inventory at the start of Year 2. Which statement is best supported?
+Bear Co. applies fixed manufacturing overhead at \$10 a unit, based on a denominator level of 12,000 units a year. Its plant manager, whose bonus depends on absorption costing operating income, produced 14,000 units in Year 2, although only 11,000 were sold and demand is not expected to grow. Bear had no inventory at the start of Year 2. Which of the following statements is best supported?
 
 - The \$20,000 favorable volume variance shows good use of capacity
   > Output above the denominator level absorbs more fixed overhead than the budget, but the extra units went into inventory that customers do not want. Using capacity to build unwanted inventory is not good performance.
@@ -727,7 +727,7 @@ Large favorable variances deserve a look too. Here the likely cause is plain: th
 
 <MultipleChoice id="MCQ-BAR-00182">
 
-Polar Inc.'s contribution margin fell short of budget because it sold fewer units than planned. Industry data show that the total market for its product also shrank during the year. The CFO wants to know how much of the shortfall came from losing customers to competitors. Which variance answers the CFO's question?
+Polar Inc.'s contribution margin fell short of budget because it sold fewer units than planned. Industry data show that the total market for its product also shrank during the year. The CFO wants to know how much of the shortfall came from losing customers to competitors. Which of the following variances answers the CFO's question?
 
 - Market size variance
   > This measures the effect of the whole market shrinking, at the budgeted share. That part of the shortfall did not come from competitors.

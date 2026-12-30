@@ -1,6 +1,6 @@
 {
   "question": "MCQ-FAR-01171",
-  "hash": "5767bf3708aa",
+  "hash": "582bdcbf3a32",
   "answers": [
     {
       "id": "MCQ-FAR-01171.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-FAR-01171.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests accrued interest on a note payable. Interest is the cost of using borrowed money over time, so it builds up every day the money is outstanding, whether or not a payment is due. At each reporting date, the borrower records the interest that has built up since it last paid.\n\nThe rule: accrued interest equals principal × annual rate × months since the last payment ÷ 12. The expense for a period covers every month in it that the note was outstanding, whether that interest was paid during the period or accrued at its end.\n\nApplied to Kodiak: the note bears 12% on $200,000, or $2,000 a month. It was signed May 1, Year 1. Kodiak paid the first six months, $12,000, on November 1. At December 31, two months have passed since that payment, so Kodiak accrues $200,000 × 12% × 2/12 = $4,000 of interest payable. Interest expense for Year 1 is the eight months from May 1 to December 31: $12,000 paid plus $4,000 accrued, or $16,000. When Kodiak pays $12,000 on May 1, Year 2, $4,000 settles the payable and $8,000 is Year 2 expense.\n\nSee [Notes Payable and Accrued Interest](/textbook/far/liabilities/current-liabilities-and-contingencies#notes-payable-and-accrued-interest) for the formula and the chapter's example of a six-month note.",
+      "text": "The question tests accrued interest on a note payable. Interest is the cost of using borrowed money over time, so it builds up every day the money is outstanding, whether or not a payment is due. At each reporting date, the borrower records the interest that has built up since it last paid.\n\nThe rule: accrued interest equals principal × annual rate × months since the last payment ÷ 12. The expense for a period covers every month in it that the note was outstanding, whether that interest was paid during the period or accrued at its end.\n\nApplied to Kodiak: the note bears 12% on $200,000, or $2,000 a month. It was signed May 1, Year 1. Kodiak paid the first six months, $12,000, on November 1. At December 31, two months have passed since that payment, so Kodiak accrues $200,000 × 12% × 2/12 = $4,000 of interest payable. Interest expense for Year 1 is the eight months from May 1 to December 31: $12,000 paid plus $4,000 accrued, or $16,000. When Kodiak pays $12,000 on May 1, Year 2, $4,000 settles the payable and $8,000 is Year 2 expense.\n\nSee [Notes Payable and Accrued Interest](/textbook/far/liabilities/current-liabilities-and-contingencies#notes-payable-and-accrued-interest) for the formula.",
       "followups": [
         "How is the note itself classified at December 31, Year 1?",
         "What changes if the note pays interest only at maturity?",

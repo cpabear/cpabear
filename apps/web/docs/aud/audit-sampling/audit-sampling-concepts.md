@@ -19,7 +19,7 @@ Technology has made this distinction more practical. With audit data analytics, 
 
 <MultipleChoice id="MCQ-AUD-00602">
 
-The auditor of Bear Co. performs four procedures on Bear's Year 2 records. Which of them is audit sampling?
+The auditor of Bear Co. performs four procedures on Bear's Year 2 records. Which of the following is audit sampling?
 
 - Testing every journal entry that was posted on a weekend
   > Testing every item with a chosen characteristic is selecting specific items. The results describe those entries only and are not projected to the rest.
@@ -97,7 +97,7 @@ The auditor also defines the **sampling unit**, the individual item selected (a 
 
 <MultipleChoice id="MCQ-AUD-00604">
 
-The auditor of Polar Inc. plans a sample to test whether Polar's accounts payable at December 31, Year 1, are complete. From which population should the auditor select the sample?
+The auditor of Polar Inc. plans a sample to test whether Polar's accounts payable at December 31, Year 1, are complete. From which of the following populations should the auditor select the sample?
 
 - Balances on the year-end accounts payable listing
   > Sampling recorded balances tests whether they exist and are accurate. A liability Polar failed to record is not on the listing, so it can never be selected.
@@ -159,7 +159,7 @@ Before testing, the auditor defines a misstatement in light of the procedure's o
 
 <MultipleChoice id="MCQ-AUD-00606">
 
-In a test of details of Sloth Security's receivables, one customer selected for the sample did not reply to two confirmation requests. A flood destroyed Sloth's records of cash received after year-end and its shipping documents for that customer, so the auditor cannot perform any alternative procedure for the balance. How should the auditor treat the balance in evaluating the sample?
+One of Sloth Security's customers did not reply to two receivable confirmation requests. A flood destroyed the related shipping documents and records of cash received after year-end, so the auditor cannot perform alternative procedures. How should the auditor treat the balance in evaluating the sample?
 
 - Replace it with another randomly selected customer balance
   > Replacement is for items to which the procedure does not apply, such as a properly voided document. This balance is subject to the test; the auditor simply cannot complete it.
@@ -459,7 +459,7 @@ In a **test of details**, the acceptable risk of incorrect acceptance depends on
 
 <MultipleChoice id="MCQ-AUD-00613">
 
-The auditor of Panda Industries plans confirmation samples to test the existence of receivables at four divisions. The divisions differ only in the assessed risk of material misstatement for existence and in the other substantive procedures the auditor will perform. For which division can the sample carry the highest acceptable risk of incorrect acceptance?
+The auditor of Panda Industries plans confirmation samples to test the existence of receivables at four divisions. The divisions differ only in the assessed risk of material misstatement for existence and in the other substantive procedures the auditor will perform. For which of the following divisions can the sample carry the highest acceptable risk of incorrect acceptance?
 
 - High assessed risk; a substantive analytical procedure addresses existence
   > A high assessed risk calls for a low risk of incorrect acceptance, even with help from an analytical procedure.
@@ -503,7 +503,7 @@ Testing every balance over \$200,000 is selecting specific items: any misstateme
 
 <MultipleChoice id="MCQ-AUD-00615">
 
-The auditor of Sloth Security plans to test the existence of receivables by confirming a sample of balances selected from an aged receivables listing that Sloth's accounting staff prepared. The listing shows 2,400 customer balances totaling \$6,200,000. Which step do auditing standards require before the auditor selects the sample?
+The auditor of Sloth Security plans to test the existence of receivables by confirming a sample of balances selected from an aged receivables listing that Sloth's accounting staff prepared. The listing shows 2,400 customer balances totaling \$6,200,000. Which of the following steps do auditing standards require before the auditor selects the sample?
 
 - Ask management to represent in writing that the listing is complete
   > A written representation does not replace evidence. The auditor must obtain evidence that information the entity produced is complete before relying on it.

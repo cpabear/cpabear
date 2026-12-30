@@ -1,6 +1,6 @@
 {
   "question": "MCQ-REG-01211",
-  "hash": "9cc5d78d4023",
+  "hash": "12c5a718cca4",
   "answers": [
     {
       "id": "MCQ-REG-01211.mcq-explain-choices.v5",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-REG-01211.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "The question tests how fixing an income error ripples into the deduction for half of self-employment tax. A partner's guaranteed payments for services are self-employment income, so when a draft leaves them out of Schedule SE, both the tax and the deduction are understated.\n\nThe rule: Schedule SE starts from the K-1's box 14, code A amount, which for a general partner is box 1 plus guaranteed payments. It takes 92.35% of that amount, applies 12.4% up to the Social Security wage base ($184,500 for 2026) and 2.9% to all of it, and half of the result is an adjustment to income.\n\nApplied to Vic: box 14, code A is $180,000 + $120,000 = $300,000, and net earnings are $277,050. The Social Security part is capped at $22,878, and the Medicare part is $277,050 × 2.9% = $8,034, for a tax of $30,912 and a deduction of $15,456. The draft's $166,230 of net earnings was below the wage base, so its tax was a flat 15.3%. Past the base, each extra dollar adds only 2.9%, which is why the deduction rose by only $2,739 while income rose by $120,000.\n\nNina's correction in the [Solution](/textbook/reg/taxation-of-individuals/reviewing-form-1040#solution) to Exercise 1 works the same way: her guaranteed payments raised only the Medicare part, and her deduction grew from $14,921 to $17,063.",
+      "text": "The question tests how fixing an income error ripples into the deduction for half of self-employment tax. A partner's guaranteed payments for services are self-employment income, so when a draft leaves them out of Schedule SE, both the tax and the deduction are understated.\n\nThe rule: Schedule SE starts from the K-1's box 14, code A amount, which for a general partner is box 1 plus guaranteed payments. It takes 92.35% of that amount, applies 12.4% up to the Social Security wage base ($184,500 for 2026) and 2.9% to all of it, and half of the result is an adjustment to income.\n\nApplied to Vic: box 14, code A is $180,000 + $120,000 = $300,000, and net earnings are $277,050. The Social Security part is capped at $22,878, and the Medicare part is $277,050 × 2.9% = $8,034, for a tax of $30,912 and a deduction of $15,456. The draft's $166,230 of net earnings was below the wage base, so its tax was a flat 15.3%. Past the base, each extra dollar adds only 2.9%, which is why the deduction rose by only $2,739 while income rose by $120,000.\n\nSee [Solution](/textbook/reg/taxation-of-individuals/reviewing-form-1040#solution).",
       "followups": [
         "Why does Schedule SE use 92.35% of the earnings?",
         "Do Vic's distributions affect his self-employment tax?",

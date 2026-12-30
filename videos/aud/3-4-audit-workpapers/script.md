@@ -110,7 +110,7 @@ text @n2 __@n2b* Identifying characteristics__: anyone can find the same four pa
 table You test | So you write down
 - @o1 Journal entries | __@o1b Entry number, date, and amount__
 - @o2 Confirmations | __@o2b Each customer, and each balance__
-text @o3 Not enough: "__@o3b=yellow Tested a sample, no exceptions__"
+text @o3 Not enough: __@o3b=yellow "Tested a sample, no exceptions"__
 ```
 
 Let's fix that page. First, [ti1] say what you did. [d0] "Looked at" isn't a test. [d1] So which ones did we look at? Every purchase [d1b] over $50,000. [d2] And what did we compare them with? [d2b] The invoice, and [d2c] the receipt that the warehouse signed when each one arrived. [li] Then [ti2] list the items. [i1] A mold for making canoes, [i2] a paint booth, [i3] a drying oven, [i4] and a forklift. [n1] And look at the second column. Those are the invoice numbers: [n1b] 4471, [n1c] 4502, [n1d] 4688, [n1e] and 4713. [n2] The standards call them [n2b] identifying characteristics. They let anybody go and find the same four papers. [oth] For [ti3] other tests, it's the same idea. [o1] For journal entries, you give [o1b] the entry number, the date, and the amount. [o2] For confirmations, the letters to customers, you list [o2b] each customer and balance. [o3] So a note that says [o3b] "tested a sample, no exceptions" isn't enough. A sample of what?
@@ -277,7 +277,7 @@ list numbers
 - @x2 One document that lists __@x2b* every significant finding__, // and points to the pages behind it
 small @x0 Public Company Accounting Oversight Board (PCAOB)
 --- @say
-# "We did it, but we __@ti2=yellow didn't write it down__"
+# "We did it, but we __@ti2=yellow didn't write it down"__
 [left 38]
 image worried 1:1 w=500
 [right]

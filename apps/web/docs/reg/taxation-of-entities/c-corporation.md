@@ -36,7 +36,7 @@ A C corporation must use the **accrual method** unless it meets the small busine
 
 <MultipleChoice id="MCQ-REG-00742">
 
-Polar Co., a calendar-year C corporation that is not a tax shelter, had gross receipts of \$22 million in 2023, \$30 million in 2024, and \$41 million in 2025. The gross receipts threshold for 2026 is \$32 million. Which overall method of accounting may Polar use for 2026?
+Polar Co., a calendar-year C corporation that is not a tax shelter, had gross receipts of \$22 million in 2023, \$30 million in 2024, and \$41 million in 2025. The gross receipts threshold for 2026 is \$32 million. Which of the following overall methods of accounting may Polar use for 2026?
 
 - Only the accrual method, because its 2025 receipts exceed \$32 million
   > The test looks at average annual gross receipts for the three prior years, not at the latest year alone. One year above the threshold does not fail the test.
@@ -59,7 +59,7 @@ Compensation is deductible if it is **reasonable** in amount and paid for servic
 - **Accrued bonuses.** An accrual-method corporation may deduct a bonus accrued at year end only if it is paid within **2½ months** after the year ends. If Bear Co. accrues a \$50,000 bonus for a vice president on December 31, 2026, it must pay the bonus by **March 15, 2027** to deduct it for 2026.
 - **Related parties.** An accrual-method corporation cannot deduct an amount owed to a related cash-method person, such as a shareholder who owns more than 50% of the stock, until the year that person includes it in income.
 
-<Logos of="netflix" />
+<RealExample logos="netflix" title="Bonuses that became salary" />
 
 The \$1 million limit covers bonuses as well as salary. Bonuses tied to performance used to be exempt, and Netflix had built its cash bonus plan around that exemption. The tax reform of December 2017 ended it. The same month, Netflix [announced](https://www.sec.gov/Archives/edgar/data/1065280/000106528017000281/nflx2018.htm) that all cash pay for its top executives in 2018 would be salary. Calling part of the pay a bonus no longer saved the deduction.
 
@@ -162,7 +162,7 @@ $$
 
 <MultipleChoice id="MCQ-REG-00746">
 
-Grizzly Inc., a calendar-year C corporation, has average annual gross receipts of \$90 million for the prior three years; the small business threshold for 2026 is \$32 million. In 2026, Grizzly has \$400,000 of business interest expense. Before deducting any business interest expense, its taxable income is \$710,000, which includes \$10,000 of business interest income and is after \$300,000 of depreciation. Grizzly has no NOL or disallowed interest carryforward. What amount of business interest expense may Grizzly deduct for 2026?
+Grizzly Inc., a C corporation, has average annual gross receipts of \$90 million for the prior three years; the small business threshold for 2026 is \$32 million. Its 2026 taxable income before \$400,000 of business interest expense is \$710,000, which includes \$10,000 of business interest income and is after \$300,000 of depreciation. It has no NOL or disallowed interest carryforward. What amount of business interest expense may Grizzly deduct for 2026?
 
 - \$220,000
   > This computes ATI without adding back depreciation, the rule for 2022 through 2024: \$10,000 + 30% × \$700,000 = \$220,000. For tax years beginning after 2024, ATI is again computed before depreciation, amortization, and depletion.
@@ -257,7 +257,7 @@ C corporations get one more rule. Inventory given to a public charity that uses 
 
 <MultipleChoice id="MCQ-REG-00748">
 
-In 2026, Polar Co., a calendar-year C corporation that sells office furniture, makes three gifts to public charities. It gives furniture from its inventory, with a basis of \$20,000 and a fair market value of \$35,000, to a public library for its reading rooms. It gives publicly traded stock it has held for three years, with a basis of \$10,000 and a fair market value of \$50,000, to a university. And it gives publicly traded stock it has held for eight months, with a basis of \$15,000 and a fair market value of \$25,000, to a hospital. What is the amount of Polar's 2026 charitable contributions before the 1% floor and the 10% cap?
+In 2026, Polar Co., a C corporation, makes three gifts to public charities: furniture from its inventory (basis \$20,000; fair market value \$35,000) to a library for its reading rooms, publicly traded stock held three years (basis \$10,000; fair market value \$50,000) to a university, and publicly traded stock held eight months (basis \$15,000; fair market value \$25,000) to a hospital. What is the amount of Polar's 2026 charitable contributions before the 1% floor and the 10% cap?
 
 - [o] \$85,000
   > The inventory and the stock held eight months count at basis (\$20,000 + \$15,000), and the stock held three years counts at its \$50,000 fair market value.
@@ -330,7 +330,7 @@ A corporation that receives dividends from a domestic corporation may deduct par
 | 20% to less than 80% | **65%** |
 | 80% or more (affiliated group) | **100%** |
 
-<Logos of="berkshire-hathaway, coca-cola" />
+<RealExample logos="berkshire-hathaway, coca-cola" title="One owner, above and below 20%" />
 
 One owner can be on both sides of the 20% line. At the end of 2025, Berkshire Hathaway owned 9.3% of Coca-Cola and 22.1% of American Express, according to its [2025 shareholder letter](https://www.berkshirehathaway.com/letters/2025ltr.pdf). By the table, dividends from Coca-Cola are in the 50% row, and dividends from American Express are in the 65% row. What Berkshire itself deducts can differ, because it holds the shares through subsidiaries, many of them insurance companies, which have extra rules.
 
@@ -410,7 +410,7 @@ timeline pad=0 0..91
 
 <MultipleChoice id="MCQ-REG-00752">
 
-In 2026, Polar Co., a calendar-year C corporation, receives two dividends from domestic corporations. It receives \$40,000 from Bruin Co., in which it has owned 15% of the stock for three years. It also receives \$10,000 on shares of Kodiak Inc., less than 1% of Kodiak's stock, that it bought 10 days before the ex-dividend date and sold 20 days after it. Polar's taxable income is large enough that the taxable income limit does not apply. What is Polar's 2026 dividends-received deduction?
+In 2026, Polar Co., a C corporation, receives two dividends from domestic corporations: \$40,000 from Bruin Co., of which it has owned 15% for three years, and \$10,000 on shares of Kodiak Inc., less than 1% of Kodiak's stock, that it bought 10 days before the ex-dividend date and sold 20 days after it. The taxable income limit does not apply. What is Polar's 2026 dividends-received deduction?
 
 - \$0
   > This denies the deduction on a stake of less than 20%. A corporation that owns less than 20% of the payer still deducts 50% of the dividends.
@@ -525,7 +525,7 @@ A corporation's net capital loss cannot offset ordinary income, so taxable incom
 
 An NOL from a tax year beginning before 2018 can be carried forward for 20 years, so a corporation may still hold one alongside newer NOLs. The two kinds are used in a set order, under different limits. The older NOLs are deducted first, in full, up to taxable income. The newer NOLs are then limited to 80% of taxable income **after** the older NOLs are deducted, not 80% of the whole. The deduction for the year is the pre-2018 NOLs plus the lesser of the post-2017 NOLs and 80% of the taxable income that remains.
 
-<Logos of="uber" />
+<RealExample logos="uber" title="Losses that expire, and losses that do not" />
 
 At the end of 2025, Uber had both kinds: \$43 million of federal NOLs that begin to expire in 2031 and another \$4.1 billion that "have an unlimited carryover period," according to its [2025 Form 10-K](https://www.sec.gov/Archives/edgar/data/1543151/000154315126000015/R19.htm). The year in which each loss arose decides which rules it follows.
 

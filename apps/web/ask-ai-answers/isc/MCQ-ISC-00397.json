@@ -1,6 +1,6 @@
 {
   "question": "MCQ-ISC-00397",
-  "hash": "17a7becc14df",
+  "hash": "e9c8c452d2f7",
   "answers": [
     {
       "id": "MCQ-ISC-00397.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-ISC-00397.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests the organizational responsibilities that NIST SP 800-53 describes: what an organization does once it decides to use the catalog.\n\nThe idea: SP 800-53 is a catalog of security and privacy controls built to serve organizations with very different risks. Rather than prescribe one set of controls for all, it puts the decisions in the organization's hands.\n\nThe rule, in the order the chapter gives it:\n\n1. **Manage risk** through a defined process, NIST's Risk Management Framework (SP 800-37).\n2. **Select and tailor** controls to the organization's systems and risk tolerance.\n3. **Implement** them.\n4. **Assess** whether they work.\n5. **Monitor** them over time.\n\nTwo features of Revision 5 support this. It wrote the controls as outcomes without naming who carries them out, so each organization assigns its own people. And it moved the control baselines to a separate publication, SP 800-53B, as starting points that organizations tailor.\n\nKodiak's IT director proposes four approaches. Implementing everything everywhere skips the selection step. Assigning controls to named job titles relies on something Revision 5 removed. Asking NIST for certification misplaces the assessment step, which belongs to Kodiak. Only selecting and tailoring controls based on risk, then assessing and monitoring them, matches the publication. See [NIST SP 800-53](/textbook/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#nist-sp-800-53).",
+      "text": "This question tests the organizational responsibilities that NIST SP 800-53 describes: what an organization does once it decides to use the catalog.\n\nThe idea: SP 800-53 is a catalog of security and privacy controls built to serve organizations with very different risks. Rather than prescribe one set of controls for all, it puts the decisions in the organization's hands.\n\nThe rule:\n\n1. **Manage risk** through a defined process, NIST's Risk Management Framework (SP 800-37).\n2. **Select and tailor** controls to the organization's systems and risk tolerance.\n3. **Implement** them.\n4. **Assess** whether they work.\n5. **Monitor** them over time.\n\nTwo features of Revision 5 support this. It wrote the controls as outcomes without naming who carries them out, so each organization assigns its own people. And it moved the control baselines to a separate publication, SP 800-53B, as starting points that organizations tailor.\n\nKodiak's IT director proposes four approaches. Implementing everything everywhere skips the selection step. Assigning controls to named job titles relies on something Revision 5 removed. Asking NIST for certification misplaces the assessment step, which belongs to Kodiak. Only selecting and tailoring controls based on risk, then assessing and monitoring them, matches the publication. See [NIST SP 800-53](/textbook/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#nist-sp-800-53).",
       "followups": [
         "What are control baselines, and where are they?",
         "How is the catalog organized into families?",

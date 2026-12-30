@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02079",
+  "hash": "63b0476f042d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02079.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The written affirmation is the PCAOB's own requirement. The other three are found on both sides.\n\n**An evaluation of whether the other firm is independent.** Independence is a condition everywhere. The AICPA has the group engagement partner determine whether a component auditor will comply with the ethical requirements of the group audit, independence included. The PCAOB asks the same of an issuer's lead auditor.\n\n**A limit for the other firm's tests that is below group materiality.** The names differ, and the idea is the same. Component performance materiality for a nonissuer and tolerable misstatement for a location of an issuer both keep small errors in several places from adding up to a large one.\n\n**A written affirmation that the other firm did the work as instructed.** This is the answer. At the end of its work, the other firm confirms **in writing** that it did what it was told, or it describes what it did not do and why. The AICPA requires a component auditor to report back, but it does not insist on writing.\n\n**Direction and review of the other firm's work by the auditor that signs.** Under both sets of standards, a firm that takes part under supervision has to be directed and reviewed. That is what separates it from a referred-to auditor.\n\nWhen a question asks for a difference between the two, look for paper, percentages, and registration. The PCAOB has written instructions and affirmations, a 50% mark for referred-to auditors, and registration of firms with a substantial role. In the general approach, by risk and with supervision, the two agree.",
+      "followups": [
+        "What must the lead auditor's written instructions include?",
+        "What if the other firm did not finish the work?",
+        "What does the other firm confirm before the work begins?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02079.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where the PCAOB's rules on supervising another firm are firmer than the AICPA's.\n\nBoth require the signing firm to direct, supervise, and review the other firm's work. The PCAOB also says which messages have to be **in writing**. Under AS 1201:\n\n1. The lead auditor tells the other auditor in writing the **scope** of the work, the identified risks that matter to it, its tolerable misstatement, and the amount below which misstatements are clearly trivial, if one is set.\n2. The other auditor sends a **written description** of the procedures it plans. The lead auditor reviews it and discusses any changes.\n3. When the work is done, the other auditor sends a **written affirmation** that it followed the instructions, or a description of what was not done and why.\n\nUnder AU-C 600, much the same information goes back and forth between the group auditor and a component auditor. The standard calls for two-way communication throughout the audit and leaves more of the form to the auditors.\n\nThe reason for the PCAOB's insistence is easy to see. Firms in different countries, with different habits, work on one deadline. If a step was skipped, a written affirmation makes someone either say so or put a false statement on paper. A phone call would leave nothing to check later, by the lead auditor or by an inspector. See [Group Audits Under AICPA and PCAOB Standards](/textbook/aud/audit-evidence-and-procedures/group-audits#group-audits-under-aicpa-and-pcaob-standards).",
+      "followups": [
+        "Does the lead auditor also review working papers?",
+        "Is a written affirmation enough evidence by itself?",
+        "Would a group auditor under GAAS be wise to use one?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02079.mcq-explain-choices": 1,
+    "MCQ-AUD-02079.mcq-concept": 1
+  }
+}

@@ -1,14 +1,14 @@
 {
   "question": "MCQ-TCP-00096",
-  "hash": "38ad12ad8e96",
+  "hash": "c52361ed1538",
   "answers": [
     {
       "id": "MCQ-TCP-00096.mcq-explain-choices.v1",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $114,000. Salary reductions for an HSA or a health FSA through a cafeteria plan escape both income tax and FICA, but a pretax 401(k) deferral escapes only income tax: $120,000 - $4,000 - $2,000 = $114,000.\n\n**$94,000.** This also subtracts the 401(k) deferral: $114,000 - $20,000. That gives wages for income tax. Pretax 401(k) deferrals are still subject to Social Security and Medicare tax.\n\n**$100,000.** This subtracts only the 401(k) deferral: $120,000 - $20,000. That reverses the rule: the cafeteria plan contributions escape FICA, and the 401(k) deferral does not.\n\n**$114,000.** This is the answer. Start with the $120,000 salary, subtract the $4,000 HSA and $2,000 FSA salary reductions, and leave the $20,000 deferral in.\n\n**$120,000.** This excludes nothing. HSA and health FSA salary reductions through a cafeteria plan are not subject to FICA.\n\nThis is how the Bruins' case reaches Drew's $154,000 of Medicare wages from a $160,000 salary: only his $6,000 of payroll HSA contributions come out.",
+      "text": "The answer is $114,000. Salary reductions for an HSA or a health FSA through a cafeteria plan escape both income tax and FICA, but a pretax 401(k) deferral escapes only income tax: $120,000 - $4,000 - $2,000 = $114,000.\n\n**$94,000.** This also subtracts the 401(k) deferral: $114,000 - $20,000. That gives wages for income tax. Pretax 401(k) deferrals are still subject to Social Security and Medicare tax.\n\n**$100,000.** This subtracts only the 401(k) deferral: $120,000 - $20,000. That reverses the rule: the cafeteria plan contributions escape FICA, and the 401(k) deferral does not.\n\n**$114,000.** This is the answer. Start with the $120,000 salary, subtract the $4,000 HSA and $2,000 FSA salary reductions, and leave the $20,000 deferral in.\n\n**$120,000.** This excludes nothing. HSA and health FSA salary reductions through a cafeteria plan are not subject to FICA.",
       "followups": [
         "Why does a payroll HSA contribution beat a direct one?",
-        "Which of Drew's reductions lower his Medicare wages?",
+        "What are Sasha's wages for income tax?",
         "Do Roth 401(k) contributions reduce any wages?"
       ],
       "model": "claude-code",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-TCP-00096.mcq-concept.v1",
       "preset": "mcq-concept",
-      "text": "This question tests which payroll reductions lower which wage base. One salary can produce two different wage figures: wages for income tax and wages for FICA (Social Security and Medicare).\n\n| Salary reduction | Income tax wages | FICA wages |\n|---|---|---|\n| Pretax 401(k) deferral | Reduced | Not reduced |\n| HSA contribution through a cafeteria plan | Reduced | Reduced |\n| Health FSA contribution through a cafeteria plan | Reduced | Reduced |\n\nThe law treats the two kinds differently: elective deferrals to a 401(k) are excluded from income but remain FICA wages, while qualified benefits paid through a cafeteria plan are excluded from both. That is why the chapter notes that a payroll HSA contribution saves more than one made directly: it also escapes FICA.\n\nFor Sasha:\n\n- Medicare wages: $120,000 - $4,000 - $2,000 = $114,000.\n- Income tax wages: $114,000 - $20,000 = $94,000.\n\nSo the answer is $114,000. The Bruins' case works the same way: Drew's $160,000 salary less $6,000 of payroll HSA contributions gives $154,000 of Medicare wages, and his $24,500 of deferrals come out only of his taxable wages, $129,500. See [The Facts](/textbook/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#the-facts).",
+      "text": "This question tests which payroll reductions lower which wage base. One salary can produce two different wage figures: wages for income tax and wages for FICA (Social Security and Medicare).\n\n| Salary reduction | Income tax wages | FICA wages |\n|---|---|---|\n| Pretax 401(k) deferral | Reduced | Not reduced |\n| HSA contribution through a cafeteria plan | Reduced | Reduced |\n| Health FSA contribution through a cafeteria plan | Reduced | Reduced |\n\nThe law treats the two kinds differently: elective deferrals to a 401(k) are excluded from income but remain FICA wages, while qualified benefits paid through a cafeteria plan are excluded from both. That is why a payroll HSA contribution saves more than one made directly: it also escapes FICA.\n\nFor Sasha:\n\n- Medicare wages: $120,000 - $4,000 - $2,000 = $114,000.\n- Income tax wages: $114,000 - $20,000 = $94,000.\n\nSo the answer is $114,000. See [Year-End Planning for Investments and Retirement](/textbook/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#the-facts).",
       "followups": [
         "Why do Medicare wages matter for the Additional Medicare Tax?",
         "Does an HSA contribution made directly escape FICA?",

@@ -26,7 +26,7 @@ A promise to answer for another person's debt must be **in writing** under the S
 
 <MultipleChoice id="MCQ-REG-00143">
 
-Kodiak Corp. borrows \$90,000 from Polar Bank. Grizzly Inc. signs a written guaranty of payment for the loan, and Panda Industries signs a written guaranty of collection. Kodiak, which has enough assets to pay, misses a payment and is in default. Without suing Kodiak or notifying either guarantor, Polar Bank demands that both guarantors pay the loan. From which guarantor may Polar Bank collect at this point?
+Grizzly Inc. guarantees payment of Kodiak Corp.'s \$90,000 loan from Polar Bank, and Panda Industries guarantees its collection, both in writing. Kodiak, which has enough assets to pay, misses a payment and is in default. Without suing Kodiak or notifying either guarantor, from which guarantor may Polar Bank collect now?
 
 - [o] Grizzly only
   > A guarantor of payment, like a surety, is liable as soon as the debtor defaults, with no need for the creditor to notify it or sue the debtor first. A guarantor of collection is not.
@@ -52,7 +52,7 @@ The terms of a guaranty decide how quickly the creditor can come after the guara
 
 <MultipleChoice id="MCQ-REG-00144">
 
-Kodiak Corp. borrows \$40,000 from Polar Bank, which takes a perfected security interest in Kodiak's delivery truck. Grizzly Inc. is the only surety on the loan. When Kodiak defaults, Grizzly pays Polar Bank the full \$40,000. The truck is worth \$25,000, and Kodiak has few other assets. Which of Grizzly's rights lets it enforce Polar Bank's security interest in the truck?
+Polar Bank has a perfected security interest in Kodiak Corp.'s truck to secure a \$40,000 loan. The only surety is Grizzly Inc. When Kodiak, which has few other assets, defaults, Grizzly pays the full \$40,000. Which of the following rights lets Grizzly enforce Polar Bank's security interest in the truck?
 
 - Reimbursement
   > Reimbursement lets Grizzly recover the \$40,000 from Kodiak, but by itself it is only an unsecured claim. It does not give Grizzly the bank's rights in the truck.
@@ -200,7 +200,7 @@ cards h=280
 
 <MultipleChoice id="MCQ-REG-00148">
 
-Polar Co., an electronics store, sells a large television on credit to Ava, a dentist, who mounts it in her office's waiting room for her patients to watch. Ava signs a security agreement giving Polar a security interest in the television to secure its price, and Polar does not file a financing statement. How should the television be classified as collateral?
+Polar Co., an electronics store, sells a television on credit to Ava, a dentist, who mounts it in her office's waiting room for her patients to watch. Ava gives Polar a security interest in the television to secure its price. How should the television be classified as collateral?
 
 - [o] Equipment, because Ava uses it in her dental practice
   > Goods that are not inventory, farm products, or consumer goods are equipment, and goods used in the debtor's business are the typical example.
@@ -225,7 +225,7 @@ A security interest **attaches**, meaning it becomes enforceable against the deb
 
 <MultipleChoice id="MCQ-REG-00149">
 
-Bear Co. borrows \$10,000 from Kodiak Inc. to cover a cash shortfall. The parties orally agree that a painting Bear owns, worth \$15,000, will secure the loan, and Bear hands the painting to Kodiak to hold until the loan is repaid. Bear never signs a security agreement, and Kodiak never files a financing statement. Which of the following is correct about Kodiak's security interest in the painting?
+Kodiak Inc. lends Bear Co. \$10,000. Bear orally agrees that a painting it owns will secure the loan and hands the painting to Kodiak to hold, but Bear never signs a security agreement, and Kodiak never files a financing statement. Which of the following is correct about Kodiak's security interest?
 
 - It has not attached, because Bear never signed a security agreement.
   > A signed security agreement is one way to meet the third requirement for attachment. The secured party's possession of the collateral is the other, and Kodiak has the painting.
@@ -250,7 +250,7 @@ Proceeds matter most when the debtor sells inventory. As the priority rules belo
 
 <MultipleChoice id="MCQ-REG-00150">
 
-On May 28, Ava, a retired teacher, signs a security agreement with Polar Bank covering "all paintings Ava now owns or later acquires" to secure a personal loan, and Polar Bank files a financing statement. Polar Bank makes no commitment to lend until June 1, when it approves the loan and advances the \$8,000. Ava then owns paintings worth \$4,000 that hang in her home. Paying cash each time, she later buys a print on June 6, a painting on June 9, and another painting on June 20, all for her home. Which of these later purchases are subject to Polar Bank's security interest?
+On May 28, Ava signs an agreement giving Polar Bank a security interest in "all paintings and prints Ava now owns or later acquires." On June 1, Polar Bank approves and advances the loan, to which it had made no earlier commitment. For her home, Ava buys a print on June 6 and paintings on June 9 and June 20. Which of these purchases are subject to Polar Bank's security interest?
 
 - None of them, because consumer goods cannot be after-acquired collateral
   > An after-acquired property clause can reach consumer goods. The limit is that it reaches only those the debtor acquires within 10 days after the secured party gives value.
@@ -261,13 +261,13 @@ On May 28, Ava, a retired teacher, signs a security agreement with Polar Bank co
 - [o] The June 6 print and the June 9 painting, but not the June 20 painting
   > Polar Bank gave value on June 1, and Ava bought the print and the first painting within the next 10 days. The June 20 painting came too late.
 
-Ava holds the paintings for personal use, so they are consumer goods. An after-acquired property clause reaches consumer goods only if the debtor acquires rights in them within 10 days after the secured party gives value. Polar Bank gave value on June 1, when it approved and advanced the loan (it had made no binding commitment to lend before then), so the security interest reaches the paintings Ava already owned and the items she bought on June 6 (5 days later) and June 9 (8 days later), but not the painting bought on June 20 (19 days later). The date Ava signed the agreement does not start the 10 days, and Polar Bank's filing does not extend them.
+Ava holds the paintings for personal use, so they are consumer goods. An after-acquired property clause reaches consumer goods only if the debtor acquires rights in them within 10 days after the secured party gives value. Polar Bank gave value on June 1, when it approved and advanced the loan (it had made no binding commitment to lend before then), so the security interest reaches any paintings Ava already owned and the items she bought on June 6 (5 days later) and June 9 (8 days later), but not the painting bought on June 20 (19 days later). The date Ava signed the agreement does not start the 10 days.
 
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-REG-00151">
 
-Grizzly Inc., a tractor dealer, gives Polar Bank a security interest in its inventory under a signed security agreement that does not mention proceeds, and Polar Bank files a financing statement covering the inventory. Ben, a farmer, buys a tractor from Grizzly's lot for \$30,000 in the ordinary course of business, without knowing of Polar Bank's interest, and pays by check. Grizzly deposits the check in a separate bank account that holds nothing else. Two weeks later, Grizzly defaults on its loan. Which of the following is correct?
+Grizzly Inc., a tractor dealer, gave Polar Bank a perfected security interest in its inventory under an agreement that does not mention proceeds. Ben buys a tractor from Grizzly in the ordinary course of business with a \$30,000 check, which Grizzly deposits in an account that holds nothing else. Grizzly then defaults. Which of the following is correct?
 
 - Polar Bank may repossess the tractor from Ben, because its interest was perfected
   > A buyer in the ordinary course of business takes goods free of a security interest created by its seller, even a perfected one.
@@ -322,7 +322,7 @@ stack max=60 If it never filed
 - gray 45 $45,000 ;; The other creditors
 ```
 
-<Logos of="general-motors, jpmorgan-chase" />
+<RealExample logos="general-motors, jpmorgan-chase" title="The wrong filing, ended by mistake" />
 
 One wrong form can cost a lender its place. In 2006, JPMorgan and other lenders lent General Motors about \$1.5 billion, secured by many of its assets, including the equipment and fixtures at 42 sites. In 2008, GM paid off a smaller deal, and one of the forms filed to end the claims for it ended, by mistake, the main filing for the \$1.5 billion loan too. Nobody noticed. GM went bankrupt in 2009, and in [*In re Motors Liquidation Co.*](https://static.case.law/f3d/777/html/0100-01.html) (2015), a federal appeals court held that the filing was over: JPMorgan had approved the form, and it did not matter that nobody meant it.
 
@@ -336,7 +336,7 @@ A **PMSI in consumer goods** is perfected automatically. A PMSI in inventory or 
 
 <MultipleChoice id="MCQ-REG-00152">
 
-Bear Co. owns a packaging machine. On March 5, Bear applies to Polar Bank for an \$80,000 loan and signs a security agreement giving Polar Bank a security interest in the machine. Polar Bank makes no commitment to lend until March 10, when it approves the loan and advances the \$80,000. It files a financing statement covering the machine on March 25. On what dates did Polar Bank's security interest attach and become perfected, respectively?
+On March 5, Bear Co. signs a security agreement covering a machine it owns to secure a loan from Polar Bank. Polar Bank makes no commitment to lend until March 10, when it approves and advances \$80,000, and it files a financing statement on March 25. On what dates did the security interest attach and become perfected, respectively?
 
 - March 5; March 25
   > A signed security agreement is only one requirement for attachment. Polar Bank made no commitment to lend before March 10, so it gave value only when it approved and made the loan that day.
@@ -378,7 +378,7 @@ stairs
 
 <MultipleChoice id="MCQ-REG-00153">
 
-On February 1, Panda Industries gave Polar Bank a security interest in all of its present and after-acquired equipment, and Polar Bank filed a financing statement that day. On May 1, Panda bought a machine for its factory from Kodiak Inc. on credit, and Kodiak kept a security interest in the machine to secure the price. Panda received the machine on May 1. Kodiak filed a financing statement on May 15 and never notified Polar Bank. Panda later defaults on both debts. Which creditor has priority in the machine?
+On February 1, Polar Bank filed a financing statement covering its security interest in Panda Industries' present and after-acquired equipment. On May 1, Panda received a factory machine it bought from Kodiak Inc., which kept a security interest in it to secure the price. Kodiak filed a financing statement on May 15 and never notified Polar Bank. Which creditor has priority in the machine?
 
 - Polar Bank, because it filed its financing statement first
   > First to file usually wins, but a purchase money security interest in equipment is an exception when it is perfected within 20 days after the debtor receives the goods.
@@ -397,7 +397,7 @@ Polar Bank's interest attached to the machine when Panda acquired it, because it
 
 When the debtor defaults, the secured party may take possession of the collateral, without going to court if it can do so **without a breach of the peace**. It may then sell or otherwise dispose of the collateral in a **commercially reasonable** manner after giving the debtor reasonable notice. The proceeds pay, in order, the costs of repossession and sale, the secured debt, and any junior secured party that sends a signed demand for payment before the proceeds are distributed. The debtor gets any **surplus** and owes any **deficiency**. Until the collateral is sold, the debtor may **redeem** it by paying the entire debt plus the secured party's expenses.
 
-<Logos of="ford" />
+<RealExample logos="ford" title="A repossession at 4:30 in the morning" />
 
 Whether there was a breach of the peace depends on the facts. In [*Williams v. Ford Motor Credit Co.*](https://static.case.law/f2d/674/html/0717-01.html) (1982), the payments on a car were late, and a tow truck came for it at about 4:30 in the morning. The owner woke up, went out, and called to the two men. They were polite, handed over the things that were in the car, and drove off with it. A federal appeals court held, two to one, that there was no breach of the peace, since nobody had been threatened and, as the majority saw it, the owner had not objected. If the debtor does object, the crew has to stop, and the creditor has to go to court.
 
@@ -484,7 +484,7 @@ Filing a petition creates an automatic stay that immediately halts most collecti
 
 **Chapter 11 (reorganization).** Used mainly by businesses to restructure their debts while continuing to operate. The debtor usually stays in control as **debtor in possession**. A **plan of reorganization** must be proposed and confirmed by the court. Small businesses can use a simpler version under **Subchapter V**.
 
-<Logos of="delta" />
+<RealExample logos="delta" title="An airline's way through Chapter 11" />
 
 Delta Air Lines filed under Chapter 11 in September 2005 and kept flying while it worked out a plan. The court approved the plan in April 2007, and Delta came out of bankruptcy that month. As its [annual report for 2007](https://www.sec.gov/Archives/edgar/data/27904/000119312508032611/d10k.htm) shows, creditors received shares in the new Delta. The old shares were canceled, and the old shareholders got nothing.
 
@@ -594,7 +594,7 @@ stack max=200000 General claims: $200,000
 - (hatch) 150000 $150,000 ;; Not paid
 ```
 
-<Logos of="lehman-brothers" />
+<RealExample logos="lehman-brothers" title="Creditors who were still being paid years later" />
 
 The wait can be long, too. Lehman Brothers, the investment bank, filed for bankruptcy under Chapter 11 in September 2008 and has paid its creditors in rounds since its plan took effect in 2012. By June 30, 2025, according to [its report to the SEC](https://www.sec.gov/Archives/edgar/data/806085/000119312525191036/d11066dex991.htm), the parent company's general unsecured creditors had received about 44 cents for each dollar of their claims.
 
@@ -668,7 +668,7 @@ A debtor sometimes wants to keep paying a debt that the discharge would otherwis
 
 <MultipleChoice id="MCQ-REG-00162">
 
-Ava files a Chapter 7 petition. To keep her car, she signs an agreement with Polar Bank on April 1 to reaffirm her \$12,000 car loan, and the agreement is filed with the bankruptcy court, with her lawyer's declaration, on April 5. Ava receives her discharge on May 20. What is the last day on which Ava may rescind the reaffirmation agreement?
+On April 1, Ava, a Chapter 7 debtor, signs an agreement to reaffirm her \$12,000 car loan. The agreement is filed with the bankruptcy court, with her lawyer's declaration, on April 5, and Ava receives her discharge on May 20. What is the last day on which Ava may rescind the agreement?
 
 - May 20
   > This ends the right to rescind at the discharge. The debtor may rescind until the discharge or until 60 days after the agreement is filed with the court, whichever is later.
@@ -759,7 +759,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-REG-00164">
 
-Ben, a friend of the owner of Kodiak Corp., signs without pay as surety on Kodiak's \$50,000 loan from Polar Bank, due December 31. In June, without Ben's consent, Polar Bank and Kodiak agree to extend the due date by one year in exchange for raising the interest rate from 6% to 9%. Kodiak later defaults, and Polar Bank demands payment from Ben. Which of the following is correct?
+Ben signs without pay as surety on Kodiak Corp.'s loan from Polar Bank. Without Ben's consent, Polar Bank and Kodiak later extend the due date by one year and raise the interest rate from 6% to 9%. Kodiak then defaults. Which of the following is correct?
 
 - Ben remains liable, but only for interest at the original 6% rate
   > This holds the surety to the original terms. A material modification made without an unpaid surety's consent releases the surety entirely.
@@ -793,7 +793,7 @@ A discharge releases the debtor from personal liability, but it does not affect 
 
 <MultipleChoice id="MCQ-REG-00166">
 
-On March 1, Panda Industries signs a security agreement giving Polar Bank a security interest in a valuable painting that hangs in Panda's lobby, and Polar Bank files a financing statement covering the painting that day. Polar Bank does not commit to or advance its \$50,000 loan until April 10. Meanwhile, on March 15, Panda borrows \$30,000 from Kodiak Lending, signs a security agreement covering the same painting, and delivers the painting to Kodiak to hold. Panda later defaults on both loans. Which creditor has priority in the painting?
+On March 1, Panda Industries signs a security agreement giving Polar Bank a security interest in a painting, and Polar Bank files a financing statement. Polar Bank does not commit to or advance its loan until April 10. On March 15, Kodiak Lending makes Panda a loan secured by the same painting and takes possession of it. After Panda defaults, which creditor has priority in the painting?
 
 - Kodiak, because it perfected its interest first, on March 15
   > Kodiak's interest was perfected before Polar Bank's, but priority between perfected interests goes to the first to file or perfect, and Polar Bank's filing came first, on March 1.
@@ -810,7 +810,7 @@ Polar Bank's interest attached on April 10, when it gave value, and was perfecte
 
 <MultipleChoice id="MCQ-REG-00167">
 
-Ava buys a \$10,000 piano for her home from Polar Co., a music store, on credit, and Polar keeps a purchase money security interest in it. After paying \$7,000 of the price, Ava loses her job and defaults. Polar peacefully repossesses the piano, which is now worth \$6,000, and would like to keep it in full satisfaction of the \$3,000 balance. Which of the following is correct?
+Ava buys a \$10,000 piano for her home on credit from Polar Co., which keeps a purchase money security interest in it. After paying \$7,000 of the price, Ava defaults. Polar peacefully repossesses the piano, now worth \$6,000, and wants to keep it in full satisfaction of the \$3,000 balance. Which of the following is correct?
 
 - [o] Polar must sell the piano within 90 days after taking possession
   > The piano is consumer goods, and Ava has paid 70% of its price, so Polar may not keep it in satisfaction of the debt. It must dispose of it within 90 days.
@@ -827,7 +827,7 @@ After a default, a secured party may usually propose to keep the collateral in f
 
 <MultipleChoice id="MCQ-REG-00168">
 
-Ben, an individual with a steady salary and debts within the Chapter 13 limits, owes money to 8 creditors and is generally not paying his debts as they come due. Polar Bank, one of the 8, holds an undisputed, unsecured claim of \$25,000 and wants to start a bankruptcy case against him. The minimum total for petitioning creditors' claims is \$21,050. Which of the following is correct?
+Ben, an individual with a steady salary and 8 creditors, is generally not paying his debts as they come due. Polar Bank, one of the 8, holds an undisputed, unsecured claim of \$25,000. The minimum total for petitioning creditors' claims is \$21,050. Which of the following is correct?
 
 - Polar Bank may file an involuntary Chapter 13 petition.
   > Creditors may file involuntary petitions only under Chapters 7 and 11. Only the debtor can choose Chapter 13, whose plan depends on the debtor's own commitment to pay from future income.

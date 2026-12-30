@@ -1,6 +1,6 @@
 {
   "question": "MCQ-BAR-00661",
-  "hash": "79e7c1709be2",
+  "hash": "64b7804e5198",
   "answers": [
     {
       "id": "MCQ-BAR-00661.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-BAR-00661.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests where the cumulative translation adjustment comes from.\n\nThe idea: under the current rate method, the two sides of the translated balance sheet use different rates. Assets and liabilities move to the current rate every year, while equity is carried at historical amounts. The two sides drift apart as the rate changes, and the CTA is the figure that closes the gap. It sits in AOCI within equity.\n\nFor Kodiak at December 31, Year 3:\n\n| Account | Euros | Rate | Dollars |\n|---|--:|---|--:|\n| Total assets | €1,500,000 | $1.10 current | $1,650,000 |\n| Total liabilities | €700,000 | $1.10 current | $770,000 |\n| Net assets | €800,000 | | $880,000 |\n| Common stock | €300,000 | $1.30 historical | $390,000 |\n| Retained earnings | €500,000 | Carried forward | $620,000 |\n| CTA (the plug) | | | ($130,000) |\n\nEquity must equal net assets: $390,000 + $620,000 - $130,000 = $880,000. The debit balance makes sense: the euro has fallen since the stock was issued at $1.30 and since the earnings were made, so Kodiak's net assets are worth fewer dollars than the equity Bear put in and kept there.\n\nA useful check from the chapter's common traps: translating all of equity at the current rate makes the CTA disappear (€800,000 × $1.10 = $880,000 on both sides), a sure sign of an error.",
+      "text": "This question tests where the cumulative translation adjustment comes from.\n\nThe idea: under the current rate method, the two sides of the translated balance sheet use different rates. Assets and liabilities move to the current rate every year, while equity is carried at historical amounts. The two sides drift apart as the rate changes, and the CTA is the figure that closes the gap. It sits in AOCI within equity.\n\nFor Kodiak at December 31, Year 3:\n\n| Account | Euros | Rate | Dollars |\n|---|--:|---|--:|\n| Total assets | €1,500,000 | $1.10 current | $1,650,000 |\n| Total liabilities | €700,000 | $1.10 current | $770,000 |\n| Net assets | €800,000 | | $880,000 |\n| Common stock | €300,000 | $1.30 historical | $390,000 |\n| Retained earnings | €500,000 | Carried forward | $620,000 |\n| CTA (the plug) | | | ($130,000) |\n\nEquity must equal net assets: $390,000 + $620,000 - $130,000 = $880,000. The debit balance makes sense: the euro has fallen since the stock was issued at $1.30 and since the earnings were made, so Kodiak's net assets are worth fewer dollars than the equity Bear put in and kept there.\n\nA useful check: translating all of equity at the current rate makes the CTA disappear (€800,000 × $1.10 = $880,000 on both sides), a sure sign of an error.",
       "followups": [
         "Why isn't the CTA reported in net income?",
         "How does the CTA change from one year to the next?",

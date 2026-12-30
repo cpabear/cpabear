@@ -1,6 +1,6 @@
 {
   "question": "MCQ-FAR-00248",
-  "hash": "24b5ffd6ce7c",
+  "hash": "177d6db3aaba",
   "answers": [
     {
       "id": "MCQ-FAR-00248.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-FAR-00248.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests the **fair value limit** in allocating an asset group's impairment loss. The idea: the group's loss is spread over its long-lived assets in proportion to their carrying amounts, but an asset whose fair value can be readily determined cannot be written down below it. Whatever that asset cannot absorb goes to the group's other long-lived assets.\n\nThe chapter's three rules:\n\n1. Only long-lived assets absorb the loss.\n2. The loss is allocated pro rata by relative carrying amounts.\n3. No asset goes below its own fair value when that fair value can be determined without undue cost and effort; the part it cannot absorb is reallocated.\n\nFor Bear, the loss is $1,200,000 - $900,000 = $300,000:\n\n| | Building | Equipment | Total |\n|---|---:|---:|---:|\n| Carrying amount | $800,000 | $400,000 | $1,200,000 |\n| Pro rata share of the loss | $200,000 | $100,000 | $300,000 |\n| Reallocation for the equipment's limit | $50,000 | ($50,000) | $0 |\n| Final loss | $250,000 | $50,000 | $300,000 |\n| New carrying amount | $550,000 | $350,000 | $900,000 |\n\nSo $250,000 of the loss goes to the building. See [Allocating an Impairment Loss to an Asset Group](/textbook/far/assets/property-plant-and-equipment#allocating-an-impairment-loss-to-an-asset-group).",
+      "text": "This question tests the **fair value limit** in allocating an asset group's impairment loss. The idea: the group's loss is spread over its long-lived assets in proportion to their carrying amounts, but an asset whose fair value can be readily determined cannot be written down below it. Whatever that asset cannot absorb goes to the group's other long-lived assets.\n\nThere are three rules:\n\n1. Only long-lived assets absorb the loss.\n2. The loss is allocated pro rata by relative carrying amounts.\n3. No asset goes below its own fair value when that fair value can be determined without undue cost and effort; the part it cannot absorb is reallocated.\n\nFor Bear, the loss is $1,200,000 - $900,000 = $300,000:\n\n| | Building | Equipment | Total |\n|---|---:|---:|---:|\n| Carrying amount | $800,000 | $400,000 | $1,200,000 |\n| Pro rata share of the loss | $200,000 | $100,000 | $300,000 |\n| Reallocation for the equipment's limit | $50,000 | ($50,000) | $0 |\n| Final loss | $250,000 | $50,000 | $300,000 |\n| New carrying amount | $550,000 | $350,000 | $900,000 |\n\nSo $250,000 of the loss goes to the building. See [Allocating an Impairment Loss to an Asset Group](/textbook/far/assets/property-plant-and-equipment#allocating-an-impairment-loss-to-an-asset-group).",
       "followups": [
         "Would inventory in the group take any of the loss?",
         "How is the group's loss measured in the first place?",

@@ -1,6 +1,6 @@
 {
   "question": "MCQ-ISC-00169",
-  "hash": "3633ec7955de",
+  "hash": "ff29705c3cc6",
   "answers": [
     {
       "id": "MCQ-ISC-00169.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-ISC-00169.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests how the chapter's query for payments to deactivated vendors works, including how it treats NULL.\n\nDeactivating a vendor keeps its row in Vendors, and a foreign key checks only that the row exists, so payments can still be recorded against a retired vendor. The examiner tests the data with a query that joins each payment to its vendor and keeps the payments dated after the vendor's InactiveDate:\n\n```sql\nSELECT p.PaymentID, p.VendorID, p.PaymentDate, p.Amount\nFROM Payments AS p\nJOIN Vendors AS v ON p.VendorID = v.VendorID\nWHERE p.PaymentDate > v.InactiveDate;\n```\n\nTwo details decide the result. The comparison is strictly \"later than,\" so a payment on the deactivation date itself is not kept. And for a vendor still in use, InactiveDate is NULL, the comparison is unknown, and `WHERE` keeps only rows where the condition is true, so the active vendor's payments drop out, as they should.\n\n| Payment | PaymentDate against InactiveDate | Kept? |\n|---:|---|---|\n| 1 | March 15, before March 31 | No |\n| 2 | April 20, after March 31 | Yes, $8,000 |\n| 3 | June 30, the same day as June 30 | No |\n| 4 | August 5, after June 30 | Yes, $5,000 |\n| 5 | September 1, compared with NULL: unknown | No |\n\nThe payments returned total $8,000 + $5,000 = $13,000. Payments to inactive vendors matter because a dormant vendor record that nobody watches is a convenient place to send a fraudulent payment, so each one is followed up.",
+      "text": "This question tests how a query for payments to deactivated vendors works, including how it treats NULL.\n\nDeactivating a vendor keeps its row in Vendors, and a foreign key checks only that the row exists, so payments can still be recorded against a retired vendor. The examiner tests the data with a query that joins each payment to its vendor and keeps the payments dated after the vendor's InactiveDate:\n\n```sql\nSELECT p.PaymentID, p.VendorID, p.PaymentDate, p.Amount\nFROM Payments AS p\nJOIN Vendors AS v ON p.VendorID = v.VendorID\nWHERE p.PaymentDate > v.InactiveDate;\n```\n\nTwo details decide the result. The comparison is strictly \"later than,\" so a payment on the deactivation date itself is not kept. And for a vendor still in use, InactiveDate is NULL, the comparison is unknown, and `WHERE` keeps only rows where the condition is true, so the active vendor's payments drop out, as they should.\n\n| Payment | PaymentDate against InactiveDate | Kept? |\n|---:|---|---|\n| 1 | March 15, before March 31 | No |\n| 2 | April 20, after March 31 | Yes, $8,000 |\n| 3 | June 30, the same day as June 30 | No |\n| 4 | August 5, after June 30 | Yes, $5,000 |\n| 5 | September 1, compared with NULL: unknown | No |\n\nThe payments returned total $8,000 + $5,000 = $13,000. Payments to inactive vendors matter because a dormant vendor record that nobody watches is a convenient place to send a fraudulent payment, so each one is followed up.",
       "followups": [
         "Would a trigger make this query unnecessary?",
         "Does the join drop payments to vendors not in Vendors?",

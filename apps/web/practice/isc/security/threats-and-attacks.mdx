@@ -14,7 +14,7 @@ These questions test [Types of Threat Agents](/textbook/isc/security/threats-and
 
 <MultipleChoice id="MCQ-ISC-01029">
 
-A high school student with little technical skill downloads a ready-made attack tool from an online forum, points it at Kodiak Corp.'s public website, and replaces the home page with a picture of himself. He then posts a screenshot on social media to impress his friends. He has no connection to Kodiak, promotes no cause, and asks for no money. Which type of threat actor is the student?
+A student with little technical skill and no connection to Kodiak Corp. uses an attack tool from an online forum to put his own picture on Kodiak's home page and posts a screenshot to impress his friends. He promotes no cause and asks for no money. Which type of threat actor is the student?
 
 - Hacktivist
   > A hacktivist attacks to promote a political or social cause. The student promoted no cause; he wanted to impress his friends.
@@ -35,7 +35,7 @@ These questions test [Stolen Credentials and Recruited Insiders](/textbook/isc/s
 
 <MultipleChoice id="MCQ-ISC-01030">
 
-A criminal group pays an accounts payable supervisor at Grizzly Inc. to add a vendor that the group controls to the vendor master file and to approve payments to it. The supervisor's job lets her both add vendors and approve payments. She does all of this from her own office computer, signing in with her own password and the multi-factor authentication code that Grizzly requires for every sign-in. Which control would best have prevented the fraudulent payments?
+A criminal group pays a Grizzly Inc. supervisor, who can both add vendors and approve payments, to add a vendor the group controls and approve payments to it. She signs in from her own office computer with her own password and multi-factor authentication code. Which control would best have prevented the payments?
 
 - Alerts on sign-ins from unfamiliar devices or places
   > These alerts catch an outsider using stolen credentials. The supervisor signed in from her own computer at her usual desk, so nothing looked unfamiliar.
@@ -56,7 +56,7 @@ These questions test [Physical Attacks](/textbook/isc/security/threats-and-attac
 
 <MultipleChoice id="MCQ-ISC-01031">
 
-Polar Inc.'s server room is behind a door that opens with an employee badge. A man in a delivery uniform, carrying two large boxes, waits by the door until an employee badges in, then follows her through, and she holds the door for him. Inside, he plugs a small device into a network switch and leaves. Polar's cameras recorded the entry, but no one reviewed the footage until a week later. Which control would best prevent this kind of entry?
+A man carrying boxes follows an employee, who holds the door, through the badge-controlled entrance to Polar Inc.'s server room and plugs a device into a network switch. The company's cameras recorded the entry. Which of the following controls would best prevent this kind of entry?
 
 - [o] A mantrap that admits one person at a time
   > A mantrap is an entry with two interlocking doors that admits one person at a time, so a visitor without a badge cannot walk in behind an employee.
@@ -77,7 +77,7 @@ These questions test [Malware](/textbook/isc/security/threats-and-attacks#malwar
 
 <MultipleChoice id="MCQ-ISC-01032">
 
-An attacker who obtained administrator rights on one of Panda Industries' servers installs software that changes parts of the operating system, so that the attacker's files, running programs, and network connections no longer appear in the server's own system tools. The software lets the attacker return to the server at will, even after the server is restarted. No user installed it, and it has not spread to any other server. Which type of malware is this?
+An attacker with administrator rights on a Panda Industries server installs software that hides the attacker's files, programs, and network connections from the server's own system tools and lets the attacker return even after a restart. It has spread to no other server. Which type of malware is this?
 
 - Keylogger
   > A keylogger records keystrokes to capture passwords and card numbers. This software hides the attacker's activity and keeps a way back in.
@@ -98,7 +98,7 @@ These questions test [Logic Bombs and Fileless Malware](/textbook/isc/security/t
 
 <MultipleChoice id="MCQ-ISC-01033">
 
-Kodiak Corp.'s accounts payable clerks use their computers only for email, spreadsheets, and the ERP system, and none of them writes scripts. Other companies in Kodiak's industry have been hit by fileless malware that ran through PowerShell, and Kodiak wants to reduce the risk that such malware runs on the clerks' computers. The computers already have full-disk encryption. Which control would best reduce this risk?
+Kodiak Corp. wants to reduce the risk that fileless malware, which has hit other companies through PowerShell, runs on its accounts payable clerks' computers. The clerks use only email, spreadsheets, and the ERP system and write no scripts. Which of the following controls would best reduce this risk?
 
 - Daily signature-based antivirus scans of each computer's files
   > Fileless malware writes no program file to disk, so a scan of files for known signatures finds nothing to flag, however often it runs.
@@ -109,7 +109,7 @@ Kodiak Corp.'s accounts payable clerks use their computers only for email, sprea
 - Keeping weekly backups of each computer's files
   > Backups help restore files after a loss. They do nothing to stop code from running in memory.
 
-Fileless malware writes no program file to disk. It runs in memory and works through tools built into the operating system, such as PowerShell, so antivirus software that scans files finds nothing. A restart clears it, but attackers often add a scheduled task or a registry setting that starts it again. The defenses therefore watch and limit behavior: endpoint detection and response tools that flag unusual use of scripting tools, limits on who may run those tools, and logging of the commands they run. The clerks never need PowerShell, so blocking it on their computers removes the tool the malware would use at no cost to their work. Full-disk encryption protects the data on a lost computer and plays no part here.
+Fileless malware writes no program file to disk. It runs in memory and works through tools built into the operating system, such as PowerShell, so antivirus software that scans files finds nothing. A restart clears it, but attackers often add a scheduled task or a registry setting that starts it again. The defenses therefore watch and limit behavior: endpoint detection and response tools that flag unusual use of scripting tools, limits on who may run those tools, and logging of the commands they run. The clerks never need PowerShell, so blocking it on their computers removes the tool the malware would use at no cost to their work.
 
 </MultipleChoice>
 
@@ -119,7 +119,7 @@ These questions test [Social Engineering](/textbook/isc/security/threats-and-att
 
 <MultipleChoice id="MCQ-ISC-01034">
 
-A woman comes to Bear Co.'s front desk and says she is a new staff accountant at the CPA firm that audits Bear. She explains that her manager asked her to confirm a few details before the audit team arrives next week, and she chats with the receptionist for twenty minutes. By the end, she has learned the names of Bear's accounts payable staff, which bank Bear uses, and the day each week when vendor payments are released. She never enters the office area or asks for a password. Which type of social engineering is this?
+A woman at Bear Co.'s front desk says that she is a new accountant at Bear's audit firm, confirming details before the audit. The receptionist tells her the accounts payable staff's names, which bank Bear uses, and when vendor payments are released. Which type of social engineering is this?
 
 - Baiting
   > Baiting leaves infected media, such as USB drives, where someone will find them and plug them in. The woman left nothing behind.
@@ -140,7 +140,7 @@ These questions test [Pharming and Watering Hole Attacks](/textbook/isc/security
 
 <MultipleChoice id="MCQ-ISC-01035">
 
-An attacker altered the hosts file on a Polar Inc. treasury analyst's laptop so that the address of Polar's bank leads to a server the attacker controls. The analyst types the bank's correct address, as she does every day, and her browser warns that the site's security certificate is not valid. She clicks past the warning. The page looks exactly like the bank's sign-in page, and she enters her password. No other Polar computer is affected. Which action by the analyst would most likely have protected her password?
+An altered hosts file on a Polar Inc. analyst's laptop sends the address of Polar's bank to an attacker's server. The analyst types the correct address, clicks past a warning that the site's certificate is not valid, and enters her password on an exact copy of the bank's page. Which action would most likely have protected her password?
 
 - [o] Stopping at the browser's certificate warning
   > The attacker's server cannot present a valid certificate for the bank's address, so the warning was the one sign of the attack. Stopping there would have kept the password safe.
@@ -161,7 +161,7 @@ These questions test [Web Application and Mobile Device Attacks](/textbook/isc/s
 
 <MultipleChoice id="MCQ-ISC-01036">
 
-A Grizzly Inc. sales manager working at a hotel signs in to a web-based customer relationship management system with her password and a code from her authenticator app. After sign-in, the system identifies her by a session token that it sends, unencrypted, with each request. An attacker on the hotel's network captures the token and, from his own computer, uses it to view and change customer records as the sales manager, without ever learning her password or a sign-in code. Which attack is this?
+A Grizzly Inc. sales manager on a hotel's network signs in to a web-based system with her password and an authenticator app code. An attacker captures the session token that the system sends unencrypted and uses it from his own computer to act as the manager. Which of the following attacks is this?
 
 - Cross-site request forgery
   > Cross-site request forgery tricks the user's own browser into sending a request, and the attacker never holds the token. Here the attacker took the token and used it from his own computer.
@@ -182,7 +182,7 @@ These questions test [Password Attacks](/textbook/isc/security/threats-and-attac
 
 <MultipleChoice id="MCQ-ISC-01037">
 
-Kodiak Corp. requires passwords of at least 10 characters and locks an account after five failed sign-in attempts within 30 minutes. A locked account stays locked until the help desk unlocks it. Attacker 1 tries a list of 400 common passwords against the controller's account, one after another in quick succession. Attacker 2 tries 8 common passwords against each of Kodiak's 3,000 accounts, one password per round across all the accounts, with an hour between rounds. Assuming no guess succeeds, how many guesses will Attacker 1 and Attacker 2 get to make before being stopped or finishing their lists, respectively?
+Kodiak Corp. has a 10-character password minimum and locks an account after five failed sign-ins within 30 minutes until the help desk unlocks it. Attacker 1 tries 400 common passwords in quick succession against the controller's account. Attacker 2 tries 8 against each of 3,000 accounts, one password per round, with an hour between rounds. If no guess succeeds, how many guesses will Attacker 1 and Attacker 2 get to make, respectively?
 
 - 5; 3,000
   > This counts one guess per account for Attacker 2, as if the attack ended after its first round. Attacker 2 runs eight rounds.
@@ -203,7 +203,7 @@ These questions test [Cyber-Attack Techniques](/textbook/isc/security/threats-an
 
 <MultipleChoice id="MCQ-ISC-01038">
 
-The name field on Panda Industries' online order form is meant to hold up to 40 characters, and the program that processes the form does not check the length of what it receives. An attacker submits a name several thousand characters long that ends with instructions of the attacker's own. The extra characters spill past the memory set aside for the name and overwrite the memory next to it, and the server runs the attacker's instructions. Which technique did the attacker use, and which control would best prevent it, respectively?
+An attacker enters a name several thousand characters long in a 40-character field on Panda Industries' online order form. The extra characters overwrite adjacent memory, and the server runs the attacker's instructions contained in them. Which technique did the attacker use, and which control would best prevent it, respectively?
 
 - [o] Buffer overflow; validating the length of each input
   > Sending more data than a memory buffer can hold, so that it overwrites adjacent memory with the attacker's code, is a buffer overflow. A program that checks each input's length before using it never writes past the buffer.
@@ -224,7 +224,7 @@ These questions test [Race Conditions in Practice](/textbook/isc/security/threat
 
 <MultipleChoice id="MCQ-ISC-01039">
 
-Grizzly Inc.'s reporting program runs with administrator rights. When a user asks it to save a report to a file, the program first checks that the user may write to that file and then, a moment later, opens the file and writes the report. A user with ordinary rights asks the program to save a report to a file in his own folder. In the instant after the check passes, he replaces that file with a shortcut to the system file that lists user permissions, so the program writes his report, which grants him administrator rights, into the permissions file. Which technique did the user exploit?
+Grizzly Inc.'s reporting program, which runs with administrator rights, checks that a user may write to a file and, a moment later, writes the user's report to it. In between, the user replaces the file with a shortcut to the system's permissions file, so the report grants him administrator rights. Which technique did he exploit?
 
 - Buffer overflow
   > A buffer overflow sends more data than a memory buffer can hold. The report was an ordinary size; the trick was in the timing.
@@ -235,7 +235,7 @@ Grizzly Inc.'s reporting program runs with administrator rights. When a user ask
 - Replay attack
   > A replay attack resends captured authentication data or messages. The user resent nothing; he changed the file between two steps.
 
-A race condition exploits the gap between when a system checks a condition and when it acts on it, a time-of-check to time-of-use flaw. The flaw can give away money, as in the chapter's gift card case, or access, as here: the program checked the user's rights to one file and then wrote to whatever stood in that file's place a moment later. The impact is privilege escalation. As with the gift cards, the weakness is in the program's logic, not its input, and the fix is to make the check and the action one indivisible step so that nothing can change between them.
+A race condition exploits the gap between when a system checks a condition and when it acts on it, a time-of-check to time-of-use flaw. The flaw can give away money, as when several orders spend the same gift card balance at once, or access, as here: the program checked the user's rights to one file and then wrote to whatever stood in that file's place a moment later. The impact is privilege escalation. The weakness is in the program's logic, not its input, and the fix is to make the check and the action one indivisible step so that nothing can change between them.
 
 </MultipleChoice>
 
@@ -245,7 +245,7 @@ These questions test [Stages of a Cyber-Attack](/textbook/isc/security/threats-a
 
 <MultipleChoice id="MCQ-ISC-01040">
 
-An attacker phishes the password of a Polar Inc. help desk technician and signs in to Polar's network as the technician. The technician's account can reset other users' passwords but has no other administrative rights. The attacker uses it to reset the password of an IT administrator's account and then signs in as that administrator, with full rights over Polar's servers. The attacker has not yet opened any data. Which stage of a cyber-attack is the attacker in when signing in as the administrator?
+With a help desk technician's phished password, an attacker signs in to Polar Inc.'s network, resets an IT administrator's password, and signs in as the administrator. The technician's account has no administrative rights beyond password resets, and the attacker has not yet opened any data. Which stage of a cyber-attack is the second sign-in?
 
 - Gaining access
   > The attacker gained access earlier, by signing in with the technician's phished password.
@@ -266,7 +266,7 @@ These questions test [Covering Tracks and Protecting Logs](/textbook/isc/securit
 
 <MultipleChoice id="MCQ-ISC-01041">
 
-After an intrusion, investigators at Bear Co. collect the logs of its firewall, its VPN server, and its file server, each of which sends its entries, as they are written, to a SIEM run by Bear's security team. No log was deleted or altered. Even so, the investigators cannot tell whether the attacker's VPN sign-in came before or after the copying of the files, because the three systems' clocks differ from one another by up to nine minutes. Which control would have let the investigators put the events in order?
+Bear Co.'s investigators cannot tell whether an attacker's VPN sign-in came before files were copied. The firewall, VPN server, and file server send log entries, as written, to the security team's SIEM, and none was deleted or altered, but the systems' clocks differ by up to nine minutes. Which control would have let the investigators put the events in order?
 
 - Storing the logs on storage that cannot be changed once written
   > Write-once storage shows whether any entry was altered. The entries here were intact; their times simply disagreed.
@@ -287,7 +287,7 @@ These questions test [Cloud Environments](/textbook/isc/security/threats-and-att
 
 <MultipleChoice id="MCQ-ISC-01042">
 
-Kingfisher Industries, a U.S. company, uses a cloud provider's payroll system, offered as software as a service. Kingfisher has configured user access correctly, and the provider's SOC 2 report shows no exceptions. Kingfisher's legal counsel then learns that the provider stores the payroll records, including employees' Social Security numbers, in a data center in another country whose government can demand access to data held there. Which cloud risk has counsel identified?
+Kingfisher Industries' legal counsel learns that the provider of its cloud payroll software stores the payroll records in another country, whose government can demand access to them. Kingfisher configured user access correctly, and the provider's SOC 2 report shows no exceptions. Which of the following cloud risks has counsel identified?
 
 - [o] Data location
   > Data stored in another country may be subject to that country's laws, including its government's power to demand access.
@@ -308,10 +308,10 @@ These questions test [Internet of Things (IoT)](/textbook/isc/security/threats-a
 
 <MultipleChoice id="MCQ-ISC-01043">
 
-Panda Industries uses 250 network cameras of one model to watch its warehouses. Before installing them, Panda replaced every factory-default password, and the cameras sit on their own network segment. A security researcher has now published a flaw in the cameras' software that lets anyone on the same network take control of a camera, and the manufacturer has announced that it will release no more firmware updates for that model. Which IoT risk does this illustrate?
+A researcher publishes a flaw that lets anyone on the same network take control of Panda Industries' warehouse cameras, and the manufacturer will release no more firmware updates. Panda had replaced the default passwords and put the cameras on their own network segment. Which of the following IoT risks does this illustrate?
 
 - Default credentials
-  > Panda replaced every factory-default password before installation, so default credentials are not the problem.
+  > Panda replaced the default passwords, so default credentials are not the problem.
 - [o] No patching
   > A known flaw that the manufacturer will never fix is the no-patching risk: the firmware updates do not come, so the flaw stays open.
 - Physical exposure
@@ -329,7 +329,7 @@ These questions test [Mobile Technologies](/textbook/isc/security/threats-and-at
 
 <MultipleChoice id="MCQ-ISC-01044">
 
-Kingfisher Industries gives its sales representatives company-owned tablets that are encrypted, managed, and updated automatically, and that can install apps only from an approved list. Before a long weekend, a representative takes screenshots of several customer pricing spreadsheets on her tablet and saves them to her personal cloud storage account so that she can refer to them later. Which mobile risk does this illustrate?
+Kingfisher Industries' sales representatives use company-owned tablets that are encrypted, managed, updated automatically, and limited to approved apps. A representative takes screenshots of customer pricing spreadsheets on her tablet and saves them to her personal cloud storage account. Which of the following mobile risks does this illustrate?
 
 - Bring your own device (BYOD)
   > BYOD is the risk of personal devices used for work. The tablet is owned and managed by Kingfisher.
@@ -350,7 +350,7 @@ These questions test [Evil Twin Access Points](/textbook/isc/security/threats-an
 
 <MultipleChoice id="MCQ-ISC-01045">
 
-Grizzly Inc.'s auditors often work from hotels, where the Wi-Fi password is printed on a card in every room. Grizzly worries that an attacker staying at the same hotel could set up an access point with the hotel network's name and password and capture the auditors' traffic. The auditors' laptops are company-owned, enrolled in Grizzly's mobile device management, and have encrypted hard drives. Which control would best protect the auditors' traffic in this situation?
+Grizzly Inc.'s auditors often work from hotels, where an attacker could set up an access point with the hotel network's name and password and capture their traffic. The auditors' laptops are company-owned, encrypted, and enrolled in mobile device management. Which of the following controls would best protect the auditors' traffic?
 
 - [o] An always-on VPN required through mobile device management
   > A VPN encrypts traffic from the laptop to Grizzly whatever network carries it, so an evil twin captures only scrambled traffic.
@@ -371,7 +371,7 @@ These questions test [Threat Modeling and the Threat Landscape](/textbook/isc/se
 
 <MultipleChoice id="MCQ-ISC-01046">
 
-Panda Industries' team uses STRIDE to model threats to a new payment system that receives approved payment batches from Panda's ERP system and sends them to the bank. The team finds that the payment system accepts a batch from any computer on Panda's network that labels the batch as coming from the ERP system, without verifying the sender. Every batch is encrypted in transit and logged. In which STRIDE category does this threat belong, and which security property does it defeat, respectively?
+Panda Industries' new payment system accepts a payment batch from any computer on Panda's network that labels it as coming from the ERP system, without verifying the sender. Every batch is encrypted in transit and logged. Which STRIDE category is this threat, and which security property does it defeat, respectively?
 
 - Tampering; integrity
   > Tampering is changing existing data or code without authorization. The weakness here is that the system never checks who is sending a batch.
@@ -392,7 +392,7 @@ These questions test [Determining the Threats to an Organization](/textbook/isc/
 
 <MultipleChoice id="MCQ-ISC-01047">
 
-Bear Co. hires a heating and air-conditioning contractor to monitor the temperature systems in its stores remotely. To make setup easy, Bear gives the contractor a VPN account that can reach Bear's entire network, including the servers that process customer card payments. Bear has not reviewed the contractor's own security. Bear also runs an online store protected by a web application firewall. Which control would best limit the threat that this connection poses to Bear's payment servers?
+Bear Co. gives a contractor that monitors its stores' temperature systems a VPN account that can reach Bear's entire network, including its card payment servers. Bear has not reviewed the contractor's own security. Which control would best limit the threat that this connection poses to the payment servers?
 
 - A web application firewall in front of Bear's online store
   > A web application firewall protects a customer-facing site from web application attacks. The threat here comes through the contractor's VPN account, not the website.

@@ -20,8 +20,8 @@
       "text": "This question tests the quantitative part of the liquidity and availability note that every NFP discloses.\n\nIn plain English, the note answers: \"Of the money and near-money the NFP holds, how much can it actually spend on ordinary operations in the next year?\" It starts with what can become cash and then takes out what is spoken for or too slow.\n\nThe rule, in two steps:\n\n1. **Start with financial assets**, not total assets: cash, receivables, pledges, and investments. Prepaid expenses and property never enter.\n2. **Subtract what is not available for general expenditures within one year:** assets that donors or the board have put out of reach, and assets that will not turn into cash within the year, whatever their class. A board designation is subtracted even though it stays in net assets without donor restrictions, because it is an internal limit.\n\nFor Bruin:\n\n| | Amount |\n|---|---:|\n| Financial assets | $1,100,000 |\n| Less: perpetual endowment | (500,000) |\n| Less: pledge due in Year 3 | (60,000) |\n| Less: board's quasi-endowment | (100,000) |\n| Available for general expenditures within one year | $440,000 |\n\nThe qualitative part of the note then explains how Bruin manages its liquidity, including that the board could release the quasi-endowment by a vote. See [Liquidity and Availability Note](/textbook/far/specialized-reporting/nfp-statement-of-financial-position#liquidity-and-availability-note).",
       "followups": [
         "Why does the note start from financial assets?",
-        "How did Grizzly reach its $1,194,000 available?",
-        "How much does Grizzly aim to keep available?"
+        "How would Bruin's note show the $440,000?",
+        "Must Bruin also disclose how it manages its liquidity?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"

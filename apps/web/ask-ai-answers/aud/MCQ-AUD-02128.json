@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02128",
+  "hash": "dcd47ad82862",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02128.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Keeping the plan's records impairs the firm's independence of the plan. Under the Department of Labor's rules, a firm that maintains a plan's financial records may not audit it.\n\n**Keeping the plan's records with Grizzly's approval.** This is the answer. Grizzly's approval would matter under the AICPA Code, which allows bookkeeping when a capable person at the client oversees it. The DOL's rule asks only who maintains the records.\n\n**Preparing Grizzly's corporate income tax return each year.** This is a service to the sponsor and not to the plan. The DOL says expressly that the sponsor may engage the plan's auditor for other professional services.\n\n**Auditing Grizzly's own financial statements as well.** Using one firm for the company and its plan is common. The audit of Grizzly is another professional service to the sponsor.\n\n**Advising Grizzly on the software for its warehouse.** The warehouse has nothing to do with the plan's records. For Grizzly's own audit, the firm would check this service against the AICPA Code, but it does not affect the plan's.\n\nThe four choices look alike, since each is a service that Grizzly asks for. The one that matters is the one whose product the plan audit would test. If the firm wants to keep the plan's books, another firm has to audit the plan.",
+      "followups": [
+        "Could the firm keep Grizzly's own books instead?",
+        "What if a payroll company kept the plan's records?",
+        "Who does the DOL's rule count as a member of the firm?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02128.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the Department of Labor's rules differ from the AICPA Code. They apply to audits of employee benefit plans that are subject to **ERISA**, such as most 401(k) plans of private employers. A firm that audits such a plan has to meet both.\n\nOn bookkeeping, the two part ways:\n\n- **AICPA Code:** the auditor may keep the client's records if a capable person at the client oversees the work, makes the decisions, and takes responsibility.\n- **DOL:** a firm that maintains the plan's financial records is not independent of the plan. Oversight does not matter.\n\nA plan holds other people's retirement savings. The employees whose money it is do not see the books and did not choose the auditor, so the DOL wants the person who checks the records to be someone other than the person who keeps them.\n\nOn other services, the DOL is less strict than one might expect. The sponsor may hire the same firm for its own tax return, its own audit, or advice. Those services go to the company, and the audit in question is of the plan.\n\nFor Grizzly, then, the first thing to settle is who the client is. The plan is audited, and only the bookkeeping is done for the plan. See [The Plan's Books](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#the-plans-books).",
+      "followups": [
+        "What other ties to a plan does the DOL prohibit?",
+        "Does the DOL's rule cover shares of the sponsor?",
+        "When must the firm stop keeping the records?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02128.mcq-explain-choices": 1,
+    "MCQ-AUD-02128.mcq-concept": 1
+  }
+}

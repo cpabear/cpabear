@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02062",
+  "hash": "45c62ce8f72e",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02062.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The group auditor sets an amount only for the Mexican subsidiary. That is where a component auditor will work for the group audit.\n\n**The Mexican subsidiary only.** This is the answer. A component auditor is a member of the engagement team. Its tests are part of the group audit, so the group auditor tells it how closely to look: an amount below group performance materiality, plus a threshold for the misstatements to report.\n\n**The Canadian subsidiary only.** This has the two roles reversed. Birch & Burrow is the auditor that the report will refer to. It is not on the engagement team, and it audits the Canadian subsidiary's own statements with materiality for those statements.\n\n**Both subsidiaries.** It may seem safer to set an amount for both. But an amount for the Canadian subsidiary would have no use. The group auditor does not direct Birch & Burrow's audit, so it cannot tell the firm what materiality to use.\n\n**Neither subsidiary.** This would leave the component auditor in Mexico to choose its own limit. It sees one subsidiary and cannot know how much error the rest of the group may hold. Only the group auditor can judge that.\n\nThe pattern holds for more than materiality. Whatever the group auditor does **to** a component auditor, such as instructing, supervising, and reviewing, it does not do to a referred-to auditor. From that firm it gets a finished audit and a report.",
+      "followups": [
+        "What does the group auditor ask of Birch & Burrow instead?",
+        "Could Birch & Burrow use a higher materiality than the group's?",
+        "What will the group report say about each subsidiary?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02062.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the line between a component auditor and a referred-to auditor, seen through materiality.\n\n| | Component auditor | Referred-to auditor |\n|---|---|---|\n| **On the engagement team?** | Yes | No |\n| **What it does** | Work on a component for the group audit | Its own audit of a component's statements, with its own report |\n| **Who sets its materiality** | The group auditor | The firm itself |\n| **Direction, supervision, review** | By the group engagement partner | None |\n| **In the group report** | Not mentioned | Mentioned, with the size of its part |\n\nComponent performance materiality exists because the group auditor puts together evidence from several places and has to allow for errors adding up. It needs to control how closely each piece is tested. That makes sense for work that it directs.\n\nA referred-to auditor's audit is not a piece of the group auditor's work. The opinion on that part of the group rests on the firm's own report, and the group report says so. The firm's materiality comes from the statements that it audits.\n\nThe choice is made component by component, so one group audit can use both ways, as Bear's does. In Mexico, the group auditor sends instructions with an amount in them. In Canada, it reads the subsidiary's statements and the report, and checks that the same numbers went into the consolidation. See [Setting Component Performance Materiality](/textbook/aud/audit-evidence-and-procedures/group-audits#setting-component-performance-materiality).",
+      "followups": [
+        "Can the group auditor switch from one way to the other?",
+        "What are the conditions for making reference?",
+        "Why is a component auditor not mentioned in the report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02062.mcq-explain-choices": 1,
+    "MCQ-AUD-02062.mcq-concept": 1
+  }
+}

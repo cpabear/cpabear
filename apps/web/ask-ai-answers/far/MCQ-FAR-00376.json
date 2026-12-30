@@ -1,6 +1,6 @@
 {
   "question": "MCQ-FAR-00376",
-  "hash": "a4333c2bbbc3",
+  "hash": "0da8a53f748d",
   "answers": [
     {
       "id": "MCQ-FAR-00376.mcq-explain-choices.v3",
@@ -8,7 +8,7 @@
       "text": "The answer is $55,000; $22,500. The guarantee takes $25,000 of the sale proceeds, which reduces the gain, and the liability is reduced for the 6 months that have passed.\n\n**$55,000; $22,500.** This is the answer. The gain is $600,000 - $25,000 - $520,000 = $55,000. The liability starts at $25,000 and is reduced by $25,000 × 6/60 = $2,500 by December 31, leaving $22,500.\n\n**$55,000; $25,000.** The gain is right, but this does not reduce the liability for the six months from July 1 to December 31. Polar reduces it straight-line over the 60-month term, so $2,500 is released in Year 1.\n\n**$80,000; $0.** This records no guarantee because default is remote and no fee was charged: $600,000 - $520,000 = $80,000 of gain and no liability. A guarantor recognizes its stand-ready obligation at fair value at inception either way, and with no separate fee, it estimates that fair value, here $25,000.\n\n**$80,000; $22,500.** The liability is right, but the gain is not. This treats the guarantee as issued for no consideration, with the debit to expense, so the gain stays at $80,000. A guarantee given to complete a sale takes part of the sale proceeds, so it reduces the gain instead.\n\nThe $1,500,000 loan amount does not enter either figure; Polar discloses it as the maximum potential amount of future payments.",
       "followups": [
         "What would the guarantee liability be after Year 2?",
-        "What if Polar had charged Kodiak a $25,000 fee?",
+        "What if Polar had charged a $25,000 fee?",
         "Where is the $1,500,000 reported?"
       ],
       "model": "claude-code",

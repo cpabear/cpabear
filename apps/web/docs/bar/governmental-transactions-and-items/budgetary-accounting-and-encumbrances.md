@@ -55,7 +55,7 @@ An overexpenditure is spending above an appropriation at the legal level of budg
 
 <MultipleChoice id="MCQ-BAR-01221">
 
-Bear City's water utility, an enterprise fund, finds that its costs for treatment chemicals and power rise and fall with the volume of water it treats. Which type of budget is best suited to controlling these costs?
+Bear City's water utility, an enterprise fund, finds that its costs for treatment chemicals and power rise and fall with the volume of water it treats. Which of the following types of budget is best suited to controlling these costs?
 
 - A fixed budget recorded in the ledger with appropriations
   > Fixed budgets with recorded appropriations suit governmental funds, where the appropriation is a legal dollar ceiling. A fixed ceiling does not adjust when demand drives costs up or down.
@@ -246,7 +246,7 @@ Both departments' final budgets reflect the transfer, so the police department's
 
 <MultipleChoice id="MCQ-BAR-01226">
 
-Grizzly County's legal level of budgetary control for its general fund is the department. Midyear, the county's managers propose four changes to the budget, each of which leaves total appropriations unchanged. Which change requires approval by the county board?
+Grizzly County's legal level of budgetary control for its general fund is the department. Midyear, the county's managers propose four changes to the budget, each of which leaves total appropriations unchanged. Which of the following changes requires approval by the county board?
 
 - Moving \$20,000 from police supplies to police overtime
   > Both line items are in the police department. With control at the department level, management can move amounts within a department without the board.
@@ -460,7 +460,7 @@ After the billing, \$1,500,000 remains encumbered, the city has \$500,000 of exp
 
 <MultipleChoice id="MCQ-BAR-01231">
 
-In Year 2, Grizzly County signed a \$4,500,000 contract to build a library, accounted for in a capital projects fund, and encumbered the full amount. By December 31, Year 2, the contractor had submitted progress billings of \$1,800,000. The county paid the billings less 5% retainage, which it will pay when the library is finished and accepted. What amounts should the capital projects fund report as expenditures for Year 2 and as outstanding encumbrances at December 31, Year 2, respectively?
+In Year 2, Grizzly County signed a \$4,500,000 contract to build a library, accounted for in a capital projects fund, and encumbered the full amount. By December 31, Year 2, the contractor had billed \$1,800,000, which the county paid less 5% retainage, due when the library is accepted. What amounts should the fund report as Year 2 expenditures and as outstanding encumbrances at December 31, Year 2, respectively?
 
 - \$1,710,000; \$2,700,000
   > This reports expenditures net of the retainage. The county owes the full \$1,800,000 for the work done; the \$90,000 withheld is a liability, not a reduction of the expenditure.
@@ -584,7 +584,7 @@ If \$30,000 of purchase orders payable from ordinary general fund resources are 
 
 <MultipleChoice id="MCQ-BAR-01235">
 
-Grizzly County's general fund reports revenues of \$8,200,000, expenditures of \$7,900,000, and a transfer out to the debt service fund of \$250,000 for Year 2. Before closing, Budgetary Fund Balance has a credit balance of \$120,000, the planned surplus. At December 31, Year 2, purchase orders of \$40,000, payable from general fund resources with no other constraints, are open; appropriations lapse, and the county intends to honor the orders in Year 3. By what amount does unassigned fund balance increase as a result of the year-end entries?
+For Year 2, Grizzly County's general fund reports revenues of \$8,200,000, expenditures of \$7,900,000, and a transfer out of \$250,000. Before closing, Budgetary Fund Balance has a credit balance of \$120,000, the planned surplus. At year-end, purchase orders of \$40,000, payable from unconstrained resources, are open, and the county intends to honor them in Year 3. By what amount does unassigned fund balance increase as a result of the year-end entries?
 
 - [o] \$10,000
   > Actual inflows exceed actual outflows by \$50,000, which is closed to unassigned fund balance, and the \$40,000 of open orders is then moved from unassigned to assigned.
@@ -808,7 +808,7 @@ Cr. Budgetary Fund Balance[bud] 200,000
 
 <MultipleChoice id="MCQ-BAR-01241">
 
-At December 31, Year 2, Bear City's public works department had an open \$70,000 purchase order for a street sweeper. Appropriations lapse at year-end, and the city intends to honor the order, so it re-established the encumbrance against the department's Year 3 appropriation of \$3,000,000. In March, Year 3, the sweeper arrived with an invoice of \$72,000. The department's other Year 3 expenditures were \$2,600,000, and purchase orders of \$50,000 issued in Year 3 were still open at December 31, Year 3. What amount of the department's Year 3 appropriation remained available at the end of Year 3?
+At December 31, Year 2, Bear City had an open \$70,000 purchase order for a street sweeper. Appropriations lapsed, and the city re-established the encumbrance against its public works department's Year 3 appropriation of \$3,000,000. In Year 3, the sweeper arrived with a \$72,000 invoice, the department's other expenditures were \$2,600,000, and \$50,000 of Year 3 purchase orders were still open at year-end. What amount of the department's Year 3 appropriation remained available at year-end?
 
 - [o] \$278,000
   > \$3,000,000 less expenditures of \$2,672,000 (\$72,000 + \$2,600,000) and outstanding encumbrances of \$50,000.
@@ -825,7 +825,7 @@ Because Year 2 appropriations lapsed, the open order was closed at the end of Ye
 
 <MultipleChoice id="MCQ-BAR-01242">
 
-During Year 2, Bear City's general fund recorded the following events, among others. Which one reduces the total fund balance reported in the general fund's balance sheet?
+Which of the following events, all recorded in Bear City's general fund during Year 2, reduces the total fund balance reported in the general fund's balance sheet?
 
 - Issuing a purchase order for office furniture
   > A purchase order is an encumbrance, recorded only in budgetary accounts. Even if it is still open at year-end, it moves an amount within fund balance to assigned without changing the total.

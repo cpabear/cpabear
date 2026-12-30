@@ -88,7 +88,7 @@ Operating activities are the entity's principal revenue-producing activities, an
 
 **Cash flows from financing activities** come from obtaining resources from **owners** and **creditors**, returning resources to owners, and repaying amounts borrowed. Inflows include proceeds from issuing stock, bonds, and notes, and from bank borrowings. Outflows include repurchasing stock (treasury stock), paying dividends, repaying debt principal, and paying the principal portion of finance lease payments. Two details trip people up. Dividends are reported when **paid**, so dividends declared are adjusted for the change in dividends payable. And a finance lease payment is split: the principal portion is financing, while the interest portion is operating, like other interest paid.
 
-<Logos of="dynegy" />
+<RealExample logos="dynegy" title="A loan reported as operating cash flow" />
 
 The section matters because readers take operating cash flow as money that the business earned. In 2001, the energy company Dynegy reported \$300 million from a deal that it called Project Alpha as operating cash flow, which raised that year's figure by 37%. The SEC found that the \$300 million was really a loan, and money that a company borrows is financing. The change in total cash was the same either way, but a loan has to be paid back. In September 2002, Dynegy settled the SEC's case and paid \$3 million, without admitting or denying the findings ([SEC Litigation Release No. 17744](https://www.sec.gov/enforcement-litigation/litigation-releases/lr-17744)).
 
@@ -272,7 +272,7 @@ stack max=75000 Its distributions so far: $75,000
 
 <MultipleChoice id="MCQ-FAR-00114">
 
-Grizzly Inc. owns 30% of Polar Co. and accounts for the investment using the equity method. For Year 2, Polar reported net income of \$400,000 and paid dividends of \$100,000. Grizzly's net income for Year 2 was \$900,000, including its equity in Polar's earnings, and Grizzly's cumulative equity in Polar's earnings exceeds the cumulative distributions it has received. Grizzly uses the indirect method. What net adjustment to net income should Grizzly make in operating activities for its investment in Polar? (Amounts in parentheses are subtracted.)
+Grizzly Inc. accounts for its 30% interest in Polar Co. by the equity method. For Year 2, Polar reported net income of \$400,000 and paid dividends of \$100,000. Grizzly's cumulative equity in Polar's earnings exceeds the distributions it has received. Under the indirect method, what net adjustment to net income should Grizzly make in operating activities for its investment in Polar? (Amounts in parentheses are subtracted.)
 
 - (\$300,000)
   > This uses all of Polar's net income and dividends: -\$400,000 + \$100,000. Grizzly's net income includes only its 30% share of Polar's earnings, and it received only 30% of the dividends.
@@ -289,7 +289,7 @@ Grizzly's equity in Polar's earnings is \$120,000 (\$400,000 × 30%), and the di
 
 <MultipleChoice id="MCQ-FAR-00115">
 
-On January 1, Year 1, Kodiak Corp. bought 40% of Cub Entertainment and began accounting for the investment using the equity method. Kodiak classifies distributions from investees using the cumulative earnings approach. Its equity in Cub's earnings was \$50,000 for Year 1 and \$10,000 for Year 2, and Cub paid Kodiak distributions of \$35,000 in Year 1 and \$40,000 in Year 2. What amounts of the Year 2 distribution should Kodiak report in operating activities and in investing activities, respectively?
+Since January 1, Year 1, Kodiak Corp. has held 40% of Cub Entertainment, an equity method investment. Its equity in Cub's earnings was \$50,000 for Year 1 and \$10,000 for Year 2, and it received distributions of \$35,000 in Year 1 and \$40,000 in Year 2. Under the cumulative earnings approach, what amounts of the Year 2 distribution should Kodiak report in operating and in investing activities, respectively?
 
 - \$0; \$40,000
   > This treats the whole Year 2 distribution as a return of investment because it exceeds Year 2 earnings. Under the cumulative earnings approach, only the excess of cumulative distributions over cumulative earnings is investing.
@@ -359,7 +359,7 @@ stack max=42000 $42,000 from the sale, all in investing
 - green 12000 $12,000 ;; The gain, also // in net income
 ```
 
-<Logos of="netflix" />
+<RealExample logos="netflix" title="A profit, and cash flowing out" />
 
 The adjustments can turn a profit into a cash outflow. In 2019, Netflix had net income of about \$1.9 billion, yet its operating activities used about \$2.9 billion of cash ([Form 10-K for 2019](https://www.sec.gov/Archives/edgar/data/1065280/000106528020000040/R5.htm)). The cost of its shows reaches the income statement a piece at a time, as amortization, which was \$9.2 billion that year. But it paid \$14.6 billion for shows in the same year, and Netflix reports those payments in operating activities:
 
@@ -439,13 +439,13 @@ stack max=70000 Accounts payable, up $70,000
 - (hatch) 40000 $40,000 ;; The machine: leave it out
 ```
 
-<Logos of="tesla" />
+<RealExample logos="tesla" title="Equipment bought but not paid for yet" />
 
 Tesla shows what that looks like in practice. At the foot of its [2025 statement of cash flows](https://ir.tesla.com/_flysystem/s3/sec/000162828026003952/tsla-20251231-gen.pdf), it discloses about \$1.9 billion of property and equipment that was still in its liabilities, because it had not paid for it yet. The \$8.5 billion of purchases in its investing section leaves that amount out.
 
 <MultipleChoice id="MCQ-FAR-00117">
 
-Kodiak Corp. reported net income of \$250,000 for Year 2, including depreciation expense of \$40,000. Its accounts payable increased from \$80,000 at January 1, Year 2, to \$135,000 at December 31, Year 2. The December 31 balance includes \$35,000 owed for a delivery truck bought on December 20, Year 2, which Kodiak paid for on January 12, Year 3; none of the January 1 balance was owed for equipment. Kodiak's inventory decreased by \$10,000 during Year 2. What amount should Kodiak report as net cash provided by operating activities for Year 2 under the indirect method?
+Kodiak Corp. reported net income of \$250,000 for Year 2, after depreciation of \$40,000. Inventory decreased by \$10,000. Accounts payable increased from \$80,000 at January 1, none of it for equipment, to \$135,000 at December 31, including \$35,000 for a truck bought on December 20 and paid for on January 12, Year 3. What amount should Kodiak report as net cash provided by operating activities for Year 2 under the indirect method?
 
 - \$285,000
   > This also subtracts the \$35,000 cost of the truck, as if it were paid in Year 2 from operations: \$320,000 - \$35,000. The truck was not paid for in Year 2, and when it is paid, the payment is an investing outflow.
@@ -519,7 +519,7 @@ tacct Accounts payable
 
 Net cash from operations is the same under both methods. An entity that uses the direct method must also present a **reconciliation** of net income to cash from operations, which is essentially the indirect method, in a separate schedule.
 
-<Logos of="cvs-health" />
+<RealExample logos="cvs-health" title="A cash flow statement by the direct method" />
 
 CVS Health is one of the few companies that use the direct method. The operating section of its [statement of cash flows for 2025](https://www.sec.gov/Archives/edgar/data/64803/000006480326000010/R7.htm) starts with about \$389 billion of cash receipts from customers, not with net income. Then it lists what the company paid for inventory and prescriptions, for insurance benefits, to other suppliers and employees, for interest, and for income taxes, and ends with about \$10.6 billion from operations. Right below, it reconciles net income to the same \$10.6 billion.
 
@@ -662,7 +662,7 @@ Polar Co. borrows from its bank in 60-day notes, drawing \$900,000 and repaying 
 
 <MultipleChoice id="MCQ-FAR-00121">
 
-Grizzly Inc. had each of the following groups of cash receipts and payments during Year 2. Which group may Grizzly report net, as a single line, in its statement of cash flows?
+Which of the following groups of cash receipts and payments may Grizzly Inc. report net, as a single line, in its Year 2 statement of cash flows?
 
 - [o] Borrowings and repayments under 60-day notes payable
   > Debt with an original maturity of three months or less turns over quickly, so its borrowings and repayments may be reported as one net amount.
@@ -703,7 +703,7 @@ Dividends paid are financing, and interest paid is operating. Gains on sales of 
 
 <MultipleChoice id="MCQ-FAR-00122">
 
-Grizzly Inc. uses the indirect method. For Year 2, it reported interest expense of \$50,000, after capitalizing \$5,000 of interest on a warehouse it was building, all of which it paid in cash during the year. The \$50,000 includes \$4,000 of amortization of the discount on its bonds payable. Interest payable was \$6,000 at January 1, Year 2, and \$9,000 at December 31, Year 2. What amount should Grizzly disclose as cash paid for interest, net of amounts capitalized, for Year 2?
+Grizzly Inc. reported interest expense of \$50,000 for Year 2, including \$4,000 of bond discount amortization and after capitalizing \$5,000 of interest that it paid on a warehouse under construction. Interest payable was \$6,000 at January 1, Year 2, and \$9,000 at December 31, Year 2. What amount should Grizzly disclose as cash paid for interest, net of amounts capitalized, for Year 2?
 
 - [o] \$43,000
   > Interest expense of \$50,000, less the \$4,000 of discount amortization that used no cash, less the \$3,000 increase in interest payable, which is expense not yet paid.

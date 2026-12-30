@@ -14,7 +14,7 @@ These questions test [Inner Joins](/textbook/isc/data-management/sql-joins-and-q
 
 <MultipleChoice id="MCQ-ISC-00940">
 
-Bear Co. adds a RepID column to its sample Customers table, and a SalesReps table, so that it can pay sales commissions. Kodiak Partners has not been assigned a rep yet.
+Bear Co. uses these tables to pay sales commissions.
 
 **Customers**
 
@@ -34,7 +34,7 @@ Bear Co. adds a RepID column to its sample Customers table, and a SalesReps tabl
 | R2 | Ben Okafor |
 | R3 | Cal Ward |
 
-The sample Invoices table holds eight invoices totaling \$131,500. Kodiak Partners has one, invoice 5006 for \$7,000. Invoice 5007, for \$4,000, is billed to customer 199, who has no row in Customers, and the other six belong to Polar, Grizzly, and Panda. An analyst totals the invoices that carry a commission:
+The Invoices table holds eight invoices totaling \$131,500. Invoice 5006, for \$7,000, is billed to Kodiak Partners, and invoice 5007, for \$4,000, to customer 199, who has no row in Customers. The other six belong to Polar, Grizzly, and Panda. An analyst totals the invoices that carry a commission:
 
 ```sql
 SELECT SUM(i.Amount) AS CommissionBase
@@ -64,7 +64,7 @@ These questions test [Missing Join Conditions](/textbook/isc/data-management/sql
 
 <MultipleChoice id="MCQ-ISC-00941">
 
-Bear Co.'s sample Invoices table holds 8 invoices and its Customers table 5 customers. Invoice 5007 is billed to customer 199, who has no row in Customers. An analyst wants each invoice listed with its customer's name and the fiscal quarter it falls in, from a Periods table that has one row for each of the year's four quarters. Before reading the list, the analyst counts its rows:
+Bear Co.'s Invoices table holds 8 invoices and its Customers table 5 customers. Invoice 5007 is billed to customer 199, who has no row in Customers. An analyst wants each invoice listed with its customer's name and the fiscal quarter it falls in, from a Periods table that has one row for each of the year's four quarters. Before reading the list, the analyst counts its rows:
 
 ```sql
 SELECT COUNT(*) AS RowsReturned
@@ -93,7 +93,7 @@ These questions test [Left Joins and Finding Unmatched Records](/textbook/isc/da
 
 <MultipleChoice id="MCQ-ISC-00942">
 
-Bear Co. has billed Sun Bear Sporting, whose CreditLimit in the sample Customers table is NULL, a new invoice, 5009, for \$3,000. Invoice 5007 is still billed to customer 199, who has no row in Customers. An auditor wants only the invoices whose customer does not exist and writes:
+Bear Co. has billed Sun Bear Sporting, whose CreditLimit in the Customers table is NULL, a new invoice, 5009, for \$3,000. Only invoice 5007 is billed to a customer, 199, who has no row in Customers. An auditor wants only the invoices whose customer does not exist and writes:
 
 ```sql
 SELECT i.InvoiceID, i.CustomerID, i.Amount
@@ -112,7 +112,7 @@ Which `WHERE` clause, added to the query, returns exactly those invoices?
 - `WHERE c.CustomerID <> i.CustomerID`
   > On matched rows the two IDs are equal, and on invoice 5007's row `c.CustomerID` is NULL, which makes the comparison unknown. The query returns no rows.
 
-A left join keeps every invoice and fills the Customers columns with NULLs where no customer matches. The test for unmatched records looks for those NULLs in a column of the right table that cannot be NULL on a matched row, and the primary key is the safest choice. Here `c.CustomerID IS NULL` returns invoice 5007 (customer 199, \$4,000) and nothing else. Testing CreditLimit would also pull in invoice 5009, because Sun Bear Sporting's limit is NULL on its own row, and the invoice's own CustomerID is not NULL at all. Invoice 5009 raises a credit question, billing a customer with no approved limit, but it is not an orphan.
+A left join keeps every invoice and fills the Customers columns with NULLs where no customer matches. The test for unmatched records looks for those NULLs in a column of the right table that cannot be NULL on a matched row, and the primary key is the safest choice. Here `c.CustomerID IS NULL` returns invoice 5007 (customer 199) and nothing else. Testing CreditLimit would also pull in invoice 5009, because Sun Bear Sporting's limit is NULL on its own row, and the invoice's own CustomerID is not NULL at all. Invoice 5009 raises a credit question, billing a customer with no approved limit, but it is not an orphan.
 
 </MultipleChoice>
 
@@ -168,7 +168,7 @@ These questions test [Subqueries](/textbook/isc/data-management/sql-joins-and-qu
 
 <MultipleChoice id="MCQ-ISC-00944">
 
-An analyst wants the total of Bear Co.'s sample invoices billed to customers whose credit limit is below \$40,000. The sample Customers table gives credit limits of \$50,000 for Polar Inc. (101), \$60,000 for Grizzly Inc. (102), \$30,000 for Panda Industries (103), \$20,000 for Kodiak Partners (104), and NULL for Sun Bear Sporting (105). The sample Invoices table holds:
+An analyst wants the total of Bear Co.'s invoices billed to customers whose credit limit is below \$40,000. The Customers table gives credit limits of \$50,000 for Polar Inc. (101), \$60,000 for Grizzly Inc. (102), \$30,000 for Panda Industries (103), \$20,000 for Kodiak Partners (104), and NULL for Sun Bear Sporting (105). The Invoices table holds:
 
 | InvoiceID | CustomerID | Amount |
 |---:|---:|---:|
@@ -210,14 +210,14 @@ These questions test [Subqueries That Return One Value](/textbook/isc/data-manag
 
 <MultipleChoice id="MCQ-ISC-00945">
 
-An auditor at Bear Co. compares invoices with a benchmark in a query of the form `SELECT InvoiceID FROM Invoices WHERE Amount > (subquery)`, trying several benchmarks against the sample tables. In the sample Customers table, Polar Inc. and Kodiak Partners are in Illinois and Grizzly Inc. is in New York. Which subquery lets the query run without an error?
+An auditor writes the query `SELECT InvoiceID FROM Invoices WHERE Amount > (subquery)`. Bear Co.'s Invoices table has six open invoices and covers five customer IDs. In its Customers table, whose primary key is CustomerID, Polar Inc. and Kodiak Partners are in Illinois and Grizzly Inc. is in New York. Which of the following subqueries lets the query run without an error?
 
 - `(SELECT Amount FROM Invoices WHERE Status = 'Open')`
   > Six invoices are open, so this returns six values. A comparison such as `>` needs exactly one value; a list calls for `IN`.
 - [o] `(SELECT CreditLimit FROM Customers WHERE CustomerID = 102)`
-  > CustomerID is the primary key of Customers, so the condition selects one row, and the subquery returns one value, Grizzly Inc.'s \$60,000 limit.
+  > CustomerID is the primary key of Customers, so the condition selects one row, and the subquery returns one value, customer 102's limit.
 - `(SELECT AVG(Amount) FROM Invoices GROUP BY CustomerID)`
-  > With `GROUP BY`, the aggregate returns one average per customer, five values in all, counting orphan customer 199. Without `GROUP BY`, `AVG` would return one value.
+  > With `GROUP BY`, the aggregate returns one average per customer, five values in all. Without `GROUP BY`, `AVG` would return one value.
 - `(SELECT CreditLimit FROM Customers WHERE State IN ('IL', 'NY'))`
   > Three customers are in Illinois or New York, so this returns three limits. A comparison with `>` fails when the subquery returns more than one value.
 
@@ -316,7 +316,7 @@ What is the total of the Amount column in the result?
 - \$50,500
   > This is the `UNION ALL` total. The payment IDs do not keep every row apart, because both divisions number from 1, so the two \$15,000 payments to vendor 302 are identical rows.
 
-`UNION` removes rows that repeat in every selected column. Adding PaymentID keeps North's two \$8,200 payments apart, because their IDs differ, but each division numbers its own payments, so North's payment 1 and South's payment 1, both \$15,000 to Den Builders (vendor 302), are the same row, and one of them disappears. The result has four rows totaling \$35,500, \$15,000 less than the five payments made. An identifier protects a `UNION` only when it is unique across both sources. For a population, use `UNION ALL`, or add a column that names the division, and reconcile the combined record count to the sum of the two sources' counts, 5.
+`UNION` removes rows that repeat in every selected column. Adding PaymentID keeps North's two \$8,200 payments apart, because their IDs differ, but each division numbers its own payments, so North's payment 1 and South's payment 1, both \$15,000 to vendor 302, are the same row, and one of them disappears. The result has four rows totaling \$35,500, \$15,000 less than the five payments made. An identifier protects a `UNION` only when it is unique across both sources. For a population, use `UNION ALL`, or add a column that names the division, and reconcile the combined record count to the sum of the two sources' counts, 5.
 
 </MultipleChoice>
 
@@ -403,7 +403,7 @@ These questions test [Commands That Change Data or Structure](/textbook/isc/data
 
 <MultipleChoice id="MCQ-ISC-00950">
 
-Bear Co.'s sample database does not enforce referential integrity. Its Invoices table holds 8 invoices. Polar Inc. and Kodiak Partners are the customers in Illinois, with two invoices and one, and invoice 5007 is billed to customer 199, who has no row in Customers. A clerk with access to production runs:
+Bear Co.'s database does not enforce referential integrity. Its Invoices table holds 8 invoices. Polar Inc. (invoices 5001 and 5003) and Kodiak Partners (invoice 5006) are the customers in Illinois, and invoice 5007 is billed to customer 199, who has no row in Customers. A clerk with access to production runs:
 
 ```sql
 DELETE FROM Customers WHERE State = 'IL';
@@ -429,7 +429,7 @@ How many rows does Invoices hold, and how many invoices does the test return, re
 - [o] 8; 4
   > Invoices still holds all eight rows. Polar's two invoices and Kodiak's one have lost their customer, and with invoice 5007 the test returns four.
 
-`DELETE` removes every row its `WHERE` clause selects from the table it names, here Polar Inc. and Kodiak Partners from Customers. Invoices is untouched, so it still holds 8 rows, but invoices 5001, 5003, and 5006 now point to customers that no longer exist, and the test returns them along with 5007: 4 invoices, \$41,000 of receivables with no customer record. Had Invoices been created with `REFERENCES Customers (CustomerID)`, the database would have refused to delete a customer that still has invoices. The episode also shows why direct data changes in production should be restricted to administrators working under change control, approved, and logged.
+`DELETE` removes every row its `WHERE` clause selects from the table it names, here Polar Inc. and Kodiak Partners from Customers. Invoices is untouched, so it still holds 8 rows, but invoices 5001, 5003, and 5006 now point to customers that no longer exist, and the test returns them along with 5007: 4 invoices with no customer record. Had Invoices been created with `REFERENCES Customers (CustomerID)`, the database would have refused to delete a customer that still has invoices. The episode also shows why direct data changes in production should be restricted to administrators working under change control, approved, and logged.
 
 </MultipleChoice>
 
@@ -460,7 +460,20 @@ These questions test [Examining a Query for Relevance and Completeness](/textboo
 
 <MultipleChoice id="MCQ-ISC-00952">
 
-An auditor will send confirmations for every invoice in Bear Co.'s sample Invoices table whose status is Open, and needs each one with its customer's name and state. The sample table holds six open invoices (5002, 5003, 5005, 5006, 5007, and 5008), one disputed invoice (5004), and one paid invoice (5001). Invoice 5007 is billed to customer 199, who has no row in Customers. The analyst, who believes every invoice is either open or paid, writes:
+Bear Co.'s Invoices table holds these rows, and its Customers table has a row for every customer but 199:
+
+| InvoiceID | CustomerID | Amount | Status |
+|---:|---:|---:|---|
+| 5001 | 101 | 12000 | Paid |
+| 5002 | 102 | 45000 | Open |
+| 5003 | 101 | 18000 | Open |
+| 5004 | 103 | 9500 | Disputed |
+| 5005 | 102 | 30000 | Open |
+| 5006 | 104 | 7000 | Open |
+| 5007 | 199 | 4000 | Open |
+| 5008 | 103 | 6000 | Open |
+
+An auditor needs every open invoice, with its customer's name and state, to send confirmations. An analyst writes:
 
 ```sql
 SELECT i.InvoiceID, c.CustomerName, c.State, i.Amount
@@ -530,7 +543,7 @@ These questions test [Example: Duplicate Payments](/textbook/isc/data-management
 
 <MultipleChoice id="MCQ-ISC-00954">
 
-Bear Co.'s internal auditor runs the improved duplicate payments query, which groups payments by VendorID, `UPPER(TRIM(InvoiceNumber))`, and Amount and keeps the groups paid more than once. Honey Supply LLC is vendor 301 and also, through a second vendor record set up by mistake, vendor 306. Which pair of payments does the query report?
+Bear Co.'s internal auditor runs a duplicate payments query, which groups payments by VendorID, `UPPER(TRIM(InvoiceNumber))`, and Amount and keeps the groups paid more than once. Honey Supply LLC is vendor 301 and also, through a second vendor record set up by mistake, vendor 306. Which of the following pairs of payments does the query report?
 
 - Vendor 301 and vendor 306, the same supplier's two records, each paid \$8,200 for invoice H-2210
   > The vendor is one of the grouping columns, so payments to two vendor records for the same supplier fall into different groups. Finding them takes a test across vendor records, such as matching tax IDs.

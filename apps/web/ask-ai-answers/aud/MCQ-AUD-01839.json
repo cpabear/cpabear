@@ -1,11 +1,11 @@
 {
   "question": "MCQ-AUD-01839",
-  "hash": "97a84b27f1ef",
+  "hash": "3dce16f045eb",
   "answers": [
     {
       "id": "MCQ-AUD-01839.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to issue a disclaimer that makes clear no assurance is provided. A preparation engagement has no report, so the statement on each page is how users learn that no assurance is provided. When it cannot go on each page, AR-C 70 allows three responses: a disclaimer, a compilation instead, or withdrawal.\n\n**Release the statements with no such statement.** This reverses the logic of the rule. The no-assurance statement exists precisely because a preparation engagement has no report. Without it, potential buyers reading the statements have nothing that tells them a CPA prepared them without providing any assurance.\n\n**State in the engagement letter that no assurance is provided.** The engagement letter is the written agreement between the CPA and Panda's management on the terms of the engagement. Potential buyers never see it, so a sentence there protects no user.\n\n**Put the statement on the first page only.** AR-C 70 requires the statement on each page. The point of putting it on every page is that whichever page a reader looks at, such as the income statement alone, carries the warning.\n\n**Issue a disclaimer that makes clear no assurance is provided.** This is the answer. When the accountant cannot include the statement on each page, AR-C 70 lets the accountant issue a disclaimer that makes clear no assurance is provided on the statements. The other two permitted responses, performing a compilation or withdrawing, are not among the choices.\n\nThe full disclosures in Panda's statements and the $8,000 fee do not change any of this.",
+      "text": "The answer is to issue a disclaimer that makes clear no assurance is provided. A preparation engagement has no report, so the statement on each page is how users learn that no assurance is provided. When it cannot go on each page, AR-C 70 allows three responses: a disclaimer, a compilation instead, or withdrawal.\n\n**Release the statements with no such statement.** This reverses the logic of the rule. The no-assurance statement exists precisely because a preparation engagement has no report. Without it, potential buyers reading the statements have nothing that tells them a CPA prepared them without providing any assurance.\n\n**State in the engagement letter that no assurance is provided.** The engagement letter is the written agreement between the CPA and Panda's management on the terms of the engagement. Potential buyers never see it, so a sentence there protects no user.\n\n**Put the statement on the first page only.** AR-C 70 requires the statement on each page. The point of putting it on every page is that whichever page a reader looks at, such as the income statement alone, carries the warning.\n\n**Issue a disclaimer that makes clear no assurance is provided.** This is the answer. When the accountant cannot include the statement on each page, AR-C 70 lets the accountant issue a disclaimer that makes clear no assurance is provided on the statements. The other two permitted responses, performing a compilation or withdrawing, are not among the choices.",
       "followups": [
         "When would a compilation be the better response here?",
         "Can prepared statements leave out all the notes?",
@@ -21,7 +21,7 @@
       "followups": [
         "How is a disclaimer different from a compilation report?",
         "What must the legend say if the notes are omitted?",
-        "What if the statements contain a known departure from GAAP?"
+        "What if the statements contain a known departure from the framework?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"

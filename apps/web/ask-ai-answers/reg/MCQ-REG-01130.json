@@ -1,6 +1,6 @@
 {
   "question": "MCQ-REG-01130",
-  "hash": "bdb0f58dd7b8",
+  "hash": "04d7a6588509",
   "answers": [
     {
       "id": "MCQ-REG-01130.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-REG-01130.mcq-concept.v1",
       "preset": "mcq-concept",
-      "text": "The question tests the records a charitable deduction needs. The idea: the bigger the gift and the harder it is to value, the more proof is needed that the deduction is real.\n\nThe chapter gives three tiers:\n\n1. **A gift of $250 or more** requires a written acknowledgment from the charity.\n2. **Noncash gifts over $500** are reported on Form 8283.\n3. **Noncash gifts over $5,000, other than publicly traded securities,** generally require a qualified appraisal.\n\nThe appraisal rule targets property whose value is a matter of opinion. Publicly traded stock is left out because its market price on the date of the gift is easy to look up.\n\nApplied to Rosa: the $8,000 of cash is covered by her acknowledgment and needs nothing more, since appraisals are only for property. The $12,000 of stock and the $900 of furniture both go on Form 8283, but neither needs an appraisal: the stock is publicly traded, and the furniture is under $5,000. The $7,000 of land is noncash, over $5,000, and not a publicly traded security, so it generally needs a qualified appraisal.\n\nSee [Charitable Contributions](/textbook/reg/taxation-of-individuals/adjustments-and-deductions#charitable-contributions) for these rules alongside the AGI limits and the 0.5% floor.",
+      "text": "The question tests the records a charitable deduction needs. The idea: the bigger the gift and the harder it is to value, the more proof is needed that the deduction is real.\n\nThere are three tiers:\n\n1. **A gift of $250 or more** requires a written acknowledgment from the charity.\n2. **Noncash gifts over $500** are reported on Form 8283.\n3. **Noncash gifts over $5,000, other than publicly traded securities,** generally require a qualified appraisal.\n\nThe appraisal rule targets property whose value is a matter of opinion. Publicly traded stock is left out because its market price on the date of the gift is easy to look up.\n\nApplied to Rosa: the $8,000 of cash is covered by her acknowledgment and needs nothing more, since appraisals are only for property. The $12,000 of stock and the $900 of furniture both go on Form 8283, but neither needs an appraisal: the stock is publicly traded, and the furniture is under $5,000. The $7,000 of land is noncash, over $5,000, and not a publicly traded security, so it generally needs a qualified appraisal.\n\nSee [Charitable Contributions](/textbook/reg/taxation-of-individuals/adjustments-and-deductions#charitable-contributions) for these rules alongside the AGI limits and the 0.5% floor.",
       "followups": [
         "How long can excess charitable contributions carry forward?",
         "What if Rosa took the standard deduction instead?",

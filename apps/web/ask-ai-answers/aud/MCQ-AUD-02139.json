@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02139",
+  "hash": "71bfb2581468",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02139.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The firm may accept the work for Bear but not for Polar. The AICPA Code lets a private client's auditor value a pension under the client's oversight, while the SEC prohibits actuarial services for an issuer.\n\n**Yes; yes.** The first part is right. The second carries the AICPA's reasoning over to an issuer, where a capable CFO and an approval are not enough. An audit committee can preapprove only services that the rules permit.\n\n**Yes; no.** This is the answer. For Bear, the liability is worked out with established actuarial methods, and Bear's CFO takes responsibility for the assumptions. For Polar, the service is on a list of prohibited services, so nobody gets as far as asking how well it is supervised.\n\n**No; yes.** This has the two clients the wrong way around. An issuer's auditor must meet the AICPA Code and the SEC's rules together, so an issuer never gets the more generous answer.\n\n**No; no.** The second part is right. The first goes too far, perhaps because the liability is material. A material valuation impairs independence under the Code only if it also involves a significant degree of subjectivity, and a pension valuation ordinarily does not. Valuing a brand that the client bought would be different.\n\nOversight and approval appear in the facts for both clients. They matter for Bear, where the Code requires someone to oversee the work. For Polar, they change nothing.",
+      "followups": [
+        "Why is a pension valuation not considered very subjective?",
+        "What if Polar's pension liability were immaterial?",
+        "Who could value Polar's pension instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02139.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how two sets of rules treat one service. Both worry about the same threat, that a firm will audit its own estimate, but they deal with it in different ways.\n\nThe **AICPA Code** asks who makes the decisions. It allows many services to a nonissuer when a capable person at the client oversees them and takes responsibility. For valuations, it adds a second test: the service impairs independence if the result is both material and significantly subjective. A pension liability is often material, but actuaries work from accepted methods and published tables, so two of them would come out close to each other.\n\nThe **SEC** asks first what the service is. If it is on the list, such as bookkeeping, valuations, or actuarial services, the auditor may not provide it, unless it is reasonable to conclude that the audit will not test the results. A material pension liability certainly will be tested.\n\nThe difference reflects who depends on the audit. A private company's owners and lender are usually few and can ask questions. An issuer has thousands of investors who can see only the auditor's name, so the rule leaves less to judgment.\n\nThat is why the same firm, with the same skill, may help Bear and must refuse Polar. See [The Same Service for a Private and a Public Client](/textbook/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#the-same-service-for-a-private-and-a-public-client).",
+      "followups": [
+        "Which services are allowed for both kinds of client?",
+        "Which services does the SEC's list include?",
+        "Would valuing an acquired brand be allowed for Bear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02139.mcq-explain-choices": 1,
+    "MCQ-AUD-02139.mcq-concept": 1
+  }
+}

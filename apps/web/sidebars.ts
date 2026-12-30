@@ -109,6 +109,7 @@ const sidebars: SidebarsConfig = {
         "aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct",
         "aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment",
         "aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules",
+        "aud/ethics-professional-responsibilities-and-general-principles/independence-cases",
         "aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements",
         "aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms",
         "aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation",
@@ -138,6 +139,7 @@ const sidebars: SidebarsConfig = {
         "aud/internal-control/information-technology-controls",
         "aud/internal-control/business-processes-and-walkthroughs",
         "aud/internal-control/controls-in-business-processes",
+        "aud/internal-control/risk-and-control-matrices",
         "aud/internal-control/soc-reports",
       ],
     },
@@ -153,6 +155,7 @@ const sidebars: SidebarsConfig = {
         "aud/audit-evidence-and-procedures/audit-data-analytics",
         "aud/audit-evidence-and-procedures/external-confirmations",
         "aud/audit-evidence-and-procedures/using-the-work-of-others",
+        "aud/audit-evidence-and-procedures/group-audits",
       ],
     },
     {

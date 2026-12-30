@@ -91,7 +91,7 @@ One variance is missing from the map on purpose: the fixed overhead **production
 
 <MultipleChoice id="MCQ-BAR-00129">
 
-Grizzly Inc. compares actual results with a flexible budget each month, and it also uses a standard costing system that applies fixed manufacturing overhead to each unit at a predetermined rate. In April, actual fixed overhead equaled the budget, so the flexible budget report showed no variance for fixed costs. Grizzly made 9,000 units against the 10,000 units its fixed overhead rate assumed, and its standard cost report showed \$12,000 of fixed overhead underapplied. Which variance is the \$12,000?
+Grizzly Inc. applies fixed manufacturing overhead at a standard rate based on 10,000 units a month. In April, it made 9,000 units, its actual fixed overhead equaled the budget, and \$12,000 of fixed overhead was underapplied. Which of the following variances is the \$12,000?
 
 - Fixed overhead spending variance
   > The spending variance compares actual fixed overhead with the budget. They were equal, so it is zero.
@@ -108,7 +108,7 @@ Because actual fixed overhead equaled the budget, the whole underapplied balance
 
 <MultipleChoice id="MCQ-BAR-00130">
 
-Panda Industries sells two models of storage crate. In Year 2 it sold the total number of crates it had budgeted, at budgeted prices and costs, but a larger share of its sales were the model with the lower contribution margin. Which variance measures the effect of the change in the proportion of models sold, and which broader variance is it part of, respectively?
+In Year 2, Panda Industries sold its budgeted total number of crates at budgeted prices and costs, but more of them than planned were the model with the lower contribution margin. Which variance measures this effect, and which broader variance is it part of, respectively?
 
 - Sales quantity variance; sales volume variance
   > The sales quantity variance measures selling more or fewer units in total at the budgeted mix. Panda's total units were on budget, so its quantity variance is zero.
@@ -156,7 +156,7 @@ Each input cost splits into a **price effect** (paying more or less per unit of 
 
 <MultipleChoice id="MCQ-BAR-00132">
 
-Grizzly Inc. sets its direct labor standards at ideal levels, which assume no breaks, machine downtime, or waste. Its competitors use attainable standards. Which result is most likely at Grizzly?
+Grizzly Inc. sets its direct labor standards at ideal levels, which assume no breaks, machine downtime, or waste. Its competitors use attainable standards. Which of the following results is most likely at Grizzly?
 
 - Favorable variances that overstate how well the crews perform
   > Ideal standards are harder to meet than attainable ones, so they push variances toward unfavorable, not favorable.
@@ -789,7 +789,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-BAR-00152">
 
-Sun Bear Co. budgeted to make and sell 20,000 units, with variable costs of \$15 a unit. Strong demand let it make and sell 22,000 units, and its variable costs came to \$341,000, which is \$41,000 above the static budget. To judge how well the plant manager controlled variable costs, which comparison should Sun Bear use?
+Sun Bear Co. budgeted to make and sell 20,000 units, with variable costs of \$15 a unit. Strong demand let it make and sell 22,000 units, and its variable costs came to \$341,000, which is \$41,000 above the static budget. To judge how well the plant manager controlled variable costs, which of the following comparisons should Sun Bear use?
 
 - Actual costs against the static budget for 20,000 units
   > The static budget is set for 20,000 units, so this comparison charges the plant manager for the cost of 2,000 units that strong demand added. Most of the \$41,000 is that volume effect.

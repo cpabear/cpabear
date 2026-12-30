@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02022",
+  "hash": "b3848ee20d55",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02022.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The auditor tells the committee that what lies behind the error could make a later year's statements materially misstated. The $45,000 is small today, but the same omission is likely to happen again, and unpaid interest adds up on the balance sheet.\n\n**Nothing, because the Year 1 statements are not materially misstated.** This looks at one year only. For an issuer, the auditor discusses uncorrected misstatements with the committee even when they are immaterial, and the discussion covers what they could lead to.\n\n**That the opinion will be qualified unless Panda corrects the error.** An auditor modifies its opinion when the statements are materially misstated. It has judged that $45,000 is immaterial, with materiality at $150,000. It asks for the correction, but a refusal does not change the opinion.\n\n**That its cause could materially misstate a later year's statements.** This is the answer. The committee hears two points: why the misstatement is immaterial now, and that it, or the matter underlying it, could cause future statements to be materially misstated.\n\n**That the error proves a material weakness in Panda's internal control.** The omission may well come from a deficiency in internal control, and the auditor evaluates how severe it is. A material weakness needs a reasonable possibility of a material misstatement that is not prevented or caught in time. One small error does not prove that, though it is a reason to look.\n\nIf another $45,000 goes unrecorded and unpaid each year, the liability is short by $180,000 at the end of Year 4, which is more than materiality.",
+      "followups": [
+        "How would the omission affect income in Year 2?",
+        "What is in the schedule of uncorrected misstatements?",
+        "Which qualitative factors could make $45,000 material?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02022.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests why an issuer's audit committee hears about misstatements that are immaterial.\n\nManagement may decline to correct an error, and the auditor may agree that it does not matter to a reader of this year's statements. The story does not have to end there. Some errors reverse by themselves. Others come from a cause that is still there, and on the balance sheet each year's error is added to the last.\n\nSo for an issuer, the auditor gives the committee the schedule of uncorrected misstatements and makes sure that two points are covered:\n\n1. **Why they are immaterial now**, including the qualitative factors. The auditor discusses this with the committee, or determines that management has done so adequately.\n2. **What they could become.** The auditor communicates that the uncorrected misstatements, or the matters underlying them, could cause future statements to be materially misstated.\n\nThe second point gives the committee a reason to act while the fix is cheap. It may direct management to make a correction that management did not want to make.\n\nAt Panda, each year's unpaid interest is left out. The liability is understated by $45,000 at the end of Year 1, $90,000 at the end of Year 2, $135,000 at the end of Year 3, and $180,000 at the end of Year 4. Only the last is above the $150,000 materiality, but the cause was visible in Year 1. See [Papers That Go to the Committee](/textbook/aud/completing-the-audit-and-reporting/communications-with-audit-committees#papers-that-go-to-the-committee).",
+      "followups": [
+        "What kinds of errors reverse in the next year?",
+        "Can the audit committee make management correct an error?",
+        "What does a nonissuer's auditor say about uncorrected misstatements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02022.mcq-explain-choices": 1,
+    "MCQ-AUD-02022.mcq-concept": 1
+  }
+}

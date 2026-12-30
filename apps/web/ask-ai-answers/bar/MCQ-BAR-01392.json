@@ -1,6 +1,6 @@
 {
   "question": "MCQ-BAR-01392",
-  "hash": "fa110145e1cf",
+  "hash": "287047d54236",
   "answers": [
     {
       "id": "MCQ-BAR-01392.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-BAR-01392.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests how to build a project's annual cash flow from income statement figures. NPV discounts cash, not accounting income, and only the cash that changes because of the project.\n\nTwo ideas do the work. First, depreciation is not a cash outflow, but it is deductible, so it lowers taxes. Its cash effect is the tax it saves, depreciation × tax rate. Second, only incremental cash flows count: costs the company incurs whether or not it takes the project, such as allocated headquarters costs, are left out.\n\nThe rule: annual after-tax cash flow = (cash revenues - cash expenses) × (1 - T) + depreciation × T.\n\nApplied to Grizzly:\n\n- Cash income: $240,000 - $130,000 = $110,000, or $110,000 × 70% = $77,000 after tax.\n- Depreciation: $300,000 ÷ 5 = $60,000, which saves $60,000 × 30% = $18,000 of tax.\n- Annual after-tax cash flow: $77,000 + $18,000 = $95,000.\n\nThe $20,000 of headquarters costs is an allocation of costs Grizzly pays anyway; the total does not change, so it is not incremental. The 12% required return comes in later, when the $95,000 a year is discounted along with the initial outlay.\n\nThe chapter's section on [Estimating the Cash Flows](/textbook/bar/business-analysis-prospective/investment-alternatives#estimating-the-cash-flows) shows the same computation both ways.",
+      "text": "The question tests how to build a project's annual cash flow from income statement figures. NPV discounts cash, not accounting income, and only the cash that changes because of the project.\n\nTwo ideas do the work. First, depreciation is not a cash outflow, but it is deductible, so it lowers taxes. Its cash effect is the tax it saves, depreciation × tax rate. Second, only incremental cash flows count: costs the company incurs whether or not it takes the project, such as allocated headquarters costs, are left out.\n\nThe rule: annual after-tax cash flow = (cash revenues - cash expenses) × (1 - T) + depreciation × T.\n\nApplied to Grizzly:\n\n- Cash income: $240,000 - $130,000 = $110,000, or $110,000 × 70% = $77,000 after tax.\n- Depreciation: $300,000 ÷ 5 = $60,000, which saves $60,000 × 30% = $18,000 of tax.\n- Annual after-tax cash flow: $77,000 + $18,000 = $95,000.\n\nThe $20,000 of headquarters costs is an allocation of costs Grizzly pays anyway; the total does not change, so it is not incremental. The 12% required return comes in later, when the $95,000 a year is discounted along with the initial outlay.\n\nThe section on [Estimating the Cash Flows](/textbook/bar/business-analysis-prospective/investment-alternatives#estimating-the-cash-flows) shows the same computation both ways.",
       "followups": [
         "What belongs in a project's terminal cash flows?",
         "What would the line's NPV be at 12%?",

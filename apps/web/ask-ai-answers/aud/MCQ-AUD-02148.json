@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02148",
+  "hash": "5019a095731a",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02148.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The shares must be sold before the person joins the team. On joining, the staff accountant becomes a covered member, and a covered member may own no shares of the client.\n\n**Nothing, because 20 shares are not material to anyone.** So far, the shares have been fine, but not because they are few. They were fine because the person was not covered. Once that changes, even one share is too many.\n\n**That the shares be sold before the audit report is issued.** Independence is needed throughout the engagement, not only on the day of the signature. During the weeks in between, a member of the team would be testing the accounts of a company that they partly own.\n\n**That the shares be given to the staff accountant's spouse.** This moves the shares on paper only. A spouse is immediate family, whose direct interests count as the covered member's own.\n\n**That the shares be sold before the person joins the team.** This is the answer. The order is what counts: sell first, then start. If the staff accountant would rather keep the shares, the firm can choose someone else for the audit.\n\nNothing went wrong before today. A staff accountant in the lead partner's office with no part in the audit was free to own the shares for all of those years.",
+      "followups": [
+        "What if the shares were a gift from a grandparent?",
+        "Can the person sell a week after joining?",
+        "Could the shares be given to a brother instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02148.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens when a person's **role** changes while their investments stay the same. Whether shares are a problem depends on who holds them, and the same person can move from one side of the line to the other.\n\nFor a staff accountant, the line is the audit team. The AICPA Code's category for the lead partner's office is made up of partners, so a staff accountant there is not covered until assigned to the audit. From that moment, the person is a covered member, and a direct financial interest in any amount impairs independence.\n\nOther changes work the same way:\n\n- a manager's advice to the client reaches 10 hours in the year\n- a partner moves to the office of the lead partner\n- a person takes on a role that evaluates the lead partner\n\nIn each case, the tie has to go before the change takes effect. Firms therefore ask people about their investments before they assign them, and many use a system that compares holdings with the client list.\n\nUnlike an inheritance, joining a team is planned. The firm and the person can see it coming, so there is no grace period.\n\nFor Polar, the 20 shares are easy to sell, and the only mistake would be to do it late. See [Ten Shares, Four Owners](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#ten-shares-four-owners).",
+      "followups": [
+        "What happens to shares inherited during an audit?",
+        "Do options to buy shares count as a direct interest?",
+        "Would the SEC's rules require the same sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02148.mcq-explain-choices": 1,
+    "MCQ-AUD-02148.mcq-concept": 1
+  }
+}

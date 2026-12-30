@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02109",
+  "hash": "f57dd4284057",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02109.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The firm may represent Kodiak in the examination and in an appeal within the IRS, but not in the Tax Court. The AICPA Code draws the line where the dispute leaves the IRS and goes to a court.\n\n**At no stage, because representing a client is advocacy.** Speaking for a client does create an advocacy threat. But explaining a return to the agency that is reviewing it is an ordinary part of tax practice, and the Code allows it on one condition: the client agrees before the firm commits it to a resolution.\n\n**Through the IRS examination, but not in an IRS appeal.** The appeal is still handled inside the IRS, by officers who look for a settlement. The Code treats it like the examination.\n\n**Through an IRS appeal, but not in the Tax Court.** This is the answer. In the Tax Court, a judge decides between two opposing parties, and the firm would stand beside its client as one of them.\n\n**Through the Tax Court, if Kodiak agrees to each step.** Kodiak's agreement keeps the decisions with Kodiak, which is what makes the work at the IRS acceptable. It does nothing about how the firm looks when it argues in open court for the company that it audits.\n\nIf the IRS appeal fails, Kodiak needs another firm or a lawyer for the court case. Its auditor can still explain, as a fact witness, how it prepared the return.",
+      "followups": [
+        "What does \"commits it to a resolution\" mean in practice?",
+        "Is the district court treated like the Tax Court?",
+        "May the firm prepare the return it later defends?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02109.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the AICPA Code handles a dispute over an attest client's taxes. Two threats are in play. Advocacy grows as the firm argues harder and more publicly for the client. Taking part in management appears if the firm settles for the client without asking.\n\nThe Code answers each one separately:\n\n1. **For decisions,** the client has to agree before the firm commits it to a specific resolution, such as accepting part of the proposed tax.\n2. **For advocacy,** the firm stops before a court. That covers the Tax Court, a district court, the Court of Federal Claims, and a state court of the same kind.\n\nWhy does a court make such a difference, when the arguments may be the same? At the IRS, both sides are working out the right tax under a set of rules, and most matters end in an agreement. A court proceeding is public and adversarial. The auditor's name would be attached to the client's side of a contest, and an outsider could reasonably doubt that the same firm is neutral about the client's tax expense.\n\nKodiak is a nonissuer, so the Code is the only rule to apply here. Its CFO is capable and must agree to any settlement, which satisfies the first condition through both stages at the IRS.\n\nSee [Lawsuits and Tax Disputes](/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#lawsuits-and-tax-disputes).",
+      "followups": [
+        "Would the answer change if Kodiak were an issuer?",
+        "What if the firm's own error caused the extra tax?",
+        "Can the firm help Kodiak's lawyer prepare for court?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02109.mcq-explain-choices": 1,
+    "MCQ-AUD-02109.mcq-concept": 1
+  }
+}

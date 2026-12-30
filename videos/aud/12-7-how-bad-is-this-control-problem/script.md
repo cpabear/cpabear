@@ -109,7 +109,7 @@ To pick a level, start with [ti1] how large the error could be. [mt] At Grizzly,
 ## What could happen, not what did (could)
 
 ```screen
-# "It is __@sma=yellow only $3,000__"
+# "It is __@sma=yellow only $3,000"__
 svg h=330
 <g data-at="f3" data-fx="fade"><rect x="0" y="10" width="7" height="64" fill="var(--green)" /></g>
 <g data-at="f3"><text x="36" y="56"><tspan font-weight="500">$3,000</tspan>: the error we found</text></g>
@@ -314,4 +314,4 @@ So here's how to rank a control problem. [r1] Ask how large the error could be, 
 
 ## Where to go next (outro)
 
-So don't rank a control problem by what it cost. Rank it by what it could let through. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll build the auditor's report, one section at a time. [date] See you there.
+So don't rank a control problem by what it cost. Rank it by what it could let through. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll tell the client about it, in a letter that has rules of its own. [date] See you there.

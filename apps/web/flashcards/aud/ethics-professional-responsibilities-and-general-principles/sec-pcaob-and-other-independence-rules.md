@@ -150,6 +150,83 @@ SEC: audit partner's bonus for selling the client tax work
 
 **The firm is not independent.** No audit partner may earn or receive compensation based on selling the audit client services other than audit, review, or attest services, even when the tax services themselves are permitted.
 
+## pension-valuation-by-client
+title: Pension valuation by type of client
+section: the-same-service-for-a-private-and-a-public-client
+
+Auditor values the client's pension liability: private client vs. issuer
+
+???
+
+- **Private client: allowed** if the client oversees it and takes responsibility.
+- **Issuer: prohibited.** Actuarial services are on the SEC's list, so oversight and approval do not help.
+
+The AICPA asks who decides. The SEC asks first what the service is.
+
+## results-not-subject-to-audit
+title: Services the audit would not test
+section: when-the-audit-would-not-test-the-result
+
+SEC: prohibited unless the audit won't test the results, five services
+
+???
+
+1. Bookkeeping
+2. Financial information systems
+3. Valuations
+4. Actuarial services
+5. Internal audit outsourcing
+
+The firm presumes that the audit **will** test them. An amount that looks immaterial is no exception.
+
+## temporary-role-at-an-issuer
+title: Temporary role at an issuer client
+section: when-the-audit-would-not-test-the-result
+
+Auditor lends an issuer client an acting controller: allowed for a short time?
+
+???
+
+**No.** No one from the firm may act as a director, officer, or employee of an issuer audit client, **even temporarily**.
+
+The AICPA's allowance for a short emergency loan of staff does not apply to an issuer.
+
+## first-sec-filing-look-back
+title: Look-back at a first SEC filing
+section: when-a-private-client-goes-public
+
+First SEC filing: how far back must the auditor meet the SEC's rules?
+
+???
+
+**To the first day of the last fiscal year before the filing.**
+
+For the earlier years in the filing, meeting the rules that applied then, such as the AICPA's, is enough.
+
+## rotation-before-going-public
+title: Rotation when a client goes public
+section: when-a-private-client-goes-public
+
+Client goes public: do a lead partner's earlier years count toward rotation?
+
+???
+
+**Yes,** for each year whose audited statements are in the first filing.
+
+The one-year look-back that limits the SEC's other independence rules gives no relief here.
+
+## service-to-an-affiliate
+title: Network firm's work for a subsidiary
+section: network-firms-and-the-clients-affiliates
+
+SEC: network firm keeps the books of an issuer client's subsidiary. Effect?
+
+???
+
+**The auditor is not independent of the issuer.** The accounting firm includes its **network firms**, and the audit client includes its **affiliates**, such as companies that it controls.
+
+It does not matter whether the audit team knew.
+
 ## audit-committee-preapproval
 title: Preapproval of services
 section: the-audit-committees-role
@@ -188,7 +265,7 @@ PCAOB: three steps before preapproval of a tax service
 2. **Discuss** with the committee how the service could affect independence.
 3. **Document** the discussion.
 
-The same steps apply to a nonaudit service related to internal control over financial reporting.
+For a service related to internal control over financial reporting, the steps are the same, but only the **scope** has to be in writing.
 
 ## independence-communication
 title: Independence letter to the audit committee

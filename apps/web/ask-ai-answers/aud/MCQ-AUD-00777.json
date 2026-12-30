@@ -1,6 +1,6 @@
 {
   "question": "MCQ-AUD-00777",
-  "hash": "9985158c7dba",
+  "hash": "78fad933ce17",
   "answers": [
     {
       "id": "MCQ-AUD-00777.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-AUD-00777.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests the asymmetry between loss contingencies and gain contingencies.\n\nIn plain English, accounting records bad news sooner than good news. A probable loss that can be estimated is accrued now, but a gain waits until it is realized, because recording it early could recognize income that is never received.\n\n| | Loss contingency (ASC 450-20) | Gain contingency (ASC 450-30) |\n|---|---|---|\n| Probable and estimable | Accrue | Do not recognize |\n| Disclosure | Probable and reasonably possible losses | Disclose, avoiding misleading implications about realization |\n| Settled or decided after year-end, before issuance | Adjust the year-end accrual | Still not recognized until realized |\n\nApplied to Panda: the jury awarded $2,000,000 on January 25, Year 2, before the statements were issued, and the lawyer believes the award will probably be upheld. But the competitor has appealed, so the award remains a gain contingency. Neither the timing of the verdict nor the lawyer's confidence makes it realized. Panda should not record the gain but should disclose the contingency, carefully.\n\nFor the auditor, this is the mirror image of the usual worry: management may be slow to record losses but eager to record gains early. See [Settlements and Rulings After Year-End](/textbook/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#settlements-and-rulings-after-year-end).",
+      "text": "This question tests the asymmetry between loss contingencies and gain contingencies.\n\nIn plain English, accounting records bad news sooner than good news. A probable loss that can be estimated is accrued now, but a gain waits until it is realized, because recording it early could recognize income that is never received.\n\n| | Loss contingency (ASC 450-20) | Gain contingency (ASC 450-30) |\n|---|---|---|\n| Probable and estimable | Accrue | Do not recognize |\n| Disclosure | Probable and reasonably possible losses | Disclose, avoiding misleading implications about realization |\n| Settled or decided after year-end, before issuance | Adjust the year-end accrual | Still not recognized until realized |\n\nApplied to Panda: the jury awarded $2,000,000 before the statements were issued, and the lawyer believes the award will probably be upheld. But the competitor has appealed, so the award remains a gain contingency. Neither the timing of the verdict nor the lawyer's confidence makes it realized. Panda should not record the gain but should disclose the contingency, carefully.\n\nFor the auditor, this is the mirror image of the usual worry: management may be slow to record losses but eager to record gains early. See [Settlements and Rulings After Year-End](/textbook/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#settlements-and-rulings-after-year-end).",
       "followups": [
         "Why are gains and losses treated differently?",
         "What should Panda's note say about the appeal?",

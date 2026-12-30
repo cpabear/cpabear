@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02145",
+  "hash": "96aae95c827b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02145.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The firm is not independent of Grizzly. A network firm counts as the accounting firm, a subsidiary counts as the audit client, and designing an accounting system is a prohibited service.\n\n**Yes, because a separate firm in the network did the work.** The London member has its own partners and its own profits. The SEC looks past that, because the firms share a name, methods, and an interest in each other's clients. To an investor, they are one firm.\n\n**Yes, because the audit team did not know about the work.** Not knowing may explain how it happened. It does not undo the service. Network firms keep lists of their audit clients and affiliates so that an office abroad checks before it takes on work.\n\n**No, because the rules cover network firms and affiliates.** This is the answer. The subsidiary's results are in Grizzly's consolidated statements, so the auditors would rely on a system that a part of their own network designed.\n\n**No, because a network firm may provide no service to the group.** The conclusion is right and the reason is not. The London firm may prepare the subsidiary's tax return, for example, if Grizzly's audit committee preapproves it. What made this service a problem is its kind.\n\nThe reason matters as much as the \"no\" here. A rule that banned every service would be simpler, but it is not the rule.",
+      "followups": [
+        "How can a network prevent such a service?",
+        "What can the firm do once it finds out?",
+        "Would the same service to Grizzly's supplier matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02145.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how widely the SEC defines the two sides of an audit. The independence rules speak of \"the accountant\" and \"the audit client\", and each covers more than one company.\n\n- **The accounting firm** includes its associated entities, such as the other member firms of its network, in any country.\n- **The audit client** includes its affiliates: companies that control it or that it controls, certain companies under common control with it, and companies tied to it by significant influence and a material investment.\n\nSo any member of the network and any of these affiliates can be the pair that breaks a rule. The office that provides the service may never have heard of the audit, and the company that receives it may be a small subsidiary abroad.\n\nThe reason is that investors read one report on the whole group. The subsidiary's sales and expenses are in Grizzly's consolidated numbers. If a sister firm built the system that recorded them, the auditor has the same interest in finding no flaws as if it had built the system itself.\n\nThe wide definition does not add to the list of prohibited services. It only decides who is covered by it. Services that are allowed for Grizzly are allowed for its subsidiary, on the same terms.\n\nSee [Network Firms and the Client's Affiliates](/textbook/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#network-firms-and-the-clients-affiliates).",
+      "followups": [
+        "Which companies under common control count as affiliates?",
+        "How does the AICPA Code treat network firms?",
+        "What if the service were for Grizzly's parent company?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02145.mcq-explain-choices": 1,
+    "MCQ-AUD-02145.mcq-concept": 1
+  }
+}

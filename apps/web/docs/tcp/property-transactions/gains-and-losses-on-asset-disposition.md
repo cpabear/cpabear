@@ -260,7 +260,7 @@ Two results follow. A §1231 gain from a partnership can offset an owner's own �
 
 <MultipleChoice id="MCQ-TCP-00684">
 
-Avery is a partner in Kodiak Partners, whose 2027 Schedule K-1 shows Avery's share of its net Section 1231 gain as \$30,000. In 2027, Avery's own sole proprietorship sells equipment used in the business for four years at a \$45,000 loss, and Avery sells land held as an investment at a \$10,000 gain. Avery had no Section 1231 losses in the prior five years. What amount of net Section 1231 loss can Avery deduct as an ordinary loss for 2027?
+Avery's 2027 Schedule K-1 from Kodiak Partners shows a \$30,000 net Section 1231 gain. In 2027, Avery's sole proprietorship sells equipment used in the business for four years at a \$45,000 loss, and Avery sells investment land at a \$10,000 gain. Avery had no Section 1231 losses in the prior five years. What amount of net Section 1231 loss can Avery deduct as an ordinary loss for 2027?
 
 - \$3,000
   > This treats the net §1231 loss as a capital loss, deductible against ordinary income only up to \$3,000 a year. A net §1231 loss is ordinary.
@@ -277,7 +277,7 @@ Kodiak does not net its §1231 items into its ordinary income; it passes Avery's
 
 <MultipleChoice id="MCQ-TCP-00685">
 
-Dana owns 40% of Cub Entertainment Inc., an S corporation that has never had a Section 1231 loss. Cub's 2027 Schedule K-1 shows Dana's share of its net Section 1231 gain as \$40,000, and Dana has no other Section 1231 transactions in 2027. In 2024, Dana's own sole proprietorship had a net Section 1231 loss of \$25,000, which she deducted as an ordinary loss, and she has had no Section 1231 gains since. What amount of the \$40,000 is long-term capital gain for Dana?
+Dana owns 40% of Cub Entertainment Inc., an S corporation that has never had a Section 1231 loss. Dana's only Section 1231 item for 2027 is a \$40,000 share of Cub's net Section 1231 gain on Schedule K-1. In 2024, she deducted a \$25,000 net Section 1231 loss from a sole proprietorship as an ordinary loss, and she has had no Section 1231 gains since. What amount of the \$40,000 is long-term capital gain?
 
 - \$0
   > This treats the whole gain as ordinary because Dana has a prior §1231 loss. The lookback makes a net §1231 gain ordinary only to the extent of the nonrecaptured losses, here \$25,000.
@@ -481,7 +481,7 @@ Recapture on real property is not only a pre-1987 issue. **Qualified improvement
 
 <MultipleChoice id="MCQ-TCP-00692">
 
-Riley, a sole proprietor, placed an office building in service in 2012 at a cost of \$600,000, excluding land, and has claimed \$230,000 of straight-line depreciation on it. In 2025, she added \$90,000 of qualified improvement property and claimed 100% bonus depreciation on it. Straight-line depreciation on the improvements through the date of sale would have been \$12,000. In 2027, Riley sells the building, with the improvements, to an unrelated buyer for \$700,000, excluding land. What amount of the gain is ordinary income under Section 1250?
+In 2027, Riley, a sole proprietor, sells an office building to an unrelated buyer for \$700,000. It cost \$600,000 in 2012, and Riley has claimed \$230,000 of straight-line depreciation on it. In 2025, Riley added \$90,000 of qualified improvement property and claimed 100% bonus depreciation; straight-line depreciation through the sale would have been \$12,000. All amounts exclude land. What amount of the gain is ordinary income under Section 1250?
 
 - \$0
   > This applies the rule that a building depreciated straight-line has no §1250 recapture. The bonus depreciation on the improvements is not straight-line, so its excess is recaptured.
@@ -498,7 +498,7 @@ The adjusted basis is \$600,000 - \$230,000 = \$370,000 for the building and \$0
 
 <MultipleChoice id="MCQ-TCP-00693">
 
-Casey, a sole proprietor, placed a retail building in service in 2016 at a cost of \$500,000, excluding land, and has claimed \$140,000 of straight-line depreciation on it. In 2025, Casey replaced the building's roof at a cost of \$120,000 and deducted the full cost under Section 179. Straight-line depreciation on the roof through the date of sale would have been \$6,000. In 2027, Casey sells the building, with its new roof, to an unrelated buyer for \$620,000, excluding land, and \$120,000 of the gain is attributable to the roof. What amount of the gain is ordinary income?
+In 2027, Casey, a sole proprietor, sells a retail building to an unrelated buyer for \$620,000. It cost \$500,000 in 2016, and Casey has claimed \$140,000 of straight-line depreciation on it. In 2025, Casey replaced its roof for \$120,000 and deducted the full cost under Section 179; straight-line depreciation through the sale would have been \$6,000. Of the gain, \$120,000 is attributable to the roof. All amounts exclude land. What amount of the gain is ordinary income?
 
 - \$114,000
   > This recaptures only the §179 deduction in excess of straight-line, the §1250 rule for bonus depreciation on QIP. Real property expensed under §179 is §1245 property to the extent of the deduction, so all of it is recaptured.
@@ -591,7 +591,7 @@ For post-1986 buildings, §1250 recapture is almost always zero, so the real iss
 
 <MultipleChoice id="MCQ-TCP-00696">
 
-Quinn, who is single, sells two business properties to unrelated buyers in 2027, both held more than one year. An office building placed in service in 2009, with \$200,000 of straight-line depreciation, is sold at a gain of \$250,000. Land used as a parking lot is sold at a loss of \$90,000. Quinn had no other Section 1231 transactions in 2027 and none in the prior five years. What amount of Quinn's 2027 gain is taxed at a maximum rate of 25%?
+In 2027, Quinn, who is single, sells two business properties held more than one year to unrelated buyers: an office building with \$200,000 of straight-line depreciation at a \$250,000 gain and land used as a parking lot at a \$90,000 loss. Quinn has had no other Section 1231 transactions in 2027 or the prior five years. What amount of Quinn's 2027 gain is taxed at a maximum rate of 25%?
 
 - \$0
   > This confuses §1250 recapture, which is zero for straight-line depreciation, with unrecaptured §1250 gain, the part of the §1231 gain that reflects depreciation.
@@ -619,7 +619,7 @@ The ordering for a short-term loss favors the taxpayer, because each dollar of l
 
 <MultipleChoice id="MCQ-TCP-00697">
 
-Taylor, who is single, sells a warehouse used in his business in 2027 at a gain of \$90,000, of which \$60,000 is unrecaptured Section 1250 gain. He has no other Section 1231 transactions and no Section 1231 losses in the prior five years. In 2027 he also sells stock held for 6 months at a \$20,000 loss, and he has no other capital gains or losses and no collectibles. What amount of Taylor's gain is taxed at a maximum rate of 25%?
+In 2027, Taylor, who is single, sells a warehouse used in his business at a \$90,000 gain, \$60,000 of it unrecaptured Section 1250 gain, and stock held for 6 months at a \$20,000 loss. He has no other Section 1231 transactions, capital gains, or capital losses, and no Section 1231 losses in the prior five years. What amount of Taylor's gain is taxed at a maximum rate of 25%?
 
 - \$30,000
   > This is the gain left for the 0%, 15%, and 20% rates. The 25% layer is the unrecaptured §1250 gain less the short-term loss.
@@ -741,7 +741,7 @@ Watch for facts that knock out §1244: stock received for **services**, a corpor
 
 <MultipleChoice id="MCQ-TCP-00699">
 
-Sam and Priya file a joint return for 2027. In 2021, Sam paid \$90,000 for 900 shares issued to him by Cub Outfitters Inc., a domestic operating company that had received \$800,000 in total for its stock. In 2027, the Cub shares became worthless. Also in 2027, Priya sold for \$5,000 shares of Sloth Security Inc. that she had bought in 2022 for \$40,000 from one of its founders. Sloth otherwise meets every Section 1244 requirement. What amount of ordinary loss can Sam and Priya deduct for 2027 under Section 1244?
+In 2021, Cub Outfitters Inc., a domestic operating company that had received \$800,000 in total for its stock, issued shares to Sam for \$90,000. In 2027, they became worthless, and Sam's spouse, Priya, sold for \$5,000 shares of Sloth Security Inc. that she had bought from a founder for \$40,000 in 2022. Sloth otherwise meets every Section 1244 requirement. What amount of ordinary loss can the couple deduct on their joint return for 2027 under Section 1244?
 
 - \$50,000
   > This applies the \$50,000 limit for single filers. On a joint return, the limit is \$100,000.
@@ -1035,7 +1035,7 @@ Avery's gain is \$200,000 - \$80,000 = \$120,000. The first \$100,000, equal to 
 
 <MultipleChoice id="MCQ-TCP-00709">
 
-In 2027, Derek makes four sales, each for a note payable over five years with adequate stated interest. Which one may Derek report under the installment method?
+In 2027, Derek makes four sales, each for a note payable over five years with adequate stated interest. Which of the following may Derek report under the installment method?
 
 - Shares of a publicly traded company held as an investment
   > Stock or securities traded on an established market cannot use the installment method, so the gain is recognized in the year of sale.
@@ -1069,7 +1069,7 @@ The second disposition rule is a common trap. The exceptions are narrow: a resal
 
 <MultipleChoice id="MCQ-TCP-00710">
 
-On March 1, 2026, Riley sells investment land with an adjusted basis of \$60,000 to her son, Blake, for \$200,000. Blake pays \$50,000 at closing and \$37,500 on March 1 of each of the next four years, with adequate stated interest. On January 10, 2027, Blake sells the land to an unrelated buyer for \$180,000 in cash, and on March 1, 2027, he pays Riley the first \$37,500 installment. No exception to the related party rule applies. What amount of gain does Riley recognize in 2027?
+On March 1, 2026, Riley sells investment land with an adjusted basis of \$60,000 to her son, Blake, for \$200,000: \$50,000 at closing and \$37,500 each March 1 for four years, with adequate stated interest. On January 10, 2027, Blake sells the land to an unrelated buyer for \$180,000 in cash, and on March 1, 2027, he pays Riley the first installment. No exception to the related party rule applies. What amount of gain does Riley recognize in 2027?
 
 - [o] \$91,000
   > Riley is treated as having received the \$180,000 resale price, which is less than the contract price, minus the \$50,000 received in 2026. That \$130,000 times her 70% gross profit percentage is \$91,000.
@@ -1090,7 +1090,7 @@ OBBBA added a separate election for sales of qualified farmland to a qualified f
 
 <MultipleChoice id="MCQ-TCP-00711">
 
-In 2027, Jordan sells farmland to a qualified farmer for \$1,500,000 in cash. Jordan's basis in the land is \$500,000. Jordan has leased the land to farmers for the last 15 years, and the deed restricts the land to farming for the next 10 years. Jordan makes the election available for sales of qualified farmland to qualified farmers. Which of the following describes how the \$1,000,000 gain is taxed?
+In 2027, Jordan sells farmland with a basis of \$500,000 to a qualified farmer for \$1,500,000 in cash. Jordan has leased it to farmers for 15 years, and its deed restricts it to farming for 10 more. Jordan makes the election for sales of qualified farmland. Which of the following describes how the \$1,000,000 gain is taxed?
 
 - [o] The gain is recognized in 2027, and the tax is paid over four years
   > The election defers payment of the tax on the gain, in four equal annual installments, not recognition of the gain.
@@ -1115,7 +1115,7 @@ Paying tax before the cash arrives makes sense when the gain is cheap to report 
 
 <MultipleChoice id="MCQ-TCP-00712">
 
-Polar Inc., a C corporation, has a \$120,000 capital loss carryover from 2022 that it can use only through 2027. In 2027, Polar sells land it has held as an investment since 2015, with a basis of \$150,000, to an unrelated buyer for \$500,000. The buyer pays \$100,000 at closing and gives a note for \$400,000, payable in four annual installments of \$100,000 beginning in 2028, with adequate stated interest. On its timely filed 2027 return, Polar elects out of the installment method. What amount of gain does Polar recognize on the sale in 2027?
+In 2027, Polar Inc., a C corporation, sells investment land with a basis of \$150,000 to an unrelated buyer for \$500,000: \$100,000 at closing and a \$400,000 note payable in four equal annual installments beginning in 2028, with adequate stated interest. Polar has a \$120,000 capital loss carryover from 2022 and makes a timely election out of the installment method. What amount of gain does Polar recognize in 2027?
 
 - \$70,000
   > This applies the installment method: 70% of the \$100,000 received at closing. Electing out puts the whole gain in the year of sale.
@@ -1146,7 +1146,7 @@ Two transfers carry the deferral over instead. A note that passes at the holder'
 
 <MultipleChoice id="MCQ-TCP-00713">
 
-In 2025, Avery sold land she had held as an investment for 10 years to an unrelated buyer for \$600,000. Her basis in the land was \$240,000. The buyer paid \$120,000 at closing and gave a note for \$480,000, payable in four annual installments of \$120,000 beginning in 2026, with adequate stated interest. Avery reported the sale under the installment method and collected the 2026 installment. In January 2027, when the note's fair market value is \$340,000, Avery gives it to her daughter. What amount of gain does Avery recognize on the gift?
+In 2025, Avery sold investment land held for 10 years, with a basis of \$240,000, to an unrelated buyer for \$600,000: \$120,000 at closing and a \$480,000 note payable in four equal annual installments beginning in 2026, with adequate stated interest. Avery used the installment method and collected the 2026 installment. In January 2027, she gives the note, then worth \$340,000, to her daughter. What amount of gain does Avery recognize on the gift?
 
 - [o] \$196,000
   > A gift is a disposition of the note, so Avery recognizes its \$340,000 value less its \$144,000 basis, which is the \$360,000 unpaid balance less the 60% of it still deferred.
@@ -1253,7 +1253,7 @@ Recapture comes first. The equipment's basis is \$50,000, so its gain is \$90,00
 
 <MultipleChoice id="MCQ-TCP-00717">
 
-Grizzly Inc., a C corporation, placed an office building in service in 2017 at a cost of \$780,000, excluding land, and has claimed \$200,000 of straight-line depreciation on it. In 2025, Grizzly added \$75,000 of qualified improvement property and claimed 100% bonus depreciation on it. Straight-line depreciation on the improvements through the date of sale would have been \$10,000. In 2027, Grizzly sells the building, with the improvements, to an unrelated buyer for \$980,000, excluding land, and \$75,000 of the gain is attributable to the improvements. What total amount of the gain is ordinary income?
+In 2027, Grizzly Inc., a C corporation, sells an office building to an unrelated buyer for \$980,000. It cost \$780,000 in 2017, and Grizzly has claimed \$200,000 of straight-line depreciation on it. In 2025, Grizzly added \$75,000 of qualified improvement property and claimed 100% bonus depreciation; straight-line depreciation through the sale would have been \$10,000. Of the gain, \$75,000 is attributable to the improvements. All amounts exclude land. What total amount of the gain is ordinary income?
 
 - \$42,000
   > This is the §291 amount alone. The \$65,000 of excess depreciation on the improvements is §1250 recapture, which is ordinary income as well.
@@ -1270,7 +1270,7 @@ Grizzly's adjusted basis is \$780,000 - \$200,000 = \$580,000 for the building a
 
 <MultipleChoice id="MCQ-TCP-00718">
 
-Lee, who is single, sells an office building used in his business since 2010 to an unrelated buyer in 2027 at a gain of \$300,000. Lee has claimed \$180,000 of straight-line depreciation on the building and has no other Section 1231 transactions in 2027. In 2025, Lee deducted a net Section 1231 loss of \$50,000 as an ordinary loss, and he has had no Section 1231 gains since. What amount of Lee's 2027 gain is taxed at a maximum rate of 25%?
+In 2027, Lee, who is single, sells an office building used in his business since 2010 to an unrelated buyer at a \$300,000 gain, his only Section 1231 transaction that year. Lee has claimed \$180,000 of straight-line depreciation on it. In 2025, he deducted a \$50,000 net Section 1231 loss as an ordinary loss, and he has had no Section 1231 gains since. What amount of the gain is taxed at a maximum rate of 25%?
 
 - \$50,000
   > This is the lookback recapture, which is ordinary income, not gain taxed at 25%.
@@ -1304,7 +1304,7 @@ The equipment's basis is \$100,000 - \$60,000 = \$40,000, so its gain is \$70,00
 
 <MultipleChoice id="MCQ-TCP-00720">
 
-Jesse and Rowan file a joint return for 2027. In 2023, Jesse paid \$140,000 for newly issued shares of Honey Security Inc., a domestic operating company that had received \$600,000 in total for its stock and that meets the active business test. In May 2027, Honey Security fails, and its shares become worthless. Also in 2027, Rowan sells stock held as an investment for a \$5,000 long-term capital gain. They have no other capital gains or losses. What amount of ordinary loss do Jesse and Rowan deduct for 2027, and what amount of capital loss carries over to 2028, respectively?
+In 2023, Jesse paid \$140,000 for newly issued stock of Honey Security Inc., a domestic operating company that had received \$600,000 in total for its stock. The stock becomes worthless in May 2027. Jesse files a joint return for 2027 with Rowan, who has a \$5,000 long-term capital gain, and they have no other capital items. What amounts of ordinary loss for 2027 and capital loss carryover to 2028 do they have, respectively?
 
 - [o] \$100,000; \$32,000
   > The loss is ordinary up to the \$100,000 joint limit. The other \$40,000 is a capital loss that offsets Rowan's \$5,000 gain, and \$3,000 more is deducted, leaving \$32,000 to carry over.
@@ -1338,7 +1338,7 @@ Polar's stock is qualified small business stock, but for stock acquired before J
 
 <MultipleChoice id="MCQ-TCP-00722">
 
-In March 2026, Pat, a sole proprietor, sold land used in her business since 2012, with a basis of \$100,000, to an unrelated buyer for \$400,000. The buyer paid \$40,000 at closing and agreed to pay \$40,000 each March for the next nine years, with adequate stated interest. Pat had a net Section 1231 loss of \$50,000 in 2025, which she deducted as an ordinary loss, and the gain on this sale was her only Section 1231 item in 2026 and 2027. What amount of the Section 1231 gain Pat recognizes in 2027 is long-term capital gain?
+In March 2026, Pat, a sole proprietor, sold land used in her business since 2012, with a basis of \$100,000, to an unrelated buyer for \$400,000: \$40,000 at closing and \$40,000 each March for nine years, with adequate stated interest. The gain is her only Section 1231 item in 2026 and 2027. In 2025, she deducted a \$50,000 net Section 1231 loss as an ordinary loss. What amount of the gain Pat recognizes in 2027 is long-term capital gain?
 
 - \$0
   > This applies the whole \$50,000 loss from 2025 to the 2027 gain. The gain recognized in 2026 already recaptured \$30,000 of it, leaving \$20,000.
@@ -1355,7 +1355,7 @@ Pat's gross profit percentage is (\$400,000 - \$100,000) ÷ \$400,000 = 75%, so 
 
 <MultipleChoice id="MCQ-TCP-00723">
 
-Sasha, a sole proprietor, placed a warehouse in service in 2011 at a cost of \$500,000, excluding land, and has claimed \$200,000 of straight-line depreciation on it. In 2027, Sasha sells the warehouse to an unrelated buyer for \$800,000, excluding land. The buyer pays \$160,000 at closing and \$160,000 in each of the next four years, with adequate stated interest. Sasha has no other Section 1231 transactions in 2027 and no Section 1231 losses in the prior five years. What amount of the gain Sasha recognizes in 2027 is unrecaptured Section 1250 gain?
+In 2027, Sasha, a sole proprietor, sells a warehouse that cost \$500,000 in 2011 to an unrelated buyer for \$800,000: \$160,000 at closing and \$160,000 a year for four years, with adequate stated interest. Sasha has claimed \$200,000 of straight-line depreciation on it. All amounts exclude land. Sasha has no other Section 1231 transactions in 2027 and no Section 1231 losses in the prior five years. What amount of the gain recognized in 2027 is unrecaptured Section 1250 gain?
 
 - \$0
   > This treats the unrecaptured §1250 gain as received last. The regulations take it into account first, before gain taxed at 0%, 15%, or 20%.
@@ -1372,7 +1372,7 @@ The warehouse's adjusted basis is \$500,000 - \$200,000 = \$300,000, so the gain
 
 <MultipleChoice id="MCQ-TCP-00724">
 
-On April 1, 2026, Dana sold investment land with an adjusted basis of \$80,000 to her son for \$200,000. Her son paid \$40,000 at closing and agreed to pay \$40,000 on April 1 of each of the next four years, with adequate stated interest. Her son died in January 2027, and his estate paid Dana the \$40,000 installment due on April 1, 2027. In June 2027, the estate sold the land to an unrelated buyer for \$220,000. What amount of gain does Dana recognize in 2027?
+On April 1, 2026, Dana sold investment land with an adjusted basis of \$80,000 to her son for \$200,000: \$40,000 at closing and \$40,000 each April 1 for four years, with adequate stated interest. Her son died in January 2027, and his estate paid the April 1, 2027, installment. In June 2027, the estate sold the land to an unrelated buyer for \$220,000. What amount of gain does Dana recognize in 2027?
 
 - \$0
   > This treats the son's death as ending Dana's installment gain, as if the note had passed at death. Dana is alive and still holds the note, so each payment she receives brings gain.
@@ -1389,7 +1389,7 @@ Dana's gross profit percentage is (\$200,000 - \$80,000) ÷ \$200,000 = 60%. Wit
 
 <MultipleChoice id="MCQ-TCP-00725">
 
-In 2025, Kai's father sold investment land with a basis of \$100,000 to an unrelated buyer for \$400,000. The buyer paid \$100,000 at closing and gave a note for \$300,000, payable in three annual installments of \$100,000 beginning in 2026, with adequate stated interest. Kai's father reported the sale under the installment method and collected the 2026 installment. He died in January 2027 and left the note to Kai. The note was worth \$200,000 at his death. In 2027, Kai collects the \$100,000 installment due that year. What amount of gain does Kai recognize in 2027?
+In 2025, Kai's father sold investment land with a basis of \$100,000 to an unrelated buyer for \$400,000: \$100,000 at closing and a \$300,000 note payable in three equal annual installments beginning in 2026, with adequate stated interest. He used the installment method and collected the 2026 installment. In January 2027, he died, leaving the note, then worth \$200,000, to Kai, who collects the 2027 installment. What amount of gain does Kai recognize in 2027?
 
 - \$0
   > This gives the note a basis equal to its \$200,000 value at death, as for most inherited property, so each payment would be a recovery of basis. The deferred gain in an installment note is income in respect of a decedent, so the note keeps the father's basis.

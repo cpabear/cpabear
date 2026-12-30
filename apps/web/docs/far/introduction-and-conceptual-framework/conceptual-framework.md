@@ -115,7 +115,7 @@ Polar Co.'s December 31, Year 2, balance sheet reports total stockholders' equit
 - Polar's equity includes only the amounts its owners have invested
   > Equity is the residual interest, assets minus liabilities. It includes retained earnings and accumulated other comprehensive income as well as owners' investments, so this does not explain the gap.
 
-Chapter 1 says that general purpose financial reports are not designed to show the value of a reporting entity; they provide information that helps users estimate it. Because many assets are measured at cost and some sources of value, such as reputation, are not recognized at all, equity on the balance sheet usually differs from the market value of the shares. The auditor's unmodified opinion fits that conclusion: the difference is no sign of an error.
+The framework says that general purpose financial reports are not designed to show the value of a reporting entity; they provide information that helps users estimate it. Because many assets are measured at cost and some sources of value, such as reputation, are not recognized at all, equity on the balance sheet usually differs from the market value of the shares. The auditor's unmodified opinion fits that conclusion: the difference is no sign of an error.
 
 </MultipleChoice>
 
@@ -170,7 +170,7 @@ An omission or misstatement is material if, in light of the surrounding circumst
 
 Information **faithfully represents** an economic phenomenon when it is **complete** (it includes everything a user needs to understand the phenomenon), **neutral** (it is free from bias in selection or presentation), and **free from error** (the description has no errors or omissions). Free from error does not mean perfectly precise. An estimate can be free from error if it is clearly described as an estimate and the process used to make it was applied without error.
 
-<Logos of="under-armour" />
+<RealExample logos="under-armour" title="Orders moved forward, and nothing said" />
 
 An SEC case shows why "complete" is on the list. In 2021, the [SEC found](https://www.sec.gov/news/press-release/2021-78) that, from the third quarter of 2015 through the end of 2016, Under Armour had asked customers to take orders early that they had wanted in the next quarter. It had moved about \$408 million of orders forward this way over six quarters. It kept telling investors why its sales were growing, and it did not tell them about this. The SEC found that leaving it out was misleading, and Under Armour paid \$9 million without admitting or denying the findings. The SEC's order made [no finding](https://www.sec.gov/files/litigation/admin/2021/33-10940.pdf) that the revenue was recorded wrongly. The problem was what a reader was not told.
 
@@ -178,7 +178,7 @@ An SEC case shows why "complete" is on the list. In 2021, the [SEC found](https:
 
 <MultipleChoice id="MCQ-FAR-00017">
 
-Kodiak Corp.'s management can choose among several acceptable estimates of its warranty liability. Each year it picks whichever estimate lets the company meet the earnings target in its executive bonus plan, and it describes the amount accurately in the notes as an estimate. Under the FASB's conceptual framework, which quality of useful financial information does this practice most directly impair?
+Each year, Kodiak Corp. picks from several acceptable estimates of its warranty liability the one that meets the earnings target in its executive bonus plan, and it accurately describes the amount in the notes as an estimate. Under the FASB's conceptual framework, which of the following does this practice most directly impair?
 
 - [o] Neutrality, a component of faithful representation
   > A neutral depiction is free from bias in the selection or presentation of information. Choosing among acceptable estimates to hit a bonus target is bias in selection, even when each estimate is honestly labeled.
@@ -251,7 +251,7 @@ The current framework does not include conservatism or prudence as a qualitative
 
 <MultipleChoice id="MCQ-FAR-00019">
 
-Grizzly Inc. estimates its liability for cleaning up a contaminated site at \$2,000,000, using an engineering model. Its auditor's specialist and an outside engineering firm, working independently from the same site data, each arrive at an estimate within 2% of Grizzly's. Under the FASB's conceptual framework, which qualitative characteristic do these results most directly demonstrate?
+Grizzly Inc. estimates its liability for cleaning up a contaminated site at \$2,000,000, using an engineering model. Its auditor's specialist and an outside engineering firm, working independently from the same site data, each arrive at an estimate within 2% of Grizzly's. Under the FASB's conceptual framework, which of the following qualitative characteristics do these results most directly demonstrate?
 
 - Comparability, an enhancing characteristic
   > Comparability lets users identify similarities and differences between entities or periods. Nothing here compares Grizzly with another entity or another year.
@@ -289,7 +289,7 @@ buckets h=190
   - They are __harder to compare__
 ```
 
-<Logos of="hershey, mondelez" />
+<RealExample logos="hershey, mondelez" title="LIFO at Hershey, average cost at Mondelez" />
 
 Two chocolate makers give a reader the same work. For about 72% of its inventories at the end of 2025, Hershey assumed that the newest costs are sold first ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/47111/000162828026008586/R10.htm)). Mondelez, the maker of Oreo and Toblerone, uses the average cost ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/1103982/000162828026005345/R10.htm)). GAAP allows both. When the price of cocoa jumps, though, the two methods give a different cost for the same bar, so a reader checks the notes before comparing the two companies.
 
@@ -353,15 +353,15 @@ These definitions replaced the SFAC No. 6 versions, which described assets and l
 Under the FASB's current conceptual framework, which of the following is the definition of an asset?
 
 - Probable future economic benefits obtained or controlled as a result of past events
-  > This is the older SFAC No. 6 wording, which Chapter 4 replaced. The current definition drops the word "probable."
+  > This is the older SFAC No. 6 wording, which SFAC No. 8 replaced. The current definition drops the word "probable."
 - [o] A present right of an entity to an economic benefit
-  > This is the Chapter 4 definition. It looks at a right that exists now; how likely the benefit is affects recognition and measurement, not the definition.
+  > This is the definition in SFAC No. 8. It looks at a right that exists now; how likely the benefit is affects recognition and measurement, not the definition.
 - The residual interest in an entity's assets after deducting its liabilities
   > This defines equity (net assets), the element that remains after liabilities are subtracted from assets.
 - A resource to which the entity holds legal title
   > Legal title is neither required nor enough. A lessee has an asset in its right to use leased property without owning it, and title to something with no economic benefit is not an asset.
 
-Chapter 4 defines an asset as a present right of an entity to an economic benefit, and a liability as a present obligation of an entity to transfer an economic benefit. The older SFAC No. 6 definitions spoke of "probable" future benefits and sacrifices, and that wording still appears in some study materials. Whether an asset is recognized, and at what amount, are separate questions for the recognition and measurement chapters.
+SFAC No. 8 defines an asset as a present right of an entity to an economic benefit, and a liability as a present obligation of an entity to transfer an economic benefit. The older SFAC No. 6 definitions spoke of "probable" future benefits and sacrifices, and that wording still appears in some study materials. Whether an asset is recognized, and at what amount, are separate questions of recognition and measurement.
 
 </MultipleChoice>
 
@@ -494,15 +494,15 @@ The older SFAC No. 5 list had four criteria, with relevance as a separate one. C
 Under the FASB's current conceptual framework, which of the following is one of the criteria an item must meet to be recognized in the financial statements?
 
 - It is relevant to the decisions of investors and creditors
-  > Relevance was a separate criterion in the older SFAC No. 5 list of four. Chapter 5 drops it as a separate test, because an item that meets the three current criteria is already relevant.
+  > Relevance was a separate criterion in the older SFAC No. 5 list of four. The current framework drops it as a separate test, because an item that meets the three current criteria is already relevant.
 - It is probable that economic benefits will flow to or from the entity
-  > Probability is not one of the Chapter 5 criteria. The word "probable" came from the old SFAC No. 6 definitions of assets and liabilities, which Chapter 4 replaced.
+  > Probability is not one of the current criteria. The word "probable" came from the old SFAC No. 6 definitions of assets and liabilities, which SFAC No. 8 replaced.
 - It is verifiable by independent observers
   > Verifiability is an enhancing qualitative characteristic, not a recognition criterion. Enhancing characteristics make useful information more useful; an item need not have them to be recognized.
 - [o] It is measurable and has a relevant measurement attribute
   > This is the measurability criterion. The other two are that the item meets the definition of an element and that it can be depicted and measured with faithful representation.
 
-Chapter 5 lists three recognition criteria: the item meets the definition of an element, it is measurable with a relevant measurement attribute, and it can be depicted and measured with faithful representation. All three are subject to the cost constraint and materiality. Study materials that list four criteria, including relevance, describe the superseded SFAC No. 5.
+SFAC No. 8 lists three recognition criteria: the item meets the definition of an element, it is measurable with a relevant measurement attribute, and it can be depicted and measured with faithful representation. All three are subject to the cost constraint and materiality. Study materials that list four criteria, including relevance, describe the superseded SFAC No. 5.
 
 </MultipleChoice>
 
@@ -623,7 +623,7 @@ Under ASC 205-40, management evaluates whether conditions raise substantial doub
 
 <MultipleChoice id="MCQ-FAR-00028">
 
-Bear Co. reports a warehouse it bought many years ago at its original cost of \$400,000 less accumulated depreciation, although general price levels have more than doubled since the purchase. Which assumption underlying financial reporting explains why Bear makes no adjustment for the change in the dollar's purchasing power?
+Bear Co. reports a warehouse it bought many years ago at its original cost of \$400,000 less accumulated depreciation, although general price levels have more than doubled since the purchase. Which of the following assumptions underlying financial reporting explains why Bear makes no adjustment for the change in the dollar's purchasing power?
 
 - Economic entity
   > The economic entity assumption separates the business from its owners and other entities. It says nothing about changes in purchasing power.
@@ -665,7 +665,7 @@ Substantial doubt does not change the basis of accounting. The statements are st
 
 <MultipleChoice id="MCQ-FAR-00029">
 
-Polar Co., which files quarterly and annual reports with the SEC, issues its financial statements for the year ended December 31, Year 1, on March 10, Year 2. Polar's next quarterly reporting period ends on March 31, Year 2. In evaluating whether there is substantial doubt about Polar's ability to continue as a going concern, through what date must management consider whether Polar can meet its obligations as they become due?
+Polar Co., an SEC filer, issues its December 31, Year 1, financial statements on March 10, Year 2. In evaluating whether there is substantial doubt about its ability to continue as a going concern, through what date must management consider whether Polar can meet its obligations as they become due?
 
 - March 10, Year 2, the issuance date
   > The issuance date is where Polar's evaluation of subsequent events ends. The going concern evaluation looks a full year beyond it.
@@ -682,7 +682,7 @@ Under ASC 205-40, substantial doubt exists when it is probable that the entity w
 
 <MultipleChoice id="MCQ-FAR-00030">
 
-At December 31, Year 2, conditions raise substantial doubt about Kodiak Corp.'s ability to continue as a going concern: \$4,000,000 of debt matures in Year 3, and Kodiak does not expect to have the cash to repay it. Management plans to raise \$5,000,000 by issuing new shares. When the statements are issued, Kodiak's board has not approved the offering, and no investor has committed to buy the shares. What should the notes to Kodiak's Year 2 financial statements include?
+At December 31, Year 2, \$4,000,000 of debt due in Year 3 raises substantial doubt about Kodiak Corp.'s ability to continue as a going concern. When the statements are issued, management plans a \$5,000,000 share offering, but the board has not approved it and no investor has committed to it. Which of the following should the notes include?
 
 - [o] The conditions, the plans, and a statement of substantial doubt
   > The offering would cover the debt if it happened, but with no approval and no committed investors it is not probable of being effectively implemented, so it cannot alleviate the doubt. The notes must say that substantial doubt exists.
@@ -736,7 +736,7 @@ Under the economic entity assumption, the business is accounted for separately f
 
 <MultipleChoice id="MCQ-FAR-00032">
 
-Panda Industries owns 100% of the voting stock of Polar Co. During Year 2, Panda lent Polar \$200,000 at 6% interest, and the loan is still outstanding at December 31, Year 2. On that date, Panda's separate balance sheet reports notes receivable of \$500,000, which includes the \$200,000 note from Polar. Polar's separate balance sheet reports notes receivable of \$150,000, all from outside parties, and a \$200,000 note payable to Panda. What amount should Panda report as notes receivable in its December 31, Year 2, consolidated balance sheet?
+Panda Industries owns 100% of Polar Co. At December 31, Year 2, Panda's separate balance sheet reports notes receivable of \$500,000, including a \$200,000, 6% note from Polar. Polar's separate balance sheet reports notes receivable of \$150,000, all from outside parties, and the \$200,000 note payable to Panda. What amount should Panda report as notes receivable in its December 31, Year 2, consolidated balance sheet?
 
 - \$300,000
   > This reports only Panda's notes from outside parties: \$500,000 - \$200,000. Consolidated statements combine the parent with its subsidiary, so Polar's \$150,000 of notes from outside parties are included too.
@@ -944,7 +944,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-FAR-00037">
 
-Grizzly Inc. reported Year 2 sales of \$5,000,000, up from \$4,000,000 in Year 1. Before Year 2 began, analysts had forecast Grizzly's Year 2 sales at \$4,800,000. The analysts now compare the reported figure with their forecast and use it to project Grizzly's Year 3 sales. Under the FASB's conceptual framework, which of the following describes the reported Year 2 sales figure?
+Grizzly Inc. reported Year 2 sales of \$5,000,000. The analysts who follow Grizzly compare that figure with their earlier forecast of \$4,800,000 and use it to project Year 3 sales. Under the FASB's conceptual framework, which of the following describes the reported Year 2 sales figure?
 
 - It has predictive value but not confirmatory value
   > The figure also lets the analysts check their earlier forecast, which is confirmatory value. Using it to project Year 3 is only half of its relevance.
@@ -961,7 +961,7 @@ Information is relevant if it can make a difference in users' decisions, through
 
 <MultipleChoice id="MCQ-FAR-00038">
 
-Bear Co. has a written policy of expensing any piece of equipment that costs less than \$1,000 when it is bought, even though most such items last several years. During Year 2, these purchases totaled \$12,000. Bear's Year 2 pretax income was \$4,000,000, and its total assets were \$30,000,000. Which concept best justifies the policy?
+Bear Co. has a written policy of expensing any piece of equipment that costs less than \$1,000 when it is bought, even though most such items last several years. During Year 2, these purchases totaled \$12,000. Bear's Year 2 pretax income was \$4,000,000, and its total assets were \$30,000,000. Which of the following concepts best justifies the policy?
 
 - [o] Materiality, because the amounts are too small to affect decisions
   > Capitalizing and depreciating each small item would not change a reasonable user's judgment about Bear, whose pretax income is \$4,000,000, so expensing them is acceptable.
@@ -978,7 +978,7 @@ Under the matching principle, an item that benefits several years would normally
 
 <MultipleChoice id="MCQ-FAR-00039">
 
-Kodiak Corp. is a defendant in a lawsuit in a new area of law. At December 31, Year 2, Kodiak's attorneys conclude that Kodiak will probably have to pay damages, but no one can reasonably estimate the amount, even as a range. The lawsuit is material to Kodiak. How should Kodiak report the lawsuit in its Year 2 financial statements?
+Kodiak Corp. is a defendant in a material lawsuit. At December 31, Year 2, its attorneys conclude that it will probably have to pay damages. The amount cannot be reasonably estimated, even as a range. How should Kodiak report the lawsuit in its Year 2 financial statements?
 
 - Recognize a liability at management's best guess, because a loss is probable
   > A probable obligation is recognized only if it can also be measured. With no reasonable estimate, the item cannot be measured with faithful representation, so it fails the recognition criteria.
@@ -1021,14 +1021,14 @@ Each item follows its own measurement attribute. Equity securities with readily 
 
 <MultipleChoice id="MCQ-FAR-00041">
 
-On January 1, Year 2, Grizzly Inc. sold land with a carrying amount of \$70,000 to Kodiak Corp. in exchange for a \$100,000 noninterest-bearing note due on December 31, Year 3. Neither the land nor the note has a readily determinable fair value, and the market rate of interest for a note of this kind is 10%. Present value factors at 10% are:
+On January 1, Year 2, Grizzly Inc. sold land with a carrying amount of \$70,000 for a \$100,000 noninterest-bearing note due December 31, Year 3. Neither the land nor the note has a readily determinable fair value, and the market rate of interest for such a note is 10%. Present value factors at 10% are:
 
 | Periods | Present value of \$1 | Present value of an ordinary annuity of \$1 |
 |---:|---:|---:|
 | 1 | 0.909091 | 0.909091 |
 | 2 | 0.826446 | 1.735537 |
 
-What amount, if any, should Grizzly report as a gain on the sale of the land in Year 2?
+What amount, if any, should Grizzly report as a gain on the sale in Year 2?
 
 - \$0
   > This waits until the note is collected, as the cash basis would. Under the accrual basis, the gain is recognized when the land is sold, measured using the present value of the note.
@@ -1045,7 +1045,7 @@ When no price is observable for the land or the note, the note is measured at th
 
 <MultipleChoice id="MCQ-FAR-00042">
 
-Grizzly Inc. issues quarterly financial statements. On October 1, Year 2, it paid \$12,000 for a one-year insurance policy, and it reported \$3,000 of insurance expense in its statements for the quarter ended December 31, Year 2. Which underlying assumption creates the need to divide the premium among reporting periods?
+Grizzly Inc. issues quarterly financial statements. On October 1, Year 2, it paid \$12,000 for a one-year insurance policy, and it reported \$3,000 of insurance expense in its statements for the quarter ended December 31, Year 2. Which of the following underlying assumptions creates the need to divide the premium among reporting periods?
 
 - [o] Periodicity, because Grizzly reports on artificial time periods
   > Dividing Grizzly's life into quarters and years is what requires the premium to be split among the periods the policy covers.

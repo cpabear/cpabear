@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01976",
+  "hash": "20bc4898a394",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01976.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the new controls allow an unqualified opinion and do not allow reliance for the earlier months. The two parts look at different times: one at a date, the other at a whole year.\n\n**Allow an unqualified opinion; allow reliance.** The first part is right. The second assumes that a fix covers the past. The new controls show that programs could not be changed without approval from September 1 on. They cannot show what happened to the programs in the eight months before that.\n\n**Allow an unqualified opinion; do not allow reliance.** This is the answer. On December 31, the controls that exist are the new ones, and the auditor found that they worked for four months, long enough to test them. With no other deficiencies, nothing stands in the way of an unqualified opinion on internal control. January through August remain without support, so the auditor needs other evidence for those months.\n\n**Do not allow an unqualified opinion; allow reliance.** This reverses both rules. The old weakness no longer existed at year-end, which is the date that the opinion on internal control covers. And the months before the fix are the ones in which programs could change unseen.\n\n**Do not allow an unqualified opinion; do not allow reliance.** The second part is right. But an adverse opinion on internal control requires a material weakness that exists at year-end. One that was replaced on September 1 and tested through December is gone by then.\n\nFor January through August, the auditor could use a protected log to show that programs did not change, or do more substantive testing.",
+      "followups": [
+        "What if the new controls had started on December 20?",
+        "Must the auditor still communicate the earlier weakness?",
+        "How could a log support reliance before September?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01976.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a control that is fixed during the year means for each of the two audits in an integrated audit.\n\n**The audit of internal control** asks a question about a date. Was internal control over financial reporting effective as of December 31? A weakness that management fixed before then does not lead to an adverse opinion, if the new control has been in effect long enough for the auditor to test its design and how it operates. A fix in the last days of the year may come too late, because there would be too little to test.\n\n**The audit of the financial statements** asks about a period. Revenue and expenses build up all year. When the auditor relies on an automated control to reduce other work, the evidence has to cover the months in which it relies on the control. New controls over program changes protect the programs from the day they start. They say nothing about the months before it.\n\nSo a fix looks forward only. For the earlier months, the auditor needs something else: a record of changes that nobody could alter, another control over the same risk, or more substantive testing.\n\nHoney's fix came on September 1, and four months of tests support it. The opinion as of December 31 can be unqualified, since no other deficiency exists. The automated controls can be relied on from September, once they are tested, but not for January through August on the strength of the new controls. See [Judging How Serious It Is](/textbook/aud/internal-control/information-technology-controls#judging-how-serious-it-is).",
+      "followups": [
+        "What evidence could cover January through August?",
+        "What opinion follows if the weakness exists at year-end?",
+        "Does a nonissuer get an opinion on internal control?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01976.mcq-explain-choices": 1,
+    "MCQ-AUD-01976.mcq-concept": 1
+  }
+}

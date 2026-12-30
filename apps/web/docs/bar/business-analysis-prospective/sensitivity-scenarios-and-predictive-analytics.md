@@ -41,7 +41,7 @@ Volume and savings per cooler tie for first because the labor benefit is their p
 
 <MultipleChoice id="MCQ-BAR-00236">
 
-Cub Entertainment is evaluating a \$600,000 system of ticket kiosks with a five-year life and no salvage value. Each ticket sold through the kiosks saves \$6 of cash cost before tax, and Cub expects to sell 30,000 tickets a year that way. Straight-line depreciation of \$120,000 a year saves \$30,000 of tax at Cub's 25% rate. At Cub's 10% required return, with a five-year annuity factor of 3.790787, the base-case NPV is \$25,480. Holding every other assumption at its base value, what is the NPV if ticket volume is 10% below the base case?
+Cub Entertainment is evaluating \$600,000 of ticket kiosks that would save \$6 of cash cost before tax on each of 30,000 tickets a year for five years. At its 25% tax rate, straight-line depreciation saves \$30,000 of tax a year. At its 10% required return, the five-year annuity factor is 3.790787 and the NPV is \$25,480. What is the NPV if ticket volume is 10% lower and nothing else changes?
 
 - (\$42,754)
   > This takes the lost savings before tax, 3,000 × \$6 = \$18,000 a year. The savings are taxed, so Cub loses only \$13,500 a year after tax.
@@ -120,7 +120,7 @@ The flip value for the discount rate is the project's IRR. The table turns an ab
 
 <MultipleChoice id="MCQ-BAR-00238">
 
-Grizzly Inc. is considering a \$400,000 machine with a five-year life and no salvage value, depreciated straight-line. The machine would save \$25 of direct labor per unit and add \$50,000 a year of cash fixed costs for a service contract. Grizzly budgets 8,000 units a year, its income tax rate is 25%, and it requires a 10% return. The present value of an ordinary annuity of \$1 for five periods at 10% is 3.790787. At approximately what annual volume would the machine's net present value be zero?
+Grizzly Inc. is considering a \$400,000 machine with a five-year life and no salvage value, depreciated straight-line, that would save \$25 of direct labor per unit and add a service contract costing \$50,000 a year. Grizzly budgets 8,000 units a year, its tax rate is 25%, and the five-year ordinary annuity factor at its 10% required return is 3.790787. At approximately what annual volume would the machine's net present value be zero?
 
 - 5,200 units
   > At this volume the machine adds no operating income: \$25 × 5,200 = \$130,000 just covers the \$50,000 contract and \$80,000 of depreciation. The cash flows then only return the \$400,000, with nothing earned on it, so the NPV at 10% is negative.
@@ -147,7 +147,7 @@ Volume could fall about 18% from the budgeted 8,000 units before the machine sto
 
 <MultipleChoice id="MCQ-BAR-00239">
 
-Sun Bear Co. has been quoted \$300,000 for a machine with a five-year life and no salvage value, which it would depreciate straight-line. The machine would save \$100,000 a year of cash operating costs before tax. Sun Bear's income tax rate is 25%, its required return is 10%, and the present value of an ordinary annuity of \$1 for five periods at 10% is 3.790787. Sun Bear is negotiating the price. What is the highest price, approximately, at which the machine's NPV would still be zero or more?
+Sun Bear Co. is negotiating the price of a machine, quoted at \$300,000, that would save \$100,000 a year of cash operating costs before tax. The machine has a five-year life and no salvage value and would be depreciated straight-line. Sun Bear's tax rate is 25%, and the five-year ordinary annuity factor at its 10% required return is 3.790787. What is the highest price, approximately, at which the machine's NPV would still be zero or more?
 
 - \$284,309
   > This discounts only the \$75,000 of after-tax savings and leaves out the tax saved by depreciation, which is part of the cash flow at any price.
@@ -189,7 +189,7 @@ The worst case also shows why accounting profit is the wrong test for an investm
 
 <MultipleChoice id="MCQ-BAR-00240">
 
-Kodiak Partners is evaluating a machine that would cut \$12 of direct labor from every unit of both of its products, a backpack and a tent. The backpack has the lower contribution margin. Kodiak's worst-case scenario for a recession makes four changes to the base case: total unit sales fall 20%, the sales mix shifts toward the backpack, softer wages cut the labor saving to \$10 a unit, and Kodiak's required return rises by one percentage point. Which of these changes would lower the scenario's operating income but leave the machine's NPV unchanged?
+A machine would save Kodiak Partners \$12 of direct labor on every unit of both of its products. In its recession scenario, unit sales fall 20%, the mix shifts from the tent toward the lower-margin backpack, the labor saving falls to \$10 a unit, and the required return rises one percentage point. Which of these changes would lower the scenario's operating income but leave the machine's NPV unchanged?
 
 - The 20% drop in total unit sales
   > Fewer units mean less total labor saving each year, so the drop lowers the machine's NPV as well as operating income.
@@ -409,7 +409,7 @@ Predictive analytics uses historical data and statistical or machine-learning mo
 
 <MultipleChoice id="MCQ-BAR-00249">
 
-Moon Bear Outdoors wants to predict, for each of its 500 dealers, whether the dealer will stop carrying its products next year, so that its sales team can visit those most at risk. Which tool fits that question best?
+Moon Bear Outdoors wants to predict, for each of its 500 dealers, whether the dealer will stop carrying its products next year, so that its sales team can visit those most at risk. Which of the following tools fits that question best?
 
 - A descriptive report of the dealers that left last year
   > Descriptive analytics reports what happened. It can show which dealers left, but it does not predict which ones will leave next.
@@ -528,11 +528,11 @@ The model supports 9,673 coolers, about 3% below the sales team's 10,000 but abo
 
 <MultipleChoice id="MCQ-BAR-00252">
 
-Polar Inc. fitted the following regression to the unit sales of its 40 sales territories, which have 5 to 20 dealers and \$10,000 to \$40,000 of advertising each:
+Polar Inc. fitted the following regression to the unit sales of its territories, which have 5 to 20 dealers and \$10,000 to \$40,000 of advertising each:
 
 Units = 80 + 18 × Dealers + 4.5 × Advertising (in thousands of dollars)
 
-Both drivers are statistically significant. The intercept's standard error is 30, and the standard error of the estimate is 22. Using the rough rule that about 95% of actual results fall within two standard errors of the prediction, in what range should sales fall for a territory with 12 dealers and \$20,000 of advertising?
+The intercept's standard error is 30, and the standard error of the estimate is 22. Using two standard errors, in what range should about 95% of actual results fall for a territory with 12 dealers and \$20,000 of advertising?
 
 - 262 to 350 units
   > This leaves out the intercept of 80 and centers the range on 306 units. The prediction includes the intercept: 80 + 216 + 90 = 386 units.
@@ -549,11 +549,11 @@ The prediction is 80 + (18 × 12) + (4.5 × 20) = 80 + 216 + 90 = 386 units; adv
 
 <MultipleChoice id="MCQ-BAR-00253">
 
-Sun Bear Co. regressed the Year 1 unit sales of its 25 sales territories on two drivers:
+Sun Bear Co. regressed the Year 1 unit sales of its 25 territories on two drivers:
 
 Units = 200 + 20 × Reps + 3 × Advertising (in thousands of dollars)
 
-Both drivers are statistically significant, and R Square is 0.82. In Year 1, the territories had 300 reps and \$2,400,000 of advertising in total and sold 18,200 units. For Year 2, Sun Bear plans to add 10 reps and \$100,000 of advertising, spread across the territories so that each stays within the range of the data, with nothing else changing. What total unit sales does the model forecast for Year 2?
+In total, the territories had 300 reps and \$2,400,000 of advertising and sold 18,200 units. For Year 2, Sun Bear will add 10 reps and \$100,000 of advertising, keeping each territory within the range of the data. With nothing else changing, what total unit sales does the model forecast for Year 2?
 
 - 13,900 units
   > This applies the territory equation once to the company totals: 200 + 20 × 310 + 3 × 2,500. That counts the intercept once instead of once for each of the 25 territories.
@@ -602,7 +602,7 @@ Adding a variable always raises R Square, because the model bends to fit the qui
 
 <MultipleChoice id="MCQ-BAR-00255">
 
-Kodiak Partners regressed the unit sales of its 40 territories on their advertising budgets and found a coefficient of 6.0 units per \$1,000 of advertising, with a p-value of 0.001. Budgets ranged from \$20,000 to \$90,000 a territory. Kodiak sets each territory's advertising budget at 3% of that territory's sales in the prior year. A manager proposes adding \$5,000 of advertising in each of 10 territories, all of which would stay within the range of the data, and expects 300 more units. Which response is best supported?
+Kodiak Partners sets each territory's advertising budget at 3% of its prior-year sales. A regression of unit sales on advertising gives a coefficient of 6.0 units per \$1,000, with a p-value of 0.001. Budgets ranged from \$20,000 to \$90,000. A manager forecasts 300 more units from adding \$5,000 in each of 10 territories, all within that range. Which of the following responses is best supported?
 
 - [o] The coefficient may overstate the effect, because budgets follow past sales
   > Strong territories get bigger budgets because they are strong, so part of the link between advertising and sales runs from sales to advertising. A controlled test would measure the true effect.
@@ -627,7 +627,7 @@ Multicollinearity does not ruin the model for every use. Its predictions remain 
 
 <MultipleChoice id="MCQ-BAR-00256">
 
-Panda Industries regressed the monthly sales of its 36 stores on two drivers: each store's television advertising budget and its online advertising budget. Panda sets each store's online budget at about half of its television budget. The model's R Square is 0.91, but the t statistics of the two advertising coefficients are only 1.1 and 0.9, and the online coefficient is negative. What is the most likely explanation for these results?
+Panda Industries regressed its stores' monthly sales on their television and online advertising budgets. It sets each store's online budget at about half of its television budget. R Square is 0.91, but the two coefficients' t statistics are only 1.1 and 0.9, and the online coefficient is negative. Which of the following most likely explains these results?
 
 - Advertising has no reliable link to Panda's monthly sales
   > A model that explains 91% of the variation in sales with these two drivers shows that advertising, taken together, is strongly linked to sales. What the data cannot do is split the effect between the two budgets.
@@ -673,7 +673,7 @@ Of the 60 flagged dealers, 36 left and 24 stayed; of the 440 not flagged, 12 lef
 
 <MultipleChoice id="MCQ-BAR-00258">
 
-Cub Entertainment is choosing between two models that flag corporate customers likely to default on their accounts. About 5% of customers default. Missing a customer who later defaults costs Cub about \$40,000 on average, while reviewing a flagged customer who would have paid costs about \$300. Which measure should Cub weigh most heavily in choosing a model?
+Cub Entertainment is choosing between two models that flag corporate customers likely to default on their accounts. About 5% of customers default. Missing a customer who later defaults costs Cub about \$40,000 on average, while reviewing a flagged customer who would have paid costs about \$300. Which of the following measures should Cub weigh most heavily in choosing a model?
 
 - [o] Recall
   > Recall is the share of actual defaulters the model catches. Each miss costs far more than a false alarm, so catching defaulters matters most.
@@ -702,7 +702,7 @@ $$
 
 <MultipleChoice id="MCQ-BAR-00259">
 
-Sun Bear Co. uses a classification model to flag customers likely to pay late, so that its staff can call them before their invoices are due. To reach more of the late payers, Sun Bear lowers the score at which the model flags a customer. Compared with the old cutoff, what will most likely happen to the model's precision and recall, respectively?
+Sun Bear Co. calls customers whom a classification model flags as likely to pay late. To reach more of the late payers, Sun Bear lowers the score at which the model flags a customer. What will most likely happen to the model's precision and recall, respectively?
 
 - [o] Decrease; increase
   > Every customer flagged before is still flagged, so the model catches at least as many late payers, and recall rises. The added flags are customers the model is less sure of, so a larger share of all flags are false alarms.
@@ -719,7 +719,7 @@ Lowering the cutoff flags more customers. Recall, the share of actual late payer
 
 <MultipleChoice id="MCQ-BAR-00260">
 
-Polar Inc. tested two fraud-detection models on last year's 2,000 vendor invoices, 40 of which were fraudulent. Model A flagged 60 invoices, 30 of which were fraudulent. Model B flagged 140 invoices, 38 of which were fraudulent. Investigating a flagged invoice costs \$250 and stops any fraud it finds, while each fraudulent invoice that is not flagged costs Polar \$4,000. Model A has the higher accuracy. If last year's results are typical, what is the total yearly cost of investigations and missed fraud under the model Polar should choose?
+Polar Inc. tested two fraud-detection models on last year's 2,000 invoices, 40 of which were fraudulent. Model A, the more accurate, flagged 60 invoices, 30 of them fraudulent. Model B flagged 140, 38 of them fraudulent. Investigating a flagged invoice costs \$250 and stops any fraud it finds, while each missed fraud costs \$4,000. If last year is typical, what is the total yearly cost of investigations and missed fraud under the model Polar should choose?
 
 - \$33,500
   > This charges the \$250 only for the 102 false alarms under Model B. Every flagged invoice must be investigated, including the 38 that prove fraudulent.
@@ -766,7 +766,7 @@ Bear Co.'s controller must recommend whether to automate. She has every result a
 
 <MultipleChoice id="MCQ-BAR-00261">
 
-Grizzly Inc. sells one product with a contribution margin of \$50 a unit. Its fixed costs of \$500,000 a year include a \$100,000 service contract. The vendor offers to price the contract at \$5 a unit instead, which costs the same as the fixed price at Grizzly's budgeted volume of 20,000 units. If Grizzly accepts the per-unit price, what will its breakeven volume be?
+Grizzly Inc.'s only product has a contribution margin of \$50 a unit. Fixed costs of \$500,000 a year include a \$100,000 service contract, which the vendor offers to price at \$5 a unit instead, the same cost at the budgeted 20,000 units. If Grizzly accepts the offer, what will its breakeven volume be?
 
 - 8,000 units
   > This drops the \$100,000 from fixed costs but does not add the \$5 a unit to variable cost, so it keeps the contribution margin at \$50.
@@ -854,7 +854,7 @@ Budgeted operating income is \$2,000,000 - \$1,200,000 - \$600,000 = \$200,000. 
 
 <MultipleChoice id="MCQ-BAR-00263">
 
-Panda Industries sells two lamps. The Basic has a contribution margin of \$20 a lamp and the Deluxe \$60. Panda's base case is 10,000 lamps in a 50/50 mix, with fixed costs of \$250,000, for operating income of \$150,000. Its worst-case scenario for a recession has total unit sales falling 20% and the mix shifting to 75% Basic and 25% Deluxe, with prices, variable cost per lamp, and fixed costs unchanged. What is Panda's operating income in the worst case?
+Panda Industries sells 10,000 lamps a year in a 50/50 mix of Basic, with a contribution margin of \$20 a lamp, and Deluxe, with \$60. Fixed costs are \$250,000, and operating income is \$150,000. In its worst case, a recession, total unit sales fall 20% and the mix shifts to 75% Basic and 25% Deluxe, with prices, variable cost per lamp, and fixed costs unchanged. What is Panda's operating income in the worst case?
 
 - [o] (\$10,000)
   > At the new mix, the weighted contribution margin is 75% × \$20 + 25% × \$60 = \$30 a lamp, and 8,000 × \$30 - \$250,000 = (\$10,000).
@@ -871,7 +871,7 @@ A scenario changes several assumptions together. Fewer lamps and a mix weighted 
 
 <MultipleChoice id="MCQ-BAR-00264">
 
-Cub Entertainment's ticket sales for the third quarter fell 12% below the same quarter last year. An analyst breaks the decline down by venue, event type, and sales channel, and finds that most of it came from one venue that was closed for repairs. Which type of analytics has the analyst performed?
+Cub Entertainment's ticket sales for the third quarter fell 12% below the same quarter last year. An analyst breaks the decline down by venue, event type, and sales channel, and finds that most of it came from one venue that was closed for repairs. Which of the following types of analytics has the analyst performed?
 
 - Descriptive analytics
   > Descriptive analytics reports what happened, such as the 12% decline itself. The analyst went further and found its cause.
@@ -888,11 +888,11 @@ Analytics runs from descriptive (what happened) to diagnostic (why it happened),
 
 <MultipleChoice id="MCQ-BAR-00265">
 
-Moon Bear Outdoors regressed the annual unit sales of its 40 sales territories, which have 5 to 18 dealers and \$10,000 to \$50,000 of advertising each, on two drivers:
+Moon Bear Outdoors regressed the unit sales of its territories, which have 5 to 18 dealers and \$10,000 to \$50,000 of advertising each, on two drivers:
 
 Units = 150 + 30 × Dealers + 4 × Advertising (in thousands of dollars)
 
-Both drivers are statistically significant, R Square is 0.85, and the standard error of the estimate is 25 units. Which statement best describes the intercept of 150?
+R Square is 0.85, and the standard error of the estimate is 25 units. Which of the following statements best describes the intercept of 150?
 
 - [o] It predicts sales for a territory unlike any in the data
   > The intercept is the prediction for a territory with no dealers and no advertising. Every territory in the data has at least 5 dealers, so it has no business meaning on its own.
@@ -909,7 +909,7 @@ The intercept is the predicted value when every driver is zero: a territory with
 
 <MultipleChoice id="MCQ-BAR-00266">
 
-Polar Inc. is considering a \$400,000 machine with a five-year life and no salvage value, depreciated straight-line, that would save \$16 of direct labor on every unit Polar sells. Polar's analyst regressed last year's unit sales of its territories on two drivers: Units = 60 + 25 × Dealers + 4 × Advertising (in thousands of dollars). Both drivers are significant. Last year the territories sold 8,000 units in total. Next year Polar plans to add 20 dealers and \$50,000 of advertising, spread so that every territory stays within the range of the data, with nothing else changing. The sales team forecasts 10,000 units. Polar's income tax rate is 25%, its required return is 10%, and the present value of an ordinary annuity of \$1 for five periods at 10% is 3.790787. Using the regression forecast for each of the five years, what is the machine's NPV?
+Polar Inc. is considering a \$400,000 machine with a five-year life and no salvage value, depreciated straight-line, that would save \$16 of direct labor on every unit sold. A regression on last year's sales by territory, 8,000 units in total, found that units = 60 + 25 × dealers + 4 × advertising (in thousands of dollars). Next year Polar will add 20 dealers and \$50,000 of advertising. The sales team forecasts 10,000 units. Polar's tax rate is 25%, and the five-year ordinary annuity factor at its 10% required return is 3.790787. Using the regression forecast for each of the five years, what is the machine's NPV?
 
 - (\$4,242)
   > This discounts only the after-tax labor savings of \$104,400 a year and leaves out the \$20,000 of tax saved each year by depreciation.
@@ -943,7 +943,7 @@ Only the costs and benefits that change with the decision count. Without the mod
 
 <MultipleChoice id="MCQ-BAR-00268">
 
-Kodiak Partners is considering a \$500,000 machine with a five-year life and no salvage value, depreciated straight-line. The machine would save \$40 of direct labor per unit. It needs a service contract, which the vendor will price at either \$80,000 a year or \$8 per unit; Kodiak plans to take the per-unit price. Kodiak budgets 7,000 units a year, its income tax rate is 25%, and it requires a 10% return. The present value of an ordinary annuity of \$1 for five periods at 10% is 3.790787. At approximately what annual volume would the machine's NPV be zero?
+Kodiak Partners is considering a \$500,000 machine with a five-year life and no salvage value, depreciated straight-line, that would save \$40 of direct labor per unit. Its service contract costs either \$80,000 a year or \$8 per unit, and Kodiak will take the per-unit price. Kodiak budgets 7,000 units a year, its tax rate is 25%, and the five-year ordinary annuity factor at its 10% required return is 3.790787. At approximately what annual volume would the machine's NPV be zero?
 
 - 4,122 units
   > This ignores income taxes, dividing the \$131,899 needed each year by the \$32 net saving per unit. The savings are taxed, and depreciation saves \$25,000 of tax a year.

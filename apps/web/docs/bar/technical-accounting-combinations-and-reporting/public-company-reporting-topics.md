@@ -333,7 +333,7 @@ For example, if Bear Co.'s East Region and West Region both sell commercial insu
 
 <MultipleChoice id="MCQ-BAR-00783">
 
-Panda Industries, a public entity, has two operating segments, Northern and Southern. Both make the same frozen foods in similar plants, ship them through the same independent distributors, operate under the same food safety regulations, and have similar long-term gross margins. Which additional fact would prevent Panda from aggregating the two segments into one reportable segment?
+Panda Industries, a public entity, has two operating segments, Northern and Southern. Both make the same frozen foods in similar plants, ship them through the same independent distributors, operate under the same food safety regulations, and have similar long-term gross margins. Which of the following additional facts would prevent Panda from aggregating the two segments into one reportable segment?
 
 - [o] Northern sells to grocery chains, and Southern to school districts
   > Aggregation requires the segments to be similar in each of the five qualitative areas, including the type or class of customer. Grocery chains and school districts are different classes of customer.
@@ -515,7 +515,7 @@ For example, Bear Co.'s Kayak and Canoe segments each fall below all three thres
 
 <MultipleChoice id="MCQ-BAR-00788">
 
-Panda Industries, a public entity, has seven operating segments. Two of them, Pizza and Desserts, meet none of the 10% tests. They have similar long-term gross margins, and both sell similar frozen foods to grocery chains through the same independent distributors. But Pizza's products are made in bakeries and Desserts' in dairy plants, and the two answer to different food safety regulators. The external revenue of Panda's reportable segments already exceeds 75% of its consolidated revenue. Which of the following describes how Panda may report Pizza and Desserts?
+Panda Industries, a public entity, has two operating segments, Pizza and Desserts, that meet none of the 10% tests. They have similar long-term gross margins and sell similar frozen foods to grocery chains through the same independent distributors. Pizza's products are made in bakeries and Desserts' in dairy plants, and their regulators differ. Panda's reportable segments already exceed the 75% test. Which of the following describes how Panda may report Pizza and Desserts?
 
 - [o] It may combine them, since they share a majority of the criteria
   > Segments that each fall below all the thresholds may be combined into one reportable segment if they have similar economic characteristics and share a majority of the five criteria. Pizza and Desserts share three: products, customers, and distribution methods.
@@ -544,7 +544,7 @@ For example, Bear Co.'s Outdoor segment met none of the tests in Years 1 and 2 a
 
 <MultipleChoice id="MCQ-BAR-00789">
 
-Bear Co., a public entity, reported its Marine segment as a reportable segment in Year 1. In Year 2, a long strike halted most of Marine's production, and Marine met none of the 10% tests. The external revenue of Bear's other reportable segments was 92% of consolidated revenue. Management expects Marine to recover its former size in Year 3 and judges it to be of continuing significance. How should Bear report Marine in its Year 2 segment note?
+Bear Co., a public entity, reported its Marine segment as reportable in Year 1. In Year 2, a long strike left Marine meeting none of the 10% tests, and the external revenue of Bear's other reportable segments was 92% of consolidated revenue. Management expects Marine to recover in Year 3 and judges it to be of continuing significance. How should Bear report Marine in its Year 2 segment note?
 
 - In all other, since it meets none of the 10% tests
   > This applies the tests as if each year stood alone. A segment that was reportable in the immediately preceding period and that management judges to be of continuing significance is still reported separately.
@@ -561,7 +561,7 @@ When a segment that was reportable in the immediately preceding period falls bel
 
 <MultipleChoice id="MCQ-BAR-00790">
 
-Through Year 2, Polar Inc.'s chief operating decision maker (CODM) reviewed results for two geographic segments, Americas and International. At the start of Year 3, Polar reorganizes, and the CODM now reviews results for three product segments, Software, Hardware, and Services, each of which meets a 10% test. Polar's Year 3 annual report presents income statements for Years 1, 2, and 3, and the information needed to recast the earlier years is available at reasonable cost. How should Polar present the segment information for Years 1 and 2 in its Year 3 segment note?
+At the start of Year 3, Polar Inc. reorganizes, and its chief operating decision maker (CODM) now reviews three product segments, Software, Hardware, and Services, in place of two geographic segments. Each product segment meets a 10% test. Polar's Year 3 annual report presents income statements for Years 1, 2, and 3, and the earlier years can be recast at reasonable cost. How should Polar present the segment information for Years 1 and 2?
 
 - [o] Recast to the three product segments, with that fact disclosed
   > When a reorganization changes the composition of the reportable segments, the earlier periods are recast to the new structure unless that is impracticable, and the company discloses that it has recast them.
@@ -603,7 +603,7 @@ For example, Polar Inc.'s CODM, its chief executive officer, receives monthly re
 
 <MultipleChoice id="MCQ-BAR-00791">
 
-Polar Inc., a public entity, reports segment operating income as its measure of segment profit. Its chief operating decision maker (CODM) receives monthly reports for the Cloud segment that show cost of revenue and employee compensation separately. Cloud's other operating costs, mainly rent and travel, are included in segment operating income but are not reported to the CODM separately. A \$150,000 allocation of corporate overhead is not included in segment operating income. For Year 2, Cloud reported:
+Polar Inc., a public entity, reports segment operating income as its measure of segment profit. Monthly reports to its chief operating decision maker (CODM) show the Cloud segment's cost of revenue and employee compensation separately. Cloud's other operating costs, mainly rent and travel, are included in segment operating income but not reported separately. A \$150,000 allocation of corporate overhead is not included. For Year 2, Cloud reported:
 
 | Cloud segment | Amount |
 |---|---:|
@@ -704,7 +704,7 @@ For example, Bear Co.'s reportable segments earned \$900,000 of segment profit, 
 
 <MultipleChoice id="MCQ-BAR-00794">
 
-Kodiak Corp., a public entity, measures inventory at LIFO in its consolidated balance sheet. Its chief operating decision maker (CODM) reviews each segment's assets with inventory measured at FIFO, and Kodiak records its \$400,000 LIFO reserve only at the corporate level. Kodiak also has two small operating segments that it reports in an all other category. How should Kodiak report the assets of its reportable segments in its segment note?
+Kodiak Corp., a public entity, measures inventory at LIFO in its consolidated balance sheet. Its chief operating decision maker (CODM) reviews segment assets with inventory measured at FIFO, and Kodiak records its \$400,000 LIFO reserve only at the corporate level. Which of the following describes how Kodiak should report segment assets in its segment note?
 
 - At FIFO, with no reconciliation to consolidated assets
   > FIFO is the right measure, but the total of the segments' assets must be reconciled to consolidated assets, with each significant reconciling item identified.
@@ -721,7 +721,7 @@ Each segment amount is the measure reported to the CODM, and adjustments made in
 
 <MultipleChoice id="MCQ-BAR-00795">
 
-Grizzly Inc., a public entity, has three reportable segments. Their segment operating profit, the measure its chief operating decision maker (CODM) uses, totaled \$2,400,000 for Year 2, after \$600,000 of depreciation. Grizzly's other operating segments, none of them reportable, earned \$150,000. The CODM's measure leaves out \$300,000 of interest expense and \$500,000 of unallocated corporate expenses, and consolidation eliminates \$100,000 of profit on intersegment sales still in Grizzly's ending inventory. Grizzly's income tax expense for Year 2 was \$420,000. There are no other differences between the segment amounts and the consolidated amounts. What amount should the reconciliation in Grizzly's segment note show as consolidated income before income taxes?
+Grizzly Inc., a public entity, has three reportable segments. Their operating profit, the measure its chief operating decision maker (CODM) uses, totaled \$2,400,000 for Year 2, after \$600,000 of depreciation. Grizzly's other operating segments earned \$150,000. The CODM's measure leaves out \$300,000 of interest expense and \$500,000 of unallocated corporate expenses, and consolidation eliminates \$100,000 of profit on intersegment sales still in ending inventory. Income tax expense was \$420,000. What amount should the reconciliation in Grizzly's segment note show as consolidated income before income taxes?
 
 - \$1,230,000
   > This subtracts the \$420,000 of income tax expense, which reconciles to net income. The reconciliation ends with consolidated income before income taxes.
@@ -838,7 +838,7 @@ Grizzly aggregates Camping East and Camping West before applying the tests, so i
 
 <MultipleChoice id="MCQ-BAR-00800">
 
-Polar Inc., a public entity, has five operating segments. In Year 1, its Training segment met none of the 10% tests and was included in all other. For Year 2, Training's revenue was \$1,300,000, of which \$300,000 came from sales to other Polar segments, and the combined revenue of all operating segments, including \$1,500,000 of intersegment sales, was \$12,000,000. Training's profit and assets were below the Year 2 thresholds. Polar's Year 2 financial statements present comparative segment information for Year 1, and the data needed to restate Year 1 are available at little cost. How should Polar present Training in its Year 2 segment note?
+Polar Inc., a public entity, included its Training segment in all other in Year 1, when it met none of the 10% tests. For Year 2, Training's revenue was \$1,300,000, of which \$300,000 came from other Polar segments, and the combined revenue of all operating segments, including intersegment sales, was \$12,000,000. Training's profit and assets were below the thresholds. The data to restate Year 1 are available at little cost. How should Polar present Training in its Year 2 segment note, which also covers Year 1?
 
 - In all other for both years
   > This tests only Training's \$1,000,000 of external revenue. The revenue test includes intersegment sales, so Training's \$1,300,000 meets the \$1,200,000 threshold.
@@ -855,7 +855,7 @@ The revenue threshold is 10% of the combined revenue of all operating segments, 
 
 <MultipleChoice id="MCQ-BAR-00801">
 
-Kodiak Corp., a public entity, has three divisions, each an operating segment. Its board of directors approves the annual budget. Each month, an executive committee made up of the chief executive officer, the chief financial officer, and the chief operating officer reviews each division's operating results and decides how to allocate capital and staff among the divisions. The chief financial officer's staff prepares the monthly reports. Under the expanded segment disclosure requirements, which of the following must Kodiak disclose about its chief operating decision maker (CODM)?
+Kodiak Corp., a public entity, has three divisions, each an operating segment. Its board of directors approves the annual budget. Each month, an executive committee of the chief executive, financial, and operating officers reviews each division's results, in reports that the chief financial officer's staff prepares, and allocates capital and staff among the divisions. Under the expanded segment disclosure requirements, which of the following must Kodiak disclose about its chief operating decision maker (CODM)?
 
 - The board of directors as CODM, since it approves the budget
   > Approving an annual budget is not the same as regularly reviewing segment results to allocate resources and assess performance. The executive committee does that each month.
@@ -872,7 +872,7 @@ The CODM is a function, not a title: the person or group that allocates resource
 
 <MultipleChoice id="MCQ-BAR-00802">
 
-Panda Industries, a public entity, has four reportable segments. Its chief operating decision maker (CODM) uses two measures of segment profit to assess performance and allocate resources: adjusted EBITDA and segment operating income. Of the two, segment operating income is determined most consistently with the measurement principles used in Panda's consolidated financial statements. Under the expanded segment disclosure requirements, which of the following describes Panda's reporting of segment profit?
+Panda Industries, a public entity, has a chief operating decision maker (CODM) who uses both adjusted EBITDA and segment operating income to assess performance and allocate resources. Of the two, segment operating income is more consistent with the measurement principles in Panda's consolidated financial statements. Under the expanded segment disclosure requirements, which of the following describes Panda's reporting of segment profit?
 
 - [o] It must report operating income and may add adjusted EBITDA
   > When the CODM uses more than one measure, the company may report more than one, but at least one must be the measure most consistent with GAAP as applied in the consolidated statements, here segment operating income.

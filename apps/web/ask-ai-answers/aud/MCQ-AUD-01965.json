@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01965",
+  "hash": "90d354879a05",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01965.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to investigate, since the difference is $200,000. The auditor decided in advance to accept no more than $60,000, and this is more than three times that.\n\n**Accept the expense, since 2.5% is a small difference.** A percentage hides the size of what it is measured on. Of $8,000,000, 2.5% is $200,000. The threshold was set as an amount for this reason, and it does not change because the account is large.\n\n**Raise the threshold, since the expectation was close.** The threshold says how much the auditor is willing to leave unexplained. Moving it after seeing the difference reverses the test: the result would then decide the limit, and every difference could be made to pass.\n\n**Propose an adjustment of $200,000 to payroll expense.** This goes too far too soon. An expectation is an estimate. Payroll may be overstated, or the expectation may leave out something real, such as overtime or a raise. The auditor finds out first and proposes a correction only for what turns out to be a misstatement.\n\n**Investigate, since the difference is $200,000.** This is the answer. The auditor asks management for the reason, with an amount, and corroborates it with records such as time sheets and approved pay rates. Then the auditor updates the expectation and compares again. If the difference cannot be explained, the auditor performs other procedures and treats what remains as a potential misstatement.\n\nThe same 2.5% on an account of $1,000,000 would be $25,000, within the threshold.",
+      "followups": [
+        "What could explain payroll that is $200,000 higher?",
+        "How did the auditor arrive at $60,000?",
+        "What if the auditor corroborates $150,000 of it?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01965.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the threshold in a substantive analytical procedure is: an amount, chosen before the comparison.\n\nRecorded amounts almost never equal an expectation exactly. So the auditor decides how large a difference can be accepted **without further investigation**. That decision rests on materiality, usually performance materiality, and on how much assurance the procedure has to provide. A higher assessed risk makes the threshold smaller. The threshold also leaves room for the possibility that several unexamined differences add up.\n\nTwo features matter here.\n\n**It is an amount.** AICPA and PCAOB standards set no percentage. A percentage of the account's own balance would be misleading, because it grows with the account while materiality for the statements stays the same. A small percentage of a very large expense can be material, and a large percentage of a tiny one may not matter at all.\n\n**It comes first.** A limit chosen after the auditor has seen the difference is likely to fit it, and then the comparison no longer decides anything.\n\nCrossing the threshold does not prove a misstatement. It means that the auditor must find out why: ask management, corroborate the answer, and perform other procedures if it cannot be corroborated.\n\nBear's difference is $8,200,000 - $8,000,000 = $200,000. Beside payroll it looks small, at 2.5%. Beside the $60,000 threshold it is large, and that is the comparison that counts. See [Setting the Threshold as an Amount](/textbook/aud/audit-evidence-and-procedures/analytical-procedures#setting-the-threshold-as-an-amount).",
+      "followups": [
+        "Why does a higher risk make the threshold smaller?",
+        "Is the threshold the same as performance materiality?",
+        "What happens to differences below the threshold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01965.mcq-explain-choices": 1,
+    "MCQ-AUD-01965.mcq-concept": 1
+  }
+}

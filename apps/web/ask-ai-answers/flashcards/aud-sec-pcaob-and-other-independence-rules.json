@@ -578,6 +578,288 @@
       }
     },
     {
+      "question": "aud-sec-pcaob-and-other-independence-rules.pension-valuation-by-client",
+      "hash": "501f557c1139",
+      "answers": [
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.pension-valuation-by-client.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A pension liability is an estimate of what the company will pay its retired workers, stated in today's money. Actuaries work it out from ages, pay, and tables of how long people live. The same estimate gets two answers because the two sets of rules begin with different questions.\n\n**Private client.** The AICPA Code impairs independence for a valuation that is both **material** and **significantly subjective**. A pension liability is often material. But actuaries use accepted methods, so two of them come out close to each other, and the work ordinarily is not significantly subjective. The general requirements then decide: a capable person at the client oversees the service, approves the main assumptions, and takes responsibility.\n\n**Issuer.** The SEC lists actuarial services among those that an auditor may not provide. The reason is self-review: the auditor would test its own estimate. The list leaves one opening, for results that the audit will not test, and a pension liability on the balance sheet will be tested.\n\nThe contrast works for other services as well. Payroll and setting up a vendor's software are allowed for a private client under good oversight and prohibited for an issuer. It does not work for everything. Valuing a brand that the client bought, when the value is material, fails for both, because the result depends heavily on judgment.\n\nAn issuer can hire an actuary who has no tie to its auditor.",
+          "followups": [
+            "What assumptions go into a pension liability?",
+            "Who decides whether a valuation is significantly subjective?",
+            "May the auditor explain the actuary's report to an issuer?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.pension-valuation-by-client.card-example.v1",
+          "preset": "card-example",
+          "text": "A CPA firm has an actuary on its staff. Two audit clients ask for help with a pension liability of about $6,000,000.\n\n1. **Bruin Foods is a private company.** Its CFO chooses the discount rate and the pay increases after talking with the actuary, and signs off on the result. The firm may do the work and stay **independent**.\n2. **Kodiak Corp. is an issuer.** Its CFO is just as capable, and its audit committee is willing to approve. The firm must **decline**. The liability goes into Kodiak's balance sheet, and actuarial services are on the SEC's list.\n\n**Change one fact.** Bruin's CFO says, \"I know nothing about pensions. Use whatever rates you like.\" Now nobody at Bruin takes responsibility for the assumptions, so the firm would be making management's decisions. Its independence would be **impaired** for the private client too. Bruin could name someone else who understands the subject, or hire an actuary who is not with its auditor.",
+          "followups": [
+            "What if Kodiak's pension were immaterial?",
+            "Can the firm's actuary help to audit Kodiak's pension?",
+            "What if Bruin becomes an issuer next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.pension-valuation-by-client.card-matters.v1",
+          "preset": "card-matters",
+          "text": "When an auditor values an issuer's pension, investors lose the second opinion that they think they have. Follow one assumption.\n\nAn audit firm's actuary works out an issuer's pension liability and uses a discount rate that is one point too high. The liability comes out at $42,000,000 and should be about $48,000,000.\n\n- **The audit team** would normally hire a specialist to question the rate. It sees that the estimate came from a colleague down the hall and accepts it.\n- **The balance sheet** leaves out $6,000,000 of debt to retired workers.\n- **Investors** buy the shares at a price that takes no account of it.\n- **Two years later,** a new actuary corrects the rate, and the price falls.\n- **The SEC** finds that the auditor was never independent, so the audits of both years are called into question as well.\n\nA mistake in the discount rate can happen to anyone. What the rule prevents is the second mistake, that nobody looks. With an outside actuary, the team would have asked where the rate came from.\n\nA private client faces the same risk, though its few owners and lenders can ask about the pension themselves. The AICPA relies on that, and on a capable person at the client who approves the assumptions.",
+          "followups": [
+            "How does a higher discount rate lower the liability?",
+            "What does an auditor test in an actuary's report?",
+            "Can an issuer cure the problem after the fact?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-sec-pcaob-and-other-independence-rules.pension-valuation-by-client.card-detail": 1,
+        "aud-sec-pcaob-and-other-independence-rules.pension-valuation-by-client.card-example": 1,
+        "aud-sec-pcaob-and-other-independence-rules.pension-valuation-by-client.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sec-pcaob-and-other-independence-rules.results-not-subject-to-audit",
+      "hash": "00b9991d2db4",
+      "answers": [
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.results-not-subject-to-audit.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The five services share one danger: they produce something that the auditor would then audit. Books, systems, values, and estimates end up in the statements, and internal audit work ends up in the auditor's view of the controls. So the SEC prohibits them for an issuer.\n\nIf the audit would never reach the result, the danger is gone. That is the reason for the exception: the service is allowed if it is **reasonable to conclude that the results will not be subject to audit procedures**.\n\nThe firm carries the burden of showing it, because the starting point is the opposite presumption. An example that can pass is a study that divides a building's cost for depreciation on the tax return only. An example that cannot is the bookkeeping of a small subsidiary. To say that it is too small to matter, the auditor has to assess it, and that assessment is audit work.\n\nThe other prohibited services have **no such exception**. They include acting as management, recruiting executives, broker-dealer and legal services, and expert testimony. Their dangers are of other kinds, such as taking the client's side or sitting in management's chair, and those do not depend on what the audit tests.\n\nPassing the exception makes a service permitted, not automatic. The audit committee still has to preapprove it, as it does every service from the auditor.",
+          "followups": [
+            "What makes it reasonable to reach that conclusion?",
+            "Which nine services does the SEC's list contain?",
+            "What if results that were never tested become material?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.results-not-subject-to-audit.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc., an issuer, asks its auditor for two studies.\n\n1. **A study of a new plant for the tax return.** It divides the cost among parts with shorter and longer tax lives. Polar's own accountants decide the depreciation in the statements without it. It is reasonable to conclude that the audit will not test the study. With preapproval, it is **allowed**.\n2. **A valuation of customer lists from a merger.** The value is recorded as an asset. The audit will certainly test it. The service is **prohibited**.\n\n**Change one fact.** Polar's CFO likes the plant study and decides to use the same lives and amounts for depreciation in the financial statements. Now the study feeds the balance sheet and net income. The conclusion that the audit will not test it no longer holds, and the service is **prohibited**. The firm should ask how a study will be used before it accepts, and make the limit clear in its engagement letter.",
+          "followups": [
+            "What if Polar changes its mind after the study is done?",
+            "Does the tax return itself get audited?",
+            "Could the firm review another firm's plant study?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.results-not-subject-to-audit.card-matters.v1",
+          "preset": "card-matters",
+          "text": "\"It is too small to matter\" is the argument that the presumption exists to stop. Follow a small set of books.\n\nAn issuer's auditor keeps the records of a foreign subsidiary with $2,000,000 of sales, in a group with $900,000,000. Everyone agrees that it is immaterial.\n\n- **The firm's bookkeeper** cannot match several payments and puts them in an account called \"other assets\".\n- **The audit team** skips the subsidiary each year because of its size.\n- **After three years,** the account has grown to $7,000,000. The payments were bribes, and the amounts had been moved there from larger units.\n- **The issuer** has broken the law in a way that no size limit excuses, and pays a fine of many times the amount.\n- **The SEC** asks why the auditor, which wrote the books, did not see it.\n\nThe team did not audit the subsidiary, so in one sense nothing was self-reviewed. But the decision to skip it was an audit judgment, and it rested on numbers from the firm's own hand.\n\nHad someone else kept the books, a strange account would have come to the auditor from outside, with a question attached. By presuming that results will be tested, the SEC keeps the auditor out of the records before anyone can call them small.",
+          "followups": [
+            "How do auditors decide which subsidiaries to visit?",
+            "Does a bribe have to be large to be material?",
+            "What may a private client's auditor do for a subsidiary?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-sec-pcaob-and-other-independence-rules.results-not-subject-to-audit.card-detail": 1,
+        "aud-sec-pcaob-and-other-independence-rules.results-not-subject-to-audit.card-example": 1,
+        "aud-sec-pcaob-and-other-independence-rules.results-not-subject-to-audit.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sec-pcaob-and-other-independence-rules.temporary-role-at-an-issuer",
+      "hash": "aac9030e3fad",
+      "answers": [
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.temporary-role-at-an-issuer.card-detail.v1",
+          "preset": "card-detail",
+          "text": "For a few days, an acting controller is the controller. They approve entries, direct the staff, and answer the auditor's questions, and the auditor is their own employer. The SEC sees no version of that which leaves the firm independent, so the rule has no minimum time and no exception for emergencies.\n\nIt covers more than titles. No one from the firm may act as a **director, officer, or employee** of an issuer audit client, or perform a decision-making, supervisory, or ongoing monitoring function for it.\n\nThree ideas that help elsewhere fail here:\n\n- **\"It is only for a short time.\"** The AICPA Code lets a firm lend staff to a private client in an unexpected emergency, for a period presumed to be no more than 30 days. The SEC has not adopted that. Even under the Code, the person could not fill in as controller.\n- **\"The audit will not test the work.\"** That exception belongs to services such as bookkeeping and valuations. Management functions have none.\n- **\"The audit committee approved it.\"** A committee can preapprove permitted services and cannot permit a prohibited one.\n\nWhat the firm may do for an issuer in this position is limited. If the client asks, it may interview the people whom the client is considering for a financial position, and advise on their competence.",
+          "followups": [
+            "What if the person resigns from the firm first?",
+            "Is giving advice to a new controller a management function?",
+            "Why does the AICPA allow short loans at all?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.temporary-role-at-an-issuer.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Inc., an issuer, loses its controller ten days before a quarterly report is due. It asks its auditor for help.\n\n1. **\"Lend us a manager as acting controller for ten days.\"** The firm must refuse. The manager would act as an officer or employee of its audit client.\n2. **\"Then send a junior to help with entries.\"** The answer is the same. The junior would act as an employee, and bookkeeping is prohibited too.\n3. **\"Will you interview the two people we found?\"** The firm may do that, because Grizzly asks, the job is in financial reporting, and Grizzly makes the choice.\n\nGrizzly promotes its assistant controller, and the firm stays **independent**.\n\n**Change one fact.** Grizzly is a private company. The firm may now consider lending the junior for ten days, since the need is unexpected and finding other help would be a significant hardship, if all of the AICPA's other conditions are met. The manager as acting controller is still out of the question, because no one from the firm may fill a management position.",
+          "followups": [
+            "What if the audit committee chairs the hiring?",
+            "How many conditions does the AICPA set for a loan?",
+            "Could another firm in the network lend someone?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.temporary-role-at-an-issuer.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A short favor can cost an issuer a whole audit. Follow ten days in October.\n\nAn issuer's controller leaves, and the audit firm lends a manager for ten days so that the quarterly report can go out on time. The manager approves 60 entries. One of them moves $3,000,000 of costs from expense to inventory, on the advice of the plant's staff.\n\n- **In January,** the audit team reviews inventory. The approval on the entry belongs to someone who sits two desks away.\n- **The team** asks the manager, who says that the plant had good reasons. No one goes to the plant.\n- **Profit** is overstated by $3,000,000.\n- **In March,** the SEC's staff learns about the loan from a former employee.\n- **The firm** was not independent for the year. The issuer has to hire another auditor and have the year audited again, and its annual report is late.\n\nLenders and the stock exchange react to the late report long before anyone gets to the $3,000,000.\n\nIf the firm had refused in October, the issuer would have been short of staff for ten days. It could have asked for a few more days for the report, or paid an accounting firm that was not its auditor to send someone.",
+          "followups": [
+            "When may costs be moved into inventory?",
+            "How does an issuer get more time for a report?",
+            "Who tells investors that an auditor was not independent?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-sec-pcaob-and-other-independence-rules.temporary-role-at-an-issuer.card-detail": 1,
+        "aud-sec-pcaob-and-other-independence-rules.temporary-role-at-an-issuer.card-example": 1,
+        "aud-sec-pcaob-and-other-independence-rules.temporary-role-at-an-issuer.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sec-pcaob-and-other-independence-rules.first-sec-filing-look-back",
+      "hash": "391e1e440464",
+      "answers": [
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.first-sec-filing-look-back.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A company that goes public files several years of statements, but it was private for most of them. Its auditor followed the rules for private companies, and may have done work that the SEC would prohibit. The look-back decides how far the SEC's rules reach into that past.\n\nThey reach to the **first day of the last fiscal year before the filing**. If a company with a calendar year files in April, Year 6, the last fiscal year is Year 5, and the rules cover January 1, Year 5, onward. A bookkeeping service in Year 4 is outside. The same service in Year 5 is inside.\n\nThree points complete the picture:\n\n- **There is a condition.** The auditor must have complied fully with the rules that applied before, such as the AICPA's, in all of the earlier years in the filing. An impairment under the AICPA Code in Year 4 is not forgiven.\n- **The relief is for a first filing only.** Once the company is an issuer, the rules apply in full.\n- **Partner rotation gets no relief.** The SEC's staff counts each year whose audited statements are in the first filing.\n\nA service in the last fiscal year cannot be undone. The company would need another firm to audit that year. So companies that plan to go public look for an independent provider of such services at least a year ahead.",
+          "followups": [
+            "Do the PCAOB's rules use the same look-back?",
+            "What if the company changes auditors before filing?",
+            "Which services cause trouble most often?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.first-sec-filing-look-back.card-example.v1",
+          "preset": "card-example",
+          "text": "Honey Entertainment, a private company with a calendar year, plans its first SEC filing for June, Year 4, with statements for Years 1, 2, and 3. Its auditor computed its payroll until December, Year 2, in a way that the AICPA Code allows.\n\n1. **What is the last fiscal year before the filing?** Year 3.\n2. **From when do the SEC's rules apply?** January 1, Year 3.\n3. **Was the auditor doing prohibited work after that date?** No. The payroll work ended in Year 2.\n4. **Did it meet the AICPA's rules before?** Yes.\n\nThe auditor is **independent** for the filing.\n\n**Change one fact.** The payroll work went on until February, Year 3. Two months of a prohibited service now fall inside the look-back. The auditor is **not independent** for Year 3, and nothing cures that. Honey needs another firm to audit Year 3, or it has to wait and file later, when a different fiscal year is the last one.",
+          "followups": [
+            "What if Honey filed in January, Year 4?",
+            "Does the look-back cover shares owned by partners?",
+            "Who should track these dates, Honey or the firm?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.first-sec-filing-look-back.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company that forgets the look-back can miss its chance to sell shares. Follow one that did.\n\nA private company hopes to raise $50,000,000 in the spring of Year 5. All through Year 4, its audit firm set up the company's new accounting software, which was fine for a private client.\n\n- **In February,** the company's lawyers ask the auditor to confirm that it met the SEC's rules from January 1, Year 4. It cannot.\n- **A second firm** has to audit Year 4 from the beginning. It needs four months to learn the business.\n- **By July,** the statements are ready, but share prices in the industry have dropped. The company raises $30,000,000.\n- **A new plant** that depended on the rest of the money is not built.\n\nThe software project did no harm to anyone's numbers. The company paid for a question that nobody asked a year earlier: \"Will this auditor have to meet the SEC's rules for this year?\"\n\nA CPA firm with a growing private client should raise it before accepting a service that only the AICPA allows. If the owners say that they may go public within two years, another provider should do the work. The extra cost is small beside a second audit under time pressure.",
+          "followups": [
+            "What does a second audit of one year involve?",
+            "Which services should such a company move first?",
+            "Can the first auditor help the second one?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-sec-pcaob-and-other-independence-rules.first-sec-filing-look-back.card-detail": 1,
+        "aud-sec-pcaob-and-other-independence-rules.first-sec-filing-look-back.card-example": 1,
+        "aud-sec-pcaob-and-other-independence-rules.first-sec-filing-look-back.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sec-pcaob-and-other-independence-rules.rotation-before-going-public",
+      "hash": "22bed7342e94",
+      "answers": [
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.rotation-before-going-public.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Rotation limits how long one person leads an audit. The lead partner and the engagement quality reviewer may serve an issuer for **five years in a row**, and must then stay off for five. The question for a new issuer is whether the years before it went public were already on the clock.\n\nThe SEC's staff says that some of them were: each year whose **audited statements are in the first filing**. If the filing holds three years and the same partner led all three audits, two years are left.\n\nThe reason is what the rule is for. A partner who has worked with the same managers for years may stop asking hard questions. That closeness builds up in a private company as it does in a public one. When investors start to rely on the statements for those years, it matters to them who signed off on them.\n\nYears before those in the filing do not count, by this reading, even if the partner led those audits as well.\n\nIt is easy to confuse this with the **look-back** for other independence rules. There, only the last fiscal year before the filing has to meet the SEC's rules, if the auditor met the AICPA's before. That relief spares a company from the past choice of a service. It was never meant to reset a partner's years.",
+          "followups": [
+            "How do other audit partners rotate?",
+            "What does the AICPA Code say about long service?",
+            "Does the quality reviewer's time count with the lead's?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.rotation-before-going-public.card-example.v1",
+          "preset": "card-example",
+          "text": "A partner has led the audits of Bruin Foods, a private company, since Year 1. Bruin first files with the SEC in Year 5, with audited statements for Years 3 and 4.\n\n1. **Which years are in the filing?** Years 3 and 4.\n2. **Did this partner lead both audits?** Yes, so two years are used.\n3. **What about Years 1 and 2?** They are not in the filing, and the staff does not count them.\n4. **What is left?** 5 - 2 = 3 years: Years 5, 6, and 7.\n\nAfter the Year 7 audit, the partner must stay off for five years.\n\n**Change one fact.** Bruin's filing includes Years 2, 3, and 4. The partner led all three audits, so 5 - 3 = 2 years are left, Years 5 and 6. One more year of statements in the filing costs the partner one year at the end. The firm may want to name a successor early, so that someone else already knows Bruin when the change comes.",
+          "followups": [
+            "What if another partner led the Year 3 audit?",
+            "When could this partner come back to Bruin?",
+            "What happens if the firm miscounts by a year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.rotation-before-going-public.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A wrong count means that the audit of a whole year was led by someone who was not allowed to lead it. Follow a firm that started the clock too late.\n\nA company goes public in Year 4, with statements for Years 1 to 3. The same partner led all three audits. The firm treats Year 4 as the partner's first year and plans a change after Year 8.\n\n- **Years 4 and 5** are the partner's fourth and fifth years. All is well.\n- **Year 6** is the sixth. The firm is no longer independent, and nobody notices.\n- **In Year 7,** the PCAOB inspects the firm and counts.\n- **The company** has filed an annual report for Year 6 with an audit report from a firm that was not independent. It must tell its investors and arrange for another audit of Year 6.\n\nThere is a quieter harm too. After six years, the partner had stopped asking for evidence on a warranty reserve, because the finance staff had always been right before. A new partner would have asked in the first week. The reserve turns out to be $1,800,000 too low.\n\nOne line in the firm's plan at the time of the first filing would have prevented both: \"Years already used: 3.\"",
+          "followups": [
+            "Who at the firm should keep track of rotation?",
+            "How do auditors test a warranty reserve?",
+            "Can small firms get an exemption from rotation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-sec-pcaob-and-other-independence-rules.rotation-before-going-public.card-detail": 1,
+        "aud-sec-pcaob-and-other-independence-rules.rotation-before-going-public.card-example": 1,
+        "aud-sec-pcaob-and-other-independence-rules.rotation-before-going-public.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sec-pcaob-and-other-independence-rules.service-to-an-affiliate",
+      "hash": "b8ce69ee9d7c",
+      "answers": [
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.service-to-an-affiliate.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An audit looks like a contract between two parties, one firm and one company. For independence, the SEC draws a wider circle around each.\n\n**Around the auditor.** The accounting firm includes its associated entities, such as the other member firms of its network. They may be separate legal firms in 100 countries, but they share a name and send each other work.\n\n**Around the client.** The audit client includes its affiliates:\n\n- companies that control it, or that it controls\n- a company under common control with it, when each is material to the controlling company\n- a company over which it has significant influence, or that has significant influence over it, when the investment is material to the investor\n\nA prohibited service from anyone in the first circle to anyone in the second impairs independence. For bookkeeping there is one narrow opening, when it is reasonable to conclude that the audit will not test the results. A subsidiary's books are consolidated into the issuer's statements, so it will rarely apply.\n\nKnowledge plays no part. The rule is about what the network did. In practice, networks keep a list of every issuer client with its affiliates, and each office checks it before accepting work.\n\n**Permitted** services stay permitted. A network firm may prepare a subsidiary's tax return, if the issuer's audit committee has preapproved it.",
+          "followups": [
+            "How does the AICPA treat a client's affiliates?",
+            "What if the network firm did the work before joining?",
+            "Must the parent's audit committee approve foreign services?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.service-to-an-affiliate.card-example.v1",
+          "preset": "card-example",
+          "text": "An audit firm in Chicago audits Panda Industries, an issuer. Panda owns 100% of a company in Spain. The Madrid member of the firm's network is asked to do three jobs there.\n\n1. **Keep the Spanish company's books.** Prohibited. Madrid counts as the accounting firm, and the Spanish company as the audit client.\n2. **Prepare its Spanish tax return.** Allowed, if Panda's audit committee preapproves it.\n3. **Lend it a finance director for a month.** Prohibited. No one from the network may act as an officer of the client.\n\nMadrid takes only the second job, and the Chicago firm stays **independent**.\n\n**Change one fact.** Panda sells the Spanish company in Year 2, and Madrid begins to keep its books in Year 3. The Spanish company is no longer an affiliate of Panda, and the bookkeeping has nothing to do with Panda's Year 3 statements. The Chicago firm's independence from Panda is **not impaired**.",
+          "followups": [
+            "What if Panda kept 30% of the Spanish company?",
+            "What if Madrid only audited the Spanish company?",
+            "Who checks the client list before Madrid accepts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-sec-pcaob-and-other-independence-rules.service-to-an-affiliate.card-matters.v1",
+          "preset": "card-matters",
+          "text": "In a large network, a rule can be broken by people who have never heard of the client. Follow a small job in a distant office.\n\nA network's office in one country agrees to keep the books of a local company with 25 employees, for $20,000 a year. The company belongs to an issuer that the network audits from another country. Nobody checks the ownership.\n\n- **The bookkeeper** treats a $4,000,000 loan from a related party as revenue, because the local manager calls it a \"contribution\".\n- **The issuer's consolidated revenue** includes it.\n- **The audit team** receives the local numbers in a package with the network's own logo on it, and takes comfort from that.\n- **Two years later,** the ownership comes to light. The network was not independent for either year.\n- **The issuer** has to restate its revenue and find a new auditor, and its shares fall.\n\nThe $20,000 job cost the network an audit worth millions, and its name.\n\nA look at the client list would have stopped it at the start, because the local company would have been on it as a subsidiary. This is why networks require every office, however small, to search the list before it signs an engagement letter.",
+          "followups": [
+            "How should a network keep its client list current?",
+            "Why is a loan from a related party not revenue?",
+            "What must the firm tell the issuer's audit committee?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-sec-pcaob-and-other-independence-rules.service-to-an-affiliate.card-detail": 1,
+        "aud-sec-pcaob-and-other-independence-rules.service-to-an-affiliate.card-example": 1,
+        "aud-sec-pcaob-and-other-independence-rules.service-to-an-affiliate.card-matters": 1
+      }
+    },
+    {
       "question": "aud-sec-pcaob-and-other-independence-rules.audit-committee-preapproval",
       "hash": "d9aaca59044b",
       "answers": [
@@ -675,12 +957,12 @@
     },
     {
       "question": "aud-sec-pcaob-and-other-independence-rules.tax-service-preapproval",
-      "hash": "eed43543c38a",
+      "hash": "1432a51e3c96",
       "answers": [
         {
           "id": "aud-sec-pcaob-and-other-independence-rules.tax-service-preapproval.card-detail.v1",
           "preset": "card-detail",
-          "text": "Tax services are permitted for an issuer audit client, but the PCAOB wants the audit committee to know what it is approving. Rule 3524 sets three steps, all before the vote.\n\n1. **Describe in writing.** The committee receives the scope of the service and the fee structure. The fee matters as much as the work: a fixed fee is one thing, while a fee that depends on the tax saved would be prohibited for an audit client.\n2. **Discuss.** The firm talks with the committee about how the service could affect its independence. A written summary that nobody discusses does not satisfy this step.\n3. **Document.** The firm records the substance of the discussion, so that a later reviewer can see what the committee was told.\n\n**Who does it.** The registered firm, not management. The CFO cannot carry the information to the committee in the firm's place.\n\n**Where else it applies.** Rule 3525 requires the same steps for a permitted nonaudit service related to internal control over financial reporting.\n\n**What it does not do.** Following the steps does not make a prohibited tax service acceptable. The firm still may not market an aggressive tax position transaction or prepare the personal return of a person in a financial reporting oversight role.\n\nCompare Rule 3526, which is about relationships that may bear on independence generally. It applies before the first engagement and every year, whether or not any tax service is proposed.",
+          "text": "Tax services are permitted for an issuer audit client, but the PCAOB wants the audit committee to know what it is approving. Rule 3524 sets three steps, all before the vote.\n\n1. **Describe in writing.** The committee receives the scope of the service and the fee structure. The fee matters as much as the work: a fixed fee is one thing, while a fee that depends on the tax saved would be prohibited for an audit client.\n2. **Discuss.** The firm talks with the committee about how the service could affect its independence. A written summary that nobody discusses does not satisfy this step.\n3. **Document.** The firm records the substance of the discussion, so that a later reviewer can see what the committee was told.\n\n**Who does it.** The registered firm, not management. The CFO cannot carry the information to the committee in the firm's place.\n\n**Where else it applies.** Rule 3525 has the same three steps for a permitted nonaudit service related to internal control over financial reporting, but there the written description covers only the scope, not the fee structure.\n\n**What it does not do.** Following the steps does not make a prohibited tax service acceptable. The firm still may not market an aggressive tax position transaction or prepare the personal return of a person in a financial reporting oversight role.\n\nCompare Rule 3526, which is about relationships that may bear on independence generally. It applies before the first engagement and every year, whether or not any tax service is proposed.",
           "followups": [
             "What makes a tax position transaction aggressive?",
             "Who may preapprove the service between committee meetings?",

@@ -1,6 +1,6 @@
 {
   "question": "MCQ-TCP-00124",
-  "hash": "6b463292c000",
+  "hash": "a30b3da7d828",
   "answers": [
     {
       "id": "MCQ-TCP-00124.mcq-explain-choices.v3",
@@ -9,7 +9,7 @@
       "followups": [
         "Could a limited partner in the firm use test 6?",
         "What if Lane had worked only in 2018 and 2019?",
-        "Does test 6 ever stop applying after retirement?"
+        "Does test 6 ever stop applying after a partner stops working?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"

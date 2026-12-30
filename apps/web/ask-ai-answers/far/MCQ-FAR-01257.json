@@ -1,6 +1,6 @@
 {
   "question": "MCQ-FAR-01257",
-  "hash": "f20229808ef3",
+  "hash": "a10c89575f09",
   "answers": [
     {
       "id": "MCQ-FAR-01257.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-FAR-01257.mcq-concept.v1",
       "preset": "mcq-concept",
-      "text": "The question tests the mechanics of a simple liquidation, run in reverse. A liquidation always follows the same order: sell the noncash assets, allocate the gain or loss to the partners in their profit-and-loss ratio, pay the creditors, and distribute what is left according to the capital balances.\n\nThe key rule is the last step. Once gains and losses have been allocated, each partner's capital balance is exactly what that partner is owed in cash. The profit-and-loss ratio has already done its work and plays no further part in the distribution.\n\nThat rule lets you work backward here. Bear received $65,000, so Bear's final capital was $65,000. It started at $80,000, so Bear absorbed $15,000 of loss. Bear's profit-and-loss share is 50%, so the whole loss was $15,000 ÷ 50% = $30,000. Noncash assets carried at $225,000 that produced a $30,000 loss must have sold for $195,000. A quick check confirms it: Polar and Panda absorb $9,000 and $6,000 and keep $51,000 and $54,000, and the cash after paying creditors, $25,000 + $195,000 - $50,000 = $170,000, matches the three balances.\n\nThe chapter lays out the steps in [Liquidation](/textbook/far/equity/partnerships#liquidation) and works an example in [A Simple Liquidation](/textbook/far/equity/partnerships#a-simple-liquidation).",
+      "text": "The question tests the mechanics of a simple liquidation, run in reverse. A liquidation always follows the same order: sell the noncash assets, allocate the gain or loss to the partners in their profit-and-loss ratio, pay the creditors, and distribute what is left according to the capital balances.\n\nThe key rule is the last step. Once gains and losses have been allocated, each partner's capital balance is exactly what that partner is owed in cash. The profit-and-loss ratio has already done its work and plays no further part in the distribution.\n\nThat rule lets you work backward here. Bear received $65,000, so Bear's final capital was $65,000. It started at $80,000, so Bear absorbed $15,000 of loss. Bear's profit-and-loss share is 50%, so the whole loss was $15,000 ÷ 50% = $30,000. Noncash assets carried at $225,000 that produced a $30,000 loss must have sold for $195,000. A quick check confirms it: Polar and Panda absorb $9,000 and $6,000 and keep $51,000 and $54,000, and the cash after paying creditors, $25,000 + $195,000 - $50,000 = $170,000, matches the three balances.\n\nSee [Liquidation](/textbook/far/equity/partnerships#liquidation) and [A Simple Liquidation](/textbook/far/equity/partnerships#a-simple-liquidation).",
       "followups": [
         "How is a gain on realization allocated?",
         "What if Panda had ended with a debit balance?",

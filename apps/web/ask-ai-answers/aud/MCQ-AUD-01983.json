@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01983",
+  "hash": "e8c7ac1dc988",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01983.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is release of the pay by treasury only if the total agrees with the register. The change was made after approval, so the control has to stand between the approved register and the bank.\n\n**Approval by human resources of every pay rate in the employee master file.** This stops an unapproved rate from entering the calculation. Here the rate and the calculation are right. The clerk changed the result, in the file that goes to the bank.\n\n**Release of the pay by treasury only if the total agrees with the register.** This is the answer. Raising one payment raises the total of the file. Treasury, which has no part in preparing payroll, sees that the file no longer equals the approved register and holds it back.\n\n**Monthly reconciliation of the payroll bank account by the controller's office.** This choice is tempting because it could find the problem: the bank paid more than the register shows. But it finds it weeks later, after the friend has the money. The question asks for a control that prevents the payment.\n\n**Approval by department managers of the department charged with each person's pay.** This keeps pay in the right department's account, a question of classification. It has nothing to do with the amount that the bank sends.\n\nReading the verb in the question decides between the two serious choices. The release prevents, because it comes before the money moves. The reconciliation detects, because it comes after.",
+      "followups": [
+        "What if the clerk raised one payment and lowered another?",
+        "Who should approve the payroll register?",
+        "Why should treasury have no part in preparing payroll?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01983.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests a gap in payroll that approval alone does not close: the time between the approval and the payment.\n\nPayroll moves through a chain of records. Human resources records who works there and at what rate. Supervisors approve the hours. Payroll works out the pay and prints a register, with each person's gross pay, withholdings, and net pay. Someone outside payroll reviews the register. Then a payment file goes to the bank. Each control protects the record it looks at, and a change made after that point escapes it. An approved register does not protect a file that is edited an hour later.\n\nSo the last step needs a control of its own. Treasury releases the payment, has no part in preparing payroll, and releases only the total on the approved register. If one amount goes up, the total goes up, and the file is held.\n\nThe control has a limit. A clerk who sends an employee's pay to a different bank account does not change the total. That is why the employee is asked to confirm any new account.\n\nThe timing also separates preventive from detective controls. A check before the release stops the payment. The bank reconciliation, done later by someone outside payroll and treasury, can only report it. Grizzly needs both, but the question asks for the one that keeps the money in the company.\n\nSee [The Records Behind a Pay Run](/textbook/aud/internal-control/controls-in-business-processes#the-records-behind-a-pay-run).",
+      "followups": [
+        "What should happen when an employee changes bank accounts?",
+        "Which control stops a fictitious employee from being added?",
+        "What does the auditor compare with the payroll register?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01983.mcq-explain-choices": 1,
+    "MCQ-AUD-01983.mcq-concept": 1
+  }
+}

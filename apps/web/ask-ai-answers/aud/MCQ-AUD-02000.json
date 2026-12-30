@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02000",
+  "hash": "d130a93a7464",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02000.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the standard price in the cost file is out of date. Eight months of the same variance, from several suppliers, point to the one thing that they all share: the price they are compared with.\n\n**One large order was placed at a rush price.** A rush order raises the variance in the month of the order. The next month should be back to normal. It cannot explain eight months of about 9%.\n\n**Production uses more material than the standard allows.** This is an unfavorable variance too, and that makes it tempting. But it is a quantity variance. The price variance compares what was paid for each pound or board with the standard price, and what production does with the material later makes no difference to it.\n\n**The standard price in the cost file is out of date.** This is the answer. The market price moved up by about 9% and stayed there, and the file kept the old price. Every purchase since then has shown the gap.\n\n**Buyers order more material than production needs.** This ties up cash and fills the storeroom. It does not raise the price of each unit. If anything, larger orders may earn a discount.\n\nTwo clues in the question do the work. \"Each of the last eight months\" rules out a single event, and \"several suppliers\" rules out one expensive vendor. What is left is the standard.",
+      "followups": [
+        "What does the old standard do to year-end inventory?",
+        "Who should approve the new standard price?",
+        "How would a quantity variance look different?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02000.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to read a variance that keeps coming back.\n\nA price variance is the gap between what a company paid for a material and what its standard said it would pay. The gap can come from either side. A buyer may have paid too much, or the standard may be wrong. The pattern over time tells them apart. An event, such as a rush order, a lost discount, or a shortage at one supplier, makes one variance and then ends. A wrong standard makes the same variance on every purchase, in the same direction, until somebody changes the file.\n\nThis matters because the standard does more than measure buyers. It values every unit that the company makes. If a material costs 9% more than the file says, finished goods are carried at too little, unless part of the variance is added back at year-end. Prices and bids based on standard cost will be too low as well.\n\nSo the review of variances is a control over the standard cost file, and not only over purchasing. It is a detective control, and it works only when someone asks the next question. A report that shows 9% eight times, with nobody acting on it, has been prepared and not reviewed.\n\nFor Bear Co., the next step is to compare current prices with the file, and to have a change approved and entered by someone who neither buys the materials nor runs production. See [Keeping Standard Costs Current](/textbook/aud/internal-control/controls-in-business-processes#keeping-standard-costs-current).",
+      "followups": [
+        "What is the difference between price and quantity variances?",
+        "How often should standards be reviewed?",
+        "When should part of a variance be added to inventory?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02000.mcq-explain-choices": 1,
+    "MCQ-AUD-02000.mcq-concept": 1
+  }
+}

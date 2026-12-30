@@ -1,6 +1,6 @@
 {
   "question": "MCQ-BAR-00619",
-  "hash": "b0c7c594e14a",
+  "hash": "e4fc0d161788",
   "answers": [
     {
       "id": "MCQ-BAR-00619.mcq-explain-choices.v1",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-BAR-00619.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests how liability-classified contingent consideration runs through earnings until it is settled.\n\nThe idea: once the acquisition date passes, the earn-out is a liability Polar owes, and its value moves with Panda's progress toward the target. Those moves reflect events after the deal, so they go to earnings, never back to goodwill.\n\nThe rule: contingent consideration is recognized at its acquisition-date fair value as part of the consideration transferred. A liability-classified earn-out is then remeasured to fair value at each reporting date until it is settled, with the changes in earnings. Only measurement period adjustments adjust goodwill.\n\n| Date | Fair value | Change | Effect |\n|---|---:|---:|---|\n| Jan 1, Year 1 | $50,000 | | Part of the consideration; goodwill measured |\n| Dec 31, Year 1 | 65,000 | 15,000 increase | $15,000 loss in earnings |\n| Year 2, target missed | 0 | 65,000 decrease | $65,000 gain in earnings |\n\n```journal\nYear 2\nDr. Contingent consideration liability[l] 65,000\nCr. Gain on contingent consideration[g] 65,000\n```\n\nThe two years net to a $50,000 gain, the acquisition-date amount that ends up unpaid. Goodwill is unchanged from January 1, Year 1, when the $50,000 entered the consideration transferred. See [Contingent Consideration](/textbook/bar/technical-accounting-combinations-and-reporting/business-combinations#contingent-consideration).",
+      "text": "This question tests how liability-classified contingent consideration runs through earnings until it is settled.\n\nThe idea: once the acquisition date passes, the earn-out is a liability Polar owes, and its value moves with Panda's progress toward the target. Those moves reflect events after the deal, so they go to earnings, never back to goodwill.\n\nThe rule: contingent consideration is recognized at its acquisition-date fair value as part of the consideration transferred. A liability-classified earn-out is then remeasured to fair value at each reporting date until it is settled, with the changes in earnings. Only measurement period adjustments adjust goodwill.\n\n| Date | Fair value | Change | Effect |\n|---|---:|---:|---|\n| Jan 1, Year 1 | $50,000 | | Included in the consideration; goodwill measured |\n| Dec 31, Year 1 | 65,000 | 15,000 increase | $15,000 loss in earnings |\n| Year 2, target missed | 0 | 65,000 decrease | $65,000 gain in earnings |\n\n```journal\nYear 2\nDr. Contingent consideration liability[l] 65,000\nCr. Gain on contingent consideration[g] 65,000\n```\n\nThe two years net to a $50,000 gain, the acquisition-date amount that ends up unpaid. Goodwill is unchanged from January 1, Year 1, when the $50,000 entered the consideration transferred. See [Contingent Consideration](/textbook/bar/technical-accounting-combinations-and-reporting/business-combinations#contingent-consideration).",
       "followups": [
         "What entry recorded the Year 1 increase?",
         "When could an earn-out change adjust goodwill?",

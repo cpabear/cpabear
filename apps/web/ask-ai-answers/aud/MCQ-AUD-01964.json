@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01964",
+  "hash": "c6c50f1ad3bb",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01964.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $240,000. Each loan's interest is its own balance times its own rate, which gives $460,000, and the shortcut gives $700,000.\n\n**$0.** This accepts the shortcut as correct. Multiplying total debt by the simple average of the rates works only when the loans are the same size. Here one is nine times the other, so the average of 4% and 10% does not describe what Panda pays.\n\n**$240,000.** This is the answer. The first loan costs $9,000,000 × 4% = $360,000, and the second costs $1,000,000 × 10% = $100,000. Together that is $460,000. The shortcut gives $10,000,000 × 7% = $700,000, and $700,000 - $460,000 = $240,000.\n\n**$300,000.** This prices all of the debt at 4%: $10,000,000 × 4% = $400,000, and $700,000 - $400,000 = $300,000. Most of the debt does bear 4%, but the last $1,000,000 costs 10%, which adds $60,000 to the expectation.\n\n**$340,000.** This leaves the second loan out: $700,000 - $360,000 = $340,000. The shortcut covers both loans, so the amount that it is compared with has to cover both too.\n\nThe error matters because it points the auditor in the wrong direction. If the books show the right $460,000, the shortcut makes them look $240,000 too low, and the auditor spends time on an expense that is correct. If the books were overstated and showed $690,000, the shortcut would make them look fine.",
+      "followups": [
+        "What weighted average rate would give $460,000?",
+        "What if the second loan began on July 1?",
+        "Which records confirm the balances and rates?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01964.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to build an expectation when an account has parts that behave differently.\n\nInterest depends on three things: how much is owed, at what rate, and for how long. When all of the debt has one rate, a single multiplication is enough. When loans have different rates, each needs a line of its own, because each rate applies to one balance and not to the rest.\n\nA **simple average** of the rates ignores this. It treats every loan as equally large. With 4% on most of the debt and 10% on a small part, the simple average is 7%, although Panda pays 4% on nine dollars out of ten. The result leans toward the rate of the small loan.\n\nA **weighted average** would work, since it counts each rate by its balance. But finding it takes the same steps as working loan by loan: total interest divided by total debt, or $460,000 ÷ $10,000,000 = 4.6%.\n\nThe same idea applies elsewhere. Average pay times total headcount goes wrong when a few people earn far more than the rest, and an average price goes wrong when the mix of products changes. Start a new line whenever the rate, the price, or the quantity changes.\n\nBuilt loan by loan, Panda's expected interest is $360,000 + $100,000 = $460,000. The shortcut's $700,000 is $240,000 higher, a gap that comes from the auditor's arithmetic and not from the books. See [Building the Expectation in Pieces](/textbook/aud/audit-evidence-and-procedures/analytical-procedures#building-the-expectation-in-pieces).",
+      "followups": [
+        "When does a simple average of rates give the right answer?",
+        "How do loans that start midyear change the expectation?",
+        "Where would the auditor get reliable balances and rates?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01964.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Interest on the first loan.** $9,000,000 × 4% = $360,000. It was outstanding all year, so no adjustment for time is needed.\n2. **Interest on the second loan.** $1,000,000 × 10% = $100,000, also for a full year.\n3. **Expectation loan by loan.** $360,000 + $100,000 = $460,000.\n4. **The auditor's shortcut.** The simple average of the rates is (4% + 10%) ÷ 2 = 7%, and $10,000,000 × 7% = $700,000.\n5. **The excess.** $700,000 - $460,000 = $240,000.\n\nThe answer is $240,000.\n\nA quick check is the weighted rate: $460,000 ÷ $10,000,000 = 4.6%. It should sit close to 4%, because nine tenths of the debt bears that rate, and it does.\n\nThe slip to avoid is dropping one loan or giving both the same rate in step 2. Put each balance beside its own rate before you multiply. If a loan runs for only part of the year, multiply by its months over 12 as well.",
+      "followups": [
+        "What if the second loan was outstanding for six months?",
+        "How would I compute the weighted average rate?",
+        "What does the auditor do after finding the expectation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01964.mcq-explain-choices": 1,
+    "MCQ-AUD-01964.mcq-concept": 1,
+    "MCQ-AUD-01964.mcq-steps": 1
+  }
+}

@@ -191,7 +191,7 @@ svg w=760 h=1610
 <text x="50" y="1434" font-weight="500">Balance sheet</text><line x1="50" y1="1452" x2="686" y2="1452" style="stroke:var(--text);stroke-width:3" /><text x="50" y="1500">Cash</text><text x="686" y="1500" text-anchor="end">25,000</text><text x="50" y="1548">Retained earnings</text><text x="686" y="1548" text-anchor="end">40,000</text><text x="50" y="1596">AOCI</text><text x="686" y="1596" text-anchor="end">3,000</text>
 ```
 
-<Logos of="mattel" />
+<RealExample logos="mattel" title="The same numbers in more than one statement" />
 
 You can check the same links in any company's report. Mattel, the maker of Barbie and Hot Wheels, earned about \$398 million in 2025. That net income is also the first line of its statement of cash flows. And because Mattel declared no dividends, it is the whole change in retained earnings, which went from about \$3.6 billion to \$4.0 billion. The cash at the end of its statement of cash flows, about \$1,243 million, is the cash on its balance sheet ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/63276/000162828026010716/R3.htm)).
 
@@ -395,12 +395,12 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-FAR-00009">
 
-Panda Industries bought available-for-sale (AFS) debt securities in Year 1. Because market interest rates rose, their fair value at December 31, Year 2, is \$20,000 below their amortized cost, net of tax. Of that decline, \$8,000, net of tax, occurred during Year 2. Panda has no other items of other comprehensive income. In which of Panda's Year 2 financial statements will a reader find the \$20,000 cumulative decline?
+Panda Industries bought available-for-sale (AFS) debt securities in Year 1. At December 31, Year 2, their fair value is \$20,000 below amortized cost, net of tax, because market interest rates rose. Of that decline, \$8,000 occurred during Year 2. In which of Panda's Year 2 financial statements will a reader find the \$20,000 cumulative decline?
 
 - Income statement, as a loss in net income
   > Unrealized gains and losses on AFS debt securities like these bypass net income. They are other comprehensive income (OCI).
 - [o] Balance sheet, within accumulated other comprehensive income
-  > AOCI is the running total of OCI, and it sits in stockholders' equity on the balance sheet. The \$20,000 cumulative decline makes up Panda's AOCI.
+  > AOCI is the running total of OCI, and it sits in stockholders' equity on the balance sheet. The \$20,000 cumulative decline is part of Panda's AOCI.
 - Statement of comprehensive income, as other comprehensive income
   > This statement shows only the period's OCI, the \$8,000 decline during Year 2, not the running total since the securities were bought.
 - Statement of cash flows, as an operating activity
@@ -429,7 +429,7 @@ A dividend is a distribution to owners, not an expense, so it does not affect ne
 
 <MultipleChoice id="MCQ-FAR-00011">
 
-Polar Co. sells 70% of its products to a single retailer under a contract the retailer can cancel on 90 days' notice. Polar's sales and receivables are recorded correctly, and the retailer has always paid on time. Polar's management believes it is reasonably possible that the retailer will cancel within the next year, and that losing it would have a severe effect on Polar's business. How should Polar's financial statements inform readers of this dependence?
+Polar Co. sells 70% of its products to one retailer, which always pays on time but can cancel its contract on 90 days' notice. Management believes it is reasonably possible that the retailer will cancel within a year, with a severe effect on Polar. How should Polar's financial statements inform readers of this dependence?
 
 - Accrue a liability for the sales it would lose if the contract ended
   > Losing the customer is a future possibility, not a present obligation. No liability exists, and sales that might be lost are not accrued.

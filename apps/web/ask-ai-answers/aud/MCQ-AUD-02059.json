@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02059",
+  "hash": "bf08e726b955",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02059.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The best approach is to analyze the stores' combined results and to visit a few that change each year. It covers the 30% as a whole and keeps the managers guessing.\n\n**Leave them out, because no single store can be material to the group.** Each store is small, so this sounds efficient. But 90 small errors in the same direction can be one large error. With 30% of group revenue in the stores, leaving them out would leave a gap that the group auditor could not explain.\n\n**Perform a full audit of each store, because together they are material.** This makes the opposite mistake. The amount to cover is large, but the risk at each store is low, and the evidence can be gathered from the total. Ninety audits would cost far more than the risk is worth.\n\n**Analyze their combined results, and visit a few that change each year.** This is the answer. If the stores' sales move as expected, compared with last year and with one another, the analysis gives evidence on all 90 at once. A store that stands out gets questions. The visits add evidence of another kind, and nobody can prepare for them.\n\n**Visit the same ten stores every year, so that results can be compared.** Comparing the same stores over time has some value. But after two years, 80 store managers know that the auditor never comes. An element of unpredictability is one of the auditor's responses to the risk of fraud, and a fixed list gives it away.\n\nIf the stores also share one sales system and the same controls, their sales could be tested centrally as one population. That would be another good way to cover them.",
+      "followups": [
+        "What would the analytical procedures compare?",
+        "When can the stores be tested as one population?",
+        "What does the auditor do during a store visit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02059.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the group auditor does about components that are too small and too safe to be chosen one by one.\n\nScoping by risk leads the auditor to the places where something could go materially wrong. What is left over is often a long tail of small, similar units. No single one matters, yet together they may be material. This is **aggregation risk** in its plainest form, and the group auditor does not forget the tail. It can:\n\n- **Test centrally.** If records are kept in one place, the controls are common, and the transactions are alike, the units can be tested as one population.\n- **Analyze.** Substantive analytical procedures on the combined numbers can show whether the total makes sense and which units do not fit.\n- **Visit a few.** Changing which ones from year to year adds an **element of unpredictability**, which helps with the risk of fraud.\n\nThese can be combined, and none of them requires an audit of each unit.\n\nKodiak's 90 stores fit this description. Their risk is low, and their sales are the same kind of sales. An analysis by store, by month, and by square foot could show that 85 of them behave as expected and that a handful do not. The visits can then include some of those, along with others chosen for no reason that a manager could guess. See [Scoping by Risk](/textbook/aud/audit-evidence-and-procedures/group-audits#scoping-by-risk).",
+      "followups": [
+        "How precise does such an analysis have to be?",
+        "What makes a component low risk?",
+        "Does unpredictability matter in every audit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02059.mcq-explain-choices": 1,
+    "MCQ-AUD-02059.mcq-concept": 1
+  }
+}

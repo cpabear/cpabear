@@ -45,7 +45,7 @@ Storing everything in one table invites three kinds of **anomaly**:
 
 <MultipleChoice id="MCQ-ISC-00198">
 
-Before moving to a relational database, Grizzly Inc. kept its consulting billings in a single table with one row per billing, and each row repeated the client's name, address, and payment terms. A new client's only billing was canceled, and when a clerk deleted the row, Grizzly also lost the client's address and payment terms. Which problem does this illustrate?
+Grizzly Inc. kept consulting billings in a single table with one row per billing, which repeated the client's name, address, and payment terms. When a clerk deleted a new client's only billing, the client's address and payment terms were lost too. Which of the following problems does this illustrate?
 
 - An update anomaly
   > An update anomaly arises when a fact stored on several rows is changed on some of them but not all. Here a fact was lost through a deletion.
@@ -62,7 +62,7 @@ Storing facts about different things in one table invites three anomalies: updat
 
 <MultipleChoice id="MCQ-ISC-00199">
 
-Polar Inc. tracks its consulting work in a single table with one row per engagement, and each row repeats the client's name, contact person, and billing address. Polar signs a new client whose first engagement will not start for two months, and the office manager finds there is nowhere to record the client's billing address until then. Which kind of problem does this illustrate?
+Polar Inc. tracks consulting work in a single table with one row per engagement, which repeats the client's name, contact person, and billing address. Until a new client's first engagement starts, there is nowhere to record its billing address. Which of the following problems does this illustrate?
 
 - An update anomaly
   > An update anomaly arises when a fact stored on several rows is changed on some of them but not all. Nothing has been changed here.
@@ -73,7 +73,7 @@ Polar Inc. tracks its consulting work in a single table with one row per engagem
 - A referential integrity violation
   > Referential integrity concerns foreign keys that point to missing parents. The table has no client table to point to at all, which is the design flaw behind the anomaly.
 
-Storing facts about two kinds of things in one table invites update, insert, and delete anomalies. Polar's table stores client facts only on engagement rows, so a client with no engagement has nowhere to go, the same problem Sun Bear Sporting, an approved customer with no invoices, has in Bear Co.'s old spreadsheet. Normalizing fixes it: a Clients table keyed by a client ID holds each client's name, contact, and address once, and the engagements table carries the client ID as a foreign key, so a client can be recorded the day it signs.
+Storing facts about two kinds of things in one table invites update, insert, and delete anomalies. Polar's table stores client facts only on engagement rows, so a client with no engagement has nowhere to go. Normalizing fixes it: a Clients table keyed by a client ID holds each client's name, contact, and address once, and the engagements table carries the client ID as a foreign key, so a client can be recorded the day it signs.
 
 </MultipleChoice>
 
@@ -96,7 +96,7 @@ The table can now be queried, but the redundancy is worse: Polar Inc.'s name and
 
 <MultipleChoice id="MCQ-ISC-00200">
 
-Kodiak Corp.'s Vendors table has the fields VendorID (the primary key), VendorName, Phone1, Phone2, and Phone3. Some vendors have four or more phone numbers, and clerks have started typing two numbers, separated by a comma, into Phone3. Which change brings the design into first normal form?
+Kodiak Corp.'s Vendors table has the fields VendorID (the primary key), VendorName, Phone1, Phone2, and Phone3. Some vendors have four or more phone numbers, and clerks have started typing two numbers, separated by a comma, into Phone3. Which of the following changes brings the design into first normal form?
 
 - Adding Phone4 and Phone5 fields to Vendors
   > More numbered columns enlarge the repeating group rather than remove it. The sixth number still has nowhere to go, and every search must read five columns.
@@ -113,7 +113,7 @@ First normal form requires each field to hold one atomic value and the table to 
 
 <MultipleChoice id="MCQ-ISC-00201">
 
-An analyst reviews four tables in Panda Industries' HR database. Which table violates first normal form?
+An analyst reviews four tables in Panda Industries' HR database. Which of the following tables violates first normal form?
 
 - A Departments table keyed by DepartmentID, with DepartmentName and ManagerID
   > Every field describes the department and holds one value, so the table breaks none of the first three normal forms.
@@ -151,7 +151,7 @@ Products now stores each name once, and it can hold a product before the product
 
 <MultipleChoice id="MCQ-ISC-00202">
 
-Polar Inc.'s Budget table has the composite primary key (DepartmentID, AccountCode) and two other fields, BudgetAmount and AccountDescription. Polar has 40 departments, and each account's description is repeated on the row of every department that budgets for that account. Which change brings the table into second normal form?
+Polar Inc.'s Budget table has the composite primary key (DepartmentID, AccountCode) and two other fields, BudgetAmount and AccountDescription. Polar has 40 departments, and each account's description is repeated on the row of every department that budgets for that account. Which of the following changes brings the table into second normal form?
 
 - [o] Move AccountDescription to an Accounts table
   > AccountDescription depends on AccountCode alone, part of the key. Moving it to a table keyed by AccountCode stores each description once.
@@ -251,7 +251,7 @@ The cure for both is to calculate when reading: a query can work out `Quantity *
 
 <MultipleChoice id="MCQ-ISC-00206">
 
-Panda Industries' InvoiceLines table is keyed by (InvoiceID, LineNumber) and holds ProductID, Quantity, UnitPrice, and LineTotal. The billing program sets LineTotal to Quantity times UnitPrice when a line is saved, and clerks can later edit any field. Which field is stored redundantly?
+Panda Industries' InvoiceLines table is keyed by (InvoiceID, LineNumber) and holds ProductID, Quantity, UnitPrice, and LineTotal. The billing program sets LineTotal to Quantity times UnitPrice when a line is saved, and clerks can later edit any field. Which of the following fields is stored redundantly?
 
 - [o] LineTotal, because Quantity and UnitPrice determine it
   > LineTotal depends on two non-key fields, so it is a second copy of a fact the row already holds, and an edit to the quantity or price can leave it wrong.
@@ -268,7 +268,7 @@ A calculated field repeats a fact the table already holds. LineTotal is determin
 
 <MultipleChoice id="MCQ-ISC-00207">
 
-Kodiak Corp.'s Invoices table stores DaysOutstanding, which the billing program recalculates only when an invoice is edited. The receivables aging, prepared at December 31, Year 1, reads the field and lists invoices more than 45 days old as past due. Invoice 812, for \$9,000, is dated November 6, Year 1, and was last edited on November 21, Year 1, to correct the customer's address. What age does the aging show for invoice 812, and what is its actual age at December 31, Year 1, respectively?
+Kodiak Corp.'s receivables aging lists invoices more than 45 days old as past due, using a stored DaysOutstanding field that is recalculated only when an invoice is edited. Invoice 812, for \$9,000, is dated November 6, Year 1, and was last edited on November 21, Year 1. What age does the aging show at December 31, Year 1, and what is the actual age, respectively?
 
 - 15 days; 40 days
   > 15 days is what the aging shows, but 40 days measures the actual age from the last edit. The age runs from the invoice date, November 6.
@@ -301,7 +301,7 @@ For the four invoices with lines, it returns no rows. (It uses an inner join, so
 
 <MultipleChoice id="MCQ-ISC-00208">
 
-Kodiak Corp. stores each invoice's total in Invoices.Amount. An auditor runs this section's reconciliation query against these rows:
+Kodiak Corp. stores each invoice's total in Invoices.Amount. An auditor runs the query below against these rows:
 
 **Invoices**
 
@@ -344,7 +344,7 @@ The query joins each invoice to its lines, totals the lines, and keeps the invoi
 
 <MultipleChoice id="MCQ-ISC-00209">
 
-Panda Industries stores each invoice's total in Invoices.Amount, although the lines in InvoiceLines already determine it, so that statements and agings do not have to add up lines. Clerks can edit both tables. Which control best makes this deliberate redundancy acceptable?
+Panda Industries stores each invoice's total in Invoices.Amount, although the lines in InvoiceLines already determine it, so that statements and agings do not have to add up lines. Clerks can edit both tables. Which of the following controls best makes this deliberate redundancy acceptable?
 
 - `CHECK (Amount > 0)` on Invoices.Amount
   > The check keeps each total positive, but a positive total can still differ from the sum of its lines.
@@ -456,7 +456,7 @@ A `CHECK` tests a condition on the row being saved. It can compare that row's fi
 
 <MultipleChoice id="MCQ-ISC-00213">
 
-Kodiak Corp. applies its credit rule, that a customer's open invoices may not exceed its credit limit, with a trigger on the Invoices table. During a data migration, the database administrator disabled the trigger for two days and then enabled it again. Which response by the auditor best addresses the risk?
+Kodiak Corp. applies its credit rule, that a customer's open invoices may not exceed its credit limit, with a trigger on the Invoices table. During a data migration, the database administrator disabled the trigger for two days and then enabled it again. Which of the following responses by the auditor best addresses the risk?
 
 - [o] Query the data for customers whose open invoices exceed their limits
   > A disabled trigger refuses nothing, so invoices saved during the migration may break the rule. Only a test of the data shows whether any do.
@@ -651,7 +651,7 @@ With enforcement on, this design refuses a second vendor with TIN 36-5550001, a 
 
 <MultipleChoice id="MCQ-ISC-00214">
 
-Return to Polar Inc.'s purchasing database. Suppose the auditor had received the schema and the data dictionary excerpt but no sample rows. Which of the following problems could the auditor still have identified?
+An auditor examining Polar Inc.'s purchasing database receives its schema, which declares the tables, fields, keys, and constraints, and its data dictionary, but none of its rows. Which of the following problems could the auditor identify from these documents alone?
 
 - [o] Vendor bank accounts are kept in two numbered fields.
   > The schema itself declares BankAccount1 and BankAccount2, a repeating group, so the design flaw is visible without looking at a single row.
@@ -662,13 +662,13 @@ Return to Polar Inc.'s purchasing database. Suppose the auditor had received the
 - Vendors 230 and 240 share one taxpayer number.
   > Comparing the schema with the dictionary shows that TaxID is not declared `UNIQUE`, but only the rows show that two vendors actually share a TIN.
 
-The schema and the dictionary show what the database allows; only the data shows what has happened. From the documents alone the auditor could have found five of the six problems as design flaws: no primary key on PurchaseOrders, no `CHECK` on Quantity, the repeating bank account fields, BuyerName stored on each order, and the TaxID rule missing from the schema. Only the unenforced foreign key needs the data (or a question to the administrator about enforcement), and so does every consequence: the duplicate PO 7003, the orphan PO 7004, the line of -300 boxes, the two names for buyer 31, and the shared TIN. That is why the checklist's first step gathers both the documents and read access to the data.
+The schema and the dictionary show what the database allows; only the data shows what has happened. From the documents alone the auditor could find design flaws: the repeating bank account fields, BuyerName stored on each order, and the TaxID rule missing from the schema. A foreign key that is declared but not enforced needs the data (or a question to the administrator about enforcement), and so does every consequence: the orphan PO 7004, the two names for buyer 31, and the shared TIN. That is why an examiner first gathers both the documents and read access to the data.
 
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00215">
 
-Kodiak Corp.'s purchasing database declares no primary key on PurchaseOrders, and foreign key enforcement is off. Its POLines table totals \$50,000. PO 9002, whose lines total \$2,500, appears twice in PurchaseOrders, once for each of two vendors that both exist in Vendors. PO 9004, whose lines total \$6,000, points to a vendor that does not exist. Every other PO appears once in PurchaseOrders, for a vendor that exists. A report of orders by vendor joins POLines to PurchaseOrders, and PurchaseOrders to Vendors, with inner joins. What total does the report show?
+In Kodiak Corp.'s purchasing database, which enforces no keys, the POLines table totals \$50,000. PO 9002, whose lines total \$2,500, appears twice in PurchaseOrders, once for each of two existing vendors. PO 9004, whose lines total \$6,000, points to a vendor that does not exist. Every other PO appears once, for an existing vendor. A report joins POLines to PurchaseOrders, and PurchaseOrders to Vendors, with inner joins. What total does the report show?
 
 - \$41,500
   > This drops PO 9002's lines along with PO 9004's. A duplicated PO number does not remove lines from an inner join; it matches each line twice.
@@ -729,7 +729,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-ISC-00216">
 
-Kodiak Corp.'s Orders table has the primary key OrderID and the fields OrderDate, CustomerID, CustomerName, and CustomerPhone. Every field holds a single value. When a customer changes its telephone number, a clerk updates its three most recent orders but not its 40 older ones, so the table now shows two numbers for the customer. Which problem has occurred, and which normal form does the table break, respectively?
+Kodiak Corp.'s Orders table has the primary key OrderID and the fields OrderDate, CustomerID, CustomerName, and CustomerPhone, each holding a single value. A clerk enters a customer's new telephone number on three recent orders but not on 40 older ones. Which problem has occurred, and which normal form does the table break, respectively?
 
 - [o] An update anomaly; third normal form
   > The number is stored on many rows and was changed on only some, and it depends on CustomerID, a non-key field: a transitive dependency.
@@ -740,7 +740,7 @@ Kodiak Corp.'s Orders table has the primary key OrderID and the fields OrderDate
 - An insert anomaly; third normal form
   > An insert anomaly is a fact that cannot be recorded until an unrelated one exists. Here a fact was recorded and then changed in only some places.
 
-Storing a fact on many rows invites an update anomaly: change it in some places and the table gives two answers, as Polar Inc.'s two credit limits did in Bear Co.'s old spreadsheet. The cause is the design. CustomerName and CustomerPhone describe the customer, so they depend on CustomerID, a non-key field, rather than on OrderID: a transitive dependency, which third normal form forbids. Moving them to a Customers table keyed by CustomerID stores each number once, so one change updates it everywhere.
+Storing a fact on many rows invites an update anomaly: change it in some places and the table gives two answers. The cause is the design. CustomerName and CustomerPhone describe the customer, so they depend on CustomerID, a non-key field, rather than on OrderID: a transitive dependency, which third normal form forbids. Moving them to a Customers table keyed by CustomerID stores each number once, so one change updates it everywhere.
 
 </MultipleChoice>
 
@@ -757,7 +757,7 @@ Grizzly Inc. tracks sales in one table with a row for each product on each order
 - [o] 4
   > Order lines, products, orders, and customers each get a table keyed by what their fields depend on.
 
-Test each field against the key. Quantity depends on the whole key, so it stays in the lines table, keyed by (OrderID, ProductID). ProductName depends on ProductID alone, and OrderDate and CustomerID on OrderID alone, so second normal form moves them to Products and Orders. CustomerName depends on CustomerID, a non-key field in Orders, so third normal form moves it to Customers. The result is four tables, the same shape as Bear Co.'s sales database, and joining them on their keys rebuilds the original rows.
+Test each field against the key. Quantity depends on the whole key, so it stays in the lines table, keyed by (OrderID, ProductID). ProductName depends on ProductID alone, and OrderDate and CustomerID on OrderID alone, so second normal form moves them to Products and Orders. CustomerName depends on CustomerID, a non-key field in Orders, so third normal form moves it to Customers. The result is four tables, and joining them on their keys rebuilds the original rows.
 
 </MultipleChoice>
 
@@ -774,7 +774,7 @@ The data dictionary entry for Panda Industries' PurchaseOrders.BuyerName reads: 
 - BuyerName is an alternate key, so it should be declared `UNIQUE`
   > A buyer issues many purchase orders, so the name repeats in the table by design, and `UNIQUE` would allow each buyer only one PO.
 
-The dictionary's source element shows where each field's values come from, and a source that says "copied from another table" is a signal to look for redundancy. BuyerName depends on BuyerID, a non-key field, rather than on the PO number: a transitive dependency. Unlike a price charged, which can differ from the list price, the name records nothing about the order that BuyerID does not already record, and copies of one fact can disagree, as buyer 31's two names in Polar Inc.'s purchasing database show. The fix is to drop BuyerName and read the name from Employees through BuyerID.
+The dictionary's source element shows where each field's values come from, and a source that says "copied from another table" is a signal to look for redundancy. BuyerName depends on BuyerID, a non-key field, rather than on the PO number: a transitive dependency. Unlike a price charged, which can differ from the list price, the name records nothing about the order that BuyerID does not already record, and copies of one fact can disagree. The fix is to drop BuyerName and read the name from Employees through BuyerID.
 
 </MultipleChoice>
 
@@ -808,13 +808,13 @@ An examiner finds that Grizzly Inc.'s InvoiceLines table declares Quantity as `I
 - [o] A design finding: the rule is unenforced but not yet broken
   > The dictionary's rule has no constraint behind it, so any program or person could save a negative quantity. The clean data lower the immediate concern but leave the gap.
 
-An examination concludes on each problem by stating the rule it breaks, the error it allows, whether that error has already happened, and the fix. Here the rule is domain integrity as the dictionary defines it, the error is a zero or negative quantity, like the -300 boxes in Polar Inc.'s purchasing database, and the data show it has not happened yet. That changes the urgency, not the finding. The fix is still `CHECK (Quantity > 0)`, which can be added at once because no existing row breaks it.
+An examination concludes on each problem by stating the rule it breaks, the error it allows, whether that error has already happened, and the fix. Here the rule is domain integrity as the dictionary defines it, the error is a zero or negative quantity, such as -300 units, and the data show it has not happened yet. That changes the urgency, not the finding. The fix is still `CHECK (Quantity > 0)`, which can be added at once because no existing row breaks it.
 
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00221">
 
-Return to Polar Inc.'s purchasing database. Suppose the database administrator had turned foreign key enforcement back on as soon as the migration ended and had changed nothing else in the schema. Which of the following would the database then have refused?
+Polar Inc.'s purchasing database declares a foreign key from PurchaseOrders.VendorID to Vendors, but foreign key enforcement was switched off for a data migration and never switched back on. The schema has no primary key on PurchaseOrders, no `CHECK` on the quantity of each order line, and no `UNIQUE` on each vendor's TaxID. If the administrator had turned enforcement back on as soon as the migration ended and changed nothing else, which of the following would the database then have refused?
 
 - A second purchase order numbered 7003, for another vendor
   > PurchaseOrders declares no primary key, so nothing refuses a duplicate PO number, with or without foreign key enforcement.
@@ -831,7 +831,7 @@ A declared constraint protects the data only while it is enforced, and enforceme
 
 <MultipleChoice id="MCQ-ISC-00222">
 
-In Polar Inc.'s purchasing database, POLines is keyed by (PONumber, LineNumber), and PO 7005 has two lines for the same item code, BOXES: line 1 for 4,000 boxes and line 2 for -300. Which primary key would have refused line 2 while still letting a PO list several different items?
+In Polar Inc.'s purchasing database, POLines is keyed by (PONumber, LineNumber), and PO 7005 has two lines for the same item code, BOXES: line 1 for 4,000 boxes and line 2 for -300. Which of the following primary keys would have refused line 2 while still letting a PO list several different items?
 
 - [o] PONumber and ItemCode
   > The pair (7005, BOXES) already exists from line 1, so line 2 is refused, while different items on one PO still form different pairs.
@@ -842,6 +842,6 @@ In Polar Inc.'s purchasing database, POLines is keyed by (PONumber, LineNumber),
 - LineNumber and ItemCode
   > The pair (2, BOXES) does not exist yet, so line 2 is accepted. This key would instead refuse BOXES as line 1 on two different POs.
 
-A composite key builds a business rule into the table: (PONumber, ItemCode) allows each item only once per PO, as Bear Co.'s (InvoiceID, ProductID) allows each product once per invoice. It would have refused the negative line, but it would also block a legitimate order for one item at two prices. That is why the chapter keeps the line-numbered key and closes the gap differently, with `CHECK (Quantity > 0)` and returns recorded through debit memos. Choosing a key is choosing which rule the database enforces.
+A composite key builds a business rule into the table: (PONumber, ItemCode) allows each item only once per PO. It would have refused the negative line, but it would also block a legitimate order for one item at two prices. A better fix may be to keep the line-numbered key and close the gap differently, with `CHECK (Quantity > 0)` and returns recorded through debit memos. Choosing a key is choosing which rule the database enforces.
 
 </MultipleChoice>

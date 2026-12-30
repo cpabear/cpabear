@@ -1,11 +1,11 @@
 {
   "question": "MCQ-AUD-01391",
-  "hash": "4c57dd41f94b",
+  "hash": "6f47b81708e0",
   "answers": [
     {
       "id": "MCQ-AUD-01391.mcq-explain-choices.v1",
       "preset": "mcq-explain-choices",
-      "text": "The answer is 60.8 days. Days sales outstanding is year-end receivables divided by the same year's revenue, times 365: $9,000,000 ÷ $54,000,000 × 365 = 60.8 days.\n\n**43.8 days.** This is the right formula applied to the wrong year: $6,000,000 ÷ $50,000,000 × 365 = 43.8 days is Kodiak's days sales outstanding at the end of Year 1. It is the comparison figure, not the answer.\n\n**50.7 days.** This uses average receivables, ($6,000,000 + $9,000,000) ÷ 2 = $7,500,000, and $7,500,000 ÷ $54,000,000 × 365 = 50.7 days. Averages belong in a turnover ratio. The question asks for year-end receivables, which is what shows a buildup at year-end, where fictitious or premature sales would sit.\n\n**60.8 days.** This is the answer. Year 2 receivables over Year 2 revenue: $9,000,000 ÷ $54,000,000 = 0.16667, and 0.16667 × 365 = 60.8 days.\n\n**65.7 days.** This divides Year 2 receivables by Year 1 revenue: $9,000,000 ÷ $50,000,000 × 365 = 65.7 days. Each year's receivables go with the same year's revenue.\n\nThe rise from 43.8 to 60.8 days matters because revenue rose only 8% ($50,000,000 to $54,000,000) while receivables rose 50% ($6,000,000 to $9,000,000), with no change in credit terms or customers. The 40% gross margin is not needed.",
+      "text": "The answer is 60.8 days. Days sales outstanding is year-end receivables divided by the same year's revenue, times 365: $9,000,000 ÷ $54,000,000 × 365 = 60.8 days.\n\n**43.8 days.** This is the right formula applied to the wrong year: $6,000,000 ÷ $50,000,000 × 365 = 43.8 days is Kodiak's days sales outstanding at the end of Year 1. It is the comparison figure, not the answer.\n\n**50.7 days.** This uses average receivables, ($6,000,000 + $9,000,000) ÷ 2 = $7,500,000, and $7,500,000 ÷ $54,000,000 × 365 = 50.7 days. Averages belong in a turnover ratio. The question asks for year-end receivables, which is what shows a buildup at year-end, where fictitious or premature sales would sit.\n\n**60.8 days.** This is the answer. Year 2 receivables over Year 2 revenue: $9,000,000 ÷ $54,000,000 = 0.16667, and 0.16667 × 365 = 60.8 days.\n\n**65.7 days.** This divides Year 2 receivables by Year 1 revenue: $9,000,000 ÷ $50,000,000 × 365 = 65.7 days. Each year's receivables go with the same year's revenue.\n\nThe rise from 43.8 to 60.8 days matters because revenue rose only 8% ($50,000,000 to $54,000,000) while receivables rose 50% ($6,000,000 to $9,000,000), with no change in credit terms or customers.",
       "followups": [
         "What would the auditor do after finding this increase?",
         "How does comparing sales with production capacity reveal fictitious sales?",
@@ -29,7 +29,7 @@
     {
       "id": "MCQ-AUD-01391.mcq-steps.v1",
       "preset": "mcq-steps",
-      "text": "1. **Pick the formula.** Days sales outstanding = year-end receivables ÷ revenue × 365, with both from the same year.\n2. **Take the Year 2 figures.** Receivables at December 31, Year 2, are $9,000,000; Year 2 revenue is $54,000,000.\n3. **Divide.** $9,000,000 ÷ $54,000,000 = 0.16667.\n4. **Convert to days.** 0.16667 × 365 = 60.8 days.\n5. **Compare with Year 1.** $6,000,000 ÷ $50,000,000 × 365 = 0.12 × 365 = 43.8 days, so days sales outstanding rose by 17 days.\n6. **Set aside what is not needed.** The 40% gross margin plays no part.\n\nKodiak's days sales outstanding at December 31, Year 2, were 60.8 days. On the exam, match each balance with the same year's revenue, and use year-end receivables when the question says so.",
+      "text": "1. **Pick the formula.** Days sales outstanding = year-end receivables ÷ revenue × 365, with both from the same year.\n2. **Take the Year 2 figures.** Receivables at December 31, Year 2, are $9,000,000; Year 2 revenue is $54,000,000.\n3. **Divide.** $9,000,000 ÷ $54,000,000 = 0.16667.\n4. **Convert to days.** 0.16667 × 365 = 60.8 days.\n5. **Compare with Year 1.** $6,000,000 ÷ $50,000,000 × 365 = 0.12 × 365 = 43.8 days, so days sales outstanding rose by 17 days.\n6. **Set aside what is not needed.**\n\nKodiak's days sales outstanding at December 31, Year 2, were 60.8 days. On the exam, match each balance with the same year's revenue, and use year-end receivables when the question says so.",
       "followups": [
         "How much faster did receivables grow than revenue?",
         "Does a rising figure always mean fictitious sales?",

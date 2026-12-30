@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02137",
+  "hash": "e85cab5a2588",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02137.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Independence can return once the suit is over and no longer affects the relationship. Until then, Grizzly and its auditor are opponents.\n\n**When a new partner takes over Grizzly's audit.** The suit names the firm and not one person in it. The new partner shares in the firm's profits and would share in its loss.\n\n**When one year has passed since Grizzly filed the suit.** Time alone settles nothing. A suit that is a year old may be heading for trial, with both sides more bitter than at the start.\n\n**When the firm's insurance company agrees to pay the whole claim.** This takes away most of the firm's financial risk, and still leaves its reputation at stake. If the insurer's payment leads to a signed settlement, the settlement is what ends the dispute.\n\n**When the suit is over and no longer affects the relationship.** This is the answer. It has two parts. A settlement, a dismissal, or a final judgment resolves the matter. After that, the two sides must be able to deal with each other openly again.\n\nThe second part takes judgment. If Grizzly's managers still hide things from the firm out of anger over the suit, a signed settlement alone is not enough. And the firm needs to be independent for the whole engagement, so it could not go on with an audit while the suit was open.",
+      "followups": [
+        "What if Grizzly drops the suit without a settlement?",
+        "Could the firm have refused to audit Grizzly at all?",
+        "When exactly did the firm lose its independence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02137.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how long an **adverse interest** lasts. Most impairments end when the tie ends: shares are sold, a loan is repaid, a person leaves a board. A lawsuit is a relationship between the client and the whole firm, so it ends when both have put it behind them.\n\nThe AICPA Code describes that point in two steps:\n\n1. The parties reach a **final resolution**, such as a settlement or a judgment that will not be appealed.\n2. The matter **no longer affects** the relationship between the firm and the client.\n\nThe reason for the second step lies in why a suit impairs independence at all. An audit needs management to be complete and frank with the auditor. In a suit over the audit, whatever management says may be used against it, and whatever the auditor finds may help its own defense. The two hold back from each other. A signed paper ends the legal claim, and trust takes longer.\n\nThat also shows why the other answers fall short. A new partner, a year on the calendar, and an insurer's promise may each make the dispute easier to bear. None of them ends it.\n\nFor Grizzly, the firm should be able to say what resolved the suit and why the relationship has recovered. See [Three Disputes With One Client](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#three-disputes-with-one-client).",
+      "followups": [
+        "How should the firm document its conclusion?",
+        "Does the same rule apply for an issuer?",
+        "What if the settlement requires future payments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02137.mcq-explain-choices": 1,
+    "MCQ-AUD-02137.mcq-concept": 1
+  }
+}

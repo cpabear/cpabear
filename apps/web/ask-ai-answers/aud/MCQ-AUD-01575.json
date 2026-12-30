@@ -1,6 +1,6 @@
 {
   "question": "MCQ-AUD-01575",
-  "hash": "9876ed190ad7",
+  "hash": "a4802d86a3e4",
   "answers": [
     {
       "id": "MCQ-AUD-01575.mcq-explain-choices.v3",
@@ -32,7 +32,7 @@
       "text": "1. **Combine the deviations.** 3 in the original sample + 1 in the extension = 4 deviations.\n2. **Combine the items.** 60 original + 40 additional = 100 credit memos.\n3. **Compute one sample deviation rate.** 4 ÷ 100 = 4.00%.\n4. **Do not average the two rates.** Averaging 5% and 2.5% gives 3.75%, which treats 60 items and 40 items as if they weighed the same.\n5. **Carry the rate forward.** Find the upper deviation rate for 4 deviations in 100 and compare it with the 5% tolerable rate.\n\nThe sample deviation rate is 4.00%. On the exam, when a sample is extended, add deviations to deviations and items to items, then divide once.",
       "followups": [
         "What if the extension had found no deviations?",
-        "Does the 95% confidence level change the combined rate?",
+        "Does the confidence level change the combined rate?",
         "What happens if the combined result still fails?"
       ],
       "model": "claude-code",

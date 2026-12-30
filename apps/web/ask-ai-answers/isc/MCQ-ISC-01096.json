@@ -1,6 +1,6 @@
 {
   "question": "MCQ-ISC-01096",
-  "hash": "69da52947c4b",
+  "hash": "0f61d59b1ff4",
   "answers": [
     {
       "id": "MCQ-ISC-01096.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-ISC-01096.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests legal holds and how they interact with privacy rights.\n\nIn plain English, when an organization is sued, or expects to be, it must stop destroying the records that might matter in the case, even if its own schedule says they are due for deletion. But the freeze applies only to those records; everything else carries on as normal.\n\nThe rule from the chapter: a legal hold, also called a litigation hold, overrides the retention schedule. When an entity is sued, reasonably expects to be, or faces a government investigation, it must preserve the records that may be relevant. Destroying them is spoliation of evidence. Counsel issues the hold, describing the matter, the records, and the people who hold them; IT exempts those records from deletion; and counsel releases the hold when the matter ends. A hold covers only relevant records. Privacy law allows for holds: the GDPR's right to erasure does not apply to data needed to establish, exercise, or defend legal claims (Article 17(3)).\n\nApplied to Bear: the former client's lawsuit puts the engagement files under the hold, and the erasure exception lets Bear keep them. Her mailing list entry is unrelated to the lawsuit, so her request still applies to it, and Bear must erase it. Anonymizing the held files would destroy evidence.\n\nSee [Legal Holds](/textbook/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#legal-holds).",
+      "text": "The question tests legal holds and how they interact with privacy rights.\n\nIn plain English, when an organization is sued, or expects to be, it must stop destroying the records that might matter in the case, even if its own schedule says they are due for deletion. But the freeze applies only to those records; everything else carries on as normal.\n\nThe rule: a legal hold, also called a litigation hold, overrides the retention schedule. When an entity is sued, reasonably expects to be, or faces a government investigation, it must preserve the records that may be relevant. Destroying them is spoliation of evidence. Counsel issues the hold, describing the matter, the records, and the people who hold them; IT exempts those records from deletion; and counsel releases the hold when the matter ends. A hold covers only relevant records. Privacy law allows for holds: the GDPR's right to erasure does not apply to data needed to establish, exercise, or defend legal claims (Article 17(3)).\n\nApplied to Bear: the former client's lawsuit puts the engagement files under the hold, and the erasure exception lets Bear keep them. Her mailing list entry is unrelated to the lawsuit, so her request still applies to it, and Bear must erase it. Anonymizing the held files would destroy evidence.\n\nSee [Legal Holds](/textbook/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#legal-holds).",
       "followups": [
         "What happens to held records once the matter ends?",
         "Is a record kept under a hold a C1.2 deviation?",

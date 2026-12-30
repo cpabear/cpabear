@@ -1,11 +1,11 @@
 {
   "question": "MCQ-TCP-00764",
-  "hash": "b71d46a31975",
+  "hash": "808cca7a7bab",
   "answers": [
     {
       "id": "MCQ-TCP-00764.mcq-explain-choices.v2",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $70,000; $50,000. Goodwill a seller bought and amortized under §197 is §1231 property, and its amortization is recaptured under §1245 like depreciation.\n\n**$0; $50,000.** This measures the gain from the goodwill's $150,000 cost, $200,000 - $150,000 = $50,000, leaving out the amortization. Amortization reduces basis, so the gain is $120,000, and the amortization in it is recaptured.\n\n**$0; $120,000.** This computes the gain correctly but treats all of it as §1231 gain. Goodwill amortized under §197 is §1245 property, so its gain is ordinary up to the $70,000 of amortization.\n\n**$70,000; $50,000.** This is the answer. The goodwill's adjusted basis is $150,000 - $70,000 = $80,000, and its gain is $200,000 - $80,000 = $120,000. The lesser of the gain or the amortization, $70,000, is §1245 ordinary income, computed in Form 4797, Part III. The other $120,000 - $70,000 = $50,000 is §1231 gain, since Honey Bear held the goodwill for seven years.\n\n**$120,000; $0.** This treats the whole gain as ordinary, as for a covenant not to compete. Recapture is limited to the amortization, and the rest of the gain on goodwill held more than one year is §1231 gain.\n\nThe $900,000 total price sets the scene; only the $200,000 allocated to goodwill enters this computation.",
+      "text": "The answer is $70,000; $50,000. Goodwill a seller bought and amortized under §197 is §1231 property, and its amortization is recaptured under §1245 like depreciation.\n\n**$0; $50,000.** This measures the gain from the goodwill's $150,000 cost, $200,000 - $150,000 = $50,000, leaving out the amortization. Amortization reduces basis, so the gain is $120,000, and the amortization in it is recaptured.\n\n**$0; $120,000.** This computes the gain correctly but treats all of it as §1231 gain. Goodwill amortized under §197 is §1245 property, so its gain is ordinary up to the $70,000 of amortization.\n\n**$70,000; $50,000.** This is the answer. The goodwill's adjusted basis is $150,000 - $70,000 = $80,000, and its gain is $200,000 - $80,000 = $120,000. The lesser of the gain or the amortization, $70,000, is §1245 ordinary income, computed in Form 4797, Part III. The other $120,000 - $70,000 = $50,000 is §1231 gain, since Honey Bear held the goodwill for seven years.\n\n**$120,000; $0.** This treats the whole gain as ordinary, as for a covenant not to compete. Recapture is limited to the amortization, and the rest of the gain on goodwill held more than one year is §1231 gain.",
       "followups": [
         "What if Honey Bear had built the goodwill itself?",
         "How would a covenant payment to Honey Bear be taxed?",
@@ -33,7 +33,7 @@
       "followups": [
         "What if the agreement had allocated $60,000 to goodwill?",
         "Where does the §1231 gain go on Form 4797?",
-        "How would Honey Bear's inventory gain be taxed?"
+        "How would a gain on the bakery's inventory be taxed?"
       ],
       "model": "claude-code",
       "written": "2026-12-18"

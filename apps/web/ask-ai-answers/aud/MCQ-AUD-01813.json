@@ -1,11 +1,11 @@
 {
   "question": "MCQ-AUD-01813",
-  "hash": "7620cb22fb59",
+  "hash": "351337325ab5",
   "answers": [
     {
       "id": "MCQ-AUD-01813.mcq-explain-choices.v1",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $600,000; $450,000. The missing write-down overstates inventory by its full amount and net income by that amount net of tax.\n\n**$450,000; $450,000.** This applies the tax rate to the inventory effect too. Inventory would fall by the whole $600,000 if the write-down were recorded. Income tax reduces the effect on net income, not the inventory balance.\n\n**$600,000; $150,000.** The inventory effect is right, but $150,000 is the tax effect of the write-down, $600,000 × 25%, not its effect on net income. The mistake is stopping at the tax instead of subtracting it.\n\n**$600,000; $450,000.** This is the answer. Inventory is overstated by $600,000. Recording the write-down would add $600,000 of expense and reduce income tax expense by $150,000, so net income is overstated by $600,000 - $150,000 = $450,000.\n\n**$600,000; $600,000.** This ignores the tax effect on net income. A pretax charge of $600,000 at a 25% rate lowers net income by only $450,000.\n\nThe $7.5 million inventory balance is not needed. Because Panda will not record the write-down, the auditor's report describes it and these effects in a separate paragraph, and the conclusion begins \"with the exception of the matter described in the following paragraph.\"",
+      "text": "The answer is $600,000; $450,000. The missing write-down overstates inventory by its full amount and net income by that amount net of tax.\n\n**$450,000; $450,000.** This applies the tax rate to the inventory effect too. Inventory would fall by the whole $600,000 if the write-down were recorded. Income tax reduces the effect on net income, not the inventory balance.\n\n**$600,000; $150,000.** The inventory effect is right, but $150,000 is the tax effect of the write-down, $600,000 × 25%, not its effect on net income. The mistake is stopping at the tax instead of subtracting it.\n\n**$600,000; $450,000.** This is the answer. Inventory is overstated by $600,000. Recording the write-down would add $600,000 of expense and reduce income tax expense by $150,000, so net income is overstated by $600,000 - $150,000 = $450,000.\n\n**$600,000; $600,000.** This ignores the tax effect on net income. A pretax charge of $600,000 at a 25% rate lowers net income by only $450,000.\n\nBecause Panda will not record the write-down, the auditor's report describes it and these effects in a separate paragraph, and the conclusion begins \"with the exception of the matter described in the following paragraph.\"",
       "followups": [
         "How would the effects change at a 30% tax rate?",
         "When would the auditor consider withdrawing from the review?",
@@ -29,7 +29,7 @@
     {
       "id": "MCQ-AUD-01813.mcq-steps.v1",
       "preset": "mcq-steps",
-      "text": "1. **Effect on inventory.** The write-down reduces inventory directly, so leaving it out overstates inventory by $600,000.\n2. **Pretax effect on income.** Recording the write-down would add $600,000 of expense.\n3. **Tax effect.** That expense would lower income tax expense by $600,000 × 25% = $150,000.\n4. **Effect on net income.** $600,000 - $150,000 = $450,000, the same as $600,000 × (1 - 0.25).\n5. **Set aside the balance.** The $7.5 million of inventory does not enter the effects.\n\nInventory is overstated by $600,000 and net income by $450,000. On the exam, an asset moves by the full pretax amount, while net income moves by the amount net of tax.",
+      "text": "1. **Effect on inventory.** The write-down reduces inventory directly, so leaving it out overstates inventory by $600,000.\n2. **Pretax effect on income.** Recording the write-down would add $600,000 of expense.\n3. **Tax effect.** That expense would lower income tax expense by $600,000 × 25% = $150,000.\n4. **Effect on net income.** $600,000 - $150,000 = $450,000, the same as $600,000 × (1 - 0.25).\n\nInventory is overstated by $600,000 and net income by $450,000. On the exam, an asset moves by the full pretax amount, while net income moves by the amount net of tax.",
       "followups": [
         "What if the write-down were not deductible for taxes?",
         "What does the separate paragraph in the report say?",

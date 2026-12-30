@@ -9,7 +9,7 @@
       "followups": [
         "What if interest were paid at the end of each month?",
         "What if Polar could repay only part of the loan?",
-        "How does the Cub Co. example compute its interest?"
+        "How much interest would Polar owe after six months?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"

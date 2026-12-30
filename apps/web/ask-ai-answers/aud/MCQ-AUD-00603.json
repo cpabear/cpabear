@@ -21,7 +21,7 @@
       "followups": [
         "What does a deviation rate get compared with?",
         "Is PPS sampling a kind of variables sampling?",
-        "Which variables sampling methods does the book cover?"
+        "What are the main variables sampling methods?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"

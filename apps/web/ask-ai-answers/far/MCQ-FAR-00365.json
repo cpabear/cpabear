@@ -1,6 +1,6 @@
 {
   "question": "MCQ-FAR-00365",
-  "hash": "38e8d868e2e7",
+  "hash": "d21af40a84a3",
   "answers": [
     {
       "id": "MCQ-FAR-00365.mcq-explain-choices.v1",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-FAR-00365.mcq-concept.v1",
       "preset": "mcq-concept",
-      "text": "This question combines the unasserted-claim test with the usual measurement of a probable loss.\n\n**Step one: will claims be asserted?** An unasserted claim is one no one has made yet, though the event behind it, here the faulty brakes, has already happened. If assertion is not probable, nothing is accrued or disclosed. Counsel expects claims once owners learn of the defect, so assertion is probable.\n\n**Step two: the usual test on the outcome.** Counsel expects Kodiak to lose the claims, so a loss is probable. The planned repair cost gives a reasonable estimate. Both accrual conditions are met.\n\n**Measuring the loss.** The accrual covers only the obligation that remains at year-end. The 100 e-bikes already repaired cost $15,000, which Kodiak paid and expensed in Year 1. The remaining 500 will cost $150 each:\n\n```journal\nDec 31, Year 1\nDr. Loss from product defects[lo] 75,000\nCr. Estimated liability for product defects[l] 75,000\n```\n\nThe measure is what Kodiak expects to spend to resolve the claims, the repairs, not the $1,800 selling price. So Kodiak accrues 500 × $150 = $75,000. See [Unasserted Claims](/textbook/far/liabilities/contingencies-and-commitments#unasserted-claims).",
+      "text": "This question combines the unasserted-claim test with the usual measurement of a probable loss.\n\n**Step one: will claims be asserted?** An unasserted claim is one no one has made yet, though the event behind it, here the faulty brakes, has already happened. If assertion is not probable, nothing is accrued or disclosed. Counsel expects claims, so assertion is probable.\n\n**Step two: the usual test on the outcome.** Counsel expects Kodiak to lose the claims, so a loss is probable. The planned repair cost gives a reasonable estimate. Both accrual conditions are met.\n\n**Measuring the loss.** The accrual covers only the obligation that remains at year-end. The 100 e-bikes already repaired cost $15,000, which Kodiak paid and expensed in Year 1. The remaining 500 will cost $150 each:\n\n```journal\nDec 31, Year 1\nDr. Loss from product defects[lo] 75,000\nCr. Estimated liability for product defects[l] 75,000\n```\n\nThe measure is what Kodiak expects to spend to resolve the claims, the repairs, not the $1,800 selling price. So Kodiak accrues 500 × $150 = $75,000. See [Unasserted Claims](/textbook/far/liabilities/contingencies-and-commitments#unasserted-claims).",
       "followups": [
         "What if the loss were only reasonably possible?",
         "What if an insurer agreed to cover the repairs?",
@@ -29,7 +29,7 @@
     {
       "id": "MCQ-FAR-00365.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Check assertion.** Counsel expects claims once owners learn of the defect, so assertion is probable. Move on.\n2. **Check the outcome.** Counsel expects Kodiak to lose, so a loss is probable, and the planned $150 repair cost makes it reasonably estimable. Accrue.\n3. **Count the units still to fix.** 600 sold - 100 already repaired = 500.\n4. **Price the repairs.** 500 × $150 = $75,000.\n5. **Exclude what is already settled.** The 100 × $150 = $15,000 for the repaired e-bikes was paid and expensed in Year 1, so it is not part of the liability.\n6. **Ignore the selling price.** Kodiak is repairing, not refunding, so the $1,800 price is irrelevant.\n7. **Answer.** Accrue $75,000.\n\nOn the exam, measure the liability by the remedy the company plans and only for what remains undone at year-end.",
+      "text": "1. **Check assertion.** Counsel expects claims, so assertion is probable. Move on.\n2. **Check the outcome.** Counsel expects Kodiak to lose, so a loss is probable, and the planned $150 repair cost makes it reasonably estimable. Accrue.\n3. **Count the units still to fix.** 600 sold - 100 already repaired = 500.\n4. **Price the repairs.** 500 × $150 = $75,000.\n5. **Exclude what is already settled.** The 100 × $150 = $15,000 for the repaired e-bikes was paid and expensed in Year 1, so it is not part of the liability.\n6. **Ignore the selling price.** Kodiak is repairing, not refunding, so the $1,800 price is irrelevant.\n7. **Answer.** Accrue $75,000.\n\nOn the exam, measure the liability by the remedy the company plans and only for what remains undone at year-end.",
       "followups": [
         "What if 200 e-bikes had already been repaired?",
         "What would the journal entry be at year-end?",

@@ -14,7 +14,7 @@ These questions test [Security Events and Security Incidents](/textbook/isc/conf
 
 <MultipleChoice id="MCQ-ISC-01100">
 
-Polar Inc.'s SOC 2® examination covers the security category. Polar's SIEM collects about 20,000 events a day, analyzes the anomalies among them, and records about 40 a day as security events. One of Polar's controls reads: "Each business day, a security analyst evaluates every security event the SIEM recorded against defined criteria, and any event that could cause, or has caused, Polar to fail to meet its objectives is declared a security incident." To which common criterion does this control most directly relate?
+Each business day, an analyst at Polar Inc. evaluates the security events its SIEM recorded against defined criteria and declares as incidents those that could cause, or have caused, Polar to fail to meet its objectives. In a SOC 2® examination, to which of the following common criteria does this control most directly relate?
 
 - CC7.2
   > CC7.2 covers monitoring systems for anomalies and analyzing them to find security events, which Polar's SIEM has already done. The analyst's control starts from those recorded events.
@@ -25,7 +25,7 @@ Polar Inc.'s SOC 2® examination covers the security category. Polar's SIEM coll
 - CC7.5
   > CC7.5 covers recovering from identified incidents. Polar's control decides which events are incidents in the first place, long before any recovery.
 
-Four common criteria trace the path from anomaly to recovery. Under CC7.2 the entity monitors its systems for anomalies and analyzes them to find security events; under CC7.3 it evaluates those events to find the ones that could cause, or have caused, it to miss its objectives, which are its security incidents; under CC7.4 it responds to incidents through a defined incident response program; and under CC7.5 it recovers from them. Polar's control takes recorded security events, applies defined criteria, and declares incidents, so it relates most directly to CC7.3. The number of events the SIEM collects does not change which criterion the control addresses.
+Four common criteria trace the path from anomaly to recovery. Under CC7.2 the entity monitors its systems for anomalies and analyzes them to find security events; under CC7.3 it evaluates those events to find the ones that could cause, or have caused, it to miss its objectives, which are its security incidents; under CC7.4 it responds to incidents through a defined incident response program; and under CC7.5 it recovers from them. Polar's control takes recorded security events, applies defined criteria, and declares incidents, so it relates most directly to CC7.3.
 
 </MultipleChoice>
 
@@ -35,7 +35,7 @@ These questions test [Incidents and Breaches](/textbook/isc/confidentiality-priv
 
 <MultipleChoice id="MCQ-ISC-01101">
 
-Grizzly Inc., a controller subject to the GDPR, records four security occurrences in the same quarter. In none of them did any data leave Grizzly's network. Which of them is a personal data breach under the GDPR?
+Grizzly Inc., a controller subject to the GDPR, records four security occurrences in the same quarter. In none of them did any data leave Grizzly's network. Which of the following is a personal data breach under the GDPR?
 
 - A firewall blocks an attempt to reach the customer database
   > The control worked, and no personal data was destroyed, lost, altered, disclosed, or accessed. A blocked attempt is a security event, not a breach.
@@ -77,7 +77,7 @@ These questions test [Retentions, Sub-limits, and Waiting Periods](/textbook/isc
 
 <MultipleChoice id="MCQ-ISC-01103">
 
-Bear Co.'s cyber policy has a \$2 million limit and a \$60,000 retention on forensic and legal costs. Ransom payments, where lawful, are covered up to a \$200,000 sub-limit, and the retention does not apply to them. A ransomware attack encrypts Bear's file servers. Bear lawfully pays a \$350,000 ransom and incurs \$240,000 of forensic and legal costs. Bear's online store, whose lost income the policy covers after a 12-hour waiting period, stays up throughout. How much will the insurer pay in total?
+Bear Co.'s cyber policy has a \$2 million limit, a \$60,000 retention on forensic and legal costs, and a \$200,000 sub-limit on lawful ransom payments, to which the retention does not apply. After a ransomware attack, Bear lawfully pays a \$350,000 ransom and incurs \$240,000 of forensic and legal costs. How much will the insurer pay in total?
 
 - [o] \$380,000
   > The insurer pays the forensic and legal costs above the retention, \$240,000 - \$60,000 = \$180,000, and the ransom up to its sub-limit, \$200,000, for a total of \$380,000.
@@ -88,7 +88,7 @@ Bear Co.'s cyber policy has a \$2 million limit and a \$60,000 retention on fore
 - \$590,000
   > This pays every dollar Bear spent, ignoring both the retention and the ransom sub-limit.
 
-The insurer pays the covered loss above the retention, up to the applicable sub-limit or limit. Forensic and legal costs: \$240,000 - \$60,000 retention = \$180,000. Ransom: \$350,000, capped at the \$200,000 sub-limit. Total: \$180,000 + \$200,000 = \$380,000, well within the \$2 million limit. Bear bears the \$60,000 retention and the \$150,000 of ransom above the sub-limit. The waiting period does not matter here, because the store lost no income.
+The insurer pays the covered loss above the retention, up to the applicable sub-limit or limit. Forensic and legal costs: \$240,000 - \$60,000 retention = \$180,000. Ransom: \$350,000, capped at the \$200,000 sub-limit. Total: \$180,000 + \$200,000 = \$380,000, well within the \$2 million limit. Bear bears the \$60,000 retention and the \$150,000 of ransom above the sub-limit.
 
 </MultipleChoice>
 
@@ -115,7 +115,7 @@ These questions test [The Incident Response Plan](/textbook/isc/confidentiality-
 
 <MultipleChoice id="MCQ-ISC-01105">
 
-A consultant reviews Kodiak Corp.'s incident response plan, which senior management approved last year. The plan defines what counts as an incident, names the response team, rates incidents by severity, sets out containment and recovery procedures, and lists every party to be told, inside and outside Kodiak, with how to reach each one. It sets no target response time for any severity level, however, and it does not record when any legally required notice is due. Which component should Kodiak add to the plan?
+Kodiak Corp.'s incident response plan rates incidents by severity, sets out containment and recovery procedures, and lists every party to be told and how to reach it. The plan sets no target response times or due dates for legally required notices. Which of the following components should Kodiak add?
 
 - Communication
   > The communication component sets who must be told and how, and Kodiak's plan already lists every party and how to reach it. What the plan lacks is when.
@@ -126,7 +126,7 @@ A consultant reviews Kodiak Corp.'s incident response plan, which senior managem
 - [o] Timelines
   > The timelines component sets target response times for each severity level and the legal deadlines for notifications, the two things Kodiak's plan leaves out.
 
-The blueprint lists roles, responsibilities, methods, steps, and timelines as typical contents of an incident response plan. The timelines component holds the target response times for each severity level and the legal deadlines for notifications, such as the GDPR's 72 hours for notifying the supervisory authority and HIPAA's 60 days for notifying individuals. Without it, Kodiak's team knows whom to tell but not by when, and a deadline missed for lack of a written timeline can bring fines and put insurance coverage at risk. Management's approval does not fill the gap.
+The blueprint lists roles, responsibilities, methods, steps, and timelines as typical contents of an incident response plan. The timelines component holds the target response times for each severity level and the legal deadlines for notifications, such as the GDPR's 72 hours for notifying the supervisory authority and HIPAA's 60 days for notifying individuals. Without it, Kodiak's team knows whom to tell but not by when, and a deadline missed for lack of a written timeline can bring fines and put insurance coverage at risk.
 
 </MultipleChoice>
 
@@ -136,7 +136,7 @@ These questions test [Roles and Responsibilities](/textbook/isc/confidentiality-
 
 <MultipleChoice id="MCQ-ISC-01106">
 
-During a ransomware attack at Grizzly Inc., the response team lead reports that fully containing the attack would require taking Grizzly's online ordering system offline for two days, at a cost of about \$400,000 in lost sales. Legal counsel has already advised on notice duties, and the communications team has a customer message ready. Under a typical incident response plan, which role decides whether to take the ordering system offline?
+During a ransomware attack, Grizzly Inc.'s response team lead reports that full containment would take the online ordering system offline for two days and cost about \$400,000 in lost sales. Under a typical incident response plan, which of the following roles decides whether to take the system offline?
 
 - Incident commander
   > The incident commander has overall authority during the incident and decides on escalation and resources. Shutting down a business system is a major decision that the plan gives to executives.
@@ -157,7 +157,7 @@ These questions test [Out-of-Band Communication](/textbook/isc/confidentiality-p
 
 <MultipleChoice id="MCQ-ISC-01107">
 
-Polar Inc.'s incident response plan names an outside messaging service, reached on company mobile phones, as the backup channel if company email is down or compromised. When ransomware encrypts Polar's file servers and takes down its email and phone system, the team learns that the only copy of its contact list, with the numbers of executives, the insurer, and the forensic firm, was on one of the encrypted file shares. Polar tests its backups monthly. Which change to the plan would best prevent this problem?
+Ransomware takes down Polar Inc.'s file servers and email. The response team has an outside messaging service on its mobile phones, but the only copy of its contact list is on an encrypted file share. Which of the following changes to the incident response plan would best prevent this problem?
 
 - [o] Keep the contact list in print and on team members' phones
   > Copies that do not depend on internal systems can be reached when those systems are down, which is the point of out-of-band communication.
@@ -168,7 +168,7 @@ Polar Inc.'s incident response plan names an outside messaging service, reached 
 - Restore the file share from backup before calling anyone
   > Restoring may take days, and the team must reach executives, the insurer, and the forensic firm at once. The contact list must be reachable without the affected systems.
 
-Out-of-band communication uses channels that do not depend on the affected systems, such as mobile phones, a messaging service hosted outside the organization's network, or an outside conference line. A backup channel helps only if the team can reach the people it needs, so the plan should keep the contact list for the response team, executives, legal counsel, the insurer, and outside specialists where it can be reached when internal systems are down, such as in print and on team members' phones. Polar had the channel but not the contacts. A tabletop exercise that tested the switch to the backup channel would likely have exposed the gap, and monthly backup tests do not help, because the first calls cannot wait for a restore.
+Out-of-band communication uses channels that do not depend on the affected systems, such as mobile phones, a messaging service hosted outside the organization's network, or an outside conference line. A backup channel helps only if the team can reach the people it needs, so the plan should keep the contact list for the response team, executives, legal counsel, the insurer, and outside specialists where it can be reached when internal systems are down, such as in print and on team members' phones. Polar had the channel but not the contacts. A tabletop exercise that tested the switch to the backup channel would likely have exposed the gap.
 
 </MultipleChoice>
 
@@ -178,7 +178,7 @@ These questions test [Notification Deadlines the Plan Must Track](/textbook/isc/
 
 <MultipleChoice id="MCQ-ISC-01108">
 
-Polar Clinic, a covered entity under HIPAA, discovers a breach of unsecured protected health information affecting 1,400 patients: 700 who live in State A, 500 in State B, and 200 in State C. Polar will mail notices to all 1,400 patients within 30 days of discovery. When must Polar notify the Secretary of Health and Human Services (HHS), and in which states must it notify prominent media outlets, respectively?
+Polar Clinic, a covered entity under HIPAA, discovers a breach of unsecured health information affecting 1,400 patients: 700 in State A, 500 in State B, and 200 in State C. When must it notify the Secretary of Health and Human Services (HHS), and in which states must it notify the media, respectively?
 
 - Within 60 days after year-end; State A only
   > The year-end log is only for breaches affecting fewer than 500 people. With 1,400 affected, HHS is told at the same time as the patients.
@@ -199,7 +199,7 @@ These questions test [When the HIPAA Clock Starts](/textbook/isc/confidentiality
 
 <MultipleChoice id="MCQ-ISC-01109">
 
-Polar Clinic, a covered entity under HIPAA, discovers on April 4 that an outsider stole the records of 900 patients, and its notices are ready to mail on April 20. That morning, a police detective tells Polar's privacy officer by phone that notifying the patients now would impede a criminal investigation. The detective never confirms the statement in writing. For how long may Polar delay the notices because of the detective's statement?
+Polar Clinic, a covered entity under HIPAA, discovers a breach on April 4. On April 20, a police detective phones to say that notifying the patients would impede a criminal investigation. The statement is never confirmed in writing. For how long may Polar delay the notices because of it?
 
 - Not at all, since the statement was not in writing
   > An oral statement also permits a delay. Without written confirmation, though, the delay has a fixed maximum.
@@ -220,7 +220,7 @@ These questions test [What the Notice to the Authority Contains](/textbook/isc/c
 
 <MultipleChoice id="MCQ-ISC-01110">
 
-Kingfisher Industries, a controller subject to the GDPR, became aware 40 hours ago that an attacker reached its customer database. The breach is likely to result in a risk to customers, but not a high risk. Kingfisher estimates that about 15,000 customers were affected but has not confirmed the count, and its forensic firm will not finish its report on how the attacker got in for three weeks. Kingfisher has a data protection officer. Which of the following must Kingfisher's notice to the supervisory authority contain, at a minimum?
+Kingfisher Industries, a GDPR controller with a data protection officer, became aware 40 hours ago of a breach likely to result in a risk, but not a high risk, to an estimated 15,000 customers. Its forensic report is due in three weeks. Which of the following must its notice to the supervisory authority contain, at a minimum?
 
 - [o] Contact details for its data protection officer
   > Article 33(3) requires the name and contact details of the data protection officer or another contact point, along with the nature of the breach, its likely consequences, and the measures taken.
@@ -241,7 +241,7 @@ These questions test [Encrypted Data and the Duty to Notify](/textbook/isc/confi
 
 <MultipleChoice id="MCQ-ISC-01111">
 
-Polar Clinic, a covered entity under HIPAA, emails an unencrypted file holding the records of 40 patients to the wrong address at Kodiak Medical Group, a physician practice that is also a covered entity. Kodiak's privacy officer confirms in writing that the file was deleted without being opened. Polar documents a risk assessment that shows a low probability that the information was compromised. What does the HIPAA Breach Notification Rule require Polar to do?
+Polar Clinic, a covered entity under HIPAA, mistakenly emails an unencrypted file of 40 patients' records to Kodiak Medical Group, another covered entity, which confirms in writing that it deleted the file unopened. Polar's documented risk assessment shows a low probability of compromise. What does the HIPAA Breach Notification Rule require Polar to do?
 
 - Notify the 40 patients within 60 days, since the file was unencrypted
   > Unencrypted information is unsecured, so the disclosure is presumed to be a breach, but a documented risk assessment showing a low probability of compromise overcomes the presumption.
@@ -262,7 +262,7 @@ These questions test [Phases of Incident Response](/textbook/isc/confidentiality
 
 <MultipleChoice id="MCQ-ISC-01112">
 
-Grizzly Inc.'s incident response plan follows the four phases of NIST SP 800-61 Revision 2. During Year 2, its response team took each of the following steps. Which step belongs to the containment, eradication, and recovery phase?
+Grizzly Inc.'s incident response plan follows the four phases of NIST SP 800-61 Revision 2. Which of the following steps, all taken by its response team during Year 2, belongs to the containment, eradication, and recovery phase?
 
 - Running a tabletop exercise on a ransomware scenario
   > Tabletop exercises ready the team before an incident occurs, so they belong to preparation.
@@ -283,7 +283,7 @@ These questions test [Preserving Evidence](/textbook/isc/confidentiality-privacy
 
 <MultipleChoice id="MCQ-ISC-01113">
 
-Polar Inc.'s responder has disconnected a compromised file server from the network, captured its memory to an external drive, and then shut it down. Polar may need the server's disk as evidence in a lawsuit against a former contractor it suspects. The server was last backed up the night before the attack. What should be done with the disk before analysts examine it?
+Polar Inc. has disconnected a compromised file server, captured its memory, and shut it down. It may need the server's disk, last backed up the night before the attack, as evidence in a lawsuit. Which of the following should be done with the disk before analysts examine it?
 
 - Have analysts open the files on the original disk
   > Working on the original can change it and gives the other side grounds to argue that the evidence was altered. Analysts work on copies of an image instead.
@@ -304,7 +304,7 @@ These questions test [Testing Whether the Entity Followed Its Plan](/textbook/is
 
 <MultipleChoice id="MCQ-ISC-01114">
 
-A CPA is testing whether Kingfisher Industries followed its incident response plan in Year 2. The plan requires every incident to be rated with its severity criteria when it is logged. Inspecting the incident log, the CPA finds that 7 of 30 tickets have no severity rating and that two nearly identical phishing incidents were rated critical and low. Every notice required during the year went out on time. What is the most direct implication of this finding?
+Kingfisher Industries' incident response plan requires a severity rating for every incident. A CPA finds that 7 of 30 tickets have no rating and that two nearly identical phishing incidents were rated critical and low. All required notices were on time. Which of the following is the most direct implication of this finding?
 
 - [o] Response priorities may be inconsistent
   > Severity ratings set the speed of the response. Missing and inconsistent ratings mean that similar incidents may be handled with very different urgency.
@@ -321,7 +321,7 @@ Testing whether an entity followed its plan starts with inspecting the incident 
 
 <MultipleChoice id="MCQ-ISC-01115">
 
-Bear Co.'s incident response plan requires the incident commander to notify Bear's cyber insurer within 24 hours after a critical incident is declared. Bear's policy, however, requires notice within 12 hours. A CPA testing Bear's Year 2 response traces all three critical incidents and finds that the insurer was told 18, 20, and 22 hours after each was declared. The insurer has paid every claim so far. What should the CPA report?
+Bear Co.'s incident response plan requires notice to its cyber insurer within 24 hours after a critical incident is declared, but the policy requires it within 12. Bear gave notice of its three Year 2 critical incidents after 18, 20, and 22 hours, and the insurer paid every claim. What should a CPA testing Bear's response report?
 
 - No exception, since every notice met the plan's 24-hour target
   > Bear followed its plan, but a plan whose timeline is looser than the policy's produces late notice. Meeting a flawed target does not make the plan sound.

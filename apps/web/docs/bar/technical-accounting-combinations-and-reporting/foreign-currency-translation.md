@@ -97,7 +97,7 @@ The first direction works like an economy becoming highly inflationary, describe
 
 <MultipleChoice id="MCQ-BAR-00657">
 
-Bear Co. owns 100% of Polar Brasil Ltda., which keeps its books in Brazilian reais (BRL). Through Year 3, Polar Brasil's functional currency was the U.S. dollar, and its statements were remeasured. On January 1, Year 4, after significant changes in its business, its functional currency becomes the real. At that date, its only nonmonetary asset is a building with a carrying amount of BRL 2,000,000, bought when the real was worth \$0.30. The real is worth \$0.20 on January 1, Year 4, and \$0.18 on December 31, Year 4. How should Bear report the effect of the change in functional currency on the building's dollar amount on January 1, Year 4?
+On January 1, Year 4, the functional currency of Polar Brasil Ltda., Bear Co.'s wholly owned subsidiary, changes from the U.S. dollar to the Brazilian real (BRL). Its only nonmonetary asset is a building with a carrying amount of BRL 2,000,000, bought when the real was worth \$0.30. The real is worth \$0.20 on January 1, Year 4, and \$0.18 on December 31, Year 4. How should Bear report the effect of the change on the building's dollar amount on January 1, Year 4?
 
 - A \$200,000 loss in net income
   > A loss in net income is how a remeasurement loss is reported. From January 1, Year 4, Polar Brasil is translated, and the adjustment from translating its nonmonetary assets at the current rate on the date of the change goes to OCI.
@@ -158,7 +158,7 @@ Under the current rate method, retained earnings are not translated at any singl
 
 <MultipleChoice id="MCQ-BAR-00659">
 
-Sun Bear GmbH, a German subsidiary of Bear Co., uses the euro as its functional currency. For Year 2, Sun Bear reported revenues of €2,000,000, cost of goods sold of €1,200,000, other operating expenses of €200,000, and depreciation of €300,000 on equipment it bought when the euro was worth \$1.40. Revenues and expenses were recognized evenly during the year. Exchange rates for Year 2, in U.S. dollars per euro, were:
+Sun Bear GmbH, a subsidiary of Bear Co., uses the euro as its functional currency. For Year 2, it reported revenues of €2,000,000, cost of goods sold of €1,200,000, other operating expenses of €200,000, and depreciation of €300,000 on equipment bought when the euro was worth \$1.40. Revenues and expenses were recognized evenly. Exchange rates were:
 
 | Rate | Dollars per euro |
 |---|---:|
@@ -251,7 +251,7 @@ Under the current rate method, net assets are translated at the year-end rate, i
 
 <MultipleChoice id="MCQ-BAR-00661">
 
-Bear Co. owns 100% of Kodiak SA, whose functional currency is the euro. At December 31, Year 3, Kodiak reports total assets of €1,500,000 and total liabilities of €700,000. Its equity consists of common stock of €300,000, issued when the euro was worth \$1.30, and retained earnings of €500,000, which have been carried forward in Kodiak's translated statements at \$620,000. The euro was worth \$1.10 at December 31, Year 3, and averaged \$1.12 during Year 3. What amount should appear as the cumulative translation adjustment in Kodiak's translated balance sheet at December 31, Year 3?
+At December 31, Year 3, Kodiak SA, a wholly owned subsidiary of Bear Co. whose functional currency is the euro, has total assets of €1,500,000 and total liabilities of €700,000. It has common stock of €300,000, issued when the euro was worth \$1.30, and retained earnings of €500,000, carried forward in its translated statements at \$620,000. The euro is worth \$1.10 at year-end and averaged \$1.12 during Year 3. What amount should appear as the cumulative translation adjustment in Kodiak's translated balance sheet?
 
 - \$60,000 debit
   > This translates retained earnings at the year-end rate (€500,000 × \$1.10 = \$550,000). Retained earnings are carried forward in dollars, at \$620,000, not retranslated.
@@ -425,7 +425,7 @@ Consolidated statements combine 100% of the subsidiary, so consolidated net inco
 
 <MultipleChoice id="MCQ-BAR-00667">
 
-On January 1, Year 1, Bear Co. acquired 70% of Bruin AG, a Swiss subsidiary whose functional currency is the Swiss franc. The translation adjustments on Bruin's net assets since then total a \$90,000 credit: a \$40,000 gain in Year 1 and a \$50,000 gain in Year 2. Bruin's translated net income for Year 2 was \$200,000. Bear has no other items of other comprehensive income, and there are no tax effects. What amount should Bear report as accumulated other comprehensive income in its December 31, Year 2, consolidated balance sheet?
+On January 1, Year 1, Bear Co. acquired 70% of Bruin AG, whose functional currency is the Swiss franc. Translation adjustments on Bruin's net assets were gains of \$40,000 in Year 1 and \$50,000 in Year 2, and its translated net income for Year 2 was \$200,000. Bear has no other items of other comprehensive income. Ignore income taxes. What amount should Bear report as accumulated other comprehensive income in its December 31, Year 2, consolidated balance sheet?
 
 - \$28,000
   > This is Bear's 70% of the \$40,000 balance at the start of Year 2. Bear's share of the Year 2 translation gain is added to AOCI by year-end.
@@ -458,7 +458,7 @@ Bear's OCI from Grizzly for Year 2 becomes the \$26,000 translation loss less th
 
 <MultipleChoice id="MCQ-BAR-00668">
 
-On January 1, Year 3, Bear Co. borrows £600,000 and documents the loan as a hedge of its net investment in Polar Ltd., a wholly owned U.K. subsidiary whose functional currency is the pound and whose net assets exceed £600,000 throughout Year 3. Polar's Year 3 translation adjustment is a \$50,000 loss. The pound was worth \$1.30 on January 1, Year 3, averaged \$1.27 during Year 3, and was worth \$1.24 on December 31, Year 3. Ignore income taxes and interest. What amounts should Bear report in its Year 3 consolidated net income and other comprehensive income, respectively, from the loan and the translation of Polar?
+On January 1, Year 3, Bear Co. borrows £600,000 and documents the loan as a hedge of its larger net investment in Polar Ltd., a wholly owned subsidiary whose functional currency is the pound. Polar's Year 3 translation adjustment is a \$50,000 loss. The pound was worth \$1.30 on January 1 and \$1.24 on December 31, Year 3, and averaged \$1.27. Ignore income taxes and interest. What amounts should Bear report in its Year 3 consolidated net income and other comprehensive income, respectively, from the loan and the translation of Polar?
 
 - [o] \$0; \$14,000 loss
   > The loan's \$36,000 exchange gain (£600,000 × \$0.06) goes to OCI as a hedge of the net investment and offsets part of the \$50,000 translation loss, leaving a \$14,000 loss.
@@ -495,7 +495,7 @@ The investment ends Year 2 at \$600,000 + \$45,000 - \$33,600 = \$611,400. The \
 
 <MultipleChoice id="MCQ-BAR-00669">
 
-On January 1, Year 2, Polar Inc. carries its 25% investment in Bruin Canada Ltd. at \$400,000 and accounts for it by the equity method; it paid \$350,000 for the shares several years ago. Bruin's functional currency is the Canadian dollar. Bruin's Year 2 statements, translated into U.S. dollars, show net income of \$120,000 and a \$40,000 translation gain. During Year 2, Bruin declared and paid dividends of CAD 80,000 on a day when the Canadian dollar was worth \$0.75. The Canadian dollar was worth \$0.78 on December 31, Year 2. What amount should Polar report as its investment in Bruin in its December 31, Year 2, balance sheet?
+On January 1, Year 2, Polar Inc.'s 25% equity method investment in Bruin Canada Ltd., bought for \$350,000, was carried at \$400,000. Bruin's functional currency is the Canadian dollar, and its translated Year 2 statements show net income of \$120,000 and a \$40,000 translation gain. During Year 2, Bruin paid dividends of CAD 80,000 when the Canadian dollar was worth \$0.75. The year-end rate was \$0.78. What amount should Polar report as its investment in Bruin in its December 31, Year 2, balance sheet?
 
 - \$415,000
   > This leaves out Polar's share of Bruin's translation adjustment. An equity method investor records its share of the investee's OCI, including the translation adjustment, in the investment account and its own OCI.
@@ -529,7 +529,7 @@ The \$5,600 is the difference between the \$43,000 change in translated cash and
 
 <MultipleChoice id="MCQ-BAR-00670">
 
-Sun Bear GmbH, a German subsidiary of Bear Co., uses the euro as its functional currency. Its cash rose from €200,000 on January 1, Year 2, to €300,000 on December 31, Year 2. During Year 2, its operations provided €150,000 of cash evenly over the year, and it paid €50,000 for equipment when the euro was worth \$1.12. It also had a €30,000 noncash gain on the sale of land for a note receivable. The euro was worth \$1.10 on January 1, averaged \$1.15 for the year, and was worth \$1.20 on December 31, Year 2. What amount should Sun Bear report as the effect of exchange rate changes on cash in its Year 2 statement of cash flows translated into dollars?
+Bear Co.'s subsidiary Sun Bear GmbH, whose functional currency is the euro, had cash of €200,000 on January 1 and €300,000 on December 31, Year 2. Its operations provided €150,000 evenly over the year, and it paid €50,000 for equipment when the euro was worth \$1.12. The euro was worth \$1.10 on January 1 and \$1.20 on December 31, and averaged \$1.15. What amount should Sun Bear report as the effect of exchange rate changes on cash in its Year 2 statement of cash flows translated into dollars?
 
 - \$20,000
   > This is only the effect on the opening cash, €200,000 × \$0.10. The euro also rose after the operating cash came in at the average rate, and after the equipment was paid for at \$1.12.
@@ -540,13 +540,13 @@ Sun Bear GmbH, a German subsidiary of Bear Co., uses the euro as its functional 
 - \$30,000
   > This applies the full year's rate change to the ending cash of €300,000. Only the opening cash was held for the whole year; the year's cash flows came and went at other rates.
 
-Each cash flow is translated at the rate when it occurred, and the effect of exchange rate changes on cash is the balancing line in the reconciliation of the change in cash. Translated cash rose from €200,000 × \$1.10 = \$220,000 to €300,000 × \$1.20 = \$360,000, or \$140,000. The translated cash flows are \$172,500 from operations less \$56,000 for equipment, or \$116,500, so the effect of exchange rate changes is \$140,000 - \$116,500 = \$23,500. As a check: €200,000 × \$0.10 + €150,000 × \$0.05 - €50,000 × \$0.08 = \$20,000 + \$7,500 - \$4,000 = \$23,500. The noncash land sale is not a cash flow.
+Each cash flow is translated at the rate when it occurred, and the effect of exchange rate changes on cash is the balancing line in the reconciliation of the change in cash. Translated cash rose from €200,000 × \$1.10 = \$220,000 to €300,000 × \$1.20 = \$360,000, or \$140,000. The translated cash flows are \$172,500 from operations less \$56,000 for equipment, or \$116,500, so the effect of exchange rate changes is \$140,000 - \$116,500 = \$23,500. As a check: €200,000 × \$0.10 + €150,000 × \$0.05 - €50,000 × \$0.08 = \$20,000 + \$7,500 - \$4,000 = \$23,500.
 
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-BAR-00671">
 
-Kodiak SA, a French subsidiary of Bear Co., uses the euro as its functional currency. In Year 2, its operating activities provided €400,000 of cash, received evenly during the year, and it had no investing or financing cash flows. Its cash rose from €100,000 on January 1 to €500,000 on December 31, Year 2. The euro was worth \$1.20 on January 1, averaged \$1.15 for the year, and was worth \$1.10 on December 31, Year 2. What amount should Kodiak report as net cash provided by operating activities in its Year 2 statement of cash flows translated into dollars?
+Kodiak SA, a subsidiary of Bear Co., uses the euro as its functional currency. In Year 2, its cash rose from €100,000 to €500,000, all from €400,000 of operating cash flows received evenly during the year. The euro was worth \$1.20 on January 1 and \$1.10 on December 31, Year 2, and averaged \$1.15. What amount should Kodiak report as net cash provided by operating activities in its Year 2 statement of cash flows translated into dollars?
 
 - \$430,000
   > This is the change in translated cash (\$550,000 - \$120,000), which includes the effect of exchange rate changes. That effect, a \$30,000 decrease, is reported on its own line, not within operating activities.
@@ -595,7 +595,7 @@ The rows on control follow the consolidation rules in [Changes in the Parent's O
 
 <MultipleChoice id="MCQ-BAR-00672">
 
-Bear Co. owns 100% of Sun Bear GmbH, whose functional currency is the euro. On July 1, Year 3, Sun Bear's net assets are carried at \$900,000 in Bear's consolidated statements, and Bear's AOCI includes a \$60,000 credit cumulative translation adjustment (CTA) for Sun Bear. On that date, Bear sells 70% of Sun Bear's shares for \$700,000 in cash and keeps 30%, which gives it significant influence. The retained 30% has a fair value of \$300,000. What amount of gain should Bear report in its Year 3 net income on the sale?
+Bear Co. owns 100% of Sun Bear GmbH, whose functional currency is the euro. On July 1, Year 3, it sells 70% of Sun Bear for \$700,000. The 30% it keeps gives it significant influence and has a fair value of \$300,000. Sun Bear's net assets are carried at \$900,000 in consolidation, and Bear's AOCI includes a \$60,000 credit cumulative translation adjustment (CTA) for Sun Bear. What amount of gain should Bear report in its Year 3 net income on the sale?
 
 - \$40,000
   > This subtracts the \$60,000 CTA as if it were a debit balance. A credit CTA is an accumulated translation gain, so releasing it increases the gain on the sale.
@@ -621,7 +621,7 @@ Cr. Gain on Sale of Sun Bear GmbH[g] 160,000
 
 <MultipleChoice id="MCQ-BAR-00673">
 
-Grizzly Inc. owns 40% of Kodiak SA, a French company whose functional currency is the euro, and accounts for the investment by the equity method. On October 1, Year 3, the investment is carried at \$800,000, and Grizzly's AOCI includes a \$60,000 credit translation adjustment from it. On that date, Grizzly sells half of its shares (20% of Kodiak) for \$450,000 and keeps the other 20%, which still gives it significant influence. What amount of gain should Grizzly report in its Year 3 net income on the sale?
+On October 1, Year 3, Grizzly Inc. sells half of its 40% investment in Kodiak SA, whose functional currency is the euro, for \$450,000 and keeps significant influence with the other 20%. The investment was carried at \$800,000 under the equity method, and Grizzly's AOCI included a \$60,000 credit translation adjustment from it. What amount of gain should Grizzly report in its Year 3 net income on the sale?
 
 - \$20,000
   > This subtracts the released translation adjustment as if it were a loss. A credit balance is an accumulated translation gain, so releasing half of it adds \$30,000 to the gain.
@@ -701,7 +701,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-BAR-00674">
 
-Grizzly Canada Ltd., a subsidiary of Bear Co., keeps its books in Canadian dollars. It sells mainly in Canada at prices set by local competition, buys its labor and materials locally, and borrows from Canadian banks. Throughout Year 2, its monetary liabilities exceed its monetary assets, and its total assets, mostly equipment and inventory, exceed its total liabilities. During Year 2, the Canadian dollar weakens against the U.S. dollar. What is the effect of converting Grizzly Canada's Year 2 statements into U.S. dollars on Bear's consolidated net income and other comprehensive income, respectively?
+Grizzly Canada Ltd., a subsidiary of Bear Co., keeps its books in Canadian dollars, and its sales market, prices, costs, and financing are all local. Its monetary liabilities exceed its monetary assets, but its total assets exceed its total liabilities. During Year 2, the Canadian dollar weakens against the U.S. dollar. What is the effect of converting Grizzly Canada's Year 2 statements into U.S. dollars on Bear's consolidated net income and other comprehensive income, respectively?
 
 - Gain; loss
   > This reports a remeasurement gain on the net monetary liabilities as well as a translation loss. Only one method applies: with the Canadian dollar as the functional currency, the statements are translated, and the exchange effect stays out of net income.
@@ -718,7 +718,7 @@ The functional currency decides the method. Grizzly Canada's sales market, sales
 
 <MultipleChoice id="MCQ-BAR-00675">
 
-Polar Nederland BV, a wholly owned Dutch subsidiary of Bear Co., uses the euro as its functional currency. It began Year 3 with net assets of €500,000, including common stock issued at its formation when the euro was worth \$1.30. During Year 3, it earned net income of €80,000 evenly, paid no dividends, and on April 1, Year 3, issued additional common stock to Bear for €100,000, when the euro was worth \$1.12. Exchange rates for Year 3, in U.S. dollars per euro, were:
+Polar Nederland BV, a wholly owned subsidiary of Bear Co., uses the euro as its functional currency. It began Year 3 with net assets of €500,000, including common stock issued when the euro was worth \$1.30. During Year 3, it earned net income of €80,000 evenly, paid no dividends, and issued common stock for €100,000 on April 1, when the euro was worth \$1.12. Exchange rates were:
 
 | Rate | Dollars per euro |
 |---|---:|
@@ -743,7 +743,7 @@ Ending net assets are €680,000 × \$1.20 = \$816,000. Opening net assets were 
 
 <MultipleChoice id="MCQ-BAR-00676">
 
-Grizzly Benelux BV, a wholly owned subsidiary of Bear Co., uses the euro as its functional currency. In Year 2, its net assets rose from €900,000 to €1,000,000: it earned net income of €150,000 evenly during the year and declared and paid dividends of €50,000 when the euro was worth \$1.12. The euro was worth \$1.10 on January 1, averaged \$1.13 for the year, and was worth \$1.15 on December 31, Year 2. There are no tax effects. What amount of comprehensive income from Grizzly Benelux should Bear include in its Year 2 consolidated statement of comprehensive income?
+Grizzly Benelux BV, a wholly owned subsidiary of Bear Co., uses the euro as its functional currency. Its net assets rose from €900,000 to €1,000,000 in Year 2: it earned net income of €150,000 evenly and paid dividends of €50,000 when the euro was worth \$1.12. The euro was worth \$1.10 on January 1 and \$1.15 on December 31, Year 2, and averaged \$1.13. Ignore income taxes. What amount of comprehensive income from Grizzly Benelux should Bear include in its Year 2 consolidated statements?
 
 - \$160,000
   > This is the change in Grizzly Benelux's translated net assets (\$1,150,000 - \$990,000), which is reduced by the dividends. Dividends are distributions to the owner, not a reduction of comprehensive income.
@@ -760,7 +760,7 @@ Comprehensive income is net income plus OCI. Net income is translated at the ave
 
 <MultipleChoice id="MCQ-BAR-00677">
 
-Bear Co. owns 80% of Cub Outfitters Ltd., a U.K. subsidiary whose functional currency is the British pound. There were no fair value adjustments or goodwill at the acquisition. At December 31, Year 4, Cub's net assets are £800,000, made up of common stock of £300,000, issued when the pound was worth \$1.40, and retained earnings of £500,000, carried forward in Cub's translated statements at \$650,000. The pound is worth \$1.25 at December 31, Year 4, and averaged \$1.28 during Year 4. What amount should Bear report as the noncontrolling interest in its December 31, Year 4, consolidated balance sheet?
+Bear Co. bought 80% of Cub Outfitters Ltd., whose functional currency is the British pound, with no fair value adjustments or goodwill. At December 31, Year 4, Cub's net assets of £800,000 consist of common stock of £300,000, issued when the pound was worth \$1.40, and retained earnings of £500,000, carried forward in its translated statements at \$650,000. The pound is worth \$1.25 at year-end and averaged \$1.28. What amount should Bear report as the noncontrolling interest in its December 31, Year 4, consolidated balance sheet?
 
 - [o] \$200,000
   > 20% of Cub's translated net assets of £800,000 × \$1.25 = \$1,000,000, which include the NCI's share of the translation adjustment.
@@ -777,7 +777,7 @@ The NCI's share of the translation adjustment is attributed to it and carried in
 
 <MultipleChoice id="MCQ-BAR-00678">
 
-Bear Co. owns 100% of Grizzly Deutschland GmbH, whose functional currency is the euro. At January 1, Year 3, Bear's AOCI includes a \$50,000 credit cumulative translation adjustment for Grizzly Deutschland, and the translation adjustment for Year 3 is a \$10,000 gain. On December 31, Year 3, Bear sells all of Grizzly Deutschland for \$900,000, when its net assets are carried at \$870,000 in consolidation. Ignore income taxes. What net amount should Bear report in its Year 3 other comprehensive income (loss) for Grizzly Deutschland's translation adjustments?
+On December 31, Year 3, Bear Co. sells its wholly owned subsidiary Grizzly Deutschland GmbH, whose functional currency is the euro, for \$900,000, when its net assets are carried at \$870,000. Bear's AOCI included a \$50,000 credit cumulative translation adjustment for the subsidiary at January 1, Year 3, and the Year 3 translation adjustment is a \$10,000 gain. Ignore income taxes. What net amount should Bear report in its Year 3 other comprehensive income (loss) for Grizzly Deutschland's translation adjustments?
 
 - (\$60,000)
   > This reports only the reclassification adjustment. Year 3 OCI also includes the \$10,000 translation gain that arose during the year, before the sale.
@@ -811,7 +811,7 @@ The CTA stays in AOCI as long as Bear holds the foreign entity, because until th
 
 <MultipleChoice id="MCQ-BAR-00680">
 
-Grizzly Inc. owns 35% of Panda Japan KK, a Japanese company whose functional currency is the yen, and accounts for the investment by the equity method. Since Grizzly bought its shares, Panda Japan's translation adjustments have totaled a \$150,000 debit, and Grizzly has recorded its share of them in its own AOCI. On December 31, Year 4, the investment is carried at \$820,000, and Grizzly sells all of it for \$900,000. What amount should Grizzly report as gain (loss) on the sale in its Year 4 net income?
+On December 31, Year 4, Grizzly Inc. sells its entire 35% investment in Panda Japan KK, whose functional currency is the yen, for \$900,000. The investment is carried at \$820,000 under the equity method. Since Grizzly bought its shares, Panda Japan's translation adjustments have totaled a \$150,000 debit, and Grizzly has recorded its share in its own AOCI. What amount should Grizzly report as gain (loss) on the sale in its Year 4 net income?
 
 - (\$70,000)
   > This releases all of Panda Japan's \$150,000 of translation adjustments. Grizzly recorded only its 35% share, \$52,500, in its AOCI, and only that amount is released.

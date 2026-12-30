@@ -1,11 +1,11 @@
 ---
 uid: aud-using-the-work-of-others
-description: "Using internal auditors, specialists, IT auditors, and component auditors, and who stays responsible. Free AUD chapter with practice questions."
+description: "Using internal auditors, direct assistance, specialists, and IT auditors, and who stays responsible for the opinion. Free AUD chapter with practice questions."
 ---
 
 # Using the Work of Others
 
-Few audits are performed by the engagement team alone. Internal auditors know the business, specialists bring expertise in valuation or actuarial science, IT auditors test systems, and other audit firms may audit a subsidiary in another country. The standards let the auditor use all of this work, but only after evaluating it, and the auditor keeps **sole responsibility** for the opinion in every case except one: making reference to another auditor in a group audit. This chapter covers the internal audit function (including direct assistance), management's and the auditor's specialists, IT auditors, and group audits under SAS 149, then closes with the responsibility principle that ties them together.
+Few audits are performed by the engagement team alone. Internal auditors know the business, specialists bring expertise in valuation or actuarial science, IT auditors test systems, and other audit firms may audit a subsidiary in another country ([Group Audits](./group-audits.md) has a chapter of its own). The standards let the auditor use all of this work, but only after evaluating it, and the auditor keeps **sole responsibility** for the opinion in every case except one: making reference to another auditor in a group audit. This chapter covers the internal audit function (including direct assistance), management's and the auditor's specialists, and IT auditors, then closes with the responsibility principle that ties them together.
 
 | Whose Work | AICPA Standard | PCAOB Standard |
 |---|---|---|
@@ -38,7 +38,7 @@ If objectivity is not adequately supported, competence is lacking, or the functi
 ```drawing
 # Three questions before using internal audit's work (AICPA)
 text: Under AU-C 610, the external auditor asks three questions about the internal audit function, in any order. Is it objective? Is it competent? Is its approach systematic and disciplined? If the answer to any of them is no, the auditor cannot use its work. If all three are yes, the auditor can.
-slide: aud/8.6/three/3
+slide: aud/8.9/three/3
 stairs
 - Is it // objective? | No > Cannot use its work
 - Is it // competent? | No > Cannot use its work
@@ -48,13 +48,13 @@ stairs
 
 **Example:** Bear Co.'s internal audit department reports to the audit committee, has no operating duties, follows documented audit programs, and is led by a Certified Internal Auditor with fifteen years of experience. The external auditor concludes that the function's work can be used.
 
-<Logos of="worldcom" />
+<RealExample logos="worldcom" title="Internal auditors who answered to the finance chief" />
 
 The people to whom a function reports matter so much because they can hold it back. WorldCom's own internal auditors found the company's fraud in June 2002, after its chief financial officer had asked them to put off their audit. A committee of its board [said in 2003](https://www.sec.gov/Archives/edgar/data/723527/000093176303001862/dex991.htm) that internal audit had "reported in most respects to" that same officer, and that "its duties generally did not include financial reporting matters." A function in that position cannot easily question the chief financial officer's own work.
 
 <MultipleChoice id="MCQ-AUD-00583">
 
-Grizzly Inc., a nonissuer, has an internal audit function staffed by experienced Certified Internal Auditors who follow documented audit programs. The function reports to the CFO, who also sets the internal auditors' pay, and the internal auditors help prepare the monthly account reconciliations. Grizzly's external auditor concludes that the function's organizational status and policies do not adequately support its objectivity. To what extent may the external auditor use the function's work in obtaining audit evidence?
+The internal audit function of Grizzly Inc., a nonissuer, has experienced Certified Internal Auditors, but the external auditor concludes that its organizational status and policies do not adequately support its objectivity. To what extent may the external auditor use the function's work?
 
 - In low-risk areas only, with more of its own testing
   > Limiting use to low-risk areas is how the auditor responds to weaker, but still adequate, support for objectivity. When objectivity is not adequately supported, the function's work cannot be used at all.
@@ -65,7 +65,7 @@ Grizzly Inc., a nonissuer, has an internal audit function staffed by experienced
 - [o] In no area of the audit
   > Each of the three conditions is a threshold. Because the function's objectivity is not adequately supported, the external auditor cannot use its work.
 
-Under AU-C 610, the external auditor may use the internal audit function's work only if its organizational status and policies adequately support objectivity, its staff are competent, and it applies a systematic and disciplined approach, including quality control. Reporting to the CFO, who controls the internal auditors' pay, and performing operating duties such as preparing reconciliations undermine objectivity. Because one condition fails, the function's work cannot be used, however competent its staff.
+Under AU-C 610, the external auditor may use the internal audit function's work only if its organizational status and policies adequately support objectivity, its staff are competent, and it applies a systematic and disciplined approach, including quality control. Reporting to an executive who controls the internal auditors' pay, for example, undermines objectivity, and so does performing operating duties such as preparing reconciliations. Because one condition fails, the function's work cannot be used, however competent its staff.
 
 </MultipleChoice>
 
@@ -75,7 +75,7 @@ Even a strong internal audit function cannot take over the external auditor's ju
 
 <MultipleChoice id="MCQ-AUD-00584">
 
-The internal audit function of Bear Co., a nonissuer, meets every condition for the external auditor to use its work, and during the year it performed procedures in each of the areas below. In which area should the external auditor do the most of the work directly, relying least on internal audit's work?
+The internal audit function of Bear Co., a nonissuer, meets every condition for the external auditor to use its work, and during the year it performed procedures in each of the areas below. In which of the following areas should the external auditor do the most of the work directly, relying least on internal audit's work?
 
 - Testing the approval of routine purchase orders under \$5,000
   > Routine, low-risk work that involves little judgment is where the external auditor can use the most of internal audit's work.
@@ -103,7 +103,7 @@ PCAOB standards also permit direct assistance. Under AS 2605, the auditor assess
 
 <MultipleChoice id="MCQ-AUD-00585">
 
-Bear Co.'s internal auditors will provide direct assistance to Honeycomb & Hollow LLP in its audit of Bear Co., a nonissuer. Honeycomb has evaluated each internal auditor's objectivity and competence and obtained Bear's required written acknowledgment. Which task may Honeycomb assign to them?
+Bear Co.'s internal auditors will provide direct assistance to Honeycomb & Hollow LLP in its audit of Bear Co., a nonissuer. Honeycomb has evaluated each internal auditor's objectivity and competence and obtained Bear's required written acknowledgment. Which of the following tasks may Honeycomb assign to them?
 
 - [o] Vouching a sample of routine disbursements, selected by Honeycomb, to invoices
   > Vouching routine items that Honeycomb selected involves little judgment and no higher-risk area, so it is the kind of work direct assistance is for, under Honeycomb's direction, supervision, and review.
@@ -129,7 +129,7 @@ Two qualities decide how much of that work the auditor can use: the **competence
 ```drawing
 # How much of others' testing Kodiak's auditor uses (PCAOB)
 text: Controls at Kodiak, an issuer, in three groups under AS 2201. For routine cash disbursements, the auditor uses the tests of the consulting firm that the audit committee hired. For the warranty reserve, a judgmental estimate, it does most of the testing itself. For the inventory counts, it uses none of the tests, because the supervisor who did them also runs the controls.
-slide: aud/8.6/much
+slide: aud/8.9/much
 buckets
 - Uses others' tests
   - Routine cash disbursements
@@ -144,7 +144,7 @@ buckets
 
 <MultipleChoice id="MCQ-AUD-00586">
 
-Honeycomb & Hollow LLP is performing an integrated audit of Grizzly Industries, an issuer. Grizzly's personnel performed four sets of tests of controls during the year, and Honeycomb is considering using each of them. Grizzly's payroll processing is routine, while its revenue estimates are complex and require significant judgment. Which work can Honeycomb use most extensively to reduce its own testing?
+In an integrated audit of Grizzly Industries, an issuer, payroll processing is routine, while revenue estimates are complex and require significant judgment. Which of the following work by Grizzly's personnel can Honeycomb & Hollow LLP use most extensively to reduce its own testing?
 
 - Tests of disbursement controls by the payables supervisor who operates them
   > The supervisor is testing controls he runs himself, so his objectivity is low. AS 2201 bars using the work of people with a low degree of objectivity, however competent they are.
@@ -173,13 +173,13 @@ A **specialist** is an individual or organization with expertise in a field **ot
 
 Common examples include valuation experts (complex financial instruments, real estate, business combinations), actuaries (pensions, insurance reserves), engineers (environmental remediation estimates), and geologists (oil, gas, and mineral reserves).
 
-<Logos of="exxonmobil" />
+<RealExample logos="exxonmobil" title="Oil reserves, estimated by the company's own experts" />
 
 An oil company's report shows management's specialists at work. ExxonMobil's own geologists and engineers estimate its reserves, and for 2025 that estimate drove \$21.4 billion of depreciation and depletion on \$228.2 billion of oil and gas property. [Its auditor's report](https://investor.exxonmobil.com/sec-filings/annual-reports/content/0000034088-26-000045/0000034088-26-000045.pdf), dated February 18, 2026, says that "the specialists' qualifications were understood and the Corporation's relationship with the specialists was assessed." The auditor then evaluated their methods and assumptions, tested the data they had used, and evaluated their findings.
 
 **Example:** Honeycomb & Hollow LLP, a CPA firm, is auditing Grizzly Inc., which holds significant commercial real estate. The engagement team lacks valuation expertise, so the firm engages an independent appraiser to develop its own estimate of the properties' fair value. The team evaluates the appraiser's credentials and any financial relationship with Grizzly, agrees on the scope of the work, and then evaluates the appraiser's methods, assumptions, and source data before comparing the estimate with management's.
 
-The auditor does **not** refer to an auditor's specialist in a report containing an **unmodified** opinion; readers might take the reference as a qualification or as a division of responsibility. A reference is allowed only in a **modified** report when it helps explain the modification, and the report must then say that the reference does not reduce the auditor's responsibility. Those are the AICPA's rules. In an issuer's report, PCAOB standards also allow a reference to a specialist when it helps readers understand a **critical audit matter**, even though the opinion is unqualified.
+Under the AICPA's standards, the auditor does **not** refer to an auditor's specialist in a report containing an **unmodified** opinion, with one exception (a key audit matter), because readers might take the reference as a qualification or as a division of responsibility. A **modified** report may refer to one when that helps explain the modification, and it must then say that the reference does not reduce the auditor's responsibility. [When the Report May Mention a Specialist](#when-the-report-may-mention-a-specialist) explains the exception and sets these rules beside the PCAOB's.
 
 <MultipleChoice id="MCQ-AUD-00587">
 
@@ -190,11 +190,11 @@ Polar Inc., a nonissuer, engages an independent actuarial firm to measure its pe
 - [o] Evaluate the actuary's competence, capabilities, and objectivity
   > For a management's specialist, AU-C 501 requires the auditor to evaluate the specialist's competence, capabilities, and objectivity, understand the work, and evaluate whether it is appropriate evidence for the assertion.
 - Refer to the actuary's work in the auditor's report
-  > The auditor does not refer to a specialist in an unmodified report, because readers might take it as a qualification or a division of responsibility.
+  > The auditor generally does not refer to a specialist in an unmodified report, because readers might take it as a qualification or a division of responsibility.
 - Direct, supervise, and review the actuary as a member of the team
   > Direction, supervision, and review apply to engagement team members, such as the firm's IT auditors. A management's specialist works for the entity, not the auditor.
 
-The actuary is a management's specialist: an expert in a field other than accounting or auditing whose work the entity uses to prepare its statements. AU-C 501 requires the auditor to evaluate the specialist's competence, capabilities, and objectivity, obtain an understanding of the work, and evaluate whether it is appropriate evidence for the relevant assertion. Agreeing on the scope of work belongs to an auditor's specialist under AU-C 620. If the auditor needs actuarial expertise to evaluate the obligation, it may also engage an auditor's specialist, and either way it does not mention the specialist in an unmodified report.
+The actuary is a management's specialist: an expert in a field other than accounting or auditing whose work the entity uses to prepare its statements. AU-C 501 requires the auditor to evaluate the specialist's competence, capabilities, and objectivity, obtain an understanding of the work, and evaluate whether it is appropriate evidence for the relevant assertion. Agreeing on the scope of work belongs to an auditor's specialist under AU-C 620. If the auditor needs actuarial expertise to evaluate the obligation, it may also engage an auditor's specialist, and either way it generally does not mention the specialist in an unmodified report.
 
 </MultipleChoice>
 
@@ -207,7 +207,7 @@ The auditor then agrees with the specialist, in writing when appropriate, on fou
 1. The nature, scope, and objectives of the specialist's work
 2. The respective roles and responsibilities of the auditor and the specialist
 3. The nature, timing, and extent of their communication, including the form of any report the specialist will provide
-4. For a specialist from outside the firm, the need to keep the client's information confidential
+4. The need for the specialist to keep the client's information confidential
 
 When the work arrives, the auditor evaluates whether it is adequate for the audit: whether the findings are relevant, reasonable, and consistent with other evidence; whether significant assumptions and methods are relevant and reasonable; and whether significant source data is relevant, complete, and accurate. If the work falls short, the auditor either agrees with the specialist on further work or performs additional procedures itself. Only if the matter still cannot be resolved does the auditor face a scope limitation, which may call for a modified opinion.
 
@@ -216,7 +216,7 @@ When the work arrives, the auditor evaluates whether it is adequate for the audi
 ```drawing
 # When the appraiser's work falls short
 text: Two questions about a specialist's work that is not adequate, under AU-C 620, in either order. If further work by the specialist can fix it, the auditor agrees on that work, as Honeycomb does with the appraiser. If not, but the auditor's own additional procedures can settle the matter, the auditor performs them. If neither does, the auditor faces a scope limitation, which may call for a modified opinion.
-slide: aud/8.6/check/6
+slide: aud/8.9/check/6
 flow
 - Can further work by // the appraiser fix it? | Yes > Agree on further work ;; What Honeycomb does
 - Can the auditor's own // procedures settle it? | Yes > Perform them
@@ -225,35 +225,291 @@ flow
 
 <MultipleChoice id="MCQ-AUD-00588">
 
-Honeycomb & Hollow LLP engages Den & Ridge Engineering, an outside firm, as an auditor's specialist to develop an independent estimate of the environmental remediation obligation of Panda Industries, a nonissuer. Panda has already recorded an obligation based on its own engineers' estimate. Which of the following matters should Honeycomb agree on with Den & Ridge, in writing when appropriate?
+Honeycomb & Hollow LLP engages Den & Ridge Engineering, an outside firm, as an auditor's specialist to estimate the environmental remediation obligation of Panda Industries, a nonissuer. Which of the following matters should Honeycomb agree on with Den & Ridge, in writing when appropriate?
 
 - Den & Ridge's acceptance of part of the responsibility for the opinion
   > Using a specialist never divides responsibility. Honeycomb keeps sole responsibility for the opinion, so no agreement can share it.
 - Den & Ridge's consent to be named in Honeycomb's audit report
-  > Honeycomb does not refer to its specialist in a report with an unmodified opinion, so there is nothing to consent to. Naming with permission belongs to a referred-to auditor in a group audit.
+  > AU-C 620 does not require this. A report with an unmodified opinion generally does not refer to a specialist, so consent matters only if Honeycomb may need to mention Den & Ridge to explain a modified opinion.
 - [o] The form of the report Den & Ridge will provide to Honeycomb
   > AU-C 620 requires agreement on the nature, timing, and extent of communication between the auditor and its specialist, including the form of any report the specialist will provide.
 - Panda management's approval of Den & Ridge's scope of work
   > Den & Ridge is Honeycomb's specialist, so Honeycomb, not Panda's management, sets the nature, scope, and objectives of the work and agrees them with the specialist.
 
-For an auditor's specialist, AU-C 620 requires the auditor to agree, in writing when appropriate, on the nature, scope, and objectives of the specialist's work; the respective roles and responsibilities of the auditor and the specialist; the nature, timing, and extent of communication between them, including the form of any report; and, for an outside specialist such as Den & Ridge, the need to keep the client's information confidential. Panda's own engineers are management's specialists, whose work Honeycomb evaluates separately. Honeycomb keeps sole responsibility for the opinion and does not name its specialist in an unmodified report.
+For an auditor's specialist, AU-C 620 requires the auditor to agree, in writing when appropriate, on the nature, scope, and objectives of the specialist's work; the respective roles and responsibilities of the auditor and the specialist; the nature, timing, and extent of communication between them, including the form of any report; and, for an outside specialist such as Den & Ridge, the need to keep the client's information confidential. Honeycomb keeps sole responsibility for the opinion and generally does not name its specialist in an unmodified report.
 
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00589">
 
-Honeycomb & Hollow LLP engaged a valuation firm as an auditor's specialist to estimate the fair value of investment properties held by Grizzly Inc., a nonissuer. Honeycomb evaluated the firm's competence, capabilities, and objectivity and found them satisfactory. Reviewing the firm's report, Honeycomb finds that its estimate for one property rests on rental income from a lease that, according to lease documents Honeycomb has examined, was terminated before year-end. What should Honeycomb do next?
+Honeycomb & Hollow LLP engages a competent and objective valuation firm to estimate the fair value of properties held by Grizzly Inc., a nonissuer. The firm's estimate for one property rests on rental income from a lease that was terminated before year-end. What should Honeycomb do next?
 
 - [o] Agree with the firm on further work, or perform additional procedures itself
   > The specialist's work is not adequate as it stands, because it rests on source data inconsistent with other evidence. AU-C 620 then has the auditor agree with the specialist on further work or perform additional procedures.
 - Accept the estimate, because the firm's competence and objectivity are satisfactory
   > A capable, objective specialist can still use flawed data. The auditor evaluates the adequacy of the work itself, including the relevance, completeness, and accuracy of significant source data.
 - Refer to the valuation firm in its report to share responsibility for the estimate
-  > A reference to a specialist never shares responsibility, and none appears in an unmodified report. The problem is the evidence, which a reference does not fix.
+  > A reference to a specialist never shares responsibility, and an unmodified report generally has none. The problem is the evidence, which a reference does not fix.
 - Express a qualified opinion, because the specialist's estimate is not reliable
   > A modified opinion comes only if the matter cannot be resolved through further work or additional procedures and the auditor lacks sufficient appropriate evidence. Honeycomb has not tried those yet.
 
 AU-C 620 requires the auditor to evaluate the adequacy of its specialist's work, including the relevance and reasonableness of the findings and their consistency with other evidence, the significant assumptions and methods, and the relevance, completeness, and accuracy of significant source data. Rental income from a lease that ended before year-end is source data inconsistent with the lease documents, so the work is not adequate as it stands. Honeycomb agrees with the firm on further work, such as revaluing the property without that lease, or performs additional procedures itself. Only if the matter still cannot be resolved would the resulting scope limitation lead to a modified opinion, and even then a reference to the specialist would not reduce Honeycomb's responsibility.
+
+</MultipleChoice>
+
+### Evaluating a Management's Specialist {/* #evaluating-a-managements-specialist */}
+
+A management's specialist helps to prepare the very numbers that the auditor is testing, so its report is not evidence until the auditor has looked behind it. Under AU-C 501, the auditor of a nonissuer does three things, to the extent necessary given how much the specialist's work matters to the audit: evaluate the specialist's competence, capabilities, and objectivity; obtain an understanding of the work; and evaluate whether the work is appropriate evidence for the relevant assertion.
+
+**Competence** has to be in the right specialty. An actuary who knows property and casualty insurance may know little about pensions. **Objectivity** turns largely on who pays the specialist:
+
+- **Employed by the entity.** The threat to objectivity is always there. An employee cannot ordinarily be regarded as more objective than the entity's other employees, whatever the title. To understand the work, the auditor asks the specialist and management about it.
+- **Engaged from outside.** The threat is usually smaller, but management still chose the firm and pays it. The auditor reads the engagement letter, which shows what the specialist was asked to do, and asks about any interests and relationships.
+
+The work itself is evaluated in four parts, and the more the matter could be misstated, the more evidence each part needs:
+
+| Part of the Work | What the Auditor Asks |
+|---|---|
+| **Source data** | Is it relevant, complete, and reliable? Where did it come from? |
+| **Assumptions** | Are they appropriate, supported, and consistent with other information, such as market data, the entity's plans, and its past experience? |
+| **Methods** | Are they accepted in the specialist's field and appropriate under the financial reporting framework? |
+| **Findings** | Are they relevant, reasonable, and consistent with the other evidence, and do the financial statements reflect them properly? |
+
+If something does not fit, such as findings that conflict with other evidence, a report with restrictions or disclaimers, or doubt about the specialist's objectivity, the auditor performs more procedures.
+
+Not every outside source is a specialist. A service that sells the same prices to anyone who subscribes supplies information, and the auditor evaluates it as that. It becomes a management's specialist when it applies its expertise to help the entity prepare its statements.
+
+<MultipleChoice id="MCQ-AUD-02085">
+
+Grizzly Inc., a nonissuer, uses an actuary on its own staff, who holds a professional credential, to measure its pension obligation. How should Grizzly's auditor regard the actuary's objectivity when it evaluates the work as audit evidence?
+
+- As equal to that of an outside actuary, because of the credential
+  > The credential is evidence of competence. It does not remove the threat that comes from working for the entity whose number is being audited.
+- As too low for the actuary's work to be used as evidence at all
+  > No rule bars the work of a specialist whom the entity employs. The threat calls for a harder look at the work, not for setting it aside.
+- [o] As ordinarily no greater than that of Grizzly's other employees
+  > Employment always threatens a specialist's objectivity. An employee cannot ordinarily be regarded as more objective than the entity's other employees, whatever the title.
+- As settled once Grizzly confirms it in a written representation
+  > Evaluating the specialist's objectivity is the auditor's job. The client's own word about its employee does not settle it.
+
+The actuary is a management's specialist, so AU-C 501 has the auditor evaluate the actuary's competence, capabilities, and objectivity, obtain an understanding of the work, and evaluate whether it is appropriate evidence. Objectivity turns largely on who pays the specialist. For one whom the entity employs, the threat is always there, and the employee cannot ordinarily be regarded as more objective than its other employees. The auditor can still use the work, after it has evaluated the source data, the assumptions, the methods, and the findings closely enough for the risk.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-02086">
+
+Panda Industries, a nonissuer, uses information from four outside parties to prepare its financial statements. Which of the following is a management's specialist?
+
+- A service that sells the same bond prices to every subscriber
+  > A source that supplies the same information to anyone who subscribes is an outside source of information. The auditor evaluates it as that, not as a specialist.
+- [o] A firm that Panda engages to value its shares in a private company
+  > The firm applies its expertise in valuation, a field other than accounting or auditing, to help Panda prepare its statements. That makes it a management's specialist.
+- An accounting firm that advises Panda on how to classify its leases
+  > A specialist's expertise is in a field other than accounting or auditing. Classifying leases is accounting, however complex it is.
+- A bank that sends Panda a statement of the balance on its loan
+  > The bank reports a fact from its own records. It does not apply special expertise to help Panda prepare its statements.
+
+A management's specialist has expertise in a field other than accounting or auditing, and the entity uses its work to help prepare the financial statements. Not every outside source is one. A pricing service that sells the same prices to all of its subscribers supplies information, and so does a bank that reports a balance. An adviser on leases works in accounting. Only the valuation firm applies its own expertise to a number that Panda needs, so the auditor evaluates its competence, capabilities, and objectivity, understands its work, and evaluates the work as evidence.
+
+</MultipleChoice>
+
+### One Field, Two Appraisers {/* #one-field-two-appraisers */}
+
+Polar Inc., a nonissuer, bought a field for a new warehouse and later sold part of it. In Year 1, it gives up the plan, so it has to test the field, carried at \$6,000,000, for impairment. The only cash the field will bring in is its price when it is sold, so its fair value decides whether there is a loss, and how large it is. Polar engages an appraiser, who values it at \$6,500,000: 50 acres at \$130,000 an acre. Management concludes that there is no loss.
+
+The appraiser is licensed, experienced with land, and has no other business with Polar. Then the auditor, Honeycomb & Hollow LLP, looks at the work:
+
+| Part of the Work | In the Appraisal | What Honeycomb Finds |
+|---|---|---|
+| **Source data** | A field of 50 acres | The deed says 40. Polar gave the appraiser a survey made before it sold 10 acres |
+| **Assumptions** | A warehouse may be built there | The city refused permission in November |
+| **Methods** | Recent sales of similar land | An accepted method, but all three sales were of land where building is allowed |
+| **Findings** | \$6,500,000 | Not consistent with the deed or with the city's letter |
+
+Correcting the acres alone gives 40 × \$130,000 = \$5,200,000, which is already less than \$6,000,000. But no one on Honeycomb's team can say what land with no building permission is worth, so the firm needs a specialist of its own. It cannot use Polar's appraiser. A specialist who played a significant role in preparing the information being audited has a threat to objectivity that safeguards cannot bring down to an acceptable level. Honeycomb engages another appraiser, and agrees with it on the work: the value per acre on December 31, for 40 acres without permission to build.
+
+- **The auditor's appraiser:** \$95,000 to \$110,000 an acre, or **\$3,800,000 to \$4,400,000** for the field
+- **Management's appraiser, asked by Polar to redo its work:** 40 acres × \$105,000 = **\$4,200,000**, which is inside that range
+- **Impairment loss:** \$6,000,000 - \$4,200,000 = **\$1,800,000**
+
+```drawing
+# Four values for one field
+text: A line from $3.5 million to $7 million. The auditor's appraiser gives a range of $3.8 million to $4.4 million. Management's appraiser, with the facts corrected, gives $4.2 million, inside that range. The field's carrying amount of $6 million is far above it, and the first appraisal, $6.5 million, is higher still.
+slide: aud/8.10/range/4
+timeline 3.4..7 pad=0
+- span green 3.8..4.4 Auditor's range
+- 4.2 w=300 $4.2 million ;; Second appraisal
+- 6 w=230 $6 million ;; Carrying amount
+- 6.5 ^ w=300 $6.5 million ;; First appraisal
+```
+
+Honeycomb also evaluates its own appraiser's work, by checking the sales behind the range, before it relies on it. In the end, Polar's statements rest on management's appraiser, as corrected. The auditor's own appraisal never becomes part of the client's records. It is evidence for the auditor alone.
+
+<MultipleChoice id="MCQ-AUD-02087">
+
+Polar Inc., a nonissuer, engaged a geologist whose estimate of its ore reserves decides its depletion expense. Polar's auditor concludes that it needs a geologist of its own to evaluate the estimate. Whom may the auditor engage as its specialist?
+
+- Polar's geologist, if the auditor directs and reviews the new work
+  > More supervision does not cure the problem. The geologist would be judging an estimate that the same person prepared for management.
+- Polar's geologist, if all relationships with Polar are disclosed
+  > Disclosure does not make the geologist objective. The threat comes from having prepared the information that is being audited.
+- A geologist on Polar's staff who took no part in the estimate
+  > An auditor's specialist works for the auditor. Someone on Polar's staff would be evaluating a number for which the employer is responsible.
+- [o] A different geologist, one who has no relationship with Polar
+  > This geologist did not help prepare the information being audited and has no tie to Polar, so the auditor can expect an objective evaluation.
+
+A specialist who played a significant role in preparing the information being audited has a threat to objectivity that safeguards cannot bring down to an acceptable level. So the auditor cannot use management's specialist as its own, whatever supervision or disclosure is added. It engages someone else, evaluates that person's competence, capabilities, and objectivity, and agrees on the work. The auditor also evaluates the new geologist's findings, assumptions, methods, and source data before it relies on them.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-02088">
+
+Kodiak Partners, a nonissuer investment fund, reports a building at its appraiser's value of \$6,000,000: 30,000 square feet at \$200. The building's plans show 24,000 square feet. The auditor's own specialist supports \$190 to \$215 a square foot. If only the area is corrected, by what amount, if any, should Kodiak reduce the reported value?
+
+- \$0
+  > The price of \$200 is inside the specialist's range, but the price is only half of the value. The area is wrong, and the value is wrong with it.
+- \$840,000
+  > This compares \$6,000,000 with the top of the specialist's range, 24,000 × \$215 = \$5,160,000. Correcting the area leaves the price at \$200, not \$215.
+- [o] \$1,200,000
+  > At the correct area, the value is 24,000 × \$200 = \$4,800,000, which is \$1,200,000 below the reported \$6,000,000.
+- \$1,440,000
+  > This compares \$6,000,000 with the bottom of the specialist's range, 24,000 × \$190 = \$4,560,000. The price of \$200 is supported, so it does not change.
+
+The area is source data, and the building's plans show that the appraiser's figure was wrong. With 24,000 square feet at the same \$200, the building is worth \$4,800,000, so the reported value falls by \$6,000,000 - \$4,800,000 = \$1,200,000. The auditor's specialist puts the building between \$4,560,000 and \$5,160,000, and the corrected value lies inside that range, so the evidence supports it. An appraiser's method and price can both be sound while the value is wrong, which is why the auditor evaluates the source data as well.
+
+</MultipleChoice>
+
+### Employed or Engaged: Which Rules Apply {/* #employed-or-engaged-which-rules-apply */}
+
+An auditor's specialist can come from inside or outside the firm. For a nonissuer, AU-C 620 covers both, with a few differences:
+
+| AU-C 620 | Internal Specialist | External Specialist |
+|---|---|---|
+| **Who it is** | A partner or staff member of the firm or its network, even a temporary one | A person or firm from outside |
+| **The firm's quality management policies** | Apply, so the auditor may be able to rely on them for matters such as training and independence | Do not apply. It is not a member of the engagement team |
+| **Objectivity** | Subject to the auditor's own ethical requirements, including independence | The auditor **must ask** about interests and relationships with the client |
+| **Agreement on the work** | Required; it may be in a planning memorandum or the firm's policies | Required; generally an engagement letter |
+
+For an issuer, the PCAOB puts each kind of specialist in a different standard:
+
+| PCAOB | Standard | How the Auditor Treats the Work |
+|---|---|---|
+| **The company's specialist**, employed or engaged | AS 1105, Appendix A | As evidence to be tested: the company's data, the significant assumptions, and the methods. More testing is needed when the company could significantly affect the specialist's judgments |
+| **Auditor-employed specialist** | AS 1201, Appendix C | As a member of the engagement team, who is supervised |
+| **Auditor-engaged specialist** | AS 1210 | Assesses knowledge, skill, ability, and objectivity; agrees on the work and documents it; reviews the report. If a relationship with the company affects objectivity, performs additional procedures or engages someone else |
+
+```drawing
+# Whose specialist is it? (PCAOB)
+text: A tree. A specialist who works for the company, as an employee or an outside firm, falls under AS 1105, and the auditor tests the work as evidence. A specialist who works for the auditor falls under AS 1201 if employed by the firm, and is supervised as a member of the team, or under AS 1210 if engaged from outside, and the auditor assesses the specialist's objectivity.
+slide: aud/8.10/public/2
+tree
+- Whose specialist?
+  - The company's
+    - AS 1105 ;; Test the work
+  - The auditor's
+    - Employed: AS 1201 ;; On the team
+    - Engaged: AS 1210 ;; Not on the team
+[phone]
+table Whose specialist? | PCAOB
+- The company's | AS 1105
+- The auditor's, employed | AS 1201
+- The auditor's, engaged | AS 1210
+```
+
+The PCAOB treats income taxes and information technology as parts of accounting and auditing, so experts in those two are ordinary members of the team, not specialists. Under the AICPA's standard, it depends on the expertise. Someone who interprets complex tax law is a specialist, and someone who knows how to account for deferred taxes is not.
+
+<RealExample logos="hca-healthcare" title="Two sets of actuaries for one number" />
+
+HCA Healthcare runs hospitals, and it records a liability for malpractice claims, including claims that no one has made yet. At December 31, 2025, it was \$2.044 billion. [Ernst & Young's report](https://s23.q4cdn.com/949900249/files/doc_financials/2024/ar/HCA-2025-Annual-Report-to-Shareholders-FINAL.pdf), dated February 10, 2026, describes both kinds of specialist at work on it. HCA had used actuaries, so the auditor's work included "assessing the actuarial analyses performed by management and its actuaries," testing the claims data that they had used, and looking back at how earlier estimates had turned out. The auditor also developed a range of its own to compare with HCA's number, "with the involvement of our actuarial specialists." HCA is an issuer, and the opinion is unqualified. The auditor's specialists come up in a **critical audit matter**, which the next section turns to.
+
+<MultipleChoice id="MCQ-AUD-02089">
+
+In its audit of Bear Co., a nonissuer, Honeycomb & Hollow LLP uses two valuation specialists: one on its own staff and one from an outside firm. Which of the following must Honeycomb do for the outside specialist but not for the one on its staff?
+
+- [o] Ask about the specialist's interests in and relationships with Bear
+  > An outside specialist is not covered by the firm's own independence rules, so AU-C 620 requires the auditor to ask about interests and relationships that may threaten objectivity.
+- Evaluate whether the specialist's work is adequate for the audit
+  > This applies to both. The auditor evaluates the findings, assumptions, methods, and source data of any specialist whose work it uses.
+- Agree with the specialist on the nature and scope of the work
+  > This applies to both. For the specialist on the staff, the agreement may be in a planning memorandum, and for the outside one, it is generally in an engagement letter.
+- Take full responsibility for the opinion that uses the specialist's work
+  > This applies to both. Using a specialist never reduces the auditor's responsibility, wherever the specialist works.
+
+AU-C 620 covers specialists from inside and outside the firm. For both, the auditor evaluates competence, capabilities, and objectivity, agrees on the work, evaluates whether it is adequate, and keeps sole responsibility for the opinion. The difference lies in what the auditor already knows. A partner or staff member is subject to the firm's quality management policies and to the ethical requirements for the audit, including independence. An outside specialist is not, so the auditor has to ask about its interests in and relationships with the client.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-02090">
+
+Honeycomb & Hollow LLP engages an outside appraiser for its audit of Grizzly Industries, an issuer. It then learns that the appraiser's firm earns large consulting fees from Grizzly, which affects the appraiser's objectivity. Which of the following responses is appropriate?
+
+- Supervise the appraiser from now on as a member of the engagement team
+  > Supervision as a team member is for a specialist whom the audit firm employs. It does not change the appraiser's ties to Grizzly.
+- Use the work as planned, provided that the appraiser is highly qualified
+  > Knowledge and skill are assessed separately from objectivity. A strong record in valuation does not offset fees that affect the appraiser's judgment.
+- Disclose the relationship in the auditor's report and rely on the work
+  > The auditor alone is responsible for having enough evidence. Telling readers about the relationship adds none.
+- [o] Perform additional procedures on the work or engage another specialist
+  > When a relationship with the company affects the objectivity of a specialist whom the auditor engaged, PCAOB standards call for one or the other.
+
+Under the PCAOB's AS 1210, the auditor assesses the knowledge, skill, ability, and objectivity of a specialist whom it engages. If a relationship with the company affects the specialist's objectivity, the auditor performs additional procedures to evaluate the data, assumptions, and methods, or it engages another specialist. A specialist whom the firm employs falls under AS 1201 instead and is supervised as a member of the engagement team. In both cases, the auditor keeps sole responsibility for the opinion.
+
+</MultipleChoice>
+
+### When the Report May Mention a Specialist {/* #when-the-report-may-mention-a-specialist */}
+
+A mention of the auditor's own specialist never divides responsibility, under either set of rules. The auditor alone is responsible for the opinion. The question is only when a mention would help a reader rather than mislead one:
+
+| The Report | AICPA (Nonissuer) | PCAOB (Issuer) |
+|---|---|---|
+| **Unmodified or unqualified opinion** | No mention, with the exception below | AS 1210 no longer forbids a mention. Its usual place is a **critical audit matter**, whose wording may not seem to reduce the auditor's responsibility |
+| **Modified opinion** | An **external** specialist may be mentioned when that helps readers understand the modification. The report says that this does not reduce the auditor's responsibility, and the auditor may need the specialist's permission | No rule forbids it, for example to explain the departure from an unqualified opinion |
+
+The exception for a nonissuer is a report that includes **key audit matters**, which an auditor adds only when engaged to do so. In describing one, the auditor may say that it used a specialist, internal or external. That still does not reduce its responsibility, and AU-C 620 does not treat it as a breach of the general rule.
+
+```drawing
+# May the report mention the auditor's specialist? (AICPA)
+text: Two questions under AU-C 620. If the opinion is modified, the report may mention an external specialist to explain why. If the opinion is unmodified but the report includes key audit matters, a key audit matter may mention an internal or external specialist. Otherwise, the report does not mention one.
+slide: aud/8.10/report/3
+flow
+- Is the opinion modified? | Yes > An external specialist, // to explain why
+- Does the report include // key audit matters? | Yes > In describing one, // internal or external
+- (end) No mention
+```
+
+**Example:** Suppose that Polar refuses to record the \$1,800,000 loss, and it is material. Honeycomb & Hollow qualifies its opinion. In the basis for the qualified opinion, it may explain that an appraiser it engaged valued the field at no more than \$4,400,000, if it adds that the reference does not reduce its own responsibility. If Polar records the loss, the opinion is unmodified, and the report says nothing about either appraiser.
+
+<MultipleChoice id="MCQ-AUD-02091">
+
+Cub Entertainment, a nonissuer, engaged its auditor to report key audit matters. The value of Cub's film library is one of them, and a valuation specialist on the audit firm's staff helped to test it. The opinion is unmodified. What may the report say about the specialist?
+
+- Nothing, because the opinion is unmodified
+  > That is the general rule for a nonissuer. The description of a key audit matter is the exception to it.
+- [o] That the auditor used a specialist, in describing the matter
+  > In a report that includes key audit matters, the auditor may say in describing one that it used a specialist, internal or external.
+- That the specialist is responsible for the value of the library
+  > No mention of a specialist divides responsibility. The auditor alone is responsible for the opinion.
+- That it used a specialist, but only if the specialist is from outside the firm
+  > The limit to an external specialist belongs to a mention that explains a modified opinion. In a key audit matter, the specialist may be internal or external.
+
+For a nonissuer, a report with an unmodified opinion generally does not mention the auditor's specialist, because readers might take the mention as a qualification or as a division of responsibility. There is one exception. When the auditor has been engaged to report key audit matters, it may say in describing one that it used a specialist, who may be internal or external. The mention tells readers how the matter was addressed. It does not reduce the auditor's responsibility for the opinion.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-02092">
+
+In its unqualified report on Grizzly Industries, an issuer, the auditor describes the valuation of a patent as a critical audit matter. An outside appraiser whom the auditor engaged helped it to test the value. Which of the following statements about the report is correct?
+
+- [o] It may mention the appraiser but may not seem to share responsibility
+  > PCAOB standards no longer forbid a mention, and a critical audit matter is its usual place. The wording may not suggest that the auditor's responsibility is any smaller.
+- It may not mention the appraiser, because the opinion is unqualified
+  > For an issuer, no rule limits a mention to a modified opinion. This applies the AICPA's general rule for a nonissuer.
+- It must name the appraiser and give the size of the part that was tested
+  > Naming another party and giving the size of its part is how a report divides responsibility with a referred-to auditor. A specialist never shares responsibility.
+- It may mention the appraiser only if Grizzly's audit committee agrees
+  > The auditor decides what its report says about a critical audit matter. The audit committee's agreement is not a condition.
+
+The rules differ by the kind of client. For an issuer, AS 1210 no longer forbids a mention of the auditor's specialist, and the usual place for one is the description of a critical audit matter, where it helps to explain how the auditor addressed the matter. The wording may not seem to reduce the auditor's responsibility for the opinion. For a nonissuer, a report with an unmodified opinion generally does not mention the auditor's specialist, except in a key audit matter.
 
 </MultipleChoice>
 
@@ -286,189 +542,6 @@ IT auditors help the engagement team understand and test IT when systems are com
 
 ---
 
-## Group Audits {/* #group-audits */}
-
-A **group audit** is an audit of financial statements that include the financial information of more than one **component**, such as subsidiaries, divisions, or branches. The **group engagement partner** is responsible for the group audit and for the auditor's report on the group financial statements.
-
-**SAS 149** revised AU-C 600 for audits of group financial statements for periods ending on or after December 15, 2026. SAS 149 is eligible for testing starting January 1, 2027. A 2026 candidate was tested on the earlier AU-C 600, which built the audit around "significant components" and treated component auditors as outside the engagement team.
-
-### Key Ideas in SAS 149 {/* #key-ideas-in-sas-149 */}
-
-- **Risk-based scoping.** The group auditor decides what work to perform, and where, based on the assessed risks of material misstatement of the group financial statements. The old concept of a "significant component" is gone.
-- **Component auditors are on the engagement team.** A component auditor performs audit work on a component for the group audit and is subject to the group engagement partner's **direction, supervision, and review**, like any other team member.
-- **Aggregation risk and component performance materiality.** Misstatements that are small in each component can add up to a material amount for the group. To address that **aggregation risk**, component performance materiality is set **lower than group performance materiality**.
-- **Two-way communication.** The group auditor tells component auditors what work is required and shares matters relevant to their work, such as related parties and events or conditions that may raise substantial doubt about going concern. Component auditors report back their findings, such as misstatements, control deficiencies, and fraud.
-
-**Example:** Koala Inc. is a nonissuer with three subsidiaries. Materiality for the group is \$1,000,000, and group performance materiality is \$750,000. Each subsidiary overstates its income by \$350,000. None of the three misstatements is material to the group, but together they come to \$1,050,000, which is. If the group auditor sets component performance materiality at \$300,000, the work in each subsidiary is planned closely enough to pick up a misstatement of that size.
-
-```drawing
-# Three small misstatements add up to a material one (SAS 149)
-text: A bar in three equal parts, for the $350,000 misstatement at each of Koala's three subsidiaries. Each part alone is far below group materiality of $1,000,000. Together they reach $1,050,000, just past it. That is the aggregation risk that component performance materiality addresses under SAS 149.
-slide: aud/8.7/small
-stack max=1200000 Total: $1,050,000 | phone: stack max=1350000 Total: $1,050,000
-- gray 350000 $350,000 ;; First subsidiary
-- gray 350000 $350,000 ;; Second subsidiary
-- green 350000 $350,000 ;; Third subsidiary
-- (mark) 1000000 $1,000,000 is material
-```
-
-<MultipleChoice id="MCQ-AUD-00591">
-
-Cub Entertainment, a nonissuer, has group pretax income of \$18,000,000. Its group engagement partner sets group materiality at \$900,000 and group performance materiality at \$675,000. A component auditor will audit Cub's largest subsidiary, which has pretax income of \$15,000,000, for the group audit. If the subsidiary were audited on its own, the component auditor would use 5% of its pretax income, \$750,000, as materiality. Which amount could the group auditor set as component performance materiality for the subsidiary?
-
-- [o] \$400,000
-  > This is below group performance materiality, which SAS 149 requires so that misstatements across components do not add up to a material amount for the group.
-- \$675,000
-  > This equals group performance materiality. Component performance materiality must be lower than group performance materiality, not equal to it, to address aggregation risk.
-- \$750,000
-  > This is materiality for a stand-alone audit of the subsidiary. For the group audit, the group auditor sets component performance materiality with the group in mind, below group performance materiality.
-- \$900,000
-  > This is group materiality for the financial statements as a whole. Using it for one component would leave no room for misstatements elsewhere in the group.
-
-Misstatements that are small in each component can add up to a material amount for the group. To address that aggregation risk, SAS 149 has the group auditor set component performance materiality lower than group performance materiality, here below \$675,000. Of the choices, only \$400,000 qualifies. The subsidiary's own pretax income would drive materiality in a separate audit of the subsidiary, but not in the group audit.
-
-</MultipleChoice>
-
-### Two Ways to Work With Another Auditor {/* #two-ways-to-work-with-another-auditor */}
-
-| Approach | Who Is Involved | Effect on the Report |
-|---|---|---|
-| **Being involved in the work of component auditors** (formerly "assuming responsibility") | Component auditors, as members of the engagement team | No mention of the component auditor; the group engagement partner takes full responsibility |
-| **Making reference** to the audit of a **referred-to auditor** | A referred-to auditor, who audits a component's financial statements and is **not** on the engagement team | The report says that part of the group was audited by another auditor and gives its size (dollar amounts or percentages); the opinion on that part rests on the other auditor's report |
-
-When the group engagement partner is involved in a component auditor's work, the partner evaluates the component auditor's competence, capabilities, independence, and compliance with ethical requirements, communicates the work required, and determines how much of that work to review. Making reference is a choice, not an obligation, and it is available only when conditions are met. Generally, the referred-to auditor must have audited the component's financial statements under GAAS or PCAOB standards and issued a report that is not restricted, and the component's statements must use the same financial reporting framework as the group (or the group auditor must evaluate the adjustments). Even then, the group auditor still evaluates the referred-to auditor's competence and independence. The referred-to auditor is named in the report only with its permission and when its report is presented with the group auditor's report.
-
-**Example:** Cub Entertainment's group audit includes a foreign subsidiary, Polar Studios. The group engagement partner uses a component auditor in that country, who becomes part of the engagement team. The partner evaluates the firm's competence and independence, sets component performance materiality below group performance materiality, sends written instructions, and reviews the component auditor's key workpapers. Cub's domestic distribution subsidiary is audited by a different firm, which issues its own audit report on the subsidiary. The partner confirms that the conditions for making reference are met and decides to make reference. That firm is a referred-to auditor: it is not on the engagement team, and the group report refers to its audit.
-
-```drawing
-# Two auditors of Cub's subsidiaries, under SAS 149
-text: Cub Entertainment's group audit under the AICPA's SAS 149. Polar Studios, the foreign subsidiary, is audited by a component auditor, which is on the engagement team, and the group report does not mention it. The domestic distribution subsidiary is audited by a referred-to auditor, which is not on the team, and the group report refers to its audit.
-slide: aud/8.7/group
-svg h=700
-<picture name="cinema" x="840" y="215" width="250" height="215" />
-<text x="1000" y="100" font-weight="500">Cub Entertainment</text>
-<text x="1000" y="150" class="ax">The group auditor signs the report</text>
-<path d="M840 236V282H400V322M840 282H1280V322" fill="none" stroke="var(--text)" stroke-width="3" />
-<picture name="film-crew" x="400" y="530" width="230" height="195" />
-<text x="400" y="584" text-anchor="middle" font-weight="500">Polar Studios</text>
-<text x="400" y="634" text-anchor="middle">A component auditor, on the team</text>
-<text x="400" y="684" text-anchor="middle" class="ax">The report does not mention it</text>
-<picture name="delivery-truck" x="1280" y="530" width="230" height="195" />
-<text x="1280" y="584" text-anchor="middle" font-weight="500">The distribution subsidiary</text>
-<text x="1280" y="634" text-anchor="middle">A referred-to auditor, not on the team</text>
-<text x="1280" y="684" text-anchor="middle" class="ax">The report refers to its audit</text>
-[phone]
-svg w=760 h=880
-<picture name="cinema" x="110" y="195" width="215" height="190" />
-<text x="250" y="80" font-weight="500">Cub Entertainment</text>
-<text x="250" y="130" class="ax">The group auditor</text><text x="250" y="176" class="ax">signs the report</text>
-<path d="M30 215V750M30 400H70M30 750H70" fill="none" stroke="var(--text)" stroke-width="3" />
-<picture name="film-crew" x="185" y="490" width="190" height="180" />
-<text x="310" y="360" font-weight="500">Polar Studios</text>
-<text x="310" y="410">A component auditor,</text><text x="310" y="456">on the team</text>
-<text x="310" y="506" class="ax">Not in the report</text>
-<picture name="delivery-truck" x="185" y="840" width="190" height="180" />
-<text x="310" y="690" font-weight="500">The distribution</text><text x="310" y="736" font-weight="500">subsidiary</text>
-<text x="310" y="786">A referred-to auditor,</text><text x="310" y="832">not on the team</text>
-<text x="310" y="878" class="ax">The report refers to it</text>
-```
-
-**Issuer audits** follow PCAOB standards. AS 1201 governs the lead auditor's supervision of other auditors who participate in the audit, and AS 1206 permits **dividing responsibility** by making reference to the audit of another accounting firm. Both apply to audits of fiscal years ending on or after December 15, 2024.
-
-<Logos of="booking" />
-
-Supervised auditors go unmentioned in an issuer's report, but not in the PCAOB's records. Deloitte's U.S. firm signed [Booking Holdings' report for 2025](https://www.sec.gov/Archives/edgar/data/1075531/000107553126000009/bkng-20251231.htm), which mentions no other auditor. For an issuer, the firm that signs also files Form AP with the PCAOB, and [the form for that audit](https://pcaobus.org/resources/auditorsearch) says that Deloitte's Dutch firm did between 40% and 50% of the total audit hours. The Dutch auditors worked under the firm that signed, so it takes responsibility for all of the work.
-
-<MultipleChoice id="MCQ-AUD-00592">
-
-The group financial statements of Panda Industries, a nonissuer, include a subsidiary in Canada. Panda's group engagement partner uses a Canadian firm as a component auditor to perform audit work on the subsidiary for the group audit. The partner evaluates the firm's competence and independence, sends it written instructions, and reviews its key workpapers. How should the auditor's report on Panda's group financial statements refer to the Canadian firm?
-
-- It states that another auditor audited the subsidiary and gives the subsidiary's share of the group
-  > That is making reference, which is available only for a referred-to auditor that has audited the component's financial statements and is not on the engagement team.
-- It names the Canadian firm, provided the firm gives its permission
-  > A firm is named only when the group auditor makes reference to its audit, with its permission, and its report is presented too. A component auditor on the engagement team is not named.
-- [o] It makes no reference to the Canadian firm or its work
-  > The component auditor is a member of the engagement team, directed, supervised, and reviewed by the group engagement partner, who takes full responsibility for the opinion.
-- It describes the Canadian firm's work in an other-matter paragraph
-  > An other-matter paragraph is not a way to credit or share responsibility with a member of the engagement team. The report says nothing about the component auditor.
-
-Under AU-C 600 as revised by SAS 149, a component auditor performs work on a component for the group audit and is part of the engagement team, so the report does not mention it and the group engagement partner is fully responsible. The only way to divide responsibility is to make reference to a referred-to auditor, a firm outside the engagement team that has issued its own audit report on the component's financial statements, and only when the conditions for making reference are met.
-
-</MultipleChoice>
-
-<MultipleChoice id="MCQ-AUD-00593">
-
-Grizzly Inc., a nonissuer, prepares its group financial statements under U.S. GAAP. One subsidiary's financial statements are audited by Birch & Burrow CPAs, a firm that is not on Grizzly's group engagement team. Grizzly's group engagement partner has evaluated Birch & Burrow's competence and independence and is considering making reference to its audit in the report on the group financial statements. In which situation may the partner make reference?
-
-- Birch & Burrow reviewed the subsidiary's statements under SSARS and issued a review report
-  > Making reference requires an audit of the component's financial statements under GAAS or PCAOB standards. A review provides only limited assurance.
-- Birch & Burrow's audit report on the subsidiary is restricted to use by the subsidiary's lender
-  > The referred-to auditor's report must not be restricted, so a report limited to the lender cannot support making reference.
-- [o] Birch & Burrow audited the subsidiary's statements under GAAS and issued an unrestricted report
-  > The conditions are met: an audit of the component's statements under GAAS, an unrestricted report, the same framework as the group, and a satisfactory evaluation of the firm's competence and independence.
-- Birch & Burrow audited the subsidiary's IFRS statements, and no one evaluated the adjustments to U.S. GAAP
-  > The component must use the same framework as the group, or the group auditor must evaluate the adjustments. Neither is true here.
-
-Making reference is a choice, available only when conditions are met. Generally, the referred-to auditor must have audited the component's financial statements under GAAS or PCAOB standards and issued a report that is not restricted, and the component's statements must use the same financial reporting framework as the group, or the group auditor must evaluate the adjustments. The group auditor still evaluates the referred-to auditor's competence and independence. A review report, a restricted report, or an unevaluated difference in framework rules out making reference, and the partner would instead be involved in work on the component.
-
-</MultipleChoice>
-
-### When a Component Auditor Falls Short {/* #when-a-component-auditor-falls-short */}
-
-Before involving a component auditor, the group engagement partner determines whether it understands and will comply with the ethical requirements that apply to the group audit, including independence, and whether it has the competence and capabilities the work calls for. The two kinds of shortfall are handled differently.
-
-A lack of independence cannot be cured. If a component auditor is not independent under the requirements that apply to the group audit, the group auditor cannot use its work, however closely it directs, supervises, and reviews that work, and it cannot make reference to that firm's audit either. It obtains the evidence on the component another way, with its own team or with a different component auditor that is independent.
-
-Concerns about competence depend on how serious they are. Serious concerns also rule out using the component auditor's work. Less serious concerns, such as a firm with little experience in the component's industry, can often be overcome by more involvement: more detailed instructions, more frequent communication, visits to the component auditor, and review of more of its working papers.
-
-**Example:** Cub Entertainment's group audit also includes theater chains in Brazil and Mexico. The group engagement partner learns that the Brazilian component auditor holds shares of Cub, which impairs its independence for the group audit, so the group team plans to perform the work on that subsidiary itself. The Mexican firm is independent and capable but has never audited a cinema business, so the partner sends it more detailed instructions and plans to review more of its working papers.
-
-```drawing
-# Which component auditors can be used (SAS 149)
-text: Two questions about a component auditor under SAS 149. If it is not independent, the group auditor cannot use its work or refer to its audit, as with the firm in Brazil that holds shares of Cub. If it is independent but there are serious concerns about its competence, the group auditor cannot use its work either. Less serious concerns, such as those about the firm in Mexico, which has never audited a cinema business, call for more involvement.
-slide: aud/8.7/check
-flow
-- Is it independent? | No > Cannot use its work // or refer to its audit ;; The firm in Brazil
-- Are there serious concerns // about its competence? | Yes > Cannot use its work
-- (end) Use its work, with more involvement if needed ;; The firm in Mexico
-```
-
-<MultipleChoice id="MCQ-AUD-00594">
-
-Panda Industries, a nonissuer, has a subsidiary in Mexico. Panda's group engagement partner planned to use a Mexican firm as a component auditor, but learns that the firm holds a direct financial interest in Panda, which impairs its independence under the ethical requirements that apply to the group audit. The firm has audited companies in Panda's industry for many years. What should the group auditor do?
-
-- Use the firm's work after reviewing all of its working papers on the subsidiary
-  > More involvement can address less serious concerns about competence, not a lack of independence. Reviewing every working paper does not make the firm independent.
-- Use the firm's work and disclose the impairment in the group auditor's report
-  > The report does not mention component auditors, and disclosing the problem would not cure it. A component auditor that is not independent cannot be used.
-- Make reference to the firm's audit of the subsidiary in the group auditor's report
-  > Making reference also requires the other firm to be independent. A lack of independence rules out both using the firm's work and making reference to its audit.
-- [o] Obtain evidence on the subsidiary without using the firm's work
-  > A lack of independence cannot be cured by direction, supervision, or review, so the group auditor obtains the evidence another way, with its own team or an independent component auditor.
-
-The group engagement partner determines whether each component auditor understands and will comply with the ethical requirements that apply to the group audit, including independence. A lack of independence cannot be overcome by directing, supervising, and reviewing the work, and it also rules out making reference. The firm's industry experience does not change that: the group auditor obtains evidence on the Mexican subsidiary another way, with its own team or a different component auditor that is independent.
-
-</MultipleChoice>
-
-<MultipleChoice id="MCQ-AUD-00595">
-
-Bear Co., a nonissuer, has a subsidiary in Canada. Bear's group engagement partner evaluates the Canadian firm that will act as component auditor and finds that it is independent and experienced in auditing but has never audited an entity in the subsidiary's industry. The partner concludes that this concern about the firm's competence is not serious. Which response is most appropriate?
-
-- [o] Become more involved in its work, such as by reviewing more of its working papers
-  > Less serious concerns about a component auditor's competence, such as a lack of industry experience, can often be overcome by more involvement: more detailed instructions, more frequent communication, and review of more of its work.
-- Replace the firm, because any concern about competence rules out using its work
-  > Only serious concerns about competence, or a lack of independence, rule out using a component auditor's work. A less serious concern can be addressed through more involvement.
-- Make reference to the firm in the group auditor's report on Bear's statements
-  > A component auditor is part of the engagement team and is not mentioned in the report. Making reference applies only to a referred-to auditor that has issued its own audit report on the component's statements.
-- Let the firm set component performance materiality equal to group performance materiality
-  > The group auditor sets component performance materiality, and it must be lower than group performance materiality to address aggregation risk. Raising it would not respond to a competence concern anyway.
-
-The group auditor evaluates whether each component auditor has the competence and capabilities the work calls for. A lack of independence or a serious concern about competence rules out using the firm's work, but a less serious concern, such as no experience in the component's industry, can often be overcome by more involvement: more detailed instructions, more frequent communication, visits, and review of more of the component auditor's working papers. The component auditor stays on the engagement team, so the report does not mention it.
-
-</MultipleChoice>
-
----
-
 ## The Auditor's Responsibility Cannot Be Delegated {/* #the-auditors-responsibility-cannot-be-delegated */}
 
 Whatever work the auditor uses, the responsibility for the opinion stays with the auditor.
@@ -482,7 +555,7 @@ Whatever work the auditor uses, the responsibility for the opinion stays with th
 
 :::danger[Common Exam Trap]
 
-Using a specialist, internal auditor, or component auditor never lets the auditor disclaim responsibility. Under AICPA standards, referring to a specialist in a report with an **unmodified** opinion is not appropriate. The only report wording that divides responsibility is a reference to another auditor's audit of a component in a group audit.
+Using a specialist, internal auditor, or component auditor never lets the auditor disclaim responsibility. Under AICPA standards, a report with an **unmodified** opinion does not refer to a specialist, except in a key audit matter. The only report wording that divides responsibility is a reference to another auditor's audit of a component in a group audit.
 
 :::
 
@@ -511,9 +584,10 @@ Whatever work the auditor uses, it keeps sole responsibility for the opinion: it
 |---|---|
 | **Internal audit function** | Evaluate objectivity, competence, and a systematic and disciplined approach; the auditor makes all significant judgments |
 | **Direct assistance** | Permitted under AICPA and PCAOB standards; directed, supervised, and reviewed; barred from significant judgments and higher-risk areas needing more than limited judgment |
-| **Specialists** | Evaluate competence, capabilities, and objectivity; no reference in an unmodified report (AICPA) |
+| **Specialists** | Evaluate competence, capabilities, and objectivity before using the work |
+| **Management's or the auditor's** | The entity's specialist is evidence to test (AU-C 501; AS 1105). The auditor's own is agreed with, checked, and supervised if on the team (AU-C 620; AS 1201 and AS 1210) |
+| **Mention of an auditor's specialist** | AICPA: not in an unmodified report, except in a key audit matter; an external one may help explain a modified opinion. PCAOB: usually in a critical audit matter. Never to share responsibility |
 | **IT auditors** | Engagement team members subject to supervision and review |
-| **SAS 149 group audits** | Risk-based; component auditors are engagement team members; component performance materiality below group performance materiality; tested starting January 1, 2027 |
 | **Making reference** | To a referred-to auditor (AICPA) or another firm (PCAOB); the only way to divide responsibility |
 
 ## Review Questions {/* #review-questions */}
@@ -522,7 +596,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-AUD-00597">
 
-Honeycomb & Hollow LLP plans to use internal auditors of Polar Inc., a nonissuer, to provide direct assistance in its audit. Honeycomb has evaluated each internal auditor's objectivity and competence and found no significant threats. Before using them, which written acknowledgment must Honeycomb obtain from Polar?
+Honeycomb & Hollow LLP plans to use internal auditors of Polar Inc., a nonissuer, to provide direct assistance in its audit. Honeycomb has evaluated each internal auditor's objectivity and competence and found no significant threats. Before using them, which of the following written acknowledgments must Honeycomb obtain from Polar?
 
 - That Polar will review the internal auditors' work before Honeycomb sees it
   > The external auditor directs, supervises, and reviews work done under direct assistance. A review by Polar first would be the kind of intervention that the acknowledgment rules out.
@@ -571,36 +645,3 @@ The auditor treats others' work in three ways. People who work under its directi
 
 </MultipleChoice>
 
-<MultipleChoice id="MCQ-AUD-00600">
-
-Cub Entertainment's group engagement partner uses a component auditor, a member of the engagement team, to perform audit work on a subsidiary for the group audit of Cub, a nonissuer. Which of the following should the component auditor communicate to the group auditor?
-
-- The component performance materiality it has chosen for the subsidiary
-  > The group auditor sets component performance materiality, below group performance materiality, and communicates it to the component auditor, not the other way around.
-- Its opinion on whether the group financial statements are fairly presented
-  > The group engagement partner is responsible for the group audit and the report on the group statements. A component auditor performs work on a component and does not opine on the group.
-- [o] The misstatements it identified in the subsidiary's financial information
-  > Component auditors report back their findings, such as misstatements, control deficiencies, and fraud, so the group auditor can evaluate them for the group.
-- The related parties that group management has identified across the group
-  > Related parties identified by group management flow the other way: the group auditor shares them with component auditors so they can perform their work.
-
-SAS 149 calls for two-way communication in a group audit. The group auditor tells component auditors what work is required, including the component performance materiality it has set below group performance materiality, and shares matters relevant to their work, such as related parties and events or conditions that may raise substantial doubt about going concern. Component auditors report back their findings, such as misstatements, control deficiencies, and fraud. The group engagement partner alone is responsible for the opinion on the group statements.
-
-</MultipleChoice>
-
-<MultipleChoice id="MCQ-AUD-00601">
-
-Grizzly Inc.'s group engagement partner decides to make reference to the audit of Birch & Burrow CPAs, a referred-to auditor that audited one of Grizzly's subsidiaries under GAAS and issued an unrestricted report. All the conditions for making reference are met. Birch & Burrow has given permission to be named, but its report will not be presented with the report on Grizzly's group financial statements. How should the group report refer to the subsidiary's audit?
-
-- It should name Birch & Burrow, because the firm has given its permission
-  > Permission is one of two conditions. A referred-to auditor is named only if it agrees and its report is presented with the group auditor's report.
-- It should not mention the subsidiary's audit, since the opinion is unmodified
-  > Silence fits a component auditor on the engagement team. Once the partner makes reference, the report must say that another auditor audited part of the group and give the size of that part.
-- It should qualify the opinion on the portion of the group audited by Birch & Burrow
-  > Making reference divides responsibility; it is not a modification of the opinion. The opinion on that part rests on the other auditor's report.
-- [o] It should state that another auditor audited the subsidiary, and give its size
-  > Making reference requires the report to say that part of the group was audited by another auditor and to give the size of that part, in dollar amounts or percentages. Without its report presented, Birch & Burrow is not named.
-
-When the group auditor makes reference, its report says that part of the group was audited by another auditor and gives the size of that part, in dollar amounts or percentages, and the opinion on that part rests on the other auditor's report. Making reference divides responsibility, the one exception to the auditor's sole responsibility, but it does not modify the opinion. The referred-to auditor is named only when it gives permission and its report is presented with the group auditor's report. Here the second condition fails, so the report refers to another auditor without naming Birch & Burrow.
-
-</MultipleChoice>

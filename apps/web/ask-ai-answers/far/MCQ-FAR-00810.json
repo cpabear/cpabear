@@ -1,6 +1,6 @@
 {
   "question": "MCQ-FAR-00810",
-  "hash": "528dad5c6256",
+  "hash": "f5218451edee",
   "answers": [
     {
       "id": "MCQ-FAR-00810.mcq-explain-choices.v1",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-FAR-00810.mcq-concept.v1",
       "preset": "mcq-concept",
-      "text": "This question tests how income taxes work on the income tax basis. Under GAAP, income tax expense has two parts: current tax, what the return shows, and deferred tax, the effect of temporary differences between book and tax amounts. Grizzly's tax depreciation exceeds its book depreciation, so GAAP would add $9,000 of deferred tax expense.\n\nThe income tax basis removes the second part entirely. The statements use the same methods as the return, so book and tax amounts are the same: there are no temporary differences, no deferred tax asset or liability, and no deferred tax expense. What remains is the tax the return reports.\n\n| | GAAP | Income tax basis |\n|---|---:|---:|\n| Current tax | $63,000 | $63,000 |\n| Deferred tax | $9,000 | None |\n| Income tax expense | $72,000 | $63,000 |\n\nGrizzly files on the accrual method, so the expense is the $63,000 on its Year 2 return, not the $55,000 of estimated payments. In summary, for the year:\n\n```journal\nDr. Income tax expense[x] 63,000\nCr. Cash[a] 55,000\nCr. Income taxes payable[l] 8,000\n```\n\nThat is why the answer is $63,000. See [Income Tax Basis](/textbook/far/specialized-reporting/modified-cash-basis#income-tax-basis).",
+      "text": "This question tests how income taxes work on the income tax basis. Under GAAP, income tax expense has two parts: current tax, what the return shows, and deferred tax, the effect of temporary differences between book and tax amounts. For Grizzly, GAAP would add $9,000 of deferred tax expense.\n\nThe income tax basis removes the second part entirely. The statements use the same methods as the return, so book and tax amounts are the same: there are no temporary differences, no deferred tax asset or liability, and no deferred tax expense. What remains is the tax the return reports.\n\n| | GAAP | Income tax basis |\n|---|---:|---:|\n| Current tax | $63,000 | $63,000 |\n| Deferred tax | $9,000 | None |\n| Income tax expense | $72,000 | $63,000 |\n\nGrizzly files on the accrual method, so the expense is the $63,000 on its Year 2 return, not the $55,000 of estimated payments. In summary, for the year:\n\n```journal\nDr. Income tax expense[x] 63,000\nCr. Cash[a] 55,000\nCr. Income taxes payable[l] 8,000\n```\n\nThat is why the answer is $63,000. See [Income Tax Basis](/textbook/far/specialized-reporting/modified-cash-basis#income-tax-basis).",
       "followups": [
         "Are nontaxable revenues still reported on this basis?",
         "How does warranty cost differ under the income tax basis?",

@@ -18,7 +18,7 @@ Importance alone does not make a party related. A customer that buys much of the
 ```drawing
 # Being important does not make a party related
 text: Four pictures. A customer that buys much of the output is not related, and neither is a bank that lends on ordinary terms. An owner with 12% of the votes is related, and so is the pension plan that management runs.
-slide: aud/11.6/who
+slide: aud/11.7/who
 cards h=200
 - ![supermarket] A big customer ;; Not related
 - ![bank] The bank ;; Not related
@@ -33,7 +33,7 @@ Suppose that Bear Co. buys \$2,000,000 of parts during the year from a supplier 
 ```drawing
 # Bear's note gives four facts
 text: A page from Bear Co.'s notes, with four lines. The relationship: a supplier that Bear's CEO owns. The transactions: purchases of parts. The amount: $2,000,000. The balance owed at year-end: $300,000.
-slide: aud/11.6/note
+slide: aud/11.7/note
 [left 62]
 doc Note 9: Related parties ;; Bear Co.
 - Relationship | A supplier that the CEO owns
@@ -73,7 +73,7 @@ Two rules adjust the disclosure requirement at its edges, one in each direction.
 
 Some related party transactions need no disclosure. In consolidated financial statements, transactions between the parent and its subsidiaries are eliminated, so they are not disclosed there: a sale from Bear Co. to its wholly owned subsidiary never reaches the consolidated income statement. ASC 850 also excludes compensation arrangements, expense allowances, and similar items in the ordinary course of business, such as officers' salaries and travel reimbursements, although PCAOB standards still require an issuer's auditor to understand the company's arrangements with its executive officers, as the next section explains. Transactions with an equity method investee are not eliminated this way, so material ones are disclosed.
 
-<Logos of="skechers" />
+<RealExample logos="skechers" title="Relatives on the payroll" />
 
 An issuer's proxy statement follows a rule of its own, and pay is not left out of it. The SEC requires a company to tell shareholders about dealings of more than \$120,000 with its executives and their families, and a relative's job can be one. In March 2024, the [SEC found](https://www.sec.gov/files/litigation/admin/2024/34-99693.pdf) that Skechers, the shoe company, had not reported several family ties, including a relative who earned \$486,790 in 2021. The SEC did not say that the pay was too high, only that shareholders should have been told. Skechers paid \$1.25 million, without admitting or denying the findings.
 
@@ -100,7 +100,7 @@ ASC 850 requires disclosure of material related party transactions, with two exc
 
 <MultipleChoice id="MCQ-AUD-00795">
 
-Polar Inc. and Panda Industries are both wholly owned by the same individual, who serves as chief executive officer of each. Polar and Panda did no business with each other during Year 1, but the owner could direct customers and contracts from one company to the other, which could significantly change Polar's results. What should Polar's Year 1 notes disclose about Panda?
+One individual owns all of Polar Inc. and Panda Industries and could significantly change Polar's results by moving customers and contracts between them. The companies did no business with each other during Year 1. What should Polar's Year 1 notes disclose about Panda?
 
 - Nothing, because Polar and Panda had no transactions during the year
   > Disclosure of a control relationship does not depend on transactions. Common control that could significantly affect Polar's results is disclosed even when the companies did no business together.
@@ -142,7 +142,7 @@ Suppose that Honey Entertainment, which runs movie theaters, sells 40 old projec
 ```drawing
 # Every line of Honey's sale raises a question
 text: A sale agreement with five lines and a remark beside each. The date is December 29, two days before year-end. The price is $600,000, when a dealer would pay about $200,000. Payment is due in 18 months with no interest, so nobody has paid yet. The buyer is Juniper LLC, which was formed in November. The CEO signed, and nobody else approved it.
-slide: aud/11.6/strange
+slide: aud/11.7/strange
 svg h=580
 <rect x="10" y="2" width="820" height="562" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <text x="50" y="70" font-weight="500">Sale agreement</text><path d="M50 104H790" stroke="var(--line)" stroke-width="3" />
@@ -170,7 +170,7 @@ Juniper is not on management's list of related parties, and the CEO describes it
 ```drawing
 # The buyer looks like a stranger until you ask who owns it
 text: Honey Entertainment sold 40 projectors to Juniper LLC for $600,000. Above the two companies are two people. Honey's CEO runs Honey, and the CEO's brother owns all of Juniper. The two are siblings, so the companies are related.
-slide: aud/11.6/behind
+slide: aud/11.7/behind
 svg h=560
 <picture name="theater" x="330" y="500" width="230" height="200" /><text x="330" y="550" text-anchor="middle" font-weight="500">Honey Entertainment</text>
 <picture name="mailbox" x="1350" y="500" width="230" height="190" /><text x="1350" y="550" text-anchor="middle" font-weight="500">Juniper LLC</text>
@@ -274,7 +274,7 @@ A related party that management never disclosed is a serious finding. The audito
 ```drawing
 # What the auditor does about a related party that nobody disclosed
 text: Four steps on a line. Tell the engagement team promptly. Ask management for every transaction with that party. Ask why the controls did not identify it. Test the transactions with substantive procedures.
-slide: aud/11.6/hidden
+slide: aud/11.7/hidden
 svg h=280
 <trail y="100" stops="180, 620, 1060, 1480" />
 <icon name="users" x="180" y="12" size="54" /><text x="180" y="166" text-anchor="middle" font-weight="500">Tell the team</text><text x="180" y="214" text-anchor="middle">Promptly</text>
@@ -297,7 +297,7 @@ The auditor generally cannot confirm that a related party transaction was on the
 
 <MultipleChoice id="MCQ-AUD-00799">
 
-Bear Co., a nonissuer, buys most of its packaging from a supplier owned by Bear's CEO. Note 11 discloses the relationship and the purchases, and states that they were made on terms equivalent to those in arm's-length transactions. Management cannot provide evidence to support that statement and refuses to remove it. The auditor concludes that the effect is material but not pervasive. What type of opinion should the auditor express?
+Bear Co., a nonissuer, states in Note 11 that purchases from its CEO's company were on arm's-length terms. Management cannot support the statement and refuses to remove it. The effect is material but not pervasive. What type of opinion should the auditor express?
 
 - An unmodified opinion with an emphasis-of-matter paragraph
   > An emphasis-of-matter paragraph can point only to a matter that is appropriately disclosed. A note that makes an unsupported arm's-length claim is not, so a paragraph cannot cure it.
@@ -337,7 +337,7 @@ If the relationships and transactions are properly accounted for and disclosed, 
 
 If the statements are misstated, for example because a material related party transaction is not disclosed or a note claims arm's-length terms that management cannot support, the problem is a departure from the framework. The opinion is qualified or adverse, depending on whether the effect is pervasive.
 
-<Logos of="adelphia, deloitte" />
+<RealExample logos="adelphia, deloitte" title="A debt that the related-party note left out" />
 
 Finding the related party is not enough if the note stays wrong. The founding family of Adelphia, a cable company, owned other companies that borrowed together with it, so Adelphia could have to repay what they owed. That was \$1.6 billion at the end of 2000, and the notes did not say so. The [SEC found](https://www.sec.gov/litigation/admin/34-51606.pdf) that its auditor, Deloitte, had copies of the loan agreements and put the amount "in at least six drafts" of the annual report, that management resisted, and that the amount was dropped. The opinion was unqualified. In 2005, Deloitte paid \$50 million to settle, without admitting or denying the findings.
 
@@ -346,7 +346,7 @@ If the auditor cannot obtain sufficient appropriate evidence, the problem is a s
 ```drawing
 # Two questions decide the opinion
 text: Two questions in order. Does the auditor have enough evidence about the related party transactions? If not, the opinion is qualified or a disclaimer. Are the accounting and the notes right? If not, the opinion is qualified or adverse. After two yes answers, it is unmodified.
-slide: aud/11.6/report
+slide: aud/11.7/report
 stairs
 - Is there enough // evidence? | No > Qualified, or a disclaimer
 - Are the accounting // and the notes right? | No > Qualified, or adverse
@@ -357,7 +357,7 @@ stairs
 
 <MultipleChoice id="MCQ-AUD-00801">
 
-Panda Industries, a nonissuer, bought \$900,000 of equipment during Year 1 from a company owned by Panda's chief executive officer. Management disclosed the relationship and the purchases but refuses to give the auditor the contracts and invoices for them or to let the auditor contact the seller, and the auditor cannot obtain evidence about the purchases another way. The auditor concludes that the possible effects are material but not pervasive. What type of opinion should the auditor express?
+Panda Industries, a nonissuer, disclosed equipment purchases from its CEO's company. Management refuses to provide the contracts and invoices, no other evidence is available, and the possible effects are material but not pervasive. What type of opinion should the auditor express?
 
 - [o] A qualified opinion because of a scope limitation
   > The auditor cannot obtain sufficient appropriate evidence about the purchases, and the possible effects are material but not pervasive, so the opinion is qualified.
@@ -422,7 +422,7 @@ ASC 850 treats principal owners, those owning more than 10% of the voting intere
 
 <MultipleChoice id="MCQ-AUD-00804">
 
-During Year 1, Bear Co., a nonissuer, sold \$500,000 of goods to Kodiak Partners, a company owned by Bear's chief financial officer. At December 31, Year 1, Kodiak owed Bear \$200,000. Management cannot substantiate that the terms of the sales were equivalent to arm's-length terms. Which disclosure should the auditor expect in Bear's Year 1 notes?
+During Year 1, Bear Co., a nonissuer, sold \$500,000 of goods to Kodiak Partners, a company owned by Bear's chief financial officer. At December 31, Year 1, Kodiak owed Bear \$200,000. Management cannot substantiate that the terms of the sales were equivalent to arm's-length terms. Which of the following disclosures should the auditor expect in Bear's Year 1 notes?
 
 - [o] The relationship, the sales and their amount, and the \$200,000 owed
   > The notes disclose the nature of the relationship, a description of the transactions, their dollar amounts for the year, and the amounts due at year-end.
@@ -439,7 +439,7 @@ Kodiak is owned by a member of Bear's management, so it is a related party, and 
 
 <MultipleChoice id="MCQ-AUD-00805">
 
-In the last week of Year 1, Grizzly Industries sold land with a carrying amount of \$2,000,000 to a newly formed company for \$5,000,000 and recorded a \$3,000,000 gain. Grizzly received a note with no payments due for five years. Management did not identify the buyer as a related party, and the auditor does not know who owns it. Grizzly's board approved the sale. What should the auditor do first?
+In the last week of Year 1, Grizzly Industries sold land to a newly formed company, whose owners are unknown, at a \$3,000,000 gain, taking a note with no payments due for five years. Grizzly's board approved the sale. What should the auditor do first?
 
 - Accept the gain, because Grizzly's board approved the sale
   > Approval shows that the sale was authorized, not that it was made at arm's length. It does not answer who owns the buyer or why the terms are so unusual.

@@ -1,11 +1,11 @@
 {
   "question": "MCQ-AUD-01099",
-  "hash": "5ddab2393ae6",
+  "hash": "054e393c7332",
   "answers": [
     {
       "id": "MCQ-AUD-01099.mcq-explain-choices.v1",
       "preset": "mcq-explain-choices",
-      "text": "The answer is August 6, Year 2. A review report under AU-C 930 is dated as of the date the review procedures were completed, which includes obtaining management's written representations. Honeycomb & Hollow finished both on August 6.\n\n**June 30, Year 2.** This is the end of the interim period reviewed. The report covers the quarter ended June 30, but its date marks when the auditor finished its work, not the period it looked at.\n\n**August 6, Year 2.** This is the answer. The review procedures, including the written representations, were complete on that day, so that is when the auditor had its basis for the conclusion.\n\n**August 9, Year 2.** This is the date the report was delivered to Panda. Delivery does not determine the report date.\n\n**August 15, Year 2.** This is the date Panda sent the interim information and the report to its lender. What the client does with the report afterward has no bearing on its date.",
+      "text": "The answer is August 6, Year 2. A review report under AU-C 930 is dated as of the date the review procedures were completed, which includes obtaining management's written representations. The auditor finished both on August 6.\n\n**June 30, Year 2.** This is the end of the interim period reviewed. The report covers the quarter ended June 30, but its date marks when the auditor finished its work, not the period it looked at.\n\n**August 6, Year 2.** This is the answer. The review procedures, including the written representations, were complete on that day, so that is when the auditor had its basis for the conclusion.\n\n**August 9, Year 2.** This is the date the report was delivered to Panda. Delivery does not determine the report date.\n\n**August 15, Year 2.** This is the date Panda sent the interim information and the report to its lender. What the client does with the report afterward has no bearing on its date.",
       "followups": [
         "Why must the written representations come before the report date?",
         "What other elements does the review report include?",

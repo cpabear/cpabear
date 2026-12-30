@@ -42,7 +42,7 @@ buckets h=200
 
 <MultipleChoice id="MCQ-REG-00030">
 
-Kai is a CPA licensed in State X who has never joined the AICPA. The State X board of accountancy adopts a rule requiring every licensee to complete 4 hours of ethics CPE in each reporting period. State X's accountancy law is based on the Uniform Accountancy Act. Kai argues that the new rule does not apply to him. Which of the following is correct?
+Kai is a CPA licensed in State X who has never joined the AICPA. The State X board of accountancy adopts a rule requiring every licensee to complete 4 hours of ethics CPE in each reporting period. Which of the following is correct about the rule's effect on Kai?
 
 - [o] The rule binds him, because the board's rules have the force of law.
   > A board of accountancy is a government agency created by the state's accountancy law, so its rules have the force of law for every licensee in the state.
@@ -77,7 +77,7 @@ Many states let candidates **sit for the exam** before they meet the full educat
 
 <MultipleChoice id="MCQ-REG-00031">
 
-Morgan earned a bachelor's degree with an accounting concentration, totaling 120 semester hours, and has passed all four sections of the CPA Exam within her board's credit window. She has completed one year of supervised experience. Her state has adopted the newer licensure pathway alongside the traditional one. Morgan does not plan to take any more courses. What must she still do to qualify for a license?
+Morgan has a bachelor's degree with an accounting concentration (120 semester hours), has passed all four sections of the CPA Exam, and has one year of supervised experience. Her state offers both the traditional and the newer licensure pathways, and she plans to take no more courses. What must she still do to qualify for a license?
 
 - Nothing, because she has passed all four sections of the exam
   > Passing the exam is only one of the three Es. Morgan also needs the experience her pathway requires, and one year is not enough without 150 semester hours.
@@ -103,13 +103,13 @@ To keep a license active, a CPA must complete **CPE**. Requirements vary by boar
 
 A CPA who does not meet the CPE requirement can face nonrenewal or suspension of the license.
 
-<Logos of="ey" />
+<RealExample logos="ey" title="Cheating on the ethics exam" />
 
 Cheating on this work is a serious matter, too. From 2017 to 2021, 49 of EY's audit professionals sent or received answer keys to the ethics exams that CPAs take for a license in most states, and hundreds more cheated on courses for their continuing education. In June 2022, EY admitted the facts and agreed to pay \$100 million, at that time the [largest penalty the SEC had ever imposed on an audit firm](https://www.sec.gov/news/press-release/2022-114). The SEC could fine the firm, but only a state board can take away a CPA's license.
 
 <MultipleChoice id="MCQ-REG-00032">
 
-Casey is a CPA licensed in State X. She prepares tax returns and performs no attest work. Her board requires 80 hours of CPE every two years, including an ethics component and, for CPAs who perform attest work, a minimum number of hours in accounting and auditing. At the end of the period, Casey has completed 80 hours of tax courses from sponsors registered with NASBA and no ethics course. Which of the following is correct about whether Casey has met her board's CPE requirement?
+Casey is a CPA who performs no attest work. Her board requires 80 hours of CPE every two years, including an ethics component and, for CPAs who perform attest work, a minimum in accounting and auditing. She has completed 80 hours from NASBA-registered sponsors, all in tax. Which of the following is correct about whether she has met the requirement?
 
 - She has met it, because the ethics hours apply only to CPAs doing attest work.
   > The accounting and auditing minimum is the part that applies to CPAs who perform attest work. The ethics component applies to every licensee.
@@ -147,7 +147,7 @@ stack max=100 Grizzly CPAs
 
 <MultipleChoice id="MCQ-REG-00033">
 
-Four firms with offices in State X apply for permits from the State X board of accountancy, whose law follows the UAA. Each firm has ten owners with equal financial interests and voting rights, and every owner described as a CPA holds a license in good standing. Which firm meets the ownership requirements for a permit?
+Four firms with offices in State X apply for permits from the State X board of accountancy, whose law follows the UAA. Each firm has ten owners with equal financial interests and voting rights, and every owner described as a CPA holds a license in good standing. Which of the following firms meets the ownership requirements for a permit?
 
 - [o] A firm with six CPA owners and four non-CPA owners who work in it full-time
   > CPAs hold 60% of the ownership, a simple majority, and every non-CPA owner actively participates in the firm.
@@ -206,7 +206,7 @@ Accountancy laws reserve the CPA title for licensees and for CPAs practicing und
 
 <MultipleChoice id="MCQ-REG-00036">
 
-Taylor is a bookkeeper who has never held a CPA license. Panda Industries asks her to take on four projects for pay. Under an accountancy law based on the UAA, which of them may Taylor perform?
+Taylor is a bookkeeper who has never held a CPA license. Panda Industries asks her to take on four projects for pay. Under an accountancy law based on the UAA, which of the following may Taylor perform?
 
 - Reviewing Panda's financial statements and issuing a review report
   > A review report is an attest report, and only a licensee may issue a report on another entity's financial statements.
@@ -457,7 +457,7 @@ The credit window, the period in which a candidate must pass all four sections o
 
 <MultipleChoice id="MCQ-REG-00044">
 
-Ellis is a CPA licensed in State X. He is convicted of a felony for preparing false financial statements for a lender, a matter unrelated to any client of his firm. After notice and a hearing, the State X board lets Ellis keep his license on the condition that another CPA review all his work for two years. Which sanction has the board imposed, and could the board have acted on the conviction alone, respectively?
+Ellis, a CPA, is convicted of a felony for preparing false financial statements for a lender, a matter unrelated to any client. After a hearing, his state board lets him keep his license on the condition that another CPA review his work for two years. Which sanction has the board imposed, and could it have acted on the conviction alone, respectively?
 
 - Reprimand; yes
   > A reprimand is a formal finding of wrongdoing with no conditions on the license. Review of Ellis's work is a condition, which makes this probation.

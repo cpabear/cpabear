@@ -164,7 +164,7 @@ svg h=870
 
 <MultipleChoice id="MCQ-REG-00638">
 
-Hugo and Mei file a joint 2026 return and had family coverage under a high-deductible health plan all year. Hugo's Form W-2 shows \$3,000 in box 12 with code W, and the Form 5498-SA for his HSA shows 2026 contributions of \$8,000: the \$3,000 from his employer and \$5,000 that Hugo deposited from the couple's checking account. The 2026 HSA limit for family coverage is \$8,750. The draft return deducts \$8,000 on Form 8889 and Schedule 1. What is the correct HSA deduction?
+Hugo and Mei file a joint 2026 return and had family coverage under a high-deductible health plan all year. Hugo's Form W-2 shows \$3,000 in box 12 with code W, and the Form 5498-SA for his HSA shows \$8,000 of contributions, including \$5,000 he deposited from their checking account. The 2026 family limit is \$8,750. The draft return deducts \$8,000 on Form 8889 and Schedule 1. What is the correct HSA deduction?
 
 - [o] \$5,000
   > Only Hugo's own \$5,000 deposit is deductible. The employer's \$3,000 was already excluded from his wages in box 1.
@@ -181,7 +181,7 @@ Employer contributions to an HSA, reported in Form W-2, box 12, with code W, are
 
 <MultipleChoice id="MCQ-REG-00639">
 
-In 2026, Lia and Max file jointly. Max is an active participant in his employer's 401(k) plan, and Lia is not covered by any employer plan. Lia contributes \$7,500 to a traditional IRA, and the couple's modified AGI for the IRA deduction is \$245,000. For 2026, the deduction phases out between MAGI of \$242,000 and \$252,000 for a contributor who is not an active participant but whose spouse is, and between \$129,000 and \$149,000 for an active participant filing jointly. The draft return deducts nothing and reports the whole contribution as nondeductible on Form 8606. What is Lia's IRA deduction?
+Lia and Max file a joint 2026 return with modified AGI (MAGI) of \$245,000. Max is an active participant in his employer's 401(k) plan, and Lia has no employer plan. The draft reports her \$7,500 traditional IRA contribution as nondeductible on Form 8606. For joint filers, the deduction phases out between MAGI of \$129,000 and \$149,000 for an active participant and between \$242,000 and \$252,000 for a nonparticipant whose spouse is one. What is Lia's IRA deduction?
 
 - \$0
   > This applies the active participant range, as the draft did. Lia is not an active participant herself, so her deduction phases out over the higher range for the spouse of an active participant.
@@ -337,7 +337,7 @@ Net each group first. Short-term: a \$4,000 gain. Long-term: the \$5,000 loss pl
 
 <MultipleChoice id="MCQ-REG-00641">
 
-Mara owns 30% of Grizzly Inc., an S corporation, and works full time in its business. Her stock basis at January 1, 2026, is \$12,000. She has lent Grizzly \$8,000 under a written note, and she has personally guaranteed Grizzly's \$100,000 loan from Kodiak Bank. For 2026, her Schedule K-1 reports an ordinary business loss of \$60,000 and no other items. The draft return deducts the whole \$60,000 on Schedule E. What amount of the loss may Mara deduct for 2026?
+Mara owns 30% of Grizzly Inc., an S corporation, and works full time in its business. At January 1, 2026, her stock basis is \$12,000. She has lent Grizzly \$8,000 under a written note and personally guaranteed its \$100,000 loan from Kodiak Bank. Her 2026 Schedule K-1 reports only a \$60,000 ordinary business loss, and her draft return deducts all of it. What amount of the loss may Mara deduct for 2026?
 
 - \$12,000
   > This counts only stock basis. A shareholder's own loan to the S corporation gives her debt basis, which absorbs losses once stock basis is used up.
@@ -491,7 +491,7 @@ A loss review is not finished at taxable income. A capital loss above the \$3,00
 
 <MultipleChoice id="MCQ-REG-00648">
 
-Each of the following describes how a draft 2026 return handled an item that the software flagged. Which treatment is correct as reported, so that the reviewer clears the message with a note rather than a change?
+A reviewer checks how a draft 2026 return handled four items that the software flagged. Which of the following treatments is correct as reported, so that the reviewer clears the message with a note rather than a change?
 
 - Interest from Form 1099-INT, box 8, is reported on Schedule B as taxable
   > Box 8 is tax-exempt municipal bond interest. It moves to line 2a, outside total income.

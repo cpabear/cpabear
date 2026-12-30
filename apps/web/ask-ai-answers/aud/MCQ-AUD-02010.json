@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02010",
+  "hash": "561babeda559",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02010.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the commission calculation now based on cash collected, not sales, because it is the only control that works differently from the one the auditor tested in Year 1.\n\n**An overdue accounts report that is now emailed instead of printed.** The same accounts are drawn from the same data by the same rules. Only the delivery is new. What the auditor learned in Year 1 about how the report picks accounts still holds.\n\n**A credit check whose rejections now also appear in a weekly summary.** The summary is an extra view of what the check already does. Orders are accepted or refused exactly as before, so the old evidence is still relevant.\n\n**A three-way match whose exceptions are now listed by vendor name.** Sorting a list does not change what goes on it. The match still compares the order, the receiving report, and the invoice in the same way.\n\n**A commission calculation now based on cash collected, not sales.** This is the answer. The system now starts from different data. The Year 1 test showed that commissions on sales were worked out properly, and that calculation is no longer in use. To rely on the new one, the auditor must test it in Year 2.\n\nIt would be a mistake to test all four because \"something changed\" in each, or none because the controls have the same names as before. The test is whether the change affects the relevance of the old evidence. For the three that did not change in substance, the auditor still confirms that, by inquiry combined with observation or inspection.",
+      "followups": [
+        "How does the auditor learn that a system has changed?",
+        "When must the other three controls be tested again?",
+        "Would an issuer's auditor treat these changes differently?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02010.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which changes stop the auditor of a nonissuer from using **evidence from a prior audit**.\n\nUnder AICPA standards, the auditor may use last year's evidence that a control worked, as long as the control has not changed. Systems change all the time, so the auditor needs a way to tell which changes count. The test is **relevance**: does last year's evidence still describe the control that is running today?\n\n- **Probably still relevant:** the same data appear in a new report, a new layout, or a new order. The control does the same thing to the same information.\n- **No longer relevant:** data are accumulated or calculated in a different way. The control now does something that nobody has tested.\n\nIf the evidence is no longer relevant, the control is tested in the current audit. If it is, the auditor may use it, but it still has to confirm that nothing else changed, by inquiry combined with observation or inspection. Two limits remain even then: an unchanged control is tested at least once in every third audit, and a control over a significant risk is tested every year.\n\nAt Polar, three of the changes affect only how results are shown. Basing commissions on cash collected changes the calculation itself, so the Year 1 test says nothing about whether the new one works. See [Which Changes Matter](/textbook/aud/audit-evidence-and-procedures/tests-of-controls#which-changes-matter).",
+      "followups": [
+        "What would the auditor inspect to confirm there was no change?",
+        "Does a change of staff make old evidence irrelevant?",
+        "What if the calculation changed in the middle of the year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02010.mcq-explain-choices": 1,
+    "MCQ-AUD-02010.mcq-concept": 1
+  }
+}

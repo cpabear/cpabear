@@ -64,7 +64,7 @@ The point of the review is to give the auditor a basis for reporting whether the
 
 <MultipleChoice id="MCQ-AUD-01092">
 
-Honeycomb & Hollow LLP audits the annual financial statements of Bear Co., a nonissuer, and is engaged to review Bear's interim financial information for the quarter ended March 31, Year 2. Bear will send the interim information and the review report to its lender. What level of assurance does the review provide, and what does the review report express, respectively?
+The auditor of Bear Co., a nonissuer, is engaged to review Bear's quarterly interim financial information. What level of assurance does the review provide, and what does the review report express, respectively?
 
 - [o] Limited assurance; a conclusion that no material modifications are known
   > A review provides limited assurance, and the report expresses a conclusion: the auditor is not aware of any material modifications that should be made.
@@ -75,7 +75,7 @@ Honeycomb & Hollow LLP audits the annual financial statements of Bear Co., a non
 - Reasonable assurance; an opinion that the information is fairly presented
   > That describes an audit. A review consists mainly of analytical procedures and inquiries and is substantially narrower in scope.
 
-A review of interim financial information is substantially narrower than an audit. It consists mainly of analytical procedures and inquiries, generally without evidence from outside the entity, and provides limited assurance. The report therefore expresses a conclusion, that the auditor is not aware of any material modifications that should be made for the information to conform with the applicable framework, rather than an opinion that the information is fairly presented. That a lender will receive the report does not change either point.
+A review of interim financial information is substantially narrower than an audit. It consists mainly of analytical procedures and inquiries, generally without evidence from outside the entity, and provides limited assurance. The report therefore expresses a conclusion, that the auditor is not aware of any material modifications that should be made for the information to conform with the applicable framework, rather than an opinion that the information is fairly presented.
 
 </MultipleChoice>
 
@@ -89,7 +89,7 @@ The limitations are the part most likely to be misunderstood. A review does not 
 
 <MultipleChoice id="MCQ-AUD-01093">
 
-Honeycomb & Hollow LLP is drafting the engagement letter for its review of the quarterly interim financial information of Grizzly Industries, a nonissuer whose annual statements it audits. Which statement about the review belongs in the letter?
+Honeycomb & Hollow LLP is drafting the engagement letter for its review of the quarterly interim financial information of Grizzly Industries, a nonissuer whose annual statements it audits. Which of the following statements about the review belongs in the letter?
 
 - The review will provide reasonable assurance that the interim information is free of misstatement
   > Reasonable assurance comes from an audit. A review provides limited assurance and does not support an opinion.
@@ -121,7 +121,7 @@ The core procedures are:
 
 **Example:** While reviewing Bear Co.'s third-quarter information, the auditor notices that the gross margin fell from 42% in the third quarter of last year to 28%. That is far outside what the auditor expected, so the auditor asks management why. Management explains that Bear Co. wrote down a product line it discontinued in August. The auditor reads the board minutes approving the discontinuance and agrees the write-down to the accounting records, and the explanation holds up.
 
-<Logos of="delta" />
+<RealExample logos="delta" title="Higher revenue, and lower operating income" />
 
 Delta Air Lines gives a real quarter to compare. From July through September 2026, its revenue rose 21% over the same quarter of 2025, but its operating income fell 14% (we worked them out from its [Form 10-Q](https://www.sec.gov/Archives/edgar/data/27904/000002790426000038/dal-20260930.htm)). The biggest jump in its costs was fuel, from \$2.6 billion to \$4.4 billion, and a reviewer would ask about that. The filing includes the auditor's review report, dated nine days after the quarter ended. Its conclusion has the usual words: "we are not aware of any material modifications that should be made."
 
@@ -195,7 +195,7 @@ note The aging shows ;; Most of the growth is __under 30 days old__
 
 <MultipleChoice id="MCQ-AUD-01096">
 
-In reviewing the interim financial information of Bear Co., a nonissuer, for the quarter ended June 30, Year 2, the auditor notes that warranty expense fell from 4% of sales in the prior-year quarter to 2%. The controller explains that a product redesign introduced late in Year 1 cut warranty claims in half. That fits the claims data the auditor reviewed in the annual audit and the drop in claims shown in Bear's second-quarter claims report. What should the auditor do about the explanation?
+An interim review of Bear Co., a nonissuer, shows warranty expense at 2% of sales, down from 4% in the prior-year quarter. The controller cites a product redesign that halved claims, which fits the claims data the auditor has reviewed. What should the auditor do about the explanation?
 
 - Test a sample of warranty claims to corroborate the controller's explanation
   > A review does not require the auditor to corroborate management's responses with other evidence. Testing claims is an audit procedure the facts here do not call for.
@@ -206,13 +206,13 @@ In reviewing the interim financial information of Bear Co., a nonissuer, for the
 - Treat the decline as a misstatement, because it differs from the prior-year quarter
   > An unexpected change in an analytical procedure is a reason to ask questions, not a misstatement in itself. A plausible explanation that fits the evidence resolves it.
 
-In a review, the auditor investigates unexpected analytical results mainly through inquiry. It is not required to corroborate management's responses with other evidence, but it considers whether they are reasonable and consistent with the results of other review procedures and its knowledge of the entity. The controller's explanation agrees with the claims data from the annual audit and the second-quarter claims report, so the auditor can accept it. Had the explanation conflicted with what the auditor knew, the auditor would have made additional inquiries or performed other procedures.
+In a review, the auditor investigates unexpected analytical results mainly through inquiry. It is not required to corroborate management's responses with other evidence, but it considers whether they are reasonable and consistent with the results of other review procedures and its knowledge of the entity. The controller's explanation agrees with the claims data the auditor has reviewed, so the auditor can accept it. Had the explanation conflicted with what the auditor knew, the auditor would have made additional inquiries or performed other procedures.
 
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01097">
 
-While reviewing the interim financial information of Polar Inc., a nonissuer, for the quarter ended September 30, Year 2, the auditor reads board minutes describing an offer Polar made in August to settle a customer's lawsuit. Polar has recorded no liability for the lawsuit, and the CFO says the case is "not significant" without further explanation. The amount offered would be material to the quarter. What should the auditor do?
+In an interim review of Polar Inc., a nonissuer, the auditor reads minutes showing that Polar offered a material amount to settle a lawsuit. Polar has recorded no liability, and the CFO says only that the case is "not significant". What should the auditor do?
 
 - Accept the CFO's statement, since inquiries in a review need not be corroborated
   > The auditor need not corroborate responses, but it must consider whether they are reasonable and consistent with its other findings. The CFO's statement conflicts with the minutes.
@@ -237,7 +237,7 @@ The auditor also communicates any significant deficiencies or material weaknesse
 
 <MultipleChoice id="MCQ-AUD-01098">
 
-During its review of the interim financial information of Grizzly Industries, a nonissuer, for the quarter ended June 30, Year 2, the auditor concludes that Grizzly should record a material write-down of obsolete inventory. The auditor tells Grizzly's controller and chief financial officer, but three weeks later they have neither recorded the write-down nor responded. What should the auditor do next?
+The auditor in an interim review of Grizzly Industries, a nonissuer, tells the controller and the CFO that a material write-down of obsolete inventory is needed. Three weeks later, they have neither recorded the write-down nor responded. What should the auditor do next?
 
 - [o] Inform those charged with governance of the matter
   > When management does not respond appropriately within a reasonable time, the auditor takes the matter to those charged with governance.
@@ -269,7 +269,7 @@ The auditor must be **independent** to issue a review report, under the AICPA Co
 
 <MultipleChoice id="MCQ-AUD-01099">
 
-Honeycomb & Hollow LLP reviews the interim financial information of Panda Industries, a nonissuer whose annual statements it audits, for the quarter ended June 30, Year 2. It completes its review procedures, including obtaining management's written representations, on August 6, Year 2. It delivers the review report to Panda on August 9, Year 2, and Panda sends the interim information and the report to its lender on August 15, Year 2. What date should the review report bear?
+The auditor completes its review of Panda Industries' June 30, Year 2, interim information, including obtaining written representations, on August 6. It delivers its report on August 9, and Panda sends it to a lender on August 15. What date should the review report bear?
 
 - June 30, Year 2
   > This is the end of the interim period reviewed, not the date the auditor finished its work.
@@ -296,7 +296,7 @@ If the interim information is materially affected by a **departure from the appl
 
 <MultipleChoice id="MCQ-AUD-01100">
 
-In reviewing the interim financial information of Panda Industries, a nonissuer, for the quarter ended March 31, Year 2, the auditor learns of a lawsuit filed against Panda in February. Panda's lawyers judge an unfavorable outcome reasonably possible, with a possible loss that is material to the quarter, but management refuses to disclose the lawsuit in the interim information. The review is otherwise complete. What should the auditor do?
+In an interim review of Panda Industries, a nonissuer, the auditor learns of a lawsuit with a reasonably possible loss that is material to the quarter. Management refuses to disclose it. The review is otherwise complete. What should the auditor do?
 
 - Issue no review report, because the review is incomplete
   > Withholding the report is the response to a review that cannot be completed. This review is complete; the problem is a departure from the framework, which calls for a modified report.
@@ -337,7 +337,7 @@ stack max=160000 Liabilities left out at June 30: $160,000
 
 <MultipleChoice id="MCQ-AUD-01101">
 
-In reviewing the interim financial information of Kodiak Corp., a nonissuer, for the quarter ended June 30, Year 2, the auditor finds that \$40,000 of June payroll was not accrued. The auditor also learns that a \$65,000 invoice for repairs made in March was never recorded. Kodiak's revenue for the six months was \$9 million. Neither amount is material to the interim information by itself, but together they are. Kodiak declines to record either one. What should the auditor do?
+An interim review of Kodiak Corp. for the quarter ended June 30, Year 2, finds \$40,000 of unaccrued June payroll and an unrecorded \$65,000 repair invoice from March. Only together are the amounts material, and Kodiak declines to record either one. What should the auditor do?
 
 - Issue an unmodified report, because neither misstatement is material by itself
   > Uncorrected misstatements are evaluated in the aggregate as well as individually. Two immaterial items can together require a modification.
@@ -370,7 +370,7 @@ stairs
 
 <MultipleChoice id="MCQ-AUD-01102">
 
-Honeycomb & Hollow LLP audits the annual financial statements of Grizzly Industries, a nonissuer, and is engaged to review Grizzly's interim financial information for the quarter ended June 30, Year 2. The analytical procedures and inquiries have not identified any material modifications that should be made. Grizzly's CFO, however, refuses to sign the written representations the auditor requested. What should the auditor do?
+In an interim review of Grizzly Industries, a nonissuer, the auditor's inquiries and analytical procedures identify no needed modifications, but the CFO refuses to sign the written representations the auditor requested. What should the auditor do?
 
 - Express a qualified conclusion that describes the scope limitation
   > A review report is modified for a departure from the applicable framework, not for a scope limitation. Management's refusal makes the review incomplete.
@@ -494,7 +494,7 @@ If the auditor concludes that there is a material inconsistency, or becomes awar
 
 <MultipleChoice id="MCQ-AUD-01105">
 
-Honeycomb & Hollow LLP has completed its review of the interim financial statements of Grizzly Industries, an issuer, for the quarter ended September 30, Year 2, under PCAOB standards and found no material modifications that should be made. Grizzly's revenue for the quarter was \$84 million. Reading the draft Form 10-Q, the auditor notices that the MD&A describes revenue growth of 18% over the prior-year quarter, while the reviewed interim statements show growth of 7%. What should the auditor do?
+Under PCAOB standards, an auditor reviews the interim financial statements of Grizzly Industries, an issuer, and finds no needed modifications. The MD&A in the draft Form 10-Q reports revenue growth of 18%, while the reviewed statements show 7%. What should the auditor do?
 
 - [o] Ask management to correct the MD&A, without giving assurance on it
   > The auditor reads the other information in the 10-Q for material inconsistencies with the interim information. When the interim statements are right and the MD&A is wrong, it asks management to correct the MD&A, but it gives no assurance on the MD&A.
@@ -530,7 +530,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-AUD-01106">
 
-Polar Inc., a nonissuer, changed auditors for Year 2. Another CPA firm audited Polar's Year 1 financial statements, and in January, Year 2, Polar engaged Honeycomb & Hollow LLP to audit its Year 2 financial statements. Polar's lender now asks for a review of Polar's interim financial information for the quarter ended March 31, Year 2, which is prepared under the same framework as the annual statements. Which standards govern Honeycomb & Hollow's review, and what level of assurance does it provide, respectively?
+Another CPA firm audited Polar Inc., a nonissuer, for Year 1. Engaged to audit Year 2, Honeycomb & Hollow LLP will also review March 31, Year 2, interim information prepared under the same framework. Which standards govern the review, and what level of assurance does it provide, respectively?
 
 - [o] The SASs; limited assurance
   > The latest annual statements were audited by a predecessor, Honeycomb & Hollow is engaged to audit the current year, and the framework is the same, so the interim review standard in the SASs (AU-C 930) applies. A review provides limited assurance.
@@ -541,13 +541,13 @@ Polar Inc., a nonissuer, changed auditors for Year 2. Another CPA firm audited P
 - The SSARSs; limited assurance
   > The SSARSs apply when the reviewer is not the entity's auditor. Honeycomb & Hollow has been engaged to audit Polar's current-year statements, and the prior year's audit by a predecessor satisfies the other condition.
 
-AU-C 930, the interim review standard in the Statements on Auditing Standards (SASs), applies when the entity's latest annual financial statements have been audited, by the auditor or a predecessor; the auditor has been engaged to audit the current year's statements (or audited the latest ones); and the interim information uses the same framework as the annual statements. All three conditions are met here, even though Honeycomb & Hollow did not audit Year 1. The review consists mainly of analytical procedures and inquiries and provides limited assurance, so the report expresses a conclusion rather than an opinion. The lender's request does not change either point.
+AU-C 930, the interim review standard in the Statements on Auditing Standards (SASs), applies when the entity's latest annual financial statements have been audited, by the auditor or a predecessor; the auditor has been engaged to audit the current year's statements (or audited the latest ones); and the interim information uses the same framework as the annual statements. All three conditions are met here, even though Honeycomb & Hollow did not audit Year 1. The review consists mainly of analytical procedures and inquiries and provides limited assurance, so the report expresses a conclusion rather than an opinion.
 
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01107">
 
-During its review of the interim financial information of Bear Co., a nonissuer, for the quarter ended June 30, Year 2, the auditor learns that since April Bear's controller has been both entering and approving vendor payments, with no one else reviewing them. The auditor judges this to be a significant deficiency. The review has not identified any material modifications that should be made. What should the auditor do about the deficiency?
+In an interim review of Bear Co., a nonissuer, the auditor learns that the controller both enters and approves vendor payments, a significant deficiency. The review identifies no needed modifications. What should the auditor do about the deficiency?
 
 - Wait until year-end, because a review is not designed to identify control deficiencies
   > A review is not designed to find deficiencies, but one that comes to the auditor's attention must still be communicated. Not looking for something is different from ignoring it once found.
@@ -581,7 +581,7 @@ Two problems arise here. The unrecorded impairment is a departure from the frame
 
 <MultipleChoice id="MCQ-AUD-01891">
 
-Honeycomb & Hollow LLP's report on the Year 1 financial statements of Polar Inc., a nonissuer, included a going concern section. During its review of Polar's interim financial information for the quarter ended March 31, Year 2, the auditor learns that losses have continued and that new financing has not been secured. Substantial doubt about Polar's ability to continue as a going concern remains, management's plans do not alleviate it, and the interim information discloses it adequately. What should the review report include?
+The auditor's Year 1 report on Polar Inc., a nonissuer, included a going concern section. Substantial doubt remains at the first-quarter Year 2 review: management's plans do not alleviate it, and the interim information discloses it adequately. What should the review report include?
 
 - An exception in the conclusion, because substantial doubt exists
   > An exception is for a departure from the framework. Substantial doubt that is adequately disclosed is not a departure.
@@ -598,7 +598,7 @@ Under AU-C 930, the review report includes a separate section, headed "Substanti
 
 <MultipleChoice id="MCQ-AUD-01110">
 
-Honeycomb & Hollow LLP reviews the quarterly interim financial information of two clients: Grizzly Industries, an issuer, under PCAOB standards, and Kodiak Partners, a nonissuer whose annual statements it audits, under AICPA standards. The firm's quality management policies do not call for an engagement quality review of Kodiak's review. Which of the following is required for Grizzly's review but not for Kodiak's?
+Honeycomb & Hollow LLP reviews interim information of Grizzly Industries, an issuer, under PCAOB standards and Kodiak Partners, a nonissuer, under AICPA standards. The firm's policies do not call for an engagement quality review for Kodiak. Which of the following is required for Grizzly's review but not for Kodiak's?
 
 - Independence from the client under the applicable rules
   > The auditor must be independent to issue a review report under either standard: under SEC and PCAOB rules for Grizzly and under the AICPA Code for Kodiak.

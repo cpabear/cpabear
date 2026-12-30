@@ -26,7 +26,7 @@ When evaluating either plan, ask whether it covers all critical functions and sy
 
 <MultipleChoice id="MCQ-ISC-00058">
 
-Bear Co. plans to test the disaster recovery plan for its order processing system this quarter. Management wants evidence that the recovery site can actually run the system with current data, but customer orders must keep flowing through the production system throughout the test. Which type of test best meets both goals?
+Bear Co. plans to test the disaster recovery plan for its order processing system this quarter. Management wants evidence that the recovery site can actually run the system with current data, but customer orders must keep flowing through the production system throughout the test. Which of the following types of test best meets both goals?
 
 - A tabletop exercise
   > A tabletop exercise walks through a scenario in a meeting. No system is brought up, so it gives no evidence that the recovery site can run the system.
@@ -43,7 +43,7 @@ Disaster recovery tests trade realism against disruption. A tabletop exercise an
 
 <MultipleChoice id="MCQ-ISC-00059">
 
-Grizzly Inc. is preparing a business continuity plan and a disaster recovery plan for its sales operations. Which item belongs in the business continuity plan rather than in the disaster recovery plan?
+Grizzly Inc. is preparing a business continuity plan and a disaster recovery plan for its sales operations. Which of the following items belongs in the business continuity plan rather than in the disaster recovery plan?
 
 - Steps to restore the ERP database from the latest backup
   > Restoring a database is restoring technology, which is the subject of the disaster recovery plan.
@@ -104,7 +104,7 @@ The UPS and the generator work as a pair. The generator needs time to start, and
 
 <MultipleChoice id="MCQ-ISC-00061">
 
-Kodiak Corp.'s data center loses utility power two or three times a year, usually for several hours, and its billing servers must keep running through each outage without interruption. Which arrangement meets that need?
+Kodiak Corp.'s data center loses utility power two or three times a year, usually for several hours, and its billing servers must keep running through each outage without interruption. Which of the following arrangements meets that need?
 
 - A UPS whose batteries carry the load for 30 minutes
   > Batteries bridge brief interruptions and allow an orderly shutdown, but 30 minutes cannot cover an outage of several hours.
@@ -206,7 +206,7 @@ RAID 5 and RAID 6 stripe data across all the disks and add parity: one disk's wo
 
 <MultipleChoice id="MCQ-ISC-00065">
 
-One disk in Grizzly Inc.'s four-disk RAID 5 array fails on Monday, and the replacement disk arrives on Thursday. Which statement describes the array from Monday to Thursday?
+One disk in Grizzly Inc.'s four-disk RAID 5 array fails on Monday, and the replacement disk arrives on Thursday. Which of the following statements describes the array from Monday to Thursday?
 
 - [o] It runs, but a second failure would lose the data.
   > RAID 5's single set of parity lets the array rebuild the failed disk's data from the other three. With the parity already in use, nothing is left to cover a second failure.
@@ -253,7 +253,7 @@ Recovery objectives drive the backup and recovery design. With an RPO of 1 hour,
 
 <MultipleChoice id="MCQ-ISC-00066">
 
-Polar Inc.'s business impact analysis sets a recovery time objective (RTO) of 8 hours and a maximum tolerable downtime of 72 hours for its order processing system. Its disaster recovery plan relies on a leased facility that has servers and network connections in place, but Polar's staff must install its applications there and restore its latest backups, which takes about two days. What type of recovery site is this, and does it meet the RTO, respectively?
+Polar Inc.'s order processing system has a recovery time objective (RTO) of 8 hours and a maximum tolerable downtime of 72 hours. Its leased recovery facility has servers and network connections, but loading applications and restoring backups there takes about two days. What type of recovery site is this, and does it meet the RTO, respectively?
 
 - Hot site; yes
   > A hot site is ready to take over with current systems and data. This facility has hardware but needs about two days of loading and restoring, so it is not a hot site.
@@ -422,7 +422,7 @@ An incremental backup copies only what changed since the last backup of any type
 
 <MultipleChoice id="MCQ-ISC-00072">
 
-Polar Inc.'s accounting database holds 400 GB of data. Polar takes a full backup every Sunday night and a differential backup every other night. Users change 10 GB of data on Monday, 6 GB on Tuesday, and 8 GB on Wednesday, each day in records not changed earlier in the week, and the database stays at 400 GB. How much data does Wednesday night's differential backup copy?
+Polar Inc. takes a full backup of its 400 GB accounting database every Sunday night and a differential backup every other night. Users change 10 GB of data on Monday, 6 GB on Tuesday, and 8 GB on Wednesday, each day in different records. How much data does Wednesday night's differential backup copy?
 
 - 8 GB
   > This is what an incremental backup would copy: the changes since the last backup of any type, Tuesday night's. A differential copies everything changed since the last full backup.
@@ -451,7 +451,7 @@ Choosing a backup type is only part of the design. When evaluating a backup stra
 
 <MultipleChoice id="MCQ-ISC-00073">
 
-Panda Industries' business impact analysis sets a recovery point objective of 4 hours and a recovery time objective of 12 hours for its billing system. IT takes a full backup every night at midnight, encrypts it, and copies it to cloud storage in another region. A test restore last quarter took 6 hours. Which change is needed for the backup strategy to meet the objectives?
+Panda Industries' billing system has a recovery point objective of 4 hours and a recovery time objective of 12 hours. IT takes an encrypted full backup at midnight each night and copies it to another region. A test restore last quarter took 6 hours. Which of the following changes is needed to meet the objectives?
 
 - [o] Back up the changes at least every 4 hours
   > A nightly backup can leave up to 24 hours of billing data unprotected, six times the 4-hour objective. Incremental backups or replication at least every 4 hours close the gap.
@@ -478,7 +478,7 @@ A widely used rule of thumb, the **3-2-1 rule**, calls for at least **three** co
 
 <MultipleChoice id="MCQ-ISC-00074">
 
-Grizzly Inc.'s accounting database runs on disks in its headquarters data center. Grizzly is comparing four backup designs. Which design meets the 3-2-1 rule?
+Grizzly Inc.'s accounting database runs on disks in its headquarters data center. Grizzly is comparing four backup designs. Which of the following designs meets the 3-2-1 rule?
 
 - Two backups, on a disk appliance and on tape, both kept at headquarters
   > This gives three copies on two types of storage, but all at one site. A fire or flood at headquarters would destroy the database and both backups.
@@ -503,7 +503,7 @@ Panda Industries keeps backups of its inventory database on this schedule:
 | Weekly | 7, 14, 21, 28, and 35 days |
 | Monthly | 20, 50, 81, 111, 142, and 173 days |
 
-Today Panda finds that a faulty program change began corrupting inventory records 45 days ago. Which backup should Panda restore to recover clean data with the least work to redo?
+Today Panda finds that a faulty program change began corrupting inventory records 45 days ago. Which of the following backups should Panda restore to recover clean data with the least work to redo?
 
 - The daily backup taken 1 day ago
   > The newest backup was taken after the corruption began, so it holds corrupted records. Restoring it would bring the problem back.
@@ -534,7 +534,7 @@ Most of the controls in this chapter map to A1.2 (backups, replication, and reco
 
 <MultipleChoice id="MCQ-ISC-00076">
 
-A service auditor is performing a SOC 2® Type 2 examination of Kodiak Corp.'s hosting service that includes the availability category. Kodiak's system description commits to restoring customer data with no more than 24 hours of loss. Which finding is a deviation in the operation of a control rather than a deficiency in its design?
+A service auditor is performing a SOC 2® Type 2 examination of Kodiak Corp.'s hosting service that includes the availability category. Kodiak's system description commits to restoring customer data with no more than 24 hours of loss. Which of the following findings is a deviation in the operation of a control rather than a deficiency in its design?
 
 - Backups are scheduled weekly, so up to seven days of data could be lost.
   > A weekly schedule cannot meet a 24-hour commitment even when every backup runs on time, so the control is not suitably designed.
@@ -588,7 +588,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-ISC-00077">
 
-Polar Inc. moved its ERP system from its own servers to a cloud provider last year. Its disaster recovery plan, last revised before the move, still lists the steps for restoring the old servers from tape, though it names the recovery team and says how employees and customers will be told of an outage. Which weakness does this most directly show?
+Polar Inc. has moved its ERP system to a cloud provider. Its disaster recovery plan still gives steps for restoring the old servers from tape, though it names the recovery team and says how employees and customers will be told of an outage. Which of the following weaknesses does this most directly show?
 
 - [o] The plan is not updated when systems change.
   > The plan describes a recovery for servers Polar no longer runs. A plan must be revised when systems or personnel change, or it fails the first time it is used.
@@ -605,7 +605,7 @@ When evaluating a continuity or recovery plan, ask whether it covers all critica
 
 <MultipleChoice id="MCQ-ISC-00078">
 
-Grizzly Inc.'s business impact analysis sets a recovery point objective of zero and a recovery time objective of 15 minutes for its payments system. Grizzly has a second data center 20 miles from the first. Which technique best meets both objectives?
+Grizzly Inc.'s business impact analysis sets a recovery point objective of zero and a recovery time objective of 15 minutes for its payments system. Grizzly has a second data center 20 miles from the first. Which of the following techniques best meets both objectives?
 
 - Asynchronous replication to the second data center
   > It allows fast failover, but changes not yet copied when the primary fails are lost, so it cannot meet a recovery point objective of zero.
@@ -639,7 +639,7 @@ A business impact analysis moves in order: identify critical functions and their
 
 <MultipleChoice id="MCQ-ISC-00080">
 
-Panda Industries' business impact analysis sets a recovery time objective of 36 hours and a recovery point objective of 4 hours for its sales system. Its disaster recovery plan relies on a warm site, where a test showed that IT can load the system and restore the latest backup within 24 hours. Backups run every night at midnight and are copied to the warm site. Does the design meet the recovery time objective and the recovery point objective, respectively?
+Panda Industries' sales system has a recovery time objective of 36 hours and a recovery point objective of 4 hours. Backups run every night at midnight, and in a test, IT recovered the system at a warm site within 24 hours. Does the design meet the recovery time and recovery point objectives, respectively?
 
 - Yes; yes
   > The recovery time objective is met, but nightly backups can leave up to 24 hours of data unprotected, six times the 4-hour recovery point objective.
@@ -656,7 +656,7 @@ Test each objective separately. The recovery time objective concerns how fast th
 
 <MultipleChoice id="MCQ-ISC-00081">
 
-Bear Co.'s SLA with its hosting provider covers its order system 24 hours a day. During a 30-day month, the system failed 4 times and was down for a total of 6 hours, and the provider's monthly report shows an average response time of 2 seconds. What were the system's availability for the month and its mean time to repair, respectively?
+Bear Co.'s SLA covers its order system 24 hours a day. During a 30-day month, the system failed 4 times, was down for a total of 6 hours, and had an average response time of 2 seconds. What were its availability for the month and its mean time to repair, respectively?
 
 - [o] 99.17%; 1.5 hours
   > Availability is (720 - 6) ÷ 720 = 99.17%, and the 6 hours of repairs spread over 4 failures average 1.5 hours each.
@@ -673,7 +673,7 @@ A 30-day month of round-the-clock service is 720 hours of agreed service time. D
 
 <MultipleChoice id="MCQ-ISC-00082">
 
-Kodiak Corp.'s billing system has a recovery point objective of 15 minutes. Management is also worried about ransomware that encrypts every file it can reach on the network, and it wants a clean copy to restore from after an attack. Which design best addresses both concerns?
+Kodiak Corp.'s billing system has a recovery point objective of 15 minutes. Management is also worried about ransomware that encrypts every file it can reach on the network, and it wants a clean copy to restore from after an attack. Which of the following designs best addresses both concerns?
 
 - Real-time mirroring to a second data center
   > Mirroring meets the recovery point objective, but it copies everything at once, including the files the ransomware encrypts, so the mirror is encrypted too.
@@ -690,7 +690,7 @@ No single technique covers both risks. Replication or mirroring keeps a current 
 
 <MultipleChoice id="MCQ-ISC-00083">
 
-Each quarter, Panda Industries' IT staff restore a sample of backups to a test server and compare record counts and totals with production. In a SOC 2® examination that includes the availability category, which criterion does this control most directly address?
+Each quarter, Panda Industries' IT staff restore a sample of backups to a test server and compare record counts and totals with production. In a SOC 2® examination that includes the availability category, which of the following criteria does this control most directly address?
 
 - A1.2, backup processes and recovery infrastructure
   > A1.2 covers putting backups, environmental protections, and recovery infrastructure in place. Showing that the backups can actually be restored is the subject of A1.3.

@@ -1,6 +1,6 @@
 {
   "question": "MCQ-REG-00901",
-  "hash": "382259573a3e",
+  "hash": "eaa45c6b7e16",
   "answers": [
     {
       "id": "MCQ-REG-00901.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-REG-00901.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests the rules on soliciting clients in Circular 230 §10.30.\n\nThe idea: practitioners may market themselves, but solicitations must be honest and traceable, so that a complaint can be checked against what was actually sent and to whom.\n\nThe rules:\n\n- A practitioner may not make an uninvited solicitation that federal or state law, or a rule of the practitioner's profession, prohibits.\n- A lawful solicitation must clearly identify itself as a solicitation and, if applicable, name the source of the information used to choose the recipient.\n- A practitioner may not keep contacting a prospective client who has said they do not want to be solicited.\n- For direct mail and electronic communications, the practitioner keeps a copy of the actual communication, with a list or description of the people it went to, for at least 36 months after it was last sent or used.\n\nApplied here, Bear's letter identifies itself as a solicitation and names its mailing list source, so it is lawful. Because it went by mail, Bear keeps a copy and a list of the 2,000 households. Bear last sent it on March 31, so the 36 months run from that date, not from January. Separately, the $200 fee is published fee information, so Bear must honor it for at least 30 calendar days after the last mailing.\n\nSee [Publishing Fees and Soliciting Clients](/textbook/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#publishing-fees-and-soliciting-clients).",
+      "text": "The question tests the rules on soliciting clients in Circular 230 §10.30.\n\nThe idea: practitioners may market themselves, but solicitations must be honest and traceable, so that a complaint can be checked against what was actually sent and to whom.\n\nThe rules:\n\n- A practitioner may not make an uninvited solicitation that federal or state law, or a rule of the practitioner's profession, prohibits.\n- A lawful solicitation must clearly identify itself as a solicitation and, if applicable, name the source of the information used to choose the recipient.\n- A practitioner may not keep contacting a prospective client who has said they do not want to be solicited.\n- For direct mail and electronic communications, the practitioner keeps a copy of the actual communication, with a list or description of the people it went to, for at least 36 months after it was last sent or used.\n\nApplied here, Bear's letter is a lawful solicitation. Because it went by mail, Bear keeps a copy and a list of the 2,000 households. Bear last sent it on March 31, so the 36 months run from that date, not from January. Separately, the $200 fee is published fee information, so Bear must honor it for at least 30 calendar days after the last mailing.\n\nSee [Publishing Fees and Soliciting Clients](/textbook/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#publishing-fees-and-soliciting-clients).",
       "followups": [
         "Does the 30-day fee period restart with each mailing?",
         "What fee information may a practitioner publish?",

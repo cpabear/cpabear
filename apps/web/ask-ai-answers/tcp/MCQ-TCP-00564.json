@@ -1,6 +1,6 @@
 {
   "question": "MCQ-TCP-00564",
-  "hash": "517409116ddc",
+  "hash": "5c2a0a07be57",
   "answers": [
     {
       "id": "MCQ-TCP-00564.mcq-explain-choices.v2",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-TCP-00564.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "This question tests the §382 limitation and the one planning tool in the chapter that can raise it: recognized built-in gain.\n\nIn plain English, after an ownership change, a loss corporation can use its old NOLs only at a fixed yearly pace, set by what it was worth when the change happened. That pace does not speed up because the business does well afterward. But if the corporation already held appreciated assets at the change, selling them within 5 years lets it use more NOLs, because that gain built up before the change.\n\nThe rules:\n\n- **§382 limitation:** the value of the stock immediately before the ownership change times the long-term tax-exempt rate.\n- The NOL deduction is the smaller of that limitation and 80% of taxable income.\n- With a **net unrealized built-in gain**, built-in gains recognized within 5 years after the change increase the limitation for the year recognized.\n\n| Polar's 2027 | Amount |\n|---|---:|\n| §382 limitation: $4,000,000 × 3.5% | $140,000 |\n| 80% limit: 80% × $1,000,000 | 800,000 |\n| Limit that controls | $140,000 |\n\nThe $140,000 is the binding cap. More income moves only the 80% figure, and a lower rate or a value measured after the change cannot raise the cap. Recognizing a built-in gain on land is the one choice that lets Polar use more pre-change NOLs in 2027. See [Section 382 Planning](/textbook/tcp/entity-tax-planning/tax-planning-for-c-corporations#section-382-planning).",
+      "text": "This question tests the §382 limitation and one planning tool that can raise it: recognized built-in gain.\n\nIn plain English, after an ownership change, a loss corporation can use its old NOLs only at a fixed yearly pace, set by what it was worth when the change happened. That pace does not speed up because the business does well afterward. But if the corporation already held appreciated assets at the change, selling them within 5 years lets it use more NOLs, because that gain built up before the change.\n\nThe rules:\n\n- **§382 limitation:** the value of the stock immediately before the ownership change times the long-term tax-exempt rate.\n- The NOL deduction is the smaller of that limitation and 80% of taxable income.\n- With a **net unrealized built-in gain**, built-in gains recognized within 5 years after the change increase the limitation for the year recognized.\n\n| Polar's 2027 | Amount |\n|---|---:|\n| §382 limitation: $4,000,000 × 3.5% | $140,000 |\n| 80% limit: 80% × $1,000,000 | 800,000 |\n| Limit that controls | $140,000 |\n\nThe $140,000 is the binding cap. More income moves only the 80% figure, and a lower rate or a value measured after the change cannot raise the cap. Recognizing a built-in gain on land is the one choice that lets Polar use more pre-change NOLs in 2027. See [Section 382 Planning](/textbook/tcp/entity-tax-planning/tax-planning-for-c-corporations#section-382-planning).",
       "followups": [
         "How much tax can Polar's NOLs save each year?",
         "Does the 80% limit still apply after the change?",

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02134",
+  "hash": "0984241113fc",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02134.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The spouse's job impairs independence. For key positions held by immediate family, the AICPA Code looks at the period that the statements cover, and the spouse was Cub's controller for part of Year 2.\n\n**The manager owned Cub shares and sold them all in August.** Shares matter during the engagement, which began with the letter on October 1. By then, the manager's interest was gone, and no price that Cub's shares reached afterward could affect the manager.\n\n**The manager's spouse was Cub's controller until July.** This is the answer. The entries for the first half of Year 2 were made under the spouse. The manager would have to judge them, and no sale or repayment can take that back.\n\n**The manager owed Cub $500 and paid it back in September.** A debt is like the shares. It creates a tie while it lasts, and this one ended before the engagement began.\n\n**The manager bought tools from Cub in each month of the year.** Buying what a company sells, as an ordinary customer, is not a tie at all, however often it happens.\n\nThe difference is between ties that end and work that stays. Money can be paid back, and shares can be sold. A controller's work remains in the statements for the whole year. One solution is to leave the manager off the audit.",
+      "followups": [
+        "Would the spouse's job matter for the Year 3 audit?",
+        "What if the spouse had been a warehouse worker?",
+        "When does the engagement begin without a letter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02134.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the \"when\" of independence. The AICPA Code does not use one period for everything. It uses two, and the kind of tie decides which.\n\n- **Period of the professional engagement.** It begins when the firm signs the engagement letter or starts the work, whichever comes first. Most rules on money use it alone, such as those on shares and loans.\n- **Period covered by the statements.** Rules on nonattest services and on key positions held by immediate family add this one.\n\nThe split follows from what each tie can do. An auditor who owns shares today may be tempted today. One who sold them before being hired has nothing left to protect. But when a spouse ran the accounting during the year under audit, the temptation is about the past: finding an error means finding the spouse's error.\n\nA close look at the dates is needed for a first audit, since the engagement often begins late in the year. Everything between January 1 and October 1 of Year 2 is inside one period and outside the other. That is where the manager's shares, loan, and spouse all fall, and only the spouse's job is tested against the longer period.\n\nSee [How to Work an Independence Question](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#how-to-work-an-independence-question).",
+      "followups": [
+        "Which periods do the SEC's rules cover?",
+        "What if the spouse still worked for Cub in October?",
+        "Does this rule cover people who are not on the team?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02134.mcq-explain-choices": 1,
+    "MCQ-AUD-02134.mcq-concept": 1
+  }
+}

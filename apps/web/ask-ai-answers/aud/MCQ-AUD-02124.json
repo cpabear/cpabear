@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02124",
+  "hash": "43ad9d1548f8",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02124.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "A single vote on the budget impairs independence. An honorary director lends a name and nothing else, and someone who votes is doing a director's work.\n\n**The partner votes with the board once a year, only on the budget.** This is the answer. The budget decides how the shelter spends its money, and it is among the most important votes of the year. \"Once a year\" and \"only\" make it sound harmless, but the condition is no vote at all.\n\n**The shelter's letterhead lists the partner as an honorary director.** Listing the name is the reason for having honorary directors. The word \"honorary\" beside it tells readers that the partner does not run the shelter.\n\n**The partner goes to the shelter's yearly dinner for its supporters.** Guests at the dinner do not make decisions. If the board held a meeting afterward and the partner joined in, that would be different.\n\n**The shelter's other directors are not paid for their work.** This says nothing about the partner, and pay does not matter in any case. Voting directors of charities are usually unpaid, and they still hold key positions.\n\nThat the partner is not on the audit team does not help either. The rule covers every partner and professional employee of the firm, so the exception for honorary directors is the only way to accept the seat.",
+      "followups": [
+        "Could the partner sit in on board meetings silently?",
+        "What if the shelter were a for-profit company?",
+        "May a staff accountant serve as the shelter's treasurer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02124.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a narrow exception to a strict rule. Under the AICPA Code, no partner or professional employee of the firm may hold a **key position** at an attest client, and a director holds one. Directors choose management, approve budgets, and oversee the financial reports, so an auditor who sits among them is auditing the board's own work.\n\nCharities, though, like to show the names of respected people in their community. For them, the Code allows an **honorary** position if:\n\n- the position is clearly honorary\n- the person cannot vote and takes no part in the work of the board or of management\n- the letterhead and other published materials that use the name call the position honorary\n\nThe conditions work together. The first two make sure that the person has no power. The third makes sure that readers can see it. If either is missing, the public could take the auditor for one of the people in charge.\n\nFor Cub Rescue, the letterhead satisfies the third condition, but the vote breaks the second. The title on the letterhead does not change what the partner does in the meeting.\n\nThe exception does not exist for an issuer or for any other for-profit client. See [A Seat on the Museum's Board](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#a-seat-on-the-museums-board).",
+      "followups": [
+        "What can the partner do to fix the problem?",
+        "Can an auditor raise money for the shelter?",
+        "Do GAGAS rules allow honorary directors?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02124.mcq-explain-choices": 1,
+    "MCQ-AUD-02124.mcq-concept": 1
+  }
+}

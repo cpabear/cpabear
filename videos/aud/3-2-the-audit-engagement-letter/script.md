@@ -232,10 +232,10 @@ list plain
 --- @why
 # So ask for __@ti2 the reason__
 table What the client says | Good reason?
-- @j1 "The bank now accepts __@j1x reviewed statements__" | ((@j1b Yes))
+- @j1 "The bank now accepts __@j1x reviewed statements"__ | ((@j1b Yes))
 - @j2 "We __@j2x thought we had asked__ for a review" | ((@j2b Yes))
 - @j3 "We don't like __@j3x=yellow what you found__ in revenue" | ((@j3b=black No))
-- @j4 "You can't __@j4x=yellow write to our customers__" | ((@j4b=black No))
+- @j4 "You can't __@j4x=yellow write to our customers"__ | ((@j4b=black No))
 --- @hid
 # What do the two bad reasons __@ti3 hide__?
 [left 38]

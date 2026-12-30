@@ -1,6 +1,6 @@
 {
   "question": "MCQ-BAR-00788",
-  "hash": "4eb4280a7ad4",
+  "hash": "95f2bf670545",
   "answers": [
     {
       "id": "MCQ-BAR-00788.mcq-explain-choices.v3",
@@ -21,7 +21,7 @@
       "followups": [
         "What are the five aggregation criteria?",
         "Can the 75% test force Panda to add a segment?",
-        "What does the chapter's Kayak and Canoe example show?"
+        "What if Pizza and Desserts also had different distributors?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"

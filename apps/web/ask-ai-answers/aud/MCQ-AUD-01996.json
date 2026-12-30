@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01996",
+  "hash": "afeb177e7dc7",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01996.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the office manager who keeps the spare laptops and updates the asset register. That person holds the asset and also controls the record of it.\n\n**A cashier who prepares the deposit slip and takes the deposit to the bank.** The cashier could take a check, but could not hide it. Someone else listed the checks, and someone else posts the customers' accounts, so the deposit would fall short of the list. Preparing the slip is part of handling the cash and gives no power over the books.\n\n**A treasurer who signs checks to vendors and releases the approved payroll.** This is a powerful position, but both duties are of one kind: paying what others have approved. Others prepare the vouchers and the payroll register, and someone else reconciles the bank account.\n\n**An office manager who keeps the spare laptops and updates the asset register.** This is the answer. The manager could take a laptop and record it as scrapped or remove the line. A check of the register against the shelf would then agree.\n\n**A storekeeper who receives materials and issues them against approved requisitions.** Receiving and issuing are both custody. The storekeeper could take materials, but the perpetual records are kept by someone else, so a count would show the shortage.\n\nTo sort such a list, name each duty: approving, recording, or holding. Two duties with the same name are usually safe together. Holding and recording are not.",
+      "followups": [
+        "What could Panda change about the office manager's duties?",
+        "Which duties conflict in payroll?",
+        "What if a small company cannot separate duties?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01996.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests one idea that runs through every process: a person who holds an asset should not keep the record of it.\n\nTheft has two parts, taking and hiding. Someone with custody can take. Someone with access to the records can hide. While the two jobs belong to different people, the record goes on saying what should be there, and a count, a bank reconciliation, or a customer's complaint shows the gap. When one person has both, the record can be changed to match whatever is left, and every later comparison agrees.\n\nA third duty, authorization, is kept apart as well. A person who can approve a write-off or a disposal can make a false entry look proper.\n\nThe same split appears in each process:\n\n| Process | Custody | Recordkeeping |\n|---|---|---|\n| Cash receipts | Cashier | Receivables clerk |\n| Payroll | Treasury | Payroll department |\n| Inventory | Storekeeper | Keeper of the perpetual records |\n| Property | Users of the asset | Accounting |\n\nTwo duties inside one column add little risk, which is why a cashier may both prepare a deposit and carry it to the bank. Panda's office manager has a duty in each column. The remedy is to let the manager keep the laptops and have accounting keep the register, with someone else making the periodic check.\n\nSee [Controls Over Property and Equipment](/textbook/aud/internal-control/controls-in-business-processes#controls-over-property-and-equipment).",
+      "followups": [
+        "How does collusion defeat segregation of duties?",
+        "Who should count the laptops?",
+        "Where does authorization fit in the payroll process?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01996.mcq-explain-choices": 1,
+    "MCQ-AUD-01996.mcq-concept": 1
+  }
+}

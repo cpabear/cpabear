@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-02045",
+  "hash": "47106a8535c7",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02045.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,000: the auditor expects $40,000 of the unpaid balances to be lost, and the allowance for the group is $30,000.\n\n**$0.** The $220,000 that came in is good news, and it is tempting to let it settle the matter. It shows that the balances that were paid were collectible. It says nothing good about the $80,000 that is left, which is where the losses will be.\n\n**$10,000.** This is the answer. Of the $300,000 at year-end, $80,000 is still unpaid, and half of that, $40,000, is expected to be lost. The allowance on the group is $300,000 × 10% = $30,000, which falls $10,000 short.\n\n**$32,000.** This shrinks the allowance along with the receivables: 10% of $80,000 is $8,000, and $40,000 - $8,000 = $32,000. But the 10% was recorded on the whole group, to cover whichever balances turned out bad. When the good ones are paid, the whole $30,000 is there for the rest.\n\n**$40,000.** This is the total loss expected, as if Polar had recorded no allowance.\n\nThe timing is what lets the later evidence count. The customers' problems existed at December 31, so what the auditor learned by the report date is better evidence about the year-end estimate, and the allowance is adjusted. A loss caused by something new, such as a January fire at a customer's plant, would be disclosed if material and would not change the Year 1 allowance.",
+      "followups": [
+        "What if only $20,000 of the rest were expected to be lost?",
+        "How does the auditor verify the $220,000 of collections?",
+        "Is a customer's January bankruptcy an adjusting event?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02045.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Cash received after year-end tests an allowance in two ways: by what came in and by what did not.\n\nAn allowance of 10% on a group does not say that each customer will pay 90%. It is an average. Some will pay everything, and a few will pay little or nothing. As time passes, the two kinds separate. Those who pay leave, and those who remain are more and more the ones who will not. So the loss rate on what is still unpaid can be far higher than the group's rate at year-end, and that by itself is no sign of an error.\n\nThe right comparison is in dollars. The auditor sets the losses that it now expects on the group against the allowance recorded for the group.\n\nLater evidence changes the year-end allowance only when it is about conditions that existed at the balance sheet date. A customer already in trouble on that day is part of it. One that fails because of something that happened in the new year is not, and the company discloses that loss if it is material.\n\nPolar recorded $30,000 on the group. After $220,000 of collections, the loss expected is half of $80,000, or $40,000, from problems that were there at year-end, so the allowance is $10,000 too low. Had the auditor expected to lose $30,000 of the $80,000, the 10% would have held up. See [Cash Collected Later, and Last Year's Estimate](/textbook/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#cash-collected-later-and-last-years-estimate).",
+      "followups": [
+        "Why trace later receipts to the bank statement?",
+        "What does a shortfall say about next year's rates?",
+        "How is the loss on unpaid balances estimated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02045.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find what was recorded.** $300,000 × 10% = $30,000.\n2. **Find what is still unpaid.** $300,000 - $220,000 = $80,000.\n3. **Estimate the loss on it.** Half is expected to be lost: $80,000 × 50% = $40,000.\n4. **Check the timing.** The customers' problems existed at year-end, so the loss belongs in the December 31, Year 1, allowance.\n5. **Compare in dollars.** $40,000 - $30,000 = $10,000 understated.\n\nThe slip that leads to a wrong answer is applying the 10% again, to the $80,000 that is left. That gives $8,000 and a shortfall of $32,000. The $30,000 was recorded for the whole group. The balances that were paid no longer need any of it, so all of it is available for the ones that were not.",
+      "followups": [
+        "What if customers had paid $260,000 instead?",
+        "What entry would raise the allowance by $10,000?",
+        "What if the problems had started in January?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02045.mcq-explain-choices": 1,
+    "MCQ-AUD-02045.mcq-concept": 1,
+    "MCQ-AUD-02045.mcq-steps": 1
+  }
+}

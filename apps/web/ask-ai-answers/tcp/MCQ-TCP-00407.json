@@ -1,6 +1,6 @@
 {
   "question": "MCQ-TCP-00407",
-  "hash": "884eee85b875",
+  "hash": "f0fd493ee03f",
   "answers": [
     {
       "id": "MCQ-TCP-00407.mcq-explain-choices.v3",
@@ -29,7 +29,7 @@
     {
       "id": "MCQ-TCP-00407.mcq-steps.v1",
       "preset": "mcq-steps",
-      "text": "1. **Sort the debt.** $100,000 recourse bank loan; $60,000 nonrecourse mortgage. Neither is guaranteed.\n2. **Share the recourse loan by risk of loss.** Losses are 70/30, capital accounts are in the same proportion, and both partners must restore deficits, so the constructive liquidation gives Kim 70%: $100,000 × 70% = $70,000.\n3. **Share the nonrecourse mortgage by profits.** $60,000 × 50% = $30,000.\n4. **Add Kim's shares.** $70,000 + $30,000 = $100,000.\n5. **Check with Dana's shares.** $30,000 + $30,000 = $60,000, and $100,000 + $60,000 = $160,000, the total debt.\n\nAnswer: $100,000.\n\nOn the exam, when a stem gives two ratios, attach each to its kind of debt before you multiply: losses for recourse, profits for nonrecourse.",
+      "text": "1. **Sort the debt.** $100,000 recourse bank loan; $60,000 nonrecourse mortgage. \n2. **Share the recourse loan by risk of loss.** Losses are 70/30, capital accounts are in the same proportion, and both partners must restore deficits, so the constructive liquidation gives Kim 70%: $100,000 × 70% = $70,000.\n3. **Share the nonrecourse mortgage by profits.** $60,000 × 50% = $30,000.\n4. **Add Kim's shares.** $70,000 + $30,000 = $100,000.\n5. **Check with Dana's shares.** $30,000 + $30,000 = $60,000, and $100,000 + $60,000 = $160,000, the total debt.\n\nAnswer: $100,000.\n\nOn the exam, when a stem gives two ratios, attach each to its kind of debt before you multiply: losses for recourse, profits for nonrecourse.",
       "followups": [
         "What if the recourse loan were $50,000?",
         "What if Kodiak shared losses 60/40 instead?",

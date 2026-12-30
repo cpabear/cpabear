@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01943",
+  "hash": "cbb3a6d86859",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01943.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The accountant should issue no compilation report. Statements that omit substantially all disclosures may be compiled, but not when the accountant judges that they would mislead the people who will use them.\n\n**Issue the report with a paragraph on the omitted disclosures.** This is the normal result, which makes it tempting. The paragraph tells readers that management chose to leave the disclosures out. It assumes, though, that the statements are fair enough without them. The accountant has decided that Grizzly's are not.\n\n**Issue the report with its use restricted to management.** A restriction would not match the facts. Grizzly wants the statements for the buyer, and the buyer is the one who would be misled. The problem is in the statements, not in who is named in the report.\n\n**Issue the report with an adverse conclusion on the statements.** Saying \"these statements are wrong\" sounds like honest reporting. But an adverse conclusion belongs to a review. A compilation report expresses no conclusion, and it may not say that the statements as a whole are not in accordance with GAAP.\n\n**Issue no compilation report on the statements.** This is the answer. If Grizzly adds the disclosures, or at least enough that the statements would no longer mislead the buyer, the accountant can think again. As long as management refuses, there is nothing the accountant can issue.",
+      "followups": [
+        "What are the three statements in the usual paragraph?",
+        "What could make statements without notes misleading?",
+        "Could the accountant prepare the statements without a report instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01943.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the limit on compiling statements that omit substantially all disclosures.\n\nMany small companies want statements without notes, for a quick look at the year or for a banker who knows them well. The standards allow it in a compilation. The report then adds a paragraph with three statements:\n\n1. Management has elected to omit substantially all the disclosures.\n2. If they were included, they might influence the user's conclusions about the company.\n3. So the statements are not designed for those who are not informed about such matters.\n\nThe limit is the accountant's judgment about the users. If the statements without the disclosures would be **misleading** to them, the accountant does **not issue the report**. A paragraph can warn that notes are missing. It cannot make statements fair that give a false picture of the company.\n\nTwo things affect that judgment: what is missing, and who will read the statements. An owner who has run the business all year loses little without the notes. A stranger who is about to buy it may lose the one fact that would change the price.\n\nGrizzly's statements go to a buyer, and the accountant judges that the buyer would be misled. Management will not add the disclosures. So no report is issued, neither with the usual paragraph nor with a restriction on its use. See [When Notes Are Left Out](/textbook/aud/attestation-and-review-engagements/accounting-and-review-services#when-notes-are-left-out).",
+      "followups": [
+        "How is one missing note treated in a compilation?",
+        "Does the same choice exist in a review?",
+        "What does a compilation report never say about the statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01943.mcq-explain-choices": 1,
+    "MCQ-AUD-01943.mcq-concept": 1
+  }
+}

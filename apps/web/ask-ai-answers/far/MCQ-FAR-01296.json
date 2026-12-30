@@ -1,14 +1,14 @@
 {
   "question": "MCQ-FAR-01296",
-  "hash": "545d74a64a71",
+  "hash": "ed1f1355fe70",
   "answers": [
     {
       "id": "MCQ-FAR-01296.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $31,500. The gain is book income in Year 1 but taxed only as the cash comes in, so the gain in the uncollected balance is a future taxable amount, which creates a deferred tax liability.\n\n**$10,500.** This is the tax on the gain Panda collected in Year 1. With a 40% gross profit percentage ($200,000 ÷ $500,000), the $125,000 collected carries $50,000 of gain, and $50,000 × 21% = $10,500. That gain is on the Year 1 return, so it is part of current tax, not the deferred balance.\n\n**$31,500.** This is the answer. The $375,000 still to be collected carries $375,000 × 40% = $150,000 of gain that has not yet been taxed, and $150,000 × 21% = $31,500.\n\n**$42,000.** This applies the rate to the whole $200,000 gain, as if none of it had been taxed yet. The $50,000 of gain in the Year 1 collection was taxed in Year 1, so only $150,000 remains to reverse.\n\n**$78,750.** This applies the rate to the $375,000 installment receivable. Most of each collection is the recovery of the land's cost; only 40% of it is gain.\n\n| Item | Amount |\n|---|--:|\n| Gain in the books | $200,000 |\n| Gain taxed in Year 1 ($125,000 × 40%) | (50,000) |\n| Gain not yet taxed | $150,000 |\n| Deferred tax liability at 21% | $31,500 |\n\nPanda's other $800,000 of taxable income affects only current tax.",
+      "text": "The answer is $31,500. The gain is book income in Year 1 but taxed only as the cash comes in, so the gain in the uncollected balance is a future taxable amount, which creates a deferred tax liability.\n\n**$10,500.** This is the tax on the gain Panda collected in Year 1. With a 40% gross profit percentage ($200,000 ÷ $500,000), the $125,000 collected carries $50,000 of gain, and $50,000 × 21% = $10,500. That gain is on the Year 1 return, so it is part of current tax, not the deferred balance.\n\n**$31,500.** This is the answer. The $375,000 still to be collected carries $375,000 × 40% = $150,000 of gain that has not yet been taxed, and $150,000 × 21% = $31,500.\n\n**$42,000.** This applies the rate to the whole $200,000 gain, as if none of it had been taxed yet. The $50,000 of gain in the Year 1 collection was taxed in Year 1, so only $150,000 remains to reverse.\n\n**$78,750.** This applies the rate to the $375,000 installment receivable. Most of each collection is the recovery of the land's cost; only 40% of it is gain.\n\n| Item | Amount |\n|---|--:|\n| Gain in the books | $200,000 |\n| Gain taxed in Year 1 ($125,000 × 40%) | (50,000) |\n| Gain not yet taxed | $150,000 |\n| Deferred tax liability at 21% | $31,500 |",
       "followups": [
         "How does this liability reverse in Years 2 through 4?",
-        "What is Panda's current tax expense for Year 1?",
+        "How does the sale affect Panda's Year 1 current tax?",
         "What if the rate for Year 3 and later were 25%?"
       ],
       "model": "claude-code",
@@ -29,7 +29,7 @@
     {
       "id": "MCQ-FAR-01296.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Gross profit percentage.** Each dollar Panda collects is part recovery of the land's cost and part gain. The gain's share is $200,000 ÷ $500,000 = 40%.\n2. **Gain taxed in Year 1.** The installment method taxes the gain as the cash comes in: $125,000 × 40% = $50,000. The tax on it is part of current tax.\n3. **Gain not yet taxed.** The books already hold the whole gain, so the rest will add to taxable income in Years 2 through 4: $200,000 - $50,000 = $150,000.\n4. **Deferred tax liability.** Apply the enacted rate to the untaxed gain: $150,000 × 21% = **$31,500**.\n5. **Other income.** The $800,000 stays out, because it is taxed in Year 1 and affects only current tax.\n\nThe most common slip is to apply the rate to the $375,000 receivable, which gives $78,750 and taxes the recovery of cost as if it were gain. Using the whole $200,000 gain gives $42,000.",
+      "text": "1. **Gross profit percentage.** Each dollar Panda collects is part recovery of the land's cost and part gain. The gain's share is $200,000 ÷ $500,000 = 40%.\n2. **Gain taxed in Year 1.** The installment method taxes the gain as the cash comes in: $125,000 × 40% = $50,000. The tax on it is part of current tax.\n3. **Gain not yet taxed.** The books already hold the whole gain, so the rest will add to taxable income in Years 2 through 4: $200,000 - $50,000 = $150,000.\n4. **Deferred tax liability.** Apply the enacted rate to the untaxed gain: $150,000 × 21% = **$31,500**.\n\nThe most common slip is to apply the rate to the $375,000 receivable, which gives $78,750 and taxes the recovery of cost as if it were gain. Using the whole $200,000 gain gives $42,000.",
       "followups": [
         "How much of the liability reverses in Year 2?",
         "What is Panda's Year 1 deferred tax expense?",

@@ -1,6 +1,6 @@
 {
   "question": "MCQ-FAR-01170",
-  "hash": "1010a987c21d",
+  "hash": "cf58352c0072",
   "answers": [
     {
       "id": "MCQ-FAR-01170.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-FAR-01170.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests two year-end items that change reported accounts payable even when the subledger agrees with the ledger.\n\n**Goods in transit.** The buyer owes for goods once title passes, and the shipping terms say when that happens. Under FOB shipping point, title passes when the seller hands the goods to the carrier, so goods on the way at year-end are the buyer's, along with the payable. Under FOB destination, title passes on arrival, so goods still in transit belong to the seller.\n\n**Vendor debit balances.** A vendor the company paid twice owes the company money and is not a creditor. Accounts payable are reported at the total of the credit balances, and the debit balances are reported separately as a current asset, such as other receivables.\n\nApplied to Bear: the $30,000 shipped FOB shipping point on December 29 is Bear's, so inventory and accounts payable each rise by $30,000. The $18,000 shipped FOB destination is still the seller's at year-end. The $12,000 of debit balances should not be netted, so accounts payable rise by $12,000 and a $12,000 receivable appears. Current assets become $642,000 and current liabilities $342,000, for a current ratio of 1.88 instead of the 2.00 reported.\n\nThe chapter's section on [Goods in Transit and Vendor Debit Balances](/textbook/far/liabilities/current-liabilities-and-contingencies#goods-in-transit-and-vendor-debit-balances) walks through the same two adjustments for Polar Co.",
+      "text": "The question tests two year-end items that change reported accounts payable even when the subledger agrees with the ledger.\n\n**Goods in transit.** The buyer owes for goods once title passes, and the shipping terms say when that happens. Under FOB shipping point, title passes when the seller hands the goods to the carrier, so goods on the way at year-end are the buyer's, along with the payable. Under FOB destination, title passes on arrival, so goods still in transit belong to the seller.\n\n**Vendor debit balances.** A vendor the company paid twice owes the company money and is not a creditor. Accounts payable are reported at the total of the credit balances, and the debit balances are reported separately as a current asset, such as other receivables.\n\nApplied to Bear: the $30,000 shipped FOB shipping point on December 29 is Bear's, so inventory and accounts payable each rise by $30,000. The $18,000 shipped FOB destination is still the seller's at year-end. The $12,000 of debit balances should not be netted, so accounts payable rise by $12,000 and a $12,000 receivable appears. Current assets become $642,000 and current liabilities $342,000, for a current ratio of 1.88 instead of the 2.00 reported.\n\nSee [Goods in Transit and Vendor Debit Balances](/textbook/far/liabilities/current-liabilities-and-contingencies#goods-in-transit-and-vendor-debit-balances).",
       "followups": [
         "What if the debit balance came from returned goods?",
         "Would the corrections change working capital?",

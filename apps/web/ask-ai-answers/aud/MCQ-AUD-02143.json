@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02143",
+  "hash": "1166df856eaf",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02143.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The auditor must have met the SEC's rules from January 1, Year 4. For a company's first filing, those rules reach back over one fiscal year, and Year 4 is the last one before the filing in May, Year 5.\n\n**January 1, Year 2.** The filing holds statements for three years, so it seems natural to apply the SEC's rules to all of them. The SEC decided that this would ask too much of a private company, which had no reason to follow its rules in Years 2 and 3. Meeting the AICPA's rules in those years is enough.\n\n**January 1, Year 4.** This is the answer. It is the first day of the last fiscal year before the filing. From then on, a service such as bookkeeping, which the AICPA Code may allow, would break the SEC's rules.\n\n**January 1, Year 5.** This takes the year in which Panda files as the last year. Year 5 is not over in May, so the last completed fiscal year before the filing is Year 4.\n\n**The filing date in May, Year 5.** Independence cannot be put in place on the day of the filing. The Year 4 audit is already done by then, and the SEC wants it to have been done by an auditor who met its rules.\n\nThe relief has a condition, which Panda's auditor meets: it complied with the AICPA's rules in all of the earlier years.",
+      "followups": [
+        "What if the auditor kept Panda's books in Year 4?",
+        "Does partner rotation get the same relief?",
+        "When should Panda start planning for this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02143.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the **look-back** for a company that files with the SEC for the first time. The SEC's independence rules cover the whole audit and professional engagement period, which normally includes every year of statements in the filing. For a private company, that would reach back to years when nobody expected the SEC's rules to apply.\n\nSo the SEC shortens the period for a first filing. It leaves out periods that ended before the **first day of the last fiscal year before the filing**, on one condition: the auditor met the rules that applied before, such as the AICPA's, in all of the earlier years.\n\nFor Panda, the pieces fall like this:\n\n| Year in the filing | Rules that the auditor must have met |\n|---|---|\n| Year 2 | The AICPA's |\n| Year 3 | The AICPA's |\n| Year 4 | The SEC's and the PCAOB's |\n\nThe date matters because some problems cannot be undone. Suppose that the auditor had valued Panda's pension during Year 4. The AICPA Code may allow that, and the SEC prohibits it. Panda would need another firm to audit Year 4 before it could file. Companies that hope to go public therefore move such services away from their auditor well ahead of time.\n\nSee [When a Private Client Goes Public](/textbook/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#when-a-private-client-goes-public).",
+      "followups": [
+        "What happens if a prohibited service falls in Year 4?",
+        "What if the auditor broke the AICPA's rules in Year 3?",
+        "Do services in Year 5 before the filing count?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02143.mcq-explain-choices": 1,
+    "MCQ-AUD-02143.mcq-concept": 1
+  }
+}

@@ -386,6 +386,241 @@
       }
     },
     {
+      "question": "aud-sampling-for-tests-of-controls.fixed-percentage-rule",
+      "hash": "d6f12df1269c",
+      "answers": [
+        {
+          "id": "aud-sampling-for-tests-of-controls.fixed-percentage-rule.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A fixed percentage feels fair: more documents, more testing. But a sample does not work by covering a share of the population. It works by giving each pick a chance of landing on a deviation, and that chance depends on how common deviations are, not on how many documents there are.\n\nSay 5% of the items lack an approval. In a population of 5,000 or 500,000, each pick has about a 5% chance of hitting one, and 59 picks have a 95% chance of catching at least one. The extra documents change nothing.\n\nIn a very small population, there is some effect. After 40 of 100 items have been tested, only 60 are left, so the untested part holds fewer surprises. The sample can be smaller, but not by much: 45 of the 100 are still needed for the same 95%.\n\nPut the 10% rule beside those numbers:\n\n- 100 items: the rule gives 10, and 45 are needed.\n- 50,000 items: the rule gives 5,000, and 59 are enough.\n\nIt has a second flaw. A percentage takes no account of the auditor's own judgments. The tolerable deviation rate, the expected deviation rate, and the confidence wanted are what should set the size, and under the rule none of them matters.",
+          "followups": [
+            "What counts as a very small population?",
+            "Where do the 45 and the 59 come from?",
+            "Does this apply to a test of details too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-sampling-for-tests-of-controls.fixed-percentage-rule.card-example.v1",
+          "preset": "card-example",
+          "text": "Honey Entertainment's auditor tests two controls. In both cases it wants 95% confidence that no more than 5% of the items are deviations, and it expects none.\n\n| Control | Items in the year | 10% rule | Needed |\n|---|--:|--:|--:|\n| Approval of refunds | 300 | 30 | 54 |\n| Three-way match of vendor invoices | 45,000 | 4,500 | 59 |\n\nIf 5% of the 300 refunds lacked approval, 30 items would have only about an 80% chance of including one. The auditor would miss the problem 1 time in 5. For the vendor invoices, 4,500 items cost weeks of work and buy precision that the plan doesn't call for.\n\n**Change one fact.** Suppose the auditor plans to rely more on the match and lowers the tolerable rate to 2%. The need for the vendor invoices goes from 59 to about 149. The 10% rule still says 4,500, because it does not look at the auditor's plan at all.",
+          "followups": [
+            "What if one deviation turns up among the 59?",
+            "How is the 80% worked out?",
+            "What if a control is performed only once a month?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-sampling-for-tests-of-controls.fixed-percentage-rule.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The rule fails quietly, because the sample looks as if it had been chosen with care.\n\nSuppose Koala Co. has a control that a manager signs every new supplier before the first payment. There were 120 new suppliers this year. The auditor tests 10% of them, finds 12 signatures, and relies on the control.\n\nIf 6 of the 120 had never been signed, or 5%, a sample of 12 would miss all of them more than half of the time. A sample of 47 would have had a 95% chance of catching one. Because it relies on the control, the auditor also cuts its other work on suppliers. One of the six is a company that a purchasing clerk set up at a home address, and it has been paid $40,000 for nothing.\n\nMeanwhile, the same auditor pulls 3,000 of 30,000 receiving reports for another control, which takes a team two weeks. About 60 would have been enough.\n\nSo the rule puts the hours in the wrong place. The budget goes into the population where each further item adds almost nothing, and the small one, where the fraud is, gets a glance.",
+          "followups": [
+            "Should the auditor have tested all 120 suppliers?",
+            "What test would show the clerk's false supplier?",
+            "How does relying on a control cut other work?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-sampling-for-tests-of-controls.fixed-percentage-rule.card-detail": 1,
+        "aud-sampling-for-tests-of-controls.fixed-percentage-rule.card-example": 1,
+        "aud-sampling-for-tests-of-controls.fixed-percentage-rule.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sampling-for-tests-of-controls.counterparts-in-details",
+      "hash": "4ee850d90533",
+      "answers": [
+        {
+          "id": "aud-sampling-for-tests-of-controls.counterparts-in-details.card-detail.v1",
+          "preset": "card-detail",
+          "text": "One kind of test counts deviations and the other adds up dollars, but the planning is the same: the auditor asks three questions, and only the unit changes.\n\n- **How much error can I accept?** The tolerable deviation rate is a share of the items, such as 5%. Tolerable misstatement is an amount, such as $100,000. The smaller it is, the larger the sample.\n- **How much error do I expect?** The expected rate, or expected misstatement, uses up part of what can be accepted. The larger it is, the larger the sample.\n- **What risk of being wrong do I accept?** Overreliance is trusting a control that does not work. Incorrect acceptance is accepting a balance that is materially misstated. Both can lead to a wrong opinion. The lower the acceptable risk, the larger the sample.\n\nThe match is close enough to show up in the numbers. PPS sampling borrows the mathematics of attribute sampling, so a tolerable misstatement of 5% of the balance needs about as many items as a tolerable deviation rate of 5%.\n\nTwo factors have no partner on the controls side. In classical variables sampling, the spread of the amounts makes a sample larger, and sorting the items into groups of similar size makes it smaller. A control was either performed or not, so there is no amount to vary.",
+          "followups": [
+            "What is the counterpart of the risk of underreliance?",
+            "Why does expecting error enlarge both samples?",
+            "How are the two tests linked in one audit?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-sampling-for-tests-of-controls.counterparts-in-details.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co.'s auditor tests a control over shipping and, separately, $1,000,000 of receivables by PPS sampling. In both it wants 95% confidence and expects no errors.\n\n| Judgment | Control | Receivables |\n|---|---|---|\n| Can accept | 8% of shipments | $80,000 (8% of the balance) |\n| Expects | None | None |\n| Risk accepted | 5% overreliance | 5% incorrect acceptance |\n| Sample | 36 | $1,000,000 × 3.00 ÷ $80,000 = 38 |\n\nNow cut in half what the auditor can accept. At a tolerable rate of 4%, the control needs 74 items. At a tolerable misstatement of $40,000, the receivables need 75. Both roughly double.\n\n**Change one fact.** Go back to 8% and accept a 10% risk in both tests. The control needs 28 items, and the receivables, with a factor of 2.31, need 29. Both fall by about a quarter, because an auditor who accepts more risk of a wrong conclusion needs less evidence.",
+          "followups": [
+            "Where do the 36 and the 74 come from?",
+            "Why are the two columns not exactly equal?",
+            "What if the auditor expected some deviations?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-sampling-for-tests-of-controls.counterparts-in-details.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Knowing the pairs keeps an auditor from planning the two tests as if they had nothing to do with each other.\n\nConsider Grizzly Inc., where the auditor tests credit approvals first. It uses a 5% risk of overreliance, and the control fails. For the receivables, the plan was a 20% risk of incorrect acceptance, a loose setting that made sense only as long as the control was expected to work. The staff member who sizes the confirmations sees a line called \"risk of incorrect acceptance: 20%,\" doesn't connect it to the failed control, and leaves it alone.\n\nWith receivables of $2,400,000, tolerable misstatement of $120,000, and a factor of 1.61, that gives 33 balances. At a 5% risk, with a factor of 3.00, it would be 60.\n\nThe sample comes back clean, and the auditor accepts receivables. But there is a 1 in 5 chance that a sample like this would look clean even with $120,000 of bad balances in it, and the control that should have stopped them did not work. Grizzly's bank lends on those receivables, and a customer who should never have had credit goes bankrupt in the spring.",
+          "followups": [
+            "What risk should the auditor set after a control fails?",
+            "What does the factor of 1.61 stand for?",
+            "Which risks cost only time and not safety?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-sampling-for-tests-of-controls.counterparts-in-details.card-detail": 1,
+        "aud-sampling-for-tests-of-controls.counterparts-in-details.card-example": 1,
+        "aud-sampling-for-tests-of-controls.counterparts-in-details.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sampling-for-tests-of-controls.failed-control-and-balance",
+      "hash": "c23730e55329",
+      "answers": [
+        {
+          "id": "aud-sampling-for-tests-of-controls.failed-control-and-balance.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An auditor plans to get part of its assurance from the client's controls and the rest from its own tests of the balance. If the controls let it down, the balance has to be tested harder. The card's chain has one link for each step:\n\n1. **The test shows too many deviations.** The control cannot be relied on as planned.\n2. **The risk of material misstatement goes up.** Errors that the control should have stopped may be in the records.\n3. **The acceptable risk of incorrect acceptance goes down.** With nothing in front of it, the test of details is the last chance to catch a misstatement, so it must be less likely to miss one.\n4. **The sample gets larger.** A lower risk is a higher confidence level, and that takes more items.\n\nWatch the direction in the third step. The assessed risk rises, while the risk that the auditor accepts in its own test falls. The two move in opposite directions, and mixing them up gives the wrong answer.\n\nTolerable misstatement does not change. It comes from materiality, not from how well controls work. If the deviations caused known errors, though, the auditor may also expect more misstatement, which enlarges the sample further.\n\nA larger sample is not the only response. The auditor may choose more reliable procedures, or test at year-end instead of earlier.",
+          "followups": [
+            "Must the auditor report the failed control to anyone?",
+            "Can another control make up for the one that failed?",
+            "What if the control works better than expected?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-sampling-for-tests-of-controls.failed-control-and-balance.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Partners has receivables of $1,600,000, and tolerable misstatement is $80,000. The auditor plans to rely on a control that matches each invoice to a shipping document, so it sets the risk of incorrect acceptance at 20%. The PPS reliability factor is 1.61, and the sample is $1,600,000 × 1.61 ÷ $80,000 = 33 items.\n\nThen the test of the control fails: the match was skipped whenever the warehouse was busy. The auditor:\n\n- assesses a higher risk of material misstatement\n- lowers the acceptable risk of incorrect acceptance to 5%, with a factor of 3.00\n- recomputes the size: $1,600,000 × 3.00 ÷ $80,000 = 60 items\n\nThe test of the balance nearly doubles.\n\n**Change one fact.** Suppose that a second control works: a manager compares every invoice with the customer's delivery receipt before it is mailed. If the auditor tests that control and it holds up, it covers the same risk. The auditor can then keep its lower assessment and stay near 33 items.",
+          "followups": [
+            "Where do the factors 1.61 and 3.00 come from?",
+            "Would tolerable misstatement change as well?",
+            "Which receivables should the auditor look at most closely?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-sampling-for-tests-of-controls.failed-control-and-balance.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The harm comes when the result of one test never reaches the plan of the next.\n\nPicture Sloth Security, where one team tests controls in October and another tests receivables in January. The October team finds that 9 of 60 sales orders were shipped with no credit check. It writes up the deviations and files them. No one changes the plan for January, which still counts on that control and calls for a small sample.\n\nIn January, the 25 balances tested look fine. What the sample misses is a group of new customers, approved by no one, who will not pay. Those balances should have been written down by $700,000. The financial statements go out with the full amount, and a supplier extends credit to Sloth Security on the strength of them.\n\nFour months later the write-off comes, and the supplier's lawyers read the auditor's file. They find that the auditor knew by October that the control was failing and did not add a single balance to its test. That is harder to defend than simply missing something.\n\nA deviation found in a test of controls is news about the account behind it, and it has to be passed on.",
+          "followups": [
+            "What should the October team have done?",
+            "How is an allowance for credit losses tested?",
+            "Is 9 out of 60 always too many deviations?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-sampling-for-tests-of-controls.failed-control-and-balance.card-detail": 1,
+        "aud-sampling-for-tests-of-controls.failed-control-and-balance.card-example": 1,
+        "aud-sampling-for-tests-of-controls.failed-control-and-balance.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sampling-for-tests-of-controls.lower-performance-materiality",
+      "hash": "002a9a8ad79a",
+      "answers": [
+        {
+          "id": "aud-sampling-for-tests-of-controls.lower-performance-materiality.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Performance materiality is the amount that the auditor works with when it plans its tests, set below overall materiality to leave a margin for errors that go undetected. Tolerable misstatement applies it to one sample, at the same amount or a lower one. So when performance materiality is cut, the tolerable amount usually has to follow.\n\nA smaller tolerable amount means that the test must be able to detect a smaller problem. Small problems are harder to hit by chance, so the auditor needs more items. In PPS sampling with no misstatement expected, the relationship is exact: half the tolerable amount, twice the sample.\n\nTypical reasons for a cut are:\n\n- overall materiality was lowered, for example because profit came in far below the forecast\n- the auditor now thinks that errors are more likely, for example after finding control problems\n\nThe second reason can act twice. It lowers the tolerable amount, and it can also raise the misstatement that the auditor expects.\n\nIf the cut comes in the middle of the audit, it applies to the work already done as well. A sample sized for the old amount may now be too small, so the auditor has to go back to it.\n\nA test of controls is not affected in the same direct way. It is sized with a tolerable deviation rate, not with an amount of money.",
+          "followups": [
+            "Can tolerable misstatement be above performance materiality?",
+            "What happens to samples that are already finished?",
+            "How is performance materiality set in the first place?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-sampling-for-tests-of-controls.lower-performance-materiality.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc.'s auditor sets performance materiality at $120,000 in the fall and uses the same figure as the tolerable misstatement for receivables of $2,400,000. It expects no misstatement and uses a reliability factor of 3.00. The PPS sample is $2,400,000 × 3.00 ÷ $120,000 = 60 items.\n\nIn December, Polar loses its largest contract, and profit for the year will be a third lower. The auditor reduces performance materiality to $80,000, and tolerable misstatement with it. The sample becomes $2,400,000 × 3.00 ÷ $80,000 = 90 items. If the 60 have already been tested, 30 more are needed.\n\n**Change one fact.** Suppose that the auditor had set tolerable misstatement for receivables at $80,000 from the start, below the $120,000. The cut to $80,000 would then leave this sample at 90 items, because its tolerable amount is no higher than the new performance materiality. Samples of other accounts that were planned at $120,000 would still have to grow.",
+          "followups": [
+            "Why might an auditor set a lower amount from the start?",
+            "How are the 30 extra items selected?",
+            "Does the sampling interval change too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-sampling-for-tests-of-controls.lower-performance-materiality.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A cut in performance materiality is one number in the planning file, but it reaches every sample that was sized with the old one.\n\nSay Cub Entertainment's auditor planned with $150,000. At year-end the results come in weak, and the partner lowers performance materiality to $90,000. The change is written in the planning memo. No one tells the staff member who has already finished the inventory test: $2,000,000 of inventory, 40 items at a factor of 3.00, no misstatement found.\n\nThose 40 items can show, at 95% confidence, that the overstatement is no more than $150,000. They cannot show that it is no more than $90,000. That would have taken 67.\n\nSo the file now says two things. One page sets the limit at $90,000, and another accepts inventory on evidence that is good only to $150,000. If inventory is overstated by $120,000, the auditor has nothing that would tell it so. For a company with weak profits, that could be the difference between a profit and a loss, and the owners would decide on dividends from the wrong figure.\n\nThe repair is simple while the audit is open: list the samples that used the old amount and work out which ones are now too small.",
+          "followups": [
+            "Must the auditor document why the amount changed?",
+            "What if the 40 items had contained a misstatement?",
+            "When does an auditor revise materiality?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-sampling-for-tests-of-controls.lower-performance-materiality.card-detail": 1,
+        "aud-sampling-for-tests-of-controls.lower-performance-materiality.card-example": 1,
+        "aud-sampling-for-tests-of-controls.lower-performance-materiality.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-sampling-for-tests-of-controls.two-kinds-of-growth",
+      "hash": "aa20fe84d90c",
+      "answers": [
+        {
+          "id": "aud-sampling-for-tests-of-controls.two-kinds-of-growth.card-detail.v1",
+          "preset": "card-detail",
+          "text": "\"The client doubled in size\" can mean two things, and only one of them changes the sample.\n\n**More dollars.** Tolerable misstatement is a fixed amount. If receivables go from $1 million to $2 million and the auditor can still accept only $50,000, the limit falls from 5% of the balance to 2.5%. A misstatement at the limit is now spread more thinly, so the auditor needs more items to have the same chance of finding it. In PPS sampling with no misstatement expected, the sample exactly doubles.\n\n**More customers.** If the same dollars are owed by twice as many customers, the limit is still 5% of the balance. The sample stays about the same. In PPS, it is exactly the same, because the unit is the dollar and not the customer.\n\nThe words \"same tolerable misstatement\" carry the rule. An auditor often raises materiality when a company grows. If the tolerable amount doubles with the balance, the limit is 5% again, and the sample does not change.\n\nFor a test of controls, growth in the number of transactions has little effect once there are many of them. The tolerable deviation rate is already a percentage, so it keeps up with the population by itself.\n\nBefore you answer a growth question, find out what grew, and whether the tolerable amount grew with it.",
+          "followups": [
+            "What if both the dollars and the customers double?",
+            "Does growth affect the misstatement the auditor expects?",
+            "When does the number of items matter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-sampling-for-tests-of-controls.two-kinds-of-growth.card-example.v1",
+          "preset": "card-example",
+          "text": "Sloth Bear Co. had receivables of $1,500,000 last year, from 1,000 customers. Tolerable misstatement was $75,000, none was expected, and the reliability factor was 3.00, so the PPS sample was 60 items. Compare three possible years:\n\n| This year | Computation | Sample |\n|---|---|--:|\n| $3,000,000 from 1,000 customers | $9,000,000 ÷ $75,000 | 120 |\n| $1,500,000 from 2,000 customers | $4,500,000 ÷ $75,000 | 60 |\n| $3,000,000 from 2,000 customers | $9,000,000 ÷ $75,000 | 120 |\n\nThe first and last rows are the same, so the extra customers add nothing. The middle row says it too: twice as many customers, each owing half as much, and last year's 60 items still do. Only the dollars count.\n\n**Change one fact.** Suppose that the auditor raises tolerable misstatement to $150,000 because the whole company has doubled. Then $9,000,000 ÷ $150,000 = 60 items, as last year, even though both the dollars and the customers doubled. The limit is once more 5% of the balance.",
+          "followups": [
+            "Would a nonstatistical sample behave the same way?",
+            "When is raising tolerable misstatement justified?",
+            "What if the average balance changes a great deal?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-sampling-for-tests-of-controls.two-kinds-of-growth.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Mixing up the two kinds of growth makes an auditor work harder in a harmless year and coast in a risky one.\n\nTake Panda Industries. In Year 1, a new online store brings in thousands of small customers, but total receivables stay at $2,000,000. The auditor, worried by the long list, doubles its sample from 50 balances to 100. The extra 50 show nothing that the first 50 did not.\n\nIn Year 2, the number of customers holds steady, but receivables climb to $4,000,000, because Panda now lets them take twice as long to pay. The list is the same length, so the auditor goes back to 50 balances with the same $120,000 of tolerable misstatement. It should have tested 100. With 50 items at 95% confidence, even a clean result shows only that the overstatement is no more than $240,000, twice the limit.\n\nYear 2 was also the dangerous one: customers who take longer to pay are more likely never to pay. Panda reports $4,000,000, its owners plan a new plant around the cash, and part of the cash does not come.\n\nThe length of a list is easy to see, and that is why it misleads.",
+          "followups": [
+            "What should the auditor ask about slower payments?",
+            "How is the $240,000 worked out?",
+            "Which assertion is most at risk in Year 2?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-sampling-for-tests-of-controls.two-kinds-of-growth.card-detail": 1,
+        "aud-sampling-for-tests-of-controls.two-kinds-of-growth.card-example": 1,
+        "aud-sampling-for-tests-of-controls.two-kinds-of-growth.card-matters": 1
+      }
+    },
+    {
       "question": "aud-sampling-for-tests-of-controls.upper-deviation-rate",
       "hash": "6e913dda7419",
       "answers": [

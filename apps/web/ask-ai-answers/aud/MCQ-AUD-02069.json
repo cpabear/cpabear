@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-02069",
+  "hash": "0383d5eb02d3",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02069.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The component auditor should communicate $115,000: the $45,000 and the $70,000. Both are above the threshold of $30,000, and it does not matter that one of them was corrected.\n\n**$70,000.** This counts only the $70,000, on the idea that a corrected misstatement is history. The number is right now, but the error still says something. It got past the subsidiary's own controls, and the same error may be sitting in another component.\n\n**$88,000.** This is $18,000 + $70,000, the two uncorrected misstatements. It gets both rules wrong. It leaves out a corrected misstatement that should be reported, and it includes one below the threshold.\n\n**$115,000.** This is the answer. The test has one step: is the misstatement above the amount that the group auditor set? $45,000 is, and $70,000 is.\n\n**$133,000.** This adds all three. The point of a threshold is to leave out what is clearly trivial to the group, and $18,000 is below it. The component auditor need not send it on.\n\nSo \"corrected or not\" is not a filter, and \"above the threshold\" is. When the group auditor later evaluates the statements, the distinction comes back: only the uncorrected $70,000 is still a misstatement in the group's numbers.",
+      "followups": [
+        "What would the group auditor do about the corrected misstatement?",
+        "How is the threshold chosen?",
+        "Could a misstatement below the threshold ever be reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02069.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a component auditor has to tell the group auditor about misstatements.\n\nThe group auditor sets two amounts for a component auditor. **Component performance materiality** says how closely to test. The **threshold** says what to report, and it is no higher than what is clearly trivial to the group financial statements. Above it, the component auditor communicates every misstatement, **corrected and uncorrected**.\n\nThe reasons differ for the two kinds:\n\n- **Uncorrected** misstatements are still in the numbers. The group auditor adds them to those from the other components, from its own work, and from the consolidation, and compares the total with materiality for the group.\n- **Corrected** misstatements are gone from the numbers, but they show that something went wrong. The controls at the subsidiary did not stop the error. Its cause may exist elsewhere in the group, and the group auditor may have to look for it.\n\nAt the subsidiary here, local management corrected the $45,000. If the component auditor kept that to itself, the group auditor would think that only one problem had been found, and it might plan the rest of the audit on a picture that is too good.\n\nThe threshold keeps the list useful. Without one, a component auditor would have to send every small difference, and the ones that matter would be harder to see. The $18,000 falls below $30,000, so it stays in the component auditor's own file. See [What the Two Auditors Tell Each Other](/textbook/aud/audit-evidence-and-procedures/group-audits#what-the-two-auditors-tell-each-other).",
+      "followups": [
+        "When should misstatements be communicated, during the audit or after?",
+        "What else does a component auditor report?",
+        "Who evaluates the uncorrected misstatements for the group?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02069.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Take the threshold.** The group auditor set $30,000.\n2. **Compare each misstatement with it.**\n   - $18,000 is below. Leave it out.\n   - $45,000 is above. Include it.\n   - $70,000 is above. Include it.\n3. **Do not ask whether it was corrected.** Corrected and uncorrected misstatements above the threshold are both communicated.\n4. **Add them.** $45,000 + $70,000 = **$115,000**.\n5. **Keep the two apart in the message.** The group auditor needs to know that the $45,000 is out of the numbers and that the $70,000 is still in them.\n\nThe slip to avoid is starting with \"which ones are uncorrected?\" That question belongs to a later step, when the group auditor compares what is left with group materiality. Asked here, it drops the $45,000 and leaves only $70,000.",
+      "followups": [
+        "What if all three had been corrected?",
+        "What if the two small ones had the same cause?",
+        "Does the threshold apply to disclosures too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02069.mcq-explain-choices": 1,
+    "MCQ-AUD-02069.mcq-concept": 1,
+    "MCQ-AUD-02069.mcq-steps": 1
+  }
+}

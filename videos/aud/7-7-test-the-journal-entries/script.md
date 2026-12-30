@@ -272,7 +272,7 @@ journal Entry 2266
 - @h1 Dr Inventory | 46,815
 - @h1+0.2 Cr Cost of goods sold | 46,815
 list
-- (v@h2) @h2 "Inventory __@h2b costing correction__"
+- (v@h2) @h2 "Inventory __@h2b costing correction"__
 - (x@h3) @h3 It was posted by __@h3b=yellow the CFO__
 text @h4 Select it: somebody who // __@h4b* doesn't normally post entries__
 --- @sys

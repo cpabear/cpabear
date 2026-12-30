@@ -25,7 +25,7 @@ The report on New York's transit agency, the MTA, has all three features. [Its a
 
 <MultipleChoice id="MCQ-AUD-00970">
 
-During the audit of Grizzly Industries, a nonissuer, Honeycomb & Hollow LLP learns that Grizzly bought 35% of its raw materials during the year from a supplier owned by Grizzly's chief executive. The relationship and the purchases are material, but management refuses to disclose them in the notes. The auditor has sufficient appropriate evidence about the purchases and concludes that the effect of the omission is material but not pervasive. How should the auditor report?
+Grizzly Industries, a nonissuer, refuses to disclose material purchases from a supplier owned by its chief executive. The auditor has sufficient appropriate evidence and concludes that the effect of the omission is material but not pervasive. How should the auditor report?
 
 - [o] A qualified opinion, because a required disclosure is omitted
   > Leaving out a required disclosure is a departure from GAAP. Because the effect is material but not pervasive, the opinion is qualified, and the basis for qualified opinion describes the omitted information.
@@ -54,7 +54,7 @@ Going concern used to appear on this list. Under current AICPA standards, substa
 
 <MultipleChoice id="MCQ-AUD-00971">
 
-Honeycomb & Hollow LLP expresses an unmodified opinion on the financial statements of each of the following nonissuers under current AICPA standards. For which client do generally accepted auditing standards require an emphasis-of-matter paragraph in the auditor's report?
+Honeycomb & Hollow LLP expresses an unmodified opinion on the financial statements of each of the following nonissuers under current AICPA standards. For which of the following clients do generally accepted auditing standards require an emphasis-of-matter paragraph in the auditor's report?
 
 - Bear Co., whose disclosed losses raise substantial doubt about going concern
   > Under the current AU-C 570, substantial doubt is reported in a separate section headed "Substantial Doubt About the Entity's Ability to Continue as a Going Concern," not in an emphasis-of-matter paragraph.
@@ -99,7 +99,7 @@ An emphasis-of-matter paragraph always does two things: it refers to a disclosur
 
 <MultipleChoice id="MCQ-AUD-00972">
 
-Kodiak Corp., a nonissuer, is the defendant in a patent lawsuit seeking damages equal to about 30% of its equity. Kodiak's attorneys cannot predict the outcome, so management accrues no loss and describes the lawsuit and the uncertainty in Note 9, as GAAP requires. Honeycomb & Hollow LLP obtains sufficient appropriate evidence about the lawsuit, concludes that the disclosure is adequate, and believes the matter is fundamental to users' understanding of the financial statements. The engagement does not include communicating key audit matters. How should Honeycomb & Hollow report on the lawsuit?
+Kodiak Corp., a nonissuer, describes in Note 9, as GAAP requires, a lawsuit whose outcome cannot be predicted. The auditor has sufficient evidence, is not engaged to report key audit matters, and considers the lawsuit fundamental to users' understanding. How should the auditor report on it?
 
 - A qualified opinion, with a basis paragraph that describes the lawsuit
   > A qualified opinion answers a material misstatement or a scope limitation. The lawsuit is properly accounted for and disclosed, and the auditor has the evidence it needs, so an uncertainty about the future does not modify the opinion.
@@ -133,7 +133,7 @@ cards h=280
 
 <MultipleChoice id="MCQ-AUD-00973">
 
-Honeycomb & Hollow LLP audits Polar Inc., a nonissuer. Polar has not recorded a required impairment loss on one of its stores, and the auditor concludes that the effect is material but not pervasive. Separately, Polar is the defendant in a lawsuit whose outcome is uncertain. Note 8 describes the lawsuit as GAAP requires, no loss accrual is required, and the auditor considers the matter fundamental to users' understanding of the statements. How should the auditor's report address the two matters?
+Polar Inc., a nonissuer, has not recorded a store impairment loss, a misstatement that is material but not pervasive. Note 8 describes, as GAAP requires, a lawsuit that needs no accrual and that the auditor considers fundamental to users' understanding. How should the auditor's report address the two matters?
 
 - Qualified, with both the impairment and the lawsuit in the basis section
   > The lawsuit is properly accounted for and disclosed, so it is not a reason for the qualification. Only the unrecorded impairment belongs in the Basis for Qualified Opinion section.
@@ -183,7 +183,7 @@ timeline 0..24 pad=0
 text The current auditor mentions 20X3 __in an other-matter paragraph__
 ```
 
-<Logos of="wikipedia" />
+<RealExample logos="wikipedia" title="Last year's auditor, in an other-matter paragraph" />
 
 The Wikimedia Foundation, the nonprofit behind Wikipedia, also changed auditors, and [its report for the year ended June 30, 2026](https://upload.wikimedia.org/wikipedia/foundation/b/b3/Wikimedia_Foundation_FY26_Audit_Report_Final.pdf) has a paragraph just like this one. Under the heading "Other Matter," it says: "The 2025 consolidated financial statements of the Foundation were audited by other auditors, whose report dated September 30, 2025 expressed an unmodified opinion on those statements." One sentence gives everything the table asks for: other auditors, the date of their report, and the type of opinion. It does not name the earlier firm, and it does not have to.
 
@@ -206,7 +206,7 @@ The test is where the matter lives. An emphasis-of-matter paragraph points to so
 
 <MultipleChoice id="MCQ-AUD-00975">
 
-Kodiak Corp., a nonissuer, prepares its financial statements in accordance with the financial reporting provisions of a loan agreement with its lender, a contractual basis of accounting. Honeycomb & Hollow LLP expresses an unmodified opinion on the statements and is required to restrict the use of its report to Kodiak and the lender. Where in the auditor's report does the alert restricting the report's use belong?
+Kodiak Corp., a nonissuer, prepares its financial statements on a contractual basis set by its loan agreement, and the auditor must restrict the use of its report. Where in the auditor's report does the alert restricting its use belong?
 
 - In the emphasis-of-matter paragraph that describes the contractual basis
   > The emphasis-of-matter paragraph refers to the note describing the basis of accounting, a matter disclosed in the statements. The restriction concerns the report, not the statements.
@@ -241,14 +241,14 @@ cards h=230
 
 <MultipleChoice id="MCQ-AUD-00976">
 
-Sloth Security, a nonissuer, engages Honeycomb & Hollow LLP for its first audit, of its Year 2 financial statements. Sloth presents its internally prepared Year 1 statements beside Year 2 for comparison and marks them as unaudited. No CPA audited, reviewed, or compiled the Year 1 statements, which Sloth's controller prepared from its general ledger. What should the other-matter paragraph in the auditor's report say about Year 1?
+Sloth Security, a nonissuer, presents Year 1 financial statements marked as unaudited beside its audited Year 2 statements. No CPA audited, reviewed, or compiled the Year 1 statements. What should the other-matter paragraph in the auditor's report say about Year 1?
 
 - That a review is substantially less in scope than an audit
   > That is the wording for a prior period that was reviewed. No one reviewed Sloth's Year 1 statements, so there is no review to describe.
 - That the accountant did not provide any assurance on Year 1
   > That is the wording for a prior period that was compiled. No accountant compiled Sloth's Year 1 statements.
 - That the auditor disclaims an opinion on the Year 1 statements
-  > A disclaimer is the auditor's response when it cannot obtain sufficient appropriate evidence in an audit it was engaged to perform. Honeycomb & Hollow was not engaged to audit Year 1 at all.
+  > A disclaimer is the auditor's response when it cannot obtain sufficient appropriate evidence in an audit it was engaged to perform. The auditor was not engaged to audit Year 1 at all.
 - [o] That it assumes no responsibility for the Year 1 statements
   > When the prior period was not audited, reviewed, or compiled, the other-matter paragraph states that the auditor has not audited, reviewed, or compiled those statements and assumes no responsibility for them.
 
@@ -332,7 +332,7 @@ Do not confuse these paragraphs with modified opinions. A qualified, adverse, or
 
 <MultipleChoice id="MCQ-AUD-00978">
 
-Honeycomb & Hollow LLP audits Grizzly Industries, an issuer, and expresses an unqualified opinion on its financial statements. Each of the following matters is properly disclosed in the statements where disclosure applies. Which matter requires explanatory language in the auditor's report?
+Honeycomb & Hollow LLP audits Grizzly Industries, an issuer, and expresses an unqualified opinion on its financial statements. Each of the following matters is properly disclosed in the statements where disclosure applies. Which of the following matters requires explanatory language in the auditor's report?
 
 - Significant transactions with entities that Grizzly's chief executive controls
   > Significant related party transactions are a typical subject for an emphasis paragraph, which the auditor may add at its discretion. Nothing requires it.
@@ -372,7 +372,7 @@ Under AU-C 706, an emphasis-of-matter paragraph appears in a separate section of
 
 <MultipleChoice id="MCQ-AUD-01894">
 
-Kodiak Corp., a nonissuer, includes a consolidating schedule with its audited consolidated financial statements, and its lender asks for the auditor's opinion on whether the schedule is fairly stated in relation to the consolidated statements as a whole. Honeycomb & Hollow LLP will report on the schedule in its auditor's report rather than in a separate report. Where in the auditor's report does that opinion appear?
+The auditor of Kodiak Corp., a nonissuer, will state in its report on the consolidated financial statements whether a consolidating schedule is fairly stated in relation to them as a whole. Where in the auditor's report does this opinion appear?
 
 - In an emphasis-of-matter paragraph that refers to the schedule
   > An emphasis-of-matter paragraph points to a matter disclosed in the financial statements and expresses no opinion. The schedule is supplementary information, not part of the basic statements.

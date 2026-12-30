@@ -1,6 +1,6 @@
 {
   "question": "MCQ-BAR-01241",
-  "hash": "4d4d1051a6fd",
+  "hash": "9d6d67fb8fae",
   "answers": [
     {
       "id": "MCQ-BAR-01241.mcq-explain-choices.v1",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-BAR-01241.mcq-concept.v1",
       "preset": "mcq-concept",
-      "text": "This review question combines lapsing appropriations with the available appropriation formula.\n\nThe idea: when appropriations lapse, an open order at year-end loses its spending authority. If the government still wants the goods, it carries the order into the new year by re-establishing the encumbrance against the new year's appropriation. From then on, the order is part of the new year's budget like any other: when the goods arrive, the encumbrance comes off at the estimate and the expenditure goes on at the actual cost.\n\nThe rule:\n\n$$\\text{Available Appropriation} = \\text{Appropriations} - \\text{Expenditures} - \\text{Outstanding Encumbrances}$$\n\nThe encumbrance is reversed at its estimated amount, and the expenditure is recorded at the actual invoice. Any difference simply uses more or less of the appropriation.\n\n| Item | Amount |\n|---|--:|\n| Year 3 appropriation | $3,000,000 |\n| Less: sweeper, at the $72,000 invoice | (72,000) |\n| Less: other Year 3 expenditures | (2,600,000) |\n| Less: Year 3 orders still open | (50,000) |\n| Available at the end of Year 3 | $278,000 |\n\nThe sweeper's $70,000 encumbrance is gone by year-end, replaced by the $72,000 expenditure, so it appears only once, at the invoice amount. See [Outstanding Encumbrances](/textbook/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#outstanding-encumbrances).",
+      "text": "This question combines lapsing appropriations with the available appropriation formula.\n\nThe idea: when appropriations lapse, an open order at year-end loses its spending authority. If the government still wants the goods, it carries the order into the new year by re-establishing the encumbrance against the new year's appropriation. From then on, the order is part of the new year's budget like any other: when the goods arrive, the encumbrance comes off at the estimate and the expenditure goes on at the actual cost.\n\nThe rule:\n\n$$\\text{Available Appropriation} = \\text{Appropriations} - \\text{Expenditures} - \\text{Outstanding Encumbrances}$$\n\nThe encumbrance is reversed at its estimated amount, and the expenditure is recorded at the actual invoice. Any difference simply uses more or less of the appropriation.\n\n| Item | Amount |\n|---|--:|\n| Year 3 appropriation | $3,000,000 |\n| Less: sweeper, at the $72,000 invoice | (72,000) |\n| Less: other Year 3 expenditures | (2,600,000) |\n| Less: Year 3 orders still open | (50,000) |\n| Available at the end of Year 3 | $278,000 |\n\nThe sweeper's $70,000 encumbrance is gone by year-end, replaced by the $72,000 expenditure, so it appears only once, at the invoice amount. See [Outstanding Encumbrances](/textbook/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#outstanding-encumbrances).",
       "followups": [
         "What entries re-establish the sweeper order in Year 3?",
         "How is the sweeper reported in the Year 2 statements?",

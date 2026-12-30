@@ -37,7 +37,7 @@ PCAOB AS 2405 draws the same distinction between illegal acts with a direct and 
 
 <MultipleChoice id="MCQ-AUD-00276">
 
-Kodiak Corp., a nonissuer, manufactures industrial equipment. It is subject to each of the laws below, and a violation of any of them could bring fines larger than the auditor's materiality. For which law is the auditor responsible for obtaining sufficient appropriate evidence about compliance, as for any other material misstatement?
+Kodiak Corp., a nonissuer, manufactures industrial equipment. It is subject to each of the laws below, and a violation of any of them could bring fines larger than the auditor's materiality. For which of the following laws is the auditor responsible for obtaining sufficient appropriate evidence about compliance, as for any other material misstatement?
 
 - Workplace safety rules for its factories
   > Workplace safety rules govern how Kodiak operates and affect the statements only through fines or lawsuits if they are broken. They are other laws, which call only for specified procedures and alertness.
@@ -73,7 +73,7 @@ cards h=260
 
 <MultipleChoice id="MCQ-AUD-00277">
 
-During the audit of Polar Inc., a nonissuer, the auditor learns of four matters involving Polar or people connected with it. Which of them is noncompliance with laws and regulations by Polar, as the auditing standards define the term?
+During the audit of Polar Inc., a nonissuer, the auditor learns of four matters involving Polar or people connected with it. Which of the following is noncompliance with laws and regulations by Polar, as the auditing standards define the term?
 
 - The sales director's failure to report her own gambling winnings for income tax
   > A director's personal tax return has nothing to do with Polar's business. Personal misconduct unrelated to the entity's business is not noncompliance by the entity.
@@ -128,7 +128,7 @@ For **other laws**, the specified procedures are to **inquire** of management an
 
 <MultipleChoice id="MCQ-AUD-00279">
 
-Panda Industries, a nonissuer, operates chemical plants that are subject to environmental regulations. The regulations do not determine any amounts in Panda's financial statements, but violations could lead to large fines. Besides inquiring of management and those charged with governance about compliance, which of the following procedures is the auditor required to perform to help identify noncompliance with these regulations?
+Panda Industries, a nonissuer, is subject to environmental regulations that do not determine any amounts in its financial statements but could lead to large fines. Besides making inquiries about compliance, which of the following procedures is the auditor required to perform to help identify noncompliance?
 
 - Confirm with each regulator that no violations have occurred
   > No such confirmation is required. For laws without a direct effect, the auditor's responsibility is limited to specified procedures and staying alert during the audit.
@@ -172,7 +172,7 @@ columns h=330 max=15
 
 <MultipleChoice id="MCQ-AUD-00280">
 
-While testing the expenses of Grizzly Inc., a nonissuer, the auditor notes four payments. Which payment is most likely an indicator of possible noncompliance with laws and regulations?
+While testing the expenses of Grizzly Inc., a nonissuer, the auditor notes four payments. Which of the following payments is most likely an indicator of possible noncompliance with laws and regulations?
 
 - A \$40,000 legal fee paid to the law firm that drafted Grizzly's new credit agreement
   > Legal fees for a documented service, drafting a credit agreement, are an ordinary business expense with nothing unusual about them.
@@ -244,7 +244,7 @@ fork
 
 <MultipleChoice id="MCQ-AUD-00282">
 
-During the audit of Bear Co., a nonissuer with an independent audit committee, the auditor finds evidence that Bear's CFO intentionally arranged payments to a purchasing agent at a government customer to win contracts. The payments and the possible penalties are material. Which action is most appropriate for the auditor?
+During the audit of Bear Co., a nonissuer with an independent audit committee, the auditor finds evidence that Bear's CFO intentionally arranged payments to a purchasing agent at a government customer to win contracts. The payments and the possible penalties are material. Which of the following actions is most appropriate for the auditor?
 
 - Ask the CFO to look into the payments and report back to the auditor
   > The CFO appears to be involved, so the CFO cannot be relied on to investigate or report the matter. Suspected involvement by management sends the matter to a higher level of authority.
@@ -322,13 +322,13 @@ timeline 0..3 pad=0
 - 2.5 ^ By Wednesday ;; No copy? The auditor sends the report to the SEC itself
 ```
 
-<Logos of="kpmg" />
+<RealExample logos="kpmg" title="An auditor's letter under Section 10A" />
 
 Letters like this are rare. On February 2, 2004, KPMG, the auditor of Lancer, a small public company that sold drink equipment, [wrote to its board](https://www.sec.gov/Archives/edgar/data/0000768162/000110465904003308/a04-2131_1ex99d1.htm) under Section 10A. It said that likely illegal acts had come to its attention, that their effect on the statements would be material, and that Lancer "has not taken timely and appropriate remedial actions." It resigned in the same letter and reminded Lancer that it had one business day to notify the SEC. Lancer's audit committee [said that it did so the next day](https://www.sec.gov/Archives/edgar/data/0000768162/000110465904003308/a04-2131_1ex99d3.htm), and the company said that its accounting was appropriate. The letter was KPMG's conclusion, not a court's.
 
 <MultipleChoice id="MCQ-AUD-00284">
 
-In the audit of Panda Industries, an issuer, the auditor concludes that a material illegal act has occurred, that senior management and the board have not taken timely and appropriate remedial action, and that the failure is expected to lead to a modified auditor's report. On Monday, the auditor reports these conclusions directly to Panda's board of directors. By the end of Tuesday, the auditor has not received a copy of any notice from the board to the SEC. Under Section 10A of the Securities Exchange Act, what must the auditor do?
+On Monday, the auditor of Panda Industries, an issuer, reports an unremedied material illegal act to the board under Section 10A of the Securities Exchange Act. By the end of Tuesday, no copy of a board notice to the SEC has arrived. What must the auditor do?
 
 - [o] Furnish a copy of its report to the SEC within one business day
   > The board had one business day after receiving the report to notify the SEC and send the auditor a copy. When no copy arrives, the auditor must furnish its report to the SEC itself no later than one business day later.
@@ -356,7 +356,7 @@ Section 10A sets a sequence for illegal acts found in an audit of an issuer. The
 
 <MultipleChoice id="MCQ-AUD-00285">
 
-The auditor of Grizzly Inc., a nonissuer, learns that Grizzly may have shipped products to a foreign customer in violation of export control laws. Management refuses to let the auditor speak with the lawyers handling the matter or see their files, and no other evidence is available about whether a violation occurred or what penalties might follow. The possible penalties could be material. Which opinion is appropriate?
+Management of Grizzly Inc., a nonissuer, will not let the auditor speak with the lawyers handling a possible export control violation. No other evidence is available about whether the violation occurred or its penalties, which could be material. Which opinion is appropriate?
 
 - An unmodified opinion, because no violation has been proven
   > A violation need not be proven to affect the report. Without evidence about whether it occurred or what it would cost, the auditor cannot conclude that the statements are fairly presented.
@@ -395,13 +395,13 @@ stack max=900000
 - (hatch) 600000 Up to $600,000 more ;; Disclose it in the notes
 ```
 
-<Logos of="walmart" />
+<RealExample logos="walmart" title="From an investigation to a liability" />
 
 This is how a law without a direct effect reaches the statements. Walmart was investigated for years over payments abroad and the U.S. law against bribing foreign officials. In November 2017, it said that it could now "[reasonably estimate a probable loss](https://stock.walmart.com/sec-filings/all-sec-filings/content/0000104169-17-000075/0000104169-17-000075.pdf)," and it recorded a liability of \$283 million. In June 2019, it settled for [a little more than \$282 million](https://www.sec.gov/news/press-release/2019-102).
 
 <MultipleChoice id="MCQ-AUD-00286">
 
-Kodiak Corp., a nonissuer, is negotiating with a federal agency over shipments that violated export control laws. At December 31, Year 2, Kodiak's legal counsel concludes that a penalty is probable and estimates it at between \$200,000 and \$700,000, with \$450,000 the most likely amount. Kodiak has accrued \$200,000, the low end of the range. Overall materiality is \$180,000. By what amount is Kodiak's accrued liability for the penalty understated?
+Kodiak Corp.'s legal counsel estimates a probable penalty at between \$200,000 and \$700,000, with \$450,000 the most likely amount. At December 31, Year 2, Kodiak has accrued \$200,000, and overall materiality is \$180,000. By what amount is the accrued liability for the penalty understated?
 
 - \$0
   > Accruing the minimum is right only when no amount in the range is a better estimate than another. Counsel has a best estimate, \$450,000.
@@ -418,7 +418,7 @@ A probable penalty that can be reasonably estimated is accrued under ASC 450 at 
 
 <MultipleChoice id="MCQ-AUD-00287">
 
-Panda Industries, a nonissuer, is being investigated for violating state wage laws. Panda's legal counsel concludes that a fine of about \$500,000 is reasonably possible but not probable. Panda has neither accrued nor disclosed the matter and refuses to add a disclosure. The auditor concludes that the omission is material but not pervasive. Which opinion should the auditor express?
+Panda Industries, a nonissuer, is being investigated for violating state wage laws. Panda's legal counsel concludes that a fine of about \$500,000 is reasonably possible but not probable. Panda has neither accrued nor disclosed the matter and refuses to add a disclosure. The auditor concludes that the omission is material but not pervasive. Which of the following opinions should the auditor express?
 
 - An unmodified opinion, because a reasonably possible fine is not accrued
   > Not accruing is right, but a reasonably possible loss must still be disclosed. The missing disclosure is a misstatement.
@@ -459,7 +459,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-AUD-00288">
 
-During the audit of Kodiak Corp., a nonissuer, the auditor asks management for written representations about laws and regulations. Which representation is the auditor required to request?
+During the audit of Kodiak Corp., a nonissuer, the auditor asks management for written representations about laws and regulations. Which of the following representations is the auditor required to request?
 
 - [o] That it has disclosed all known or suspected noncompliance to the auditor
   > AU-C 250 has the auditor request a written representation that all known or suspected noncompliance whose effects should be considered in preparing the statements has been disclosed to the auditor.
@@ -493,7 +493,7 @@ Under SAS 147, a successor must ask the predecessor about identified or suspecte
 
 <MultipleChoice id="MCQ-AUD-00290">
 
-Sloth Security, a nonissuer, is owned and managed by its founder, who is also its only director; it has no audit committee or other level of authority above him. The auditor finds evidence that the founder has intentionally underreported Sloth's sales tax collections to the state for two years, and the unpaid taxes and penalties are material. Which action should the auditor consider?
+Sloth Security, a nonissuer with no audit committee, is owned and managed by its founder, its only director. The auditor finds evidence that the founder intentionally underreported a material amount of sales tax to the state. Which of the following actions should the auditor consider?
 
 - Reporting the matter directly to the state's taxing authority
   > The auditor's duty of confidentiality ordinarily prevents reporting to outside parties. No law, regulation, or type of engagement described here creates an exception.
@@ -510,7 +510,7 @@ AU-C 250 requires the auditor to communicate noncompliance to those charged with
 
 <MultipleChoice id="MCQ-AUD-00291">
 
-In the audit of Polar Inc., an issuer, the auditor finds that Polar's sales staff made improper payments to foreign officials, an illegal act whose effects are material. The auditor informs management and the audit committee. Polar's senior management and board then take timely and appropriate remedial action, and the financial statements properly reflect the matter. What further step does Section 10A of the Securities Exchange Act require of the auditor?
+The auditor of Polar Inc., an issuer, informs management and the audit committee of material illegal payments by sales staff. Senior management and the board take timely and appropriate remedial action, and the financial statements properly reflect the matter. What further step does Section 10A of the Securities Exchange Act require?
 
 - Report its conclusions directly to Polar's full board of directors
   > Reporting to the board is required only if senior management and the board fail to take timely and appropriate remedial action and that failure is expected to lead to a modified report or the auditor's resignation.
@@ -527,7 +527,7 @@ Section 10A begins with informing management and the audit committee of an illeg
 
 <MultipleChoice id="MCQ-AUD-00292">
 
-Cub Entertainment, a nonissuer, earns most of its revenue from concert venues whose operations depend on a state liquor license. Near year-end, the state liquor commission moves to revoke the license for repeated violations of liquor laws. The auditor concludes that there is substantial doubt about Cub's ability to continue as a going concern for a reasonable period of time, and Cub's notes describe the matter and management's plans adequately. What should the auditor's report include?
+A state commission moves to revoke the liquor license that Cub Entertainment, a nonissuer, depends on. The auditor concludes that there is substantial doubt about Cub's ability to continue as a going concern, and Cub's notes describe the matter adequately. What should the auditor's report include?
 
 - A qualified opinion, because the license may be revoked after year-end
   > A qualified opinion responds to a material misstatement or a scope limitation. The statements, including the disclosures about the license, are fairly presented.
@@ -535,9 +535,9 @@ Cub Entertainment, a nonissuer, earns most of its revenue from concert venues wh
   > When noncompliance raises substantial doubt about going concern and the disclosures are adequate, the opinion is unmodified, and the report adds a separate section on the substantial doubt.
 - An unmodified opinion with an emphasis-of-matter paragraph on the license
   > Substantial doubt about going concern calls for a separate going concern section with its own heading, not an emphasis-of-matter paragraph, which the auditor adds at its discretion.
-- A disclaimer of opinion, because the outcome of the hearing is uncertain
+- A disclaimer of opinion, because the outcome of the matter is uncertain
   > A disclaimer responds to an inability to obtain sufficient appropriate evidence whose possible effects are pervasive. An adequately disclosed uncertainty does not prevent the auditor from forming an opinion.
 
-Noncompliance can threaten an entity's survival, as when a regulator moves to revoke a license the business depends on. The auditor evaluates whether there is substantial doubt about going concern, as the Going Concern chapter describes. When there is, and the notes disclose the matter adequately, the statements are fairly presented, so the opinion is unmodified and the report adds a separate going concern section. A material misstatement would call for a qualified or adverse opinion, and a scope limitation for a qualified opinion or disclaimer; neither is present here.
+Noncompliance can threaten an entity's survival, as when a regulator moves to revoke a license the business depends on. The auditor evaluates whether there is substantial doubt about going concern. When there is, and the notes disclose the matter adequately, the statements are fairly presented, so the opinion is unmodified and the report adds a separate going concern section. A material misstatement would call for a qualified or adverse opinion, and a scope limitation for a qualified opinion or disclaimer; neither is present here.
 
 </MultipleChoice>

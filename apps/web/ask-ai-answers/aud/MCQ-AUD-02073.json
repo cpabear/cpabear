@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02073",
+  "hash": "dd073dac32e6",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02073.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "A firm that is new to the group and tested a significant estimate would most likely lead to more review. The group auditor does not know how the firm works, and the work called for judgment.\n\n**The firm tested a routine balance that calls for little judgment.** Routine work on a simple balance leaves little room for a wrong conclusion. If a cash balance agrees with the bank's confirmation, there is not much more to read.\n\n**The firm's work was supervised closely while it was being done.** Close supervision is review in advance. If the group auditor has discussed the plan, visited, and read results as they came in, it has already seen a good part of what the papers would show.\n\n**The firm did sound work for the group in several earlier audits.** Sound work in the past is good evidence of competence. It does not remove the need for all review, but it is a reason for less of it.\n\n**The firm is new to the group and tested a significant estimate.** This is the answer. Two of the factors point the same way. An estimate depends on assumptions that can be bent, so the group auditor wants to see how the firm challenged them. And with no history, it cannot yet assume that the firm did so well.\n\nEach wrong choice is a real factor in the decision: the nature of the work, the supervision so far, and the firm's competence. But as described here, each of them points toward less review, and the question asks for what points toward more.",
+      "followups": [
+        "Which working papers would the group auditor pick first?",
+        "Does the group auditor have to review every component auditor's papers?",
+        "What if the review finds a mistake?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02073.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the group auditor decides whether to read more of a component auditor's working papers.\n\nA component auditor sends its findings and conclusions. The group auditor does not simply file them. It discusses significant findings, evaluates whether the communications are adequate for its purposes, and then determines **whether, and how far, to review more of the working papers**. Three things drive that decision:\n\n- **The work itself:** its nature, timing, and extent. Judgment and significant risks call for more.\n- **The component auditor:** its competence and capabilities. An unknown or inexperienced firm calls for more.\n- **What has been done already:** the direction, supervision, and review so far. The more there was, the less is left.\n\nThe standard does not require the group auditor to read everything, and it does not let the group auditor read nothing as a matter of habit. The group engagement partner takes responsibility for the group audit, so the amount of review has to be enough to support that.\n\nFor Bear, the combination to look for is a hard question in unfamiliar hands. An estimate, such as the value of slow-moving goods or an allowance for bad debts, can look finished on the last page and still rest on an assumption that no one tested. Only the papers behind the conclusion would show it. See [Reviewing a Component Auditor's Work](/textbook/aud/audit-evidence-and-procedures/group-audits#reviewing-a-component-auditors-work).",
+      "followups": [
+        "Can the group auditor review the papers remotely?",
+        "How is this decision documented?",
+        "Does the partner have to do the review in person?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02073.mcq-explain-choices": 1,
+    "MCQ-AUD-02073.mcq-concept": 1
+  }
+}

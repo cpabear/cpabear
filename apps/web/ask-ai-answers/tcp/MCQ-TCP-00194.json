@@ -1,6 +1,6 @@
 {
   "question": "MCQ-TCP-00194",
-  "hash": "84005c9cb708",
+  "hash": "eb252eb3982e",
   "answers": [
     {
       "id": "MCQ-TCP-00194.mcq-explain-choices.v1",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-TCP-00194.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests how to coordinate a 529 plan with the American opportunity tax credit: the same dollars of expense cannot be used twice.\n\nIn plain English, a tax-free 529 distribution and an education credit are two tax benefits for the same college bill, and each dollar of expense can earn only one of them. A tax-free scholarship has already paid its share tax-free, so those dollars cannot back either. The planning move is to pay enough tuition from other money to earn the full credit, and pay the rest, especially room and board, from the 529.\n\nThe rule from the chapter: expenses that support a tax-free 529 distribution are the student's qualified expenses (including room and board for a student enrolled at least half-time), less tax-free scholarships, less the expenses used to figure an education credit. The full $2,500 AOTC takes $4,000 of expenses (100% of the first $2,000 and 25% of the next $2,000), and room and board never counts for the AOTC.\n\n| Morgan's son, 2026 | Amount |\n|---|---:|\n| Tuition and required fees | $12,000 |\n| Room and board (within cost of attendance) | 6,000 |\n| Qualified expenses for the 529 | $18,000 |\n| Less tax-free scholarship | (5,000) |\n| Less tuition used for the full AOTC | (4,000) |\n| Largest tax-free 529 distribution | $9,000 |\n\nSo the answer is $9,000. See [Coordinating 529 Plans with Education Credits](/textbook/tcp/personal-financial-planning/#coordinating-529-plans-with-education-credits).",
+      "text": "This question tests how to coordinate a 529 plan with the American opportunity tax credit: the same dollars of expense cannot be used twice.\n\nIn plain English, a tax-free 529 distribution and an education credit are two tax benefits for the same college bill, and each dollar of expense can earn only one of them. A tax-free scholarship has already paid its share tax-free, so those dollars cannot back either. The planning move is to pay enough tuition from other money to earn the full credit, and pay the rest, especially room and board, from the 529.\n\nThe rule: expenses that support a tax-free 529 distribution are the student's qualified expenses (including room and board for a student enrolled at least half-time), less tax-free scholarships, less the expenses used to figure an education credit. The full $2,500 AOTC takes $4,000 of expenses (100% of the first $2,000 and 25% of the next $2,000), and room and board never counts for the AOTC.\n\n| Morgan's son, 2026 | Amount |\n|---|---:|\n| Tuition and required fees | $12,000 |\n| Room and board (within cost of attendance) | 6,000 |\n| Qualified expenses for the 529 | $18,000 |\n| Less tax-free scholarship | (5,000) |\n| Less tuition used for the full AOTC | (4,000) |\n| Largest tax-free 529 distribution | $9,000 |\n\nSo the answer is $9,000. See [Coordinating 529 Plans with Education Credits](/textbook/tcp/personal-financial-planning/#coordinating-529-plans-with-education-credits).",
       "followups": [
         "How is the AOTC's $2,500 maximum computed?",
         "What identification does the AOTC require starting in 2026?",

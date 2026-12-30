@@ -74,7 +74,7 @@ Technology has blurred the lines between procedures. An auditor can now analyze 
 
 <MultipleChoice id="MCQ-AUD-00510">
 
-In the audit of Polar Inc., an issuer, the auditor uses a data analytic as a test of details: it compares each of Polar's 60,000 sales transactions for the year with shipping records and customer contracts and flags 85 transactions for follow-up. The auditor examines the 85 and finds each properly supported. Under PCAOB auditing standards, what else must the auditor do?
+As a test of details, the auditor of Polar Inc., an issuer, uses a data analytic to compare all 60,000 sales transactions with shipping records and contracts. The auditor finds the 85 flagged items properly supported. Under PCAOB auditing standards, what else must the auditor do?
 
 - [o] Consider whether the items not selected could contain a material misstatement
   > When a test of details covers only the items an analysis flagged, PCAOB standards, as amended for technology-assisted analysis, require the auditor to consider whether the rest of the population could still be materially misstated and, if so, to test it.
@@ -108,7 +108,7 @@ eq 0.8% × $5,000,000 | **= $40,000**
 
 <MultipleChoice id="MCQ-AUD-00511">
 
-The auditor confirms a sample of Bear Co.'s accounts receivable with a recorded amount of \$400,000, drawn from a population of \$3,200,000 at December 31, Year 2. The replies reveal three differences: two pricing errors that overstate the sample by a total of \$4,000, and a \$6,000 payment that a customer mailed on December 30, Year 2, which Bear received and recorded on January 3, Year 3. Using the ratio approach, what is the projected misstatement of the population?
+In confirming \$400,000 of Bear Co.'s \$3,200,000 of December 31 accounts receivable, the auditor finds two pricing errors that overstate the sample by \$4,000 and a \$6,000 payment mailed December 30 and received January 3. Using the ratio approach, what is the projected misstatement of the population?
 
 - \$4,000
   > This is the misstatement found in the sample, before projection. The sample's misstatement rate must be applied to the whole population.
@@ -144,7 +144,7 @@ stack max=120000 Without the duplicate: __=yellow not allowed__
 
 <MultipleChoice id="MCQ-AUD-01888">
 
-Using the ratio approach, the auditor of Polar Inc., a nonissuer, vouches a sample of recorded purchases totaling \$500,000, drawn from a population of \$4,000,000. Two misstatements turn up: a \$2,500 overstatement from a vendor's pricing error, and a \$6,000 overstatement from a duplicate posting caused by a one-day interface failure in May. The auditor reviews every posting from that day and finds no other errors. What is the projected misstatement of the population?
+In vouching \$500,000 of the \$4,000,000 of purchases of Polar Inc., a nonissuer, the auditor finds two overstatements: a \$2,500 pricing error and a \$6,000 duplicate posting caused by a one-day interface failure. That day's other postings contain no errors. Using the ratio approach, what is the projected misstatement of the population?
 
 - \$8,500
   > This adds the two misstatements found in the sample without projecting them to the population.
@@ -178,7 +178,7 @@ tree
 
 <MultipleChoice id="MCQ-AUD-00513">
 
-Kodiak Partners' auditor planned to rely on a control under which the controller reviews and approves every journal entry over \$25,000, and tests of the control found evidence of approval on all 40 entries sampled. Substantive testing of accrued liabilities then finds a \$180,000 accrual recorded twice, through two entries that the controller approved. Performance materiality is \$100,000. What should the auditor conclude about the control?
+Kodiak Partners' controller reviews and approves every journal entry over \$25,000, and the auditor found approval on all 40 entries sampled. Substantive tests then find a \$180,000 accrual recorded twice, through two entries the controller approved. What should the auditor conclude about the control?
 
 - [o] The misstatement indicates the review may not be operating effectively
   > A misstatement that a control should have caught is evidence that the control is not operating effectively. Two approved entries recorded the same accrual, so the auditor reconsiders its reliance.
@@ -220,7 +220,7 @@ Substantive analytical procedures work best when the relationships among the dat
 
 <MultipleChoice id="MCQ-AUD-00515">
 
-To develop an expectation of Sloth Security's payroll expense for Year 2, the auditor gathers the following data, which it has tested and found reliable. Sloth had 138 employees on January 1, Year 2, and 162 on December 31, Year 2, with hiring spread evenly over the year. Average annual pay per employee was \$50,000 in Year 1, and every employee received a 4% raise effective January 1, Year 2. Recorded payroll expense for Year 2 is \$7,950,000. What is the auditor's expectation of Sloth's Year 2 payroll expense?
+Sloth Security's headcount rose evenly from 138 on January 1, Year 2, to 162 on December 31. Average pay was \$50,000 in Year 1, and all employees received a 4% raise on January 1. Recorded payroll expense is \$7,950,000. What is the auditor's expectation of Year 2 payroll expense?
 
 - \$7,176,000
   > This uses the 138 employees at the start of the year (138 × \$52,000). With hiring spread evenly, the average headcount of 150 reflects the year.
@@ -295,7 +295,7 @@ Testing at an interim date is acceptable when the assessed risk is low, as it is
 
 <MultipleChoice id="MCQ-AUD-00517">
 
-The auditor of Panda Industries raises its assessed risk of material misstatement for the existence of accounts receivable after learning that Panda's sales staff earn bonuses on recorded sales. The original plan was to ask Panda's credit manager about large balances and to compare days sales outstanding with the prior year. Which change to the plan would best increase the persuasiveness of the evidence?
+The auditor of Panda Industries raises its assessed risk for the existence of receivables. It had planned to ask the credit manager about large balances and compare days sales outstanding with the prior year. Which of the following changes would best increase the persuasiveness of the evidence?
 
 - Asking more people in Panda's credit department about the large balances
   > More inquiry adds quantity, not quality. Inquiry of the client's staff is weak evidence however many people are asked.
@@ -367,7 +367,7 @@ When a question asks which substantive procedure is "most appropriate," identify
 
 <MultipleChoice id="MCQ-AUD-00519">
 
-The auditor of Kodiak Partners is concerned that Kodiak understated its accounts payable at December 31, Year 1, to stay within a loan covenant. Kodiak's recorded payables total \$2,400,000, owed to 180 vendors. Which substantive procedure most directly addresses the auditor's concern?
+The auditor of Kodiak Partners is concerned that Kodiak understated its accounts payable at December 31, Year 1, to stay within a loan covenant. Kodiak's recorded payables total \$2,400,000, owed to 180 vendors. Which of the following substantive procedures most directly addresses the auditor's concern?
 
 - [o] Examining payments made after year-end for liabilities that existed at year-end
   > Understatement is a completeness risk. Payments after year-end reveal obligations that existed at December 31, including any that were never recorded, so this search for unrecorded liabilities tests completeness directly.
@@ -388,7 +388,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-AUD-00520">
 
-Bear Co. is a nonissuer. Its auditor has identified a significant risk that Bear recorded revenue on bill-and-hold sales before the criteria for recognizing it were met. The auditor has decided not to test controls over these sales. Which substantive approach meets the requirements of AICPA standards?
+Bear Co. is a nonissuer. Its auditor has identified a significant risk that Bear recorded revenue on bill-and-hold sales before the criteria for recognizing it were met. The auditor has decided not to test controls over these sales. Which of the following substantive approaches meets the requirements of AICPA standards?
 
 - Substantive analytical procedures alone, if the expectation is precise enough
   > When the response to a significant risk consists only of substantive procedures, AU-C 330 requires tests of details. Analytical procedures alone are not enough, however precise.
@@ -405,7 +405,7 @@ Both sets of standards require substantive procedures that respond specifically 
 
 <MultipleChoice id="MCQ-AUD-00521">
 
-In vouching a sample of Kodiak Partners' sales, the auditor finds four invoices for one product line billed with a 20% discount instead of the approved 10%. The auditor learns that since a pricing update on August 1, Kodiak's billing system has applied the 20% discount to every sale of that product line. Which response is most appropriate?
+In vouching a sample of Kodiak Partners' sales, the auditor finds four invoices for one product line billed with a 20% discount instead of the approved 10%. The auditor learns that since a pricing update on August 1, Kodiak's billing system has applied the 20% discount to every sale of that product line. Which of the following responses is most appropriate?
 
 - Treat the four errors as an anomaly and exclude them from the projection
   > U.S. standards do not let the auditor set aside a misstatement as an anomaly. This error is also far from a one-time event: the setting applied to every sale of that line since August 1.
@@ -422,7 +422,7 @@ For each exception, the auditor determines its cause, whether it is a misstateme
 
 <MultipleChoice id="MCQ-AUD-00522">
 
-Polar Inc.'s auditor is planning substantive procedures for four accounts. For which account would substantive analytical procedures performed at an interim date, with procedures covering the rest of the year, be most appropriate?
+Polar Inc.'s auditor is planning substantive procedures for four accounts. For which of the following accounts would substantive analytical procedures performed at an interim date, with procedures covering the rest of the year, be most appropriate?
 
 - [o] Rent expense under long-term leases with fixed monthly payments
   > Fixed lease payments produce a stable, predictable amount, ideal for an analytical expectation, and a low-risk, stable balance suits interim work.
@@ -439,7 +439,7 @@ Substantive analytical procedures work best when relationships among the data ar
 
 <MultipleChoice id="MCQ-AUD-00523">
 
-Grizzly Inc.'s auditor is concerned that Grizzly's receivables include balances that customers will not pay, because two large customers are in financial difficulty and Grizzly's allowance for credit losses did not increase. Which procedure most directly addresses this concern?
+Grizzly Inc.'s auditor is concerned that Grizzly's receivables include balances that customers will not pay, because two large customers are in financial difficulty and Grizzly's allowance for credit losses did not increase. Which of the following procedures most directly addresses this concern?
 
 - Confirming the year-end balances owed by the two customers
   > Confirmations test existence. A customer in financial difficulty can confirm a balance it is unable to pay.

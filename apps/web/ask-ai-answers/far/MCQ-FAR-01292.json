@@ -1,6 +1,6 @@
 {
   "question": "MCQ-FAR-01292",
-  "hash": "ec474d1d7316",
+  "hash": "4a67e214289c",
   "answers": [
     {
       "id": "MCQ-FAR-01292.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-FAR-01292.mcq-concept.v1",
       "preset": "mcq-concept",
-      "text": "The question tests permanent differences. Some items count in book income but never in taxable income, or the other way around. Because they never reverse, they create no future taxable or deductible amounts, and so no deferred taxes. What they do change is the relationship between tax expense and book income: the effective tax rate.\n\nThe rule: permanent differences affect book income or taxable income, but not both. They never create deferred tax assets or liabilities, and they change the effective tax rate. The chapter's examples are municipal bond interest and life insurance proceeds (book income that is never taxed), and fines, penalties, and premiums on life insurance where the company is the beneficiary (book expenses that are never deducted).\n\nGrizzly's $25,000 fine is a book expense that will never be deducted. Taxable income is $400,000 + $25,000 = $425,000, and tax expense is $425,000 × 21% = $89,250, all current. There is no deferred tax balance, because no future deduction exists. The effective rate is $89,250 ÷ $400,000, about 22.3%, higher than 21%, because $25,000 of Grizzly's book expenses earn no tax deduction.\n\nNondeductible expenses push the effective rate up; nontaxable income pulls it down. See [Permanent Differences](/textbook/far/special-topics-and-transactions/accounting-for-income-taxes#permanent-differences).",
+      "text": "The question tests permanent differences. Some items count in book income but never in taxable income, or the other way around. Because they never reverse, they create no future taxable or deductible amounts, and so no deferred taxes. What they do change is the relationship between tax expense and book income: the effective tax rate.\n\nThe rule: permanent differences affect book income or taxable income, but not both. They never create deferred tax assets or liabilities, and they change the effective tax rate. Examples are municipal bond interest and life insurance proceeds (book income that is never taxed), and fines, penalties, and premiums on life insurance where the company is the beneficiary (book expenses that are never deducted).\n\nGrizzly's $25,000 fine is a book expense that will never be deducted. Taxable income is $400,000 + $25,000 = $425,000, and tax expense is $425,000 × 21% = $89,250, all current. There is no deferred tax balance, because no future deduction exists. The effective rate is $89,250 ÷ $400,000, about 22.3%, higher than 21%, because $25,000 of Grizzly's book expenses earn no tax deduction.\n\nNondeductible expenses push the effective rate up; nontaxable income pulls it down. See [Permanent Differences](/textbook/far/special-topics-and-transactions/accounting-for-income-taxes#permanent-differences).",
       "followups": [
         "What if Grizzly also earned municipal bond interest?",
         "How do life insurance proceeds affect taxable income?",

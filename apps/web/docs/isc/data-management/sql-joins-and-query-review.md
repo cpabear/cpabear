@@ -77,7 +77,20 @@ Bear Co.'s CustomerContacts table lists the people to call about each customer's
 | 103 | Mia Ortiz |
 | 105 | Sam Tan |
 
-An analyst joins it to the sample Invoices table to total the open invoices of customers that have a contact:
+Its Invoices table holds these rows:
+
+| InvoiceID | CustomerID | Amount | Status |
+|---:|---:|---:|---|
+| 5001 | 101 | 12000 | Paid |
+| 5002 | 102 | 45000 | Open |
+| 5003 | 101 | 18000 | Open |
+| 5004 | 103 | 9500 | Disputed |
+| 5005 | 102 | 30000 | Open |
+| 5006 | 104 | 7000 | Open |
+| 5007 | 199 | 4000 | Open |
+| 5008 | 103 | 6000 | Open |
+
+An analyst joins the two tables to total the open invoices of customers that have a contact:
 
 ```sql
 SELECT SUM(i.Amount) AS OpenTotal
@@ -89,32 +102,32 @@ WHERE i.Status = 'Open'
 What total does the query return?
 
 - \$99,000
-  > This drops the invoices of customers 104 and 199, which have no contact, but counts Grizzly's invoices once. Grizzly has two contacts, so each of its invoices is returned twice.
+  > This drops the invoices of customers 104 and 199, which have no contact, but counts customer 102's invoices once. Customer 102 has two contacts, so each of its invoices is returned twice.
 - \$110,000
   > This is the total of all six open invoices in Invoices. The inner join drops the invoices with no matching contact and repeats those with two.
 - [o] \$174,000
-  > Polar's \$18,000 and Panda's \$6,000 match one contact each, and Grizzly's \$75,000 matches two contacts, so it is counted twice: \$18,000 + \$150,000 + \$6,000.
+  > Customer 101's \$18,000 and customer 103's \$6,000 match one contact each, and customer 102's \$75,000 matches two contacts, so it is counted twice: \$18,000 + \$150,000 + \$6,000.
 - \$185,000
-  > This counts Grizzly's invoices twice but keeps the \$11,000 of invoices for customers 104 and 199. An inner join drops rows that have no match.
+  > This counts customer 102's invoices twice but keeps the \$11,000 of invoices for customers 104 and 199. An inner join drops rows that have no match.
 
-The join changes the population in two directions at once. Invoices 5006 (customer 104) and 5007 (customer 199) have no contact, so they are dropped, and the total misses \$11,000. Grizzly's invoices 5002 and 5005 each match two contacts, so each appears twice, and the total gains \$75,000. The result, \$174,000, is both incomplete and overstated, and reconciling it to the \$110,000 of open invoices in Invoices exposes both errors. Joining to a table whose join column is unique, such as Customers, avoids the duplication.
+The join changes the population in two directions at once. Invoices 5006 (customer 104) and 5007 (customer 199) have no contact, so they are dropped, and the total misses \$11,000. Customer 102's invoices 5002 and 5005 each match two contacts, so each appears twice, and the total gains \$75,000. The result, \$174,000, is both incomplete and overstated, and reconciling it to the \$110,000 of open invoices in Invoices exposes both errors. Joining to a table whose join column is unique, such as Customers, avoids the duplication.
 
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00248">
 
-An analyst at Bear Co. joins the sample Invoices and Customers tables with an inner join to list every invoice with its customer's name. The query runs without an error. Which procedure would best show whether the result is missing any invoices?
+An analyst at Bear Co. joins the Invoices and Customers tables with an inner join to list every invoice with its customer's name. The query runs without an error. Which procedure would best show whether the result is missing any invoices?
 
 - [o] Reconcile its record count and amount total to Invoices
-  > An inner join drops unmatched rows without a warning. Comparing the result's count and total with the source table shows a gap: seven rows and \$127,500 against eight rows and \$131,500.
+  > An inner join drops unmatched rows without a warning. Comparing the result's count and total with the source table shows any gap.
 - Scan the result for invoices with a NULL customer name
   > An inner join returns only matched rows, so an invoice with no customer is dropped, not shown with a NULL. A left join would show the NULL.
 - Run the query a second time and compare the two results
-  > The second run drops the same row as the first. Getting the same answer twice shows consistency, not completeness.
+  > The second run drops the same rows as the first. Getting the same answer twice shows consistency, not completeness.
 - Confirm that each customer name in the result is in Customers
   > Every name in the result came from Customers through the join, so this check always passes. It looks only at rows that are there.
 
-An inner join drops rows that have no match in the other table, silently. Here invoice 5007, billed to customer 199, disappears: the result has seven rows totaling \$127,500, against eight rows and \$131,500 in Invoices. Reading the result cannot reveal a row that is not there, and rerunning the query only repeats the omission. Reconciling the record count and control total to the source table finds the \$4,000 gap at once, and a left join with an `IS NULL` test then identifies the missing invoice.
+An inner join drops rows that have no match in the other table, silently. An invoice billed to a customer who is not in Customers simply disappears. Reading the result cannot reveal a row that is not there, and rerunning the query only repeats the omission. Reconciling the record count and control total to the source table finds the gap at once. If the result has seven rows totaling \$127,500 and Invoices has eight totaling \$131,500, an invoice for \$4,000 is missing, and a left join with an `IS NULL` test then identifies it.
 
 </MultipleChoice>
 
@@ -134,7 +147,32 @@ A Cartesian product is easy to spot once you look for it: the row count is the p
 
 <MultipleChoice id="MCQ-ISC-00249">
 
-An analyst wants the total of the open invoices billed to Illinois customers in Bear Co.'s sample tables, and writes:
+Bear Co.'s Customers and Invoices tables hold these rows:
+
+**Customers**
+
+| CustomerID | CustomerName | State |
+|---:|---|---|
+| 101 | Polar Inc. | IL |
+| 102 | Grizzly Inc. | NY |
+| 103 | Panda Industries | CA |
+| 104 | Kodiak Partners | IL |
+| 105 | Sun Bear Sporting | TX |
+
+**Invoices**
+
+| InvoiceID | CustomerID | Amount | Status |
+|---:|---:|---:|---|
+| 5001 | 101 | 12000 | Paid |
+| 5002 | 102 | 45000 | Open |
+| 5003 | 101 | 18000 | Open |
+| 5004 | 103 | 9500 | Disputed |
+| 5005 | 102 | 30000 | Open |
+| 5006 | 104 | 7000 | Open |
+| 5007 | 199 | 4000 | Open |
+| 5008 | 103 | 6000 | Open |
+
+An analyst wants the total of the open invoices billed to Illinois customers and writes:
 
 ```sql
 SELECT SUM(i.Amount) AS Total
@@ -197,7 +235,32 @@ A condition on the right table needs care. Put it in `WHERE` and it undoes the l
 
 <MultipleChoice id="MCQ-ISC-00250">
 
-Using Bear Co.'s sample Customers and Invoices tables, what number does this query return?
+Bear Co.'s Customers and Invoices tables hold these rows:
+
+**Customers**
+
+| CustomerID | CustomerName |
+|---:|---|
+| 101 | Polar Inc. |
+| 102 | Grizzly Inc. |
+| 103 | Panda Industries |
+| 104 | Kodiak Partners |
+| 105 | Sun Bear Sporting |
+
+**Invoices**
+
+| InvoiceID | CustomerID | Amount |
+|---:|---:|---:|
+| 5001 | 101 | 12000 |
+| 5002 | 102 | 45000 |
+| 5003 | 101 | 18000 |
+| 5004 | 103 | 9500 |
+| 5005 | 102 | 30000 |
+| 5006 | 104 | 7000 |
+| 5007 | 199 | 4000 |
+| 5008 | 103 | 6000 |
+
+What number does this query return?
 
 ```sql
 SELECT COUNT(*) AS RowsReturned
@@ -220,7 +283,7 @@ The left table decides which rows are guaranteed to appear. Polar Inc. has two i
 
 <MultipleChoice id="MCQ-ISC-00251">
 
-An analyst wants every Bear Co. customer in the sample tables with its number of open invoices, showing 0 for a customer that has none, and writes:
+An analyst wants every Bear Co. customer with its number of open invoices, showing 0 for a customer that has none, and writes:
 
 ```sql
 SELECT c.CustomerName, COUNT(i.InvoiceID) AS OpenInvoices
@@ -230,16 +293,25 @@ WHERE i.Status = 'Open'
 GROUP BY c.CustomerName
 ```
 
-The result has four rows and leaves out Sun Bear Sporting. Which change produces the list the analyst wanted?
+The result leaves out Sun Bear Sporting, a customer with no invoices:
+
+| CustomerName | OpenInvoices |
+|---|---:|
+| Grizzly Inc. | 2 |
+| Kodiak Partners | 1 |
+| Panda Industries | 1 |
+| Polar Inc. | 1 |
+
+Which of the following changes produces the list the analyst wanted?
 
 - Change `COUNT(i.InvoiceID)` to `COUNT(*)`
   > The count is computed after `WHERE` has already discarded Sun Bear Sporting's row, so changing it cannot bring the row back. (With the row restored, `COUNT(*)` would show Sun Bear with 1 instead of 0.)
 - [o] Move the status test from `WHERE` to `ON`
   > With `AND i.Status = 'Open'` in the join condition, the status test decides which invoices match, and the left join still keeps every customer. Sun Bear Sporting appears with 0.
 - Change the `LEFT JOIN` to a `FULL OUTER JOIN`
-  > `WHERE` still discards every row whose status is NULL, so Sun Bear Sporting is still dropped, and orphan invoice 5007 adds a row with no customer name.
+  > `WHERE` still discards every row whose status is NULL, so Sun Bear Sporting is still dropped. The full join could add only open invoices with no customer on file.
 - Group by `c.CustomerID` instead of the name
-  > Grouping decides how the remaining rows are collected, not which rows remain. The result is still the same four customers.
+  > Grouping decides how the remaining rows are collected, not which rows remain. Sun Bear Sporting's row is gone before the grouping starts.
 
 The left join keeps Sun Bear Sporting as a row with NULL in every invoice column. `WHERE i.Status = 'Open'` is unknown for that row, so it is discarded, and the query returns what an inner join would: Polar Inc. 1, Grizzly Inc. 2, Panda Industries 1, and Kodiak Partners 1. Moving the test into the `ON` clause makes it part of the matching, so Sun Bear Sporting survives the join with no matched invoice, and `COUNT(i.InvoiceID)` counts 0 for it.
 
@@ -300,7 +372,7 @@ The full outer join returns four rows: the two matched deposits (D-11 and D-12),
 
 <MultipleChoice id="MCQ-ISC-00253">
 
-An analyst wrote this query against Bear Co.'s sample tables:
+Seven of the eight invoices in Bear Co.'s Invoices table match one of the five customers in its Customers table, and invoice 5007 matches none. One customer, Sun Bear Sporting, has no invoices. An analyst writes this query:
 
 ```sql
 SELECT c.CustomerName, i.InvoiceID
@@ -382,7 +454,32 @@ How many rows does the query return?
 
 <MultipleChoice id="MCQ-ISC-00255">
 
-To find invoices billed to customers that do not exist, an auditor runs this query against Bear Co.'s sample tables:
+Bear Co.'s Customers and Invoices tables hold these rows:
+
+**Customers**
+
+| CustomerID | CustomerName | CreditLimit |
+|---:|---|---:|
+| 101 | Polar Inc. | 50000 |
+| 102 | Grizzly Inc. | 60000 |
+| 103 | Panda Industries | 30000 |
+| 104 | Kodiak Partners | 20000 |
+| 105 | Sun Bear Sporting | NULL |
+
+**Invoices**
+
+| InvoiceID | CustomerID | Amount |
+|---:|---:|---:|
+| 5001 | 101 | 12000 |
+| 5002 | 102 | 45000 |
+| 5003 | 101 | 18000 |
+| 5004 | 103 | 9500 |
+| 5005 | 102 | 30000 |
+| 5006 | 104 | 7000 |
+| 5007 | 199 | 4000 |
+| 5008 | 103 | 6000 |
+
+To find invoices billed to customers that do not exist, an auditor runs this query:
 
 ```sql
 SELECT InvoiceID
@@ -401,7 +498,7 @@ What does the query return?
 - Seven rows: every invoice except 5007
   > This is the result of `IN`, which keeps invoices whose customer is on the list. `NOT IN` keeps those whose customer is not.
 
-`NOT IN` keeps an invoice when its CustomerID differs from every value the subquery returns. The subquery lists the five customer IDs, and none of them is NULL, as a primary key never is, so the trap that empties a `NOT IN` result does not arise. Only invoice 5007 (customer 199, \$4,000) is returned, the same orphan the left join test finds. The trap arises only when the column the subquery returns can hold a NULL, as AuthorizedUsers.UserID did.
+`NOT IN` keeps an invoice when its CustomerID differs from every value the subquery returns. The subquery lists the five customer IDs, and none of them is NULL, as a primary key never is, so the trap that empties a `NOT IN` result does not arise. Only invoice 5007 (customer 199, \$4,000) is returned, the same orphan a left join with an `IS NULL` test would find. The trap arises only when the column the subquery returns can hold a NULL.
 
 </MultipleChoice>
 
@@ -462,7 +559,32 @@ Two properties make `EXISTS` useful in audit queries. It never repeats an outer 
 
 <MultipleChoice id="MCQ-ISC-00257">
 
-Using Bear Co.'s sample tables, what number does this query return?
+Bear Co.'s Customers and Invoices tables hold these rows:
+
+**Customers**
+
+| CustomerID | CustomerName |
+|---:|---|
+| 101 | Polar Inc. |
+| 102 | Grizzly Inc. |
+| 103 | Panda Industries |
+| 104 | Kodiak Partners |
+| 105 | Sun Bear Sporting |
+
+**Invoices**
+
+| InvoiceID | CustomerID | Status |
+|---:|---:|---|
+| 5001 | 101 | Paid |
+| 5002 | 102 | Open |
+| 5003 | 101 | Open |
+| 5004 | 103 | Disputed |
+| 5005 | 102 | Open |
+| 5006 | 104 | Open |
+| 5007 | 199 | Open |
+| 5008 | 103 | Open |
+
+What number does this query return?
 
 ```sql
 SELECT COUNT(*) AS Customers
@@ -797,7 +919,17 @@ SQL commands fall into four groups: data query (`SELECT`), data manipulation (`I
 
 <MultipleChoice id="MCQ-ISC-00264">
 
-Bear Co.'s database administrator meant to raise Grizzly Inc.'s credit limit and ran this statement against the sample Customers table, leaving out the `WHERE` clause:
+Bear Co.'s Customers table holds these rows:
+
+| CustomerID | CustomerName | CreditLimit |
+|---:|---|---:|
+| 101 | Polar Inc. | 50000 |
+| 102 | Grizzly Inc. | 60000 |
+| 103 | Panda Industries | 30000 |
+| 104 | Kodiak Partners | 20000 |
+| 105 | Sun Bear Sporting | NULL |
+
+The database administrator meant to raise Grizzly Inc.'s credit limit and ran this statement, leaving out the `WHERE` clause:
 
 ```sql
 UPDATE Customers SET CreditLimit = 75000;
@@ -835,7 +967,17 @@ Two control points follow. A rollback is the easiest recovery from a mistaken st
 
 <MultipleChoice id="MCQ-ISC-00265">
 
-Bear Co.'s database administrator runs these statements against the sample Customers table:
+Bear Co.'s Customers table holds these rows:
+
+| CustomerID | CustomerName | CreditLimit |
+|---:|---|---:|
+| 101 | Polar Inc. | 50000 |
+| 102 | Grizzly Inc. | 60000 |
+| 103 | Panda Industries | 30000 |
+| 104 | Kodiak Partners | 20000 |
+| 105 | Sun Bear Sporting | NULL |
+
+The database administrator runs these statements:
 
 ```sql
 BEGIN TRANSACTION;
@@ -879,7 +1021,20 @@ The three examples below apply the checklist.
 
 <MultipleChoice id="MCQ-ISC-00266">
 
-An auditor needs every invoice in Bear Co.'s sample Invoices table that is dated in December and has not been paid. The auditor runs:
+Bear Co.'s Invoices table holds these rows:
+
+| InvoiceID | InvoiceDate | Amount | Status |
+|---:|---|---:|---|
+| 5001 | November 3, Year 1 | 12000 | Paid |
+| 5002 | November 15, Year 1 | 45000 | Open |
+| 5003 | December 2, Year 1 | 18000 | Open |
+| 5004 | December 10, Year 1 | 9500 | Disputed |
+| 5005 | December 18, Year 1 | 30000 | Open |
+| 5006 | December 31, Year 1 | 7000 | Open |
+| 5007 | December 20, Year 1 | 4000 | Open |
+| 5008 | January 4, Year 2 | 6000 | Open |
+
+An auditor needs every invoice that is dated in December and has not been paid. The auditor runs:
 
 ```sql
 SELECT InvoiceID, InvoiceDate, Amount
@@ -898,7 +1053,7 @@ Is the resulting data set relevant and complete, respectively?
 - Not relevant; incomplete
   > `Status <> 'Paid'` keeps disputed invoices as well as open ones, and no status in the table is NULL, so no unpaid December invoice is lost.
 
-Start from the objective: unpaid invoices dated in December, which in the sample are 5003, 5004, 5005, 5006, and 5007. The query returns all five, so the data set is complete, but it also returns 5002 and 5008, which fall outside the period, so it is not relevant to the procedure as it stands. Extra rows are not harmless: totals and samples drawn from the result would include invoices that do not belong. Adding a December date range, written in the half-open form that captures the whole last day, makes the data set both relevant and complete.
+Start from the objective: unpaid invoices dated in December, which are 5003, 5004, 5005, 5006, and 5007. The query returns all five, so the data set is complete, but it also returns 5002 and 5008, which fall outside the period, so it is not relevant to the procedure as it stands. Extra rows are not harmless: totals and samples drawn from the result would include invoices that do not belong. Adding a December date range, written in the half-open form that captures the whole last day, makes the data set both relevant and complete.
 
 </MultipleChoice>
 
@@ -977,7 +1132,18 @@ Even the improved query has limits worth stating in the workpapers: it misses a 
 
 <MultipleChoice id="MCQ-ISC-00268">
 
-In the duplicate payments example, an analyst adds PaymentDate to the improved query so that the result shows when each duplicate was paid:
+Bear Co.'s Payments table holds these rows. The invoice number on payment 9006 was keyed with a space at the end.
+
+| PaymentID | VendorID | InvoiceNumber | PaymentDate | Amount |
+|---:|---:|---|---|---:|
+| 9001 | 301 | H-1001 | October 5 | 8200 |
+| 9002 | 302 | 552 | October 12 | 15000 |
+| 9003 | 301 | H-1002 | October 19 | 3100 |
+| 9004 | 302 | 552 | November 2 | 15000 |
+| 9005 | 303 | SL-77 | November 9 | 2400 |
+| 9006 | 301 | `h-1001 ` | November 23 | 8200 |
+
+An analyst looks for invoices paid twice and includes PaymentDate so that the result shows when each duplicate was paid:
 
 ```sql
 SELECT VendorID, UPPER(TRIM(InvoiceNumber)) AS InvoiceKey, Amount, PaymentDate,
@@ -992,13 +1158,13 @@ What does the query return?
 - [o] No rows
   > Each duplicate was paid on a different date (October 5 and November 23 for H-1001, October 12 and November 2 for 552), so grouping by date puts every payment in a group of its own, and `HAVING` drops them all.
 - One row, for vendor 302's invoice 552
-  > This is the result of the original query, which compared invoice numbers exactly. The cleaned key would match H-1001 too, but the date splits both pairs.
+  > This is the result when invoice numbers are compared exactly and PaymentDate is left out. The cleaned key would match H-1001 too, but the date splits both pairs.
 - Two rows, for invoices H-1001 and 552
-  > This is the result of the improved query without PaymentDate. Adding the date to `GROUP BY` changes what counts as a duplicate.
+  > This is the result of the same query without PaymentDate. Adding the date to `GROUP BY` changes what counts as a duplicate.
 - Four rows, one for each payment of a duplicated invoice
   > `GROUP BY` still collapses rows into groups; adding a column does not list the payments behind each group. And with the date added, no group has two rows.
 
-Every column in `GROUP BY` becomes part of the definition of a duplicate. Adding PaymentDate redefines a duplicate as the same invoice paid twice on the same day, which almost never happens, so the test now reports nothing and looks clean. To show the dates, keep the grouping as it was and add `MIN(PaymentDate)` and `MAX(PaymentDate)` as aggregates, or join the duplicate keys back to Payments to list each payment.
+Every column in `GROUP BY` becomes part of the definition of a duplicate. Adding PaymentDate redefines a duplicate as the same invoice paid twice on the same day, which almost never happens, so the test now reports nothing and looks clean. To show the dates, leave PaymentDate out of `GROUP BY` and add `MIN(PaymentDate)` and `MAX(PaymentDate)` as aggregates, or join the duplicate keys back to Payments to list each payment.
 
 </MultipleChoice>
 
@@ -1085,7 +1251,32 @@ The result is accurate as far as it goes: Grizzly Inc. owes \$75,000 against a \
 
 <MultipleChoice id="MCQ-ISC-00270">
 
-To close the gaps found in the credit limit example, the credit manager rewrites the query:
+Bear Co.'s Customers and Invoices tables hold these rows:
+
+**Customers**
+
+| CustomerID | CustomerName | CreditLimit |
+|---:|---|---:|
+| 101 | Polar Inc. | 50000 |
+| 102 | Grizzly Inc. | 60000 |
+| 103 | Panda Industries | 30000 |
+| 104 | Kodiak Partners | 20000 |
+| 105 | Sun Bear Sporting | NULL |
+
+**Invoices**
+
+| InvoiceID | CustomerID | Amount | Status |
+|---:|---:|---:|---|
+| 5001 | 101 | 12000 | Paid |
+| 5002 | 102 | 45000 | Open |
+| 5003 | 101 | 18000 | Open |
+| 5004 | 103 | 9500 | Disputed |
+| 5005 | 102 | 30000 | Open |
+| 5006 | 104 | 7000 | Open |
+| 5007 | 199 | 4000 | Open |
+| 5008 | 103 | 6000 | Open |
+
+To find customers over their credit limit, the credit manager runs this query:
 
 ```sql
 SELECT i.CustomerID, c.CreditLimit, SUM(i.Amount) AS OpenBalance
@@ -1096,10 +1287,10 @@ GROUP BY i.CustomerID, c.CreditLimit
 HAVING SUM(i.Amount) > c.CreditLimit OR c.CreditLimit IS NULL
 ```
 
-Using Bear Co.'s sample tables, which customer IDs does the result list?
+Which customer IDs does the result list?
 
 - Customer 102 only
-  > This is the original query's result. The left join from Invoices now keeps orphan invoice 5007, and its NULL credit limit passes the `IS NULL` test.
+  > This is the result an inner join would give. The left join from Invoices keeps orphan invoice 5007, and its NULL credit limit passes the `IS NULL` test.
 - [o] Customers 102 and 199
   > Grizzly Inc. (102) owes \$75,000 against a \$60,000 limit. Invoice 5007's customer, 199, has no master record, so its credit limit comes back NULL and the `IS NULL` test keeps it.
 - Customers 102 and 105
@@ -1113,7 +1304,28 @@ Starting from Invoices with a left join keeps every open or disputed invoice, in
 
 <MultipleChoice id="MCQ-ISC-00271">
 
-In the credit limit example, suppose Bear Co. bills Sun Bear Sporting (customer 105), whose credit limit is NULL, an open invoice of \$80,000, and the credit manager reruns the original query, with its inner join and `HAVING SUM(i.Amount) > c.CreditLimit`. Which customers does the result list?
+Bear Co.'s Customers table holds five customers, whose open and disputed invoices total these amounts:
+
+| CustomerName | CreditLimit | Open and disputed invoices |
+|---|---:|---:|
+| Polar Inc. | 50000 | 18000 |
+| Grizzly Inc. | 60000 | 75000 |
+| Panda Industries | 30000 | 15500 |
+| Kodiak Partners | 20000 | 7000 |
+| Sun Bear Sporting | NULL | 80000 |
+
+Invoice 5007, also open, is billed to customer 199, who is not in Customers. The credit manager runs this query:
+
+```sql
+SELECT c.CustomerName, c.CreditLimit, SUM(i.Amount) AS OpenBalance
+FROM Customers AS c
+INNER JOIN Invoices AS i ON c.CustomerID = i.CustomerID
+WHERE i.Status IN ('Open', 'Disputed')
+GROUP BY c.CustomerName, c.CreditLimit
+HAVING SUM(i.Amount) > c.CreditLimit
+```
+
+Which customers does the result list?
 
 - No customers
   > A NULL limit affects only Sun Bear's own group. Grizzly's \$75,000 is still compared with its \$60,000 limit in the normal way.
@@ -1124,7 +1336,7 @@ In the credit limit example, suppose Bear Co. bills Sun Bear Sporting (customer 
 - [o] Grizzly Inc. only
   > Grizzly's \$75,000 exceeds its \$60,000 limit. Sun Bear's \$80,000 is compared with a NULL limit, which makes the condition unknown, so `HAVING` drops the group.
 
-The query compares each customer's open and disputed total with its credit limit in `HAVING`. Sun Bear Sporting's \$80,000 now joins to its customer row, but its limit is NULL, so `SUM(i.Amount) > c.CreditLimit` is unknown and the group is dropped. Polar (\$18,000 open against \$50,000), Panda (\$15,500 against \$30,000), and Kodiak Partners (\$7,000 against \$20,000) are under their limits. The customer with no approved limit and the largest balance is exactly the one the report cannot show; adding `OR c.CreditLimit IS NULL` to `HAVING` brings it in.
+The query compares each customer's open and disputed total with its credit limit in `HAVING`. Sun Bear Sporting's \$80,000 joins to its customer row, but its limit is NULL, so `SUM(i.Amount) > c.CreditLimit` is unknown and the group is dropped. Polar (\$18,000 open against \$50,000), Panda (\$15,500 against \$30,000), and Kodiak Partners (\$7,000 against \$20,000) are under their limits. The customer with no approved limit and the largest balance is exactly the one the report cannot show; adding `OR c.CreditLimit IS NULL` to `HAVING` brings it in.
 
 </MultipleChoice>
 
@@ -1298,7 +1510,26 @@ What number does the query return?
 
 <MultipleChoice id="MCQ-ISC-00275">
 
-Using the Vendors and Employees tables from the string functions section, an auditor lists the vendors whose address matches no employee:
+Bear Co.'s Vendors and Employees tables hold these rows. Den Builders' address was keyed with a space at the end.
+
+**Vendors**
+
+| VendorName | Address |
+|---|---|
+| Honey Supply LLC | 400 Main St |
+| Den Builders | `12 Oak St ` |
+| Salmon Logistics | 77 River Rd |
+| Cub Consulting | 9 Pine Ave |
+
+**Employees**
+
+| EmployeeID | EmployeeName | Address |
+|---:|---|---|
+| 11 | Morgan Lee | 12 OAK ST |
+| 12 | Avery Kim | 85 Elm St |
+| 13 | Riley Diaz | 9 pine ave |
+
+An auditor lists the vendors whose address matches no employee:
 
 ```sql
 SELECT v.VendorName
@@ -1325,7 +1556,7 @@ The left join keeps all four vendors. After `UPPER` and `TRIM`, Den Builders' ad
 
 <MultipleChoice id="MCQ-ISC-00276">
 
-In the duplicate payments example, an analyst builds a matching key for each payment:
+To find invoices paid twice, an analyst builds a matching key for each of Bear Co.'s payments:
 
 ```sql
 SELECT PaymentID, CONCAT(VendorID, '-', UPPER(TRIM(InvoiceNumber))) AS PaymentKey
@@ -1343,13 +1574,23 @@ What key does the query produce for payment 9006, vendor 301's payment of invoic
 - `'301-h-1001 '`
   > This is the key with no cleaning. The functions inside `CONCAT` run first, so the small h and the trailing space are gone before the parts are joined.
 
-Functions are applied from the inside out. `TRIM('h-1001 ')` gives `'h-1001'`, `UPPER` gives `'H-1001'`, and `CONCAT(301, '-', 'H-1001')` gives `'301-H-1001'`, the same key as payment 9001's, so a `GROUP BY` on the key puts the two payments together. Because the key includes the vendor, it also keeps the same invoice number from two different vendors apart, which a key on the invoice number alone would merge.
+Functions are applied from the inside out. `TRIM('h-1001 ')` gives `'h-1001'`, `UPPER` gives `'H-1001'`, and `CONCAT(301, '-', 'H-1001')` gives `'301-H-1001'`. Another payment of the same invoice, keyed as H-1001, would get the same key, so a `GROUP BY` on the key would put the two payments together. Because the key includes the vendor, it also keeps the same invoice number from two different vendors apart, which a key on the invoice number alone would merge.
 
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00277">
 
-Bear Co.'s credit manager runs this statement against the sample Customers table to bring every low limit up to a new floor:
+Bear Co.'s Customers table holds these rows:
+
+| CustomerName | CreditLimit |
+|---|---:|
+| Polar Inc. | 50000 |
+| Grizzly Inc. | 60000 |
+| Panda Industries | 30000 |
+| Kodiak Partners | 20000 |
+| Sun Bear Sporting | NULL |
+
+The credit manager runs this statement to bring every low limit up to a new floor:
 
 ```sql
 UPDATE Customers SET CreditLimit = 40000 WHERE CreditLimit < 30000;
@@ -1372,12 +1613,12 @@ What does `SELECT SUM(CreditLimit) FROM Customers` return afterward?
 
 <MultipleChoice id="MCQ-ISC-00278">
 
-Bear Co. rebuilds its Invoices table with the `CREATE TABLE` statement shown in this chapter, which declares InvoiceID the primary key, makes CustomerID a foreign key to Customers, requires an amount greater than zero, and allows only the statuses Open, Paid, and Disputed. It loads the seven sample invoices that pass these rules, then tries to add four more, each with a date. Which new invoice does the database accept?
+Bear Co.'s Invoices table declares InvoiceID the primary key, makes CustomerID a foreign key to Customers, requires a date and an amount greater than zero, and allows only the statuses Open, Paid, and Disputed. It holds invoices 5001 to 5006 and 5008. Customers holds customers 101 to 105, including Polar Inc., Kodiak Partners, and Sun Bear Sporting (105), whose credit limit is NULL. Bear tries to add four invoices, each with a date. Which of the following invoices does the database accept?
 
 - Invoice 5008 for Kodiak Partners, \$3,000, Disputed
-  > Invoice 5008 already exists (Panda's January invoice), and the primary key requires each InvoiceID to be unique, so the row is refused under entity integrity.
+  > Invoice 5008 already exists, and the primary key requires each InvoiceID to be unique, so the row is refused under entity integrity.
 - Invoice 5009 for customer 199, \$4,000, Open
-  > Customer 199 has no row in Customers, so the `REFERENCES` constraint refuses the row. That is how referential integrity would have kept invoice 5007 out.
+  > Customer 199 has no row in Customers, so the `REFERENCES` constraint refuses the row. That is how referential integrity keeps out an orphan, an invoice whose customer does not exist.
 - Invoice 5011 for Polar Inc., \$1,500, Void
   > The `CHECK` on Status allows only Open, Paid, and Disputed, so a status of Void is refused under domain integrity.
 - [o] Invoice 5010 for Sun Bear Sporting, \$2,500, Open
@@ -1389,7 +1630,7 @@ The constraints enforce the three integrity rules in the database itself. `PRIMA
 
 <MultipleChoice id="MCQ-ISC-00279">
 
-Bear Co.'s internal auditors need to run the queries in this chapter against the Invoices table but must not be able to change any invoice. Which statement gives them that access?
+Bear Co.'s internal auditors need to run queries against the Invoices table but must not be able to change any invoice. Which of the following statements gives them that access?
 
 - `GRANT UPDATE ON Invoices TO internal_audit`
   > `UPDATE` is the right to change existing rows, the one right the auditors must not have, and on its own it does not let them read the table.
@@ -1400,13 +1641,38 @@ Bear Co.'s internal auditors need to run the queries in this chapter against the
 - `REVOKE SELECT ON Invoices FROM internal_audit`
   > `REVOKE` removes a right. Taking away `SELECT` would stop the auditors from reading the invoices at all.
 
-`GRANT` and `REVOKE` are data control commands, and each names a right on a table. Granting only `SELECT` gives the internal auditors read access, the least privilege their work requires, and keeps them from changing the records they audit. Rights to change data (`INSERT`, `UPDATE`, and `DELETE`) belong to the people and programs that process transactions, under the restrictions, approvals, and logging described above.
+`GRANT` and `REVOKE` are data control commands, and each names a right on a table. Granting only `SELECT` gives the internal auditors read access, the least privilege their work requires, and keeps them from changing the records they audit. Rights to change data (`INSERT`, `UPDATE`, and `DELETE`) belong to the people and programs that process transactions, under restrictions, approvals, and logging.
 
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00280">
 
-An auditor needs every invoice in Bear Co.'s sample tables billed to a customer in Illinois, whatever its status, and runs:
+Bear Co.'s Customers and Invoices tables hold these rows:
+
+**Customers**
+
+| CustomerID | CustomerName | State |
+|---:|---|---|
+| 101 | Polar Inc. | IL |
+| 102 | Grizzly Inc. | NY |
+| 103 | Panda Industries | CA |
+| 104 | Kodiak Partners | IL |
+| 105 | Sun Bear Sporting | TX |
+
+**Invoices**
+
+| InvoiceID | CustomerID | Amount | Status |
+|---:|---:|---:|---|
+| 5001 | 101 | 12000 | Paid |
+| 5002 | 102 | 45000 | Open |
+| 5003 | 101 | 18000 | Open |
+| 5004 | 103 | 9500 | Disputed |
+| 5005 | 102 | 30000 | Open |
+| 5006 | 104 | 7000 | Open |
+| 5007 | 199 | 4000 | Open |
+| 5008 | 103 | 6000 | Open |
+
+An auditor needs every invoice billed to a customer in Illinois, whatever its status, and runs:
 
 ```sql
 SELECT i.InvoiceID, i.Amount
@@ -1432,7 +1698,7 @@ Start from the objective: every Illinois invoice, of any status. Polar Inc. and 
 
 <MultipleChoice id="MCQ-ISC-00281">
 
-An analyst converts a query written for one database so that it will run on another. Which change alters the rows the query returns, not just its dialect?
+An analyst converts a query written for one database so that it will run on another. Which of the following changes alters the rows the query returns, not just its dialect?
 
 - [o] Writing `'P_'` for `'P%'` in `LIKE`
   > The wildcards mean different things: `%` matches any number of characters and `_` exactly one, so `'P_'` keeps only two-character values beginning with P.
@@ -1443,6 +1709,6 @@ An analyst converts a query written for one database so that it will run on anot
 - Writing `SUBSTR()` for `SUBSTRING()`
   > `SUBSTR()` is the name Oracle and SQLite use for the same function, taking the same start position and number of characters.
 
-Dialects differ mostly in names and symbols: `!=` for `<>`, `TOP` for `LIMIT`, `SUBSTR()` for `SUBSTRING()`. None of these changes a query's logic. The `LIKE` wildcards are standard, and `%` and `_` are not interchangeable: `CustomerName LIKE 'P%'` returns Polar Inc. and Panda Industries, while `LIKE 'P_'` returns no customer in the sample, because every name is longer than two characters.
+Dialects differ mostly in names and symbols: `!=` for `<>`, `TOP` for `LIMIT`, `SUBSTR()` for `SUBSTRING()`. None of these changes a query's logic. The `LIKE` wildcards are standard, and `%` and `_` are not interchangeable: `CustomerName LIKE 'P%'` returns every name that begins with P, while `LIKE 'P_'` returns only names of two characters that begin with P.
 
 </MultipleChoice>

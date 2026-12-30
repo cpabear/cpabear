@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02027",
+  "hash": "8625e850c9b0",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02027.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The auditor tells the committee, or at least its chair, in a timely manner and before Grizzly files its quarterly report. The filing is the moment when investors receive the figures, so the committee should know about the problem before then.\n\n**In a timely manner, before Grizzly files its quarterly report.** This is the answer. The rule covers significant deficiencies, material weaknesses, and matters of the kind that the auditor would communicate in the annual audit.\n\n**No later than 60 days after Grizzly files its quarterly report.** The 60 days belong to the audit of a nonissuer's financial statements, where the letter on control deficiencies may follow the report release date. Nothing gives the auditor of an issuer extra time after a quarterly filing.\n\n**Before the auditor issues its report on the annual statements.** This is the right limit for matters that come up in the annual audit. In the second quarter, it would let the committee remain unaware for more than half a year, while two more quarterly reports went out.\n\n**At the meeting where the auditor presents the year-end audit plan.** A scheduled meeting is convenient, but the rule does not wait for it. That is why the auditor may speak with the chair alone. Even if the meeting happened to come before the filing, it is the filing date that sets the limit.",
+      "followups": [
+        "What does a review of interim information involve?",
+        "Which other matters from a quarterly review go to the committee?",
+        "Does the significant deficiency also go in a letter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02027.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the rule on timing works in a **quarterly review** of an issuer.\n\nAn issuer's auditor reviews its interim financial information before the company files each quarterly report with the SEC. A review is much smaller than an audit. The auditor mainly asks questions and performs analytical procedures. Even so, it may come across a matter that the audit committee needs to know, such as a significant deficiency, a material weakness, or something else of the kind that it would communicate in the annual audit.\n\nThe rule has two parts:\n\n- **Who:** the audit committee, or at least its chair.\n- **When:** in a timely manner, and **before the company files its quarterly report**.\n\nIt follows the same idea as the annual rule. The committee should hear about a problem while it can still act, which means before investors receive the figures. In the annual audit, that point is the issuance of the auditor's report. In a quarter, the review usually produces no public report, so the company's filing takes its place.\n\nThe option of telling only the chair matters more in a quarter, because there is little time. A few weeks pass between the end of the quarter and the filing, and the committee may have no meeting in between.\n\nFor Grizzly, the second-quarter filing is the limit. The year-end audit and its plan have nothing to do with it. See [Telling the Chair First](/textbook/aud/completing-the-audit-and-reporting/communications-with-audit-committees#telling-the-chair-first).",
+      "followups": [
+        "How is a review different from an audit?",
+        "What could the committee do before the quarterly report is filed?",
+        "What are the timing rules in the annual audit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02027.mcq-explain-choices": 1,
+    "MCQ-AUD-02027.mcq-concept": 1
+  }
+}

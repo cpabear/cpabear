@@ -1,6 +1,6 @@
 {
   "question": "MCQ-TCP-00663",
-  "hash": "78f6e9b484a9",
+  "hash": "9204bc187fac",
   "answers": [
     {
       "id": "MCQ-TCP-00663.mcq-explain-choices.v5",
@@ -8,7 +8,7 @@
       "text": "The answer is that the sale must occur more than 5 years after the 2023 exchange. A home acquired in a §1031 exchange qualifies for the §121 exclusion only if it is sold more than 5 years after the exchange, on top of the usual ownership and use test.\n\n**Jordan must reinvest the proceeds in another home within 2 years.** This confuses §121 with §1033, which defers gain on an involuntary conversion only to the extent the proceeds are reinvested in replacement property. The §121 exclusion requires no reinvestment: the gain it covers is simply excluded.\n\n**Jordan must first report the gain deferred in the 2023 exchange.** The gain deferred in the exchange stays in the house's carryover basis. Nothing requires it to be reported separately or first; it is simply part of the gain when the house is sold.\n\n**Jordan must have lived in the house for at least 5 years.** This mixes up two different 5-year rules. The use test requires only that Jordan owned and used the house as a principal residence for 2 of the 5 years before the sale. The 5-year rule for exchanged homes measures time since the exchange, not time lived in the house.\n\n**The sale must occur more than 5 years after the 2023 exchange.** This is the answer. The rule keeps a taxpayer from deferring gain on a rental in a like-kind exchange and then excluding that gain by moving in. Jordan, who moved in during 2024, will meet the 2-of-5-years use test in 2026, but a sale qualifies only once more than 5 years have passed since the 2023 exchange, sometime in 2028. Until then, the whole gain on a sale is taxable. Even after that, the share of the gain allocated to the time Jordan rented the house out is gain from nonqualified use, which the exclusion does not cover.",
       "followups": [
         "How is the gain from nonqualified use computed?",
-        "What is the most gain Jordan, who is single, can exclude?",
+        "What is the most gain a single owner can exclude?",
         "Does time after moving out count as nonqualified use?"
       ],
       "model": "claude-code",

@@ -1,6 +1,6 @@
 {
   "question": "MCQ-BAR-01433",
-  "hash": "51f4c0bb92a4",
+  "hash": "68967d76354d",
   "answers": [
     {
       "id": "MCQ-BAR-01433.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-BAR-01433.mcq-concept.v1",
       "preset": "mcq-concept",
-      "text": "The question tests the analysis of a change in collection policy, one of the four parts of credit policy along with credit standards, credit terms, and credit limits. Pursuing late payers harder costs money, but it brings cash in sooner and turns fewer receivables into bad debts.\n\nThe rule is the chapter's incremental analysis: a change is worth making only if what it saves or adds exceeds what it costs. The lines that change here are the carrying cost of receivables (the change in the investment in receivables, measured at variable cost, times the required return), the bad debts, and other costs, here the agency's fee. Sales do not change, so there is no change in contribution margin.\n\nApplied to Polar: sales are $30,000 a day, so cutting DSO from 50 to 40 days cuts receivables by $300,000 and the investment in them by $180,000 at the 60% variable cost ratio, saving $18,000 a year at 10%. Bad debts fall from 2% to 1.5% of $10,950,000, from $219,000 to $164,250, saving $54,750. The savings of $72,750 exceed the $60,000 fee by $12,750, so hiring the agency pays.\n\nFor the full framework, see [Analyzing a Change in Credit Policy](/textbook/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#analyzing-a-change-in-credit-policy).",
+      "text": "The question tests the analysis of a change in collection policy, one of the four parts of credit policy along with credit standards, credit terms, and credit limits. Pursuing late payers harder costs money, but it brings cash in sooner and turns fewer receivables into bad debts.\n\nThe rule is incremental analysis: a change is worth making only if what it saves or adds exceeds what it costs. The lines that change here are the carrying cost of receivables (the change in the investment in receivables, measured at variable cost, times the required return), the bad debts, and other costs, here the agency's fee. Sales do not change, so there is no change in contribution margin.\n\nApplied to Polar: sales are $30,000 a day, so cutting DSO from 50 to 40 days cuts receivables by $300,000 and the investment in them by $180,000 at the 60% variable cost ratio, saving $18,000 a year at 10%. Bad debts fall from 2% to 1.5% of $10,950,000, from $219,000 to $164,250, saving $54,750. The savings of $72,750 exceed the $60,000 fee by $12,750, so hiring the agency pays.\n\nFor the full framework, see [Analyzing a Change in Credit Policy](/textbook/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#analyzing-a-change-in-credit-policy).",
       "followups": [
         "What are the four parts of credit policy?",
         "How would an aging schedule reveal slow payers?",

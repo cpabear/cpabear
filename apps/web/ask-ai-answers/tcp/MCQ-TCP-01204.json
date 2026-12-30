@@ -1,6 +1,6 @@
 {
   "question": "MCQ-TCP-01204",
-  "hash": "3e02e289cf5b",
+  "hash": "06c91ce61892",
   "answers": [
     {
       "id": "MCQ-TCP-01204.mcq-explain-choices.v4",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-TCP-01204.mcq-concept.v2",
       "preset": "mcq-concept",
-      "text": "The question tests how unrecaptured §1250 gain is measured when the year's §1231 items include a loss.\n\nThe idea: when an individual sells a building depreciated straight-line, there is no §1250 recapture, so the gain is §1231 gain. But the part of it that reflects depreciation is taxed at up to 25% rather than 0%, 15%, or 20%, because the depreciation offset ordinary income. That 25% layer exists only inside a net §1231 gain that becomes long-term capital gain, so it is limited by that gain.\n\nThe rule: unrecaptured §1250 gain is the lesser of the building's gain or its depreciation, limited to the net §1231 gain and reduced first by any lookback recapture. It is entered on Schedule D, line 19.\n\nApplied to Hayden: the building's $120,000 gain and the equipment's $45,000 loss net to a $75,000 net §1231 gain, all long-term capital gain because there is no lookback. The building's starting figure is $100,000, the lesser of its gain or its depreciation, but the limit cuts it to $75,000. All of Hayden's long-term capital gain is in the 25% layer.\n\nThe chapter's [Summary](/textbook/tcp/property-transactions/reviewing-asset-disposition-schedules#summary) states the rule in one line, and Logan's [Solution](/textbook/tcp/property-transactions/reviewing-asset-disposition-schedules#solution) shows the lookback reducing it.",
+      "text": "The question tests how unrecaptured §1250 gain is measured when the year's §1231 items include a loss.\n\nThe idea: when an individual sells a building depreciated straight-line, there is no §1250 recapture, so the gain is §1231 gain. But the part of it that reflects depreciation is taxed at up to 25% rather than 0%, 15%, or 20%, because the depreciation offset ordinary income. That 25% layer exists only inside a net §1231 gain that becomes long-term capital gain, so it is limited by that gain.\n\nThe rule: unrecaptured §1250 gain is the lesser of the building's gain or its depreciation, limited to the net §1231 gain and reduced first by any lookback recapture. It is entered on Schedule D, line 19.\n\nApplied to Hayden: the building's $120,000 gain and the equipment's $45,000 loss net to a $75,000 net §1231 gain, all long-term capital gain because there is no lookback. The building's starting figure is $100,000, the lesser of its gain or its depreciation, but the limit cuts it to $75,000. All of Hayden's long-term capital gain is in the 25% layer.\n\nSee [Summary of Asset Disposition Rules](/textbook/tcp/property-transactions/reviewing-asset-disposition-schedules#summary) and [Asset Disposition Schedules](/textbook/tcp/property-transactions/reviewing-asset-disposition-schedules#solution).",
       "followups": [
         "How does the lookback reduce unrecaptured §1250 gain?",
         "What if the equipment had been sold at a gain?",

@@ -39,7 +39,7 @@ Risk appetite and tolerance work at different levels. The board sets the **risk 
 
 <MultipleChoice id="MCQ-BAR-00329">
 
-Kodiak Partners' board has adopted this statement: "We accept moderate risk in pursuit of steady revenue growth." Kodiak's CFO then sets a limit for the treasury department: "Variable-rate borrowing shall not exceed 30% of total debt." Kodiak estimates that it could absorb a loss of up to \$40,000,000 before it would have to abandon its strategy. Under the COSO Enterprise Risk Management framework, the CFO's limit is an example of which of the following?
+Kodiak Partners' board states, "We accept moderate risk in pursuit of steady revenue growth." Its CFO then sets a limit: "Variable-rate borrowing shall not exceed 30% of total debt." Kodiak could absorb a loss of up to \$40,000,000. Under the COSO Enterprise Risk Management framework, the CFO's limit is an example of which of the following?
 
 - [o] Tolerance
   > The limit is a specific, measurable range for one objective, set by management to put the board's broad appetite into practice. That is a tolerance.
@@ -93,7 +93,7 @@ The framework has five interrelated components, supported by 20 principles. You 
 
 <MultipleChoice id="MCQ-BAR-00331">
 
-Panda Industries' board forms a risk committee to oversee enterprise risk management, and management adopts a code of conduct that states the company's core values and the behavior it expects from employees. Under the COSO ERM framework, to which component do these actions belong?
+Panda Industries' board forms a risk committee to oversee enterprise risk management, and management adopts a code of conduct that states the company's core values and the behavior it expects from employees. Under the COSO ERM framework, to which of the following components do these actions belong?
 
 - [o] Governance and Culture
   > Board risk oversight, the desired culture, and commitment to core values are principles 1, 3, and 4, all part of Governance and Culture.
@@ -155,7 +155,7 @@ Velocity and persistence are both about time: how fast the effect arrives and ho
 
 <MultipleChoice id="MCQ-BAR-00333">
 
-Grizzly Industries' risk team rates two risks as equally likely. Each would halt production at its main plant at once and cost about the same in the first month, and either way Grizzly would shift what work it could to its second plant. A fire would keep the main plant closed for a year while it is rebuilt. A strike at a key supplier would end within a few weeks. Grizzly could return to normal output after either event. The team ranks the fire first. Which COSO prioritization criterion best explains the ranking?
+Grizzly Industries rates a plant fire and a supplier strike as equally likely. Either would halt production at once and cost about the same in the first month, and after either Grizzly could shift work to a second plant and later return to normal output. The fire's effect would last a year and the strike's a few weeks. Which COSO prioritization criterion best explains why Grizzly ranks the fire first?
 
 - Velocity
   > Velocity is the speed at which a risk affects the entity. Both events would halt production at once, so velocity does not separate them.
@@ -186,7 +186,7 @@ Sharing usually means insurance, hedging, or outsourcing. The risk does not disa
 
 <MultipleChoice id="MCQ-BAR-00334">
 
-Kodiak Partners has agreed to pay a Canadian supplier 5,000,000 Canadian dollars in six months. A sharp rise in the Canadian dollar would push the cost of the order beyond the tolerance Kodiak's CFO has set for currency exposure. To stay within that tolerance, Kodiak enters into a forward contract with its bank to buy 5,000,000 Canadian dollars in six months at a fixed rate. Under the COSO Enterprise Risk Management framework, which type of risk response has Kodiak chosen?
+Kodiak Partners must pay a Canadian supplier 5,000,000 Canadian dollars in six months. To stay within its CFO's tolerance for currency exposure, it enters into a forward contract with its bank to buy the Canadian dollars at a fixed rate. Under the COSO Enterprise Risk Management framework, which of the following risk responses has Kodiak chosen?
 
 - Accept
   > Accepting means taking no action because the risk is already within appetite. Kodiak acted because the exposure exceeded its tolerance.
@@ -289,7 +289,7 @@ ESG regulation keeps changing, so the exam focuses on applying the COSO framewor
 
 <MultipleChoice id="MCQ-BAR-00337">
 
-Polar Inc. applies COSO's guidance on enterprise risk management for environmental, social, and governance (ESG) risks. Its risk team estimates how likely water shortages are at each of Polar's bottling plants and how much they would cost, then ranks water risk against Polar's other risks to decide which responses to fund first. Under the COSO ERM framework, to which component does this work belong?
+Applying COSO's guidance on environmental, social, and governance (ESG) risks, Polar Inc. estimates how likely water shortages are at each bottling plant and how much they would cost, then ranks water risk against its other risks to decide which responses to fund first. To which component of the COSO ERM framework does this work belong?
 
 - [o] Performance
   > Identifying risks, assessing their severity, prioritizing them, and choosing responses are principles 10-14 of the framework, all in the Performance component.
@@ -554,7 +554,7 @@ An exam question may describe one option and ask which kind it is, or ask which 
 
 <MultipleChoice id="MCQ-BAR-00345">
 
-Panda Industries' SWOT analysis finds that it has the lowest production costs in its industry and a strong brand, but a small distribution network in Canada. Online sales of outdoor gear are growing, and a large competitor has announced deep price cuts to win market share. Panda decides to match the competitor's price cuts, relying on its cost advantage to stay profitable. In a TOWS matrix, what type of strategy has Panda chosen?
+Panda Industries' SWOT analysis lists the industry's lowest production costs, a strong brand, a small distribution network in Canada, growing online sales, and a large competitor's deep price cuts. Panda matches the cuts, relying on its low costs to stay profitable. In a TOWS matrix, what type of strategy has Panda chosen?
 
 - A strength-opportunity (SO) strategy
   > The competitor's price cuts are an external development that works against Panda, a threat, not an opportunity. Growing online sales would be the opportunity.
@@ -597,7 +597,7 @@ Leverage more than doubles. ROA falls because of the interest. ROE rises, becaus
 
 <MultipleChoice id="MCQ-BAR-00346">
 
-Polar Inc. has total assets of \$8,000,000, total liabilities of \$3,000,000, equity of \$5,000,000, and net income of \$600,000. Its assets include \$1,500,000 of cash and short-term investments that earn 4% a year, and its current ratio is 2.5. Polar proposes to use \$1,000,000 of that cash to repurchase its own common stock. Its income tax rate is 25%. If nothing else changes, what would Polar's return on equity be after the repurchase, measured as net income divided by equity after the repurchase?
+Polar Inc. has total assets of \$8,000,000, equity of \$5,000,000, and net income of \$600,000. It proposes to repurchase its own common stock with \$1,000,000 of cash that earns 4% a year. Its income tax rate is 25%. If nothing else changes, what would Polar's return on equity be, measured as net income divided by equity after the repurchase?
 
 - 11.40%
   > This lowers net income for the lost interest but divides by the original \$5,000,000 of equity. The repurchase also reduces equity by \$1,000,000.
@@ -668,7 +668,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-BAR-00349">
 
-Polar Inc. buys a key component from a single supplier. Before taking any action, management estimates a 10% chance each year that a disruption at the supplier would halt Polar's production. Polar then qualifies a second supplier, which lowers the chance to 3%. Polar's CFO has also set a limit that no supply disruption may halt production for more than five days. Under the COSO ERM framework, what is the 3% chance that remains?
+Polar Inc. estimates a 10% chance each year that a disruption at its single supplier of a component would halt production. Adding a second supplier lowers the chance to 3%. Polar's CFO limits any halt to five days. Under the COSO ERM framework, the 3% chance is an example of which of the following?
 
 - [o] Residual risk
   > Residual risk is the risk that remains after management's response, here the 3% chance left after Polar adds a second supplier.
@@ -685,7 +685,7 @@ Inherent risk is the 10% chance before Polar acts. Adding a second supplier is a
 
 <MultipleChoice id="MCQ-BAR-00350">
 
-Grizzly Industries acquires a competitor, doubling its size. Over the following months, Grizzly's risk committee considers whether the acquisition, a substantial change, affects its strategy and the way it manages risk, reviews how well its enterprise risk management practices worked during the year, and recommends improvements. Under the COSO ERM framework, to which component does this work belong?
+Grizzly Industries acquires a competitor, doubling its size. Over the following months, Grizzly's risk committee considers whether the acquisition, a substantial change, affects its strategy and the way it manages risk, reviews how well its enterprise risk management practices worked during the year, and recommends improvements. Under the COSO ERM framework, to which of the following components does this work belong?
 
 - Strategy and Objective-Setting
   > This component analyzes the business context, defines risk appetite, and evaluates strategies before one is chosen. Checking afterward whether a change affects the strategy and whether ERM still works is a later step.
@@ -702,7 +702,7 @@ The Review and Revision component asks whether enterprise risk management is sti
 
 <MultipleChoice id="MCQ-BAR-00351">
 
-Panda Industries runs a fabric dyeing plant, which uses large amounts of water, in a region with chronic water shortages. After assessing the risk, Panda closes the plant and moves the dyeing work to its plants in regions with ample water. Its competitors in the region have installed water recycling equipment instead. How should Panda classify the water risk among environmental, social, and governance (ESG) risks, and which COSO risk response has it chosen, respectively?
+Panda Industries closes a dyeing plant in a region with chronic water shortages and moves the work to regions with ample water. Its competitors have installed water recycling equipment instead. How should Panda classify the water risk among environmental, social, and governance (ESG) risks, and which COSO risk response has it chosen, respectively?
 
 - Environmental; reduce
   > Reducing would keep the plant and lower the risk's likelihood or impact, as the competitors' water recycling does. Panda left the region instead.
@@ -753,7 +753,7 @@ An option to buy sets a ceiling on what Bear pays while keeping the benefit if t
 
 <MultipleChoice id="MCQ-BAR-00354">
 
-Polar Inc. learns that a new government subsidy will sharply raise demand for electric snowmobiles, a product it does not yet make. Polar's board decides to enter the market quickly with a large investment, judging that the added risk is within its risk appetite. How should Polar classify the subsidy in its SWOT analysis, and which COSO risk response has the board chosen, respectively?
+A government subsidy will sharply raise demand for electric snowmobiles, which Polar Inc. does not yet make. Judging the added risk to be within its risk appetite, Polar's board decides to enter the market quickly with a large investment. How should Polar classify the subsidy in its SWOT analysis, and which COSO risk response has the board chosen, respectively?
 
 - [o] Opportunity; pursue
   > The subsidy is an external development in Polar's favor, an opportunity, and accepting more risk to achieve better performance is the pursue response.

@@ -33,7 +33,7 @@
       "followups": [
         "What if the training took place after the opening?",
         "How would Kodiak record these costs?",
-        "What other costs does the chapter say are always expensed?"
+        "What other costs are always expensed as incurred?"
       ],
       "model": "claude-code",
       "written": "2026-12-10"

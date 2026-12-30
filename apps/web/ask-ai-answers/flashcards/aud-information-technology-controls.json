@@ -1632,6 +1632,382 @@
         "aud-information-technology-controls.substantive-not-enough.card-matters": 2,
         "aud-information-technology-controls.substantive-not-enough.card-detail": 1
       }
+    },
+    {
+      "question": "aud-information-technology-controls.failed-itgc-and-misstatement",
+      "hash": "18825678c72c",
+      "answers": [
+        {
+          "id": "aud-information-technology-controls.failed-itgc-and-misstatement.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A general IT control works at one remove from the numbers. It governs who can get into a system, how its programs are changed, and how it is run. No amount passes through it, so its failure cannot tell you that any amount is wrong.\n\n**What is lost.** Because these controls work, an auditor can believe that an automated check did in November what it did in February. Without them, that belief has no support. The check may have worked all year, and nobody can show it.\n\n**What happens next.** The auditor looks for four things:\n\n- What rests on the failed control: which automated controls, reports, and reviews.\n- Whether anyone used the opening, for example by looking at a log that the users could not alter.\n- Whether another control covers the same risk.\n- How serious the deficiency is.\n\nIf nothing else supports the controls, the auditor assesses control risk higher and does more substantive testing.\n\n**Two mistakes to avoid.** One is to treat the weakness as a finding about the balances and call for a modified opinion. The other is to treat a clean set of balances as proof that the control was fine. The control and the numbers are separate questions. Statements can be fairly stated while the weakness behind them is a material weakness, because severity depends on what could go wrong.\n\nCompare a warehouse whose lock is broken. The stock may all be there. You would still count it before you signed for it.",
+          "followups": [
+            "What depends on a general IT control?",
+            "When does this weakness change the audit opinion?",
+            "How does the auditor find out whether anyone used it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-information-technology-controls.failed-itgc-and-misstatement.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Inc.'s auditor finds that any of 25 employees can sign in to the purchasing system as an administrator.\n\n1. **State what is known.** Those employees could have changed vendor records or approval limits. Nobody has seen a wrong payment.\n2. **Hold off on two conclusions.** The auditor does not report a misstatement and does not rely on the system's approval limit.\n3. **Look for use.** The sign-ins are recorded by an outside security service, which Polar's staff cannot edit. The record shows that only three of the 25 ever used the administrator rights, all on two days in June.\n4. **Look at the harm.** The auditor examines what changed on those two days. Each change matches an approved request.\n5. **Conclude.** Access was too wide, and the auditor evaluates and communicates that deficiency. The payments show no error from it.\n\n**Change one fact.** The three employees could edit the record of sign-ins. Now it does not show who used the rights, or when. The auditor cannot limit the question to two days in June, and tests payments from the whole year directly.",
+          "followups": [
+            "Would the auditor still communicate the deficiency?",
+            "What if one June change had no approved request?",
+            "Can the auditor rely on the approval limit now?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-information-technology-controls.failed-itgc-and-misstatement.card-matters.v1",
+          "preset": "card-matters",
+          "text": "If a failed IT control were treated as proof of an error, the auditor would modify opinions on statements that are right. If it were treated as nothing until an error turned up, the auditor would trust systems that nobody can vouch for. The rule keeps both from happening.\n\nTake the second mistake. Grizzly Industries' programmers can change its inventory system freely. The auditor notes the weakness, sees no error in the file, and goes ahead with the plan: one test of the program that costs inventory, done in February, and a small sample at year-end.\n\nIn July, a programmer had fixed a slow report and by accident changed how freight is added to cost. From then on, freight was counted twice. Inventory is overstated by $400,000, cost of goods sold is too low, and a bank lends against stock that is worth less than the balance sheet says.\n\nThe first sign was there. \"No misstatement identified\" was true, because nobody had looked in the right place. The weakness was a reason to look: to ask what had changed since February and to test the costing program again.\n\nAn auditor who keeps the two questions apart writes down both facts. The numbers have not been shown to be wrong, and they have not yet been shown to be right.",
+          "followups": [
+            "How would the auditor have found the July change?",
+            "Which controls would have prevented this change?",
+            "How does this weakness affect control risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-information-technology-controls.failed-itgc-and-misstatement.card-detail": 1,
+        "aud-information-technology-controls.failed-itgc-and-misstatement.card-example": 1,
+        "aud-information-technology-controls.failed-itgc-and-misstatement.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-information-technology-controls.manual-control-on-system-report",
+      "hash": "7bdd56d406ed",
+      "answers": [
+        {
+          "id": "aud-information-technology-controls.manual-control-on-system-report.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A manual control is only as independent as its information. The reviewer brings judgment, and the report brings the facts. If a program that nobody controls selected and added up those facts, good judgment is applied to figures that may be wrong.\n\n**Why this gets missed.** People sort controls into automated and manual, and assume that an IT weakness is a problem for the first group. But most reviews in an accounting department start from something the system printed: an aging report, an exception list, a comparison of budget with actual. Each of them depends on IT without looking as if it does.\n\n**What can go wrong.** The report may leave out records, use old data, or compute a figure wrongly. The reviewer sees nothing strange, because an omitted item cannot be seen. A signature on every report shows that the review took place. It does not show that the report was complete.\n\n**What limits the damage.**\n\n- The weakness reaches only the applications that the failed control covers.\n- A manual control that uses facts from elsewhere, such as a count or a document from outside, is not affected.\n- The auditor can test the report itself. If it proves complete and accurate, the review can still be useful evidence.\n\nThe last point separates this from an automated control in the same system. The report is something that the auditor can compare with source documents, item by item. Once its facts are supported, what remains is to test whether the person did the review well.",
+          "followups": [
+            "How does the auditor test whether a report is complete?",
+            "Which manual controls do not depend on IT?",
+            "What is information produced by the entity?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-information-technology-controls.manual-control-on-system-report.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Corp.'s warehouse system has weak controls over program changes. Its general ledger is a separate system with strong ones. The auditor lists three manual controls.\n\n1. **The operations manager reviews the warehouse system's list of slow-moving goods each month.** The list comes from the weak system. The review is in doubt until the list itself is tested.\n2. **The controller reviews a report of unusual journal entries from the general ledger.** That report comes from the strong system, so the weakness does not reach it.\n3. **Two employees count the goods in one aisle each week.** They count what they see. No report is involved.\n\nThe auditor tests the slow-moving list by picking goods from the shelves, finding when each last moved, and checking whether the list includes the ones that it should.\n\n**Change one fact.** The counters now compare their results with a stock record that the warehouse system prints. The count itself is still sound. But the comparison depends on the printed record, so that half of the control is in doubt as well.",
+          "followups": [
+            "What if the list of slow-moving goods proves complete?",
+            "Does the count still help the auditor?",
+            "Would the ledger be affected if it takes warehouse data?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-information-technology-controls.manual-control-on-system-report.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Reviews by managers carry a lot of weight in small and mid-sized companies, where one experienced person catches what the system does not. That makes it costly to believe in a review whose facts are wrong.\n\nSuppose Bear Co.'s credit manager goes through the list of overdue customers every Monday and calls each one. The auditor has watched the reviews and is impressed. The auditor also knows that programmers can alter the receivables system without approval, and files that under automated controls.\n\nIn March, a change to the program dropped every customer whose account number starts with 9. These 60 customers never reach the Monday list. Nobody calls them, and by December they owe $350,000, most of it long overdue.\n\nThe allowance for credit losses is based on the same list. It is too low, receivables are overstated, and Bear has lost the months in which the money could still have been collected.\n\nThe credit manager did nothing wrong. Every item on the list was handled. The auditor had both facts in hand, the weak system and the review that depends on it, and did not connect them. A short test in the other direction, from customers' accounts to the list, would have found the gap.",
+          "followups": [
+            "Which test would have shown the missing customers?",
+            "Is the credit manager's review still a useful control?",
+            "Which assertion is misstated in this case?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-information-technology-controls.manual-control-on-system-report.card-detail": 1,
+        "aud-information-technology-controls.manual-control-on-system-report.card-example": 1,
+        "aud-information-technology-controls.manual-control-on-system-report.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-information-technology-controls.change-log-as-evidence",
+      "hash": "fc01ad14103f",
+      "answers": [
+        {
+          "id": "aud-information-technology-controls.change-log-as-evidence.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A log is a witness. Before you rely on a witness, you ask whether the person being described could have changed the testimony.\n\n**What a log can settle.** Weak controls over changes mean that programs could have been altered. A log can show whether they were. If no change touched the program behind an automated control, the auditor knows that one version ran all year. If there was a change, its date shows where the old version ended and the new one began. A log of sign-ins does the same for weak access: it shows whether the people who had too much access used it.\n\n**What makes it reliable.** Someone other than its subjects has to control it. Typical signs are:\n\n- an outside host or a separate security team keeps the log;\n- programmers and administrators can read it at most, not write to it; and\n- the system writes each entry itself, so nobody can forget one.\n\nThe auditor tests these conditions rather than accepting them. Access rights to the log are one thing to examine.\n\n**What does not make it reliable.** Neat entries, a small number of changes, or a statement from the IT manager do not help if the wrong people can edit it.\n\n**A related idea.** Reviewing a log is a control only when the reviewer is independent too. An administrator who reviews a log of the administrator's own actions is checking nobody.\n\nIf the log fails the condition, the question of what happened stays open, and the auditor turns to other controls or to substantive tests.",
+          "followups": [
+            "How does the auditor test who can edit a log?",
+            "What does the auditor do with an unapproved change?",
+            "Who should review the log during the year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-information-technology-controls.change-log-as-evidence.card-example.v1",
+          "preset": "card-example",
+          "text": "Programmers at Panda Industries can change the pricing program without approval. The auditor wants to know whether anyone did.\n\n1. **Find out who controls the log.** A separate security team keeps it. The auditor inspects the access list and sees that no programmer is on it.\n2. **Read the log.** It shows nine changes to the system during the year.\n3. **Sort them.** Eight concern screens and printing. One, on March 10, concerns the pricing program.\n4. **Examine that one.** It added a discount for a new customer group. The auditor tests prices after March 10 and compares the discount with the signed agreement. Both are right.\n5. **Conclude.** Two versions ran, one before March 10 and one after. The auditor tests each and can rely on both, although the weak approval process remains a deficiency.\n\n**Change one fact.** Two programmers are on the access list and can delete entries. Nine changes on the log no longer means nine changes. The auditor cannot date the versions, so the auditor does more substantive testing of prices.",
+          "followups": [
+            "Why is the approval process still a deficiency?",
+            "What if the discount had no signed agreement?",
+            "Could the security team's log also be wrong?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-information-technology-controls.change-log-as-evidence.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A clean log is persuasive. It has dates, names, and a tidy pattern, and it gives an auditor a reason to stop. If its subjects can edit it, all of that is decoration.\n\nConsider Ursa Security, where one administrator maintains the payroll system. The auditor learns that this person can change pay rates directly in the database and asks for the log. It lists four routine updates. The auditor notes that no unusual change was made and relies on the payroll controls as planned.\n\nThe administrator had raised the pay of two friends in April and removed the entries the same evening. By December, $58,000 of extra pay has gone out. It is an ordinary-looking payroll expense, spread over many payments, and nothing points to it.\n\nThe amount may be small for the statements. The consequences are not. A fraud goes on for another year, the auditor tells the board nothing about it, and the audit file says that access was tested through a log that the suspect controlled.\n\nOne question would have changed the course of the work: who can edit this? The honest answer would have sent the auditor to evidence that the administrator could not touch, such as approved pay rates in the personnel files.",
+          "followups": [
+            "Which records could the administrator not change?",
+            "How should Ursa control this administrator's access?",
+            "What would the auditor compare payroll with?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-information-technology-controls.change-log-as-evidence.card-detail": 1,
+        "aud-information-technology-controls.change-log-as-evidence.card-example": 1,
+        "aud-information-technology-controls.change-log-as-evidence.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-information-technology-controls.program-changed-midyear",
+      "hash": "6c426cc0e9e3",
+      "answers": [
+        {
+          "id": "aud-information-technology-controls.program-changed-midyear.card-detail.v1",
+          "preset": "card-detail",
+          "text": "What the auditor tests is a program, not a name on a list of controls. \"The credit check\" may be called the same thing all year. If its code changed in the spring, two different credit checks did the work, and the second has never been seen by whoever tested the first.\n\n**Why one test of each version can do.** With the same code and the same data, a program gives the same answer every time. So a sample spread over the months, which a manual control needs, adds little here. One good test covers the life of the version.\n\n**What that depends on.** The auditor must know when each version began and ended. The evidence comes from working controls over program changes, or from a log that the programmers could not alter. Without it, the auditor cannot be sure that there were only two versions.\n\n**Approval is a separate matter.** An approved and tested change is less likely to have broken something. It still creates a new version, and the old test still does not cover it.\n\n**When one version fails.** The result stays in its own months. If the old version worked and the new one does not, the auditor can rely on the control until the change and needs other evidence after it. One bad version does not undo the evidence about the other.\n\nThe same logic applies when a whole system is replaced: evidence about the old one says nothing about the new one.",
+          "followups": [
+            "What if the auditor cannot tell when the program changed?",
+            "Does a change to another program matter here?",
+            "How many tests would a manual control need?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-information-technology-controls.program-changed-midyear.card-example.v1",
+          "preset": "card-example",
+          "text": "Honey Entertainment's ticketing system refuses to sell more seats than a hall has. The auditor plans to rely on that control for the year.\n\n1. **Date the versions.** The log, kept by an outside host, shows that the seat check changed once, on August 15, when Honey added a second hall.\n2. **Test the old version.** Using a copy of the program from before the change, the auditor tries to sell seat 501 in a hall with 500 seats. The system refuses.\n3. **Test the new version.** The auditor tries the same in both halls. The system refuses in the first hall and accepts the sale in the second, which has 300 seats and was entered as 3,000.\n4. **Conclude by period.** The control worked until August 15. After that, it did not work for the second hall, and the auditor tests those ticket sales directly.\n\n**Change one fact.** The August change altered only the color of the seat map. The check itself stayed the same, so one version ran all year, and one test is enough.",
+          "followups": [
+            "What would the auditor test for the second hall?",
+            "What if no copy of the old program exists?",
+            "Is the wrong seat number a program or data error?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-information-technology-controls.program-changed-midyear.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Auditors like to test automated controls early in the year, when there is time. A change after the test turns that good habit into a trap, unless someone asks about it.\n\nSay that Sloth Security's system stops any invoice for a customer whose contract has ended. The auditor tests it in April, and it works. In June, the program is updated to handle a new kind of contract. The update has a flaw: contracts that ended are treated as renewed.\n\nThe auditor's file has one good test and the words \"automated, tested once\". On that basis, the auditor cuts the sample of invoices. By December, Sloth has billed 700 former customers for a service that they no longer receive. Revenue and receivables are overstated by $210,000.\n\nCustomers will complain in January, and the statements may have to be corrected after they were issued. The June version was in use for most of the year and had never been tested by anyone.\n\nNothing was wrong with the April test. It answered a question about a program that was retired two months later. Asking for the date of the last change, before writing the conclusion, takes minutes. It tells the auditor how many programs there are to test.",
+          "followups": [
+            "When in the year should the auditor test automated controls?",
+            "What evidence shows the date of the last change?",
+            "Which assertion fails when ended contracts are billed?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-information-technology-controls.program-changed-midyear.card-detail": 1,
+        "aud-information-technology-controls.program-changed-midyear.card-example": 1,
+        "aud-information-technology-controls.program-changed-midyear.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-information-technology-controls.replacing-a-weak-itgc",
+      "hash": "75d095fcbc5f",
+      "answers": [
+        {
+          "id": "aud-information-technology-controls.replacing-a-weak-itgc.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Both questions guard against a control that sounds helpful and is not. Each catches a different kind.\n\n**The source of the facts.** A review of a system report, a second automated check, and a comparison of two system screens all draw on the same place. If the program or the data was changed, all of them show the changed version and agree with one another. Agreement is comforting and proves nothing. Facts from a bank, a customer's signed order, or a separate system can disagree, and that is what makes them useful.\n\n**The risk that it covers.** A control may have an excellent source and answer the wrong question. Matching receipts with a bank statement shows that cash arrived. It does not show that the invoice was right, that every sale was billed, or that the sale belongs to this year. So name the risk first, and then see whether the control would catch it.\n\n**Another general IT control can qualify too.** If nobody approves program changes, but an independent manager compares every logged change with a request afterward, that review covers the same risk later in the process.\n\n**What the auditor does with it.** A good candidate is not yet evidence. The auditor evaluates the design, determines that the control is in place, and tests whether it worked during the period.\n\nA control that passes may let the auditor keep more of the original plan. It does not make the weak control strong. The deficiency is still there and still has to be evaluated, although another control that works may lower its severity.",
+          "followups": [
+            "What if no other control covers the risk?",
+            "What is a compensating control?",
+            "Can a control over cash ever cover a billing risk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-information-technology-controls.replacing-a-weak-itgc.card-example.v1",
+          "preset": "card-example",
+          "text": "Employees at Bear Co. share one password to the system that records goods received, so quantities can be changed by anyone. The risk is that Bear pays for goods it never got. The auditor considers three other controls.\n\n1. **The purchasing manager reads the system's daily receiving report.** The report shows whatever was entered last. It fails on the source.\n2. **The accountant matches payments with the bank statement.** The bank is independent, but the match shows only that the payment left. It fails on the risk.\n3. **A supervisor at the dock compares paper delivery slips, signed by the drivers, with the quantities billed by vendors.** The slips come from outside, and the comparison covers quantity. It passes both.\n\nThe auditor tests the third control by comparing a sample of slips and invoices for the year and looking at how differences were settled.\n\n**Change one fact.** The supervisor compares the invoices with the quantities on the system's screen, not with the slips. The person and the task look the same, but the facts now come from the weak system, and the control no longer helps.",
+          "followups": [
+            "How many slips should the auditor examine?",
+            "What if some delivery slips are missing?",
+            "Does a shared password weaken other controls here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-information-technology-controls.replacing-a-weak-itgc.card-matters.v1",
+          "preset": "card-matters",
+          "text": "When a planned control falls away, there is pressure to find something to put in its place, because more substantive testing takes time. That is when a weak substitute gets accepted.\n\nSuppose that Panda Industries' sales staff can change customers' discounts in the billing system. Panda's auditor cannot rely on the discount limit and looks for another control. The controller says that cash is matched with the bank every day and has never been off by a dollar. The auditor tests the match on 30 days, finds it perfect, and keeps the small sample of invoices.\n\nThe match was perfect because customers pay what they are billed. Two salespeople had been giving friends 40% off. Panda collected $260,000 less than its price list called for, and the unpaid part never appeared anywhere as a difference. The board reads about strong controls over cash and learns nothing about the discounts.\n\nThe auditor's work on the bank was good work. It covered a risk that nobody had raised, and left open the one that had been.\n\nWriting the risk down in a full sentence is a simple defense: \"A customer could be given a discount that nobody approved.\" Read that way, a match with the bank is plainly no answer.",
+          "followups": [
+            "Which control would catch unapproved discounts?",
+            "Would comparing invoices with price lists have helped?",
+            "What should the auditor tell those charged with governance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-information-technology-controls.replacing-a-weak-itgc.card-detail": 1,
+        "aud-information-technology-controls.replacing-a-weak-itgc.card-example": 1,
+        "aud-information-technology-controls.replacing-a-weak-itgc.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-information-technology-controls.testing-a-weak-systems-report",
+      "hash": "c84e46daf6dc",
+      "answers": [
+        {
+          "id": "aud-information-technology-controls.testing-a-weak-systems-report.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each test answers its own question, and a report can pass three of them and fail the fourth.\n\n**Adding it up** shows that the total is the sum of the lines. A program can print a total that includes lines it does not show, or the other way around.\n\n**Agreeing the total** ties the report to the balance in the financial statements. Without it, the auditor may be testing a report of something else, such as a list run on a different day. It is weaker evidence than it looks when the ledger is fed by the same system, because both could share an error.\n\n**From the list to source documents** takes lines from the report and looks for the invoice, the order, and the proof of shipment. It finds items that are not real, already paid, or recorded at a wrong amount or date.\n\n**From source documents to the list** starts outside the report and looks for each item on it. It finds what the program left out. No amount of testing from the list can do this, because a missing item is never selected.\n\n**Why so much work.** With effective general IT controls, the auditor can gain some of this assurance from the controls over the application. Here they give none, so it all has to come from the report's contents.\n\nThe source documents need to be independent of the weak system as well. If the \"document\" is a screen in the same system, comparing the two compares the system with itself.",
+          "followups": [
+            "Which direction tests existence, and which tests completeness?",
+            "What if the source documents exist only in the system?",
+            "Is this the same as testing information produced by the entity?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-information-technology-controls.testing-a-weak-systems-report.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Corp.'s purchasing system has weak access controls. Its year-end list shows vendor invoices that Kodiak has not paid, $480,000 in all.\n\n1. **Add.** The 160 lines sum to $480,000.\n2. **Agree.** Accounts payable in the general ledger is $480,000.\n3. **List to documents.** The auditor picks 25 lines and finds an invoice and a receiving slip for each. One invoice for $4,000 was paid in December, so the list includes a debt that no longer exists.\n4. **Documents to list.** The auditor takes 25 unpaid invoices and statements that vendors sent directly to Kodiak. Two, for $19,000, are not on the list.\n\nFor payables, the last test matters most, because the greater risk is a debt that is left out. The auditor extends it and looks into why the two are missing.\n\n**Change one fact.** The auditor skips the fourth test because the first two agreed exactly. The $19,000 stays hidden: the list and the ledger come from the same system and leave out the same two invoices.",
+          "followups": [
+            "Why is omission the greater risk for payables?",
+            "What would payments made after year-end show?",
+            "Should the auditor project the $4,000 error?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-information-technology-controls.testing-a-weak-systems-report.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A list that adds up and agrees with the ledger looks finished. If it came from a system that anyone could change, it has only been shown to agree with itself.\n\nImagine that Grizzly Inc. rents equipment and prints a list of deposits that it must return to customers. The system behind it has weak controls. The auditor adds the list, agrees the $620,000 total to the liability in the ledger, and traces 30 deposits back to signed rental contracts. All are right.\n\nA program change in spring had dropped the deposits of customers who rent by the week. They are missing from the list and from the ledger, which is posted from the same program. Grizzly owes those customers $140,000 that appears nowhere.\n\nLiabilities are understated by $140,000, and the cash that came in with the deposits has been counted as rental income. A buyer who prices the business from these statements takes on a debt that nobody mentioned.\n\nThe auditor tested 30 items and could have tested 300 with the same result, because each came from the list. Ten weekly contracts, picked from the file drawer and looked up on the list, would have shown the problem in an hour.",
+          "followups": [
+            "What entry corrects the missing deposits?",
+            "Why did agreeing to the ledger not help?",
+            "How would the auditor select contracts for this test?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-information-technology-controls.testing-a-weak-systems-report.card-detail": 1,
+        "aud-information-technology-controls.testing-a-weak-systems-report.card-example": 1,
+        "aud-information-technology-controls.testing-a-weak-systems-report.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-information-technology-controls.itgc-deficiency-severity",
+      "hash": "d3539440a62f",
+      "answers": [
+        {
+          "id": "aud-information-technology-controls.itgc-deficiency-severity.card-detail.v1",
+          "preset": "card-detail",
+          "text": "You cannot see the severity of an IT deficiency by looking at IT. \"Programmers share one password\" may be a small matter in one company and a material weakness in another. The difference lies in what the system does.\n\n**Follow the chain.** Start with the deficiency. Find the applications that it covers, then the important controls and reports inside them, then the accounts that they feed. At the end of the chain are amounts, and there the two usual questions apply:\n\n- **How likely** is a misstatement that the controls would miss? Many people with access, an attractive target, or no record of changes makes it more likely.\n- **How large** could it be? The size of the accounts and the number of transactions set the limit.\n\nA reasonable possibility of a material misstatement is a material weakness. Something less severe that still deserves the attention of those charged with governance is a significant deficiency.\n\n**What can lower the answer.** Another control that works, covers the same risk, and does not depend on the affected system makes a misstatement less likely to get through.\n\n**What does not lower it.** An audit that found no error, or a small one, shows what happened in one year. Nor does correcting the error, since the control is as it was.\n\nA material misstatement that the auditor found, and that the company's controls missed, works in only one direction: it is an indicator of a material weakness.",
+          "followups": [
+            "What counts as a reasonable possibility?",
+            "How does a compensating control lower severity?",
+            "What must the auditor do after classifying it?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-information-technology-controls.itgc-deficiency-severity.card-example.v1",
+          "preset": "card-example",
+          "text": "Two companies have the same deficiency: programmers can move their own changes into the live system. Materiality is $500,000 at each.\n\n1. **Ursa Security.** The system computes the monthly bill of every customer, $30 million a year. Nobody compares bills with contracts. An error could be large, and nothing would stop it. The deficiency is a **material weakness**.\n2. **Bear Co.** The system tracks small tools that Bear lends to its workers. They were expensed when bought and total $90,000. Even if every record were wrong, no material misstatement could result. The deficiency is **not a material weakness**, and the auditor decides whether it deserves the attention of those charged with governance.\n\nThe IT finding is word for word the same. What hangs on it is not.\n\n**Change one fact.** At Ursa, a clerk outside IT compares every bill with the signed contract before it goes out, and the auditor's tests show that this works. A material misstatement is now much less likely to get through, so the deficiency may be less severe than a material weakness.",
+          "followups": [
+            "What would make Bear's deficiency a significant one?",
+            "Why test the clerk's comparison before relying on it?",
+            "What if both of Ursa's controls failed in one month?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-information-technology-controls.itgc-deficiency-severity.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Boards and lenders act on the word that the auditor uses. \"A deficiency in IT\" gets filed. \"A material weakness\" gets a budget, a deadline, and a question at the next meeting. If the auditor rates the problem by the error that was found, the warning comes out too weak.\n\nHoney Entertainment's auditor learns that three people can change ticket prices in the system unseen. The tests turn up $9,000 of wrong prices against materiality of $250,000. The auditor calls it a minor deficiency and mentions it to the IT manager over coffee.\n\nThe board never hears of it. The next year, one of the three issues free tickets and has a friend resell them. Honey loses $600,000 of revenue before a promoter complains about full halls and low receipts.\n\nThe $9,000 was the best evidence that the auditor would ever get that prices could be changed. It was read as a measure of the problem and closed the subject.\n\nJudged by what depended on it, all of Honey's ticket revenue, the same finding would have gone to those charged with governance in writing. They might still have chosen to do nothing, but they would have known what they were choosing.",
+          "followups": [
+            "Which deficiencies must be communicated in writing?",
+            "What control would have stopped the free tickets?",
+            "Would the $9,000 affect the auditor's opinion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-information-technology-controls.itgc-deficiency-severity.card-detail": 1,
+        "aud-information-technology-controls.itgc-deficiency-severity.card-example": 1,
+        "aud-information-technology-controls.itgc-deficiency-severity.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-information-technology-controls.itgc-fixed-midyear",
+      "hash": "d36750921329",
+      "answers": [
+        {
+          "id": "aud-information-technology-controls.itgc-fixed-midyear.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Controls protect what happens while they are running. A new lock does not tell you who came through the door last month.\n\n**The statements cover a year.** Revenue and expenses are the sum of twelve months of transactions. If the auditor relies on automated controls to cut other work, there must be evidence for each month relied on. From the date of the fix, working general IT controls can supply it. For the months before, programs could have been changed, and the new control has nothing to say about that.\n\n**Filling the gap.** The auditor has the usual ways to cover the early months:\n\n- a log of changes that the programmers could not alter;\n- another control over the same risk that worked at the time; or\n- more substantive testing of those months.\n\n**Internal control is judged at a date.** For an issuer's integrated audit, the opinion on internal control speaks as of the last day of the year. A replaced control is out of the picture by then. The new one has to have run long enough for the auditor to test its design and operation. A fix made in the last week may be a good one, and there may still be too little to test.\n\n**The deficiency does not disappear.** The auditor identified it during the audit. If it was a significant deficiency or a material weakness, it is communicated in writing even though management has fixed it.\n\nIt is easy to mix up the two time frames. Ask which report you are writing before you decide what the fix is worth.",
+          "followups": [
+            "How long must a new control run before year-end?",
+            "What evidence could cover the months before the fix?",
+            "Does a nonissuer's audit include an opinion on internal control?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-information-technology-controls.itgc-fixed-midyear.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Records, an issuer with a December 31 year-end, let programmers change its royalty system without approval. On May 1, it brought in an independent approval step.\n\n1. **Test the fix.** The auditor examines 25 program changes from May to December. All were approved by someone independent.\n2. **May to December.** The auditor tests the automated royalty calculation once and relies on it for these eight months.\n3. **January to April.** Programs could have been changed unseen, and no reliable log exists. The auditor recomputes a larger sample of royalties for these months from contracts and sales records.\n4. **Internal control at December 31.** The new step ran for eight months and worked. With no other material weakness, the opinion is unqualified.\n\n**Change one fact.** Panda brings in the approval step on December 28. The last four days of the year hold one program change, which is too little to test. The auditor cannot conclude that the weakness is gone at year-end. If it is a material weakness, the opinion on internal control is adverse, and royalties for the whole year need the larger sample.",
+          "followups": [
+            "Could the financial statement opinion still be unqualified?",
+            "What if a protected log existed for January to April?",
+            "Why is one test of the calculation enough after May?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-information-technology-controls.itgc-fixed-midyear.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company that fixes a problem deserves credit, and the credit can spill over onto months that the fix never touched.\n\nSay that Kodiak Corp. replaces its weak access controls on September 1. The auditor tests the new ones in October, is satisfied, and writes that general IT controls are effective. The audit plan then treats the whole year as one block, with a small sample of expense payments, picked mostly from the fall.\n\nFrom February to July, a manager had used the old open access to approve invoices from a company that belongs to the manager's brother. The total is $330,000. The new controls ended the scheme in September. The sample shows clean payments, because the fall was clean.\n\nKodiak reports $330,000 of expenses for work that was never done, and nobody asks for the money back. The auditor has a file that proves how well things went after the harm was over.\n\nThe date of the fix should have divided the plan. September to December could rest on the new controls. January to August needed more payments examined, and more of them from the months when anyone could approve anything. One line drawn across the calendar would have put the sample where the risk was.",
+          "followups": [
+            "How should the auditor split the sample by period?",
+            "Is a fraud by a manager a sign of a material weakness?",
+            "What would the opinion on internal control say?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-information-technology-controls.itgc-fixed-midyear.card-detail": 1,
+        "aud-information-technology-controls.itgc-fixed-midyear.card-example": 1,
+        "aud-information-technology-controls.itgc-fixed-midyear.card-matters": 1
+      }
     }
   ]
 }

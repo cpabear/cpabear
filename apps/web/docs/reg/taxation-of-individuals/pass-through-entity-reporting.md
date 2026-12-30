@@ -24,7 +24,7 @@ A **disregarded entity** is a single-member LLC that has not elected to be taxed
 
 <MultipleChoice id="MCQ-REG-00501">
 
-Ursa owns Polar Rentals LLC, a single-member LLC that has not elected to be taxed as a corporation. The LLC owns an apartment building, and in 2026 it has \$40,000 of net rental income. Ursa approves tenants and sets the rents, but she is not a real estate dealer and the LLC provides no hotel-type services. How should Ursa report the net rental income?
+Ursa owns Polar Rentals LLC, a single-member LLC that has not elected to be taxed as a corporation. Its apartment building has \$40,000 of net rental income for 2026. Ursa is not a real estate dealer, and the LLC provides no hotel-type services. How should Ursa report the net rental income?
 
 - On Schedule C, subject to self-employment tax
   > A single-member LLC reports a business on Schedule C, but ordinary rental real estate goes on Schedule E, and its income is not self-employment income.
@@ -64,13 +64,13 @@ buckets h=200
 
 Common separately stated items include rental real estate income, interest, dividends, capital gains and losses, §1231 gains and losses, charitable contributions, the §179 deduction, tax-exempt income, foreign taxes paid, and (for partnerships) guaranteed payments and self-employment earnings. Distributions also appear on the K-1, but they are not income; they reduce the owner's basis. The owner is taxed on his or her share of the entity's income whether or not any cash is distributed. That share follows the partnership agreement for a partner, and is strictly pro rata by shares owned and days held for an S corporation shareholder. When a shareholder sells his or her entire interest during the year, the S corporation spreads the year's items evenly over every day of the year, and the seller counts the day of the sale. The only alternative is to close the books on the date of the sale and allocate the items actually earned before and after it, which requires the agreement of the corporation and every affected shareholder (the seller and the buyers).
 
-<Logos of="enterprise-products" />
+<RealExample logos="enterprise-products" title="Income to report, with or without cash" />
 
 An owner can owe tax without getting any cash. Enterprise Products Partners runs pipelines, and it is a partnership whose units trade on the New York Stock Exchange. It generally pays no federal income tax itself, and each of its owners gets a K-1. For 2024, it declared \$2.10 of cash a unit, but its [2024 letter to investors](https://enterpriseproducts.com/media-library/epd/2562a37b-fee6-4334-bccf-5627b532b793.pdf) says that unitholders have to report their share of its income "whether or not any cash distributions are paid."
 
 <MultipleChoice id="MCQ-REG-00502">
 
-Kodiak Inc., a calendar-year S corporation, has \$365,000 of ordinary business income for 2026, of which \$100,000 was earned from January 1 through May 26. Lee owned 40% of Kodiak's stock from January 1 until May 26, when he sold all of it to Mia, so Lee is treated as holding the shares for 146 days. Before the sale, Kodiak distributed \$30,000 to Lee. The corporation and its shareholders do not elect to close the books. What amount of Kodiak's ordinary business income should Lee report for 2026?
+Kodiak Inc., a calendar-year S corporation, has \$365,000 of ordinary business income for 2026, including \$100,000 earned from January 1 through May 26. On May 26, after receiving a \$30,000 distribution, Lee sells all of his 40% of the stock to Mia and is treated as having held it for 146 days. No election is made to close the books. What amount of Kodiak's ordinary business income should Lee report for 2026?
 
 - \$30,000
   > This reports the cash Lee received. Distributions are not income to the shareholder; he is taxed on his share of the corporation's income whether or not it is distributed.
@@ -106,7 +106,7 @@ stack max=20000 His own loss: $20,000
 
 <MultipleChoice id="MCQ-REG-00503">
 
-In 2026, Opal's Schedule K-1 from Kodiak Partners reports \$40,000 of ordinary business income and a net Section 1231 gain of \$15,000. Her own sole proprietorship sold a delivery van, held four years, at a Section 1231 loss of \$9,000. On her 2024 return she deducted a \$4,000 net Section 1231 loss, none of which has been recaptured, and she had no other Section 1231 items from 2021 through 2025. What amount of Opal's 2026 Section 1231 gains is taxed as long-term capital gain?
+Opal's 2026 Schedule K-1 from Kodiak Partners reports \$40,000 of ordinary business income and a \$15,000 net Section 1231 gain. Her sole proprietorship sold a van at a \$9,000 Section 1231 loss. She deducted a \$4,000 net Section 1231 loss in 2024, none of it since recaptured, and had no other Section 1231 items from 2021 through 2025. What amount of Opal's 2026 Section 1231 gains is taxed as long-term capital gain?
 
 - [o] \$2,000
   > Opal nets the K-1 gain with her own van loss for a \$6,000 net §1231 gain, and the first \$4,000 of it is ordinary income under the five-year lookback.
@@ -300,7 +300,7 @@ stack max=60000 What Heidi reports
 
 <MultipleChoice id="MCQ-REG-00507">
 
-Ravi is a general partner with a 40% interest in the profits and losses of Kodiak Partners, and he works full time in its business. In 2026, Kodiak pays Ravi a guaranteed payment of \$50,000 for his services. Kodiak's ordinary business income before deducting the guaranteed payment is \$30,000, and it has no other items. Ravi has enough basis and amount at risk to deduct any loss. What net amount of ordinary income from Kodiak should Ravi report for 2026?
+Ravi, a general partner with a 40% interest in the profits and losses of Kodiak Partners, works full time in its business. For 2026, Kodiak has ordinary business income of \$30,000 before deducting his \$50,000 guaranteed payment for services, and no other items. Ravi has enough basis and amount at risk to deduct any loss. What net amount of ordinary income from Kodiak should Ravi report for 2026?
 
 - \$12,000
   > This treats the guaranteed payment as a distribution of profits. It is income to Ravi and a deduction to the partnership, so Ravi's share is figured after it.
@@ -411,7 +411,7 @@ A business that a married couple owns and runs together is generally a partnersh
 
 <MultipleChoice id="MCQ-REG-00510">
 
-Max and Joy file a joint return for 2026. They own a pet grooming shop as an unincorporated business, not through an LLC or other state law entity, with Max owning 60% and Joy 40%. Both work in the shop full time, and they elect to treat it as a qualified joint venture. The shop has \$90,000 of net profit for 2026, and Joy also earns \$12,000 of wages from Polar Co. What amount of net earnings from self-employment, before the 92.35% factor, should Joy report on her Schedule SE?
+Max and Joy, who file jointly, own 60% and 40%, respectively, of a pet grooming shop, not through an LLC or other state law entity. Both work in it full time, and they elect to treat it as a qualified joint venture. For 2026, the shop has \$90,000 of net profit, and Joy also earns \$12,000 of wages from Polar Co. What amount of net earnings from self-employment, before the 92.35% factor, should Joy report on Schedule SE?
 
 - \$0
   > This reports the whole business on one spouse's schedules. With the qualified joint venture election, each spouse reports his or her own share on a separate Schedule C and Schedule SE.
@@ -521,7 +521,7 @@ Each pass-through item is also classified as **passive** or **nonpassive** on th
 
 <MultipleChoice id="MCQ-REG-00514">
 
-Uma owns 30% of the stock of Kodiak Inc., an S corporation, but does not work in its business. Her share of Kodiak's 2026 ordinary loss is \$25,000, and she has enough stock basis and amount at risk to absorb it. Uma is also a limited partner in Grizzly Partners, which allocates her \$8,000 of ordinary income for 2026; she does not participate in its business either. Her other income is \$90,000 of wages and \$4,000 of dividends. What amount of Uma's Kodiak loss is suspended for 2026?
+Uma owns 30% of the stock of Kodiak Inc., an S corporation, and is a limited partner in Grizzly Partners. She does not participate in either business. For 2026, her share of Kodiak's ordinary loss, within her stock basis and amount at risk, is \$25,000, and her share of Grizzly's ordinary income is \$8,000. She also has \$90,000 of wages and \$4,000 of dividends. What amount of the Kodiak loss is suspended for 2026?
 
 - \$0
   > This treats the loss as nonpassive because Uma owns 30% of the stock. Ownership is not participation, and without material participation the loss is passive.
@@ -654,7 +654,7 @@ A partnership generally must use the tax year of its majority partners, here the
 
 <MultipleChoice id="MCQ-REG-00520">
 
-Ned owns 20% of Bear Lofts LLC, which is taxed as a partnership and rents out an apartment building. He spends about 600 hours a year screening tenants and arranging repairs for it, and he works 2,000 hours a year as an engineer for Polar Co., so he is not a real estate professional. His 2026 Schedule K-1 reports a \$15,000 rental real estate loss. How is the loss classified on Ned's return?
+Ned owns 20% of Bear Lofts LLC, which is taxed as a partnership and rents out an apartment building. He works about 600 hours a year for it and 2,000 as an engineer, so he is not a real estate professional. How is the \$15,000 rental real estate loss on his 2026 Schedule K-1 classified?
 
 - [o] Passive, because it comes from a rental activity
   > Rental activities are passive regardless of how much the owner participates, unless the owner is a real estate professional, which Ned is not.

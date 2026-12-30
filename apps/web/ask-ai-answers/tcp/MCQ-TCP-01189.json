@@ -1,6 +1,6 @@
 {
   "question": "MCQ-TCP-01189",
-  "hash": "b65dbd9a31cd",
+  "hash": "16df0446a03a",
   "answers": [
     {
       "id": "MCQ-TCP-01189.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-TCP-01189.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests how an installment sale is reported in the years after the sale. The idea is that the seller's gain rides along with the cash: each dollar of principal is partly a recovery of basis and partly gain, in a fixed proportion set in the year the property is sold.\n\nThe rule: the gross profit percentage is the gross profit (selling price less adjusted basis, selling expenses, and any recapture recognized up front) divided by the contract price (selling price less a mortgage the buyer assumes, unless the mortgage exceeds basis). That percentage does not change. Each later year's Form 6252 applies it to the principal received that year. Interest on the note is not part of the price; it is interest income reported in full.\n\nHere, gross profit is $800,000 - $350,000 - $30,000 = $420,000. The $200,000 mortgage is less than Polar's basis plus selling expenses, so it is not a payment, and the contract price is $600,000. The percentage is 70%, so the $100,000 of 2026 principal brings $70,000 of §1231 gain, and the $24,000 of interest is reported separately. The draft's 52.5% came from dividing by the selling price, the kind of error that creeps in after a software conversion.\n\nThe chapter's section on [Installment Sales After the Year of Sale](/textbook/tcp/property-transactions/how-to-review-asset-disposition-schedules#installment-sales-after-the-year-of-sale) lists the other errors to look for in later years.",
+      "text": "The question tests how an installment sale is reported in the years after the sale. The idea is that the seller's gain rides along with the cash: each dollar of principal is partly a recovery of basis and partly gain, in a fixed proportion set in the year the property is sold.\n\nThe rule: the gross profit percentage is the gross profit (selling price less adjusted basis, selling expenses, and any recapture recognized up front) divided by the contract price (selling price less a mortgage the buyer assumes, unless the mortgage exceeds basis). That percentage does not change. Each later year's Form 6252 applies it to the principal received that year. Interest on the note is not part of the price; it is interest income reported in full.\n\nHere, gross profit is $800,000 - $350,000 - $30,000 = $420,000. The $200,000 mortgage is less than Polar's basis plus selling expenses, so it is not a payment, and the contract price is $600,000. The percentage is 70%, so the $100,000 of 2026 principal brings $70,000 of §1231 gain, and the $24,000 of interest is reported separately. The draft's 52.5% came from dividing by the selling price, the kind of error that creeps in after a software conversion.\n\nThe section on [Installment Sales After the Year of Sale](/textbook/tcp/property-transactions/how-to-review-asset-disposition-schedules#installment-sales-after-the-year-of-sale) lists the other errors to look for in later years.",
       "followups": [
         "What later events trigger the deferred gain all at once?",
         "Can a sale to a controlled entity use the installment method?",

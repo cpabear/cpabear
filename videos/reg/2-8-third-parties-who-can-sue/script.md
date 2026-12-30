@@ -72,7 +72,7 @@ big @y9 The exam's word for that link // is __@y9b* privity__
 # What did Stella __@ti3* know about each one__?
 cards h=250
 - @t1 ![banker] Kodiak Bank ;; __@t1b* Its name__, // and the loan
-- @t2 ![shareholders] Grizzly Inc. ;; "__@t2b* A few investors__" // will buy shares
+- @t2 ![shareholders] Grizzly Inc. ;; __@t2b* "A few investors"__ // will buy shares
 - @t3 ![bamboo-truck] Koala Inc. ;; __@t3b=yellow Nothing__
 ```
 
@@ -160,7 +160,7 @@ cards h=250
 --- @aba
 # What if she only hears, __@ti3 "for a bank"__?
 table What the client told Stella | Ultramares | Restatement
-- @h1 "It is __@h1b for Kodiak Bank__" | @h1c Yes | @h1d Yes
+- @h1 "It is __@h1b for Kodiak Bank"__ | @h1c Yes | @h1d Yes
 - @h2 "It is __@h2b for a bank__. // We have not picked one yet" | @h2c ((@h2d=black No)) | @h2e ((@h2f Yes))
 ```
 
@@ -199,11 +199,11 @@ cards h=300
 --- @d1
 # Only what she knew __@ti1* by March 20__ counts
 timeline 0..12
-- @d1 1.6 w=400 March 1 ;; "It is __@d1b for a few investors__"
+- @d1 1.6 w=400 March 1 ;; "It is __@d1b for a few investors"__
 - @d2 span green 1.6..6 __@d2b This counts__
 - @d3 6 w=400 March 20 ;; Stella __@d3b hands over her work__
 - @d4 span gray 6..10.4 __@d4b=yellow Too late__
-- @d5 10.4 w=400 April 10 ;; "Oh, and __@d5b for a supplier__"
+- @d5 10.4 w=400 April 10 ;; "Oh, and __@d5b for a supplier"__
 text @d6 Under the Restatement, she took on a risk // for __@d7* the people she knew about__
 --- @deal
 # It also has to be __@ti2 the same kind of deal__
@@ -267,7 +267,7 @@ fork
 # The words in the question __@ti2 tell you__
 table It says that the CPA ... | The circle
 - @y1 "knew that __@y1b Kodiak Bank__ would use it // for a loan" | @y1c __@y1c+0.3 All three__
-- @y2 "knew that it was __@y2b for a bank__" | @y2c __@y2d The middle one__, // and the biggest
+- @y2 "knew that it was __@y2b for a bank"__ | @y2c __@y2d The middle one__, // and the biggest
 - @y3 "should have expected that __@y3b somebody__ // would read it" | @y3c Only __@y3c+0.4 the biggest__
 ```
 

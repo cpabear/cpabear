@@ -1,6 +1,6 @@
 {
   "question": "MCQ-TCP-00995",
-  "hash": "356121ca5222",
+  "hash": "bcc87612072d",
   "answers": [
     {
       "id": "MCQ-TCP-00995.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-TCP-00995.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests how a partner keeps track of outside basis, the basis in the partnership interest itself. The idea is that outside basis measures the partner's after-tax investment. Anything that adds to that investment raises it, whether or not it was taxed, and anything that takes it back out lowers it.\n\nThe rule, from the chapter's table:\n\n- **Increases:** cash and property contributed, the distributive share of taxable income and gains, the share of tax-exempt income, and an increase in the share of partnership liabilities, treated as a cash contribution.\n- **Decreases:** cash and property distributed, the share of losses and deductions, the share of nondeductible expenses, and a decrease in the share of liabilities, treated as a cash distribution.\n\nApply the increases first, then distributions, then losses and deductions, and never go below zero.\n\nFor Jamie, the increases are $25,000 + $3,000 + $15,000 = $43,000, bringing basis to $103,000. The $20,000 distribution leaves $83,000, and the $4,000 of charitable contributions and $2,000 of nondeductible penalties leave $77,000. His basis is large enough that the ordering does not limit anything here. The guaranteed payment is the one item that does not count: Jamie reports it as income, Grizzly deducted it before figuring his share, and the cash simply passed to him.\n\nThe chapter's table is in [What Changes Outside Basis](/textbook/tcp/entity-tax-compliance/partnerships#what-changes-outside-basis).",
+      "text": "This question tests how a partner keeps track of outside basis, the basis in the partnership interest itself. The idea is that outside basis measures the partner's after-tax investment. Anything that adds to that investment raises it, whether or not it was taxed, and anything that takes it back out lowers it.\n\nThe rule:\n\n- **Increases:** cash and property contributed, the distributive share of taxable income and gains, the share of tax-exempt income, and an increase in the share of partnership liabilities, treated as a cash contribution.\n- **Decreases:** cash and property distributed, the share of losses and deductions, the share of nondeductible expenses, and a decrease in the share of liabilities, treated as a cash distribution.\n\nApply the increases first, then distributions, then losses and deductions, and never go below zero.\n\nFor Jamie, the increases are $25,000 + $3,000 + $15,000 = $43,000, bringing basis to $103,000. The $20,000 distribution leaves $83,000, and the $4,000 of charitable contributions and $2,000 of nondeductible penalties leave $77,000. His basis is large enough that the ordering does not limit anything here. The guaranteed payment is the one item that does not count: Jamie reports it as income, Grizzly deducted it before figuring his share, and the cash simply passed to him.\n\nSee [What Changes Outside Basis](/textbook/tcp/entity-tax-compliance/partnerships#what-changes-outside-basis).",
       "followups": [
         "Why does tax-exempt income increase outside basis?",
         "Can outside basis ever go below zero?",

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02158",
+  "hash": "c473a8a34ebb",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02158.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that a clerk enters each vendor invoice in the payables system. The entry is the work itself, and nothing about it would stop or find an error.\n\n**A clerk enters each vendor invoice in the payables system.** This is the answer. The clerk can type the wrong amount, enter an invoice twice, or miss one. It is an important step, which is why it is tempting to list it. But it is the place where an error can begin, so it needs a control beside it.\n\n**The system rejects an invoice number that the same vendor already used.** The system compares each new entry with the earlier ones and refuses a repeat. That keeps one purchase from being recorded and paid twice. A control doesn't need a person or a signature.\n\n**A supervisor agrees each day's entries to the invoices received that day.** This looks like more paperwork, but it has a purpose of its own: to find an entry that is wrong or missing. It works after the entry, so it is detective, and it is what makes the clerk's step safe.\n\n**The system lets only the vendor master team add a new vendor.** This is a rule about access, and it leaves no trace on any one invoice. It is still a control, because it stops anyone else from creating a false vendor to pay.\n\nTo sort a list like this one, imagine that each line were removed. Without the clerk, no invoices would be recorded at all. Without any of the other three, invoices would still be recorded, with more errors among them.",
+      "followups": [
+        "Which assertion does the duplicate check address?",
+        "When does a clerk's work count as a control?",
+        "How would the auditor test the access limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02158.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between doing the work and controlling it.\n\nEvery process is a chain of steps: order, receive, record, pay. Each step moves a transaction forward. A control is something added to the chain, a policy, procedure, or activity designed to meet an objective, such as recording each invoice once and at the right amount. It meets the objective by stopping an error or by finding one that has already happened.\n\nSo one question sorts them: what would this stop or find? A clerk's data entry stops nothing. A rule that rejects a repeated invoice number stops a double payment. A supervisor's comparison finds a wrong entry.\n\nThree things can mislead:\n\n- **Care is not a control.** A careful clerk makes fewer errors, and nothing in the process would show the ones that remain.\n- **No signature is needed.** Access limits and system checks leave their evidence in the settings.\n- **One activity can sit beside another.** Entering an invoice is a step. Comparing the entry with the invoice afterward, by someone else, is a control.\n\nThe distinction matters because of the matrix. If a step is listed as a control, the risk in that row looks covered. At Polar, the risk that an invoice is entered wrong would seem to have an answer, when the answer is the supervisor's comparison.\n\nSee [Turn Each Assertion Around](/textbook/aud/internal-control/risk-and-control-matrices#turn-each-assertion-around).",
+      "followups": [
+        "Is approving a purchase order a step or a control?",
+        "Which of Polar's controls are preventive?",
+        "What happens if a row holds only a process step?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02158.mcq-explain-choices": 1,
+    "MCQ-AUD-02158.mcq-concept": 1
+  }
+}

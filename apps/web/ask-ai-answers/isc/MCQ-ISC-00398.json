@@ -1,6 +1,6 @@
 {
   "question": "MCQ-ISC-00398",
-  "hash": "ec1985f6c57f",
+  "hash": "9993a63357c5",
   "answers": [
     {
       "id": "MCQ-ISC-00398.mcq-explain-choices.v3",
@@ -21,7 +21,7 @@
       "followups": [
         "What parts does each SP 800-53 control have?",
         "How many control families are in the catalog?",
-        "Could Kodiak's shared data center security be a common control?"
+        "When would the control be system-specific instead?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"

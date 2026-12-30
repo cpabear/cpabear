@@ -290,7 +290,7 @@ Most taxpayers take the standard deduction, so the planning question is whether 
 
 <MultipleChoice id="MCQ-TCP-00037">
 
-Sam and Pat, who file jointly, expect AGI of \$200,000 in both 2026 and 2027. Each year they pay \$12,000 of state and local taxes and \$10,000 of home mortgage interest, and they give \$9,000 in cash to their church. Assume a standard deduction of \$32,200 in both years. Instead of giving to the church directly, they could contribute \$18,000 in cash to a donor-advised fund in 2026, which would make grants to the church in both years, and make no other gifts in 2027. Compared with giving \$9,000 directly each year, by how much would the donor-advised fund plan increase their total deductions for the two years?
+Sam and Pat, who file jointly, expect AGI of \$200,000 and a standard deduction of \$32,200 in both 2026 and 2027. Each year they pay \$12,000 of state and local taxes and \$10,000 of home mortgage interest and give \$9,000 in cash to their church. If they instead gave \$18,000 in cash to a donor-advised fund in 2026 and nothing in 2027, and the fund made grants to the church in both years, by how much would their total deductions for the two years increase?
 
 - [o] \$2,800
   > The fund plan deducts \$39,000 in 2026 and \$32,200 in 2027, a total of \$71,200, against \$34,200 a year (\$68,400) for direct gifts with the \$2,000 non-itemizer deduction.

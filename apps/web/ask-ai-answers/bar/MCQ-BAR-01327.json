@@ -1,6 +1,6 @@
 {
   "question": "MCQ-BAR-01327",
-  "hash": "94cacf1fdb58",
+  "hash": "a568567e312d",
   "answers": [
     {
       "id": "MCQ-BAR-01327.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-BAR-01327.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests the rule that responsibility follows control.\n\nThe idea: a variance is a signal about a decision, so it should be charged to the manager who made the decision, or who could have prevented the cost. That is usually, but not always, the department where the variance shows up.\n\nThe chapter's table gives the usual owners. The labor rate variance usually answers to production and personnel, and its common causes are overtime, a different mix of workers, and wage changes. Which manager answers depends on the cause:\n\n- **Wage changes**, such as a new contract or pay scale, are not the supervisor's doing.\n- **Overtime** points to whoever made it necessary, which is not always the department that worked it.\n- **A different mix of workers** points to the supervisor who staffed the work.\n\nApplied to Grizzly: wage scales did not change and no overtime was worked, so the only cause left is the mix. The department's $30 standard rate assumes its usual blend of senior and junior welders, and the supervisor chose to put $38 senior welders on simple jobs. She controlled the choice, so she answers for the $7,200 unfavorable rate variance. Charging it to personnel would blame a department that changed nothing and would hide the staffing decision that caused the cost.\n\nSee [Who Is Responsible](/textbook/bar/business-analysis-historical/mix-yield-and-sales-variances#who-is-responsible).",
+      "text": "The question tests the rule that responsibility follows control.\n\nThe idea: a variance is a signal about a decision, so it should be charged to the manager who made the decision, or who could have prevented the cost. That is usually, but not always, the department where the variance shows up.\n\nThe labor rate variance usually answers to production and personnel, and its common causes are overtime, a different mix of workers, and wage changes. Which manager answers depends on the cause:\n\n- **Wage changes**, such as a new contract or pay scale, are not the supervisor's doing.\n- **Overtime** points to whoever made it necessary, which is not always the department that worked it.\n- **A different mix of workers** points to the supervisor who staffed the work.\n\nApplied to Grizzly: wage scales did not change and no overtime was worked, so the only cause left is the mix. The department's $30 standard rate assumes its usual blend of senior and junior welders, and the supervisor chose to put $38 senior welders on simple jobs. She controlled the choice, so she answers for the $7,200 unfavorable rate variance. Charging it to personnel would blame a department that changed nothing and would hide the staffing decision that caused the cost.\n\nSee [Who Is Responsible](/textbook/bar/business-analysis-historical/mix-yield-and-sales-variances#who-is-responsible).",
       "followups": [
         "Who answers for a price variance caused by a rush order?",
         "What if the senior welders also worked faster?",

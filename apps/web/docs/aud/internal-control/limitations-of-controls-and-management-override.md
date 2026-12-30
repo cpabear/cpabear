@@ -27,7 +27,7 @@ Two practical constraints make these limitations worse. **Small entities** often
 
 <MultipleChoice id="MCQ-AUD-00315">
 
-Grizzly Industries requires one employee to order goods, a second to record their receipt, and a third to approve payment. A purchasing agent and a receiving clerk agree to record deliveries of goods that never arrive from a company the agent secretly owns, and they split the payments. Every control operates exactly as designed, and the scheme goes undetected. Which inherent limitation of internal control does this illustrate?
+At Grizzly Industries, different employees order goods, record their receipt, and approve payment. While every control operates exactly as designed, a purchasing agent and a receiving clerk agree to record deliveries that never arrive from a company the agent secretly owns. Which inherent limitation of internal control does this illustrate?
 
 - Human error
   > Human error is an unintentional mistake, such as misreading a report. This scheme was deliberate.
@@ -44,7 +44,7 @@ Segregation of duties works because committing and concealing a fraud requires p
 
 <MultipleChoice id="MCQ-AUD-00316">
 
-Sloth Security, a small company, has two accounting employees, too few to separate authorization, recordkeeping, and custody fully. To compensate, its owner-manager reviews every bank reconciliation and approves every disbursement over \$1,000. Which risk does this compensating control leave unaddressed?
+Sloth Security, a small company, has two accounting employees, too few to separate authorization, recordkeeping, and custody fully. To compensate, its owner-manager reviews every bank reconciliation and approves every disbursement over \$1,000. Which of the following risks does this compensating control leave unaddressed?
 
 - Errors in the bank reconciliations the employees prepare
   > The owner's review of every reconciliation is aimed at exactly these errors.
@@ -76,7 +76,7 @@ In assessing the effect, the auditor considers whether compensating controls exi
 
 <MultipleChoice id="MCQ-AUD-00317">
 
-In planning the audit of Kodiak Corp., the auditor identifies the following control weaknesses. Which one most likely raises the risk of material misstatement at the financial statement level rather than for specific assertions?
+In planning the audit of Kodiak Corp., the auditor identifies the following control weaknesses. Which of the following most likely raises the risk of material misstatement at the financial statement level rather than for specific assertions?
 
 - [o] Senior management often ignores established controls when convenient
   > A poor tone at the top undermines every component of internal control and can affect many accounts and assertions at once, so it is a pervasive, financial statement level risk.
@@ -198,7 +198,7 @@ Management may record fictitious or unsupported journal entries, often near the 
 
 **Example:** At the CFO's direction, a Grizzly Industries accountant records a \$2.4 million entry on December 31, debiting accounts receivable and crediting revenue. The entry has no invoice, customer order, or shipping record behind it. Its only purpose is to reach the annual revenue target.
 
-<Logos of="adm" />
+<RealExample logos="adm" title="Rebates inside the company, to reach a target" />
 
 Adjustments that start from a target also happen inside a company. Archer-Daniels-Midland (ADM) had told investors that its Nutrition business would grow fast, and some managers' bonuses depended on it. In January 2026, the [SEC found](https://www.sec.gov/files/litigation/admin/2026/33-11403.pdf) that when Nutrition was about to miss, executives had ADM's other businesses give it rebates and lower prices, some on sales already on the books, "to arrive at a pre-determined financial objective." ADM reported that Nutrition's operating profit grew 20% in 2021. Without the adjustment, it would have been 17%. The changes moved profit between ADM's own businesses and did not change its total. ADM settled without admitting or denying the findings.
 
@@ -263,7 +263,7 @@ svg h=454
 
 <MultipleChoice id="MCQ-AUD-00322">
 
-Polar Inc.'s auditor finds that each of Polar's significant estimates for Year 2 falls within the auditor's range of reasonable amounts. The allowance for credit losses and the warranty liability are both near the low end of their ranges, the useful lives chosen for new equipment are near the long end, and the write-down of slow-moving inventory is near the small end of its range. What should the auditor conclude?
+Each of Polar Inc.'s significant estimates falls within the auditor's reasonable range. The allowance for credit losses, the warranty liability, and the inventory write-down are near the low end, and equipment useful lives are near the long end. What should the auditor conclude?
 
 - The estimates raise no concern, because each one is within a reasonable range
   > Bias often shows up as a pattern rather than in any single estimate. Judging each estimate alone misses the fact that all of them lean the same way.
@@ -311,7 +311,7 @@ Each technique calls for a response aimed at it. Timing manipulation is tested t
 
 <MultipleChoice id="MCQ-AUD-00324">
 
-Polar Inc.'s CFO keeps the Year 2 sales journal open until January 8, Year 3. Goods shipped from January 1 through January 8, Year 3, are recorded as Year 2 sales of \$500,000, and their cost of \$350,000 is recorded as Year 2 cost of goods sold. Polar's usual gross margin on its other sales is 32%. Ignore income taxes. By what amount is Polar's Year 2 pretax income overstated?
+Polar Inc. records goods shipped from January 1 through January 8, Year 3, as Year 2 sales of \$500,000 and Year 2 cost of goods sold of \$350,000. Its usual gross margin is 32%. Ignoring income taxes, by what amount is Year 2 pretax income overstated?
 
 - \$0
   > The misstatement reverses in Year 3, when the sales should have been recorded, but Year 2 income is still overstated. Each year's statements must be right on their own.
@@ -328,7 +328,7 @@ Keeping the books open after year-end advances the next year's sales into the cu
 
 <MultipleChoice id="MCQ-AUD-00325">
 
-Bear Co. recorded large sales to three distributors in the last week of Year 2. Bear's sales staff were under pressure to meet an annual target, and the auditor suspects that management may have given the distributors unrecorded rights to return any goods they do not resell. Which procedure would best address this risk?
+Bear Co. recorded large sales to three distributors in the last week of Year 2. Bear's sales staff were under pressure to meet an annual target, and the auditor suspects that management may have given the distributors unrecorded rights to return any goods they do not resell. Which of the following procedures would best address this risk?
 
 - Asking the CFO whether Bear has made any side agreements
   > A side agreement made at management's direction would not be disclosed by management. Inquiry of management alone cannot address the risk.
@@ -390,7 +390,7 @@ Journal entry testing works best when management cannot predict it. Varying the 
 
 :::
 
-<Logos of="healthsouth" />
+<RealExample logos="healthsouth" title="Why small entries need testing too" />
 
 HealthSouth, which ran surgery and rehabilitation centers, shows what a predictable test invites. In a [complaint filed in March 2003](https://www.sec.gov/litigation/complaints/comphealths.htm), the SEC alleged that the company had overstated its earnings by at least \$1.4 billion since 1999, with made-up journal entries. Many of them, it said, put fake property and equipment on the books of one center after another, in a different amount at each. The people who made the entries allegedly knew that the auditors asked only about additions above a certain dollar amount, and were "careful not to exceed the threshold." An auditor who also tests some small entries, and changes the selection from year to year, leaves no such safe place. The company has long been under other management and is now called Encompass Health.
 
@@ -432,7 +432,7 @@ stack max=4000000 What the listing adds up to
 
 <MultipleChoice id="MCQ-AUD-00327">
 
-Before running its selection criteria on Grizzly Industries' journal entries for the year, the auditor wants evidence that the listing of entries exported by Grizzly's IT department is complete. Which procedure provides the best evidence?
+Before running its selection criteria on Grizzly Industries' journal entries for the year, the auditor wants evidence that the listing of entries exported by Grizzly's IT department is complete. Which of the following procedures provides the best evidence?
 
 - Asking the IT manager to confirm in writing that the export is complete
   > A written statement from the entity is a representation, not a test of the listing. Management that wanted to hide entries would also control the export.
@@ -548,7 +548,7 @@ stack max=4000000 What Panda records
 
 <MultipleChoice id="MCQ-AUD-00331">
 
-In the last week of Year 2, Ursa Security sells an office building with a carrying amount of \$3 million for \$5 million. It receives \$250,000 in cash and a note for the rest from a buyer that was formed a month earlier and has no other assets. The sale turns Ursa's loss for the year into a profit. Which procedure would best help the auditor evaluate whether the sale has economic substance?
+Ursa Security sells an office building with a carrying amount of \$3 million for \$5 million: \$250,000 in cash and a note from a month-old buyer with no other assets. Which procedure would best help the auditor evaluate whether the sale has economic substance?
 
 - [o] Evaluating the buyer's ability to pay the note
   > The note is 95% of the price. A buyer with no other assets may be able to pay only if the building's value holds or Ursa supplies the money, so the buyer's financial capability goes to the heart of whether the sale is real.
@@ -641,7 +641,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-AUD-00334">
 
-Honey Entertainment's controller proposes having a second employee count the cash at each of its 40 concession stands every evening. The added labor would cost about \$200,000 a year, while cash shortages at the stands average \$15,000 a year. Management decides not to adopt the control and accepts the small shortages. Which inherent limitation of internal control does this decision illustrate?
+Honey Entertainment's management decides not to have a second employee count the cash at each concession stand every evening. The control would cost about \$200,000 a year, while cash shortages average \$15,000 a year. Which inherent limitation of internal control does this decision illustrate?
 
 - Collusion among employees
   > Collusion is two or more people working together to defeat a control. No one has defeated a control here; management chose not to adopt one.
@@ -658,7 +658,7 @@ Internal control provides only reasonable assurance, partly because an entity we
 
 <MultipleChoice id="MCQ-AUD-00335">
 
-In planning the audit of Grizzly Industries, the auditor learns that the new CEO has told managers to skip controls that "slow down sales" and has twice overruled the controller on accounting matters. The auditor concludes that the control environment is weak and that the risk of material misstatement is higher at the financial statement level. Which of the following responses is directed at that level?
+Grizzly Industries' new CEO tells managers to skip controls that "slow down sales" and overrules the controller. The auditor concludes that the risk of material misstatement is higher at the financial statement level. Which of the following responses is directed at that level?
 
 - [o] Assigning more experienced staff and supervising them more closely
   > Responses to risks at the financial statement level affect the whole audit. More experienced staff and closer supervision raise the quality of every procedure the team performs.

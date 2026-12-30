@@ -33,7 +33,7 @@ Federal awards include awards received directly from a federal agency and awards
 ```drawing
 # Only what the clinic spends counts
 text: Two bars for Panda Community Clinic, with a line at the $1,000,000 threshold. This year, it spends $820,000 of its $2,000,000 grant, which is below the line, so no single audit is required. Next year, it spends $1,100,000 of federal awards, which is over the line, so a single audit is required.
-slide: aud/15.7/trigger/2
+slide: aud/15.9/trigger/2
 stack max=2000000 This year: no single audit
 - green 820000 $820,000 ;; Spent
 - (hatch) 1180000 $1,180,000 ;; Awarded, and not spent yet
@@ -115,7 +115,7 @@ The classification matters on both sides. A subrecipient counts what it spends f
 ```drawing
 # The same grant pays a subrecipient and a contractor
 text: Bear County makes two payments from its job training grant. Bruin Community Foundation gets $400,000 to select the trainees and design the courses, so it is a subrecipient, and it counts the money toward its own $1,000,000 threshold. Polar Inc. gets $90,000 for software that it sells to many governments, so it is a contractor and has no federal award to count. Bear County counts both payments.
-slide: aud/15.7/trigger/4
+slide: aud/15.9/trigger/4
 buckets h=200
 - ![workshop] $400,000 to Bruin Community Foundation
   - It selects the trainees and designs the courses
@@ -128,7 +128,7 @@ text Bear County counts both payments
 
 <MultipleChoice id="MCQ-AUD-01213">
 
-Grizzly County, a county, spends a federal housing grant partly through four outside organizations. Which of them is most likely a subrecipient, so that the money it receives is a federal award to it?
+Grizzly County, a county, spends a federal housing grant partly through four outside organizations. Which of the following is most likely a subrecipient, so that the money it receives is a federal award to it?
 
 - An accounting firm that bid against others to process the program's payroll
   > Winning the work in a competition and providing a service the firm sells to many clients are characteristics of a contractor.
@@ -178,7 +178,7 @@ A program-specific audit is narrower than a single audit. The auditor does not a
 
 <MultipleChoice id="MCQ-AUD-01215">
 
-Each of the following non-federal entities expended \$1,300,000 of federal awards in its current fiscal year. Which may elect a program-specific audit instead of a single audit?
+Each of the following non-federal entities expended \$1,300,000 of federal awards in its current fiscal year. Which of the following may elect a program-specific audit instead of a single audit?
 
 - [o] A nonprofit whose awards all come from one program that requires no financial statement audit
   > The nonprofit expends awards under only one federal program, and the program does not require a financial statement audit, which are the two conditions for the election.
@@ -208,7 +208,7 @@ All three apply at the same time. GAAS is the foundation, the Yellow Book sits o
 ```drawing
 # A single audit rests on three layers of rules
 text: Three layers, one on top of the other. At the bottom is GAAS, from the AICPA: the opinion on the statements, and AU-C 935 for the compliance audit. On it sits the Yellow Book, from the GAO: ethics, competence, quality management, and the GAGAS reports. On top is the Uniform Guidance, from the OMB: major programs, the SEFA, and the schedule of findings and questioned costs.
-slide: aud/15.6/layers/3
+slide: aud/15.8/layers/3
 svg h=440
 <g><rect x="300" y="2" width="1080" height="136" rx="10" fill="none" stroke="var(--quiet)" stroke-width="3" /><text x="840" y="58" text-anchor="middle" font-weight="500">The Uniform Guidance, from the OMB</text><text class="ax" x="840" y="106" text-anchor="middle">Major programs, the SEFA, and the schedule of findings</text></g>
 <g><rect x="150" y="150" width="1380" height="136" rx="10" fill="none" stroke="var(--quiet)" stroke-width="3" /><text x="840" y="206" text-anchor="middle" font-weight="500">The Yellow Book, from the GAO</text><text class="ax" x="840" y="254" text-anchor="middle">Ethics, competence, quality management, and the GAGAS reports</text></g>
@@ -297,7 +297,7 @@ Over the first three tiers, the threshold stays flat, climbs with the total, and
 ```drawing
 # The Type A threshold in the first three tiers
 text: A line chart. Across is the total of federal awards expended, and up is the Type A threshold. The threshold is $1 million up to a total of $34 million, then 3% of the total up to $100 million, and then $3 million. At a total of $80 million, it is $2.4 million.
-slide: aud/15.7/line/2
+slide: aud/15.9/line/2
 chart h=520 x=0..140 y=0..4:1 $ xt="34 $34, 80 $80, 100 $100"
 - line green 1,1 34,1 at=5,1.5 ;; $1 million
 - line green 34,1.02 100,3 at=36,2.6 ;; 3% of the total
@@ -381,7 +381,7 @@ Even when those tests are met, the auditor uses judgment: findings, weak oversig
 
 <MultipleChoice id="MCQ-AUD-01220">
 
-The auditor of Polar University, a state university, is identifying low-risk Type A programs for the current year's single audit. None of the Type A programs below had a material weakness in internal control over compliance last year, and the auditor knows of no other reason to treat any of them as high risk. Which program meets the Uniform Guidance criteria to be considered low risk?
+No Type A program of Polar University had a material weakness in internal control over compliance last year, and the auditor knows of no other reason for high risk. Which of the following Type A programs can be low risk under the Uniform Guidance?
 
 - Audited as a major program last year, when it received a qualified compliance opinion
   > A modified opinion on the program in the most recent audit period keeps it from being low risk.
@@ -439,7 +439,7 @@ The auditor therefore audits four major programs.
 ```drawing
 # From ten programs to four major programs
 text: Grizzly Foundation's 10 programs, $20 million in all, split in two. Of the 6 Type A programs, $18 million, 2 are not low risk, so both are tested, and 4 are low risk, of which 1 is added for coverage. Of the 4 Type B programs, $2 million, 1 is high risk, so it is tested, and the other 3 are not.
-slide: aud/15.7/cover/3
+slide: aud/15.9/cover/3
 tree
 - 10 programs ;; $20 million
   - 6 Type A ;; $18 million
@@ -464,7 +464,7 @@ The fourth one is there for its size alone. A low-risk program would not have to
 ```drawing
 # One more program gets the coverage past 40%
 text: Two bars of the $20 million of federal awards, with a line at 40%, or $8 million. The three major programs from Steps 2 and 3 cover $6.5 million, or 32.5%, short of the line. With a low-risk Type A program of $2 million, the four cover $8.5 million, or 42.5%, past the line.
-slide: aud/15.7/cover
+slide: aud/15.9/cover
 stack max=20 Three major programs
 - green 6.5 $6.5 million ;; 32.5% covered
 - gray 13.5 The other seven
@@ -486,7 +486,7 @@ stack max=20 Four tested
 
 <MultipleChoice id="MCQ-AUD-01222">
 
-Bear County, a county, expends \$24,000,000 of federal awards across 15 programs in the current year and qualifies as a low-risk auditee. After the first three steps, the auditor has identified two major programs: a new Type A program that expended \$2,500,000 and is not low risk because it has never been audited as a major program, and a high-risk Type B program that expended \$600,000. All other Type A programs are low risk. Under the percentage-of-coverage rule, what is the minimum amount of additional federal expenditures the auditor must include in major programs?
+Bear County, a low-risk auditee, expends \$24,000,000 of federal awards. Its major programs so far are a new \$2,500,000 Type A program and a high-risk \$600,000 Type B program. Under the percentage-of-coverage rule, what minimum additional federal expenditures must major programs include?
 
 - [o] \$1,700,000
   > A low-risk auditee needs coverage of 20% × \$24,000,000 = \$4,800,000. The two major programs already cover \$3,100,000, leaving \$1,700,000.
@@ -497,7 +497,7 @@ Bear County, a county, expends \$24,000,000 of federal awards across 15 programs
 - \$9,600,000
   > This is 40% of total expenditures with nothing subtracted. Bear County is a low-risk auditee, and its existing major programs count toward coverage.
 
-Step 4 makes the major programs every Type A program that is not low risk, plus the high-risk Type B programs, and then adds programs until coverage reaches 40% of total federal awards expended, or 20% for a low-risk auditee. Here the required coverage is 20% × \$24,000,000 = \$4,800,000. The new Type A program and the high-risk Type B program cover \$2,500,000 + \$600,000 = \$3,100,000, so the auditor adds programs, usually low-risk Type A programs, totaling at least \$4,800,000 - \$3,100,000 = \$1,700,000. The number of programs does not affect the computation.
+Step 4 makes the major programs every Type A program that is not low risk, plus the high-risk Type B programs, and then adds programs until coverage reaches 40% of total federal awards expended, or 20% for a low-risk auditee. Here the required coverage is 20% × \$24,000,000 = \$4,800,000. The new Type A program and the high-risk Type B program cover \$2,500,000 + \$600,000 = \$3,100,000, so the auditor adds programs, usually low-risk Type A programs, totaling at least \$4,800,000 - \$3,100,000 = \$1,700,000.
 
 </MultipleChoice>
 
@@ -513,7 +513,7 @@ An auditee qualifies as **low risk**, and so needs only 20% coverage, if it meet
 
 <MultipleChoice id="MCQ-AUD-01223">
 
-Four non-federal entities each had a single audit in each of the two preceding audit periods. Apart from the matter described, each met every condition for low-risk status in both periods. Which entity qualifies as a low-risk auditee for the current year?
+Four non-federal entities each had a single audit in each of the two preceding audit periods. Apart from the matter described, each met every condition for low-risk status in both periods. Which of the following entities qualifies as a low-risk auditee for the current year?
 
 - Its prior-year SEFA received a qualified in-relation-to opinion
   > The opinions on the financial statements and the in-relation-to opinion on the SEFA must have been unmodified in each of the two preceding periods.
@@ -555,7 +555,7 @@ Not every requirement applies to every program. The Compliance Supplement identi
 
 <MultipleChoice id="MCQ-AUD-01224">
 
-For a federal research grant that is a major program at Polar University, a state university, the auditor compares the dates on which Polar drew down federal funds with the dates on which it paid the related costs. The auditor finds that Polar often held the federal cash for several weeks before paying. Which type of compliance requirement does this procedure test?
+The auditor of a major program at Polar University compares the dates on which Polar drew down federal funds with the dates on which it paid the related costs. Which type of compliance requirement does this procedure test?
 
 - Allowable costs/cost principles
   > Allowable costs concern whether the costs charged meet the federal cost principles. This procedure looks at the timing of drawdowns, not at the costs themselves.
@@ -589,7 +589,7 @@ Internal control over compliance is a separate subject from internal control ove
 
 <MultipleChoice id="MCQ-AUD-01225">
 
-Grizzly Foundation, a nongovernmental, not-for-profit entity, runs a federal job training program that is a major program. Early in the single audit, the auditor learns that the employee who reviewed applicants' eligibility left in March and was never replaced, so for the rest of the year no one checked eligibility before enrollment. The auditor concludes that internal control over the eligibility requirement is likely to be ineffective. What does the Uniform Guidance require for this requirement?
+No one has checked applicants' eligibility for a major program of Grizzly Foundation since an employee left in March, so the auditor concludes that those controls are likely to be ineffective. Which of the following does the Uniform Guidance require for this requirement?
 
 - Plan and perform tests of the eligibility controls to support a low control risk
   > This is the normal requirement, but it does not apply when the controls over a compliance requirement are likely to be ineffective.
@@ -654,7 +654,7 @@ When the opinion on a program is modified, the type follows the same logic as an
 ```drawing
 # $75,000 is small for the county and large for the program
 text: The same $75,000 of questioned costs against two amounts. Next to the $2,500,000 of materiality for Grizzly County's financial statements, it is 3%. Next to the $600,000 that the major program expended, it is 12.5%, and the auditor judges it material to that program.
-slide: aud/15.8/material
+slide: aud/15.10/material
 svg h=338
 <g><text x="0" y="36">Materiality for the statements: $2,500,000</text><text x="1680" y="36" text-anchor="end" font-weight="500">$75,000 is 3%</text></g>
 <g><bar x="0" y="66" width="44" class="green" /><bar x="56" y="66" width="1624" class="gray" /></g>
@@ -672,7 +672,7 @@ Mississippi's [single audit for fiscal year 2019](https://www.osa.ms.gov/sites/d
 
 <MultipleChoice id="MCQ-AUD-01227">
 
-Bear County, a county, expends \$40,000,000 of federal awards and has five major programs. Materiality for its financial statements is \$3,000,000. In one major program, which expended \$500,000, the auditor finds \$60,000 of unallowable costs. The auditor judges the noncompliance material to that program but not pervasive, and finds no material noncompliance in the other four programs. How should the auditor report on compliance?
+The auditor of Bear County finds material noncompliance in only one of five major programs: \$60,000 of unallowable costs in a \$500,000 program, not pervasive to it. Materiality for the financial statements is \$3,000,000. How should the auditor report on compliance?
 
 - An unmodified opinion on every program, since \$60,000 is immaterial to the statements
   > Materiality for compliance is judged against each major program, not against the financial statements. \$60,000 is material to the \$500,000 program.
@@ -689,7 +689,7 @@ In a single audit, materiality for compliance is judged separately for each majo
 
 <MultipleChoice id="MCQ-AUD-01228">
 
-In the single audit of Grizzly Foundation, a nongovernmental, not-for-profit entity, a flood destroys the participant files for one major program before the auditor can test the program's eligibility requirement. No other records show who was eligible, so the auditor cannot obtain sufficient appropriate evidence about eligibility, and it judges the possible effects material and pervasive to the program. How should the auditor report on compliance for that program?
+A flood destroys Grizzly Foundation's participant files for a major program before the auditor can test eligibility, and no other records exist. The auditor judges the possible effects material and pervasive to the program. How should the auditor report on compliance for that program?
 
 - An adverse opinion, because eligibility could not be shown
   > An adverse opinion answers noncompliance the auditor has found. Here the auditor found no noncompliance; it could not obtain the evidence.
@@ -719,7 +719,7 @@ The \$25,000 test looks at likely questioned costs as well as known ones. Suppos
 ```drawing
 # The likely amount is what gets past $25,000
 text: Two bars. The auditor tested $150,000 of the after-school program's $600,000, or one-fourth. That fourth had $9,000 of known questioned costs. The other three-fourths would have $27,000 at the same rate, for likely questioned costs of $36,000, which is over the $25,000 line.
-slide: aud/15.8/likely/2
+slide: aud/15.10/likely/2
 stack max=600000 The program expended $600,000
 - green 150000 $150,000 ;; Tested
 - gray 450000 $450,000 ;; Not tested
@@ -743,7 +743,7 @@ A finding does not need a dollar amount. For the year ended August 31, 2024, Sta
 
 <MultipleChoice id="MCQ-AUD-01229">
 
-In the single audit of Kodiak Partners, a nonprofit, the auditor tests the allowable costs requirement of a major program that expended \$2,000,000. The sample turns up \$12,000 of unallowable costs. Projecting the sample to the population, the auditor's best estimate of total unallowable costs for that requirement (likely questioned costs, including the \$12,000) is \$38,000. The auditor judges the noncompliance not material to the program. What must the auditor report in the federal award findings?
+In a sample from a major program of Kodiak Partners, the auditor finds \$12,000 of unallowable costs, not material to the program, and estimates total likely questioned costs at \$38,000. Which of the following must the auditor report in the federal award findings?
 
 - No finding, since known questioned costs are below \$25,000
   > The \$25,000 test looks at known or likely questioned costs. Likely questioned costs of \$38,000 exceed it, so the known questioned costs must be reported.
@@ -754,7 +754,7 @@ In the single audit of Kodiak Partners, a nonprofit, the auditor tests the allow
 - A finding that reports \$50,000, the known plus likely costs
   > The likely questioned costs already include the \$12,000 found in the sample, so adding the two counts it twice.
 
-Federal award findings include significant deficiencies and material weaknesses in internal control over major programs, material noncompliance, known or likely fraud, and known questioned costs whenever known or likely questioned costs exceed \$25,000 for a type of compliance requirement in a major program. The noncompliance here is not material, but likely questioned costs of \$38,000 exceed \$25,000, so the auditor reports a finding with the \$12,000 of known questioned costs, along with the criteria, condition, cause, effect, and a recommendation. The program's \$2,000,000 of expenditures does not enter the test.
+Federal award findings include significant deficiencies and material weaknesses in internal control over major programs, material noncompliance, known or likely fraud, and known questioned costs whenever known or likely questioned costs exceed \$25,000 for a type of compliance requirement in a major program. The noncompliance here is not material, but likely questioned costs of \$38,000 exceed \$25,000, so the auditor reports a finding with the \$12,000 of known questioned costs, along with the criteria, condition, cause, effect, and a recommendation.
 
 </MultipleChoice>
 
@@ -791,7 +791,7 @@ The submission is due by the **earlier of**:
 ```drawing
 # Sloth County's package is due on the earlier date
 text: A timeline. Sloth County's fiscal year ends on June 30, and it receives the auditor's reports on October 15. Thirty days later is November 14, and nine months after year-end is March 31. The earlier date counts, so the package is due on November 14.
-slide: aud/15.8/filing/2
+slide: aud/15.10/filing/2
 timeline 0..9.5 pad=60
 - 0.2 w=300 June 30 ;; The fiscal year ends
 - 3.7 w=460 October 15 ;; The county gets the reports
@@ -875,7 +875,7 @@ Total federal awards expended of \$50,000,000 fall in the over \$34 million to \
 
 <MultipleChoice id="MCQ-AUD-01234">
 
-In the single audit of Bear County, a county, the auditor identifies 12 Type A programs, of which 8 are low risk. Six Type B programs exceed 25% of the Type A threshold, and the auditor's risk assessment suggests that five of them could be high risk. What is the maximum number of high-risk Type B programs the auditor is required to identify?
+In a single audit, 8 of Bear County's 12 Type A programs are low risk. Of six Type B programs above 25% of the Type A threshold, five could be high risk. What is the maximum number of high-risk Type B programs the auditor must identify?
 
 - 1
   > This is one-fourth of the 4 Type A programs that are not low risk. The limit is based on the number of low-risk Type A programs.
@@ -892,7 +892,7 @@ In Step 3, the auditor risk-assesses the Type B programs that exceed 25% of the 
 
 <MultipleChoice id="MCQ-AUD-01235">
 
-In the single audit of Kodiak Partners, a nonprofit, the auditor concludes that internal control over the eligibility requirement of a major program is likely to be ineffective. The auditor does not test those controls, assesses control risk at the maximum, and concludes that the deficiency is a material weakness in internal control over compliance. How does the auditor report the material weakness?
+The auditor of a major program of Kodiak Partners concludes that controls over the eligibility requirement are likely to be ineffective, a material weakness in internal control over compliance. How does the auditor report the material weakness?
 
 - In an adverse opinion on internal control over compliance
   > The report on internal control over compliance expresses no opinion. It describes the scope of the testing and reports significant deficiencies and material weaknesses.
@@ -926,7 +926,7 @@ The auditee prepares the summary schedule of prior audit findings and the correc
 
 <MultipleChoice id="MCQ-AUD-01237">
 
-Grizzly County's fiscal year ended September 30, Year 1. Its auditor's reports are dated May 12, Year 2, and the county receives them on May 20, Year 2. It submits its reporting package to the Federal Audit Clearinghouse on June 25, Year 2. Its earlier single audits were submitted on time and met every other condition for low-risk status. By what date was the package due, and can the county qualify as a low-risk auditee for its single audit of the fiscal year ending September 30, Year 2, respectively?
+The single audit reports for Grizzly County's year ended September 30, Year 1, are dated May 12, Year 2. The county received them on May 20 and submitted its reporting package on June 25. By what date was the package due, and can the county be a low-risk auditee for the next year, respectively?
 
 - June 11, Year 2; no
   > This counts 30 days from the date of the auditor's reports. The 30 days run from the date the auditee receives them.

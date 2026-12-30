@@ -1,6 +1,6 @@
 {
   "question": "MCQ-AUD-00925",
-  "hash": "4a14b6d6a3f7",
+  "hash": "a3253fa674a6",
   "answers": [
     {
       "id": "MCQ-AUD-00925.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-AUD-00925.mcq-concept.v1",
       "preset": "mcq-concept",
-      "text": "This question tests the order of sections in a nonissuer auditor's report under AU-C 700.\n\nThe order puts the verdict first, then the support for it, then who is responsible for what. The chapter's unmodified sample for Bear shows the layout:\n\n1. **Opinion.** Identifies the statements audited and states the opinion.\n2. **Basis for Opinion.** GAAS, independence and ethics, and the statement that the evidence obtained is sufficient and appropriate.\n3. **Responsibilities of Management for the Financial Statements.** Preparation and fair presentation, internal control, and the going concern evaluation.\n4. **Auditor's Responsibilities for the Audit of the Financial Statements.** Objectives, reasonable assurance, the procedures, and communication with those charged with governance.\n\nThe report is then signed in the firm's name, with the city and state and the date.\n\nOptional sections, such as key audit matters, appear only when they apply, and Bear's facts rule them out: the firm was not engaged to communicate key audit matters, and there is no going concern or other matter to report. So the section immediately after the Opinion is Basis for Opinion. See [Unmodified Opinion](/textbook/aud/completing-the-audit-and-reporting/sample-audit-reports#unmodified-opinion).",
+      "text": "This question tests the order of sections in a nonissuer auditor's report under AU-C 700.\n\nThe order puts the verdict first, then the support for it, then who is responsible for what. An unmodified report has this layout:\n\n1. **Opinion.** Identifies the statements audited and states the opinion.\n2. **Basis for Opinion.** GAAS, independence and ethics, and the statement that the evidence obtained is sufficient and appropriate.\n3. **Responsibilities of Management for the Financial Statements.** Preparation and fair presentation, internal control, and the going concern evaluation.\n4. **Auditor's Responsibilities for the Audit of the Financial Statements.** Objectives, reasonable assurance, the procedures, and communication with those charged with governance.\n\nThe report is then signed in the firm's name, with the city and state and the date.\n\nOptional sections, such as key audit matters, appear only when they apply, and Bear's facts rule them out: the firm was not engaged to communicate key audit matters, and there is no going concern or other matter to report. So the section immediately after the Opinion is Basis for Opinion. See [Unmodified Opinion](/textbook/aud/completing-the-audit-and-reporting/sample-audit-reports#unmodified-opinion).",
       "followups": [
         "What does the management section say about going concern?",
         "What does the Basis for Opinion section say about independence?",

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02058",
+  "hash": "88c699e08bcb",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02058.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "A recent acquisition with unusual transactions would most likely lead to work on this component. Both facts raise the risk of material misstatement, even though its share of revenue is only 4%.\n\n**It was acquired during the year and has unusual transactions.** This is the answer. In a year of acquisition, the opening balances are new, the people are new, and the accounting policies may differ from the group's. Unusual transactions are where errors and fraud tend to hide. Risk like that belongs to this component, so the work has to go there.\n\n**It shares its system and its controls with the other components.** Shared systems and controls are a reason to test centrally. If the same control runs in all of the components, one test of it can serve all of them. That is an argument against separate work here.\n\n**It had no misstatements or control deficiencies in earlier audits.** The past counts, but in the other direction. Misstatements and deficiencies found earlier would point to more work. A clean record points to less.\n\n**It reported results in line with the group auditor's expectations.** The group auditor compares results with what it expected, and a surprise calls for an explanation. Here there was none.\n\nAsk of each fact whether it raises the risk, and whether it raises the risk **here** rather than everywhere. Only the first choice does both. A 4% share would never have led the auditor to this component by itself, which shows why scoping no longer starts with size.",
+      "followups": [
+        "What work would fit a newly acquired component?",
+        "How large can a component be and still get no work?",
+        "Why are related party transactions a scoping factor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02058.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the group auditor decides which components need work.\n\nSAS 149 starts from the **assessed risks of material misstatement of the group financial statements**. The earlier standard asked first which components were \"significant\", often by their share of revenue or assets. That idea is gone. The group auditor now weighs several things together:\n\n- **Events and conditions:** newly formed or acquired, significant changes, related party or unusual transactions, abnormal fluctuations\n- **Size and nature:** how the group's significant balances and transactions are spread over the components\n- **Coverage:** whether the planned work gives enough evidence on every significant balance\n- **History:** misstatements and control deficiencies from earlier audits\n- **Common controls and shared activities:** whether work can be done in one place for several components\n\nSize still matters, because a large balance can hold a large misstatement. But a big component with routine sales and tested controls may need less attention than a small one where something has just changed.\n\nAt Cub, a component with 4% of revenue would have been easy to pass over. The purchase during the year and the unusual transactions change that. The group auditor would decide what could go wrong there, and then plan the work to fit: perhaps the acquired balances and the unusual transactions, rather than everything. See [Scoping by Risk](/textbook/aud/audit-evidence-and-procedures/group-audits#scoping-by-risk).",
+      "followups": [
+        "How does the auditor learn about events at a component?",
+        "What does \"coverage\" mean in scoping?",
+        "Can the scope change during the audit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02058.mcq-explain-choices": 1,
+    "MCQ-AUD-02058.mcq-concept": 1
+  }
+}

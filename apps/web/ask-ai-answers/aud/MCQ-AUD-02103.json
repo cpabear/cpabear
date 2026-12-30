@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02103",
+  "hash": "232f23cea4eb",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02103.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The firm may copy the balances with another vendor's tool. The software that moves the data was built by someone else, and Panda's CFO oversees the result. The other three make the firm a builder or an operator of the ledger.\n\n**Write a program that copies the old balances into the new ledger.** The task is the same as in the answer, but here the firm wrote the tool. If its program dropped or doubled some balances, the new ledger would start with the firm's own mistake, and the firm would then audit it.\n\n**Write code that links the new ledger to Panda's payroll system.** A link like this keeps feeding the ledger every pay period. Building it is developing a part of the system, just as building the ledger itself would be.\n\n**Copy the old balances with a tool made by another vendor.** This is the answer. The firm runs a finished product and hands the result to Panda, which can compare the balances before and after. The judgment about whether the move worked stays with Panda.\n\n**Operate the new ledger until Panda's staff is ready to run it.** Running a client's system is a management responsibility. \"Until the staff is ready\" may sound temporary, but the rule has no short period in which it is acceptable.\n\nThe CFO's skill is a condition for the one service that is allowed. It cannot rescue the other three, because each is prohibited however well it is supervised.",
+      "followups": [
+        "May the firm check that the balances moved correctly?",
+        "What if the vendor's tool needs small changes to work?",
+        "Can the firm train Panda's staff before the switch?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02103.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a detail of the AICPA Code's rules on information systems: connecting systems and moving data between them. When a client changes systems, both jobs have to be done, and its auditor is an obvious candidate to help.\n\nThe Code asks who made the tool. With a **third-party vendor's** tool, the firm uses someone else's product under the client's oversight, much as it may install and configure a vendor's package. With **its own code**, the firm has developed a part of the client's financial system.\n\nThe difference matters because of what comes later. The opening balances in the new ledger flow into Panda's next balance sheet. An auditor would normally test that every balance arrived, once and in the right account. If the firm's own program did the moving, that test becomes a check of the firm's work, which is the self-review threat.\n\nThe purpose or size of the program does not change the answer. A script of a few lines that runs once is still the firm's code in a financial system.\n\nOperating the system is a separate limit with a different reason. Whoever runs the ledger day to day is doing a job of management.\n\nSee [Information Systems](/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#information-systems).",
+      "followups": [
+        "Does this limit apply to systems unrelated to the statements?",
+        "What should Panda check after the balances are moved?",
+        "Would an issuer's auditor be allowed to do this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02103.mcq-explain-choices": 1,
+    "MCQ-AUD-02103.mcq-concept": 1
+  }
+}

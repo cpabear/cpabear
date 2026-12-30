@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01949",
+  "hash": "8bc1fa796817",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01949.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The sample stays the same size, because the balance and tolerable misstatement both rose by half. With no misstatement expected, the PPS sample is the recorded balance times the reliability factor, divided by tolerable misstatement.\n\n**About half again as large, because the balance rose by half.** This would be right if tolerable misstatement had stayed at $80,000. A larger balance does call for more items when the auditor can still tolerate only the same amount. Here the auditor can tolerate half as much again, which cancels the effect.\n\n**The same size, because the two amounts rose in proportion.** This is the answer. Last year, $2,400,000 ÷ $80,000 = 30, and this year, $3,600,000 ÷ $120,000 = 30. The confidence level did not change, so 30 is multiplied by the same reliability factor in both years.\n\n**About one-third smaller, because tolerable misstatement rose.** This looks at the other half of the change alone. Dividing by $120,000 instead of $80,000 would cut the sample by a third if the balance were still $2,400,000. It is not.\n\n**About twice as large, because the customers doubled in number.** This is tempting because more customers sounds like more work. But PPS treats each dollar as the sampling unit, and the number of customers is not in the formula at all. If the same dollars are spread over twice as many customers, the auditor still selects the same number of dollars.\n\nAt 95% confidence, where the factor is 3.00, the sample is 90 items in both years.",
+      "followups": [
+        "What if tolerable misstatement had stayed at $80,000?",
+        "What happens to the sampling interval this year?",
+        "When does the number of items affect a sample size?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01949.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a PPS sample size responds to. With no misstatement expected, the size is the recorded balance times the reliability factor, divided by tolerable misstatement.\n\nThree things follow from that formula:\n\n- **Tolerable misstatement works in inverse proportion.** Half as much doubles the sample, and twice as much halves it.\n- **The recorded balance works in direct proportion,** but only against tolerable misstatement. What the auditor needs to know is how many times the tolerable amount fits into the balance. If both amounts grow by the same percentage, that number does not move.\n- **The number of customers does not matter.** PPS samples dollars, and the formula has no place for a count of accounts.\n\nThe reason is that the auditor wants to be sure of finding a misstatement of a certain share of the balance. A misstatement of $80,000 in $2,400,000 is 1 dollar in 30. A misstatement of $120,000 in $3,600,000 is also 1 dollar in 30, so it is just as easy or as hard to find.\n\nThe proportion holds exactly only when no misstatement is expected. An expected amount is taken out of tolerable misstatement before dividing, so it would also have to grow in step.\n\nFor Panda, both amounts rose by 50%, and the confidence level and the reliability factor stayed the same, so the sample does too. See [How Much Each Factor Moves the Size](/textbook/aud/audit-sampling/sampling-for-substantive-tests#how-much-each-factor-moves-the-size).",
+      "followups": [
+        "How does expected misstatement change the sample size?",
+        "Should tolerable misstatement always grow with the balance?",
+        "What would 90% confidence do to the 90 items?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01949.mcq-explain-choices": 1,
+    "MCQ-AUD-01949.mcq-concept": 1
+  }
+}

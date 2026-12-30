@@ -1,6 +1,6 @@
 {
   "question": "MCQ-FAR-01061",
-  "hash": "883041133aad",
+  "hash": "90c680096010",
   "answers": [
     {
       "id": "MCQ-FAR-01061.mcq-explain-choices.v3",
@@ -17,10 +17,10 @@
     {
       "id": "MCQ-FAR-01061.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests the two exceptions to gross reporting. The idea: the statement normally shows inflows and outflows separately, because the gross amounts tell readers how much the entity raised and spent. For a few kinds of items, the gross amounts are so large and routine that they tell readers little, so ASC 230 lets the entity show one net line.\n\nThe rule:\n\n1. Receipts and payments for investments (other than cash equivalents), loans receivable, and debt may be reported net when their turnover is quick, their amounts are large, and their original maturities are three months or less. Amounts due on demand count as three months or less.\n2. An entity may report net the cash flows of items for which it is substantively holding or disbursing cash on behalf of its customers, such as a bank's demand deposits or a broker's customer accounts.\n\nEquipment, longer-term investments, and longer-term debt never qualify.\n\nApplied to Grizzly Securities: the deposits and withdrawals in its customers' brokerage accounts are cash it holds and pays out for its customers, so they fit the second exception. The two-year employee loans and the six-month Treasury bills have maturities over three months, so they fail the first exception. The branch office buildings are property, plant, and equipment and never qualify.\n\nThe chapter explains both exceptions in [When Cash Flows May Be Reported Net](/textbook/far/financial-statement-presentation/statement-of-cash-flows#when-cash-flows-may-be-reported-net).",
+      "text": "The question tests the two exceptions to gross reporting. The idea: the statement normally shows inflows and outflows separately, because the gross amounts tell readers how much the entity raised and spent. For a few kinds of items, the gross amounts are so large and routine that they tell readers little, so ASC 230 lets the entity show one net line.\n\nThe rule:\n\n1. Receipts and payments for investments (other than cash equivalents), loans receivable, and debt may be reported net when their turnover is quick, their amounts are large, and their original maturities are three months or less. Amounts due on demand count as three months or less.\n2. An entity may report net the cash flows of items for which it is substantively holding or disbursing cash on behalf of its customers, such as a bank's demand deposits or a broker's customer accounts.\n\nEquipment, longer-term investments, and longer-term debt never qualify.\n\nApplied to Grizzly Securities: the deposits and withdrawals in its customers' brokerage accounts are cash it holds and pays out for its customers, so they fit the second exception. The two-year employee loans and the six-month Treasury bills have maturities over three months, so they fail the first exception. The branch office buildings are property, plant, and equipment and never qualify.\n\nSee [When Cash Flows May Be Reported Net](/textbook/far/financial-statement-presentation/statement-of-cash-flows#when-cash-flows-may-be-reported-net).",
       "followups": [
         "Why does the three-month cutoff match the cash equivalent definition?",
-        "How would Polar report borrowings on six-month notes?",
+        "How would Grizzly report its own borrowings on six-month notes?",
         "Does net reporting change any section's total?"
       ],
       "model": "claude-code",

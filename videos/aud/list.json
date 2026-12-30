@@ -216,6 +216,35 @@
     ]
   },
   {
+    "number": "2.8",
+    "title": "Which services can the auditor also do?",
+    "folder": "2-8-which-services-the-auditor-can-also-do",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Two columns, a private client and a public one, that fill in service by service",
+    "question": "MCQ-AUD-01281",
+    "chapter": "SEC, PCAOB, and Other Independence Rules",
+    "sources": [
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#nonattest-services",
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#services-an-issuers-auditor-may-not-provide"
+    ]
+  },
+  {
+    "number": "2.9",
+    "title": "Twelve independence cases",
+    "folder": "2-9-twelve-independence-cases",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Twelve short cases, each settled by one question",
+    "question": "MCQ-AUD-01267",
+    "chapter": "Independence Cases",
+    "sources": [
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases",
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#financial-interests",
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#actual-or-threatened-litigation"
+    ]
+  },
+  {
     "number": "3.1",
     "title": "Should we take this client?",
     "folder": "3-1-accepting-an-audit-client",
@@ -312,8 +341,22 @@
   },
   {
     "number": "3.7",
+    "title": "What a public company's audit committee has to hear",
+    "folder": "3-7-what-a-public-companys-audit-committee-hears",
+    "type": "lesson",
+    "minutes": 10,
+    "visual": "The PCAOB's list beside the AICPA's, over a timeline of when each thing is said",
+    "question": "MCQ-AUD-01775",
+    "chapter": "Communications with Audit Committees",
+    "sources": [
+      "/textbook/aud/completing-the-audit-and-reporting/communications-with-audit-committees#additional-communications-for-issuers",
+      "/textbook/aud/completing-the-audit-and-reporting/communications-with-audit-committees#independence-communications"
+    ]
+  },
+  {
+    "number": "3.8",
     "title": "Who checks the auditors? Quality management",
-    "folder": "3-7-quality-management",
+    "folder": "3-8-quality-management",
     "type": "lesson",
     "minutes": 9,
     "visual": "Org chart of a firm, with the quality system above it and the second reviewer beside the partner",
@@ -584,8 +627,22 @@
   },
   {
     "number": "6.5",
+    "title": "When a general IT control fails",
+    "folder": "6-5-when-a-general-it-control-fails",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "One weak control at the bottom, and the automated controls and reports that stand on it",
+    "question": "MCQ-AUD-00344",
+    "chapter": "Information Technology Controls",
+    "sources": [
+      "/textbook/aud/internal-control/information-technology-controls#how-it-controls-affect-the-audit",
+      "/textbook/aud/internal-control/information-technology-controls#managing-program-and-other-changes"
+    ]
+  },
+  {
+    "number": "6.6",
     "title": "Draw the flowchart: from order to cash",
-    "folder": "6-5-flowchart-from-order-to-cash",
+    "folder": "6-6-flowchart-from-order-to-cash",
     "type": "worked problem",
     "minutes": 10,
     "visual": "Flowchart built one shape at a time from a client's narrative, with the points where it could go wrong",
@@ -596,45 +653,45 @@
       "/textbook/aud/internal-control/business-processes-and-walkthroughs#documenting-a-process",
       "/textbook/aud/internal-control/business-processes-and-walkthroughs#from-significant-accounts-to-processes",
       "/textbook/aud/internal-control/business-processes-and-walkthroughs#what-could-go-wrong",
-      "/textbook/aud/internal-control/controls-in-business-processes#the-clients-process-narrative"
+      "/textbook/aud/internal-control/risk-and-control-matrices#the-clients-process-narrative"
     ]
   },
   {
-    "number": "6.6",
+    "number": "6.7",
     "title": "Walk one sale through the system",
-    "folder": "6-6-walk-one-sale-through-the-system",
+    "folder": "6-7-walk-one-sale-through-the-system",
     "type": "worked problem",
     "minutes": 10,
     "visual": "Sales order SO-48213 followed from document to document, with the spot where the credit limit was passed marked",
     "question": "MCQ-AUD-00376",
-    "chapter": "Controls in Business Processes",
+    "chapter": "Business Processes and Walkthroughs",
     "sources": [
-      "/textbook/aud/internal-control/controls-in-business-processes#case-bear-co-order-to-cash",
-      "/textbook/aud/internal-control/controls-in-business-processes#walkthrough-notes-sales-order-so-48213",
+      "/textbook/aud/internal-control/risk-and-control-matrices#case-bear-co-order-to-cash",
+      "/textbook/aud/internal-control/risk-and-control-matrices#walkthrough-notes-sales-order-so-48213",
       "/textbook/aud/internal-control/business-processes-and-walkthroughs#performing-a-walkthrough",
       "/textbook/aud/internal-control/business-processes-and-walkthroughs#steps-and-probing-questions"
     ]
   },
   {
-    "number": "6.7",
+    "number": "6.8",
     "title": "Good design, bad design, or not in use?",
-    "folder": "6-7-control-design-and-implementation",
+    "folder": "6-8-control-design-and-implementation",
     "type": "worked problem",
     "minutes": 9,
     "visual": "Risk and control matrix for the same case, with the conclusion on each control filled in",
     "question": "MCQ-AUD-00404",
-    "chapter": "Controls in Business Processes",
+    "chapter": "Risk and Control Matrices",
     "sources": [
-      "/textbook/aud/internal-control/controls-in-business-processes#design-and-implementation-versus-operating-effectiveness",
-      "/textbook/aud/internal-control/controls-in-business-processes#is-the-control-effectively-designed",
-      "/textbook/aud/internal-control/controls-in-business-processes#has-it-been-placed-in-operation",
-      "/textbook/aud/internal-control/controls-in-business-processes#risk-and-control-matrix"
+      "/textbook/aud/internal-control/risk-and-control-matrices#design-and-implementation-versus-operating-effectiveness",
+      "/textbook/aud/internal-control/risk-and-control-matrices#is-the-control-effectively-designed",
+      "/textbook/aud/internal-control/risk-and-control-matrices#has-it-been-placed-in-operation",
+      "/textbook/aud/internal-control/risk-and-control-matrices#risk-and-control-matrix"
     ]
   },
   {
-    "number": "6.8",
+    "number": "6.9",
     "title": "Buying and paying: the three-way match",
-    "folder": "6-8-the-three-way-match",
+    "folder": "6-9-the-three-way-match",
     "type": "lesson",
     "minutes": 9,
     "visual": "Purchase order, receiving report, and invoice laid side by side and matched line by line",
@@ -643,13 +700,41 @@
     "chapter": "Auditing Payables and Expenses",
     "sources": [
       "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses#controls-in-the-expenditure-cycle",
-      "/textbook/aud/internal-control/controls-in-business-processes#choosing-the-controls-to-test"
+      "/textbook/aud/internal-control/risk-and-control-matrices#choosing-the-controls-to-test"
     ]
   },
   {
-    "number": "6.9",
+    "number": "6.10",
+    "title": "Controls over cash coming in",
+    "folder": "6-10-controls-over-cash-coming-in",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "One check from the mail room to the bank, with what goes wrong at each stop",
+    "question": "MCQ-AUD-00389",
+    "chapter": "Controls in Business Processes",
+    "sources": [
+      "/textbook/aud/internal-control/controls-in-business-processes#controls-in-the-cash-receipts-process",
+      "/textbook/aud/internal-control/business-processes-and-walkthroughs#what-could-go-wrong"
+    ]
+  },
+  {
+    "number": "6.11",
+    "title": "Controls over inventory and production",
+    "folder": "6-11-controls-over-inventory-and-production",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Raw materials followed through the plant to the shipping dock, with the paper at each step",
+    "question": "MCQ-AUD-01453",
+    "chapter": "Controls in Business Processes",
+    "sources": [
+      "/textbook/aud/internal-control/controls-in-business-processes#controls-in-the-inventory-and-production-process",
+      "/textbook/aud/internal-control/business-processes-and-walkthroughs#direct-and-indirect-data-flows"
+    ]
+  },
+  {
+    "number": "6.12",
     "title": "Simulation: walk through a payroll process",
-    "folder": "6-9-walk-through-a-payroll-process",
+    "folder": "6-12-walk-through-a-payroll-process",
     "type": "simulation",
     "minutes": 12,
     "visual": "The exam view, exhibits first",
@@ -661,9 +746,9 @@
     ]
   },
   {
-    "number": "6.10",
+    "number": "6.13",
     "title": "SOC 1 reports: relying on someone else's controls",
-    "folder": "6-10-soc-1-reports",
+    "folder": "6-13-soc-1-reports",
     "type": "worked problem",
     "minutes": 9,
     "visual": "Timeline of the report's period against the client's year, with the gap shaded",
@@ -675,6 +760,34 @@
       "/textbook/aud/internal-control/soc-reports#using-a-soc-1-report",
       "/textbook/aud/internal-control/soc-reports#gap-periods-and-bridge-letters",
       "/textbook/aud/internal-control/soc-reports#complementary-user-entity-controls"
+    ]
+  },
+  {
+    "number": "6.14",
+    "title": "Build a risk and control matrix",
+    "folder": "6-14-build-a-risk-and-control-matrix",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "An empty matrix that fills in row by row, then the rows that get tested",
+    "question": "MCQ-AUD-01455",
+    "chapter": "Risk and Control Matrices",
+    "sources": [
+      "/textbook/aud/internal-control/risk-and-control-matrices#the-risk-and-control-matrix",
+      "/textbook/aud/internal-control/risk-and-control-matrices#choosing-the-controls-to-test"
+    ]
+  },
+  {
+    "number": "6.15",
+    "title": "One company's order-to-cash controls",
+    "folder": "6-15-one-companys-order-to-cash-controls",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "A client's narrative beside what the walkthrough found, with the gaps marked",
+    "question": "MCQ-AUD-00415",
+    "chapter": "Risk and Control Matrices",
+    "sources": [
+      "/textbook/aud/internal-control/risk-and-control-matrices#case-bear-co-order-to-cash",
+      "/textbook/aud/internal-control/risk-and-control-matrices#solution"
     ]
   },
   {
@@ -803,8 +916,36 @@
   },
   {
     "number": "8.2",
+    "title": "Controls tested in October, or last year",
+    "folder": "8-2-controls-tested-in-october-or-last-year",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "A year as a line, with the months tested and the months left, then three years of it",
+    "question": "MCQ-AUD-01505",
+    "chapter": "Tests of Controls",
+    "sources": [
+      "/textbook/aud/audit-evidence-and-procedures/tests-of-controls#testing-at-an-interim-date",
+      "/textbook/aud/audit-evidence-and-procedures/tests-of-controls#using-evidence-from-prior-audits"
+    ]
+  },
+  {
+    "number": "8.3",
+    "title": "Test a review that a manager does",
+    "folder": "8-3-test-a-review-that-a-manager-does",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "A signed report, and the questions that the signature does not answer",
+    "question": "MCQ-AUD-01502",
+    "chapter": "Tests of Controls",
+    "sources": [
+      "/textbook/aud/audit-evidence-and-procedures/tests-of-controls#testing-management-review-controls",
+      "/textbook/aud/audit-evidence-and-procedures/tests-of-controls#evaluating-operating-effectiveness-and-deviations"
+    ]
+  },
+  {
+    "number": "8.4",
     "title": "Substantive analytical procedures: expect a number first",
-    "folder": "8-2-substantive-analytical-procedures",
+    "folder": "8-4-substantive-analytical-procedures",
     "type": "worked problem",
     "minutes": 10,
     "visual": "Rent from 400 apartments, expected against recorded, with the threshold as a band around the expectation",
@@ -818,9 +959,23 @@
     ]
   },
   {
-    "number": "8.3",
+    "number": "8.5",
+    "title": "Set the expectation before you look",
+    "folder": "8-5-set-the-expectation-before-you-look",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Interest, payroll, and rent, each expected first, with the threshold as a band around it",
+    "question": "MCQ-AUD-01522",
+    "chapter": "Analytical Procedures",
+    "sources": [
+      "/textbook/aud/audit-evidence-and-procedures/analytical-procedures#step-3-develop-an-expectation",
+      "/textbook/aud/audit-evidence-and-procedures/analytical-procedures#step-4-set-the-threshold-and-compare"
+    ]
+  },
+  {
+    "number": "8.6",
     "title": "Ratios that point to trouble, at the start and at the end",
-    "folder": "8-3-ratios-that-point-to-trouble",
+    "folder": "8-6-ratios-that-point-to-trouble",
     "type": "worked problem",
     "minutes": 9,
     "visual": "Two years in columns, with days in receivables and gross margin computed and read",
@@ -834,9 +989,9 @@
     ]
   },
   {
-    "number": "8.4",
+    "number": "8.7",
     "title": "Confirmations 1: keep control of the request",
-    "folder": "8-4-confirmations-control-the-request",
+    "folder": "8-7-confirmations-control-the-request",
     "type": "lesson",
     "minutes": 9,
     "visual": "Path of one request from the auditor to the bank and back, with the places a client could step in",
@@ -850,9 +1005,9 @@
     ]
   },
   {
-    "number": "8.5",
+    "number": "8.8",
     "title": "Confirmations 2: what the replies tell you",
-    "folder": "8-5-confirmations-read-the-replies",
+    "folder": "8-8-confirmations-read-the-replies",
     "type": "worked problem",
     "minutes": 9,
     "visual": "Five replies as marked-up slips, each sorted into timing, misstatement, or follow up",
@@ -867,9 +1022,9 @@
     ]
   },
   {
-    "number": "8.6",
+    "number": "8.9",
     "title": "Internal auditors and specialists: how much can you lean on them?",
-    "folder": "8-6-internal-auditors-and-specialists",
+    "folder": "8-9-internal-auditors-and-specialists",
     "type": "lesson",
     "minutes": 9,
     "visual": "Scale that tips as competence, objectivity, and the risk of the area change",
@@ -884,20 +1039,47 @@
     ]
   },
   {
-    "number": "8.7",
+    "number": "8.10",
+    "title": "Whose expert is it?",
+    "folder": "8-10-whose-expert-is-it",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "One land appraisal, by management's appraiser and then by the auditor's",
+    "question": "MCQ-AUD-00587",
+    "chapter": "Using the Work of Others",
+    "sources": [
+      "/textbook/aud/audit-evidence-and-procedures/using-the-work-of-others#using-the-work-of-specialists",
+      "/textbook/aud/audit-evidence-and-procedures/using-the-work-of-others#working-with-an-auditors-specialist"
+    ]
+  },
+  {
+    "number": "8.11",
     "title": "Group audits: who does the work, and who signs",
-    "folder": "8-7-group-audits",
+    "folder": "8-11-group-audits",
     "type": "lesson",
     "minutes": 9,
     "visual": "Parent and three subsidiaries, each with its auditor, and the two forms the report can take",
     "question": "MCQ-AUD-01555",
     "simulation": "TBS-AUD-00065",
-    "chapter": "Using the Work of Others",
+    "chapter": "Group Audits",
     "sources": [
-      "/textbook/aud/audit-evidence-and-procedures/using-the-work-of-others#group-audits",
-      "/textbook/aud/audit-evidence-and-procedures/using-the-work-of-others#key-ideas-in-sas-149",
-      "/textbook/aud/audit-evidence-and-procedures/using-the-work-of-others#two-ways-to-work-with-another-auditor",
+      "/textbook/aud/audit-evidence-and-procedures/group-audits#key-ideas-in-sas-149",
+      "/textbook/aud/audit-evidence-and-procedures/group-audits#two-ways-to-work-with-another-auditor",
       "/textbook/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#nonissuers-under-sas-149"
+    ]
+  },
+  {
+    "number": "8.12",
+    "title": "A group audit under SAS 149",
+    "folder": "8-12-a-group-audit-under-sas-149",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "A parent and its components, with the work and the materiality shared out",
+    "question": "MCQ-AUD-00595",
+    "chapter": "Group Audits",
+    "sources": [
+      "/textbook/aud/audit-evidence-and-procedures/group-audits#key-ideas-in-sas-149",
+      "/textbook/aud/audit-evidence-and-procedures/group-audits#when-a-component-auditor-falls-short"
     ]
   },
   {
@@ -980,6 +1162,34 @@
       "/textbook/aud/audit-sampling/sampling-for-substantive-tests#ratio-estimation",
       "/textbook/aud/audit-sampling/sampling-for-substantive-tests#difference-estimation",
       "/textbook/aud/audit-sampling/sampling-for-substantive-tests#stratification"
+    ]
+  },
+  {
+    "number": "9.6",
+    "title": "A sample without statistics",
+    "folder": "9-6-a-sample-without-statistics",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "One population of receivables, from the sample size to the projected error",
+    "question": "MCQ-AUD-01586",
+    "chapter": "Sampling for Substantive Tests",
+    "sources": [
+      "/textbook/aud/audit-sampling/sampling-for-substantive-tests#sizing-a-nonstatistical-sample",
+      "/textbook/aud/audit-sampling/sampling-for-substantive-tests#projecting-misstatements-from-a-nonstatistical-sample"
+    ]
+  },
+  {
+    "number": "9.7",
+    "title": "What makes a sample bigger?",
+    "folder": "9-7-what-makes-a-sample-bigger",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "One sample whose size moves as each factor changes",
+    "question": "MCQ-AUD-00638",
+    "chapter": "Sampling for Tests of Controls",
+    "sources": [
+      "/textbook/aud/audit-sampling/sampling-for-tests-of-controls#factors-that-drive-sample-size",
+      "/textbook/aud/audit-sampling/sampling-for-substantive-tests#tolerable-misstatement-and-sample-size"
     ]
   },
   {
@@ -1159,8 +1369,22 @@
   },
   {
     "number": "11.5",
+    "title": "Auditing the allowance for credit losses",
+    "folder": "11-5-auditing-the-allowance-for-credit-losses",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "An aging schedule, retested column by column, and the rollforward of the allowance",
+    "question": "MCQ-AUD-01606",
+    "chapter": "Auditing Receivables and Revenue",
+    "sources": [
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#the-allowance-for-credit-losses",
+      "/textbook/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#rolling-the-allowance-forward"
+    ]
+  },
+  {
+    "number": "11.6",
     "title": "What the lawyer's letter really says",
-    "folder": "11-5-the-lawyers-letter",
+    "folder": "11-6-the-lawyers-letter",
     "type": "worked problem",
     "minutes": 9,
     "visual": "Lawyer's reply marked up phrase by phrase, with the accounting beside each",
@@ -1175,9 +1399,9 @@
     ]
   },
   {
-    "number": "11.6",
+    "number": "11.7",
     "title": "Related parties: find the deal behind the deal",
-    "folder": "11-6-auditing-related-parties",
+    "folder": "11-7-auditing-related-parties",
     "type": "worked problem",
     "minutes": 9,
     "visual": "Map of a company, its owner, and the owner's family, with an undisclosed line that appears",
@@ -1304,6 +1528,34 @@
       "/textbook/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#evaluating-deficiencies-in-combination",
       "/textbook/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#communicating-deficiencies",
       "/textbook/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#indicators-of-a-material-weakness"
+    ]
+  },
+  {
+    "number": "12.8",
+    "title": "Telling the client that its controls are weak",
+    "folder": "12-8-telling-the-client-that-its-controls-are-weak",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "The letter on internal control, built part by part, and marked up where it says too much",
+    "question": "MCQ-AUD-01327",
+    "chapter": "Communication With Management and Those Charged With Governance",
+    "sources": [
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#communicating-deficiencies",
+      "/textbook/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#aicpa-and-pcaob-differences"
+    ]
+  },
+  {
+    "number": "12.9",
+    "title": "One date, two dates",
+    "folder": "12-9-one-date-two-dates",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "A timeline from year-end to release, with what the auditor owes at each point",
+    "question": "MCQ-AUD-01672",
+    "chapter": "Subsequent Events",
+    "sources": [
+      "/textbook/aud/completing-the-audit-and-reporting/subsequent-events#dual-dating",
+      "/textbook/aud/completing-the-audit-and-reporting/subsequent-events#procedures-to-identify-subsequent-events"
     ]
   },
   {
@@ -1492,8 +1744,22 @@
   },
   {
     "number": "15.2",
+    "title": "What a review consists of",
+    "folder": "15-2-what-a-review-consists-of",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "One small company's statements, with the questions and the comparisons a review asks for",
+    "question": "MCQ-AUD-01843",
+    "chapter": "Accounting and Review Services",
+    "sources": [
+      "/textbook/aud/attestation-and-review-engagements/accounting-and-review-services#review-procedures",
+      "/textbook/aud/attestation-and-review-engagements/accounting-and-review-services#compilation-and-review-compared"
+    ]
+  },
+  {
+    "number": "15.3",
     "title": "The review report: not aware of any changes",
-    "folder": "15-2-the-review-report",
+    "folder": "15-3-the-review-report",
     "type": "worked problem",
     "minutes": 9,
     "visual": "Review report marked up beside the audit report, with the words that differ",
@@ -1509,9 +1775,23 @@
     ]
   },
   {
-    "number": "15.3",
+    "number": "15.4",
+    "title": "A mistake the client will not fix",
+    "folder": "15-4-a-mistake-the-client-will-not-fix",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "One error under three services, and what the reader of each is told",
+    "question": "MCQ-AUD-01165",
+    "chapter": "Accounting and Review Services",
+    "sources": [
+      "/textbook/aud/attestation-and-review-engagements/accounting-and-review-services#when-the-statements-are-materially-misstated",
+      "/textbook/aud/attestation-and-review-engagements/sample-accountant-reports#known-departures-in-a-compilation-report"
+    ]
+  },
+  {
+    "number": "15.5",
     "title": "Attestation: examine it or review it",
-    "folder": "15-3-attestation-examinations-and-reviews",
+    "folder": "15-5-attestation-examinations-and-reviews",
     "type": "lesson",
     "minutes": 8,
     "visual": "Three building blocks, subject matter, criteria, and assertion, that become a report",
@@ -1527,9 +1807,9 @@
     ]
   },
   {
-    "number": "15.4",
+    "number": "15.6",
     "title": "Agreed-upon procedures: findings, no conclusion",
-    "folder": "15-4-agreed-upon-procedures",
+    "folder": "15-6-agreed-upon-procedures",
     "type": "worked problem",
     "minutes": 8,
     "visual": "Report with bad findings struck out and rewritten as facts",
@@ -1543,9 +1823,9 @@
     ]
   },
   {
-    "number": "15.5",
+    "number": "15.7",
     "title": "Reporting on compliance: three settings",
-    "folder": "15-5-reporting-on-compliance",
+    "folder": "15-7-reporting-on-compliance",
     "type": "worked problem",
     "minutes": 8,
     "visual": "Decision tree from who is asking to the report they get",
@@ -1558,9 +1838,9 @@
     ]
   },
   {
-    "number": "15.6",
+    "number": "15.8",
     "title": "The Yellow Book: what government audits add",
-    "folder": "15-6-the-yellow-book",
+    "folder": "15-8-the-yellow-book",
     "type": "lesson",
     "minutes": 9,
     "visual": "Stack of three layers, GAAS, the Yellow Book, and the single audit, each adding a report",
@@ -1574,9 +1854,9 @@
     ]
   },
   {
-    "number": "15.7",
+    "number": "15.9",
     "title": "Single audits 1: pick the major programs",
-    "folder": "15-7-single-audits-major-programs",
+    "folder": "15-9-single-audits-major-programs",
     "type": "worked problem",
     "minutes": 10,
     "visual": "Table of federal programs worked through four steps, with the coverage percentage at the foot",
@@ -1591,9 +1871,9 @@
     ]
   },
   {
-    "number": "15.8",
+    "number": "15.10",
     "title": "Single audits 2: questioned costs and the schedule of findings",
-    "folder": "15-8-single-audits-questioned-costs",
+    "folder": "15-10-single-audits-questioned-costs",
     "type": "worked problem",
     "minutes": 9,
     "visual": "Grant spending tested item by item, with the questioned costs carried to a schedule",

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02138",
+  "hash": "2e412720e49c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02138.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The food cart would impair independence only for an issuer. The partner's $5,000 is not material to a net worth of $5,000,000, which satisfies the AICPA Code, but the SEC allows no direct business relationship with the client's CEO in any amount.\n\n**A tax manager of the firm has a voting seat on the client's board.** A director holds a key position. Every set of rules rejects this one, whether or not the manager works on the audit.\n\n**The lead partner's spouse owns one share of the client.** One share is the smallest amount there is, and it is still a direct interest. Both the AICPA Code and the SEC count a spouse's shares as the partner's own.\n\n**The client's CFO gives the lead partner a $3,000 vacation.** A gift to a team member has to be clearly insignificant under the AICPA Code. $3,000 is not, even to a wealthy person. So a private client's auditor fails here too.\n\n**The partner and the client's CEO each put $5,000 in a food cart.** This is the answer. Owning a small business with a friend is not unusual. When the friend runs the audit client, the Code asks about the amount and the SEC does not.\n\nTo find a tie that splits the two, look for one that the Code tests for size. The first two are never tested, and the third fails the test.",
+      "followups": [
+        "What if the food cart cost $2,000,000?",
+        "What other ties split the two sets of rules?",
+        "What should the partner do with the food cart?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02138.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the general pattern behind the two sets of rules. For many ties, the AICPA Code asks how large the tie is, and the SEC asks only whether it exists. The interesting cases are the ones in between: ties that exist but are small.\n\n| Small tie | AICPA Code (nonissuer) | SEC or PCAOB (issuer) |\n|---|---|---|\n| Joint investment with the client's officer | Independent if immaterial | Impairs |\n| Uninsured deposit at a client bank | Independent if immaterial | Impairs |\n| Personal tax return for the client's CFO | No rule prohibits it | Impairs |\n| One share held by a team member's spouse | Impairs | Impairs |\n| Voting seat on the client's board | Impairs | Impairs |\n\nThe last two rows are a reminder that the Code is not lenient about everything. Some ties are treated as too close at any size, under every set of rules.\n\nFor the food cart, the Code's rule is the one on **joint closely held investments**. It applies to an investment that a covered member controls together with the client or one of its officers, and only if it is material to the covered member. The partner's stake is 0.1% of the partner's net worth. The friendship still deserves a look as a familiarity threat.\n\nSee [The Cabin Shared With the CFO](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#the-cabin-shared-with-the-cfo).",
+      "followups": [
+        "How does the firm judge a familiarity threat?",
+        "Would shares in a large public company count?",
+        "Is there a tie that only the AICPA Code prohibits?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02138.mcq-explain-choices": 1,
+    "MCQ-AUD-02138.mcq-concept": 1
+  }
+}

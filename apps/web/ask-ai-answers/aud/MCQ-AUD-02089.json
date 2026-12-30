@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02089",
+  "hash": "279da01d1dcd",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02089.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Honeycomb must ask the outside specialist about interests in and relationships with Bear. For its own staff member, the firm already has that covered.\n\n**Ask about the specialist's interests in and relationships with Bear.** This is the answer. A specialist on the staff has to be independent of the firm's audit clients, and the firm's quality management policies are there to see to it. An outside firm has its own clients and investments, and Bear may be among them. Nobody at Honeycomb would know unless someone asked.\n\n**Evaluate whether the specialist's work is adequate for the audit.** This is a duty for both. A colleague can use the wrong data or a weak assumption as easily as a stranger can. The auditor may do less for a specialist who is under the firm's own policies, but it always evaluates the work.\n\n**Agree with the specialist on the nature and scope of the work.** The agreement is needed for both, too. What differs is its form. For the staff member, it may be in a planning memorandum or in the firm's policies. For the outside firm, it is generally an engagement letter, which also covers confidentiality.\n\n**Take full responsibility for the opinion that uses the specialist's work.** This is true for both, so it does not answer the question. No specialist, inside or outside, takes any part of the responsibility for the opinion.\n\nWhen a question asks for what differs, test each choice against both specialists. Three of these stay the same: evaluate the work, agree on it, and answer for the opinion. Only what the auditor knows about the person changes with the employer.",
+      "followups": [
+        "What if the outside specialist owns shares in Bear?",
+        "Is an outside specialist a member of the engagement team?",
+        "How do these rules change if Bear is an issuer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02089.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what changes when an auditor's specialist comes from outside the firm. For a nonissuer, AU-C 620 covers both kinds, and most of it applies to both.\n\n| | Internal specialist | External specialist |\n|---|---|---|\n| Who it is | A partner or staff member of the firm or its network | A person or firm from outside |\n| Firm's quality management policies | Apply | Do not apply |\n| On the engagement team? | Can be | No |\n| Objectivity | Covered by the audit's ethical requirements, including independence | The auditor must ask about interests and relationships |\n\nThe reason is what the auditor can take for granted. Inside the firm, there are systems for hiring, training, and monitoring people and for keeping them independent. The auditor may be able to lean on them. For an outsider, it has to find out for itself, starting with a direct question to the specialist.\n\nThree things do not change. The auditor agrees with the specialist on the work, evaluates whether the work is adequate, and keeps sole responsibility for the opinion.\n\nHoneycomb's two valuation experts may be equally good, and their reports may look alike. But only the one from outside could have business with Bear that Honeycomb has never heard of, so only that one has to be asked. An answer that shows a tie is not always the end. The auditor then considers how serious the threat is and whether a safeguard can deal with it. See [Employed or Engaged: Which Rules Apply](/textbook/aud/audit-evidence-and-procedures/using-the-work-of-others#employed-or-engaged-which-rules-apply).",
+      "followups": [
+        "Which relationships would worry the auditor most?",
+        "Can the auditor rely on the firm's training records?",
+        "Does a temporary staff member count as internal?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02089.mcq-explain-choices": 1,
+    "MCQ-AUD-02089.mcq-concept": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01959",
+  "hash": "1811a8e180ae",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01959.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The test of cash collected after year-end allows a smaller sample, because it gives other evidence for the same assertion. Each of the other three facts makes the sample larger.\n\n**Performance materiality was lowered after Cub's profit fell.** Tolerable misstatement is set at or below performance materiality, so it comes down as well. A smaller misstatement is harder to detect, which takes a larger sample.\n\n**The sample confirmed last year contained several misstatements.** The auditor will expect some misstatement this year too. Expected misstatement uses up part of the tolerable amount, so the sample has to be larger.\n\n**Tests of controls over billing found many deviations.** It is tempting to think that this concerns only the test of controls. But controls that fail raise the assessed risk of material misstatement. The auditor then needs more from its substantive tests, accepts a lower risk of incorrect acceptance, and takes a larger sample.\n\n**The auditor will also test cash collected after year-end.** This is the answer. A customer who pays in January very probably owed the money in December, so the receipts support existence, as the confirmations do. If one test should miss a misstatement, the other may catch it. The auditor can therefore accept a higher risk of incorrect acceptance in the confirmation sample, and it needs fewer items.\n\nThe help comes only because both tests bear on existence. A test of another assertion, such as completeness, would not reduce this sample.",
+      "followups": [
+        "What if the later receipts covered only a few customers?",
+        "Could an analytical procedure have the same effect?",
+        "What does a higher acceptable risk do to confidence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01959.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to get from a fact about the client to a sample size. The fact never enters the sizing directly. It changes one of the auditor's judgments, and the judgment changes the size:\n\n- **How much error the auditor can accept.** Lower tolerable misstatement means a larger sample.\n- **How much it expects.** Higher expected misstatement means a larger sample.\n- **What risk of being wrong it takes.** A lower risk of incorrect acceptance means a larger sample, and a higher one means a smaller sample.\n\nThe third judgment is where other evidence comes in. The audit has to bring the overall risk down to a low level, and several tests share that work. If controls are strong, or if another substantive procedure covers the same assertion, a single sample does not have to carry as much. If controls are weak and nothing else covers the assertion, it carries nearly all of it.\n\nTwo conditions limit this. The other procedure has to concern the same assertion, and it has to be reliable enough to detect a material misstatement.\n\nFor Cub Entertainment, lower performance materiality acts on the first judgment, last year's errors on the second, and the failed controls on the third, all toward a larger sample. The test of later cash receipts also acts on the third, but toward a smaller one. See [Finding the Factor Behind a Fact](/textbook/aud/audit-sampling/sampling-for-tests-of-controls#finding-the-factor-behind-a-fact).",
+      "followups": [
+        "What happens when two of these facts apply together?",
+        "Which facts would change a sample of controls?",
+        "Why can't stronger controls remove the sample altogether?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01959.mcq-explain-choices": 1,
+    "MCQ-AUD-01959.mcq-concept": 1
+  }
+}

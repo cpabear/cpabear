@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02060",
+  "hash": "3a2c2dd72c8f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02060.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The land and the disclosures about it are the right scope. The risk to the group sits in one account balance, and everything else at the subsidiary is minor.\n\n**All of the subsidiary's financial information.** This would be thorough, but it spends time in the wrong place. A full scope fits when evidence is needed on all or most of a component, or when a pervasive risk, such as doubt about going concern, touches everything. Minor balances with no identified risk give no reason for it.\n\n**The land and the disclosures about it.** This is the answer. The group needs evidence that the land exists, that the subsidiary owns it, that it is measured properly, and that the notes describe it well. One balance and its disclosures cover all of that.\n\n**The existence of the largest parcel of land.** This scope is too narrow. A specific procedure answers one question about one item, such as whether a parcel is there. It would leave open who owns the land and whether any of it is impaired, and it would say nothing about the other parcels.\n\n**No work, because the other balances are minor.** Two different things are being mixed up. The subsidiary's **other** balances are minor. The land is 90% of what the whole group holds. Doing nothing would leave the group auditor with evidence on one tenth of the group's land.\n\nTo choose among the three sizes of work, ask how much of the component the risk covers: most of it, a few balances, or one or two assertions.",
+      "followups": [
+        "What procedures would the auditor perform on the land?",
+        "Who could do this work, and under whose direction?",
+        "When would a full scope at the subsidiary make sense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02060.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the size of the work at a component follows from the risk.\n\nOnce the group auditor has decided that a component needs work, it chooses among three sizes:\n\n| Scope | When it fits |\n|---|---|\n| **The entire financial information** | Evidence is needed on all or most of the component, or it has a pervasive risk |\n| **One or more classes of transactions, balances, or disclosures** | The risks sit in a few places |\n| **Specific procedures** | Evidence is needed on one or two assertions only |\n\nThe choice starts with the group statements. Which of the group's balances have a risk of material misstatement, and how much of each lies in this component? The subsidiary holds 90% of Grizzly's land, so most of the evidence on the group's land has to come from there. Its cash, payables, and payroll are too small to matter to the group, and no other risk was identified, so the work can stop at the land.\n\nThe scope says what to cover, not how. Within it, the auditor still has to respond to each assertion: titles for ownership, inspection for existence, cost records and any impairment for the amount, and the notes for disclosure.\n\nThe other end of the scale shows the same logic. For a claim whose only question is its valuation, specific procedures would do. For a subsidiary in danger of failing, the whole of its financial information would be in scope. See [How Much Work at a Component](/textbook/aud/audit-evidence-and-procedures/group-audits#how-much-work-at-a-component).",
+      "followups": [
+        "What is a pervasive risk at a component?",
+        "Can the scope be widened if the land tests go badly?",
+        "How would land be tested for impairment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02060.mcq-explain-choices": 1,
+    "MCQ-AUD-02060.mcq-concept": 1
+  }
+}

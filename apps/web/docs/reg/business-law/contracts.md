@@ -67,7 +67,7 @@ stairs
 
 > **Example:** Polar Co. writes to Kodiak Inc.: "We will sell you 1,000 widgets at \$10 each, delivery within 30 days." This is an offer. It identifies the parties, the subject matter, the quantity, and the price, and it shows intent to be bound.
 
-<Logos of="pepsi" />
+<RealExample logos="pepsi" title="A fighter jet for 7,000,000 points" />
 
 "Objectively" means as a reasonable person would see it. In 1996, a Pepsi commercial that offered prizes for Pepsi Points ended with a Harrier fighter jet for 7,000,000 points. Points could also be bought for ten cents each, so a man sent in an order form and a check for \$700,008.50 and asked for the jet, which cost roughly \$28 million. In 1999, a [federal court in New York](https://static.case.law/f-supp-2d/88/html/0116-01.html) ruled for Pepsi, and in 2000 the [appeals court](https://static.case.law/f3d/210/html/0088-01.html) agreed. A commercial is usually not an offer, and no reasonable person would have taken this one as a real offer of a fighter jet.
 
@@ -80,7 +80,7 @@ An offer ends in any of these ways:
 
 <MultipleChoice id="MCQ-REG-00120">
 
-On March 1, Polar Co. sends Kodiak Inc. a signed letter offering to sell it a parcel of land for \$300,000 and promising to keep the offer open until March 31. Kodiak gives nothing in return for that promise. On March 10, Polar phones Kodiak and revokes the offer. On March 15, Kodiak mails Polar a signed acceptance. Which of the following is correct?
+On March 1, Polar Co. sends Kodiak Inc. a signed offer to sell it land for \$300,000, promising to keep the offer open until March 31. Kodiak gives nothing for the promise. Polar revokes the offer by phone on March 10, and Kodiak mails an acceptance on March 15. Which of the following is correct?
 
 - A contract was formed, because Polar promised to keep the offer open until March 31.
   > A promise to keep an offer open binds the offeror only if the offeree paid for it, creating an option contract. Kodiak gave nothing, so Polar could still revoke.
@@ -118,7 +118,7 @@ timeline 0..10
 
 <MultipleChoice id="MCQ-REG-00121">
 
-On June 1, Polar Co. mailed Kodiak Inc. an offer to provide consulting services for \$50,000. On June 5, Polar mailed a letter revoking the offer. On June 6, Kodiak, which had not yet received the revocation, mailed an acceptance. The revocation reached Kodiak on June 7, and the acceptance reached Polar on June 9. Which of the following is correct?
+Polar Co. mailed Kodiak Inc. an offer to provide consulting services for \$50,000. On June 5, Polar mailed a letter revoking it. On June 6, Kodiak mailed an acceptance. The revocation reached Kodiak on June 7, and the acceptance reached Polar on June 9. Which of the following is correct?
 
 - No contract was formed, because Polar revoked the offer on June 5.
   > Mailing a revocation does not end the offer. A revocation is effective only when the offeree receives it, which was June 7, after Kodiak had accepted.
@@ -180,13 +180,13 @@ stack max=8000 The bill is honestly disputed, and they settle
 - gray 6000 $6,000 ;; Paid, and nothing more is owed
 ```
 
-<Logos of="con-edison" />
+<RealExample logos="con-edison" title="Small checks marked as payment in full" />
 
 Cashing a check can settle a disputed debt too. A Con Edison customer in New York thought that his electric bills for three summers were far too high. He wrote to the company to explain, and then he sent it five checks for \$35 each, marked as payment in full. Con Edison cashed them and sued him for the rest. In 1971, a [New York City court](https://static.case.law/misc2d/66/html/0816-01.html) found that the meter had been right, and Con Edison still lost, because the customer had honestly disputed the bills. Today, the UCC in most states gives a business ways to protect itself, such as naming an office where disputed checks must be sent.
 
 <MultipleChoice id="MCQ-REG-00123">
 
-Bear Co. owes Polar Co. \$12,000 for repair services, due June 1. In each situation below, Polar agrees in writing to accept something less than \$12,000 in full satisfaction of the debt, and Bear delivers it. In which situation may Polar still recover the remaining balance from Bear?
+Bear Co. owes Polar Co. \$12,000 for repair services, due June 1. Polar agrees in writing to accept something less than \$12,000 in full satisfaction of the debt, and Bear delivers it. In which of the following situations may Polar still recover the remaining balance from Bear?
 
 - Bear honestly disputes the quality of the repairs, and the parties settle for \$9,000.
   > A good-faith dispute makes the debt unliquidated. Settling it is supported by consideration on both sides, so paying \$9,000 discharges the whole claim.
@@ -251,7 +251,7 @@ Whether an unlicensed party can enforce a contract depends on the purpose of the
 
 <MultipleChoice id="MCQ-REG-00126">
 
-Grizzly Inc. buys Cub Bakery, a bakery in a small town, including its goodwill, for \$600,000. As part of the sale, Cub's owner promises not to open a bakery within 5 miles of the town for 3 years. Separately, Grizzly pays Dee, who owns a competing bakery across town and is selling nothing to Grizzly, \$20,000 for her promise never to open a bakery in the county again. Are the promise by Cub's owner and the promise by Dee, respectively, enforceable?
+As part of selling a small-town bakery and its goodwill to Grizzly Inc., Cub Bakery's owner promises not to open a bakery within 5 miles for 3 years. Grizzly also pays Dee, a competitor who is selling it nothing, \$20,000 to promise never to open a bakery in the county. Are the promises by Cub's owner and by Dee, respectively, enforceable?
 
 - Enforceable; enforceable
   > Dee's promise is not tied to any sale of a business or employment. A bare promise not to compete, made only to remove a competitor, is unenforceable.
@@ -284,7 +284,7 @@ Even when an offer was accepted, a party may be able to avoid the contract if th
 
 <MultipleChoice id="MCQ-REG-00127">
 
-Bear Co. asks four roofing contractors for bids to replace its warehouse roof. Three bids come in at \$410,000, \$425,000, and \$440,000. Cub Roofing, which transposed two digits when adding up its costs, bids \$141,000. Bear immediately accepts Cub's bid in writing. Before starting work, Cub discovers its error and tells Bear it will not do the job at that price. Which of the following is correct?
+Bear Co. receives bids of \$410,000, \$425,000, and \$440,000 to replace its warehouse roof. Cub Roofing, which transposed two digits in adding up its costs, bids \$141,000. Bear immediately accepts in writing, but Cub finds its error and refuses to do the job. Which of the following is correct?
 
 - Cub is bound, because a mistake by only one party never excuses it.
   > A unilateral mistake usually does not excuse performance, but there is an exception when the other party knew or should have known of the mistake.
@@ -335,7 +335,7 @@ timeline 0..19.8
 
 <MultipleChoice id="MCQ-REG-00128">
 
-Panda Industries makes four oral agreements. Which of them is unenforceable under the Statute of Frauds?
+Panda Industries makes four oral agreements. Which of the following is unenforceable under the Statute of Frauds?
 
 - An agreement to have its offices painted for \$40,000 within 6 months
   > A contract for services that can be performed within a year needs no writing, whatever the price. The \$500 rule applies only to sales of goods.
@@ -379,7 +379,7 @@ A contract to sell land falls within the Statute of Frauds, so an oral agreement
 
 <MultipleChoice id="MCQ-REG-00130">
 
-Bear Co. has prepaid Cub Mills \$80,000 for custom fabric that Cub is weaving for it. Cub's yarn supplier, Kodiak Inc., stops shipping to Cub until Cub pays a \$30,000 overdue bill. To protect its prepayment and get its fabric on time, Bear's president orally promises Kodiak that Bear will pay the bill if Cub does not. Kodiak resumes shipping, and Cub never pays the bill. Can Kodiak enforce Bear's promise?
+Cub Mills is weaving custom fabric for which Bear Co. has prepaid \$80,000. Cub's yarn supplier, Kodiak Inc., stops shipping over an unpaid \$30,000 bill. To get its fabric, Bear orally promises Kodiak to pay the bill if Cub does not. Kodiak resumes shipping, and Cub never pays. Can Kodiak enforce Bear's promise?
 
 - [o] Yes, because Bear made the promise mainly for its own benefit.
   > Under the main purpose rule, a promise to pay another's debt made mainly for the promisor's own economic advantage is not a surety promise and needs no writing.
@@ -443,7 +443,7 @@ An **assignment** transfers contract **rights** to a third party. Most rights ca
 
 <MultipleChoice id="MCQ-REG-00132">
 
-Polar Co. hires Cub Painting to paint the interior of its office building for \$20,000. The contract says nothing about assignment or delegation. Cub, which has too much work, delegates the job to Grizzly Painters, an equally qualified firm, and tells Polar, which lets Grizzly's crew do the work without objecting. Grizzly's work is defective, and fixing it will cost \$5,000. Which of the following is correct?
+Cub Painting, hired to paint the interior of Polar Co.'s offices for \$20,000, delegates the job to Grizzly Painters, an equally qualified firm. The contract is silent on delegation, and Polar lets Grizzly do the work without objecting. Fixing Grizzly's defective work will cost \$5,000. Which of the following is correct?
 
 - Cub could not delegate the job, because Polar never consented to the delegation.
   > Duties can be delegated without the other party's consent unless the contract prohibits it or the work requires personal skill. Routine office painting does neither.
@@ -584,7 +584,7 @@ An accord and satisfaction discharges a contract only when both parts are comple
 | **Specific performance** | A court order to perform; available only when money damages are inadequate because the subject matter is **unique**, such as land or a rare item. Not available to force someone to perform personal services |
 | **Rescission and restitution** | Cancel the contract and return each party what it gave |
 
-<Logos of="new-england-patriots" />
+<RealExample logos="new-england-patriots" title="Season tickets, and a clause for the rest of the price" />
 
 Liquidated damages can be a large sum and still not be a penalty. A fan signed up for two club seats at the New England Patriots' stadium for ten seasons, 2002 to 2011, at \$3,750 a seat each year. The contract said that if he stopped paying, all the remaining years were due at once, and he stopped in the first year. The trial judge called that a penalty and awarded \$6,000. In 2008, [Massachusetts's highest court](https://static.case.law/mass/451/html/0417-01.html) enforced the clause for \$65,500 plus interest: the loss was hard to estimate when he signed, and he owed no more than he had promised to pay.
 
@@ -611,7 +611,7 @@ In remedy questions, check two limits before computing damages: was the loss **f
 
 <MultipleChoice id="MCQ-REG-00136">
 
-Panda Industries hires Cub Roofing to replace the roof of its warehouse for \$60,000. Before starting, Cub repudiates the contract. Panda promptly gets bids of \$68,000 and \$75,000 from equally qualified roofers and, for no particular reason, hires the \$75,000 roofer. Because the roof was finished later than Cub had promised, a tenant's move-in was delayed and Panda lost \$10,000 of rent. When the contract was made, Cub did not know, and had no reason to know, about the tenant. What amount of damages can Panda recover from Cub?
+Before starting work, Cub Roofing repudiates its contract to replace Panda Industries' warehouse roof for \$60,000. Panda promptly gets bids of \$68,000 and \$75,000 from equally qualified roofers and, for no particular reason, hires the \$75,000 roofer. The delay costs Panda \$10,000 of rent from a tenant that Cub had no reason to know about when the contract was made. What amount of damages can Panda recover from Cub?
 
 - [o] \$8,000
   > Panda recovers the extra cost of the cheapest reasonable substitute, \$68,000 - \$60,000. The rest of its loss was either avoidable or unforeseeable.
@@ -685,7 +685,7 @@ Snow removal is a service, so the common law applies. Under the mirror image rul
 
 <MultipleChoice id="MCQ-REG-00139">
 
-Bear Co. buys an office building from Polar Co. for \$900,000. During negotiations, Polar's president tells Bear that the roof was replaced five years ago. He honestly believes it, based on a roofer's invoice in Polar's files that Polar had no reason to doubt, but the invoice was for a different building, and the roof is 20 years old. Replacing it will cost \$60,000. Bear relied on the statement. Which of the following remedies is available to Bear?
+Polar Co.'s president, honestly relying on an invoice that Polar had no reason to doubt, tells Bear Co. that an office building's roof was replaced five years ago. In reliance, Bear buys the building from Polar for \$900,000. The roof is 20 years old, and replacing it will cost \$60,000. Which of the following remedies is available to Bear?
 
 - Damages of \$60,000 for fraud in the inducement
   > Fraud requires a knowing misrepresentation. Polar's president honestly believed his statement, so this is an innocent misrepresentation, which does not support damages.
@@ -719,7 +719,7 @@ A contract to buy land falls within the Statute of Frauds, so it is unenforceabl
 
 <MultipleChoice id="MCQ-REG-00141">
 
-Cub Construction contracts to renovate Polar Co.'s warehouse for \$300,000, with work to begin in 30 days. Neither party causes any of the events below. Which of them would most likely discharge Cub's duty to perform?
+Cub Construction contracts to renovate Polar Co.'s warehouse for \$300,000, with work to begin in 30 days. Which of the following events, caused by neither party, would most likely discharge Cub's duty to perform?
 
 - Lumber prices rise 15% after the contract is signed.
   > A rise in costs is a normal business risk. Commercial impracticability requires an unforeseen event that makes performance extremely and unreasonably costly.

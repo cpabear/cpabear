@@ -1,11 +1,11 @@
 {
   "question": "MCQ-AUD-01637",
-  "hash": "cebb3db8583d",
+  "hash": "e62794820926",
   "answers": [
     {
       "id": "MCQ-AUD-01637.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $55,540. At year-end Bear owes three payroll amounts: wages employees earned but have not been paid, the employer's payroll taxes on those wages, and taxes it withheld from employees but has not yet remitted.\n\n**$38,000.** This is the accrued wages alone: $95,000 × 2/5 = $38,000 for the two working days of the first Year 2 payroll that fell in Year 1. It stops there and misses the two related liabilities.\n\n**$41,040.** This adds the employer's payroll taxes on the accrued wages, $38,000 × 8% = $3,040, but leaves out the $14,500 withheld from December paychecks. Bear held that money on December 31 and owed it to the taxing authorities until it remitted it on January 7.\n\n**$52,500.** This adds the $14,500 of unremitted withholdings to the $38,000 of wages but leaves out the employer's own payroll taxes on those wages. The related payroll taxes are liabilities too.\n\n**$55,540.** This is the answer: $38,000 + $3,040 + $14,500.\n\n| Liability | Computation | Amount |\n|---|---|---|\n| Accrued wages | $95,000 × 2/5 | $38,000 |\n| Employer payroll taxes | $38,000 × 8% | $3,040 |\n| Withholdings not yet remitted | Given | $14,500 |\n| Total | | $55,540 |\n\nLast year's $51,000 accrual is the comparison the auditor makes after recalculating. It is not part of the computation.",
+      "text": "The answer is $55,540. At year-end Bear owes three payroll amounts: wages employees earned but have not been paid, the employer's payroll taxes on those wages, and taxes it withheld from employees but has not yet remitted.\n\n**$38,000.** This is the accrued wages alone: $95,000 × 2/5 = $38,000 for the two working days of the first Year 2 payroll that fell in Year 1. It stops there and misses the two related liabilities.\n\n**$41,040.** This adds the employer's payroll taxes on the accrued wages, $38,000 × 8% = $3,040, but leaves out the $14,500 withheld from December paychecks. Bear held that money on December 31 and owed it to the taxing authorities until it remitted it.\n\n**$52,500.** This adds the $14,500 of unremitted withholdings to the $38,000 of wages but leaves out the employer's own payroll taxes on those wages. The related payroll taxes are liabilities too.\n\n**$55,540.** This is the answer: $38,000 + $3,040 + $14,500.\n\n| Liability | Computation | Amount |\n|---|---|---|\n| Accrued wages | $95,000 × 2/5 | $38,000 |\n| Employer payroll taxes | $38,000 × 8% | $3,040 |\n| Withholdings not yet remitted | Given | $14,500 |\n| Total | | $55,540 |",
       "followups": [
         "Why base the accrual on the first payroll of Year 2?",
         "What if Bear had recorded no accrual at all?",
@@ -29,7 +29,7 @@
     {
       "id": "MCQ-AUD-01637.mcq-steps.v1",
       "preset": "mcq-steps",
-      "text": "1. **Find the Year 1 share of the first Year 2 payroll.** Two of five working days fell in Year 1: $95,000 × 2/5 = $38,000 of accrued wages.\n2. **Add the employer's payroll taxes on those wages.** $38,000 × 8% = $3,040.\n3. **Add the withholdings not yet remitted.** Bear held $14,500 at December 31 and paid it over on January 7, Year 2, so it was a liability at year-end.\n4. **Total the liabilities.** $38,000 + $3,040 + $14,500 = $55,540.\n5. **Use last year as a check, not an input.** The prior year's $51,000 accrual is a reasonableness comparison.\n\nThe answer is $55,540. On the exam, list every payroll liability (wages, employer taxes, withholdings) before adding.",
+      "text": "1. **Find the Year 1 share of the first Year 2 payroll.** Two of five working days fell in Year 1: $95,000 × 2/5 = $38,000 of accrued wages.\n2. **Add the employer's payroll taxes on those wages.** $38,000 × 8% = $3,040.\n3. **Add the withholdings not yet remitted.** Bear held $14,500 at December 31, so it was a liability at year-end.\n4. **Total the liabilities.** $38,000 + $3,040 + $14,500 = $55,540.\n\nThe answer is $55,540. On the exam, list every payroll liability (wages, employer taxes, withholdings) before adding.",
       "followups": [
         "What if three of the five days fell in Year 1?",
         "Should employer taxes be accrued on the full $95,000?",

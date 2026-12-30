@@ -1,11 +1,11 @@
 {
   "question": "MCQ-FAR-00917",
-  "hash": "8848c706e7b3",
+  "hash": "6e70994e1d89",
   "answers": [
     {
       "id": "MCQ-FAR-00917.mcq-explain-choices.v1",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $81,500. The cash Polar reports is the adjusted balance per bank, and only the checks the bank has not yet charged are outstanding: $84,600 + $5,200 - $8,300 = $81,500.\n\n**$76,300.** This leaves out the deposits in transit: $84,600 - $8,300. Polar has recorded the $5,200 of deposits, and the bank will credit them in January, so they are added to the balance per bank.\n\n**$77,500.** This lists the certified check as outstanding: $84,600 + $5,200 - $12,300. The bank deducted the $4,000 when it certified the check on December 28, so the balance per bank already reflects it, and subtracting it again counts it twice.\n\n**$81,460.** This subtracts the service charge from the balance per bank: $81,500 - $40. The bank has already deducted it. It is a book-side item that Polar records.\n\n**$81,500.** This is the answer. Of the $12,300 of unpaid checks, $4,000 is the certified check, so only $12,300 - $4,000 = $8,300 is truly outstanding.\n\nThe $40 service charge does not change the answer. Polar records it on its books, and its adjusted balance per books then reaches the same $81,500. The fact that the dealer had not deposited the certified check is a distractor. It does not matter, because the bank has already set the money aside.",
+      "text": "The answer is $81,500. The cash Polar reports is the adjusted balance per bank, and only the checks the bank has not yet charged are outstanding: $84,600 + $5,200 - $8,300 = $81,500.\n\n**$76,300.** This leaves out the deposits in transit: $84,600 - $8,300. Polar has recorded the $5,200 of deposits, and the bank will credit them in January, so they are added to the balance per bank.\n\n**$77,500.** This lists the certified check as outstanding: $84,600 + $5,200 - $12,300. The bank deducted the $4,000 when it certified the check on December 28, so the balance per bank already reflects it, and subtracting it again counts it twice.\n\n**$81,460.** This subtracts the service charge from the balance per bank: $81,500 - $40. The bank has already deducted it. It is a book-side item that Polar records.\n\n**$81,500.** This is the answer. Of the $12,300 of unpaid checks, $4,000 is the certified check, so only $12,300 - $4,000 = $8,300 is truly outstanding.\n\nThe $40 service charge does not change the answer. Polar records it on its books, and its adjusted balance per books then reaches the same $81,500.",
       "followups": [
         "How does Polar record the certified check on its books?",
         "What if the bank had not certified the $4,000 check?",

@@ -26,7 +26,7 @@ The central control is the **three-way match**. Before an invoice is approved fo
 ```drawing
 # Three papers, from three places, meet in accounts payable
 text: Purchasing sends accounts payable the purchase order, receiving sends the receiving report, and the vendor sends its invoice. Accounts payable matches all three and prepares a voucher. The treasurer pays it and cancels the papers.
-slide: aud/6.8/people/2
+slide: aud/6.9/people/2
 svg h=454
 <g><rect x="2" y="2" width="400" height="120" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="202" y="53" text-anchor="middle">Purchasing</text><text x="202" y="97" text-anchor="middle" class="ax">Purchase order</text></g>
 <g><rect x="2" y="167" width="400" height="120" rx="8" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="202" y="218" text-anchor="middle">Receiving</text><text x="202" y="262" text-anchor="middle" class="ax">Receiving report</text></g>
@@ -57,7 +57,7 @@ svg h=524 w=760
 ```drawing
 # Bear pays for the 480 units that came
 text: Three papers side by side. The purchase order is for 500 units at $10 each, the receiving report shows 480 units, and the vendor invoice bills 500. Bear Co. pays for 480 units at $10, which is $4,800.
-slide: aud/6.8/three/2
+slide: aud/6.9/three/2
 svg h=262
 <g><rect x="4" y="4" width="500" height="250" rx="8" fill="none" stroke="var(--line)" stroke-width="4" /><text x="32" y="62" font-weight="500">Purchase order</text><text x="32" y="108" class="ax">What was ordered</text><text x="32" y="176">500 units</text><text x="32" y="226">$10 each</text></g>
 <g><rect x="590" y="4" width="500" height="250" rx="8" fill="none" stroke="var(--line)" stroke-width="4" /><text x="618" y="62" font-weight="500">Receiving report</text><text x="618" y="108" class="ax">What came</text><rect x="606" y="139" width="468" height="50" rx="4" fill="var(--tint)" /><text x="618" y="176">480 units</text></g>
@@ -71,19 +71,19 @@ svg h=696 w=760
 eq 480 units | × $10 | = [g:$4,800 to pay]
 ```
 
-<Logos of="amazon" />
+<RealExample logos="amazon" title="An invoice for 7,000 toothbrushes" />
 
 A bill for the wrong goods fails the same test. In August 2020, prosecutors in New York [charged four people](https://www.theregister.com/2020/08/20/amazon_fraud_bust/) who sold goods to Amazon. In one example, prosecutors said, the sellers had promised disinfectant spray, sent 7,000 toothbrushes instead, and billed \$94.03 for each one, and Amazon paid \$658,210. Comparing the item on the invoice with the item on the purchase order is meant to stop such a bill before anyone pays it.
 
 Two more controls protect the payments themselves. Adding a vendor to the **vendor master file**, or changing a vendor's address or bank account, requires approval, and the people who process invoices and payments cannot make those changes themselves, so no one in the cycle can set up a fictitious vendor and pay it. And when the treasurer signs or releases a payment, the invoice and its supporting documents are **canceled** (stamped or perforated "paid"), so they cannot support a second payment.
 
-<Logos of="google, facebook" />
+<RealExample logos="google, facebook" title="Fake bills from a company with a familiar name" />
 
 The match does not check whose bank account the money goes to. From 2013 to 2015, a man in Lithuania used a company with the same name as a real hardware supplier of Google and Facebook. The two companies received fake bills, with forged contracts and letters, and [paid more than \$100 million](https://www.npr.org/2019/03/25/706715377/) into his accounts. He pleaded guilty in 2019, and both companies said that they had recovered all or most of the money. That is why a new bank account for a vendor is confirmed with the vendor, at a phone number already on file, and approved by someone who does not pay the bills.
 
 <MultipleChoice id="MCQ-AUD-00730">
 
-Bear Co.'s auditor is evaluating controls in the expenditure cycle. Several of Bear's vendors send a second copy of an invoice when payment is slow, and the auditor is concerned that Bear could pay the same invoice twice. Which control would most likely prevent a duplicate payment?
+Bear Co.'s auditor is evaluating controls in the expenditure cycle. Several of Bear's vendors send a second copy of an invoice when payment is slow, and the auditor is concerned that Bear could pay the same invoice twice. Which of the following controls would most likely prevent a duplicate payment?
 
 - Accounting for the sequence of prenumbered purchase orders
   > Accounting for prenumbered purchase orders shows that every order issued was recorded. It says nothing about whether an invoice has already been paid.
@@ -100,7 +100,7 @@ The risk here is a second payment of a valid invoice. The control that addresses
 
 <MultipleChoice id="MCQ-AUD-00731">
 
-Bear Co.'s production department requisitioned 1,200 units of a part, and purchasing issued a purchase order for 1,000 units at \$8.00 each. The receiving report shows that 950 units arrived in good condition. The vendor's invoice bills 1,000 units at \$8.20 each, and purchasing confirms that \$8.00 is the agreed price. If the accounts payable clerk performs the three-way match properly, what amount should be approved for payment?
+Bear Co. ordered 1,000 units of a part at \$8.00 each, which purchasing confirms is the agreed price, and received 950 in good condition. The vendor's invoice bills 1,000 units at \$8.20 each. What amount should be approved for payment after a proper three-way match?
 
 - [o] \$7,600
   > The 950 units actually received, at the \$8.00 price the purchase order authorized: 950 × \$8.00 = \$7,600.
@@ -111,7 +111,7 @@ Bear Co.'s production department requisitioned 1,200 units of a part, and purcha
 - \$8,200
   > This pays the invoice as billed, skipping the match. The invoice overstates both the quantity received and the agreed price.
 
-The three-way match compares the purchase order (what was authorized, at what price), the receiving report (what actually arrived), and the vendor invoice (what the vendor is billing). All three must agree on items and quantities, the invoice must charge the price on the purchase order, and any difference is resolved before payment. Bear should pay for the 950 units received at the agreed \$8.00, or \$7,600. The 1,200-unit requisition is the internal request that led to the order; it does not change what Bear owes.
+The three-way match compares the purchase order (what was authorized, at what price), the receiving report (what actually arrived), and the vendor invoice (what the vendor is billing). All three must agree on items and quantities, the invoice must charge the price on the purchase order, and any difference is resolved before payment. Bear should pay for the 950 units received at the agreed \$8.00, or \$7,600.
 
 </MultipleChoice>
 
@@ -154,7 +154,7 @@ In August 2010, just after its year ended on July 31, Diamond Foods mailed check
 
 <MultipleChoice id="MCQ-AUD-00732">
 
-Bear Co.'s December 31, Year 1, accounts payable listing agrees with the general ledger. In its search for unrecorded liabilities, Bear's auditor examines payments made in January, Year 2, together with the related invoices and receiving reports. Except where noted, none of the related invoices appears on the year-end listing. Which payment points to a liability that Bear should have recorded at December 31, Year 1?
+The auditor of Bear Co. examines payments made in January, Year 2. Except where noted, their invoices are not on the December 31, Year 1, accounts payable listing. Which of the following payments points to a liability that Bear should have recorded at year-end?
 
 - [o] Payment for machine repairs completed on December 28
   > The repairs were performed before year-end, so Bear owed for them at December 31 even though the invoice came later. The invoice is not on the listing, so the liability was left out.
@@ -254,7 +254,7 @@ eq $48,000 | + $10,000 | = [g:$58,000 owed]
 
 <MultipleChoice id="MCQ-AUD-00734">
 
-Bear Co.'s accounts payable listing shows \$60,000 owed to Polar Inc., a supplier, at December 31, Year 1. Polar's December statement, which Bear received in early January, shows \$85,000. The auditor finds two differences: Bear mailed a \$15,000 payment to Polar on December 29 that Polar recorded on January 3, and Polar billed Bear \$10,000 on December 30 for goods shipped FOB shipping point on December 28, which Bear received on January 4 and did not record. What amount should Bear report as owed to Polar at December 31, Year 1?
+At December 31, Year 1, Bear Co.'s records show \$60,000 owed to Polar Inc., but Polar's December statement shows \$85,000. Bear mailed a \$15,000 check on December 29 that Polar recorded on January 3, and did not record Polar's \$10,000 invoice for goods shipped FOB shipping point on December 28. What amount should Bear report as owed to Polar?
 
 - \$60,000
   > This accepts Bear's listing. Under FOB shipping point, Bear owned the goods once they shipped on December 28, so the \$10,000 invoice is a year-end liability.
@@ -286,7 +286,7 @@ Purchases cutoff works exactly as described in [Auditing Inventory and Cost of S
 
 <MultipleChoice id="MCQ-AUD-00735">
 
-While reviewing Grizzly Inc.'s repairs and maintenance expense for Year 1, the auditor finds a \$90,000 charge for a new roof on Grizzly's warehouse that extends the building's useful life by ten years. The charge agrees with the contractor's invoice, which Grizzly recorded in November, when the work was completed, and paid in December. Which assertion does this review of the expense account primarily address?
+Reviewing Grizzly Inc.'s repairs and maintenance expense, the auditor finds a \$90,000 charge for a new roof that extends a warehouse's useful life by ten years. It agrees with the contractor's invoice and was recorded in November, when the work was done. Which assertion does this review primarily address?
 
 - Occurrence
   > Occurrence asks whether a recorded transaction really happened. The roof was installed and billed, so the charge is real; the question is which account it belongs in.
@@ -315,7 +315,7 @@ For accounts payable, the primary concern is **completeness** (understatement); 
 
 <MultipleChoice id="MCQ-AUD-00736">
 
-The auditor of Panda Industries is concerned that an employee in accounts payable has set up a fictitious vendor and is paying it for services Panda never received. The auditor has electronic access to Panda's master files and to all of its disbursement records for the year. Which data analytic test would most likely detect this scheme?
+The auditor of Panda Industries is concerned that an employee in accounts payable has set up a fictitious vendor and is paying it for services Panda never received. The auditor has electronic access to Panda's master files and to all of its disbursement records for the year. Which of the following data analytic tests would most likely detect this scheme?
 
 - Scanning disbursements for matching vendor, amount, and invoice number
   > This test finds duplicate payments of the same invoice. A fictitious vendor's invoices are each new, so they would not repeat.
@@ -340,7 +340,7 @@ The auditor reviews the listing for debit balances, investigates the larger ones
 
 <MultipleChoice id="MCQ-AUD-00737">
 
-Kodiak Corp.'s accounts payable subsidiary ledger at December 31, Year 1, shows credit balances totaling \$620,000 for 140 vendors and debit balances totaling \$35,000 for 6 other vendors, from duplicate payments and advance payments. The ledger's net total of \$585,000 agrees with the general ledger, and confirmations from two major vendors agreed with Kodiak's records. How should the auditor expect Kodiak to report the \$35,000 of debit balances?
+Kodiak Corp.'s accounts payable subsidiary ledger shows credit balances of \$620,000 and, for other vendors, debit balances of \$35,000 from duplicate and advance payments. The general ledger shows the net \$585,000. How should the auditor expect Kodiak to report the \$35,000?
 
 - [o] As a current asset, separate from accounts payable
   > Debit balances are claims against those vendors, so they are reported as assets, such as other receivables or prepaid expenses, and accounts payable is reported at \$620,000.
@@ -375,7 +375,7 @@ cards h=220
 
 <MultipleChoice id="MCQ-AUD-00738">
 
-On October 1, Year 1, Panda Industries signed a noncancelable contract, which it did not hedge, to buy 20,000 units of a component in February, Year 2, at \$15 a unit. The component's market price was \$16 a unit when Panda signed, \$12 a unit at December 31, Year 1, and \$13 a unit on February 20, Year 2, before the auditor's report date. What loss on the purchase commitment should the auditor expect Panda to recognize in Year 1?
+On October 1, Year 1, when the market price was \$16, Panda Industries signed a noncancelable, unhedged contract to buy 20,000 units in February at \$15 each. The price was \$12 at December 31, Year 1, and \$13 on February 20, Year 2. What loss should Panda recognize in Year 1?
 
 - \$0
   > Disclosure alone is not enough when the market price of the goods under a firm, noncancelable commitment has fallen below the contract price by year-end. The loss is recognized.
@@ -392,7 +392,7 @@ A loss on a firm, noncancelable, unhedged commitment to buy inventory is recogni
 
 <MultipleChoice id="MCQ-AUD-00739">
 
-The auditor of Polar Inc. wants to learn whether Polar has entered into any significant contracts to buy raw materials in future periods at fixed prices. Which procedure would most likely bring such commitments to the auditor's attention?
+The auditor of Polar Inc. wants to learn whether Polar has entered into any significant contracts to buy raw materials in future periods at fixed prices. Which of the following procedures would most likely bring such commitments to the auditor's attention?
 
 - Vouching recorded purchases to the related vendor invoices
   > Vouching starts from purchases already recorded. A commitment for future deliveries has not been recorded, so it cannot be selected.
@@ -474,7 +474,7 @@ Confirming payables is not required, because vendor invoices and statements usua
 
 <MultipleChoice id="MCQ-AUD-00743">
 
-The auditor of Grizzly Inc. wants evidence that the accounts payable recorded at December 31, Year 1, represent goods and services that Grizzly actually received. Which procedure would provide it?
+The auditor of Grizzly Inc. wants evidence that the accounts payable recorded at December 31, Year 1, represent goods and services that Grizzly actually received. Which of the following procedures would provide it?
 
 - Examining January disbursements and the invoices behind them
   > This is the search for unrecorded liabilities. It starts outside the payables records and tests completeness, not whether recorded payables are real.

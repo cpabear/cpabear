@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02130",
+  "hash": "892333658e7b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02130.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The board's vote to sue over last year's audit impairs independence. The claim is about the audit work, and a formal vote makes a suit probable even though no one has gone to court yet.\n\n**Kodiak's bank sues Kodiak over a late loan payment.** The auditors will want to know about this suit, because it may need a disclosure or raise doubt about Kodiak's future. That is a matter for the audit. The firm itself is not in a dispute with anyone.\n\n**Kodiak's board votes to sue over last year's audit.** This is the answer. From this point, Kodiak wants to prove that the firm did poor work, and the firm wants to prove the opposite. Neither can be open with the other, and an audit depends on that.\n\n**Kodiak sues to cancel a $2,500 bill for staff training.** A suit has been filed, which sounds more serious than a vote. But the training has nothing to do with the audit, and the amount is immaterial. Such a suit ordinarily does not impair independence.\n\n**Kodiak's owner says that the audit fee is far too high.** Clients bargain over fees all the time. Nobody has claimed that the work was wrong or that money is owed.\n\nTwo of the four events involve a court, and neither is the answer. What the dispute is about, and how likely it is to be pursued, matters more than whether papers have been filed.",
+      "followups": [
+        "What if the firm sues Kodiak's management?",
+        "Can independence be restored after such a suit?",
+        "What if the board only discussed a suit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02130.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a dispute between auditor and client becomes an **adverse interest** that impairs independence. An audit works because management answers questions openly and the auditor can be frank about what it finds. When each side is preparing to blame the other, both of those stop.\n\nFor a suit by the client, the AICPA Code asks two questions:\n\n1. **What is it about?** A claim that the audit was deficient goes to the heart of the relationship. A claim about something else, for an immaterial amount, ordinarily does not impair independence.\n2. **How likely is it?** Independence is impaired once a suit over the audit has started. It is also impaired before that, if management has said that it intends to sue and the firm concludes that a suit is **probable**.\n\nThe second question is a judgment. Angry words are weak evidence. A letter from a law firm is stronger. A recorded vote by the board, which has the power to start the suit, leaves little doubt.\n\nA dispute can also run the other way. If the firm sues present management for fraud or deceit, independence is impaired as well.\n\nFor Kodiak, the vote and its subject answer both questions. See [Three Disputes With One Client](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#three-disputes-with-one-client).",
+      "followups": [
+        "What if shareholders sue Kodiak and the firm together?",
+        "How large may an unrelated claim be?",
+        "What should the firm do after the vote?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02130.mcq-explain-choices": 1,
+    "MCQ-AUD-02130.mcq-concept": 1
+  }
+}

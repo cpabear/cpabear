@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02147",
+  "hash": "835919567125",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02147.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The firm must meet the AICPA Code and the Department of Labor's rules. The audit is of a plan that is subject to ERISA, and that adds the DOL to the Code.\n\n**The AICPA Code only, because the sponsor is a nonissuer.** This looks at the wrong client. Bruin pays the bill, but the statements under audit are the plan's. Bruin's status answers a question that this audit does not ask.\n\n**The AICPA Code and the Department of Labor's rules.** This is the answer. The two sets apply side by side. If the Code allows something that the DOL prohibits, such as keeping the plan's records, the firm may not do it.\n\n**The Department of Labor's rules only.** The DOL's rules are stricter in some places, which can make it seem that they take over. But they do not cover everything that the Code does, and the Code is the starting point for every audit.\n\n**The AICPA Code and the SEC's rules.** The SEC comes in when the audit client files statements with it. Some employee stock plans of public companies do. Nothing in the facts says that of this plan, and Bruin is a nonissuer.\n\nSettle this step before anything else. A tie that is harmless under one set of rules can end the engagement under another.",
+      "followups": [
+        "Where are the DOL's rules stricter than the Code?",
+        "What if Bruin were an issuer?",
+        "Would the firm's audit of Bruin change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02147.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the first step in any independence case: **whose rules?** The rules come in layers. The AICPA Code is at the bottom and applies to every audit. Certain clients add another layer.\n\n| The audit is of | Added to the AICPA Code |\n|---|---|\n| An issuer | SEC and PCAOB |\n| A plan subject to ERISA | Department of Labor |\n| An entity audited under Government Auditing Standards | GAO |\n| Any other private company or not-for-profit | Nothing |\n\nWhen two layers apply, the firm has to meet both. In practice, the stricter one decides each point, and that is not always the same one.\n\nThe step is easy to get wrong for a benefit plan, because two organizations appear in the facts. The employer, called the sponsor, hires the auditor. The plan is a separate entity with its own statements, and it is the one being audited. ERISA protects the employees whose savings are in it, so the DOL has something to say about who may audit it, even if the employer is a small private company.\n\nBruin and its plan are a pair of that kind. For an audit of Bruin's own statements, the Code alone would apply. See [How to Work an Independence Question](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#how-to-work-an-independence-question).",
+      "followups": [
+        "What is the difference between a plan and its sponsor?",
+        "Which partners do the DOL's rules cover?",
+        "Can two added layers apply to one audit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02147.mcq-explain-choices": 1,
+    "MCQ-AUD-02147.mcq-concept": 1
+  }
+}

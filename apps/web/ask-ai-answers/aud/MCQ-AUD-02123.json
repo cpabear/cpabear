@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02123",
+  "hash": "90a5c34f7ceb",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02123.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Year 4 is the first audit that this person may work on. Someone who comes from the client has to stay off the audit of any period that includes the old job, and the job reached into Year 3.\n\n**Year 2.** The person ran Cub's payroll for all of Year 2. On that audit, they would test their own entries and controls.\n\n**Year 3.** They left on March 15, so most of Year 3 took place without them. The rule does not divide the year, though. The statements cover the whole of Year 3, including two and a half months of payroll that this person managed.\n\n**Year 4.** This is the answer. Every entry in Year 4 was made after they left. They may know the people and the system at Cub, but none of the work is theirs.\n\n**Year 5.** This adds a year of waiting. The SEC has a one-year cooling-off period for people who go the other way, from the audit team to an issuer client. No such wait applies to someone who comes from the client to the firm.\n\nThe date on which the firm hired the person, in May, Year 3, does not decide anything here. What matters is when the old job ended. The person may work for the firm's other clients from the first day.",
+      "followups": [
+        "May this person answer the team's questions about payroll?",
+        "Which financial ties must they cut first?",
+        "Is the rule the same for an issuer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02123.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the AICPA Code asks when someone leaves an audit client and joins its auditor. Two problems have to be dealt with, and each has its own rule.\n\n**Their past work.** The person made decisions or entries that are part of the statements. So they may not be on the audit team, or in a position to influence the audit, for **any period that includes the former job**. The test looks at the period that the statements cover. One day of overlap closes the whole year.\n\n**Their ties.** People who leave a company often keep something: shares, a balance in the retirement plan, a loan. Before the person becomes a covered member, those ties have to end, since a covered member may not have them.\n\nThe threat behind the first rule is self-review. A payroll manager who tests last year's payroll is unlikely to discover that last year's payroll manager made a mistake. It passes with time, because each new year contains less of the person's work, and then none.\n\nFor Cub, the person has already dealt with the ties, so only the calendar is left. The job touched Years 2 and 3, and Year 4 is free of it.\n\nSee [The Client's Accountant Joins the Firm](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#the-clients-accountant-joins-the-firm).",
+      "followups": [
+        "What if the person had left on December 31, Year 2?",
+        "What counts as influencing the audit?",
+        "What if the person returns to Cub later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02123.mcq-explain-choices": 1,
+    "MCQ-AUD-02123.mcq-concept": 1
+  }
+}

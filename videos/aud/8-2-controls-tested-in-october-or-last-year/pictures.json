@@ -1,0 +1,36 @@
+{
+  "dark-clock": {
+    "shape": "square",
+    "shows": "A gray electronic time clock for workers, with a completely dark screen and a slot for a badge, hangs on a short white wall. A sheet of white paper is taped over half of its screen with green tape, and a gray cable hangs loose under it. On a small wooden table in front of the wall lies a clipboard with one white paper with plain gray lines and a pen. The wall is short, and it fits inside the picture with empty space around it. No bears, no words, and no numbers."
+  },
+  "monday-approval": {
+    "shape": "square",
+    "bears": ["panda"],
+    "heads": [[0.57, 0.04]],
+    "shows": "A giant panda, the manager of a grocery store, in a green vest over a white shirt, stands at a small white desk between a crate of red apples and a stack of brown cardboard boxes, looks closely at a gray computer tablet with plain gray lines on its screen, and is about to tap it with one claw. Nothing is above or behind the panda's head. The whole scene fits inside the picture with empty space around it. No words and no numbers."
+  },
+  "new-manager": {
+    "shape": "square",
+    "bears": ["panda"],
+    "heads": [[0.45, 0.24]],
+    "shows": "A young adult giant panda in a green vest that is a little too big for it stands in front of a small white grocery store with a green awning, on its first day as the manager. It holds up a big metal ring with many silver keys in one paw and looks at them with a puzzled face, with an open cardboard box of desk things at its feet. Nothing is above or behind the panda's head. The whole scene fits inside the picture with empty space around it. No sign, no words, and no numbers."
+  },
+  "head-office": {
+    "shape": "square",
+    "bears": ["brown"],
+    "heads": [[0.28, 0.04]],
+    "shows": "A brown bear with small round glasses and a gray cardigan sits at a white desk, seen from the side, holds a charcoal phone to its ear, and points at one wide gray monitor. The monitor shows three neat rows of four plain squares: eleven are green and one is gray, and the bear points at the gray one. Nothing is above or behind the bear's head. The whole scene fits inside the picture with empty space around it. No words and no numbers."
+  },
+  "paper-hours": {
+    "shape": "square",
+    "bears": ["brown", "panda"],
+    "heads": [[0.32, 0.02], [0.73, 0.06]],
+    "shows": "Two bears stand at a wooden table with a tall untidy pile of white paper sheets with plain gray lines on it. On the left, a brown bear in a green work apron writes on one of the sheets with a pencil. On the right, a giant panda in a green vest over a white shirt signs another sheet with a pen and looks tired. A small green plant with a red bow stands at the end of the table. Nothing is above or behind their heads. The whole scene fits inside the picture with empty space around it. No words and no numbers."
+  },
+  "expected-visit": {
+    "shape": "square",
+    "bears": ["panda", "polar"],
+    "heads": [[0.23, 0.14], [0.77, 0.15]],
+    "shows": "On the left, a giant panda in a green vest over a white shirt stands proudly behind a white desk, with one perfectly neat pile of white papers and a fresh plate of cookies on it, and spreads both paws to welcome somebody. On the right, a polar bear in a charcoal suit jacket and a green tie, an auditor, comes in through an open green door with a brown briefcase. Nothing is above or behind their heads. The whole scene fits inside the picture with empty space around it. No words and no numbers."
+  }
+}

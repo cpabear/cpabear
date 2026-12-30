@@ -1,6 +1,6 @@
 {
   "question": "MCQ-TCP-00325",
-  "hash": "1dae982b92ad",
+  "hash": "99098456e30f",
   "answers": [
     {
       "id": "MCQ-TCP-00325.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-TCP-00325.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests when a subsidiary's loss reduces the parent's basis in its stock.\n\nIn plain English, basis falls for a subsidiary's loss because the group has taken the tax benefit of it. A loss the group has not used yet has given no benefit, so it does not reduce basis yet. The timing follows the benefit: basis falls in the year the loss actually reduces the group's taxable income.\n\nThe rule from the chapter's investment adjustment table: basis decreases for the subsidiary's taxable loss, **to the extent the group uses it**.\n\n| Kodiak Realty's 2026 loss | Amount | Reduces basis in 2026? |\n|---|---:|---|\n| Absorbed by the other members' income | $200,000 | Yes |\n| Left as a CNOL attributed to Kodiak Realty | 100,000 | No, not until the group uses it |\n| Total loss | $300,000 | |\n\nBear Co.'s basis falls from $500,000 to $300,000. If the group uses the $100,000 CNOL in a later year, Bear Co. reduces its basis by that amount then. This keeps basis in step with the losses that have actually reduced the group's tax, so a later sale of the stock neither doubles a deduction nor loses one. See [Basis in Subsidiary Stock](/textbook/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#basis-in-subsidiary-stock).",
+      "text": "This question tests when a subsidiary's loss reduces the parent's basis in its stock.\n\nIn plain English, basis falls for a subsidiary's loss because the group has taken the tax benefit of it. A loss the group has not used yet has given no benefit, so it does not reduce basis yet. The timing follows the benefit: basis falls in the year the loss actually reduces the group's taxable income.\n\nThe rule: basis decreases for the subsidiary's taxable loss, **to the extent the group uses it**.\n\n| Kodiak Realty's 2026 loss | Amount | Reduces basis in 2026? |\n|---|---:|---|\n| Absorbed by the other members' income | $200,000 | Yes |\n| Left as a CNOL attributed to Kodiak Realty | 100,000 | No, not until the group uses it |\n| Total loss | $300,000 | |\n\nBear Co.'s basis falls from $500,000 to $300,000. If the group uses the $100,000 CNOL in a later year, Bear Co. reduces its basis by that amount then. This keeps basis in step with the losses that have actually reduced the group's tax, so a later sale of the stock neither doubles a deduction nor loses one. See [Basis in Subsidiary Stock](/textbook/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#basis-in-subsidiary-stock).",
       "followups": [
         "How does a loss create an excess loss account?",
         "Do Kodiak Realty's tax-exempt items adjust basis too?",

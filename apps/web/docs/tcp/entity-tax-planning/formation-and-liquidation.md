@@ -30,7 +30,7 @@ The exam may describe an entity and ask what it is, or describe a client and ask
 
 <MultipleChoice id="MCQ-TCP-00496">
 
-Grizzly Holdings has 40 owners, all individuals who are U.S. citizens, and none of them is personally liable for its debts. It has voting and nonvoting ownership interests with identical rights to distributions and liquidation proceeds. It generally pays no income tax itself, though it can owe tax on built-in gains, and its owners get no basis for the bank loans it takes out. Which kind of entity is Grizzly Holdings?
+Grizzly Holdings is owned by 40 U.S. citizens, none personally liable for its debts. Its voting and nonvoting interests have identical rights to distributions and liquidation proceeds. It generally pays no income tax but can owe tax on built-in gains, and its bank loans give its owners no basis. Which of the following kinds of entity is it?
 
 - [o] An S corporation
   > Only an S corporation combines limited liability, no more than 100 eligible owners, one class of stock with voting differences allowed, the built-in gains tax, and no basis from entity debt other than direct shareholder loans.
@@ -80,7 +80,7 @@ A C corporation pays 21% on its \$300,000 of profit, or \$63,000, and can pay ou
 
 <MultipleChoice id="MCQ-TCP-00498">
 
-Kim runs a consulting practice, a specified service trade or business, that earns \$500,000 a year before tax. Her taxable income is well above the range in which the QBI deduction phases out for a specified service business. She pays tax at 37% on ordinary income and 23.8% on qualified dividends (including the net investment income tax). Ignoring payroll and self-employment taxes, what is the total annual federal income tax on the practice's profit if Kim operates it as an S corporation?
+Kim's consulting practice, a specified service trade or business, earns \$500,000 a year before tax. Kim's taxable income is above the range in which the QBI deduction phases out, and she pays tax at 37% on ordinary income and 23.8% on qualified dividends. Ignoring payroll and self-employment taxes, what is the total annual federal income tax on the profit if the practice is an S corporation?
 
 - \$105,000
   > This is the 21% corporate tax, the current cost of a C corporation that keeps its profit. An S corporation pays no entity-level income tax; Kim is taxed on all of its income.
@@ -108,7 +108,7 @@ The catch is that the salary must be reasonable for the work the owner does. If 
 
 <MultipleChoice id="MCQ-TCP-00499">
 
-Jordan expects his landscaping business to earn \$100,000 a year before any pay to himself, and \$40,000 is a reasonable salary for the work he does. Both amounts are below the Social Security wage base, and his income is below the threshold for the additional Medicare tax. Ignoring income taxes, including the deductions allowed for part of these taxes, how much less payroll and self-employment tax will the business bear each year as an S corporation than as a single-member LLC with no election, rounded to the nearest dollar?
+Jordan's landscaping business earns \$100,000 a year before any pay to Jordan, and \$40,000 is a reasonable salary for his work. Both amounts are below the Social Security wage base and the additional Medicare tax threshold. Payroll tax (both halves) and self-employment tax are each 15.3%, the latter on 92.35% of profit. Ignoring income taxes, how much less payroll and self-employment tax will the business bear each year as an S corporation than as a single-member LLC with no election, rounded to the nearest dollar?
 
 - [o] \$8,010
   > Self-employment tax on the whole profit is 15.3% × 92.35% × \$100,000 = \$14,130, and payroll tax on the salary is 15.3% × \$40,000 = \$6,120, a difference of \$8,010.
@@ -164,7 +164,7 @@ Work through these questions in order. The first one that clearly applies usuall
 
 <MultipleChoice id="MCQ-TCP-00501">
 
-Four investors plan to form a business to buy and lease commercial buildings. One investor is a nonresident alien, and another is Kodiak Corp., a C corporation. The business expects tax losses in its first several years, financed largely with nonrecourse mortgage loans. The investors want the losses to pass through to them, want their shares of the mortgage debt to count in their basis, and want none of them to be personally liable for the business's debts. Which form of business best meets these goals?
+Four investors, including a nonresident alien and a C corporation, will form a business to lease out buildings. They want its early tax losses to pass through, basis for their shares of its nonrecourse mortgage debt, and no personal liability for its debts. Which of the following forms of business best meets these goals?
 
 - A C corporation
   > A C corporation can have any kind of owner and protects all of them, but its losses stay in the corporation; they do not pass through to the owners.
@@ -194,7 +194,7 @@ A change in classification is treated as a transaction, not just a new label. Wh
 
 <MultipleChoice id="MCQ-TCP-00502">
 
-Each of the following entities is formed in 2026 to run a business and makes the filing, if any, described. Which one is taxed as a partnership for 2026?
+Which of the following entities, each formed in 2026 to run a business, is taxed as a partnership for 2026?
 
 - [o] An LLC with two members that files no election
   > A domestic LLC with two or more members is an eligible entity, and its default classification is a partnership.
@@ -313,7 +313,7 @@ Forming an S corporation is a §351 transaction exactly like forming a C corpora
 
 <MultipleChoice id="MCQ-TCP-00507">
 
-Panda Industries, a calendar-year C corporation formed in 2019, wants to be taxed as an S corporation beginning January 1, 2027. All of its shareholders are U.S. citizens and will consent to the election. Panda's 2026 corporate return is due April 15, 2027, and it plans to extend that return. Without relief for a late election, what is the latest date Panda can file Form 2553 for the election to take effect for 2027?
+Panda Industries, a calendar-year C corporation, wants to be taxed as an S corporation beginning January 1, 2027. All of its shareholders will consent, and it will extend its 2026 return, due April 15, 2027. Without relief for a late election, what is the latest date Panda can file Form 2553?
 
 - December 31, 2026
   > This assumes the election must be filed before the year it covers. Filing during the preceding year is allowed, but an election filed early in 2027 can still take effect for 2027.
@@ -400,7 +400,7 @@ Liabilities are the second big difference, and a schedule that runs the same con
 
 <MultipleChoice id="MCQ-TCP-00509">
 
-Jordan, Sam, and Pat form a business. Jordan contributes a building (FMV \$400,000, adjusted basis \$150,000) subject to a \$210,000 recourse mortgage, which the business assumes; Sam and Pat each contribute \$190,000 of cash; and each owner receives a one-third interest. The mortgage was placed on the building eight years ago to finance improvements. If the business is a partnership, the owners share losses, and the economic risk of loss on the mortgage, equally. What amount of gain does Jordan recognize if the business is formed as a partnership and if it is formed as a corporation, respectively?
+Jordan, Sam, and Pat form a business with equal interests. Jordan contributes a building (FMV \$400,000, adjusted basis \$150,000) subject to a \$210,000 recourse mortgage, which financed improvements to it eight years ago and which the business assumes. Sam and Pat each contribute \$190,000 of cash. Partners would share the economic risk of loss on the mortgage equally. What amount of gain does Jordan recognize if the business is a partnership and if it is a corporation, respectively?
 
 - \$0; \$0
   > This overlooks §357(c). In a §351 exchange, the shareholder recognizes gain to the extent the liabilities the corporation assumes exceed the basis of the property transferred.
@@ -557,7 +557,7 @@ The corporation pays the tax, and the tax passes through to the shareholders as 
 
 <MultipleChoice id="MCQ-TCP-00516">
 
-Sun Bear Inc., a calendar-year C corporation, elected S status effective January 1, 2024. On that date, its only noncash asset was land with an adjusted basis of \$200,000 and an FMV of \$320,000, and it had no other built-in gain or loss. In 2026, Sun Bear adopts a plan of complete liquidation, pays its built-in gains tax out of its cash, and distributes the land, now worth \$400,000, and its remaining cash to its sole shareholder, Dana. Sun Bear's taxable income, figured as if it were a C corporation, exceeds its built-in gain. What is Sun Bear's built-in gains tax, and what net gain from the land passes through to Dana after the tax, respectively?
+Sun Bear Inc., a calendar-year C corporation, elected S status effective January 1, 2024, when its only built-in gain or loss was on land (adjusted basis \$200,000, FMV \$320,000). In 2026, it distributes the land, now worth \$400,000, to its sole shareholder, Dana, in complete liquidation. Its taxable income, figured as if it were a C corporation, exceeds its built-in gain. What are its built-in gains tax and the net gain from the land that passes through to Dana, respectively?
 
 - \$0; \$200,000
   > This treats a liquidating distribution as outside the tax. Gain an S corporation recognizes on distributing property in liquidation during the recognition period, which runs through 2028, is recognized built-in gain.
@@ -716,7 +716,7 @@ Dana's relief from her \$50,000 share of the partnership's liabilities is treate
 
 <MultipleChoice id="MCQ-TCP-00522">
 
-Alex and Dana, both U.S. citizens, plan to form a home renovation business that both of them will work in full time. They expect it to be profitable from its first year, to borrow little, and to pay out most of its profit to them each year. They want limited liability, and they want to keep payroll and self-employment taxes as low as the law allows. Which form of business best fits these facts?
+Alex and Dana, both U.S. citizens, will work full time in their new renovation business. They expect it to be profitable, borrow little, and pay out most of its profit each year, and they want limited liability and the lowest payroll and self-employment taxes the law allows. Which of the following forms of business fits best?
 
 - [o] An S corporation
   > Owners who work in an S corporation pay payroll tax only on a reasonable salary, the rest of the profit comes out as distributions free of payroll tax, and the profit is taxed only once.
@@ -727,7 +727,7 @@ Alex and Dana, both U.S. citizens, plan to form a home renovation business that 
 - An LLC taxed as a partnership
   > Members who work full time in the business pay self-employment tax on their whole distributive share. Limited liability does not change that.
 
-The owners are active, the business is profitable, and the profit will be paid out, which is the table's case for an S corporation: Alex and Dana pay payroll tax only on reasonable salaries, and the rest of the profit passes through once, free of payroll tax. As U.S. citizens they are eligible shareholders, and the corporation gives them limited liability. A C corporation would tax the distributed profit twice. A partnership's chief advantage, basis from entity debt, matters little to a business that borrows little, and active partners and LLC members pay self-employment tax on their entire share of the profit.
+The owners are active, the business is profitable, and the profit will be paid out, which are the usual reasons to choose an S corporation: Alex and Dana pay payroll tax only on reasonable salaries, and the rest of the profit passes through once, free of payroll tax. As U.S. citizens they are eligible shareholders, and the corporation gives them limited liability. A C corporation would tax the distributed profit twice. A partnership's chief advantage, basis from entity debt, matters little to a business that borrows little, and active partners and LLC members pay self-employment tax on their entire share of the profit.
 
 </MultipleChoice>
 
@@ -800,7 +800,7 @@ For an S corporation or a partnership, the choice matters much less. An S corpor
 
 <MultipleChoice id="MCQ-TCP-00525">
 
-Bear Co., which has always been a C corporation, has no liabilities and has assets with an FMV of \$2,000,000 and an adjusted basis of \$800,000. Its sole shareholder, Jordan, has a stock basis of \$500,000, and every gain he reports is taxed at 23.8%. A buyer offers \$2,000,000 for either Jordan's stock or Bear Co.'s assets. If Bear Co. sells its assets and then distributes the after-tax proceeds to Jordan in complete liquidation, what is the total federal income tax on the sale and liquidation?
+Bear Co., which has always been a C corporation, has no liabilities and has assets with an FMV of \$2,000,000 and an adjusted basis of \$800,000. Its sole shareholder, Jordan, has a stock basis of \$500,000 and pays tax at 23.8% on gains. What is the total federal income tax if Bear Co. sells its assets at FMV and distributes the after-tax proceeds in complete liquidation?
 
 - \$252,000
   > This is only Bear Co.'s tax on its \$1,200,000 gain. Jordan is taxed again when the proceeds are distributed to him in liquidation.
@@ -871,7 +871,7 @@ A C corporation cannot pass a loss through to its owners, so the 2026 bonus depr
 
 <MultipleChoice id="MCQ-TCP-00528">
 
-Kim has run her business as a single-member LLC since 2019. On January 2, 2027, she transfers all of the LLC's assets (FMV \$2,000,000, adjusted basis \$500,000) to newly formed Brown Bear Inc., a C corporation, for all of its stock in a tax-free exchange. On July 1, 2031, she sells the stock for \$9,000,000. The stock is qualified small business stock, and the gain is well under the per-company limit. What amount of Kim's gain can she exclude under Section 1202?
+On January 2, 2027, Kim transfers the assets of her LLC, formed in 2019 (FMV \$2,000,000, adjusted basis \$500,000), to newly formed Brown Bear Inc., a C corporation, for all of its stock in a tax-free exchange. On July 1, 2031, she sells the stock, which is qualified small business stock, for \$9,000,000, a gain under the per-company limit. What amount of the gain can Kim exclude under Section 1202?
 
 - [o] \$5,250,000
   > Kim excludes 75% of the \$7,000,000 of gain that arose after the incorporation, because she held the stock at least 4 years but less than 5.
@@ -888,7 +888,7 @@ Stock received for property is treated for §1202 as acquired on the date of the
 
 <MultipleChoice id="MCQ-TCP-00529">
 
-In 2021, Taylor transferred land (FMV \$300,000, adjusted basis \$100,000) to newly formed Polar Inc., a C corporation, for all of its stock. Polar has used the land as a parking lot since then. In 2026, Polar adopts a plan of complete liquidation. It pays the 21% tax on its liquidation gain out of \$63,000 of cash it has accumulated, then distributes the land, now worth \$400,000, to Taylor. What amount of gain do Polar and Taylor recognize on the liquidation, respectively?
+In 2021, Taylor transferred land (FMV \$300,000, adjusted basis \$100,000) to newly formed Polar Inc., a C corporation, for all of its stock. In 2026, in a complete liquidation, Polar uses its \$63,000 of cash to pay the 21% tax on its liquidation gain and distributes the land, now worth \$400,000, to Taylor. What amount of gain do Polar and Taylor recognize on the liquidation, respectively?
 
 - \$0; \$300,000
   > This applies the partnership rule, under which the entity recognizes no gain on a liquidating distribution. A C corporation is taxed under §336 as if it sold the land.
@@ -922,7 +922,7 @@ Under §721, Pat recognizes no gain unless her net liability relief exceeds the 
 
 <MultipleChoice id="MCQ-TCP-00531">
 
-Grizzly Inc., a C corporation, is owned 70% by Pat and 30% by Jordan, who are not related. In complete liquidation, it distributes to Pat a building (FMV \$400,000, adjusted basis \$250,000) and land (FMV \$160,000, adjusted basis \$210,000) that Pat contributed to Grizzly in a tax-free exchange three years ago, when it was worth more than its basis. It distributes to Jordan equipment (FMV \$180,000, adjusted basis \$200,000) that Grizzly bought six years ago and \$60,000 of cash. What is Grizzly's net recognized gain on the liquidation?
+Grizzly Inc., a C corporation, liquidates completely. Pat, a 70% shareholder, receives a building (FMV \$400,000, adjusted basis \$250,000) and land (FMV \$160,000, adjusted basis \$210,000) that Pat contributed in a tax-free exchange three years ago, when it was worth more than its basis. Jordan, the unrelated 30% shareholder, receives \$60,000 of cash and equipment (FMV \$180,000, adjusted basis \$200,000) bought six years ago. What is Grizzly's net recognized gain?
 
 - \$0
   > This treats the liquidation as tax-free to the corporation, as a partnership's would be. Grizzly recognizes gain and loss on each asset as if it sold it.
@@ -939,7 +939,7 @@ Grizzly recognizes gain and loss as if it sold each asset at FMV: a \$150,000 ga
 
 <MultipleChoice id="MCQ-TCP-00532">
 
-Jordan and Riley each own half of a business with no liabilities. Its assets are \$300,000 of cash and two identical machines, each bought for \$200,000 and now with an adjusted basis of \$60,000 and an FMV of \$150,000. In a complete liquidation, each owner receives \$150,000 of cash and one machine. Jordan's basis in his stock or partnership interest is \$120,000. What total gain does Jordan recognize if the business is an S corporation that has never been a C corporation, and if it is a partnership, respectively?
+Jordan and Riley each own half of a business with no liabilities. In complete liquidation, each receives half of its \$300,000 of cash and one of its two identical machines (cost \$200,000, adjusted basis \$60,000, and FMV \$150,000 each). Jordan's basis in his interest is \$120,000. What total gain does Jordan recognize if the business has always been an S corporation and if it is a partnership, respectively?
 
 - \$90,000; \$30,000
   > This counts only Jordan's share of the corporation's gain on the machines. That gain raises his stock basis to \$210,000, and the \$300,000 he receives exceeds it by \$90,000 more.

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02094",
+  "hash": "a7f87e966e12",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02094.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Specific procedures on the valuation of the claim fit best. One matter at the subsidiary carries a risk for the group, so the work can be as narrow as the risk.\n\n**An audit of all of the subsidiary's financial information.** A full scope answers a broad risk, such as a subsidiary whose survival is in doubt. Here, the group auditor has found nothing else, so testing the subsidiary's payroll and purchases would cost time and add little.\n\n**Specific procedures on the valuation of the claim.** This is the answer. The question about a lawsuit is how much the group may have to pay, and how likely that is. The auditor can go straight to it: the correspondence, a letter to the lawyers, and management's estimate.\n\n**Analytical procedures on the subsidiary's revenue.** Analytical procedures on revenue are easy to do from a distance, which makes them attractive. They test an account with no identified risk, and even a perfect result would leave the claim open.\n\n**No work, because 2% of revenue is immaterial.** The share of revenue describes the subsidiary's sales, not its lawsuits. A company can sell very little and still be sued for a sum that matters to the whole group.\n\nThe mistake in the last choice is worth remembering. Under the current standard, the group auditor starts with the risks of the **group's** statements and asks where they are. Size helps to find some of them, but a claim like this one can be found only by asking about events.",
+      "followups": [
+        "What would the letter to the lawyers ask?",
+        "How is a legal claim recorded or disclosed?",
+        "Who should perform these procedures?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02094.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the smallest of the three scopes that a group auditor can plan for a component.\n\n- **The entire financial information:** for a component where evidence is needed on most of it, or with a pervasive risk.\n- **One or more classes of transactions, balances, or disclosures:** when the risks sit in a few places.\n- **Specific procedures:** when evidence is needed on one or two assertions, such as the existence of one asset or the valuation of one claim.\n\nTwo decisions come one after the other. First, does this component need work at all? The answer depends on risk to the group, with size as one factor among several. A claim that could be material to Panda is enough, although the subsidiary earns only 2% of revenue. Second, how much work? The answer depends on how much of the component the risk touches. Here, it touches one matter.\n\nThe two decisions often point in different directions, as they do here: yes, the subsidiary needs work, and no, it does not need much.\n\nNarrow scope does not mean light work. A claim that could be material takes careful evidence: what the plaintiff says, what the lawyers expect, how management reached its estimate, and whether the notes tell readers enough. See [How Much Work at a Component](/textbook/aud/audit-evidence-and-procedures/group-audits#how-much-work-at-a-component).",
+      "followups": [
+        "What if the lawyers will not answer the auditor?",
+        "Could the claim also raise doubt about going concern?",
+        "What if a second risk turned up during the work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02094.mcq-explain-choices": 1,
+    "MCQ-AUD-02094.mcq-concept": 1
+  }
+}

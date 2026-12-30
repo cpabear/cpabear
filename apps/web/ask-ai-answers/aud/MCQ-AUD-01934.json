@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01934",
+  "hash": "238455713695",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01934.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The accountant performs additional procedures on the December sales. The sales manager's answer conflicts with the customer list, so the question is still open, and the accountant has to do enough to close it.\n\n**Accept the answer, since inquiries need no corroboration.** It is true that a review does not require corroboration of every answer. But the accountant must consider whether an answer is consistent with other information, and this one is not. A new customer with large orders should be on the customer list.\n\n**Withdraw, since a wrong answer ends the review at once.** Withdrawal comes at the end of the road, when more work cannot tell the accountant whether there is a material misstatement. Here the accountant has not tried yet. The list may be out of date, or the sales manager may have been mistaken.\n\n**Qualify the conclusion for the unexplained December sales.** A qualified conclusion tells users about a known material departure. The accountant does not know whether Kodiak's sales are misstated. Not knowing leads to more work, or to no report, but not to a qualification.\n\n**Perform additional procedures on the December sales.** This is the answer. The accountant could ask the controller, look at the December invoices and shipping records, or even confirm a large sale with the customer. These go beyond the usual inquiry and comparison, but they do not turn the review into an audit.",
+      "followups": [
+        "What if the additional procedures settle nothing?",
+        "Does a confirmation change the level of assurance?",
+        "What if the December sales turn out to be false?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01934.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how far a review goes when something looks wrong. The usual procedures in a review are inquiry and analytical procedures. They are the starting point, not the limit.\n\nWhen a difference or an answer suggests that the statements may be materially misstated, the accountant works in steps:\n\n1. **Ask management** about it.\n2. **Perform additional procedures** if the answer is not enough. These may be more questions, closer comparisons, a test of details, or a confirmation from an outside party.\n3. **Stop** when it is possible to conclude either that a material misstatement is not likely, or that there is one.\n4. **Withdraw** if neither can be concluded, because there is not enough evidence for a report.\n\nThe rule keeps the promise of the report. \"We are not aware of any material modifications\" would be hollow if the accountant had seen a warning sign and stopped asking. The extra work goes only to the matter in question. The rest of the review stays as it was, and so does the level of assurance, which is limited.\n\nIf the additional work shows a misstatement, the accountant asks management to correct it. Only a refusal leads to a qualified or adverse conclusion.\n\nAt Kodiak, December sales are three times a normal month, and the explanation does not agree with the customer list. That is step 2: the accountant looks further into the December sales. See [When Something Looks Wrong](/textbook/aud/attestation-and-review-engagements/accounting-and-review-services#when-something-looks-wrong).",
+      "followups": [
+        "When does the accountant withdraw from a review?",
+        "What if management corrects the December sales?",
+        "Whom does the accountant tell if fraud is suspected?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01934.mcq-explain-choices": 1,
+    "MCQ-AUD-01934.mcq-concept": 1
+  }
+}

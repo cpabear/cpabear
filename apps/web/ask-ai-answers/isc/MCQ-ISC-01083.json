@@ -1,6 +1,6 @@
 {
   "question": "MCQ-ISC-01083",
-  "hash": "25d9bf6db258",
+  "hash": "324eb61d78ed",
   "answers": [
     {
       "id": "MCQ-ISC-01083.mcq-explain-choices.v3",
@@ -17,10 +17,10 @@
     {
       "id": "MCQ-ISC-01083.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests the difference between symmetric and asymmetric encryption, and when each is used.\n\nIn plain English, symmetric encryption is a single key that locks and unlocks, like a house key both people carry. Asymmetric encryption uses a pair of keys: what one key locks, only the other can unlock. The pair solves the problem of sharing a key safely, but the math behind it makes it slow.\n\nThe rule from the chapter:\n\n- **Symmetric** encryption uses one shared secret key, is fast, and suits large volumes of data, such as stored data and bulk transfers. AES is the current standard; DES and 3DES are obsolete.\n- **Asymmetric** encryption uses a public and private key pair, is slower and computationally heavy, and is used for exchanging keys, digital signatures, and encrypted email. RSA and elliptic curve cryptography are the common algorithms.\n- Real systems combine them: asymmetric encryption moves a symmetric key safely, and the symmetric key encrypts the data.\n\nApplied to Grizzly: a 3-terabyte backup in a four-hour window is bulk data, so speed decides the matter in favor of symmetric encryption. The usual weakness of symmetric encryption, distributing the key, disappears because only Grizzly decrypts. AES is the current symmetric standard. SHA-256 is not encryption at all, since a hash cannot be reversed.\n\nSee [Symmetric and Asymmetric Encryption](/textbook/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#symmetric-and-asymmetric-encryption) for the full comparison.",
+      "text": "The question tests the difference between symmetric and asymmetric encryption, and when each is used.\n\nIn plain English, symmetric encryption is a single key that locks and unlocks, like a house key both people carry. Asymmetric encryption uses a pair of keys: what one key locks, only the other can unlock. The pair solves the problem of sharing a key safely, but the math behind it makes it slow.\n\nThe rule:\n\n- **Symmetric** encryption uses one shared secret key, is fast, and suits large volumes of data, such as stored data and bulk transfers. AES is the current standard; DES and 3DES are obsolete.\n- **Asymmetric** encryption uses a public and private key pair, is slower and computationally heavy, and is used for exchanging keys, digital signatures, and encrypted email. RSA and elliptic curve cryptography are the common algorithms.\n- Real systems combine them: asymmetric encryption moves a symmetric key safely, and the symmetric key encrypts the data.\n\nApplied to Grizzly: a 3-terabyte backup in a four-hour window is bulk data, so speed decides the matter in favor of symmetric encryption. The usual weakness of symmetric encryption, distributing the key, disappears because only Grizzly decrypts. AES is the current symmetric standard. SHA-256 is not encryption at all, since a hash cannot be reversed.\n\nSee [Symmetric and Asymmetric Encryption](/textbook/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#symmetric-and-asymmetric-encryption) for the full comparison.",
       "followups": [
         "Why is asymmetric encryption slower than symmetric encryption?",
-        "Which key encrypts a message only Polar can read?",
+        "Which key encrypts a message only its recipient can read?",
         "Why are DES and 3DES no longer acceptable?"
       ],
       "model": "claude-code",

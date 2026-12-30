@@ -158,7 +158,7 @@ cards h=200
 --- @clue
 # Look for __@ti2 the clue__ in the question
 table If you read this | Name this threat
-- @k1 "__@k1+0.4 Owns shares__", or "__@k1c a large share of our fees__" | __@k1b* Self-interest__
+- @k1 __@k1+0.4 "Owns shares"__, or __@k1c "a large share of our fees"__ | __@k1b* Self-interest__
 - @k2 "We __@k2+0.3 prepared the schedules__ last year" | __@k2b* Self-review__
 --- @own
 # Who looks hard for __@ti4=yellow their own mistake__?
@@ -173,7 +173,7 @@ list plain
 table If you read this | Name this threat
 - "Owns shares", or "a large share of our fees" | Self-interest
 - "We prepared the schedules last year" | Self-review
-- @k3 "We will find __@k3+1.6=yellow another auditor__" | __@k3b* Undue influence__
+- @k3 "We will find __@k3+1.6=yellow another auditor"__ | __@k3b* Undue influence__
 - @k4 "They are __@k4+1.0=yellow suing__ each other" | __@k4b* Adverse interest__
 ```
 
@@ -190,7 +190,7 @@ cards h=280
 # Money can make __@ti3 two threats__, too
 cards h=280
 - @m1 ![coins] We want __@m1+1.0 a big job__ from Bear Co. ;; Something to gain: // __@m1b* self-interest__
-- @m2 ![fires-auditor] "Drop the correction, // or __@m2+2.2=yellow no job__" ;; Pressure: // __@m2b* undue influence__
+- @m2 ![fires-auditor] "Drop the correction, // or __@m2+2.2=yellow no job"__ ;; Pressure: // __@m2b* undue influence__
 --- @ex
 # There is __@ti2 a rule__ for an expert witness
 big @no For an audit client, __@no+0.5=yellow* no safeguard__ is enough

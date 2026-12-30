@@ -1,6 +1,6 @@
 {
   "question": "MCQ-REG-01292",
-  "hash": "127eeca45a16",
+  "hash": "16b9f3e1d86a",
   "answers": [
     {
       "id": "MCQ-REG-01292.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-REG-01292.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests what happens to suspended losses when a shareholder transfers all of the stock. The idea: a loss suspended for lack of basis belongs to the shareholder personally. It waits for that shareholder to have basis again, so if he or she sells or gives away all of the stock, the loss is lost for good. The one exception is a transfer to a spouse, or to a former spouse incident to a divorce, where the loss moves with the stock.\n\nThe rules:\n\n- **Sale or gift of all the stock:** suspended losses disappear. They do not pass to the buyer or donee, increase the seller's basis, or reduce the gain on the sale.\n- **Transfer to a spouse, or to a former spouse incident to a divorce:** the suspended loss moves with the stock to the new owner.\n- **The basis limit still applies** in the new owner's hands: stock basis plus debt basis while the corporation is still an S corporation.\n\nApplied to Ben: he takes Ana's zero basis and her $12,000 of suspended losses. In 2027 his stock basis rises to $7,000 with Polar's income, and his $3,000 loan gives him debt basis. He deducts $10,000, and $2,000 stays suspended until he has more basis.\n\nThe chapter covers this in [Suspended losses after a sale or termination](/textbook/reg/taxation-of-entities/s-corporation#suspended-losses-after-a-sale-or-termination).",
+      "text": "The question tests what happens to suspended losses when a shareholder transfers all of the stock. The idea: a loss suspended for lack of basis belongs to the shareholder personally. It waits for that shareholder to have basis again, so if he or she sells or gives away all of the stock, the loss is lost for good. The one exception is a transfer to a spouse, or to a former spouse incident to a divorce, where the loss moves with the stock.\n\nThe rules:\n\n- **Sale or gift of all the stock:** suspended losses disappear. They do not pass to the buyer or donee, increase the seller's basis, or reduce the gain on the sale.\n- **Transfer to a spouse, or to a former spouse incident to a divorce:** the suspended loss moves with the stock to the new owner.\n- **The basis limit still applies** in the new owner's hands: stock basis plus debt basis while the corporation is still an S corporation.\n\nApplied to Ben: he takes Ana's zero basis and her $12,000 of suspended losses. In 2027 his stock basis rises to $7,000 with Polar's income, and his $3,000 loan gives him debt basis. He deducts $10,000, and $2,000 stays suspended until he has more basis.\n\nSee [Suspended losses after a sale or termination](/textbook/reg/taxation-of-entities/s-corporation#suspended-losses-after-a-sale-or-termination).",
       "followups": [
         "What if Polar's election ended right after the transfer?",
         "Can Ana deduct any of the losses after the transfer?",

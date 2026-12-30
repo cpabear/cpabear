@@ -30,7 +30,7 @@ Information matching catches only income that a payer reports, and OBBBA cut the
 
 <MultipleChoice id="MCQ-REG-00047">
 
-Ava, a freelance graphic designer, received three payments for her work in 2026. Bear Co. paid her \$1,800 and did not issue a Form 1099-NEC, because the payment was under the \$2,000 reporting threshold. Polar Co. paid her \$6,000 and issued a Form 1099-NEC. Clients paid her \$900 through a payment app, which did not issue a Form 1099-K, because she was under its reporting threshold. What amount of gross income from these payments must Ava report on her 2026 return?
+In 2026, Ava, a freelance graphic designer, was paid \$1,800 by Bear Co., which issued no Form 1099-NEC because the payment was under the \$2,000 threshold; \$6,000 by Polar Co., which issued one; and \$900 by clients through a payment app, which issued no Form 1099-K. What amount of gross income from these payments must Ava report on her 2026 return?
 
 - \$6,000
   > This reports only the payment shown on a Form 1099-NEC. Information returns help the IRS match income, but they do not decide what is taxable.
@@ -78,7 +78,7 @@ Not every IRS adjustment is an audit. For a **mathematical or clerical error**, 
 
 <MultipleChoice id="MCQ-REG-00049">
 
-Priya claims the child tax credit for her son but enters his Social Security number incorrectly on her return. The IRS treats the error as a math error, assesses \$2,200 of additional tax directly, and sends Priya a math error notice. Priya can show that her son qualifies for the credit. How can Priya contest the assessment without first paying the tax?
+Priya's child tax credit claim gives an incorrect Social Security number for her son, who qualifies. The IRS treats this as a math error, assesses \$2,200 of additional tax, and sends a math error notice. Which of the following should Priya do to contest the assessment without first paying the tax?
 
 - Petition the Tax Court within 90 days after the math error notice
   > A math error notice is not a statutory notice of deficiency, so it does not open the Tax Court. Priya first needs the IRS to switch to the deficiency procedures.
@@ -162,7 +162,7 @@ The **Tax Court** is the only forum where the taxpayer does **not** have to pay 
 
 <MultipleChoice id="MCQ-REG-00051">
 
-Panda Industries receives a statutory notice of deficiency proposing \$80,000 of additional income tax for the current year. Panda believes the IRS is wrong and wants a jury to decide the dispute. In which forum can Panda have its case heard by a jury?
+Panda Industries receives a statutory notice of deficiency proposing \$80,000 of additional income tax for the current year. Panda believes the IRS is wrong and wants a jury to decide the dispute. In which of the following forums can Panda have its case heard by a jury?
 
 - [o] U.S. District Court, after paying the tax and suing for a refund
   > The district court is the only tax forum with a jury. It hears tax cases as refund suits, so Panda must pay the deficiency first.
@@ -198,7 +198,7 @@ tree
 
 <MultipleChoice id="MCQ-REG-00052">
 
-Grizzly Inc., whose principal office is in a state within the Ninth Circuit, paid a disputed income tax deficiency, sued for a refund in the U.S. Court of Federal Claims, and lost. To which court may Grizzly appeal the decision?
+Grizzly Inc., whose principal office is in a state within the Ninth Circuit, paid a disputed income tax deficiency, sued for a refund in the U.S. Court of Federal Claims, and lost. To which of the following courts may Grizzly appeal the decision?
 
 - [o] The U.S. Court of Appeals for the Federal Circuit
   > Appeals from the Court of Federal Claims go to the Court of Appeals for the Federal Circuit, wherever the taxpayer is located.
@@ -250,7 +250,7 @@ When a federally declared disaster strikes, the IRS may **postpone** filing and 
 
 <MultipleChoice id="MCQ-REG-00053">
 
-Polar Co., a calendar-year C corporation, filed its 2026 income tax return on March 10, 2027, before the April 15, 2027, due date. The return reported gross income of \$800,000 but left out another \$240,000 of gross income. The omission was not fraudulent, and Polar did not agree to extend the assessment period. By what date must the IRS assess any additional tax for 2026?
+Polar Co., a calendar-year C corporation, filed its 2026 income tax return, due April 15, 2027, on March 10, 2027. The return reported gross income of \$800,000 and, without fraud, omitted another \$240,000. Polar did not extend the assessment period. By what date must the IRS assess any additional tax for 2026?
 
 - March 10, 2030
   > This counts 3 years from the day Polar filed. An early return is treated as filed on its due date, and the size of the omission brings in the 6-year period.
@@ -267,7 +267,7 @@ The general assessment period is 3 years after the later of the due date or the 
 
 <MultipleChoice id="MCQ-REG-00054">
 
-Polar Co., a calendar-year C corporation, obtained an extension and filed its 2026 income tax return on September 15, 2027. After an IRS examination, Polar paid \$30,000 of additional 2026 tax on March 1, 2029. Polar now believes it did not owe the additional tax. What is the last day on which Polar can file a claim for refund of the \$30,000?
+Polar Co., a calendar-year C corporation, filed its 2026 income tax return on extension on September 15, 2027. On March 1, 2029, after an IRS examination, it paid \$30,000 of additional 2026 tax. What is the last day on which Polar can file a claim for refund of the \$30,000?
 
 - April 15, 2030
   > This counts 3 years from the original due date. Only a return filed early is treated as filed on the due date; Polar's return counts from September 15, 2027, and the 2-year rule gives even more time.
@@ -303,7 +303,7 @@ stack max=640 Panda's omitted sales
 
 <MultipleChoice id="MCQ-REG-00055">
 
-Kodiak Corp., a calendar-year retailer, filed its 2026 income tax return on its due date, April 15, 2027. The return reported sales of \$1,600,000, cost of goods sold of \$1,100,000, and no other income. Kodiak left out another \$360,000 of sales, but not fraudulently, and it did not agree to extend the assessment period. How long after April 15, 2027, does the IRS have to assess additional tax for 2026?
+Kodiak Corp., a retailer, filed its 2026 income tax return on its due date, April 15, 2027, reporting only sales of \$1,600,000 and cost of goods sold of \$1,100,000. Without fraud, it omitted another \$360,000 of sales, and it did not extend the assessment period. How long after the due date does the IRS have to assess additional tax for 2026?
 
 - [o] 3 years
   > For a business, the 25% test uses gross receipts before cost of goods sold. \$360,000 is 22.5% of the \$1,600,000 of sales reported, which is not more than 25%.
@@ -320,7 +320,7 @@ The 6-year period applies when a return omits more than 25% of the gross income 
 
 <MultipleChoice id="MCQ-REG-00056">
 
-Bear Co., a calendar-year corporation, filed its 2026 income tax return on its due date, April 15, 2027, reporting gross income of \$400,000. During 2026, Bear also received a \$150,000 payment to settle a lawsuit. It left the payment out of gross income but described the settlement and its amount in a statement attached to the return, explaining why it believed the payment was not taxable. The IRS later concludes that the payment is taxable. Bear did not act fraudulently and did not agree to extend the assessment period. Which of the following is correct?
+Bear Co.'s 2026 income tax return, filed on its April 15, 2027, due date, reported gross income of \$400,000. It left out a \$150,000 lawsuit settlement payment but described it, with its amount, in an attached statement explaining why it was not taxable. The IRS disagrees. Bear neither acted fraudulently nor extended the assessment period. Which of the following is correct?
 
 - The IRS has 6 years, because the payment is more than 25% of the gross income reported
   > This counts the settlement as omitted. An amount disclosed on the return in a way adequate to tell the IRS its nature and amount is left out of the 25% test.
@@ -400,7 +400,7 @@ The taxpayer bears the burden of proving the income, deductions, and credits on 
 
 <MultipleChoice id="MCQ-REG-00058">
 
-Taylor, a sole proprietor, has the records described below for four items she wants to deduct for the current year. She has no other evidence for any of them. Which item is adequately substantiated?
+Taylor, a sole proprietor, wants to deduct four items for the current year, and the only evidence she has for each is the record described. Which of the following is adequately substantiated?
 
 - A \$150 hotel bill for a business trip, recorded in a log kept at the time but with no receipt
   > Lodging always needs documentary evidence, such as the hotel's itemized bill, whatever the amount. A log entry alone is not enough.
@@ -429,7 +429,7 @@ Two related rules also favor taxpayers. If the IRS reconstructs an individual's 
 
 <MultipleChoice id="MCQ-REG-00059">
 
-Grizzly Inc., a corporation with a net worth of \$5 million, is litigating a deficiency in the Tax Court over whether it actually paid \$90,000 of consulting fees it deducted. Grizzly introduces credible evidence that it paid the fees, and it kept all the records the Code requires. During the examination, however, it refused the IRS's reasonable request to interview its controller. Which of the following is correct about the burden of proof on whether the fees were paid?
+In the Tax Court, Grizzly Inc., a corporation with a net worth of \$5 million, introduces credible evidence that it paid \$90,000 of consulting fees. It kept all the records the Code requires but refused the IRS's reasonable request to interview its controller. Which of the following is correct about the burden of proof on that issue?
 
 - The burden shifts to the IRS, because Grizzly introduced credible evidence
   > Credible evidence is necessary but not enough. The taxpayer must also substantiate, keep the required records, cooperate with reasonable IRS requests, and, for a corporation, meet the net worth limit.
@@ -760,7 +760,7 @@ The IRS also says how it will respond when it loses. After an adverse decision, 
 
 <MultipleChoice id="MCQ-REG-00069">
 
-While researching a position for Polar Co., its CPA finds four court decisions that support the position. Which of them may **not** be treated as precedent for Polar's case?
+While researching a position for Polar Co., its CPA finds four court decisions that support the position. Which of the following may **not** be treated as precedent for Polar's case?
 
 - A Court of Appeals decision from the circuit where Polar is located
   > A decision of the Court of Appeals for the taxpayer's circuit is binding precedent on the trial courts in that circuit.
@@ -794,7 +794,7 @@ A U.S. person (a citizen, resident, or domestic entity) with a financial interes
 | **Willful** | The greater of \$100,000 (adjusted for inflation) or 50% of the account balance at the time of the violation |
 | **Criminal** | Fines and imprisonment for willful violations |
 
-<Logos of="ty" />
+<RealExample logos="ty" title="A foreign account that was not reported" />
 
 A willful violation can cost far more than the tax. Ty Warner, who created Beanie Babies, hid money in a Swiss bank and evaded \$5.6 million of U.S. tax. Warner pleaded guilty to tax evasion, paid back the tax, and [paid a separate penalty of \$53.6 million](https://static.case.law/f3d/792/html/0847-01.html) for not reporting the account. That was half of its highest balance in 2008, and almost ten times the tax.
 

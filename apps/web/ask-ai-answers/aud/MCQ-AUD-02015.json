@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02015",
+  "hash": "93fd65d738af",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02015.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The auditor communicates the conditions that raised the doubt and the basis for its conclusion. For an issuer, the audit committee hears about a going concern question even when it is answered well, because it should know how close the call was and what the answer rests on.\n\n**Nothing, because the substantial doubt has been alleviated.** This treats a good outcome as if there had been no question. The refinancing is only a plan, and the whole conclusion depends on it. If the committee does not know that, it cannot watch whether the plan is carried out.\n\n**The conditions that raised the doubt and the basis for its conclusion.** This is the answer. The auditor names the loan coming due, then explains why the refinancing plan alleviates the doubt, including the parts of the plan that matter most.\n\n**The explanatory paragraph that it will add to its report because of the doubt.** This belongs to the other outcome. An issuer's report carries a going concern paragraph when substantial doubt remains. Then the committee would hear about the effects on the statements, the disclosures, and the report. Here the auditor concluded that the doubt does not remain.\n\n**A request that the committee approve the auditor's conclusion on the plan.** Going concern is a matter for the auditor's own judgment. The committee is told the conclusion and the reasons, and it may ask questions, but its approval is not needed and would not support the conclusion.",
+      "followups": [
+        "What would the committee hear if the doubt remained?",
+        "Which parts of a refinancing plan would matter most?",
+        "Must Polar's notes mention doubt that was alleviated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02015.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question is about what an issuer's audit committee hears when there is a question about going concern.\n\nThe committee approves nothing here, but it has a strong interest. A company that might not be able to pay its debts is the most serious news a board can receive, and management may describe the problem as solved. The auditor gives the committee an independent account of it.\n\nUnder AS 1301, the communication starts with the same step in every case: the auditor names the **conditions and events** that led it to believe there was substantial doubt. What follows depends on the outcome.\n\n- **Management's plans alleviate the doubt.** The auditor communicates the **basis for that conclusion**, including the elements of the plans that are most significant to overcoming the problem.\n- **The doubt remains.** The auditor communicates the effects on the financial statements, whether the disclosures are adequate, and the effects on its report.\n\nSo the result decides the content of the message, not whether there is one. An auditor that said nothing because the doubt was gone would leave the committee unaware that everything rests on one plan.\n\nFor Polar, the condition is the loan coming due, and the plan is to refinance it. The auditor tells the committee both, and explains why it believes that the plan will work, such as a signed commitment from a lender. It does this in a timely manner and before its report is issued. See [The Issuer's List, in the Order of the Audit](/textbook/aud/completing-the-audit-and-reporting/communications-with-audit-committees#the-issuers-list-in-the-order-of-the-audit).",
+      "followups": [
+        "What evidence supports a plan to refinance a loan?",
+        "How does the auditor's report change if doubt remains?",
+        "When must the auditor tell the committee about this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02015.mcq-explain-choices": 1,
+    "MCQ-AUD-02015.mcq-concept": 1
+  }
+}

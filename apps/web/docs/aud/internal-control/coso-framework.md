@@ -27,7 +27,7 @@ A financial statement auditor cares mainly about the reporting objective, specif
 
 <MultipleChoice id="MCQ-AUD-00293">
 
-Grizzly Industries installs badge readers and security cameras at its warehouse so that inventory cannot be removed without authorization. Under the COSO framework, which category of objectives does this control mainly serve?
+Grizzly Industries installs badge readers and security cameras at its warehouse so that inventory cannot be removed without authorization. Under the COSO framework, which of the following categories of objectives does this control mainly serve?
 
 - Compliance
   > Compliance objectives concern adherence to the laws and regulations that apply to the entity. The control is aimed at protecting inventory, not at meeting a legal requirement.
@@ -130,7 +130,7 @@ svg h=928
 
 <MultipleChoice id="MCQ-AUD-00296">
 
-In assessing internal control over financial reporting under the COSO framework, Grizzly Industries' management concludes that all five components and all relevant principles are present and functioning and that the components operate together. Management also finds that two of the points of focus listed under one principle do not fit Grizzly's business, and it has no practices that match them. Which of the following is correct?
+Management of Grizzly Industries concludes that all five COSO components and all relevant principles are present and functioning and that the components operate together. However, two points of focus under one principle are missing because they do not fit its business. Which of the following is correct?
 
 - Grizzly cannot conclude that internal control is effective until every point of focus is present
   > Points of focus are not requirements. Effectiveness depends on the components and principles, not on a checklist of points of focus.
@@ -147,7 +147,7 @@ The COSO framework has three layers: 5 components, 17 principles, and points of 
 
 <MultipleChoice id="MCQ-AUD-00297">
 
-Bear Co.'s management is assessing internal control over financial reporting under the COSO framework. Control activities over every significant process are well designed and operating. However, no one evaluates whether those controls continue to function, and after considering the system as a whole, management judges this gap to be a major deficiency in the monitoring activities component. Can management conclude that internal control is effective?
+Bear Co.'s control activities are well designed and operating, but no one evaluates whether they continue to function. Under the COSO framework, management judges this gap to be a major deficiency in the monitoring activities component. Can management conclude that internal control is effective?
 
 - Yes, because strong control activities can make up for weak monitoring
   > Other components can sometimes mitigate a deficiency, but management weighed them before judging this one major. A major deficiency is not offset by strength elsewhere.
@@ -178,7 +178,7 @@ The **control environment** is the set of standards, processes, and structures t
 
 **Example:** At Bear Co., the CEO talks about ethics at every quarterly all-staff meeting and disciplines employees who violate the code of conduct. The audit committee consists entirely of independent directors who meet privately with the auditor. Job descriptions define who can approve what, the company pays for accounting staff to keep their skills current, and performance reviews include control responsibilities. Each of these is evidence of a strong control environment.
 
-<Logos of="new-york-community-bank" />
+<RealExample logos="new-york-community-bank" title="When the board's oversight is weak" />
 
 New York Community Bancorp, a large regional bank, shows what a weak foundation does to the rest. In its [Form 10-K for 2023](https://s203.q4cdn.com/110803960/files/doc_financials/2023/q4/12-31-2023-10-K.pdf), it reported material weaknesses in four of the five components. The bank said that its board "did not exercise sufficient oversight responsibilities," and that this led to weak risk assessment and monitoring. The review of its loans, a control activity, was the last link in the chain. The bank said that its financial statements were still fairly presented. Its auditor gave them a clean opinion, with an adverse opinion on the controls. The bank is now called Flagstar.
 
@@ -228,7 +228,7 @@ The control environment is the foundation of internal control, often called the 
 
 <MultipleChoice id="MCQ-AUD-00299">
 
-At Panda Records, each manager's annual performance review rates how well the controls in his or her area operated, part of each manager's bonus depends on that rating, and managers who ignore their control duties are disciplined. Which control environment principle does this practice most directly support?
+At Panda Records, each manager's annual performance review rates how well the controls in his or her area operated, part of each manager's bonus depends on that rating, and managers who ignore their control duties are disciplined. Which of the following control environment principles does this practice most directly support?
 
 - Integrity and ethical values
   > This principle concerns standards of conduct and the tone at the top. Panda's practice is aimed at holding people answerable for their control duties.
@@ -288,7 +288,7 @@ table tight A bill | By check | Online
 
 <MultipleChoice id="MCQ-AUD-00300">
 
-Panda Records plans to start selling music subscriptions through a new mobile app next year. Before the launch, management meets to analyze how the app's billing could cause revenue to be misstated and whether the company's existing revenue controls will still work once the app is live. Which component of internal control does this activity represent?
+Panda Records plans to start selling music subscriptions through a new mobile app next year. Before the launch, management meets to analyze how the app's billing could cause revenue to be misstated and whether the company's existing revenue controls will still work once the app is live. Which of the following components of internal control does this activity represent?
 
 - [o] Risk assessment
   > Identifying and analyzing risks to reliable reporting, including how a significant change could affect internal control (Principle 9), is risk assessment.
@@ -346,7 +346,7 @@ svg h=760
 
 <MultipleChoice id="MCQ-AUD-00301">
 
-Honey Entertainment's cashiers handle large amounts of cash at its box offices. Management concludes that theft by a cashier is unlikely but would be costly, and it buys a fidelity bond, an insurance policy that reimburses Honey for losses from employee theft. Under the COSO framework, which type of risk response is the fidelity bond?
+Honey Entertainment's cashiers handle large amounts of cash at its box offices. Management concludes that theft by a cashier is unlikely but would be costly, and it buys a fidelity bond, an insurance policy that reimburses Honey for losses from employee theft. Under the COSO framework, which of the following types of risk response is the fidelity bond?
 
 - Accept
   > Accepting a risk means taking no action on it. Honey has acted, by transferring part of the possible loss to an insurer.
@@ -389,7 +389,7 @@ Control activities can be **preventive** (stopping an error before it is recorde
 
 <MultipleChoice id="MCQ-AUD-00302">
 
-Polar Inc. keeps its accounting servers in a locked room that only IT staff can enter with a badge, and cameras record everyone who goes in. The accounting system itself can be reached from any computer with a user name and a password that the accounting staff share. Which statement best describes Polar's controls?
+Polar Inc. keeps its accounting servers in a locked room that only IT staff can enter with a badge, and cameras record everyone who goes in. The accounting system itself can be reached from any computer with a user name and a password that the accounting staff share. Which of the following statements best describes Polar's controls?
 
 - Strong physical security makes up for the shared password, so the data is protected
   > The locked room protects the hardware, not the data. Anyone with the shared password can reach the data without going near the room.
@@ -659,7 +659,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-AUD-00310">
 
-Grizzly Industries publishes a voluntary sustainability report each year that includes its greenhouse gas emissions. No law requires the report. Before it is published, Grizzly's sustainability team reconciles the emissions figures to meter readings from each plant. Under the COSO framework, which category of objectives does this reconciliation mainly serve?
+Grizzly Industries publishes a voluntary sustainability report each year that includes its greenhouse gas emissions. No law requires the report. Before it is published, Grizzly's sustainability team reconciles the emissions figures to meter readings from each plant. Under the COSO framework, which of the following categories of objectives does this reconciliation mainly serve?
 
 - Compliance
   > Compliance objectives concern adherence to laws and regulations. No law requires Grizzly's report, so the reconciliation does not serve a compliance objective.
@@ -676,7 +676,7 @@ COSO groups objectives into three categories: operations, reporting, and complia
 
 <MultipleChoice id="MCQ-AUD-00311">
 
-Bear Co. pays its sales staff large bonuses for meeting quarterly targets. In identifying and analyzing risks to reliable reporting, management considers whether the bonus plan could lead salespeople to record sales early or to invent them, and how they might do it. Which COSO principle does this most directly reflect?
+Bear Co. pays its sales staff large bonuses for meeting quarterly targets. In identifying and analyzing risks to reliable reporting, management considers whether the bonus plan could lead salespeople to record sales early or to invent them, and how they might do it. Which of the following COSO principles does this most directly reflect?
 
 - [o] Considering the potential for fraud
   > Principle 8, in risk assessment, calls for considering the potential for fraud in assessing risks, including the incentives and pressures that could lead people to commit it and the ways they could do so.
@@ -710,7 +710,7 @@ The control activities component has three principles: selecting and developing 
 
 <MultipleChoice id="MCQ-AUD-00313">
 
-At Honey Entertainment, the payroll clerk adds new employees to the payroll master file without anyone's approval, enters each week's hours, and hands out the paychecks. Which change would best reduce the risk that the clerk adds a fictitious employee and keeps that employee's paychecks?
+At Honey Entertainment, the payroll clerk adds new employees to the payroll master file without anyone's approval, enters each week's hours, and hands out the paychecks. Which of the following changes would best reduce the risk that the clerk adds a fictitious employee and keeps that employee's paychecks?
 
 - [o] Have human resources approve each new employee
   > Moving the authorization of new employees to a department independent of payroll means the clerk can no longer create a fictitious employee alone.

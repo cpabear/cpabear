@@ -1,6 +1,6 @@
 {
   "question": "MCQ-TCP-00799",
-  "hash": "a372ba38721d",
+  "hash": "38961b5a965f",
   "answers": [
     {
       "id": "MCQ-TCP-00799.mcq-explain-choices.v1",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-TCP-00799.mcq-concept.v1",
       "preset": "mcq-concept",
-      "text": "This question tests a compensation-related below-market loan, where the recast affects the employer and the employee differently.\n\nIn plain English, an interest-free loan to an employee is a form of pay: the employee gets the use of money without paying for it. Section 7872 makes that explicit. The employer is treated as paying the forgone interest to the employee as compensation, and the employee as paying it right back as interest.\n\n| | Grizzly (employer) | Casey (employee) |\n|---|---|---|\n| Deemed compensation, $6,000 | Deduction | Income |\n| Deemed interest, $6,000 | Income | Deductible only if it qualifies |\n| Net change | $0 | Up to +$6,000 |\n\nThe forgone interest on a demand loan is computed at the short-term AFR: $150,000 × 4% = $6,000.\n\nFor Grizzly, the two legs cancel. For Casey, they cancel only if the interest is deductible under the usual rules, for example as investment interest or home mortgage interest. Casey spent the money on a personal car, so the interest is nondeductible personal interest, and Casey's taxable income rises by the full $6,000.\n\nSo the answer is $0; $6,000. See [Loans to Employees](/textbook/tcp/property-transactions/related-party-transactions#loans-to-employees).",
+      "text": "This question tests a compensation-related below-market loan, where the recast affects the employer and the employee differently.\n\nIn plain English, an interest-free loan to an employee is a form of pay: the employee gets the use of money without paying for it. Section 7872 makes that explicit. The employer is treated as paying the forgone interest to the employee as compensation, and the employee as paying it right back as interest.\n\n| | Grizzly (employer) | Casey (employee) |\n|---|---|---|\n| Deemed compensation, $6,000 | Deduction | Income |\n| Deemed interest, $6,000 | Income | Deductible only if it qualifies |\n| Net change | $0 | Up to +$6,000 |\n\nThe forgone interest on a demand loan is computed at the short-term AFR: $150,000 × 4% = $6,000.\n\nFor Grizzly, the two legs cancel. For Casey, they cancel only if the interest is deductible under the usual rules, for example as investment interest or home mortgage interest. Casey spent the money on a used personal car, which the deduction for car loan interest does not cover, so the interest is nondeductible personal interest, and Casey's taxable income rises by the full $6,000.\n\nSo the answer is $0; $6,000. See [Loans to Employees](/textbook/tcp/property-transactions/related-party-transactions#loans-to-employees).",
       "followups": [
         "When does an employee come out even on such a loan?",
         "How would a dividend recast change Grizzly's result?",

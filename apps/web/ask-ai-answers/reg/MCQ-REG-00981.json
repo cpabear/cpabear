@@ -1,6 +1,6 @@
 {
   "question": "MCQ-REG-00981",
-  "hash": "e7bc0f8c1247",
+  "hash": "44fa9314957f",
   "answers": [
     {
       "id": "MCQ-REG-00981.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-REG-00981.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests which pay counts as wages for FICA, and in particular how the new tips and overtime deductions interact with payroll tax.\n\nThe idea: employees have two new income tax breaks that took effect in 2025, a deduction for qualified tips and a deduction for qualified overtime. Those breaks live on the employee's income tax return. Payroll taxes work separately, so the money is still wages for Social Security and Medicare.\n\nThe rule: tips and overtime remain fully subject to FICA and to income tax withholding. Employees must report tips of $20 or more a month to the employer, and reported tips are wages. Starting with 2026 wages, employers report qualified tips and qualified overtime separately on Form W-2, which lets the employee claim the deductions.\n\nApplied here, every dollar Cara earned is a FICA wage: $50,000 of regular pay, $6,000 of overtime including the $2,000 premium, and $4,000 of reported tips, or $60,000. That is below the $184,500 Social Security wage base, so both taxes apply in full. Grizzly withholds 7.65% × $60,000 = $4,590 and pays a matching $4,590. The tip credit Grizzly claims affects its own taxes, not Cara's withholding.\n\nThe chapter covers these rules in [FICA](/textbook/reg/business-law/government-regulation-of-business#fica).",
+      "text": "This question tests which pay counts as wages for FICA, and in particular how the new tips and overtime deductions interact with payroll tax.\n\nThe idea: employees have two new income tax breaks that took effect in 2025, a deduction for qualified tips and a deduction for qualified overtime. Those breaks live on the employee's income tax return. Payroll taxes work separately, so the money is still wages for Social Security and Medicare.\n\nThe rule: tips and overtime remain fully subject to FICA and to income tax withholding. Employees must report tips of $20 or more a month to the employer, and reported tips are wages. Starting with 2026 wages, employers report qualified tips and qualified overtime separately on Form W-2, which lets the employee claim the deductions.\n\nApplied here, every dollar Cara earned is a FICA wage: $50,000 of regular pay, $6,000 of overtime including the $2,000 premium, and $4,000 of reported tips, or $60,000. That is below the $184,500 Social Security wage base, so both taxes apply in full. Grizzly withholds 7.65% × $60,000 = $4,590 and pays a matching $4,590. The tip credit Grizzly claims affects its own taxes, not Cara's withholding.\n\nSee [FICA](/textbook/reg/business-law/government-regulation-of-business#fica).",
       "followups": [
         "Can Grizzly deduct its matching share of FICA?",
         "What if Cara's wages exceeded the Social Security wage base?",

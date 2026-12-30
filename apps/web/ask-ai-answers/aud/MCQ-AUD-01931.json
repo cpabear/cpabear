@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01931",
+  "hash": "0da362fcb806",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01931.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The accountant considers whether the controller's answer is reasonable and whether it fits what the rest of the review has shown. A review asks for more than writing the answer down, and for less than an audit's proof.\n\n**To corroborate it with evidence from outside Panda, as in an audit.** In an audit, inquiry alone is not enough, so the auditor looks for support, such as the new supplier's contract. A review gives only limited assurance, and AR-C 90 does not require this. The accountant would go further only if the answer left open whether something is materially wrong.\n\n**To write it down, with no further thought about whether it fits.** This goes too far the other way. A review file full of answers that nobody weighed is a list, not evidence. If the controller's explanation clashed with rising returns from customers, the accountant would have to notice.\n\n**To consider whether it is reasonable and fits the other results.** This is the answer. A better parts supplier can well mean fewer repairs under warranty. The accountant checks that story against the other procedures, for example a comparison of returns by month, and against what is known about Panda's business.\n\n**To disregard it until the representation letter confirms it.** The letter does put management's main answers in writing, but at the end of the review. The accountant needs the answer now, to decide whether to ask more. And the letter supports the inquiries: it does not replace weighing them.",
+      "followups": [
+        "What if the answer conflicts with other information?",
+        "Who at Panda should the accountant's inquiries go to?",
+        "Why does an auditor have to corroborate inquiries?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01931.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how much an answer from management counts for in a review.\n\nInquiry is one of the two main sources of evidence in a review, beside analytical procedures. The inquiries go to members of management who are responsible for financial and accounting matters, and to others in the company where that makes sense. People may be wrong, forgetful, or hopeful, so an answer needs some test. How strong a test depends on the assurance that the report gives.\n\n- **Audit.** Reasonable assurance. The auditor corroborates management's answers with other evidence.\n- **Review.** Limited assurance. Corroboration is not required. The accountant considers whether the answer is **reasonable**, and whether it is **consistent** with the results of the other procedures and with knowledge of the client's business and industry.\n- **Compilation.** No assurance. Inquiries are not required at all.\n\n\"Not required to corroborate\" does not mean \"free to accept\". When an answer is unreasonable, or conflicts with something else, the accountant asks again and performs additional procedures if that is not enough. At that point, looking at documents may be the right step even in a review.\n\nThe controller says that a new supplier explains Panda's lower warranty costs. The accountant asks whether that makes sense, given the size of the drop, the date of the change, and what the other comparisons show. If it does, nothing more is needed for this item. See [Whom to Ask, and About What](/textbook/aud/attestation-and-review-engagements/accounting-and-review-services#whom-to-ask-and-about-what).",
+      "followups": [
+        "What topics do the inquiries in a review have to cover?",
+        "When would the accountant examine documents in a review?",
+        "How does the representation letter support these answers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01931.mcq-explain-choices": 1,
+    "MCQ-AUD-01931.mcq-concept": 1
+  }
+}

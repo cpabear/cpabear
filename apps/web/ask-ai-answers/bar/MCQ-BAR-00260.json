@@ -1,6 +1,6 @@
 {
   "question": "MCQ-BAR-00260",
-  "hash": "aa5bbb82a27e",
+  "hash": "b7775341accf",
   "answers": [
     {
       "id": "MCQ-BAR-00260.mcq-explain-choices.v3",
@@ -17,10 +17,10 @@
     {
       "id": "MCQ-BAR-00260.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests how to choose a classification model, or a cutoff, by the total cost of its errors rather than by accuracy.\n\nThe idea: a model can be wrong in two ways. A **false positive** flags an invoice that turns out to be fine, which wastes an investigation. A **false negative** misses a fraud, which costs the fraud itself. Accuracy counts the two errors as equal, but Polar's are not: a missed fraud costs $4,000, an investigation $250.\n\nThe rule from the chapter: total cost = cases flagged × cost of acting on a flag + false negatives × cost of a miss.\n\n| | Model A | Model B |\n|---|---:|---:|\n| Invoices flagged | 60 | 140 |\n| Frauds caught, of 40 | 30 | 38 |\n| Frauds missed | 10 | 2 |\n| Investigations at $250 | $15,000 | $35,000 |\n| Missed fraud at $4,000 | 40,000 | 8,000 |\n| Total cost | $55,000 | $43,000 |\n| Accuracy | 98.0% | 94.8% |\n| Precision | 50% | 27% |\n| Recall | 75% | 95% |\n\nModel A wins on accuracy and precision, yet costs $12,000 more, because it misses 10 frauds. Model B flags more invoices, but each extra investigation is cheap next to a missed fraud, so its higher recall pays. Polar should choose Model B, at a total yearly cost of $43,000. See [Choosing a Cutoff: The Cost of Each Error](/textbook/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#choosing-a-cutoff-the-cost-of-each-error).",
+      "text": "This question tests how to choose a classification model, or a cutoff, by the total cost of its errors rather than by accuracy.\n\nThe idea: a model can be wrong in two ways. A **false positive** flags an invoice that turns out to be fine, which wastes an investigation. A **false negative** misses a fraud, which costs the fraud itself. Accuracy counts the two errors as equal, but Polar's are not: a missed fraud costs $4,000, an investigation $250.\n\nThe rule: total cost = cases flagged × cost of acting on a flag + false negatives × cost of a miss.\n\n| | Model A | Model B |\n|---|---:|---:|\n| Invoices flagged | 60 | 140 |\n| Frauds caught, of 40 | 30 | 38 |\n| Frauds missed | 10 | 2 |\n| Investigations at $250 | $15,000 | $35,000 |\n| Missed fraud at $4,000 | 40,000 | 8,000 |\n| Total cost | $55,000 | $43,000 |\n| Accuracy | 98.0% | 94.8% |\n| Precision | 50% | 27% |\n| Recall | 75% | 95% |\n\nModel A wins on accuracy and precision, yet costs $12,000 more, because it misses 10 frauds. Model B flags more invoices, but each extra investigation is cheap next to a missed fraud, so its higher recall pays. Polar should choose Model B, at a total yearly cost of $43,000. See [Choosing a Cutoff: The Cost of Each Error](/textbook/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#choosing-a-cutoff-the-cost-of-each-error).",
       "followups": [
         "Why does accuracy favor the costlier model here?",
-        "How does the chapter's Bear Co. cutoff example compare?",
+        "What if each missed fraud cost only $1,000?",
         "What if an investigation cost $1,000 instead?"
       ],
       "model": "claude-code",

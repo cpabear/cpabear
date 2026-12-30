@@ -1,6 +1,6 @@
 {
   "question": "MCQ-FAR-00160",
-  "hash": "7c93695e8653",
+  "hash": "d3f20be62189",
   "answers": [
     {
       "id": "MCQ-FAR-00160.mcq-explain-choices.v1",
@@ -29,7 +29,7 @@
     {
       "id": "MCQ-FAR-00160.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Find the opening contract liability.** $120,000 at January 1, Year 2.\n2. **Ask how much of it was recognized in Year 2.** All of it was for coverage ending during Year 2, and nothing was canceled or refunded, so all $120,000 became revenue.\n3. **Set aside the other figures.** The $300,000 collected and the $140,000 closing balance relate to plans paid for during Year 2.\n4. **Check with total revenue.** $120,000 + $300,000 - $140,000 = $280,000 of plan revenue. Of that, $120,000 came from the opening balance and $280,000 - $120,000 = $160,000 from Year 2 collections.\n\nThe answer is $120,000.\n\nOn the exam, this disclosure always starts from the opening contract liability. When the stem says the opening balance was all for service in the current year, the answer is that balance.",
+      "text": "1. **Find the opening contract liability.** $120,000 at January 1, Year 2.\n2. **Ask how much of it was recognized in Year 2.** All of it was for coverage ending during Year 2, and nothing was canceled or refunded, so all $120,000 became revenue.\n3. **Set aside the other figures.** The $300,000 collected and the $140,000 closing balance relate to plans paid for during Year 2.\n4. **Check with total revenue.** $120,000 + $300,000 - $140,000 = $280,000 of plan revenue. Of that, $120,000 came from the opening balance and $280,000 - $120,000 = $160,000 from Year 2 collections.\n\nThe answer is $120,000.\n\nOn the exam, this disclosure always starts from the opening contract liability. When the opening balance is all for service in the current year, the answer is that balance.",
       "followups": [
         "What if $20,000 of opening coverage ran into Year 3?",
         "What amount will Polar disclose for Year 3?",

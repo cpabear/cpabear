@@ -74,7 +74,7 @@ The book and its videos teach from real companies and organizations: their own f
 - **Whose they are.** Names, logos, and trademarks belong to their owners. Neither license covers them, so to reuse one, follow its owner's own rules.
 - **What they do not mean.** CPA Bear is not affiliated with, sponsored by, or endorsed by any company or organization that it names or whose logo it shows. An example says only what its source says, and recommends no company, product, or investment.
 
-In the textbook, the "i" beside each logo says the same. If you own one of these logos and have a question or a concern about it, write to [info@cpabear.com](mailto:info@cpabear.com).
+In the textbook, the "i" with each logo says the same. If you own one of these logos and have a question or a concern about it, write to [info@cpabear.com](mailto:info@cpabear.com).
 
 ### The videos' music
 

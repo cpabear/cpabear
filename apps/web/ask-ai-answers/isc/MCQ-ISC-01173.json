@@ -1,6 +1,6 @@
 {
   "question": "MCQ-ISC-01173",
-  "hash": "fb4dc9fa28d7",
+  "hash": "df9fd387f5d7",
   "answers": [
     {
       "id": "MCQ-ISC-01173.mcq-explain-choices.v3",
@@ -17,10 +17,10 @@
     {
       "id": "MCQ-ISC-01173.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests the DC4 disclosure of an availability incident and how its extent is measured.\n\nThe idea: SOC 2® system incidents are not only breaches. An outage that causes a significant failure to meet an availability commitment is a system incident, and users need to know how big it was. The month's availability beside the commitment tells them in one number.\n\nThe rule: DC4 requires disclosure of incidents that resulted from controls that were not suitably designed or operating effectively, or that otherwise caused a significant failure to achieve a service commitment or system requirement. For each, the description gives the nature, timing, extent (or effect), and disposition.\n\nApplied here: Grizzly's 99.9% commitment allows 0.1% of September's 43,200 minutes, or 43.2 minutes, of unannounced downtime. The failed configuration change caused 432 minutes, ten times that, so the outage qualifies on both grounds: a control failure and a significant failure of the commitment. Announced maintenance is excluded by the commitment's own terms, so availability was (43,200 - 432) / 43,200 = 99.00%. A suitable disclosure would say that on September 14 a failed configuration change made the platform unavailable for 7 hours and 12 minutes, that September availability was 99.00% against a 99.9% commitment, and that affected customers received service credits, along with any steps Grizzly took to prevent a repeat.\n\nThe chapter works the same calculation for Polar's March outage in the case's [Solution](/textbook/isc/soc-engagements/evaluating-the-system-description#solution).",
+      "text": "The question tests the DC4 disclosure of an availability incident and how its extent is measured.\n\nThe idea: SOC 2® system incidents are not only breaches. An outage that causes a significant failure to meet an availability commitment is a system incident, and users need to know how big it was. The month's availability beside the commitment tells them in one number.\n\nThe rule: DC4 requires disclosure of incidents that resulted from controls that were not suitably designed or operating effectively, or that otherwise caused a significant failure to achieve a service commitment or system requirement. For each, the description gives the nature, timing, extent (or effect), and disposition.\n\nApplied here: Grizzly's 99.9% commitment allows 0.1% of September's 43,200 minutes, or 43.2 minutes, of unannounced downtime. The failed configuration change caused 432 minutes, ten times that, so the outage qualifies on both grounds: a control failure and a significant failure of the commitment. Announced maintenance is excluded by the commitment's own terms, so availability was (43,200 - 432) / 43,200 = 99.00%. A suitable disclosure would say that on September 14 a failed configuration change made the platform unavailable for 7 hours and 12 minutes, that September availability was 99.00% against a 99.9% commitment, and that affected customers received service credits, along with any steps Grizzly took to prevent a repeat.\n\nSee [Solution](/textbook/isc/soc-engagements/evaluating-the-system-description#solution).",
       "followups": [
         "Why doesn't it matter that this was not a security breach?",
-        "What did Polar's March disclosure say?",
+        "What else must an incident disclosure say?",
         "What if the maintenance was announced only 24 hours ahead?"
       ],
       "model": "claude-code",

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01955",
+  "hash": "0957ef052976",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01955.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The projected misstatement is $30,000, because the $1,000 balance that nobody can support counts as a misstatement and is projected with the $500.\n\n**$10,000.** This projects the $500 alone: $500 ÷ $50,000 = 1%, and 1% of $1,000,000 is $10,000. It treats the unsupported balance as correct. But the auditor has no evidence that the customer owes anything, and missing evidence is not a clean result.\n\n**$11,000.** This projects the $500 and adds the $1,000 as found. That treatment belongs to items tested in full, outside the sample. The unsupported balance was picked as part of the sample, so it stands for other balances and is projected like the rest.\n\n**$30,000.** This is the answer. The sample's misstatement is $500 + $1,000 = $1,500. The rate is $1,500 ÷ $50,000 = 3%, and 3% × $1,000,000 = $30,000.\n\n**$31,500.** This adds the $1,500 found to the $30,000. The projection covers the whole population, the sampled items included, so the $1,500 would be counted twice.\n\nNo reply is not enough by itself to count a balance as misstated. The auditor first tries alternative procedures, such as looking at cash received after year-end and at shipping documents. Only when none of them works does it treat the balance as a misstatement.",
+      "followups": [
+        "Could the auditor pick another customer in its place?",
+        "What if a later cash receipt supports the $1,000?",
+        "What if tolerable misstatement were $35,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01955.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what to do with a sampled item that cannot be tested, and what it does to the projection.\n\nThe rule in AU-C 530 is strict. If the auditor cannot apply the planned procedure, or a suitable alternative, to an item it selected, it treats the item as a misstatement in a test of details, or as a deviation in a test of controls. The reason is that the item was chosen to represent others. Dropping it, or replacing it with one that is easier to test, would remove exactly the items most likely to be wrong, such as a customer who does not exist.\n\nTwo limits apply:\n\n- **Alternatives come first.** An unanswered confirmation leads to other evidence, such as cash received after year-end or shipping documents. If that supports the balance, there is no misstatement.\n- **Replacement is for items to which the test does not apply,** such as a check that was properly voided.\n\nThe item is then projected with the other misstatements in the sample. By the ratio method, that is the misstatement found ÷ the dollars sampled × the population.\n\nFor Cub Entertainment, each dollar sampled stands for $1,000,000 ÷ $50,000 = 20. The $500 projects to $10,000, and the unsupported $1,000 adds $20,000, for $30,000. See [Judging the Result Without a Computed Allowance](/textbook/aud/audit-sampling/sampling-for-substantive-tests#judging-the-result-without-a-computed-allowance).",
+      "followups": [
+        "What are good alternative procedures for a receivable?",
+        "Does an unsupported balance suggest fraud?",
+        "How is a lost document treated in a test of controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01955.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide what the unsupported balance is.** The customer never replied and nothing else supports the $1,000, so it counts as a misstatement of $1,000.\n2. **Add up the misstatement in the sample.** $500 + $1,000 = $1,500.\n3. **Find the rate.** $1,500 ÷ $50,000 = 3%.\n4. **Project it to the population.** 3% × $1,000,000 = $30,000.\n5. **Stop there.** The projection already covers the sampled balances, so do not add the $1,500 again.\n\nThe projected misstatement is $30,000.\n\nYou can check it another way. Each dollar sampled stands for $1,000,000 ÷ $50,000 = 20 dollars of receivables, and $1,500 × 20 = $30,000.\n\nThe slip to watch for is in step 1. Leaving the $1,000 out because it is \"not proven wrong\" gives $10,000. The auditor needs evidence that a balance is right, not proof that it is wrong.",
+      "followups": [
+        "What if the customer had disputed only $200?",
+        "What does the auditor compare the $30,000 with?",
+        "What if two customers had not replied?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01955.mcq-explain-choices": 1,
+    "MCQ-AUD-01955.mcq-concept": 1,
+    "MCQ-AUD-01955.mcq-steps": 1
+  }
+}

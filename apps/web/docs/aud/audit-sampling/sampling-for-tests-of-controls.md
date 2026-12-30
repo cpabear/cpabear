@@ -27,7 +27,7 @@ Sampling is not the right tool for every control. An automated control (such as 
 
 <MultipleChoice id="MCQ-AUD-00619">
 
-The auditor of Grizzly Industries plans to rely on four controls over sales. The auditor has tested Grizzly's IT general controls and found them effective. For which control would the auditor most likely test one or a few instances rather than an attribute sample?
+The auditor of Grizzly Industries plans to rely on four controls over sales. The auditor has tested Grizzly's IT general controls and found them effective. For which of the following controls would the auditor most likely test one or a few instances rather than an attribute sample?
 
 - A supervisor's approval of each credit memo over \$500
   > A manual approval depends on the person performing it each time, so the auditor needs a sample to estimate how often it was skipped.
@@ -69,7 +69,7 @@ Each attribute is evaluated on its own. For the approval attribute, only the vou
 
 <MultipleChoice id="MCQ-AUD-00621">
 
-The auditor of Grizzly Industries will examine one sample of sales invoices for three attributes: credit approval, a matching shipping document, and evidence that a clerk checked the price. At 95% confidence, the sampling table calls for 29 invoices to test credit approval, 59 to test the shipping document, and 93 to test the price check. Grizzly issued 24,000 invoices during the year. What is the smallest sample that lets the auditor evaluate all three attributes as planned?
+The auditor will test one sample of Grizzly Industries' sales invoices for three attributes. At 95% confidence, credit approval requires 29 invoices, the shipping document 59, and the price check 93. What is the smallest sample that supports all three tests as planned?
 
 - 29
   > This is enough for credit approval only. The shipping document and the price check need more items to give the planned assurance.
@@ -80,7 +80,7 @@ The auditor of Grizzly Industries will examine one sample of sales invoices for 
 - 181
   > This adds the three sizes, as if each attribute needed its own invoices. One sample serves all three, because each invoice is examined for every attribute.
 
-When one sample serves several attributes, the size each attribute requires is determined separately, from its own tolerable and expected deviation rates. A single sample serves them all only if it is as large as the largest requirement, here 93 invoices for the price check. The other two attributes are then tested with more items than they strictly need, which costs little because the invoices are already pulled. The number of invoices issued, 24,000, has little effect on the sample size for a population this large.
+When one sample serves several attributes, the size each attribute requires is determined separately, from its own tolerable and expected deviation rates. A single sample serves them all only if it is as large as the largest requirement, here 93 invoices for the price check. The other two attributes are then tested with more items than they strictly need, which costs little because the invoices are already pulled.
 
 </MultipleChoice>
 
@@ -128,7 +128,7 @@ The sample must come from items subject to the control. A properly voided docume
 
 <MultipleChoice id="MCQ-AUD-00623">
 
-The auditor of Polar Inc. plans to rely on the approval of purchase orders for all of Year 2. During interim fieldwork in October, the auditor tests a random sample of 60 purchase orders drawn from those issued January through September and finds no deviations. What must the auditor do to support reliance on the control for the full year?
+In October, the auditor of Polar Inc. tests 60 purchase orders issued January through September and finds no deviations from the required approval. What must the auditor do to rely on the approval control for all of Year 2?
 
 - [o] Obtain evidence about the control for October to December
   > The sample says nothing about the last three months. The auditor extends testing to those months or performs other procedures to cover them.
@@ -168,7 +168,7 @@ table tight Control | How it is tested
 
 <MultipleChoice id="MCQ-AUD-00624">
 
-Through June 30, Year 2, a Kodiak Partners supervisor approved each disbursement voucher by signing it. On July 1, Kodiak replaced the signature with an automated approval workflow in its accounting system, which will not release a payment until an authorized manager approves it electronically. The auditor plans to rely on approval of disbursements for all of Year 2 and has found Kodiak's IT general controls effective. How should the auditor obtain evidence about approval?
+After June 30, Year 2, an automated approval workflow with effective IT general controls replaced a supervisor's signature on Kodiak Partners' disbursement vouchers. The auditor plans to rely on approval for all of Year 2. How should the auditor obtain evidence about it?
 
 - Sample all of Year 2's disbursements as a single population
   > The signature and the workflow are substantially different controls. Results for one cannot stand in for the other, so each is tested as its own population.
@@ -193,7 +193,7 @@ The **tolerable deviation rate** is the highest rate of deviation the auditor ca
 
 <MultipleChoice id="MCQ-AUD-00625">
 
-The auditor of Bear Co. plans to test two controls. It plans to rely heavily on the three-way match performed before payment (Control 1), so that it can greatly reduce its substantive tests of accounts payable. It plans to rely only moderately on the review of monthly sales reports (Control 2). Compared with Control 2, what tolerable deviation rate and sample size should the auditor plan for Control 1, respectively?
+The auditor of Bear Co. plans heavy reliance on the three-way match before payment (Control 1) and moderate reliance on the review of monthly sales reports (Control 2). Compared with Control 2, what tolerable deviation rate and sample size does Control 1 call for, respectively?
 
 - Higher; larger
   > Heavier reliance calls for a lower tolerable rate, not a higher one. A higher tolerable rate would also mean a smaller sample, not a larger one.
@@ -282,6 +282,201 @@ In attribute sampling, the confidence level and the expected deviation rate move
 
 </MultipleChoice>
 
+### Why the Size of the Population Hardly Matters {/* #why-the-size-of-the-population-hardly-matters */}
+
+It feels as if a company with more invoices should need a larger sample. For a test of controls, AU-C 530 lists the number of items in the population as a factor only "if the population is very small," and the reason is in how a sample works. Suppose that 5% of a company's invoices lack approval. Whether it has 1,000 invoices or 1,000,000, each one that the auditor picks has about a 5% chance of being one of them. So a sample of a given size is about as likely to catch a problem in either population.
+
+These are the smallest samples that have a 95% chance of catching at least one deviation when 5% of the items are deviations. We worked them out from the exact odds:
+
+| Items in the population | Sample size |
+|--:|--:|
+| 100 | 45 |
+| 200 | 51 |
+| 500 | 56 |
+| 1,000 | 57 |
+| 5,000 | 59 |
+| 50,000 | 59 |
+
+```drawing
+# Ten times the invoices, and the same sample
+text: The smallest sample with a 95% chance of catching a deviation when 5% of the items are deviations. 45 out of 100 items, 56 out of 500, 59 out of 5,000, and 59 out of 50,000.
+slide: aud/9.7/crowd
+columns h=380
+- 100 // invoices | 45
+- 500 // invoices | 56
+- 5,000 // invoices | 59
+- 50,000 // invoices | 59
+```
+
+Below a few hundred items, the sample shrinks a little, because each item tested leaves noticeably fewer untested. Even then, the auditor of 100 items still needs 45 of them, about three quarters of the 59 that it would test out of 50,000. That is also why a fixed percentage, such as "test 10% of the invoices," is a poor rule: it gives 10 items out of 100, which is far too few, and 5,000 out of 50,000, which is far too many.
+
+A federal audit in California shows it at full scale. In December 2018 the inspector general of the Department of Health and Human Services [reported on 7,072,052 people](https://oig.hhs.gov/documents/audit/9474/A-09-17-02002-Complete%20Report.pdf) for whom California's Medicaid program had paid \$11.3 billion in six months. The auditors wanted to know whether these people qualified, and they checked 125 of them, in four groups:
+
+| Paid for each person | People | Tested |
+|---|--:|--:|
+| Under \$1,550 | 5,504,647 | 60 |
+| \$1,550 to under \$9,200 | 1,453,603 | 30 |
+| \$9,200 to under \$1,000,000 | 113,797 | 30 |
+| \$1,000,000 or more | 5 | 5 |
+| Total | 7,072,052 | 125 |
+
+The second group is almost 13 times the size of the third, and both got 30. The same office [tested 240 claims at one hospital](https://oig.hhs.gov/documents/audit/7190/A-04-16-04049-Complete%20Report.pdf) in Charlotte, North Carolina, out of only 3,088. The two audits asked different questions, and the reports do not explain their sample sizes, so the comparison is ours, but it shows that the larger population did not get the larger sample. A small sample has a price, though. The auditors estimated that California had paid \$959 million for people who did not qualify, with a 90% range from \$545 million to \$1,627 million. Testing more people would narrow that range. The 7 million hardly affect it.
+
+<MultipleChoice id="MCQ-AUD-01956">
+
+For its planned confidence and deviation rates, Grizzly Industries' auditor finds a sample size of 59 in a table for large populations, but tests 10% of each population instead. What does this give for a control performed 200 times a year and one performed 60,000 times, respectively?
+
+- [o] Too few items; too many items
+  > The 20 items tested for the first control are far short of the roughly 50 that so small a population still needs. The 6,000 tested for the second are about 100 times what is needed.
+- Too few items; about the right number
+  > The first part is right, but the second takes a larger population to need a sample that grows with it. A sample of 59 serves 60,000 items as well as it serves 5,000.
+- About the right number; too many items
+  > The second part is right, but the first takes the sample to shrink in step with the population. For 200 items, the sample is only a little smaller than 59.
+- Too many items; too few items
+  > This reverses the two effects. A fixed percentage gives the least evidence where the population is small and the most work where it is large.
+
+How much a random sample can show depends mainly on how many items are tested, not on what share of the population they are. For a large population, the size of the population has almost no effect, so 59 items are enough for 60,000. In a population of a few hundred, each item tested leaves noticeably fewer untested, so the sample can be somewhat smaller, but nowhere near in proportion. Testing 10% gives 20 and 6,000 items: too few for the first control, and far too many for the second.
+
+</MultipleChoice>
+
+### The Same Factors in a Test of Details {/* #the-same-factors-in-a-test-of-details */}
+
+A test of controls measures a rate and a test of details measures dollars, but the auditor sizes both samples with the same three judgments:
+
+| Judgment | Test of controls | Test of details |
+|---|---|---|
+| How much can the auditor accept? | Tolerable deviation rate | Tolerable misstatement |
+| How much does it expect to find? | Expected deviation rate | Expected misstatement |
+| What risk of being wrong does it accept? | Risk of overreliance (assessing control risk too low) | Risk of incorrect acceptance |
+
+Each one moves both samples the same way. Take Cub Entertainment, whose receivables of \$2,000,000 have a tolerable misstatement of \$100,000, or 5% of the balance. The auditor also tests a control over billing, with a tolerable deviation rate of 5%. The sizes for the control come from attribute sampling tables, and those for the balance from the formula for probability-proportional-to-size (PPS) sampling, [worked out in the next chapter](./sampling-for-substantive-tests.md#how-much-each-factor-moves-the-size):
+
+| Judgments | Control: items | Balance: items |
+|---|--:|--:|
+| Tolerate 5% (\$100,000), expect none, 95% confidence | 59 | 60 |
+| Tolerate 10% (\$200,000) | 29 | 30 |
+| Tolerate 2% (\$40,000) | 149 | 150 |
+| Expect 1% (\$20,000) | 93 | 89 |
+| Expect 2% (\$40,000) | 181 | 167 |
+| 90% confidence | 45 | 47 |
+
+The two columns are so close because PPS sampling borrows the mathematics of attribute sampling and applies it to dollars.
+
+```drawing
+# The same change moves both samples the same way
+text: Sample sizes at Cub Entertainment for the control and for the balance. At the start, 59 items and 60. If the auditor accepts only 2%, 149 and 150. If it expects 2%, 181 and 167. If it is only 90% sure, 45 and 47.
+slide: aud/9.7/tol
+columns h=400
+- (legend) gray The control
+- (legend) green The balance
+- At the start | 59 | 60
+- Accept 2%, // not 5% | 149 | 150
+- Expect 2%, // not 0% | 181 | 167
+- 90% sure, // not 95% | 45 | 47
+```
+
+The two tests are also linked. If the control fails, the auditor assesses a higher risk of material misstatement, accepts a lower risk of incorrect acceptance, and takes a larger sample of the balance. The nonstatistical formula shows how much is at stake. Cub's \$2,000,000 ÷ \$100,000 is 20. With an assurance factor of 1.0, when the risk of material misstatement and the risk that other substantive procedures will miss one are both low, the sample is 20 balances. With a factor of 3.0, when both are at the maximum, it is 60.
+
+A test of details has two factors that a test of controls does not. In classical variables sampling, **variability** matters: the more the items differ from each other in amount, the larger the sample. And **stratification**, sorting the items into groups that are alike, makes the sample smaller.
+
+<MultipleChoice id="MCQ-AUD-01957">
+
+In sizing a sample to test Panda Industries' credit approvals, the auditor sets an acceptable risk of overreliance (assessing control risk too low). Which of the following plays the same part when the auditor sizes a sample for a test of details of receivables?
+
+- Expected misstatement in receivables
+  > This is the counterpart of the expected deviation rate: how much error the auditor thinks it will find.
+- Tolerable misstatement for receivables
+  > This is the counterpart of the tolerable deviation rate: how much error the auditor can accept.
+- Risk of incorrect rejection
+  > This is the counterpart of the risk of underreliance (assessing control risk too high). Both threaten the audit's efficiency, not its effectiveness.
+- [o] Risk of incorrect acceptance
+  > Each is the risk that the sample makes things look better than they are, and in each case a lower acceptable risk means a larger sample.
+
+Both kinds of test are sized with the same three judgments: how much error the auditor can accept, how much it expects to find, and what risk of being wrong it accepts. In a test of controls, they are the tolerable deviation rate, the expected deviation rate, and the risk of overreliance. In a test of details, they are tolerable misstatement, expected misstatement, and the risk of incorrect acceptance. The risk of overreliance is relying on a control that does not work, and the risk of incorrect acceptance is accepting a balance that is materially misstated.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-01958">
+
+The auditor of Kodiak Corp. plans an attribute sample of payment vouchers to test their approval and a mean-per-unit sample of inventory to test its cost. Which of the following affects the size of the inventory sample but not the size of the voucher sample?
+
+- How much error the auditor expects to find
+  > This affects both: expected misstatement for the inventory, and the expected deviation rate for the vouchers. More expected error means a larger sample in each.
+- [o] How much the items differ in amount
+  > In classical variables sampling, a more varied population needs a larger sample. An attribute test asks only whether each voucher was approved, so the amounts do not matter.
+- How much error the auditor can accept
+  > This affects both: tolerable misstatement for the inventory, and the tolerable deviation rate for the vouchers. The less the auditor can accept, the larger each sample.
+- How sure the auditor wants to be of the result
+  > This affects both. Higher confidence, which is a lower risk of incorrect acceptance or of overreliance, takes a larger sample of either kind.
+
+A test of controls and a test of details share three factors: the error the auditor can accept, the error it expects, and the risk it accepts. Variability belongs to classical variables sampling alone. Mean-per-unit estimation projects an average cost, and an average from items that range widely in cost is less certain, so it takes more of them. An attribute sample records only yes or no for each voucher, so a \$50 voucher and a \$50,000 voucher count the same. Sorting the inventory into groups of similar cost would reduce the variability, and the sample with it.
+
+</MultipleChoice>
+
+### Finding the Factor Behind a Fact {/* #finding-the-factor-behind-a-fact */}
+
+An exam question rarely names the factor. It gives a fact about the client or the plan, and the candidate has to see which judgment the fact changes. Ask what it does to the amount the auditor can accept, the amount it expects, or the risk it is willing to take:
+
+| Fact | What it changes | Sample |
+|---|---|---|
+| The auditor wants to rely more on a control | Lower tolerable deviation rate | Larger |
+| Performance materiality is reduced, and tolerable misstatement with it | Lower tolerable misstatement | Larger |
+| Last year's audit found many pricing errors | Higher expected misstatement | Larger |
+| Controls over billing turn out to be weak | Lower acceptable risk of incorrect acceptance | Larger |
+| A precise analytical procedure covers the same assertion | Higher acceptable risk of incorrect acceptance | Smaller |
+| The auditor sorts balances into groups of similar size | Less variability in each group | Smaller |
+| The company sends twice as many invoices as last year, for the same total | Only the number of items | About the same |
+
+Two traps come up often. The first is the confidence level and the risk, which are two ways to say one thing: raising the acceptable risk from 5% to 10% lowers the confidence from 95% to 90%, so the sample gets smaller.
+
+```drawing
+# Risk is the other side of confidence
+text: 95% confidence leaves a 5% risk. 90% confidence leaves a 10% risk. The auditor who accepts more risk tests fewer items.
+slide: aud/9.7/sure/2
+stack max=100 95% confident
+- green 95 95% ;; Confidence
+- gray 5 5% ;; Risk
+stack max=100 90% confident
+- green 90 90% ;; Confidence
+- gray 10 10% ;; Risk
+```
+
+The second is growth. If the client's receivables double in dollars and tolerable misstatement stays the same, the test of details needs a larger sample, because the same tolerable amount is now a smaller share of the balance. If only the number of customers doubles, it does not.
+
+<MultipleChoice id="MCQ-AUD-01959">
+
+The auditor of Cub Entertainment is setting the size of a sample of receivables to be confirmed for existence. Which of the following facts, taken alone, would most likely allow a smaller sample than last year's?
+
+- Performance materiality was lowered after Cub's profit fell
+  > Tolerable misstatement is set at or below performance materiality, so it comes down too. A smaller tolerable misstatement means a larger sample.
+- The sample confirmed last year contained several misstatements
+  > Past misstatements raise the misstatement the auditor expects this year, which means a larger sample.
+- Tests of controls over billing found many deviations
+  > Weak controls raise the assessed risk of material misstatement, so the auditor accepts a lower risk of incorrect acceptance. That means a larger sample.
+- [o] The auditor will also test cash collected after year-end
+  > Cash that customers pay after year-end is evidence that their balances existed. With other evidence for the same assertion, the auditor can accept a higher risk of incorrect acceptance and test a smaller sample.
+
+Each fact works through one judgment. Lower performance materiality brings tolerable misstatement down. Misstatements found last year raise expected misstatement. Weak controls lower the acceptable risk of incorrect acceptance. All three enlarge the sample. A second substantive procedure for the same assertion works the other way: it shares the work of detecting a misstatement, so the auditor can accept a higher risk of incorrect acceptance in this sample, which is a lower confidence level.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-01960">
+
+Polar Inc.'s receivables doubled in dollars this year, and its payment vouchers doubled to 80,000. The auditor changes none of its tolerable amounts or confidence levels and still expects no errors. How will the PPS sample of receivables and the attribute sample of vouchers change in size, respectively?
+
+- Doubles; doubles
+  > The receivables sample doubles, but 80,000 vouchers need about the same sample as 40,000. The number of items has little effect on the sample of a large population.
+- Little change; doubles
+  > This reverses the two. The recorded amount enters the PPS formula, while the number of vouchers barely affects an attribute sample.
+- [o] Doubles; little change
+  > The same tolerable misstatement is now half as large a share of the receivables, so twice as many items are needed. The number of vouchers barely matters.
+- Little change; little change
+  > This is right for the vouchers. For the receivables, it would be right only if the number of customers had doubled and the dollars had not.
+
+A PPS sample with no misstatement expected is the recorded balance times the reliability factor, divided by tolerable misstatement. If the balance doubles and tolerable misstatement stays the same, the sample doubles. An attribute sample is sized from the tolerable deviation rate, the expected deviation rate, and the confidence level, none of which changed, and a population of 40,000 is already so large that doubling it makes almost no difference.
+
+</MultipleChoice>
+
 ---
 
 ## Evaluating the Results {/* #evaluating-the-results */}
@@ -359,7 +554,7 @@ small The GAO's estimates in 2008, with 95% confidence ranges. Some purchases fa
 
 <MultipleChoice id="MCQ-AUD-00627">
 
-The auditor of Bear Co. tests the required approval of credit memos using attribute sampling at 95% confidence, with a tolerable deviation rate of 7% and an expected deviation rate of 1%. The auditor examines 80 credit memos and finds 2 without the required approval. For these results, the statistical table gives an upper deviation rate of 7.7%. What should the auditor conclude?
+In a sample of 80 Bear Co. credit memos, the auditor finds 2 deviations from the required approval. At 95% confidence, the upper deviation rate is 7.7%, and the tolerable deviation rate is 7%. Which of the following should the auditor conclude?
 
 - [o] The control cannot be relied on as planned, because 7.7% exceeds the 7% tolerable rate
   > The decision turns on the upper deviation rate. At 7.7%, the auditor cannot be 95% confident that the true rate is 7% or less, so control risk is assessed higher and substantive work expands.
@@ -370,7 +565,7 @@ The auditor of Bear Co. tests the required approval of credit memos using attrib
 - The auditor should test 40 more credit memos and evaluate only those additional items
   > The auditor may extend the sample, but the original 80 items and their 2 deviations must be evaluated together with the new ones, not set aside.
 
-The sample deviation rate is 2 ÷ 80 = 2.5%. Adding the allowance for sampling risk gives the upper deviation rate of 7.7%, which exceeds the 7% tolerable rate, so the auditor cannot rely on the control as planned. The auditor assesses control risk higher, expands substantive procedures, looks for other controls that address the same risk, and evaluates the deviations as a control deficiency. The 1% expected deviation rate affected the planned sample size, not the evaluation.
+The sample deviation rate is 2 ÷ 80 = 2.5%. Adding the allowance for sampling risk gives the upper deviation rate of 7.7%, which exceeds the 7% tolerable rate, so the auditor cannot rely on the control as planned. The auditor assesses control risk higher, expands substantive procedures, looks for other controls that address the same risk, and evaluates the deviations as a control deficiency.
 
 </MultipleChoice>
 
@@ -380,7 +575,7 @@ Numbers are not the whole story. Even when the upper deviation rate is acceptabl
 
 <MultipleChoice id="MCQ-AUD-00628">
 
-The auditor of Panda Industries tests the approval of vendor payments with a sample of 100 payments, at 95% confidence and a 6% tolerable deviation rate. It finds one deviation: the purchasing manager signed the approver's name on a payment to a vendor whose address is the manager's home. The upper deviation rate for the sample is 4.7%. What should the auditor do?
+In testing the approval of 100 Panda Industries vendor payments, the auditor finds one deviation: the purchasing manager signed the approver's name on a payment to a vendor at the manager's home address. The upper deviation rate, 4.7%, is below the 6% tolerable rate. What should the auditor do?
 
 - Rely on the control, since 4.7% is below the 6% tolerable rate
   > The rates alone would support reliance, but the auditor also considers the nature of each deviation. A forged approval on a payment to the manager's own address suggests fraud.
@@ -477,7 +672,7 @@ The auditor sets the sample size so that, if the deviation rate in the populatio
 
 <MultipleChoice id="MCQ-AUD-00631">
 
-The auditor of Polar Inc. is choosing a sampling approach for four procedures. For which procedure is discovery sampling most appropriate?
+The auditor of Polar Inc. is choosing a sampling approach for four procedures. For which of the following procedures is discovery sampling most appropriate?
 
 - Estimating the rate of missing approvals on purchase orders
   > Estimating a deviation rate for comparison with a tolerable rate is ordinary attribute sampling. Discovery sampling is for finding at least one occurrence of a critical deviation.
@@ -547,7 +742,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-AUD-00633">
 
-The auditor of Cub Entertainment plans to rely on four controls over cash receipts. For which control would the auditor most likely rely on observation and inquiry rather than an attribute sample of documents?
+The auditor of Cub Entertainment plans to rely on four controls over cash receipts. For which of the following controls would the auditor most likely rely on observation and inquiry rather than an attribute sample of documents?
 
 - [o] Separating the handling of cash from its recording
   > Segregation of duties leaves no documentary trail of performance, so the auditor tests it by observing who handles cash and who records it, and by inquiry.
@@ -564,7 +759,7 @@ Attribute sampling suits controls that leave documentary evidence of performance
 
 <MultipleChoice id="MCQ-AUD-00634">
 
-At Panda Industries, a billing clerk matches each prenumbered shipping document to a sales invoice and initials it, so that every shipment is billed. The auditor plans to rely on this control for Year 2 and to test it with an attribute sample. From which population should the auditor select the sample?
+At Panda Industries, a billing clerk matches each prenumbered shipping document to a sales invoice and initials it, so that every shipment is billed. The auditor plans to rely on this control for Year 2 and to test it with an attribute sample. From which of the following populations should the auditor select the sample?
 
 - Sales invoices recorded in the sales journal
   > Invoices were already billed. Starting from them cannot reveal a shipment that was never invoiced, which is the failure the control is meant to catch.
@@ -615,7 +810,7 @@ Reliance on the three-way match was what allowed a smaller substantive sample. W
 
 <MultipleChoice id="MCQ-AUD-00637">
 
-The auditor of Kodiak Partners uses discovery sampling to test whether any of Year 2's wire transfers lacked authorization. It plans to examine 99 transfers, a sample sized for 95% confidence and a 3% critical rate. The 40th transfer examined lacks authorization and was sent to an account in the name of the assistant treasurer's brother. What should the auditor do?
+In a discovery sample of 99 Kodiak Partners wire transfers, sized for 95% confidence and a 3% critical rate, the 40th transfer examined lacks authorization and was sent to the assistant treasurer's brother. Which of the following should the auditor do?
 
 - [o] Stop sampling and investigate it as possible fraud
   > In discovery sampling, one deviation rules out the planned conclusion, and a transfer to a relative's account suggests fraud. The auditor investigates it directly and reconsiders its risk assessment.

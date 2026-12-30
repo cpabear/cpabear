@@ -199,7 +199,7 @@ Now, art. The Museum of Modern Art, in New York, owns The Starry Night, by Van G
 ## Somebody else's gift (pass)
 
 ```screen
-# "Please pass this on __@ti1 to Koala Shelter__"
+# "Please pass this on __@ti1 to Koala Shelter"__
 svg h=500
 <g data-at="p1"><picture name="check" x="230" y="340" width="330" height="330" /><text x="230" y="410" text-anchor="middle" hl="p1b">Panda Industries</text><text class="ax" x="230" y="458" text-anchor="middle">Gives $50,000</text></g>
 <road y="200" from="430" to="600" data-at="p2" />

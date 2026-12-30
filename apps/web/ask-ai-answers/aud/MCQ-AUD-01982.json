@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01982",
+  "hash": "dc07d4977c26",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01982.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is comparing the cash with a count made by a machine at the gate. It gives the supervisor a figure for what should have come in that the attendant cannot change.\n\n**Having each attendant sign the count before turning in the cash.** A signature fixes responsibility, which has some value. But the figure still comes from the person who holds the money. An attendant who keeps $25 can leave five cars out of the count and sign it, and the cash and the count agree.\n\n**Mailing statements to customers from someone outside the parking office.** Statements are a strong control over sales on account, because customers object to paying twice. Drivers who pay cash have no account, no open invoice, and usually no name on record. There is nobody to write to.\n\n**Reconciling the bank account to the recorded parking receipts every month.** Both sides of this comparison start from the cash that was turned in. The fee that an attendant kept is in neither the books nor the bank, so the two agree perfectly.\n\n**Comparing the cash with a count made by a machine at the gate.** This is the answer. If the machine counts 200 cars, there should be 200 × $5 = $1,000. Anything less is a question for the same day, while people still remember the shift.\n\nThe present control fails because one person holds the cash and also supplies the only evidence of how much there should be.",
+      "followups": [
+        "What if the machine counts wrong?",
+        "Would prenumbered tickets work as well as a machine?",
+        "Is this control preventive or detective?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01982.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a company controls cash when no customer will ever complain.\n\nMost controls over receipts lean on something outside the cashier. An invoice stays open until it is paid, so a missing payment shows up as a customer who seems to owe money. Cash over a counter has no invoice and no name. If the sale is never recorded, nothing in the books looks wrong, and no customer is asked to pay again.\n\nSo the control has to answer one question: how much should have come in? The answer must come from a source that the person holding the cash cannot change. There are several:\n\n- a register that shows the price and prints a receipt, which makes the customer a witness\n- prenumbered tickets, with someone other than the cashier accounting for the numbers\n- a count of cars, guests, or gallons, made by a machine or by another person\n\nMultiply the count by the price, and compare the result with the cash turned in. A shortage does not prove theft. The machine may have miscounted, or some people may have been let in free. But somebody asks, on the same day.\n\nAt Honey Entertainment, a supervisor already makes the comparison. The weakness is the figure it is compared with, which is the attendant's own. See [Cash Over the Counter](/textbook/aud/internal-control/controls-in-business-processes#cash-over-the-counter).",
+      "followups": [
+        "How does a printed receipt help control cash sales?",
+        "Which assertion is at risk when sales go unrecorded?",
+        "Who should account for the ticket numbers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01982.mcq-explain-choices": 1,
+    "MCQ-AUD-01982.mcq-concept": 1
+  }
+}

@@ -27,7 +27,7 @@ Under the "check-the-box" regulations (Reg. §301.7701-3), a domestic LLC that m
 
 A disregarded entity is ignored only for federal income tax. When the single member is a corporation or a partnership, the LLC's income and deductions go straight onto the owner's own return, as if the LLC were a division of the owner. The LLC still exists under state law, so it keeps its liability protection, and it is treated as a separate entity for some employment and excise taxes.
 
-<Logos of="chrysler" />
+<RealExample logos="chrysler" title="One company, both default rules" />
 
 In 2013, the carmaker Chrysler was an example of both defaults. Chrysler Group LLC had two members at the end of that year: Fiat, with 58.5%, and a trust for retired workers' health care, with 41.5%. So it was taxed as a partnership. Nearly all of the U.S. subsidiaries that it owned alone were LLCs too, and for federal tax they were disregarded, according to its 2013 Form 10-K (the notes on [ownership](https://www.sec.gov/Archives/edgar/data/1513153/000119312514086806/R9.htm) and on [income taxes](https://www.sec.gov/Archives/edgar/data/1513153/000119312514086806/R21.htm)).
 
@@ -120,7 +120,7 @@ A domestic LLC's default classification follows its number of members, and it ch
 
 <MultipleChoice id="MCQ-REG-00731">
 
-Kodiak Holdings LLC, a domestic LLC with three members, was formed in 2020 and taxed as a partnership by default until its Form 8832 election to be taxed as a C corporation took effect on January 1, 2024. On June 1, 2026, two of the members sell their entire interests to the third, who becomes the only member. Which of the following describes Kodiak Holdings' classification after the sale?
+Kodiak Holdings LLC, a domestic LLC formed in 2020 with three members, elected on Form 8832 to be taxed as a C corporation effective January 1, 2024. On June 1, 2026, two members sell their entire interests to the third, who becomes the only member. Which of the following describes Kodiak Holdings' classification after the sale?
 
 - It becomes a disregarded entity on June 1.
   > Only a default classification follows the number of members. An LLC that has elected to be taxed as a corporation keeps that classification when it drops to one member.
@@ -171,7 +171,7 @@ After an LLC changes its classification by election, it generally cannot change 
 
 <MultipleChoice id="MCQ-REG-00732">
 
-Grizzly Design LLC is a domestic LLC with one member, an individual who is a U.S. citizen. It has never filed Form 8832. Early in the current year, it filed a timely Form 2553, and it meets every S corporation requirement. Which return should Grizzly Design file for the current year?
+Grizzly Design LLC is a domestic LLC with one member, an individual who is a U.S. citizen. It has never filed Form 8832. Early in the current year, it filed a timely Form 2553, and it meets every S corporation requirement. Which of the following returns should Grizzly Design file for the current year?
 
 - Schedule C of the member's Form 1040
   > A single-member LLC is disregarded and reported on its owner's return only by default. The valid Form 2553 overrides the default.
@@ -188,7 +188,7 @@ By default, a single-member LLC is a disregarded entity reported on its owner's 
 
 <MultipleChoice id="MCQ-REG-00733">
 
-Polar Ventures LLC, a domestic LLC with three members, was formed in 2019 and was taxed as a partnership by default. It filed Form 8832 to be taxed as a C corporation, effective January 1, 2025. In 2027, the members decide they want the LLC taxed as a partnership again. Its ownership has not changed, and it has not asked the IRS for permission to change sooner. Which of the following describes when Polar Ventures can change its classification?
+Polar Ventures LLC, formed in 2019 with three members and taxed as a partnership by default, elected on Form 8832 to be taxed as a C corporation effective January 1, 2025. In 2027, with no change in ownership and no request to the IRS to change sooner, the members want partnership status again. Which of the following describes when Polar Ventures can change its classification?
 
 - It can elect partnership status for 2028 by filing a new Form 8832.
   > This ignores the 60-month rule. After an LLC changes its classification by election, it generally cannot change again for 60 months.
@@ -215,7 +215,7 @@ An LLC that elects S status and later admits an ineligible member loses its S el
 
 <MultipleChoice id="MCQ-REG-00734">
 
-Each LLC described below is a domestic LLC with fewer than 100 members, and none of them has filed Form 8832. Which of them may elect S corporation status by filing Form 2553?
+Four domestic LLCs each have fewer than 100 members, and none of them has filed Form 8832. Which of the following may elect S corporation status by filing Form 2553?
 
 - An LLC whose members are Bear Co. and two U.S. citizens
   > Bear Co. is a corporation, and a corporation is not an eligible shareholder, so this LLC cannot be an S corporation.
@@ -290,7 +290,7 @@ columns h=360 $ stacked
 
 <MultipleChoice id="MCQ-REG-00736">
 
-Kodiak Ventures LLC is a domestic LLC with two equal members, Jamie and Sarah. It filed a timely Form 2553, effective from its formation on January 1, 2026, and meets every S corporation requirement. Each member contributed \$30,000 of cash. During 2026, the LLC borrowed \$80,000 from a bank, which neither member guaranteed, and it reported a \$10,000 ordinary loss. It made no distributions. What is Jamie's basis in her LLC interest, her stock basis for tax purposes, at December 31, 2026?
+Kodiak Ventures LLC, owned equally by Jamie and Sarah, filed a timely Form 2553, effective from its formation on January 1, 2026, and meets every S corporation requirement. Each member contributed \$30,000 of cash. In 2026, the LLC borrowed \$80,000 from a bank, which neither member guaranteed, reported a \$10,000 ordinary loss, and made no distributions. What is Jamie's basis in her LLC interest at December 31, 2026?
 
 - \$20,000
   > This charges Jamie with the LLC's entire \$10,000 loss. Each shareholder takes a pro rata share, so Jamie's share is \$5,000.
@@ -384,7 +384,7 @@ Filing Form 2553 made Panda Studio both a corporation and an S corporation. When
 
 <MultipleChoice id="MCQ-REG-00740">
 
-Polar Ventures LLC is a domestic LLC with three members, taxed as a C corporation under a Form 8832 election. For 2026, it has \$100,000 of taxable income and pays federal income tax at the 21% corporate rate. It distributes all of its after-tax income to its members as qualified dividends, which are taxed to them at a 15% rate. None of the members works in the business. What is the total federal income tax that Polar Ventures and its members pay on the \$100,000 of income?
+Polar Ventures LLC, which has three members, elected on Form 8832 to be taxed as a C corporation. For 2026, it has \$100,000 of taxable income, pays federal income tax at 21%, and distributes all of its after-tax income to its members as qualified dividends, which are taxed to them at 15%. What is the total federal income tax that Polar Ventures and its members pay on the \$100,000 of income?
 
 - \$11,850
   > This counts only the members' tax on the dividends. A C corporation also pays tax on its income before it distributes anything.

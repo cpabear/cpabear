@@ -42,7 +42,7 @@ The bank feed import control addresses PI1.2, which covers the completeness and 
 
 <MultipleChoice id="MCQ-ISC-00771">
 
-Bear Co.'s SOC 2® Type 2 examination covers security and processing integrity. Bear's payroll import checks each file's record count and dollar total but has nothing to detect a file received twice. During the period, a duplicate file caused 300 employees of Bear's clients to be paid twice. No other control addresses duplicate files, so PI1.2 is not met, and the problem is confined to that criterion. Bear's description does not mention the duplicate payments. How should the service auditor's opinions on the description and on operating effectiveness be affected, respectively?
+Nothing in Bear Co.'s payroll import detects a duplicate file, and during its SOC 2® Type 2 examination period, one caused 300 employees to be paid twice. PI1.2 alone is not met, and the description does not mention the duplicate payments. How should the opinions on the description and on operating effectiveness be affected, respectively?
 
 - Unmodified; unmodified
   > Testing found no deviations, but clean results cannot reveal a control that does not exist. And the description leaves out a system incident it must disclose.
@@ -59,7 +59,7 @@ The missing duplicate check is a design deficiency: no control, however well per
 
 <MultipleChoice id="MCQ-ISC-00772">
 
-Panda Industries runs a cloud inventory platform and commits to customers that orders received through its electronic data feed are posted to their inventory records by 7:00 a.m. the next day (PI1.2). Nothing at Panda detects a feed file that never arrives. Management points to a complementary user entity control in its description: each quarter, customers reconcile their inventory records to their own order records. Why does this CUEC not make Panda's controls suitably designed for the commitment?
+Panda Industries commits to post orders to customers' inventory records by 7:00 a.m. the next day (PI1.2) but has nothing to detect an order file that never arrives. Its description lists a complementary user entity control (CUEC): each quarter, customers reconcile those records to their own order records. Why does this CUEC not make Panda's controls suitably designed for the commitment?
 
 - CUECs cannot be considered in evaluating the design of controls
   > Design is evaluated assuming the CUECs in the description are performed, so a CUEC can be part of a suitable design.
@@ -86,7 +86,7 @@ Because the sequence check is automated, the service auditor tests it as it woul
 
 <MultipleChoice id="MCQ-ISC-00773">
 
-Kodiak Corp. imports payment files from 12 banks each night (PI1.2). Each bank numbers its files consecutively, and the import job checks each file's number against the last one received from that bank: it holds any file that follows a gap and rejects any number already received. The job also compares each file's record count and dollar total with its trailer record. Which failure would these controls **not** detect?
+Each night, Kodiak Corp. imports payment files from 12 banks, each of which numbers its files consecutively (PI1.2). The import job holds any file that follows a gap in the numbering, rejects any number already received, and compares each file's record count and dollar total with its trailer. Which of the following failures would these controls **not** detect?
 
 - A second copy of a file already loaded from a bank
   > The sequence check rejects any file number already received, so a duplicate is caught as it arrives.
@@ -132,7 +132,7 @@ The result gives the number tested (all 4 quarters), the number and nature of th
 
 <MultipleChoice id="MCQ-ISC-00774">
 
-Bear Co.'s backup administrator reviews a report of failed backup jobs each month and reruns any job that failed (A1.2). Following its methodology, the service auditor selects 2 of the 12 months and finds no evidence that the report was reviewed in one of them. Inquiry indicates that the review was overlooked during a busy month-end close. Backup logs show that every job that month succeeded. What should the service auditor conclude about the monthly review?
+Each month, Bear Co.'s backup administrator reviews a report of failed backup jobs and reruns them (A1.2). Testing 2 of the 12 months, as its methodology calls for, the service auditor finds one review overlooked during a busy month-end close, though every job that month succeeded. What should it conclude about the monthly review?
 
 - It operated effectively, since every backup that month succeeded
   > Whether harm occurred is not the test. The review did not happen, and if a job had failed that month, no one would have rerun it.
@@ -143,7 +143,7 @@ Bear Co.'s backup administrator reviews a report of failed backup jobs each mont
 - It was not suitably designed, since one month was missed
   > A monthly review of failed backups is a sound design. Missing one month is a failure to operate, not a flaw in the design.
 
-Samples for controls that operate monthly, quarterly, or annually are small, so they cannot absorb a deviation: one missed review means the control did not operate effectively. The deviation is reported in the results with the number of months tested. Whether A1.2 was still met depends, as in Case 2, on whether another described control that was tested and operated effectively addressed the same risk in time.
+Samples for controls that operate monthly, quarterly, or annually are small, so they cannot absorb a deviation: one missed review means the control did not operate effectively. The deviation is reported in the results with the number of months tested. Whether A1.2 was still met depends on whether another described control that was tested and operated effectively addressed the same risk in time.
 
 </MultipleChoice>
 
@@ -157,7 +157,7 @@ Whether that design is suitable turns on timing. The threshold buys a warning pe
 
 <MultipleChoice id="MCQ-ISC-00775">
 
-Panda Industries' capacity control sends an alert when processing usage reaches 75% of capacity (A1.1). At peak, usage grows 5 percentage points a day, and Panda needs 7 days to add capacity. Panda's commitment to customers is 99.9% availability each month, and the alert went to the operations team every time it should have. How many days of warning does the alert give before capacity is used up, and is the control suitably designed, respectively?
+Panda Industries commits to 99.9% availability. Its control alerts the operations team when processing usage reaches 75% of capacity (A1.1), and every alert was sent when it should have been. At peak, usage grows 5 percentage points a day, and adding capacity takes 7 days. How many days of warning does the alert give, and is the control suitably designed, respectively?
 
 - [o] 5 days; no
   > The headroom above the threshold is 25 points (100% - 75%), which runs out in 5 days at 5 points a day. Adding capacity takes 7 days, so even a prompt response leaves Panda 2 days short.
@@ -174,7 +174,7 @@ The warning period is the headroom above the threshold divided by the peak growt
 
 <MultipleChoice id="MCQ-ISC-00776">
 
-Polar Inc.'s control sends an alert when storage use reaches 80% of capacity, and the on-call engineer must begin adding storage within 24 hours. At peak growth the alert gives 5 days of warning, and adding storage takes 3 days once begun. Testing 25 of the period's 60 alerts, the service auditor finds 2 that no one acted on for 4 days, until a second engineer noticed them. Storage never reached 100%. Under which criterion does this fall, and how should the 2 alerts be classified, respectively?
+Polar Inc.'s alert at 80% of storage capacity gives 5 days of warning at peak growth. An engineer must begin adding storage, which takes 3 days, within 24 hours. Testing 25 alerts, the service auditor finds that 2 went unanswered for 4 days, though storage never reached 100%. Under which criterion does this control fall, and how should the 2 alerts be classified, respectively?
 
 - A1.1; design deficiency
   > A1.1 is the right criterion, but the design is suitable: up to 1 day to begin plus 3 days to add storage is 4 days, inside the 5 days of warning. The problem is that two alerts were not acted on.
@@ -219,7 +219,7 @@ The opinion on operating effectiveness is qualified for CC6.2; the design opinio
 
 <MultipleChoice id="MCQ-ISC-00777">
 
-In Bear Co.'s SOC 2® Type 2 examination, the service auditor finds that Bear's security information and event management (SIEM) system sent no alerts for 16 days (CC7.2). Inquiry shows that an engineer edited the SIEM's alert rules in production without the testing and approval that Bear's change procedures require, and the edit accidentally disabled every alert. Besides CC7.2, which criterion's controls does this cause most directly call into question?
+In Bear Co.'s SOC 2® examination, tests show that its security information and event management (SIEM) system sent no alerts for 16 days (CC7.2) after an engineer edited its alert rules in production without the required testing and approval. Besides CC7.2, which criterion's controls does this cause most directly call into question?
 
 - CC6.2, user access
   > CC6.2 covers registering, authorizing, and removing users. The engineer was an authorized user; the failure was in how the change was made.
@@ -230,7 +230,7 @@ In Bear Co.'s SOC 2® Type 2 examination, the service auditor finds that Bear's 
 - CC9.2, vendor management
   > CC9.2 covers vendors and business partners. Bear's own engineer made the change, so no vendor was involved.
 
-Investigating a deviation's cause can reveal problems under other criteria. In Case 3, a failed HR system upgrade raised questions for change management (CC8.1) and monitoring (CC7.2). Here a monitoring failure was caused by a change that skipped testing and approval, so the service auditor considers whether the change management controls operated effectively, and whether other unapproved changes reached production.
+Investigating a deviation's cause can reveal problems under other criteria. Here a monitoring failure was caused by a change that skipped testing and approval, so the service auditor considers whether the change management controls operated effectively, and whether other unapproved changes reached production.
 
 </MultipleChoice>
 
@@ -244,7 +244,7 @@ So the service auditor tests both halves. For the review, it checks that the rig
 
 <MultipleChoice id="MCQ-ISC-00778">
 
-Bear Co.'s control: each quarter, department managers review a system-generated list of their staff's access to the payroll system and mark access that is no longer needed, and the identity team must remove marked access within 10 business days. For the third quarter, an authorized manager reviewed a complete list, signed on time, and marked 8 accounts, all belonging to staff who had moved to other jobs at Bear. The service auditor finds in the payroll system that 3 of the 8 were still active two months later. How should the service auditor classify the 3 accounts?
+Each quarter, Bear Co.'s department managers mark payroll system access that is no longer needed. The identity team must remove it within 10 business days. For the third quarter, an authorized manager reviewed a complete, system-generated list on time and marked 8 accounts of staff who had changed jobs at Bear. Two months later, 3 were still active. How should the service auditor classify the 3 accounts?
 
 - As neither, since the review was signed on time
   > The signed review is only the first half of the control. It also requires marked access to be removed within 10 business days, and for 3 accounts that did not happen.
@@ -287,7 +287,7 @@ The legal holds are not exceptions, and the test description already says hold n
 
 <MultipleChoice id="MCQ-ISC-00779">
 
-Bear Co.'s control deletes a client's data within 90 days after the client's contract ends, unless the general counsel has placed the data on legal hold (C1.2). In a sample of 25 ended contracts, the service auditor finds data still present for 2 clients. The data operations manager says both clients' data is on legal hold because of pending lawsuits. Before treating the 2 items as handled by the control, what should the service auditor do?
+Bear Co.'s control deletes a client's data within 90 days after the contract ends unless the general counsel has placed it on legal hold (C1.2). In a sample of 25 ended contracts, data is still present for 2 clients. The data operations manager says that it is on hold. Before treating the 2 items as handled by the control, what should the service auditor do?
 
 - [o] Inspect the hold notices, who approved them, and when
   > Management's explanation is evidence to corroborate. Hold notices approved by the general counsel and dated before the deletion due dates show that the control's exception was applied as designed.
@@ -304,14 +304,14 @@ The control provides for legal holds, so an item kept under a valid hold is hand
 
 <MultipleChoice id="MCQ-ISC-00780">
 
-Bear Co.'s control deletes a client's data within 90 days after the client's contract ends, and Bear's description lists it under both C1.2 (disposing of confidential information) and P4.3 (securely disposing of personal information). Testing 40 ended contracts, the service auditor finds one client whose data was not deleted because an engineer skipped the deletion script. The cause is isolated, and 1 deviation in 40 is within what the service auditor's methodology tolerates. How should the service auditor treat the finding?
+For 1 of 40 ended contracts tested, a Bear Co. engineer skipped the script that deletes a former client's data, a control that addresses both C1.2 (confidential information) and P4.3 (personal information). The cause is isolated, and the service auditor's methodology tolerates 1 deviation in 40. How should the service auditor treat the finding?
 
 - As two deviations, one for each criterion the control addresses
   > The control failed once, for one client. Counting it once per criterion would overstate the deviations.
 - [o] As one deviation, evaluated against each criterion
   > One control serves both criteria, so its single failure is evaluated against C1.2 and against P4.3, but it remains one deviation.
 - As one deviation, evaluated against C1.2 only
-  > The client's data included personal information, and the control also addresses P4.3. The deviation must be evaluated against both criteria.
+  > The control also addresses P4.3, on personal information. The deviation must be evaluated against both criteria.
 - As a design deficiency, since one control cannot serve two criteria
   > A single control can address more than one criterion. Deleting client data serves both confidentiality and privacy.
 
@@ -329,7 +329,7 @@ A service organization can design around this in several ways. It can state the 
 
 <MultipleChoice id="MCQ-ISC-00781">
 
-Bear Co. commits in its client contracts to erase a client's data from all systems, including backups, within 60 days after the contract ends (C1.2 and P4.3). Its control runs a deletion script against the production databases 30 days after a contract ends. Backups are full copies of all clients' data, encrypted with a single key that Bear holds, and are kept for 12 months. In a sample of 25 ended contracts, every script ran on time. How should the service auditor classify the matter?
+Bear Co. commits to erase a client's data from all systems, including backups, within 60 days after the contract ends (C1.2 and P4.3). Its script deleted production data on day 30 for all 25 contracts sampled. Backups, encrypted with a single key that Bear holds, are kept for 12 months. How should the service auditor classify the matter?
 
 - As neither, since every deletion script ran on time
   > The script operated as designed, but it reaches only production. The commitment covers backups, which keep the data for 12 months.
@@ -352,7 +352,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-ISC-00782">
 
-Grizzly Inc. imports its customers' sales files each night and commits to posting them by 6:00 a.m. (PI1.2). Its control compares each file's record count with its trailer and rejects any file that disagrees, and the service auditor's test of 25 rejected files found each handled as described. Nothing detects a file that never arrives, no other control addresses that risk, and the problem is confined to PI1.2. What should the import control's results entry say, and how should the opinion on suitability of design be affected, respectively?
+Grizzly Inc. commits to post customers' sales files by 6:00 a.m. each day (PI1.2). Its import control rejects any file whose record count disagrees with its trailer, and all 25 rejected files tested were handled as described. Nothing detects a file that never arrives, a problem confined to PI1.2. What should the import control's results entry say, and how should the opinion on design be affected, respectively?
 
 - No exceptions noted; unmodified
   > The results entry is right, but clean results cannot reveal a control that does not exist. The missing control leaves PI1.2 unmet.
@@ -369,7 +369,7 @@ A trailer comparison runs only on files that arrive, so it cannot detect one tha
 
 <MultipleChoice id="MCQ-ISC-00783">
 
-Bear Co.'s payroll import job checks each client file's number against the last one received from that client, holds any file that follows a gap, and rejects any number already received (PI1.2). The service auditor's tests found that change management (CC8.1) and logical access over the job's configuration (CC6) operated effectively all period. Bear received 9,000 files during the period. Which testing of the sequence check's operation would ordinarily be enough to conclude that it operated effectively throughout the period?
+Bear Co.'s payroll import job holds any file that follows a gap in a client's numbering and rejects any number already received (PI1.2). The job processed 9,000 files in the period, and change management (CC8.1) and logical access (CC6) controls over it operated effectively. Which testing would ordinarily be enough to conclude that this sequence check operated effectively throughout the period?
 
 - One test of a file that follows a gap in the numbering
   > An automated control is tested once for each condition it handles. This covers gaps but not duplicates.
@@ -386,7 +386,7 @@ An automated control does the same thing every time until someone changes it, so
 
 <MultipleChoice id="MCQ-ISC-00784">
 
-Grizzly Inc.'s quarterly restore test (A1.3) was not performed in one of the 2 quarters the service auditor selected. In that same quarter, Grizzly's annual disaster recovery exercise, which is in its description, restored all production systems from backup, and the service auditor tested it and found that it operated effectively. No other problems affect A1.3. How should the opinion on operating effectiveness and the results for the quarterly restore test be handled, respectively?
+Grizzly Inc. missed its quarterly restore test (A1.3) in one of the 2 quarters the service auditor tested. In that quarter, its annual disaster recovery exercise, another described control that was tested and found effective, restored all production systems from backup. A1.3 has no other problems. How should the opinion on operating effectiveness and the results for the quarterly test be handled, respectively?
 
 - [o] Unmodified; exception reported
   > The annual exercise, described, tested, and effective, tested recovery in the missed quarter, so A1.3 is met. The missed restore test is still reported in the results.
@@ -403,7 +403,7 @@ For a quarterly control, one miss in the sample means the control did not operat
 
 <MultipleChoice id="MCQ-ISC-00785">
 
-Bear Co.'s control deletes a client's data within 90 days after the client's contract ends unless the general counsel has placed the data on legal hold (C1.2). For one client in the sample, the deletion was due March 1, but the data was still present in June. The general counsel's hold notice for that client, approved and recorded in the legal hold register, is dated April 15, after a lawsuit was filed. How should the service auditor classify the item?
+Bear Co.'s control deletes a client's data within 90 days after the contract ends unless the general counsel has placed it on legal hold (C1.2). One client's data, due for deletion on March 1, was still present in June. The hold notice, which the general counsel approved and recorded in the register, is dated April 15. How should the service auditor classify the item?
 
 - As neither, since a valid legal hold now applies to the data
   > The hold makes keeping the data proper from April 15 on. On March 1, when deletion was due, there was no hold, and the data should have been deleted.

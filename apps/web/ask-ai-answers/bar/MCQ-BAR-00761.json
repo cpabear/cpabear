@@ -1,11 +1,11 @@
 {
   "question": "MCQ-BAR-00761",
-  "hash": "96a40f02c12a",
+  "hash": "b7e1d30a8986",
   "answers": [
     {
       "id": "MCQ-BAR-00761.mcq-explain-choices.v1",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $165,435. Because Bear is reasonably certain to terminate at the end of Year 4, the lease term is four years and the $12,000 penalty is a lease payment: $45,000 × 3.465106 = $155,930, plus $12,000 × 0.792094 = $9,505.\n\n**$155,930.** This measures the four payments but leaves out the penalty. When the lease term reflects the lessee terminating, the termination penalty is a lease payment, discounted like any other.\n\n**$165,435.** This is the answer: $155,930 + $9,505 = $165,435, discounted at the 6% incremental borrowing rate because the implicit rate is not readily determinable.\n\n**$167,930.** This adds the $12,000 penalty without discounting it: $155,930 + $12,000. Bear pays it at the end of Year 4, so it is included at its present value, $9,505.\n\n**$221,280.** This measures the lease over the full six years: $45,000 × 4.917324. Because Bear is reasonably certain to terminate, the lease term ends after Year 4, and the Year 5 and Year 6 payments are not lease payments.\n\nThe six-period factors are there to distract. They would apply only if Bear were reasonably certain **not** to terminate. The signed contract for its own distribution center, ready at the end of Year 4, is what makes termination reasonably certain.",
+      "text": "The answer is $165,435. Because Bear is reasonably certain to terminate at the end of Year 4, the lease term is four years and the $12,000 penalty is a lease payment: $45,000 × 3.465106 = $155,930, plus $12,000 × 0.792094 = $9,505.\n\n**$155,930.** This measures the four payments but leaves out the penalty. When the lease term reflects the lessee terminating, the termination penalty is a lease payment, discounted like any other.\n\n**$165,435.** This is the answer: $155,930 + $9,505 = $165,435, discounted at the 6% incremental borrowing rate because the implicit rate is not readily determinable.\n\n**$167,930.** This adds the $12,000 penalty without discounting it: $155,930 + $12,000. Bear pays it at the end of Year 4, so it is included at its present value, $9,505.\n\n**$221,280.** This measures the lease over the full six years: $45,000 × 4.917324. Because Bear is reasonably certain to terminate, the lease term ends after Year 4, and the Year 5 and Year 6 payments are not lease payments.\n\nThe six-period factors are there to distract. They would apply only if Bear were reasonably certain **not** to terminate.",
       "followups": [
         "What if Bear were reasonably certain not to terminate?",
         "What interest expense does Bear report in Year 1?",

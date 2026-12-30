@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02160",
+  "hash": "f55bcfb96eac",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02160.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the comparison worked, and the reports of returns did not work as designed. The two returns were found by one control because the other had missed them.\n\n**The comparison worked, and the reports of returns did not work as designed.** This is the answer. The comparison is supposed to find returns with no credit, and it found two. The warehouse staff are supposed to report every return, and two went unreported. One result speaks about both controls.\n\n**Neither control worked, because two customers had to wait for their credits.** The delay is real, and it comes from the design: a control that finds errors after the fact always leaves them in place for a while. The comparison would have failed if it had missed the returns or if nobody had issued the credits.\n\n**Both controls worked, because both customers received their credits in the end.** The final result was right, which makes this tempting. But the reports did nothing to bring it about. Without the comparison, both customers would still be waiting.\n\n**The comparison worked, and it gives no evidence about the reports of returns.** The auditor didn't set out to test the reports, but evidence counts wherever it turns up. Two known failures would have to be weighed before anyone relied on that control.\n\nA good habit is to ask of every error that a control finds: which earlier control should have stopped it?",
+      "followups": [
+        "Could the auditor still rely on the comparison alone?",
+        "Is a missed report a design or an operating problem?",
+        "What would make the reporting of returns more dependable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02160.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what one control's results say about another.\n\nControls over a risk often come in layers. A preventive control tries to keep the error out of the records. A detective control looks for errors that got in anyway. When the detective control finds something, it shows two things at once: that it can find errors, and that the layer in front of it let one through.\n\nAt Sloth, the reports from the warehouse are the first layer. They depend on a busy person remembering to send one. The monthly comparison is the second layer. It doesn't depend on that person's memory, because it starts from the goods that came back.\n\nThe auditor uses the result in three ways:\n\n- **For the comparison,** it is some evidence that the control is in use and finds differences.\n- **For the reports,** it is evidence of two failures. The auditor records them against that control in the matrix.\n- **For the choice of controls,** it points to the comparison as the one to rely on.\n\nThe result also has a limit. Finding two doesn't prove that there were only two. That depends on how carefully the comparison was made, and on whether it covered all the goods that came back.\n\nSee [Describe the Control as It Works](/textbook/aud/internal-control/risk-and-control-matrices#describe-the-control-as-it-works).",
+      "followups": [
+        "How would the auditor test the monthly comparison?",
+        "What if a comparison finds no differences at all?",
+        "Which misstatement does an unreported return cause?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02160.mcq-explain-choices": 1,
+    "MCQ-AUD-02160.mcq-concept": 1
+  }
+}

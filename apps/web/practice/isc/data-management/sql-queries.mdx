@@ -14,12 +14,25 @@ These questions test [The Basic Shape](/textbook/isc/data-management/sql-queries
 
 <MultipleChoice id="MCQ-ISC-00928">
 
-An analyst gives an auditor this query, which the analyst describes as the total of Bear Co.'s open invoices of \$9,500 or more. Using the sample Invoices table, what total does the query return?
+Bear Co.'s Invoices table holds these rows:
+
+| InvoiceID | Amount | Status |
+|---:|---:|---|
+| 5001 | 12000 | Paid |
+| 5002 | 45000 | Open |
+| 5003 | 18000 | Open |
+| 5004 | 9500 | Disputed |
+| 5005 | 30000 | Open |
+| 5006 | 7000 | Open |
+| 5007 | 4000 | Open |
+| 5008 | 6000 | Open |
+
+An analyst gives an auditor this query, which the analyst describes as the total of the open invoices of \$9,500 or more. What total does the query return?
 
 ```sql
 SELECT SUM(Amount) AS OpenTotal
 FROM Invoices
-WHERE Amount >= 9500   -- AND Status = 'Open'
+WHERE Amount >= 9500 -- AND Status = 'Open'
 ```
 
 - \$93,000
@@ -41,7 +54,7 @@ These questions test [The Order a Query Runs In](/textbook/isc/data-management/s
 
 <MultipleChoice id="MCQ-ISC-00929">
 
-A reviewer examines this query against Bear Co.'s sample Invoices table:
+A reviewer examines this query of Bear Co.'s Invoices table:
 
 ```sql
 SELECT CustomerID, SUM(Amount) AS Total
@@ -63,7 +76,7 @@ In what order does the database process the query's `WHERE`, `HAVING`, `SELECT`,
 - `HAVING`, `WHERE`, `SELECT`, `ORDER BY`
   > This filters groups before rows. Groups are formed only from the rows `WHERE` keeps, so `WHERE` must run first.
 
-The processing order is `FROM`, `WHERE`, `GROUP BY`, `HAVING`, `SELECT`, `DISTINCT`, and `ORDER BY`. Here `WHERE` drops paid invoice 5001, `GROUP BY` forms one group per customer, `HAVING` keeps the groups whose totals exceed \$10,000, `SELECT` computes the output columns and names the total, and `ORDER BY` sorts on that name. The order explains why a total can be tested in `HAVING` but not in `WHERE`, and why `ORDER BY` can use the alias Total. For completeness, the clauses that run first, through `HAVING`, are the ones that lose rows, so they deserve the closest reading.
+The processing order is `FROM`, `WHERE`, `GROUP BY`, `HAVING`, `SELECT`, `DISTINCT`, and `ORDER BY`. Here `WHERE` drops the paid invoices, `GROUP BY` forms one group per customer, `HAVING` keeps the groups whose totals exceed \$10,000, `SELECT` computes the output columns and names the total, and `ORDER BY` sorts on that name. The order explains why a total can be tested in `HAVING` but not in `WHERE`, and why `ORDER BY` can use the alias Total. For completeness, the clauses that run first, through `HAVING`, are the ones that lose rows, so they deserve the closest reading.
 
 </MultipleChoice>
 
@@ -73,7 +86,20 @@ These questions test [Comparison and Logical Operators](/textbook/isc/data-manag
 
 <MultipleChoice id="MCQ-ISC-00930">
 
-An analyst wants Bear Co.'s open or disputed invoices of more than \$10,000 and writes:
+Bear Co.'s Invoices table holds these rows:
+
+| InvoiceID | Amount | Status |
+|---:|---:|---|
+| 5001 | 12000 | Paid |
+| 5002 | 45000 | Open |
+| 5003 | 18000 | Open |
+| 5004 | 9500 | Disputed |
+| 5005 | 30000 | Open |
+| 5006 | 7000 | Open |
+| 5007 | 4000 | Open |
+| 5008 | 6000 | Open |
+
+An analyst wants the open or disputed invoices of more than \$10,000 and writes:
 
 ```sql
 SELECT InvoiceID, Status, Amount
@@ -102,7 +128,20 @@ These questions test [Excluding Several Values](/textbook/isc/data-management/sq
 
 <MultipleChoice id="MCQ-ISC-00931">
 
-Another team is testing Bear Co.'s open invoices of more than \$10,000. An auditor wants every other invoice in the sample Invoices table, none of which has a NULL status or amount. Which `WHERE` clause returns them?
+Bear Co.'s Invoices table holds these rows:
+
+| InvoiceID | Amount | Status |
+|---:|---:|---|
+| 5001 | 12000 | Paid |
+| 5002 | 45000 | Open |
+| 5003 | 18000 | Open |
+| 5004 | 9500 | Disputed |
+| 5005 | 30000 | Open |
+| 5006 | 7000 | Open |
+| 5007 | 4000 | Open |
+| 5008 | 6000 | Open |
+
+Another team is testing the open invoices of more than \$10,000. An auditor wants every other invoice. Which of the following `WHERE` clauses returns them?
 
 - `WHERE Status <> 'Open' AND Amount <= 10000`
   > This keeps only invoices that are both not open and \$10,000 or less, which is invoice 5004 alone. An invoice that fails either of the other team's tests belongs here, so the negated tests are joined with `OR`.
@@ -162,7 +201,17 @@ These questions test [Missing Values: NULL](/textbook/isc/data-management/sql-qu
 
 <MultipleChoice id="MCQ-ISC-00933">
 
-For a credit review, an analyst wants the customers in Bear Co.'s sample Customers table that have no credit limit on file or a limit of \$30,000 or less, and runs:
+Bear Co.'s Customers table holds these rows:
+
+| CustomerName | CreditLimit |
+|---|---:|
+| Polar Inc. | 50000 |
+| Grizzly Inc. | 60000 |
+| Panda Industries | 30000 |
+| Kodiak Partners | 20000 |
+| Sun Bear Sporting | NULL |
+
+For a credit review, an analyst wants the customers that have no credit limit on file or a limit of \$30,000 or less, and runs:
 
 ```sql
 SELECT CustomerName
@@ -263,7 +312,7 @@ These questions test [Aggregates Over No Rows](/textbook/isc/data-management/sql
 
 <MultipleChoice id="MCQ-ISC-00936">
 
-An analyst wants the total of each customer's open invoices in Bear Co.'s sample Invoices table, but types the status wrong:
+Every invoice in Bear Co.'s Invoices table has a status of Paid, Open, or Disputed. An analyst wants the total of each customer's open invoices, but types the status wrong:
 
 ```sql
 SELECT CustomerID, SUM(Amount) AS Total
@@ -293,7 +342,20 @@ These questions test [GROUP BY and HAVING](/textbook/isc/data-management/sql-que
 
 <MultipleChoice id="MCQ-ISC-00937">
 
-Using Bear Co.'s sample Invoices table, which customers does this query return?
+Bear Co.'s Invoices table holds these rows:
+
+| InvoiceID | CustomerID | Amount |
+|---:|---:|---:|
+| 5001 | 101 | 12000 |
+| 5002 | 102 | 45000 |
+| 5003 | 101 | 18000 |
+| 5004 | 103 | 9500 |
+| 5005 | 102 | 30000 |
+| 5006 | 104 | 7000 |
+| 5007 | 199 | 4000 |
+| 5008 | 103 | 6000 |
+
+Which customers does this query return?
 
 ```sql
 SELECT CustomerID, SUM(Amount) AS Total
@@ -312,7 +374,7 @@ HAVING SUM(Amount) > 10000
 - Customers 101, 102, and 103
   > This totals all eight invoices, as if there were no `WHERE` clause. `WHERE` removes invoices 5002 and 5005 before grouping, so customer 102 has no rows left and no group.
 
-`WHERE` filters rows; `HAVING` filters totals. `WHERE Amount < 20000` removes invoices 5002 (\$45,000) and 5005 (\$30,000), both Grizzly Inc.'s. The six remaining invoices group into customer 101 (\$12,000 + \$18,000 = \$30,000), 103 (\$9,500 + \$6,000 = \$15,500), 104 (\$7,000), and 199 (\$4,000), and `HAVING SUM(Amount) > 10000` keeps 101 and 103. Customer 102, with the largest balance in the table, is missing from the result because the row filter removed every one of its invoices: a `WHERE` on individual amounts changes which customers can reach the totals.
+`WHERE` filters rows; `HAVING` filters totals. `WHERE Amount < 20000` removes invoices 5002 (\$45,000) and 5005 (\$30,000), both customer 102's. The six remaining invoices group into customer 101 (\$12,000 + \$18,000 = \$30,000), 103 (\$9,500 + \$6,000 = \$15,500), 104 (\$7,000), and 199 (\$4,000), and `HAVING SUM(Amount) > 10000` keeps 101 and 103. Customer 102, with the largest balance in the table, is missing from the result because the row filter removed every one of its invoices: a `WHERE` on individual amounts changes which customers can reach the totals.
 
 </MultipleChoice>
 
@@ -361,7 +423,20 @@ These questions test [Grouping into Categories with CASE](/textbook/isc/data-man
 
 <MultipleChoice id="MCQ-ISC-00939">
 
-An analyst wants the number of invoices and the open amount for Polar Inc. (customer 101) and Panda Industries (customer 103) from Bear Co.'s sample Invoices table, in one pass:
+Bear Co.'s Invoices table holds these rows:
+
+| InvoiceID | CustomerID | Amount | Status |
+|---:|---:|---:|---|
+| 5001 | 101 | 12000 | Paid |
+| 5002 | 102 | 45000 | Open |
+| 5003 | 101 | 18000 | Open |
+| 5004 | 103 | 9500 | Disputed |
+| 5005 | 102 | 30000 | Open |
+| 5006 | 104 | 7000 | Open |
+| 5007 | 199 | 4000 | Open |
+| 5008 | 103 | 6000 | Open |
+
+An analyst wants the number of invoices and the open amount for Polar Inc. (customer 101) and Panda Industries (customer 103), in one pass:
 
 ```sql
 SELECT COUNT(*) AS Invoices,

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02104",
+  "hash": "ac81ea2a6384",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02104.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The firm may interview Grizzly's candidates and advise on their competence. A controller holds a key position, and for such a job the AICPA Code leaves the finding, the checking, and the choosing to the client.\n\n**Search for people who meet Grizzly's written criteria.** For a job outside the key positions, such as a warehouse supervisor, a search with the client's criteria is allowed. For a controller it is not. Whoever does the searching decides who is even considered.\n\n**Interview Grizzly's candidates and advise on their competence.** This is the answer. Auditors know what the work of a controller takes, and saying whether a candidate has those skills is advice. Grizzly found the candidates and will compare them itself.\n\n**Check the references of the finalists whom Grizzly picks.** It looks like a clerical step, but the Code names it among those that impair independence for a key position. The firm would be vouching for the person who will prepare the statements that it audits.\n\n**Rank the three finalists and name the one whom Grizzly should hire.** The firm may recommend candidates for a key position only if it names more than one and does not rank them. A ranking with a winner leaves Grizzly little to decide.\n\nThat Grizzly makes the final choice is true in all four cases, so it cannot be what separates them. Without it, even the interview would not be allowed.",
+      "followups": [
+        "Which jobs count as key positions?",
+        "May the firm help write the job description?",
+        "What if a firm employee applies for the job?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02104.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how much help an auditor may give with hiring under the AICPA Code. The answer depends on the job. A **key position** is one with primary responsibility for significant accounting functions or for the statements, or with influence over what they say, such as the CFO or the controller.\n\n| Help | Key position | Other jobs |\n|---|---|---|\n| Advise on the job description | Allowed | Allowed |\n| Interview, and advise on competence | Allowed | Allowed |\n| Search for candidates | Impairs | Allowed, with the client's criteria |\n| Recommend candidates | More than one, not ranked | Allowed, with care if only one fits |\n| Negotiate or hire | Impairs | Impairs |\n\nThe stricter column exists because the auditor will rely on this person. The controller answers the auditor's questions and prepares the numbers that are tested. An auditor who picked the controller has a reason to believe that the choice was a good one, and may be slow to doubt what the controller says.\n\nInterviewing is on the safe side of the line because it adds information without narrowing the field. The firm says how strong each of Grizzly's candidates is, and Grizzly weighs it with everything else.\n\nSee [Recruiting and Lending Staff](/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#recruiting-and-lending-staff).",
+      "followups": [
+        "How do the rules change if Grizzly is an issuer?",
+        "Can the firm recommend just one qualified candidate?",
+        "What threat does choosing the controller create?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02104.mcq-explain-choices": 1,
+    "MCQ-AUD-02104.mcq-concept": 1
+  }
+}

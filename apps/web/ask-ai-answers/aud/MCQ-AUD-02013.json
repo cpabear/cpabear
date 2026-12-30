@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02013",
+  "hash": "fa3340c8c157",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02013.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to test each control again, on different dates and with smaller samples. PCAOB standards call for current evidence about every control relied on, let past results reduce how much is needed, and ask for tests that people cannot predict.\n\n**Use the Year 1 results for controls that inquiry and inspection show are unchanged.** This is allowed for a nonissuer under AICPA standards, with conditions. For an issuer, an unchanged control still needs evidence from this year. What the auditor learned in Year 1 can shorten the work, not replace it.\n\n**Test half of the controls in Year 2 and the other half in Year 3.** This is a rotation, and PCAOB standards have none. The auditor also gives an opinion on internal control at the end of Year 2, and half of the controls behind it would have gone untested that year.\n\n**Repeat the Year 1 tests on the same dates and with the same sample sizes.** Each control gets current evidence, so this comes close. But in an integrated audit, the auditor varies the nature, timing, and extent of its tests from year to year. If the auditor always came in the same week for the same number of items, the staff would know when to be careful.\n\n**Test each control again, on different dates and with smaller samples.** This is the answer. Every control is tested in Year 2. A year without deviations and with no changes supports smaller samples, and new dates bring in some surprise.\n\nSmaller samples are a judgment, not a right. Deviations in Year 1, new staff, or a change in the transactions would point toward more testing.",
+      "followups": [
+        "What else could the auditor vary from year to year?",
+        "How is benchmarking different from using last year's evidence?",
+        "What would call for larger samples in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02013.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what an issuer's auditor may do with **last year's tests of controls**.\n\nThe rule under PCAOB standards is that each year stands on its own. For every control it relies on, the auditor obtains evidence during the current year's audit about both its design and its operation. Investors get a new opinion each year, and staff, systems, and pressures can change in between.\n\nPast knowledge still has a use. It affects **how much** evidence is needed this year. The auditor considers, for example:\n\n- the inherent risk and how large a misstatement the control should stop;\n- whether the volume or nature of the transactions changed;\n- whether the account has a history of errors;\n- who performs the control, and whether they changed; and\n- how much the control depends on others, such as general IT controls.\n\nIn an integrated audit there is a further rule: the auditor **varies** the tests from year to year, with other dates, other numbers of items, or another mix of procedures. A test that everyone expects may show only how the staff behave when they expect it.\n\nAt Sloth Security, Year 1 brought no deviations, and nothing has changed. So the auditor may test fewer items in Year 2, but it tests every control, and not as an exact copy of last year's work. Skipping unchanged controls, or taking turns over three years, belongs to AICPA standards. See [Last Year's Evidence Under PCAOB Standards](/textbook/aud/audit-evidence-and-procedures/tests-of-controls#last-years-evidence-under-pcaob-standards).",
+      "followups": [
+        "What may a nonissuer's auditor do that this one may not?",
+        "Does an automated control need a new test every year?",
+        "Why would predictable tests be weaker evidence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02013.mcq-explain-choices": 1,
+    "MCQ-AUD-02013.mcq-concept": 1
+  }
+}

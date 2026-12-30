@@ -1,6 +1,6 @@
 {
   "question": "MCQ-FAR-00949",
-  "hash": "a65a0b9f6e2b",
+  "hash": "971768e86abe",
   "answers": [
     {
       "id": "MCQ-FAR-00949.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-FAR-00949.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests which costs belong in an asset's cost, and how depreciation is handled when a capital cost was expensed by mistake.\n\n**The rule.** An asset's cost includes everything needed to get it ready for its intended use: the price, plus freight, installation, and testing. Costs that only keep assets in working order, such as routine servicing, are expensed as incurred. So the $12,000 to install and test the new mixing machine is part of the machine, $120,000 in all, while the $1,500 of servicing on other machines stays in expense.\n\n**Depreciation on the corrected cost.** A capitalizable cost that was expensed is added to the asset and depreciated from the month the asset was placed in service, not from the month the error is found. The machine went into service in March, so the $12,000 gets ten months of depreciation in Year 2.\n\n| Effect of the correction | Income before taxes |\n|---|---:|\n| Remove the $12,000 from repairs expense | 12,000 |\n| Depreciate it for March to December ($12,000 ÷ 10 × 10/12) | (1,000) |\n| **Net increase** | **11,000** |\n\nReviewers find this kind of error by scanning repairs and maintenance expense for large items, the reverse of vouching additions. See [Testing Additions](/textbook/far/accounting-basics/reconciling-inventory-ppe-and-payables#testing-additions).\n\nSo the correction increases income before taxes by $11,000.",
+      "text": "This question tests which costs belong in an asset's cost, and how depreciation is handled when a capital cost was expensed by mistake.\n\n**The rule.** An asset's cost includes everything needed to get it ready for its intended use: the price, plus freight, installation, and testing. Costs that only keep assets in working order, such as routine servicing, are expensed as incurred. So the $12,000 to install and test the new machine is part of the machine, $120,000 in all, while the $1,500 of servicing on other machines stays in expense.\n\n**Depreciation on the corrected cost.** A capitalizable cost that was expensed is added to the asset and depreciated from the month the asset was placed in service, not from the month the error is found. The machine went into service in March, so the $12,000 gets ten months of depreciation in Year 2.\n\n| Effect of the correction | Income before taxes |\n|---|---:|\n| Remove the $12,000 from repairs expense | 12,000 |\n| Depreciate it for March to December ($12,000 ÷ 10 × 10/12) | (1,000) |\n| **Net increase** | **11,000** |\n\nReviewers find this kind of error by scanning repairs and maintenance expense for large items, the reverse of vouching additions. See [Testing Additions](/textbook/far/accounting-basics/reconciling-inventory-ppe-and-payables#testing-additions).\n\nSo the correction increases income before taxes by $11,000.",
       "followups": [
         "Why is installation part of the machine's cost?",
         "How would an overhaul that extends life be treated?",

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02112",
+  "hash": "a10a8d8b12b6",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02112.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The amount matters only for the partner's fund. That interest in Cub is indirect, and an indirect interest impairs independence only if it is material. The other three ties impair it whatever their size.\n\n**The partner owns 8% of a diversified fund with Cub shares.** This is the answer. For someone who owns 5% or less of a diversified mutual fund, the AICPA Code treats the interest as immaterial without more work. This partner is over that line, so the partner's part of the Cub shares has to be worked out and compared with the partner's net worth.\n\n**The lead partner's spouse owns a few of Cub's shares.** \"A few\" suggests a small sum, but the shares are a direct interest, and a spouse's holdings count as the partner's own. One share would be enough.\n\n**A staff member of the firm signs one of Cub's smaller checks.** A small check is still a payment that the firm authorized. The Code bars the act, not payments above a certain size.\n\n**A tax manager of the firm votes on Cub's board.** No amount is involved at all. A voting director helps to run the client.\n\nWhen a case gives you an amount, first ask what kind of tie it belongs to. For a direct interest, a signature, or a board seat, the amount is there to distract. For an indirect interest, it is the whole question.",
+      "followups": [
+        "How is the partner's part of Cub worked out?",
+        "For which other ties does the amount matter?",
+        "What if the fund were not diversified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02112.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the last step in an independence case: whether size makes a difference. The AICPA Code gives two kinds of answer.\n\n| Tie | Does the amount matter? |\n|---|---|\n| Direct interest, such as shares | No |\n| Signing checks or approving payments | No |\n| Voting seat on the client's board | No |\n| Indirect interest, such as shares held through a fund | Yes |\n| Most joint investments and business ventures | Yes |\n| Overdue fees | Yes |\n\nWhat separates the two groups is how the tie looks from outside. A person who owns the client's shares has a stake in the result, and no one can say at what sum the stake begins to work on that person's judgment. So the Code draws the line at zero. A person who owns part of a fund never chose the client's shares, may not know that the fund holds them, and cannot sell them. For such a tie to matter, it has to be large.\n\nThe 5% line for diversified funds is a shortcut within the second group. It spares people with ordinary index funds from working out their part of every client. At 8%, the shortcut is gone and the calculation has to be done.\n\nSee [How to Work an Independence Question](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#how-to-work-an-independence-question).",
+      "followups": [
+        "Does the SEC draw these lines in the same place?",
+        "What makes an indirect interest material?",
+        "Is a loan from a client tested for size?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02112.mcq-explain-choices": 1,
+    "MCQ-AUD-02112.mcq-concept": 1
+  }
+}

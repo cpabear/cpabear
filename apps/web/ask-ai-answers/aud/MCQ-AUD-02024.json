@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02024",
+  "hash": "4e21a71c9dc5",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02024.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The fee structure and any side agreement are described in writing for the tax service only. For a permitted nonaudit service related to internal control over financial reporting, the written description covers the scope.\n\n**The scope of the service, before the audit committee approves it.** This is required, but for both services. A committee cannot judge a service without knowing what it includes, so the two rules share this item.\n\n**The service's potential effects on the firm's independence.** These matter for both services as well. The firm discusses them with the committee and documents the discussion. They are part of a conversation, not of the written description that the question asks about.\n\n**The fee structure and any side agreement about the service.** This is the answer. For a tax service, the firm puts in writing the scope, the fee structure, any side letter or other agreement about the service, and any arrangement to pay or share fees with someone else for promoting a transaction. Tax work has sometimes been sold for fees that depended on the result, so how the firm is paid can matter as much as what it does.\n\n**The approval that Polar's CFO has given for the service.** Neither rule asks for this. The audit committee approves the auditor's services in advance, and a manager's approval cannot take its place. The CFO is one of the people whose work the auditor examines.",
+      "followups": [
+        "What is a side letter in a tax engagement?",
+        "Which tax services may an issuer's auditor not provide?",
+        "Must the audit committee approve every service in advance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02024.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question compares what an issuer's auditor must give the audit committee before it approves two kinds of permitted services.\n\nThe committee approves the auditor's services in advance, because work done for the company may weaken the auditor's independence. To decide well, the committee has to know what it is approving. PCAOB rules make sure of that for two kinds of services that deserve extra care.\n\n**Tax services** (Rule 3524). The firm describes in writing:\n\n- the scope of the service;\n- the fee structure;\n- any side letter or other agreement about the service; and\n- any arrangement to pay or share fees with someone else for promoting a transaction.\n\n**Nonaudit services related to internal control over financial reporting** (Rule 3525). The firm describes the scope in writing.\n\nFor both, the firm then discusses with the committee how the service could affect its independence, and it documents the discussion.\n\nThe tax list is longer because of how some tax work was sold in the past: products marketed by outside promoters, with fees tied to the tax saved. A firm paid in that way has a stake in the result that it will later audit. The internal control rule guards against a different danger, that the firm helps to build the controls it will test.\n\nAt Polar, both services are permitted, so the question is only about the paperwork. The fee structure and side agreements belong to the tax service. See [What the Committee Weighs Before It Approves a Service](/textbook/aud/completing-the-audit-and-reporting/communications-with-audit-committees#what-the-committee-weighs-before-it-approves-a-service).",
+      "followups": [
+        "Can an issuer's auditor charge a contingent fee for tax work?",
+        "Which control services are prohibited for an issuer's auditor?",
+        "What must the firm document after the discussion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02024.mcq-explain-choices": 1,
+    "MCQ-AUD-02024.mcq-concept": 1
+  }
+}

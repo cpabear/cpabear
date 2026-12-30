@@ -1,6 +1,6 @@
 {
   "question": "MCQ-AUD-01131",
-  "hash": "bed0e410153f",
+  "hash": "b5d775516b5c",
   "answers": [
     {
       "id": "MCQ-AUD-01131.mcq-explain-choices.v3",
@@ -9,7 +9,7 @@
       "followups": [
         "When else does an examination report need a restricted-use alert?",
         "Who is the responsible party in this engagement?",
-        "Does Bear's written assertion change who may use the report?"
+        "Does a written assertion change who may use the report?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"

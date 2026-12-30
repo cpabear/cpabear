@@ -25,7 +25,7 @@ The five contract criteria in Step 1 are that the parties have approved the cont
 
 <MultipleChoice id="MCQ-BAR-00502">
 
-In Year 2, Polar Inc. and Grizzly Inc. sign a contract under which Polar will deliver equipment to Grizzly for \$500,000. Both parties have approved the contract and are committed to it, and it states each party's rights and the payment terms. Which of the following additional facts would keep the arrangement from qualifying as a contract with a customer under Step 1?
+Polar Inc. and Grizzly Inc. approve and commit to a contract under which Polar will deliver equipment to Grizzly for \$500,000. The contract states each party's rights and the payment terms. Which of the following additional facts would keep it from qualifying as a contract with a customer under Step 1?
 
 - Grizzly has not yet paid any part of the price
   > Payment is not one of the criteria. A contract can exist before the customer pays anything.
@@ -56,7 +56,7 @@ Suppose Bear Co. agrees to provide monthly maintenance to a struggling customer 
 
 <MultipleChoice id="MCQ-BAR-00503">
 
-In Year 1, Panda Industries agrees to sell 10 machines to Kodiak Corp. for \$50,000 each. Because Kodiak is in financial difficulty, Panda concludes at contract inception that it is not probable that it will collect substantially all of the price. Panda delivers 4 machines. Kodiak pays \$50,000 toward them, which is nonrefundable, plus a \$10,000 deposit that Panda must refund if it does not deliver all 10 machines. In December, Year 1, after Kodiak misses several payments, Panda stops delivering; under the contract, it has no obligation to deliver more while Kodiak is in default. What amount of revenue should Panda recognize for Year 1?
+In Year 1, Panda Industries agrees to sell Kodiak Corp. 10 machines for \$50,000 each, although collection of substantially all of the price is not probable. Panda delivers 4 machines, and Kodiak pays \$50,000 toward them, which is nonrefundable, and a \$10,000 deposit, refundable if Panda does not deliver all 10. After Kodiak misses payments, Panda stops delivering and has no obligation to deliver more. What amount of revenue should Panda recognize for Year 1?
 
 - \$0
   > This waits until substantially all of the consideration is received or the contract is terminated. Revenue is also recognized when the seller has transferred the goods the payment relates to, has stopped transferring and has no obligation to transfer more, and the payment is nonrefundable.
@@ -73,7 +73,7 @@ Because collection was not probable at inception, the arrangement fails Step 1, 
 
 <MultipleChoice id="MCQ-BAR-00504">
 
-On January 1, Year 1, Grizzly Inc. contracts to clean Polar Inc.'s offices for two years at \$20,000 a month, and collection is probable. Grizzly performs each month, and Polar pays for January through June. On October 1, Year 1, Polar loses its largest customer, and its ability to pay deteriorates significantly. Grizzly concludes that collection of the consideration for the remaining services is no longer probable. It expects to collect only \$15,000 of the \$60,000 Polar owes for July through September. Grizzly keeps cleaning through December, but Polar pays nothing more in Year 1. What amount of revenue should Grizzly recognize from the contract for Year 1?
+On January 1, Year 1, Grizzly Inc. contracts to clean Polar Inc.'s offices for two years at \$20,000 a month, and collection is probable. Polar pays for January through June. On October 1, its ability to pay deteriorates significantly, so collection for the remaining services is no longer probable, and Grizzly expects only \$15,000 of the \$60,000 owed for July through September. Grizzly cleans through December, but Polar pays nothing more. What amount of revenue should Grizzly recognize for Year 1?
 
 - \$120,000
   > This reverses the revenue for July through September. Revenue already recognized is not reversed when collectibility changes; the unpaid receivable is evaluated for credit losses instead.
@@ -140,7 +140,7 @@ The contract has **two** performance obligations: the customized software (licen
 
 <MultipleChoice id="MCQ-BAR-00506">
 
-Grizzly Inc. contracts with Panda Industries for \$9,000,000 to design and build a production line. Grizzly will supply six machines, install them, and write the control software that links them, and it is responsible for integrating all of them into a working line that meets Panda's output specifications. Grizzly sells each machine separately, and other firms offer installation. The contract also includes a standard training course for Panda's operators, which Grizzly sells separately and which does not change the line, and three years of remote monitoring once the line is running, which Grizzly also sells separately. How many performance obligations does the contract contain?
+Grizzly Inc. contracts to build a production line for Panda Industries for \$9,000,000. It will supply six machines, install them, write their control software, and integrate them into a working line that meets Panda's output specifications. It will also provide a standard training course, which does not change the line, and three years of remote monitoring. Grizzly sells the machines, training, and monitoring separately, and other firms offer installation. How many performance obligations does the contract contain?
 
 - 1
   > This combines everything in the contract because it has one price. The training and the monitoring are sold separately and are not inputs to the line, so each is a separate performance obligation.
@@ -204,7 +204,7 @@ Suppose Grizzly Inc. sells \$500,000 of equipment to a customer in a new market.
 
 <MultipleChoice id="MCQ-BAR-00508">
 
-Polar Inc. sells \$800,000 of equipment to a distributor in a new region. Polar's practice in new markets is to accept less than the invoiced price to build relationships, and it expects to accept \$720,000 from this distributor. Separately, because of the distributor's finances, Polar expects that 2% of the amount it will accept may not be collected. Collection of substantially all of the amount Polar expects to accept is probable. What amount of revenue should Polar recognize on the sale?
+Polar Inc. sells \$800,000 of equipment to a distributor in a new region, where its practice is to accept less than the invoiced price to build relationships. Polar expects to accept \$720,000. Because of the distributor's finances, it also expects that 2% of that amount may not be collected, although collection of substantially all of it is probable. What amount of revenue should Polar recognize on the sale?
 
 - \$705,600
   > This also deducts the expected credit loss (2% × \$720,000 = \$14,400). Amounts not expected to be collected because of the customer's credit risk are a credit loss expense, not a reduction of revenue.
@@ -225,7 +225,7 @@ The estimate is then **constrained**: variable consideration is included in the 
 
 <MultipleChoice id="MCQ-BAR-00509">
 
-On January 1, Year 1, Kodiak Corp. agrees to manage an investment fund for Polar Inc. for two years. Kodiak receives a fixed base fee of \$250,000 a year, earned evenly as it provides the service, plus an incentive fee of 20% of the fund's return above a market benchmark, measured over the full two years and paid at the end of Year 2. The fund's return depends on market prices, which are highly volatile. If the incentive fee were measured on December 31, Year 1, it would be \$400,000. Kodiak estimates a 50% chance that it will earn about that amount and a 50% chance that it will earn nothing. What amount of revenue should Kodiak recognize from the contract for Year 1?
+On January 1, Year 1, Kodiak Corp. begins managing an investment fund for a base fee of \$250,000 a year plus, at the end of Year 2, 20% of the fund's return above a market benchmark over the two years. The return is highly volatile. Measured at December 31, Year 1, the incentive fee would be \$400,000, and Kodiak estimates a 50% chance of earning about that amount and a 50% chance of earning nothing. What amount of revenue should Kodiak recognize for Year 1?
 
 - [o] \$250,000
   > The base fee for Year 1. The incentive fee depends on market prices outside Kodiak's influence, and the uncertainty lasts another year, so the constraint keeps it out of the transaction price.
@@ -255,7 +255,7 @@ Cr. Refund Liability[l] 6,500
 
 <MultipleChoice id="MCQ-BAR-00510">
 
-Kodiak Corp. sells a part to Grizzly Inc. for \$200 a unit. If Grizzly buys more than 5,000 units in the calendar year, the price of every unit it bought that year falls to \$180. Kodiak invoices \$200 a unit and will pay any rebate in January. In the first quarter, Grizzly bought 1,000 units, and Kodiak, expecting Grizzly to pass 5,000 units, recognized revenue at \$180 a unit and a refund liability for the difference. In the second quarter, Grizzly bought 2,000 units, but after it lost a major customer, Kodiak now expects Grizzly to buy only 4,000 units for the year, and it concludes that it is probable that a significant reversal will not occur at the \$200 price. What amount of revenue should Kodiak recognize for the second quarter?
+Kodiak Corp. sells Grizzly Inc. a part for \$200 a unit, or \$180 for every unit bought in the calendar year if Grizzly buys more than 5,000. In the first quarter, Grizzly bought 1,000 units, and Kodiak, expecting it to pass 5,000, recognized revenue at \$180 a unit and a refund liability. In the second quarter, Grizzly bought 2,000. Kodiak now expects only 4,000 for the year, and it is probable that a significant reversal will not occur at \$200 a unit. What amount of revenue should Kodiak recognize for the second quarter?
 
 - \$340,000
   > This makes the first-quarter catch-up in the wrong direction (2,000 × \$180 - \$20,000). Kodiak now expects to keep the full \$200 on the first-quarter units, so their revenue increases.
@@ -278,7 +278,7 @@ The expected value would be \$50,000 × 90% = \$45,000, but that amount cannot a
 
 <MultipleChoice id="MCQ-BAR-00511">
 
-Grizzly Inc. agrees to install a new inventory system for Polar Inc. for a fixed fee of \$300,000. Polar will pay a \$60,000 bonus if the system is running by June 30, and Grizzly will pay Polar a \$20,000 penalty if it is not. Based on a strong record on similar projects, Grizzly estimates an 85% chance of finishing by June 30 and concludes that the constraint does not limit its estimate. What transaction price should Grizzly use for the contract?
+Grizzly Inc. agrees to install an inventory system for Polar Inc. for \$300,000. Polar will pay a \$60,000 bonus if the system is running by June 30, and Grizzly will pay a \$20,000 penalty if it is not. Based on similar projects, Grizzly estimates an 85% chance of finishing by June 30 and concludes that the constraint does not limit its estimate. What transaction price should Grizzly use for the contract?
 
 - \$300,000
   > This leaves out the variable consideration. Grizzly has concluded that the constraint does not limit its estimate, so the estimated outcome is included.
@@ -304,7 +304,7 @@ Two ASUs refine how these rules apply to shares and options. Both are effective 
 
 <MultipleChoice id="MCQ-BAR-00512">
 
-In Year 1, Bear Co. sells \$1,000,000 of products to Polar Inc., a retailer, and control of all of them passes to Polar during the year. Bear pays Polar a \$30,000 slotting fee to place the products on its shelves. Bear also pays Polar \$60,000 to feature the products in Polar's weekly advertising. The advertising is a distinct service that Bear could buy from others, and its fair value is \$40,000. What amount of revenue should Bear recognize from Polar for Year 1?
+In Year 1, Bear Co. sells and delivers \$1,000,000 of products to Polar Inc., a retailer. Bear pays Polar a \$30,000 slotting fee to place the products on its shelves and \$60,000 to feature them in Polar's weekly advertising. The advertising is a distinct service with a fair value of \$40,000. What amount of revenue should Bear recognize from Polar for Year 1?
 
 - \$910,000
   > This deducts the whole advertising payment. The advertising is a distinct service, so its \$40,000 fair value is a selling expense, and only the \$20,000 paid above fair value reduces revenue.
@@ -321,7 +321,7 @@ Consideration payable to a customer reduces the transaction price unless it pays
 
 <MultipleChoice id="MCQ-BAR-00513">
 
-On January 1, Year 1, Panda Industries agrees to provide consulting services to Kodiak Corp. over six months in exchange for 10,000 shares of Kodiak's common stock, to be delivered when the work is complete. Panda's standalone selling price for the services is \$210,000. Kodiak's shares are worth \$20 each on January 1, Year 1; \$26 each on June 30, Year 1, when Panda completes the work and receives the shares; and \$23 each on December 31, Year 1. What amount of revenue should Panda recognize from the contract for Year 1?
+On January 1, Year 1, Panda Industries agrees to provide consulting services to Kodiak Corp. for 10,000 shares of Kodiak's common stock, which Panda receives when it completes the work on June 30. The shares are worth \$20 each on January 1, \$26 on June 30, and \$23 on December 31, and Panda's standalone selling price for the services is \$210,000. What amount of revenue should Panda recognize for Year 1?
 
 - [o] \$200,000
   > Noncash consideration is measured at its fair value at contract inception: 10,000 shares × \$20.
@@ -362,7 +362,7 @@ graph TD
 
 <MultipleChoice id="MCQ-BAR-00514">
 
-Bear Co. signs four contracts with customers. Any equipment or furniture is built in Bear's own plant. For which contract should Bear recognize revenue over time?
+Bear Co. signs four contracts with customers. Any equipment or furniture is built in Bear's own plant. For which of the following contracts should Bear recognize revenue over time?
 
 - [o] Making a custom machine, paid for work to date if canceled
   > A machine built to one customer's specifications has no alternative use to Bear, and Bear has an enforceable right to payment for its performance to date, so the third criterion is met.
@@ -422,7 +422,7 @@ Suppose Polar Inc. contracts to renovate a building for \$5,000,000. Expected co
 
 <MultipleChoice id="MCQ-BAR-00516">
 
-Bear Co. contracts to build a laboratory on Kodiak Corp.'s land for \$8,000,000 and measures progress using cost-to-cost. At inception, Bear estimated total costs at \$5,000,000. In Year 1, Bear incurs \$3,000,000 of costs, including \$600,000 to tear out and rebuild a floor that its crew poured incorrectly, a significant inefficiency not reflected in the contract price. At December 31, Year 1, Bear estimates total contract costs, excluding the wasted work, at \$6,000,000. What amount of revenue should Bear recognize for Year 1?
+Bear Co. uses cost-to-cost on an \$8,000,000 contract to build a laboratory for Kodiak Corp. In Year 1, it incurs \$3,000,000 of costs, including \$600,000 to redo a floor that its crew poured incorrectly, a significant inefficiency not reflected in the contract price. Its estimate of total contract costs, excluding the wasted work, was \$5,000,000 at inception and is \$6,000,000 at December 31, Year 1. What amount of revenue should Bear recognize for Year 1?
 
 - \$2,600,000
   > This deducts the wasted costs from revenue (\$3,200,000 - \$600,000). Wasted costs are expensed as incurred; they are left out of the progress measure but do not reduce revenue.
@@ -439,7 +439,7 @@ Costs of significant inefficiencies that were not reflected in the contract pric
 
 <MultipleChoice id="MCQ-BAR-00517">
 
-Grizzly Inc. contracts to renovate a hospital wing for Polar Inc. for \$10,000,000 and measures progress using cost-to-cost. Expected costs are \$8,000,000, including \$2,000,000 for a specialized boiler that Grizzly buys from a manufacturer and is not involved in designing or making. The boiler is not distinct from the renovation. Polar obtains control of the boiler when it is delivered to the site in December, Year 1, months before Grizzly installs it in Year 2. Grizzly's other costs incurred by December 31, Year 1, are \$1,800,000. What amount of revenue should Grizzly recognize for Year 1?
+Grizzly Inc. uses cost-to-cost on a \$10,000,000 contract to renovate a hospital wing for Polar Inc. Expected costs of \$8,000,000 include \$2,000,000 for a boiler that Grizzly buys and does not design or make. The boiler is not distinct from the renovation. Polar obtains control of it on delivery in December, Year 1, months before Grizzly installs it in Year 2. Grizzly's other costs in Year 1 are \$1,800,000. What amount of revenue should Grizzly recognize for Year 1?
 
 - \$2,400,000
   > This measures progress correctly on the rest of the contract but recognizes nothing for the boiler. Polar controls the boiler, so Grizzly recognizes revenue for it equal to its \$2,000,000 cost.
@@ -519,7 +519,7 @@ Kodiak Corp. builds a warehouse on Polar Inc.'s land for \$4,000,000 and recogni
 - \$520,000
   > This compares billings with costs incurred. Under ASC 606, the contract position compares billings with revenue recognized.
 
-Kodiak is 40% complete (\$1,280,000 ÷ \$3,200,000), so it has recognized \$1,600,000 of revenue. It has billed \$1,800,000, which is \$200,000 more than it has earned, so it reports a \$200,000 contract liability. Of the billings, \$300,000 is uncollected and is reported as accounts receivable. When revenue runs ahead of billings, as in Polar's warehouse above, the difference is a contract asset instead.
+Kodiak is 40% complete (\$1,280,000 ÷ \$3,200,000), so it has recognized \$1,600,000 of revenue. It has billed \$1,800,000, which is \$200,000 more than it has earned, so it reports a \$200,000 contract liability. Of the billings, \$300,000 is uncollected and is reported as accounts receivable. When revenue runs ahead of billings, the difference is a contract asset instead.
 
 </MultipleChoice>
 
@@ -598,7 +598,7 @@ Suppose Grizzly Inc. sells Polar Inc. equipment and two years of service for \$4
 
 <MultipleChoice id="MCQ-BAR-00522">
 
-On January 1, Year 1, Bear Co. sells Polar Inc. equipment and two years of support for \$600,000, plus a bonus of up to \$100,000 that depends on Polar's cost savings over the two years and does not relate specifically to either promise. At inception, Bear constrains the bonus to \$0. Its standalone selling prices at inception are \$480,000 for the equipment and \$240,000 for the support. Bear delivers the equipment on January 1, Year 1, and provides the support evenly over Years 1 and 2. At December 31, Year 1, Bear concludes that \$60,000 of the bonus is no longer constrained. By then, its standalone selling prices have changed to \$560,000 for the equipment and \$140,000 for the support. What amount of revenue should Bear recognize from the contract for Year 1?
+On January 1, Year 1, Bear Co. delivers equipment to Polar Inc. and begins support, provided evenly over Years 1 and 2, for \$600,000 plus a bonus of up to \$100,000 that does not relate specifically to either promise. Bear constrains the bonus to \$0 at inception but concludes at December 31, Year 1, that \$60,000 is no longer constrained. Standalone selling prices for the equipment and the support are \$480,000 and \$240,000 at inception and \$560,000 and \$140,000 at year-end. What amount of revenue should Bear recognize for Year 1?
 
 - \$500,000
   > This ignores the updated estimate of the bonus. The \$60,000 that is no longer constrained enters the transaction price at December 31, Year 1.
@@ -623,7 +623,7 @@ Bear Co. agrees to deliver 100 units to Polar Inc. at \$50 each. After 60 units 
 
 <MultipleChoice id="MCQ-BAR-00523">
 
-In Year 1, Polar Inc. contracts to sell Bear Co. 1,000 units of a product at \$100 each, its standalone selling price. Each unit is distinct, and control passes on delivery. By December 31, Year 1, Polar has delivered 500 units. On January 2, Year 2, the parties modify the contract to add 500 more units at \$70 each. Polar's standalone selling price for the product is still \$100 a unit. Polar delivers 600 units in Year 2. What amount of revenue should Polar recognize from the contract for Year 2?
+In Year 1, Polar Inc. contracts to sell Bear Co. 1,000 distinct units of a product at \$100 each, the standalone selling price, and delivers 500. On January 2, Year 2, the parties modify the contract to add 500 units at \$70 each, although the standalone selling price is still \$100. Polar delivers 600 units in Year 2. What amount of revenue should Polar recognize from the contract for Year 2?
 
 - \$42,000
   > This prices all 600 units at the new \$70. The added units carry a discount, so the remaining consideration is spread over all of the remaining units, original and added.
@@ -640,7 +640,7 @@ A modification is a separate contract only if it adds distinct goods at their st
 
 <MultipleChoice id="MCQ-BAR-00524">
 
-In Year 1, Polar Inc. contracts to build a factory for Bear Co. for \$3,000,000 and recognizes revenue over time using cost-to-cost. Estimated total costs are \$2,000,000. By December 31, Year 1, Polar has incurred \$800,000 of costs and recognized \$1,200,000 of revenue. On January 2, Year 2, the parties change the factory's design, adding \$900,000 to the price, and Polar estimates that the change adds \$500,000 to total costs. The added work is not distinct from the rest of the factory. By December 31, Year 2, Polar has incurred \$2,000,000 of costs in total. What amount of revenue should Polar recognize for Year 2?
+Polar Inc. uses cost-to-cost on a \$3,000,000 contract to build a factory, with estimated costs of \$2,000,000. In Year 1, it incurs \$800,000 of costs and recognizes \$1,200,000 of revenue. On January 2, Year 2, a design change, not distinct from the rest of the factory, adds \$900,000 to the price and \$500,000 to estimated costs. By December 31, Year 2, Polar has incurred \$2,000,000 of costs in total. What amount of revenue should Polar recognize for Year 2?
 
 - \$1,200,000
   > This uses the revised costs but leaves the \$900,000 price increase out of the transaction price (80% × \$3,000,000, less \$1,200,000). The modification changes both the price and the costs.
@@ -688,7 +688,7 @@ Second, the license must be **distinct** before these rules apply on their own. 
 
 <MultipleChoice id="MCQ-BAR-00525">
 
-On January 1, Year 1, Bear Co. licenses its well-known brand name to Polar Inc. for four years. Polar pays a fixed fee of \$400,000 at signing plus a royalty of 3% of its sales of products bearing the brand. The license is Bear's only promise in the contract. Bear expects Polar's sales of these products to total \$12,000,000 over the four years, and Polar's sales in Year 1 are \$2,500,000. What amount of revenue should Bear recognize from the license for Year 1?
+On January 1, Year 1, Bear Co. licenses its brand name to Polar Inc. for four years for \$400,000 at signing plus a royalty of 3% of Polar's sales of branded products. The license is Bear's only promise. Polar's sales of these products are \$2,500,000 in Year 1 and are expected to total \$12,000,000 over the four years. What amount of revenue should Bear recognize for Year 1?
 
 - \$100,000
   > This recognizes the fixed fee over the license term but leaves out the royalty. A sales-based royalty is recognized as the licensee's sales occur: 3% × \$2,500,000 = \$75,000 for Year 1.
@@ -705,7 +705,7 @@ A license of symbolic IP, such as a brand name, gives the customer a right to ac
 
 <MultipleChoice id="MCQ-BAR-00526">
 
-On January 1, Year 1, Grizzly Inc. licenses its accounting software to Kodiak Corp. for three years for \$360,000, paid at signing. The contract also promises Kodiak the updates Grizzly releases during the three years. The license and the updates are distinct performance obligations, with standalone selling prices of \$270,000 and \$90,000. Kodiak can use the software from January 1, Year 1, and Grizzly provides the updates evenly over the term. What amount of revenue should Grizzly recognize from the contract for Year 1?
+On January 1, Year 1, Grizzly Inc. licenses accounting software to Kodiak Corp. and promises updates, both for three years, for \$360,000 paid at signing. The license and the updates are distinct, with standalone selling prices of \$270,000 and \$90,000. Kodiak can use the software at once, and Grizzly provides the updates evenly over the term. What amount of revenue should Grizzly recognize for Year 1?
 
 - \$120,000
   > This spreads the whole fee over three years, as for symbolic IP. Software has standalone functionality, so the license is recognized when Kodiak can first use it.
@@ -762,7 +762,7 @@ Suppose Bear Co. charges Polar Inc. a nonrefundable \$24,000 setup fee plus \$5,
 
 <MultipleChoice id="MCQ-BAR-00528">
 
-On July 1, Year 1, Grizzly Inc. begins providing payroll processing to Kodiak Corp. under a one-year contract for \$4,000 a month. Grizzly also charges a nonrefundable \$36,000 setup fee at signing for setting up Kodiak's account, an activity that transfers no service to Kodiak. Kodiak may renew each year at the same monthly fee without paying the setup fee again. Grizzly concludes that this renewal option is a material right and expects Kodiak to renew twice, for three years of service in all. What amount of revenue should Grizzly recognize from the contract for Year 1?
+On July 1, Year 1, Grizzly Inc. begins a one-year contract to process Kodiak Corp.'s payroll for \$4,000 a month plus a nonrefundable \$36,000 setup fee. The setup transfers no service to Kodiak. Kodiak may renew each year without paying the fee again, an option that Grizzly concludes is a material right, and Grizzly expects it to renew twice, for three years of service in all. What amount of revenue should Grizzly recognize for Year 1?
 
 - \$24,000
   > This recognizes the monthly fees but none of the setup fee. The setup fee is an advance payment for the services, so part of it is recognized as the services are provided.
@@ -801,7 +801,7 @@ For a year, multiply by 365; for a quarter, use the quarter's revenue and about 
 
 <MultipleChoice id="MCQ-BAR-00529">
 
-Grizzly Inc.'s Year 2 revenue dashboard shows revenue of \$7,665,000, accounts receivable of \$1,365,000 at December 31, and days sales outstanding (DSO) of 65 days, up from 48 days in Year 1. Investigating the rise, Grizzly's controller finds a \$365,000 sale that was billed and recorded as revenue on December 30, Year 2, but shipped on January 4, Year 3. Under the contract, control passes to the customer on shipment, and the customer does not have to pay until the goods are delivered. Based on a 365-day year, what is Grizzly's Year 2 DSO after the error is corrected?
+Grizzly Inc. reports Year 2 revenue of \$7,665,000, accounts receivable of \$1,365,000 at December 31, and days sales outstanding (DSO) of 65 days, up from 48 in Year 1. These include a \$365,000 sale billed on December 30, Year 2, but shipped on January 4, Year 3. Control passes on shipment, and the customer does not have to pay until delivery. Based on a 365-day year, what is Grizzly's Year 2 DSO after the error is corrected?
 
 - 47.6 days
   > This removes the sale from receivables but not from revenue: \$1,000,000 ÷ \$7,665,000 × 365. The correction reduces both.
@@ -949,7 +949,7 @@ Cr. Service Revenue[r] 23,250
 
 <MultipleChoice id="MCQ-BAR-00532">
 
-Kodiak Corp. signs a contract with Grizzly Inc. for a fixed price of \$900,000 that covers custom equipment, routine installation that other vendors could perform, and one year of maintenance. The three are distinct performance obligations with standalone selling prices of \$800,000, \$50,000, and \$150,000. The equipment has no alternative use to Kodiak, which has an enforceable right to payment for work completed to date, so Kodiak recognizes it over time using cost-to-cost. The contract also offers a \$60,000 bonus if the equipment reaches a target output level, but Kodiak has never built equipment of this type and has no basis for predicting whether it will. At December 31, Year 1, the equipment is 40% complete, and installation and maintenance have not begun. What amount of revenue should Kodiak recognize for Year 1?
+Kodiak Corp. sells Grizzly Inc. custom equipment, installation, and maintenance for \$900,000. They are distinct, with standalone selling prices of \$800,000, \$50,000, and \$150,000. Kodiak will also receive a \$60,000 bonus if the equipment reaches a target output, but it has never built such equipment and has no basis for a prediction. Kodiak recognizes the equipment using cost-to-cost. At December 31, Year 1, the equipment is 40% complete, and installation and maintenance have not begun. What amount of revenue should Kodiak recognize for Year 1?
 
 - [o] \$288,000
   > The equipment's share of the \$900,000 price is 80% (\$800,000 of \$1,000,000), or \$720,000, and 40% of that is \$288,000.
@@ -987,7 +987,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-BAR-00533">
 
-Bear Co. sells Polar Inc. a software license, implementation services that significantly customize the software, and two years of post-contract support (PCS) for \$1,000,000. Bear's standalone selling prices are \$600,000 for the license, \$300,000 for the implementation, and \$100,000 for the PCS. Bear delivers the license on October 1, Year 1, and the PCS begins when the customized software goes live in Year 2. The customized software has no alternative use to Bear, and Bear has an enforceable right to payment for its work to date, so it recognizes the customized software over time using cost-to-cost. At December 31, Year 1, that work is 40% complete. What amount of revenue should Bear recognize for Year 1?
+For \$1,000,000, Bear Co. sells Polar Inc. a software license, implementation services that significantly customize the software, and two years of post-contract support (PCS), with standalone selling prices of \$600,000, \$300,000, and \$100,000. Bear delivers the license on October 1, Year 1, and recognizes the customized software over time using cost-to-cost. That work is 40% complete at December 31, Year 1, and the PCS begins in Year 2. What amount of revenue should Bear recognize for Year 1?
 
 - [o] \$360,000
   > The license and implementation form one performance obligation with a \$900,000 allocation, and 40% of it is earned: \$900,000 × 40%.
@@ -1004,7 +1004,7 @@ The implementation significantly customizes the software, so the license and imp
 
 <MultipleChoice id="MCQ-BAR-00534">
 
-Kodiak Corp. agrees to redesign Grizzly Inc.'s distribution network for a fixed fee of \$1,000,000 plus a success fee based on the savings Grizzly achieves over the next year. Based on many similar contracts, Kodiak estimates the success fee as follows:
+Kodiak Corp. agrees to redesign Grizzly Inc.'s distribution network for a fixed fee of \$1,000,000 plus a success fee based on Grizzly's savings over the next year. Based on many similar contracts, Kodiak estimates the success fee as follows:
 
 | Success fee | Probability |
 |---:|---:|
@@ -1013,7 +1013,7 @@ Kodiak Corp. agrees to redesign Grizzly Inc.'s distribution network for a fixed 
 | 300,000 | 40% |
 | 400,000 | 20% |
 
-Kodiak concludes that it is probable that a significant reversal of cumulative revenue will not occur if it includes \$150,000 of the success fee in the transaction price, but not if it includes more. What transaction price should Kodiak use for the contract?
+Kodiak concludes that it is probable that a significant reversal of cumulative revenue will not occur if it includes \$150,000 of the success fee, but not if it includes more. What transaction price should Kodiak use for the contract?
 
 - [o] \$1,150,000
   > The fixed fee plus the \$150,000 of the success fee that the constraint allows.
@@ -1030,7 +1030,7 @@ With many possible outcomes, the expected value of the success fee is \$0 × 10%
 
 <MultipleChoice id="MCQ-BAR-00535">
 
-In December, Year 1, Panda Industries sells \$800,000 of snack products to Polar Inc., a grocery chain, and control passes to Polar. At the same time, Panda distributes 100,000 coupons to consumers, each worth \$1 off Panda's products at Polar's stores. Panda will reimburse Polar \$1 for each coupon redeemed plus a \$0.10 handling fee, which does not pay for a distinct good or service. Based on experience, Panda expects 30% of the coupons to be redeemed, and 10,000 had been redeemed by December 31, Year 1. What amount of revenue should Panda recognize on the sale for Year 1?
+In December, Year 1, Panda Industries sells and delivers \$800,000 of products to Polar Inc., a grocery chain, and gives consumers 100,000 coupons worth \$1 each. For each coupon redeemed, Panda will reimburse Polar \$1 plus a \$0.10 handling fee, which does not pay for a distinct good or service. Based on experience, Panda expects 30% of the coupons to be redeemed, and 10,000 had been redeemed by December 31, Year 1. What amount of revenue should Panda recognize on the sale for Year 1?
 
 - [o] \$767,000
   > The sale less the expected payments to Polar for 30,000 coupons at \$1.10 each, \$33,000.
@@ -1047,7 +1047,7 @@ Coupons that Panda reimburses to Polar are consideration payable to a customer, 
 
 <MultipleChoice id="MCQ-BAR-00536">
 
-Kodiak Corp. provides four services under separate contracts. For which service does the customer simultaneously receive and consume the benefits of Kodiak's performance as Kodiak performs?
+Kodiak Corp. provides four services under separate contracts. For which of the following services does the customer simultaneously receive and consume the benefits of Kodiak's performance as Kodiak performs?
 
 - Preparing a tax return delivered only when finished
   > If Kodiak stopped partway, another preparer would have to substantially redo the work, because the customer receives nothing until the finished return is delivered.
@@ -1064,7 +1064,7 @@ The first over-time criterion is met when the customer simultaneously receives a
 
 <MultipleChoice id="MCQ-BAR-00537">
 
-In Year 1, Panda Industries contracts to sell Grizzly Inc. 800 units of a product at \$25 each, its standalone selling price. Each unit is distinct, and control passes on delivery. Panda delivers 300 units in Year 1. On January 3, Year 2, the parties add 500 units at \$19 each; because Grizzly now buys in much larger volumes, \$19 is Panda's standalone selling price for the added units. In Year 2, Panda delivers the remaining 500 original units and 100 of the added units. What amount of revenue should Panda recognize from the contract for Year 2?
+In Year 1, Panda Industries contracts to sell Grizzly Inc. 800 distinct units of a product at \$25 each, the standalone selling price, and delivers 300. On January 3, Year 2, the parties add 500 units at \$19 each, the standalone selling price for Grizzly's larger volumes. In Year 2, Panda delivers the other 500 original units and 100 of the added units. What amount of revenue should Panda recognize for Year 2?
 
 - \$11,400
   > This prices all 600 units at the new \$19. The original units keep their \$25 price, because the added units are a separate contract.
@@ -1098,7 +1098,7 @@ A license to software, which is functional IP, is a right to use the IP as it ex
 
 <MultipleChoice id="MCQ-BAR-00539">
 
-Grizzly Inc.'s fourth-quarter dashboard shows revenue of \$9,000,000 and gross profit of \$2,700,000, a gross margin of 30%, down from 36% in the third quarter. Investigating the drop, Grizzly's controller finds that in the fourth quarter Grizzly began selling a line of furniture that its suppliers price, ship directly to customers, and take back if returned; Grizzly keeps 10% of each sale. Grizzly recorded the \$2,000,000 that customers paid for the furniture as revenue and the \$1,800,000 it remitted to suppliers as cost of sales. What is Grizzly's fourth-quarter gross margin after the error is corrected?
+Grizzly Inc. reports fourth-quarter revenue of \$9,000,000 and gross profit of \$2,700,000, a gross margin of 30%, down from 36% in the third quarter. In the fourth quarter, it began selling furniture that suppliers price, ship directly to customers, and take back if returned. Grizzly keeps 10% of each sale. It recorded the \$2,000,000 customers paid as revenue and the \$1,800,000 it remitted to suppliers as cost of sales. What is Grizzly's fourth-quarter gross margin after the error is corrected?
 
 - 30.0%
   > This is the gross margin before the correction. Reporting the furniture net changes revenue, though not gross profit.
@@ -1115,7 +1115,7 @@ The suppliers set the price, fulfill the orders, and bear the inventory risk, so
 
 <MultipleChoice id="MCQ-BAR-00540">
 
-Panda Industries sells one-year software subscriptions, billed in full at the start of each term and recognized evenly over the term. Its Year 2 general ledger shows a contract liability of \$500,000 at January 1, billings of \$1,200,000, revenue of \$1,250,000, and a contract liability of \$450,000 at December 31. A recomputation from the subscription contracts shows that \$600,000 of the subscriptions billed is still unearned at December 31, Year 2. What amount of subscription revenue should Panda report for Year 2?
+Panda Industries bills one-year software subscriptions in advance and recognizes them evenly over the term. Its Year 2 ledger shows a contract liability of \$500,000 at January 1, billings of \$1,200,000, revenue of \$1,250,000, and a contract liability of \$450,000 at December 31. A recomputation shows that \$600,000 of the subscriptions billed is still unearned at December 31, Year 2. What amount of subscription revenue should Panda report for Year 2?
 
 - [o] \$1,100,000
   > The beginning contract liability plus billings, less the \$600,000 still unearned at year-end: \$500,000 + \$1,200,000 - \$600,000.
@@ -1132,7 +1132,7 @@ For a business that bills in advance, the ending contract liability equals the b
 
 <MultipleChoice id="MCQ-BAR-00541">
 
-Bear Co. signs a contract with Kodiak Corp. for a fixed price of \$760,000 that covers custom equipment and two years of maintenance, distinct performance obligations with standalone selling prices of \$600,000 and \$200,000. Kodiak will also pay an \$80,000 bonus if the equipment reaches a target output level, a payment that depends only on how the equipment performs. Based on its record with similar equipment, Bear concludes that the constraint does not limit the bonus. Bear recognizes the equipment over time using cost-to-cost, and at December 31, Year 1, the equipment is 50% complete; maintenance has not begun. What amount of revenue should Bear recognize for Year 1?
+Bear Co. sells Kodiak Corp. custom equipment and two years of maintenance for \$760,000. They are distinct, with standalone selling prices of \$600,000 and \$200,000. Kodiak will also pay an \$80,000 bonus that depends only on how the equipment performs and that the constraint does not limit. Bear recognizes the equipment over time using cost-to-cost. At December 31, Year 1, it is 50% complete, and maintenance has not begun. What amount of revenue should Bear recognize for Year 1?
 
 - \$285,000
   > This leaves out the bonus (\$570,000 × 50%). The constraint does not limit it, so it is part of the transaction price.

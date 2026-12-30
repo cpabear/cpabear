@@ -14,7 +14,7 @@ These questions test [The ADA Process](/textbook/aud/audit-evidence-and-procedur
 
 <MultipleChoice id="MCQ-AUD-01526">
 
-Kodiak Corp.'s audit staff loaded Kodiak's entire Year 2 general ledger, 210,000 entries, into an analytics tool after agreeing the record count and dollar total to Kodiak's system. Without first deciding which risk or assertion the work would address, the staff ran every test the tool offers. The result is a list of 3,400 flagged entries that the engagement team cannot tie to any account or assertion. Under the AICPA's ADA process, which step was performed poorly?
+The audit staff agreed Kodiak Corp.'s general ledger file to the system's control totals, then ran every test an analytics tool offers without choosing a risk or assertion to address. The staff cannot link the 3,400 flagged entries to any assertion. Under the AICPA's ADA process, which step was performed poorly?
 
 - [o] Plan the ADA
   > Planning defines the objective, the population, the technique, and what will count as a notable item. The staff skipped it, so the analysis produced a list of oddities rather than audit evidence.
@@ -35,7 +35,7 @@ These questions test [Relational Databases](/textbook/aud/audit-evidence-and-pro
 
 <MultipleChoice id="MCQ-AUD-01527">
 
-Polar Inc.'s sales database is normalized. The customers table holds each customer's number (the table's primary key), name, state, and credit limit. The invoices table holds each invoice's number (the table's primary key), date, amount, and the number of the customer billed. Polar issued 48,000 invoices in Year 2 to customers in 14 states. The auditor wants to total Year 2 invoices by the state of the customer billed. What must the auditor's query do?
+In Polar Inc.'s normalized database, the customers table lists each customer's number (the primary key), name, and state. The invoices table lists each invoice's number (the primary key), amount, and customer number. What must the auditor's query do to total the 48,000 invoices by state?
 
 - Group the invoices by the state field in the invoices table
   > In a normalized design, each customer's state is stored once, in the customers table, not repeated on every invoice. The invoices table has no state field to group by.
@@ -56,7 +56,7 @@ These questions test [Measurement Scales](/textbook/aud/audit-evidence-and-proce
 
 <MultipleChoice id="MCQ-AUD-01528">
 
-The auditor of Sloth Security analyzes a file of Sloth's 26,000 Year 2 alarm installation work orders. For each work order, the file records the technician's employee number, the customer's satisfaction rating (poor, fair, good, or excellent), the number of devices installed, and the hours the technician spent on site. Which field holds discrete data measured on a ratio scale?
+A Sloth Security file records, for each alarm installation, the technician's employee number, the customer's rating (poor, fair, good, or excellent), the number of devices installed, and the hours spent on site. Which field holds discrete data measured on a ratio scale?
 
 - The technician's employee number
   > An employee number is a label. It is nominal data, useful for counting and grouping work orders but not for arithmetic.
@@ -77,7 +77,7 @@ These questions test [Requesting Data](/textbook/aud/audit-evidence-and-procedur
 
 <MultipleChoice id="MCQ-AUD-01529">
 
-The auditor of Grizzly Inc. receives an extract of Grizzly's Year 2 sales orders. Its record count of 61,500 orders and its dollar total of \$52.8 million agree with the control totals Grizzly's ERP system reported. Before testing whether canceled orders were recorded as revenue, the auditor must learn which value in a field labeled ORD_STS, which holds codes from 1 to 6, marks a canceled order. Which item would best give the auditor this information?
+An extract of Grizzly Inc.'s sales orders agrees with the ERP system's control totals. The auditor, testing for canceled orders recorded as revenue, must learn which code in the ORD_STS field marks a canceled order. Which of the following would best show this?
 
 - Record counts and dollar totals for each code
   > Control totals show whether the extraction is complete. Totals by code would show how many orders carry each code, but not what any code means.
@@ -98,7 +98,7 @@ These questions test [Transforming Data](/textbook/aud/audit-evidence-and-proced
 
 <MultipleChoice id="MCQ-AUD-01530">
 
-Panda Industries' ERP system reported 52,300 sales invoices for Year 2, totaling \$18,450,000. While transforming the extract, the auditor removed 140 rows, totaling \$40,000, that the extraction had duplicated, documenting each one, and converted the invoice dates from text to dates. After the prepared file was loaded into the analysis tool, it held 52,100 invoices totaling \$18,290,000. Tolerable misstatement for revenue is \$400,000. What amount of the difference between the source system's total and the loaded file has not yet been explained?
+Panda Industries' ERP system reported 52,300 invoices totaling \$18,450,000. The auditor removed and documented 140 duplicated rows totaling \$40,000, and the loaded file holds 52,100 invoices totaling \$18,290,000. Tolerable misstatement is \$400,000. What amount of the difference in totals has not yet been explained?
 
 - \$40,000
   > This is the documented removal of duplicated rows, which is the part of the difference that is already explained.
@@ -109,7 +109,7 @@ Panda Industries' ERP system reported 52,300 sales invoices for Year 2, totaling
 - \$200,000
   > This adds the documented removal to the difference instead of subtracting it. The removal accounts for part of the gap; it does not widen it.
 
-Every transformation should be documented, and the prepared data should still reconcile to the source totals. The source reported \$18,450,000. Removing the documented duplicates should leave \$18,450,000 - \$40,000 = \$18,410,000 in 52,300 - 140 = 52,160 invoices. The loaded file holds \$18,290,000 in 52,100 invoices, so 60 invoices and \$120,000 are missing with no explanation, perhaps rows whose dates failed to convert or records dropped when the file was loaded. The gap is a hole in the population, not a misstatement to compare with tolerable misstatement, so the auditor resolves it before running the analysis.
+Every transformation should be documented, and the prepared data should still reconcile to the source totals. The source reported \$18,450,000. Removing the documented duplicates should leave \$18,450,000 - \$40,000 = \$18,410,000 in 52,300 - 140 = 52,160 invoices. The loaded file holds \$18,290,000 in 52,100 invoices, so 60 invoices and \$120,000 are missing with no explanation, perhaps records dropped when the file was loaded. The gap is a hole in the population, not a misstatement to compare with tolerable misstatement, so the auditor resolves it before running the analysis.
 
 </MultipleChoice>
 
@@ -119,7 +119,7 @@ These questions test [Four Categories of Analytics](/textbook/aud/audit-evidence
 
 <MultipleChoice id="MCQ-AUD-01531">
 
-Bear Co. runs 40 retail stores, and its auditor has store-level data on Bear's Year 2 sales, inventory count adjustments, and staff turnover. In planning the audit, the auditor considers four uses of the data. Which of them is an example of prescriptive analytics?
+Bear Co. runs 40 retail stores, and its auditor has store-level data on Bear's Year 2 sales, inventory count adjustments, and staff turnover. In planning the audit, the auditor considers four uses of the data. Which of the following is an example of prescriptive analytics?
 
 - Summarizing Year 2 count adjustments by store and month
   > A summary of what already happened is descriptive analytics. It is useful in planning, but it recommends nothing.
@@ -140,7 +140,7 @@ These questions test [When Benford's Law Fits](/textbook/aud/audit-evidence-and-
 
 <MultipleChoice id="MCQ-AUD-01532">
 
-Planning the audit of Polar Inc., the auditor runs a Benford's Law analysis on all 14,000 of Polar's Year 2 daily allowance claims for field technicians. Polar's policy caps each claim at \$250 a day, and most claims fall between \$200 and \$250. Benford's Law predicts that about 18% of amounts begin with the digit 2; in Polar's claims, 63% do. What should the auditor conclude from this result?
+Polar Inc. caps each daily allowance claim at \$250, and most claims exceed \$200. Benford's Law predicts that about 18% of amounts begin with the digit 2, but 63% of Polar's 14,000 claims do. Which of the following should the auditor conclude?
 
 - The claims show signs of fabrication and need expanded testing
   > This treats every departure from Benford's Law as a red flag. A departure means something only in data that would otherwise follow the law, and capped claims do not.
@@ -161,7 +161,7 @@ These questions test [Journal Entry Analytics](/textbook/aud/audit-evidence-and-
 
 <MultipleChoice id="MCQ-AUD-01533">
 
-Before selecting journal entries for testing at Grizzly Inc., the auditor rolls forward accounts payable using Grizzly's Year 2 journal entry file. Accounts payable was \$640,000 at the beginning of the year, agreed to the prior year's audited statements. The file shows credits to accounts payable of \$7,300,000 and debits of \$7,180,000. Grizzly closed its books for Year 2 on January 12, Year 3, and the trial balance shows accounts payable of \$720,000 at December 31, Year 2. By what amount does the file fail to reconcile to the trial balance?
+Grizzly Inc.'s Year 2 journal entry file shows credits to accounts payable of \$7,300,000 and debits of \$7,180,000. The trial balance shows accounts payable of \$640,000 at the beginning of the year and \$720,000 at the end. By what amount does the file fail to reconcile?
 
 - [o] \$40,000
   > Accounts payable has a credit balance, so credits add: \$640,000 + \$7,300,000 - \$7,180,000 = \$760,000, which is \$40,000 more than the \$720,000 in the trial balance.
@@ -172,7 +172,7 @@ Before selecting journal entries for testing at Grizzly Inc., the auditor rolls 
 - \$200,000
   > This rolls payables forward like an asset, adding debits and subtracting credits: \$640,000 + \$7,180,000 - \$7,300,000 = \$520,000, which is \$200,000 below the trial balance.
 
-The roll-forward proves the journal entry file is complete before the auditor selects entries from it. For each account, the beginning balance plus the activity in the file should equal the ending balance in the trial balance. For an account with a credit balance, such as accounts payable, the credits add and the debits subtract: \$640,000 + \$7,300,000 - \$7,180,000 = \$760,000. The trial balance shows \$720,000, so the file holds \$40,000 more net credits than the ledger reflects, whether from credits in the file that never posted or debits missing from the file. The auditor resolves the difference before testing. The close date matters later, when the auditor filters for post-closing entries, not in the roll-forward.
+The roll-forward proves the journal entry file is complete before the auditor selects entries from it. For each account, the beginning balance plus the activity in the file should equal the ending balance in the trial balance. For an account with a credit balance, such as accounts payable, the credits add and the debits subtract: \$640,000 + \$7,300,000 - \$7,180,000 = \$760,000. The trial balance shows \$720,000, so the file holds \$40,000 more net credits than the ledger reflects, whether from credits in the file that never posted or debits missing from the file. The auditor resolves the difference before testing.
 
 </MultipleChoice>
 
@@ -241,7 +241,7 @@ These questions test [Putting It Together: Auditing Revenue at Grizzly Inc.](/te
 
 <MultipleChoice id="MCQ-AUD-01536">
 
-The auditor of Kodiak Corp. matches all 41,000 of Kodiak's Year 2 sales to shipping data that the auditor tested and found reliable. The match finds 96 sales, totaling \$1.1 million, that were recorded in the last four days of December but shipped in January, Year 3. Tolerable misstatement for revenue is \$450,000. Management records the auditor's proposed entry to move the sales to Year 3. What should the auditor also do?
+The auditor of Kodiak Corp. matches all 41,000 Year 2 sales to reliable shipping data and finds 96, totaling \$1.1 million, recorded in the last four days of December but shipped in January. Tolerable misstatement is \$450,000. Management records the correction. What should the auditor also do?
 
 - [o] Consider intent and evaluate cutoff controls for a deficiency
   > Errors that cluster at year-end raise the question of whether they were intentional, and they point to a weakness in cutoff controls that must be evaluated as a possible deficiency.
@@ -252,6 +252,6 @@ The auditor of Kodiak Corp. matches all 41,000 of Kodiak's Year 2 sales to shipp
 - Reperform the match on a sample of December sales
   > A sample adds nothing to a full-population match that used reliable data. The open questions are intent and controls, not coverage.
 
-This follows the chapter's Grizzly Inc. case. A full-population match identified the sales recorded before they shipped, and the \$1.1 million error exceeds tolerable misstatement of \$450,000, so the correction was needed. But evaluating results goes beyond the amount. Because the errors cluster in the last days of the year, the auditor considers whether they were intentional, which bears on the assessment of fraud risk, and evaluates the weakness in cutoff controls as a possible deficiency. The workpapers then record the objective, the data source and the reliability testing, the technique, the results, and the conclusion.
+A full-population match identified the sales recorded before they shipped, and the \$1.1 million error exceeds tolerable misstatement of \$450,000, so the correction was needed. But evaluating results goes beyond the amount. Because the errors cluster in the last days of the year, the auditor considers whether they were intentional, which bears on the assessment of fraud risk, and evaluates the weakness in cutoff controls as a possible deficiency. The workpapers then record the objective, the data source and the reliability testing, the technique, the results, and the conclusion.
 
 </MultipleChoice>

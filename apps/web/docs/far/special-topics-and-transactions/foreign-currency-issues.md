@@ -109,7 +109,7 @@ timeline 0..87 pad=20
 
 <MultipleChoice id="MCQ-FAR-00661">
 
-On November 10, Year 1, Panda Industries, whose functional currency is the U.S. dollar, ordered inventory from a supplier in Japan for ¥20,000,000, payable in yen on January 14, Year 2. The supplier shipped the goods FOB shipping point on December 5, and they arrived on December 15. Panda paid on January 14. At December 31, Year 1, Panda still held all of the goods, and their net realizable value was well above cost. Spot rates were:
+On November 10, Year 1, Panda Industries, whose functional currency is the U.S. dollar, ordered inventory for ¥20,000,000, payable in yen on January 14, Year 2. The goods were shipped FOB shipping point on December 5 and arrived on December 15. All of them were on hand at year-end, and their net realizable value exceeded cost. Spot rates were:
 
 | Date | Dollars per yen |
 |---|---:|
@@ -119,7 +119,7 @@ On November 10, Year 1, Panda Industries, whose functional currency is the U.S. 
 | December 31, Year 1 | 0.0073 |
 | January 14, Year 2 | 0.0067 |
 
-What amount should Panda report as inventory for these goods in its December 31, Year 1, balance sheet?
+What amount should Panda report as inventory for these goods at December 31, Year 1?
 
 - \$134,000
   > This uses the rate on the payment date. Payment settles the payable; the inventory's cost was fixed on the transaction date.
@@ -258,7 +258,7 @@ chart h=560 x=0..100 y=120000..140000:5000 $ xt="5 Nov 1, 58 Dec 31, 92 Feb 1"
 
 <MultipleChoice id="MCQ-FAR-00664">
 
-On November 1, Year 1, Bear Co., whose functional currency is the U.S. dollar, sold goods to a customer in the United Kingdom for £200,000, payable in pounds. Bear collected £80,000 on December 1, Year 1, and the rest on February 1, Year 2. Spot rates for the pound were:
+On November 1, Year 1, Bear Co., whose functional currency is the U.S. dollar, sold goods for £200,000, payable in pounds. Bear collected £80,000 on December 1, Year 1, and the rest on February 1, Year 2. Spot rates for the pound were:
 
 | Date | Dollars per pound |
 |---|---:|
@@ -266,7 +266,7 @@ On November 1, Year 1, Bear Co., whose functional currency is the U.S. dollar, s
 | December 1, Year 1 | 1.28 |
 | December 31, Year 1 | 1.31 |
 
-At December 31, Year 1, the forward rate for delivery of pounds on February 1, Year 2, was \$1.34. What amount should Bear report as a foreign currency transaction gain in its Year 1 income statement?
+At December 31, Year 1, the forward rate for February 1, Year 2, was \$1.34. What amount should Bear report as a foreign currency transaction gain for Year 1?
 
 - \$7,200
   > This remeasures only the £120,000 still owed at year-end and leaves out the \$2,400 gain on the £80,000 collected December 1, when the pound had risen to \$1.28.
@@ -329,7 +329,7 @@ chart h=560 x=0..66 y=67000..75000:2000 $ xt="4 Dec 1, 34 Dec 31, 62 Jan 30"
 
 <MultipleChoice id="MCQ-FAR-00665">
 
-On December 10, Year 1, Panda Industries, whose functional currency is the U.S. dollar, bought inventory from a supplier in the United Kingdom for £300,000, payable in pounds on February 10, Year 2. The spot rate was \$1.25 per pound on December 10 and \$1.29 per pound on December 31, Year 1. At year-end, Panda still held all of the inventory, and its net realizable value was well above cost. What amounts should Panda report for the inventory and for the accounts payable, respectively, in its December 31, Year 1, balance sheet?
+On December 10, Year 1, Panda Industries, whose functional currency is the U.S. dollar, bought inventory for £300,000, payable in pounds in February, Year 2. The spot rate per pound was \$1.25 on December 10 and \$1.29 on December 31, when Panda still held all of the inventory, whose net realizable value exceeded cost. What amounts should Panda report for the inventory and for the accounts payable, respectively, at December 31, Year 1?
 
 - \$375,000; \$375,000
   > The inventory is right, but the payable is a monetary item denominated in pounds, so it is remeasured to the year-end spot rate.
@@ -385,7 +385,7 @@ timeline 0..60 pad=60
 - 52 w=440 December 31, at $1.16 ;; Owes $1,160,000 // and $17,400 of interest
 ```
 
-<Logos of="netflix" />
+<RealExample logos="netflix" title="Euro notes whose dollar amount moves" />
 
 Netflix borrowed like this too: €1.3 billion of notes due in May 2027. The euros never change, but the same notes were about \$1.39 billion at the end of 2022 and \$1.43 billion at the end of 2023. On all of its euro notes together, Netflix had a remeasurement [gain of \$353 million in 2022](https://www.sec.gov/Archives/edgar/data/1065280/000106528023000035/R14.htm), when the euro weakened, and a [loss of \$176 million in 2023](https://www.sec.gov/Archives/edgar/data/1065280/000106528024000030/R15.htm), when it strengthened. Both went to net income years before the 2027 notes were due.
 
@@ -560,7 +560,7 @@ Monetary items, which are cash, receivables, and payables denominated in a forei
 
 <MultipleChoice id="MCQ-FAR-00671">
 
-On April 1, Year 2, Grizzly Inc., whose functional currency is the U.S. dollar, bought and received equipment from a supplier in Italy for €400,000, payable on May 1, Year 2. Grizzly depreciates the equipment straight-line over 10 years with no salvage value, beginning in the month of purchase. Spot rates for the euro were:
+On April 1, Year 2, Grizzly Inc., whose functional currency is the U.S. dollar, bought equipment for €400,000, which it paid on May 1, Year 2. Grizzly depreciates the equipment straight-line over 10 years from April 1 with no salvage value. Spot rates for the euro were:
 
 | Date | Dollars per euro |
 |---|---:|
@@ -568,7 +568,7 @@ On April 1, Year 2, Grizzly Inc., whose functional currency is the U.S. dollar, 
 | May 1, Year 2 | 1.12 |
 | December 31, Year 2 | 1.15 |
 
-Grizzly paid the supplier on May 1. What amount should Grizzly report as the carrying amount of the equipment in its December 31, Year 2, balance sheet?
+What amount should Grizzly report as the carrying amount of the equipment in its December 31, Year 2, balance sheet?
 
 - \$396,000
   > This takes a full year of depreciation. The equipment was bought on April 1, so Year 2 has nine months: \$44,000 × 9/12 = \$33,000.
@@ -585,7 +585,7 @@ Grizzly records the equipment and the payable at the transaction date rate: €4
 
 <MultipleChoice id="MCQ-FAR-00672">
 
-Bear Co., whose functional currency is the U.S. dollar, had a receivable from a customer in France and a payable to a supplier in Germany outstanding throughout Year 2, both denominated in euros. During Year 2, the euro weakened against the dollar. What effect did the change in the exchange rate have on the receivable and on the payable, respectively?
+Throughout Year 2, Bear Co., whose functional currency is the U.S. dollar, had a receivable from a customer and a payable to a supplier, both denominated in euros. The euro weakened against the dollar during the year. What effect did the change in the exchange rate have on the receivable and on the payable, respectively?
 
 - [o] Loss; gain
   > A weaker euro means the receivable will bring in fewer dollars, a loss, and Bear needs fewer dollars to pay the payable, a gain.

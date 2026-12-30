@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02020",
+  "hash": "962fa4a6ebb8",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02020.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The auditor explains why its own part of the audit is enough for it to serve as lead auditor. The other two firms will do a significant part of the work, so the committee should know why the firm that signs the report is still the right one to lead.\n\n**The amount of the fee that each of the other firms will receive.** A committee may be curious about fees, and it approves what the company pays its auditor. But this communication is about who does the work. It asks for the other firms' names, locations, and responsibilities, and not for what they earn.\n\n**Why its own part is enough for it to serve as lead auditor.** This is the answer. When other auditors will perform significant parts of an issuer's audit, the auditor communicates the basis for its determination that it can serve as lead auditor.\n\n**The detailed audit programs of both firms, for its approval.** The committee receives an overview of the plan. Audit procedures are the auditors' responsibility, so no approval is needed, and details could make the procedures predictable.\n\n**That it takes no responsibility for the work of either firm.** This misreads why the other firms are mentioned. The communication shows the committee how the audit will be led. How the lead auditor's report deals with another firm's work is decided under other rules, and a remark to the committee does not change it.",
+      "followups": [
+        "What helps a firm decide whether it can be lead auditor?",
+        "When does the committee hear about the other firms?",
+        "Does the rule cover specialists who are not accounting firms?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02020.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what an issuer's audit committee hears about **other firms in the audit**.\n\nOne firm signs the report, and readers may assume that it did all the work. In a company with subsidiaries abroad, that is often not so. The committee oversees the audit, so it needs to know who is really doing it, where, and how much.\n\nAs part of its overview of the plan, the auditor of an issuer communicates:\n\n- the **names, locations, and planned responsibilities** of other accounting firms, and of other persons not employed by the auditor, that will perform audit procedures; and\n- when other auditors will perform **significant parts** of the audit, the **basis for its determination that it can serve as lead auditor**.\n\nThe second point protects against an audit that is led in name only. If a firm audited a small part of the company and signed for the rest, it might not know the company well enough to plan the work, supervise others, and judge the results. So the lead firm has to consider how important its own part is and be ready to explain it.\n\nIn Bear's audit, the firms in Japan and Chile do a significant part, so both points apply. Their names, locations, and tasks alone would tell the committee who else is involved, but not why Bear's own auditor should be the one in charge. See [Other Firms in the Audit](/textbook/aud/completing-the-audit-and-reporting/communications-with-audit-committees#other-firms-in-the-audit).",
+      "followups": [
+        "What else belongs in the overview of an issuer's audit plan?",
+        "How is a component auditor different from a referred-to auditor?",
+        "What if the plan changes and a third firm is added?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02020.mcq-explain-choices": 1,
+    "MCQ-AUD-02020.mcq-concept": 1
+  }
+}

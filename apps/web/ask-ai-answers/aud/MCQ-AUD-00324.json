@@ -1,6 +1,6 @@
 {
   "question": "MCQ-AUD-00324",
-  "hash": "b5d17fecc603",
+  "hash": "8a7b6795700a",
   "answers": [
     {
       "id": "MCQ-AUD-00324.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-AUD-00324.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests a timing technique of management override. AU-C 240 lists omitting, advancing, or delaying the recognition of transactions and events among the ways management can override controls, and keeping the books open after year-end so that January shipments are recorded as December sales is the chapter's example.\n\nThe accounting idea: each year's income should include only that year's sales and the cost of those sales. Polar's goods shipped January 1 through January 8, Year 3, so their revenue and their cost belong in Year 3. Recording both in Year 2 moves their gross profit, not their revenue, into the wrong year:\n\n| Moved into Year 2 | Amount | Effect on Year 2 pretax income |\n|---|---:|---|\n| Sales | $500,000 | Raises it by $500,000 |\n| Cost of goods sold | $350,000 | Lowers it by $350,000 |\n| Net | | Raises it by $150,000 |\n\nSo Year 2 pretax income is overstated by $150,000, and Year 3 pretax income is understated by the same amount. The error reverses over the two years, but each year's statements are misstated, as in the chapter's example of held repair invoices. Polar's usual 32% margin plays no part, because the actual cost was recorded.\n\nThe audit response is aimed at the technique: cutoff procedures that compare the shipping dates of sales recorded in the last days of the year with the dates they were recorded. See [Other Override Techniques](/textbook/aud/internal-control/limitations-of-controls-and-management-override#other-override-techniques).",
+      "text": "This question tests a timing technique of management override. AU-C 240 lists omitting, advancing, or delaying the recognition of transactions and events among the ways management can override controls, and keeping the books open after year-end so that January shipments are recorded as December sales is an example.\n\nThe accounting idea: each year's income should include only that year's sales and the cost of those sales. Polar's goods shipped January 1 through January 8, Year 3, so their revenue and their cost belong in Year 3. Recording both in Year 2 moves their gross profit, not their revenue, into the wrong year:\n\n| Moved into Year 2 | Amount | Effect on Year 2 pretax income |\n|---|---:|---|\n| Sales | $500,000 | Raises it by $500,000 |\n| Cost of goods sold | $350,000 | Lowers it by $350,000 |\n| Net | | Raises it by $150,000 |\n\nSo Year 2 pretax income is overstated by $150,000, and Year 3 pretax income is understated by the same amount. The error reverses over the two years, but each year's statements are misstated. Polar's usual 32% margin plays no part, because the actual cost was recorded.\n\nThe audit response is aimed at the technique: cutoff procedures that compare the shipping dates of sales recorded in the last days of the year with the dates they were recorded. See [Other Override Techniques](/textbook/aud/internal-control/limitations-of-controls-and-management-override#other-override-techniques).",
       "followups": [
         "Is an error that reverses next year still a misstatement?",
         "What other timing techniques can management use?",
@@ -32,7 +32,7 @@
       "text": "1. **Identify what moved.** Goods shipped January 1 through January 8, Year 3, belong in Year 3, but their sales of $500,000 and their cost of $350,000 were recorded in Year 2.\n2. **Find the revenue effect.** Year 2 sales are overstated by $500,000, which raises Year 2 pretax income by $500,000.\n3. **Find the cost effect.** Year 2 cost of goods sold is overstated by $350,000, which lowers Year 2 pretax income by $350,000.\n4. **Net the two.** $500,000 - $350,000 = $150,000. Year 2 pretax income is overstated by $150,000, the actual gross profit on the shifted sales.\n5. **Set aside the distractor.** The usual 32% margin would give $500,000 × 32% = $160,000, but the actual cost was recorded, so use it. Income taxes are ignored, as the question says.\n6. **Check the other year.** Year 3 pretax income is understated by $150,000. The errors offset over the two years, but Year 2 is still misstated.\n\nThe answer is $150,000.\n\nOn the exam, ask in every cutoff question whether cost of goods sold moved with the sales. If it did, the income effect is the gross profit; if only the revenue moved, it is the full sales amount.",
       "followups": [
         "How does this error affect Year 3's statements?",
-        "What if the CFO had also held December invoices?",
+        "What if management had also held December invoices?",
         "Which override technique does keeping the books open illustrate?"
       ],
       "model": "claude-code",

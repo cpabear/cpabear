@@ -1,6 +1,6 @@
 {
   "question": "MCQ-ISC-00482",
-  "hash": "f44c11125ba8",
+  "hash": "4c36e26231f6",
   "answers": [
     {
       "id": "MCQ-ISC-00482.mcq-explain-choices.v3",
@@ -17,10 +17,10 @@
     {
       "id": "MCQ-ISC-00482.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests BYOD (bring your own device) policies, and containerization in particular.\n\nA BYOD policy governs personal devices used for work. The organization controls those devices less than its own, so the policy has to compensate. The chapter pairs each BYOD risk with a response:\n\n| BYOD risk | Policy response |\n|---|---|\n| Data exposed when a device is lost or stolen | Require encryption, a passcode, and remote wipe |\n| Personal and work data mixed together | Use containerization to keep work data in a separate, managed space |\n| Outdated or insecure devices | Require a minimum operating system version and current updates |\n| Unapproved apps reaching corporate data | Allow access to corporate data only through approved apps |\n| Employee privacy concerns | State clearly what the organization can and cannot see or erase |\n\nContainerization does double duty. Because work data lives in its own managed space, the organization can make a **selective wipe**: when a phone is lost or its owner leaves, it erases the work container and leaves the owner's photos, messages, and apps alone. That answers the main privacy objection employees raise to enrolling a personal device.\n\nBear needs to erase its data from lost phones and departing employees' phones, and its employees refuse to enroll because they fear a full wipe or snooping. A passcode and a minimum operating system version do not let Bear erase anything; a full wipe works for Bear but confirms the employees' fears. Keeping work data in a managed container that Bear can wipe alone meets both concerns. See [BYOD and Mobile Devices](/textbook/isc/security/mitigation#byod-and-mobile-devices).",
+      "text": "This question tests BYOD (bring your own device) policies, and containerization in particular.\n\nA BYOD policy governs personal devices used for work. The organization controls those devices less than its own, so the policy has to compensate. Each BYOD risk has a matching response:\n\n| BYOD risk | Policy response |\n|---|---|\n| Data exposed when a device is lost or stolen | Require encryption, a passcode, and remote wipe |\n| Personal and work data mixed together | Use containerization to keep work data in a separate, managed space |\n| Outdated or insecure devices | Require a minimum operating system version and current updates |\n| Unapproved apps reaching corporate data | Allow access to corporate data only through approved apps |\n| Employee privacy concerns | State clearly what the organization can and cannot see or erase |\n\nContainerization does double duty. Because work data lives in its own managed space, the organization can make a **selective wipe**: when a phone is lost or its owner leaves, it erases the work container and leaves the owner's photos, messages, and apps alone. That answers the main privacy objection employees raise to enrolling a personal device.\n\nBear needs to erase its data from lost phones and departing employees' phones, and its employees refuse to enroll because they fear a full wipe or snooping. A passcode and a minimum operating system version do not let Bear erase anything; a full wipe works for Bear but confirms the employees' fears. Keeping work data in a managed container that Bear can wipe alone meets both concerns. See [BYOD and Mobile Devices](/textbook/isc/security/mitigation#byod-and-mobile-devices).",
       "followups": [
         "What is the difference between a full and selective wipe?",
-        "What did Illini Entertainment require before granting email access?",
+        "What can a company require before granting email access?",
         "Does containerization need mobile device management?"
       ],
       "model": "claude-code",

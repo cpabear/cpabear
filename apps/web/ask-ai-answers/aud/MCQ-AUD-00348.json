@@ -1,6 +1,6 @@
 {
   "question": "MCQ-AUD-00348",
-  "hash": "4d2f82678ada",
+  "hash": "09e83ff34b02",
   "answers": [
     {
       "id": "MCQ-AUD-00348.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-AUD-00348.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests IT operations controls, the third of the three IT processes that general IT controls address. Where access controls decide who can use systems and change management controls what programs do, operations controls keep systems running as intended day to day.\n\nThe chapter lists four kinds:\n\n- **Job scheduling**, so that batch processes run on time and in the right order.\n- **Monitoring** that alerts staff to failures.\n- **Backup and recovery** procedures that are periodically tested.\n- **Incident management** for identifying and resolving problems.\n\nEach targets a different risk, so the right control depends on what went wrong. Panda's nightly posting job ran on schedule but failed, three times, and nothing told anyone. The ledger stayed short of the subledgers until the month-end close revealed the difference. That is a monitoring failure, and the fix is the pairing the chapter's own example describes for Bear Co.: an automated alert to IT whenever the job fails, plus a requirement that IT confirm the failed job was rerun completely before the next business day.\n\nThe other choices belong to other processes. Restricting the scheduler is access, approving changes to the posting program is change management, and backups protect data against loss. None of them would have noticed that a job failed. See [Managing IT Operations](/textbook/aud/internal-control/information-technology-controls#managing-it-operations).",
+      "text": "This question tests IT operations controls, the third of the three IT processes that general IT controls address. Where access controls decide who can use systems and change management controls what programs do, operations controls keep systems running as intended day to day.\n\nThere are four main kinds:\n\n- **Job scheduling**, so that batch processes run on time and in the right order.\n- **Monitoring** that alerts staff to failures.\n- **Backup and recovery** procedures that are periodically tested.\n- **Incident management** for identifying and resolving problems.\n\nEach targets a different risk, so the right control depends on what went wrong. Panda's nightly posting job ran on schedule but failed, three times, and nothing told anyone. The ledger stayed short of the subledgers until the month-end close revealed the difference. That is a monitoring failure, and the fix is a pair of controls: an automated alert to IT whenever the job fails, plus a requirement that IT confirm the failed job was rerun completely before the next business day.\n\nThe other choices belong to other processes. Restricting the scheduler is access, approving changes to the posting program is change management, and backups protect data against loss. None of them would have noticed that a job failed. See [Managing IT Operations](/textbook/aud/internal-control/information-technology-controls#managing-it-operations).",
       "followups": [
         "What does incident management involve?",
         "Why must backup and recovery be periodically tested?",

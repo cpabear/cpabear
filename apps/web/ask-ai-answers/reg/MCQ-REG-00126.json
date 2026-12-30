@@ -1,6 +1,6 @@
 {
   "question": "MCQ-REG-00126",
-  "hash": "3a1a04e017ba",
+  "hash": "fddb22f42564",
   "answers": [
     {
       "id": "MCQ-REG-00126.mcq-explain-choices.v3",
@@ -20,7 +20,7 @@
       "text": "This question tests when a promise not to compete will be enforced. Such a promise restrains trade, which public policy disfavors, so courts enforce one only when it serves a legitimate purpose and goes no further than that purpose needs.\n\nThe rule has two parts:\n\n1. **Ancillary.** The covenant must be part of a legitimate transaction, such as the sale of a business or an employment contract.\n2. **Reasonable.** It must be reasonable in duration and geographic area to protect the buyer's goodwill or the employer's legitimate interests.\n\nThe sale of a business is the clearest case. A buyer who pays for goodwill is paying for customers who keep coming back. If the seller could open a new bakery down the street the next day, those customers could follow, and the buyer would lose much of what it paid for.\n\n| Promise | Ancillary? | Reasonable? | Result |\n|---|---|---|---|\n| Cub's owner: no bakery within 5 miles for 3 years | Yes, to the sale of the bakery and its goodwill | Yes, for a small-town bakery | Enforceable |\n| Dee: never open a bakery in the county | No, Dee sold nothing | No, it has no time limit | Not enforceable |\n\nDee's promise fails at the first step. Made only to remove a competitor, it is a bare restraint of trade, and the $20,000 Grizzly paid cannot save it. That is why the answer is enforceable for the owner and not enforceable for Dee.",
       "followups": [
         "What if the owner's promise had no time limit?",
-        "Why would the chapter's sales manager promise be enforced?",
+        "What interest does Grizzly protect with the owner's promise?",
         "Do some states refuse most employee noncompetes?"
       ],
       "model": "claude-code",

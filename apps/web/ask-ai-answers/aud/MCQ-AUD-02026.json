@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02026",
+  "hash": "4fd26cf207f2",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02026.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The auditor must tell the whole committee itself before the report is issued on February 26. Telling the chair on January 9 made the communication timely, but it did not complete it.\n\n**Nothing, because the chair represents the whole committee.** The chair leads the committee but does not stand in for it here. Each member shares the duty to oversee Bear's reporting. A disagreement with the CFO that only one of them knows about cannot be discussed or acted on by the committee.\n\n**Tell the other members within 60 days after the report is released.** The 60 days come from another rule: a nonissuer's auditor has that long after the report release date for its letter on significant deficiencies and material weaknesses. An issuer's committee must hear about a disagreement before the report is issued, while it can still do something about it.\n\n**Rely on the chair to pass the matter on at the next meeting.** This may well happen, but it does not discharge the auditor's duty. The chair might forget, soften the message, or misstate it. The communication is the auditor's to make.\n\n**Tell the whole committee itself before it issues the report.** This is the answer. PCAOB standards let the auditor speak to the chair alone when that gets the matter across in time. The auditor still communicates it to the committee before the report is issued. It also documents both conversations, including what was said and when.",
+      "followups": [
+        "When is it sensible to call the chair first?",
+        "Must the disagreement be communicated in writing?",
+        "What if the committee does not meet before February 26?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02026.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests a two-step rule about timing when the client is an issuer.\n\nAudit committees meet a few times a year, and problems do not wait for meetings. If the auditor had to gather the whole committee each time, urgent matters would reach it late. So AS 1301 lets the auditor communicate with **only the chair** of the audit committee when that is what it takes to communicate in a timely manner.\n\nThat is the first step. The second is that the auditor communicates the matter to the **audit committee before the auditor's report is issued**. The committee acts as a body. Its members have to know what the auditor found before the audited statements go to investors, because after that a change may mean a restatement.\n\nTwo questions are easy to mix up here:\n\n- **Was it timely?** A call to the chair can answer this.\n- **Was the committee informed?** Only a communication with the committee can answer this.\n\nThe duty stays with the auditor in both steps. It cannot hand the second one to the chair or to management.\n\nFor Bear, the call on January 9 meets the first test. The disagreement still has to reach the other members, from the auditor, before February 26. The conversation may be oral, since no rule requires writing for a disagreement, and the auditor documents it. See [Telling the Chair First](/textbook/aud/completing-the-audit-and-reporting/communications-with-audit-committees#telling-the-chair-first).",
+      "followups": [
+        "Which matters are urgent enough for a call to the chair?",
+        "Does the same rule apply to a quarterly review?",
+        "What is the deadline for a nonissuer's auditor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02026.mcq-explain-choices": 1,
+    "MCQ-AUD-02026.mcq-concept": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02007",
+  "hash": "f540ee59341f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02007.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is testing the head office's fourth-quarter check of refund approvals. It is the only choice that is evidence about the control itself, comes from the right three months, and is more than inquiry.\n\n**Finding no misstatements in a sample of fourth-quarter refunds.** The months are right, but the test answers another question. It shows that the refunds sampled were for proper amounts. They could be proper although nobody approved them, so clean substantive results are not evidence that a control worked.\n\n**Testing a larger sample of approvals from January through September.** This is a test of the control, but of months already covered. However many approvals the auditor inspects from those nine months, the managers could have stopped in October.\n\n**Asking each regional manager whether the approvals continued.** Asking is a sensible start, and the auditor does need to learn what changed. In an audit of financial statements alone, though, inquiry is not sufficient by itself. The managers' answers have to be backed by another procedure, such as inspecting some fourth-quarter approvals.\n\n**Testing the head office's fourth-quarter check of refund approvals.** This is the answer. The check is a control that monitors other controls. If the auditor finds that the head office did it from October through December and followed up on refunds with no approval, that is evidence about the managers' approvals in those months.\n\nThe auditor could also extend its own sample of approvals into the fourth quarter, or do some of both. How much is needed depends on factors such as the risk, the interim results, and how far the auditor plans to cut its substantive work.",
+      "followups": [
+        "How many fourth-quarter approvals should the auditor test?",
+        "What if a new regional manager started in November?",
+        "Would inquiry be enough in an integrated audit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02007.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the auditor covers the **remaining period** after testing a control at an interim date.\n\nAn interim test speaks only for the months it looked at. If the auditor relies on the control for the whole year, it needs evidence that reaches year-end. Generally accepted auditing standards ask for two things: evidence about significant changes to the control after the interim date, and a decision about what additional evidence is needed for the months that remain.\n\nThere are two ways to get that additional evidence, and the auditor may combine them:\n\n- **Extend the tests.** Inspect or reperform the control for some items from the remaining period.\n- **Test the monitoring.** If the company checks that the control was performed, evidence that this check worked in those months is evidence about the control under it.\n\nTwo things do not count. Finding no misstatements in the later transactions does not show that the control worked, since the amounts can be right by luck or for some other reason. And in an audit of financial statements alone, inquiry is not sufficient by itself.\n\nAt Grizzly Inc., the interim test covers January through September. The head office's check in the fourth quarter is monitoring, so testing it supports reliance on the approvals through December. See [Choosing the Roll-Forward Work](/textbook/aud/audit-evidence-and-procedures/tests-of-controls#choosing-the-roll-forward-work).",
+      "followups": [
+        "Which factors call for more roll-forward evidence?",
+        "How would the auditor test the head office's check?",
+        "What if the auditor finds a deviation in November?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02007.mcq-explain-choices": 1,
+    "MCQ-AUD-02007.mcq-concept": 1
+  }
+}

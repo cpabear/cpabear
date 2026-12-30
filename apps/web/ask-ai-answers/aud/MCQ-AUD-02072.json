@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02072",
+  "hash": "c8b1f6a6a1ff",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02072.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Comparing purchase agreements with the list of included entities is the best procedure. It starts from proof that a company was bought and checks whether it reached the consolidation.\n\n**Comparing purchase agreements with the list of included entities.** This is the answer. If Kodiak signed an agreement in August and the company it bought is not on the list, the comparison shows the gap at once. Minutes of the board and large payments would work in the same way.\n\n**Recomputing the eliminations between the entities that are included.** Recomputing eliminations is a sound test of something else. It shows whether the arithmetic among the included entities is right. An entity that is not there has no eliminations to recompute.\n\n**Agreeing the consolidated totals to the draft financial statements.** Agreeing totals shows that the statements were drawn up from the consolidation. If the consolidation lacks a company, the statements lack it too, and the two agree perfectly.\n\n**Reviewing the component auditors' reports on their subsidiaries.** Component auditors report on the components they were given. If management never told the group auditor about the new company, no component auditor was assigned to it, and its absence does not show in anyone's report.\n\nThe three wrong procedures share a weakness. Each of them starts with what is already in the consolidation, and nothing in there can tell the auditor what is missing. For completeness, start from the event outside and work toward the records.",
+      "followups": [
+        "Which other sources would show an acquisition?",
+        "Why might management leave out a company it bought?",
+        "How would the auditor test whether an included entity belongs there?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02072.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the direction of a test. The group auditor evaluates whether **all** of the entities and business units that the framework requires are included in the group statements, and that is a question of **completeness**.\n\nThere are two directions:\n\n- **From the records to the evidence.** Take an entity in the consolidation and check that the group controls it. This shows that what is there belongs there.\n- **From the evidence to the records.** Take signs that a company was bought and check that it is in the consolidation. This shows that nothing is missing.\n\nA test in the first direction can never find a missing entity, however carefully it is done.\n\nPurchases leave traces outside the accounting records of the consolidation: agreements, board minutes, legal bills, bank payments, new loans, press releases. The auditor picks the sources that would exist even if the accounting staff had forgotten the company, or had been told to forget it.\n\nA company bought during the year is a typical case. It may still use its old system, its year-end may differ, and headquarters may be waiting for its numbers. An honest delay can keep it out as easily as a wish to hide its debts. For Kodiak, the agreements signed in the year, set beside the list of consolidated entities, answer the question in a few minutes. See [Testing the Consolidation](/textbook/aud/audit-evidence-and-procedures/group-audits#testing-the-consolidation).",
+      "followups": [
+        "What does the auditor do if a company is missing?",
+        "How is control over an acquired company tested?",
+        "Do equity method investments belong on the list?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02072.mcq-explain-choices": 1,
+    "MCQ-AUD-02072.mcq-concept": 1
+  }
+}

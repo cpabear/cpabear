@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02098",
+  "hash": "d7cce0a50978",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02098.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The adjustments come after the subsidiaries' usual controls, so an error in them may go unseen. That is why clean audits of the subsidiaries do not settle the group's numbers.\n\n**The component auditors are responsible for testing them but have no access.** The first half of this is wrong. The **group auditor** is responsible for testing the consolidation. A component auditor sees one component and usually has no view of what happens at headquarters.\n\n**Every spreadsheet that a client uses must be tested in an audit.** A client may keep hundreds of spreadsheets, and most have no effect on the statements. This one matters for what is in it: entries that go straight into the consolidated numbers.\n\n**The subsidiaries' audited results may not be adjusted afterward.** Adjustments are a normal part of consolidation. Sales between group members have to come out, and policies may have to be aligned. If nothing were changed after the subsidiaries' audits, the consolidated statements would be wrong.\n\n**They are made after the usual controls, so an error may go unseen.** This is the answer. The sales, purchases, and payroll of the subsidiaries pass through systems with approvals and checks. An entry typed into a spreadsheet at headquarters may pass through none.\n\nThe group auditor would trace the adjustments to their support, recompute the eliminations, and look for entries that are missing. It would also ask who can change the spreadsheet, and whether anyone reviews it. If one person prepares and posts everything, that is a weakness to discuss with management.",
+      "followups": [
+        "Which controls could protect a consolidation spreadsheet?",
+        "How would the auditor test the adjustments for completeness?",
+        "Why are late adjustments a fraud risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02098.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why the consolidation is a place of risk of its own.\n\nA set of consolidated statements is built in two stages. In the first, each company records its transactions in its own system, with its own controls. In the second, headquarters collects the results, aligns policies and dates, eliminates business within the group, and adds other adjustments. The controls of the first stage do not reach the second.\n\nSo the group auditor evaluates whether the consolidation adjustments and reclassifications are:\n\n- **appropriate:** is there a reason for each one?\n- **complete:** is one missing, such as an elimination of profit in inventory?\n- **accurate:** is the amount right, and does it go to the right account?\n\nIt also considers whether management's judgments in them show **bias**, and it responds to the risk of **fraud**. A top-side entry can move earnings with a few keystrokes, after everyone who could object has finished.\n\nPolar shows the usual pattern. One accountant works in a spreadsheet after the subsidiaries' results are in. That is common and can be done well, but it depends on one person and on a file that anyone with access could change. The subsidiaries' clean audits say nothing about it. Their auditors never saw the file. See [Testing the Consolidation](/textbook/aud/audit-evidence-and-procedures/group-audits#testing-the-consolidation).",
+      "followups": [
+        "What is a top-side entry?",
+        "Which adjustments should always be there?",
+        "What should the auditor ask the accountant?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02098.mcq-explain-choices": 1,
+    "MCQ-AUD-02098.mcq-concept": 1
+  }
+}

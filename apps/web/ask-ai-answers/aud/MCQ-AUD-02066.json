@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02066",
+  "hash": "d23b3286727c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02066.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The group auditor should determine whether Bear's management has dealt with the six-month difference. The effect could be material, so the two dates cannot simply be ignored.\n\n**Nothing, since the investee's auditor issued an unmodified opinion.** An unmodified opinion is good news about June 30, and only about June 30. From July to December, the investee may have lost a customer, sold a business, or paid a large dividend. Bear's share of that belongs in Bear's statements.\n\n**Reject the statements, since the two year-ends have to be the same.** A different year-end is common for an investee that the group does not control. The audited statements are still good evidence about the first part of the period. The question is what has to be added to them.\n\n**Have the investee's auditor perform a second audit at December 31.** The investee is not part of this audit engagement, and Bear, with 30%, cannot order a second audit. Nor does the standard ask for one.\n\n**Determine whether management has dealt with the difference.** This is the answer. Management prepares the statements, so it has to deal with the gap first. It might adjust for significant events or use the investee's interim statements. The group auditor then evaluates whether that is enough, and what it means for the report if it is not.\n\nThe condition in the question matters. If the effect of the six months could not be material, the group auditor could use the statements without this step.",
+      "followups": [
+        "What could the investee's interim statements add?",
+        "How would management adjust for a significant event?",
+        "What happens to the report if management does nothing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02066.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests one of the three things that a group auditor checks before it relies on an investee's audited statements: the **period-ends**.\n\nAn investor using the equity method takes its share of the investee's income into its own statements. The investee has its own year-end, and an investor without control cannot change it. So the audited numbers at hand may be months old, like the ones for June 30 here.\n\nAU-C 600 does not reject them for that reason. It asks the group auditor two questions. Could the difference in periods be material? If so, has group **management** dealt with the lack of comparability? The auditor then considers what the answer means for its report.\n\nThe order matters, because the two parties have different jobs. Management prepares the group statements and has to bring the numbers up to date where that is needed, such as by adjusting for a large loss in October. The auditor evaluates what management did. It does not make the adjustment itself.\n\nEvidence about the gap can come from the investee's interim statements, from group management, or from the group's representative on the investee's board, if there is one.\n\nA second look at the same statements covers another point: any material difference between the carrying amount of the investment and Bear's 30% of the investee's equity needs an explanation too. See [An Investee With Its Own Auditor](/textbook/aud/audit-evidence-and-procedures/group-audits#an-investee-with-its-own-auditor).",
+      "followups": [
+        "What makes a difference in periods material?",
+        "Can interim statements be used if no one audited them?",
+        "Does the same problem arise with a subsidiary's year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02066.mcq-explain-choices": 1,
+    "MCQ-AUD-02066.mcq-concept": 1
+  }
+}

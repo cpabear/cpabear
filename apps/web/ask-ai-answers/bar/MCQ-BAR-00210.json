@@ -1,6 +1,6 @@
 {
   "question": "MCQ-BAR-00210",
-  "hash": "e2d3a91073fd",
+  "hash": "190ac73299d6",
   "answers": [
     {
       "id": "MCQ-BAR-00210.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-BAR-00210.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests how to build the cash flows for a cost-benefit analysis and then discount them.\n\nThe idea: a project is worth doing when the cash it brings in, measured in today's dollars, exceeds the cash it costs today. Two things make that work. First, only incremental cash flows count: amounts that change because of the decision. Second, benefits that arrive later are discounted at the required return before they are compared with a cost paid now.\n\nThe rule, as the chapter lays it out for Bear Co., builds each year's cash flow from three pieces:\n\n| Piece | Polar's amount |\n|---|---:|\n| Pretax cash savings | $100,000 |\n| Income tax on the savings (25%) | (25,000) |\n| Tax saved by depreciation ($60,000 × 25%) | 15,000 |\n| Net cash flow each year | $90,000 |\n\nDepreciation itself is not a cash cost, so it enters only through the tax it saves. The $15,000 consultant's fee is already paid either way, so it stays out. The savings come at the end of each year, so the ordinary annuity factor applies:\n\nNPV = $90,000 × 3.312127 - $240,000 = $298,091 - $240,000 = $58,091\n\nThe positive NPV means the system earns Polar's 8% return with $58,091 to spare, and the benefit-cost ratio is $298,091 ÷ $240,000, about 1.24. See [Identify and Time the Costs and Benefits](/textbook/bar/business-analysis-prospective/planning-techniques#identify-and-time-the-costs-and-benefits).",
+      "text": "This question tests how to build the cash flows for a cost-benefit analysis and then discount them.\n\nThe idea: a project is worth doing when the cash it brings in, measured in today's dollars, exceeds the cash it costs today. Two things make that work. First, only incremental cash flows count: amounts that change because of the decision. Second, benefits that arrive later are discounted at the required return before they are compared with a cost paid now.\n\nThe rule builds each year's cash flow from three pieces:\n\n| Piece | Polar's amount |\n|---|---:|\n| Pretax cash savings | $100,000 |\n| Income tax on the savings (25%) | (25,000) |\n| Tax saved by depreciation ($60,000 × 25%) | 15,000 |\n| Net cash flow each year | $90,000 |\n\nDepreciation itself is not a cash cost, so it enters only through the tax it saves. The $15,000 consultant's fee is already paid either way, so it stays out. The savings come at the end of each year, so the ordinary annuity factor applies:\n\nNPV = $90,000 × 3.312127 - $240,000 = $298,091 - $240,000 = $58,091\n\nThe positive NPV means the system earns Polar's 8% return with $58,091 to spare, and the benefit-cost ratio is $298,091 ÷ $240,000, about 1.24. See [Identify and Time the Costs and Benefits](/textbook/bar/business-analysis-prospective/planning-techniques#identify-and-time-the-costs-and-benefits).",
       "followups": [
         "What is the system's payback period?",
         "How would a higher tax rate change the depreciation benefit?",

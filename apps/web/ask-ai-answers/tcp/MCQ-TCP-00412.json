@@ -1,6 +1,6 @@
 {
   "question": "MCQ-TCP-00412",
-  "hash": "4b684f338498",
+  "hash": "46e6f55167c1",
   "answers": [
     {
       "id": "MCQ-TCP-00412.mcq-explain-choices.v3",
@@ -29,7 +29,7 @@
     {
       "id": "MCQ-TCP-00412.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Start the amount at risk at zero.** The 2026 recapture restored it from -$15,000 to $0.\n2. **Add the contribution.** $0 + $10,000 = $10,000. Pat's share of liabilities did not change.\n3. **List the losses and deductions from Panda.** The $8,000 rental loss for 2027 and the $15,000 deduction carried from the recapture: $8,000 + $15,000 = $23,000.\n4. **Apply the at-risk limit.** $10,000 clears; $23,000 - $10,000 = $13,000 is suspended under §465.\n5. **Check basis.** $25,000 + $10,000 = $35,000 covers the $8,000 loss. The recaptured amount reduced basis when it was first deducted, so it does not reduce basis again.\n\nAnswer: $10,000.\n\nAfter a recapture, write the carried deduction into the next year's list of losses before you test anything. Forgetting it, or letting it skip the test, accounts for two of the wrong choices.",
+      "text": "1. **Start the amount at risk at zero.** The 2026 recapture restored it from -$15,000 to $0.\n2. **Add the contribution.** $0 + $10,000 = $10,000.\n3. **List the losses and deductions from Panda.** The $8,000 rental loss for 2027 and the $15,000 deduction carried from the recapture: $8,000 + $15,000 = $23,000.\n4. **Apply the at-risk limit.** $10,000 clears; $23,000 - $10,000 = $13,000 is suspended under §465.\n5. **Check basis.** $25,000 + $10,000 = $35,000 covers the $8,000 loss. The recaptured amount reduced basis when it was first deducted, so it does not reduce basis again.\n\nAnswer: $10,000.\n\nAfter a recapture, write the carried deduction into the next year's list of losses before you test anything. Forgetting it, or letting it skip the test, accounts for two of the wrong choices.",
       "followups": [
         "What if Pat's 2027 rental income were $8,000?",
         "What if Pat contributed nothing in 2027?",

@@ -1,6 +1,6 @@
 {
   "question": "MCQ-FAR-00385",
-  "hash": "6e25c0552692",
+  "hash": "54f7ac2917c9",
   "answers": [
     {
       "id": "MCQ-FAR-00385.mcq-explain-choices.v1",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-FAR-00385.mcq-concept.v1",
       "preset": "mcq-concept",
-      "text": "This question links the unasserted-claim test with the measurement of a range.\n\n**Step one: will a claim be asserted?** An unasserted claim, such as a defect customers have not yet noticed, is neither accrued nor disclosed unless assertion is probable. Counsel expects claims once owners notice the defect, so assertion is probable.\n\n**Step two: the usual test on the outcome.** Counsel expects Polar to lose, so the loss is probable, and the $60,000 to $150,000 range makes it reasonably estimable. Polar accrues.\n\n**Step three: measure the range.** With no amount in the range better than any other, Polar accrues the minimum. The note then describes the defect and gives the reasonably possible loss above the accrual, measured to the top of the range.\n\n| Item | Amount |\n|---|---|\n| Accrual (minimum of range) | $60,000 |\n| Top of range | $150,000 |\n| Reasonably possible loss in excess of accrual | $90,000 |\n\n```journal\nDec 31, Year 1\nDr. Loss from product defects[lo] 60,000\nCr. Estimated liability for product defects[l] 60,000\n```\n\nSo Polar accrues $60,000 and discloses up to $90,000 more. See [Unasserted Claims](/textbook/far/liabilities/contingencies-and-commitments#unasserted-claims).",
+      "text": "This question links the unasserted-claim test with the measurement of a range.\n\n**Step one: will a claim be asserted?** An unasserted claim, such as a defect customers have not yet noticed, is neither accrued nor disclosed unless assertion is probable. Counsel expects claims, so assertion is probable.\n\n**Step two: the usual test on the outcome.** Counsel expects Polar to lose, so the loss is probable, and the $60,000 to $150,000 range makes it reasonably estimable. Polar accrues.\n\n**Step three: measure the range.** With no amount in the range better than any other, Polar accrues the minimum. The note then describes the defect and gives the reasonably possible loss above the accrual, measured to the top of the range.\n\n| Item | Amount |\n|---|---|\n| Accrual (minimum of range) | $60,000 |\n| Top of range | $150,000 |\n| Reasonably possible loss in excess of accrual | $90,000 |\n\n```journal\nDec 31, Year 1\nDr. Loss from product defects[lo] 60,000\nCr. Estimated liability for product defects[l] 60,000\n```\n\nSo Polar accrues $60,000 and discloses up to $90,000 more. See [Unasserted Claims](/textbook/far/liabilities/contingencies-and-commitments#unasserted-claims).",
       "followups": [
         "Why must assertion be probable before anything is recorded?",
         "Is the midpoint ever the right accrual?",

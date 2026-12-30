@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01947",
+  "hash": "fe28f5e35e38",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01947.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Written representations that may not be reliable would require the accountant to withdraw. The other three problems can all be dealt with in a report or in the representation letter.\n\n**Written representations that may not be reliable.** This is the answer. Most of the evidence in a review is what management says. If the accountant doubts management's integrity so much that its word may not be reliable, there is nothing solid under a conclusion. The accountant discusses the matter with management and, as appropriate, those charged with governance. If that does not settle it, the accountant withdraws.\n\n**Uncorrected misstatements that make the statements wrong as a whole.** This is the most serious choice on its face, so it is tempting. But the accountant knows what is wrong and can say it, in an adverse conclusion. Withdrawing is allowed, unless a law or regulation prohibits it. In a compilation, whose report has no conclusion, it could be required.\n\n**A refusal to add a note that GAAP requires.** Inadequate disclosure is a known departure. If it is material, the conclusion is qualified, or adverse if the effects are pervasive too. The basis paragraph gives the missing information when that is practicable.\n\n**A refusal to correct a misstatement that is immaterial.** Management may leave it as it is. It is evaluated together with the others and goes on the summary with the representation letter. The conclusion can stay unmodified.",
+      "followups": [
+        "What if management does not provide the letter at all?",
+        "When does impaired independence end a review?",
+        "Why can a review report not disclaim a conclusion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01947.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a review ends without a report. The dividing line is between **not knowing** and **knowing that something is wrong**.\n\n**Not knowing.** The accountant cannot reach a conclusion, or cannot be the one to give it. A review has no disclaimer, so the accountant withdraws:\n\n1. There is not enough evidence to form a conclusion, and no way to get it.\n2. Management does not provide the representation letter, or its representations may not be reliable.\n3. The accountant's independence turns out to be impaired.\n\n**Knowing.** The accountant has found a misstatement or a missing disclosure. That can be reported, so there is no need to leave:\n\n- Immaterial: an unmodified conclusion, with a summary in the representation letter or attached to it.\n- Material, not pervasive: a qualified conclusion.\n- Material and pervasive: an adverse conclusion.\n\nFor a material misstatement, the accountant may still withdraw, unless a law or regulation prohibits it. It is a choice, not a duty. A compilation is stricter on this point, because its report has no conclusion with which to say that the statements as a whole are wrong.\n\nOf the four matters at Bear, only the first leaves the accountant without evidence. If management's written representations may not be reliable, its oral answers are in doubt too, and discussions have not helped. So the accountant withdraws. See [When the Accountant Withdraws](/textbook/aud/attestation-and-review-engagements/accounting-and-review-services#when-the-accountant-withdraws).",
+      "followups": [
+        "What would the same doubts mean in a compilation?",
+        "Can the accountant offer a compilation after losing independence?",
+        "Should the accountant get legal advice before withdrawing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01947.mcq-explain-choices": 1,
+    "MCQ-AUD-01947.mcq-concept": 1
+  }
+}

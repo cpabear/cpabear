@@ -1,14 +1,14 @@
 {
   "question": "MCQ-BAR-00333",
-  "hash": "54c5d05f8058",
+  "hash": "233e6b899d45",
   "answers": [
     {
       "id": "MCQ-BAR-00333.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
-      "text": "The answer is persistence. The question is built so the two risks match on everything except how long their effect lasts: a year for the fire, a few weeks for the strike.\n\n**Velocity.** Velocity is the speed at which a risk affects the entity. Both events would halt production at once, so they arrive equally fast. Velocity does not separate them.\n\n**Persistence.** This is the answer. Persistence is how long a risk affects the entity. The fire keeps the main plant closed for a year while it is rebuilt, and the strike ends within a few weeks. That is the only real difference between them, so it explains the ranking.\n\n**Recovery.** Recovery is the entity's capacity to return to tolerance at all. Grizzly could return to normal output after either event, so recovery does not separate them. It is tempting because the fire takes longer to recover from, but COSO counts the time recovery takes as part of persistence, not recovery.\n\n**Adaptability.** Adaptability is the entity's capacity to adapt and respond to a risk. Grizzly's response would be the same either way: shift what work it can to its second plant.\n\nThe other facts, equal likelihood and about the same first-month cost, show that severity does not decide this ranking. When two risks look alike on the heat map, the prioritization criteria break the tie.",
+      "text": "The answer is persistence. The question is built so the two risks match on everything except how long their effect lasts: a year for the fire, a few weeks for the strike.\n\n**Velocity.** Velocity is the speed at which a risk affects the entity. Both events would halt production at once, so they arrive equally fast. Velocity does not separate them.\n\n**Persistence.** This is the answer. Persistence is how long a risk affects the entity. The fire's effect lasts a year, and the strike's a few weeks. That is the only real difference between them, so it explains the ranking.\n\n**Recovery.** Recovery is the entity's capacity to return to tolerance at all. Grizzly could return to normal output after either event, so recovery does not separate them. It is tempting because the fire takes longer to recover from, but COSO counts the time recovery takes as part of persistence, not recovery.\n\n**Adaptability.** Adaptability is the entity's capacity to adapt and respond to a risk. Grizzly's response would be the same either way: shift what work it can to its second plant.\n\nThe other facts, equal likelihood and about the same first-month cost, show that severity does not decide this ranking. When two risks look alike on the heat map, the prioritization criteria break the tie.",
       "followups": [
         "What does the complexity criterion consider?",
-        "How did Panda use velocity to rank its risks?",
+        "When would velocity rank one risk above another?",
         "When would recovery separate two risks?"
       ],
       "model": "claude-code",

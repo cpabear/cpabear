@@ -1,6 +1,6 @@
 {
   "question": "MCQ-REG-00884",
-  "hash": "a608fc5c7d66",
+  "hash": "f72507368ae9",
   "answers": [
     {
       "id": "MCQ-REG-00884.mcq-explain-choices.v3",
@@ -21,7 +21,7 @@
       "followups": [
         "Why do limited partners stay out of management?",
         "How does the fund's income reach the investors' returns?",
-        "Why are the startups the fund backs usually C corporations?"
+        "Why are the startups a venture capital fund backs usually C corporations?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"

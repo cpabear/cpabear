@@ -37,7 +37,7 @@ On the exam, the fair value of an award is **given**. You will not compute a Bla
 
 <MultipleChoice id="MCQ-BAR-00542">
 
-On January 1, Year 1, Polar Inc. grants employees 6,000 stock options to buy its common stock at \$20 per share, the market price of a share on that date. The grant-date fair value of each option, estimated with an option pricing model, is \$5. The options cliff-vest after 3 years, and Polar expects all of them to vest. On December 31, Year 1, the share price is \$23. What amount should Polar recognize as compensation cost for the options for Year 1?
+On January 1, Year 1, Polar Inc. grants employees 6,000 stock options with an exercise price of \$20, the market price of a share on that date, and a grant-date fair value of \$5 each. The options cliff-vest after 3 years, and all are expected to vest. On December 31, Year 1, the share price is \$23. What amount should Polar recognize as compensation cost for Year 1?
 
 - \$0
   > This measures the options at their intrinsic value on the grant date, which is zero because the exercise price equals the share price. Compensation cost is based on grant-date fair value, which includes the chance that the share price will rise.
@@ -66,7 +66,7 @@ The contrast between the last two rows is a favorite exam point. If a performanc
 
 <MultipleChoice id="MCQ-BAR-00543">
 
-On January 1, Year 1, Polar Inc. grants a group of managers 12,000 stock options that vest on December 31, Year 3, if the managers are still employed and Polar's share price has reached \$60 by that date. The grant-date fair value, estimated with a Monte Carlo simulation that reflects the share price target, is \$6 per option. Polar accounts for forfeitures as they occur. A manager holding 1,000 of the options leaves in Year 2, and the others stay through Year 3. On December 31, Year 3, Polar's share price is \$48, so the target is missed, and each option's fair value is \$2. What total compensation cost should Polar recognize for the options over Years 1 through 3?
+On January 1, Year 1, Polar Inc. grants managers 12,000 stock options that vest on December 31, Year 3, if the managers are still employed and Polar's share price has reached \$60. The grant-date fair value, from a Monte Carlo simulation that reflects the target, is \$6 per option. Polar accounts for forfeitures as they occur. The only manager to leave, in Year 2, held 1,000 of the options. The target is missed, and each option is worth \$2 at the end of Year 3. What total compensation cost should Polar recognize over Years 1 through 3?
 
 - \$0
   > This treats the share price target like a performance condition and reverses the cost when the target is missed. A market condition is built into the grant-date fair value, so cost is recognized for every manager who provides the service.
@@ -83,7 +83,7 @@ The share price target is a market condition. Its effect is already reflected in
 
 <MultipleChoice id="MCQ-BAR-00544">
 
-On January 1, Year 1, Bear Co. grants managers 9,000 stock options that vest on December 31, Year 3, if the managers are still employed and Bear's cumulative revenue for Years 1 through 3 exceeds \$50 million. The grant-date fair value is \$10 per option, and Bear expects no forfeitures. At December 31, Year 1, Bear judges that meeting the revenue target is not probable and recognizes no cost. During Year 2, Bear signs several large contracts, and at December 31, Year 2, it judges the target probable. On that date, each option's fair value is \$8. What amount should Bear recognize as compensation cost for the options for Year 2?
+On January 1, Year 1, Bear Co. grants managers 9,000 stock options with a grant-date fair value of \$10 each. The options vest on December 31, Year 3, if the managers are still employed and cumulative revenue for Years 1 through 3 exceeds \$50 million. Bear expects no forfeitures. It judges the target not probable at the end of Year 1, and recognizes no cost, but probable at the end of Year 2, when each option's fair value is \$8. What amount should Bear recognize as compensation cost for Year 2?
 
 - \$0
   > This waits until the revenue target is actually met. For a performance condition, cost is recognized once meeting the target becomes probable.
@@ -115,7 +115,7 @@ If Bear Co. had instead granted the options to a consultant for advice given eve
 
 <MultipleChoice id="MCQ-BAR-00545">
 
-On January 1, Year 1, Polar Inc. grants an outside engineering firm 4,000 stock options as its only payment for design work that the firm will perform evenly over Years 1 and 2. The options vest when the work is finished, at the end of Year 2, and Polar would have expensed cash payments for the work as the work was performed. The fair value of each option is \$9 on the grant date and \$12 on December 31, Year 1. What amount of cost for the options should Polar recognize in Year 1?
+On January 1, Year 1, Polar Inc. grants an outside engineering firm 4,000 stock options as its only payment for design work performed evenly over Years 1 and 2. The options vest when the work ends, at the end of Year 2. Polar would have expensed cash payments for the work as it was performed. Each option's fair value is \$9 on the grant date and \$12 on December 31, Year 1. What amount of cost for the options should Polar recognize in Year 1?
 
 - \$0
   > This waits until the options vest at the end of the work. The cost of a nonemployee award is recognized as if Polar had paid cash, and cash paid for work performed evenly would be expensed as the work is done.
@@ -144,7 +144,7 @@ For example, Bear Co.'s plan lets all employees with 90 days of service buy shar
 
 <MultipleChoice id="MCQ-BAR-00546">
 
-Grizzly Inc. has an employee stock purchase plan that all employees with six months of service may join. Employees buy shares through payroll withholding at 88% of the market price on the purchase date, with no look-back, and may withdraw for a full refund before the purchase. By selling shares directly to employees, Grizzly avoids issuance costs of about 2% of the share price. At the end of the plan's only offering period in Year 1, which runs from January 1 to June 30, employees buy 20,000 shares when the market price is \$50. What amount of compensation cost should Grizzly recognize for the plan in Year 1?
+All employees with six months of service may join Grizzly Inc.'s stock purchase plan. They buy shares at 88% of the market price on the purchase date, with no look-back, and may withdraw for a full refund before then. Selling to employees saves Grizzly issuance costs of about 2% of the share price. In the only Year 1 offering period, January 1 to June 30, employees buy 20,000 shares when the market price is \$50. What amount of compensation cost should Grizzly recognize for the plan in Year 1?
 
 - \$0
   > This treats the plan as noncompensatory because it is broad-based and has no option features. All three conditions must be met, and a 12% discount is larger than both the 5% safe harbor and the 2% of issuance costs Grizzly avoids.
@@ -212,7 +212,7 @@ Cr. Additional Paid-In Capital[e] 80,000
 
 <MultipleChoice id="MCQ-BAR-00548">
 
-On January 1, Year 1, Polar Inc. grants employees 10,000 options to buy its \$1 par common stock at \$25 per share. The grant-date fair value is \$8 per option, the options cliff-vest after 4 years, and all of them vest. In Year 5, when the share price is \$40, employees exercise 8,000 options; the other 2,000 expire unexercised. Ignore income taxes. By what total amount do the grant, vesting, exercise, and expiration of these options increase Polar's total stockholders' equity?
+On January 1, Year 1, Polar Inc. grants employees 10,000 options to buy its \$1 par common stock at \$25 per share. Each option has a grant-date fair value of \$8, and all of them cliff-vest after 4 years. In Year 5, when the share price is \$40, employees exercise 8,000 options, and the other 2,000 expire. Ignore income taxes. By what total amount do the grant, vesting, exercise, and expiration of these options increase Polar's total stockholders' equity?
 
 - [o] \$200,000
   > Only the cash employees pay on exercise (8,000 × \$25) adds to equity. The \$80,000 credited to paid-in capital is offset by the same compensation expense in retained earnings, and the later entries move amounts between equity accounts.
@@ -340,7 +340,7 @@ Nonqualified options ordinarily produce a tax deduction, so the compensation cos
 
 <MultipleChoice id="MCQ-BAR-00552">
 
-On January 1, Year 1, Grizzly Inc. grants an executive 3,000 restricted stock units (RSUs) when its share price is \$40. The RSUs cliff-vest on December 31, Year 3, when Grizzly delivers the shares; the share price that day is \$50. Grizzly's tax deduction equals the value of the shares delivered, its tax rate is 25%, and it recognized a deferred tax asset as it recognized the compensation cost. What amount of excess tax benefit should Grizzly recognize when the RSUs vest, and where should it recognize it, respectively?
+On January 1, Year 1, Grizzly Inc. grants an executive 3,000 restricted stock units (RSUs) when its share price is \$40. The RSUs cliff-vest on December 31, Year 3, when the share price is \$50. Grizzly's tax deduction equals the value of the shares delivered at vesting, its tax rate is 25%, and it recognized a deferred tax asset on the compensation cost. What amount of excess tax benefit should Grizzly recognize at vesting, and where should it recognize it, respectively?
 
 - \$7,500; additional paid-in capital
   > This applies the rule that was replaced when the FASB simplified the accounting for share-based payments. Excess tax benefits and tax deficiencies are now recognized in income tax expense.
@@ -381,7 +381,7 @@ A **nonpublic entity** may elect to measure all of its liability-classified awar
 
 <MultipleChoice id="MCQ-BAR-00553">
 
-Kodiak Corp., a nonpublic entity, has elected to measure all of its liability-classified awards at intrinsic value. On January 1, Year 1, it grants employees 4,000 cash-settled stock appreciation rights (SARs) with a base price of \$20, the value of a share on that date. The SARs cliff-vest after 2 years. Each SAR's fair value, estimated with an option pricing model, is \$7 on January 1, Year 1, and \$9 on December 31, Year 1, when an appraisal values a share at \$26. What amount should Kodiak report as the SAR liability in its December 31, Year 1, balance sheet?
+Kodiak Corp., a nonpublic entity, has elected to measure its liability awards at intrinsic value. On January 1, Year 1, it grants employees 4,000 cash-settled stock appreciation rights (SARs) with a base price of \$20 that cliff-vest after 2 years. Each SAR's fair value is \$7 on the grant date and \$9 on December 31, Year 1, when an appraisal values a share at \$26. What amount should Kodiak report as the SAR liability in its December 31, Year 1, balance sheet?
 
 - [o] \$12,000
   > The intrinsic value of \$6 a SAR (\$26 - \$20), times 4,000 SARs, times the half of the service period completed.
@@ -467,7 +467,7 @@ For example, suppose Polar Inc.'s SARs let Polar settle in either cash or shares
 
 <MultipleChoice id="MCQ-BAR-00555">
 
-Bear Co. grants employees restricted stock units (RSUs) that will be settled in shares. When the RSUs vest, Bear may withhold shares worth up to the employee's taxes at the maximum statutory tax rate in the employee's applicable jurisdictions and pay that tax in cash. In Year 3, Bear withholds 2,000 shares worth \$80,000 and remits \$80,000 to the tax authorities. How should Bear classify the RSUs, and how should it classify the \$80,000 payment in its statement of cash flows, respectively?
+Bear Co.'s restricted stock units (RSUs) are settled in shares. At vesting, Bear may withhold shares worth up to the employee's taxes at the maximum statutory rate and pay the tax in cash. In Year 3, it withholds 2,000 shares worth \$80,000 and pays \$80,000 to the tax authorities. How should Bear classify the RSUs and, in its statement of cash flows, the payment, respectively?
 
 - Equity award; operating outflow
   > This classifies the payment with the employee's pay. Because Bear keeps shares it would otherwise issue and pays cash instead, the payment is in substance a repurchase of its own shares, a financing outflow.
@@ -484,7 +484,7 @@ An award that lets the employer withhold shares to cover the employee's taxes re
 
 <MultipleChoice id="MCQ-BAR-00556">
 
-On January 1, Year 1, Kodiak Corp., a public company, grants employees 6,000 stock appreciation rights (SARs) with a base price of \$25. The SARs cliff-vest after 3 years. The plan lets Kodiak settle exercised SARs in either cash or shares, at its option, but Kodiak has settled every SAR exercised in the past in cash. Each SAR's fair value is \$5 on the grant date and \$8 on December 31, Year 1, when the share price is \$32. What amount of compensation cost should Kodiak recognize for the SARs for Year 1?
+On January 1, Year 1, Kodiak Corp., a public company, grants employees 6,000 stock appreciation rights (SARs) that cliff-vest after 3 years, with a base price of \$25. Kodiak may settle exercised SARs in cash or shares but has always settled in cash. Each SAR's fair value is \$5 on the grant date and \$8 on December 31, Year 1, when the share price is \$32. What amount of compensation cost should Kodiak recognize for the SARs for Year 1?
 
 - \$10,000
   > This treats the SARs as equity because Kodiak nominally chooses how to settle them. Its practice of always settling in cash makes them a substantive liability, remeasured at fair value.
@@ -520,7 +520,7 @@ Black-Scholes-Merton assumes a single exercise date and constant inputs. A **bin
 
 <MultipleChoice id="MCQ-BAR-00557">
 
-Bear Co. estimates the grant-date fair value of employee stock options with the Black-Scholes-Merton model. After reviewing its employees' exercise history, it shortens the expected term from 6 years to 5 years. It also raises the expected dividend yield from 1% to 2%, because its board has announced a higher dividend. What is the effect of each change on the estimated fair value of the options, respectively?
+Bear Co. values employee stock options with the Black-Scholes-Merton model. It shortens the expected term from 6 years to 5 years and raises the expected dividend yield from 1% to 2%. What is the effect of each change on the estimated fair value of the options, respectively?
 
 - Increase; increase
   > This reverses both effects. A shorter term leaves less time for the share price to rise, and dividends go to shareholders rather than option holders, so both changes lower the value.
@@ -554,7 +554,7 @@ A simple option, for the expected term, is one granted at the money, with no mar
 
 <MultipleChoice id="MCQ-BAR-00558">
 
-Grizzly Inc., a nonpublic entity, grants employees stock options with an exercise price equal to the current value of its shares. The options have only a service condition: they cliff-vest after 4 years and have a 10-year contractual term. Grizzly has too little exercise history to estimate the expected term, so it elects the practical expedient for nonpublic entities. Because it cannot estimate its own expected volatility, it also uses the historical volatility of an industry sector index. What expected term should Grizzly use in its option pricing model?
+Grizzly Inc., a nonpublic entity, grants employees at-the-money stock options with a 10-year contractual term that cliff-vest after 4 years, with no other vesting condition. It elects the practical expedient for the expected term and, because it cannot estimate its own volatility, uses the historical volatility of an industry sector index. What expected term should Grizzly use in its option pricing model?
 
 - 4 years
   > This uses the vesting period. Employees cannot exercise before the options vest, and many hold them longer, so the expedient takes the midpoint between vesting and the end of the contractual term.
@@ -617,7 +617,7 @@ Under the as-they-occur election, Panda recognizes cost as if every option will 
 
 <MultipleChoice id="MCQ-BAR-00560">
 
-On January 1, Year 1, Grizzly Inc. grants employees 15,000 stock options with a grant-date fair value of \$4 each. The options cliff-vest after 3 years. Grizzly has elected to estimate forfeitures. At the grant date it expects 10% of the options to be forfeited, and it recognizes Year 1 cost on that basis. During Year 2, more employees leave than expected, and Grizzly now expects 20% of the options to be forfeited. What amount should Grizzly recognize as compensation expense for the options for Year 2?
+On January 1, Year 1, Grizzly Inc. grants employees 15,000 stock options with a grant-date fair value of \$4 each. The options cliff-vest after 3 years. Grizzly elects to estimate forfeitures and recognizes Year 1 cost on the basis that 10% of the options will be forfeited. During Year 2, it raises the estimate to 20%. What amount should Grizzly recognize as compensation expense for Year 2?
 
 - [o] \$14,000
   > Cumulative cost at the end of Year 2 is 12,000 × \$4 × 2/3 = \$32,000. Less the \$18,000 recognized in Year 1 (13,500 × \$4 × 1/3), Year 2 expense is \$14,000.
@@ -646,7 +646,7 @@ For a vested award, the incremental cost is expensed at once. For an unvested aw
 
 <MultipleChoice id="MCQ-BAR-00561">
 
-On January 1, Year 1, Polar Inc. grants employees 5,000 stock options with a grant-date fair value of \$10 each. The options cliff-vest after 4 years, and Polar expects all of them to vest, so it recognizes \$12,500 of cost a year. On January 1, Year 3, Polar shortens the options' contractual term. Each option is worth \$7 immediately before the change and \$5 immediately after, and Polar still expects all of the options to vest. What total compensation cost should Polar recognize for the options over the 4 years?
+On January 1, Year 1, Polar Inc. grants employees 5,000 stock options with a grant-date fair value of \$10 each. The options cliff-vest after 4 years, and Polar recognizes \$12,500 of cost a year. On January 1, Year 3, it shortens their contractual term. Each option is worth \$7 immediately before the change and \$5 immediately after, and Polar still expects all of them to vest. What total compensation cost should Polar recognize for the options over the 4 years?
 
 - \$25,000
   > This measures the whole award at the \$5 fair value of the modified options, as if the modification replaced the original grant. The original grant-date cost is still recognized in full.
@@ -681,7 +681,7 @@ Total cost over the four years is \$110,000: the original \$80,000 plus the \$30
 
 <MultipleChoice id="MCQ-BAR-00562">
 
-Grizzly Inc. granted employees 8,000 stock options with a 10-year contractual term and a grant-date fair value of \$4 each. The options vested on December 31, Year 4, and Grizzly has recognized all \$32,000 of their cost. On January 1, Year 5, with the share price well below the exercise price, Grizzly lowers the exercise price. Each option is worth \$2 immediately before the repricing and \$5 immediately after. What amount of compensation cost should Grizzly recognize in Year 5 because of the repricing?
+Grizzly Inc. granted employees 8,000 stock options with a 10-year contractual term and a grant-date fair value of \$4 each. The options vested on December 31, Year 4, and all \$32,000 of their cost has been recognized. On January 1, Year 5, Grizzly lowers the exercise price. Each option is worth \$2 immediately before the repricing and \$5 immediately after. What amount of compensation cost should Grizzly recognize in Year 5 because of the repricing?
 
 - \$0
   > This treats the cost as complete once the options vested. A repricing gives employees extra value, and that incremental value is compensation even for vested options.
@@ -698,7 +698,7 @@ A repricing is a modification, treated as an exchange of the original options fo
 
 <MultipleChoice id="MCQ-BAR-00563">
 
-On January 1, Year 1, Bear Co. grants employees 6,000 stock options with a grant-date fair value of \$10 each. The options cliff-vest after 3 years, and Bear recognizes \$20,000 of cost in Year 1. On January 1, Year 2, after its share price has fallen, Bear lowers the exercise price. Each option is worth \$3 immediately before the repricing and \$7 immediately after. Bear expects all of the options to vest. What amount should Bear recognize as compensation expense for the options for Year 2?
+On January 1, Year 1, Bear Co. grants employees 6,000 stock options with a grant-date fair value of \$10 each. The options cliff-vest after 3 years, and Bear recognizes \$20,000 of cost in Year 1. On January 1, Year 2, Bear lowers the exercise price. Each option is worth \$3 immediately before the repricing and \$7 immediately after, and all are expected to vest. What amount should Bear recognize as compensation expense for Year 2?
 
 - \$20,000
   > This ignores the repricing. The \$24,000 of extra value it gives the employees is also compensation.
@@ -729,7 +729,7 @@ Being in scope settles only which Topic applies. An in-scope award must still be
 
 <MultipleChoice id="MCQ-BAR-00564">
 
-Kodiak Partners LLC grants two awards in Year 1. A manager receives Class B units that give her an equity interest in Kodiak and a share of its distributions; they vest after 4 years of service, and Kodiak can never be required to settle them in cash. A sales director receives phantom units that pay cash each year equal to 1% of Kodiak's prior-year net income and share in no sale proceeds. How should Kodiak account for the Class B units and the phantom units, respectively?
+Kodiak Partners LLC grants a manager Class B units that give an equity interest and a share of distributions, vest after 4 years of service, and can never require cash settlement. A sales director receives phantom units that pay cash each year equal to 1% of Kodiak's prior-year net income and share in no sale proceeds. How should Kodiak account for the Class B units and the phantom units, respectively?
 
 - [o] Share-based equity award; profit-sharing arrangement
   > The Class B units are equity issued for service and settled only in units, so they are an equity-classified share-based payment (Topic 718). The phantom units pay on an operating metric, not on the price of equity, so they are a profit-sharing arrangement (ASC 710).
@@ -762,7 +762,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-BAR-00565">
 
-On January 1, Year 1, Bear Co. grants managers 9,000 restricted stock units (RSUs) when its share price is \$20. The RSUs vest on December 31, Year 3, if the managers are still employed and Bear's cumulative earnings for Years 1 through 3 reach a target. Bear judges the target probable at the end of Years 1 and 2 and recognizes \$60,000 of cost in each year. All of the managers stay, but on December 31, Year 3, the earnings target is missed, and the share price is \$14. What amount should Bear recognize as compensation cost (benefit) for the RSUs for Year 3?
+On January 1, Year 1, Bear Co. grants managers 9,000 restricted stock units (RSUs) when its share price is \$20. The RSUs vest on December 31, Year 3, if the managers are still employed and cumulative earnings for Years 1 through 3 reach a target. Judging the target probable, Bear recognizes \$60,000 of cost in each of Years 1 and 2. All of the managers stay, but the target is missed, and the share price at the end of Year 3 is \$14. What amount should Bear recognize as compensation cost (benefit) for Year 3?
 
 - [o] (\$120,000)
   > The target is a performance condition, and the RSUs will never vest, so the \$120,000 recognized in Years 1 and 2 is reversed in Year 3.
@@ -779,7 +779,7 @@ An RSU's grant-date fair value is generally the share price on the grant date, s
 
 <MultipleChoice id="MCQ-BAR-00566">
 
-On January 1, Year 1, Grizzly Inc. grants employees 8,000 restricted stock units (RSUs) when its share price is \$30. Half of the RSUs vest on December 31, Year 1, a quarter on December 31, Year 2, and the last quarter on December 31, Year 3, for employees still employed on those dates. The award has only a service condition, Grizzly expects no forfeitures, and it has elected straight-line attribution over the total service period. What amount should Grizzly recognize as compensation cost for the RSUs for Year 2?
+On January 1, Year 1, Grizzly Inc. grants employees 8,000 restricted stock units (RSUs) when its share price is \$30. Half of the RSUs vest on December 31, Year 1, a quarter on December 31, Year 2, and a quarter on December 31, Year 3, subject only to continued employment. Grizzly expects no forfeitures and has elected straight-line attribution over the total service period. What amount should Grizzly recognize as compensation cost for Year 2?
 
 - \$40,000
   > This applies the vested-amount floor in Year 1 but not in Year 2: straight-line cumulative cost of \$160,000 less the \$120,000 recognized in Year 1. By the end of Year 2, \$180,000 of the award has vested, and cumulative cost must at least equal it.
@@ -796,7 +796,7 @@ Total cost is 8,000 × \$30 = \$240,000. Under straight-line attribution, cost i
 
 <MultipleChoice id="MCQ-BAR-00567">
 
-On January 1, Year 1, Panda Industries, a public company, grants employees 3,000 cash-settled stock appreciation rights (SARs) with a base price of \$20. The SARs cliff-vest on December 31, Year 2, and may be exercised through Year 6. Each SAR's fair value is \$7 on January 1, Year 1, \$11 on December 31, Year 2, and \$8 on December 31, Year 3, when the share price is \$26. No SARs have been exercised by the end of Year 3. What amount should Panda report as the SAR liability in its December 31, Year 3, balance sheet?
+On January 1, Year 1, Panda Industries, a public company, grants employees 3,000 cash-settled stock appreciation rights (SARs) with a base price of \$20 that cliff-vest after 2 years. Each SAR's fair value is \$7 on the grant date, \$11 on December 31, Year 2, and \$8 on December 31, Year 3, when the share price is \$26 and no SARs have been exercised. What amount should Panda report as the SAR liability in its December 31, Year 3, balance sheet?
 
 - \$18,000
   > This measures the SARs at their \$6 intrinsic value (\$26 - \$20). Only a nonpublic entity may elect intrinsic value; Panda is public, so it uses fair value.
@@ -830,7 +830,7 @@ In an option pricing model, a higher share price, a longer expected term, higher
 
 <MultipleChoice id="MCQ-BAR-00569">
 
-On January 1, Year 1, Bear Co. grants employees 8,000 cash-settled stock appreciation rights (SARs) that cliff-vest on December 31, Year 4. Bear accounts for forfeitures as they occur. Each SAR's fair value is \$7 on January 1, Year 1, \$5 on December 31, Year 1, and \$6 on December 31, Year 2. No one leaves in Year 1, and employees holding 1,000 of the SARs leave during Year 2. What amount should Bear report as the SAR liability in its December 31, Year 2, balance sheet?
+On January 1, Year 1, Bear Co. grants employees 8,000 cash-settled stock appreciation rights (SARs) that cliff-vest after 4 years. Bear accounts for forfeitures as they occur, and employees holding 1,000 of the SARs leave in Year 2. Each SAR's fair value is \$7 on the grant date, \$5 on December 31, Year 1, and \$6 on December 31, Year 2. What amount should Bear report as the SAR liability in its December 31, Year 2, balance sheet?
 
 - [o] \$21,000
   > The 7,000 SARs still outstanding, at the \$6 fair value at December 31, Year 2, times the half of the service period completed.
@@ -847,7 +847,7 @@ Cash-settled SARs are liabilities, remeasured at each reporting date: the liabil
 
 <MultipleChoice id="MCQ-BAR-00570">
 
-On January 1, Year 1, Polar Inc. grants employees 5,000 options to buy its \$1 par common stock at \$30 per share. The grant-date fair value is \$6 per option, and the options cliff-vest after 3 years. On January 1, Year 2, after \$10,000 of cost has been recognized, Polar lowers the exercise price to \$20; each option is worth \$1 immediately before the repricing and \$4 immediately after. All of the options vest, and in Year 4, when the share price is \$35, employees exercise all of them. In the entry to record the exercise, what amount should Polar credit to additional paid-in capital?
+On January 1, Year 1, Polar Inc. grants employees 5,000 options to buy its \$1 par common stock at \$30 per share. The options have a grant-date fair value of \$6 each and cliff-vest after 3 years. On January 1, Year 2, after recognizing \$10,000 of cost, Polar lowers the exercise price to \$20; each option is worth \$1 immediately before and \$4 immediately after. All of the options are exercised in Year 4, when the share price is \$35. What amount should Polar credit to additional paid-in capital to record the exercise?
 
 - \$125,000
   > This leaves out the \$15,000 of incremental cost from the repricing, (\$4 - \$1) × 5,000. That cost was added to APIC (stock options), so the balance closed on exercise is \$45,000.
@@ -871,7 +871,7 @@ Cr. Additional Paid-In Capital[e] 140,000
 
 <MultipleChoice id="MCQ-BAR-00571">
 
-On January 1, Year 1, Grizzly Inc. grants employees 12,000 stock options with a grant-date fair value of \$5 each. The options cliff-vest after 4 years, Grizzly expects all of them to vest, and it recognizes \$15,000 of cost in each of Years 1 and 2. On January 1, Year 3, after its share price has fallen, Grizzly cancels the options without granting or paying anything in their place. All of the employees remain with Grizzly. What amount should Grizzly recognize as compensation cost (benefit) for the options for Year 3?
+On January 1, Year 1, Grizzly Inc. grants employees 12,000 stock options with a grant-date fair value of \$5 each. The options cliff-vest after 4 years, and Grizzly recognizes \$15,000 of cost in each of Years 1 and 2. On January 1, Year 3, it cancels the options without granting or paying anything in their place. All of the employees remain. What amount should Grizzly recognize as compensation cost (benefit) for Year 3?
 
 - (\$30,000)
   > This treats the cancellation as a forfeiture and reverses the cost already recognized. A forfeiture happens when an employee fails to provide the service; here the employer canceled the award, and the cost is not reversed.

@@ -1,6 +1,6 @@
 {
   "question": "MCQ-AUD-00552",
-  "hash": "596a474cec27",
+  "hash": "57049279f131",
   "answers": [
     {
       "id": "MCQ-AUD-00552.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-AUD-00552.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests matching a visualization to an audit objective. The idea: each kind of chart is built to answer one kind of question, so the auditor starts from the question and picks the chart that answers it.\n\n| Visualization | Best used for |\n|---|---|\n| Bar or column chart | Comparing categories |\n| Line chart | Trends over time |\n| Scatter plot | Relationships and outliers |\n| Heat map | Concentrations of activity |\n| Histogram | Frequency distributions |\n\nThe chapter puts it simply: a scatter plot is the natural choice for spotting outliers, and a line chart for trends over time. Its own scatter plot example is close to this one: invoice amount against days to payment.\n\nGrizzly's auditor wants invoices that took unusually long to collect for their size. That phrase, \"for their size,\" makes it a relationship between two variables, amount and days to pay. The outliers worth investigating are the points far from that relationship, because slow payment of an otherwise ordinary invoice may point to a dispute or a fictitious sale. Charts that show one variable (a histogram) or totals (a line or bar chart) cannot show where an individual invoice sits against the pattern.\n\nSo the best visualization is a scatter plot of amount against days to pay. See [Visualizations](/textbook/aud/audit-evidence-and-procedures/audit-data-analytics#visualizations).",
+      "text": "This question tests matching a visualization to an audit objective. The idea: each kind of chart is built to answer one kind of question, so the auditor starts from the question and picks the chart that answers it.\n\n| Visualization | Best used for |\n|---|---|\n| Bar or column chart | Comparing categories |\n| Line chart | Trends over time |\n| Scatter plot | Relationships and outliers |\n| Heat map | Concentrations of activity |\n| Histogram | Frequency distributions |\n\nA scatter plot is the natural choice for spotting outliers, and a line chart for trends over time.\n\nGrizzly's auditor wants invoices that took unusually long to collect for their size. That phrase, \"for their size,\" makes it a relationship between two variables, amount and days to pay. The outliers worth investigating are the points far from that relationship, because slow payment of an otherwise ordinary invoice may point to a dispute or a fictitious sale. Charts that show one variable (a histogram) or totals (a line or bar chart) cannot show where an individual invoice sits against the pattern.\n\nSo the best visualization is a scatter plot of amount against days to pay. See [Visualizations](/textbook/aud/audit-evidence-and-procedures/audit-data-analytics#visualizations).",
       "followups": [
         "Which chart would show departures from seasonal sales?",
         "What chart shows leading-digit patterns in payments?",

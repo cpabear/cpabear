@@ -1,13 +1,13 @@
 {
   "question": "MCQ-ISC-00491",
-  "hash": "124a050b513e",
+  "hash": "c365831bca8f",
   "answers": [
     {
       "id": "MCQ-ISC-00491.mcq-explain-choices.v3",
       "preset": "mcq-explain-choices",
       "text": "The answer is a separate user ID for each clerk. Grizzly's sign-in is strong, but four people share one ID, so the log records an account, not a person. Only one ID per person ties each logged action to the clerk who took it.\n\n**A separate user ID for each clerk.** This is the answer. With one ID per person, the log records which clerk entered each payment, including the one to the fictitious vendor. That accountability is what Grizzly gave up to save license fees.\n\n**A longer and more complex shared password.** A stronger password makes it harder for an outsider to sign in. But all four clerks would still use the same ID, so the log still could not tell them apart. The payment was entered by someone who was supposed to have access.\n\n**A hardware token in place of the authenticator app.** A token changes how the clerks prove their identity, from one possession factor to another. With one shared ID, the log would still record the account rather than the person.\n\n**Longer retention of the system's sign-in logs.** The log already records the payment; Grizzly's problem is not that the record is gone. Keeping it longer cannot show which of the four clerks was using the shared ID.\n\nThe stem's detail about the strong sign-in, a password plus an authenticator app code, which is two categories of factor, is there to show that the weakness is not authentication. Three of the choices strengthen or preserve something that already works.",
       "followups": [
-        "When does the chapter allow a shared account?",
+        "When is a shared account ever acceptable?",
         "How should a shared administrator password be controlled?",
         "What else breaks when users share one password?"
       ],
@@ -21,7 +21,7 @@
       "followups": [
         "How does a password vault restore accountability?",
         "Why do auditors care about unique user IDs?",
-        "What is the Bear Co. cashier example about?"
+        "What could go wrong if store cashiers share one register login?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"

@@ -23,7 +23,7 @@ Planning ideas include accelerating income into years when NOLs are available an
 
 <MultipleChoice id="MCQ-TCP-00536">
 
-Kodiak Corp., a calendar-year C corporation, has a \$900,000 NOL carryforward from 2023. In 2026 it places in service \$500,000 of 5-year equipment that qualifies for 100% bonus depreciation. If Kodiak elects out of bonus depreciation for that class of property, its 2026 MACRS deduction on the equipment is \$100,000. Kodiak's 2026 taxable income before any depreciation on the new equipment and before the NOL deduction is \$700,000. If Kodiak elects out of bonus depreciation, what is its 2026 NOL deduction?
+Kodiak Corp., a C corporation, has a \$900,000 NOL carryforward from 2023. In 2026, it places in service \$500,000 of 5-year equipment that qualifies for 100% bonus depreciation. Its 2026 taxable income is \$700,000 before depreciation on the equipment and the NOL deduction. If Kodiak elects out of bonus depreciation, and its 2026 MACRS deduction on the equipment is therefore \$100,000, what is its 2026 NOL deduction?
 
 - \$160,000
   > This is the NOL deduction if Kodiak takes bonus depreciation: 80% × (\$700,000 - \$500,000). Electing out leaves more income for the NOL to absorb.
@@ -111,7 +111,7 @@ A corporation's net capital loss is carried back to the third preceding year fir
 
 <MultipleChoice id="MCQ-TCP-00539">
 
-Panda Industries, a calendar-year C corporation, has a \$100,000 capital loss carryforward from 2021, which it can use through 2026. It had no capital gains from 2018 through 2025. In 2026, its only property transaction is the sale of land it has used in its business for 10 years, at a \$60,000 gain. In 2023, Panda had a \$25,000 net Section 1231 loss, its only Section 1231 loss in the last 5 years, which it deducted against ordinary income. Panda has ample ordinary taxable income every year. What amount of the capital loss carryforward can Panda use in 2026?
+Panda Industries, a C corporation with ample ordinary income, has a \$100,000 capital loss carryforward from 2021 that it can use through 2026. Its only 2026 property transaction is the sale of land used in its business for 10 years, at a \$60,000 gain. Its only Section 1231 loss in the last 5 years (2021 through 2025) is a \$25,000 net loss in 2023, deducted against ordinary income. What amount of the carryforward can Panda use in 2026?
 
 - \$25,000
   > This reverses the lookback. The first \$25,000 of the net §1231 gain is recaptured as ordinary income, so it is the other \$35,000 that is capital gain.
@@ -136,7 +136,7 @@ The rule runs the other way for losses. If a corporation sells stock or securiti
 
 <MultipleChoice id="MCQ-TCP-00540">
 
-Grizzly Inc., a calendar-year C corporation, has a \$90,000 capital loss carryforward from 2021, which it can use through 2026, and \$2,000,000 of ordinary taxable income for 2026. It holds 1,000 shares of Kodiak Corp. stock with a basis of \$40,000 and an FMV of \$100,000, which it plans to keep for years. On December 15, 2026, Grizzly sells the shares for \$100,000, and on December 17 it buys 1,000 Kodiak shares for \$100,000. Grizzly has no other capital gains or losses in 2026. How much of the capital loss carryforward expires unused?
+Grizzly Inc., a C corporation, has \$2,000,000 of ordinary taxable income for 2026 and a \$90,000 capital loss carryforward from 2021 that it can use through 2026. On December 15, 2026, it sells 1,000 shares of Kodiak Corp. stock (basis \$40,000) for \$100,000, and on December 17 it buys 1,000 Kodiak shares for \$100,000. It has no other capital gains or losses in 2026. How much of the carryforward expires unused?
 
 - \$0
   > This lets the \$30,000 left after the gain offset ordinary income. A corporation's capital losses offset only capital gains, so whatever is left of the carryforward in its last year expires.
@@ -153,7 +153,7 @@ Grizzly's sale produces a \$60,000 capital gain (\$100,000 - \$40,000). The wash
 
 <MultipleChoice id="MCQ-TCP-00541">
 
-Panda Industries, a calendar-year C corporation, has a \$50,000 long-term capital gain in 2026 from selling land it held as an investment. On November 20, 2026, it sells 2,000 shares of Polar Inc. stock, which have a basis of \$120,000, for \$75,000. On December 10, 2026, it buys 2,000 Polar shares for \$78,000. Panda has no other capital gains or losses and no carryovers. What are Panda's 2026 net capital gain and its basis in the shares bought on December 10, respectively?
+In 2026, Panda Industries, a C corporation, has a \$50,000 long-term capital gain on investment land. On November 20, it sells 2,000 shares of Polar Inc. stock (basis \$120,000) for \$75,000, and on December 10 it buys 2,000 Polar shares for \$78,000. It has no other capital gains or losses and no carryovers. What are Panda's 2026 net capital gain and its basis in the shares bought on December 10, respectively?
 
 - \$5,000; \$78,000
   > This deducts the \$45,000 loss on the Polar shares. Panda bought identical shares 20 days after the sale, so the wash sale rule disallows the loss.
@@ -200,7 +200,7 @@ A corporation that does business in several states divides its income among them
 
 <MultipleChoice id="MCQ-TCP-00542">
 
-Bear Co. has \$3,000,000 of apportionable business income. It does business in State X, which taxes corporate income at 8% and apportions income with an equally weighted three-factor formula, and in State Y, which has no corporate income tax. State X has 40% of Bear's sales, 70% of its property, and 50% of its payroll. Bear is considering moving a warehouse to State Y, which would reduce State X's property factor to 40% without changing the sales or payroll factors. How much State X income tax would the move save each year?
+Bear Co. has \$3,000,000 of apportionable business income. State X taxes corporate income at 8% and uses an equally weighted three-factor formula, and State Y has no corporate income tax. State X has 40% of Bear's sales, 70% of its property, and 50% of its payroll. Moving a warehouse to State Y would reduce State X's property factor to 40% without changing the other factors. How much State X income tax would the move save each year?
 
 - \$0
   > This applies a single sales factor, under which moving property does not change State X's share. State X uses three equally weighted factors, so property counts for one-third of the formula.
@@ -229,7 +229,7 @@ Sales of services are sourced one of two ways. The older **cost-of-performance**
 
 <MultipleChoice id="MCQ-TCP-00543">
 
-Panda Industries ships all its products from its plant in State X, which taxes corporate income at 9%, apportions income with a single sales factor, and has a throwback rule. Panda's 2026 sales are \$12,000,000: \$3,000,000 to customers in State X, \$6,000,000 to customers in states where Panda is taxable, and \$3,000,000 to customers in State Z, where Panda is not taxable. Panda's apportionable business income is \$4,000,000, and 40% of its payroll is in State X. What is Panda's 2026 State X income tax?
+Panda Industries ships all its products from State X, which taxes corporate income at 9% and has a single sales factor and a throwback rule. Its 2026 sales are \$12,000,000: \$3,000,000 to customers in State X, \$6,000,000 in states where it is taxable, and \$3,000,000 in State Z, where it is not taxable. Its apportionable business income is \$4,000,000, and 40% of its payroll is in State X. What is Panda's 2026 State X income tax?
 
 - \$90,000
   > This sources the State Z sales to State Z and stops there. State X's throwback rule adds sales shipped from State X into a state that cannot tax Panda to State X's numerator.
@@ -246,7 +246,7 @@ Sales of goods are sourced to the destination state, so State X's own customers 
 
 <MultipleChoice id="MCQ-TCP-00544">
 
-Kodiak Corp. provides consulting services. All of its employees work in State M, where it incurs all of its costs of performing the services. Its 2026 receipts are \$5,000,000: \$1,000,000 from customers in State M and \$4,000,000 from customers in State N, where Kodiak is also taxable. State M taxes corporate income at 8% and uses a single sales factor, and Kodiak's apportionable business income is \$2,000,000. What would Kodiak's 2026 State M income tax be if State M sourced service receipts by cost of performance and if it used market-based sourcing, respectively?
+Kodiak Corp. incurs all of its costs of performing consulting services in State M. Its 2026 receipts are \$5,000,000: \$1,000,000 from customers in State M and \$4,000,000 from customers in State N, where it is also taxable. Its apportionable business income is \$2,000,000. State M taxes corporate income at 8% and uses a single sales factor. What would Kodiak's 2026 State M income tax be under cost-of-performance sourcing and under market-based sourcing of service receipts, respectively?
 
 - \$32,000; \$32,000
   > This sources the receipts to where the customers are under both rules. Cost of performance assigns all the receipts from a service to the state where most of the costs of performing it are incurred, which is State M.
@@ -301,7 +301,7 @@ Timing must stay within the corporation's accounting method. An accrual-method c
 
 <MultipleChoice id="MCQ-TCP-00546">
 
-Assume that in November 2026 Congress enacts an increase in the corporate income tax rate from 21% to 28%, effective January 1, 2027. Bear Co., a calendar-year, accrual-method corporation, currently plans to do \$200,000 of discretionary repairs in December 2026 and to ship a \$150,000 customer order in January 2027. It could instead do the repairs in January and ship the order in December, and it recognizes revenue when it ships. Bear also accrues \$100,000 of interest income on a note in each year. Compared with its current plan, how much federal income tax can Bear save over 2026 and 2027 by changing the timing of the repairs and the shipment?
+Assume that the corporate income tax rate will rise from 21% to 28% on January 1, 2027. Bear Co., a calendar-year, accrual-method corporation that recognizes revenue when it ships, plans \$200,000 of repairs in December 2026 and a \$150,000 shipment in January 2027. It could instead do the repairs in January and ship in December. It also accrues \$100,000 of interest income on a note each year. How much federal income tax can Bear save over 2026 and 2027 by changing its plan?
 
 - \$0
   > The current plan defers income and accelerates deductions, which is right when rates are falling. With rates rising, Bear should do the opposite.
@@ -370,7 +370,7 @@ Deferral is usually worth keeping, but not always. A corporation should elect ou
 
 <MultipleChoice id="MCQ-TCP-00548">
 
-In 2026, Kodiak Corp., a calendar-year C corporation, sells land it has held as an investment for 6 years. Its basis in the land is \$200,000, and the price is \$800,000: \$160,000 at closing and \$160,000 in each of the next four years, beginning in 2027, with adequate stated interest. Kodiak has a \$450,000 capital loss carryforward from 2021 that expires after 2026 and no other capital gains or losses. Assume a 21% rate in every year and ignore the time value of money. How much federal income tax does Kodiak save by electing out of the installment method?
+In 2026, Kodiak Corp., a C corporation, sells investment land with a basis of \$200,000 for \$800,000: \$160,000 at closing and \$160,000 in each of the next four years, beginning in 2027, with adequate stated interest. It has a \$450,000 capital loss carryforward that expires after 2026 and no other capital gains or losses. Assume a 21% rate in every year, and ignore the time value of money. How much federal income tax does Kodiak save by electing out of the installment method?
 
 - \$0
   > This assumes the total gain, and so the total tax, is the same either way. The installment method leaves most of the gain for years after the carryforward expires, when nothing offsets it.
@@ -527,7 +527,7 @@ A corporation may elect other periods instead (2, 4, 7, and 10 months, or 3, 5, 
 
 <MultipleChoice id="MCQ-TCP-00553">
 
-Panda Industries, a calendar-year corporation that is not a large corporation, uses the annualized income installment method with the standard periods for 2026. Its taxable income was \$100,000 for the first 3 months of 2026 and \$250,000 for the first 6 months, and it paid \$21,000 with each of its first two installments. Its 2025 tax, for a full 12-month year, was \$240,000, and it expects its 2026 tax to be higher. What is the smallest third installment, due September 15, 2026, that avoids an underpayment penalty?
+For 2026, Panda Industries, a calendar-year corporation that is not a large corporation, uses the annualized income installment method with the standard periods. Its taxable income was \$100,000 for the first 3 months and \$250,000 for the first 6 months, and its first two installments were \$21,000 each. Its 2025 tax, for a full 12-month year, was \$240,000, and it expects its 2026 tax to be higher. What is the smallest third installment, due September 15, 2026, that avoids an underpayment penalty?
 
 - \$10,500
   > This pays the tax on the income actually earned so far (21% × \$250,000 = \$52,500) less the \$42,000 already paid. The method annualizes that income and requires 75% of the tax on it by the third installment.
@@ -557,7 +557,7 @@ The annualized method lowers early installments, but the savings are borrowed, n
 
 <MultipleChoice id="MCQ-TCP-00554">
 
-Bear Co., a calendar-year C corporation that is not a large corporation, owed \$320,000 of tax for 2025, a full 12-month year, and expects its 2026 tax to be well above that. For 2026 it uses the annualized income installment method with the standard periods. Its taxable income was \$200,000 for the first 3 months of 2026 and \$800,000 for the first 6 months, and it paid \$42,000 with each of its first two installments, the annualized amounts. What is the smallest third installment, due September 15, 2026, that avoids an underpayment penalty?
+For 2026, Bear Co., a calendar-year corporation that is not a large corporation, uses the annualized income installment method with the standard periods. Its taxable income was \$200,000 for the first 3 months and \$800,000 for the first 6 months, and its first two installments were \$42,000 each, the annualized amounts. Its 2025 tax, for a full 12-month year, was \$320,000, and it expects its 2026 tax to be higher. What is the smallest third installment, due September 15, 2026, that avoids an underpayment penalty?
 
 - \$80,000
   > This pays only the regular installment of 25% × \$320,000. Because the annualized amount now exceeds it, Bear must also make up the \$38,000 by which each earlier installment fell short of the regular amount.
@@ -617,7 +617,7 @@ Section 362(e)(2) applies when the property a shareholder contributes has a tota
 
 <MultipleChoice id="MCQ-TCP-00556">
 
-Dana owns all 100 shares of Polar Inc. In 2026, she contributes equipment with an adjusted basis of \$90,000 and an FMV of \$60,000 to Polar for 20 more shares. It is the only property she contributes, and she and Polar make no election about the treatment of the built-in loss. Later in 2026, before claiming any depreciation, Polar sells the equipment to an unrelated buyer for \$55,000. What are Dana's basis in her 20 new shares and Polar's loss on the sale, respectively?
+Dana owns all of the stock of Polar Inc. In 2026, she contributes equipment with an adjusted basis of \$90,000 and an FMV of \$60,000, and no other property, for 20 more shares. She and Polar make no election about the built-in loss. Later in 2026, before claiming any depreciation, Polar sells the equipment to an unrelated buyer for \$55,000. What are Dana's basis in her new shares and Polar's loss on the sale, respectively?
 
 - \$60,000; \$5,000
   > This limits both bases to FMV. Without the election, only the corporation's basis in the property is reduced; Dana's stock takes her \$90,000 basis in the equipment.
@@ -642,7 +642,7 @@ A contribution to capital without new shares raises the basis of the shareholder
 
 <MultipleChoice id="MCQ-TCP-00557">
 
-Casey, who files as single, bought 1,000 shares directly from Kodiak Corp. in 2021 for \$30,000 of cash. Kodiak has always met the Section 1244 requirements and has received far less than \$1,000,000 for its stock. In 2024, Casey contributed another \$20,000 to Kodiak's capital without receiving any shares. In 2026, she sells all 1,000 shares to an unrelated buyer for \$10,000. Casey's salary from her job elsewhere is \$140,000. What amount of ordinary loss can Casey deduct for 2026?
+Casey, who files as single, bought 1,000 shares of Section 1244 stock directly from Kodiak Corp. in 2021 for \$30,000 of cash. In 2024, Casey contributed another \$20,000 to Kodiak's capital without receiving any shares. In 2026, when her salary is \$140,000, she sells all 1,000 shares to an unrelated buyer for \$10,000. What amount of ordinary loss can Casey deduct for 2026?
 
 - \$0
   > This treats the later contribution as disqualifying all of the stock. Only the basis increase from the contribution is treated as stock that is not §1244 stock.
@@ -667,7 +667,7 @@ A corporation recognizes **no loss** when it distributes property worth less tha
 
 <MultipleChoice id="MCQ-TCP-00558">
 
-Polar Inc., a C corporation with ample E&P, plans to distribute equipment it has used for 4 years (adjusted basis \$100,000, FMV \$40,000) to its sole shareholder, Dana. Instead, it could sell the equipment to an unrelated buyer for \$40,000 and distribute the cash. Polar pays tax at 21% and has enough other income to use any loss. Dana pays 23.8% on dividends. How much federal income tax would selling the equipment and distributing the cash save, compared with distributing the equipment?
+Polar Inc., a C corporation with ample E&P, plans to distribute equipment it has used for 4 years (adjusted basis \$100,000, FMV \$40,000) to its sole shareholder, Dana. Polar pays tax at 21% and has enough other income to use any loss, and Dana pays 23.8% on dividends. How much federal income tax would be saved if Polar instead sold the equipment to an unrelated buyer for \$40,000 and distributed the cash?
 
 - \$0
   > This assumes Polar can deduct the loss when it distributes the equipment. A corporation recognizes no loss on a distribution of property (§311(a)), so the loss is available only through a sale.
@@ -742,7 +742,7 @@ The corporation is taxed on the business's gain either way: on a sale, or under 
 
 <MultipleChoice id="MCQ-TCP-00561">
 
-Panda Industries has 100 shares of stock outstanding and ample E&P. It has operated a retail business for 12 years and a delivery business, which it started itself, for 8 years. In 2026, under a plan adopted that year, Panda sells the delivery business, keeps operating the retail business, and distributes \$400,000 of the after-tax proceeds pro rata in redemption of 20% of each shareholder's shares. Sam, an individual, owns 60 shares with a basis of \$90,000, and Polar Inc., a C corporation, owns the other 40 shares with a basis of \$40,000. What are Sam's capital gain and Polar's dividend income from the redemption, respectively?
+Panda Industries, which has ample E&P, has operated a retail business for 12 years and a delivery business, which it started itself, for 8 years. It sells the delivery business in 2026, keeps the retail business, and, under a plan adopted that year, distributes \$400,000 of the proceeds pro rata in redemption of 20% of each shareholder's shares. Sam, an individual, owns 60 of its 100 shares (basis \$90,000), and Polar Inc., a C corporation, owns 40. What are Sam's capital gain and Polar's dividend income, respectively?
 
 - \$0; \$160,000
   > This tests Sam's redemption only at the shareholder level, where a pro rata redemption is a dividend. A distribution in partial liquidation is an exchange for a shareholder that is not a corporation.
@@ -825,7 +825,7 @@ The NOL deduction is limited to 80% × \$500,000 = \$400,000, so Polar's 2026 ta
 
 <MultipleChoice id="MCQ-TCP-00564">
 
-Polar Inc. has \$3,000,000 of NOL carryforwards and a net unrealized built-in gain large enough to count under the limit on using NOLs after an ownership change. At the end of 2026, Bear Co. buys 70% of Polar's stock, an ownership change. Immediately before the purchase, Polar's stock is worth \$4,000,000, and the long-term tax-exempt rate is 3.5%. Polar expects about \$1,000,000 of taxable income in 2027. Which of the following would let Polar use more of its pre-change NOLs in 2027?
+At the end of 2026, Bear Co. buys 70% of the stock of Polar Inc., an ownership change, when the stock is worth \$4,000,000 and the long-term tax-exempt rate is 3.5%. Polar has \$3,000,000 of NOL carryforwards and a large net unrealized built-in gain, and it expects \$1,000,000 of taxable income in 2027. Which of the following would let Polar use more of its pre-change NOLs in 2027?
 
 - [o] Recognizing a built-in gain on land in 2027
   > Polar has a net unrealized built-in gain, so built-in gain it recognizes within 5 years after the change increases that year's §382 limitation.
@@ -859,7 +859,7 @@ A corporation that distributes appreciated property recognizes gain as if it had
 
 <MultipleChoice id="MCQ-TCP-00566">
 
-Bear Co. has \$3,000,000 of apportionable business income and will be taxable in State A and State B wherever it builds a new plant. State A taxes corporate income at 8% and apportions it with a single sales factor. State B taxes corporate income at 6% and apportions it with an equally weighted three-factor formula. Bear makes 20% of its sales to customers in each state. Whichever state the plant is in will have 50% of Bear's property and 50% of its payroll, and the rest of its property and payroll is in State C, which has no income tax. How much more combined state income tax will Bear pay each year if it builds the plant in State B rather than State A?
+Bear Co. has \$3,000,000 of apportionable business income and will be taxable in State A and State B, each with 20% of its sales, wherever it builds a plant. State A has an 8% tax and a single sales factor; State B has a 6% tax and an equally weighted three-factor formula. The state with the plant will have 50% of Bear's property and payroll, and State C, which has no income tax, the rest. How much more combined state income tax will Bear pay each year if it builds in State B rather than State A?
 
 - \$0
   > This treats State B like State A, where the plant's location does not matter. State B's three-factor formula counts property and payroll, so building the plant there raises State B's share.
@@ -893,7 +893,7 @@ Under §163(j), business interest expense is deductible up to business interest 
 
 <MultipleChoice id="MCQ-TCP-00568">
 
-Assume that Congress enacts an increase in the corporate income tax rate from 21% to 28%, effective January 1, 2027. Panda Industries expects taxable income, as computed for the charitable contribution limits, of \$3,000,000 in both 2026 and 2027. It plans to give \$100,000 to charity, either all in December 2026 or all in January 2027. It has no other contributions and no carryovers. How much more federal income tax will Panda save by giving in January 2027 instead of December 2026?
+Assume that the corporate income tax rate will rise from 21% to 28% on January 1, 2027. Panda Industries plans to give \$100,000 to charity, all in December 2026 or all in January 2027. Its taxable income for the charitable contribution limits is \$3,000,000 in each year, and it has no other contributions or carryovers. How much more federal income tax will Panda save by giving in January 2027 instead of December 2026?
 
 - \$0
   > This looks only at the deduction, which is \$70,000 in either year. The rate rise makes the 2027 deduction worth 7 points more.
@@ -944,7 +944,7 @@ Under §318, Morgan owns her son's 60 shares, so she still owns 100% of Bear aft
 
 <MultipleChoice id="MCQ-TCP-00571">
 
-Bear Co., an accrual-method C corporation, agrees to pay its chief financial officer, who owns no Bear stock, a \$90,000 bonus for services performed in 2026. The amount is fixed on December 31, 2026, and under a nonqualified deferred compensation plan that meets the Internal Revenue Code's requirements for such plans, it will be paid in January 2029. When can Bear deduct the bonus?
+Bear Co., an accrual-method C corporation, owes its chief financial officer a \$90,000 bonus for services performed in 2026. The amount is fixed on December 31, 2026, and will be paid in January 2029 under a nonqualified deferred compensation plan that meets the Internal Revenue Code's requirements. When can Bear deduct the bonus?
 
 - [o] In 2029, when the officer reports it as income
   > A deduction for nonqualified deferred compensation waits until the year the employee includes the pay in income, which is 2029, the year it is paid.

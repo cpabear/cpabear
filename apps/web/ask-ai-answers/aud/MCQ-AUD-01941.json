@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01941",
+  "hash": "a910f54f7ac5",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01941.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The accountant should state in the report that management has not determined the effects. The accountant has to tell users about the departure, but is not required to work out its size.\n\n**Issue no report, because the review cannot be completed.** No report is right when the accountant lacks the evidence for a conclusion. Here the accountant has reached one: a lease liability is missing, and that is a material departure from GAAP. What is unknown is the exact amount, and a qualified conclusion does not depend on it.\n\n**Estimate them for the Basis for Qualified Conclusion paragraph.** This sounds helpful to users. But measuring Polar's lease liability is management's job. An accountant who put a figure of their own in the report would be doing the client's accounting there, perhaps without the information it takes. The accountant gives the effects only if the review procedures have already shown them.\n\n**State in the report that management has not determined them.** This is the answer. The basis paragraph describes the missing liability and then says that management has not determined the effects. The reader knows what is wrong, that its size is unknown, and whom to ask.\n\n**Leave them out of the report without saying why.** A reader would be left to guess: is the amount small, or was it forgotten? The standards ask for the effects or for the statement that they have not been determined. Silence is neither.",
+      "followups": [
+        "What if management later works out the liability?",
+        "Is the rule the same in a compilation?",
+        "How does the accountant judge a departure of unknown size?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01941.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a report says about a departure from GAAP when nobody has measured it.\n\nA user who learns of a departure wants to know how much it changes. So the report gives the effects on the statements in two cases: **management has determined them**, or the accountant **knows them from the procedures performed**. In any other case, the accountant is **not required to determine them**, and the report says that **management has not made the determination**.\n\nThe reason is a division of work. Management prepares the statements and is responsible for the amounts in them. The accountant asks questions, compares, and reports. If the accountant had to measure every departure, management could refuse to do its accounting and leave the accountant to do it in the report.\n\nThe rule is the same in the two services that have a report, and only the place differs:\n\n- **Compilation:** the separate paragraph about the departure.\n- **Review:** the basis paragraph for the qualified or adverse conclusion.\n\nAn unknown amount is no excuse for silence about the departure itself. It is also not the same as a review that cannot be completed, where the accountant lacks evidence and issues no report.\n\nPolar will not record its lease liability, and the amount is unknown. The accountant has concluded that the departure is material but not pervasive. The conclusion is qualified, and the basis paragraph says that management has not determined the effects. See [When Nobody Knows the Amount](/textbook/aud/attestation-and-review-engagements/accounting-and-review-services#when-the-amount-of-a-departure-is-not-known).",
+      "followups": [
+        "What would the report say if the amount were known?",
+        "When is a review too incomplete for a report?",
+        "Where does the basis paragraph go in the report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01941.mcq-explain-choices": 1,
+    "MCQ-AUD-01941.mcq-concept": 1
+  }
+}

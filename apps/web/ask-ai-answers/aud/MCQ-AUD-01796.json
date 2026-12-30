@@ -1,6 +1,6 @@
 {
   "question": "MCQ-AUD-01796",
-  "hash": "3807cfbba5ef",
+  "hash": "7493f8b18a71",
   "answers": [
     {
       "id": "MCQ-AUD-01796.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-AUD-01796.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests how an auditor's report on comparative statements handles a prior period that was reviewed rather than audited.\n\nIn plain English: readers see two years side by side, but only one was audited. The auditor's report has to make clear what level of service covered the other year and what that earlier report said, so readers do not assume both years carry the same assurance.\n\nThe rule: if the prior-period statements were reviewed or compiled rather than audited, the current audit report includes an other-matter paragraph that states:\n\n1. The level of service performed in the prior period.\n2. The date of that report.\n3. Any material modifications noted in it.\n4. For a review, that a review is substantially less in scope than an audit and does not result in an opinion; for a compilation, that the accountant did not provide any assurance.\n\nThe auditor's opinion covers only the current period.\n\nApplied to Bear: Year 1 was reviewed, and the review report disclosed a departure from GAAP, the omitted disclosure of a sales concentration. That departure is a material modification, so the other-matter paragraph describes it, along with the level of service, the February 20, Year 2, report date, and the statement about a review's scope. The opinion covers Year 2 only.\n\nSee [The Prior Period Was Not Audited](/textbook/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#the-prior-period-was-not-audited).",
+      "text": "The question tests how an auditor's report on comparative statements handles a prior period that was reviewed rather than audited.\n\nIn plain English: readers see two years side by side, but only one was audited. The auditor's report has to make clear what level of service covered the other year and what that earlier report said, so readers do not assume both years carry the same assurance.\n\nThe rule: if the prior-period statements were reviewed or compiled rather than audited, the current audit report includes an other-matter paragraph that states:\n\n1. The level of service performed in the prior period.\n2. The date of that report.\n3. Any material modifications noted in it.\n4. For a review, that a review is substantially less in scope than an audit and does not result in an opinion; for a compilation, that the accountant did not provide any assurance.\n\nThe auditor's opinion covers only the current period.\n\nApplied to Bear: Year 1 was reviewed, and the review report disclosed a departure from GAAP, the omitted disclosure of a sales concentration. That departure is a material modification, so the other-matter paragraph describes it, along with the level of service, the report's date, and the statement about a review's scope. The opinion covers Year 2 only.\n\nSee [The Prior Period Was Not Audited](/textbook/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#the-prior-period-was-not-audited).",
       "followups": [
         "What if the review report had no modifications?",
         "Does the auditor's opinion ever cover a reviewed prior year?",

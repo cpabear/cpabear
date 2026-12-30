@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01988",
+  "hash": "204b699b42a4",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01988.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is opening some of the drums and testing what is inside. The number of drums has been right all along, and what is wrong is their contents, so only a control that looks at the contents can find it.\n\n**Opening some of the drums and testing what is inside.** This is the answer. A drum of water looks like a drum of solvent until somebody takes off the lid. Testing a sample is enough to raise the alarm, and the possibility of a test makes the swap riskier to try.\n\n**Counting the drums every month rather than twice a year.** A more frequent count finds a missing drum sooner. No drum is missing here. Twelve counts a year would each give the same correct number.\n\n**Having a second team repeat each count on the same day.** Two teams catch a slip that one team makes. They would walk past the same sealed drums and agree with each other.\n\n**Using prenumbered tags so that no drum is counted twice.** Tags make sure that each item is counted once and only once. That improves a quantity that was never in doubt.\n\nAll three wrong choices make the count more accurate, and it is easy to feel that a more careful count must be a better control. First ask what the count measures. This one measures drums, while the balance sheet reports solvent.",
+      "followups": [
+        "How many drums should be opened?",
+        "Who should choose which drums to open?",
+        "Which assertions does the swap affect?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01988.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between counting containers and checking what they hold.\n\nA physical count supports the quantity of inventory. It is compared with the perpetual records, and a difference shows goods that have gone or movements that nobody recorded. This works well when the thing counted is the thing owned. When goods are inside something else, such as a drum, a crate, or a sealed carton, the count looks only at the outside. A thief who removes the goods and leaves the container removes nothing that the count can see.\n\nThe remedy is part of the count itself. The counters open some of the containers and compare what is inside with the label. With goods that look alike, someone may need to weigh them or send a sample to a laboratory. The choice of containers should be a surprise to the people who work there, or they will know which ones to leave alone.\n\nThree familiar improvements do not help, because they all serve the number: counting more often, counting twice, and using prenumbered tags.\n\nAt Grizzly, the counts are made by people from outside the warehouse, which is good design, and they are accurate. The records still show solvent that is gone, so inventory is overstated, a problem of existence. See [Counts, and What They Have to Look At](/textbook/aud/internal-control/controls-in-business-processes#counts-and-what-they-have-to-look-at).",
+      "followups": [
+        "When would an auditor use a specialist to test inventory?",
+        "How should goods held in a public warehouse be checked?",
+        "Would a lock on the warehouse have prevented this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01988.mcq-explain-choices": 1,
+    "MCQ-AUD-01988.mcq-concept": 1
+  }
+}

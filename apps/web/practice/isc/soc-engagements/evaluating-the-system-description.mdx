@@ -14,7 +14,7 @@ These questions test [Comparing the Description to the Criteria](/textbook/isc/s
 
 <MultipleChoice id="MCQ-ISC-01168">
 
-Grizzly Inc.'s SOC 2® Type 2 examination for Year 2 covers security. Kingfisher Industries hosts Grizzly's servers, and Grizzly's descriptions have presented Kingfisher by the inclusive method in each prior year and in the first draft for Year 2. After the service auditor's tests find deviations in Kingfisher's physical access controls, management redrafts the description to present Kingfisher by the carve-out method. Kingfisher's services and role have not changed. Grizzly has 1,400 customers. How should the service auditor classify the switch to the carve-out method?
+Grizzly Inc.'s SOC 2® descriptions have always presented Kingfisher Industries, which hosts its servers, by the inclusive method. In Year 2, after tests find deviations at Kingfisher, management switches the draft to the carve-out method, though Kingfisher's services and role are unchanged. How should the service auditor classify the switch?
 
 - Inappropriate information that cannot be evaluated
   > Inappropriate information is content such as puffery ("world-class security") or controls for a category not in scope. A carve-out presentation is a recognized method whose disclosures can be evaluated against DC7.
@@ -25,7 +25,7 @@ Grizzly Inc.'s SOC 2® Type 2 examination for Year 2 covers security. Kingfisher
 - A misstatement of fact about the system
   > A misstatement of fact is a statement that is untrue, such as a control described that was never implemented. Nothing the carve-out presentation says about Kingfisher is false.
 
-The SOC 2® guide gives four kinds of description misstatement: inappropriate information, omission of necessary information, a change without reasonable justification, and a misstatement of fact. Either the inclusive or the carve-out method can be appropriate, but switching from one to the other partway through the engagement needs a reasonable justification. Nothing about Kingfisher's services or role changed; the only new fact is that the service auditor found deviations in Kingfisher's controls, and the switch would take those controls, and their deviations, out of the examination. That is a change without reasonable justification. The service auditor asks management to restore the inclusive presentation and, if it refuses, evaluates whether the misstatement is material. The number of customers does not affect the answer.
+The SOC 2® guide gives four kinds of description misstatement: inappropriate information, omission of necessary information, a change without reasonable justification, and a misstatement of fact. Either the inclusive or the carve-out method can be appropriate, but switching from one to the other partway through the engagement needs a reasonable justification. Nothing about Kingfisher's services or role changed; the only new fact is that the service auditor found deviations in Kingfisher's controls, and the switch would take those controls, and their deviations, out of the examination. That is a change without reasonable justification. The service auditor asks management to restore the inclusive presentation and, if it refuses, evaluates whether the misstatement is material.
 
 </MultipleChoice>
 
@@ -35,7 +35,7 @@ These questions test [Materiality and the Effect on the Report](/textbook/isc/so
 
 <MultipleChoice id="MCQ-ISC-01169">
 
-Kodiak Corp.'s draft SOC 2® Type 2 description, which covers security, omits a system incident: in May, Year 2, an attacker used a flaw in an unpatched web server to read the records of 150 of Kodiak's 3,000 customers. State law required Kodiak to notify the affected customers, and it did so within the time the law allows. Management argues that the omission is immaterial because only 5% of customers were affected. How should the service auditor evaluate the omission?
+Kodiak Corp.'s draft SOC 2® Type 2 description, which covers security, omits an incident in which an attacker used an unpatched web server to read the records of 150 of its 3,000 customers. Kodiak notified them, as state law required. How should the service auditor evaluate the omission?
 
 - Immaterial, since only 5% of customers were affected
   > Materiality for a description is mostly qualitative. A share of customers does not settle it, and a breach that exposed customer records matters to users of a security report however few customers were affected.
@@ -56,7 +56,7 @@ These questions test [Scope Limitations on the Description](/textbook/isc/soc-en
 
 <MultipleChoice id="MCQ-ISC-01170">
 
-Panda Industries' SOC 2® Type 2 description for Year 2 covers security and availability and reports one significant change during the period. A storage failure in May destroyed Panda's change tickets for January through April. To test whether the description's disclosure of changes is complete, the service auditor inspects the code repository's deployment history and the minutes of Panda's change advisory board for those months, which together record every production change, and obtains sufficient appropriate evidence that no other significant change occurred. The rest of the description meets the criteria. Panda has 900 customers. Which opinion on the description is most appropriate?
+A storage failure destroyed Panda Industries' change tickets for January through April. Its deployment history and change advisory board minutes, which record every production change, give the service auditor sufficient appropriate evidence that the SOC 2® Type 2 description omits no significant change. The description otherwise meets the criteria. Which opinion on the description is most appropriate?
 
 - [o] An unmodified opinion, since other evidence filled the gap
   > A scope limitation arises only when the service auditor cannot obtain sufficient appropriate evidence and other procedures do not fill the gap. Here the deployment history and the board's minutes did.
@@ -67,7 +67,7 @@ Panda Industries' SOC 2® Type 2 description for Year 2 covers security and avai
 - A disclaimer of opinion, since the original records are gone
   > A disclaimer answers a scope limitation whose possible effects could be both material and pervasive. There is no limitation here, because other records provided the evidence.
 
-A scope limitation is evidence the service auditor cannot obtain, not records that happen to be lost. When records are missing, the service auditor turns to other sources. Only if they do not fill the gap does it consider how far the possible effects reach: a qualified opinion for possible effects that could be material but are confined, and a disclaimer when they could be material and pervasive. Panda's deployment history and board minutes recorded every production change, so the service auditor obtained sufficient appropriate evidence that the disclosure of changes is complete. With no limitation and no misstatement, the opinion on the description is unmodified. The number of customers does not affect the answer.
+A scope limitation is evidence the service auditor cannot obtain, not records that happen to be lost. When records are missing, the service auditor turns to other sources. Only if they do not fill the gap does it consider how far the possible effects reach: a qualified opinion for possible effects that could be material but are confined, and a disclaimer when they could be material and pervasive. Panda's deployment history and board minutes recorded every production change, so the service auditor obtained sufficient appropriate evidence that the disclosure of changes is complete. With no limitation and no misstatement, the opinion on the description is unmodified.
 
 </MultipleChoice>
 
@@ -77,7 +77,7 @@ These questions test [When Management Corrects the Description](/textbook/isc/so
 
 <MultipleChoice id="MCQ-ISC-01171">
 
-During Bear Co.'s SOC 2® Type 2 examination for Year 2, testing found that 2 of the 12 monthly vulnerability scans were not run, both in months when the analyst responsible was on leave. In September, Bear Co. named a backup analyst to run the scans during absences, and the service auditor concluded that the related criteria were met despite the two deviations. Management wants readers of the report to see how it responded. Where may Bear Co.'s explanation of its response appear?
+In Bear Co.'s SOC 2® Type 2 examination, 2 of 12 monthly vulnerability scans were missed while the analyst responsible was on leave. Management named a backup analyst in September, and the service auditor concluded that the criteria were met. Where may Bear Co.'s explanation of its response appear?
 
 - In the results of tests, in place of the two deviations
   > The results of tests are the service auditor's, and they report what happened during the period. The two missed scans stay there, even though the control was later fixed.
@@ -98,7 +98,7 @@ These questions test [Solution](/textbook/isc/soc-engagements/evaluating-the-sys
 
 <MultipleChoice id="MCQ-ISC-01172">
 
-Polar Inc.'s draft SOC 2® Type 2 description for January 1 to December 31, Year 2, states that every change to production is approved by a second engineer in the code repository and deployed through an automated pipeline that runs the required tests. The service auditor learns that the pipeline went live on July 1. Before then, a Change Advisory Board approved changes at weekly meetings. Of the 456 production changes in Year 2, 146 went through the board. How should the description be corrected?
+Polar Inc.'s draft SOC 2® Type 2 description for Year 2 says that a second engineer approves every production change and an automated pipeline deploys it. Until the pipeline went live on July 1, a Change Advisory Board approved changes, 146 of the year's 456, at weekly meetings. How should the description be corrected?
 
 - Describe only the pipeline, since it operated at period end
   > Describing the controls in place at one date fits a Type 1 description. A Type 2 description covers the whole period, and the board approved changes for about half of it.
@@ -115,7 +115,7 @@ DC5 asks for the controls designed to meet the applicable criteria, and a Type 2
 
 <MultipleChoice id="MCQ-ISC-01173">
 
-Grizzly Inc. commits to make its platform available at least 99.9% of each calendar month, excluding maintenance announced at least 72 hours in advance, and measures availability as the minutes in the month less unannounced downtime, divided by the minutes in the month. On September 14, Year 2, a failed configuration change took the platform down for 7 hours and 12 minutes. On September 27, Grizzly took the platform down for 2 hours of maintenance announced a week earlier. Grizzly paid \$18,000 in service credits for the outage. The service auditor asks Grizzly to disclose the outage under DC4. What availability should the disclosure report for September?
+Grizzly Inc. commits to 99.9% availability in each calendar month, excluding maintenance announced at least 72 hours in advance. On September 14, Year 2, a failed configuration change took its platform down for 7 hours and 12 minutes, costing \$18,000 in service credits. Maintenance announced a week earlier took it down for 2 hours on September 27. What availability for September should Grizzly report in its DC4 disclosure of the outage?
 
 - 98.72%
   > This counts the 2 hours of announced maintenance as downtime: (43,200 - 552) / 43,200. The commitment excludes announced maintenance.
@@ -132,7 +132,7 @@ DC4 requires disclosure of an incident that resulted from a control failure or c
 
 <MultipleChoice id="MCQ-ISC-01174">
 
-Polar Inc.'s draft SOC 2® description, which covers security and availability, says that Polar's security operations team monitors alerts 24 hours a day. In fact, outside business hours, Sun Bear Security, a managed security provider, triages Polar's alerts and escalates incidents to Polar's on-call engineer within 30 minutes, covering 118 of the 168 hours in each week. Polar reviews Sun Bear's SOC 2® report each year. Management argues that Sun Bear is an ordinary vendor the description need not mention. Which reason best supports presenting Sun Bear as a subservice organization under DC7?
+Polar Inc.'s draft SOC 2® description says that its own team monitors alerts 24 hours a day. In fact, Sun Bear Security, which management calls an ordinary vendor, triages them for 118 of the week's 168 hours and escalates incidents within 30 minutes. Which of the following reasons best supports presenting it as a subservice organization under DC7?
 
 - Sun Bear covers more than half of the hours in every week
   > The share of hours shows how much Polar relies on Sun Bear, but DC7 turns on whether Sun Bear's controls are necessary to meet the commitments and requirements, not on a share of time.
@@ -153,7 +153,7 @@ These questions test [Conclusions and Report Effect](/textbook/isc/soc-engagemen
 
 <MultipleChoice id="MCQ-ISC-01175">
 
-Polar Inc. corrects every misstatement in its draft SOC 2® description except one: it refuses to bring its support console and help desk portal inside the system's boundaries, saying that support "is not part of the product." Polar's 24 support agents use the console to view customers' ledgers, and customers report outages and suspected security problems through the portal. The service auditor judges the misstatement material. Which reason best explains why the opinion on the description is qualified rather than adverse?
+Polar Inc.'s SOC 2® description leaves its help desk portal, and the console that its 24 support agents use to view customers' ledgers, outside the system's boundaries. Management refuses to add them, saying that support "is not part of the product." The service auditor judges this, the only uncorrected misstatement, material. Why is the opinion on the description qualified rather than adverse?
 
 - [o] The misstatement is confined to the support function
   > An adverse opinion answers a misstatement that is material and pervasive. This one affects only the support function, and the rest of the description now meets the criteria, so the opinion is qualified.
@@ -174,7 +174,7 @@ These questions test [A Shorter SOC 1® Comparison: Bear Co.](/textbook/isc/soc-
 
 <MultipleChoice id="MCQ-ISC-01176">
 
-Honeycomb & Hollow LLP is comparing Kodiak Corp.'s draft SOC 1® Type 2 description of its claims processing system with the criteria in AT-C section 320. Kodiak processes claims for 310 employers' self-insured health plans. The engagement team has just finished a SOC 2® comparison for another client, using DC1 to DC9, and is adapting that worksheet. Which judgment does the SOC 1® comparison call for that the SOC 2® comparison did not?
+Using a worksheet adapted from SOC 2® engagements, Honeycomb & Hollow LLP compares Kodiak Corp.'s draft SOC 1® Type 2 description of its claims processing with the criteria in AT-C section 320. Which of the following judgments does this comparison call for that a comparison with DC1 to DC9 does not?
 
 - Whether system incidents during the period are disclosed
   > Disclosure of system incidents is a SOC 2® requirement (DC4) with no counterpart in the SOC 1® criteria.
@@ -185,7 +185,7 @@ Honeycomb & Hollow LLP is comparing Kodiak Corp.'s draft SOC 1® Type 2 descript
 - Whether significant changes during the period are described
   > Both kinds of Type 2 description must give the relevant details of changes during the period, so this row appears in both worksheets.
 
-A SOC 1® comparison measures the description against the elements in AT-C section 320, which are built around the services, the control objectives management specifies, and the related controls. A SOC 2® comparison uses DC1 to DC9 and the Trust Services Criteria, which management does not write. So the SOC 1® worksheet needs no rows for incidents (DC4), commitments (DC2), or criteria not relevant (DC8), but it calls for a judgment the SOC 2® worksheet does not: whether management's own control objectives are reasonable in the circumstances, given the services that affect user entities' financial statements. Both require changes during the period in a Type 2 description. The number of employers does not affect the answer.
+A SOC 1® comparison measures the description against the elements in AT-C section 320, which are built around the services, the control objectives management specifies, and the related controls. A SOC 2® comparison uses DC1 to DC9 and the Trust Services Criteria, which management does not write. So the SOC 1® worksheet needs no rows for incidents (DC4), commitments (DC2), or criteria not relevant (DC8), but it calls for a judgment the SOC 2® worksheet does not: whether management's own control objectives are reasonable in the circumstances, given the services that affect user entities' financial statements. Both require changes during the period in a Type 2 description.
 
 </MultipleChoice>
 
@@ -195,7 +195,7 @@ These questions test [Control Objectives for IT General Controls](/textbook/isc/
 
 <MultipleChoice id="MCQ-ISC-01177">
 
-Panda Industries processes payroll for 1,200 clients and is preparing a SOC 1® Type 2 description. Its payroll application checks each client upload, calculates pay, and builds the direct deposit file automatically. The draft states control objectives for client input, master file changes, payroll calculation, and direct deposits and output reports, but none for IT general controls. Management argues that IT objectives are unnecessary because the service auditor will reperform 40 payroll calculations during the period. How should the service auditor respond?
+Panda Industries' payroll application calculates pay and builds the direct deposit file automatically. Its draft SOC 1® Type 2 description has control objectives for these processes but none for IT general controls, which management calls unnecessary because the service auditor will reperform 40 payroll calculations. How should the service auditor respond?
 
 - Accept the draft, since reperformed calculations show the program works
   > Reperforming 40 calculations shows that the program worked for those items when they were tested. It says nothing about whether the program was changed, or reached without permission, at other times.

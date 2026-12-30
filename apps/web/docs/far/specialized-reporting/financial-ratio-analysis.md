@@ -305,7 +305,7 @@ $$
 
 Dividing by the rounded 4.06 gives 89.9 days, a rounding difference only.
 
-<Logos of="costco, kay-jewelers" />
+<RealExample logos="costco, kay-jewelers" title="Food in 26 days, diamonds in 172" />
 
 What counts as a good number depends on what a company sells. Costco sells the goods on its shelves in about 26 days, while Signet Jewelers, which owns Kay, Zales, and Jared, takes about 172 days. We worked out both from the companies' Forms 10-K for fiscal 2026 ([Costco](https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/R3.htm), [Signet](https://www.sec.gov/Archives/edgar/data/832988/000083298826000055/R3.htm)). Food cannot wait, and diamonds can:
 
@@ -364,7 +364,7 @@ timeline 0..120 pad=150
 - span green row=1 47.5..120 Cash is gone, 72.5 days
 ```
 
-<Logos of="amazon" />
+<RealExample logos="amazon" title="A cash cycle below zero" />
 
 The cycle can even be negative. Amazon's came out at about minus 56 days for 2025: about 37.1 days in inventory plus 31.4 days to collect, less 124.8 days to pay. We worked these out from its [Form 10-K](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm), and the 124.8 is too high, since the payables include more than goods. The sign is the point. In Amazon's words, "We seek to turn inventory quickly and collect from consumers before our payments to vendors and sellers become due."
 
@@ -873,7 +873,7 @@ stack max=600 After the purchase: return on equity is __45%__
 - green 200 $200,000 ;; Equity
 ```
 
-<Logos of="apple" />
+<RealExample logos="apple" title="A 142% return on equity" />
 
 Apple shows how far a thin slice of equity can carry the ratio. In fiscal 2026, its ROE was about 142%. Its margin was 27.6% and its asset turnover about 1.25, but it had about \$4.11 of assets for each dollar of equity. (These are our calculations, with average balances, from its [Form 10-K](https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/R3.htm).)
 
@@ -1123,7 +1123,7 @@ stack max=1200 After: debt-to-assets of 0.67
 
 <MultipleChoice id="MCQ-FAR-00867">
 
-Before recording a new lease, Cub Entertainment had total assets of \$3,000,000, total liabilities of \$1,800,000, and current liabilities of \$600,000. On December 31, Year 2, Cub leased a warehouse for ten years under an operating lease, with payments due at the end of each year, and recorded a right-of-use asset and a lease liability of \$600,000 each; \$60,000 of the liability is due within a year. What was Cub's debt-to-assets ratio at December 31, Year 2, after recording the lease?
+Before recording a new lease, Cub Entertainment had total assets of \$3,000,000 and total liabilities of \$1,800,000. On December 31, Year 2, Cub leased a warehouse for ten years under an operating lease and recorded a right-of-use asset and a lease liability of \$600,000 each; \$60,000 of the liability is due within a year. What was Cub's debt-to-assets ratio at December 31, Year 2, after recording the lease?
 
 - 0.60
   > This leaves the operating lease off the balance sheet. Under ASC 842, a lessee records a right-of-use asset and a lease liability for an operating lease longer than 12 months.
@@ -1140,7 +1140,7 @@ An operating lease longer than 12 months is recorded on the balance sheet, so to
 
 <MultipleChoice id="MCQ-FAR-00868">
 
-On January 1, Year 1, Grizzly Inc. leased equipment for five years, with payments of \$100,000 due at the end of each year. The right-of-use asset and lease liability were \$400,000 at commencement. If the lease is a finance lease, Grizzly will record Year 1 amortization of \$80,000 and interest of \$32,000. If it is an operating lease, Grizzly will record a Year 1 lease cost of \$100,000. Grizzly's EBITDA before any lease costs is \$1,000,000. By how much would Grizzly's Year 1 EBITDA be higher if the lease were classified as a finance lease rather than an operating lease?
+On January 1, Year 1, Grizzly Inc. leased equipment for five years at \$100,000 a year. As a finance lease, it would result in Year 1 amortization of \$80,000 and interest of \$32,000; as an operating lease, in a lease cost of \$100,000. Grizzly's EBITDA before any lease costs is \$1,000,000. By how much would Grizzly's Year 1 EBITDA be higher if the lease were classified as a finance lease rather than an operating lease?
 
 - \$0
   > This assumes the classification does not matter because both kinds of lease are on the balance sheet. They differ in the income statement: only the operating lease cost reduces EBITDA.
@@ -1356,7 +1356,7 @@ Budgeted operating income is \$800,000 - \$480,000 - \$200,000 = \$120,000, and 
 
 "Favorable" describes the effect on income, not whether the result is good. Panda's favorable COGS variance may simply reflect lower sales volume rather than better cost control, and advertising spending well below plan is a favorable cost variance that could signal underinvestment. Variances are also only as good as the budget behind them: an unrealistic budget produces misleading variances, a single period does not reveal trends, and netting favorable against unfavorable variances can hide problems. A variance tells you where to look; it does not explain why results differed from plan.
 
-<Logos of="netflix" />
+<RealExample logos="netflix" title="A forecast missed by one charge" />
 
 Netflix gives a good example of where to look. For the third quarter of 2025, it [forecast](https://ir.netflix.net/files/doc_financials/2025/q2/FINAL-Q2-25-Shareholder-Letter.pdf) operating income of \$3.63 billion, and the [actual amount](https://ir.netflix.net/files/doc_financials/2025/q3/FINAL-Q3-25-Shareholder-Letter.pdf) was \$3.25 billion, an unfavorable variance of about \$0.38 billion. One item explains it: an expense of about \$0.62 billion in a dispute over taxes in Brazil (not income taxes), which was not in the forecast. We worked out that everything else, taken together, was about \$0.24 billion better than planned.
 
@@ -1383,7 +1383,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-FAR-00872">
 
-Kodiak Corp. is deciding whether to sell goods to Cub Entertainment on 30-day credit. Most of Cub's current assets are inventory that has been selling slowly. Which ratio would best show whether Cub can pay Kodiak within 30 days?
+Kodiak Corp. is deciding whether to sell goods to Cub Entertainment on 30-day credit. Most of Cub's current assets are inventory that has been selling slowly. Which of the following ratios would best show whether Cub can pay Kodiak within 30 days?
 
 - Current ratio
   > The current ratio counts all current assets, including the slow-moving inventory, so it would overstate how much Cub could pay soon.

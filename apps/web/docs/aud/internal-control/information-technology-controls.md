@@ -58,7 +58,7 @@ Moving to the cloud shifts some general IT controls to the provider, but never a
 
 <MultipleChoice id="MCQ-AUD-00340">
 
-Kodiak Corp. runs its general ledger on a software-as-a-service (SaaS) application. The provider hosts the application in its own data centers and develops and releases all changes to the software. Kodiak's auditor plans to use the provider's SOC 1 Type 2 report. Which general IT control is most likely Kodiak's own responsibility rather than the provider's?
+Kodiak Corp. runs its general ledger on a software-as-a-service (SaaS) application. The provider hosts the application in its own data centers and develops and releases all changes to the software. Kodiak's auditor plans to use the provider's SOC 1 Type 2 report. Which of the following general IT controls is most likely Kodiak's own responsibility rather than the provider's?
 
 - [o] Approving and removing users' access to the application
   > Even in a SaaS arrangement, the customer decides who may use the application and what each user can do. Kodiak grants, changes, and removes its own users' access.
@@ -141,7 +141,7 @@ Effective access management rests on a few principles: **least privilege** (user
 
 <MultipleChoice id="MCQ-AUD-00342">
 
-Polar Inc.'s IT department disables a user's ERP account only when the user's manager submits a request. The auditor finds 14 active accounts belonging to people who left Polar during the year, including two former accounts payable clerks. Which control would best address this risk?
+Polar Inc.'s IT department disables a user's ERP account only when the user's manager submits a request. The auditor finds 14 active accounts belonging to people who left Polar during the year, including two former accounts payable clerks. Which of the following controls would best address this risk?
 
 - Requiring all users to change their ERP passwords every 90 days
   > A former employee who still has an active account can change the password too. Password rotation does not remove access that should not exist.
@@ -166,7 +166,7 @@ Because privileged access cannot simply be taken away, the controls aim to limit
 
 <MultipleChoice id="MCQ-AUD-00343">
 
-Grizzly Industries' database administrator can change data in the payables tables directly, outside the ERP application and its approval workflow. Management says the access is needed to fix data errors. Which control would best address the risk that the administrator makes unauthorized changes to vendor payment data?
+Grizzly Industries' database administrator can change data in the payables tables directly, outside the ERP application and its approval workflow. Management says the access is needed to fix data errors. Which of the following controls would best address the risk that the administrator makes unauthorized changes to vendor payment data?
 
 - Requiring the administrator to sign in with multi-factor authentication
   > Multi-factor authentication confirms who is signing in. It does nothing to limit what an authorized administrator does once signed in.
@@ -191,7 +191,7 @@ Knight Capital, which traded stocks by computer, shows what one unchecked step c
 
 <MultipleChoice id="MCQ-AUD-00344">
 
-Ursa Security's change process for its billing system requires a written change request, testing in a separate environment, and approval by the IT manager and the controller. After approval, the programmer who wrote each change moves it into the live system herself; apart from that step, programmers have no access to the live system. Which feature of this process should concern the auditor most?
+Each change to Ursa Security's billing system requires a written request, separate testing, and approval by the IT manager and the controller. The programmer who wrote it then moves it into the live system, which programmers cannot otherwise access. Which feature should concern the auditor most?
 
 - Changes are tested in an environment separate from the live system
   > Testing in a separate environment is one of the key elements of change management, not a weakness.
@@ -227,7 +227,7 @@ timeline 0..12 pad=0
 
 <MultipleChoice id="MCQ-AUD-00345">
 
-Ursa Security allows emergency changes to its billing system when a problem must be fixed before the normal change process could be completed. A programmer receives temporary access to the live system, makes the fix, and records it in the change log. Which additional control is most important for these changes?
+Ursa Security allows emergency changes to its billing system when a problem must be fixed before the normal change process could be completed. A programmer receives temporary access to the live system, makes the fix, and records it in the change log. Which of the following additional controls is most important for these changes?
 
 - Recording how long each emergency fix took to complete
   > Timing information does not show whether the change was appropriate. The risk is an untested, unapproved change in production.
@@ -263,7 +263,7 @@ timeline 0..12
 
 <MultipleChoice id="MCQ-AUD-00346">
 
-Bear Co. will move its fixed asset register to a new ERP system at the start of Year 2. Which control would best ensure that the register is converted completely and accurately?
+Bear Co. will move its fixed asset register to a new ERP system at the start of Year 2. Which of the following controls would best ensure that the register is converted completely and accurately?
 
 - Backing up all of the old system's data before the conversion
   > A backup lets Bear recover if the conversion fails. It does not show that the records that arrived in the new system match those that left the old one.
@@ -280,7 +280,7 @@ A data conversion can introduce errors into many records at once, so the control
 
 <MultipleChoice id="MCQ-AUD-00347">
 
-Grizzly Industries replaced its payroll system on July 1, Year 2. Its auditor plans to rely on automated payroll controls for all of Year 2. In October, the auditor tested the automated controls in the new system and found them effective, and the general IT controls over the new system were effective for the rest of the year. The auditor also has evidence that the data conversion was reconciled and approved. What else does the auditor need in order to rely on payroll controls for the whole year?
+Grizzly Industries replaced its payroll system on July 1, Year 2, and reconciled the data conversion. The auditor's October test found the new system's automated controls effective, and its general IT controls were effective through year-end. What else does the auditor need in order to rely on payroll controls for the whole year?
 
 - No further evidence, since the new system's controls are effective
   > The new system ran only from July. Evidence about its controls says nothing about the system Grizzly used from January through June.
@@ -303,7 +303,7 @@ IT operations controls keep systems running as intended day to day: **job schedu
 
 <MultipleChoice id="MCQ-AUD-00348">
 
-Panda Industries runs a nightly batch job that posts the day's subledger activity to the general ledger. Last year the job failed on three nights, and no one noticed until the month-end close, when the ledger did not agree with the subledgers. Which control would best address this risk?
+Panda Industries runs a nightly batch job that posts the day's subledger activity to the general ledger. Last year the job failed on three nights, and no one noticed until the month-end close, when the ledger did not agree with the subledgers. Which of the following controls would best address this risk?
 
 - Restricting the job scheduler to authorized IT operations staff
   > Restricting who can change the schedule is an access control. It does nothing to detect a job that fails while running as scheduled.
@@ -366,7 +366,7 @@ A check can also be there and not be enough. On August 11, 2020, Citibank meant 
 
 <MultipleChoice id="MCQ-AUD-00349">
 
-A clerk at Bear Co. keyed an \$8,400 order for customer account 40271 as account 40217. Account 40217 belongs to another active customer, so the order was billed to the wrong customer's account. Which input control would most likely have prevented this error?
+A clerk at Bear Co. keyed an \$8,400 order for customer account 40271 as account 40217. Account 40217 belongs to another active customer, so the order was billed to the wrong customer's account. Which of the following input controls would most likely have prevented this error?
 
 - [o] Check digit
   > A check digit is computed from the other digits and stored as part of each account number. Swapping two digits produces a number that no longer fits the formula, so the system would have rejected the entry even though 40217 is a real customer.
@@ -431,7 +431,7 @@ timeline 0..12
 - span green 0..12 General IT controls: no change to the program
 ```
 
-Manual controls depend on IT more often than they seem to. A manager who reviews an aging report for unusual balances is performing a manual control, but the review is only as good as the report. When a control or a substantive procedure uses **information produced by the entity**, the auditor obtains evidence that the information is complete and accurate, for example by testing the report's logic and the GITCs over the application that produces it. [Controls in Business Processes](./controls-in-business-processes.md) shows how the auditor finds automated and manual controls in the flow of a process, records them in a risk and control matrix, and concludes on their design and implementation.
+Manual controls depend on IT more often than they seem to. A manager who reviews an aging report for unusual balances is performing a manual control, but the review is only as good as the report. When a control or a substantive procedure uses **information produced by the entity**, the auditor obtains evidence that the information is complete and accurate, for example by testing the report's logic and the GITCs over the application that produces it. [Controls in Business Processes](./controls-in-business-processes.md) shows how the auditor finds automated and manual controls in the flow of a process, and [Risk and Control Matrices](./risk-and-control-matrices.md) how it records them in a matrix and concludes on their design and implementation.
 
 <MultipleChoice id="MCQ-AUD-00351">
 
@@ -504,7 +504,7 @@ The risks have some distinctive features. Outputs depend on the **quality and co
 
 <MultipleChoice id="MCQ-AUD-00353">
 
-Panda Industries uses an AI tool to code vendor invoices to general ledger accounts. Each month its data science team retrains the model on recent invoices and puts the new version into use the same day, outside the IT change management process. Which control would best address the risk that a retrained model starts miscoding invoices?
+Panda Industries uses an AI tool to code vendor invoices to general ledger accounts. Each month its data science team retrains the model on recent invoices and puts the new version into use the same day, outside the IT change management process. Which of the following controls would best address the risk that a retrained model starts miscoding invoices?
 
 - Encrypting the invoice data that the model reads and stores
   > Encryption protects the confidentiality of data. It does nothing to show that a new version of the model codes invoices correctly.
@@ -529,7 +529,7 @@ Cyber incidents such as data breaches, ransomware, and unauthorized access can a
 
 <MultipleChoice id="MCQ-AUD-00354">
 
-In November, a ransomware attack locks Bear Co.'s billing system for two weeks. Sales staff keep taking orders and shipping goods, recording each sale on paper forms to be entered once the system is restored. The system is restored in early December, well before Bear's December 31 year-end. Which assertion about revenue is most directly at risk because of the attack?
+In November, a ransomware attack locks Bear Co.'s billing system for two weeks. Staff keep shipping goods and record sales on paper for later entry. The system is restored in early December, before Bear's December 31 year-end. Which assertion about revenue is most directly at risk?
 
 - Classification
   > Sales entered from the paper forms still post to the revenue accounts. Nothing about the outage makes misclassification the main risk.
@@ -573,13 +573,13 @@ A weakness in a GITC is **pervasive** within the applications it covers. If prog
 
 :::
 
-<Logos of="costco" />
+<RealExample logos="costco" title="Weak IT controls, and an adverse opinion" />
 
 Costco's annual report for fiscal 2018 shows how far such a weakness reaches. In October 2018, the company [told investors](https://s201.q4cdn.com/287523651/files/doc_news/2018/10/costco-wholesale-corporation-reports-fourth-quarter-and-10.pdf) that some of its IT general controls had not worked, "in the areas of user access and program change-management," and that no misstatements had been identified. Its auditor gave the financial statements a clean opinion, but its opinion on internal control was [adverse](https://www.sec.gov/Archives/edgar/data/0000909832/000090983218000013/cost10k9218.htm). The controls in the business processes that depended on those systems, automated and manual alike, were ineffective, too.
 
 <MultipleChoice id="MCQ-AUD-00355">
 
-During risk assessment for Polar Inc., a nonissuer, the auditor learns that programmers can move their own changes to the ERP system into production without testing or approval, and no one reviews the change log. Polar's access and IT operations controls are effectively designed and implemented. The auditor had planned to rely on two automated controls in the ERP system, the three-way match and an edit check that rejects duplicate vendor invoices, by testing each one once. What is the most likely effect on the audit?
+Programmers at Polar Inc. can move their own ERP changes into production without testing, approval, or review of the change log. Access and IT operations controls are effective. The auditor had planned to test the three-way match and duplicate invoice check once each. What is the most likely effect on the audit?
 
 - Each automated control can still be tested once, because the access and operations controls are effective
   > A single test of an automated control covers the whole period only if program change controls show that its logic stayed the same. Effective access and operations controls do not fill that gap.
@@ -591,6 +591,267 @@ During risk assessment for Polar Inc., a nonissuer, the auditor learns that prog
   > Without effective program change controls, no one can be sure the matching logic and the edit check worked the same way all year, so one test no longer covers the period.
 
 Automated controls perform consistently only if their programs cannot be changed without authorization. A weakness in program change controls therefore undermines every automated control and system-generated report in the affected application, not just one. The auditor either obtains other evidence that the controls operated throughout the period or, more often, moves toward a substantive approach, and evaluates the weakness as a control deficiency.
+
+</MultipleChoice>
+
+### When a General IT Control Does Not Work {/* #when-a-general-it-control-does-not-work */}
+
+A general IT control that fails does not put a wrong number in the financial statements by itself. What it takes away is the reason to trust everything that stands on it. The auditor then works out what the weakness touches, whether it did any harm, what other evidence there is, and how serious it is.
+
+<RealExample logos="foot-locker" title="Weak IT controls at a chain of shoe stores" />
+
+In 2021, Foot Locker bought WSS, a chain of shoe stores. In its [annual report for fiscal 2022](https://www.sec.gov/Archives/edgar/data/850209/000143774923009723/formars.pdf), Foot Locker said that general IT controls at WSS did not work in two areas: who can get into the systems, and how the programs are changed. The weakness did not stay in the IT department. "As a result, process level automated controls and manual controls that are dependent on the completeness and accuracy of information derived from the affected information systems were also ineffective." Foot Locker reported a material weakness, and its auditor, KPMG, concluded that internal control over financial reporting was not effective as of January 28, 2023. Even so, KPMG gave the financial statements a clean opinion, and the company said that the deficiencies "did not result in any errors."
+
+<MultipleChoice id="MCQ-AUD-01969">
+
+Programmers at Grizzly Industries could change the live billing system all year without anyone's approval. The auditor has not yet done any further work on billing. Which of the following conclusions is best supported at this point?
+
+- Recorded revenue contains a material misstatement
+  > The weakness shows how an error could get in, not that one did. No invoice has been found to be wrong.
+- Every automated control in billing stopped working
+  > Each control may have worked all year. What is missing is the evidence that its program stayed the same, which is a doubt and not a finding.
+- The auditor's report must include a modified opinion
+  > A control deficiency does not modify the opinion on the financial statements by itself. Other evidence may still show whether revenue is right.
+- [o] Billing reports need other evidence behind them
+  > A report comes from a program, and the programs could have been changed unseen. The auditor needs another reason to trust what the system produces.
+
+General IT controls are the reason to trust the automated controls and reports that run on a system. When one fails, nothing has been proved wrong, but the auditor can no longer assume that the programs worked the same way all year. The auditor then works out what depends on the weak control, whether the risk actually occurred, what other evidence there is, and how serious the deficiency is. That work may show that revenue is right, that it is misstated, or that the evidence is not enough, and only then is the opinion in question.
+
+</MultipleChoice>
+
+#### What the Weakness Touches {/* #what-the-weakness-touches */}
+
+Start with the application. The weakness reaches every automated control and every report in the applications that the general IT control covers, and every manual control that uses one of those reports. It does not reach another application whose own general IT controls work.
+
+**Example:** Cave Bear Hotels, a nonissuer, runs eight small hotels, where every room costs \$120 a night. Its auditor planned to test each automated control in the booking system once and rely on it for the whole year. Then the auditor finds that Nat, the programmer, can put a change into the live booking system without anybody's approval. Payroll runs on a different system, where every change is approved.
+
+| Control or report | Does it stand on the weak control? |
+|---|---|
+| The booking system works out each guest's bill | Yes. One test no longer covers the year |
+| The booking system stops a discount over 15% unless a manager enters a code | Yes. One test no longer covers the year |
+| The booking system prints the list of unpaid bills | Yes. The list itself has to be tested |
+| The credit manager uses that list to chase old bills | Yes, through the list, although a person performs the control |
+| The payroll system works out overtime | No. It is a separate system, and its changes are controlled |
+
+```drawing
+# The booking system is in doubt, and payroll is not
+text: Two systems at Cave Bear Hotels, each with what stands on it. On the booking system, where nobody approves changes, stand the guests' bills, the discount limit, and the list of unpaid bills, so all three are in doubt. On the payroll system, where every change is approved, stands the workers' overtime, which is not affected.
+slide: aud/6.5/reach
+svg h=516
+<rect x="0" y="0" width="310" height="300" fill="var(--track)" /><icon name="receipt-text" x="155" y="42" size="74" /><text x="155" y="190" text-anchor="middle">Guests'</text><text x="155" y="242" text-anchor="middle">bills</text>
+<rect x="330" y="0" width="310" height="300" fill="var(--track)" /><icon name="badge-percent" x="485" y="42" size="74" /><text x="485" y="190" text-anchor="middle">Discount</text><text x="485" y="242" text-anchor="middle">limit</text>
+<rect x="660" y="0" width="310" height="300" fill="var(--track)" /><icon name="printer" x="815" y="42" size="74" /><text x="815" y="190" text-anchor="middle">List of</text><text x="815" y="242" text-anchor="middle">unpaid bills</text>
+<rect x="0" y="316" width="970" height="200" fill="var(--track)" /><text x="485" y="400" text-anchor="middle" font-weight="500">The booking system</text><text x="485" y="466" text-anchor="middle">Nobody approves changes</text>
+<rect x="1150" y="0" width="530" height="300" fill="var(--tint)" /><icon name="clock" x="1415" y="42" size="74" class="green" /><text x="1415" y="190" text-anchor="middle">Workers'</text><text x="1415" y="242" text-anchor="middle">overtime</text>
+<rect x="1150" y="316" width="530" height="200" fill="var(--tint)" /><text x="1415" y="400" text-anchor="middle" font-weight="500">The payroll system</text><text x="1415" y="466" text-anchor="middle">Every change is approved</text>
+[phone]
+svg w=760 h=894
+<rect x="0" y="0" width="244" height="240" fill="var(--track)" /><icon name="receipt-text" x="122" y="32" size="60" /><text x="122" y="156" text-anchor="middle">Guests'</text><text x="122" y="204" text-anchor="middle">bills</text>
+<rect x="258" y="0" width="244" height="240" fill="var(--track)" /><icon name="badge-percent" x="380" y="32" size="60" /><text x="380" y="156" text-anchor="middle">Discount</text><text x="380" y="204" text-anchor="middle">limit</text>
+<rect x="516" y="0" width="244" height="240" fill="var(--track)" /><icon name="printer" x="638" y="32" size="60" /><text x="638" y="156" text-anchor="middle">Unpaid</text><text x="638" y="204" text-anchor="middle">bills</text>
+<rect x="0" y="254" width="760" height="160" fill="var(--track)" /><text x="380" y="322" text-anchor="middle" font-weight="500">The booking system</text><text x="380" y="376" text-anchor="middle">Nobody approves changes</text>
+<rect x="0" y="494" width="760" height="226" fill="var(--tint)" /><icon name="clock" x="380" y="532" size="60" class="green" /><text x="380" y="668" text-anchor="middle">Workers' overtime</text>
+<rect x="0" y="734" width="760" height="160" fill="var(--tint)" /><text x="380" y="802" text-anchor="middle" font-weight="500">The payroll system</text><text x="380" y="856" text-anchor="middle">Every change is approved</text>
+```
+
+<MultipleChoice id="MCQ-AUD-01970">
+
+At Panda Records, general IT controls over the royalty system are ineffective, and those over the separate payroll system are effective. Which of the following controls does the weakness most directly put in doubt?
+
+- The payroll system's automated limit on overtime hours
+  > The limit runs on the payroll system, whose own general IT controls work. A weakness does not reach another application that is controlled separately.
+- [o] A manager's review of a report from the royalty system
+  > A person performs the review, but it is only as good as the report, and the report comes from the affected system.
+- A storekeeper's monthly count of the goods in the warehouse
+  > The storekeeper counts what is on the shelves. The control uses nothing that the royalty system produces.
+- The payroll manager's review of the payroll register
+  > This review depends on a system report too, but the report comes from the payroll system, whose general IT controls are effective.
+
+A weakness in a general IT control reaches every automated control and every report in the applications that it covers, and every manual control that uses one of those reports. So the test is not whether a person or a program performs the control, but where the control gets its facts. The weakness stops at the edge of the application: controls in another system, with its own effective general IT controls, are not affected, and neither is a control that uses no information from the affected system.
+
+</MultipleChoice>
+
+#### Finding Out Whether It Did Harm {/* #finding-out-whether-it-did-harm */}
+
+AU-C 330's guidance on a deficient general IT control starts with a question: did the risk actually **occur**? If users had access that they should not have had, for example, the auditor may inspect the system's logs to see whether they used it. That works only if those users could not get into the logs or change them.
+
+**Example (continued):** The company that hosts the booking system keeps a log of every change to it, and Nat cannot edit the log. It shows 14 changes in the year. Twelve match a signed request, and two match nothing. In April, one of those two changed a color on the booking page, which cannot affect a bill. On July 1, the other one changed the way the system works out a bill.
+
+An automated control works the same way until its program changes, so the year now holds two versions of this one, and the auditor tests each. Cave Bear's rule is that a guest who leaves after 6 p.m. pays for one more night.
+
+- **January through June:** In May, a guest who slept three nights and left at 1 p.m. was billed 3 × \$120 = \$360, which is right. The log shows that no change touched the calculation in those months, so **one test covers them**.
+- **July through December:** In August, a guest who also slept three nights and left at 1 p.m. was billed 4 × \$120 = \$480. Nat's change charges the extra night from noon on. **The control has not worked since July 1.**
+
+```drawing
+# One change divides the year in two
+text: A timeline of the year under audit at Cave Bear Hotels. Nat's change to the calculation of the bills, on July 1, divides it. From January through June, no change touched the calculation, so one test is enough. From July through December, the control did not work.
+slide: aud/6.5/halves/4
+timeline 0..12 pad=0
+- year gray 0..12 The year under audit
+- 6 w=420 July 1 ;; Nat changes the calculation
+- span green 0..6 One test is enough
+- span gray 6..12 The control did not work
+```
+
+If Nat could edit the log, it would prove nothing. The auditor could not say which programs changed, or when, and could not divide the year this way.
+
+<MultipleChoice id="MCQ-AUD-01971">
+
+Programmers at Kodiak Corp. can change the live inventory system without approval. The auditor wants to use the system's change log to learn which programs changed during the year. Which of the following matters most to whether the log can serve that purpose?
+
+- [o] Whether the programmers could edit the log
+  > The log is evidence about the programmers only if they could not alter it. If they could, a missing entry might be a deleted one.
+- Whether the log shows only a few changes
+  > A short log may mean that little changed, or that entries were removed. The number means something only once the log itself can be trusted.
+- Whether the programmers say that it is complete
+  > This asks the people whose changes are in question. Inquiry alone does not show that every change is in the log.
+- Whether it records how long each change took
+  > The time spent on a change does not show which programs changed or whether any entry is missing.
+
+After finding that a general IT control does not work, the auditor asks whether the risk actually occurred. A log of changes, or of who used which access, can answer that, and it may show that no change touched a program that matters. But it can answer only if the people whose actions it records could not get into it or change it. Otherwise the auditor cannot say which programs changed, or when, and has to look for other evidence.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-01972">
+
+Bear Co.'s controls over changes to its sales system are weak. A log that nobody at Bear can edit shows that the commission calculation was changed once, on May 1. The auditor tested the calculation in March, and it worked. For which period does this test support reliance on the calculation?
+
+- No part of the year
+  > Weak change controls take away the assumption that the program stayed the same. The protected log supplies that evidence for the months before May 1.
+- March only
+  > An automated calculation gives the same result until its program changes. No change was made before May 1, so the test covers more than its own month.
+- [o] January through April
+  > The log shows that the program tested in March ran unchanged from January 1 until the change on May 1.
+- January through December
+  > From May 1 on, a different version did the work. The March test says nothing about it, so the auditor tests that version too.
+
+An automated control works the same way until its program changes, so each version of the program is a control of its own. A reliable log shows when one version ended and the next began. Here, the version tested in March ran from January through April, and one test supports reliance for those months. The version in use from May 1 needs a test of its own. If it does not work, the auditor turns to other evidence for May through December.
+
+</MultipleChoice>
+
+#### Looking for Another Control {/* #looking-for-another-control */}
+
+The same guidance then asks whether another control covers the same risk. It may be an **alternate or redundant** general IT control: an IT manager who compares the log with the approved requests every month would notice a change that nobody asked for. (Cave Bear has nobody who does this.) It may also be a control outside IT, when the information can be reconciled to an **external source**, such as a bank statement, or to a separate system that the weakness does not touch. The auditor evaluates such a control's design, determines that it has been implemented, and tests whether it worked, as for any control it relies on.
+
+Two questions sort the useful controls from the ones that only sound useful: where does the control get its facts, and which risk does it cover?
+
+| Another control at Cave Bear Hotels | Where its facts come from | Does it help? |
+|---|---|---|
+| Each hotel's manager reads a daily list of large discounts | The booking system | No. The list stands on the same weak control |
+| The head office matches each day's card payments to the card company's statement | The card company | Yes, for whether the money came in. No, for whether the bill was right |
+
+The second control would not have caught Nat's change. The guest in August was billed \$480 and paid \$480, so the two agree, and the right bill was \$360.
+
+<MultipleChoice id="MCQ-AUD-01973">
+
+Many users at Polar Inc. can change selling prices in the billing system, and nobody reviews the changes. Which of the following controls, if tested and found effective, would best address the risk that customers were billed at the wrong prices?
+
+- The sales manager reads the system's daily report of unusual prices
+  > The report takes its facts from the same billing system, so it stands on the weak control. It may also miss a wrong price that looks ordinary.
+- The treasurer matches customers' payments with the bank statement
+  > The bank is an outside source, but this control covers whether the money came in. A customer who pays an overpriced invoice in full leaves no difference.
+- [o] A sales clerk compares billed prices with customers' contracts
+  > The contracts come from outside the billing system, and the comparison covers the right risk, which is the price on the invoice.
+- The billing system recomputes each invoice from its price file
+  > The recomputation uses the prices that the users could change, so a wrong price passes. It also runs on the affected system.
+
+When a general IT control does not work, another control can take its place only if it passes two tests. Its facts must come from somewhere that the weakness does not reach, such as an outside party, a signed document, or a separate system. And it must cover the same risk: here, the price, not the arithmetic or the collection. The auditor then evaluates its design, determines that it has been implemented, and tests whether it worked before relying on it.
+
+</MultipleChoice>
+
+#### Testing the Numbers and the Reports {/* #testing-the-numbers-and-the-reports */}
+
+Where no control can be relied on, the evidence has to come from substantive procedures. Control risk for the assertion goes up, to the maximum when nothing supports a lower assessment, and the auditor tests more. PCAOB standards (AS 2301) say the same for an issuer: test other controls over the same assertion, or revise the assessment of control risk and modify the substantive procedures.
+
+**Example (continued):** The auditor needs facts that did not come from the booking system. The door locks in the hotels record when each guest leaves, and they run on a system of their own. So the auditor recomputes every bill since July 1 with the times from the locks.
+
+- **The bills:** 400 guests left between noon and 6 p.m., and each was billed for one night too many. Revenue is overstated by 400 × \$120 = **\$48,000**, and the auditor asks Cave Bear to correct it.
+- **The list of unpaid bills:** At year-end it adds up to \$310,000. The auditor checks the addition and agrees the total to the general ledger. Then it goes in both directions: from bills on the list to the guests' files, to see that each one is real and right, and from unpaid bills in the files to the list, to see that **none is missing**.
+
+This way out is not always open. If the facts exist only inside the system, with no paper and no second source, more substantive testing may not provide sufficient evidence. The auditor then needs a control that works, and if there is none, it considers what that means for its opinion.
+
+<MultipleChoice id="MCQ-AUD-01974">
+
+Ursa Security's auditor cannot rely on controls over the system that lists unpaid customer invoices. The list adds up and agrees with the general ledger. Which of the following procedures would best test whether any unpaid invoices are missing from the list?
+
+- [o] Tracing unpaid invoices in customers' files to the list
+  > Starting from the files, outside the list, is the only way to find an invoice that the list leaves out.
+- Vouching invoices on the list to customers' files
+  > This direction shows that each listed invoice is real and right. An invoice that is not on the list cannot be selected from it.
+- Confirming the balances of the customers shown on the list
+  > This tests whether the listed balances exist and are right. A customer who was left out receives no confirmation request.
+- Adding up the list again and comparing the totals
+  > The arithmetic is already known to be right. A list can add up correctly and still leave invoices out.
+
+When no control over a report can be relied on, the auditor tests the report itself. Adding it up and agreeing the total to the general ledger is a start, but the ledger may take its figures from the same system, so both could leave out the same invoice. Then the direction of the test matters. From the list to the files tests that each item is real and accurate, and from the files to the list tests completeness.
+
+</MultipleChoice>
+
+#### Judging How Serious It Is {/* #judging-how-serious-it-is */}
+
+An IT control often would not prevent or detect a misstatement by itself, so its severity is judged through what depends on it. The PCAOB's staff [describes the chain](https://pcaobus.org/Standards/QandA/10-24-2013_SAPA_11.pdf): find the important controls that the deficient IT control weakens, and then ask how likely and how large the misstatements are that could result. As with [any deficiency](../completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies.md#evaluating-severity), the question is what **could** happen, not what did.
+
+**Example (continued):** Materiality for Cave Bear is \$200,000, and the error was \$48,000. That does not make the weakness small. The program works out every bill behind \$9 million of room revenue, one person could change it unseen, and no other control checks what a bill should be. A material misstatement is reasonably possible, so this is a **material weakness**.
+
+```drawing
+# From a weak IT control to the financial statements
+text: The chain that decides how serious the weakness is. Nobody approves changes to the booking system, so any guest's bill could be wrong, and the bills add up to $9 million of room revenue. A material misstatement is reasonably possible, so it is a material weakness.
+slide: aud/6.5/serious/2
+svg h=264
+<trail y="120" stops="260, 840, 1420" />
+<icon name="shield-alert" x="260" y="4" size="80" /><text x="260" y="196" text-anchor="middle">Nobody approves</text><text x="260" y="248" text-anchor="middle">the changes</text>
+<icon name="receipt-text" x="840" y="4" size="80" /><text x="840" y="196" text-anchor="middle">Any bill</text><text x="840" y="248" text-anchor="middle">could be wrong</text>
+<icon name="banknote" x="1420" y="4" size="80" /><text x="1420" y="196" text-anchor="middle">$9 million</text><text x="1420" y="248" text-anchor="middle">of room revenue</text>
+text A material misstatement is reasonably possible: __=yellow a material weakness__
+[phone]
+list numbers
+- Nobody approves the changes
+- Any bill could be wrong
+- The bills add up to $9 million of room revenue
+text A material misstatement is reasonably possible: __=yellow a material weakness__
+```
+
+What follows depends on the standards that apply.
+
+| | Cave Bear Hotels, a nonissuer (AICPA) | An issuer's integrated audit (PCAOB) |
+|---|---|---|
+| **Communication** | In writing, to management and those charged with governance | In writing, to management and the audit committee |
+| **Opinion on internal control** | None | Adverse, if the material weakness exists at year-end |
+| **Opinion on the financial statements** | Can still be clean, once the error is corrected and the evidence is sufficient | Can still be clean, on the same terms |
+
+A fix during the year does not reach back. Suppose that on October 1, Cave Bear corrects the calculation and takes away Nat's access to the live system, so that every change needs somebody else's approval. In the audit of the financial statements, the new control helps from October 1 on, and the bills from July through September still need the extra testing. For an issuer's opinion on internal control as of December 31, the fix counts if the new control has been in effect long enough to be tested (see [Timing of Tests and Changes in Controls](../completing-the-audit-and-reporting/reporting-on-internal-control.md#timing-of-tests-and-changes-in-controls)).
+
+<MultipleChoice id="MCQ-AUD-01975">
+
+One programmer can change, unseen, the program that sets the prices on Grizzly Industries' \$12 million of invoices, and no other control checks prices. The auditor found \$20,000 of errors, which Grizzly corrected. Materiality is \$300,000. How should the auditor most likely classify the deficiency?
+
+- No deficiency, since the errors were corrected
+  > Correcting the numbers does not repair the control. The programmer could still change the prices.
+- A control deficiency only, since \$20,000 is immaterial
+  > This judges the weakness by the error that was found. Severity depends on the misstatement that could result.
+- A significant deficiency, since some errors did occur
+  > An actual error is not what separates the levels. With nothing to stop a material misstatement, the weakness goes beyond a significant deficiency.
+- [o] A material weakness, given the errors that could occur
+  > Any price could be changed unseen across \$12 million of invoices, and no other control would catch it, so a material misstatement is reasonably possible.
+
+An IT control is judged through what depends on it. The auditor finds the controls and amounts that the weakness affects, then asks how likely a misstatement is and how large it could be. Here the program sets every price behind \$12 million of invoices, 40 times materiality, and there is no other check. A reasonable possibility of a material misstatement makes it a material weakness, whether or not one occurred. The \$20,000 found is evidence that the risk is real, not a measure of its size.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-01976">
+
+Honey Entertainment, an issuer, replaced its weak program change controls on September 1. Its auditor found the new controls effective through December 31, and there are no other deficiencies. How do the new controls affect the opinion on internal control as of December 31 and reliance on automated controls from January through August, respectively?
+
+- Allow an unqualified opinion; allow reliance
+  > The first part is right. But the new controls say nothing about whether programs changed before they were in place.
+- [o] Allow an unqualified opinion; do not allow reliance
+  > The opinion on internal control speaks as of year-end, when the new controls worked. The audit of the statements covers the whole year, and a fix does not reach back.
+- Do not allow an unqualified opinion; allow reliance
+  > This turns both rules around. The weakness no longer exists at year-end, and the months before the fix are the ones without support.
+- Do not allow an unqualified opinion; do not allow reliance
+  > The second part is right. But a weakness that was fixed and tested before year-end does not lead to an adverse opinion as of that date.
+
+The two audits look at different times. An issuer's opinion on internal control speaks as of year-end, so a fix counts if the new control has been in effect long enough for the auditor to test it, as Honey's had. The financial statements cover the whole year. For January through August, the weak controls leave no support for automated controls and reports, so the auditor needs other evidence for those months, such as a protected log of changes or more substantive testing.
 
 </MultipleChoice>
 
@@ -634,7 +895,7 @@ Application controls are grouped by the stage of processing they address. Input 
 
 <MultipleChoice id="MCQ-AUD-00358">
 
-Kodiak Corp.'s credit manager reviews a system-generated aged receivables report each month and follows up on every customer balance more than 90 days past due. Kodiak's auditor plans to rely on this review in assessing the risk of material misstatement for the allowance for credit losses. Besides how the credit manager performs the review, what must the auditor obtain evidence about?
+Kodiak Corp.'s credit manager reviews a system-generated aged receivables report each month and follows up on balances more than 90 days past due. The auditor plans to rely on this review for the allowance for credit losses. Besides the review itself, what must the auditor obtain evidence about?
 
 - The credit manager's initials on each month's report
   > Initials show that someone looked at the report. They do not show that the report lists every customer and ages each balance correctly.
@@ -651,7 +912,7 @@ A manual control that works from a system report depends on IT more than it seem
 
 <MultipleChoice id="MCQ-AUD-00359">
 
-Bear Co. uses an AI tool to estimate the allowance for credit losses on its small customer accounts. The tool's estimates look precise, but no one at Bear can explain how any particular estimate was produced. Which control would best address the risk that the tool's estimates are wrong?
+Bear Co. uses an AI tool to estimate the allowance for credit losses on its small customer accounts. The tool's estimates look precise, but no one at Bear can explain how any particular estimate was produced. Which of the following controls would best address the risk that the tool's estimates are wrong?
 
 - Encrypting the customer data that the tool reads and stores
   > Encryption protects the confidentiality of data. It does nothing to show that the estimates are right.
@@ -668,7 +929,7 @@ For the auditor, an AI tool is another IT application with some distinctive risk
 
 <MultipleChoice id="MCQ-AUD-00360">
 
-Panda Industries sells its products only through its website. About 300,000 orders a year are accepted, priced, shipped, billed, and recorded electronically, with no paper documents at any step. Panda's auditor would prefer a substantive approach to revenue. Which conclusion is most appropriate?
+Panda Industries sells its products only through its website. About 300,000 orders a year are accepted, priced, shipped, billed, and recorded electronically, with no paper documents at any step. Panda's auditor would prefer a substantive approach to revenue. Which of the following conclusions is most appropriate?
 
 - Substantive procedures can always replace tests of controls
   > A substantive approach is usually available when controls are weak, but not always. When processing is highly automated with little or no paper trail, substantive procedures alone may not provide sufficient appropriate evidence.

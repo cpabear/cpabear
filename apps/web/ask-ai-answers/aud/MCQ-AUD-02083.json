@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02083",
+  "hash": "5f695b68a4aa",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02083.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The group auditor should communicate a concern about the quality of a component auditor's work. It bears on the audit that those charged with governance oversee, and they could not learn of it from anyone else.\n\n**The number of items that each component auditor will test.** This is too much detail, and it could do harm. If the client knows how many items will be tested, and where, someone inside could work around the test. An overview of the work at the components is what belongs in the conversation.\n\n**The misstatements that are clearly trivial to the group.** \"Clearly trivial\" is the line below which misstatements are not even collected. Component auditors do not send them to the group auditor, so there is nothing to pass on.\n\n**The working papers of each component auditor.** Working papers are the auditors' property and their record. The client's board gets communications about the audit, not the file.\n\n**A concern about the quality of a component auditor's work.** This is the answer. If one firm's work was weak, those charged with governance should know about it and about how the group auditor dealt with it, for example by having more procedures performed.\n\nThe common thread is usefulness for oversight. The people on a board or an audit committee need to know what could affect the audit or the statements. They do not need the means by which each test was done.",
+      "followups": [
+        "When should the group auditor raise such a concern?",
+        "What else is communicated about component auditors?",
+        "Does the communication have to be in writing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02083.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a group auditor adds to the usual communication with **those charged with governance**, the people who oversee the group's strategy and its financial reporting.\n\nAU-C 600 adds matters at two stages.\n\n**At planning:**\n\n- an overview of the work to be performed at the components\n- how the group auditor plans to be involved in the component auditors' work\n- the basis for any decision to make reference to another auditor\n\n**As the audit goes on and at the end:**\n\n- any concern about the **quality** of a component auditor's work\n- any **limit** on the group audit, such as blocked access\n- **fraud** or suspected fraud that involves group or component management\n\nThe list follows the needs of a board. It sees one company through reports from many places, some of them far away. It may not know that a firm it has never met is auditing a third of the group, or that management kept an auditor out of a warehouse.\n\nFor Sloth Security, with component auditors in three countries, a problem with one of them is important news. The board may want to know what was wrong, what the group auditor did about it, and whether the evidence is now sufficient. It can also ask whether the same firm should be used again. See [Documenting the Group Audit](/textbook/aud/audit-evidence-and-procedures/group-audits#documenting-the-group-audit).",
+      "followups": [
+        "What is the difference between governance and management?",
+        "What does the group auditor tell group management?",
+        "What if the concern involves the group's own audit firm network?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02083.mcq-explain-choices": 1,
+    "MCQ-AUD-02083.mcq-concept": 1
+  }
+}

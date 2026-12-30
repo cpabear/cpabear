@@ -38,7 +38,7 @@ table Sloth's equipment, at cost |
 - (total) This year's general ledger | $2,730,000
 ```
 
-<Logos of="worldcom" />
+<RealExample logos="worldcom" title="Two rollforwards that did not agree" />
 
 When the rollforward does not agree, the difference has to be run down. In 2001, WorldCom, then a giant phone company, began to book rent that it paid to other phone companies as equipment under construction. For the first nine months of that year, its auditor's rollforward showed \$2.7 billion moving out of construction in progress, and the company's own showed \$5.6 billion, "a difference of \$2.9 billion." A [committee of WorldCom's board](https://sec.gov/Archives/edgar/data/723527/000093176303001862/dex991.htm) reported in 2003 that it had found no sign that anyone asked why, and that the auditor had tested "only a handful" of the construction projects.
 
@@ -115,7 +115,7 @@ svg h=506 w=760
 
 <MultipleChoice id="MCQ-AUD-00717">
 
-Polar Inc. bought a machine with a list price of \$425,000 for a negotiated price of \$400,000. Polar also paid \$12,000 of freight to deliver the machine, \$18,000 to install and test it, and \$9,000 for a three-year maintenance contract that began when the machine went into service. In vouching this addition, what amount should the auditor expect Polar to have capitalized as the machine's cost?
+Polar Inc. bought a machine listed at \$425,000 for \$400,000. It also paid \$12,000 of freight, \$18,000 for installation and testing, and \$9,000 for a three-year maintenance contract. In vouching this addition, what amount should the auditor expect Polar to have capitalized?
 
 - \$400,000
   > This is the purchase price alone. Freight, installation, and testing are costs needed to get the machine ready for use, so they are part of its cost.
@@ -150,7 +150,7 @@ The test also runs the other way. Equipment the entity uses under a lease does n
 
 <MultipleChoice id="MCQ-AUD-00718">
 
-Bear Co. reports land and a headquarters building that it bought several years ago, with a carrying amount of \$4,800,000. During the Year 2 audit, the auditor wants evidence about the rights and obligations assertion for these assets. Which procedure provides the most persuasive evidence that Bear owns them?
+Bear Co. reports land and a headquarters building that it bought several years ago, with a carrying amount of \$4,800,000. During the Year 2 audit, the auditor wants evidence about the rights and obligations assertion for these assets. Which of the following procedures provides the most persuasive evidence that Bear owns them?
 
 - Touring the building and noting that Bear's staff occupy it
   > Inspection supports existence: the building is there and Bear uses it. A tenant occupies a building too, so occupancy does not show that Bear holds title.
@@ -184,7 +184,7 @@ Cr. Gain on Disposal of Equipment[g] 10,000
 
 <MultipleChoice id="MCQ-AUD-00719">
 
-During the audit of Grizzly Industries for Year 1, the auditor learns that the company replaced several production machines during the year. The auditor is concerned that some old machines were scrapped but never removed from the equipment accounts. Which procedure would most likely detect this?
+During the audit of Grizzly Industries for Year 1, the auditor learns that the company replaced several production machines during the year. The auditor is concerned that some old machines were scrapped but never removed from the equipment accounts. Which of the following procedures would most likely detect this?
 
 - [o] Reviewing miscellaneous income for proceeds from sales of scrap
   > Scrapped machines are often sold for their scrap value, and the proceeds tend to land in miscellaneous income. A scrap sale with no recorded disposal points to an asset still on the books.
@@ -261,7 +261,7 @@ chart h=560 x=0..8 y=0..40000:10000 $ xt="0 Start, 3 Year 3, 8 Year 8"
 
 <MultipleChoice id="MCQ-AUD-00721">
 
-Kodiak Partners depreciates its delivery trucks straight-line over four years with no salvage value. Over the past three years, it sold 24 trucks, most after five or six years of use, for about 20% of their original cost, and it recorded a gain on 22 of the sales. None of Kodiak's trucks is idle. What does this pattern most likely indicate?
+Kodiak Partners depreciates its trucks over four years with no salvage value. It sold 24 trucks, most after five or six years, for about 20% of their cost and recorded gains on 22 of them. What does this pattern most likely indicate?
 
 - [o] The useful lives are too short, so depreciation has been too fast
   > Steady gains mean carrying amounts have run below what the trucks are worth. Trucks kept five or six years and sold for 20% of cost outlast a four-year life with no salvage value.
@@ -278,7 +278,7 @@ The gain or loss on a sale compares the proceeds with the carrying amount. When 
 
 <MultipleChoice id="MCQ-AUD-00722">
 
-On January 1, Year 1, Kodiak Partners bought a delivery truck for \$60,000 and began depreciating it straight-line over four years with no salvage value. After discussing the auditor's findings, Kodiak revises its estimates effective January 1, Year 3: the truck's total useful life is now six years, and its salvage value is \$12,000. A comparable new truck costs \$66,000 at that date. What depreciation expense should the auditor expect Kodiak to record on this truck for Year 3?
+On January 1, Year 1, Kodiak Partners bought a truck for \$60,000 and depreciated it straight-line over four years with no salvage value. Effective January 1, Year 3, it revises the truck's total useful life to six years and its salvage value to \$12,000. What depreciation expense should the auditor expect for Year 3?
 
 - \$3,000
   > This spreads the remaining depreciable amount of \$18,000 over the full six-year life. Only four years of the revised life remain after Year 2.
@@ -289,7 +289,7 @@ On January 1, Year 1, Kodiak Partners bought a delivery truck for \$60,000 and b
 - \$8,000
   > This applies the new estimates from the date of purchase: (\$60,000 - \$12,000) ÷ 6. A change in estimate does not reach back to the purchase date; it starts from the carrying amount at the date of the change.
 
-After two years at \$15,000 a year, the truck's carrying amount at January 1, Year 3, is \$60,000 - \$30,000 = \$30,000. With a six-year total life, four years remain. A change in useful life or salvage value is a change in accounting estimate, applied prospectively: (\$30,000 - \$12,000) ÷ 4 = \$4,500 a year for Years 3 through 6. Years 1 and 2 are not restated, and the price of a new truck does not enter the calculation.
+After two years at \$15,000 a year, the truck's carrying amount at January 1, Year 3, is \$60,000 - \$30,000 = \$30,000. With a six-year total life, four years remain. A change in useful life or salvage value is a change in accounting estimate, applied prospectively: (\$30,000 - \$12,000) ÷ 4 = \$4,500 a year for Years 3 through 6. Years 1 and 2 are not restated.
 
 </MultipleChoice>
 
@@ -426,7 +426,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-AUD-00726">
 
-Kodiak Partners' accumulated depreciation on equipment was \$1,200,000 at January 1, Year 2. Depreciation expense recorded for Year 2 was \$300,000, which includes depreciation through the sale date on a machine Kodiak sold on July 1, Year 2. The machine had cost \$100,000, had accumulated depreciation of \$60,000 at January 1, Year 2, and was depreciated \$5,000 more in Year 2 before the sale. Kodiak sold it for \$45,000. What ending balance should the auditor expect in accumulated depreciation on equipment at December 31, Year 2?
+Kodiak Partners' accumulated depreciation was \$1,200,000 at January 1, Year 2, and depreciation expense for the year was \$300,000. On July 1, it sold a machine that cost \$100,000 and had accumulated depreciation of \$60,000 at January 1, plus \$5,000 recorded in Year 2. What ending balance should the auditor expect in accumulated depreciation?
 
 - \$1,400,000
   > This removes the machine's \$100,000 cost from accumulated depreciation. The cost comes out of the equipment account; accumulated depreciation loses only the depreciation recorded on the machine.
@@ -437,13 +437,13 @@ Kodiak Partners' accumulated depreciation on equipment was \$1,200,000 at Januar
 - \$1,500,000
   > This ignores the sale. When an asset is disposed of, its accumulated depreciation comes off the books along with its cost.
 
-The accumulated depreciation rollforward adds the year's depreciation expense and removes the accumulated depreciation on assets disposed of, measured through the disposal date: \$60,000 at the start of the year plus \$5,000 for the first half of Year 2, or \$65,000. So \$1,200,000 + \$300,000 - \$65,000 = \$1,435,000. The \$45,000 of proceeds is used to recalculate the gain on the sale (\$45,000 less the \$35,000 carrying amount, or \$10,000), not the rollforward.
+The accumulated depreciation rollforward adds the year's depreciation expense and removes the accumulated depreciation on assets disposed of, measured through the disposal date: \$60,000 at the start of the year plus \$5,000 for the first half of Year 2, or \$65,000. So \$1,200,000 + \$300,000 - \$65,000 = \$1,435,000. The sale proceeds are used to recalculate the gain or loss on the sale, not the rollforward.
 
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00727">
 
-On January 1, Year 1, a contractor finished replacing the roof of Bear Co.'s warehouse, at a price of \$80,000. The new roof extends the warehouse's useful life, but Bear charged the cost to repairs and maintenance expense. Bear depreciates building improvements straight-line over 10 years with no salvage value. Bear paid the contractor on February 10, Year 1. Ignore income taxes. By what amount is Bear's Year 1 pretax income understated?
+On January 1, Year 1, Bear Co. replaced a warehouse roof for \$80,000, extending the warehouse's useful life, but charged the cost to repairs expense. It depreciates building improvements straight-line over 10 years with no salvage value. By what amount is Year 1 pretax income understated?
 
 - \$0
   > This treats the error as a matter of classification only. Expensing the cost puts the whole \$80,000 into Year 1 expense, instead of the \$8,000 of depreciation that capitalizing it would have produced.
@@ -454,13 +454,13 @@ On January 1, Year 1, a contractor finished replacing the roof of Bear Co.'s war
 - \$80,000
   > This leaves out the depreciation Bear would have recorded had it capitalized the roof. Capitalizing it adds \$8,000 of depreciation expense for Year 1.
 
-A cost that extends an asset's useful life is a capital expenditure, and scanning repairs and maintenance expense is how the auditor finds one left in expense. Had Bear capitalized the roof, Year 1 would carry depreciation of \$80,000 ÷ 10 = \$8,000. Instead it carries \$80,000 of repairs expense, so expense is overstated and pretax income understated by \$80,000 - \$8,000 = \$72,000. The proposed adjustment capitalizes the roof and records the year's depreciation; the payment date does not affect the amount.
+A cost that extends an asset's useful life is a capital expenditure, and scanning repairs and maintenance expense is how the auditor finds one left in expense. Had Bear capitalized the roof, Year 1 would carry depreciation of \$80,000 ÷ 10 = \$8,000. Instead it carries \$80,000 of repairs expense, so expense is overstated and pretax income understated by \$80,000 - \$8,000 = \$72,000. The proposed adjustment capitalizes the roof and records the year's depreciation.
 
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00728">
 
-Polar Inc. received and installed a \$90,000 machine on December 28, Year 1, and began using it that day. The vendor's invoice, dated December 27, Year 1, did not reach Polar until January 6, Year 2, and Polar recorded the purchase then. Polar pays its vendors within 30 days. Which of the following describes the misstatement in Polar's December 31, Year 1, balance sheet?
+Polar Inc. received and began using a \$90,000 machine on December 28, Year 1, but recorded the purchase on January 6, Year 2, when the vendor's invoice arrived. Which of the following describes the misstatement in Polar's December 31, Year 1, balance sheet?
 
 - Equipment and accounts payable are both correctly stated
   > This treats the date the invoice arrived as controlling. Polar received the machine in Year 1, so the asset and the obligation to pay for it both belong in Year 1.

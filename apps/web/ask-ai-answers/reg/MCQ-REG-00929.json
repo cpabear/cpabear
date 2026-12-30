@@ -1,6 +1,6 @@
 {
   "question": "MCQ-REG-00929",
-  "hash": "ed32d131edd1",
+  "hash": "9c130889d532",
   "answers": [
     {
       "id": "MCQ-REG-00929.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-REG-00929.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests the difference between an extension to file and an extension to pay, and the presumption that softens it.\n\nThe idea: Form 4868 gives an individual 6 more months to file, but not to pay. Tax still owed after April 15 accrues interest, and the failure-to-pay penalty can run on it from April 15. The regulations ease the penalty for taxpayers who paid nearly everything on time and settle up when they file.\n\nThe rule: for an individual with an automatic extension, reasonable cause is presumed for the extension period, so no failure-to-pay penalty applies for it, if both of these are true:\n\n1. The tax paid by the original due date, through withholding, estimated payments, and any payment sent with the extension request, is at least 90% of the tax shown on the return.\n2. The balance due is paid with the return, filed by the extended due date.\n\nInterest still runs on the unpaid balance from the original due date either way.\n\nApplied here: Dee paid 92% by April 15 and the balance with a return filed October 10, so she meets both conditions. Ava fails the 90% test, Ben fails the payment-with-the-return condition, and Cy fails the extended-due-date condition.\n\nThe chapter's section on [Extensions and the Failure-to-Pay Penalty](/textbook/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#extensions-and-the-failure-to-pay-penalty) works an example with the 90% test.",
+      "text": "The question tests the difference between an extension to file and an extension to pay, and the presumption that softens it.\n\nThe idea: Form 4868 gives an individual 6 more months to file, but not to pay. Tax still owed after April 15 accrues interest, and the failure-to-pay penalty can run on it from April 15. The regulations ease the penalty for taxpayers who paid nearly everything on time and settle up when they file.\n\nThe rule: for an individual with an automatic extension, reasonable cause is presumed for the extension period, so no failure-to-pay penalty applies for it, if both of these are true:\n\n1. The tax paid by the original due date, through withholding, estimated payments, and any payment sent with the extension request, is at least 90% of the tax shown on the return.\n2. The balance due is paid with the return, filed by the extended due date.\n\nInterest still runs on the unpaid balance from the original due date either way.\n\nApplied here: Dee paid 92% by April 15 and the balance with a return filed October 10, so she meets both conditions. Ava fails the 90% test, Ben fails the payment-with-the-return condition, and Cy fails the extended-due-date condition.\n\nThe section on [Extensions and the Failure-to-Pay Penalty](/textbook/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#extensions-and-the-failure-to-pay-penalty) works an example with the 90% test.",
       "followups": [
         "What if Dee had paid exactly 90% by April 15?",
         "Does the extension stop the failure-to-file penalty?",

@@ -171,7 +171,7 @@ timeline pad=0 0..24
 
 <MultipleChoice id="MCQ-REG-00777">
 
-Kodiak Corp. is incorporated on January 10, 2027, and adopts a calendar year. It issues stock to its first shareholders and acquires its first assets on February 1, 2027, and it begins business on March 3, 2027. Kodiak wants to be an S corporation for its first tax year. What is the last day on which it can file Form 2553 for the election to take effect for that year?
+Kodiak Corp., a calendar-year corporation, is incorporated on January 10, 2027, first has shareholders and assets on February 1, 2027, and begins business on March 3, 2027. What is the last day on which it can file Form 2553 to be an S corporation for its first tax year?
 
 - March 15, 2027
   > This is the deadline for an existing calendar-year corporation, 2 months and 15 days after January 1. A new corporation's window runs from the day its first tax year begins.
@@ -194,7 +194,7 @@ A new corporation's first tax year begins on the earliest of the dates it first 
 
 <MultipleChoice id="MCQ-REG-00778">
 
-Grizzly Inc. has been a calendar-year C corporation since it was formed. On January 25, 2027, Tom sells all of his Grizzly stock to Ann, an existing shareholder. On February 20, 2027, Grizzly files Form 2553 to elect S status for 2027. Every person who owns stock on February 20 consents, but Tom refuses to sign a consent. Grizzly meets every eligibility requirement for all of 2027. On what date does the S election take effect?
+On February 20, 2027, Grizzly Inc., a calendar-year C corporation, files Form 2553 to elect S status for 2027 and is otherwise eligible. Every shareholder on that date consents, but Tom, who sold all of his stock to Ann, another shareholder, on January 25, 2027, refuses. On what date does the S election take effect?
 
 - January 1, 2027
   > This counts only the shareholders who own stock when the form is filed. For an election meant to cover the current year, anyone who held stock earlier in that year must also consent.
@@ -246,7 +246,7 @@ A revocation requires the consent of shareholders holding more than 50% of the c
 
 If the corporation fails **any** eligibility requirement (for example, a nonresident alien or a partnership buys stock, or a 101st shareholder appears), the election ends on the **date of the disqualifying event**. The S corporation year ends the day before, and a C corporation year begins that day.
 
-<Logos of="dominos" />
+<RealExample logos="dominos" title="The deal that ended an S election" />
 
 Domino's Pizza was an S corporation for not quite two years. It made the election on December 30, 1996. On December 21, 1998, investors that included funds of Bain Capital bought about 93% of its parent company's common stock and also received preferred stock, and Domino's was a C corporation again that same day. Its [annual report for 1999](https://www.sec.gov/Archives/edgar/data/1079458/000106731200000145/0001067312-00-000145.txt) names the deal as the reason but not the rule. As we read it, the new owners and the preferred stock did not fit the rules: partnerships and corporations cannot own S corporation stock, and preferred stock is a second class.
 
@@ -290,7 +290,7 @@ A revocation requires the consent of shareholders holding more than 50% of the s
 
 <MultipleChoice id="MCQ-REG-00781">
 
-Polar Co. has been a calendar-year S corporation for several years. On May 1, 2027, one of its shareholders sells 5% of Polar's outstanding shares to a nonresident alien, and the S election terminates. No other shares are sold or exchanged in 2027. Polar's ordinary income for all of 2027 is \$730,000, and its books show that \$300,000 of that income was earned from January 1 through April 30. Polar's shareholders do not elect to close the books. What amount of ordinary income does Polar report on its short S corporation return for 2027?
+On May 1, 2027, a shareholder of Polar Co., a calendar-year S corporation, sells 5% of its stock to a nonresident alien, and the S election terminates. No other shares are sold in 2027, and the shareholders do not elect to close the books. Polar's 2027 ordinary income is \$730,000, including \$300,000 earned from January 1 through April 30. What amount of ordinary income does Polar report on its short S corporation return for 2027?
 
 - [o] \$240,000
   > The S short year runs from January 1 through April 30, 120 of the year's 365 days, so it gets 120/365 × \$730,000 = \$240,000.
@@ -376,7 +376,7 @@ Ordinary business income nets the items that need no special treatment at the sh
 
 <MultipleChoice id="MCQ-REG-00783">
 
-Each of the following calendar-year corporations sells land at a gain in 2026. A corporation described as converted was a C corporation until its S election took effect on January 1 of the year shown, and any land it owned on that date was then worth more than its basis. Which corporation owes federal income tax at the corporate level on its gain?
+In 2026, each calendar-year corporation below sells land at a gain. Each converted corporation was a C corporation until its S election took effect on January 1 of the year shown, when any land it owned was worth more than its basis. Which corporation owes federal income tax at the corporate level on its gain?
 
 - Always an S corporation; sells land it bought in 2016
   > A corporation that has always been an S corporation has no appreciation from C corporation years. Its gain passes through to the shareholders, and it pays no tax.
@@ -397,7 +397,7 @@ Shareholders may claim the **§199A QBI deduction** of up to **20%** of the qual
 
 <MultipleChoice id="MCQ-REG-00784">
 
-Lin owns all of the stock of Panda Industries, an S corporation whose business is not a specified service trade or business. In 2026, Panda pays Lin \$90,000 of wages, which is reasonable compensation for his work, and reports \$150,000 of ordinary business income after deducting them. Lin and his spouse file jointly. Their taxable income before the QBI deduction is \$260,000, with no capital gains, which is below the threshold at which the SSTB and W-2 wage limits begin to apply. What is Lin's QBI deduction for 2026?
+In 2026, Panda Industries, an S corporation, pays its sole shareholder, Lin, \$90,000 of wages, which is reasonable compensation, and reports \$150,000 of ordinary business income after deducting them. Taxable income before the QBI deduction on Lin's joint return is \$260,000, with no capital gains, which is below the threshold for the SSTB and W-2 wage limits. What is Lin's QBI deduction for 2026?
 
 - \$12,000
   > This subtracts Lin's wages from ordinary business income a second time: 20% × (\$150,000 - \$90,000). Panda already deducted the wages in arriving at \$150,000.
@@ -418,7 +418,7 @@ A shareholder who owns **more than 2%** of the stock is treated like a **partner
 
 <MultipleChoice id="MCQ-REG-00785">
 
-Maya owns 30% of the stock of Cub Entertainment, an S corporation, and works for it full time at a salary of \$80,000. During the current year, Cub pays \$12,000 of premiums for Maya's coverage under the health insurance plan it maintains for its employees. Maya is not eligible for any other employer's health plan. What amount should Cub report as Maya's wages in box 1 of her Form W-2, and what amount may Maya deduct as self-employed health insurance, respectively?
+Maya, who owns 30% of the stock of Cub Entertainment, an S corporation, works for it at a salary of \$80,000. Cub pays \$12,000 of premiums for her coverage under its employee health insurance plan, and she is not eligible for any other employer's plan. What amount should Cub report as Maya's wages in box 1 of her Form W-2, and what amount may Maya deduct as self-employed health insurance, respectively?
 
 - \$80,000; \$0
   > This treats the premiums as a tax-free fringe benefit, as they would be for an employee who owns 2% or less. A more-than-2% shareholder is treated like a partner, so the premiums are wages.
@@ -643,7 +643,7 @@ stack max=38000 The wrong order: the loss first
 
 <MultipleChoice id="MCQ-REG-00790">
 
-Ana owns all of the stock of Bear Co., which has always been an S corporation. Her stock basis on January 1, 2026, is \$50,000. For 2026, Bear pays Ana \$60,000 of wages, which is reasonable compensation, and reports \$30,000 of ordinary business income after deducting them, \$2,000 of tax-exempt interest, and \$4,000 of cash charitable contributions. It distributes \$10,000 to Ana during the year. On December 31, 2026, Ana sells all of her Bear stock for \$90,000. What amount of gain does Ana recognize on the sale?
+Ana owns all of the stock of Bear Co., which has always been an S corporation. Her stock basis on January 1, 2026, is \$50,000. For 2026, Bear reports \$30,000 of ordinary business income (after \$60,000 of wages to Ana), \$2,000 of tax-exempt interest, and \$4,000 of cash charitable contributions. It distributes \$10,000 to Ana, who sells all of her stock for \$90,000 on December 31, 2026. What amount of gain does Ana recognize on the sale?
 
 - \$18,000
   > This leaves the charitable contributions out of the basis adjustments. Separately stated deductions passed through to Ana reduce her stock basis, so her basis is \$68,000, not \$72,000.
@@ -678,7 +678,7 @@ This is one of the most tested distinctions in REG. A **partner's** share of par
 
 <MultipleChoice id="MCQ-REG-00791">
 
-Lee owns 50% of the stock of Grizzly Inc., an S corporation. He is also a 50% general partner in Polar Partners, a general partnership whose two partners share profits, losses, and liabilities equally. In 2026, Grizzly borrows \$100,000 from a bank, and Lee personally guarantees the loan. Lee also lends Grizzly \$20,000 of his own money in exchange for a note. Polar Partners borrows \$100,000 from a bank on a recourse loan that no partner guarantees. By what amounts do these loans increase Lee's basis in Grizzly (stock and debt basis combined) and his outside basis in Polar Partners, respectively?
+Lee owns 50% of the stock of Grizzly Inc., an S corporation, and is one of two equal partners in Polar Partners, a general partnership. In 2026, Lee guarantees a \$100,000 bank loan to Grizzly and lends it \$20,000, and Polar Partners borrows \$100,000 on a recourse bank loan that no partner guarantees. By what amounts do these loans increase Lee's combined stock and debt basis in Grizzly and his outside basis in Polar Partners, respectively?
 
 - \$0; \$50,000
   > This gets the partnership right but gives no basis for the \$20,000 Lee lent Grizzly himself. A shareholder's direct loan to the S corporation creates debt basis.
@@ -734,9 +734,9 @@ svg h=880
 
 Lee owns all of the stock of Grizzly Inc., an S corporation, and had no debt basis at the start of 2026. During 2026, the following occur:
 
-1. Grizzly defaults on a \$100,000 bank loan that Lee had personally guaranteed, and Lee pays the bank \$30,000 from his own savings.
-2. Lee borrows \$40,000 from his own bank on a personal loan and lends the money to Grizzly in exchange for Grizzly's note payable to him.
-3. Lee's brother lends Grizzly \$25,000 in exchange for Grizzly's note payable to the brother.
+1. Grizzly defaults on a \$100,000 bank loan that Lee had guaranteed, and Lee pays the bank \$30,000.
+2. Lee borrows \$40,000 from his own bank and lends it to Grizzly for its note.
+3. Lee's brother lends Grizzly \$25,000 for its note.
 
 Before taking into account Grizzly's 2026 income or loss, what is Lee's debt basis at the end of 2026?
 
@@ -761,7 +761,7 @@ A shareholder can deduct passed-through losses only up to **stock basis plus deb
 
 <MultipleChoice id="MCQ-REG-00793">
 
-Derek owns 100% of Kodiak Corp., an S corporation. At January 1, 2026, his stock basis is \$20,000, and he has lent Kodiak \$8,000 under a written note. He has also personally guaranteed a \$5,000 bank loan to Kodiak. For 2026, Kodiak reports a \$30,000 ordinary loss, \$4,000 of tax-exempt interest, and \$1,000 of nondeductible penalties, and it distributes \$10,000 to Derek. Before the at-risk and passive activity limits, what amount of the ordinary loss may Derek deduct for 2026?
+Derek owns 100% of Kodiak Corp., an S corporation. At January 1, 2026, his stock basis is \$20,000, he has lent Kodiak \$8,000 for its note, and he has guaranteed a \$5,000 bank loan to it. For 2026, Kodiak reports a \$30,000 ordinary loss, \$4,000 of tax-exempt interest, and \$1,000 of nondeductible penalties, and it distributes \$10,000 to Derek. Before the at-risk and passive activity limits, what amount of the ordinary loss may Derek deduct?
 
 - \$13,000
   > This is Derek's stock basis after the income, distribution, and nondeductible items. It leaves out his \$8,000 of debt basis from the loan he made directly to Kodiak.
@@ -778,7 +778,7 @@ Stock basis is adjusted in order: increase for the \$4,000 of tax-exempt interes
 
 <MultipleChoice id="MCQ-REG-00794">
 
-Marcus owns 100% of Cub Entertainment, an S corporation. He lent Cub \$15,000 in exchange for a written note, and losses passed through by December 31, 2026, reduced both his stock basis and his basis in the note to zero. He has no suspended losses. For 2027, Cub reports \$40,000 of ordinary business income and \$3,000 of tax-exempt interest. It makes no distributions and does not repay any of the loan. What are Marcus's basis in the note and his stock basis on December 31, 2027, respectively?
+Marcus owns 100% of Cub Entertainment, an S corporation, and has lent it \$15,000 for a written note. By December 31, 2026, losses had reduced his stock and note basis to zero, and no losses are suspended. For 2027, Cub reports \$40,000 of ordinary business income and \$3,000 of tax-exempt interest, makes no distributions, and repays none of the loan. What are Marcus's basis in the note and his stock basis on December 31, 2027, respectively?
 
 - \$0; \$43,000
   > This adds all of the year's income to stock basis. When losses have reduced debt basis, the next net increase restores debt basis first.
@@ -834,7 +834,7 @@ When the S election ends, the shareholder gets one last chance. Losses still sus
 
 <MultipleChoice id="MCQ-REG-00796">
 
-Derek bought all of the stock of Kodiak Inc., an S corporation, several years ago for \$50,000. Losses have since reduced his stock basis and debt basis to zero, and \$15,000 of losses remain suspended. On January 2, 2027, Derek sells all of his stock to Nora, an unrelated individual, for \$40,000. Kodiak has no income or loss for 2027 before the sale. What are Derek's recognized gain (loss) on the sale and the amount of the suspended losses he may deduct for 2027, respectively?
+On January 2, 2027, Derek sells all of the stock of Kodiak Inc., an S corporation, to Nora, an unrelated individual, for \$40,000. He had bought it for \$50,000, but losses have reduced his stock and debt basis to zero, and another \$15,000 of losses are suspended. Kodiak has no 2027 income or loss before the sale. What are Derek's recognized gain (loss) on the sale and the suspended losses he may deduct for 2027, respectively?
 
 - (\$10,000); \$0
   > This measures the gain from Derek's original \$50,000 cost. Losses passed through over the years reduced his basis to zero, so the whole \$40,000 is gain.
@@ -851,7 +851,7 @@ Derek's stock basis is zero, so he recognizes a \$40,000 gain. Losses suspended 
 
 <MultipleChoice id="MCQ-REG-00797">
 
-Ana owns all of the stock of Polar Co., a calendar-year S corporation. On December 31, 2026, her stock basis and debt basis are both zero, and \$30,000 of losses are suspended. Polar's S election is revoked effective January 1, 2027, and Polar files its 2026 Form 1120-S by the original due date. During 2027, Ana contributes \$20,000 of cash to Polar's capital and lends Polar \$8,000 in exchange for a written note. What amount of the suspended losses may Ana deduct?
+On December 31, 2026, Ana, the sole shareholder of Polar Co., a calendar-year S corporation, has zero stock and debt basis and \$30,000 of suspended losses. Polar's S election is revoked effective January 1, 2027, and it files its 2026 Form 1120-S by the original due date. During 2027, Ana contributes \$20,000 of cash to Polar's capital and lends it \$8,000. What amount of the suspended losses may Ana deduct?
 
 - \$0
   > This treats the suspended losses as lost when the election ends. They are treated as incurred on the last day of the post-termination transition period and are deductible up to stock basis on that day.
@@ -951,7 +951,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-REG-00799">
 
-Bear Co., a calendar-year S corporation, begins 2027 with 99 shareholders, all unrelated individuals who are U.S. citizens. Jamie, one of them, dies on March 1, 2027, and her shares pass to her estate. On August 1, 2027, the estate distributes the shares in equal parts to three of Jamie's friends, none of whom is related to another or already owns Bear stock. On what date does Bear's C corporation year begin?
+Bear Co., a calendar-year S corporation, begins 2027 with 99 unrelated shareholders, all U.S. citizens. One of them, Jamie, dies on March 1, 2027. On August 1, 2027, her estate distributes her shares to three friends, unrelated to one another, who own no other Bear stock. On what date does Bear's C corporation year begin?
 
 - January 1, 2027
   > This reaches back to the start of the year, as a revocation filed by the 15th day of the 3rd month does. A disqualifying event ends the election on the day it occurs.
@@ -968,7 +968,7 @@ An estate is an eligible shareholder, so Jamie's death changes nothing: her esta
 
 <MultipleChoice id="MCQ-REG-00800">
 
-Polar Co. converted from a C corporation to an S corporation in 2020 and still has accumulated E&P from its C corporation years. Its passive investment income exceeded 25% of its gross receipts in 2024, 2025, and 2026, and it expects the same in 2027. Its shareholders have not revoked the election. Which of the following describes Polar's S election?
+Polar Co., an S corporation since 2020, has accumulated E&P from its earlier years as a C corporation. Its passive investment income exceeded 25% of its gross receipts in 2024, 2025, and 2026, and it expects the same in 2027. Which of the following describes Polar's S election?
 
 - [o] The election ends on January 1, 2027
   > After three consecutive years of excess passive investment income with C corporation E&P, the election ends at the start of the fourth year.

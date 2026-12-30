@@ -1,6 +1,6 @@
 {
   "question": "MCQ-BAR-01707",
-  "hash": "2b9cf22d46c9",
+  "hash": "ae0962b858f1",
   "answers": [
     {
       "id": "MCQ-BAR-01707.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-BAR-01707.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests when a custodial fund recognizes a liability to the governments it collects for. The idea: a custodial fund holds money that belongs to others, but it does not owe all of it at once. It owes an amount when something has happened that requires it to pay.\n\nThe rule, from GASB 84: a liability to the beneficiaries is recognized when an event has occurred that compels the government to disburse the resources, such as a demand for payment or the absence of any further condition the beneficiary must meet. Until then, the resources are reported as net position restricted for other governments. Recognizing the liability reduces net position through a deduction on the statement of changes in fiduciary net position.\n\nApplied here: the county releases the taxes only on the district's request, so before June 30 the $1,400,000 was net position. The request for $500,000 compels payment, so on June 30 the fund debits payments of property tax to other governments, a deduction, and credits due to other governments. The $900,000 not requested stays in net position. On July 10 the payment reduces the liability and cash, with no further deduction.\n\nThe chapter's [Custodial Fund Example](/textbook/bar/governmental-financial-statements/fiduciary-funds-financial-statements#custodial-fund-example) shows the collection and payment entries and the year-end choice between a liability and net position.",
+      "text": "The question tests when a custodial fund recognizes a liability to the governments it collects for. The idea: a custodial fund holds money that belongs to others, but it does not owe all of it at once. It owes an amount when something has happened that requires it to pay.\n\nThe rule, from GASB 84: a liability to the beneficiaries is recognized when an event has occurred that compels the government to disburse the resources, such as a demand for payment or the absence of any further condition the beneficiary must meet. Until then, the resources are reported as net position restricted for other governments. Recognizing the liability reduces net position through a deduction on the statement of changes in fiduciary net position.\n\nApplied here: the county releases the taxes only on the district's request, so before June 30 the $1,400,000 was net position. The request for $500,000 compels payment, so on June 30 the fund debits payments of property tax to other governments, a deduction, and credits due to other governments. The $900,000 not requested stays in net position. On July 10 the payment reduces the liability and cash, with no further deduction.\n\nSee [Custodial Fund Example](/textbook/bar/governmental-financial-statements/fiduciary-funds-financial-statements#custodial-fund-example).",
       "followups": [
         "How did agency funds report the same balance?",
         "What entry records the taxes the county collects?",

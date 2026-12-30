@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02153",
+  "hash": "dc9a37169909",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02153.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The person may join the team that audits another company. The other three roles would let Panda's former treasurer take part in, or influence, the audit of a year in which they worked for Panda.\n\n**Reviewer of the team's work on Panda's cash.** A treasurer runs the cash. As a reviewer, this person would pass judgment on work about their own accounts, and might explain away a finding that an outsider would follow up.\n\n**Member of the team that audits another company.** This is the answer. The past job is a problem only for Panda's audits. For any other client, the person is simply an experienced new colleague.\n\n**Adviser to the audit team on Panda's bank loans.** The person would know the loans better than anyone, which makes the idea attractive. But an adviser shapes what the team looks at and what it concludes. That is influence, even without a single workpaper.\n\n**Supervisor of the partner who leads Panda's audit.** This person would never touch Panda's audit. They would still have a say over the lead partner's evaluation and pay, so the partner might be slow to criticize the treasurer's old work.\n\nFor Year 3, the picture changes. No part of Year 3 falls inside the job at Panda, and the shares are gone, so the person could then join Panda's audit.",
+      "followups": [
+        "What if the person had kept their Panda shares?",
+        "Can the team interview the person about Year 2?",
+        "Is there a waiting period before Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02153.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what \"take part in or influence\" means when a client's former employee joins the audit firm. For an issuer, the SEC's rule keeps the person away from the audit of **any period during which the client employed them**. The AICPA Code says the same for a nonissuer.\n\nInfluence reaches further than the audit team:\n\n- **Doing the work.** Testing, reviewing, or signing off on it.\n- **Helping those who do it.** Advising the team on an account or on how a transaction should be treated.\n- **Standing above those who do it.** Supervising or evaluating the lead partner, or deciding the partner's pay.\n\nThe rule is broad because a treasurer's interest in the old work does not depend on the title they have now. They would like it to be found in good order. Any of the three positions gives them a way to bring that about, without a word being said.\n\nWhat remains is a large part of the firm. The person may work for other clients at once, and for Panda's later years when none of their own work is in the statements.\n\nFor Year 2, one day at Panda would have been enough. This person was there for about five months. See [The Client's Accountant Joins the Firm](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#the-clients-accountant-joins-the-firm).",
+      "followups": [
+        "Does the rule also cover the person's spouse?",
+        "What ties must the person cut before joining?",
+        "What if the person goes back to Panda?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02153.mcq-explain-choices": 1,
+    "MCQ-AUD-02153.mcq-concept": 1
+  }
+}

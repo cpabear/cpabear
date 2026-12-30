@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02009",
+  "hash": "d59967599e17",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02009.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the issuer's integrated audit, for a low-risk approval tested through November. It is an integrated audit, the control's risk is low, only one month remains, there were no deviations, and nothing significant is known to have changed.\n\n**An issuer's integrated audit, for a low-risk approval tested through November.** This is the answer. The PCAOB's standard for integrated audits says that inquiry alone might be sufficient as a roll-forward procedure when the factors point to a low risk that the control is no longer effective. All of them do here.\n\n**An issuer's integrated audit, for a complex review tested through November.** The kind of audit and the short remaining period fit. The control does not. A complex or subjective control can fail in ways that nobody thinks to mention, so the auditor should look at some of the December work.\n\n**An issuer's integrated audit, for a low-risk approval tested through March.** Here the time is the problem. Nine of the year's 12 months remain, so most of the evidence would come from asking. The longer the gap, the more chances there are for people or habits to change.\n\n**A nonissuer's audit of financial statements alone, for a low-risk approval tested through November.** The facts look as mild as in the answer, which makes this tempting. But the opening is in the standards for integrated audits only. In an audit of financial statements alone, the auditor adds another procedure, such as inspecting a few December approvals.\n\nEven in the first audit, \"might\" is the word. Inquiry covers only the update since the interim date, and the interim test itself needs more than inquiry.",
+      "followups": [
+        "Does the same opening apply to a nonissuer's integrated audit?",
+        "What besides inquiry could update the results cheaply?",
+        "What counts as a significant change after the interim date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02009.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the one narrow case in which **inquiry alone** might be enough evidence about a control.\n\nThe general rule is firm: asking people about a control does not by itself show that it operated effectively. People describe what should happen, and they may not know of the times when it did not. So inquiry is combined with observation, inspection, or reperformance.\n\nThe narrow opening is for **rolling forward** an interim test in an **integrated audit**. The PCAOB's standard for issuers has it, and so does the AICPA's standard for a nonissuer's integrated audit. It applies when the factors point to a low risk that the control is no longer effective:\n\n- the control itself has a low risk and is not complex or subjective;\n- the interim tests gave nearly all of the evidence, with no exceptions;\n- the remaining period is short; and\n- nothing significant has changed.\n\nThe standards for an audit of financial statements alone contain no such sentence, for issuers or nonissuers.\n\nThe reasoning is about how much is still unknown. When a simple control was tested for eleven months, the last month adds little risk, and a question may settle it. The opening never reaches the interim test itself.\n\nOf the four audits, only one is integrated and has both a low-risk control and a short time to go. See [When Inquiry Alone Can Be Enough](/textbook/aud/audit-evidence-and-procedures/tests-of-controls#when-inquiry-alone-can-be-enough).",
+      "followups": [
+        "Why is inquiry weak evidence about a control?",
+        "What should the auditor ask when it rolls a test forward?",
+        "What if one interim deviation had been found?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02009.mcq-explain-choices": 1,
+    "MCQ-AUD-02009.mcq-concept": 1
+  }
+}

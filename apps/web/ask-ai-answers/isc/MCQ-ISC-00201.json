@@ -1,6 +1,6 @@
 {
   "question": "MCQ-ISC-00201",
-  "hash": "6dde3aef534e",
+  "hash": "79d980ca760b",
   "answers": [
     {
       "id": "MCQ-ISC-00201.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-ISC-00201.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests what first normal form requires, and how to keep it apart from the higher forms.\n\nThe idea: the normal forms are a ladder, and each rung removes one kind of misplaced field. First normal form is about a single cell: each field holds one value, with no repeating groups. The higher forms are about what a field depends on, summed up in the chapter's test that every non-key field must depend on \"the key, the whole key, and nothing but the key.\"\n\n| Form | The question it asks | Panda's table that fails it |\n|---|---|---|\n| 1NF | Does every field hold one atomic value, with no repeating groups? | Training: Courses holds \"Excel, SQL\" |\n| 2NF | Does every non-key field depend on the whole key? | Timesheets: EmployeeName depends on EmployeeID alone |\n| 3NF | Does any non-key field depend on another non-key field? | Staff: DepartmentName depends on DepartmentID |\n\nDepartments passes all three.\n\nThe way to work a question like this is to work up the forms, starting with 1NF for every table. Staff and Timesheets have real problems, but they are dependency problems: each of their fields still holds a single value, so both are in 1NF. Only Training has a field holding a list, so it is the only table that violates first normal form. The fix gives each course its own row, keyed by EmployeeID and the course. See [First Normal Form](/textbook/isc/data-management/normalization-and-database-review#first-normal-form).",
+      "text": "This question tests what first normal form requires, and how to keep it apart from the higher forms.\n\nThe idea: the normal forms are a ladder, and each rung removes one kind of misplaced field. First normal form is about a single cell: each field holds one value, with no repeating groups. The higher forms are about what a field depends on, summed up in the test that every non-key field must depend on \"the key, the whole key, and nothing but the key.\"\n\n| Form | The question it asks | Panda's table that fails it |\n|---|---|---|\n| 1NF | Does every field hold one atomic value, with no repeating groups? | Training: Courses holds \"Excel, SQL\" |\n| 2NF | Does every non-key field depend on the whole key? | Timesheets: EmployeeName depends on EmployeeID alone |\n| 3NF | Does any non-key field depend on another non-key field? | Staff: DepartmentName depends on DepartmentID |\n\nDepartments passes all three.\n\nThe way to work a question like this is to work up the forms, starting with 1NF for every table. Staff and Timesheets have real problems, but they are dependency problems: each of their fields still holds a single value, so both are in 1NF. Only Training has a field holding a list, so it is the only table that violates first normal form. The fix gives each course its own row, keyed by EmployeeID and the course. See [First Normal Form](/textbook/isc/data-management/normalization-and-database-review#first-normal-form).",
       "followups": [
         "Can a table be in 2NF but not in 1NF?",
         "Does a single-field key guarantee second normal form?",

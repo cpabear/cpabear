@@ -1,6 +1,6 @@
 {
   "question": "MCQ-TCP-01104",
-  "hash": "83384419ec67",
+  "hash": "b3d3cc4b2ae9",
   "answers": [
     {
       "id": "MCQ-TCP-01104.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-TCP-01104.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests the NUBIG ceiling, one of the strategies the chapter lists for keeping the built-in gains tax down. The idea: the tax is meant to reach only the net appreciation a corporation had on the day it became an S corporation. NUBIG measures that amount, so once the corporation has recognized that much built-in gain, there is nothing left to tax.\n\nThe rule: total recognized built-in gain over the 5-year recognition period cannot exceed NUBIG. Each year, the gain taxed is limited to NUBIG less the built-in gain recognized in earlier years. A C year NOL reduces the gain taxed in the year it is used, but that gain still counts in full against the ceiling.\n\nApplied to Kodiak: NUBIG was $260,000, and Kodiak recognized $200,000 of built-in gain in 2024, so $60,000 of room remains. The NOL that offset $50,000 of the 2024 gain does not change that. The 2026 parcel has $90,000 of built-in gain, more than the room left, so only $60,000 is taxed: 21% × $60,000 = $12,600. After this sale, Kodiak has reached its ceiling, and later sales in the recognition period bear no tax. That is why the chapter recommends tracking cumulative recognized built-in gain against NUBIG.\n\nSee [Minimizing the Tax](/textbook/tcp/entity-tax-planning/tax-planning-for-s-corporations#minimizing-the-tax) for the full list of strategies.",
+      "text": "The question tests the NUBIG ceiling, which limits the built-in gains tax over the whole recognition period. The idea: the tax is meant to reach only the net appreciation a corporation had on the day it became an S corporation. NUBIG measures that amount, so once the corporation has recognized that much built-in gain, there is nothing left to tax.\n\nThe rule: total recognized built-in gain over the 5-year recognition period cannot exceed NUBIG. Each year, the gain taxed is limited to NUBIG less the built-in gain recognized in earlier years. A C year NOL reduces the gain taxed in the year it is used, but that gain still counts in full against the ceiling.\n\nApplied to Kodiak: NUBIG was $260,000, and Kodiak recognized $200,000 of built-in gain in 2024, so $60,000 of room remains. The NOL that offset $50,000 of the 2024 gain does not change that. The 2026 parcel has $90,000 of built-in gain, more than the room left, so only $60,000 is taxed: 21% × $60,000 = $12,600. After this sale, Kodiak has reached its ceiling, and later sales in the recognition period bear no tax. That is why it pays to track cumulative recognized built-in gain against NUBIG.\n\nSee [Minimizing the Tax](/textbook/tcp/entity-tax-planning/tax-planning-for-s-corporations#minimizing-the-tax) for the full list of strategies.",
       "followups": [
         "Why sell low-gain assets during the recognition period?",
         "Does an installment sale avoid the built-in gains tax?",

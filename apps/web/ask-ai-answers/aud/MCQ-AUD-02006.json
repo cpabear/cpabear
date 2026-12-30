@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-02006",
+  "hash": "b09ad5751960",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02006.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 3: the 2 differences that nobody investigated and the 1 marked \"seasonal\" with no support. In each of them, the review did not do what it was there to do.\n\n**1.** This counts only the difference with the empty label. The controller at least noticed that one. The 2 left without investigation were over the threshold as well, so the review should have picked them up, and missing them is a failure too.\n\n**2.** This counts only the differences that were never investigated. It accepts \"seasonal\" as an answer. But a word in the margin does not show that anyone checked whether the expense really rises in that season, so the difference was seen and not resolved.\n\n**3.** This is the answer. The 12 differences split into 9 that were resolved and 3 that were not. The 7 corrections show the review finding errors, and the 2 with new utility rates show it finding a good explanation and the evidence for it.\n\n**5.** This adds the 2 differences explained by new utility rates, as if every difference had to end in a correction. A difference from budget need not be an error. When prices really rose, the books are right and the budget is out of date, so there is nothing to correct.\n\nThe 7 errors are not deviations either. They are misstatements that the review caught, which is what it is for. A deviation is a failure of the control, not an error in the books.",
+      "followups": [
+        "What would have supported the \"seasonal\" explanation?",
+        "What does the auditor do after finding 3 deviations?",
+        "Why does the auditor make its own list of differences?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02006.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what counts as a **deviation** when the control is a review.\n\nFor an approval, a deviation is easy to see: the approval is missing. A review leaves a less obvious trail, so the auditor repeats the comparison and makes its own list of every difference that met the criteria. It then follows each one to its end and asks what the reviewer did with it.\n\nA difference is **resolved** when:\n\n- it was an error, and the books were corrected; or\n- it had a good reason, and evidence supports that reason.\n\nIt is a **deviation** when:\n\n- the reviewer never investigated it; or\n- the reviewer wrote something down, but nothing shows that it was checked.\n\nThe auditor's own list matters. If it worked only from the reviewer's list, the differences that the reviewer missed would never come up.\n\nTwo confusions are easy to fall into. A misstatement that the review found and corrected is a success of the control, not a deviation. And a difference that needed no correction is not a failure, because budgets are estimates and prices change.\n\nAt Bear Co., 7 were corrected and 2 were supported, so 9 were resolved. The other 3 are deviations. The auditor learns why they happened, decides whether it can still rely on the review, and evaluates them as a possible control deficiency. See [Following a Difference to Its End](/textbook/aud/audit-evidence-and-procedures/tests-of-controls#following-a-difference-to-its-end).",
+      "followups": [
+        "How many months should the auditor select for a review?",
+        "Could 3 deviations still allow some reliance?",
+        "What if the \"seasonal\" expense turns out to be correct?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02006.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the population.** The auditor's repeated comparison gives 12 differences over the threshold. Each one should have been investigated and resolved.\n2. **Take out the errors that were corrected.** The controller found and fixed 7. The review worked: 12 - 7 = 5 left.\n3. **Take out the supported explanations.** New utility rates explain 2. The books were right, so no correction was needed: 5 - 2 = 3 left.\n4. **Test what remains.** One was marked \"seasonal\" with no support, so nothing shows that it was checked. Two were left without investigation. None of these was resolved.\n5. **Count the deviations.** 1 + 2 = **3**.\n\nCheck that every difference has a place: 7 + 2 + 1 + 2 = 12.\n\nThe slip to avoid is deciding by whether the books were corrected. That test would count the 2 utility differences as failures and give 5. Ask instead whether each difference was resolved with a correction or with evidence. A label with nothing behind it is neither.",
+      "followups": [
+        "Do the 7 corrected errors affect the auditor's other work?",
+        "What if a rate increase explained only part of a difference?",
+        "How would the auditor find out why 2 were not investigated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02006.mcq-explain-choices": 1,
+    "MCQ-AUD-02006.mcq-concept": 1,
+    "MCQ-AUD-02006.mcq-steps": 1
+  }
+}

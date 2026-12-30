@@ -1,6 +1,6 @@
 {
   "question": "MCQ-BAR-01211",
-  "hash": "cbfda1032791",
+  "hash": "a51d993fca80",
   "answers": [
     {
       "id": "MCQ-BAR-01211.mcq-explain-choices.v3",
@@ -20,7 +20,7 @@
       "text": "This question tests the cash conduit exception to the general rule for pass-through grants under GASB 24.\n\nThe idea: whether a grant is a government's own revenue depends on whether the government has a real role in the program. If it does, the program is partly its own. If it only passes the money along, it is holding someone else's money for a moment.\n\nThe rule:\n\n| Recipient's role | How it reports the grant |\n|---|---|\n| Administrative involvement (selecting subrecipients or projects, monitoring them, discretion over allocation) or direct financial involvement (a match, liability for disallowed costs) | Revenue and expenditures of a governmental fund; payments to other governments are intergovernmental expenditures |\n| Neither: it merely transmits the grantor's money | Additions and deductions of a custodial fund |\n\nBear City fails every test of involvement. State law fixes each district's share, so it allocates nothing. It has no say in how the money is used, so it monitors nothing. It is not liable for the districts' spending, so it has no financial stake. It is a cash conduit, and the $2,000,000 goes through a custodial fund as additions when received and deductions when remitted. That is why the answer is additions and deductions of a custodial fund. See [Pass-Through Grants](/textbook/bar/governmental-transactions-and-items/expenditures-and-expenses#pass-through-grants).",
       "followups": [
         "Why are the districts' payments not transfers out?",
-        "How did Kodiak County's road aid example come out?",
+        "What if the city could choose which districts receive the grant?",
         "Does a cash conduit report anything in its general fund?"
       ],
       "model": "claude-code",

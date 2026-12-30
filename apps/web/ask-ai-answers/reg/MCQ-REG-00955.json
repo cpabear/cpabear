@@ -1,6 +1,6 @@
 {
   "question": "MCQ-REG-00955",
-  "hash": "7aa26f2a2ca0",
+  "hash": "a793ce9d5c51",
   "answers": [
     {
       "id": "MCQ-REG-00955.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-REG-00955.mcq-concept.v1",
       "preset": "mcq-concept",
-      "text": "The question tests two ways of describing a contract, which answer different questions.\n\nThe first is how the contract was formed. A **bilateral** contract is a promise exchanged for a promise, and both parties are bound as soon as the promises are exchanged. A **unilateral** contract is a promise exchanged for an act, and it is formed only when the act is performed. To tell them apart, ask what the offeror wanted in return: a promise, or the finished act.\n\nThe second is how far performance has gone. A contract is **executory** while at least one party still owes performance, and **executed** once both parties have fully performed.\n\nApplied here: on March 1, Bear promised $8,000 in exchange for Polar's promise to install the shelving, so the contract is bilateral, and it stays bilateral after Polar does the work. On May 1, Polar has performed, but Bear's payment is not due until May 15. Because Bear still owes performance, the contract is executory. It becomes executed when Bear pays.\n\nThese labels sit beside the others the chapter uses, such as valid, void, voidable, and unenforceable, in [Types of Contracts](/textbook/reg/business-law/contracts#types-of-contracts).",
+      "text": "The question tests two ways of describing a contract, which answer different questions.\n\nThe first is how the contract was formed. A **bilateral** contract is a promise exchanged for a promise, and both parties are bound as soon as the promises are exchanged. A **unilateral** contract is a promise exchanged for an act, and it is formed only when the act is performed. To tell them apart, ask what the offeror wanted in return: a promise, or the finished act.\n\nThe second is how far performance has gone. A contract is **executory** while at least one party still owes performance, and **executed** once both parties have fully performed.\n\nApplied here: on March 1, Bear promised $8,000 in exchange for Polar's promise to install the shelving, so the contract is bilateral, and it stays bilateral after Polar does the work. On May 1, Polar has performed, but Bear's payment is not due until May 15. Because Bear still owes performance, the contract is executory. It becomes executed when Bear pays.\n\nSee [Types of Contracts](/textbook/reg/business-law/contracts#types-of-contracts).",
       "followups": [
         "Is a contract signed by a minor void or voidable?",
         "What makes a contract unenforceable rather than void?",

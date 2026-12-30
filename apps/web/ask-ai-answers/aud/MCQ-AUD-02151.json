@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02151",
+  "hash": "5062ebe7f1c7",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02151.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The senior must make the uninsured part immaterial within 30 days. The AICPA Code gives an individual that much time to deal with a deposit that has become too large.\n\n**The senior must make the uninsured part immaterial within 30 days.** This is the answer. Moving some of the money to another bank is enough. The balance does not even have to fall to the insured limit, as long as what is over it no longer matters much to the senior.\n\n**Nothing, because an individual may keep any balance at a client bank.** If the bank failed, the senior would lose a sum that is important to them. Someone with that much at risk can hardly judge calmly whether the bank is in trouble.\n\n**The senior must close all accounts at the bank before the report is issued.** This gets both halves wrong. Insured money may stay, and the deadline runs from the day on which the uninsured part becomes material, not to the date of the report.\n\n**The senior must leave the audit team as soon as the money is deposited.** The rule expects things like this to happen. People sell cars and houses, and a payment can arrive in the middle of an audit. Thirty days is time to move money, not to give up the engagement.\n\nIf the bank were an issuer, the SEC's rule would apply too, and it allows no uninsured balance at all.",
+      "followups": [
+        "What if the senior misses the 30 days?",
+        "How does the senior judge what is material?",
+        "Could the senior open accounts at two client banks?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02151.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the AICPA Code treats an individual's deposits at an audit client that is a bank. Money in an account is a loan to the bank. Deposit insurance covers that loan up to a limit, so only the part above the limit is at risk.\n\nThe Code sorts an individual's deposits like this:\n\n- **Fully insured:** acceptable.\n- **Partly uninsured, and the uninsured part is immaterial** to the person's net worth: acceptable.\n- **Partly uninsured, and the uninsured part is material:** the person has 30 days to bring it down to an immaterial amount. Otherwise, independence is impaired.\n\nThe test follows the person, not the bank. The same uninsured $20,000 may be a small matter for one team member and most of the savings of another.\n\nThe 30 days recognize that balances move for reasons unrelated to the audit. A person who acts promptly has shown that they were not trying to keep a stake in the bank.\n\nFirms have a test of their own. A firm's uninsured deposits are acceptable if the chance that the bank will run into financial difficulties is remote.\n\nFor the senior at Bruin Bank, the sale of the car is an ordinary event, and a transfer solves it. See [A Savings Account at a Client Bank](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#a-savings-account-at-a-client-bank).",
+      "followups": [
+        "Does the SEC give 30 days as well?",
+        "What counts toward a person's net worth?",
+        "Are loans from the bank treated like deposits?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02151.mcq-explain-choices": 1,
+    "MCQ-AUD-02151.mcq-concept": 1
+  }
+}

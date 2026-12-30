@@ -55,7 +55,7 @@ An ISO sale is a qualifying disposition only if the shares are held more than 2 
 
 <MultipleChoice id="MCQ-TCP-00002">
 
-On March 1, 2026, Grizzly Inc. grants its employee Kim incentive stock options to buy 1,000 shares at \$20 per share, the stock's value that day. Kim exercises the options on June 1, 2026, when the stock trades at \$50, and sells all 1,000 shares on November 15, 2026, for \$40 per share. Kim has no other stock transactions in 2026. What is Kim's 2026 AMT adjustment from the options, and what amount of ordinary income does Kim report, respectively?
+On March 1, 2026, Grizzly Inc. grants its employee Kim incentive stock options to buy 1,000 shares at \$20 per share, the stock's value that day. Kim exercises the options on June 1, 2026, when the stock trades at \$50, and sells the shares on November 15, 2026, for \$40 each. What is Kim's 2026 AMT adjustment from the options, and what amount of ordinary income does Kim report, respectively?
 
 - [o] \$0; \$20,000
   > The sale is a disqualifying disposition in the year of exercise, so there is no AMT adjustment, and the ordinary income is the bargain element limited to the actual gain of \$20,000.
@@ -82,7 +82,7 @@ An option gets the treatment above only if it meets every requirement of §422; 
 
 <MultipleChoice id="MCQ-TCP-00003">
 
-On January 15, 2025, Kodiak Corp. grants its employee Emery options to buy 8,000 shares at \$20 per share, the stock's value that day. Kodiak designates all of them as incentive stock options, its plan meets the other requirements for incentive stock options, and all of the options first become exercisable on January 15, 2026. Emery exercises all of them on March 1, 2026, when the stock trades at \$32, and still holds the shares at year end. Emery has no other options from Kodiak. What amount of compensation income does Emery report for 2026, and what is Emery's AMT adjustment from the exercise, respectively?
+On January 15, 2025, under a qualifying plan, Kodiak Corp. grants its employee Emery options, designated as incentive stock options, to buy 8,000 shares at \$20 per share, the stock's value that day. All of them first become exercisable on January 15, 2026. On March 1, 2026, when the stock trades at \$32, Emery, who has no other options, exercises all of them and keeps the shares through year end. What amount of compensation income does Emery report for 2026, and what is the AMT adjustment from the exercise, respectively?
 
 - \$0; \$96,000
   > This treats every option as an ISO. ISO treatment covers only \$100,000 of stock, valued at grant, that first becomes exercisable in a year; the options over that amount are nonqualified.
@@ -99,7 +99,7 @@ The stock covered by the options that first become exercisable in 2026 is worth 
 
 <MultipleChoice id="MCQ-TCP-00004">
 
-In 2025, Grizzly Inc. grants its employee Reese incentive stock options to buy 1,000 shares at \$20 per share, the stock's value that day. Reese resigns on March 31, 2027, to join another company, and exercises the options on September 1, 2027, when the stock trades at \$50. Reese is not disabled and still holds the shares at the end of 2027. How should Reese treat the \$30,000 bargain element for 2027?
+Reese, who is not disabled, resigns from Grizzly Inc. on March 31, 2027. On September 1, 2027, when the stock trades at \$50, Reese exercises incentive stock options granted in 2025 to buy 1,000 shares at \$20 each and still holds the shares at year end. How should Reese treat the \$30,000 bargain element for 2027?
 
 - As a positive AMT adjustment, with no regular income
   > This is the treatment of an ISO exercise. An option exercised more than 3 months after employment ends is not taxed as an ISO, and Reese exercised about 5 months after resigning.
@@ -176,7 +176,7 @@ With or without the election, the employee's basis in the shares is the amount p
 
 <MultipleChoice id="MCQ-TCP-00007">
 
-On March 1, 2026, Grizzly Inc. transfers 2,000 restricted shares to its employee Jamie, who pays \$1 per share. The shares are worth \$8 each that day and vest on March 1, 2028, if Jamie is still employed. Jamie files a timely Section 83(b) election. The shares are worth \$25 each when they vest, and Jamie sells all of them on June 1, 2029, for \$30 per share. What amount of long-term capital gain does Jamie report on the sale?
+On March 1, 2026, Grizzly Inc. transfers 2,000 restricted shares, worth \$8 each, to its employee Jamie, who pays \$1 per share and files a timely Section 83(b) election. The shares vest on March 1, 2028, if Jamie is still employed, and are worth \$25 each when they vest. Jamie sells all of them on June 1, 2029, for \$30 per share. What amount of long-term capital gain does Jamie report on the sale?
 
 - \$10,000
   > This ignores the election. Without it, Jamie would report \$48,000 of ordinary income at vesting and take a \$50,000 basis, leaving \$10,000 of gain. The election fixed the ordinary income at grant instead.
@@ -222,7 +222,7 @@ An **employee stock purchase plan** under §423 lets nearly all employees buy co
 
 <MultipleChoice id="MCQ-TCP-00009">
 
-Grizzly Inc.'s qualified employee stock purchase plan sets the price at 85% of the lower of the stock's value on the first day of the offering period and its value on the purchase date. The offering period begins on July 1, 2025, when the stock trades at \$50, and on December 31, 2025, when it trades at \$40, Jamie buys 1,000 shares for \$34 per share. Jamie sells all 1,000 shares on August 1, 2027, for \$45 per share. What amount of ordinary income does Jamie report for 2027?
+Grizzly Inc.'s qualified employee stock purchase plan sets the price at 85% of the lower of the stock's value on the first day of the offering period and its value on the purchase date. The offering period begins on July 1, 2025, when the stock trades at \$50. On December 31, 2025, when it trades at \$40, Jamie buys 1,000 shares for \$34 each. Jamie sells them on August 1, 2027, for \$45 each. What amount of ordinary income does Jamie report for 2027?
 
 - \$0
   > This treats a qualifying ESPP sale like a qualifying ISO sale, with all of the gain capital. A qualifying ESPP disposition still produces ordinary income for the discount.
@@ -278,7 +278,7 @@ OBBBA made the larger TCJA exemption permanent but made it disappear faster at h
 
 <MultipleChoice id="MCQ-TCP-00011">
 
-In 2026, Morgan, who files as single and takes the \$16,100 standard deduction, has regular taxable income of \$180,000 and regular income tax of \$35,800. During the year, Morgan exercises incentive stock options with a \$90,000 bargain element and still holds the shares at year end, and Morgan receives \$10,000 of tax-exempt interest on private activity bonds issued in 2020. Morgan has no capital gains or qualified dividends. For 2026, the AMT exemption for a single filer is \$90,100, reduced by 50% of AMTI above \$500,000, and all of Morgan's AMT base is taxed at 26%. What is Morgan's AMT for 2026?
+Morgan, a single filer who takes the \$16,100 standard deduction, has 2026 regular taxable income of \$180,000 and regular income tax of \$35,800. In 2026, Morgan exercises incentive stock options with a \$90,000 bargain element, keeps the shares through year end, and receives \$10,000 of interest on private activity bonds issued in 2020. The AMT exemption for a single filer is \$90,100, reduced by 50% of AMTI above \$500,000, and all of Morgan's AMT base is taxed at 26%. What is Morgan's AMT for 2026?
 
 - \$0
   > This leaves out the \$90,000 ISO bargain element. Without it, the tentative minimum tax (\$30,160) would be below the regular tax, but the bargain element is an AMT adjustment in the year of exercise.
@@ -295,7 +295,7 @@ AMTI starts with regular taxable income of \$180,000 and adds back the \$16,100 
 
 <MultipleChoice id="MCQ-TCP-00012">
 
-In 2026, Robin, who files as single and takes the \$16,100 standard deduction, has regular taxable income of \$283,900 and regular income tax of \$68,100. During the year, Robin exercises incentive stock options with a \$100,000 bargain element and still holds the shares at year end. Robin has no other AMT adjustments or preferences and no capital gains or qualified dividends. For 2026, the AMT exemption for a single filer is \$90,100, reduced by 50% of AMTI above \$500,000, and the tentative minimum tax is 26% of the first \$244,500 of the AMT base (AMTI less the exemption) plus 28% of the rest. What is Robin's AMT for 2026?
+Robin, a single filer who takes the \$16,100 standard deduction, has 2026 regular taxable income of \$283,900, none of it capital gains or qualified dividends, and regular income tax of \$68,100. In 2026, Robin exercises incentive stock options with a \$100,000 bargain element and keeps the shares through year end. The AMT exemption for a single filer is \$90,100, reduced by 50% of AMTI above \$500,000, and the tentative minimum tax is 26% of the first \$244,500 of the AMT base plus 28% of the rest. What is Robin's AMT for 2026?
 
 - \$0
   > This treats \$500,000 as the point where the AMT begins. That is only where the exemption starts to phase out; AMT is owed whenever the tentative minimum tax exceeds the regular tax.
@@ -331,7 +331,7 @@ The ISO bargain element is the most commonly tested AMT adjustment. When a quest
 
 <MultipleChoice id="MCQ-TCP-00013">
 
-Morgan, who files as single, exercises incentive stock options in 2026 and still holds the shares at year end. The bargain element at exercise is \$100,000. Morgan's 2026 regular taxable income is \$420,000, after \$55,000 of itemized deductions made up of \$40,000 of state and local taxes and \$15,000 of charitable contributions, and Morgan has no other AMT adjustments or preferences. For 2026, the AMT exemption for a single filer is \$90,100, reduced by 50% of AMTI above \$500,000. What is Morgan's AMT exemption for 2026?
+In 2026, Morgan, a single filer, exercises incentive stock options with a \$100,000 bargain element and still holds the shares at year end. Morgan's regular taxable income is \$420,000, after itemized deductions of \$40,000 for state and local taxes and \$15,000 for charitable contributions. Morgan has no other AMT adjustments or preferences. The 2026 AMT exemption for a single filer is \$90,100, reduced by 50% of AMTI above \$500,000. What is Morgan's AMT exemption for 2026?
 
 - [o] \$60,100
   > AMTI is \$420,000 + \$40,000 + \$100,000 = \$560,000, which is \$60,000 over the threshold. The exemption falls by 50% of that excess, or \$30,000.
@@ -452,7 +452,7 @@ The child's \$6,000 of interest splits into three layers: \$1,400 offset by the 
 
 <MultipleChoice id="MCQ-TCP-00018">
 
-Each of the following children has \$6,000 of interest income in 2026, no other unearned income, and two living parents. Ages are at the end of 2026. Which child is subject to the kiddie tax for 2026?
+Four children each have \$6,000 of interest income in 2026, no other unearned income, and two living parents. Ages are at the end of 2026. Which of the following is subject to the kiddie tax for 2026?
 
 - [o] A 17-year-old whose wages exceed half of her support
   > A child under 18 at year end is subject to the kiddie tax whatever her earned income. The support test applies only to children who are 18 and to full-time students 19 through 23.
@@ -569,7 +569,7 @@ Two rules surprise people. First, the exclusion does not remove income from the 
 
 <MultipleChoice id="MCQ-TCP-00022">
 
-Avery, a U.S. citizen, lives in Country X for all of 2027 and works there as a self-employed consultant, earning \$160,000 of net self-employment income. Avery also earns \$4,000 of interest from a Country X bank. The United States has no social security (totalization) agreement with Country X. Avery meets the physical presence test and elects the foreign earned income exclusion, which is \$137,300 for 2027. Which of the following statements about Avery's 2027 U.S. taxes is correct?
+Avery, a U.S. citizen, lives in Country X for all of 2027, earning \$160,000 of net self-employment income there as a consultant and \$4,000 of interest from a Country X bank. The United States has no social security (totalization) agreement with Country X. Avery qualifies for and elects the foreign earned income exclusion, \$137,300 for 2027. Which of the following statements about Avery's 2027 U.S. taxes is correct?
 
 - [o] The excluded earnings are still subject to self-employment tax.
   > The exclusion is an income tax rule only. Self-employment tax is figured on all of Avery's net earnings, including the \$137,300 excluded from income, and with no totalization agreement, nothing exempts them.
@@ -586,7 +586,7 @@ The foreign earned income exclusion removes up to \$137,300 of Avery's consultin
 
 <MultipleChoice id="MCQ-TCP-00023">
 
-Parker, a U.S. citizen, moves to Country Y in 2026 to work for Kodiak Partners and establishes a tax home there. Parker meets the physical presence test for a 12-month period that includes 146 days of 2026. During those 146 days, Parker earns \$80,000 of salary for work in Country Y; earlier in 2026, Parker earned \$90,000 for work in the United States. Parker elects the foreign earned income exclusion, which is \$132,900 for 2026. What amount of 2026 income can Parker exclude?
+Parker, a U.S. citizen, establishes a tax home in Country Y in 2026 and meets the physical presence test for a 12-month period that includes 146 days of 2026. Parker earns \$80,000 of salary for work in Country Y during those 146 days and, earlier in 2026, \$90,000 for work in the United States. Parker elects the foreign earned income exclusion, which is \$132,900 for 2026. What amount of 2026 income can Parker exclude?
 
 - \$0
   > This requires a full tax year abroad, a condition of the bona fide residence test. The physical presence test can be met with a 12-month period that spans two tax years.
@@ -614,7 +614,7 @@ Because the limit applies to the expenses before the base amount comes off, the 
 
 <MultipleChoice id="MCQ-TCP-00024">
 
-Drew, a U.S. citizen employed by Kodiak Partners, lives and works in Country Y for all of 2026, meets the bona fide residence test, and earns a salary of \$200,000. Drew pays \$45,000 of reasonable rent and utilities for an apartment in a city for which the IRS has not raised the housing limit. For 2026, the maximum foreign earned income exclusion is \$132,900. Drew elects both the foreign earned income exclusion and the housing exclusion. What total amount can Drew exclude from 2026 gross income?
+Drew, a U.S. citizen, lives and works in Country Y for all of 2026, meets the bona fide residence test, and earns a salary of \$200,000. Drew pays \$45,000 of reasonable rent and utilities in a city for which the IRS has not raised the housing limit. Drew elects both the housing exclusion and the foreign earned income exclusion, which is at most \$132,900 for 2026. What total amount can Drew exclude from 2026 gross income?
 
 - [o] \$151,506
   > Housing expenses count only up to \$39,870, so the housing exclusion is \$39,870 - \$21,264 = \$18,606, which is added to the full \$132,900 exclusion.

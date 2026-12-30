@@ -90,7 +90,7 @@ buckets h=170
 [left 54]
 image chair-asks 3:2 w=760 | @ti3 The chair | @no The auditor
 [right]
-big @ask "__@ask1 Which warehouses__ // will you count?"
+big @ask __@ask1 "Which warehouses__ // will you count?"
 text @hlp "So the managers // can __@hlp1 get ready__."
 big @no "I __@no1=yellow can't tell you__ that."
 text @why If the managers know, // __@why1* only those warehouses__ // will be in order
@@ -310,4 +310,4 @@ So here's the whole audit. [z1] Before the work, you share [y1] the plan, but no
 
 ## Where to go next (outro)
 
-So a good audit committee is never surprised by the auditor. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] The auditor checks the company, and the committee listens. But who checks the auditor? That's the next video. [date] See you there.
+So a good audit committee is never surprised by the auditor. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, the company is public, and the list of what the committee has to hear gets longer. [date] See you there.

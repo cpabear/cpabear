@@ -48,7 +48,7 @@ svg h=400
 
 <MultipleChoice id="MCQ-AUD-01037">
 
-Panda Industries recorded an allowance for credit losses of \$600,000 at December 31, Year 1. Based on Panda's collection history, an aging of its receivables, and forecast economic conditions, the auditor developed a range of reasonable amounts for the allowance of \$700,000 to \$800,000. Panda's allowance at the end of the prior year was \$550,000, and write-offs during Year 1 were \$480,000. What amount, if any, should the auditor accumulate as a misstatement of the allowance?
+Panda Industries recorded an allowance for credit losses of \$600,000 at December 31, Year 1. The auditor's evidence supports a range of reasonable amounts of \$700,000 to \$800,000. What amount, if any, should the auditor accumulate as a misstatement of the allowance?
 
 - \$0
   > Estimates involve judgment, but one outside the auditor's range of reasonable amounts is not reasonable. The difference is a judgmental misstatement, accumulated with the others.
@@ -59,7 +59,7 @@ Panda Industries recorded an allowance for credit losses of \$600,000 at Decembe
 - \$200,000
   > This measures to the far end of the range, \$800,000. An allowance of \$700,000 would already be reasonable, so this overstates the misstatement.
 
-When the auditor's evidence supports a range of reasonable amounts and management's estimate falls outside it, the judgmental misstatement is the difference between the estimate and the nearest end of the range: \$700,000 - \$600,000 = \$100,000. The allowance is understated, so receivables and pretax income are overstated by that amount. The prior-year allowance and the Year 1 write-offs are inputs the auditor considers in developing the range, not part of the measurement. The \$100,000 joins the summary of uncorrected misstatements if management does not record it.
+When the auditor's evidence supports a range of reasonable amounts and management's estimate falls outside it, the judgmental misstatement is the difference between the estimate and the nearest end of the range: \$700,000 - \$600,000 = \$100,000. The allowance is understated, so receivables and pretax income are overstated by that amount. The \$100,000 joins the summary of uncorrected misstatements if management does not record it.
 
 </MultipleChoice>
 
@@ -186,7 +186,7 @@ Two rules of thumb help. First, a misstatement that is material on its own is un
 
 <MultipleChoice id="MCQ-AUD-01041">
 
-Materiality for the audit of Bear Co., a nonissuer, is \$500,000 of pretax income. Bear's uncorrected misstatements are a \$620,000 overstatement of service revenue recognized before the services were performed, and a \$580,000 overstatement of operating expenses from an accrual recorded twice. The two together overstate pretax income by \$40,000. Which conclusion is most appropriate?
+Materiality for the audit of Bear Co., a nonissuer, is \$500,000 of pretax income. Bear's uncorrected misstatements are a \$620,000 overstatement of service revenue recognized before the services were performed, and a \$580,000 overstatement of operating expenses from an accrual recorded twice. The two together overstate pretax income by \$40,000. Which of the following conclusions is most appropriate?
 
 - Immaterial, because the net overstatement of pretax income is only \$40,000
   > This nets the two errors. A misstatement that is material on its own is unlikely to be offset by other misstatements, and revenue alone is overstated by more than materiality.
@@ -256,7 +256,7 @@ A misstatement below materiality can still be material because of its nature or 
 | **Segments** | The amount is small for the entity but material to a reportable segment |
 | **Fraud** | The misstatement results from an intentional act, which raises questions about management's integrity |
 
-<Logos of="fannie-mae" />
+<RealExample logos="fannie-mae" title="Just enough earnings for the top bonus" />
 
 Fannie Mae shows the second factor in the table. According to an [SEC complaint](https://www.sec.gov/files/litigation/complaints/2006/comp19710.pdf), its own systems said at the end of 1998 that it needed \$439 million more of expense. It recorded \$240 million and left out \$199 million, or 4.3% of its earnings before taxes. With that left out, the SEC said, earnings per share were just high enough for the top bonus. Fannie Mae [settled in 2006](https://www.sec.gov/news/press/2006/2006-80.htm) without admitting or denying the allegations.
 
@@ -281,7 +281,7 @@ svg h=390
 <circle cx="143" cy="230" r="13" fill="var(--text)" /><text x="143" y="84" text-anchor="middle" font-weight="500">$3.10</text><text class="ax" x="0" y="140">With the whole expense,</text><text class="ax" x="0" y="188">the SEC said</text>
 ```
 
-<Logos of="kraft-heinz" />
+<RealExample logos="kraft-heinz" title="A small error that still called for a restatement" />
 
 Intent counts too. In May 2019, Kraft Heinz said that several employees in its procurement area had recorded supplier rebates and costs at the wrong time, for years. In 2017, net income was off by about \$69 million out of \$11 billion, or about 0.6% (we worked it out). The company said that no single year was off by a "quantitatively material" amount, and it restated anyway, "due to the qualitative nature of the matters identified in the investigation, including the number of years over which the misconduct occurred" ([Form 8-K](https://www.sec.gov/Archives/edgar/data/1637459/000163745919000033/may2019form8-k.htm)).
 
@@ -293,7 +293,7 @@ Exam questions often give a misstatement below materiality and then add one fact
 
 <MultipleChoice id="MCQ-AUD-01043">
 
-Materiality for the audit of Kodiak Partners is \$500,000 of pretax income. Each of the following uncorrected misstatements was found during the audit, and none involves fraud. Which is most likely material despite its size?
+Materiality for the audit of Kodiak Partners is \$500,000 of pretax income. Each of the following uncorrected misstatements was found during the audit, and none involves fraud. Which of the following is most likely material despite its size?
 
 - [o] A \$40,000 overstatement of revenue that lets Kodiak meet a loan covenant
   > Although \$40,000 is far below materiality, it is what keeps Kodiak in compliance with its covenant. A misstatement that masks a covenant violation matters to lenders and other users, so it is material by its nature.
@@ -314,7 +314,7 @@ If uncorrected misstatements are material, individually or in the aggregate, and
 
 <MultipleChoice id="MCQ-AUD-01044">
 
-Materiality for the audit of Panda Industries, a nonissuer, is \$300,000 of pretax income. Management declines to correct misstatements totaling \$1,400,000 that the auditor has identified. They are not confined to a few accounts: they overstate revenue, receivables, inventory, and property, understate accrued liabilities, and turn what would be a net loss into reported net income. The auditor has obtained sufficient appropriate evidence. What opinion should the auditor express?
+Management of Panda Industries, a nonissuer, declines to correct misstatements of \$1,400,000 that overstate revenue, receivables, inventory, and property, understate accrued liabilities, and turn a net loss into net income. Materiality is \$300,000. The auditor has sufficient appropriate evidence. What opinion should the auditor express?
 
 - [o] An adverse opinion
   > The misstatements are material, at more than four times materiality and enough to turn a loss into income, and pervasive, because they are not confined to specific accounts but reach most of the statements. That calls for an adverse opinion.
@@ -356,16 +356,16 @@ svg h=290
 
 <MultipleChoice id="MCQ-AUD-01045">
 
-Materiality for the audit of Kodiak Partners, a nonissuer, is \$300,000. The auditor finds two classification misstatements that management declines to correct. First, \$450,000 of accrued wages is reported within accounts payable; both lines are current liabilities of several million dollars, and the error affects no covenant, subtotal, or key ratio. Second, \$180,000 of a note payable due within a year is reported as long-term debt. Kodiak reports current assets of \$2,600,000 and current liabilities of \$2,000,000, and its loan agreement requires a current ratio of at least 1.25. How should the auditor evaluate the first and second misstatements, respectively?
+Kodiak Partners, a nonissuer, will not correct two misclassifications: \$450,000 of accrued wages in accounts payable, which affects no covenant, subtotal, or key ratio, and \$180,000 of currently due debt in long-term debt. Current assets are \$2,600,000, current liabilities are \$2,000,000, and a covenant requires a current ratio of at least 1.25. Materiality is \$300,000. How should the auditor evaluate the first and second misstatements, respectively?
 
 - Material; immaterial
   > This judges each misstatement by comparing its size with materiality. A classification misstatement is weighed qualitatively: the first exceeds \$300,000 but changes nothing users rely on, while the second, though smaller, hides a covenant violation.
 - Material; material
-  > The second is material, but the first is not. A misclassification between two current liability lines of several million dollars that affects no covenant, subtotal, or key ratio can be immaterial even though it exceeds materiality.
+  > The second is material, but the first is not. A misclassification between two current liability lines that affects no covenant, subtotal, or key ratio can be immaterial even though it exceeds materiality.
 - Immaterial; immaterial
   > This treats classification misstatements as harmless because they do not change income. The second one lowers the current ratio from 1.30 to about 1.19, below the 1.25 the covenant requires, which makes it material.
 - [o] Immaterial; material
-  > The first is small relative to the lines it affects and changes no covenant, subtotal, or ratio. The second takes the current ratio below the covenant minimum, so it is material even though it is below \$300,000.
+  > The first changes no covenant, subtotal, or ratio. The second takes the current ratio below the covenant minimum, so it is material even though it is below \$300,000.
 
 A classification misstatement is evaluated with qualitative considerations, such as its effect on covenants, line items and subtotals, and key ratios, not by size alone. The \$450,000 misclassification within current liabilities exceeds materiality but changes nothing users rely on, so the auditor can conclude it is immaterial. The \$180,000 misclassification is below materiality, but correcting it raises current liabilities to \$2,180,000 and lowers the current ratio from \$2,600,000 ÷ \$2,000,000 = 1.30 to \$2,600,000 ÷ \$2,180,000 = about 1.19, below the 1.25 the loan agreement requires. Because it hides a covenant violation, it is material, and if management will not correct it, the auditor modifies the opinion.
 
@@ -381,7 +381,7 @@ Small items need not each get their own line. When there are a large number of i
 
 <MultipleChoice id="MCQ-AUD-01046">
 
-Materiality for the audit of Polar Inc., a nonissuer, is \$300,000. Management declines to correct a \$340,000 overstatement of revenue and 25 smaller misstatements, each above the clearly trivial threshold, that together overstate pretax income by \$60,000. The auditor is preparing its communication of uncorrected misstatements to Polar's board of directors, which is charged with governance. Which approach meets the auditor's communication requirements?
+The management of Polar Inc., a nonissuer, declines to correct a \$340,000 overstatement of revenue and 25 smaller misstatements, each more than clearly trivial, that overstate pretax income by \$60,000 in total. Materiality is \$300,000. How should the auditor communicate them to the board of directors?
 
 - Report all 26 misstatements as one total overstatement of \$400,000
   > Material uncorrected misstatements must be identified individually. Only individually immaterial ones may be summarized by their number and total.
@@ -412,7 +412,7 @@ The three are levels of one problem. Every significant deficiency and every mate
 
 <MultipleChoice id="MCQ-AUD-01047">
 
-The auditor of Kodiak Partners, a nonissuer, identifies two control deficiencies. First, Kodiak has no procedure for approving credit memos before they are issued to customers. Second, Kodiak's policy requires a purchasing manager to approve purchase orders over \$10,000, but while the manager was on leave, a clerk with no authority to approve purchases signed them. How should the auditor classify the first and second deficiencies, respectively?
+Kodiak Partners, a nonissuer, has no procedure for approving credit memos. By policy, a purchasing manager approves large purchase orders, but during the manager's leave, a clerk without that authority signed them. How should the auditor classify the first and second control deficiencies, respectively?
 
 - Design; design
   > The purchase order control is well designed: the policy calls for a manager's approval. The problem is who performed it, which is a matter of operation.
@@ -482,13 +482,13 @@ svg h=560
 <circle cx="80" cy="140" r="15" fill="var(--quiet)" /><text x="108" y="153">Polar</text>
 ```
 
-<Logos of="macys" />
+<RealExample logos="macys" title="Three years of hidden delivery expenses" />
 
 Because severity is about what could happen, a misstatement that turns out to be immaterial can still point to a material weakness. In November 2024, Macy's found that one employee had used false entries to hide about \$151 million of delivery expenses over about three years. It decided that the errors were not material to any year, and it reported a material weakness all the same ([Form 8-K](https://www.sec.gov/Archives/edgar/data/794367/000162828024050691/n-20241211.htm)).
 
 <MultipleChoice id="MCQ-AUD-01048">
 
-In the audit of Bear Co., a nonissuer, the auditor finds that the monthly review of changes to inventory prices, Bear's only control over the prices used to value inventory, was not performed from August through December. Inventory is material, and the auditor concludes that there is a reasonable possibility that a material misstatement of inventory would not have been prevented, or detected and corrected, on a timely basis. The auditor's substantive tests of inventory pricing found no misstatements. How should the auditor classify the control deficiency?
+The only control over inventory prices at Bear Co., a nonissuer, was not performed from August through December. Substantive tests found no misstatement, but without the control, a material one was reasonably possible. How should the auditor classify the control deficiency?
 
 - Not a deficiency, because no misstatement occurred
   > A control that did not operate as designed for five months is a deficiency in operation, whether or not a misstatement resulted.
@@ -521,7 +521,7 @@ note Together: a material weakness ;; Nothing would catch an error in either one
 
 <MultipleChoice id="MCQ-AUD-01049">
 
-In the audit of Kodiak Partners, a nonissuer, the auditor identifies two deficiencies in controls over the valuation of inventory: changes to the standard cost file are not reviewed, and the reserve for obsolete items is calculated from a slow-moving items report that no one checks against the perpetual records. The auditor judges that neither deficiency alone is a significant deficiency. Inventory is material, and the auditor's substantive tests found no misstatement of inventory. Which of the following is correct?
+The auditor of Kodiak Partners, a nonissuer, finds two control deficiencies over the valuation of inventory, a material balance: unreviewed changes to standard costs and an unchecked report of slow-moving items. Neither alone is a significant deficiency, and substantive tests found no misstatement. Which of the following is correct?
 
 - [o] The two may together be a significant deficiency or a material weakness
   > Deficiencies that affect the same account balance and assertion, here the valuation of inventory, increase the likelihood of misstatement and are evaluated in combination. Together they may reach a severity that neither has alone.
@@ -544,7 +544,7 @@ Control deficiencies change the nature, timing, and extent of the remaining work
 
 <MultipleChoice id="MCQ-AUD-01050">
 
-In planning the audit of Bear Co., a nonissuer, the auditor assessed control risk for the cutoff of sales as low and planned to test cutoff with a small sample at an interim date. Tests of controls then show that Bear's shipping cutoff controls did not operate effectively during the year. Inventory and receivables are both material. Which response is most appropriate?
+The auditor of Bear Co., a nonissuer, assessed control risk for sales cutoff as low and planned to test cutoff with a small interim sample. Tests then show that the cutoff controls did not operate effectively. Which of the following responses is most appropriate?
 
 - [o] Assess control risk higher and expand year-end cutoff testing
   > When a control the auditor planned to rely on does not work, control risk for the related assertions rises, and the auditor responds with more persuasive substantive evidence: larger samples, testing at year-end rather than at an interim date, and more reliable evidence.
@@ -569,7 +569,7 @@ Control deficiencies change the nature, timing, and extent of the remaining work
 
 <MultipleChoice id="MCQ-AUD-01051">
 
-Honeycomb & Hollow LLP audits the December 31, Year 1, financial statements of Polar Inc., a nonissuer, and identifies a material weakness in Polar's controls over inventory. The auditor's report is dated March 1, Year 2, and Honeycomb & Hollow grants Polar permission to use the report on March 15, Year 2. What is the latest date by which Honeycomb & Hollow must communicate the material weakness in writing to those charged with governance?
+The auditor of Polar Inc., a nonissuer, identifies a material weakness, dates its report March 1, Year 2, and grants Polar permission to use it on March 15, Year 2. What is the latest date for communicating the material weakness in writing to those charged with governance?
 
 - March 1, Year 2
   > This is the report date. AU-C 265 measures the deadline from the report release date, and it allows the written communication to follow the report.
@@ -647,7 +647,7 @@ The summary includes all three types of misstatement. The duplicate invoice is a
 
 <MultipleChoice id="MCQ-AUD-01054">
 
-During the audit of Bear Co., a nonissuer, the auditor finds that December revenue is overstated by \$700,000 because goods shipped in early January were recorded as December sales. Materiality is \$400,000. Bear's cutoff controls did not detect the error, and management records the auditor's correcting entry before the financial statements are issued. Bear's remaining uncorrected misstatements are immaterial. Which of the following is correct?
+The auditor of Bear Co., a nonissuer, finds a \$700,000 overstatement of revenue that Bear's cutoff controls did not detect. Management corrects it before the financial statements are issued. Materiality is \$400,000, and the remaining uncorrected misstatements are immaterial. Which of the following is correct?
 
 - The opinion must be modified, because the revenue misstatement exceeded materiality
   > Management corrected the misstatement, so the statements as issued are no longer misstated by it. The opinion depends on the uncorrected misstatements, which are immaterial.
@@ -664,7 +664,7 @@ The auditor keeps a record of corrected misstatements as well as uncorrected one
 
 <MultipleChoice id="MCQ-AUD-01055">
 
-Honeycomb & Hollow LLP set planning materiality for Kodiak Partners, a nonissuer, at \$450,000, which is 5% of Kodiak's estimated Year 1 pretax income of \$9,000,000. Kodiak's actual Year 1 pretax income is \$6,000,000, and Honeycomb revises materiality using the same benchmark and percentage. Kodiak's uncorrected misstatements are a \$180,000 overstatement of inventory, a \$150,000 understatement of accrued liabilities, and a \$200,000 misclassification between selling expenses and general and administrative expenses. In evaluating the uncorrected misstatements in the aggregate, what materiality and what total overstatement of pretax income should Honeycomb compare, respectively?
+An auditor sets materiality for Kodiak Partners at 5% of pretax income, estimated at \$9,000,000 in planning but actually \$6,000,000. Uncorrected misstatements are a \$180,000 overstatement of inventory, a \$150,000 understatement of accrued liabilities, and a \$200,000 misclassification between selling and administrative expenses. In evaluating them in the aggregate, what materiality and what overstatement of pretax income should the auditor compare, respectively?
 
 - \$300,000; \$180,000
   > This compares only the largest misstatement with materiality, evaluating the misstatements one at a time. The aggregate evaluation adds every uncorrected misstatement that changes pretax income.
@@ -675,7 +675,7 @@ Honeycomb & Hollow LLP set planning materiality for Kodiak Partners, a nonissuer
 - \$450,000; \$330,000
   > This uses planning materiality. Before evaluating uncorrected misstatements, the auditor reassesses materiality in light of actual results, which are well below the estimate.
 
-Before evaluating uncorrected misstatements, the auditor reassesses materiality in light of the entity's actual results: 5% × \$6,000,000 = \$300,000. An overstatement of inventory and an understatement of accrued liabilities both overstate pretax income, so the aggregate is \$180,000 + \$150,000 = \$330,000. The misclassification leaves pretax income unchanged and is evaluated against the two expense lines. Because \$330,000 exceeds the revised materiality, the uncorrected misstatements are material in the aggregate, and if Kodiak will not correct them, Honeycomb modifies its opinion.
+Before evaluating uncorrected misstatements, the auditor reassesses materiality in light of the entity's actual results: 5% × \$6,000,000 = \$300,000. An overstatement of inventory and an understatement of accrued liabilities both overstate pretax income, so the aggregate is \$180,000 + \$150,000 = \$330,000. The misclassification leaves pretax income unchanged and is evaluated against the two expense lines. Because \$330,000 exceeds the revised materiality, the uncorrected misstatements are material in the aggregate, and if Kodiak will not correct them, the auditor modifies the opinion.
 
 </MultipleChoice>
 
@@ -692,13 +692,13 @@ At the end of the audit of Grizzly Industries, a nonissuer, management declines 
 - [o] A written statement that their effects are immaterial, with a summary attached
   > The auditor requests a written representation that management believes the effects of the uncorrected misstatements are immaterial, individually and in the aggregate, with a summary of them included in or attached to the representation.
 
-The auditor requests a written representation from management, and from those charged with governance when appropriate, about whether they believe the effects of the uncorrected misstatements are immaterial, individually and in the aggregate, to the financial statements as a whole. A summary of the items is included in or attached to the representation, as with the summary of uncorrected misstatements shown earlier in this chapter. The representation does not replace the auditor's own evaluation of the misstatements.
+The auditor requests a written representation from management, and from those charged with governance when appropriate, about whether they believe the effects of the uncorrected misstatements are immaterial, individually and in the aggregate, to the financial statements as a whole. A summary of the items is included in or attached to the representation. The representation does not replace the auditor's own evaluation of the misstatements.
 
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-01057">
 
-In the audit of Panda Industries, a nonissuer, the auditor finds that the employee who maintains the vendor master file can also approve invoices for payment. The controller reviews a weekly list of every disbursement over \$10,000 and investigates unfamiliar vendors, and the auditor concludes that, because of this review, a material misstatement is not reasonably possible. The auditor judges the problem important enough to merit the attention of those charged with governance. How should the auditor classify the deficiency, and how must it be communicated to those charged with governance, respectively?
+In an audit of Panda Industries, a nonissuer, one employee maintains the vendor master file and approves invoices. The controller's weekly review of disbursements makes a material misstatement not reasonably possible, but the deficiency merits the attention of those charged with governance. How should the auditor classify and communicate it, respectively?
 
 - Deficiency; orally or in writing
   > A deficiency important enough to merit the attention of those charged with governance is, by definition, a significant deficiency. Only lesser deficiencies, which go to management, may be communicated orally.

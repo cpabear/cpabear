@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02078",
+  "hash": "5fc190b96be4",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02078.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Honeycomb's participation is ordinarily not sufficient. The two referred-to auditors together audit 57% of Grizzly's assets, which is more than half.\n\n**Its participation is ordinarily not sufficient, because 57% exceeds half.** This is the answer. The PCAOB's test looks at the referred-to auditors **taken together**: 35% + 22% = 57%. Honeycomb would sign a report on a company of which it audits only 43%.\n\n**Its participation is sufficient, because neither firm audits more than half.** It is true that neither firm is above 50%, and Honeycomb even audits more than either of them. But a lead auditor is not simply the largest of several. What counts is how much of the audit rests on others.\n\n**Its participation is sufficient, because both firms will be named in the report.** The names will be in the report, because an issuer's report always names a referred-to auditor. That tells readers who did what. It cannot make Honeycomb's own part larger.\n\n**Its participation is not sufficient unless it audits every subsidiary itself.** This would forbid dividing responsibility altogether, and AS 1206 allows it. The question is one of degree.\n\n\"Ordinarily\" leaves some room, but a firm that relies on an exception should expect to explain it. The usual way out is to change the plan. If Honeycomb supervised the firm with 22% of the assets instead of referring to it, only 35% would rest on referred-to auditors, and Honeycomb would take responsibility for the other 65%.",
+      "followups": [
+        "Is the test based on assets only?",
+        "Does the AICPA have a similar percentage?",
+        "Who decides whether Honeycomb can be the lead auditor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02078.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests whether a firm does enough of an issuer's audit to sign the report on it.\n\nWhen several firms take part, one of them is the **lead auditor**. It issues the report on the whole company. PCAOB standards have the engagement partner determine whether the firm's own participation is **sufficient** for that role. The partner considers the risks tied to the parts that each firm audits and the size of those parts.\n\nAS 2101 adds a mark to go by. Participation is ordinarily **not** sufficient if referred-to auditors, **in the aggregate**, audit more than **50%** of the company's assets or revenues. Three words carry the rule:\n\n- **Referred-to:** it counts firms with which responsibility is divided. A firm that the lead auditor supervises is not counted, since the lead auditor takes responsibility for its work.\n- **Aggregate:** all of them are added together.\n- **Ordinarily:** it is a strong presumption, not an absolute bar.\n\nGrizzly has two referred-to auditors, with 35% and 22% of its assets. Each is below 50%, and their total of 57% is above it.\n\nFor a nonissuer, the AICPA asks a broader question without a number: can the group auditor reasonably expect to obtain enough evidence for an opinion on the group? A large share in the hands of referred-to auditors makes that harder to answer with yes. See [Group Audits Under AICPA and PCAOB Standards](/textbook/aud/audit-evidence-and-procedures/group-audits#group-audits-under-aicpa-and-pcaob-standards).",
+      "followups": [
+        "How could Honeycomb change its plan to qualify?",
+        "What if the shares of revenue differ from those of assets?",
+        "Could one of the other firms become the lead auditor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02078.mcq-explain-choices": 1,
+    "MCQ-AUD-02078.mcq-concept": 1
+  }
+}

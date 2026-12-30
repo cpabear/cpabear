@@ -1,6 +1,6 @@
 {
   "question": "MCQ-FAR-00963",
-  "hash": "415b3c178190",
+  "hash": "0f0b8cbf5af3",
   "answers": [
     {
       "id": "MCQ-FAR-00963.mcq-explain-choices.v3",
@@ -17,9 +17,9 @@
     {
       "id": "MCQ-FAR-00963.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests the downstream effects of a correction: a fix in one account often reaches another.\n\n**Ownership.** Under FOB shipping point terms, title passes when the goods ship. The film shipped December 29, so Grizzly owned it, and owed for it, at December 31, even though it arrived January 4. The invoice belongs in Year 2 payables, and the film belongs in Year 2 inventory.\n\n**The downstream effect.** Grizzly's payables review found the unrecorded invoice and recorded it, debiting inventory. That fixes payables and the inventory records. But the inventory reconciliation compares those records with the physical count, and the count only captured goods in the warehouse. The film was on a truck. So the count must be adjusted for it as goods in transit:\n\n| | Inventory records | Count |\n|---|---:|---:|\n| Before the payables fix | Without film | Without film |\n| After recording the invoice | +7,800 | Without film |\n| After adding goods in transit | +7,800 | +7,800 |\n\nWithout the last step, the $7,800 gap would look like missing goods and could be written off as shrinkage, overstating cost of goods sold.\n\nThe chapter's review checklist lists this under downstream effects: the inventory count is updated for purchases found in payables. The same item appears in the exercises as the Sun Bear Packaging film. See [Review Checklist](/textbook/far/accounting-basics/reconciling-inventory-ppe-and-payables#review-checklist).",
+      "text": "This question tests the downstream effects of a correction: a fix in one account often reaches another.\n\n**Ownership.** Under FOB shipping point terms, title passes when the goods ship. The film shipped December 29, so Grizzly owned it, and owed for it, at December 31, even though it arrived January 4. The invoice belongs in Year 2 payables, and the film belongs in Year 2 inventory.\n\n**The downstream effect.** Grizzly's payables review found the unrecorded invoice and recorded it, debiting inventory. That fixes payables and the inventory records. But the inventory reconciliation compares those records with the physical count, and the count only captured goods in the warehouse. The film was on a truck. So the count must be adjusted for it as goods in transit:\n\n| | Inventory records | Count |\n|---|---:|---:|\n| Before the payables fix | Without film | Without film |\n| After recording the invoice | +7,800 | Without film |\n| After adding goods in transit | +7,800 | +7,800 |\n\nWithout the last step, the $7,800 gap would look like missing goods and could be written off as shrinkage, overstating cost of goods sold.\n\nSo whenever a payables review finds an unrecorded purchase, check whether the inventory count needs it too. See [Review Checklist](/textbook/far/accounting-basics/reconciling-inventory-ppe-and-payables#review-checklist).",
       "followups": [
-        "What other downstream effects does the checklist list?",
+        "What other corrections have downstream effects like this?",
         "How are goods in transit added to the count?",
         "What if the film arrived December 31 and was counted?"
       ],

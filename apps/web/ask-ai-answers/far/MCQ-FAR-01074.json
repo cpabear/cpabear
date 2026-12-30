@@ -1,6 +1,6 @@
 {
   "question": "MCQ-FAR-01074",
-  "hash": "c9ab88a539d1",
+  "hash": "4f09b148b898",
   "answers": [
     {
       "id": "MCQ-FAR-01074.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-FAR-01074.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests the difference between two maturity disclosures that look alike. The idea: both tell readers how much cash will go to creditors in each coming year, but one is built from contractual payments and the other from principal balances.\n\nThe rules:\n\n- **Long-term debt (ASC 470).** The debt note shows the combined maturities of long-term debt for each of the five years after the balance sheet date. Maturities are principal amounts, the same amounts that make up the debt's carrying amount, so next year's maturities equal the current portion on the balance sheet.\n- **Leases (ASC 842).** A lessee's maturity analysis shows the undiscounted lease payments for each of the next five years and a total for the years after that, reconciled to the discounted lease liability. The difference between the two totals is the interest still to be recognized.\n\nApplied to Kodiak: the note's Year 3 payment is $118,000, but only the $100,000 of principal is a maturity; the $18,000 is interest for Year 3 (6% × $300,000). The lease's Year 3 payment is $50,000, and the maturity analysis shows all of it; the $12,000 of interest inside it is removed only in the reconciling line at the bottom. So Kodiak shows $50,000 and $100,000.\n\nSee [Long-Term Debt and Leases](/textbook/far/financial-statement-presentation/notes-to-financial-statements#long-term-debt-and-leases).",
+      "text": "The question tests the difference between two maturity disclosures that look alike. The idea: both tell readers how much cash will go to creditors in each coming year, but one is built from contractual payments and the other from principal balances.\n\nThe rules:\n\n- **Long-term debt (ASC 470).** The debt note shows the combined maturities of long-term debt for each of the five years after the balance sheet date. Maturities are principal amounts, the same amounts that make up the debt's carrying amount, so next year's maturities equal the current portion on the balance sheet.\n- **Leases (ASC 842).** A lessee's maturity analysis shows the undiscounted lease payments for each of the next five years and a total for the years after that, reconciled to the discounted lease liability. The difference between the two totals is the interest still to be recognized.\n\nApplied to Kodiak: the note's Year 3 payment is $118,000, but only the $100,000 of principal is a maturity; the $18,000 is interest for Year 3. The lease's Year 3 payment is $50,000, and the maturity analysis shows all of it; the $12,000 of interest inside it is removed only in the reconciling line at the bottom. So Kodiak shows $50,000 and $100,000.\n\nSee [Long-Term Debt and Leases](/textbook/far/financial-statement-presentation/notes-to-financial-statements#long-term-debt-and-leases).",
       "followups": [
         "What else does the debt note describe besides maturities?",
         "What is the current portion of Kodiak's lease liability?",
@@ -29,7 +29,7 @@
     {
       "id": "MCQ-FAR-01074.mcq-steps.v1",
       "preset": "mcq-steps",
-      "text": "1. **Split each Year 3 payment.** Note: $118,000 = $100,000 principal + $18,000 interest (6% × $300,000). Lease: $50,000 = $38,000 principal + $12,000 interest.\n2. **Apply the debt rule.** Debt maturities are principal only, so Year 3 shows $100,000.\n3. **Apply the lease rule.** The lease maturity analysis lists undiscounted payments, so Year 3 shows $50,000. The interest is subtracted once, at the bottom, to reconcile the total to the lease liability.\n4. **Check the tie.** The $100,000 should equal the current portion of the note on the balance sheet.\n\nThe answer is $50,000; $100,000. On the exam, remember that lease analyses show undiscounted payments and debt maturities show principal.",
+      "text": "1. **Split each Year 3 payment.** Note: $118,000 = $100,000 principal + $18,000 interest. Lease: $50,000 = $38,000 principal + $12,000 interest.\n2. **Apply the debt rule.** Debt maturities are principal only, so Year 3 shows $100,000.\n3. **Apply the lease rule.** The lease maturity analysis lists undiscounted payments, so Year 3 shows $50,000. The interest is subtracted once, at the bottom, to reconcile the total to the lease liability.\n4. **Check the tie.** The $100,000 should equal the current portion of the note on the balance sheet.\n\nThe answer is $50,000; $100,000. On the exam, remember that lease analyses show undiscounted payments and debt maturities show principal.",
       "followups": [
         "How would a balloon payment appear in the maturity schedule?",
         "Does the lease analysis include payments beyond five years?",

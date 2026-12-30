@@ -24,13 +24,13 @@ When a probable loss is estimated as a range and no amount in the range is a bet
 ```drawing
 # Bear accrues the low end and discloses the rest
 text: A bar of $8,000,000, the high end of Bear Co.'s range. The first $3,000,000 is accrued. The other $5,000,000 is a possible additional loss, which goes in the notes.
-slide: aud/11.5/back/2
+slide: aud/11.6/back/2
 stack max=8000000 The class action: a probable loss of up to $8,000,000
 - green 3000000 $3,000,000 ;; Accrued
 - (hatch) 5000000 $5,000,000 ;; In the notes, as a possible additional loss
 ```
 
-<Logos of="crowdstrike, delta" />
+<RealExample logos="crowdstrike, delta" title="A lawsuit whose loss could not be estimated" />
 
 A loss that is only reasonably possible looks different. In July 2024, a faulty update from CrowdStrike, a security software company, crashed computers around the world, and Delta Air Lines sued it that October. At October 31, 2026, the case was still open. CrowdStrike's [note on the lawsuits](https://www.sec.gov/Archives/edgar/data/1535527/000153552726000038/R18.htm) over the incident said that a loss was reasonably possible and that "it is not possible to estimate the amount of any loss." An auditor does not have to know how such a case will end. The auditor checks that the note tells readers what is known, and that management has not described a probable loss as only a possible one.
 
@@ -38,10 +38,10 @@ To evaluate this accounting, the auditor needs evidence about three things for e
 
 <MultipleChoice id="MCQ-AUD-00774">
 
-Bear Co.'s Year 1 financial statements will be issued on March 15, Year 2. On February 10, Year 2, a customer sues Bear for \$600,000 over injuries suffered in December, Year 1, from a product Bear sold in November, Year 1. Bear's lawyer concludes that a loss is probable and estimates it at \$250,000. Bear's Year 1 statements say nothing about the suit. What should the auditor conclude?
+On February 10, Year 2, before Bear Co.'s Year 1 financial statements are issued, a customer sues it for \$600,000 over an injury from its product in December, Year 1. Bear's lawyer considers a loss probable and estimates it at \$250,000. What should the auditor conclude?
 
 - No accrual or disclosure is needed, because the suit was filed after year-end
-  > The filing date does not decide the period. The injury and the sale behind it occurred in Year 1, so the underlying cause existed at year-end.
+  > The filing date does not decide the period. The injury occurred in Year 1, so the underlying cause existed at year-end.
 - Disclosure is needed, but no accrual, because the suit was filed after year-end
   > Disclosure without accrual fits an event whose cause arose after year-end. Here the cause arose in Year 1, and the loss is probable and can be estimated.
 - [o] An accrual of \$250,000 is needed, because the cause arose before year-end
@@ -67,7 +67,7 @@ So an unasserted claim is disclosed only when assertion is probable and an unfav
 ```drawing
 # Polar's defect goes in the notes after two yes answers
 text: Two questions in order. Will buyers probably make a claim? If not, say nothing. Is a loss at least reasonably possible? If not, say nothing. Polar Inc. answers yes to both, so it discloses the range of $200,000 to $500,000.
-slide: aud/11.5/claims/2
+slide: aud/11.6/claims/2
 stairs
 - Will buyers // probably claim? | No > Say nothing
 - Is a loss at least // reasonably possible? | No > Say nothing
@@ -108,7 +108,7 @@ When a lawsuit that was pending at year-end **settles** before the statements ar
 ```drawing
 # February's settlement changes December's liability
 text: A timeline. Bear Co. accrued $300,000 at December 31 for a suit that was pending. It settled for $420,000 in February, before the statements were issued, so the balance sheet at December 31 shows $420,000.
-slide: aud/11.5/moves
+slide: aud/11.6/moves
 timeline 0..12 pad=0 down=132
 - year gray 0..5.6 Year 1
 - year gray 5.6..12 Year 2
@@ -122,7 +122,7 @@ A **gain contingency** follows a different rule. When the entity is the plaintif
 
 <MultipleChoice id="MCQ-AUD-00776">
 
-At December 31, Year 1, Kodiak Corp. was the defendant in a breach of contract suit over a shipment it made in Year 1. Kodiak's lawyer considered a loss probable, and Kodiak accrued \$300,000, its best estimate. On February 20, Year 2, before Kodiak's Year 1 statements were issued, Kodiak agreed to settle the suit for \$450,000, payable in April. The plaintiff had sought \$1,000,000. What amount should Kodiak report as a liability for the suit in its December 31, Year 1, balance sheet?
+At December 31, Year 1, Kodiak Corp. accrued \$300,000 for a suit seeking \$1,000,000 over a Year 1 shipment. On February 20, Year 2, before its statements were issued, it settled for \$450,000. What liability should Kodiak report for the suit at December 31, Year 1?
 
 - \$0
   > This treats the settlement as a Year 2 event. The suit existed at year-end, and a loss was probable then, so a liability belongs in the Year 1 balance sheet.
@@ -133,13 +133,13 @@ At December 31, Year 1, Kodiak Corp. was the defendant in a breach of contract s
 - \$1,000,000
   > The amount the plaintiff sought is not the measure of the loss. The settlement fixes the amount Kodiak owes.
 
-The lawsuit arose from a Year 1 shipment and was pending at December 31, Year 1, so the settlement in February provides additional evidence about a condition that existed at the balance sheet date. That makes it a recognized subsequent event, and Kodiak adjusts the liability from its \$300,000 estimate to the \$450,000 settlement. The April payment date does not change the amount owed at year-end. The auditor learns of the settlement through its subsequent events procedures and an updated response from counsel.
+The lawsuit arose from a Year 1 shipment and was pending at December 31, Year 1, so the settlement in February provides additional evidence about a condition that existed at the balance sheet date. That makes it a recognized subsequent event, and Kodiak adjusts the liability from its \$300,000 estimate to the \$450,000 settlement. The auditor learns of the settlement through its subsequent events procedures and an updated response from counsel.
 
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00777">
 
-Panda Industries sued a competitor for patent infringement in Year 1. On January 25, Year 2, before Panda's Year 1 financial statements were issued, a jury awarded Panda \$2,000,000. The competitor has appealed, and Panda's lawyer believes the award will probably be upheld. Panda's management wants to record a \$2,000,000 receivable and gain in its Year 1 statements. What should the auditor conclude?
+Before Panda Industries' Year 1 financial statements were issued, a jury awarded it \$2,000,000 in a patent suit. The competitor has appealed, but Panda's lawyer believes the award will probably be upheld. Management wants to record the gain in Year 1. What should the auditor conclude?
 
 - [o] Panda should not record the gain but should disclose the contingency
   > The award is a gain contingency while the appeal is pending. Panda discloses it, taking care not to imply that collection is assured, and recognizes nothing.
@@ -169,7 +169,7 @@ Because management may not volunteer unfavorable legal matters, the auditor comb
 ```drawing
 # Three places where a matter that nobody mentioned can turn up
 text: Three pictures. Minutes of the board and its committees: reports from counsel and settlements. Contracts and letters from regulators: guarantees, penalties, and disputes. Legal bills: a law firm that nobody named.
-slide: aud/11.5/find/2
+slide: aud/11.6/find/2
 cards h=210
 - ![board] Minutes ;; Reports from counsel, settlements
 - ![contract] Contracts and letters ;; Guarantees, penalties, disputes
@@ -178,7 +178,7 @@ cards h=210
 
 <MultipleChoice id="MCQ-AUD-00778">
 
-Kodiak Partners' management gives its auditor a list of the outside lawyers it consulted during Year 1, and the auditor plans to send each of them a letter of audit inquiry. The auditor is concerned that Kodiak also used a law firm that is not on the list. Which procedure would most likely identify such a firm?
+Kodiak Partners' management gives its auditor a list of the outside lawyers it consulted during Year 1, and the auditor plans to send each of them a letter of audit inquiry. The auditor is concerned that Kodiak also used a law firm that is not on the list. Which of the following procedures would most likely identify such a firm?
 
 - [o] Examining the invoices charged to legal expense during the year
   > Invoices come from every firm that billed Kodiak, so an invoice from a firm not on the list identifies a lawyer who should also receive an inquiry letter. The invoice descriptions often name the matters too.
@@ -202,7 +202,7 @@ The **letter of audit inquiry** (often called the attorney letter or legal lette
 ```drawing
 # The client writes the letter, and the lawyer answers the auditor
 text: Four steps on a line. The client prepares the letter. Under the AICPA's AU-C 501 the auditor sends it, and under the PCAOB's AS 2505 the client does. The lawyer writes the reply, and it goes straight to the auditor.
-slide: aud/11.5/send
+slide: aud/11.6/send
 svg h=280
 <trail y="100" stops="170, 600, 1060, 1490" />
 <icon name="pen-line" x="170" y="16" size="54" /><text x="170" y="166" text-anchor="middle" font-weight="500">Prepared</text><text x="170" y="214" text-anchor="middle">By the client</text>
@@ -324,7 +324,7 @@ Other common phrases sound reassuring but say much less. A statement that the co
 ```drawing
 # Only one of these supports a remote loss
 text: Four phrases from lawyers' letters. That the plaintiff's case is without merit supports a remote loss. Meritorious defenses, a substantial chance of prevailing, and that the action can be settled for less than the damages claimed do not.
-slide: aud/11.5/careful/3
+slide: aud/11.6/careful/3
 table What the lawyer writes | Remote?
 - "...the plaintiff's case against the company is without merit" | __Yes__
 - "...will be able to assert meritorious defenses" | No
@@ -336,7 +336,7 @@ When the evaluation is unclear, the auditor asks the lawyer to clarify it, in a 
 
 <MultipleChoice id="MCQ-AUD-00783">
 
-Grizzly Industries' outside counsel responds to the letter of audit inquiry about four pending lawsuits. Management has evaluated each suit as remote and plans no accrual or disclosure for any of them. For which suit does the lawyer's wording support management's evaluation?
+Grizzly Industries' outside counsel responds to the letter of audit inquiry about four pending lawsuits. Management has evaluated each suit as remote and plans no accrual or disclosure for any of them. For which of the following suits does the lawyer's wording support management's evaluation?
 
 - "Grizzly will be able to assert meritorious defenses to this action."
   > Meritorious defenses are defenses substantial enough not to be dismissed out of hand. The phrase does not say that Grizzly will win, so it does not support remote.
@@ -357,7 +357,7 @@ The auditor can rely on a lawyer's evaluation that a loss is remote only when th
 
 The management representation letter states that management has disclosed all known actual or possible litigation and claims whose effects should be considered in preparing the financial statements, and that they have been accounted for and disclosed in accordance with the framework. The representations **supplement** the lawyer's response; they do not replace it. Management's word and the lawyer's independent corroboration serve different purposes, and the auditor needs both.
 
-<Logos of="healthcare-services-group" />
+<RealExample logos="healthcare-services-group" title="Letters that did not match what management said" />
 
 When the two do not match, the mismatch is what the auditor follows up. The [SEC found](https://www.sec.gov/files/litigation/admin/2021/33-10967.pdf) that in June 2015, Healthcare Services Group agreed to the outline of a settlement, for up to \$8 million, with workers who had sued over their pay. Its lawyers' letters told the auditor of settlement talks, and the auditor's papers recorded management saying that nothing significant had changed. The company accrued nothing and reported \$0.23 a share for the quarter. With the settlement, it would have been \$0.17. In August 2021, it paid \$6 million to settle, without admitting or denying the findings.
 
@@ -397,14 +397,14 @@ A significant lawsuit that is properly accounted for and disclosed does not chan
 
 <MultipleChoice id="MCQ-AUD-00785">
 
-Cub Entertainment, a nonissuer, is the defendant in a lawsuit that could result in damages larger than its total equity. Management gives the auditor a written representation that the lawsuit is properly accounted for and disclosed, but it refuses to let the auditor communicate with Cub's outside counsel about the case. The auditor cannot obtain sufficient appropriate evidence about the lawsuit by other means, concludes that the possible effects are material and pervasive, and does not withdraw. What type of opinion should the auditor express?
+Management of Cub Entertainment, a nonissuer, gives a written representation about a lawsuit but refuses to let the auditor communicate with outside counsel. The auditor cannot obtain the evidence by other means, and the possible effects are material and pervasive. What type of opinion should the auditor express?
 
 - An unmodified opinion, relying on management's written representation
   > Management's representations supplement the lawyer's response; they do not replace it. Without independent corroboration, the auditor lacks sufficient appropriate evidence.
 - An unmodified opinion with an emphasis-of-matter paragraph on the lawsuit
   > An emphasis-of-matter paragraph points to a matter that is properly presented and supported by evidence. It cannot make up for evidence the auditor was not allowed to obtain.
 - A qualified opinion because of a scope limitation imposed by management
-  > A qualified opinion fits a scope limitation whose possible effects are material but not pervasive. Damages that could exceed Cub's total equity are pervasive.
+  > A qualified opinion fits a scope limitation whose possible effects are material but not pervasive. The auditor concluded that these possible effects are pervasive.
 - [o] A disclaimer of opinion because of the scope limitation
   > Management's refusal is a scope limitation it imposed, and the possible effects are material and pervasive. An auditor that does not withdraw disclaims an opinion.
 
@@ -443,7 +443,7 @@ Two separate questions then shape the report. The litigation question is whether
 
 <MultipleChoice id="MCQ-AUD-00787">
 
-Cub Entertainment, a nonissuer, is the defendant in a lawsuit seeking damages of several times its total equity. Cub's lawyer responds fully to the letter of audit inquiry but states that the outcome is too uncertain to evaluate. Management describes the suit and its possible effects in the notes. After evaluating management's plans, the auditor concludes that substantial doubt about Cub's ability to continue as a going concern remains and that the disclosures are adequate. How should the auditor report?
+The lawyer for Cub Entertainment, a nonissuer, responds fully to the letter of audit inquiry but cannot evaluate the outcome of a lawsuit. The auditor concludes that substantial doubt about Cub's ability to continue as a going concern remains but that the suit and the doubt are adequately disclosed. How should the auditor report?
 
 - [o] An unmodified opinion with a separate going concern section
   > The lawsuit is properly disclosed, so there is no misstatement, and the lawyer's inability to predict the outcome is an uncertainty, not a scope limitation. Substantial doubt that remains calls for the separate going concern section.
@@ -491,7 +491,7 @@ A probable loss that can be reasonably estimated is accrued at the best estimate
 
 <MultipleChoice id="MCQ-AUD-00789">
 
-In October, Year 1, Kodiak Partners received a notice from its state tax department proposing a \$400,000 assessment of additional sales tax. Kodiak has disputed the assessment itself and has not consulted a lawyer about it. Management left the matter off its list of legal matters. Which procedure would most likely bring the assessment to the auditor's attention?
+In October, Year 1, Kodiak Partners received a notice from its state tax department proposing a \$400,000 assessment of additional sales tax. Kodiak has disputed the assessment itself and has not consulted a lawyer about it. Management left the matter off its list of legal matters. Which of the following procedures would most likely bring the assessment to the auditor's attention?
 
 - Sending letters of audit inquiry to the outside lawyers Kodiak consulted
   > The letters reach only lawyers Kodiak consulted, and no lawyer has worked on this matter, so no response would mention it.
@@ -508,7 +508,7 @@ The letter of audit inquiry and the legal expense invoices are aimed at matters 
 
 <MultipleChoice id="MCQ-AUD-00790">
 
-Bear Co.'s outside counsel replied to the letter of audit inquiry with a response effective February 1, Year 2, reporting no changes in Bear's pending lawsuits. Because of delays in completing the audit, the auditor will not obtain sufficient appropriate evidence for the opinion until March 25, Year 2. Management's written representations about litigation will be dated March 25. What should the auditor do about the lawyer's response?
+Outside counsel's response to the letter of audit inquiry, effective February 1, Year 2, reports no changes in Bear Co.'s pending lawsuits. The auditor will not obtain sufficient appropriate evidence for the opinion until March 25, Year 2. What should the auditor do about the response?
 
 - Date the report February 1, Year 2, to match the response
   > The report is dated when the auditor has obtained sufficient appropriate evidence for the opinion, not on the date of one piece of that evidence.
@@ -542,7 +542,7 @@ When the auditor learns that the entity has changed law firms or that its lawyer
 
 <MultipleChoice id="MCQ-AUD-00792">
 
-Grizzly Industries is an issuer and not an emerging growth company. Its litigation reserve is material, and evaluating management's estimate of it involved especially subjective auditor judgment, which the auditor discussed with the audit committee. Grizzly's accounting for and disclosure of the litigation are appropriate, and the auditor obtained sufficient appropriate evidence. How does the litigation affect the auditor's report?
+Grizzly Industries, an issuer but not an emerging growth company, has a material litigation reserve that involved especially subjective auditor judgment and was discussed with the audit committee. The accounting and disclosure are appropriate and supported by sufficient appropriate evidence. How does the litigation affect the auditor's report?
 
 - A qualified opinion, because the reserve rests on subjective estimates
   > Subjective judgment is not a misstatement or a lack of evidence. The accounting and disclosure are appropriate and supported, so the opinion is not modified.

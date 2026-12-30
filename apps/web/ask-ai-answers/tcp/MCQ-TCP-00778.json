@@ -1,6 +1,6 @@
 {
   "question": "MCQ-TCP-00778",
-  "hash": "0f3e8297c6e5",
+  "hash": "5617c1820d40",
   "answers": [
     {
       "id": "MCQ-TCP-00778.mcq-explain-choices.v4",
@@ -33,7 +33,7 @@
       "followups": [
         "Does the $50,000 land gain go on Schedule D?",
         "What if the insurer had paid $25,000?",
-        "How does Panda's forklift casualty differ from this one?"
+        "What if the insurance had exceeded the machine's basis?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"

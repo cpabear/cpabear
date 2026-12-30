@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02085",
+  "hash": "532287ad5fd0",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02085.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The auditor should regard the actuary as ordinarily no more objective than Grizzly's other employees. The paycheck decides this, not the credential.\n\n**As equal to that of an outside actuary, because of the credential.** The credential is tempting, because it is real evidence. But it shows that the actuary knows the field, which is competence. Objectivity is a separate question: could anything pull this person toward the answer that management wants? An outside actuary usually faces a smaller pull, since one client is not the whole livelihood.\n\n**As too low for the actuary's work to be used as evidence at all.** This goes too far the other way. Many companies use experts on their own staff, and no rule bars their work. A threat to objectivity means that the auditor needs more evidence on the source data, the assumptions, the methods, and the findings. It does not make the work worthless.\n\n**As ordinarily no greater than that of Grizzly's other employees.** This is the answer. Someone whom the entity employs depends on it for salary, promotion, and good standing, as a controller or a warehouse manager does. The title does not change that. So the auditor weighs the work as it would other information that Grizzly produces itself.\n\n**As settled once Grizzly confirms it in a written representation.** A written representation is the client's own word. The auditor obtains several of them, but they do not replace the auditor's own evaluation. Here the client would be vouching for the person who prepared its number.\n\nIf Grizzly had engaged an outside actuary, the auditor would still ask about interests and relationships, because management chose the firm and pays its fee.",
+      "followups": [
+        "How does the auditor get to understand an employed actuary's work?",
+        "What should the auditor look for in an outside actuary's engagement letter?",
+        "Which part of a pension valuation deserves the closest look?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02085.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the auditor weighs a specialist whom the client employs.\n\nA management's specialist is an expert in a field other than accounting or auditing whose work the entity uses to prepare its statements. The auditor cannot accept that work on the strength of a title. For a nonissuer, AU-C 501 has it do three things, as far as the importance of the work calls for: evaluate the specialist's competence, capabilities, and objectivity; obtain an understanding of the work; and evaluate whether it is appropriate evidence for the assertion.\n\nObjectivity asks whether bias, a conflict of interest, or the influence of others could change the specialist's judgment. Who pays matters most:\n\n- **Employed by the entity.** The threat is always there. The specialist ordinarily cannot be regarded as more objective than any other employee.\n- **Engaged from outside.** The threat is usually smaller, but not gone. The auditor reads the engagement letter and asks about interests and relationships.\n\nA threat to objectivity does not end the matter. It decides how much evidence the auditor needs on the work itself.\n\nGrizzly's actuary is on the payroll, so the second part of the rule does not apply. The professional credential helps with competence, provided that the actuary's experience is in pensions and not only in, say, property insurance. The work can be used once its data, assumptions, and methods have been tested. See [Evaluating a Management's Specialist](/textbook/aud/audit-evidence-and-procedures/using-the-work-of-others#evaluating-a-managements-specialist).",
+      "followups": [
+        "What is the difference between competence and capabilities?",
+        "When does the auditor need an actuary of its own?",
+        "Does an issuer's auditor follow the same approach?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02085.mcq-explain-choices": 1,
+    "MCQ-AUD-02085.mcq-concept": 1
+  }
+}

@@ -1,6 +1,6 @@
 {
   "question": "MCQ-BAR-00258",
-  "hash": "f13ca63fcc5d",
+  "hash": "12fe006dfaef",
   "answers": [
     {
       "id": "MCQ-BAR-00258.mcq-explain-choices.v1",
@@ -21,7 +21,7 @@
       "followups": [
         "What happens to precision as Cub raises recall?",
         "When would precision be the better measure?",
-        "How does the chapter's total cost formula settle the choice?"
+        "How would comparing total error costs settle the choice?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"

@@ -1,11 +1,11 @@
 {
   "question": "MCQ-FAR-00085",
-  "hash": "d7fdd1f671d7",
+  "hash": "4a095f551c32",
   "answers": [
     {
       "id": "MCQ-FAR-00085.mcq-explain-choices.v1",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $15,000. The sale realizes a $20,000 gain in net income, and because Polar presents OCI net of tax, the reclassification adjustment removes that gain from OCI net of its $5,000 tax effect.\n\n**$0.** This treats the sale as having no effect on OCI because the price equaled the carrying amount. The equal price means no new holding gain arose in Year 2, but the sale still realizes a gain of $120,000 - $100,000 = $20,000 in net income, so the gain held in AOCI must come out.\n\n**$5,000.** This is the tax effect of the reclassification, $20,000 × 25%, not the adjustment itself. Net of tax, the adjustment is $20,000 - $5,000 = $15,000.\n\n**$15,000.** This is the answer: $20,000 × (1 - 25%) = $15,000, a reduction of Year 2 OCI.\n\n**$20,000.** This is the adjustment before tax. Polar presents each OCI component net of tax, so the adjustment is shown net of its $5,000 tax effect.\n\nPolar's $400,000 of net income is there to distract. After the adjustment, AOCI for the securities returns to zero, and the sale does not change comprehensive income: the gain enters net income, and OCI gives it back.",
+      "text": "The answer is $15,000. The sale realizes a $20,000 gain in net income, and because Polar presents OCI net of tax, the reclassification adjustment removes that gain from OCI net of its $5,000 tax effect.\n\n**$0.** This treats the sale as having no effect on OCI because the price equaled the carrying amount. The equal price means no new holding gain arose in Year 2, but the sale still realizes a gain of $120,000 - $100,000 = $20,000 in net income, so the gain held in AOCI must come out.\n\n**$5,000.** This is the tax effect of the reclassification, $20,000 × 25%, not the adjustment itself. Net of tax, the adjustment is $20,000 - $5,000 = $15,000.\n\n**$15,000.** This is the answer: $20,000 × (1 - 25%) = $15,000, a reduction of Year 2 OCI.\n\n**$20,000.** This is the adjustment before tax. Polar presents each OCI component net of tax, so the adjustment is shown net of its $5,000 tax effect.\n\nAfter the adjustment, AOCI for the securities returns to zero, and the sale does not change comprehensive income: the gain enters net income, and OCI gives it back.",
       "followups": [
         "What would the reclassification be in the before-tax format?",
         "What journal entries record the sale and reclassification?",
@@ -29,7 +29,7 @@
     {
       "id": "MCQ-FAR-00085.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Find the realized gain.** Sale price less amortized cost: $120,000 - $100,000 = $20,000, in net income.\n2. **Check for a Year 2 holding gain.** The securities were carried at $120,000 and sold for $120,000, so no new gain arose in Year 2.\n3. **Find how much of the gain is in AOCI.** All $20,000 was recorded in OCI in Year 1, so all of it is reclassified.\n4. **Apply the tax.** The tax effect is $20,000 × 25% = $5,000. Net of tax: $20,000 - $5,000 = $15,000.\n5. **Match the presentation.** Polar presents components net of tax, so the line shows a $15,000 reduction of OCI.\n\nThe reclassification adjustment is $15,000. Net income of $400,000 is not needed.\n\nOn the exam, check whether the presentation is before tax or net of tax before you pick an amount; questions like this one usually offer both.",
+      "text": "1. **Find the realized gain.** Sale price less amortized cost: $120,000 - $100,000 = $20,000, in net income.\n2. **Check for a Year 2 holding gain.** The securities were carried at $120,000 and sold for $120,000, so no new gain arose in Year 2.\n3. **Find how much of the gain is in AOCI.** All $20,000 was recorded in OCI in Year 1, so all of it is reclassified.\n4. **Apply the tax.** The tax effect is $20,000 × 25% = $5,000. Net of tax: $20,000 - $5,000 = $15,000.\n5. **Match the presentation.** Polar presents components net of tax, so the line shows a $15,000 reduction of OCI.\n\nThe reclassification adjustment is $15,000.\n\nOn the exam, check whether the presentation is before tax or net of tax before you pick an amount; questions like this one usually offer both.",
       "followups": [
         "What if Polar presented OCI before tax?",
         "What if the sale price had been $110,000?",

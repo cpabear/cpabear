@@ -1,6 +1,6 @@
 {
   "question": "MCQ-ISC-00742",
-  "hash": "b96a386464fa",
+  "hash": "bbdf3aea70d0",
   "answers": [
     {
       "id": "MCQ-ISC-00742.mcq-explain-choices.v3",
@@ -20,7 +20,7 @@
       "text": "This question tests how the service auditor reaches its conclusion on a criterion when one of the controls addressing it failed.\n\nThe idea: the opinion is not a scorecard of individual controls. It asks whether, taking all the relevant controls together, the criterion was met. A failed control is a serious finding, but if another described, tested, and timely control was guarding the same risk, the criterion can still be met.\n\nThe rule: the conclusion that drives the opinion is reached for the criterion as a whole, considering every control that addresses it. Another control counts only if it is in the description, was tested and operated effectively, and addresses the same risk in time to meet the commitment. Whether harm occurred is not the test, and fixes made after the period's deviations do not enter the evaluation.\n\nApplied to the four findings:\n\n| Finding | Is it a control meeting all three conditions? |\n|---|---|\n| No breach on the 3 missed days | No: an outcome, not a control |\n| Quarterly access review | No: a different risk, and far too slow |\n| Backup reviewer named since | No: a later fix, for management's response |\n| SIEM alert on failed sign-ins, described and tested effective all year | Yes |\n\nApplied to Bear Co.: the daily review had 3 days without evidence in 40, more than the methodology tolerates, so it did not operate effectively. The SIEM alert covers the same risk, failed sign-in attempts, in real time, and was tested effective all year.\n\nSo the SIEM alert is the finding that would most likely support a conclusion that CC7.2 was still met. The 3 deviations are reported in the results either way. See [Is the Criterion Still Met?](/textbook/isc/soc-engagements/evaluating-soc-2-controls#is-the-criterion-still-met)",
       "followups": [
         "What qualitative factors weigh on whether a criterion is met?",
-        "How does the decision table treat this situation?",
+        "What if the other control had failed too?",
         "Where does management's backup reviewer fix appear?"
       ],
       "model": "claude-code",

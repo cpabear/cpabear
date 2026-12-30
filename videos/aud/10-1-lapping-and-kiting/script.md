@@ -154,7 +154,7 @@ text @j3 So give them to __@j3b* two different people__
 [left 38]
 image rubs-out 1:1 w=490
 [right]
-big @w1 The clerk writes off Maple Cafe's $1,000: // "__@w1b=yellow It will never pay.__"
+big @w1 The clerk writes off Maple Cafe's $1,000: // __@w1b=yellow "It will never pay."__
 text @w2 So a write-off needs a yes // from __@w2b* somebody away from the cash // and the accounts__
 small @w3 Often the treasurer's office
 --- @vac

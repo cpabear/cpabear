@@ -92,7 +92,7 @@ A few conventions are worth noticing. A dollar sign appears on the first amount 
 
 <MultipleChoice id="MCQ-FAR-00977">
 
-At December 31, Year 2, Bear Co. owes \$800,000 on a 6% term loan, payable in installments of \$100,000 each December 31. It also owes \$200,000 on a 6% note it gave an equipment supplier on July 1, Year 2, payable in ten annual installments of \$20,000 each July 1, beginning in Year 3. Interest on both has been paid through December 31, Year 2. What amount should Bear report as the current portion of long-term debt in its December 31, Year 2, balance sheet?
+At December 31, Year 2, Bear Co. owes \$800,000 on a term loan, payable in installments of \$100,000 each December 31, and \$200,000 on a note given to a supplier in Year 2, payable in ten annual installments of \$20,000 each July 1, beginning in Year 3. What amount should Bear report as the current portion of long-term debt in its December 31, Year 2, balance sheet?
 
 - \$20,000
   > This counts only the note's first installment. The term loan's \$100,000 installment due December 31, Year 3, is also due within one year.
@@ -260,7 +260,7 @@ stack max=2212000 Where it went
 
 <MultipleChoice id="MCQ-FAR-00980">
 
-At December 31, Year 1, Bear Co. had retained earnings of \$1,621,000 and 200,000 shares of common stock issued and outstanding. In Year 2, Bear reported net income of \$591,000 and other comprehensive income of \$1,500, issued 10,000 new shares, and bought back 5,000 shares, which it holds as treasury stock at a cost of \$225,000. In December, Year 2, after these share transactions, Bear declared and paid a cash dividend of \$1.20 per share. What amount should Bear report as retained earnings in its December 31, Year 2, balance sheet?
+At December 31, Year 1, Bear Co. had retained earnings of \$1,621,000 and 200,000 shares of common stock outstanding. In Year 2, it reported net income of \$591,000 and other comprehensive income of \$1,500, issued 10,000 shares, bought 5,000 treasury shares for \$225,000, and then paid a cash dividend of \$1.20 per share. What amount should Bear report as retained earnings in its December 31, Year 2, balance sheet?
 
 - \$1,741,000
   > This also subtracts the \$225,000 cost of the treasury stock. Under the cost method, treasury stock is a separate deduction from equity, not a reduction of retained earnings.
@@ -369,7 +369,7 @@ Investing activities report the cash paid and received for long-term assets and 
 
 <MultipleChoice id="MCQ-FAR-00983">
 
-Bear Co. reported Year 2 net income of \$591,000, which included depreciation of \$180,000, patent amortization of \$20,000, a \$15,000 gain on the sale of equipment, a \$10,000 gain on the sale of available-for-sale securities, and deferred income tax expense of \$20,000. During Year 2, Bear's receivables, inventories, and prepaid expenses increased by a total of \$169,000, and its accounts payable, accrued liabilities, and income taxes payable increased by a total of \$85,000. What amount should Bear report as net cash provided by operating activities?
+Bear Co.'s Year 2 net income was \$591,000 after depreciation of \$180,000, patent amortization of \$20,000, deferred income tax expense of \$20,000, and gains of \$15,000 on the sale of equipment and \$10,000 on the sale of available-for-sale securities. Its receivables, inventories, and prepaid expenses increased by \$169,000, and its accounts payable and accrued liabilities by \$85,000. What amount should Bear report as net cash provided by operating activities?
 
 - [o] \$702,000
   > \$591,000 + \$180,000 + \$20,000 - \$15,000 - \$10,000 + \$20,000 - \$169,000 + \$85,000.
@@ -585,7 +585,7 @@ Work from the balance sheet. If assets do not equal liabilities plus equity, rol
 
 :::
 
-<Logos of="spirit-airlines" />
+<RealExample logos="spirit-airlines" title="The right total, from the wrong sections" />
 
 A set can also tie and still be wrong. In March 2020, Spirit Airlines said that its 2019 statement of cash flows had \$142.1 million in the wrong section. When it was corrected, cash provided by operating activities went from \$409.2 million to \$551.3 million, and cash used in investing activities from \$314.8 million to \$456.9 million. The decrease in cash was \$25.8 million both times, so the bottom line gave no sign of the error ([Form 10-K/A for 2019](https://s204.q4cdn.com/112592003/files/doc_financials/2019/ar/2019-Form-10-KA.pdf), Note 22). A total that agrees proves the total, not the lines above it.
 
@@ -633,7 +633,7 @@ Two things stand out before you read a single number. Real statements are **cons
 
 ### Apple {/* #apple */}
 
-<Logos of="apple" />
+<RealExample logos="apple" title="Products and services on separate lines" />
 
 Apple designs and sells iPhones, Macs, and other devices, and sells services such as the App Store, iCloud, and AppleCare. SEC rules require a company to show each class of revenue that is more than 10% of the total, such as sales of products and revenue from services, as its own line, with its own cost. Services are about a quarter of Apple's sales, so Apple shows them separately, and the split shows how different the two businesses are: products earn a gross margin of about 39%, services about 76%.
 
@@ -838,7 +838,7 @@ When a company withholds shares from a vesting award to cover the employee's tax
 
 ### Costco {/* #costco */}
 
-<Logos of="costco" />
+<RealExample logos="costco" title="Membership fees on a line of their own" />
 
 Costco runs membership warehouse clubs. It shows **membership fees** as a separate line of revenue, recognized ratably over the one-year membership period, and the fees collected but not yet earned are a current liability, **deferred membership fees**. Membership fees are only 2% of Costco's revenue, but they equal about half of its operating income, because Costco prices its merchandise to earn a gross margin of only about 11%. Its income statement has no gross profit line: merchandise costs are simply the first of its operating expenses.
 
@@ -991,9 +991,9 @@ The fees total 20,000 × \$60 = \$1,200,000. Membership gives the right to shop 
 
 Apple and Costco both sell goods, so their statements share a shape with Bear's. A bank and a regulated utility look quite different, because their businesses are different.
 
-<Logos of="jpmorgan-chase" />
+<RealExample logos="jpmorgan-chase" title="A bank's income statement" />
 
-**A bank: JPMorgan Chase.** A bank's main business is borrowing money, mostly as deposits, and lending or investing it at a higher rate. So its income statement leads with revenue from fees and trading, then reports **interest income**, **interest expense**, and their difference, **net interest income**, which together make **total net revenue**. There is no cost of goods sold. The **provision for credit losses**, the expense that brings the allowance for credit losses to the losses the bank expects on its loans, gets its own line, because it is one of a bank's largest and most closely watched costs.
+JPMorgan Chase is a bank, and a bank's main business is borrowing money, mostly as deposits, and lending or investing it at a higher rate. So its income statement leads with revenue from fees and trading, then reports **interest income**, **interest expense**, and their difference, **net interest income**, which together make **total net revenue**. There is no cost of goods sold. The **provision for credit losses**, the expense that brings the allowance for credit losses to the losses the bank expects on its loans, gets its own line, because it is one of a bank's largest and most closely watched costs.
 
 ```statement
 JPMorgan Chase & Co.
@@ -1083,9 +1083,9 @@ Total liabilities and stockholders' equity | $4,424,900 | $4,002,814
 ===
 ```
 
-<Logos of="con-edison" />
+<RealExample logos="con-edison" title="A utility's income statement" />
 
-**A utility: Con Edison.** Con Edison delivers electricity, gas, and steam in and around New York City at rates set by its regulators. Its revenues are reported by service, and its largest operating costs are the power and gas it buys for its customers. **Taxes other than income taxes**, mostly property taxes on its plant, are 22% of its revenues. Interest is reduced by an **allowance for borrowed funds used during construction**, the utility version of capitalized interest: interest on money borrowed to build plant is added to the plant's cost instead of being expensed.
+Con Edison delivers electricity, gas, and steam in and around New York City at rates set by its regulators. Its revenues are reported by service, and its largest operating costs are the power and gas it buys for its customers. **Taxes other than income taxes**, mostly property taxes on its plant, are 22% of its revenues. Interest is reduced by an **allowance for borrowed funds used during construction**, the utility version of capitalized interest: interest on money borrowed to build plant is added to the plant's cost instead of being expensed.
 
 ```statement
 Consolidated Edison, Inc.

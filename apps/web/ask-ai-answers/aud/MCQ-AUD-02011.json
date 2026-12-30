@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02011",
+  "hash": "0c93e927d74a",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02011.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the manual approval that was not updated after the company's sales doubled. It has two conditions that shorten the time between tests: people perform it, and the business around it has outgrown it.\n\n**An automated price check in a system with strong general IT controls.** A program does the same thing every time unless someone changes it, and strong general IT controls guard against that. This kind of control can usually wait longest.\n\n**A manual approval that was not updated after the company's sales doubled.** This is the answer. A person has to do it properly each time, and with twice the sales there is less time for each item. The auditor also asks whether an approval designed for the old volume is still enough. When circumstances call for a control to change and it does not, that is a warning.\n\n**An automated discount calculation whose results are closely monitored.** Monitoring counts in the control's favor. If the calculation went wrong, someone at Panda would probably notice. It is weak monitoring that brings the next test forward.\n\n**An automated credit check on which the auditor plans to place little reliance.** The less that rests on a control, the less harm an old test can do. Heavy reliance would be a reason to test sooner.\n\nThe fact that none of the controls has changed is easy to take as comfort for all four. It is only the first condition for using last year's evidence. How long the auditor may go on using it, up to the limit of testing at least once in every third audit, depends on risk and on conditions like these.",
+      "followups": [
+        "What are the other conditions that shorten the time?",
+        "Can the auditor test the manual approval this year and next?",
+        "Why can automated controls wait longer than manual ones?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02011.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how long the auditor of a nonissuer may keep using evidence that a control worked.\n\nThe outer limit is fixed: an unchanged control must be tested at least once in every third audit. But that is a maximum, not a schedule. Inside it, the auditor decides for each control, and the question is how likely the control is to have weakened, and how much would go wrong if it had.\n\nThe time gets shorter as the risk of material misstatement rises and as the auditor relies more on the control. These conditions shorten it too, or rule out last year's evidence altogether:\n\n- a deficient control environment;\n- deficient monitoring of controls;\n- a significant manual element in the control;\n- changes in the people who matter to it;\n- circumstances that call for the control to change; and\n- deficient general IT controls.\n\nThe fifth is the least obvious, because it makes an **unchanged** control a concern. Growth, a new product, or a new location can leave a control behind.\n\nAt Panda Industries, the automated controls have the opposite features: strong IT controls, close monitoring, or little reliance. The manual approval depends on people and still works as it did when sales were half as large, so the auditor should test it soonest. See [What Shortens the Time Between Tests](/textbook/aud/audit-evidence-and-procedures/tests-of-controls#what-shortens-the-time-between-tests).",
+      "followups": [
+        "What if the approval covers a significant risk?",
+        "Does the same reasoning apply to an issuer?",
+        "What evidence would show that the approval is still adequate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02011.mcq-explain-choices": 1,
+    "MCQ-AUD-02011.mcq-concept": 1
+  }
+}

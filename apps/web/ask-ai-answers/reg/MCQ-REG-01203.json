@@ -1,6 +1,6 @@
 {
   "question": "MCQ-REG-01203",
-  "hash": "cbae8661deda",
+  "hash": "401d75843cee",
   "answers": [
     {
       "id": "MCQ-REG-01203.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-REG-01203.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests the basis and holding period of mutual fund shares bought by reinvesting distributions.\n\nIn plain English: when a fund reinvests a distribution, the investor is taxed on the distribution and then, in effect, uses it to buy more shares. That purchase is like any other. It gives the new shares a basis equal to the amount reinvested and starts their own holding period on the reinvestment date.\n\nThe rule: basis in a fund position is the original investment plus every distribution that was reinvested. Distributions taken in cash are taxed the same way but buy nothing, so they add nothing to basis. When the whole position is sold, any shares bought with distributions reinvested within the year before the sale are short-term. A draft that uses only the first check as basis taxes every reinvested distribution twice.\n\nApplied to Fern: total basis is $25,000 + $11,000 = $36,000, and total gain is $50,000 - $36,000 = $14,000. The shares bought with the $1,500 reinvested in the past 12 months sold for $1,600, a $100 short-term gain. Everything else is long-term: $48,400 of proceeds less $34,500 of basis, or $13,900.\n\nSee [Reinvested Dividends](/textbook/reg/taxation-of-individuals/how-to-review-form-1040#reinvested-dividends) for the chapter's example and the review error it describes.",
+      "text": "The question tests the basis and holding period of mutual fund shares bought by reinvesting distributions.\n\nIn plain English: when a fund reinvests a distribution, the investor is taxed on the distribution and then, in effect, uses it to buy more shares. That purchase is like any other. It gives the new shares a basis equal to the amount reinvested and starts their own holding period on the reinvestment date.\n\nThe rule: basis in a fund position is the original investment plus every distribution that was reinvested. Distributions taken in cash are taxed the same way but buy nothing, so they add nothing to basis. When the whole position is sold, any shares bought with distributions reinvested within the year before the sale are short-term. A draft that uses only the first check as basis taxes every reinvested distribution twice.\n\nApplied to Fern: total basis is $25,000 + $11,000 = $36,000, and total gain is $50,000 - $36,000 = $14,000. The shares bought with the $1,500 reinvested in the past 12 months sold for $1,600, a $100 short-term gain. Everything else is long-term: $48,400 of proceeds less $34,500 of basis, or $13,900.\n\nSee [Reinvested Dividends](/textbook/reg/taxation-of-individuals/how-to-review-form-1040#reinvested-dividends).",
       "followups": [
         "Are fund shares bought before 2012 covered securities?",
         "How are reinvested capital gain distributions treated?",

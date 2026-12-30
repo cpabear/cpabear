@@ -21,7 +21,7 @@
       "followups": [
         "What is the S corporation's version of this total?",
         "Would moving the capital gain to page 1 change line 1?",
-        "How did deducted draws affect Grizzly's analysis?"
+        "How would deducting partners' draws change this total?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"

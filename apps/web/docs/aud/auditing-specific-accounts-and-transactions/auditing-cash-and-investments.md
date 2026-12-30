@@ -79,13 +79,13 @@ table Check | On the list | At the bank
 
 **Example.** Kodiak Partners' December 31 bank reconciliation shows a balance per bank of \$425,000, outstanding checks of \$42,000, and a deposit in transit of \$15,000. The auditor agrees \$425,000 to the bank confirmation and recalculates: \$425,000 - \$42,000 + \$15,000 = \$398,000, which agrees with the general ledger. Using the cutoff bank statement through January 10, the auditor confirms that the outstanding checks cleared and that the bank recorded the \$15,000 deposit on January 2.
 
-<Logos of="patisserie-valerie" />
+<RealExample logos="patisserie-valerie" title="A cake shop's bank reconciliations" />
 
 Every reconciling item has to be followed up. Patisserie Valerie was a chain of cake shops in Britain. In 2016, one of its bank accounts held about £543,000 by the bank's own letter, next to £10.6 million of reconciling items. In another account, more than 300 of the deposits that it counted at year-end, September 30, were dated in October. The auditor did not follow them up. Britain's Financial Reporting Council, which [fined the audit firm £2.34 million](https://www.frc.org.uk/documents/1405/Grant_Thornton_Patisserie_Valerie_Final_Report.pdf) in 2021, wrote that "no reconciliation can be audited properly without checking the transaction date to see that it was before year end." The audit followed British standards, but the test is the same one.
 
 <MultipleChoice id="MCQ-AUD-00661">
 
-Bear Co.'s cashier receives cash, records cash receipts, and prepares the monthly bank reconciliation. The auditor suspects that the cashier has taken cash and concealed the shortage by leaving some checks off the list of outstanding checks on the December 31, Year 1, reconciliation. The auditor has obtained a cutoff bank statement directly from the bank. Which procedure would most likely detect the concealment?
+Bear Co.'s cashier, who prepares the bank reconciliation, may have concealed a theft by omitting checks from the December 31, Year 1, outstanding check list. The auditor has a cutoff statement directly from the bank. Which of the following procedures would most likely detect the concealment?
 
 - Tracing each check on the outstanding check list to the cutoff bank statement
   > This starts from the listed checks and confirms that they were real and cleared. A check left off the list is never selected, so this direction cannot find it.
@@ -110,7 +110,7 @@ To reconcile receipts, the auditor starts with deposits per bank, subtracts the 
 
 <MultipleChoice id="MCQ-AUD-00662">
 
-Kodiak Partners' auditor prepares a proof of cash for December, Year 1. Kodiak's bank statement shows checks paid of \$480,000 during December. Outstanding checks were \$55,000 at November 30 and \$70,000 at December 31, and deposits in transit were \$35,000 at December 31. Kodiak's cash disbursements journal shows \$475,000 for December. What amount of December disbursements does the proof of cash show as missing from Kodiak's books?
+Kodiak Partners' bank statement shows checks paid of \$480,000 in December, and its cash disbursements journal shows \$475,000. Outstanding checks were \$55,000 at November 30 and \$70,000 at December 31. What amount of December disbursements does a proof of cash show as missing from the books?
 
 - \$5,000
   > This compares checks paid per bank with disbursements per books without adjusting for outstanding checks. Checks outstanding at the start of the month were recorded in November, and checks outstanding at the end were recorded in December but not yet paid.
@@ -121,7 +121,7 @@ Kodiak Partners' auditor prepares a proof of cash for December, Year 1. Kodiak's
 - \$75,000
   > This adds the December 31 outstanding checks but does not subtract the November 30 ones, which the bank paid in December even though the books recorded them in November.
 
-In a proof of cash, checks paid per bank, less outstanding checks at the beginning of the month, plus outstanding checks at the end, should equal disbursements per books: \$480,000 - \$55,000 + \$70,000 = \$495,000. Kodiak's journal shows \$475,000, so \$20,000 of disbursements are missing from the books, which the auditor investigates. The deposits in transit belong to the receipts column and do not affect this calculation.
+In a proof of cash, checks paid per bank, less outstanding checks at the beginning of the month, plus outstanding checks at the end, should equal disbursements per books: \$480,000 - \$55,000 + \$70,000 = \$495,000. Kodiak's journal shows \$475,000, so \$20,000 of disbursements are missing from the books, which the auditor investigates.
 
 </MultipleChoice>
 
@@ -171,7 +171,7 @@ doc Postings to customer accounts ;; The same day
 
 <MultipleChoice id="MCQ-AUD-00663">
 
-At Panda Industries, the same employee opens the mail, prepares the daily deposit, and posts customer payments to the accounts receivable subsidiary ledger. The auditor is concerned that the employee may be stealing customer payments and covering the shortage with later payments from other customers. Which procedure would most likely detect this scheme?
+At Panda Industries, the same employee opens the mail, prepares the daily deposit, and posts customer payments to the accounts receivable subsidiary ledger. The auditor is concerned that the employee may be stealing customer payments and covering the shortage with later payments from other customers. Which of the following procedures would most likely detect this scheme?
 
 - Preparing a schedule of transfers between Panda's bank accounts around year-end
   > A bank transfer schedule is the tool for kiting, which exploits the float between banks. It says nothing about which customer accounts were credited for which payments.
@@ -188,7 +188,7 @@ The scheme described is lapping: stealing one customer's payment and applying la
 
 <MultipleChoice id="MCQ-AUD-00664">
 
-At Grizzly Inc., one clerk opens the mail, lists the customer checks received, prepares the daily bank deposit, and posts customer payments to the accounts receivable subsidiary ledger. A supervisor in another department approves all credit memos. Which change would most effectively prevent the clerk from lapping customer payments?
+At Grizzly Inc., one clerk opens the mail, lists the customer checks received, prepares the daily bank deposit, and posts customer payments to the accounts receivable subsidiary ledger. A supervisor in another department approves all credit memos. Which of the following changes would most effectively prevent the clerk from lapping customer payments?
 
 - [o] Having another employee post payments to customer accounts
   > Lapping requires one person who both handles receipts and posts to customer accounts. Without posting access, the clerk cannot credit an earlier customer's account with a later customer's payment to cover a theft.
@@ -207,7 +207,7 @@ Lapping requires an employee who handles cash receipts and can also post to cust
 
 **Kiting** exploits the float, the days between depositing a check in one bank and that check clearing the bank it was drawn on. Near year-end, an employee at Bear Co. writes a check on Bank A and deposits it in Bank B. If the deposit is recorded before year-end but the disbursement is recorded after year-end, the same cash appears in both accounts on the balance sheet, overstating cash. Kiting can also conceal a shortage in one account.
 
-<Logos of="keybank" />
+<RealExample logos="keybank" title="A check kite between three banks" />
 
 A kite can also be a way to borrow from the banks without asking. A payroll company in Indiana wrote checks on its account at one bank and deposited them at KeyBank, covered those with checks from a third bank, and covered the third bank with wires from KeyBank. The scheme began in 2014. In July 2019 the checks came back unpaid, and KeyBank [said that it was out about \$122 million](https://www.bankingdive.com/news/KeyCorp-SEC-fraud-wire-transfer/558946/). The company's owner pleaded guilty and in 2023 was [sentenced to eight years in prison](https://www.wvpe.org/wvpe-news/2023-11-03/elkhart-business-owner-to-serve-eight-years-in-prison-for-fraud). An audit looks for the same trick in the days around year-end.
 
@@ -254,7 +254,7 @@ Panda Industries moves cash between its accounts at two banks. The auditor prepa
 | 3 | Jan. 3 | Jan. 6 | Dec. 31 | Jan. 5 |
 | 4 | Jan. 2 | Jan. 5 | Jan. 2 | Jan. 4 |
 
-Which transfer most likely indicates kiting?
+Which of the following transfers most likely indicates kiting?
 
 - Transfer 1
   > Both sides were recorded in December, so the books count the cash only once. The check was still outstanding at year-end, which is ordinary float that the bank reconciliation lists as an outstanding check.
@@ -292,7 +292,7 @@ timeline 0..26 pad=0
 
 <MultipleChoice id="MCQ-AUD-00666">
 
-At December 31, Year 1, Bear Co.'s books show current assets of \$1,200,000 and current liabilities of \$600,000, and its loan agreement requires a current ratio of at least 1.8 to 1. Using the cutoff bank statement, the auditor finds that Bear recorded \$200,000 of checks to vendors on December 30 but did not mail them until January 14, Year 2. What is Bear's current ratio after the auditor's proposed correction?
+Bear Co., whose loan agreement requires a current ratio of at least 1.8 to 1, reports current assets of \$1,200,000 and current liabilities of \$600,000 at December 31, Year 1. It recorded \$200,000 of vendor checks in December but did not mail them until January. What is the corrected current ratio?
 
 - 1.50 to 1
   > This adds the \$200,000 back to accounts payable but not to cash. The checks were never released, so the cash was still Bear's at year-end.
@@ -309,7 +309,7 @@ Checks that are recorded but held until after year-end understate both cash and 
 
 <MultipleChoice id="MCQ-AUD-00667">
 
-The auditor of Polar Inc. suspects that Polar recorded checks to vendors in late December, Year 1, but held them until well into January, Year 2, to improve its current ratio. The auditor has obtained a cutoff bank statement covering January 1 through January 10, Year 2, directly from the bank. Which finding would most likely support the suspicion?
+The auditor of Polar Inc. suspects that Polar recorded checks to vendors in late December, Year 1, but held them until well into January, Year 2, to improve its current ratio. The auditor has obtained a cutoff bank statement covering January 1 through January 10, Year 2, directly from the bank. Which of the following findings would most likely support the suspicion?
 
 - [o] Most late-December checks to vendors had not cleared by January 10
   > Checks mailed promptly usually clear within about a week. Checks still outstanding at the end of the cutoff period suggest they were not released when Polar recorded them.
@@ -338,7 +338,7 @@ Classification drives the accounting, so the auditor gathers evidence about mana
 
 <MultipleChoice id="MCQ-AUD-00668">
 
-Grizzly Inc. keeps certificates for some of its equity securities in a safe at its headquarters, where it also keeps a large fund of cash on hand. A broker holds Grizzly's other securities. The auditor plans to inspect the certificates in the safe at the same time as counting the cash. What is the main reason for timing the two procedures this way?
+Grizzly Inc. keeps stock certificates and a large cash fund in a safe at its headquarters. The auditor plans to inspect the certificates at the same time as counting the cash. What is the main reason for this timing?
 
 - To verify that the securities are reported at their fair value
   > Inspecting certificates supports existence and ownership, not valuation. Fair value is tested by agreeing prices to an outside source or evaluating how management measured them, whenever the inspection takes place.
@@ -349,7 +349,7 @@ Grizzly Inc. keeps certificates for some of its equity securities in a safe at i
 - To limit the number of visits the audit team makes to the headquarters
   > Saving a visit may be a side benefit, but the reason for the timing is the quality of the evidence, not the audit team's convenience.
 
-Securities the client holds itself are inspected, and the inspection takes place at the same time as the cash count, or with all liquid assets under the auditor's control at once. Counting them at different times would let an employee hide a shortage in one by moving assets from the other between counts. The securities held by the broker are confirmed with the broker instead.
+Securities the client holds itself are inspected, and the inspection takes place at the same time as the cash count, or with all liquid assets under the auditor's control at once. Counting them at different times would let an employee hide a shortage in one by moving assets from the other between counts. Securities held by a broker are confirmed with the broker instead.
 
 </MultipleChoice>
 
@@ -359,7 +359,7 @@ For an **equity method investment**, the evidence for the entity's share of earn
 
 <MultipleChoice id="MCQ-AUD-00669">
 
-Bear Co. owns 30% of the common stock of Polar Inc. and accounts for the investment by the equity method. Polar's shares trade on a stock exchange, and Polar has the same year-end as Bear. Another firm audited Polar's Year 1 financial statements and expressed an unmodified opinion. Which of the following provides Bear's auditor with the primary evidence for Bear's share of Polar's Year 1 earnings?
+Bear Co. uses the equity method for its 30% investment in Polar Inc., a listed company. Another firm expressed an unmodified opinion on Polar's Year 1 financial statements. Which of the following provides the primary evidence for Bear's share of Polar's earnings?
 
 - [o] Polar's audited financial statements and the report on them
   > Bear's share of earnings is computed from Polar's net income, so the auditor reads Polar's audited statements and the auditor's report on them and decides whether they are satisfactory for this purpose.
@@ -370,7 +370,7 @@ Bear Co. owns 30% of the common stock of Polar Inc. and accounts for the investm
 - A written representation from Bear's management about Polar's income
   > A representation from the investor's own management is internal and cannot replace evidence from the investee's financial statements.
 
-For an equity method investment, the evidence for the investor's share of earnings comes from the investee's financial statements. The auditor reads the investee's audited statements and the auditor's report on them and decides whether they are satisfactory, and evaluates any difference between the two year-ends (here there is none). If Polar's statements were unaudited, or the report were not satisfactory, the auditor or another auditor would perform procedures on Polar's financial information. The market price and the share count are evidence about other matters.
+For an equity method investment, the evidence for the investor's share of earnings comes from the investee's financial statements. The auditor reads the investee's audited statements and the auditor's report on them and decides whether they are satisfactory, and evaluates any difference between the two year-ends. If Polar's statements were unaudited, or the report were not satisfactory, the auditor or another auditor would perform procedures on Polar's financial information. The market price and the share count are evidence about other matters.
 
 </MultipleChoice>
 
@@ -498,7 +498,7 @@ Grizzly Industries holds listed equity securities, corporate bonds, and a minori
 
 <MultipleChoice id="MCQ-AUD-00674">
 
-Panda Industries holds corporate bonds that trade infrequently. A broker holds the bonds, and Panda's investment committee approved their purchase. Management measures the bonds at fair value using prices from a pricing service, which develops them from recent trades of similar bonds. Which procedure would the auditor most likely perform to test the bonds' fair value at December 31, Year 1?
+Panda Industries measures its infrequently traded corporate bonds at fair value using prices that a pricing service develops from recent trades of similar bonds. Which of the following procedures would best test the bonds' fair value at December 31, Year 1?
 
 - Agree the prices to closing exchange prices on December 31, Year 1
   > This is the procedure for Level 1 securities with quoted prices in an active market. These bonds trade infrequently and have no closing exchange price to agree to.
@@ -533,7 +533,7 @@ stack max=120000 Panda has decided to sell
 
 <MultipleChoice id="MCQ-AUD-00675">
 
-Grizzly Inc. holds an available-for-sale corporate bond with an amortized cost of \$500,000 at December 31, Year 1. The bond's fair value is \$420,000, and the present value of the cash flows Grizzly expects to collect, which the auditor has tested, is \$470,000. Grizzly's investment committee minutes, its cash flow forecast, and management's written representation all indicate that Grizzly does not intend to sell the bond and will not need to. The bond pays interest at 5%. What amount of credit loss should the auditor expect Grizzly to recognize in earnings for Year 1?
+Grizzly Inc. has an available-for-sale bond with an amortized cost of \$500,000, a fair value of \$420,000, and expected cash flows with a present value of \$470,000. Grizzly does not intend to sell the bond and will not need to. What credit loss should it recognize in Year 1 earnings?
 
 - \$0
   > This sends the whole decline to other comprehensive income because Grizzly will not sell. When the expected cash flows fall short of amortized cost, the credit loss goes to earnings whatever the entity's intent.
@@ -544,7 +544,7 @@ Grizzly Inc. holds an available-for-sale corporate bond with an amortized cost o
 - \$80,000
   > The entire decline to fair value goes to earnings only if Grizzly intends to sell the bond or more likely than not will be required to sell it. The evidence shows neither.
 
-Because Grizzly does not intend to sell the bond and is not likely to be required to, only the credit loss goes to earnings. The credit loss is \$500,000 - \$470,000 = \$30,000, which is within the \$80,000 by which amortized cost exceeds fair value, so it is recognized in full through an allowance. The other \$50,000 of the \$80,000 decline goes to other comprehensive income. The present value of the expected cash flows is given, so the 5% coupon is not needed.
+Because Grizzly does not intend to sell the bond and is not likely to be required to, only the credit loss goes to earnings. The credit loss is \$500,000 - \$470,000 = \$30,000, which is within the \$80,000 by which amortized cost exceeds fair value, so it is recognized in full through an allowance. The other \$50,000 of the \$80,000 decline goes to other comprehensive income.
 
 </MultipleChoice>
 
@@ -588,7 +588,7 @@ For issuers, PCAOB AS 2310 requires the auditor to confirm cash and cash equival
 
 <MultipleChoice id="MCQ-AUD-00678">
 
-Polar Inc.'s December 31, Year 1, bank reconciliation shows a balance per bank of \$300,000, which agrees with the bank confirmation, outstanding checks of \$40,000, and a deposit in transit of \$25,000, for an adjusted balance of \$285,000 that agrees with the general ledger. Comparing the cutoff bank statement with the list of outstanding checks, the auditor finds a \$12,000 check dated December 28, Year 1, that cleared on January 5, Year 2, and is not on the list. What amount should Polar report as cash in this account at December 31, Year 1?
+Polar Inc.'s December 31, Year 1, bank reconciliation adjusts the \$300,000 bank balance for \$40,000 of outstanding checks and a \$25,000 deposit in transit to agree with the \$285,000 ledger balance. The outstanding list omits a \$12,000 check dated December 28 that cleared on January 5. How much cash should Polar report?
 
 - \$248,000
   > This subtracts all \$52,000 of outstanding checks but leaves out the \$25,000 deposit in transit, which Polar recorded in December and the bank credited later.
@@ -630,7 +630,7 @@ A transfer between the entity's own accounts should leave total cash unchanged, 
 
 <MultipleChoice id="MCQ-AUD-00680">
 
-Grizzly Inc. holds 10,000 shares of a listed company's common stock, which it bought in Year 1 for \$42 a share. The broker's confirmation reports the 10,000 shares and notes that 4,000 of them are pledged as collateral for a Grizzly bank loan. The closing price was \$50 a share on December 31, Year 1, and \$56 a share on February 15, Year 2, before the auditor's report date. What amount should the auditor expect Grizzly to report for these shares in its December 31, Year 1, balance sheet?
+Grizzly Inc.'s broker confirms 10,000 shares of a listed company, 4,000 of them pledged as collateral. The shares cost \$42 each and closed at \$50 on December 31, Year 1, and \$56 on February 15, Year 2. What amount should Grizzly report for them at December 31, Year 1?
 
 - \$300,000
   > This leaves out the 4,000 pledged shares. Pledging shares as collateral restricts them but does not transfer ownership, so Grizzly still reports them and discloses the pledge.

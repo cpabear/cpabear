@@ -25,7 +25,7 @@ Precision is how close the expectation is likely to be to the correct amount. A 
 ```drawing
 # How close is each expectation likely to be?
 text: Four bars around the right amount. A trend, such as last year's amount, has the widest bar and is the least precise. Then come a ratio, a reasonableness test such as units times price, and a regression, whose narrow bar makes it the most precise.
-slide: aud/8.2/number/3
+slide: aud/8.4/number/3
 svg h=530
 <text x="0" y="44">Trend</text><text x="0" y="86" class="ax">Last year's amount</text><bar x="640" y="16" width="1000" class="gray" />
 <text x="0" y="162">Ratio</text><text x="0" y="204" class="ax">Such as gross margin</text><bar x="780" y="134" width="720" class="gray" />
@@ -60,14 +60,14 @@ Ratio analysis pays off when the auditor knows which way a misstatement would pu
 
 Customers are taking half again as long to pay, or some of the receivables are not real. The auditor plans more work on the existence of receivables, such as confirmations, on the allowance for credit losses, and on the cutoff and occurrence of revenue.
 
-<Logos of="sunbeam" />
+<RealExample logos="sunbeam" title="Receivables that grew faster than sales" />
 
 Sunbeam, which made blenders, toasters, and grills, reported net earnings of \$109 million for 1997, after a loss the year before. Anyone who read its [annual report](https://www.sec.gov/Archives/edgar/data/3662/0000950170-98-000413.txt) could have worked out these growth rates, which are our arithmetic:
 
 ```drawing
 # What grew faster than Sunbeam's sales in 1997?
 text: Growth at Sunbeam in 1997, worked out from its annual report. Sales grew 19%, receivables grew 38%, and inventories grew 58%.
-slide: aud/8.3/hook/2
+slide: aud/8.6/hook/2
 columns h=320 % lines=1
 - gray Sales | 19%
 - green Receivables | 38%
@@ -78,7 +78,7 @@ Receivables grew about twice as fast as sales, and inventories about three times
 
 <MultipleChoice id="MCQ-AUD-00524">
 
-The auditor of Grizzly Inc. computes days' sales in receivables during planning. Grizzly's credit sales were \$3,650,000 in Year 1 and \$4,380,000 in Year 2. Its accounts receivable were \$300,000 at December 31, Year 1, and \$600,000 at December 31, Year 2. Its gross margin was 35% in both years. Using year-end receivables and a 365-day year, what is Grizzly's days' sales in receivables for Year 2?
+Grizzly Inc.'s credit sales were \$3,650,000 in Year 1 and \$4,380,000 in Year 2. Its receivables at December 31 were \$300,000 in Year 1 and \$600,000 in Year 2. Using year-end receivables and a 365-day year, what is its days' sales in receivables for Year 2?
 
 - 25 days
   > This divides the Year 1 receivables (\$300,000) by Year 2 daily sales (\$12,000). The ratio pairs each year's receivables with that year's sales.
@@ -89,7 +89,7 @@ The auditor of Grizzly Inc. computes days' sales in receivables during planning.
 - 60 days
   > This divides the Year 2 receivables by Year 1 daily sales (\$10,000). Year 2 receivables are compared with Year 2 sales.
 
-Days' sales in receivables is year-end receivables divided by average daily credit sales. For Year 2, daily credit sales are \$4,380,000 ÷ 365 = \$12,000, so the ratio is \$600,000 ÷ \$12,000 = 50 days, up from \$300,000 ÷ \$10,000 = 30 days in Year 1. Receivables doubled while sales rose 20%, which points the auditor toward the existence and valuation of receivables and the occurrence of revenue. The gross margin does not enter the computation.
+Days' sales in receivables is year-end receivables divided by average daily credit sales. For Year 2, daily credit sales are \$4,380,000 ÷ 365 = \$12,000, so the ratio is \$600,000 ÷ \$12,000 = 50 days, up from \$300,000 ÷ \$10,000 = 30 days in Year 1. Receivables doubled while sales rose 20%, which points the auditor toward the existence and valuation of receivables and the occurrence of revenue.
 
 </MultipleChoice>
 
@@ -162,7 +162,7 @@ Because the auditor presumes a risk of fraud in revenue recognition, AU-C 240 re
 ```drawing
 # Panda recorded more sales than its plant could make
 text: Units at Panda Industries. The plant can make 100,000 units a year. The recorded revenue implies 115,000 units sold, which is 15,000 more than the plant could have made.
-slide: aud/8.3/months/3
+slide: aud/8.6/months/3
 stack max=115000 The plant can make
 - gray 100000 100,000 units
 stack max=115000 Recorded revenue implies sales of 115,000 units
@@ -201,7 +201,7 @@ Analytical procedures alone are rarely enough for a **significant risk**. When t
 
 <MultipleChoice id="MCQ-AUD-00528">
 
-In the audit of Polar Inc., a nonissuer, the auditor identifies a significant risk that sales are recorded in Year 2 for goods shipped in Year 3. The auditor does not plan to rely on controls over shipping and billing and will respond with substantive procedures only. Polar's monthly sales follow a stable seasonal pattern. Which of the following responses meets AICPA standards?
+The auditor of Polar Inc., a nonissuer, identifies a significant risk that Year 2 sales include goods shipped in Year 3 and will respond with substantive procedures only. Polar's sales follow a stable seasonal pattern. Which of the following responses meets AICPA standards?
 
 - Substantive analytical procedures alone, if they are precise enough
   > Analytical procedures alone are rarely enough for a significant risk, and when the response is substantive procedures only, tests of details are required. A stable seasonal pattern does not change that.
@@ -227,7 +227,7 @@ The expectation is only as good as the data it is built on. The auditor consider
 
 <MultipleChoice id="MCQ-AUD-00529">
 
-Grizzly Inc. runs a chain of grocery stores whose staff, unlike most of the industry's, is mostly part-time. Its auditor plans a substantive analytical procedure for wages expense and is choosing the data for the expectation. Which source would give the most reliable basis for the expectation?
+Grizzly Inc. runs a chain of grocery stores whose staff, unlike most of the industry's, is mostly part-time. Its auditor plans a substantive analytical procedure for wages expense and is choosing the data for the expectation. Which of the following sources would give the most reliable basis for the expectation?
 
 - Average wages per worker published by a national trade group
   > External data are generally reliable, but an industry average may not be comparable to Grizzly's mostly part-time workforce.
@@ -253,7 +253,7 @@ The auditor forms an independent expectation of the recorded amount. Precision d
 
 <MultipleChoice id="MCQ-AUD-00530">
 
-Kodiak Corp. operates 12 hotels and reports room revenue of \$60,000,000. As a substantive analytical procedure, the auditor wants an expectation of room revenue precise enough to detect a misstatement of \$300,000. The auditor has tested the controls over Kodiak's reservation system, which records occupied room-nights and room rates. Which expectation would most likely be precise enough?
+Kodiak Corp. operates 12 hotels and reports room revenue of \$60,000,000. As a substantive analytical procedure, the auditor wants an expectation of room revenue precise enough to detect a misstatement of \$300,000. The auditor has tested the controls over Kodiak's reservation system, which records occupied room-nights and room rates. Which of the following expectations would most likely be precise enough?
 
 - Total room revenue for the current year compared with the prior year's total
   > A trend in annual totals is the least precise kind of expectation. It cannot detect a misstatement of half of one percent of revenue.
@@ -265,6 +265,145 @@ Kodiak Corp. operates 12 hotels and reports room revenue of \$60,000,000. As a s
   > A reasonableness test built from tested operating data and broken down by hotel and month gives the most precise expectation of the four.
 
 Precision depends on disaggregation, the predictability of the relationship, the reliability of the data, and the type of procedure. Multiplying occupied room-nights by the average rate is a reasonableness test, which is more precise than a trend or a ratio. Computing it for each of the 12 hotels for each month (144 expectations) catches differences that annual totals would average away, and the data come from a system whose controls the auditor tested. A trend, an industry ratio, or a sales budget could not reliably detect a \$300,000 misstatement in \$60,000,000 of revenue.
+
+</MultipleChoice>
+
+#### Where the Expectation Comes From {/* #where-the-expectation-comes-from */}
+
+Write the expectation down before you look at the recorded amount. Once you have seen the books, every choice you make (which rate, which headcount, which month a raise began) tends to drift toward them, and an expectation that borrows from the books proves nothing when it agrees with them.
+
+AU-C 520 and AS 2305 name much the same starting points. An expectation can come from:
+
+- The **prior period**, adjusted for the changes you know about
+- **Budgets and forecasts**, if they are predictions rather than goals
+- **Relationships within the year**, such as interest to debt
+- **Industry data**, if the entity is comparable
+- **Nonfinancial data**, such as payroll cost to the number of employees
+
+For many expenses, the strongest expectation starts from what drives the cost, taken from a source other than the people who record it. AS 2305 asks exactly that about data from inside the company: is the source independent of those responsible for the amount being audited?
+
+| Expense | What drives it | A source outside the account |
+|---|---|---|
+| Interest | Balances owed, rates, and dates | Loan agreements and lenders' confirmations |
+| Payroll | Employees, pay rates, and dates of raises | Personnel records and approved pay rates |
+| Rent | Locations, rents, and lease dates | Signed leases |
+
+How precise the expectation must be depends on what else the auditor plans. AU-C 520 accepts a less precise expectation when tests of details will also address the risk, and calls for a more precise one when the analytical procedure is the only test of it.
+
+<MultipleChoice id="MCQ-AUD-01961">
+
+Before developing an expectation, the auditor of Kodiak Corp. looked at recorded repairs expense of \$612,000. The auditor then chose a growth rate that gave an expectation of \$610,000 and accepted the \$2,000 difference. What is the main problem with this procedure?
+
+- [o] The expectation was fitted to the recorded amount
+  > The rate was chosen after the auditor saw the books, so the small difference was built in. It says nothing about whether \$612,000 is right.
+- The prior year's amount was used as a starting point
+  > The prior period, adjusted for known changes, is an accepted starting point for an expectation. The trouble is how the adjustment was chosen.
+- The difference of \$2,000 should have been investigated
+  > A difference this small would normally need no further work. Here it is small only because the rate was picked to make it so.
+- The growth rate should have been chosen by management
+  > The expectation is the auditor's own. Taking the rate from management would make it less independent, not more.
+
+An expectation is useful because it does not depend on the recorded amount. The auditor who writes it down first, from what drives the cost, learns something when the books agree with it. An auditor who has already seen the books can choose a rate, a headcount, or a date that brings the expectation close to them, even without meaning to. The two then agree because one was made from the other, and the comparison would not reveal a misstatement.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-01962">
+
+The auditor of Honey Entertainment, a nonissuer, planned to test utilities expense, which has no significant risk, with an analytical procedure and a sample of invoices. The auditor now decides to leave out the sample. How should the analytical procedure change?
+
+- Its threshold should be larger
+  > A larger threshold leaves more unexamined, so the procedure would prove less just when it has to prove more.
+- [o] Its expectation should be more precise
+  > The analytical procedure is now the only test of the risk, so it has to provide all of the evidence. A more precise expectation can detect smaller misstatements.
+- It needs no change from the original plan
+  > The original plan could accept a less precise expectation because the invoices would supply part of the evidence. That part is gone.
+- It cannot provide the evidence by itself
+  > Without a significant risk, a substantive analytical procedure may be the only substantive test, if it is precise enough and the account suits it.
+
+How precise an expectation must be depends on what else the auditor plans. AICPA standards accept a less precise expectation when tests of details also address the same risk and call for a more precise one when the analytical procedure stands alone. For utilities, that could mean expected cost by month and by location, from meter readings and the rates in effect, rather than last year's total. The threshold would stay the same or become smaller.
+
+</MultipleChoice>
+
+#### Building the Expectation in Pieces {/* #building-the-expectation-in-pieces */}
+
+AU-C 520 explains why detail helps: in a large total, an error can be hidden by something that offsets it, so monthly amounts may be more effective than annual ones, and comparisons by location usually are more effective than companywide ones. In practice, start a new piece each time something changes: a loan, a raise, a new location. The examples below are for Cub Co., a private company that runs 10 bakeries.
+
+**Interest.** Cub owed \$4,000,000 at 5% all year and borrowed \$1,000,000 more at 8% on July 1.
+
+```drawing
+# Each of Cub's loans gets its own line
+text: Cub's first loan, $4,000,000 at 5%, runs all year, so its interest is $200,000. Its second loan, $1,000,000 at 8%, starts on July 1 and runs for half the year, so its interest is $40,000.
+slide: aud/8.5/loans
+svg h=350
+<text x="0" y="40">$4,000,000 at 5%</text><text x="1680" y="40" text-anchor="end" font-weight="500">$200,000</text><bar x="0" y="62" width="1680" height="64" class="gray" />
+<text x="840" y="196">$1,000,000 at 8%</text><text x="1680" y="196" text-anchor="end" font-weight="500">$40,000</text><bar x="840" y="218" width="840" height="64" class="green" />
+<text x="0" y="340" class="sm">January 1</text><text x="840" y="340" class="sm">July 1</text><text x="1680" y="340" class="sm" text-anchor="end">December 31</text>
+[phone]
+svg h=370
+<text x="0" y="40">$4,000,000 at 5%</text><text x="760" y="40" text-anchor="end" font-weight="500">$200,000</text><bar x="0" y="62" width="760" height="64" class="gray" />
+<text x="0" y="206">$1,000,000 at 8%</text><text x="760" y="206" text-anchor="end" font-weight="500">$40,000</text><bar x="380" y="228" width="380" height="64" class="green" />
+<text x="0" y="350" class="sm">January 1</text><text x="380" y="350" class="sm">July 1</text><text x="760" y="350" class="sm" text-anchor="end">December 31</text>
+```
+
+- **The first loan:** \$4,000,000 × 5% = \$200,000
+- **The second loan:** \$1,000,000 × 8% × 6/12 = \$40,000
+- **Expected interest: \$240,000**
+
+A shortcut goes wrong here. The average balance is \$4,500,000 and the average of the two rates is 6.5%, which gives \$292,500. That is \$52,500 too high, because a simple average of the rates counts the small loan as much as the large one.
+
+**Payroll.** Cub had 60 employees at \$4,000 a month. Everyone got a 5% raise on July 1, to \$4,200, and 10 more employees started on October 1.
+
+| Months | Employees | Monthly pay | Expected |
+|---|---:|---:|---:|
+| January to June (6) | 60 | \$4,000 | \$1,440,000 |
+| July to September (3) | 60 | 4,200 | 756,000 |
+| October to December (3) | 70 | 4,200 | 882,000 |
+| **Year** | | | **\$3,078,000** |
+
+January's headcount and pay, carried through the year, would give 60 × \$4,000 × 12 = \$2,880,000, which is \$198,000 too low.
+
+**Rent.** Each of Cub's 10 bakeries rents its space for \$6,000 a month, so the auditor expects 10 × \$6,000 × 12 = \$720,000. The books show \$718,000. In total, the difference is \$2,000. Bakery by bakery, it is another story:
+
+| Bakery | Expected | Recorded | Difference |
+|---|---:|---:|---:|
+| Eight bakeries | \$576,000 | \$576,000 | \$0 |
+| Oak Street | 72,000 | 36,000 | (36,000) |
+| Main Street | 72,000 | 106,000 | 34,000 |
+| **Total** | **\$720,000** | **\$718,000** | **(\$2,000)** |
+
+Oak Street closed for renovation on July 1, and Cub stopped recording its rent, although it still owed it. On Main Street, a refundable deposit of \$34,000 for next year's bakery was recorded as rent. Two errors, each over \$30,000, almost cancel out in the total.
+
+<MultipleChoice id="MCQ-AUD-01963">
+
+Total rent expense for Grizzly Inc.'s 20 stores is within \$3,000 of the auditor's expectation. Which of the following would best show whether larger errors at individual stores offset one another in the total?
+
+- Comparing total rent expense with the prior year's total
+  > This compares one total with another. An error in one store's rent that offsets another's is hidden in both comparisons.
+- Lowering the threshold for the difference in total rent
+  > A smaller threshold still looks at one net number, and offsetting errors are what keep that number small.
+- [o] Comparing recorded and expected rent for each store
+  > Store by store, each error shows at its own size, because nothing in another store can offset it.
+- Asking the controller whether any errors offset each other
+  > The controller may not know, and inquiry alone is not enough evidence. The auditor can see the answer in the detail.
+
+A total is a net number, so an overstatement in one place and an understatement in another can leave it almost right. One store's unrecorded rent of \$40,000 and another's \$37,000 deposit charged to rent would show up as a difference of only \$3,000. Breaking the expectation down by store, by month, or by product gives each piece its own comparison. It costs little here, because each store has its own lease with a known rent.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-01964">
+
+Panda Industries owed \$9,000,000 at 4% and \$1,000,000 at 10% throughout Year 1. The auditor expected interest expense of \$10,000,000 times 7%, the simple average of the two rates. By how much does this amount exceed an expectation built loan by loan?
+
+- \$0
+  > This assumes that a simple average of the rates works. It would only if the two loans were the same size.
+- [o] \$240,000
+  > Loan by loan, interest is \$360,000 + \$100,000 = \$460,000, and \$700,000 - \$460,000 = \$240,000.
+- \$300,000
+  > This compares \$700,000 with 4% of all \$10,000,000, or \$400,000. The second loan bears 10%.
+- \$340,000
+  > This compares \$700,000 with the interest on the first loan alone, \$360,000, and leaves out the \$100,000 on the second.
+
+Each loan gets a line of its own: \$9,000,000 × 4% = \$360,000, and \$1,000,000 × 10% = \$100,000, for a total of \$460,000. The shortcut gives \$10,000,000 × 7% = \$700,000, which is \$240,000 too high, because a simple average counts the small, expensive loan as much as the large, cheap one. Weighted by the balances, the average rate is only 4.6%. An auditor who used the shortcut might investigate books that are right, or accept books that are wrong.
 
 </MultipleChoice>
 
@@ -281,7 +420,7 @@ How large a difference the auditor can accept depends on how much the procedure 
 ```drawing
 # One difference at Polar, between two thresholds
 text: Three amounts at Polar Inc. The difference is $35,000. It is below the $60,000 threshold for rent, which has a low risk, so the auditor accepts it there. It is above the $20,000 threshold for commissions, which have a higher risk, so the auditor investigates it there.
-slide: aud/8.2/limit/2
+slide: aud/8.4/limit/2
 columns h=320 $ lines=2
 - gray Threshold // for rent | 60000
 - green The // difference | 35000
@@ -309,6 +448,90 @@ The auditor of Kodiak Corp., a nonissuer, plans a substantive analytical procedu
   > Higher assessed risk calls for more persuasive evidence, so the auditor accepts smaller differences without investigating them.
 
 AU-C 330 requires more persuasive evidence as the assessed risk of material misstatement rises. For a substantive analytical procedure, that means a smaller acceptable difference: as the assessed risk increases, the amount of difference the auditor accepts without further investigation decreases. Higher performance materiality would point the other way, a clean prior-year history tends to lower the risk, and adding tests of details reduces the assurance the analytical procedure itself must give. Payroll's size is background.
+
+</MultipleChoice>
+
+#### Setting the Threshold as an Amount {/* #setting-the-threshold-as-an-amount */}
+
+AICPA and PCAOB standards give no percentage for the threshold. AU-C 520 says that it is influenced by materiality and by the assurance the auditor wants, with room for the possibility that several misstatements add up. The federal government's auditors do have a guide. The [Financial Audit Manual](https://www.gao.gov/assets/2026-06/GAO-26-108577%2C%20Financial%20Audit%20Manual%2C%20Volume%201%2C%20June%202026.docx) of June 2026, from the Government Accountability Office (GAO) and the Council of the Inspectors General on Integrity and Efficiency, suggests a limit of 20% or less of performance materiality when the auditor relies on the analytical procedure alone, and 30% or less when tests of details provide part of the evidence. Those percentages are a guide for federal audits, not an AICPA or PCAOB rule, but they show the idea: the more the procedure has to prove, the smaller the difference it can leave unexplained.
+
+**Example:** Performance materiality for Cub Co. is \$150,000. The auditor will rely on analytical procedures alone for three expenses with a low assessed risk, and decides before looking to accept differences of up to 20% of it, or \$30,000. The order matters: once you know the difference, it is easy to choose a threshold that fits it.
+
+| Expense | Expected | Recorded | Difference | Threshold of \$30,000 |
+|---|---:|---:|---:|---|
+| Interest | \$240,000 | \$246,000 | \$6,000 | Inside |
+| Payroll | 3,078,000 | 3,190,000 | 112,000 | **Outside** |
+| Rent, Oak Street | 72,000 | 36,000 | (36,000) | **Outside** |
+| Rent, Main Street | 72,000 | 106,000 | 34,000 | **Outside** |
+
+The payroll difference is only 3.6% of the expectation, which sounds small. It is also almost four times the threshold, so the auditor investigates it. That is why the threshold is an amount: a small percentage of a large balance can be material.
+
+```drawing
+# The same $30,000 around two of Cub's expectations
+text: Interest is recorded at $246,000, which is $6,000 from the expectation of $240,000 and inside the threshold of $30,000 either way. Payroll is recorded at $3,190,000, which is $112,000 from the expectation of $3,078,000, almost four times the threshold.
+slide: aud/8.5/limit/3
+svg h=435
+<text x="0" y="136">Interest</text>
+<rect x="515" y="80" width="400" height="84" fill="var(--tint)" /><rect x="515" y="80" width="4" height="84" fill="var(--green)" /><rect x="911" y="80" width="4" height="84" fill="var(--green)" />
+<path d="M715 80V164" stroke="var(--green)" stroke-width="5" /><text x="715" y="210" text-anchor="middle">$240,000</text>
+<circle cx="755" cy="122" r="14" fill="var(--text)" />
+<text x="1680" y="136" text-anchor="end" font-weight="500">$6,000 apart: accept</text>
+<text x="0" y="346">Payroll</text>
+<rect x="515" y="290" width="400" height="84" fill="var(--tint)" /><rect x="515" y="290" width="4" height="84" fill="var(--green)" /><rect x="911" y="290" width="4" height="84" fill="var(--green)" />
+<path d="M715 290V374" stroke="var(--green)" stroke-width="5" /><text x="715" y="420" text-anchor="middle">$3,078,000</text>
+<circle cx="1462" cy="332" r="14" fill="var(--text)" />
+<text x="1680" y="420" text-anchor="end" font-weight="500">$112,000 apart: investigate</text>
+small The green band is the expectation, give or take $30,000. The dot is the recorded amount
+[phone]
+svg h=560
+<text x="0" y="40">Interest</text>
+<rect x="0" y="64" width="270" height="84" fill="var(--tint)" /><rect x="0" y="64" width="4" height="84" fill="var(--green)" /><rect x="266" y="64" width="4" height="84" fill="var(--green)" />
+<path d="M135 64V148" stroke="var(--green)" stroke-width="5" /><text x="135" y="196" text-anchor="middle">$240,000</text>
+<circle cx="162" cy="106" r="14" fill="var(--text)" />
+<text x="760" y="40" text-anchor="end" font-weight="500">$6,000 apart: accept</text>
+<text x="0" y="310">Payroll</text>
+<rect x="0" y="334" width="270" height="84" fill="var(--tint)" /><rect x="0" y="334" width="4" height="84" fill="var(--green)" /><rect x="266" y="334" width="4" height="84" fill="var(--green)" />
+<path d="M135 334V418" stroke="var(--green)" stroke-width="5" /><text x="135" y="466" text-anchor="middle">$3,078,000</text>
+<circle cx="639" cy="376" r="14" fill="var(--text)" />
+<text x="760" y="530" text-anchor="end" font-weight="500">$112,000 apart: investigate</text>
+small The green band is the expectation, give or take $30,000. The dot is the recorded amount
+```
+
+Splitting an account does not multiply what the auditor can accept. If payroll were compared month by month, twelve differences of \$25,000 in the same direction would each be under \$30,000 and would add up to \$300,000, twice performance materiality. So the auditor looks at the pieces and at their sum. The government's manual says the same: when the data are split up, the limit still applies to the year.
+
+The interest on the national debt shows how much a few percent can be. At the end of fiscal 2025 and 2026, the federal debt held by the public was \$30.3 trillion and \$32.4 trillion. Take the average balance of each kind of security, times its average rate, and you would expect about \$1,043 billion of interest for fiscal 2026. The [audited schedules](https://www.gao.gov/assets/gao-27-108795.pdf) show \$1,084 billion. The difference is less than 4%, and it is about \$40 billion. (The expectation is ours, not that of GAO, which audits the schedules and gave them a clean opinion.) The main thing it left out is in the notes: \$70 billion of inflation adjustments on inflation-protected securities, which their average stated rates of about 1% do not include. That is more than the whole gap, so the rest of our estimate runs a little high. A gap can mean that the books are wrong, or that the expectation is missing a piece.
+
+<MultipleChoice id="MCQ-AUD-01965">
+
+Bear Co.'s recorded payroll expense is \$8,200,000, which is 2.5% above the auditor's expectation of \$8,000,000. Before comparing the two, the auditor set a threshold of \$60,000 for this procedure. What should the auditor do?
+
+- Accept the expense, since 2.5% is a small difference
+  > A small percentage of a large balance can still be a large amount. The threshold is \$60,000, not a percentage of payroll.
+- Raise the threshold, since the expectation was close
+  > A threshold that is changed after the comparison to fit the difference no longer tests anything.
+- Propose an adjustment of \$200,000 to payroll expense
+  > The difference is not yet a misstatement. The expectation may be missing something, so the auditor first looks for the cause.
+- [o] Investigate, since the difference is \$200,000
+  > The difference is \$8,200,000 - \$8,000,000 = \$200,000, more than three times the \$60,000 that the auditor decided to accept.
+
+The threshold is an amount, set before the comparison from materiality and the assurance that the auditor wants. AICPA and PCAOB standards give no percentage for it, and a percentage of the account's own balance would be a poor guide: 2.5% sounds small, but of \$8,000,000 it is \$200,000. Since that is more than \$60,000, the auditor asks management for the reason, corroborates the answer, and performs other procedures if it cannot be corroborated.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-01966">
+
+The auditor of Polar Inc. compares rental revenue with an expectation month by month. The threshold for the year is \$40,000. In every month, recorded revenue is about \$30,000 more than expected. Which of the following is the best conclusion?
+
+- [o] The differences need work, since they total \$360,000
+  > All twelve point the same way, so they add up: 12 × \$30,000 = \$360,000, nine times the threshold for the year.
+- No month needs work, since each is under the threshold
+  > The \$40,000 is the most that the auditor accepts for the year. Splitting the account does not multiply it by twelve.
+- Only the month with the largest difference needs work
+  > No month stands out here. The pattern across all of them is what needs an explanation.
+- The auditor should set a threshold of \$40,000 a month
+  > Twelve limits of \$40,000 could let as much as \$480,000 of differences for the year go unexamined.
+
+Comparing by month makes an expectation more precise, but it does not raise the amount that the auditor can leave unexplained. So the auditor looks at the pieces and at their sum. Differences in opposite directions may offset, but twelve in the same direction suggest one cause that runs all year, such as rent recorded for units that are empty, or an expectation that leaves out a rent increase. The auditor looks for that cause and corroborates it.
 
 </MultipleChoice>
 
@@ -341,6 +564,72 @@ With commissions at 5% of sales, expected commission expense is 5% × \$10,000,0
 
 </MultipleChoice>
 
+#### An Explanation Needs an Amount {/* #an-explanation-needs-an-amount */}
+
+An explanation can be true and still not be enough. "We were busy, so there was a lot of overtime" says why payroll might be higher than expected. It does not say how much higher, so it cannot show that overtime, rather than an error, is the whole difference.
+
+**Example:** Cub Co.'s recorded payroll is \$112,000 over the auditor's expectation, and the threshold is \$30,000. Management says that the cause is overtime.
+
+- **Ask for the amount:** Management's records show 2,500 hours of overtime at an average of \$36 an hour, or \$90,000.
+- **Corroborate it:** The auditor agrees a sample of the hours to approved time sheets, and the rates to the approved pay rates.
+- **Update the expectation:** \$3,078,000 + \$90,000 = \$3,168,000.
+- **Compare again:** \$3,190,000 - \$3,168,000 = **\$22,000**, inside the threshold.
+
+The government's [Financial Audit Manual](https://www.gao.gov/assets/2026-06/GAO-26-108577%2C%20Financial%20Audit%20Manual%2C%20Volume%201%2C%20June%202026.docx) works through a similar case. The auditor expects interest of \$80 million (average loans of \$1 billion at 8%) and will accept a difference of \$5 million. The books show \$95 million. The explanation that "we borrowed more money this year and interest rates are higher than last year" would not be adequate, the manual says, because it gives a direction and not an amount. This would be: the rate averaged 9% rather than 8%, or \$10 million more, and \$100 million more was borrowed for half the year, or \$4.5 million more (\$50 million on average, at 9%). Together they explain \$14.5 million of the \$15 million, once the auditor has checked them against lenders' correspondence and loan statements.
+
+If the explanation cannot be supported, the manual gives the auditor two ways on: make the expectation more precise and compare again, or put the analytical procedure aside and test the details.
+
+<RealExample logos="netflix" title="Interest that the notes alone do not explain" />
+
+Netflix reported \$777 million of interest expense in its [annual report for 2025](https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm). Its notes have fixed rates that average about 4.75%, and it owed \$15,653 million on them at the start of the year and \$14,519 million at the end. The average balance of \$15,086 million times 4.75% is an expectation of about \$717 million (ours, not its auditor's), so the books are about \$60 million higher. "We borrowed more" cannot be the reason, because the notes went down. The report gives a reason with an amount: in December 2025, Netflix arranged a \$59 billion bridge loan for a planned purchase of Warner Bros., and although it had borrowed nothing under it by the end of the year, about \$60 million of interest expense came from arranging the financing. An auditor would look at the loan agreement and the fees.
+
+```drawing
+# Netflix's reason covers the rest of its interest expense
+text: Netflix reported $777 million of interest expense for 2025. The expectation from its notes explains about $717 million, and arranging the bridge loan explains about $60 million.
+slide: aud/8.5/back/2
+stack max=777 Interest expense in the annual report, in millions
+- gray 777 $777
+stack max=777 What we can explain
+- green 717 $717 ;; Interest on the notes
+- green 60 $60 ;; The bridge loan
+```
+
+The report also says that interest on the notes was \$716 million, so our expectation was very close, and part of that is luck. Three notes were repaid in February and June. Note by note, counting those three only until they were repaid, the expectation would be about \$700 million.
+
+<MultipleChoice id="MCQ-AUD-01967">
+
+Kodiak Corp.'s recorded freight expense exceeds the auditor's expectation by \$90,000. The threshold is \$25,000. Which of the following explanations, once corroborated, would be enough for the auditor to accept the recorded amount?
+
+- Fuel prices and the miles driven both rose this year
+  > This may be true, and it gives a direction but no amount. It cannot show that it accounts for \$90,000 rather than \$10,000.
+- A new delivery route added \$20,000 of freight expense
+  > This has an amount, but it leaves \$90,000 - \$20,000 = \$70,000 unexplained, well over the threshold.
+- A refund from a carrier cut freight expense by \$75,000
+  > A refund makes the expense lower, and the books are too high. Counting it would widen the difference to \$165,000.
+- [o] A fuel surcharge added \$75,000 of freight expense
+  > The amount is in the right direction and leaves \$90,000 - \$75,000 = \$15,000, which is within the \$25,000 threshold.
+
+A useful explanation has a direction, an amount, and support. The auditor adds the corroborated amount to the expectation and compares again: whatever is left has to be within the threshold. The surcharge explains \$75,000 of the \$90,000, so \$15,000 remains and the auditor can stop. "Prices and miles rose" may be the true cause, but until management puts an amount on it and the auditor supports that amount, an error could make up the rest.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-01968">
+
+Recorded payroll expense at Panda Industries is higher than the auditor's expectation. Management attributes \$90,000 of the difference to 2,000 hours of overtime at \$45 an hour. Which of the following would best corroborate this explanation?
+
+- Multiplying the 2,000 hours by the \$45 rate again
+  > This checks the arithmetic. It does not show that anybody worked the hours or was paid the rate.
+- Asking the payroll manager whether overtime rose
+  > Another inquiry gives a second opinion from inside the company, and an answer about direction rather than amount.
+- [o] Agreeing the hours and rates to approved records
+  > Approved time sheets and authorized pay rates support both parts of the amount, the 2,000 hours and the \$45.
+- Comparing the year's overtime with the prior year's
+  > A rise from last year is consistent with the explanation, but it does not show that this year's hours are real.
+
+An explanation is not evidence until the auditor corroborates it. Management's has the right form, because it names an amount and how it was built: 2,000 hours × \$45 = \$90,000. Each part then needs support from outside the explanation, such as a sample of the hours agreed to time sheets that supervisors approved, and the rates agreed to authorized pay rates. If the records support only 1,200 hours, the overtime explains \$54,000, and the rest of the difference is still open.
+
+</MultipleChoice>
+
 ### Worked Example {/* #worked-example */}
 
 Sloth Security sells alarm monitoring under monthly contracts. The auditor plans a substantive analytical procedure for revenue.
@@ -356,7 +645,7 @@ Notice that management's explanation did not end the work. The auditor corrobora
 ```drawing
 # Is Sloth's revenue within $40,000 of the expectation?
 text: Sloth's recorded revenue of $1,265,000 against two expectations, each with a threshold of $40,000 either way. The first expectation is $1,200,000, and recorded revenue is $65,000 away, outside the threshold. After the price rise is confirmed and included, the expectation is $1,230,000, and recorded revenue is $35,000 away, inside the threshold.
-slide: aud/8.2/limit
+slide: aud/8.4/limit
 svg h=505
 <text x="1680" y="40" text-anchor="end" font-weight="500">Recorded: $1,265,000</text>
 <text x="0" y="136">First expectation</text>
@@ -386,13 +675,13 @@ svg h=580
 small The green band is the expectation, give or take $40,000
 ```
 
-<Logos of="dominos" />
+<RealExample logos="dominos" title="Advertising fees that an auditor can predict" />
 
 You could run the same procedure on a real company. Domino's [annual report for fiscal 2025](https://www.sec.gov/Archives/edgar/data/1286681/000119312526062321/dpz-20251228.htm) says that each U.S. store owes 6% of its sales to an advertising fund. Take the sales of all U.S. stores, subtract those of the stores that Domino's owns, and franchisees sold about \$9.6 billion. That subtraction is ours, and so is the expectation: 6% of those sales, or about \$575 million. Domino's recorded about \$559 million of advertising fees from them, less than 3% lower. The report has an explanation: some stores pay less because of "certain incentives and waivers." An auditor would ask for the list of waivers and see whether it adds up to the difference.
 
 <MultipleChoice id="MCQ-AUD-00533">
 
-As a substantive analytical procedure, the auditor of Panda Industries develops an expectation of interest expense for Year 2. Panda had \$5,000,000 of 6% notes payable outstanding all year, and on April 1, Year 2, it borrowed another \$2,000,000 on an 8% note. No interest was capitalized. The auditor agreed both notes' principal amounts and rates to confirmations from the lenders. Recorded interest expense is \$436,000, and the auditor will investigate any difference over \$12,000. What is the auditor's expectation of interest expense for Year 2?
+According to its lenders' confirmations, Panda Industries had \$5,000,000 of 6% notes payable outstanding throughout Year 2 and borrowed another \$2,000,000 at 8% on April 1, Year 2. What is the auditor's expectation of interest expense for Year 2?
 
 - \$340,000
   > This includes only three months of interest on the new note, as if it ran from January through March. The note was outstanding from April 1 to December 31, nine months.
@@ -403,7 +692,7 @@ As a substantive analytical procedure, the auditor of Panda Industries develops 
 - \$460,000
   > This charges a full year of interest on the new note. It was borrowed on April 1, so only nine months of interest accrued in Year 2.
 
-Expected interest expense is \$300,000 + \$120,000 = \$420,000, built from data the auditor has tested (the confirmed principal amounts and rates). Recorded interest expense of \$436,000 exceeds the expectation by \$16,000, more than the \$12,000 threshold, so the auditor asks management for an explanation, corroborates it with evidence such as the loan documents, and performs other procedures if it cannot be corroborated. A difference that remains unexplained is treated as a potential misstatement.
+Expected interest expense is \$300,000 + \$120,000 = \$420,000, built from data the auditor has tested (the confirmed principal amounts and rates). If recorded interest expense differs from the expectation by more than the threshold, the auditor asks management for an explanation, corroborates it with evidence such as the loan documents, and performs other procedures if it cannot be corroborated. A difference that remains unexplained is treated as a potential misstatement.
 
 </MultipleChoice>
 
@@ -417,7 +706,7 @@ If the review reveals a previously unrecognized risk of material misstatement, f
 
 <MultipleChoice id="MCQ-AUD-00534">
 
-During the overall review near the end of the audit of Grizzly Inc., the auditor notices that December revenue was 30% of the year's revenue, compared with about 10% in each of the prior three years, and that year-end receivables nearly doubled. None of the audit procedures performed addressed December sales. The report is due to the bank in five days. What should the auditor do?
+The auditor's overall review of Grizzly Inc. shows that December revenue was 30% of the year's revenue, compared with about 10% in prior years, and that receivables nearly doubled. None of the audit procedures performed addressed December sales. What should the auditor do?
 
 - [o] Revise the risk assessment and perform additional audit procedures
   > A previously unrecognized risk found in the overall review leads the auditor to revise the risk assessment and perform further procedures before issuing the report, including considering whether the pattern points to fraud.
@@ -459,7 +748,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-AUD-00535">
 
-Bear Co. owns an office building with 50 units leased under one-year leases at fixed monthly rents. As a substantive procedure, the auditor multiplies the units leased each month, taken from lease records the auditor tested, by each lease's monthly rent and compares the total with recorded rental revenue. Bear's tenants pay by the fifth of each month. Which type of analytical procedure is the auditor performing, and is rental revenue the kind of account that generally suits a substantive analytical procedure, respectively?
+To test Bear Co.'s rental revenue, the auditor multiplies the units leased each month, taken from tested lease records, by their fixed rents. Which type of analytical procedure is this, and does rental revenue generally suit a substantive analytical procedure, respectively?
 
 - Ratio analysis; yes
   > Ratio analysis compares ratios such as gross margin with prior periods, budgets, or the industry. Building an estimate from units and rents is a different technique.
@@ -470,13 +759,13 @@ Bear Co. owns an office building with 50 units leased under one-year leases at f
 - Regression analysis; yes
   > A regression uses a statistical model of the relationship between the account and its drivers. Multiplying units by rent is a direct estimate, not a statistical model.
 
-A reasonableness test builds an independent estimate of an amount from operating data, such as units times price, and typically gives moderate to high precision. Here the units leased each month come from tested lease records and the rents are fixed by the leases, so the relationship is plausible and predictable. That is why income statement accounts such as rental revenue often suit substantive analytical procedures better than balance sheet accounts, which are snapshots that a few unusual transactions can affect. When tenants pay does not affect the procedure.
+A reasonableness test builds an independent estimate of an amount from operating data, such as units times price, and typically gives moderate to high precision. Here the units leased each month come from tested lease records and the rents are fixed by the leases, so the relationship is plausible and predictable. That is why income statement accounts such as rental revenue often suit substantive analytical procedures better than balance sheet accounts, which are snapshots that a few unusual transactions can affect.
 
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-AUD-00536">
 
-Kodiak Corp., an issuer, recorded several large sales contracts near year-end, and its auditor identifies a significant risk that revenue is overstated. The auditor tested the controls over revenue, found them effective, and will rely on them. For substantive evidence, the auditor plans only an analytical procedure that compares revenue with an expectation built from tested shipping data, by product line and by month. Is the substantive plan acceptable under PCAOB standards?
+The auditor of Kodiak Corp., an issuer, identifies a significant risk that large year-end contracts overstate revenue. Relying on effective controls, the auditor plans only one substantive procedure, an analytical procedure using tested, disaggregated shipping data. Is the substantive plan acceptable under PCAOB standards?
 
 - Acceptable, since the auditor will rely on effective controls
   > Reliance on controls does not remove the requirement. AICPA standards require tests of details for a significant risk only when the response is substantive procedures alone, but PCAOB standards require them for every significant risk.
@@ -493,7 +782,7 @@ Analytical procedures are rarely enough by themselves for a significant risk. Un
 
 <MultipleChoice id="MCQ-AUD-00537">
 
-As a substantive analytical procedure, the auditor of Grizzly Inc. develops an expectation of wages expense for Year 2. The tested payroll system shows 120 employees from January through June and 130 employees from July through December, and the union contract fixes average pay at \$5,000 per employee per month all year. Recorded wages expense is \$7,640,000. Performance materiality is \$200,000, and the auditor will investigate any difference over \$100,000. What is the auditor's expectation of wages expense, and should the auditor investigate the difference, respectively?
+Grizzly Inc.'s tested payroll system shows 120 employees from January through June and 130 from July through December, at average pay of \$5,000 per month. Recorded wages are \$7,640,000, performance materiality is \$200,000, and the investigation threshold is \$100,000. What is the auditor's expectation, and should the auditor investigate the difference, respectively?
 
 - \$7,200,000; yes
   > This uses 120 employees for all 12 months. Headcount rose to 130 on July 1, so the second half of the year needs the higher count.

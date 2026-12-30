@@ -1,6 +1,6 @@
 {
   "question": "MCQ-REG-00905",
-  "hash": "37c08a291061",
+  "hash": "d0878e8436da",
   "answers": [
     {
       "id": "MCQ-REG-00905.mcq-explain-choices.v4",
@@ -29,7 +29,7 @@
     {
       "id": "MCQ-REG-00905.mcq-steps.v4",
       "preset": "mcq-steps",
-      "text": "1. **Classify the position.** The deduction has a reasonable basis but not substantial authority, and it is not a tax shelter or reportable transaction.\n2. **Check disclosure.** Taylor did not disclose it, so the standard is substantial authority. The position falls short, so it is unreasonable.\n3. **Check for a way out.** Taylor cannot show reasonable cause and good faith, so the §6694(a) penalty applies.\n4. **Find the base.** The base is the income Taylor derived from the return: the $2,400 fee. The $9,000 understatement is not the base.\n5. **Compute 50%.** 50% × $2,400 = $1,200.\n6. **Compare with the minimum.** The greater of $1,000 or $1,200 is $1,200.\n\nThe penalty is $1,200. On the exam, decide first whether the position was disclosed, because that sets the standard, and only then compute.",
+      "text": "1. **Classify the position.** The deduction has a reasonable basis but not substantial authority.\n2. **Check disclosure.** Taylor did not disclose it, so the standard is substantial authority. The position falls short, so it is unreasonable.\n3. **Check for a way out.** Taylor cannot show reasonable cause and good faith, so the §6694(a) penalty applies.\n4. **Find the base.** The base is the income Taylor derived from the return: the $2,400 fee. The $9,000 understatement is not the base.\n5. **Compute 50%.** 50% × $2,400 = $1,200.\n6. **Compare with the minimum.** The greater of $1,000 or $1,200 is $1,200.\n\nThe penalty is $1,200. On the exam, decide first whether the position was disclosed, because that sets the standard, and only then compute.",
       "followups": [
         "What if Taylor's fee had been $1,500?",
         "How is §6694(b) reduced by a §6694(a) penalty?",

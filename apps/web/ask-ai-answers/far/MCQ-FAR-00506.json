@@ -1,6 +1,6 @@
 {
   "question": "MCQ-FAR-00506",
-  "hash": "b3ce9c792ce1",
+  "hash": "84226db34bc3",
   "answers": [
     {
       "id": "MCQ-FAR-00506.mcq-explain-choices.v1",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-FAR-00506.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This review question combines two rules: the default for sharing profits and losses, and what happens when a solvent partner has a capital deficiency in liquidation.\n\n**Silent agreement.** If the partnership agreement says nothing about how profits and losses are shared, partners share them equally, regardless of capital balances or time devoted to the business. That rule covers gains and losses on realization too, so Kodiak's $90,000 loss is $30,000 each.\n\n**Deficiency of a solvent partner.** A capital deficiency is a debit balance after losses are allocated, and the partner owes it to the partnership. If the partner can pay, it contributes cash to bring its account to zero, and the other partners keep their full balances. Only when the partner cannot pay do the others absorb the deficiency.\n\n| Partner | Capital before | Loss (equal) | Balance | Panda pays | Cash received |\n|---|---:|---:|---:|---:|---:|\n| Bear | $70,000 | ($30,000) | $40,000 | | $40,000 |\n| Polar | 60,000 | (30,000) | 30,000 | | 30,000 |\n| Panda | 20,000 | (30,000) | (10,000) | $10,000 | 0 |\n| Total | $150,000 | ($90,000) | $60,000 | $10,000 | $70,000 |\n\nCash after the sale and the liabilities is $10,000 + $90,000 - $40,000 = $60,000, and Panda's $10,000 brings it to $70,000, matching the final balances. Polar receives $30,000. See [Capital Deficiencies](/textbook/far/equity/partnerships#capital-deficiencies).",
+      "text": "This question combines two rules: the default for sharing profits and losses, and what happens when a solvent partner has a capital deficiency in liquidation.\n\n**Silent agreement.** If the partnership agreement says nothing about how profits and losses are shared, partners share them equally, regardless of capital balances or time devoted to the business. That rule covers gains and losses on realization too, so Kodiak's $90,000 loss is $30,000 each.\n\n**Deficiency of a solvent partner.** A capital deficiency is a debit balance after losses are allocated, and the partner owes it to the partnership. If the partner can pay, it contributes cash to bring its account to zero, and the other partners keep their full balances. Only when the partner cannot pay do the others absorb the deficiency.\n\n| Partner | Capital before | Loss (equal) | Balance | Panda pays | Cash received |\n|---|---:|---:|---:|---:|---:|\n| Bear | $70,000 | ($30,000) | $40,000 | | $40,000 |\n| Polar | 60,000 | (30,000) | 30,000 | | 30,000 |\n| Panda | 20,000 | (30,000) | (10,000) | $10,000 | 0 |\n| Total | $150,000 | ($90,000) | $60,000 | $10,000 | $70,000 |\n\nCash after the sale and the liabilities is $10,000 + $90,000 - $40,000 = $60,000, and Panda's $10,000 brings it to $70,000, matching the final balances. Polar receives $30,000. See [Capital Deficiencies](/textbook/far/equity/partnerships#capital-deficiencies).",
       "followups": [
         "What ratio applies if the agreement covers only profits?",
         "Why don't capital balances set the loss shares here?",

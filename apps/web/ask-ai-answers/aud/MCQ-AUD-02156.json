@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02156",
+  "hash": "560050426565",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02156.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The firm should evaluate the threat and go on if it is at an acceptable level. A suit is not probable, so the rule on lawsuits is not broken, but the anger may still affect the audit.\n\n**Withdraw from the audit, because a threat of a suit has been made.** If every angry remark ended an audit, a client could get rid of its auditor by shouting. The AICPA Code asks for more: a suit over the audit that the firm concludes is probable.\n\n**Go on as before, because nothing has been filed in a court.** This waits for the wrong event. A suit can impair independence before it is filed. And even when it does not, a chief executive who calls the audit worthless may stop answering questions fully.\n\n**Evaluate the threat, and go on if it is at an acceptable level.** This is the answer. The firm might have a partner from outside the team talk with the chief executive and the board, or review the areas of disagreement.\n\n**Sue first, so that the dispute can be settled before the report date.** This would create what the firm wants to avoid. Two parties in a lawsuit have opposing interests, whoever started it.\n\nThe conclusion is good only for as long as the facts are. If a law firm's letter arrives next week, \"not probable\" has to be looked at again.",
+      "followups": [
+        "What safeguards could reduce this threat?",
+        "What if the remark had been put in an email?",
+        "Should the firm tell Ursa's board about the remark?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02156.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the space between \"impaired\" and \"no problem\". The AICPA Code has a specific rule for lawsuits: independence is impaired when the client starts a suit over the audit, or says that it will and the firm concludes that a suit is **probable**. A threat that falls short of that does not break the rule. It does not disappear either.\n\nWhat remains goes to the **conceptual framework**:\n\n1. **Identify the threat.** An angry chief executive creates an adverse interest threat. The auditor may become defensive, and management may hold information back.\n2. **Evaluate it.** Would a reasonable and informed person think that the auditor's judgment is compromised?\n3. **Apply safeguards** if the threat is not at an acceptable level.\n4. **Stop** if no safeguard is enough.\n\nSigns that a suit is becoming probable are practical ones: a law firm is hired, the board discusses a claim, or the client asks the firm to keep its documents. None of them is present at Ursa Security.\n\nThe same steps apply to any tie that no specific rule settles, such as a close friendship or a cousin at the client. See [Three Disputes With One Client](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#three-disputes-with-one-client).",
+      "followups": [
+        "How does a firm decide that a suit is probable?",
+        "Must the firm write down its evaluation?",
+        "What if the client refuses to pay the audit fee?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02156.mcq-explain-choices": 1,
+    "MCQ-AUD-02156.mcq-concept": 1
+  }
+}

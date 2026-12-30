@@ -1,6 +1,6 @@
 {
   "question": "MCQ-FAR-01480",
-  "hash": "380bec7088d3",
+  "hash": "b53bae6d62b3",
   "answers": [
     {
       "id": "MCQ-FAR-01480.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-FAR-01480.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests why a property, plant, and equipment reconciliation compares cost and accumulated depreciation separately.\n\nThe idea: net book value is cost less accumulated depreciation, so two records can agree on net book value while disagreeing on both columns. A net comparison checks only the difference between two numbers; it says nothing about whether the numbers themselves are right. Small net differences can hide large gross ones, and some errors have no net effect at all.\n\nThe rule: reconcile cost and accumulated depreciation separately, by class and by asset. Then fix each difference in the record that is wrong: a ledger error takes a journal entry, and a register error is corrected in the register.\n\nApplied here: the scrapped grinder is still in the ledger at $14,000 of cost and $14,000 of accumulated depreciation, with no effect on net book value. The impairment was recorded in the ledger's accumulated depreciation but never in the register, adding $20,000 to that column alone. So the ledger exceeds the register by $14,000 in cost and $34,000 in accumulated depreciation, and the two net to the $20,000 difference in net book value. Looking only at that $20,000, a reviewer would find the impairment and never see the grinder.\n\nThe chapter's Grizzly exercise finds the same pattern, an $8,000 net difference built from differences of $65,000 and $57,000, in [Review Findings](/textbook/far/accounting-basics/reconciling-inventory-ppe-and-payables#review-findings-3).",
+      "text": "The question tests why a property, plant, and equipment reconciliation compares cost and accumulated depreciation separately.\n\nThe idea: net book value is cost less accumulated depreciation, so two records can agree on net book value while disagreeing on both columns. A net comparison checks only the difference between two numbers; it says nothing about whether the numbers themselves are right. Small net differences can hide large gross ones, and some errors have no net effect at all.\n\nThe rule: reconcile cost and accumulated depreciation separately, by class and by asset. Then fix each difference in the record that is wrong: a ledger error takes a journal entry, and a register error is corrected in the register.\n\nApplied here: the scrapped grinder is still in the ledger at $14,000 of cost and $14,000 of accumulated depreciation, with no effect on net book value. The impairment was recorded in the ledger's accumulated depreciation but never in the register, adding $20,000 to that column alone. So the ledger exceeds the register by $14,000 in cost and $34,000 in accumulated depreciation, and the two net to the $20,000 difference in net book value. Looking only at that $20,000, a reviewer would find the impairment and never see the grinder.\n\nSee [Review Findings](/textbook/far/accounting-basics/reconciling-inventory-ppe-and-payables#review-findings-3).",
       "followups": [
         "How does a missing impairment affect next year's depreciation?",
         "Which record gets corrected for a missed retirement?",

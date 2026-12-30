@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02019",
+  "hash": "3092c03b713d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02019.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The auditor communicates that its evidence contradicts the claim of arm's-length terms. The notes say that Polar pays what a stranger would pay, and the auditor has found that strangers pay 30% less.\n\n**Nothing, as long as the notes disclose the related party.** Disclosure of the relationship is necessary, but it is not all that matters here. The notes go further and make a claim about the terms, and readers may rely on that claim. An untrue statement in the notes is worse than none.\n\n**That an issuer may not rent property from an officer's family.** Related party transactions are allowed. What the rules ask for is that the company identify them, account for them, and disclose them properly. The auditor would be wrong to tell the committee that the lease itself breaks a rule.\n\n**That its evidence contradicts the statement about the terms.** This is the answer. When an issuer's financial statements say that a related party transaction was made on arm's-length terms, the auditor tells the audit committee about the evidence that supports or contradicts the statement. Here it contradicts it.\n\n**Only the rent paid, so that the committee can judge the terms.** The rent by itself looks like any other number. The committee needs the comparison with similar warehouses, and the auditor is the one who has it.\n\nManagement would also have to correct or remove the claim. If it refused, the auditor would consider modifying its opinion.",
+      "followups": [
+        "What if the auditor could not find any comparable rents?",
+        "What else does the committee hear about related parties?",
+        "Must Polar's board have approved this lease?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02019.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests one of the related party matters that the auditor of an issuer brings to the audit committee: a claim that a transaction was made on **arm's-length terms**.\n\nArm's length means the terms that two unrelated parties would have agreed on, each looking after its own interest. Related parties may not bargain in that way. A lease between a company and its CEO's sister may be fair, or it may be a gift paid for by the shareholders. So a statement that the terms are at arm's length is a strong claim, and management should make it only when it can be supported.\n\nUnder AS 2410, the auditor communicates to the committee its evaluation of how the company identified, accounted for, and disclosed its related party relationships and transactions. It also communicates other significant matters. One of them is an arm's-length statement in the financial statements, together with the evidence that **supports or contradicts** it.\n\nOthers are related parties or transactions that had not been disclosed to the auditor, transactions that were not approved under the company's own policies, and transactions that appear to have no business purpose.\n\nFor Polar, the evidence is a comparison: similar warehouses rent for 30% less. That contradicts the note. The committee can now ask why the company pays more, who approved the lease, and whether the note should be corrected before the statements go out. See [Unusual Transactions and Related Parties](/textbook/aud/completing-the-audit-and-reporting/communications-with-audit-committees#unusual-transactions-and-related-parties).",
+      "followups": [
+        "What evidence would support an arm's-length claim?",
+        "How would an uncorrected claim affect the opinion?",
+        "When does the auditor ask the committee about related parties?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02019.mcq-explain-choices": 1,
+    "MCQ-AUD-02019.mcq-concept": 1
+  }
+}

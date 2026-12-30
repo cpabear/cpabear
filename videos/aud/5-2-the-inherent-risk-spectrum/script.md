@@ -52,7 +52,7 @@ list plain
 - @priv It is __@priv+0.3 not a public company__
 - @mat A mistake of __@mat1* $1 million__ matters
 --- @three
-# "__@q1 Three people__ check that number"
+# __@q1 "Three people__ check that number"
 [left 38]
 image team 5:4 w=500
 [right]

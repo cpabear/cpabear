@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01962",
+  "hash": "3cbdfe94e3b3",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01962.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that its expectation should be more precise. Once the invoices are out of the plan, the analytical procedure has to provide all of the evidence about utilities expense.\n\n**Its threshold should be larger.** A larger threshold means that the auditor leaves bigger differences without a question. That weakens the procedure at the moment when it has to carry more. If the threshold moves at all, it should become smaller.\n\n**Its expectation should be more precise.** This is the answer. A precise expectation is one that is likely to be close to the correct amount, so a small misstatement stands out against it. The auditor could expect the cost by month and by location, from meter readings and the rates in effect, instead of adjusting last year's total.\n\n**It needs no change from the original plan.** The original plan had two sources of evidence for the same risk. A rough expectation was acceptable because the invoices would show part of what it could miss. With one source gone and the risk the same, the other has to do more.\n\n**It cannot provide the evidence by itself.** This confuses the general rule with the rule for significant risks. When a nonissuer's auditor responds to a significant risk with substantive procedures alone, they must include tests of details. The question says that utilities expense has no significant risk, so an analytical procedure may stand alone if it is precise enough and the relationship is predictable.\n\nUtilities suit such a test, because the cost follows usage and published rates.",
+      "followups": [
+        "What makes an expectation more precise?",
+        "How would the auditor set the threshold now?",
+        "What if utilities expense had a significant risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01962.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the rest of the audit plan decides how precise an expectation must be.\n\n**Precision** means how close the expectation is likely to be to the correct amount. A rough expectation can reveal only a large misstatement. A precise one can reveal a small misstatement, so it provides more assurance.\n\nHow much assurance the auditor needs from the procedure depends on what else is planned for the same risk:\n\n- **With tests of details as well,** a less precise expectation can be acceptable, because the two kinds of evidence are considered together.\n- **With the analytical procedure alone,** the expectation has to be more precise, because nothing else would catch what it misses.\n\nThe auditor makes an expectation more precise in four ways: break it down by month, location, or product; use a relationship that is predictable; use reliable data; and choose a stronger type of procedure, such as units times price in place of a trend.\n\nThere is a limit to relying on one procedure. For a significant risk, AICPA standards require tests of details when the response is substantive procedures only, and PCAOB standards require them for every significant risk. Outside significant risks, a substantive analytical procedure may be the only substantive test.\n\nHoney's utilities expense has no significant risk, so leaving out the invoices is allowed. The price of that choice is a better expectation. The assessed risk did not change, so the total evidence should not shrink. See [Where the Expectation Comes From](/textbook/aud/audit-evidence-and-procedures/analytical-procedures#where-the-expectation-comes-from).",
+      "followups": [
+        "Which accounts suit an analytical procedure alone?",
+        "How does breaking down data improve precision?",
+        "Does leaving out the sample change the assessed risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01962.mcq-explain-choices": 1,
+    "MCQ-AUD-01962.mcq-concept": 1
+  }
+}

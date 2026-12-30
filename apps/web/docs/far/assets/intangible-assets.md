@@ -61,7 +61,7 @@ Internally developed intangibles are generally expensed as incurred, because the
 
 <MultipleChoice id="MCQ-FAR-00289">
 
-Panda Industries' patent had a cost of \$150,000 and accumulated amortization of \$60,000 at December 31, Year 2, after Year 2 amortization was recorded. During Year 2, Panda paid \$25,000 in legal fees to defend the patent against a competitor's claim that it was invalid. On December 31, Year 2, the court ruled the patent invalid, and Panda does not plan to appeal. What amount should Panda report as the patent, net of accumulated amortization, in its December 31, Year 2, balance sheet?
+At December 31, Year 2, after Year 2 amortization, Panda Industries' patent has a cost of \$150,000 and accumulated amortization of \$60,000. Panda paid \$25,000 in legal fees during Year 2 to defend the patent, but on December 31 a court ruled it invalid, and Panda does not plan to appeal. What amount should Panda report as the patent, net, at December 31, Year 2?
 
 - [o] \$0
   > The defense failed, so the patent no longer gives Panda an exclusive right. Panda writes off its \$90,000 carrying amount and expenses the \$25,000 of legal fees.
@@ -144,7 +144,7 @@ Many companies credit the patent account directly instead of using accumulated a
 
 <MultipleChoice id="MCQ-FAR-00291">
 
-On January 1, Year 1, Bear Co. bought a patent for \$240,000. The patent had 12 years of legal life remaining, but Bear expected it to provide benefits for only 8 years. On January 1, Year 3, Bear paid \$54,000 in legal fees to successfully defend the patent against an infringement claim. Bear's estimate of the patent's useful life did not change. Bear amortizes the patent on a straight-line basis with no residual value. What amount should Bear report as patent amortization expense for Year 3?
+On January 1, Year 1, Bear Co. bought a patent for \$240,000 with a remaining legal life of 12 years and a useful life of 8 years. On January 1, Year 3, Bear paid \$54,000 in legal fees to successfully defend the patent, whose useful life did not change. What amount should Bear report as straight-line amortization expense for the patent for Year 3?
 
 - \$25,400
   > This amortizes over the 12-year legal life: \$200,000 left at January 1, Year 3, plus \$54,000, spread over 10 years. A patent is amortized over the shorter of its legal life and its useful life, which is 8 years.
@@ -161,7 +161,7 @@ Bear amortizes the patent over its 8-year useful life, the shorter of the useful
 
 <MultipleChoice id="MCQ-FAR-00292">
 
-On January 1, Year 1, Bear Co. bought a patent for \$96,000. The patent had 15 years of legal life remaining, and Bear expected it to provide benefits for 8 years. Bear amortizes the patent on a straight-line basis with no residual value. On January 1, Year 4, Bear decided to replace the patented process sooner than planned and revised the patent's remaining useful life to 3 years. The patent's carrying amount is recoverable. What amount should Bear report as patent amortization expense for Year 4?
+On January 1, Year 1, Bear Co. bought a patent for \$96,000 with a remaining legal life of 15 years and a useful life of 8 years. On January 1, Year 4, Bear revised the remaining useful life to 3 years. The patent's carrying amount is recoverable. What amount should Bear report as straight-line amortization expense for the patent for Year 4?
 
 - \$12,000
   > This keeps the original amortization (\$96,000 ÷ 8). A revised useful life changes amortization from the date of the revision.
@@ -184,7 +184,7 @@ Grizzly Inc. pays \$300,000 for a 10-year license to distribute a product line. 
 
 <MultipleChoice id="MCQ-FAR-00293">
 
-On January 1, Year 2, Polar Co. paid \$360,000 for a 16-year license to manufacture a product, plus \$20,000 of legal fees to transfer the license to its name. Polar expects to use the license for 8 years and then sell it to another manufacturer for about \$60,000, by its own estimate. No buyer has committed to purchase the license, and licenses of this kind are not traded in any market. Polar amortizes the license on a straight-line basis. What amount should Polar report as amortization expense for Year 2?
+On January 1, Year 2, Polar Co. paid \$360,000 for a 16-year manufacturing license, plus \$20,000 of legal fees to transfer it. Polar expects to sell the license after 8 years for about \$60,000, but no buyer has committed to purchase it, and no market exists for such licenses. What amount should Polar report as straight-line amortization expense for Year 2?
 
 - \$23,750
   > This amortizes over the 16-year term of the license. An intangible is amortized over the shorter of its legal or contractual life and its useful life to the company, here 8 years.
@@ -233,7 +233,7 @@ The \$45,000 becomes the new cost basis and is amortized over the remaining usef
 
 <MultipleChoice id="MCQ-FAR-00294">
 
-On January 1, Year 1, Grizzly Inc. bought a patent for \$180,000. The patent had 15 years of legal life remaining, and Grizzly expected it to provide benefits for 10 years. Grizzly amortizes the patent on a straight-line basis with no residual value. At December 31, Year 3, a competitor's new product led Grizzly to test the patent for recoverability. It estimated undiscounted future cash flows from the patent of \$130,000 and a fair value of \$110,000. What amount, if any, should Grizzly report as an impairment loss on the patent in its Year 3 income statement?
+On January 1, Year 1, Grizzly Inc. bought a patent for \$180,000 with a remaining legal life of 15 years and a useful life of 10 years, amortized straight-line. At December 31, Year 3, the patent's undiscounted future cash flows were \$130,000, and its fair value was \$110,000. What amount, if any, should Grizzly report as an impairment loss on the patent for Year 3?
 
 - [o] \$0
   > After three years of amortization at \$18,000, the carrying amount is \$126,000. The undiscounted cash flows of \$130,000 exceed it, so the patent passes the recoverability test, and no loss is recognized.
@@ -250,7 +250,7 @@ The patent is amortized over the shorter of its useful and legal lives, 10 years
 
 <MultipleChoice id="MCQ-FAR-00295">
 
-On January 1, Year 1, Grizzly Inc. bought a patent for \$90,000 and began amortizing it on a straight-line basis over its 9-year useful life, which is shorter than its legal life. At December 31, Year 4, after recording Year 4 amortization, Grizzly tested the patent for recoverability because sales of the patented product had fallen. The patent's undiscounted future cash flows were \$45,000, its fair value was \$35,000, and its remaining useful life was still 5 years. By December 31, Year 5, its fair value had recovered to \$48,000. What amount should Grizzly report as the carrying amount of the patent in its December 31, Year 5, balance sheet?
+On January 1, Year 1, Grizzly Inc. bought a patent for \$90,000 and began amortizing it straight-line over 9 years. At December 31, Year 4, the patent had undiscounted future cash flows of \$45,000, a fair value of \$35,000, and 5 years of useful life left. A year later, its fair value was \$48,000. What amount should Grizzly report as the patent, net, at December 31, Year 5?
 
 - \$25,000
   > This keeps amortizing at the original \$10,000 a year. After the write-down, the \$35,000 new basis is amortized over the 5 remaining years, \$7,000 a year.
@@ -269,7 +269,7 @@ At December 31, Year 4, the carrying amount is \$50,000 (\$90,000 less four year
 
 An intangible has an **indefinite** life when no legal, regulatory, contractual, competitive, or economic factor limits the period over which it will generate cash flows. Examples include a trademark the entity intends and is able to renew indefinitely and a broadcast license that can be renewed at little cost. Indefinite-lived intangibles are **not amortized**. Instead, they are tested for impairment **at least annually**, and more often if a triggering event occurs, by comparing carrying amount with fair value (after an optional qualitative assessment). Each period the entity also reassesses whether the life is still indefinite; if it has become finite, the entity tests the asset for impairment and then amortizes it over its remaining useful life. An impairment loss alone does not make the life finite: an impaired trademark is written down to fair value and keeps being tested, not amortized, unless something now limits its life.
 
-<Logos of="disney" />
+<RealExample logos="disney" title="Characters that are amortized, trademarks that are not" />
 
 Disney reports both kinds. At October 3, 2026, it had about \$9.7 billion of character and franchise intangibles, copyrights, and trademarks with finite lives, of which it had amortized about \$4.5 billion. It also had about \$1.8 billion of [intangibles with indefinite lives](https://www.sec.gov/Archives/edgar/data/1744489/000174448926000066/R116.htm), which it does not amortize: the ESPN, Pixar, and Marvel trademarks and its FCC television licenses. Disney bought Pixar and Marvel, so their names are on its balance sheet. Under the rule for internally developed intangibles, a name that a company creates itself, such as Mickey Mouse, is not.
 
@@ -335,7 +335,7 @@ Software a company **develops** itself, whether for internal use or for sale to 
 
 <MultipleChoice id="MCQ-FAR-00297">
 
-On March 1, Year 2, Polar Co. bought a perpetual license for accounting software to use in its own business for \$90,000. It paid an outside consultant \$30,000 to install and configure the software and \$6,000 to test it, spent \$8,000 training employees, and spent \$4,000 converting data from its old system. The software was ready for its intended use on July 1, Year 2. Polar amortizes software on a straight-line basis over five years with no residual value. What amount should Polar report as the carrying amount of the software in its December 31, Year 2, balance sheet?
+On March 1, Year 2, Polar Co. paid \$90,000 for a perpetual license for internal-use software, \$30,000 to a consultant to install it, \$6,000 for testing, \$8,000 for training, and \$4,000 for data conversion. The software was ready for use on July 1, Year 2, and is amortized straight-line over five years. What amount should Polar report as the software, net, at December 31, Year 2?
 
 - \$100,800
   > This takes a full year of amortization (\$25,200). Amortization begins when the software is ready for its intended use, July 1, so Year 2 has six months.
@@ -358,7 +358,7 @@ Bear Co. pays \$96,000 for a license bundled with one year of maintenance and on
 
 <MultipleChoice id="MCQ-FAR-00298">
 
-On January 1, Year 2, Grizzly Inc. paid a vendor \$110,000 for a perpetual license to use accounting software in its own business, bundled with one year of maintenance and a training course for its staff. The contract lists prices of \$100,000 for the license, \$5,000 for maintenance, and \$5,000 for training. The vendor sells the license, a year of maintenance, and the course separately for \$96,000, \$18,000, and \$6,000, respectively, and Grizzly uses those prices as their fair values. What amount should Grizzly capitalize as internal-use software?
+On January 1, Year 2, Grizzly Inc. paid a vendor \$110,000 for a perpetual software license for its own use, one year of maintenance, and a training course, which the contract prices at \$100,000, \$5,000, and \$5,000, respectively. The vendor sells the three separately for \$96,000, \$18,000, and \$6,000, which Grizzly uses as their fair values. What amount should Grizzly capitalize as internal-use software?
 
 - [o] \$88,000
   > The license's share of the price, based on relative fair values: \$110,000 × \$96,000 ÷ \$120,000.
@@ -453,7 +453,7 @@ timeline 0..48 pad=0
 - span green 8..48 40 months
 ```
 
-<Logos of="wd-40" />
+<RealExample logos="wd-40" title="Cloud software as an asset" />
 
 WD-40 Company's [Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/105132/000010513226000091/R15.htm) has such an asset. At August 31, 2026, the company had capitalized about \$18.4 million of implementation costs for its cloud software and had amortized about \$5.6 million of them. It reports the costs in other assets, not in intangible assets, and amortizes them over the noncancellable term of the arrangement plus any renewals that are reasonably certain.
 
@@ -492,7 +492,7 @@ A cloud computing arrangement that is a service contract has no software asset, 
 
 <MultipleChoice id="MCQ-FAR-00300">
 
-On January 1, Year 2, Bear Co. signed a three-year hosting arrangement for a vendor's software that is a service contract. Bear may renew the arrangement for two more years and, because of its large investment in implementation, is reasonably certain to do so. Bear capitalized \$90,000 of implementation costs, and the hosted software was ready for its intended use on July 1, Year 2. What amount should Bear report as capitalized implementation costs in its December 31, Year 2, balance sheet?
+On January 1, Year 2, Bear Co. signed a three-year hosting arrangement that is a service contract, with a two-year renewal option that Bear is reasonably certain to exercise. Bear capitalized \$90,000 of implementation costs, and the software was ready for use on July 1, Year 2. What amount should Bear report as capitalized implementation costs at December 31, Year 2?
 
 - \$60,000
   > This takes a full year of amortization over the three-year noncancelable term (\$30,000). Amortization starts when the software is ready for use, and the term includes the renewal Bear is reasonably certain to exercise.
@@ -574,14 +574,14 @@ stack max=50000 The $50,000 initial fee
 
 <MultipleChoice id="MCQ-FAR-00302">
 
-On January 1, Year 1, Kodiak Corp. bought a 10-year franchise for an initial fee of \$60,000. It paid \$20,000 at signing and signed a non-interest-bearing note for the rest, payable in four annual installments of \$10,000 beginning December 31, Year 1. The appropriate interest rate is 8%. Kodiak also pays the franchisor a continuing fee of 3% of sales, which came to \$15,000 for Year 1. Present value factors at 8% for four periods are:
+On January 1, Year 1, Kodiak Corp. bought a 10-year franchise for an initial fee of \$60,000: \$20,000 in cash and a non-interest-bearing note due in four annual installments of \$10,000 beginning December 31, Year 1. It also paid a \$15,000 continuing fee for Year 1. The appropriate interest rate is 8%, and present value factors at 8% for four periods are:
 
 | Factor | Value |
 |---|---:|
 | Present value of an ordinary annuity of \$1 | 3.312127 |
 | Present value of an annuity due of \$1 | 3.577097 |
 
-Kodiak amortizes the franchise on a straight-line basis over its term. What amount should Kodiak report for the franchise, net of accumulated amortization, in its December 31, Year 1, balance sheet?
+What amount should Kodiak report for the franchise, net of straight-line amortization, at December 31, Year 1?
 
 - \$29,809
   > This records only the present value of the note (\$33,121) and amortizes it over 10 years: \$33,121 - \$3,312 = \$29,809. The \$20,000 paid at signing is part of the franchise's cost too.
@@ -756,7 +756,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-FAR-00307">
 
-On April 1, Year 2, Panda Industries bought a patent from its inventor for \$100,000 and paid \$8,000 of legal and registration fees to transfer it to Panda's name. The patent had 12 years of legal life remaining, and Panda expected it to provide benefits for 9 years. Panda amortizes patents on a straight-line basis from the date it acquires them, with no residual value. What amount should Panda report as the patent, net of accumulated amortization, in its December 31, Year 2, balance sheet?
+On April 1, Year 2, Panda Industries bought a patent for \$100,000 and paid \$8,000 of legal and registration fees to transfer it. The patent had a remaining legal life of 12 years and a useful life of 9 years. Panda amortizes patents straight-line from the acquisition date. What amount should Panda report as the patent, net, at December 31, Year 2?
 
 - \$96,000
   > This takes a full year of amortization (\$12,000). Panda owned the patent for only nine months of Year 2.
@@ -773,7 +773,7 @@ The patent's cost includes the legal and registration fees to transfer it: \$100
 
 <MultipleChoice id="MCQ-FAR-00308">
 
-Bear Co. bought a trademark for \$120,000 several years ago and has not amortized it, because Bear intended and was able to renew its registration indefinitely. The trademark has never been impaired. On January 1, Year 3, Bear decided to phase out the product line sold under the trademark and to stop using the trademark at the end of Year 10, eight years later. The registration has 10 years left before its next renewal. An impairment test on January 1, Year 3, showed the trademark's fair value to be \$140,000. Bear amortizes finite-lived intangibles on a straight-line basis with no residual value. What amount should Bear report as amortization expense for the trademark in Year 3?
+Bear Co. has carried an indefinite-lived trademark at its cost of \$120,000. On January 1, Year 3, when the trademark's fair value was \$140,000 and its registration had 10 years left, Bear decided to stop using it at the end of Year 10, eight years later. Bear amortizes finite-lived intangibles straight-line. What amount should Bear report as amortization expense for the trademark in Year 3?
 
 - \$0
   > This keeps treating the trademark as indefinite-lived. Once a factor limits its life, here Bear's plan to stop using it, the trademark is finite-lived and is amortized.
@@ -790,7 +790,7 @@ When an indefinite-lived intangible's life becomes finite, the entity tests it f
 
 <MultipleChoice id="MCQ-FAR-00309">
 
-Polar Co. bought a license for software to use in its own business for \$100,000, paid a consultant \$20,000 to install and test it, and spent \$5,000 training employees to use it. The software was ready for its intended use on January 1, Year 1, and Polar amortizes it on a straight-line basis over five years with no residual value. At December 31, Year 2, after recording Year 2 amortization, a decline in the software's usefulness led Polar to test it for recoverability. Polar estimated undiscounted future cash flows from the software of \$65,000 and a fair value of \$50,000. What amount should Polar report as an impairment loss on the software in its Year 2 income statement?
+Polar Co. paid \$100,000 for a license for internal-use software, \$20,000 to install and test it, and \$5,000 to train employees. The software was ready for use on January 1, Year 1, and is amortized straight-line over five years. At December 31, Year 2, its undiscounted future cash flows were \$65,000, and its fair value was \$50,000. What amount should Polar report as an impairment loss for Year 2?
 
 - \$7,000
   > This writes the software down to its undiscounted cash flows (\$72,000 - \$65,000). The undiscounted cash flows only decide whether the asset is impaired; the loss is measured against fair value.
@@ -824,7 +824,7 @@ A cloud computing arrangement includes a software license when the customer has 
 
 <MultipleChoice id="MCQ-FAR-00311">
 
-On January 1, Year 1, Kodiak Corp. paid \$40,000 in cash for a 10-year franchise to operate a restaurant under a national brand, and it amortizes the franchise on a straight-line basis over its term, starting January 1, Year 1. Before the restaurant opened on February 1, Year 1, Kodiak spent \$12,000 training its staff. Kodiak also pays the franchisor a continuing fee of 4% of sales, and its Year 1 sales were \$500,000. What total amount should Kodiak report as expense for these items in Year 1?
+On January 1, Year 1, Kodiak Corp. paid \$40,000 for a 10-year restaurant franchise, amortized straight-line over its term from that date. Kodiak spent \$12,000 training staff before the restaurant opened in February and pays the franchisor a continuing fee of 4% of sales, which were \$500,000 in Year 1. What total amount should Kodiak report as expense for these items in Year 1?
 
 - \$18,000
   > This adds the \$20,000 continuing fee to the cost of the franchise and amortizes it with the initial fee (\$60,000 ÷ 10 + \$12,000). The continuing fee pays for the current year's rights and is expensed as the sales occur.
@@ -841,7 +841,7 @@ The initial franchise fee is capitalized and amortized over the 10-year term: \$
 
 <MultipleChoice id="MCQ-FAR-00312">
 
-On March 1, Year 2, Bear Co. bought 20 units of a crypto asset that meets all the conditions for measurement at fair value, paying \$1,000 a unit. On November 15, Year 2, Bear sold 5 units for \$1,100 a unit. The fair value was \$1,300 a unit at December 31, Year 2, and \$1,250 a unit when Bear issued its financial statements in February, Year 3. What total gain on crypto assets should Bear report in its Year 2 income statement?
+On March 1, Year 2, Bear Co. paid \$1,000 a unit for 20 units of a crypto asset that meets the conditions for fair value measurement. On November 15, Year 2, it sold 5 units for \$1,100 a unit. The fair value was \$1,300 a unit at December 31, Year 2, and \$1,250 in February, Year 3, when Bear issued its statements. What total gain should Bear report for Year 2?
 
 - \$500
   > This carries the crypto asset at cost and recognizes only the gain on the units sold (5 × \$100). A crypto asset that meets all six conditions is remeasured to fair value through net income.

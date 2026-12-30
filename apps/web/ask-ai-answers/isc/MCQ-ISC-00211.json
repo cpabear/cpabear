@@ -9,7 +9,7 @@
       "followups": [
         "Why are shipping records the right source for the dates?",
         "What risk do undated invoices create for cutoff?",
-        "Which checklist step compares the dictionary with the schema?"
+        "How does an auditor compare the dictionary with the schema?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -17,11 +17,11 @@
     {
       "id": "MCQ-ISC-00211.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests the last step of examining a database's structure: concluding on a finding and choosing a fix that works.\n\nThe idea: a finding has a past and a future. The past is the bad data already saved; the future is the next bad row. A good fix deals with both, in the right order.\n\nThe chapter's rule for concluding states four things for each problem: the rule it breaks, the error it allows, whether that error has already happened, and the fix, which is to correct the data, then add the constraint or change the design so the error cannot recur.\n\n| Element | Grizzly's finding |\n|---|---|\n| Rule broken | Domain integrity: the dictionary requires a date, and the schema does not |\n| Error allowed | An invoice with no date, which escapes period cutoff |\n| Already happened? | Yes, 14 times |\n| Fix | Supply the 14 dates from shipping records, then declare `NOT NULL` |\n\nThe order matters. Most databases refuse to add `NOT NULL` while rows break it, and even where one allows it, the 14 old invoices would stay undated. The shipping records are the source because the dictionary defines InvoiceDate as the shipping date. Once the data is clean, the constraint makes the database refuse a missing date from any source, including imports and direct inserts that a screen check never sees. Rewriting the dictionary would make the documentation match the error instead of fixing it. See [Examining a Database's Structure](/textbook/isc/data-management/normalization-and-database-review#examining-a-databases-structure).",
+      "text": "This question tests the last step of examining a database's structure: concluding on a finding and choosing a fix that works.\n\nThe idea: a finding has a past and a future. The past is the bad data already saved; the future is the next bad row. A good fix deals with both, in the right order.\n\nThe conclusion on each problem states four things: the rule it breaks, the error it allows, whether that error has already happened, and the fix, which is to correct the data, then add the constraint or change the design so the error cannot recur.\n\n| Element | Grizzly's finding |\n|---|---|\n| Rule broken | Domain integrity: the dictionary requires a date, and the schema does not |\n| Error allowed | An invoice with no date, which escapes period cutoff |\n| Already happened? | Yes, 14 times |\n| Fix | Supply the 14 dates from shipping records, then declare `NOT NULL` |\n\nThe order matters. Most databases refuse to add `NOT NULL` while rows break it, and even where one allows it, the 14 old invoices would stay undated. The shipping records are the source because the dictionary defines InvoiceDate as the shipping date. Once the data is clean, the constraint makes the database refuse a missing date from any source, including imports and direct inserts that a screen check never sees. Rewriting the dictionary would make the documentation match the error instead of fixing it. See [Examining a Database's Structure](/textbook/isc/data-management/normalization-and-database-review#examining-a-databases-structure).",
       "followups": [
         "Why is a database constraint stronger than a screen check?",
         "What would the finding say if no rows were undated?",
-        "What are the other steps in the examination checklist?"
+        "What are the other steps in examining a database's structure?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01936",
+  "hash": "e0a87429d1e7",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01936.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The conclusion should be qualified. The three misstatements overstate profit by $23,000 together, more than materiality of $20,000, and their effects are not pervasive.\n\n**An unmodified conclusion, because each misstatement is immaterial.** Each one is indeed below $20,000. But a user of Panda's statements does not see three errors. The user sees one profit figure, and it is too high by the total: $9,000 + $8,000 + $6,000 = $23,000. So the accountant also evaluates the uncorrected misstatements together.\n\n**A qualified conclusion, because they are material together.** This is the answer. The statements contain a material misstatement that management will not correct. Because the effects are not pervasive, the report says that the accountant is not aware of any material modifications except for the matter described in the basis paragraph.\n\n**An unmodified conclusion, with a paragraph listing the misstatements.** This looks open and honest, but it contradicts itself: the conclusion would say that no material modifications are needed, beside a list that shows one. A separate paragraph without a change in the conclusion is what a compilation report does, since it has no conclusion.\n\n**An adverse conclusion, because management refused to correct them.** A refusal is what turns a known misstatement into a modified report. It does not decide the type. An adverse conclusion needs effects that are both material and pervasive.",
+      "followups": [
+        "What if management corrected only the $9,000 misstatement?",
+        "What if one misstatement understated profit instead?",
+        "Do uncorrected misstatements from last year count too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01936.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an accountant evaluates misstatements that the client will not correct in a review.\n\nManagement may leave an immaterial misstatement uncorrected. Fixing every small error can cost more than it is worth, and it would change nobody's decision. But small errors can add up. So the accountant keeps a list and evaluates the uncorrected misstatements in two ways, **one by one** and **together**. Those left over from the previous year are considered too, since they can still affect this year's figures.\n\nThe result decides the report:\n\n- **Immaterial, alone and together:** the conclusion can be unmodified. A summary of the misstatements goes in the representation letter or is attached to it.\n- **Material, alone or together, but not pervasive:** a qualified conclusion.\n- **Material and pervasive:** an adverse conclusion.\n\nDirection matters when adding them up. Errors that all overstate profit pile up. Errors in opposite directions offset each other in the total, though each still has to be looked at by itself.\n\nPanda's three misstatements of $9,000, $8,000, and $6,000 all overstate profit. The total is $23,000, which is more than materiality of $20,000. The question says that the effects are not pervasive, so the conclusion is qualified. If management corrected any one of the three, the rest would be below $20,000, and the conclusion could be unmodified. See [Finishing the Review](/textbook/aud/attestation-and-review-engagements/accounting-and-review-services#finishing-the-review).",
+      "followups": [
+        "What does management say about uncorrected misstatements in writing?",
+        "What makes an effect pervasive?",
+        "Could a small misstatement be material because of its nature?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01936.mcq-explain-choices": 1,
+    "MCQ-AUD-01936.mcq-concept": 1
+  }
+}

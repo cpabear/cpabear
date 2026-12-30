@@ -1,6 +1,6 @@
 {
   "question": "MCQ-ISC-00171",
-  "hash": "da10676cceba",
+  "hash": "b07e8b361d3f",
   "answers": [
     {
       "id": "MCQ-ISC-00171.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-ISC-00171.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests domain integrity: every value in a field must belong to the field's domain, the set of values that make sense for it, defined by data type, size, format, allowed values or range, and whether it may be empty.\n\nThe plain-English idea: a database does not know what a clerk meant. It stores what was typed and compares it exactly. If the schema accepts anything that fits the data type, a typo or an abbreviation becomes a new \"status\" that no report was written for.\n\nBeyond the data type, two constraints apply the rule. `NOT NULL` requires a value, and `CHECK` tests each value against a condition:\n\n```sql\nStatus VARCHAR(10) NOT NULL CHECK (Status IN ('Open', 'Paid', 'Disputed'))\n```\n\nGrizzly's schema has the type and `NOT NULL` but not the `CHECK`, so the database tests only that Status is text of up to 10 characters and is not missing. 'Pd' passes both tests and is saved. Then each report applies its own filter:\n\n| Report | Condition | Does 'Pd' meet it? |\n|---|---|---|\n| Paid invoices | Status = 'Paid' | No |\n| Receivables aging | Status = 'Open' or 'Disputed' | No |\n\nSo invoice 3318 is in neither report, and the two reports together no longer cover every invoice. The data dictionary allowed only three values, but a dictionary rule with no constraint behind it is a rule nobody enforces. See [Domain Integrity](/textbook/isc/data-management/relational-databases#domain-integrity).",
+      "text": "This question tests domain integrity: every value in a field must belong to the field's domain, the set of values that make sense for it, defined by data type, size, format, allowed values or range, and whether it may be empty.\n\nThe plain-English idea: a database does not know what a clerk meant. It stores what was typed and compares it exactly. If the schema accepts anything that fits the data type, a typo or an abbreviation becomes a new \"status\" that no report was written for.\n\nBeyond the data type, two constraints apply the rule. `NOT NULL` requires a value, and `CHECK` tests each value against a condition:\n\n```sql\nStatus VARCHAR(10) NOT NULL CHECK (Status IN ('Open', 'Paid', 'Disputed'))\n```\n\nGrizzly's schema has the type and `NOT NULL` but not the `CHECK`, so the database tests only that Status is text of up to 10 characters and is not missing. 'Pd' passes both tests and is saved. Then each report applies its own filter:\n\n| Report | Condition | Does 'Pd' meet it? |\n|---|---|---|\n| Paid invoices | Status = 'Paid' | No |\n| Receivables aging | Status = 'Open' or 'Disputed' | No |\n\nSo invoice 3318 is in neither report, and the two reports together no longer cover every invoice. See [Domain Integrity](/textbook/isc/data-management/relational-databases#domain-integrity).",
       "followups": [
         "What does a CHECK do when Status is NULL?",
         "How would SELECT DISTINCT Status expose the problem?",

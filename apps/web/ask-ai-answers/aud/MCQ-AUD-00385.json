@@ -1,6 +1,6 @@
 {
   "question": "MCQ-AUD-00385",
-  "hash": "1dfe277a6420",
+  "hash": "58b9a843ae41",
   "answers": [
     {
       "id": "MCQ-AUD-00385.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-AUD-00385.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests how to choose a form of documentation for a business process.\n\nThe chapter describes three forms, each with its own strength:\n\n| Form | What it is | Best for |\n|---|---|---|\n| Narrative | A written description of each step: who does it, with what document or system, and what control applies | Simple processes, judgment-heavy steps, small entities |\n| Flowchart | Symbols linked by arrows for documents, steps, decisions, and files | Seeing sequence, decisions, and who does what at a glance |\n| Process diagram | Activities and hand-offs, often in a lane for each department or system | Processes that cross several departments and systems |\n\nWhatever the form, the documentation should run from initiation to the statements and show the IT applications, the interfaces, and the points where controls operate.\n\nUrsa's purchase-to-pay process runs through purchasing, receiving, accounts payable, and treasury, and through three separate IT systems, and the auditor wants to see where each hand-off occurs. A process diagram with a lane for each department and system puts every activity in its owner's lane, so each hand-off appears as the flow crosses a lane boundary. A narrative would bury those crossings in paragraphs, and a list of accounts or a policy manual would not show the flow at all. See [Documenting a Process](/textbook/aud/internal-control/business-processes-and-walkthroughs#documenting-a-process).",
+      "text": "This question tests how to choose a form of documentation for a business process.\n\nThere are three common forms, each with its own strength:\n\n| Form | What it is | Best for |\n|---|---|---|\n| Narrative | A written description of each step: who does it, with what document or system, and what control applies | Simple processes, judgment-heavy steps, small entities |\n| Flowchart | Symbols linked by arrows for documents, steps, decisions, and files | Seeing sequence, decisions, and who does what at a glance |\n| Process diagram | Activities and hand-offs, often in a lane for each department or system | Processes that cross several departments and systems |\n\nWhatever the form, the documentation should run from initiation to the statements and show the IT applications, the interfaces, and the points where controls operate.\n\nUrsa's purchase-to-pay process runs through purchasing, receiving, accounts payable, and treasury, and through three separate IT systems, and the auditor wants to see where each hand-off occurs. A process diagram with a lane for each department and system puts every activity in its owner's lane, so each hand-off appears as the flow crosses a lane boundary. A narrative would bury those crossings in paragraphs, and a list of accounts or a policy manual would not show the flow at all. See [Documenting a Process](/textbook/aud/internal-control/business-processes-and-walkthroughs#documenting-a-process).",
       "followups": [
         "What standard symbols does a flowchart use?",
         "Why do hand-offs carry more risk than other steps?",

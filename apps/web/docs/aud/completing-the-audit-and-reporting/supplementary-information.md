@@ -52,7 +52,7 @@ These procedures are designed to catch information that is missing, inconsistent
 
 <MultipleChoice id="MCQ-AUD-00985">
 
-Honeycomb & Hollow LLP audits the basic financial statements of Bear City, a city government. The city presents management's discussion and analysis, a budgetary comparison schedule for the general fund, and a schedule of changes in its net pension liability as required supplementary information. Which of the following is one of the limited procedures the auditor applies to this information?
+Bear City presents management's discussion and analysis (MD&A), a budgetary comparison schedule, and a pension schedule as required supplementary information. Which of the following is one of the limited procedures the auditor applies to this information?
 
 - [o] Obtain written representations from management about the RSI
   > Written representations about the RSI, covering the matters the auditor asked about, are one of the three limited procedures, along with inquiry and comparison.
@@ -103,7 +103,7 @@ An omission of, or departure in, RSI is reported in the RSI section of the repor
 
 <MultipleChoice id="MCQ-AUD-00986">
 
-Honeycomb & Hollow LLP audits the basic financial statements of Grizzly County, a county government, in accordance with GAAS. The county does not present the management's discussion and analysis that GASB standards require as required supplementary information, and it declines to add it. The auditor has obtained sufficient appropriate evidence on the basic financial statements and found no misstatements in them. How should the omission affect the auditor's report?
+Grizzly County declines to present the management's discussion and analysis (MD&A) that GASB standards require as required supplementary information. The auditor found no misstatements in the basic financial statements. How should the omission affect the auditor's report?
 
 - No effect, because the auditor does not audit required supplementary information
   > The auditor does not audit RSI, but it does report on it. A nonissuer's report always includes a section on RSI, and an omission must be described there.
@@ -120,7 +120,7 @@ Required supplementary information is required by the GASB but is not part of th
 
 <MultipleChoice id="MCQ-AUD-00987">
 
-Honeycomb & Hollow LLP audits Grizzly Inc., an issuer, under PCAOB standards. Grizzly presents the supplementary information that the FASB requires to accompany its financial statements. The auditor applies the limited procedures, finds that the information is complete and follows the FASB's guidelines, and has no unresolved doubts about it. The auditor expresses an unqualified opinion on the financial statements. How should the auditor's report deal with the required supplementary information?
+Grizzly Inc., an issuer, presents supplementary information that the FASB requires. The auditor applies the limited procedures, finds no exceptions, and expresses an unqualified opinion on the financial statements. How should the auditor's report deal with the information under PCAOB standards?
 
 - [o] It need not refer to the information or to the limited procedures
   > Under AS 2705, the report on an issuer refers to required supplementary information only when there is an exception, and there is none here.
@@ -145,7 +145,7 @@ The report then says what happened. The RSI section states that the auditor was 
 
 <MultipleChoice id="MCQ-AUD-00988">
 
-Honeycomb & Hollow LLP audits the basic financial statements of Grizzly County, a county government, in accordance with GAAS. When the auditor applies limited procedures to the county's schedule of changes in its net pension liability, the finance director refuses to explain how the schedule was prepared or what assumptions it uses. The auditor concludes that this is a significant difficulty in dealing with management. Its audit of the basic financial statements is complete, and it found no material misstatements in them. What should the auditor do?
+When asked, Grizzly County's finance director refuses to explain how a required supplementary pension schedule was prepared, a significant difficulty in dealing with management. The audit of the basic financial statements found no material misstatements. Which of the following should the auditor do?
 
 - Qualify the opinion on the basic statements for the scope limitation
   > The procedures that could not be completed were on the RSI, which is not part of the basic financial statements. The auditor's evidence on the statements themselves is complete.
@@ -170,7 +170,7 @@ The auditor can give that opinion only if certain conditions are met. The supple
 
 <MultipleChoice id="MCQ-AUD-00989">
 
-Honeycomb & Hollow LLP audits the financial statements of Panda Industries, a nonissuer, for the year ended December 31, Year 1. Panda asks the firm to also report on a schedule of sales by product line, derived from Panda's general ledger, in relation to the financial statements as a whole. Which of the following facts would prevent the auditor from giving that opinion?
+Panda Industries, a nonissuer, asks its auditor to report on a schedule of sales in relation to its audited financial statements for the year ended December 31, Year 1. Which of the following facts would prevent the auditor from giving that opinion?
 
 - The auditor expressed a qualified opinion on the financial statements
   > Of the possible opinions on the financial statements, only an adverse opinion or a disclaimer rules out an "in relation to" opinion. A qualification is carried into the opinion on the schedule if the matter affects it.
@@ -201,7 +201,7 @@ The auditor does not need to perform procedures as extensive as would be require
 
 <MultipleChoice id="MCQ-AUD-00990">
 
-Honeycomb & Hollow LLP is engaged to report on the detailed schedule of operating expenses of Kodiak Partners, a nonissuer, in relation to Kodiak's financial statements as a whole. Materiality for the financial statements as a whole is \$150,000, and the largest line on the schedule is \$90,000. Which of the following describes the work the auditor performs on the schedule?
+Kodiak Partners, a nonissuer, engages its auditor to report on a schedule of operating expenses in relation to its financial statements as a whole. Which of the following describes the work the auditor performs on the schedule?
 
 - Apply only inquiry, comparison, and written representations
   > These are the limited procedures for required supplementary information. Reporting in relation to the statements also calls for reconciling the schedule to the records and evaluating it.
@@ -212,7 +212,7 @@ Honeycomb & Hollow LLP is engaged to report on the detailed schedule of operatin
 - Read it and consider whether it is inconsistent with the statements
   > Reading and considering is the auditor's duty for other information in the annual report, which the auditor is not engaged to report on.
 
-For supplementary information reported on in relation to the financial statements as a whole, the auditor uses the same materiality as in the audit of the statements, here \$150,000, and performs procedures in addition to the audit: inquiring about the information's purpose and criteria, checking its form and content, understanding how it was prepared, comparing and reconciling it to the records or the statements, inquiring about significant assumptions, evaluating its appropriateness and completeness, and obtaining written representations. The size of the largest line does not change that materiality.
+For supplementary information reported on in relation to the financial statements as a whole, the auditor uses the same materiality as in the audit of the statements and performs procedures in addition to the audit: inquiring about the information's purpose and criteria, checking its form and content, understanding how it was prepared, comparing and reconciling it to the records or the statements, inquiring about significant assumptions, evaluating its appropriateness and completeness, and obtaining written representations.
 
 </MultipleChoice>
 
@@ -247,7 +247,7 @@ An "in relation to" opinion is narrower than an opinion on the information by it
 
 <MultipleChoice id="MCQ-AUD-00991">
 
-Honeycomb & Hollow LLP audits the consolidated financial statements of Panda Industries, a nonissuer, and is engaged to report on its consolidating schedule in relation to the consolidated financial statements as a whole. Panda has not consolidated a subsidiary it controls, and the effects are material and pervasive, so the auditor expresses an adverse opinion on the consolidated statements. The firm does not withdraw from the engagement to report on the schedule. How should the auditor report on the consolidating schedule?
+The auditor of Panda Industries, a nonissuer, expresses an adverse opinion on its consolidated financial statements. The auditor is also engaged to report on the consolidating schedule in relation to them and does not withdraw. How should the auditor report on the schedule?
 
 - An unmodified opinion on the schedule in relation to the statements as a whole
   > An "in relation to" opinion depends on the opinion on the financial statements. Once that opinion is adverse, there is no sound base for any opinion on the schedule.
@@ -264,7 +264,7 @@ An "in relation to" opinion uses the audit of the financial statements as its ba
 
 <MultipleChoice id="MCQ-AUD-00992">
 
-Honeycomb & Hollow LLP expresses an unmodified opinion on the consolidated financial statements of Bear Co., a nonissuer, and reports on Bear's consolidating schedule in a separate section of the same report. Materiality for the consolidated statements is \$250,000. The schedule shows \$400,000 of revenue in the wrong subsidiary's column, which does not change the consolidated totals, and Bear's management refuses to revise it. How should the auditor report?
+Bear Co., a nonissuer, refuses to correct a consolidating schedule that shows \$400,000 of revenue in the wrong subsidiary's column. The auditor covers the schedule in its report on the consolidated statements, whose totals are correct. Materiality is \$250,000. How should the auditor report?
 
 - Qualify the opinion on the consolidated financial statements
   > The consolidated statements are fairly presented, because the error is only in how the schedule splits revenue between subsidiaries. A misstated schedule does not change the opinion on the statements.
@@ -289,7 +289,7 @@ A separate report ties itself to the audit. Along with the "in relation to" opin
 
 <MultipleChoice id="MCQ-AUD-00993">
 
-Honeycomb & Hollow LLP audited the Year 1 financial statements of Honey Entertainment, a nonissuer, and expressed an unmodified opinion. In June, Year 2, a licensor asks Honey for a schedule of Year 1 royalties, with a separate report from the firm on the schedule in relation to the financial statements as a whole. The statements will not be sent with the schedule. Which of the following would make the audited statements readily available, as the firm's opinion requires?
+A licensor wants a schedule of royalties from Honey Entertainment, a nonissuer, with the auditor's separate report on the schedule in relation to Honey's audited financial statements, which will not accompany it. Which of the following would make the statements readily available, as the opinion requires?
 
 - [o] Honey posts the audited statements on its public website
   > Statements on the entity's website can be obtained by the licensor without any further action by Honey, so they are readily available.
@@ -306,7 +306,7 @@ An "in relation to" opinion on supplementary information requires that the infor
 
 <MultipleChoice id="MCQ-AUD-00994">
 
-Honeycomb & Hollow LLP audited the Year 1 financial statements of Polar Inc., a nonissuer, and on March 3, Year 2, issued a report with a qualified opinion because of a misstatement of inventory. In May, Polar asks the firm for a separate report on its Year 1 schedule of selling expenses in relation to the financial statements as a whole. The inventory matter does not affect the schedule, and the firm finds no misstatement in it. Which of the following must the separate report include?
+On March 3, Year 2, an auditor qualified its opinion on Polar Inc.'s financial statements for inventory. In May, Polar asks for a separate report, in relation to the statements, on a schedule of selling expenses, which contains no misstatement and is not affected by the inventory matter. What must the report include?
 
 - An opinion on the schedule qualified for the inventory matter
   > A qualification carries into the "in relation to" opinion only when the qualified matter affects the supplementary information. The inventory matter does not affect the selling expenses.
@@ -368,7 +368,7 @@ fork
 
 <MultipleChoice id="MCQ-AUD-00995">
 
-Polar Inc., a nonissuer, sends its shareholders an annual report that contains its audited financial statements, the auditor's report, a letter from the chief executive officer, and a five-year summary of selected operating data. GAAP does not require the summary, and the engagement letter does not ask Honeycomb & Hollow LLP to report on it. What is the auditor's responsibility for the five-year summary?
+Polar Inc., a nonissuer, includes in its annual report a five-year summary of operating data that GAAP does not require. The auditor of Polar's financial statements is not engaged to report on the summary. What is the auditor's responsibility for it?
 
 - None, because GAAP does not require it and the firm was not engaged to report on it
   > Information in the annual report that is neither RSI nor supplementary information the auditor reports on is other information, and AU-C 720 gives the auditor a duty to read it.
@@ -377,7 +377,7 @@ Polar Inc., a nonissuer, sends its shareholders an annual report that contains i
 - [o] Read it and consider whether it is materially inconsistent with the statements
   > The summary is other information in the annual report. The auditor reads it, considers whether it is materially inconsistent with the statements or the auditor's knowledge, and gives no opinion on it.
 - Report whether it is fairly stated in relation to the statements as a whole
-  > An "in relation to" opinion is given only when the auditor is engaged to report on the information under AU-C 725, and Honeycomb was not.
+  > An "in relation to" opinion is given only when the auditor is engaged to report on the information under AU-C 725, and here it was not.
 
 Classify the information with two questions in order. Is it required by the standard setter? The summary is not, so it is not RSI. Was the auditor engaged to report on it? No, so AU-C 725 does not apply. Because it appears in the annual report, it is other information under AU-C 720: the auditor reads it, considers whether it is materially inconsistent with the financial statements or with the auditor's knowledge from the audit, and expresses no opinion on it.
 
@@ -403,18 +403,18 @@ New York City's report shows how this looks on real pages. Its annual comprehens
 
 <MultipleChoice id="MCQ-AUD-00996">
 
-Honeycomb & Hollow LLP audits the basic financial statements of Bear City, a city government, which are included in its annual comprehensive financial report. The firm is engaged to report on the combining statements for nonmajor governmental funds in relation to the basic financial statements as a whole, and it is not engaged to report on any other part of the report. The report also contains MD&A, a budgetary comparison schedule, and a statistical section with ten years of tax revenue data. What is the firm's responsibility for the combining statements and for the statistical section, respectively?
+The auditor of Bear City's basic financial statements is also engaged to report on the combining statements for nonmajor funds, but not on the annual report's statistical section. What is the auditor's responsibility for the combining statements and for the statistical section, respectively?
 
 - Part of the audit opinion; read and consider
   > The combining statements are not part of the basic financial statements, so the opinion on the statements does not cover them. They get a separate "in relation to" opinion.
 - Limited procedures; read and consider
-  > Limited procedures apply to RSI, such as the MD&A and the budgetary comparison schedule. The combining statements are supplementary information the firm is engaged to report on.
+  > Limited procedures apply to RSI, such as management's discussion and analysis and budgetary comparison schedules. The combining statements are supplementary information the firm is engaged to report on.
 - [o] An "in relation to" opinion; read and consider
   > The firm reports on the combining statements in relation to the basic statements as a whole, and it reads the statistical section, which is other information, for material inconsistencies.
 - An "in relation to" opinion; limited procedures
   > The statistical section is not required by the GASB as RSI, so limited procedures do not apply. It is other information in the annual report, which the firm reads and considers.
 
-Sort each item with the two questions in order. The combining statements are not RSI, and the firm is engaged to report on them, so AU-C 725 applies and the firm gives an opinion on whether they are fairly stated in relation to the basic financial statements as a whole. The statistical section is not RSI, and the firm is not engaged to report on it, but it appears in the annual report, so it is other information under AU-C 720: the firm reads it, considers whether it is materially inconsistent with the statements or the firm's knowledge, and gives no opinion on it. The MD&A and the budgetary comparison schedule, which the question does not ask about, are RSI.
+Sort each item with the two questions in order. The combining statements are not RSI, and the firm is engaged to report on them, so AU-C 725 applies and the firm gives an opinion on whether they are fairly stated in relation to the basic financial statements as a whole. The statistical section is not RSI, and the firm is not engaged to report on it, but it appears in the annual report, so it is other information under AU-C 720: the firm reads it, considers whether it is materially inconsistent with the statements or the firm's knowledge, and gives no opinion on it.
 
 </MultipleChoice>
 
@@ -426,7 +426,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-AUD-00997">
 
-Honeycomb & Hollow LLP audits the financial statements of Grizzly Inc., an issuer, under PCAOB standards. Grizzly presents the supplementary information that the FASB requires to accompany its financial statements. After applying the limited procedures, the auditor has unresolved doubts about whether the information follows the FASB's guidelines, and management will not change it. The auditor has no other exceptions and has obtained sufficient appropriate evidence that the financial statements are fairly presented. How should the auditor's report deal with the matter?
+Grizzly Inc., an issuer, presents required supplementary information with its fairly presented financial statements. After the limited procedures, the auditor has unresolved doubts about whether it follows the FASB's guidelines, and management will not change it. Under PCAOB standards, how does the auditor's report treat the information?
 
 - It need not mention the information, because Grizzly is an issuer
   > Under AS 2705, an issuer's report omits any reference to RSI only when there is no exception. Unresolved doubts are an exception the report must describe.
@@ -443,7 +443,7 @@ Required supplementary information is not audited: the auditor applies limited p
 
 <MultipleChoice id="MCQ-AUD-00998">
 
-Panda Industries, a nonissuer, engaged another CPA firm to audit its Year 1 financial statements, which received an unmodified opinion. Honeycomb & Hollow LLP prepares Panda's tax returns and performs no other work for it. Panda asks Honeycomb to report on its schedule of Year 1 sales by region, which is derived from the same general ledger, in relation to the financial statements as a whole. Can Honeycomb give that opinion?
+Panda Industries, a nonissuer, asks Honeycomb & Hollow LLP, which prepares its tax returns, to report on a schedule of Year 1 sales in relation to its Year 1 financial statements. Another CPA firm audited the statements and expressed an unmodified opinion. Can Honeycomb give an opinion on the schedule?
 
 - Yes, because the schedule covers the same period as the statements
   > Covering the same period is one condition, but not the only one. The auditor giving the opinion must also have audited the financial statements.
@@ -460,7 +460,7 @@ An opinion on whether supplementary information is fairly stated in relation to 
 
 <MultipleChoice id="MCQ-AUD-00999">
 
-Honeycomb & Hollow LLP audits the consolidated financial statements of Grizzly Industries, a nonissuer, and reports on its consolidating schedule in relation to the consolidated statements as a whole in a separate section of its report. Materiality for the consolidated statements is \$300,000. Inventory at Grizzly's subsidiary, Cub Supply, is overstated by \$500,000, a misstatement that is material but not pervasive, and management will not correct it. The auditor expresses a qualified opinion on the consolidated statements. The overstatement appears in Cub Supply's column of the schedule. How should the auditor report on the schedule?
+The auditor of Grizzly Industries, a nonissuer, qualifies its opinion on the consolidated financial statements because inventory at Cub Supply, a subsidiary, is overstated by \$500,000. How should the auditor report on the consolidating schedule, which contains the same overstatement, in relation to those statements?
 
 - Unmodified, because the schedule agrees with the consolidated totals
   > The schedule's totals carry the same \$500,000 overstatement as the consolidated statements. Agreeing with misstated totals does not make the schedule fairly stated.
@@ -471,7 +471,7 @@ Honeycomb & Hollow LLP audits the consolidated financial statements of Grizzly I
 - Adverse, because the schedule includes a material misstatement
   > The misstatement is the same matter that qualified the opinion on the statements, and it is not pervasive. The "in relation to" opinion carries the qualification through rather than turning adverse.
 
-The "in relation to" opinion uses the same materiality as the audit of the consolidated statements, \$300,000, and the \$500,000 overstatement exceeds it. The opinion on the consolidated statements is qualified, which does not preclude an opinion on the schedule; only an adverse opinion or a disclaimer would. Because the qualified matter affects Cub Supply's column, the auditor states that, except for the effects of the inventory matter, the schedule is fairly stated, in all material respects, in relation to the consolidated financial statements as a whole.
+The "in relation to" opinion uses the same materiality as the audit of the consolidated statements, and the \$500,000 overstatement is material. The opinion on the consolidated statements is qualified, which does not preclude an opinion on the schedule; only an adverse opinion or a disclaimer would. Because the qualified matter affects Cub Supply's column, the auditor states that, except for the effects of the inventory matter, the schedule is fairly stated, in all material respects, in relation to the consolidated financial statements as a whole.
 
 </MultipleChoice>
 
@@ -494,7 +494,7 @@ Under AS 2701, when the auditor of an issuer or a broker-dealer is engaged to re
 
 <MultipleChoice id="MCQ-AUD-01001">
 
-Honeycomb & Hollow LLP audits the basic financial statements of Panda City, a city government, and is engaged to report on its combining statements for nonmajor funds in relation to the basic financial statements as a whole. Each of the following problems is material, and management refuses to fix any of them. Which one would cause the firm to modify its opinion on the basic financial statements?
+The auditor of Panda City's basic financial statements also reports on its combining statements for nonmajor funds in relation to them. Which of the following material problems, if not corrected, would cause the auditor to modify the opinion on the basic statements?
 
 - The report leaves out the MD&A that GASB requires
   > MD&A is required supplementary information, not part of the basic statements. Its omission is described in the report's RSI section, and the opinion on the statements is not affected.

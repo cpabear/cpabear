@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02047",
+  "hash": "cabd3700ec23",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02047.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is whether earlier representations changed or other events occurred. Kodiak Partners is a nonissuer, and its auditor requests representations as of the second date on those two points.\n\n**Nothing more, because the March 3 letter supports the whole report.** The March 3 letter does support the first date, so this is half right. But representations should reach as far as the report does, and this report has a second date. For a nonissuer, AU-C 560 has the auditor request more as of that date.\n\n**Only that Note 10 describes the new loan completely and fairly.** This fits the idea that dual dating covers one matter alone, and that is true of the auditor's procedures. The written representations for a nonissuer go further. Management has to say whether anything it represented earlier must change, and whether any other event calls for an adjustment or a disclosure.\n\n**Everything again that it represented in its letter of March 3.** A complete new letter belongs to a report with one later date. If the whole report moved to March 16, every representation would have to be made as of March 16. Here everything but Note 10 still speaks as of March 3.\n\n**Whether earlier representations changed or other events occurred.** This is the answer. It is a short request with a wide reach. An honest reply would tell the auditor about a second event that it had no duty to search for, and the auditor would then have to deal with it before the report goes out.\n\nIf Kodiak were an issuer, PCAOB standards would have the auditor only consider whether to obtain more representations.",
+      "followups": [
+        "What if management reports another event as of March 16?",
+        "What would an issuer's auditor do differently?",
+        "When is a complete new representation letter needed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02047.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A report with two dates rests on two sets of evidence, and what management must represent for the second date depends on whose standards apply.\n\nWritten representations are dated as of the auditor's report. They confirm, among other things, that every event after year-end that needs an adjustment or a disclosure has been reflected. When the report gets a second date for one note, the first letter still covers the rest of the report. The question is what the second date needs.\n\n- **Nonissuer (AU-C 560).** The auditor requests representations as of the second date about two things: whether any earlier representation has to change, and whether any other event has occurred that the statements should reflect.\n- **Issuer (AS 2805).** The auditor considers whether to obtain more representations.\n\nThe wider request makes sense because management may know something that the auditor does not. The auditor's own procedures after the first date are limited to the revised matter. Asking management costs little and fills part of the gap.\n\nThis does not turn dual dating into a single later date. The auditor does not extend its whole search for events or collect a complete new letter.\n\nKodiak Partners is a nonissuer, so a statement about Note 10 alone is too narrow, and a full new letter is more than the second date needs. See [Two Events, and What Each Date Covers](/textbook/aud/completing-the-audit-and-reporting/subsequent-events#two-events-and-what-each-date-covers).",
+      "followups": [
+        "Which procedures does the auditor perform on Note 10?",
+        "Why is dual dating usually preferred?",
+        "What must a single later date cover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02047.mcq-explain-choices": 1,
+    "MCQ-AUD-02047.mcq-concept": 1
+  }
+}

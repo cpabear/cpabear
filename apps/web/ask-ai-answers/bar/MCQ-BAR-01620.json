@@ -1,6 +1,6 @@
 {
   "question": "MCQ-BAR-01620",
-  "hash": "663a92a5dc1d",
+  "hash": "6839bb3a7ade",
   "answers": [
     {
       "id": "MCQ-BAR-01620.mcq-explain-choices.v1",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-BAR-01620.mcq-concept.v1",
       "preset": "mcq-concept",
-      "text": "The question tests off-market terms in a sale and leaseback.\n\n**The idea.** A seller-lessee can trade a lower sale price for lower rent, or a higher price for higher rent. Either way, the price no longer measures the asset, so the gain or loss would be distorted. The accounting puts the sale at fair value and treats the difference as part of the lease or as a loan.\n\n**The rule.** Compare the sale price with fair value first. If the price is above fair value, the excess is additional financing from the buyer-lessor, recorded as a financial liability. If it is below fair value, the shortfall is a prepayment of rent, added to the right-of-use asset. Either way, the gain or loss is fair value minus carrying amount.\n\n**Applied to Grizzly.** The transfer is a sale: title passes, there is no repurchase option, and the leaseback is operating. The $420,000 price is $30,000 below the $450,000 fair value, so the loss is $500,000 - $450,000 = $50,000, not $80,000, and the right-of-use asset is the $100,000 lease liability plus the $30,000 of prepaid rent, or $130,000.\n\nThe chapter's [Off-Market Terms](/textbook/bar/technical-accounting-combinations-and-reporting/leases#off-market-terms) table sets the two cases side by side.",
+      "text": "The question tests off-market terms in a sale and leaseback.\n\n**The idea.** A seller-lessee can trade a lower sale price for lower rent, or a higher price for higher rent. Either way, the price no longer measures the asset, so the gain or loss would be distorted. The accounting puts the sale at fair value and treats the difference as part of the lease or as a loan.\n\n**The rule.** Compare the sale price with fair value first. If the price is above fair value, the excess is additional financing from the buyer-lessor, recorded as a financial liability. If it is below fair value, the shortfall is a prepayment of rent, added to the right-of-use asset. Either way, the gain or loss is fair value minus carrying amount.\n\n**Applied to Grizzly.** The transfer is a sale: title passes, there is no repurchase option, and the leaseback is operating. The $420,000 price is $30,000 below the $450,000 fair value, so the loss is $500,000 - $450,000 = $50,000, not $80,000, and the right-of-use asset is the $100,000 lease liability plus the $30,000 of prepaid rent, or $130,000.\n\nThe [Off-Market Terms](/textbook/bar/technical-accounting-combinations-and-reporting/leases#off-market-terms) table sets the two cases side by side.",
       "followups": [
         "How would Kodiak record the $30,000 shortfall?",
         "What entry applies when the price exceeds fair value?",

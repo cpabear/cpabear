@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02131",
+  "hash": "918dd089f277",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02131.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The shares impair independence, because two steps put them in the hands of a covered member. The 22 hours of advice cover the manager, and the marriage makes the spouse's shares count as the manager's.\n\n**No, because the manager is not in the lead partner's office.** This stops at the wrong category. The office matters for partners who do nothing for the client. This manager did something for Bear, and that has a category of its own.\n\n**No, because the shares belong to the spouse and not to the manager.** This would work for a brother with a small holding. A spouse is immediate family, and the AICPA Code generally treats immediate family as it treats the covered member.\n\n**Yes, because the manager is covered and so the spouse counts too.** This is the answer. Take away either step and it fails: with 5 hours of advice, the manager would not be covered, and with a cousin in place of the spouse, the shares would not count.\n\n**Yes, because every manager and partner in the firm is covered.** The result is the same, but the reason would sweep in the whole firm. Most partners and managers of a large firm may own shares of a client with which they have nothing to do.\n\nThe $300 plays no part. If the couple sells the shares, the manager may go on advising Bear.",
+      "followups": [
+        "What if the manager had given 9 hours of advice?",
+        "Would shares owned by the manager's parents count?",
+        "When does the manager stop being covered?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02131.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how two links can join a person to a client. The first link runs from the person to the firm's work, and the second from a relative to the person. Independence is impaired only if both hold.\n\n**First link: is the person covered?** Under the AICPA Code, a partner or manager becomes a covered member by giving the client 10 hours or more of services other than the audit in a fiscal year. The office makes no difference, and neither does the subject of the advice.\n\n**Second link: whose interests count as the person's?** Immediate family means a spouse, a spousal equivalent, and dependents. What they own is generally treated as if the covered member owned it. Parents, siblings, and grown children are close relatives, and for them only larger interests and important jobs matter.\n\nAfter that comes the tie itself. Shares are a direct financial interest, and no amount is too small.\n\nCases like this one hide the chain by naming the relative and the amount first. A spouse with $300 of shares sounds far from an audit in another city. Working in order, person first and holding last, shows that the distance does not exist.\n\nSee [How to Work an Independence Question](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#how-to-work-an-independence-question).",
+      "followups": [
+        "Which exceptions exist for a spouse's holdings?",
+        "Does the SEC use the same 10 hours?",
+        "What if the spouse's shares are in a retirement plan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02131.mcq-explain-choices": 1,
+    "MCQ-AUD-02131.mcq-concept": 1
+  }
+}

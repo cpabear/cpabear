@@ -1,6 +1,6 @@
 {
   "question": "MCQ-AUD-00684",
-  "hash": "d676bfce9845",
+  "hash": "de25bdb46dc9",
   "answers": [
     {
       "id": "MCQ-AUD-00684.mcq-explain-choices.v3",
@@ -19,7 +19,7 @@
       "preset": "mcq-concept",
       "text": "In a bill-and-hold arrangement, the seller bills the customer but keeps the goods in its own warehouse until the customer asks for delivery. There are real reasons for it, such as a customer that has bought ahead but has nowhere to store the goods yet. It is also a classic way to pull next year's sales into this year, because the goods never leave the building.\n\nUnder ASC 606, the seller recognizes revenue only when the customer has obtained control, which requires all four of these:\n\n1. The reason for the arrangement is substantive, for example because the customer requested it.\n2. The goods are identified separately as belonging to the customer.\n3. The goods are ready for physical transfer to the customer.\n4. The seller cannot use the goods or direct them to another customer.\n\nThe auditor tests each with evidence from outside the sales records: the customer's written request and the contract, an inspection showing the goods are finished, set apart, and tagged with the customer's name, a confirmation of the terms with the customer, and later delivery and payment.\n\nThree of Panda's four arrangements fail at least one criterion. Units still awaiting assembly fail the third, a hold arranged by the sales manager fails the first, and units used to fill other orders fail the second and fourth. Only the finished units set aside for the customer at its request meet all four, so Panda may recognize revenue for them in Year 1. See [Bill-and-Hold Arrangements](/textbook/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#bill-and-hold-arrangements).",
       "followups": [
-        "What did the auditor find in the Cub Entertainment example?",
+        "What would show that a bill-and-hold sale is improper?",
         "When does revenue on unfinished units get recognized?",
         "Does inspecting the goods prove the customer has control?"
       ],

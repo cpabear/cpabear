@@ -1,6 +1,6 @@
 {
   "question": "MCQ-TCP-01045",
-  "hash": "ce984cbf4eb5",
+  "hash": "ddc2f96377b7",
   "answers": [
     {
       "id": "MCQ-TCP-01045.mcq-explain-choices.v2",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-TCP-01045.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "The question tests when capital gains are part of DNI.\n\nDNI is meant to measure what the income beneficiaries actually get. Gains allocated to corpus normally stay with the trust, so DNI leaves them out and the trust pays the tax. When a beneficiary does receive the gains, they belong in DNI: they carry out to the beneficiary and keep their character on the beneficiary's return.\n\nUnder the regulations, that happens in three situations: the instrument, or state law where it is silent, allocates gains to income; the gains are allocated to corpus, but the trustee, using discretion the instrument or state law gives it, actually distributes them or consistently treats them as part of a distribution; or the trust terminates and distributes everything.\n\nThe Honey Family Trust is the second case. Its instrument allocates gains to corpus but lets the trustee distribute corpus, and the trustee distributes the gain to Pat each year and treats it consistently as part of the distribution. So nothing is subtracted for the gain, and DNI is $24,000 + $6,000 + $20,000 = $50,000. Pat reports $24,000 of interest and a $20,000 long-term capital gain.\n\nThe chapter's section on [When Capital Gains Are Part of DNI](/textbook/tcp/entity-tax-compliance/trusts#when-capital-gains-are-part-of-dni) lists the three situations.",
+      "text": "The question tests when capital gains are part of DNI.\n\nDNI is meant to measure what the income beneficiaries actually get. Gains allocated to corpus normally stay with the trust, so DNI leaves them out and the trust pays the tax. When a beneficiary does receive the gains, they belong in DNI: they carry out to the beneficiary and keep their character on the beneficiary's return.\n\nUnder the regulations, that happens in three situations: the instrument, or state law where it is silent, allocates gains to income; the gains are allocated to corpus, but the trustee, using discretion the instrument or state law gives it, actually distributes them or consistently treats them as part of a distribution; or the trust terminates and distributes everything.\n\nThe Honey Family Trust is the second case. Its instrument allocates gains to corpus but lets the trustee distribute corpus, and the trustee distributes the gain to Pat each year and treats it consistently as part of the distribution. So nothing is subtracted for the gain, and DNI is $24,000 + $6,000 + $20,000 = $50,000. Pat reports $24,000 of interest and a $20,000 long-term capital gain.\n\nThe section on [When Capital Gains Are Part of DNI](/textbook/tcp/entity-tax-compliance/trusts#when-capital-gains-are-part-of-dni) lists the three situations.",
       "followups": [
         "Is the Honey Family Trust simple or complex?",
         "What happens to capital gains when a trust terminates?",

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01995",
+  "hash": "abd14d7b3013",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01995.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is overstated; understated. The goods are gone and still on the books, and the sale happened and is not on the books.\n\n**Overstated; overstated.** The first half is right, since the records still hold goods that have left. The second is not: with no invoice, no revenue was recorded for them, so revenue cannot be too high because of it.\n\n**Overstated; understated.** This is the answer. The shipping document would have done two jobs. It would have taken the goods out of the perpetual records, and it would have started the invoice. Without it, finished goods are too high, and revenue is too low.\n\n**Overstated; not affected.** This sees the inventory error and stops. It is tempting, because no invoice exists and so nothing in revenue looks wrong. But the goods went to customers, and a sale that took place belongs in revenue whether or not anybody billed it.\n\n**Not affected; understated.** This sees the missing sale and stops. It assumes that the goods left the records when they left the building. They did not, because the shipping document is what takes them out.\n\nIt helps to take the two accounts one at a time. For each, ask what the books say and then what is true. The books say that the goods are here, and they are not. The books say that there was no sale, and there was. Cost of goods sold is too low as well, for the same reason as revenue, so the effect on profit is the lost margin on the sale.",
+      "followups": [
+        "Which control would keep goods from leaving without paper?",
+        "How does this affect accounts receivable?",
+        "Would a physical count find the problem?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01995.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how one missing document reaches two accounts.\n\nIn a well-run process, the shipping document is the hinge between the warehouse and the billing desk. The perpetual records use it to take goods out of finished goods, and billing uses it to prepare the invoice. When goods leave without one, neither happens:\n\n- Finished goods still include items that are gone. The balance is too high, and the assertion that fails is existence.\n- The sale is never billed or recorded. Revenue and receivables are too low, and the assertion that fails is completeness. Cost of goods sold is too low too.\n\nThe two errors need different tests. A physical count finds the first, because the shelves hold less than the records. It does not say where the goods went. The second leaves no trace in the sales records, since an auditor who starts from recorded sales will never reach one that was not recorded. The place to start is the dock.\n\nThe control works on both at once. Nothing leaves without a prenumbered shipping document, and each document is matched with an invoice. Someone accounts for the numbers, so a missing one is a question about goods that may have gone out unbilled.\n\nKoala's losses may be permanent, since a customer who is never billed may never say so. See [What Could Go Wrong in the Plant](/textbook/aud/internal-control/controls-in-business-processes#what-could-go-wrong-in-the-plant).",
+      "followups": [
+        "What if goods were billed but never shipped?",
+        "Who should account for the shipping document numbers?",
+        "How does the auditor test completeness of revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01995.mcq-explain-choices": 1,
+    "MCQ-AUD-01995.mcq-concept": 1
+  }
+}

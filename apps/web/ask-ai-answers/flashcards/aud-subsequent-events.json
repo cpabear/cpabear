@@ -819,12 +819,12 @@
     },
     {
       "question": "aud-subsequent-events.evidence-for-later-date",
-      "hash": "72f8b54e68d0",
+      "hash": "5be570b9a06a",
       "answers": [
         {
           "id": "aud-subsequent-events.evidence-for-later-date.card-detail.v1",
           "preset": "card-detail",
-          "text": "Some audit evidence is meant to be fresh on the report date. When the whole report moves to a later date, that evidence goes stale and has to be renewed.\n\n1. **Subsequent events procedures.** The auditor asks management again, reads the minutes and interim statements that have appeared since, and carries the search to the new date.\n2. **Written representations.** Management's letter is dated as of the report date. A letter dated two weeks earlier says nothing about those two weeks, and it includes the statement that all subsequent events have been reflected.\n3. **Legal counsel's response.** It should be dated close to the report date. The word \"usually\" allows for judgment, since an earlier response may still be close enough.\n\nYear-end evidence does not go stale in the same way. The inventory count and the receivable confirmations concern December 31, and a later report date does not change what was there on that day. The auditor need not repeat them.\n\nWith dual dating, the original date still governs the rest of the report. The auditor tests the revision and its note, and may ask management for a representation about that matter alone.\n\nOn the exam, match the evidence to the date. If a question redates the whole report but keeps the old representation letter, something is missing. If it dual dates and repeats every procedure, that is more than the rule requires.",
+          "text": "Some audit evidence is meant to be fresh on the report date. When the whole report moves to a later date, that evidence goes stale and has to be renewed.\n\n1. **Subsequent events procedures.** The auditor asks management again, reads the minutes and interim statements that have appeared since, and carries the search to the new date.\n2. **Written representations.** Management's letter is dated as of the report date. A letter dated two weeks earlier says nothing about those two weeks, and it includes the statement that all subsequent events have been reflected.\n3. **Legal counsel's response.** It should be dated close to the report date. The word \"usually\" allows for judgment, since an earlier response may still be close enough.\n\nYear-end evidence does not go stale in the same way. The inventory count and the receivable confirmations concern December 31, and a later report date does not change what was there on that day. The auditor need not repeat them.\n\nWith dual dating, the original date still governs the rest of the report. The auditor tests the revision and its note and repeats none of its other procedures. For a nonissuer, it also asks management, as of the second date, whether any earlier representation has to change and whether any other event has occurred.\n\nOn the exam, match the evidence to the date. If a question redates the whole report but keeps the old representation letter, something is missing. If it dual dates and repeats every procedure, that is more than the rule requires.",
           "followups": [
             "How is a dual date written?",
             "When does the auditor's duty to search normally end?",
@@ -836,7 +836,7 @@
         {
           "id": "aud-subsequent-events.evidence-for-later-date.card-example.v2",
           "preset": "card-example",
-          "text": "Grizzly Inc.'s report was dated March 2 and has not been released. Grizzly then buys a building and adds a note. The auditor decides to date the entire report March 16.\n\n1. **Search again.** It asks management about all events since March 2, and reads the minutes of a March 10 board meeting and the February interim statements.\n2. **New representations.** It gets a letter from management dated March 16. The March 2 letter does not cover the last two weeks.\n3. **Update from counsel.** The lawyer's response is dated February 27. The auditor asks for an update and learns of a claim filed on March 9.\n\nThe claim is new information that the March 2 report could not have covered. Because the report will say March 16, the auditor must now find out whether the claim needs disclosure or an adjustment.\n\n**Change one fact.** The auditor dual dates the report instead: March 2, except for the note on the building, as to which the date is March 16. It reads the purchase contract, checks the note, and may ask management for a representation about the purchase. The other three steps are not needed.",
+          "text": "Grizzly Inc.'s report was dated March 2 and has not been released. Grizzly then buys a building and adds a note. The auditor decides to date the entire report March 16.\n\n1. **Search again.** It asks management about all events since March 2, and reads the minutes of a March 10 board meeting and the February interim statements.\n2. **New representations.** It gets a letter from management dated March 16. The March 2 letter does not cover the last two weeks.\n3. **Update from counsel.** The lawyer's response is dated February 27. The auditor asks for an update and learns of a claim filed on March 9.\n\nThe claim is new information that the March 2 report could not have covered. Because the report will say March 16, the auditor must now find out whether the claim needs disclosure or an adjustment.\n\n**Change one fact.** The auditor dual dates the report instead: March 2, except for the note on the building, as to which the date is March 16. It reads the purchase contract and checks the note. It does not search again, get a full new letter, or go back to counsel. If Grizzly is a nonissuer, management does confirm, as of March 16, that nothing it represented earlier has to change and that no other event belongs in the statements. Here, it would have to mention the claim.",
           "followups": [
             "What decides whether the March 9 claim is recognized?",
             "What if the auditor hears of the claim after dual dating?",
@@ -863,6 +863,241 @@
         "aud-subsequent-events.evidence-for-later-date.card-example": 2,
         "aud-subsequent-events.evidence-for-later-date.card-matters": 2,
         "aud-subsequent-events.evidence-for-later-date.card-detail": 1
+      }
+    },
+    {
+      "question": "aud-subsequent-events.representations-for-the-second-date",
+      "hash": "2fbe715bf53b",
+      "answers": [
+        {
+          "id": "aud-subsequent-events.representations-for-the-second-date.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Written representations are dated as of the auditor's report, so a report with two dates raises a question: what does management say as of the second one?\n\nThe first letter still counts. It supports the original date, which covers everything but the revised matter. The second request is short and looks for anything that has gone out of date.\n\n**Earlier representations.** Management may have said that it knew of no fraud, or of no claims that it had not mentioned. If any of that is no longer true, the auditor needs to know before the report goes out.\n\n**Other events.** The auditor's own procedures after the first date are limited to the revised matter, so it might never learn of something else. Management would know.\n\nAU-C 560 has the auditor of a nonissuer request both. Under PCAOB standards (AS 2805), the auditor of an issuer considers whether to obtain more. That may be a representation about the revised note, or nothing.\n\nThis is easy to confuse with a single later date. There the whole report moves, so management gives a complete new letter as of the new date, and the auditor extends its whole search for events. With two dates, the auditor does neither. It asks the two questions, and it acts on whatever the answers bring up, because it cannot ignore a fact that it learns before release and that might change the report.",
+          "followups": [
+            "What if management will not sign as of the second date?",
+            "Who signs the representations?",
+            "What does the first letter say about later events?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-subsequent-events.representations-for-the-second-date.card-example.v1",
+          "preset": "card-example",
+          "text": "The report on Bear Co., a nonissuer, is dated February 24. Before its release, Bear buys a warehouse and adds Note 8. The auditor finishes its work on the note on March 4 and dual dates the report.\n\n1. **The first date.** The letter signed February 24 supports everything but Note 8.\n2. **The second date.** The auditor asks management to state, as of March 4, whether any earlier representation has to change and whether any other event belongs in the statements.\n3. **The reply.** In the first letter, Bear said that it knew of no claims against it. Now the CFO reports that on March 1, a former supplier's lawyer demanded $900,000.\n4. **The result.** The auditor did not search for the claim, but now it knows. It discusses it with management and decides whether the statements need a change.\n\n**Change one fact.** Suppose Bear were an issuer. The auditor would only consider whether to ask for more, and might ask about Note 8 alone. The claim could then go unmentioned, and the February 24 date would tell readers that the search for such things had ended.",
+          "followups": [
+            "When would the $900,000 claim be an adjustment?",
+            "How is the report dated if the claim gets a note?",
+            "What if the auditor used March 4 for the whole report?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-subsequent-events.representations-for-the-second-date.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A dual date keeps the auditor's added work small, and the price is a gap. Between the two dates, the auditor is looking at one note alone. The two questions are a cheap way to cover part of that gap.\n\nSuppose the auditor of Cub Co., a nonissuer, dates its report March 2 and gives Note 6 a second date of March 25. It forgets to ask for representations as of March 25.\n\n- On March 12, Cub's largest customer told the CEO that it was leaving. The statements do not mention it.\n- On March 28, a credit union lends Cub $3,000,000 after reading them.\n- By summer, Cub cannot make its payments, and the credit union asks who knew about the customer.\n\nThe CEO says that nobody asked. That is true, and AU-C 560 says that the auditor should have. The firm has no good answer, because its file is missing a step that the standard calls for.\n\nThe questions work on management too. An officer who has to sign a statement about other events has to think about the last three weeks. An honest one will remember the call. One who is not honest has put a false statement in writing, which matters if the case reaches a court.",
+          "followups": [
+            "Would losing the customer change any year-end amount?",
+            "Why does the standard ask less of an issuer's auditor?",
+            "What should the firm do once it finds the missing step?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-subsequent-events.representations-for-the-second-date.card-detail": 1,
+        "aud-subsequent-events.representations-for-the-second-date.card-example": 1,
+        "aud-subsequent-events.representations-for-the-second-date.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-subsequent-events.second-event-heard-of",
+      "hash": "2e8bd80f827f",
+      "answers": [
+        {
+          "id": "aud-subsequent-events.second-event-heard-of.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The card separates two duties that are easy to merge: the duty to search and the duty to act.\n\n**Searching** is what the auditor does to find events that nobody has mentioned. It reads minutes, asks management, and looks at interim statements. The search ends on the report date, and with a dual date the added work covers only the revised matter.\n\n**Acting** is what the auditor does once it knows something. Before the report is released, no date ends this duty. If a fact comes to its attention and might have changed the report, the auditor discusses it with management, decides whether the statements need revision, and asks what management will do.\n\nHow it heard does not matter. The news may come from the contract it is reading for the revised note, from a phone call, or from a newspaper.\n\nThe event then gets the usual test. If the condition existed at year-end, the statements are adjusted. If it arose later, it is disclosed when material. The report can carry another later date for the new matter. If management refuses a change that is needed, the auditor modifies its opinion.\n\nAfter release, the duty is narrower. The auditor still does not search, and it has to act only on facts that existed at the report date. A new event after that date calls for no action on the released report.",
+          "followups": [
+            "How are two later matters shown in the report's date?",
+            "Which later events call for an adjustment instead?",
+            "Would a single later date be simpler here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-subsequent-events.second-event-heard-of.card-example.v1",
+          "preset": "card-example",
+          "text": "The auditor of Panda Industries dated its report March 1 and is dual dating it for Note 5, on a new lease. The report will go out on March 20.\n\n1. **The news.** On March 15, while reading the lease, the auditor sees that the landlord asked for a guarantee \"in view of the explosion of March 9.\" It had heard of no explosion.\n2. **The duty.** The auditor was not searching for such events, but now it knows of one. Management says that the blast destroyed a plant.\n3. **The treatment.** The plant was intact at year-end, so no year-end amount changes. The loss is material, so Panda adds Note 6, with an estimate of it.\n4. **The dates.** The auditor finishes its work on both notes on March 18. The report reads March 1, except for Notes 5 and 6, as to which the date is March 18.\n\n**Change one fact.** Suppose nobody had mentioned the explosion, and the auditor finished its work on Note 5 without a hint of it. With two dates, it had no duty to find it. The March 1 date would tell readers how far its search had gone.",
+          "followups": [
+            "What if Panda cannot estimate the loss yet?",
+            "What should the auditor do if Panda refuses Note 6?",
+            "Would representations have brought up the explosion?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-subsequent-events.second-event-heard-of.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A limit on what an auditor has to search for can be mistaken for a limit on what it has to act on, and the two lead to very different reports.\n\nSuppose the auditor of Grizzly Inc. is dual dating its report for a new loan. The day before release, the audit manager reads in a newspaper that the state has closed Grizzly's only mine. Someone on the team says, \"We are only responsible for the loan now,\" and the report goes out.\n\n- The statements say nothing about the closing, which stops most of Grizzly's income.\n- A pension fund buys $5,000,000 of Grizzly's bonds in April.\n- When the bonds lose most of their value, a lawyer finds the article in the audit file, dated before the release.\n\nThe firm could have defended not searching, because the dates on the report said how far it had looked. It cannot defend knowing and saying nothing.\n\nDoing it right would have cost little: a talk with management, one more note, and one more date. If Grizzly had refused the note, a modified opinion would have told the pension fund what it needed to know.\n\nSo dual dating protects an auditor from events that it had no reason to know about. It gives no protection from the ones that it did know about.",
+          "followups": [
+            "Is the mine's closing an adjusting event?",
+            "Which opinion fits a refused disclosure?",
+            "How should the team have documented the news?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-subsequent-events.second-event-heard-of.card-detail": 1,
+        "aud-subsequent-events.second-event-heard-of.card-example": 1,
+        "aud-subsequent-events.second-event-heard-of.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-subsequent-events.later-date-on-issued-statements",
+      "hash": "f570b4cecb02",
+      "answers": [
+        {
+          "id": "aud-subsequent-events.later-date-on-issued-statements.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A later date says that the auditor did more work on something. It does not say why the statements changed. Several reasons are possible:\n\n- **An error.** The first statements were wrong and have been corrected. A note explains the correction.\n- **A new event.** Something happened after the first report that readers now need to know, such as an event that raises doubt about whether the company can continue. Nothing was wrong with the old notes when they were written.\n- **A new use.** A private company that wants to sell shares to the public has to give information that it did not need before, such as its earnings or loss per share.\n- **A stock split.** A split after year-end changes the share counts of the past years that the statements show.\n\nIn each case, the auditor can keep the original date for everything else and give the change a later date. It can do this more than once. A report with three dates may have one for the audit and one for each of two later changes.\n\nThe alternative is a single later date for the whole report, which means searching again for events of every kind.\n\nTo learn which reason applies, read the note that the date names. When the change corrects a material misstatement, the auditor's report also has a paragraph that points to that note. The date alone will not tell you.",
+          "followups": [
+            "What does the report say when an error was corrected?",
+            "Why does a stock split change past years' share counts?",
+            "When would an auditor choose a single later date?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-subsequent-events.later-date-on-issued-statements.card-example.v1",
+          "preset": "card-example",
+          "text": "Ursa Security is a private company. The auditor's report on its Year 1 statements is dated March 10, Year 2, and the statements go to its lenders.\n\n1. **A new use.** In August, Ursa prepares to sell shares to the public. It adds a note on its loss per share and one on its segments. The auditor finishes its work on Notes 3 and 17 on August 20 and gives them that date.\n2. **A stock split.** In October, Ursa splits its stock two for one. Its 10 million shares become 20 million, and a loss of $0.80 a share becomes $0.40. The auditor checks the new figures on October 15 and adds a third date for the split.\n3. **What stays.** Net loss, assets, and debts are what they were in March. No error was corrected, and the date for everything else is still March 10.\n\n**Change one fact.** Suppose Ursa had found in August that Year 1 revenue was $2,000,000 too high. A second date would look just like the others. But the note would describe the correction of an error, and the auditor's report would have a paragraph about the restatement.",
+          "followups": [
+            "What must a private company add before going public?",
+            "How would the report's date line read in October?",
+            "Would the lenders need to hear about the revenue error?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-subsequent-events.later-date-on-issued-statements.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Readers who take every later date as bad news will misjudge good companies, and readers who never check will miss the bad ones.\n\nSuppose two companies each issue their Year 1 statements again, and each auditor's report has a second date in July.\n\n- **Polar Inc.** split its stock. Its profit, cash, and debts have not changed at all.\n- **Kodiak Corp.** had counted some sales twice. Its profit fell from $9,000,000 to $6,000,000.\n\nAn investor who sees only the dates might sell both or trust both. One look at the notes sets them apart.\n\nThe dates matter for another reason: they show what was not looked at. The report on Polar still has its February date for everything but the split. If a lender wants to know whether Polar lost a big customer in May, the report cannot help, because the search ended in February. A single July date would have promised that search.\n\nThe auditor needs the same care when it writes the dates. If it moves the whole report to July because one note changed, it claims five months of work that it did not do. If it leaves February alone, it hides the fact that part of the statements is new. Two dates, each tied to its own matter, tell the truth about both.",
+          "followups": [
+            "How should Kodiak tell investors about its error?",
+            "What work does the auditor do on a stock split?",
+            "Could Kodiak's auditor have used a single later date?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-subsequent-events.later-date-on-issued-statements.card-detail": 1,
+        "aud-subsequent-events.later-date-on-issued-statements.card-example": 1,
+        "aud-subsequent-events.later-date-on-issued-statements.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-subsequent-events.copy-of-an-unchanged-report",
+      "hash": "66639e06ab39",
+      "answers": [
+        {
+          "id": "aud-subsequent-events.copy-of-an-unchanged-report.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A report date is a statement about evidence. It says that the auditor looked for events up to that day. Handing over another copy does not change what the auditor looked at, so it does not change the date.\n\nWhy no added work? The auditor's duty to search ended on the report date, and a request for a copy does not start it again. The reader is protected by the date itself. A lender who gets a March report in October can see that seven months have not been looked at, and can ask the company for newer figures.\n\nThe rule has three limits:\n\n- **The statements must be the same.** If a note or an amount changes, the auditor works on the change, and the report gets a later date for it.\n- **The auditor must know of no later event** that calls for an adjustment or a disclosure. An event that needs disclosure only may go in a note labeled unaudited, and then the original date stays.\n- **Some uses have their own rules.** A report in a registration statement under the Securities Act of 1933 is one, and a report that a predecessor auditor reissues is another.\n\nPCAOB standards call this reissuing the report. AU-C 560 does not use that word for another copy, but for a nonissuer the result is the same.\n\nThe tempting wrong answer is today's date. It looks more careful, but it claims a search that nobody made.",
+          "followups": [
+            "What changes if the auditor knows of a later event?",
+            "Why do registration statements have a different rule?",
+            "What must a predecessor auditor do before reissuing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-subsequent-events.copy-of-an-unchanged-report.card-example.v1",
+          "preset": "card-example",
+          "text": "The auditor's report on Koala Co.'s Year 1 statements is dated March 12, Year 2. On September 3, Koala asks for a copy for an insurance company.\n\n1. **Compare the statements.** They are the ones that were audited, with no change.\n2. **Consider what is known.** The auditor has heard of no event since March 12 that the statements should reflect. It does not go looking for one.\n3. **Provide the report.** It is dated March 12, as before. The auditor asks management nothing and reads no minutes.\n4. **What the insurer learns.** The date shows that the auditor's search ended in March. For anything newer, the insurer asks Koala.\n\n**Change one fact.** Suppose the auditor read in June that Koala had sold half of its stores. Now it knows of an event that readers should be told about, so the statements need a note before the report goes out again. If the auditor audits the note, the report gets a later date for it. If Koala labels the note unaudited, the report keeps March 12.",
+          "followups": [
+            "What would the auditor check in a note on the sale?",
+            "Could the auditor refuse to provide the copy?",
+            "What if the insurer wants newer figures?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-subsequent-events.copy-of-an-unchanged-report.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A date on a document is easily taken for the day it was made. An auditor's report is different, and a careless date changes what it promises.\n\nSuppose the auditor of Bear Co. finished its work on March 6. In November, Bear wants to lease a building, and the landlord asks for audited statements. A clerk at the audit firm prints the report with the current date, so that it \"looks up to date.\"\n\n- The landlord reads a report dated in November and believes that the auditor has looked at Bear up to that month.\n- In August, Bear had lost the contract that brought in half of its sales. The statements do not say so.\n- Bear stops paying rent in January, and the landlord shows the report to a lawyer.\n\nWith the date of March 6, the landlord would have seen that the auditor's work was eight months old, and could have asked what had happened since. With the later date, the firm has said something that it cannot support. It has no inquiry, no minutes, and no letter from management for those eight months.\n\nThe original date also keeps the service simple. A client may need copies for a bank, a landlord, and an insurer in the same year. If each called for a new search, each request would be a small audit.",
+          "followups": [
+            "What evidence would a November date need?",
+            "What should the firm do once it finds the wrong date?",
+            "Did the lost contract need to be in the statements?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-subsequent-events.copy-of-an-unchanged-report.card-detail": 1,
+        "aud-subsequent-events.copy-of-an-unchanged-report.card-example": 1,
+        "aud-subsequent-events.copy-of-an-unchanged-report.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-subsequent-events.unaudited-note-on-a-later-event",
+      "hash": "1507bc74aff3",
+      "answers": [
+        {
+          "id": "aud-subsequent-events.unaudited-note-on-a-later-event.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The date of an auditor's report has to match the auditor's work. When the auditor has done nothing on a note, the note cannot move the date.\n\nThe situation starts with an event that the auditor learns of after its original date, before the statements are issued again. Readers should know about it. There are two ways to tell them:\n\n- **An audited note.** The auditor performs procedures on the event, and its report gets a later date, for the note or for everything.\n- **An unaudited note.** The company describes the event in a separate note, under a heading such as \"Event (Unaudited) Subsequent to the Date of the Independent Auditor's Report.\" The auditor does no work on it.\n\nThe label does two jobs. It tells readers that the auditor has not tested the note, and it explains why the report's date is earlier than the event.\n\nThe second way is narrow. It is for an event that needs disclosure only, such as a fire or an acquisition after year-end. An adjustment changes the audited amounts, so the auditor has to test the change and date its report for it.\n\nBoth PCAOB standards (AS 3110) and AU-C 560 allow the unaudited note.\n\nDo not confuse it with a dual date. A dual date says that the auditor did work on the note, up to a later day. An unaudited label says that it did none.",
+          "followups": [
+            "When would a company prefer an audited note?",
+            "Can the note be used before the first release?",
+            "What if readers miss the label?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-subsequent-events.unaudited-note-on-a-later-event.card-example.v1",
+          "preset": "card-example",
+          "text": "The auditor's report on Polar Inc. is dated March 3, Year 2. In July, Polar issues its Year 1 statements again in a booklet for suppliers. The auditor has learned that Polar bought a competitor in May for $8,000,000.\n\n1. **Sort the event.** The purchase came after year-end, so no Year 1 amount changes. Readers should be told about it.\n2. **Choose the note.** Polar writes a separate note, headed \"Event (Unaudited) Subsequent to the Date of the Independent Auditor's Report.\"\n3. **Date the report.** The auditor did no work on the note, so its report is still dated March 3.\n\n**Change one fact.** Suppose the auditor had learned instead that Year 1 inventory included $700,000 of goods that did not exist, a material error. That is a mistake in the audited amounts, so a note marked unaudited will not do. Polar has to correct the statements, and the auditor has to audit the correction. The new report gets two dates, March 3 and a later one for the correction, or a single later date.",
+          "followups": [
+            "What should the note say about the purchase?",
+            "How would the report's date read if the note were audited?",
+            "What does the new report say about the inventory error?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-subsequent-events.unaudited-note-on-a-later-event.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The label and the date have to tell the same story. When they do not, a reader trusts something that nobody checked.\n\nSuppose Grizzly Inc. issues its Year 1 statements again in June. A new note describes an April accident at its plant and says that the claims will cost \"about $500,000.\" Grizzly's lawyer had warned that they could reach $4,000,000. The auditor did no work on the note.\n\n- **Done right,** the note is labeled unaudited, and the report keeps its March date. A supplier sees that the figure was not audited, and calls to ask about it.\n- **Done wrong,** the note has no label, or the report gets a second date for it. The supplier takes the $500,000 as audited and ships goods on credit.\n\nIn the second case, the supplier loses money when the claims reach $4,000,000, and the audit firm has to explain a date that it did not earn.\n\nA company can have a good reason for an unaudited note. Auditing one takes time, and readers may need the news now. The label lets the company speak at once without borrowing the auditor's name. It buys speed at the price of assurance, and it works only if readers can see it.",
+          "followups": [
+            "Why does the April accident need no adjustment?",
+            "What would the auditor have found by auditing the note?",
+            "Where in the statements does the label appear?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-subsequent-events.unaudited-note-on-a-later-event.card-detail": 1,
+        "aud-subsequent-events.unaudited-note-on-a-later-event.card-example": 1,
+        "aud-subsequent-events.unaudited-note-on-a-later-event.card-matters": 1
       }
     },
     {
@@ -959,6 +1194,100 @@
         "aud-subsequent-events.registration-statement-date.card-example": 2,
         "aud-subsequent-events.registration-statement-date.card-matters": 3,
         "aud-subsequent-events.registration-statement-date.card-detail": 1
+      }
+    },
+    {
+      "question": "aud-subsequent-events.disclosure-refused-before-a-filing",
+      "hash": "092f35341c06",
+      "answers": [
+        {
+          "id": "aud-subsequent-events.disclosure-refused-before-a-filing.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A registration statement under the Securities Act of 1933 needs the written consent of the accountant whose audit report it uses. The company files it with the registration statement. So the auditor holds something that the company needs, and can refuse to give it.\n\nWhy would it refuse? By consenting, the auditor accepts responsibility. It can be liable if the audited statements in the filing are materially misleading on the effective date. That is why it first extends its subsequent events procedures to that date, or as close to it as is reasonable and practicable, and reads the entire prospectus.\n\nThe order is:\n\n1. The auditor finds an event or a fact that calls for an adjustment or a disclosure.\n2. It discusses the matter with management and asks for the change.\n3. The company refuses.\n4. The auditor considers withholding its consent, probably with advice from its lawyer.\n\nThe auditor \"considers\" it, rather than doing it at once, because the decision can hold up a public offering.\n\nCompare this with an ordinary audit. Before release, a refusal leads the auditor to modify its opinion. After release, the auditor acts to prevent reliance on its report. Withholding consent works earlier than either would here, before the shares are sold.\n\nConsent is also needed for an audit report that the filing only refers to, such as the one in the company's latest annual report.",
+          "followups": [
+            "What is a reasonable investigation?",
+            "What does the auditor look for in the prospectus?",
+            "What if the company makes the change after all?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-subsequent-events.disclosure-refused-before-a-filing.card-example.v1",
+          "preset": "card-example",
+          "text": "Panda Industries plans to sell shares to the public. Its registration statement includes its Year 1 statements and the auditor's report dated March 4. It is expected to become effective on June 15.\n\n1. **The extended search.** In early June, the auditor reads the latest minutes. On May 20, a flood ruined a plant that makes a third of Panda's products.\n2. **The treatment.** The flood came after year-end, so no Year 1 amount changes, but investors would be misled without a note.\n3. **The refusal.** The auditor asks for the note. Panda's CEO says that it would scare off buyers.\n4. **The consent.** The auditor talks to its lawyer and tells Panda that it will not consent. Panda cannot use the audit report in the filing.\n\n**Change one fact.** Suppose Panda adds the note. The auditor does its work on the flood and dates its report for the new note: March 4, except for Note 20, as to which the date is June 8. Once the rest of its procedures are done, it can give its consent, which refers to the report by both dates.",
+          "followups": [
+            "What other procedures are due before June 15?",
+            "What if the flood came after the effective date?",
+            "Who else must consent to a registration statement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-subsequent-events.disclosure-refused-before-a-filing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "People who buy shares in an offering rely on the registration statement. A small investor cannot question the company in private as a bank can. The consent is a checkpoint set before the sale.\n\nSuppose Kodiak Corp. is selling $50,000,000 of new shares. A week before the effective date, its auditor learns that regulators have suspended Kodiak's main product. Kodiak will not mention it. The auditor is uneasy but gives its consent, because the offering is important to its client.\n\n- The shares are sold at $20. When the suspension becomes public, they fall to $7.\n- Buyers sue under the Securities Act of 1933. The audited statements in the filing left out a fact that mattered, and the auditor had consented to their use.\n- The auditor could defend itself by showing a reasonable investigation. Its own notes show that it knew what was missing.\n\nHad it refused, Kodiak could not have used the audit report. It would have had to disclose the suspension or give up the sale for now, and buyers would have kept their money or paid a fair price.\n\nThe consent may look like one more form in a thick file. It is the last point at which the auditor can keep a misleading filing from reaching investors with its name on it.",
+          "followups": [
+            "What should the auditor document about the refusal?",
+            "Is the suspension an adjusting event?",
+            "Would a modified opinion have been enough?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-subsequent-events.disclosure-refused-before-a-filing.card-detail": 1,
+        "aud-subsequent-events.disclosure-refused-before-a-filing.card-example": 1,
+        "aud-subsequent-events.disclosure-refused-before-a-filing.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-subsequent-events.review-report-in-a-filing",
+      "hash": "7858147e9811",
+      "answers": [
+        {
+          "id": "aud-subsequent-events.review-report-in-a-filing.card-detail.v1",
+          "preset": "card-detail",
+          "text": "An audit and a review are different amounts of work, and the rules for registration statements treat their reports differently.\n\n**An audit report** gives an opinion with reasonable assurance. The Securities Act of 1933 requires the written consent of an accountant who is named as having audited statements used in the filing, and the company files it with the registration statement. The accountant can then be liable if those statements are materially misleading on the effective date.\n\n**A review report on interim information** rests mostly on inquiry and analytical procedures. Under SEC rules, it is not part of the registration statement for this purpose. No consent is needed, and the accountant does not have the same liability for it.\n\nThat fits the work done. An accountant should not have to answer for a review as if it were an audit.\n\nThe accountant still acknowledges the use. Its letter says that it is aware of it. The letter is filed as an exhibit, but it is not a consent.\n\nTwo mix-ups are easy to make. One is to think that interim statements therefore do not concern the auditor of the annual statements. They do: it reads the latest ones as part of its subsequent events procedures for the filing. The other is to think that an audit report needs no consent when the filing only refers to it, as it may refer to one in an annual report. It does need one.",
+          "followups": [
+            "What does a review report say?",
+            "What does the awareness letter not promise?",
+            "How far do subsequent events procedures reach here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-subsequent-events.review-report-in-a-filing.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Co. files a registration statement under the Securities Act of 1933 in May of Year 2. The same accounting firm audited its Year 1 statements and reviewed its first-quarter interim statements, and both reports are in the filing.\n\n1. **The audit report.** The firm gives its written consent, and Bear files it as an exhibit. The consent identifies the report and its date.\n2. **The review report.** The firm provides a letter saying that it is aware of the use of its report on the first quarter. Bear files that as a separate exhibit.\n3. **The result.** The firm can be liable for the audited Year 1 statements if they are materially misleading on the effective date. It does not have the same liability for the quarter.\n\n**Change one fact.** Suppose the firm had audited the interim statements instead of reviewing them. Then its report on them is an audit report too, and its use in the filing needs the firm's written consent. The length of the period does not decide the question. The kind of work does.",
+          "followups": [
+            "What if two different firms did the audit and the review?",
+            "Must the firm read the prospectus before it consents?",
+            "What if the interim statements were not reviewed at all?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-subsequent-events.review-report-in-a-filing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The two documents tell readers how much stands behind each report, and mixing them up misleads somebody either way.\n\nSuppose Grizzly Inc. is about to offer shares, and its accounting firm reviewed the last quarter. A new manager at the firm treats both reports alike and signs a consent that covers them both.\n\n- Investors may think that the quarter was examined as closely as the year. A review is not designed to find what an audit might, such as a warehouse that was half empty.\n- The quarter turns out to be wrong by $2,000,000. The firm has signed something that seems to accept an auditor's responsibility for work that was never meant to support it.\n- Lawyers have to sort out who promised what, while the offering waits.\n\nThe reverse mistake is worse. If the firm provides only an awareness letter for the annual audit report, the filing lacks a consent that the act requires, and Grizzly cannot use the report in it.\n\nKept apart, the consent stands behind an audit, and the letter says that the firm knows its review is being used, and no more. An investor who knows the difference will rely on the audited year more than on the reviewed quarter.",
+          "followups": [
+            "What assurance does a review give?",
+            "How would the firm correct the wrong consent?",
+            "Which report brings liability on the effective date?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-subsequent-events.review-report-in-a-filing.card-detail": 1,
+        "aud-subsequent-events.review-report-in-a-filing.card-example": 1,
+        "aud-subsequent-events.review-report-in-a-filing.card-matters": 1
       }
     }
   ]

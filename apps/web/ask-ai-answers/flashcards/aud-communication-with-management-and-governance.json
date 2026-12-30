@@ -962,6 +962,335 @@
       }
     },
     {
+      "question": "aud-communication-with-management-and-governance.describing-potential-effects",
+      "hash": "07bae494838e",
+      "answers": [
+        {
+          "id": "aud-communication-with-management-and-governance.describing-potential-effects.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The letter must explain what each significant deficiency or material weakness could do, but it does not have to put a price on it.\n\nThe reason is in the word \"potential\". The auditor is describing what could go wrong, not what did. A missing control over price changes might lead to a small error or a large one, or to none. A precise figure would be a guess, and readers might take it for a measured loss.\n\nSo the auditor may describe the effects in one of two ways:\n\n- by the **kinds of errors** that the control was meant to prevent, or detect and correct, such as sales recorded twice; or\n- by the **risk of misstatement** that the control was meant to address, such as revenue recorded before it is earned.\n\nWhat the auditor may not do is leave the effects out. \"Bank reconciliations are not reviewed\" is a fact with no meaning for a busy director. \"An error or a theft in the cash accounts could go unnoticed\" tells the director why to care.\n\nHow much more to say is a matter of judgment. Related findings may be grouped, and their effects explained together. If the auditor did find an actual misstatement, it may mention the amount, because that makes the point clearer.\n\nSuggestions for a fix are optional too. The required parts are the description of the deficiency and the explanation of its potential effects.",
+          "followups": [
+            "What other elements does the letter need?",
+            "May the letter group several related deficiencies?",
+            "Does the letter have to recommend a fix?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.describing-potential-effects.card-example.v1",
+          "preset": "card-example",
+          "text": "Honeycomb & Hollow LLP audits Kodiak Partners, a nonissuer. It found a significant deficiency: warehouse staff can change the quantities in the inventory system, and nobody reviews the changes.\n\nA new assistant wants to estimate the effect as \"up to $340,000\", which is the value of all the changes in the year. The manager writes instead:\n\n\"Quantities could be changed by mistake or to hide a theft, and the change would not be noticed. Inventory and cost of goods sold could be misstated as a result.\"\n\nThis explains the potential effects by the **kinds of errors** that a review would catch. No amount is needed. The $340,000 would mislead, because most of the changes were probably proper.\n\n**Change one fact.** Suppose that the auditor found that $28,000 of the changes were wrong, and Kodiak corrected them. The letter may mention the amount, because it is an actual error and shows that the risk is real. The auditor would still explain what else could go wrong, since the potential effects are not limited to the error it found.",
+          "followups": [
+            "Could the actual error raise the deficiency to a material weakness?",
+            "What should Kodiak do to fix this control?",
+            "Who receives this letter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.describing-potential-effects.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The people who receive the letter have to decide whether to spend money on a fix. Without the effects, they cannot.\n\nSuppose that the auditor of Sloth Bear Co., a nonissuer, writes to the board: \"User access rights in the payroll system are not reviewed periodically.\" It adds nothing, because it was not able to put a figure on the effect and believed that it had to.\n\nThe directors run a chain of bakeries and do not know what access rights are. The item sounds like housekeeping for the computer staff. They vote for a new oven and leave payroll for next year. In the meantime, a clerk who was given extra rights during a colleague's leave adds two employees who do not exist. By the time anyone notices, $64,000 is gone.\n\nOne more sentence would have changed the vote: \"Someone could add or pay employees who do not exist, and nobody would notice.\" It contains no amount, and it takes no calculation. The directors would have understood it at once and asked how soon it could be fixed.",
+          "followups": [
+            "How does the auditor decide how much detail to give?",
+            "What if the board ignores a deficiency that it understands?",
+            "Is the auditor responsible for finding the fake employees?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-communication-with-management-and-governance.describing-potential-effects.card-detail": 1,
+        "aud-communication-with-management-and-governance.describing-potential-effects.card-example": 1,
+        "aud-communication-with-management-and-governance.describing-potential-effects.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communication-with-management-and-governance.level-of-management-to-tell",
+      "hash": "8abf7ff2e2b8",
+      "answers": [
+        {
+          "id": "aud-communication-with-management-and-governance.level-of-management-to-tell.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The right level of management is the one that can do something about the deficiency. The test has two halves: the person has the **responsibility and authority to evaluate** the deficiency, and to **take the action needed to fix it**.\n\n- **Significant deficiencies and material weaknesses.** This is likely to be the chief executive or the chief financial officer. Such findings touch the financial statements as a whole, and the fix may need money, staff, or a change in someone's powers.\n- **Other deficiencies that merit management's attention.** This may be the manager who runs the area. A gap in one storeroom can be closed by the person in charge of it.\n\nTwo mistakes pull in opposite directions. One is to tell the person who is **closest to the problem**, such as the clerk who performs the control. The clerk may agree completely and be unable to change anything. The other is to send **everything to the top**, where minor points hide the serious ones.\n\nThe level of management is a separate question from governance. Significant deficiencies and material weaknesses in a nonissuer's audit also go in writing to those charged with governance. Lesser ones need not go there.\n\nOne exception overrides the test. If the finding is about management's own integrity or competence, telling that manager directly may be inappropriate, even though the manager has the authority. Then those charged with governance hear it.",
+          "followups": [
+            "When does a deficiency merit management's attention?",
+            "May the auditor tell management about minor deficiencies orally?",
+            "What if nobody in management can fix the deficiency?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.level-of-management-to-tell.card-example.v1",
+          "preset": "card-example",
+          "text": "Honeycomb & Hollow LLP audits Panda Hotels, a nonissuer with six hotels. It has three findings:\n\n- **Nobody at head office compares room revenue with occupancy.** This is a significant deficiency that affects all six hotels. It goes to the **CFO**, who can order the comparison, and in writing to the board as well.\n- **At one hotel, the minibar stock is counted late.** This is a minor point. It goes to **that hotel's manager**.\n- **At the same hotel, refunds under $50 need no signature.** Also minor, and also for the **hotel's manager**.\n\nThe auditor does not send the first finding to the night clerk who enters the revenue. The clerk could not bring in a comparison for six hotels.\n\n**Change one fact.** Suppose that refunds need no signature at any of the six hotels, because the group's policy says so. A hotel manager can no longer fix it. The auditor would take it to someone who can change the policy, such as the CFO, and would think again about how severe it is.",
+          "followups": [
+            "How would the auditor judge the severity of the refund problem?",
+            "What if the CFO wrote the policy to hide refunds?",
+            "What does the board's letter say about the revenue finding?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.level-of-management-to-tell.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A finding told to someone who cannot act on it is as good as not told.\n\nSuppose that the auditor of Cub Entertainment, a nonissuer, sees that one person at the ticket office takes the cash, records it, and deposits it. The auditor mentions it to the office supervisor, who says, \"I've been asking for a second person for years.\" The auditor writes \"communicated to management\" in its file.\n\nThe supervisor has no budget, and has stopped asking. The CFO, who has a budget, never hears that the auditor was worried. Over the next year, $75,000 of ticket money disappears. The CFO asks why nobody spoke up, and learns that the auditor did, to the one manager who already knew and could do nothing.\n\nThe auditor's note was true, but the communication had not reached the level that could evaluate the problem and pay for the fix. A deficiency of that size also belonged in a letter to the board. Before choosing whom to tell, ask who could sign the order that solves the problem.",
+          "followups": [
+            "How do small businesses manage with too few people?",
+            "When does a segregation problem become a significant deficiency?",
+            "What should the auditor's file show about the communication?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-communication-with-management-and-governance.level-of-management-to-tell.card-detail": 1,
+        "aud-communication-with-management-and-governance.level-of-management-to-tell.card-example": 1,
+        "aud-communication-with-management-and-governance.level-of-management-to-tell.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communication-with-management-and-governance.outsiders-the-letter-may-name",
+      "hash": "96750545941a",
+      "answers": [
+        {
+          "id": "aud-communication-with-management-and-governance.outsiders-the-letter-may-name.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Only one kind of outsider can be named in the restriction on a nonissuer's deficiency letter: a **governmental authority** that has a legal claim to the letter.\n\nThat means an authority\n\n- to which the auditor is **required to report**; or\n- to which a **law or regulation requires** that the letter be furnished.\n\nA state insurance regulator or an agency that oversees grants may qualify. Otherwise, the alert says that the letter is intended solely for management, those charged with governance, and others within the organization.\n\nWhy so strict? The letter is a **by-product** of an audit of the financial statements. The auditor did not set out to examine internal control. It gives no opinion on it, and there may be deficiencies that it never came across. Insiders know the business and can read the letter with those limits in mind. An outsider might read \"we identified one significant deficiency\" as \"everything else is fine\".\n\nThe usual trap is a party with a **good reason** to want the letter, such as a bank, a large customer, or a buyer. A good reason is not enough, and neither is the client's permission. Someone who needs assurance about the entity's controls needs an engagement designed to give it.\n\nThe restriction does not make the letter secret. In some places, a public body has to release it on request. The alert still tells every reader for whom it was written.",
+          "followups": [
+            "What engagement could give a bank comfort about controls?",
+            "Does the restriction apply to the auditor's report as well?",
+            "What if the client gives the letter to its bank?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.outsiders-the-letter-may-name.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar Insurance Co. is a nonissuer. Its auditor is writing the letter on a significant deficiency in claims processing. The CFO sends a list of outsiders to name in the last paragraph:\n\n- the **state insurance department**, which by law must receive the letter;\n- the **bank**, which has asked for \"anything the auditors gave you\"; and\n- a **reinsurer** that is deciding whether to renew its contract.\n\nThe auditor names the **insurance department** alone. A law requires that the letter be furnished to it. The bank and the reinsurer have business reasons, but no law gives them a right to this letter, and either could rely on it for more than it says.\n\n**Change one fact.** Suppose that Polar were a trucking company, and no authority had to receive the letter. The CFO asks to name the state's transport office anyway, \"to show good faith\". That office is part of the government, but there is no requirement behind it, so it could not be named either.",
+          "followups": [
+            "What could the reinsurer ask for instead?",
+            "Who counts as others within the organization?",
+            "Does the letter say that it gives no opinion on controls?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.outsiders-the-letter-may-name.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A name in the last paragraph turns an outsider into someone that the auditor said could use the letter.\n\nSuppose that Kodiak Partners, a nonissuer, asks its auditor to add a lender to the restriction. It seems a small favor, and the auditor agrees. The letter reports one significant deficiency, in the approval of overtime.\n\nThe lender reads it and is pleased. One problem, in overtime, must mean that inventory and receivables are well controlled. It lends $4 million against them and skips its own inspection. In fact, the auditor had done little work on inventory controls, because it counted the stock itself at year-end. The controls were poor, and by summer a large part of the stock is missing.\n\nThe lender's lawyer points to the paragraph that names the lender as an intended user. The auditor would like to answer that the letter was never meant for a credit decision, but its own words say otherwise.\n\nWithout the name, the lender would have been told that the letter was not for it. It would have sent its own people to look at the stock.",
+          "followups": [
+            "Why did the auditor not test the inventory controls?",
+            "What does the letter say about deficiencies not found?",
+            "Can an auditor report on controls for a lender's use?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-communication-with-management-and-governance.outsiders-the-letter-may-name.card-detail": 1,
+        "aud-communication-with-management-and-governance.outsiders-the-letter-may-name.card-example": 1,
+        "aud-communication-with-management-and-governance.outsiders-the-letter-may-name.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communication-with-management-and-governance.lesser-deficiency-left-unfixed",
+      "hash": "6bc76ecba991",
+      "answers": [
+        {
+          "id": "aud-communication-with-management-and-governance.lesser-deficiency-left-unfixed.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A nonissuer's auditor may let the matter rest. When management heard about a lesser deficiency in an earlier year and chose not to fix it, for reasons of cost or for others, the auditor need not say it again.\n\n\"Lesser\" means less severe than a significant deficiency. The rule is different one step up. A **significant deficiency or a material weakness** that remains must be communicated in writing every year, even when the board has accepted the risk.\n\nThe split follows the purpose of each communication. Lesser deficiencies are reported to help management run the business. Some fixes cost more than they save, and management is entitled to decide that. Severe ones bear on whether the financial statements can be trusted, so those charged with governance should have them in front of them each year.\n\nThree things can bring a lesser deficiency back:\n\n- **New management.** The people who made the decision are gone, and their successors may not know of it.\n- **New information.** For example, the fix has become cheap, or the auditor has learned that the risk is greater.\n- **A change in severity.** If the deficiency is now significant, it is no longer in this group. It goes in writing to those charged with governance.\n\nSo \"need not repeat\" does not mean \"need not think about\". Each year, the auditor considers whether the deficiency is still minor, and why.",
+          "followups": [
+            "What makes a lesser deficiency grow into a significant one?",
+            "How is this different in an issuer's integrated audit?",
+            "Must the auditor document its decision not to repeat?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.lesser-deficiency-left-unfixed.card-example.v1",
+          "preset": "card-example",
+          "text": "Last year, the auditor of Bear Dairy, a nonissuer, told the plant manager that small tools were not tracked. The manager answered that a tracking system would cost $12,000 a year and that about $2,000 of tools were lost. Bear did nothing.\n\nThis year, the losses are about the same, and the same manager is in charge. The auditor **need not mention the tools again**. Management knows about them and has made a sensible choice.\n\nIn the same letter to the board, though, the auditor repeats a **significant deficiency** in the milk inventory that it also reported last year. That one was not fixed either, and it has to be in writing again.\n\n**Change one fact.** Suppose that the plant manager retired in the spring. The new manager has never heard about the tools. The auditor still has no duty to repeat the point, but it has a good reason to, and a short conversation would do. If Bear had also started to keep $400,000 of copper parts in the same room, the auditor would first ask whether the deficiency was still minor.",
+          "followups": [
+            "How does the letter refer to last year's significant deficiency?",
+            "What if management's cost figure were clearly wrong?",
+            "Would the board ever need to hear about the tools?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.lesser-deficiency-left-unfixed.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The rule saves everyone's attention for what matters, and it can be misused in both directions. The costly one is to stop looking.\n\nSuppose that the auditor of Grizzly Farms, a nonissuer, noted three years ago that one clerk both ordered and received office supplies. It was a small matter, and management declined to add a second person. Each year since then, the auditor has copied the note forward: \"Known to management, no need to repeat.\"\n\nNobody notices that the clerk's job has grown. The same clerk now orders and receives fertilizer, $2 million of it a year. The deficiency has the same name and a different size. The auditor's file says that it is minor, because it was minor once. When a supplier admits to splitting false invoices with the clerk, $310,000 is gone, and the board asks why it had never heard of the problem.\n\n\"Need not repeat\" was right about the office supplies. It was never permission to skip the question of whether anything had changed, and the answer to that question was yes.",
+          "followups": [
+            "How should the auditor test whether anything has changed?",
+            "What would the letter to the board have said?",
+            "Which controls would have stopped the clerk?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-communication-with-management-and-governance.lesser-deficiency-left-unfixed.card-detail": 1,
+        "aud-communication-with-management-and-governance.lesser-deficiency-left-unfixed.card-example": 1,
+        "aud-communication-with-management-and-governance.lesser-deficiency-left-unfixed.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communication-with-management-and-governance.no-reason-for-inaction",
+      "hash": "01dbd914decf",
+      "answers": [
+        {
+          "id": "aud-communication-with-management-and-governance.no-reason-for-inaction.card-detail.v1",
+          "preset": "card-detail",
+          "text": "When management leaves a known significant deficiency alone and cannot explain why, the silence is evidence about internal control too. It may itself be a significant deficiency or a material weakness.\n\nInternal control begins with the people at the top. They set the tone and are supposed to watch over the controls and fix what is broken. If they were told about a serious problem and did nothing, one of two things is likely: they do not take controls seriously, or nobody is in charge of following up. Either could let other problems grow.\n\nAn **explanation changes the picture**. \"The fix costs $200,000, and we check the results by hand\" is a reasoned decision. \"We replace the system in June\" is a plan. The auditor may not like the answer, but it shows that someone thought about it. The finding here is about having **no rational explanation**.\n\nThen there are two separate items for the letter:\n\n1. **The original deficiency.** It remains, so it is communicated in writing again.\n2. **The failure to act**, if the auditor judges that it is severe enough.\n\nThe word \"may\" matters. The auditor evaluates the failure as it would any other deficiency, by the likelihood and possible size of a misstatement. It is not automatic, and the number of years alone does not decide it.\n\nThis does not by itself change the opinion on the financial statements.",
+          "followups": [
+            "Who decides whether an explanation is rational?",
+            "What if the board, not management, refuses to act?",
+            "How does this finding affect the auditor's risk assessment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.no-reason-for-inaction.card-example.v1",
+          "preset": "card-example",
+          "text": "Kodiak Partners is a nonissuer. Two years ago, its auditor reported a significant deficiency: journal entries are posted without review. This year, nothing has changed. The auditor asks why.\n\nThe controller says, \"I don't know. It never came up again.\" The owner, who chairs the board, remembers the letter but not what was decided.\n\nThere is **no rational explanation**. The auditor puts the missing review in this year's letter again. It also considers the failure to respond. Nobody at Kodiak follows up on known problems, which could affect any part of its reporting, so the auditor reports that as a second significant deficiency.\n\n**Change one fact.** Suppose that the controller says, \"We looked at it. We have two people in accounting, so I print every entry over $5,000 and the owner signs it.\" Now there is a reasoned response. The first finding may even be less severe, because the owner's signature covers the larger entries. The auditor would test that signature before relying on it, and it would not report a failure to act.",
+          "followups": [
+            "Could the failure to act be a material weakness instead?",
+            "What is a compensating control?",
+            "How would the letter word the second finding?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.no-reason-for-inaction.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A company that shrugs at one known problem is probably shrugging at others, and the shrug is what the board most needs to hear about.\n\nSuppose that the auditor of Panda Hotels, a nonissuer, reports for the fourth time that nobody approves changes to suppliers' bank details. Management says only, \"Yes, we saw that.\" The auditor copies last year's paragraph into the letter. It does not mention that management has no reason for doing nothing.\n\nThe directors have read the same paragraph four times. It looks like one of those things auditors always write. They assume that management has weighed it and decided. In August, someone sends an email with \"new bank details\" for the hotels' food supplier, and Panda pays $230,000 to a stranger.\n\nThe paragraph was accurate every year. What the directors did not know is that no decision had ever been made. A second finding, that management does not respond to known deficiencies and cannot say why, would have told them that the trouble was not in one control but in the people who were supposed to look after all of them.",
+          "followups": [
+            "What should the board do after such a finding?",
+            "How can a company verify a change of bank details?",
+            "Is a repeated deficiency always reported the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-communication-with-management-and-governance.no-reason-for-inaction.card-detail": 1,
+        "aud-communication-with-management-and-governance.no-reason-for-inaction.card-example": 1,
+        "aud-communication-with-management-and-governance.no-reason-for-inaction.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communication-with-management-and-governance.finding-about-management-itself",
+      "hash": "e0ca626cfcc4",
+      "answers": [
+        {
+          "id": "aud-communication-with-management-and-governance.finding-about-management-itself.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Some findings are about the managers themselves, and handing those findings to the same managers may defeat the purpose. In a nonissuer's audit, the auditor does not communicate directly with management when that would be inappropriate.\n\nThree examples show when that may be so:\n\n1. **Fraud by management.** The person who receives the finding could destroy evidence or invent an explanation.\n2. **Intentional noncompliance with laws or regulations by management.** The same danger exists, and a manager who chose to break a rule will not be surprised to hear of it.\n3. **Inability to oversee the preparation of adequate financial statements.** Nobody is accused of anything here. But a manager who lacks the skill is badly placed to judge a finding that says so.\n\nWhat they share is that they call management's **integrity or competence** into question. An ordinary error does not. A manager who made a mistake can be told about it and can fix it.\n\nThe finding does not disappear. If it is a significant deficiency or a material weakness, it goes **in writing to those charged with governance**, who oversee management and can investigate, bring in help, or replace someone.\n\n\"Management\" need not mean all of it. If the finding is about the controller, the chief executive may still be the right person to hear it, as long as there is no reason to think that the chief executive is involved.",
+          "followups": [
+            "What if management and governance are the same people?",
+            "How soon should suspected management fraud be communicated?",
+            "How does this finding affect management's representations?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.finding-about-management-itself.card-example.v1",
+          "preset": "card-example",
+          "text": "Honeycomb & Hollow LLP audits Koala Clinics, a nonissuer with a board of five. It has three findings to deliver:\n\n- **The CFO moved $85,000 of clinic money to a personal account.** This is fraud by management. The auditor goes to the **board**, and not to the CFO.\n- **The CEO told staff to skip a state filing that the CEO knew was required.** This is intentional noncompliance by management. Again, the auditor goes to the **board**.\n- **The supply room is not locked at night.** This says nothing about management's integrity or competence. The auditor tells the **manager in charge** of the supply room.\n\nThe first two are severe, so they are communicated in writing.\n\n**Change one fact.** Suppose that the filing was missed because a new form came out and nobody noticed. It is still a compliance problem, but not an intentional one, and it does not call the CEO's integrity into question. The auditor could discuss it with the CEO in the usual way, and would tell the board as well if the matter was significant.",
+          "followups": [
+            "What does the auditor do if the board ignores the fraud?",
+            "May the auditor tell the state about the missed filing?",
+            "Can the auditor still rely on the CFO's representations?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.finding-about-management-itself.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Telling management first is a polite habit that usually does no harm. In these three cases, it can cost the client its evidence.\n\nSuppose that the auditor of Cub Theaters, a nonissuer, finds payments to a supplier that has no address and no employees. The CFO approved all of them. The auditor thinks it only fair to ask the CFO for an explanation before troubling the board. It sends the CFO a copy of the draft finding.\n\nBy Monday, the supplier's file contains a contract, three delivery slips, and a letter of thanks, all new. The emails about the supplier have been deleted. The CFO thanks the auditor for the chance to clear things up. When the board finally hears of the matter, the total has reached $420,000, and an investigator can prove less than half of it.\n\nThe auditor wanted to be fair to the CFO. But fairness did not require handing over the finding. The board could have secured the records first and then asked the same questions, and an honest CFO would have lost nothing by it.",
+          "followups": [
+            "How does the auditor discuss facts without revealing its suspicion?",
+            "What does the auditor do when it suspects fraud?",
+            "Should the auditor withdraw from such an engagement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-communication-with-management-and-governance.finding-about-management-itself.card-detail": 1,
+        "aud-communication-with-management-and-governance.finding-about-management-itself.card-example": 1,
+        "aud-communication-with-management-and-governance.finding-about-management-itself.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communication-with-management-and-governance.material-weakness-only-letter",
+      "hash": "6ce2796b6c72",
+      "answers": [
+        {
+          "id": "aud-communication-with-management-and-governance.material-weakness-only-letter.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The auditor of a nonissuer may state in writing that it identified no material weaknesses during the audit. Some clients need such a letter, for example to give to a governmental authority that requires one.\n\nThe statement is narrow, and the letter has to keep it narrow. It includes:\n\n- the **definition of a material weakness**, so that the reader knows what was and was not looked at;\n- the **limits of the audit**: the auditor considered internal control in order to design its procedures, not to express an opinion on it, and the work was not designed to identify every deficiency; and\n- a **restriction on use** to management, those charged with governance, others within the organization, and any governmental authority to which the auditor has to report.\n\nEach part prevents a misreading. \"We identified none\" is a report on what the auditor came across. It is not \"there are none\", and it is far from \"your controls work\".\n\nIf the auditor did find significant deficiencies, the letter may say that they were **communicated separately**. This keeps a reader from taking \"no material weaknesses\" to mean \"no problems\".\n\nThe line runs just below this letter. The auditor may not issue one saying that no **significant deficiencies** were identified. The audit is planned around material misstatements, and lesser deficiencies can easily pass unseen, so such a statement would promise too much.",
+          "followups": [
+            "How is a material weakness different from a significant deficiency?",
+            "Who may receive the letter outside the organization?",
+            "By when should the auditor issue this letter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.material-weakness-only-letter.card-example.v1",
+          "preset": "card-example",
+          "text": "Bear Shelters, a nonissuer that runs homes for the homeless, gets money from a state agency. The agency's rules require each audited grantee to furnish the auditor's written communication about material weaknesses. The auditor identified none. It did report one significant deficiency, about late timesheets, in a letter dated April 10.\n\nThe auditor issues a second letter. It says that no material weaknesses were identified, defines the term, and explains that the audit was not designed to give an opinion on internal control or to find every deficiency. It adds: \"We communicated a significant deficiency in our letter dated April 10.\" The restriction names the agency, because its rules require the letter.\n\n**Change one fact.** Suppose that the auditor had found no significant deficiency either, and Bear's director asks for one more sentence: \"Nor were any significant deficiencies identified.\" It would be true. The auditor still may not write it, because a reader could take it as assurance about lesser problems that the audit was not designed to find.",
+          "followups": [
+            "What can the auditor tell the director in a conversation?",
+            "What if the agency asks for an opinion on controls?",
+            "Would an issuer's auditor follow the same rule?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.material-weakness-only-letter.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A letter with good news travels fast, and people read into it what they want to hear.\n\nSuppose that Polar Schools, a nonissuer, asks its auditor for a letter that it can show to its main donor. The auditor writes one sentence: \"In our audit, we identified no material weaknesses in internal control.\" It leaves out the definition, the limits, and the restriction, because the client wanted something short. It does not mention that it reported two significant deficiencies a month earlier.\n\nThe donor gives $5 million and drops its plan to send its own reviewer, since \"the auditors have checked the controls\". A year later, a program manager is found to have spent $600,000 on things that the gift did not allow. One of the two significant deficiencies had been about exactly that kind of approval.\n\nEvery word in the auditor's sentence was true. The missing parts would have said what the sentence could not carry: what a material weakness is, how little the audit says about controls, for whom the letter was meant, and that other findings existed.",
+          "followups": [
+            "Could the donor have been named in the restriction?",
+            "What must the auditor do about the two significant deficiencies?",
+            "How could the donor get real assurance about controls?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-communication-with-management-and-governance.material-weakness-only-letter.card-detail": 1,
+        "aud-communication-with-management-and-governance.material-weakness-only-letter.card-example": 1,
+        "aud-communication-with-management-and-governance.material-weakness-only-letter.card-matters": 1
+      }
+    },
+    {
       "question": "aud-communication-with-management-and-governance.deficiency-letter-deadline",
       "hash": "ca865d1640b2",
       "answers": [
@@ -1055,6 +1384,147 @@
         "aud-communication-with-management-and-governance.management-fraud-timing.card-example": 2,
         "aud-communication-with-management-and-governance.management-fraud-timing.card-matters": 2,
         "aud-communication-with-management-and-governance.management-fraud-timing.card-detail": 1
+      }
+    },
+    {
+      "question": "aud-communication-with-management-and-governance.telling-the-client-early",
+      "hash": "9948d13e7877",
+      "answers": [
+        {
+          "id": "aud-communication-with-management-and-governance.telling-the-client-early.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Some deficiencies should reach the client the day they are found, and the auditor uses two questions to pick them out: **how serious is it, and how urgent is the fix?**\n\nA nonissuer's letter on significant deficiencies and material weaknesses is best issued by the report release date, and it may come up to 60 days later. That suits most findings. It does not suit one where money could leave the company tomorrow, or where an error is being repeated in every transaction.\n\nSo the auditor may tell management during the audit, and those charged with governance when that is appropriate. A conversation is fine, and the auditor **documents** it.\n\nThe early word has two limits:\n\n- **It does not replace the letter.** A significant deficiency or a material weakness has to be communicated in writing, whatever was said before.\n- **A quick repair does not remove it from the letter.** The control was weak during the period under audit, so the finding stands. The letter may mention what management has done, and if the auditor has not checked it, it may say so.\n\nThe reason for writing it down anyway is that conversations fade. Directors change, and people remember different things. The letter tells everyone the same facts.\n\nEarly communication also helps the auditor. The client may fix the problem in time to keep its year-end figures clean.",
+          "followups": [
+            "What does the auditor write down about the conversation?",
+            "What if management asks to keep the matter out of the letter?",
+            "Must an issuer's auditor also communicate in writing?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.telling-the-client-early.card-example.v1",
+          "preset": "card-example",
+          "text": "It is November, and the auditor of Grizzly Farms, a nonissuer, is testing controls before year-end. It makes three discoveries:\n\n- **The bank sends paper checks to an unlocked mailbox**, and two are missing. This is serious, and more could go tomorrow. The auditor tells the CFO **that afternoon** and calls the chair of the board.\n- **Harvest contracts over $1 million are not approved by the board, as the policy requires.** This is serious, but the next contracts are due in March. The auditor tells the CFO **within the week**, so that there is time to act.\n- **The filing of old invoices is messy.** It is neither serious nor urgent. It waits for the end of the audit.\n\nThe auditor makes a note of each conversation. In the spring, its letter covers the first two in writing, although the mailbox got a lock in November.\n\n**Change one fact.** Suppose that the missing checks turned up behind a desk and the mailbox had been locked all along. The matter would no longer be urgent, and a word at the next meeting would be soon enough.",
+          "followups": [
+            "How would the letter describe the lock added in November?",
+            "Do the two missing checks suggest fraud?",
+            "How would the auditor classify the unapproved contracts?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.telling-the-client-early.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The time between finding a problem and writing about it belongs to whoever is taking advantage of it.\n\nSuppose that in October the auditor of Koala Clinics, a nonissuer, notices that the online bank account has one shared password, which former employees know. It is a clear finding, and the auditor puts it at the top of its list for the letter. The letter will go out in April, with the report.\n\nNobody tells the clinic. In January, a former employee signs in and sends $190,000 abroad. The bank refuses to refund it, because the clinic had not kept its password safe. In April, the letter arrives with a well-written paragraph about the shared password, dated three months after the money left.\n\nThe auditor met its deadline. It could even have taken another 60 days. But the deadline was never the point. Changing a password takes five minutes, and a phone call in October would have been enough. The paragraph would still have gone into the April letter, as a problem that had been solved.",
+          "followups": [
+            "Could the clinic hold the auditor responsible for the loss?",
+            "Is a shared password a material weakness?",
+            "When should those charged with governance hear about it too?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-communication-with-management-and-governance.telling-the-client-early.card-detail": 1,
+        "aud-communication-with-management-and-governance.telling-the-client-early.card-example": 1,
+        "aud-communication-with-management-and-governance.telling-the-client-early.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communication-with-management-and-governance.ineffective-audit-committee",
+      "hash": "a80e0267fe3b",
+      "answers": [
+        {
+          "id": "aud-communication-with-management-and-governance.ineffective-audit-committee.card-detail.v1",
+          "preset": "card-detail",
+          "text": "If the auditor of an issuer learns that the audit committee does not do its job, the news goes over the committee's head, **in writing, to the full board of directors**.\n\nAn auditor's findings about control normally go to the audit committee. That works because the committee is above management. It does not work when the committee is the problem. The board appoints the committee's members and can replace them, so the board is the next level up.\n\n\"Ineffective\" refers to the committee's **oversight of the company's external financial reporting and its internal control** over that reporting. Signs could be that it rarely meets, accepts every answer from management, does not follow up on known weaknesses, or has no one who understands the accounting.\n\nHow the auditor comes to this conclusion depends on the engagement.\n\n- **Integrated audit.** The auditor evaluates the committee's oversight as part of its work on internal control.\n- **Audit of the statements only.** The auditor is **not explicitly required** to evaluate it. But once it **becomes aware** that the oversight is ineffective, it must write to the board. It cannot say that the matter was outside its scope.\n\nIneffective oversight is also an indicator of a material weakness, so the finding has a second life. In an integrated audit, a material weakness leads to an adverse opinion on internal control. In a statements-only audit, there is no such opinion to give.",
+          "followups": [
+            "What are the other indicators of a material weakness?",
+            "When must the auditor write to the board?",
+            "What applies when a nonissuer's board is ineffective?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.ineffective-audit-committee.card-example.v1",
+          "preset": "card-example",
+          "text": "Honeycomb & Hollow LLP audits only the financial statements of Panda Industries, an issuer too small to need an audit of internal control.\n\nThe audit committee has three members. It met once this year, for twenty minutes. The auditor had reported two material weaknesses the year before, and no one had asked management about them. When the auditor raises a disputed estimate, the chair says, \"Whatever the CFO thinks.\"\n\nThe auditor did not set out to evaluate the committee. It has nevertheless **become aware** that its oversight is ineffective. It writes to Panda's **full board of directors** and explains what it saw. It gives no opinion on internal control, because it was not engaged to audit it.\n\n**Change one fact.** Suppose that the committee met six times, pressed management on both weaknesses, and asked for a second opinion on the estimate. In the end, it agreed with the CFO. The auditor may have preferred another answer, but the oversight worked. Its findings about controls would go to the audit committee, as usual.",
+          "followups": [
+            "What if the whole board is as passive as the committee?",
+            "Why are small issuers exempt from an audit of internal control?",
+            "Would the unresolved weaknesses be reported again?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.ineffective-audit-committee.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A letter about a weak committee, addressed to that committee, ends up in the drawer of the people who are the problem.\n\nSuppose that the auditor of Bear Co., an issuer, concludes that the audit committee does not oversee the company's reporting. It writes a careful letter to the committee and sends a copy to management. That is where its letters on control always go.\n\nThe chair of the committee finds the letter unfair and does not show it to the other directors. The CFO, who likes a quiet committee, does not mention it either. The board goes on believing that its committee is doing well, and it reappoints all three members. The next year, management changes how it counts sales, nobody questions it, and Bear has to restate two quarters.\n\nThe other directors then learn that the auditor had known. They were the only ones who could have changed the committee, and the only ones who were not told. The right letter was already written. It needed a different address, the full board of directors.",
+          "followups": [
+            "Can the auditor speak to individual directors as well?",
+            "What does the board look for in new committee members?",
+            "Does the ineffective committee affect the auditor's own risk assessment?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-communication-with-management-and-governance.ineffective-audit-committee.card-detail": 1,
+        "aud-communication-with-management-and-governance.ineffective-audit-committee.card-example": 1,
+        "aud-communication-with-management-and-governance.ineffective-audit-committee.card-matters": 1
+      }
+    },
+    {
+      "question": "aud-communication-with-management-and-governance.deficiencies-already-in-writing",
+      "hash": "b3277b5a46eb",
+      "answers": [
+        {
+          "id": "aud-communication-with-management-and-governance.deficiencies-already-in-writing.card-detail.v1",
+          "preset": "card-detail",
+          "text": "In an integrated audit of an issuer, management must have every identified deficiency in writing, but it does not need the same one twice.\n\nThe starting point is broad. Because the auditor audits internal control over financial reporting itself, it communicates **all** the deficiencies it identified to management in writing, including those less severe than a significant deficiency. It tells the audit committee when it has done so.\n\nThe exception saves work. The auditor **need not repeat** a deficiency that was already included in a written communication, whether that came from\n\n- the **auditor** itself, for example earlier in the year;\n- the company's **internal auditors**; or\n- **others within the organization**, such as a compliance department.\n\nWhat counts is that management has it in writing. A remark in a meeting does not meet the test, whoever made it. And it does not matter that internal auditors are not independent, because this is about informing management, not about evidence for an opinion.\n\nA second limit sits beside this one. The auditor is **not required to search** for every deficiency. It reports those of which it is aware.\n\nCompare this with a nonissuer's audit of the statements. There, lesser deficiencies are told to management only if they merit its attention, and they may be told orally. For an issuer whose statements alone are audited, they may be communicated, but need not be.",
+          "followups": [
+            "What does the audit committee receive in an integrated audit?",
+            "Does the exception cover material weaknesses too?",
+            "When must management receive this communication?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.deficiencies-already-in-writing.card-example.v1",
+          "preset": "card-example",
+          "text": "Honeycomb & Hollow LLP performs an integrated audit of Polar Inc., an issuer. It lists nine minor deficiencies that it has identified:\n\n- **Three** are in a report that Polar's internal auditors sent to management in June.\n- **One** is in an email from the auditor itself to the controller in September.\n- **Two** were raised by the head of compliance at a staff meeting, but never written down.\n- **Three** are new.\n\nFour are already in writing, so the auditor need not repeat them. The two from the meeting were only spoken, so they count as not yet communicated in writing. The auditor writes to management about **five**: those two and the three new ones. It then tells the audit committee that it has done this.\n\n**Change one fact.** Suppose that the compliance head had sent the minutes of the meeting, with both points, to management. Then six of the nine would already be in writing, and the auditor's letter would need to cover only the three new ones.",
+          "followups": [
+            "May the auditor list all nine anyway?",
+            "Could the nine minor deficiencies add up to something worse?",
+            "What if one of the nine were a significant deficiency?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        },
+        {
+          "id": "aud-communication-with-management-and-governance.deficiencies-already-in-writing.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The exception is about paper, and an auditor that relies on it has to see the paper.\n\nSuppose that the auditor of Grizzly Inc., an issuer, finds that nobody reviews changes to the price list. It is a minor point, in an integrated audit. The head of internal audit says, \"We know, we've told them.\" The auditor leaves it out of its letter to management, as something already reported.\n\nIn fact, internal audit had mentioned it in a corridor. Management does not remember it. The vice president who could assign a reviewer looks through the auditor's letter, sees nothing about prices, and concludes that prices are fine. Over the next year, wrong prices go out on hundreds of orders, and Grizzly refunds $150,000 to customers. The deficiency is no longer so minor.\n\nEach of the auditors thought that the other had put it in writing, and neither had. The auditor needed one thing before leaving the item out: a copy of the internal auditors' report. When there was none, adding a paragraph to its own letter would have settled the matter.",
+          "followups": [
+            "How does the auditor use the work of internal auditors?",
+            "What would make the price deficiency significant?",
+            "Does the audit committee hear about minor deficiencies?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-29"
+        }
+      ],
+      "versions": {
+        "aud-communication-with-management-and-governance.deficiencies-already-in-writing.card-detail": 1,
+        "aud-communication-with-management-and-governance.deficiencies-already-in-writing.card-example": 1,
+        "aud-communication-with-management-and-governance.deficiencies-already-in-writing.card-matters": 1
       }
     }
   ]

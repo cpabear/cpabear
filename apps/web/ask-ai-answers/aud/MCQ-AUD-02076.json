@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02076",
+  "hash": "602f9e0b2d0b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02076.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The group auditor should decide which further procedures are needed and who performs them. The evidence on the receivables has a hole, and it has to be filled.\n\n**Accept the tests, because the firm is independent and competent.** Independence and competence are tested before a firm is used. They make good work likely, not certain. A capable firm can choose too small a sample or miss a follow-up, and the group auditor evaluates the work itself.\n\n**Decide which further procedures are needed and who performs them.** This is the answer. The component auditor may do the extra work, since it knows the subsidiary, or the group auditor's own team may. Either way, the group auditor decides what would be enough.\n\n**Make reference to the component auditor in the report on the group.** Making reference is not an emergency exit. It is available for a **referred-to auditor**, which audited the component's statements and issued its own report, and it has conditions of its own. This firm tested receivables for the group audit as part of the engagement team.\n\n**Use the tests, and state their limits in the report on the group.** A sentence about weak tests would tell readers that the opinion lacks support, and the opinion would still lack it. The report does not mention component auditors at all.\n\nThe two wrong ways out have something in common: both leave the evidence as it is and move the problem to someone else, the other firm or the reader. The group engagement partner's responsibility cannot be moved.",
+      "followups": [
+        "When would the group auditor do the extra work itself?",
+        "What if there is no time before the report is due?",
+        "Does poor work have to be reported to those charged with governance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02076.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what follows when a component auditor's work turns out to be **not adequate** for the group auditor's purposes.\n\nThere are two kinds of shortfall, found at different times.\n\n**The firm.** Before it involves a component auditor, the group engagement partner determines whether the firm is independent and competent. A lack of independence, or serious concerns about competence, means that its work cannot be used.\n\n**The work.** Even a good firm can deliver work that does not hold up. The group auditor learns this when it evaluates the communications, discusses the findings, or reviews the working papers. It then determines **what additional procedures** are needed and **who performs them**, the component auditor or the group auditor.\n\nWhat it cannot do is accept the work with a note of its weakness in the report, or begin to treat the component auditor as a referred-to auditor. The group engagement partner takes full responsibility for the opinion, so the evidence behind it has to be sufficient, whoever gathers it.\n\nFor Panda's subsidiary, the next step depends on what is wrong. If too few customers were confirmed, more confirmations or a test of later cash receipts may do. If the wrong customers were chosen, the selection has to be made again. When no further procedure can give the evidence, there is a scope limitation. See [When the Work Is Not Adequate](/textbook/aud/audit-evidence-and-procedures/group-audits#when-the-work-is-not-adequate).",
+      "followups": [
+        "How does the group auditor find out that work is not adequate?",
+        "Which procedures could replace the receivables confirmations?",
+        "Should the group auditor use this firm again next year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02076.mcq-explain-choices": 1,
+    "MCQ-AUD-02076.mcq-concept": 1
+  }
+}

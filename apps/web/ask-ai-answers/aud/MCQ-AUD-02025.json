@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02025",
+  "hash": "14bb525cfe1b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02025.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The auditor also identifies the accounting policies and practices that it considers critical. For an issuer, this is the third condition for relying on what management told the committee, after taking part in the discussion and confirming that it was adequate.\n\n**Give the committee a written version of the CFO's explanation.** No rule requires a written version for the committee. The auditor keeps a copy or a summary of what management provided, but that is for its own audit documentation.\n\n**Identify the policies that the auditor considers critical.** This is the answer. The CFO may have spent the meeting on the policies that management finds important. The auditor's list may differ, and the committee needs to hear where the difficult judgments lie from the party that tested them.\n\n**Have the CFO repeat the explanation in the representation letter.** The representation letter gives the auditor evidence for its opinion. It says nothing about whether the committee was properly informed, so it cannot serve as a condition here.\n\n**Obtain the committee's approval of Panda's accounting policies.** The committee oversees management's choices, and it may question them. But the auditor's duty is to see that the committee is informed. It does not need a vote before it can rely on the CFO's explanation.\n\nIf the CFO had left out a policy or described it poorly, the auditor would have to communicate that part itself. And in every case it gives its own views, such as its evaluation of possible bias.",
+      "followups": [
+        "What would the conditions be if Panda were a nonissuer?",
+        "What makes an accounting policy critical?",
+        "What if the auditor missed the meeting with the CFO?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02025.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when the auditor of an issuer may rely on what management has already told the audit committee.\n\nManagement knows its accounting policies and estimates best, and it often presents them to the committee. It would waste the meeting if the auditor then repeated everything in the same detail. But the auditor remains responsible for seeing that the committee is informed, so it may hold back only if three conditions are met:\n\n1. **It took part in the discussion.** The auditor has to know what was said.\n2. **It affirmatively confirmed to the committee** that management had communicated the matters adequately. Silence is not enough, because the committee could take it for agreement or for doubt.\n3. **It identified the policies and practices that it considers critical.** Management's list may leave out the one that worries the auditor.\n\nThe first two apply to a nonissuer as well. The third is for issuers.\n\nThe shortcut has limits. What management left out or explained poorly, the auditor communicates itself. It also cannot leave its own views to management, such as the quality of the accounting or signs of bias in the estimates. And it keeps a copy or a summary of management's material in its files.\n\nPanda's auditor was in the room and gave its confirmation, so two of the three conditions are met. What remains is to name the critical policies. See [When Management Has Already Told the Committee](/textbook/aud/completing-the-audit-and-reporting/communications-with-audit-committees#when-management-has-already-told-the-committee).",
+      "followups": [
+        "What does an affirmative confirmation look like?",
+        "What are the two parts of a critical accounting policy?",
+        "Which matters must the auditor always communicate itself?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02025.mcq-explain-choices": 1,
+    "MCQ-AUD-02025.mcq-concept": 1
+  }
+}

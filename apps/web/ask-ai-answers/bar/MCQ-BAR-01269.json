@@ -1,6 +1,6 @@
 {
   "question": "MCQ-BAR-01269",
-  "hash": "fb24cb720d1c",
+  "hash": "a87a7fdfdfc7",
   "answers": [
     {
       "id": "MCQ-BAR-01269.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-BAR-01269.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests how lease accounting under ASC 842 changes EBITDA. Two retailers with identical stores and identical cash costs can report very different EBITDA depending on how their leases are classified.\n\nThe rules for a lessee:\n\n- An **operating lease** is reported as a single lease cost, generally straight-line, within operating expenses. All of it reduces EBITDA.\n- A **finance lease** is reported as amortization of the right-of-use asset and interest on the lease liability. EBITDA adds both back.\n- A company that owns its assets reports depreciation, and interest on any borrowing, which EBITDA also excludes.\n\nFor Grizzly and Panda, start with the same operating result: $5,000,000 of revenue less $3,800,000 of other operating expenses is $1,200,000. Fixture depreciation is excluded for both. Grizzly's finance lease costs are amortization and interest, so they are excluded too, and its EBITDA is $1,200,000. Panda's operating lease cost of $340,000 stays in, so its EBITDA is $860,000.\n\nTo compare them fairly, analysts add operating lease cost back to EBITDA, giving EBITDAR. Panda's EBITDAR is $860,000 + $340,000 = $1,200,000, and Grizzly's equals its EBITDA, so the two match. The gap was lease accounting, not performance. The chapter's Bear and Polar example in [Normalizing for Lease Accounting](/textbook/bar/business-analysis-historical/non-financial-and-non-gaap-measures#normalizing-for-lease-accounting) makes the same point.",
+      "text": "The question tests how lease accounting under ASC 842 changes EBITDA. Two retailers with identical stores and identical cash costs can report very different EBITDA depending on how their leases are classified.\n\nThe rules for a lessee:\n\n- An **operating lease** is reported as a single lease cost, generally straight-line, within operating expenses. All of it reduces EBITDA.\n- A **finance lease** is reported as amortization of the right-of-use asset and interest on the lease liability. EBITDA adds both back.\n- A company that owns its assets reports depreciation, and interest on any borrowing, which EBITDA also excludes.\n\nFor Grizzly and Panda, start with the same operating result: $5,000,000 of revenue less $3,800,000 of other operating expenses is $1,200,000. Fixture depreciation is excluded for both. Grizzly's finance lease costs are amortization and interest, so they are excluded too, and its EBITDA is $1,200,000. Panda's operating lease cost of $340,000 stays in, so its EBITDA is $860,000.\n\nTo compare them fairly, analysts add operating lease cost back to EBITDA, giving EBITDAR. Panda's EBITDAR is $860,000 + $340,000 = $1,200,000, and Grizzly's equals its EBITDA, so the two match. The gap was lease accounting, not performance. See [Normalizing for Lease Accounting](/textbook/bar/business-analysis-historical/non-financial-and-non-gaap-measures#normalizing-for-lease-accounting).",
       "followups": [
         "Which industries rely most on EBITDAR?",
         "What is each company's EBITDA margin?",

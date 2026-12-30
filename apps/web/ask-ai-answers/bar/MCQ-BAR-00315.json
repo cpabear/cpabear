@@ -1,6 +1,6 @@
 {
   "question": "MCQ-BAR-00315",
-  "hash": "4999b53852d4",
+  "hash": "0e9e9c60fc31",
   "answers": [
     {
       "id": "MCQ-BAR-00315.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-BAR-00315.mcq-concept.v1",
       "preset": "mcq-concept",
-      "text": "This question tests the **terminal cash flow** in a replacement decision.\n\nThe idea: every cash flow in a replacement analysis is incremental, the difference between replacing and keeping. That holds at the end as much as at the start. If Sloth replaces, it will sell the new servers in Year 4. If it keeps the old ones, it would sell those in Year 4 instead. Replacing gains the first sale and gives up the second.\n\nThe rule from the chapter:\n\n$$\\text{Terminal flow} = \\text{New asset's after-tax salvage} - \\text{Old asset's after-tax salvage}$$\n\nEach salvage value is after tax. An asset sold for more than its carrying amount produces a taxable gain, and a fully depreciated asset has no carrying amount left, so its whole price is taxed.\n\n| | Replace | Keep |\n|---|---:|---:|\n| Sale price at the end of Year 4 | $30,000 | $8,000 |\n| Tax at 25% (carrying amount zero) | (7,500) | (2,000) |\n| After-tax salvage | $22,500 | $6,000 |\n\nThe incremental terminal flow is $22,500 - $6,000 = $16,500, the same as ($30,000 - $8,000) × 75%. See [Annual and Terminal Cash Flows in a Replacement Decision](/textbook/bar/business-analysis-prospective/investment-alternatives#annual-and-terminal-cash-flows-in-a-replacement-decision).",
+      "text": "This question tests the **terminal cash flow** in a replacement decision.\n\nThe idea: every cash flow in a replacement analysis is incremental, the difference between replacing and keeping. That holds at the end as much as at the start. If Sloth replaces, it will sell the new servers in Year 4. If it keeps the old ones, it would sell those in Year 4 instead. Replacing gains the first sale and gives up the second.\n\nThe rule:\n\n$$\\text{Terminal flow} = \\text{New asset's after-tax salvage} - \\text{Old asset's after-tax salvage}$$\n\nEach salvage value is after tax. An asset sold for more than its carrying amount produces a taxable gain, and a fully depreciated asset has no carrying amount left, so its whole price is taxed.\n\n| | Replace | Keep |\n|---|---:|---:|\n| Sale price at the end of Year 4 | $30,000 | $8,000 |\n| Tax at 25% (carrying amount zero) | (7,500) | (2,000) |\n| After-tax salvage | $22,500 | $6,000 |\n\nThe incremental terminal flow is $22,500 - $6,000 = $16,500, the same as ($30,000 - $8,000) × 75%. See [Annual and Terminal Cash Flows in a Replacement Decision](/textbook/bar/business-analysis-prospective/investment-alternatives#annual-and-terminal-cash-flows-in-a-replacement-decision).",
       "followups": [
         "How are the annual flows of a replacement computed?",
         "Why are both sale prices fully taxable here?",

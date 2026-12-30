@@ -21,7 +21,7 @@
       "followups": [
         "How does an intermediate timer show a planned wait?",
         "What would a solid border change for the department head?",
-        "Could Polar use a timer for stalled invoice approvals?"
+        "Could Bear use a timer for stalled invoice approvals?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"

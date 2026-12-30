@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02099",
+  "hash": "bfcafa43cac9",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02099.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The foreign firm must be registered with the PCAOB. Panda is an issuer, and the rule covers a firm that plays a substantial role, not only the one that signs.\n\n**It must be registered with the PCAOB.** This is the answer. Registration also opens the firm to PCAOB inspection. An investor who relies on the audit has the same protection for the part done abroad.\n\n**It must agree to be named in the auditor's report.** A name in the report goes with dividing responsibility. The lead auditor names a **referred-to auditor**. A supervised firm is on the engagement team, and the report does not mention it.\n\n**It must audit more than half of Panda's assets.** This turns a warning sign into a goal. The 50% mark asks whether the lead auditor does enough. It is a concern when referred-to auditors, taken together, audit **more** than half of the assets or revenues. No minimum exists for a firm that helps.\n\n**It must issue its own report on the part it audits.** A report of its own is the mark of a referred-to auditor. A supervised firm sends the lead auditor its results, a written description of its planned procedures before the work, and a written affirmation after it.\n\nThe question gives two facts that point to the answer: \"supervision\", which rules out what belongs to a referred-to auditor, and \"substantial role\" at an issuer, which brings in registration. For a nonissuer, the AICPA would ask for a competent and independent firm, but not for registration.",
+      "followups": [
+        "What counts as a substantial role?",
+        "What if the firm's country does not allow PCAOB inspections?",
+        "Do investors find out that the firm took part?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02099.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a rule that exists on one side only. The PCAOB **registers** audit firms, and the AICPA does not.\n\nA firm that issues the audit report of an issuer has to be registered with the PCAOB. So does another firm that plays a **substantial role** in the audit, wherever it is located. Registration brings inspections, and discipline where they turn up violations.\n\nIt applies whichever way the lead auditor works with the other firm:\n\n- **Supervised:** the firm is on the engagement team, and the report does not mention it.\n- **Referred to:** the firm issues its own report, and the lead auditor's report names it. Here, registration is one of the conditions for dividing responsibility. It is also required if the unit that the firm audits is itself an issuer, a broker, or a dealer.\n\nFor a **nonissuer**, AU-C 600 has no such requirement. The group engagement partner determines that the component auditor is independent and has the competence and capabilities, and membership in a register plays no part.\n\nSo before Panda's lead auditor plans to give the foreign firm a large part of the work, it checks the register, which is public. If the firm is not there, the lead auditor has to choose another firm, do more of the work itself, or wait for the registration. It is better to find out before the instructions are sent than after the work is done. See [Group Audits Under AICPA and PCAOB Standards](/textbook/aud/audit-evidence-and-procedures/group-audits#group-audits-under-aicpa-and-pcaob-standards).",
+      "followups": [
+        "How does a firm register with the PCAOB?",
+        "What if the foreign firm's role is small?",
+        "What does the PCAOB look at in an inspection?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02099.mcq-explain-choices": 1,
+    "MCQ-AUD-02099.mcq-concept": 1
+  }
+}

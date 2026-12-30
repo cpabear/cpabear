@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01993",
+  "hash": "46126b2b11fa",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01993.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that cash is understated and receivables are overstated. Sloth had the check on December 29, so on December 31 it had the customer's money, and the customer owed nothing on that invoice.\n\n**Cash is understated, and receivables are overstated.** This is the answer. A customer's check in hand counts as cash even before it is deposited. Because it was not recorded until January 4, the year-end balance sheet shows $3,000 too little cash and $3,000 too much in receivables.\n\n**Cash is understated, and receivables are correct.** This gets half of the entry. Collecting a receivable changes two accounts: cash goes up, and the receivable goes down. If the receipt is missing, both are wrong.\n\n**Cash is correct, and receivables are overstated.** This gets the other half. It treats a check as cash only when it reaches the bank. But undeposited checks are part of cash, because the company holds them and can deposit them at any time.\n\n**Neither is misstated, because the check was deposited in January.** The trip to the bank does not decide the period. A check received in December and deposited in January is a normal deposit in transit, recorded in December's cash.\n\nTotal assets come out the same, since one asset is too low and another too high by $3,000. That is why the error is easy to overlook, and why it matters to a lender who looks at cash or at the age of the receivables.",
+      "followups": [
+        "How would the auditor find this error?",
+        "Does the error affect revenue or net income?",
+        "What if the check had been dated January 5?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01993.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests cutoff, the assertion that a transaction is recorded in the right period.\n\nFor a receipt, the period is the one in which the company gets the payment. When the check is in hand, the customer has paid, and the company holds something it can deposit at once, so it is part of cash. The deposit date and the posting date are only when the company got around to its paperwork. The exception is a check dated after year-end, which cannot be deposited yet and stays a receivable.\n\nA receipt recorded late moves an amount between two assets. Cash is too low, receivables are too high, and total assets and net income are unchanged. Nothing about the totals gives it away. But the statements mislead anyone who studies them more closely: the company looks shorter of cash than it is, and slower to collect.\n\nThe preventive control is routine. All receipts are deposited and posted every day, so no check waits over a weekend, and none waits over a year-end. The comparison of the day's list with the deposit slip finds a check that was listed and then left in a drawer. The bank reconciliation helps only when the receipt was recorded, because a check that nobody recorded is in neither the books nor the bank.\n\nAt Sloth, the check waited six days, and the year ended in between. See [What Each Cash Control Stops](/textbook/aud/internal-control/controls-in-business-processes#what-each-cash-control-stops).",
+      "followups": [
+        "What is a deposit in transit?",
+        "How do auditors test cash receipts around year-end?",
+        "Can late posting also hide a theft?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01993.mcq-explain-choices": 1,
+    "MCQ-AUD-01993.mcq-concept": 1
+  }
+}

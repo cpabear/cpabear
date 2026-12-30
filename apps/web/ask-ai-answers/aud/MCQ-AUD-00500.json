@@ -1,6 +1,6 @@
 {
   "question": "MCQ-AUD-00500",
-  "hash": "f54fbc7a777e",
+  "hash": "d4343ca26dcd",
   "answers": [
     {
       "id": "MCQ-AUD-00500.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-AUD-00500.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests what happens to the period of reliance when a control changes during the year.\n\nThe idea is that a test of controls supports reliance only for the time the tested control was in place. When an entity replaces a control midyear, the old and new versions are different controls, so each is tested for the time it operated. Testing only the new one supports reliance for the second half; for the first half, control risk stays at the maximum, and substantive procedures for transactions in those months are designed accordingly.\n\n| Period | Control in place | Evidence for reliance |\n|---|---|---|\n| January 1 to June 30 | Manager's manual approval of purchase orders over $5,000 | Must be tested, such as by inspecting a sample of those months' orders for approval |\n| July 1 to December 31 | Automated workflow requiring approval in the system | Already tested, with its IT general controls |\n\nThe chapter's example works the same way: Cub Entertainment replaced a supervisor's manual approval of refunds with an automated limit on July 1, and the auditor tests the manual approval for January through June and the automated limit, with its IT general controls, for July through December.\n\nGrizzly's auditor plans to rely on approval controls for all of Year 1 but has tested only the workflow. So it must also test the manual approval for January through June. See [Testing for the Period of Reliance](/textbook/aud/audit-evidence-and-procedures/tests-of-controls#testing-for-the-period-of-reliance).",
+      "text": "This question tests what happens to the period of reliance when a control changes during the year.\n\nThe idea is that a test of controls supports reliance only for the time the tested control was in place. When an entity replaces a control midyear, the old and new versions are different controls, so each is tested for the time it operated. Testing only the new one supports reliance for the second half; for the first half, control risk stays at the maximum, and substantive procedures for transactions in those months are designed accordingly.\n\n| Period | Control in place | Evidence for reliance |\n|---|---|---|\n| January through June | Manager's manual approval of purchase orders over $5,000 | Must be tested, such as by inspecting a sample of those months' orders for approval |\n| July 1 to December 31 | Automated workflow requiring approval in the system | Already tested, with its IT general controls |\n\nGrizzly's auditor plans to rely on approval controls for all of Year 1 but has tested only the workflow. So it must also test the manual approval for January through June. See [Testing for the Period of Reliance](/textbook/aud/audit-evidence-and-procedures/tests-of-controls#testing-for-the-period-of-reliance).",
       "followups": [
         "Could the auditor rely on the workflow alone instead?",
         "How do count controls differ from controls over a period?",

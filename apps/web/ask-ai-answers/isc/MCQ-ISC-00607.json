@@ -1,6 +1,6 @@
 {
   "question": "MCQ-ISC-00607",
-  "hash": "7439f296ba99",
+  "hash": "0555e268dc29",
   "answers": [
     {
       "id": "MCQ-ISC-00607.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-ISC-00607.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests how a user auditor matches the report to what it needs.\n\nA user auditor who plans to rely on a service organization's controls is trying to reduce control risk, so it needs evidence that the relevant controls worked during the year it is auditing. Two decisions settle the report:\n\n| Decision | Options | What reliance needs |\n|---|---|---|\n| Subject | SOC 1® (controls relevant to ICFR) or SOC 2® and SOC 3® (Trust Services categories) | SOC 1®, because the audit concerns financial reporting |\n| Type | Type 1 (description and design, as of a date) or Type 2 (adds operating effectiveness, throughout a period) | Type 2, for a period that overlaps the user entity's fiscal year |\n\nThe chapter states the rule directly: a Type 1 report says nothing about whether controls operated effectively, so a user auditor who plans to rely on a service organization's controls generally needs a Type 2 report covering a period that overlaps the user entity's fiscal year.\n\nIllini Entertainment's auditor plans to rely on Bear Co.'s payroll controls for the year ended December 31, Year 2. Payroll affects Illini Entertainment's financial statements, so the subject is SOC 1®. Reliance needs operating effectiveness across that year, so the type is Type 2. A SOC 1® Type 2 report for the year ended December 31, Year 2, meets both needs. See [Types of SOC Reports](/textbook/isc/soc-engagements/planning-and-performing-soc-engagements#types-of-soc-reports).",
+      "text": "This question tests how a user auditor matches the report to what it needs.\n\nA user auditor who plans to rely on a service organization's controls is trying to reduce control risk, so it needs evidence that the relevant controls worked during the year it is auditing. Two decisions settle the report:\n\n| Decision | Options | What reliance needs |\n|---|---|---|\n| Subject | SOC 1® (controls relevant to ICFR) or SOC 2® and SOC 3® (Trust Services categories) | SOC 1®, because the audit concerns financial reporting |\n| Type | Type 1 (description and design, as of a date) or Type 2 (adds operating effectiveness, throughout a period) | Type 2, for a period that overlaps the user entity's fiscal year |\n\nThe rule: a Type 1 report says nothing about whether controls operated effectively, so a user auditor who plans to rely on a service organization's controls generally needs a Type 2 report covering a period that overlaps the user entity's fiscal year.\n\nIllini Entertainment's auditor plans to rely on Bear Co.'s payroll controls for the year ended December 31, Year 2. Payroll affects Illini Entertainment's financial statements, so the subject is SOC 1®. Reliance needs operating effectiveness across that year, so the type is Type 2. A SOC 1® Type 2 report for the year ended December 31, Year 2, meets both needs. See [Types of SOC Reports](/textbook/isc/soc-engagements/planning-and-performing-soc-engagements#types-of-soc-reports).",
       "followups": [
         "What does a Type 1 opinion actually cover?",
         "How long is a typical Type 2 period?",

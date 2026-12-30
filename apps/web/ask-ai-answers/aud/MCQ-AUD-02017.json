@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-02017",
+  "hash": "ccf781357728",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02017.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The differences add up to $145,000. Panda recorded less than the amount best supported by the evidence in all three estimates, and each shortfall raises pretax income, so the pattern points to possible management bias.\n\n**$0.** This follows from a true statement: each estimate is within the auditor's reasonable range, so the auditor does not treat the differences as misstatements. But the communication about bias is a separate duty. The auditor of an issuer tells the audit committee about differences that are reasonable one by one and yet indicate possible bias when taken together.\n\n**$80,000.** This is the difference for the lawsuit alone, $380,000 - $300,000. It is the largest, but a single difference says little about bias. What gives the pattern its meaning is that the other two lean the same way.\n\n**$145,000.** This is the answer. The three differences are $40,000 for sales returns, $25,000 for credit losses, and $80,000 for the lawsuit. Recording a smaller liability or allowance means recording a smaller expense, so each one makes income look better.\n\n**$650,000.** This adds the three amounts that Panda recorded. They show how large the estimates are, not how far they are from the evidence. Bias is measured by the gap between what was recorded and what the evidence best supports.",
+      "followups": [
+        "What if one of the three estimates had been too high?",
+        "Would the auditor ask Panda to correct these differences?",
+        "How does possible bias affect the rest of the audit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02017.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the auditor of an issuer deals with estimates that are each acceptable but all lean the same way.\n\nAn estimate has no single right answer. The auditor develops a range of reasonable amounts, and an amount within it is not a misstatement. That leaves management some freedom, and the freedom can be used one way only. If every choice raises income, the statements as a whole may give too good a picture, although no single number is wrong.\n\nThe auditor therefore looks at two things. For each estimate, is the recorded amount within the reasonable range? And for all the estimates together, do the differences from the amounts **best supported by the evidence** point in one direction? When they do, AS 1301 has the auditor communicate its evaluation of them to the audit committee as an indication of **possible management bias**.\n\nThe word \"possible\" matters. A pattern is not proof that management meant to mislead. It tells the committee where to ask questions. The auditor also considers what the pattern means for its assessment of risk and for the statements as a whole.\n\nAt Panda, all three recorded amounts are below the best-supported ones. Two are liabilities and one is an allowance, so each shortfall leaves out some expense. The effects add up instead of offsetting, which is why the total of $145,000 is the figure to discuss. See [Critical Accounting Policies and Estimates](/textbook/aud/completing-the-audit-and-reporting/communications-with-audit-committees#critical-accounting-policies-and-estimates).",
+      "followups": [
+        "How does an auditor decide on a range for an estimate?",
+        "Would the rule be the same for a nonissuer?",
+        "Can a pattern that lowers income also show bias?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02017.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **See what is being asked.** The question wants the effect on pretax income of estimates that lean one way. Compare what Panda recorded with what the evidence best supports.\n2. **Find each difference.**\n   - Sales returns: $260,000 - $220,000 = $40,000\n   - Credit losses: $155,000 - $130,000 = $25,000\n   - Lawsuit: $380,000 - $300,000 = $80,000\n3. **Check the direction of each.** A liability or an allowance that is too low means that some expense was not recorded. So each difference raises pretax income. None offsets another.\n4. **Add them.** $40,000 + $25,000 + $80,000 = **$145,000**.\n5. **Decide whether to communicate it.** Each estimate is within the reasonable range, so the auditor records no misstatement. But the three together indicate possible bias, and the auditor of an issuer communicates that to the audit committee.\n\nThe slip that most easily leads to a wrong choice is to stop at \"each one is reasonable\" and answer $0. That settles whether there is a misstatement, not whether there is a pattern to report.",
+      "followups": [
+        "What would the total be if the lawsuit were overstated?",
+        "How would these differences change if tax were considered?",
+        "When does an estimate become a misstatement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02017.mcq-explain-choices": 1,
+    "MCQ-AUD-02017.mcq-concept": 1,
+    "MCQ-AUD-02017.mcq-steps": 1
+  }
+}

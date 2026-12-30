@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01946",
+  "hash": "bbd645d2475c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01946.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The accountant should withdraw and provide no further services on the statements. Separate paragraphs would not show what is wrong, and a compilation report has no stronger way to say it.\n\n**Express an adverse conclusion on the statements as a whole.** This would tell readers just what they need to know, and in a review it would be possible. A compilation report has no conclusion. Saying that the statements as a whole are not in accordance with GAAP would amount to an adverse opinion, which takes an audit.\n\n**Issue the report with a stronger disclaimer of assurance.** \"We provide no assurance\" means that the accountant did not check. The accountant of Panda knows that the statements are wrong. Repeating the first message hides the second.\n\n**Withdraw, and prepare the same financial statements without a report.** This looks like a way out, because a preparation needs no report. But readers would get the same wrong statements, now without any word from the accountant about the departures. That is why the accountant provides no further services on them.\n\n**Withdraw, and provide no further services on the statements.** This is the answer. The accountant also tells management why. Panda can still correct the departures, and then the reason for withdrawing falls away. The accountant may want to talk to a lawyer first.",
+      "followups": [
+        "When is a separate paragraph enough in a compilation?",
+        "What are the other reasons to withdraw from a compilation?",
+        "Would a review have the same result?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01946.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what an accountant can do in a compilation when the statements are wrong as a whole.\n\nA compilation report can do one thing about a departure from GAAP that management will not correct: describe it in a **separate paragraph**. For one or two departures, that works. The reader sees what is wrong and can allow for it.\n\nIt has a ceiling. The report may not say that the statements as a whole are not in accordance with GAAP. That would amount to an **adverse opinion**, and an opinion needs an audit. So if paragraphs would not be enough to show the problem, the accountant has no report to give. The accountant:\n\n1. **withdraws** from the compilation;\n2. tells management the reasons; and\n3. provides **no further services** on those statements.\n\nThe third step closes a gap. Without it, the accountant could drop to a service that has no report, and the statements would go out anyway.\n\nA review does not need this rule. Its report has a conclusion, and an adverse conclusion can say that the statements as a whole are wrong. Withdrawing is allowed there, unless a law or regulation prohibits it, but not required.\n\nPanda's management leaves several departures uncorrected, and the accountant has concluded that paragraphs would not do. The service is a compilation, so the accountant withdraws and does no more work on the statements. See [When the Accountant Withdraws](/textbook/aud/attestation-and-review-engagements/accounting-and-review-services#when-the-accountant-withdraws).",
+      "followups": [
+        "What if management then corrects the departures?",
+        "How does a preparation handle a known departure?",
+        "Should the accountant talk to a lawyer before withdrawing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01946.mcq-explain-choices": 1,
+    "MCQ-AUD-01946.mcq-concept": 1
+  }
+}

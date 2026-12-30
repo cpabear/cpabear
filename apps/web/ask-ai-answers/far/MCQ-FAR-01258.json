@@ -1,6 +1,6 @@
 {
   "question": "MCQ-FAR-01258",
-  "hash": "ffebd94e07c7",
+  "hash": "cc0ed753a154",
   "answers": [
     {
       "id": "MCQ-FAR-01258.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-FAR-01258.mcq-concept.v1",
       "preset": "mcq-concept",
-      "text": "The question tests capital deficiencies in a liquidation. A deficiency is a debit balance in a partner's capital account after realization losses are allocated. It means the partner owes the partnership money, because its share of the losses was larger than its capital.\n\nThe chapter gives two outcomes, and this question combines them. Whatever the deficient partner contributes brings its capital back toward zero and adds to the cash available. Whatever it cannot pay is absorbed by the other partners in their relative profit-and-loss ratio. Cash is then distributed according to the final capital balances.\n\nHere the $144,000 loss on the sale is shared 45:30:25: Bear $64,800, Polar $43,200, and Panda $36,000. Panda's $30,000 of capital becomes a $6,000 deficiency. Panda pays $2,000, leaving $4,000 it cannot pay. Bear and Polar absorb that 45:30, or 3:2: Bear $2,400 and Polar $1,600. Bear's balance goes from $35,200 to $32,800, and Polar's from $6,800 to $5,200. The $38,000 of cash, including Panda's $2,000, pays exactly those balances.\n\nThe chapter covers both outcomes in [Capital Deficiencies](/textbook/far/equity/partnerships#capital-deficiencies).",
+      "text": "The question tests capital deficiencies in a liquidation. A deficiency is a debit balance in a partner's capital account after realization losses are allocated. It means the partner owes the partnership money, because its share of the losses was larger than its capital.\n\nThere are two possible outcomes, and this question combines them. Whatever the deficient partner contributes brings its capital back toward zero and adds to the cash available. Whatever it cannot pay is absorbed by the other partners in their relative profit-and-loss ratio. Cash is then distributed according to the final capital balances.\n\nHere the $144,000 loss on the sale is shared 45:30:25: Bear $64,800, Polar $43,200, and Panda $36,000. Panda's $30,000 of capital becomes a $6,000 deficiency. Panda pays $2,000, leaving $4,000 it cannot pay. Bear and Polar absorb that 45:30, or 3:2: Bear $2,400 and Polar $1,600. Bear's balance goes from $35,200 to $32,800, and Polar's from $6,800 to $5,200. The $38,000 of cash, including Panda's $2,000, pays exactly those balances.\n\nSee [Capital Deficiencies](/textbook/far/equity/partnerships#capital-deficiencies).",
       "followups": [
         "What entry records the deficiency Bear and Polar absorb?",
         "What if Panda could pay its whole deficiency?",

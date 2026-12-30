@@ -1,11 +1,11 @@
 {
   "question": "MCQ-ISC-00279",
-  "hash": "28fc84609281",
+  "hash": "1914994199e2",
   "answers": [
     {
       "id": "MCQ-ISC-00279.mcq-explain-choices.v1",
       "preset": "mcq-explain-choices",
-      "text": "The answer is `GRANT SELECT ON Invoices TO internal_audit`. `SELECT` is the right to read, and with no other right granted, the auditors cannot add, change, or delete an invoice.\n\n**`GRANT UPDATE ON Invoices TO internal_audit`.** `UPDATE` is the right to change existing rows, the one right the auditors must not have. On its own it does not even let them read the table.\n\n**`GRANT ALL ON Invoices TO internal_audit`.** `ALL` includes reading, but also inserting, changing, and deleting rows, far more than the auditors' work needs.\n\n**`GRANT SELECT ON Invoices TO internal_audit`.** This is the answer. Every query the auditors need to run reads data, so `SELECT` is all they need. The chapter uses this same statement as its example: granting `SELECT` lets the audit team read invoices without changing them.\n\n**`REVOKE SELECT ON Invoices FROM internal_audit`.** `REVOKE` removes a right. Taking away `SELECT` would stop the auditors from reading the invoices at all.\n\nGiving each user only the rights the job needs is the logical access control that `GRANT` and `REVOKE` exist to support.",
+      "text": "The answer is `GRANT SELECT ON Invoices TO internal_audit`. `SELECT` is the right to read, and with no other right granted, the auditors cannot add, change, or delete an invoice.\n\n**`GRANT UPDATE ON Invoices TO internal_audit`.** `UPDATE` is the right to change existing rows, the one right the auditors must not have. On its own it does not even let them read the table.\n\n**`GRANT ALL ON Invoices TO internal_audit`.** `ALL` includes reading, but also inserting, changing, and deleting rows, far more than the auditors' work needs.\n\n**`GRANT SELECT ON Invoices TO internal_audit`.** This is the answer. Every query the auditors need to run reads data, so `SELECT` is all they need.\n\n**`REVOKE SELECT ON Invoices FROM internal_audit`.** `REVOKE` removes a right. Taking away `SELECT` would stop the auditors from reading the invoices at all.\n\nGiving each user only the rights the job needs is the logical access control that `GRANT` and `REVOKE` exist to support.",
       "followups": [
         "How would I take away a right granted by mistake?",
         "Can the auditors run UPDATE statements with SELECT only?",

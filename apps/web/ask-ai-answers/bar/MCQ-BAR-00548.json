@@ -1,6 +1,6 @@
 {
   "question": "MCQ-BAR-00548",
-  "hash": "4d781164d042",
+  "hash": "e7496155df99",
   "answers": [
     {
       "id": "MCQ-BAR-00548.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-BAR-00548.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests how an equity-classified option award moves through stockholders' equity, and which steps actually change the total.\n\nThe idea: compensation expense for options is paid in equity, not cash. So recognizing it reduces retained earnings (through net income) and adds the same amount to paid-in capital. The two cancel, and total equity is unchanged. Later steps only reclassify that balance, except for the cash employees pay when they exercise.\n\n| Event | Entry in brief | Effect on total equity |\n|---|---|---|\n| Vesting, Years 1 to 4 | Expense $80,000; APIC (stock options) +$80,000 | $0 |\n| Exercise of 8,000 options | Cash +$200,000; APIC (stock options) -$64,000; common stock +$8,000; APIC +$256,000 | +$200,000 |\n| Expiration of 2,000 options | APIC (stock options) -$16,000; APIC +$16,000 | $0 |\n| Total | | +$200,000 |\n\nTwo rules from the chapter drive the table. First, an equity-classified award is measured once at the grant date, so the $40 share price at exercise never enters the entries. Second, when options expire unexercised, the cost already recognized is not reversed; it simply moves to ordinary APIC.\n\nSo the grant, vesting, exercise, and expiration together raise total equity by the $200,000 of cash received. See [Example: Bear Co. Stock Options](/textbook/bar/technical-accounting-assets-and-revenue/stock-compensation#example-bear-co-stock-options).",
+      "text": "This question tests how an equity-classified option award moves through stockholders' equity, and which steps actually change the total.\n\nThe idea: compensation expense for options is paid in equity, not cash. So recognizing it reduces retained earnings (through net income) and adds the same amount to paid-in capital. The two cancel, and total equity is unchanged. Later steps only reclassify that balance, except for the cash employees pay when they exercise.\n\n| Event | Entry in brief | Effect on total equity |\n|---|---|---|\n| Vesting, Years 1 to 4 | Expense $80,000; APIC (stock options) +$80,000 | $0 |\n| Exercise of 8,000 options | Cash +$200,000; APIC (stock options) -$64,000; common stock +$8,000; APIC +$256,000 | +$200,000 |\n| Expiration of 2,000 options | APIC (stock options) -$16,000; APIC +$16,000 | $0 |\n| Total | | +$200,000 |\n\nTwo rules drive the table. First, an equity-classified award is measured once at the grant date, so the $40 share price at exercise never enters the entries. Second, when options expire unexercised, the cost already recognized is not reversed; it simply moves to ordinary APIC.\n\nSo the grant, vesting, exercise, and expiration together raise total equity by the $200,000 of cash received. See [Example: Bear Co. Stock Options](/textbook/bar/technical-accounting-assets-and-revenue/stock-compensation#example-bear-co-stock-options).",
       "followups": [
         "What entry records the expiration of the 2,000 options?",
         "Does the exercise affect net income?",

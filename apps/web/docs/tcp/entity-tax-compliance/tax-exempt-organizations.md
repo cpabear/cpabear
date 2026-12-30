@@ -43,7 +43,7 @@ Section 501(c)(3) lists the qualifying purposes: **religious, charitable, scient
 
 <MultipleChoice id="MCQ-TCP-00469">
 
-Four newly formed nonprofit corporations are each organized and operated for the single purpose described below, and each expects an annual budget of about \$300,000. Which one is organized for a purpose listed in Section 501(c)(3)?
+Four newly formed nonprofit corporations are each organized and operated for a single purpose, and each expects an annual budget of about \$300,000. Which of the following is organized for a purpose listed in Section 501(c)(3)?
 
 - A trade association that promotes its members' industry
   > Promoting the business interests of an industry's members serves private interests and is not a listed purpose. Such a group may be exempt as a business league under §501(c)(6) instead.
@@ -72,7 +72,7 @@ Every §501(c)(3) organization is presumed to be a **private foundation** unless
 
 <MultipleChoice id="MCQ-TCP-00470">
 
-Each of the following organizations was formed in 2026 and meets the organizational and operational tests of Section 501(c)(3). Which one must apply to the IRS for recognition of its exemption?
+Four organizations were formed in 2026, and each meets the organizational and operational tests of Section 501(c)(3). Which of the following must apply to the IRS for recognition of its exemption?
 
 - A church with 3,000 members and annual receipts of \$2,000,000
   > Churches need not apply for recognition, however large they are.
@@ -568,7 +568,7 @@ Two other limits apply. A payment for an acknowledgment in a periodical the orga
 
 <MultipleChoice id="MCQ-TCP-00485">
 
-The Bear Museum, an educational Section 501(c)(3) organization, receives \$40,000 from each of four companies to sponsor its annual three-month exhibition. Which company's payment is a qualified sponsorship payment?
+The Bear Museum, an educational Section 501(c)(3) organization, receives \$40,000 from each of four companies to sponsor its annual three-month exhibition. Which of the following companies makes a qualified sponsorship payment?
 
 - Polar Bank, whose banners call it "the best bank in town"
   > Calling the bank the best is qualitative and comparative language, which makes the message advertising rather than an acknowledgment.
@@ -596,7 +596,7 @@ A qualified sponsorship payment is one for which the sponsor receives no substan
 
 <MultipleChoice id="MCQ-TCP-00486">
 
-Grizzly Foundation, a Section 501(c)(3) organization formed as a nonprofit corporation, runs a parking garage open to the public that is not related to its exempt purpose, and it has no other unrelated business. For 2026 the garage has \$120,000 of revenue, \$40,000 of attendants' wages, and \$15,000 of depreciation. Grizzly also spends \$12,000 on a general fundraising campaign for its exempt programs and earns \$25,000 of interest on bank deposits. What is Grizzly's tax on its unrelated business taxable income for 2026?
+Grizzly Foundation, a Section 501(c)(3) organization formed as a nonprofit corporation, runs a public parking garage, its only unrelated business. For 2026, the garage has \$120,000 of revenue, \$40,000 of attendants' wages, and \$15,000 of depreciation. Grizzly also spends \$12,000 on fundraising for its exempt programs and earns \$25,000 of interest on bank deposits. What is Grizzly's tax on its unrelated business taxable income for 2026?
 
 - \$10,920
   > This deducts the \$12,000 of fundraising costs. They serve the exempt programs, not the garage, so they are not directly connected with the unrelated business.
@@ -789,7 +789,7 @@ The two taxes are separate, and both can apply to the same pay. Under §4958, th
 
 <MultipleChoice id="MCQ-TCP-00494">
 
-Polar University, a private university described in Section 501(c)(3), earns each of the following. Which one is unrelated business income?
+Which of the following is unrelated business income to Polar University, a private university described in Section 501(c)(3)?
 
 - Sales in a campus cafeteria run for its students
   > A business run primarily for the convenience of students is excluded from unrelated business income.

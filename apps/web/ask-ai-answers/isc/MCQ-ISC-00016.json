@@ -1,6 +1,6 @@
 {
   "question": "MCQ-ISC-00016",
-  "hash": "9dd997945f67",
+  "hash": "59790674e547",
   "answers": [
     {
       "id": "MCQ-ISC-00016.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-ISC-00016.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests the timing gap in a provider's SOC report and the bridge letter that fills it.\n\nA Type 2 report covers a stated period, often 12 months, and that period seldom ends on the customer's year-end. Panda's report runs July 1, Year 1, through June 30, Year 2, while Panda's fiscal year runs through December 31, Year 2. So the report covers the first six months of Panda's year and leaves the last six uncovered:\n\n| Part of Panda's Year 2 | Evidence about the provider's controls |\n|---|---|\n| January 1 to June 30 | The Type 2 report |\n| July 1 to December 31 | A bridge letter, plus Panda's own procedures |\n\nA bridge letter, also called a gap letter, is a statement from the provider's management saying whether the system or its controls changed materially between the end of the report period and a later date. It has a built-in weakness: it is management's own statement, not examined by the service auditor, so it is weaker evidence than the report itself. That is why the customer may add procedures of its own for the gap, such as reviewing the provider's incident notices for those months, and will use the next Type 2 report when it is issued.\n\nSo Panda should request a bridge letter covering July to December. The chapter's Bear Co. example does the same for a payroll provider whose report ends September 30. See [Reading a Provider's SOC Report](/textbook/isc/information-systems/it-infrastructure#reading-a-providers-soc-report).",
+      "text": "This question tests the timing gap in a provider's SOC report and the bridge letter that fills it.\n\nA Type 2 report covers a stated period, often 12 months, and that period seldom ends on the customer's year-end. Panda's report runs July 1, Year 1, through June 30, Year 2, while Panda's fiscal year runs through December 31, Year 2. So the report covers the first six months of Panda's year and leaves the last six uncovered:\n\n| Part of Panda's Year 2 | Evidence about the provider's controls |\n|---|---|\n| January 1 to June 30 | The Type 2 report |\n| July 1 to December 31 | A bridge letter, plus Panda's own procedures |\n\nA bridge letter, also called a gap letter, is a statement from the provider's management saying whether the system or its controls changed materially between the end of the report period and a later date. It has a built-in weakness: it is management's own statement, not examined by the service auditor, so it is weaker evidence than the report itself. That is why the customer may add procedures of its own for the gap, such as reviewing the provider's incident notices for those months, and will use the next Type 2 report when it is issued.\n\nSo Panda should request a bridge letter covering July to December. See [Reading a Provider's SOC Report](/textbook/isc/information-systems/it-infrastructure#reading-a-providers-soc-report).",
       "followups": [
         "What incident notices should a provider send customers?",
         "Does a SOC 2 report cover financial reporting controls?",

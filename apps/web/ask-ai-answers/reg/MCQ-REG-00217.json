@@ -1,6 +1,6 @@
 {
   "question": "MCQ-REG-00217",
-  "hash": "fd5638d4ff54",
+  "hash": "99d8d84f39da",
   "answers": [
     {
       "id": "MCQ-REG-00217.mcq-explain-choices.v1",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-REG-00217.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests how to choose a business form by testing each one against the owners' goals, the way the chapter's comparison table lines them up.\n\n| Form | No owner personally liable | Taxed once, at the owner level | A corporation can be an owner |\n|---|---|---|---|\n| C corporation | Yes | No: entity-level tax, then tax on dividends | Yes |\n| Limited partnership | No: a general partner has unlimited liability | Yes | Yes |\n| S corporation | Yes | Yes | No: only eligible shareholders |\n| LLC | Yes | Yes, as a partnership by default | Yes |\n\nThe LLC combines the liability shield of a corporation with the flexibility of a partnership. Members are not personally liable for its debts. A multi-member LLC is taxed as a partnership unless it elects to be taxed as a corporation. And it has no limit on the number or type of its members, so a corporation may be one.\n\nAnn, Bo, and Cy want all three goals and expect about 20 owners, including Polar. A form drops out at its first failure: the C corporation on tax, the limited partnership on liability, and the S corporation on ownership. Only the LLC passes every column. See [Comparison of Business Structures](/textbook/reg/business-law/business-structures#comparison-of-business-structures).",
+      "text": "This question tests how to choose a business form by testing each one against the owners' goals.\n\n| Form | No owner personally liable | Taxed once, at the owner level | A corporation can be an owner |\n|---|---|---|---|\n| C corporation | Yes | No: entity-level tax, then tax on dividends | Yes |\n| Limited partnership | No: a general partner has unlimited liability | Yes | Yes |\n| S corporation | Yes | Yes | No: only eligible shareholders |\n| LLC | Yes | Yes, as a partnership by default | Yes |\n\nThe LLC combines the liability shield of a corporation with the flexibility of a partnership. Members are not personally liable for its debts. A multi-member LLC is taxed as a partnership unless it elects to be taxed as a corporation. And it has no limit on the number or type of its members, so a corporation may be one.\n\nAnn, Bo, and Cy want all three goals and expect about 20 owners, including Polar. A form drops out at its first failure: the C corporation on tax, the limited partnership on liability, and the S corporation on ownership. Only the LLC passes every column. See [Comparison of Business Structures](/textbook/reg/business-law/business-structures#comparison-of-business-structures).",
       "followups": [
         "How is an LLC formed with the state?",
         "Who manages an LLC if the members say nothing?",

@@ -1,6 +1,6 @@
 {
   "question": "MCQ-BAR-00301",
-  "hash": "a632f552a74b",
+  "hash": "e0b79087c1e4",
   "answers": [
     {
       "id": "MCQ-BAR-00301.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-BAR-00301.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests which cash flows belong in an NPV. The rule is that NPV uses **incremental after-tax cash flows**: the cash that changes because the project goes ahead, measured after tax.\n\nThree ideas from the chapter do the work here:\n\n- **Operating cash flows are after tax, including the depreciation tax shield.** Cub's $32,000 a year already includes the tax saved by depreciation, so it is used as given.\n- **Salvage is a terminal cash flow, after tax.** A fully depreciated asset has no carrying amount left, so its whole sale price is a taxable gain: $10,000 × (1 - 25%) = $7,500.\n- **Sunk costs are irrelevant.** The $8,000 study was paid last year. Buying or not buying the system cannot change it.\n\n| Cash flow | When | Amount | Factor | Present value |\n|---|---|---:|---:|---:|\n| System cost | Today | ($120,000) | 1.000000 | ($120,000) |\n| Operating cash flows | Years 1 to 5 | 32,000 a year | 3.790787 | 121,305 |\n| After-tax salvage | End of Year 5 | 7,500 | 0.620921 | 4,657 |\n| Acoustic study | Last year | Sunk | | 0 |\n| NPV | | | | $5,962 |\n\nA positive NPV means the system earns more than Cub's 10% required return, so Cub should accept it. See [Net Present Value (NPV)](/textbook/bar/business-analysis-prospective/investment-alternatives#net-present-value-npv).",
+      "text": "This question tests which cash flows belong in an NPV. The rule is that NPV uses **incremental after-tax cash flows**: the cash that changes because the project goes ahead, measured after tax.\n\nThree ideas do the work here:\n\n- **Operating cash flows are after tax, including the depreciation tax shield.** Cub's $32,000 a year already includes the tax saved by depreciation, so it is used as given.\n- **Salvage is a terminal cash flow, after tax.** A fully depreciated asset has no carrying amount left, so its whole sale price is a taxable gain: $10,000 × (1 - 25%) = $7,500.\n- **Sunk costs are irrelevant.** The $8,000 study was paid last year. Buying or not buying the system cannot change it.\n\n| Cash flow | When | Amount | Factor | Present value |\n|---|---|---:|---:|---:|\n| System cost | Today | ($120,000) | 1.000000 | ($120,000) |\n| Operating cash flows | Years 1 to 5 | 32,000 a year | 3.790787 | 121,305 |\n| After-tax salvage | End of Year 5 | 7,500 | 0.620921 | 4,657 |\n| Acoustic study | Last year | Sunk | | 0 |\n| NPV | | | | $5,962 |\n\nA positive NPV means the system earns more than Cub's 10% required return, so Cub should accept it. See [Net Present Value (NPV)](/textbook/bar/business-analysis-prospective/investment-alternatives#net-present-value-npv).",
       "followups": [
         "How would added working capital enter this NPV?",
         "What does an NPV of exactly zero mean?",

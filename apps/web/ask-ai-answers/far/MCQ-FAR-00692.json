@@ -1,11 +1,11 @@
 {
   "question": "MCQ-FAR-00692",
-  "hash": "c018daa35320",
+  "hash": "17a7ac7bd968",
   "answers": [
     {
       "id": "MCQ-FAR-00692.mcq-explain-choices.v1",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $4,800,000. The fair value of a liability is the price to transfer it to a market participant, and when the identical bonds trade as assets in an active market, their quoted price gives that measure: 96% × $5,000,000 = $4,800,000.\n\n**$4,800,000.** This is the answer. Investors trade the identical bonds actively at 96, so Polar measures its liability from their point of view. The quoted price, used without adjustment, makes this a Level 1 measurement.\n\n**$4,900,000.** This is the fair value at December 31, Year 1. A liability measured at fair value is remeasured at each measurement date, so last year's amount is out of date.\n\n**$5,000,000.** This is the face amount Polar would pay at maturity. Fair value assumes the liability is transferred to a market participant who must fulfill it, not settled with the creditor.\n\n**$5,150,000.** This is the call price: 103% × $5,000,000 = $5,150,000. Calling the bonds would settle them early. Fair value is a transfer price, which assumes the bonds stay outstanding.\n\nThe fact that Polar's credit standing did not change is there to distract. It would matter for splitting the year's change in fair value between net income and other comprehensive income, but not for the fair value at year-end.",
+      "text": "The answer is $4,800,000. The fair value of a liability is the price to transfer it to a market participant, and when the identical bonds trade as assets in an active market, their quoted price gives that measure: 96% × $5,000,000 = $4,800,000.\n\n**$4,800,000.** This is the answer. Investors trade the identical bonds actively at 96, so Polar measures its liability from their point of view. The quoted price, used without adjustment, makes this a Level 1 measurement.\n\n**$4,900,000.** This is the fair value at December 31, Year 1. A liability measured at fair value is remeasured at each measurement date, so last year's amount is out of date.\n\n**$5,000,000.** This is the face amount Polar would pay at maturity. Fair value assumes the liability is transferred to a market participant who must fulfill it, not settled with the creditor.\n\n**$5,150,000.** This is the call price: 103% × $5,000,000 = $5,150,000. Calling the bonds would settle them early. Fair value is a transfer price, which assumes the bonds stay outstanding.",
       "followups": [
         "Why does fair value use a transfer price, not settlement?",
         "What if the bonds traded only in an inactive market?",

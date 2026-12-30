@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02057",
+  "hash": "0cf7ee163fdf",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02057.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The partner should first look for another way to review the work, such as a visit to the component auditor. The law keeps the papers in the country, but it does not keep the auditor out.\n\n**Withdraw from the audit, because access to the evidence is restricted.** Withdrawal fits a limit that comes from **group management** and would lead to a disclaimer. Panda's management has restricted nothing. Leaving would punish the client for another country's law, and it would come before anyone had tried to solve the problem.\n\n**Look for another way to review the work, such as a visit to the firm.** This is the answer. The group auditor may travel there and read the papers, or read them remotely if the law allows it. The component auditor can also write a memorandum on its work, and the two can then discuss it.\n\n**Disclaim an opinion, because the working papers cannot be obtained.** A disclaimer or a qualified opinion may come at the end, if nothing works. It is not the first step. The evidence exists, the component auditor has it, and only the route to it is blocked.\n\n**Accept the firm's conclusions, because the law prevents any review.** This gives up the group auditor's own job. The component auditor is on the engagement team, and the group engagement partner is responsible for directing, supervising, and reviewing its work. A law on moving documents does not suspend that duty.\n\nThe word \"first\" in the question matters. All four choices describe something that can happen in a group audit, but only one of them starts by trying to get the evidence.",
+      "followups": [
+        "What should the component auditor's memorandum cover?",
+        "What if the law also bars foreign visitors from reading papers?",
+        "How is this restriction documented in the audit file?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02057.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the group auditor handles a limit on access that no one in the group has chosen.\n\nAU-C 600 separates two sources of trouble. When **group management** restricts access, the auditor has reason to worry about management itself, and a limit serious enough for a disclaimer means that it does not accept the engagement or withdraws. When the cause is **outside management's control**, such as a foreign privacy law or an investee that the group does not control, the auditor considers the effect on the audit and looks for another way to get the evidence.\n\nThere is often one:\n\n- For working papers that may not leave a country: a visit, remote reading where the law allows it, or a memorandum by the component auditor and a discussion of it.\n- For an investee: the group's rights under a joint venture agreement, its representative on the investee's board, or the investee's published statements.\n\nOnly when none of these gives sufficient appropriate evidence is there a **scope limitation**. Then the opinion is qualified or disclaimed, depending on how much it affects.\n\nFor Panda, a flight and a few days in the component auditor's office may be all that it takes. How much the partner needs to see depends on the risks at the component, on the component auditor's competence, and on how closely it was supervised along the way. The file records the restriction and how it was dealt with. See [Accepting the Group Audit](/textbook/aud/audit-evidence-and-procedures/group-audits#accepting-the-group-audit).",
+      "followups": [
+        "Does the auditor need to know about such laws at planning?",
+        "Which opinion follows if no evidence can be obtained?",
+        "What if management asked for the restriction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02057.mcq-explain-choices": 1,
+    "MCQ-AUD-02057.mcq-concept": 1
+  }
+}

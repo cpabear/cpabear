@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02152",
+  "hash": "6b4cbcd276da",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02152.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The firm is not independent. The partner owns the warehouse together with an officer of the client, and $350,000 is material to the partner, since it is most of the partner's savings.\n\n**Yes, because the warehouse has nothing to do with Panda.** The rule looks at the two owners and not at the building. Each now has a reason to keep the other content. A partner who upset the chief executive over Panda's statements could lose a good relationship on which their own savings depend.\n\n**Yes, because Panda itself put no money into the warehouse.** The rule names officers, directors, and owners with significant influence next to the client itself. A company acts through these people, so a deal with one of them can matter as much as a deal with Panda.\n\n**No, because the investment is material to the partner.** This is the answer. Control is shared, the co-owner is an officer of the client, and the amount is large for the partner. The rule needs all three.\n\n**No, because a covered member may own nothing with an officer.** The result is the same here, but the reason belongs to the SEC, which allows no direct business relationship with such an officer. Panda is a nonissuer. With $3,000 each, this reason would give the wrong answer.\n\nThe partner could sell their half before the engagement begins, or the firm could give Panda another lead partner in another office.",
+      "followups": [
+        "What counts as material to the partner?",
+        "Would a vacation home for private use count?",
+        "Does it matter who suggested the investment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02152.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the AICPA Code's rule on **joint closely held investments**. The name describes an investment, such as a building or a small company, that a covered member controls together with:\n\n- the client\n- one of its officers or directors, or\n- an owner who has significant influence over it.\n\nIf the investment is **material to the covered member**, independence is impaired.\n\n\"Closely held\" is the key to why the rule exists. In a large public company, two shareholders may never meet. In a building with two owners, they have to agree on the tenant, the repairs, and when to sell. Each can help or hurt the other. That mutual dependence is what an auditor should not have with the person who runs the client.\n\nMateriality sets the level at which the dependence is strong enough to matter. A person who has most of their savings in the building would think of it when deciding how hard to press the co-owner. A small stake would not carry the same weight, though a close friendship might still be a threat to evaluate.\n\nFor Panda's lead partner, the sum of $350,000 leaves no doubt about materiality. See [The Cabin Shared With the CFO](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#the-cabin-shared-with-the-cfo).",
+      "followups": [
+        "How does the SEC treat the same warehouse?",
+        "What if the partner's spouse were the co-owner?",
+        "What if the partner were not a covered member?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02152.mcq-explain-choices": 1,
+    "MCQ-AUD-02152.mcq-concept": 1
+  }
+}

@@ -207,7 +207,7 @@ list numbers
 - @d3 __@d3w* Ask__, if something looks wrong
 - @d4 __@d4w Keep it all__ for 3 years
 --- @yo
-# "I'm 22, and my sons are __@ti3=yellow 10 and 11__"
+# "I'm 22, and my sons are __@ti3=yellow 10 and 11"__
 [left 38]
 image young-parent 1:1 w=480
 [right]

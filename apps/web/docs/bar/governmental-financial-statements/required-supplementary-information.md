@@ -324,7 +324,7 @@ Suppose Polar Township reports its share of a statewide plan. At the measurement
 
 <MultipleChoice id="MCQ-BAR-01010">
 
-Grizzly County participates in a cost-sharing multiple-employer pension plan. At the plan's measurement date, the collective total pension liability is \$900,000,000 and the plan's fiduciary net position is \$700,000,000. Grizzly's proportion of the collective net pension liability is 1.5%. Grizzly's covered payroll is \$2,500,000, and it contributed \$350,000 to the plan, the amount required by state statute. In its schedule of the county's proportionate share of the net pension liability, what should Grizzly report as its proportionate share as a percentage of its covered payroll?
+Grizzly County participates in a cost-sharing multiple-employer pension plan with a total pension liability of \$900,000,000 and a fiduciary net position of \$700,000,000. The county's proportion of the collective net pension liability is 1.5%, its covered payroll is \$2,500,000, and it contributed \$350,000. In its schedule of its proportionate share of the net pension liability, what should Grizzly report as that share as a percentage of its covered payroll?
 
 - 14.0%
   > This is Grizzly's contributions as a percentage of covered payroll (\$350,000 ÷ \$2,500,000), a ratio in the schedule of employer contributions.
@@ -341,7 +341,7 @@ The collective net pension liability is \$900,000,000 - \$700,000,000 = \$200,00
 
 <MultipleChoice id="MCQ-BAR-01011">
 
-Polar Township's fiscal year ends June 30. It participates in a cost-sharing pension plan, and its proportionate share of the plan's collective net pension liability is measured as of June 30 of the prior year, the plan's measurement date. In the RSI for its fiscal year ended June 30, Year 5, as of what dates are the most recent years in the schedule of the township's proportionate share of the net pension liability and in its schedule of employer contributions measured, respectively?
+For the fiscal year ended June 30, Year 5, Polar Township's share of a cost-sharing pension plan's net pension liability is measured as of June 30 of the prior year. In the township's RSI, as of what dates are the most recent years in its schedule of that share and its schedule of employer contributions measured, respectively?
 
 - [o] June 30, Year 4; June 30, Year 5
   > The proportionate share schedule is measured as of the measurement date, June 30, Year 4, and the contributions schedule as of the township's most recent fiscal year-end, June 30, Year 5.
@@ -375,7 +375,7 @@ Note disclosures, not RSI, carry the sensitivity analysis: the OPEB liability re
 
 <MultipleChoice id="MCQ-BAR-01012">
 
-Grizzly County pays its retirees' health insurance premiums from the general fund as they come due. It has also set aside \$2,000,000 in the general fund toward future retiree health costs, but the county board may spend that money for any purpose. No trust has been established for the plan. Which of the following should Grizzly present as required supplementary information for this OPEB plan?
+Grizzly County pays its retirees' health insurance premiums from the general fund as they come due. No trust has been established, but the county has set aside \$2,000,000 for them that its board may spend for any purpose. Which of the following should Grizzly present as required supplementary information for this OPEB plan?
 
 - A schedule of changes in the net OPEB liability, net of the reserve
   > The \$2,000,000 is not held in a qualifying trust (the board can spend it on anything), so it is not plan assets and does not reduce the liability. There is no net OPEB liability to report.
@@ -589,7 +589,7 @@ The pension plan has a qualifying trust, so the county's schedule of changes in 
 
 <MultipleChoice id="MCQ-BAR-01021">
 
-Polar County depreciates all of its infrastructure, including its road network, and has never elected the modified approach. It last rated the condition of its roads in a survey in Year 4, and it spent \$2,000,000 on road maintenance in Year 5. Which of the following must Polar present as RSI about its roads in its Year 5 annual report?
+Polar County depreciates all of its infrastructure, including its roads, and has never elected the modified approach. It last surveyed the roads' condition in Year 4 and spent \$2,000,000 on road maintenance in Year 5. Which of the following must Polar present as RSI about its roads in its Year 5 annual report?
 
 - The results of its three most recent condition assessments
   > Condition assessment results are RSI only for networks reported under the modified approach.

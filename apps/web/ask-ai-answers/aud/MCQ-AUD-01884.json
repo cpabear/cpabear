@@ -1,6 +1,6 @@
 {
   "question": "MCQ-AUD-01884",
-  "hash": "e7adc82bf788",
+  "hash": "ff340921cb9b",
   "answers": [
     {
       "id": "MCQ-AUD-01884.mcq-explain-choices.v4",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-AUD-01884.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests how a practitioner chooses the opinion in an examination of compliance when it finds noncompliance.\n\nThe idea: compliance opinions work like audit opinions. The CPA asks two questions. Is the problem material? If so, is it pervasive, meaning it reaches much of the subject matter rather than a contained part of it?\n\nThe rule:\n\n| Situation | Opinion |\n|---|---|\n| Complied in all material respects | Unmodified |\n| Material noncompliance, not pervasive | Qualified, with \"except for\" wording |\n| Material and pervasive noncompliance | Adverse: the entity did not comply |\n| Unable to obtain sufficient appropriate evidence | Qualified or disclaimer |\n\nWhen material noncompliance exists, the practitioner reports directly on compliance, the subject matter, rather than on management's assertion.\n\nApplied to Kodiak: the CPA judged the missing disclosures material. They also run from February through December and affect 9,400 of the 10,200 loans made in Year 2, so the noncompliance is not confined to part of the year or a few loans; it is pervasive. The CPA tested every loan file, so this is not a scope limitation. The opinion is adverse, stating that Kodiak did not comply, and it is expressed directly on compliance even though management's assertion says Kodiak complied.\n\nSee [Modified Opinions on Compliance](/textbook/aud/attestation-and-review-engagements/reporting-on-compliance#modified-opinions-on-compliance).",
+      "text": "The question tests how a practitioner chooses the opinion in an examination of compliance when it finds noncompliance.\n\nThe idea: compliance opinions work like audit opinions. The CPA asks two questions. Is the problem material? If so, is it pervasive, meaning it reaches much of the subject matter rather than a contained part of it?\n\nThe rule:\n\n| Situation | Opinion |\n|---|---|\n| Complied in all material respects | Unmodified |\n| Material noncompliance, not pervasive | Qualified, with \"except for\" wording |\n| Material and pervasive noncompliance | Adverse: the entity did not comply |\n| Unable to obtain sufficient appropriate evidence | Qualified or disclaimer |\n\nWhen material noncompliance exists, the practitioner reports directly on compliance, the subject matter, rather than on management's assertion.\n\nApplied to Kodiak: the CPA judged the missing disclosures material. They also affect 9,400 of the 10,200 loans made in Year 2, so the noncompliance is not confined to a few loans; it is pervasive. The CPA tested every loan file, so this is not a scope limitation. The opinion is adverse, stating that Kodiak did not comply, and it is expressed directly on compliance not on management's assertion.\n\nSee [Modified Opinions on Compliance](/textbook/aud/attestation-and-review-engagements/reporting-on-compliance#modified-opinions-on-compliance).",
       "followups": [
         "How would a few immaterial exceptions affect the opinion?",
         "What if records for most months were destroyed instead?",

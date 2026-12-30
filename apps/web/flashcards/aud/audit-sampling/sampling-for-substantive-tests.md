@@ -41,6 +41,19 @@ Nonstatistical sample size?
 
 Items tested in full are not part of the sample, so their amount comes out of the population first.
 
+## items-to-test-in-full
+title: Choosing items to test in full
+section: which-items-to-test-in-full
+
+Before sampling a balance: which items to test in full?
+
+???
+
+Items for which the auditor accepts **no sampling risk**:
+
+- **Large:** its misstatement alone could reach tolerable misstatement
+- **High risk, whatever its size:** such as a balance with a related party, or one long past due
+
 ## pps-sampling-unit
 title: Sampling unit in PPS
 section: probability-proportional-to-size-pps-sampling
@@ -94,6 +107,32 @@ Sample size?
 2. \$3,000,000 × 3.00 ÷ \$100,000 = 90.
 
 Expected misstatement shrinks the interval and enlarges the sample.
+
+## size-in-proportion
+title: Tolerable amount vs. recorded balance
+section: how-much-each-factor-moves-the-size
+
+PPS, none expected: halve tolerable misstatement vs. halve the balance
+
+???
+
+- **Tolerable misstatement halved:** the sample **doubles**
+- **Balance halved:** the sample **halves**
+- **Both halved:** the **same** size
+
+Only the balance divided by tolerable misstatement counts, times the reliability factor.
+
+## expected-misstatement-growth
+title: Rising expected misstatement
+section: how-much-each-factor-moves-the-size
+
+Expected misstatement climbs toward tolerable: effect on PPS sample size
+
+???
+
+It grows **faster and faster**. Each dollar expected, times the expansion factor, uses up tolerable misstatement, so less is left to divide by.
+
+When a great deal is expected, a larger sample or an examination of every item may be appropriate.
 
 ## pps-selection
 title: Selecting items with PPS
@@ -287,6 +326,26 @@ Dividing a population into groups of similar items, usually by dollar size, and 
 
 Items within a stratum are more alike, so **variability falls**, and a smaller total sample achieves the same precision. It matters most for classical variables sampling.
 
+## projecting-each-stratum
+title: Projecting stratum by stratum
+section: when-one-group-is-tested-in-full
+
+Total projected misstatement, using the average per item?
+
+| Group | Items | Tested | Misstated |
+|---|---:|---:|---:|
+| Large | 10 | 10 | \$5,000 |
+| Medium | 200 | 40 | 800 |
+| Small | 2,000 | 50 | 100 |
+
+???
+
+**\$13,000.**
+
+- **Large:** tested in full, so \$5,000 as found
+- **Medium:** \$800 ÷ 40 = \$20, and \$20 × 200 = \$4,000
+- **Small:** \$100 ÷ 50 = \$2, and \$2 × 2,000 = \$4,000
+
 ## projection-with-items-tested-in-full
 title: Projecting when some items are tested in full
 section: projecting-misstatements-from-a-nonstatistical-sample
@@ -326,3 +385,55 @@ Sampled misstatement looks like a one-time error: project it?
 **Yes.** AICPA and PCAOB standards give no option to leave it out, however small it is and however convincing management's explanation.
 
 Knowing the cause still helps: the auditor can extend its procedures to every item that shares the feature.
+
+## nonstatistical-sample-steps
+title: Steps of a nonstatistical sample
+section: one-nonstatistical-sample-from-start-to-finish
+
+Nonstatistical sample of balances: five steps
+
+???
+
+1. Test the large and high-risk items **in full**.
+2. **Size** the sample from the amount that is left.
+3. **Divide** it among groups of similar items.
+4. **Pick** the items so that every one has a chance.
+5. **Project** each group on its own, and add the misstatements in the items tested in full.
+
+## sampled-balances-below-average
+title: Sampled balances below the average
+section: one-nonstatistical-sample-from-start-to-finish
+
+Sampled balances smaller than average: ratio or difference projection?
+
+???
+
+**Ratio**, when misstatements grow with the balance. It projects the rate per dollar, so it allows for the small balances in the sample.
+
+The difference method projects an average per balance, which here comes out **too low**.
+
+## projection-above-expected
+title: Projected vs. expected misstatement
+section: judging-the-result-without-a-computed-allowance
+
+Nonstatistical projection below tolerable but above expected: accept?
+
+???
+
+**Not automatically.** The auditor may conclude that the sampling risk is unacceptable and get more evidence. The sample was sized for less misstatement than it found.
+
+## unsupported-balance-in-sample
+title: Sampled balance with no support
+section: judging-the-result-without-a-computed-allowance
+
+Sample of \$40,000 from \$800,000: \$400 misstated, and one more balance of \$600 has no evidence at all.
+
+Ratio projection?
+
+???
+
+**\$20,000.**
+
+1. Count the unsupported balance as a misstatement: \$400 + \$600 = \$1,000.
+2. Find the rate: \$1,000 ÷ \$40,000 = 2.5%.
+3. Project it: 2.5% × \$800,000 = \$20,000.

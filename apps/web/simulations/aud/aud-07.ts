@@ -834,7 +834,7 @@ const groupAudit: TbsQuestion = {
   title: "Group audit under SAS 149: component auditors, making reference and component performance materiality",
   blueprint: "II-F",
   skill: "Application",
-  reference: "/textbook/aud/audit-evidence-and-procedures/using-the-work-of-others",
+  reference: "/textbook/aud/audit-evidence-and-procedures/group-audits",
   directions: SCROLL,
   exhibits: [
     exhibit(

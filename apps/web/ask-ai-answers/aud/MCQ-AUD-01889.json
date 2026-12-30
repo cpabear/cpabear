@@ -1,11 +1,11 @@
 {
   "question": "MCQ-AUD-01889",
-  "hash": "a9ffa73a76c5",
+  "hash": "ff3a92212b81",
   "answers": [
     {
       "id": "MCQ-AUD-01889.mcq-explain-choices.v1",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $72,000. Both the pricing errors and the invoice billed twice are misstatements in the sample, and AU-C 530 has the auditor project all of them.\n\n**$18,000.** This projects the pricing errors alone, $2,000 ÷ $400,000 = 0.5% of $3,600,000, and drops the duplicate invoice. A misstatement in the sample counts even when its cause, here a restart after a power failure, seems isolated.\n\n**$24,000.** This projects the pricing errors to $18,000 and adds the $6,000 duplicate as found. That is how the international standard, ISA 530, treats a proven anomaly. U.S. standards left that exception out.\n\n**$72,000.** This is the answer: ($2,000 + $6,000) ÷ $400,000 = 2%, and 2% × $3,600,000 = $72,000.\n\n**$78,000.** This projects all $8,000 to $72,000 and then adds the $6,000 duplicate again. The projection already includes it, so it is counted twice. Only misstatements in items tested in full are added as found, and here no balances were tested in full.\n\nExamining every invoice billed on the day of the failure was worthwhile. It showed that the restart did not duplicate other invoices, but it did not change how the sample is evaluated.",
+      "text": "The answer is $72,000. Both the pricing errors and the invoice billed twice are misstatements in the sample, and AU-C 530 has the auditor project all of them.\n\n**$18,000.** This projects the pricing errors alone, $2,000 ÷ $400,000 = 0.5% of $3,600,000, and drops the duplicate invoice. A misstatement in the sample counts even when its cause, here a power failure, seems isolated.\n\n**$24,000.** This projects the pricing errors to $18,000 and adds the $6,000 duplicate as found. That is how the international standard, ISA 530, treats a proven anomaly. U.S. standards left that exception out.\n\n**$72,000.** This is the answer: ($2,000 + $6,000) ÷ $400,000 = 2%, and 2% × $3,600,000 = $72,000.\n\n**$78,000.** This projects all $8,000 to $72,000 and then adds the $6,000 duplicate again. The projection already includes it, so it is counted twice. Only misstatements in items tested in full are added as found.\n\nExamining every invoice billed on the day of the failure was worthwhile. It showed that the failure did not duplicate other invoices, but it did not change how the sample is evaluated.",
       "followups": [
         "When are misstatements added as found instead of projected?",
         "What should the auditor conclude if tolerable misstatement is $100,000?",
@@ -29,7 +29,7 @@
     {
       "id": "MCQ-AUD-01889.mcq-steps.v1",
       "preset": "mcq-steps",
-      "text": "1. **Check for items tested in full.** There are none, so the whole $3,600,000 is the population sampled.\n2. **Total the misstatements in the sample.** $2,000 of pricing errors + $6,000 for the invoice billed twice = $8,000. The duplicate stays in, because AU-C 530 has no exception for a misstatement that looks isolated.\n3. **Compute the misstatement rate.** $8,000 ÷ $400,000 = 2%.\n4. **Apply it to the population.** 2% × $3,600,000 = $72,000.\n5. **Stop there.** Adding the $6,000 again would count it twice.\n\nTotal projected misstatement is $72,000. On the exam, add an amount as found only when it comes from items tested in full.",
+      "text": "1. **Check for items tested in full.** The question mentions none, so the whole $3,600,000 is the population sampled.\n2. **Total the misstatements in the sample.** $2,000 of pricing errors + $6,000 for the invoice billed twice = $8,000. The duplicate stays in, because AU-C 530 has no exception for a misstatement that looks isolated.\n3. **Compute the misstatement rate.** $8,000 ÷ $400,000 = 2%.\n4. **Apply it to the population.** 2% × $3,600,000 = $72,000.\n5. **Stop there.** Adding the $6,000 again would count it twice.\n\nTotal projected misstatement is $72,000. On the exam, add an amount as found only when it comes from items tested in full.",
       "followups": [
         "What if Kodiak's five largest balances were tested in full?",
         "What if the sample had been $800,000?",

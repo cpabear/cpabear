@@ -38,7 +38,7 @@ Any of these securities may instead be measured at fair value with all changes i
 
 <MultipleChoice id="MCQ-FAR-00262">
 
-On January 1, Year 1, Bear Co. bought corporate bonds at their par amount. Bear has the positive intent and ability to hold the bonds until they mature, but when it bought them it elected the fair value option for them. In Year 2, after the bonds' fair value fell below their amortized cost, Bear's board voted to measure the bonds at amortized cost from then on. How should Bear measure the bonds in its December 31, Year 2, balance sheet?
+Bear Co. elected the fair value option for corporate bonds when it bought them in Year 1, although it intends and is able to hold them to maturity. In Year 2, after the bonds' fair value fell, its board voted to measure them at amortized cost. How should Bear measure the bonds in its December 31, Year 2, balance sheet?
 
 - Amortized cost, because Bear intends to hold the bonds to maturity
   > This is the held-to-maturity treatment that would apply without the election. Once Bear elected the fair value option, its intent to hold the bonds no longer decides how they are measured.
@@ -71,7 +71,7 @@ Dr. Investment in trading securities[a]    3,000
 
 <MultipleChoice id="MCQ-FAR-00263">
 
-Grizzly Inc. holds a portfolio of corporate bonds that it classifies as trading, and it bought each bond at its par amount. At December 31, Year 1, the portfolio's cost was \$250,000 and its fair value was \$260,000. During Year 2, Grizzly bought another bond for the portfolio for \$40,000 and sold none, and it received \$15,000 of interest on the bonds. At December 31, Year 2, the fair value of the whole portfolio was \$310,000. What amount, if any, should Grizzly report as a net unrealized holding gain on the portfolio in its Year 2 net income?
+Grizzly Inc. holds a portfolio of bonds, bought at par and classified as trading, with a cost of \$250,000 and a fair value of \$260,000 at December 31, Year 1. During Year 2, Grizzly bought another bond for \$40,000, sold none, and received \$15,000 of interest. At December 31, Year 2, the portfolio's fair value was \$310,000. What net unrealized holding gain, if any, should Grizzly report in its Year 2 net income?
 
 - \$0
   > This treats the bonds like available-for-sale securities, whose fair value changes go to OCI. Every change in the fair value of a trading security goes to net income.
@@ -121,7 +121,7 @@ stack max=8000 Polar intends to sell the bonds
 
 When an AFS security is sold, the realized gain or loss (proceeds minus amortized cost) goes to net income. The unrealized gain or loss already recorded in OCI for that security is removed with a **reclassification adjustment**, so it is not counted twice in comprehensive income. The [Statement of Comprehensive Income](../financial-statement-presentation/comprehensive-income.md) chapter works through the entries.
 
-<Logos of="svb" />
+<RealExample logos="svb" title="A profit in net income, and a loss in OCI" />
 
 Silicon Valley Bank shows how much can wait in OCI. At the end of 2022, its parent, SVB Financial Group, had AFS securities that had cost about \$28.6 billion and had a fair value of about \$26.1 billion. The balance sheet showed the fair value, but because the bank had not sold the securities, the drop went to OCI. The company's [Form 10-K for 2022](https://www.sec.gov/Archives/edgar/data/719739/000071973923000021/R6.htm) reported a profit and, beside it, a comprehensive loss:
 
@@ -146,7 +146,7 @@ On March 8, 2023, SVB [said](https://www.sec.gov/Archives/edgar/data/719739/0001
 
 <MultipleChoice id="MCQ-FAR-00264">
 
-On January 1, Year 2, Polar Co. bought corporate bonds at their par amount of \$500,000 and classified them as available-for-sale. At December 31, Year 2, the bonds' fair value was \$440,000. Polar's analysis of the cash flows it expects to collect shows a credit loss of \$25,000; the rest of the decline reflects a rise in market interest rates. Polar does not intend to sell the bonds, and it is not more likely than not that it will be required to sell them before it recovers their amortized cost. What amount, if any, should Polar report as credit loss expense for Year 2?
+Polar Co.'s available-for-sale corporate bonds, bought at par for \$500,000 on January 1, Year 2, had a fair value of \$440,000 at December 31, Year 2. Polar's cash flow analysis attributes \$25,000 of the decline to credit losses and the rest to higher market interest rates. Polar does not intend to sell the bonds and is not more likely than not to be required to sell them before recovery. What amount, if any, should Polar report as credit loss expense for Year 2?
 
 - \$0
   > This sends the whole decline to OCI, as if every change in an AFS security's fair value bypassed net income. The credit loss portion goes to net income through an allowance.
@@ -253,7 +253,7 @@ Dr. Credit loss expense[x]               1,200
 
 The bond is then reported at \$95,413, its amortized cost of \$96,613 less the allowance.
 
-<Logos of="svb" />
+<RealExample logos="svb" title="A drop in value shown only in parentheses" />
 
 The allowance covers expected credit losses only, not a drop in the bond's market price. At the end of 2022, the [balance sheet](https://www.sec.gov/Archives/edgar/data/719739/000071973923000021/R3.htm) of Silicon Valley Bank's parent had \$91.3 billion of HTM securities at amortized cost, and gave their fair value, \$76.2 billion, in parentheses on the same line. The allowance on them was only \$6 million, because the gap of about \$15 billion was not about borrowers who could not pay. It was in neither net income nor equity, and the company's whole equity was \$16.3 billion.
 
@@ -285,7 +285,7 @@ The \$205,000 fair value is not used, because held-to-maturity securities are ca
 
 <MultipleChoice id="MCQ-FAR-00267">
 
-On January 1, Year 1, Panda Industries bought \$400,000 face amount of 6% bonds that pay interest each December 31 and mature on December 31, Year 5. Panda paid \$417,318, a price that yields 5%, and classified the bonds as held-to-maturity. At December 31, Year 1, Panda estimated lifetime expected credit losses on the bonds of \$4,000, and the bonds' fair value was \$405,000. What amount should Panda report for the bonds in its December 31, Year 1, balance sheet?
+On January 1, Year 1, Panda Industries paid \$417,318, a price that yields 5%, for \$400,000 face amount of 6%, five-year bonds that pay interest each December 31, and classified them as held-to-maturity. At December 31, Year 1, the bonds' lifetime expected credit losses were \$4,000, and their fair value was \$405,000. What amount should Panda report for the bonds in its December 31, Year 1, balance sheet?
 
 - [o] \$410,184
   > Amortized cost after the first year's premium amortization is \$414,184, and the bonds are reported net of the \$4,000 allowance for credit losses.
@@ -324,7 +324,7 @@ The bond is reported at its \$98,000 fair value. The next year, interest income 
 
 <MultipleChoice id="MCQ-FAR-00268">
 
-On January 1, Year 1, Panda Industries bought \$500,000 face amount of 5% bonds that pay interest each December 31 and mature on December 31, Year 5. Panda paid \$478,938, a price that yields 6%, and classified the bonds as available-for-sale. At December 31, Year 1, the bonds' fair value was \$490,000, and Panda expects no credit losses. Panda uses the effective interest method. What amount should Panda report as an unrealized holding gain in other comprehensive income for Year 1?
+On January 1, Year 1, Panda Industries paid \$478,938, a price that yields 6%, for \$500,000 face amount of 5%, five-year bonds that pay interest each December 31, and classified them as available-for-sale. At December 31, Year 1, their fair value was \$490,000, with no expected credit losses. Panda uses the effective interest method. What amount should Panda report as an unrealized holding gain in other comprehensive income for Year 1?
 
 - \$6,062
   > This applies the 6% yield to the \$500,000 face amount, giving \$30,000 of interest income, \$5,000 of amortization, and an amortized cost of \$483,938. The yield is applied to the bonds' carrying amount, \$478,938.
@@ -362,7 +362,7 @@ Had Polar moved the bonds into trading instead, the \$12,000 would have been a g
 
 <MultipleChoice id="MCQ-FAR-00269">
 
-On January 1, Year 1, Bear Co. bought corporate bonds for \$410,000 and classified them as held-to-maturity. On December 31, Year 2, Bear decided that it might sell the bonds to finance an expansion, and it transferred them to available-for-sale. At that date, the bonds' amortized cost was \$420,000 and their fair value was \$435,000, and Bear expects no credit losses. What amounts should Bear report in its Year 2 net income and other comprehensive income as a result of the transfer, respectively?
+On January 1, Year 1, Bear Co. bought corporate bonds for \$410,000 and classified them as held-to-maturity. On December 31, Year 2, when the bonds' amortized cost was \$420,000 and their fair value was \$435,000, Bear transferred them to available-for-sale. It expects no credit losses. What amounts should Bear report in its Year 2 net income and other comprehensive income as a result of the transfer, respectively?
 
 - \$0; \$0
   > This carries the bonds over at amortized cost, as if they kept their held-to-maturity measurement. A transfer is recorded at fair value, and the gain on a transfer to available-for-sale goes to OCI.
@@ -388,7 +388,7 @@ Net income is not affected by the transfer, and OCI includes the \$15,000 gain, 
 
 <MultipleChoice id="MCQ-FAR-00270">
 
-On January 1, Year 1, Grizzly Inc. bought corporate bonds at their par amount of \$250,000 and classified them as available-for-sale. At December 31, Year 1, their fair value was \$238,000; the decline reflected higher market interest rates, not credit losses. On June 30, Year 2, when the bonds' fair value was \$241,000, Grizzly began trading them actively and transferred them to the trading category. Their fair value was \$245,000 at December 31, Year 2, and Grizzly received \$12,500 of interest on the bonds during Year 2. What net amount should Grizzly report in its Year 2 net income for changes in the bonds' fair value?
+On January 1, Year 1, Grizzly Inc. bought corporate bonds at par for \$250,000 and classified them as available-for-sale. Their fair value was \$238,000 at December 31, Year 1; \$241,000 on June 30, Year 2, when Grizzly transferred them to trading; and \$245,000 at December 31, Year 2. The bonds had no credit losses. What net amount should Grizzly report in its Year 2 net income for changes in the bonds' fair value?
 
 - \$4,000 gain
   > This recognizes only the change after the transfer and leaves the \$9,000 unrealized loss at June 30 in AOCI. On a transfer into trading, the unrealized loss not yet in earnings goes to net income at once.
@@ -409,7 +409,7 @@ Dr. Unrealized holding loss (net income)[lo] 9,000
     Cr. Unrealized loss on AFS (OCI)[oci] 12,000
 ```
 
-The rise to \$245,000 by December 31 is a \$4,000 trading gain, so Year 2 net income includes a net loss of \$9,000 - \$4,000 = \$5,000. That is the whole decline from \$250,000 to \$245,000, because none of it reached net income before the transfer. The \$12,500 of interest is interest income and does not affect the answer.
+The rise to \$245,000 by December 31 is a \$4,000 trading gain, so Year 2 net income includes a net loss of \$9,000 - \$4,000 = \$5,000. That is the whole decline from \$250,000 to \$245,000, because none of it reached net income before the transfer.
 
 </MultipleChoice>
 
@@ -443,7 +443,7 @@ stack max=7000 From $30,000 to $37,000
 - green 3000 $3,000 ;; In net income // at the sale
 ```
 
-<Logos of="berkshire-hathaway" />
+<RealExample logos="berkshire-hathaway" title="Stock gains one year, stock losses the next" />
 
 With a large portfolio of stocks, these changes can outweigh everything else a company earns. Berkshire Hathaway reported about \$78.5 billion of investment and derivative gains for 2021 and net earnings of about \$89.8 billion. For 2022, the same line was a loss of about \$67.9 billion, and the company [reported](https://www.sec.gov/Archives/edgar/data/1067983/000095017023004451/R4.htm) a net loss of about \$22.8 billion. The changes count whether or not the stocks are sold.
 
@@ -508,7 +508,7 @@ chart h=500 x=0..4 y=0..40000:10000 $ xt="1 Year 1, 2 Year 2, 3 Year 3"
 
 <MultipleChoice id="MCQ-FAR-00272">
 
-In Year 1, Kodiak Corp. paid \$400,000 for 10,000 shares of Cub Entertainment, a private company, and elected to measure the shares under the measurement alternative; it carried them at that cost at December 31, Year 1. Kodiak has no significant influence over Cub. In June, Year 2, Cub sold 50,000 identical shares to a new investor for \$46 per share in an orderly transaction. In December, Year 2, Kodiak received a \$5,000 cash dividend from Cub. At December 31, Year 2, Kodiak's qualitative assessment found no indication of impairment, and Kodiak's own discounted cash flow model valued its shares at \$480,000. What amount should Kodiak report as its investment in Cub in its December 31, Year 2, balance sheet?
+In Year 1, Kodiak Corp. paid \$400,000 for 10,000 shares of Cub Entertainment, a private company over which it has no significant influence, and elected the measurement alternative. In June, Year 2, Cub sold identical shares for \$46 each in an orderly transaction, and it later paid Kodiak a \$5,000 dividend. Kodiak found no indication of impairment, and its own cash flow model valued its shares at \$480,000. What amount should Kodiak report as its investment in Cub at December 31, Year 2?
 
 - \$400,000
   > This keeps the investment at cost. Under the measurement alternative, cost is adjusted for observable price changes in orderly transactions for identical or similar securities of the same issuer.
@@ -545,7 +545,7 @@ timeline 0..100 pad=60
 - 100 100%
 ```
 
-<Logos of="coca-cola" />
+<RealExample logos="coca-cola" title="Three bottlers under the equity method" />
 
 The Coca-Cola Company owns part of many of the companies that bottle its drinks. At the end of 2025, it owned 28% of Coca-Cola FEMSA, 22% of Coca-Cola HBC, and 18% of Coca-Cola Europacific Partners, and [it used the equity method](https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/R15.htm) for all three, although the last stake is below 20%.
 
@@ -591,7 +591,7 @@ tacct Investment in Sloth Security
 - left (total) Year-end | 645,000
 ```
 
-<Logos of="coca-cola" />
+<RealExample logos="coca-cola" title="Twice as much income as cash" />
 
 So the investor's income and the cash it receives can be far apart. In 2025, Coca-Cola's share of the profits of its equity method companies added about \$2.0 billion to its income, but the [dividends it received from them](https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/R15.htm) were only about \$1.0 billion.
 
@@ -601,7 +601,7 @@ While the equity method is suspended, the investor keeps track of its share of t
 
 <MultipleChoice id="MCQ-FAR-00273">
 
-Bear Co. owns 40% of the common stock of Polar Co. and accounts for the investment by the equity method. The carrying amount of the investment was \$100,000 at January 1, Year 2. Polar reported a net loss of \$300,000 for Year 2 and net income of \$150,000 for Year 3, and it paid no dividends in either year. Bear has not guaranteed any of Polar's obligations or committed to provide further financial support. What amount, if any, should Bear report as equity in earnings of Polar for Year 3?
+Bear Co. owns 40% of Polar Co.'s common stock and uses the equity method. The investment's carrying amount was \$100,000 at January 1, Year 2. Polar paid no dividends and reported a net loss of \$300,000 for Year 2 and net income of \$150,000 for Year 3. Bear has not guaranteed Polar's obligations or committed to further support. What amount, if any, should Bear report as equity in earnings of Polar for Year 3?
 
 - \$0
   > This treats the equity method as ended once the investment reached zero. It is only suspended: Bear resumes recognizing income once its share of Polar's income covers the losses it did not recognize.
@@ -631,7 +631,7 @@ Dr. Investment in Sloth Security[a]    3,000
 
 <MultipleChoice id="MCQ-FAR-00274">
 
-Bear Co. owns 25% of the common stock of Polar Co. and accounts for the investment by the equity method. Polar also has cumulative preferred stock outstanding, all held by unrelated investors, with an annual dividend of \$60,000. For Year 2, Polar reported net income of \$500,000 and other comprehensive income of \$40,000 from unrealized gains on available-for-sale bonds. To conserve cash, Polar's board declared no dividends in Year 2. What amount should Bear report as equity in earnings of Polar for Year 2?
+Bear Co. owns 25% of Polar Co.'s common stock and uses the equity method. Unrelated investors hold all of Polar's cumulative preferred stock, which has an annual dividend of \$60,000. For Year 2, Polar reported net income of \$500,000 and other comprehensive income of \$40,000, and it declared no dividends. What amount should Bear report as equity in earnings of Polar for Year 2?
 
 - \$65,000
   > This subtracts the whole \$60,000 preferred dividend from Bear's \$125,000 share. The preferred claim reduces the income available to all of Polar's common stockholders, so Bear bears only 25% of it.
@@ -678,7 +678,7 @@ Combined with the basic entries above, Panda's equity method income for the year
 
 <MultipleChoice id="MCQ-FAR-00275">
 
-On January 1, Year 2, Grizzly Inc. paid \$900,000 for 25% of the outstanding common stock of Kodiak Corp. and obtained significant influence. At that date, Kodiak's net assets had a carrying amount of \$3,000,000. Their fair values equaled their carrying amounts except for equipment, whose fair value exceeded its carrying amount by \$400,000 and which had a remaining useful life of five years. Any remaining excess of cost is goodwill. For Year 2, Kodiak reported net income of \$500,000 and paid dividends of \$200,000. The fair value of Grizzly's investment was \$980,000 at December 31, Year 2. What amount should Grizzly report as equity in earnings of Kodiak for Year 2?
+On January 1, Year 2, Grizzly Inc. paid \$900,000 for 25% of Kodiak Corp.'s common stock and obtained significant influence. Kodiak's net assets had a carrying amount of \$3,000,000, equal to fair value except for equipment worth \$400,000 more, with a remaining life of five years. For Year 2, Kodiak reported net income of \$500,000 and paid dividends of \$200,000. What amount should Grizzly report as equity in earnings of Kodiak for Year 2?
 
 - \$45,000
   > This amortizes the whole \$400,000 equipment excess (\$80,000 a year). Grizzly paid for only its 25% share of the excess, \$100,000, so it amortizes \$20,000 a year.
@@ -689,13 +689,13 @@ On January 1, Year 2, Grizzly Inc. paid \$900,000 for 25% of the outstanding com
 - \$125,000
   > This leaves out the amortization of the excess paid for the equipment. Kodiak depreciates the equipment on its carrying amount, so Grizzly records the extra depreciation on its share of the fair value excess.
 
-Grizzly's \$900,000 cost exceeds its \$750,000 share of Kodiak's book value (25% × \$3,000,000) by \$150,000: \$100,000 for the equipment (25% × \$400,000) and \$50,000 of goodwill, which is not amortized. Equity in earnings is \$125,000 - \$20,000 = \$105,000. The year-end carrying amount is \$900,000 + \$105,000 - \$50,000 = \$955,000; the \$980,000 fair value is not used under the equity method.
+Grizzly's \$900,000 cost exceeds its \$750,000 share of Kodiak's book value (25% × \$3,000,000) by \$150,000: \$100,000 for the equipment (25% × \$400,000) and \$50,000 of goodwill, which is not amortized. Equity in earnings is \$125,000 - \$20,000 = \$105,000. The year-end carrying amount is \$900,000 + \$105,000 - \$50,000 = \$955,000.
 
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-FAR-00276">
 
-On January 1, Year 2, Bear Co. paid \$1,000,000 for 40% of the outstanding common stock of Polar Co. and obtained significant influence. At that date, Polar's net assets had a carrying amount of \$2,000,000. Their fair values equaled their carrying amounts except for inventory, whose fair value exceeded its carrying amount by \$100,000, and land, whose fair value exceeded its carrying amount by \$250,000. Polar sold all of that inventory during Year 2. Any remaining excess of cost is goodwill. For Year 2, Polar reported net income of \$300,000 and paid dividends of \$80,000. What amount should Bear report as equity in earnings of Polar for Year 2?
+On January 1, Year 2, Bear Co. paid \$1,000,000 for 40% of Polar Co.'s common stock and obtained significant influence. Polar's net assets had a carrying amount of \$2,000,000, equal to fair value except for inventory worth \$100,000 more and land worth \$250,000 more. In Year 2, Polar sold all of that inventory, reported net income of \$300,000, and paid dividends of \$80,000. What amount should Bear report as equity in earnings of Polar for Year 2?
 
 - \$20,000
   > This expenses the whole \$100,000 inventory excess. Bear paid for only its 40% share of the excess, \$40,000, so that is the amount expensed when Polar sells the inventory.
@@ -725,7 +725,7 @@ The next year, when Sloth sells the rest of the goods to its customers, Panda re
 
 <MultipleChoice id="MCQ-FAR-00277">
 
-Grizzly Inc. owns 40% of the common stock of Kodiak Corp. and accounts for the investment by the equity method. Grizzly paid book value for its shares, so there is no excess to amortize. For Year 2, Kodiak reported net income of \$400,000 and paid dividends of \$100,000. During Year 2, Kodiak sold goods to Grizzly for \$150,000; the goods had cost Kodiak \$90,000. At December 31, Year 2, Grizzly still held \$50,000 of these goods, measured at the price it paid Kodiak. What amount should Grizzly report as equity in earnings of Kodiak for Year 2?
+Grizzly Inc. owns 40% of Kodiak Corp.'s common stock, bought at book value, and uses the equity method. For Year 2, Kodiak reported net income of \$400,000 and paid dividends of \$100,000. During Year 2, Kodiak sold Grizzly goods that cost \$90,000 for \$150,000, and at year-end Grizzly still held \$50,000 of them, at the price it paid. What amount should Grizzly report as equity in earnings of Kodiak for Year 2?
 
 - \$136,000
   > This eliminates Grizzly's share of the \$60,000 gross profit on all the goods. Only the profit on the goods still in Grizzly's inventory is unrealized; the rest was realized when Grizzly resold them.
@@ -756,7 +756,7 @@ From this point forward, Bear records its share of the investee's earnings and r
 
 <MultipleChoice id="MCQ-FAR-00278">
 
-In Year 1, Bear Co. paid \$160,000 for 10% of the common stock of Polar Co. and measured the shares at fair value through net income. On July 1, Year 2, when those shares had a fair value of \$200,000, Bear paid \$400,000 for another 20% of Polar's common stock and obtained significant influence. On that date, Polar's net assets had a carrying amount of \$2,000,000, equal to their fair value. Polar's net income for Year 2 was \$300,000, earned evenly over the year, and Polar paid a cash dividend of \$40,000 on December 1, Year 2. What amount should Bear report as its investment in Polar in its December 31, Year 2, balance sheet?
+In Year 1, Bear Co. bought 10% of Polar Co.'s common stock for \$160,000 and measured it at fair value through net income. On July 1, Year 2, when that interest was worth \$200,000, Bear paid \$400,000 for another 20% and obtained significant influence. The carrying amount and fair value of Polar's net assets were then \$2,000,000. Polar earned \$300,000 evenly over Year 2 and paid a \$40,000 dividend on December 1. What amount should Bear report as its investment in Polar at December 31, Year 2?
 
 - \$593,000
   > This starts from the \$160,000 Bear paid for its first shares. Those shares were carried at fair value, so the equity method starts from their \$200,000 carrying amount plus the cost of the new shares.
@@ -790,7 +790,7 @@ Panda keeps 20% of Sloth and, still having significant influence, continues the 
 
 <MultipleChoice id="MCQ-FAR-00279">
 
-On January 1, Year 2, Bear Co. owned 30,000 of Polar Co.'s 100,000 outstanding common shares and carried the investment at \$480,000 under the equity method, with no excess of cost to amortize. Polar earned net income of \$240,000 evenly over Year 2 and paid a dividend of \$50,000 on February 15, Year 2. On April 1, Year 2, Bear sold 10,000 of its shares for \$190,000. With its remaining 20%, Bear still has significant influence over Polar. What amount should Bear report as the gain on the sale?
+On January 1, Year 2, Bear Co. owned 30,000 of Polar Co.'s 100,000 common shares, carried at \$480,000 under the equity method with no excess of cost to amortize. Polar earned \$240,000 evenly over Year 2 and paid a \$50,000 dividend on February 15. On April 1, Year 2, Bear sold 10,000 of its shares for \$190,000 and kept significant influence. What amount should Bear report as the gain on the sale?
 
 - \$11,000
   > This records Bear's share of Polar's income for the whole year before the sale. The equity method is brought up to the date of sale, so only three months of income, \$18,000, is added first.
@@ -823,7 +823,7 @@ When a question asks about dividends received, check the method first. Under fai
 
 <MultipleChoice id="MCQ-FAR-00280">
 
-On January 1, Year 2, Grizzly Inc. bought 15% of the voting common stock of Kodiak Corp., a listed company, for \$450,000. Grizzly holds two of the seven seats on Kodiak's board and supplies the technology on which Kodiak's main product depends. No other shareholder owns more than 5% of Kodiak. Grizzly has not elected the fair value option. During Year 2, Kodiak reported net income of \$400,000 and paid dividends of \$100,000. Which method should Grizzly use for its investment in Kodiak, and how should it report the dividends it receives, respectively?
+On January 1, Year 2, Grizzly Inc. paid \$450,000 for 15% of Kodiak Corp.'s voting common stock and did not elect the fair value option. It holds two of Kodiak's seven board seats and supplies the technology for its main product. No other shareholder owns more than 5%. For Year 2, Kodiak reported net income of \$400,000 and paid dividends of \$100,000. Which method should Grizzly use, and how should it report the dividends, respectively?
 
 - Fair value through net income; dividend income
   > This applies the 20% threshold as a firm rule. Owning less than 20% only creates a presumption of no significant influence, and the board seats and technological dependency overcome it.
@@ -876,7 +876,7 @@ Only debt securities can be held-to-maturity, and only when the investor has the
 
 <MultipleChoice id="MCQ-FAR-00282">
 
-On January 1, Year 2, Kodiak Corp. bought corporate bonds at their par amount of \$300,000 and classified them as available-for-sale. At December 31, Year 2, the bonds' fair value was \$270,000, and Kodiak's analysis of the cash flows it expects to collect attributed \$12,000 of the decline to credit losses. Kodiak needs cash for an acquisition and intends to sell the bonds early in Year 3, before their amortized cost can be recovered. What amount should Kodiak report in its Year 2 net income as a loss on the bonds?
+Kodiak Corp.'s available-for-sale corporate bonds, bought at par for \$300,000 on January 1, Year 2, had a fair value of \$270,000 at December 31, Year 2. Kodiak attributes \$12,000 of the decline to credit losses. It intends to sell the bonds early in Year 3, before their amortized cost can be recovered. What amount should Kodiak report in its Year 2 net income as a loss on the bonds?
 
 - \$0
   > This sends the whole decline to OCI. Because Kodiak intends to sell the bonds before recovering their amortized cost, the decline goes to net income.
@@ -938,7 +938,7 @@ The held-to-maturity bonds' fair value is not used, the available-for-sale bonds
 
 <MultipleChoice id="MCQ-FAR-00284">
 
-In Year 1, Kodiak Corp. paid \$300,000 for shares of Cub Entertainment, a private company, and elected to measure them under the measurement alternative. Kodiak has no significant influence over Cub. Later in Year 1, Cub sold identical shares in an orderly transaction, and Kodiak increased the carrying amount of its shares to \$330,000. In Year 2, Cub lost its largest customer, and Kodiak's qualitative assessment at December 31, Year 2, indicated that the shares were impaired. At that date, Kodiak estimated the fair value of its shares at \$250,000 and the undiscounted dividends and sale proceeds it expects from them at \$290,000. What amount, if any, should Kodiak report as an impairment loss for Year 2?
+In Year 1, Kodiak Corp. paid \$300,000 for shares of Cub Entertainment, a private company, elected the measurement alternative, and later increased their carrying amount to \$330,000 after an orderly sale of identical shares. At December 31, Year 2, a qualitative assessment indicated impairment. The shares' fair value was \$250,000, and the undiscounted cash flows expected from them were \$290,000. What amount, if any, should Kodiak report as an impairment loss for Year 2?
 
 - \$0
   > This leaves the shares at their carrying amount until they are sold, as if the measurement alternative were a pure cost method. When the qualitative assessment indicates impairment, the shares are written down to fair value.
@@ -955,7 +955,7 @@ Under the measurement alternative, the carrying amount is cost, plus or minus ob
 
 <MultipleChoice id="MCQ-FAR-00285">
 
-Grizzly Inc. owns 30% of the common stock of Kodiak Corp. and accounts for the investment by the equity method. At January 1, Year 2, the investment's carrying amount was \$120,000, and Grizzly was amortizing \$8,000 a year of the excess it had paid over book value for its share of Kodiak's equipment. Kodiak reported a net loss of \$500,000 for Year 2 and paid no dividends. Grizzly has guaranteed \$1,000,000 of Kodiak's bank loans. What total amount should Grizzly recognize as its equity method loss from Kodiak for Year 2?
+Grizzly Inc. owns 30% of Kodiak Corp.'s common stock, which it carried at \$120,000 under the equity method at January 1, Year 2. It amortizes \$8,000 a year of the excess it paid for its share of Kodiak's equipment and has guaranteed \$1,000,000 of Kodiak's bank loans. For Year 2, Kodiak reported a net loss of \$500,000 and paid no dividends. What amount should Grizzly recognize as its equity method loss for Year 2?
 
 - \$120,000
   > This stops at the investment's carrying amount. Because Grizzly has guaranteed Kodiak's obligations, it keeps recording its share of the losses after the investment reaches zero.

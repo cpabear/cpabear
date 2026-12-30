@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02165",
+  "hash": "b98ee99aca7d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02165.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is understated; overstated. An unbilled job leaves a receivable out, and a delayed credit leaves one too high.\n\n**Overstated; overstated.** The second half is right. The first treats every billing problem as recording too much. Here Panda did the work, earned the money, and recorded nothing, so receivables are missing an amount that a customer owes.\n\n**Overstated; understated.** This has both effects backward. It may come from thinking of the customer: a customer who is never billed is better off, and one whose credit is late is worse off. The question asks about Panda's records, where the effects are the reverse.\n\n**Understated; overstated.** This is the answer. Take a repair for $2,000 that nobody billed: receivables should be $2,000 higher. Now take a $500 credit given on December 20 and recorded on January 8: at December 31, the customer owes $500 less than the records show.\n\n**Understated; understated.** The first half is right. The second forgets what a credit does. Recording it reduces receivables, so leaving it out keeps them too high.\n\nWork each one alone, in two moves. First ask what the records should have shown on December 31. Then compare that with what they did show. The word \"respectively\" means that the first effect in each pair belongs to the unbilled jobs and the second to the credits.",
+      "followups": [
+        "What are the effects on net revenue?",
+        "How would the auditor find the unbilled jobs?",
+        "Which assertion does each deficiency affect?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02165.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to follow a control deficiency to the misstatement it could cause, and to its direction.\n\nA deficiency by itself has no direction. The transaction that it lets go wrong does. So first name the entry that is missing or late, and then ask what that entry would have done.\n\n- **Completed jobs never billed.** The missing entry debits accounts receivable and credits revenue. Without it, both are too low. This is a failure of completeness.\n- **December credits recorded in January.** The late entry reduces revenue and credits accounts receivable. Until it is made, both are too high at year-end. This is a failure of cutoff.\n\nIt would be convenient if the two canceled out. The auditor can't assume that, for two reasons. The amounts are unknown until somebody looks. And two material misstatements are still two misstatements, even if their net effect on one account happens to be small: some customers' balances are too high, others are missing, and next year begins with the wrong amounts.\n\nSo each deficiency gets its own response at Panda. For the first, the auditor starts from the records of completed jobs and looks for an invoice for each. For the second, the auditor reads the credits recorded after December 31 and asks which belong to the old year.\n\nSee [From Seven Controls to Five Assertions](/textbook/aud/internal-control/risk-and-control-matrices#from-seven-controls-to-five-assertions).",
+      "followups": [
+        "When do two misstatements get netted in evaluation?",
+        "Why start from completed jobs and not from invoices?",
+        "Would confirming receivables find either problem?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02165.mcq-explain-choices": 1,
+    "MCQ-AUD-02165.mcq-concept": 1
+  }
+}

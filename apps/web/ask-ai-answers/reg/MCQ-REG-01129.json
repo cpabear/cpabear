@@ -1,6 +1,6 @@
 {
   "question": "MCQ-REG-01129",
-  "hash": "bdfd9aa6c8ba",
+  "hash": "a53f909a43d1",
   "answers": [
     {
       "id": "MCQ-REG-01129.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-REG-01129.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests how real property tax is divided when a home is sold during the year. The idea is simple: each owner bears the tax for the days they own the home, no matter who actually writes the check to the county.\n\nThe rule: the seller is treated as paying the tax for the part of the year before the date of sale, and the buyer is treated as paying the tax for the rest of the year, starting on the date of sale. Each deducts only that share. When the buyer pays the seller's share and is not repaid, the seller still deducts it (and adds it to the amount realized), and the buyer adds it to the home's basis instead of deducting it.\n\nApplied here: the 2026 tax is $15 a day. Lily owned the home for the 120 days from January 1 through April 30, so her share is 120 × $15 = $1,800. Marcus is treated as paying the tax from May 1, the date of sale, through December 31, which is 245 days, so his share is 245 × $15 = $3,675. Lily paid the whole $5,475 in February, but Marcus repaid her for his share at closing, so each bears and deducts exactly their own part. Marcus deducts $3,675, and Lily deducts $1,800.\n\nThe chapter covers this in [When Taxes Are Deductible](/textbook/reg/taxation-of-individuals/adjustments-and-deductions#when-taxes-are-deductible).",
+      "text": "The question tests how real property tax is divided when a home is sold during the year. The idea is simple: each owner bears the tax for the days they own the home, no matter who actually writes the check to the county.\n\nThe rule: the seller is treated as paying the tax for the part of the year before the date of sale, and the buyer is treated as paying the tax for the rest of the year, starting on the date of sale. Each deducts only that share. When the buyer pays the seller's share and is not repaid, the seller still deducts it (and adds it to the amount realized), and the buyer adds it to the home's basis instead of deducting it.\n\nApplied here: the 2026 tax is $15 a day. Lily owned the home for the 120 days from January 1 through April 30, so her share is 120 × $15 = $1,800. Marcus is treated as paying the tax from May 1, the date of sale, through December 31, which is 245 days, so his share is 245 × $15 = $3,675. Lily paid the whole $5,475 in February, but Marcus repaid her for his share at closing, so each bears and deducts exactly their own part. Marcus deducts $3,675, and Lily deducts $1,800.\n\nSee [When Taxes Are Deductible](/textbook/reg/taxation-of-individuals/adjustments-and-deductions#when-taxes-are-deductible).",
       "followups": [
         "What if the buyer pays the seller's share and is not repaid?",
         "Is a January estimate for last year deductible this year?",

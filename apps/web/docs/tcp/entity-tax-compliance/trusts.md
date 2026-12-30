@@ -24,7 +24,7 @@ Beneficiaries who receive the current income are **income beneficiaries**. Those
 
 <MultipleChoice id="MCQ-TCP-00441">
 
-In 2025, Alex transferred publicly traded stock to the Bear Family Trust, an irrevocable trust, and named First Polar Bank to manage it. The trust instrument requires the bank to pay the trust's income to Alex's mother, Dana, for her life and, at Dana's death, to distribute the trust property to Alex's daughter, Pat. In 2026 the bank sells some of the stock at a \$30,000 gain, which the instrument adds to principal. Which of the following describes Pat?
+Alex transferred stock to the Bear Family Trust, an irrevocable trust managed by First Polar Bank. The bank must pay the trust's income to Alex's mother, Dana, for her life and, at Dana's death, distribute the trust property to Alex's daughter, Pat. Which of the following describes Pat?
 
 - The grantor
   > Alex is the grantor: he created the trust and funded it with the stock.
@@ -35,7 +35,7 @@ In 2025, Alex transferred publicly traded stock to the Bear Family Trust, an irr
 - The trustee
   > First Polar Bank is the trustee: it holds and manages the stock and makes the distributions the instrument requires.
 
-The grantor creates and funds a trust (Alex), the trustee manages it and makes distributions (First Polar Bank), and the beneficiaries are entitled to its income, its corpus, or both. Dana, who receives the income for her life, is the income beneficiary. Pat, who receives the corpus when the trust ends, is the remainderman. Because the instrument adds capital gains to principal, the \$30,000 gain increases the corpus Pat will receive rather than Dana's income, which is why the two can disagree about where the line between income and corpus falls.
+The grantor creates and funds a trust (Alex), the trustee manages it and makes distributions (First Polar Bank), and the beneficiaries are entitled to its income, its corpus, or both. Dana, who receives the income for her life, is the income beneficiary. Pat, who receives the corpus when the trust ends, is the remainderman.
 
 </MultipleChoice>
 
@@ -60,7 +60,7 @@ The exemption follows the instrument rather than the label. Under §642(b), a tr
 
 <MultipleChoice id="MCQ-TCP-01225">
 
-The Sloth Family Trust's instrument requires it to distribute all of its accounting income currently to Dana, allocates capital gains to corpus, and lets the trustee pay corpus to Dana for her medical needs. In 2025 the trust distributed only its income. For 2026 it has \$24,000 of taxable interest, a \$10,000 long-term capital gain, and no expenses. The trustee pays Dana the \$24,000 of income and, in addition, \$6,000 of corpus for her medical bills; the capital gain stays in corpus. What is the trust's taxable income for 2026?
+The Sloth Family Trust must distribute all of its accounting income currently to Dana, and its instrument allocates capital gains to corpus. For 2026, it has \$24,000 of taxable interest, a \$10,000 long-term capital gain, and no expenses. It pays Dana the \$24,000 of income and, as the instrument allows, \$6,000 of corpus, but none of the gain. What is the trust's taxable income for 2026?
 
 - \$3,700
   > This deducts the whole \$30,000 distributed. The distribution deduction is limited to DNI of \$24,000, because the capital gain stays in corpus and is taxed to the trust.
@@ -71,7 +71,7 @@ The Sloth Family Trust's instrument requires it to distribute all of its account
 - \$9,900
   > This uses the \$100 exemption because the trust is complex for 2026. The exemption depends on what the instrument requires, not on the label, and this trust must distribute all of its income.
 
-A trust is simple for a year only if it must distribute all of its accounting income currently, makes no charitable contributions, and distributes no corpus that year. The \$6,000 paid from corpus makes the trust complex for 2026, whatever it did in 2025. The exemption has a test of its own: a trust whose instrument requires it to distribute all of its income currently deducts \$300, even in a year when it also distributes corpus. Taxable income before the distribution deduction is \$24,000 + \$10,000 - \$300 = \$33,700, and DNI is \$33,700 + \$300 - \$10,000 = \$24,000. The deduction is the lesser of the \$30,000 distributed or DNI, so it is \$24,000, and taxable income is \$33,700 - \$24,000 = \$9,700.
+A trust is simple for a year only if it must distribute all of its accounting income currently, makes no charitable contributions, and distributes no corpus that year. The \$6,000 paid from corpus makes the trust complex for 2026. The exemption has a test of its own: a trust whose instrument requires it to distribute all of its income currently deducts \$300, even in a year when it also distributes corpus. Taxable income before the distribution deduction is \$24,000 + \$10,000 - \$300 = \$33,700, and DNI is \$33,700 + \$300 - \$10,000 = \$24,000. The deduction is the lesser of the \$30,000 distributed or DNI, so it is \$24,000, and taxable income is \$33,700 - \$24,000 = \$9,700.
 
 </MultipleChoice>
 
@@ -89,7 +89,7 @@ A **grantor trust** is one in which the grantor keeps enough control or benefit 
 
 <MultipleChoice id="MCQ-TCP-00443">
 
-In 2025, Alex transferred securities to the Cub Trust, an irrevocable trust for his children, and kept the power to decide each year which of the children receives the trust's income and corpus. For 2026 the trust has \$12,000 of taxable interest, \$8,000 of qualified dividends, \$3,000 of tax-exempt interest, and a \$5,000 long-term capital gain that the trust instrument allocates to corpus. The trustee pays \$15,000 to Alex's daughter, Dana. What amount of the trust's income must Alex include in his gross income for 2026?
+Alex transferred securities to the irrevocable Cub Trust, keeping the power to decide each year which of his children receives its income and corpus. For 2026, the trust has \$12,000 of taxable interest, \$8,000 of qualified dividends, \$3,000 of tax-exempt interest, and a \$5,000 long-term capital gain allocated to corpus and pays \$15,000 to his daughter, Dana. What amount of the trust's income must Alex include in gross income for 2026?
 
 - \$0
   > This treats the trust as a separate taxpayer. Alex's power to decide who benefits makes it a grantor trust under §674, so the Code ignores the trust and taxes him on its income.
@@ -357,7 +357,7 @@ Accounting income is \$40,000 + \$10,000 + \$25,000 - \$5,000 = \$70,000, and th
 
 <MultipleChoice id="MCQ-TCP-00451">
 
-The Grizzly Family Trust was to end when its sole beneficiary, Sam, turned 35, and until then the trustee could accumulate income for him. Its instrument allocates capital gains to corpus. In June 2026, the trust sells stock at a \$50,000 long-term capital gain. Sam turns 35 in December 2026, and the trust distributes all of its property, worth \$600,000, to him. Its only other income for 2026 is \$20,000 of taxable interest, and it has no expenses. What amount of long-term capital gain does Sam report for 2026?
+The Grizzly Family Trust ends in December 2026, when its sole beneficiary, Sam, turns 35, and distributes all of its property, worth \$600,000, to him. Its instrument allocates capital gains to corpus. For 2026, the trust has a \$50,000 long-term capital gain, \$20,000 of taxable interest, and no other income or expenses. What amount of long-term capital gain does Sam report for 2026?
 
 - \$0
   > This applies the usual rule that a gain allocated to corpus is taxed to the trust. In the final year the trust distributes everything, gains included, so the gain is part of DNI and carries out to Sam.
@@ -493,7 +493,7 @@ The trust's distributions of \$80,000 exceed its \$60,000 of DNI, so the tier ru
 
 <MultipleChoice id="MCQ-TCP-00456">
 
-The Panda Family Trust is a complex trust whose trustee may accumulate income or distribute it. Its DNI for 2026 is \$80,000: \$40,000 of taxable interest, \$24,000 of qualified dividends, and \$16,000 of tax-exempt interest, each net of its allocable expenses. The trust also has a \$20,000 long-term capital gain allocated to corpus. The trustee distributes \$40,000 to Sam, the only beneficiary, and the trust instrument says nothing about the character of distributions. What amount of qualified dividends does Sam report for 2026?
+For 2026, the Panda Family Trust, a complex trust, has DNI of \$80,000: \$40,000 of taxable interest, \$24,000 of qualified dividends, and \$16,000 of tax-exempt interest. It also has a \$20,000 long-term capital gain allocated to corpus. It distributes \$40,000 to its only beneficiary, Sam, and its instrument says nothing about the character of distributions. What amount of qualified dividends does Sam report for 2026?
 
 - \$0
   > This carries out the taxable interest first, so the \$40,000 never reaches the dividends. A distribution carries out each class of income in proportion to its share of DNI.
@@ -571,7 +571,7 @@ A non-grantor trust reports its income, deductions, and income distribution dedu
 
 <MultipleChoice id="MCQ-TCP-00459">
 
-Each of the following trusts has \$500 of taxable interest for 2026 and no other income. None of them is a grantor trust or has a beneficiary who is a nonresident alien. Which trust must file Form 1041 for 2026?
+Four trusts each have \$500 of taxable interest for 2026 and no other income. None of them is a grantor trust or has a beneficiary who is a nonresident alien. Which of the following must file Form 1041 for 2026?
 
 - A simple trust that distributes all \$500 of its interest
   > Its \$500 distribution deduction leaves no taxable income, and its gross income is under \$600, so it does not have to file.
@@ -651,7 +651,7 @@ A trust is a grantor trust when the grantor keeps one of the powers or interests
 
 <MultipleChoice id="MCQ-TCP-00462">
 
-Sam created a revocable trust that held bonds. He died on March 1, 2026, and the trust became irrevocable; its terms let the trustee accumulate income for Sam's grandchildren. Before his death, the bonds paid \$6,000 of taxable interest. From his death through December 31, 2026, they paid \$30,000, none of which the trustee distributed. Sam's executor and the trustee do not elect to treat the trust as part of Sam's estate. What is the trust's taxable income for 2026?
+Sam's revocable trust, whose trustee may accumulate income for his grandchildren, became irrevocable at his death on March 1, 2026. Its bonds paid \$6,000 of taxable interest in 2026 before Sam's death and \$30,000 from his death through December 31, none of it distributed. No election is made to treat the trust as part of Sam's estate. What is the trust's taxable income for 2026?
 
 - \$29,400
   > This uses the \$600 exemption of an estate. Without a §645 election, the trust is taxed as a trust, and its exemption is \$300 or \$100.
@@ -668,7 +668,7 @@ Until Sam's death, the trust was a grantor trust, so the \$6,000 of interest pai
 
 <MultipleChoice id="MCQ-TCP-00463">
 
-The Polar Family Trust, a complex trust, uses the calendar year, as does its beneficiary, Pat. The trust's DNI for 2026 is \$40,000, all of it taxable interest. It distributes \$20,000 to Pat during 2026 and another \$15,000 on February 10, 2027. The trustee extends the trust's 2026 Form 1041 and makes the 65-day election for 2026 on that return. What is the extended due date of the 2026 Form 1041, and for which year does Pat report the \$15,000 payment as income, respectively?
+The Polar Family Trust, a complex trust with 2026 DNI of \$40,000, all taxable interest, distributes \$20,000 to Pat in 2026 and another \$15,000 on February 10, 2027. The trustee extends the 2026 Form 1041 and makes the 65-day election on it. What is its extended due date, and for which year does Pat report the \$15,000, respectively?
 
 - September 15, 2027; 2026
   > This uses the extended due date of a calendar-year partnership or S corporation return. A trust's return is due April 15, and its 5½-month extension runs to September 30.

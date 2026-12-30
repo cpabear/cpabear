@@ -171,7 +171,7 @@ Only the **General Fund** reports a **positive** unassigned fund balance. Anothe
 
 <MultipleChoice id="MCQ-BAR-01086">
 
-Polar County's library special revenue fund held resources restricted, committed, and assigned to library operations. During Year 2, its library expenditures exceeded all of those resources, leaving the fund with a deficit fund balance of \$25,000 at December 31, Year 2. The county's General Fund reports unassigned fund balance of \$1,400,000. How should Polar report the \$25,000 deficit in the library fund's balance sheet?
+In Year 2, Polar County's library special revenue fund spent more than the resources restricted, committed, and assigned to it, leaving a deficit fund balance of \$25,000. The county's general fund has unassigned fund balance of \$1,400,000. How should Polar report the \$25,000 deficit in the library fund's balance sheet?
 
 - [o] As negative unassigned fund balance
   > A governmental fund other than the General Fund reports unassigned fund balance only as a negative amount, which arises when spending for a purpose exceeds the resources restricted, committed, and assigned to it.
@@ -199,7 +199,7 @@ A government may adopt a different policy, for example spending unassigned befor
 
 <MultipleChoice id="MCQ-BAR-01087">
 
-At January 1, Year 2, Bear City's general fund holds the following amounts for park improvements, along with \$900,000 of unassigned fund balance:
+At January 1, Year 2, Bear City's general fund has \$900,000 of unassigned fund balance and the following amounts for park improvements:
 
 | Source | Amount |
 |---|--:|
@@ -207,7 +207,7 @@ At January 1, Year 2, Bear City's general fund holds the following amounts for p
 | Committed to park improvements by council ordinance | 120,000 |
 | Assigned to park improvements by the finance director | 50,000 |
 
-The city's policy is to spend restricted amounts first when restricted and unrestricted resources are both available. It has no policy on the order in which unrestricted amounts are spent. During Year 2, the general fund spends \$190,000 on park improvements and has no other activity for that purpose. What amounts should Bear City report as assigned and committed fund balance for park improvements, respectively, at December 31, Year 2?
+The city's policy is to spend restricted amounts before unrestricted ones, but it has no policy on the order of unrestricted amounts. The fund's only park activity in Year 2 is spending of \$190,000. What amounts should Bear City report as assigned and committed fund balance for park improvements, respectively, at December 31, Year 2?
 
 - \$0; \$0
   > This spends the committed and assigned amounts before the grant, which leaves part of the grant unspent. The city's policy is to use restricted resources first.
@@ -261,7 +261,7 @@ A special revenue fund accounts for the proceeds of specific revenue sources tha
 
 <MultipleChoice id="MCQ-BAR-01089">
 
-Grizzly County's emergency services fund, a special revenue fund, has been financed mainly by an annual federal grant restricted to emergency services. The grant program ended in Year 2, and the county expects the fund's future inflows to come only from general fund transfers that the finance director assigns to emergency services. At December 31, Year 2, the fund holds \$400,000 of unspent grant money that the grant agreement still restricts to emergency services. How should Grizzly report the \$400,000 in its December 31, Year 2, balance sheet?
+Grizzly County's emergency services special revenue fund was financed mainly by a federal grant program that ended in Year 2. The county expects the fund's future inflows to be only assigned transfers from the general fund. At December 31, Year 2, the fund holds \$400,000 that the grant agreement still restricts to emergency services. How should Grizzly report the \$400,000 in its balance sheet?
 
 - [o] As restricted fund balance of the general fund
   > The fund no longer qualifies as a special revenue fund, so its remaining resources move to the general fund, and the grantor's restriction moves with them.
@@ -292,7 +292,7 @@ The last row is the one candidates miss. A stabilization amount that is only inf
 
 <MultipleChoice id="MCQ-BAR-01090">
 
-Bear City's council, its highest level of decision-making authority, adopted an ordinance that sets aside \$1,000,000 of general fund balance as a budget stabilization amount. The ordinance allows the council to use the money in any year in which budgeted revenues fall short of budgeted expenditures. No outside party, constitutional provision, or enabling legislation requires the set-aside. How should Bear City classify the \$1,000,000 in its general fund balance sheet?
+Bear City's council, its highest level of decision-making authority, set aside \$1,000,000 of general fund balance by ordinance. The money may be used in any year in which budgeted revenues fall short of budgeted expenditures. No outside party, constitutional provision, or enabling legislation requires the set-aside. How should Bear City classify the \$1,000,000 in its general fund balance sheet?
 
 - Restricted
   > Restricted fund balance requires a constraint imposed by outside parties or by a constitution or enabling legislation. The council's own ordinance does not qualify.
@@ -323,7 +323,7 @@ The notes also explain how the government classifies fund balance. GASB 54 requi
 
 <MultipleChoice id="MCQ-BAR-01091">
 
-At June 30, Year 2, Grizzly County's general fund reports total fund balance of \$6,000,000. The county board is its highest level of decision-making authority. The fund balance relates to the following items, among others:
+Grizzly County's highest level of decision-making authority is its board. At June 30, Year 2, its general fund has total fund balance of \$6,000,000, which includes the following:
 
 | Item | Amount |
 |---|--:|
@@ -332,7 +332,7 @@ At June 30, Year 2, Grizzly County's general fund reports total fund balance of 
 | Amount set aside by board ordinance for a new fire station | 800,000 |
 | Amount the finance director, under authority delegated by the board, earmarked for vehicle replacement | 500,000 |
 
-The board's minimum fund balance policy requires the general fund to keep fund balance of at least 10% of the next year's budgeted expenditures, which are \$30,000,000. What amount should Grizzly report as unassigned fund balance in its June 30, Year 2, general fund balance sheet?
+The board's policy is to keep general fund balance of at least 10% of the next year's budgeted expenditures, which are \$30,000,000. What amount should Grizzly report as unassigned fund balance in its June 30, Year 2, general fund balance sheet?
 
 - \$500,000
   > This removes the \$3,000,000 minimum from unassigned, as if the policy committed it. A minimum fund balance policy sets a floor for the fund rather than setting money aside for a specific purpose, so it creates no classification.
@@ -441,7 +441,7 @@ If supplies had risen instead, the entry would debit unassigned and credit nonsp
 
 <MultipleChoice id="MCQ-BAR-01094">
 
-Polar County's general fund began Year 2 with nonspendable fund balance of \$80,000 for supplies inventory (consumption method) and committed fund balance of \$600,000, set aside by board ordinance for a new fire station. During Year 2, the county spent \$250,000 of the committed resources on the fire station's design, and supplies on hand at December 31, Year 2, were \$50,000. The county closes revenues, expenditures, and other financing sources and uses to unassigned fund balance and then adjusts the other classifications. The board took no other action during the year. In the year-end entry that adjusts the classifications, what net amount should Polar credit to Fund Balance (Unassigned)?
+Polar County's general fund began Year 2 with nonspendable fund balance of \$80,000 for supplies and committed fund balance of \$600,000 for a fire station. During the year, it spent \$250,000 of the committed resources on the station's design. Supplies on hand at December 31, Year 2, were \$50,000. The county closes revenues and expenditures to unassigned fund balance and then adjusts the other classifications. What net amount should Polar credit to Fund Balance (Unassigned) in the adjusting entry?
 
 - \$30,000
   > This adjusts only the inventory and leaves committed fund balance at \$600,000. The \$250,000 spent on the design is no longer committed, so committed must come down to the \$350,000 that remains.
@@ -614,7 +614,7 @@ Start with the total and take out the more constrained amounts: \$900,000 - \$10
 
 <MultipleChoice id="MCQ-BAR-01099">
 
-At July 1, Year 2, Panda Township's general fund holds the following amounts for park maintenance, along with \$700,000 of unassigned fund balance:
+At July 1, Year 2, Panda Township's general fund has \$700,000 of unassigned fund balance and the following amounts for park maintenance:
 
 | Source | Amount |
 |---|--:|
@@ -622,7 +622,7 @@ At July 1, Year 2, Panda Township's general fund holds the following amounts for
 | Committed to park maintenance by board ordinance | 100,000 |
 | Assigned to park maintenance by the finance director | 80,000 |
 
-The township's policy, disclosed in its notes, is to spend restricted amounts first and, among unrestricted amounts, to spend assigned amounts before committed amounts and committed amounts before unassigned amounts. During the year ended June 30, Year 3, the general fund spends \$150,000 on park maintenance and has no other activity for that purpose. What amounts should Panda report as committed and assigned fund balance for park maintenance, respectively, at June 30, Year 3?
+The township's policy is to spend restricted amounts first, then assigned, then committed, then unassigned. The fund's only park activity in the year ended June 30, Year 3, is spending of \$150,000. What amounts should Panda report as committed and assigned fund balance for park maintenance, respectively, at June 30, Year 3?
 
 - \$0; \$50,000
   > This follows the GASB 54 default, which spends committed amounts before assigned ones. A government may set its own order, and Panda's policy spends assigned amounts first.
@@ -639,7 +639,7 @@ When a government states its own spending order, that order governs; the GASB 54
 
 <MultipleChoice id="MCQ-BAR-01100">
 
-Polar County's board, its highest level of decision-making authority, adopts an ordinance that sets aside \$2,000,000 of general fund balance, which may be spent only after the governor declares a disaster in the county. No outside party, constitutional provision, or enabling legislation requires the set-aside, and the money had been part of unassigned fund balance. Which of the following entries should Polar record when the board adopts the ordinance?
+Polar County's board, its highest level of decision-making authority, adopts an ordinance setting aside \$2,000,000 of unassigned general fund balance, to be spent only after the governor declares a disaster in the county. No outside party, constitutional provision, or enabling legislation requires the set-aside. Which of the following entries should Polar record when the board adopts the ordinance?
 
 - [o] Debit Fund Balance (Unassigned); credit Fund Balance (Committed)
   > The ordinance is formal action of the highest level of decision-making authority, and a declared disaster is a specific circumstance not expected to occur routinely, so the amount moves from unassigned to committed.

@@ -1,13 +1,13 @@
 {
   "question": "MCQ-AUD-00261",
-  "hash": "27a4942743f5",
+  "hash": "50b6f32482f7",
   "answers": [
     {
       "id": "MCQ-AUD-00261.mcq-explain-choices.v1",
       "preset": "mcq-explain-choices",
       "text": "The answer is searching payroll records for employees who share bank accounts or addresses. Pay diverted to accounts the clerk controls leaves duplicate bank accounts or addresses in the payroll records, and a computer search can find them.\n\n**Recomputing gross pay for a sample of employees listed in the payroll register.** A fictitious employee's pay is computed correctly from the rate the clerk entered. Recomputation tests accuracy, not whether the employees exist.\n\n**Confirming year-end accrued wages with the payroll processing company.** The processor pays whoever is in the payroll file, fictitious employees included, so its confirmation would agree with Polar's records.\n\n**Comparing total payroll expense with the prior year and with the budget.** A few fictitious employees among many would barely move total payroll, so a comparison at this level is unlikely to reveal them.\n\n**Searching payroll records for employees who share bank accounts or addresses.** This is the answer. AU-C 240's examples of responses to misappropriation include computer searches of payroll records for duplicate addresses, identification numbers, or bank accounts. The clerk's scheme sends several employees' pay to accounts he controls, which is exactly the duplication the search looks for.\n\nThe three wrong choices share one flaw: each takes the payroll file as given, and the clerk has already put the fictitious employees in it.",
       "followups": [
-        "How did the auditor find Sloth's fictitious vendor?",
+        "How could the auditor search for fictitious vendors?",
         "What other responses fit a misappropriation risk?",
         "Why does the clerk's access create an opportunity?"
       ],

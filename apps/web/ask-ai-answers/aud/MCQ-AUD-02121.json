@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02121",
+  "hash": "20ee0ec174bb",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02121.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "A supervisor of payables for one small branch most likely fails the SEC's test and passes the AICPA's. The job gives him a say over part of the accounting records, but not over a significant part of the statements.\n\n**Chief financial officer of Panda.** The CFO prepares the statements, so the job is a key position under the AICPA Code and also fails under the SEC's rules. The question asks for a job that separates the two.\n\n**Supervisor of payables for one small branch of Panda.** This is the answer. He decides which invoices are recorded, and when. That is more than minimal influence over the records, which is all that the SEC needs. The Code asks for primary responsibility for significant accounting functions, and one small branch does not amount to that.\n\n**Driver who delivers goods to Panda's customers.** A driver may sign a delivery slip, but does not decide what is recorded. Neither set of rules stops the audit.\n\n**Lawyer who defends Panda against customers' injury claims.** This is a more senior job than the supervisor's, but seniority is not the test. The lawyer's opinion may be useful to the accountants. The records are still theirs.\n\nUnder the AICPA Code, the firm should still consider the familiarity threat when a team member's brother works in accounting, even below a key position.",
+      "followups": [
+        "What could the firm do about the brother's job?",
+        "Would it matter if the senior left the audit team?",
+        "What if the relative were the senior's spouse?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02121.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the job of a **close relative** affects independence. A brother is not immediate family, so his shares or his job do not count automatically as the auditor's own. Only certain jobs matter, and the two sets of rules describe them differently.\n\n| | AICPA Code | SEC |\n|---|---|---|\n| What the job is called | Key position | Accounting role or financial reporting oversight role |\n| Lowest level that counts | Primary responsibility for significant accounting functions that support material parts of the statements | More than minimal influence over the accounting records |\n| Head of payables for the whole company | Likely | Yes |\n| Supervisor of one small branch's payables | No | Likely |\n| Clerk who types in what others prepared | No | A matter of judgment |\n\nThe AICPA's line is about importance: could this person's work make the statements materially wrong? The SEC's line is about contact: does this person shape what goes into the books at all? The second one catches people whom the first lets through.\n\nThe concern behind both is that an auditor will find it hard to question a brother's work, or to report an error in it.\n\nFor Panda, the CFO is over both lines and the driver and the lawyer are under both. Only the branch supervisor stands between them.\n\nSee [A Sister in the Accounting Department](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#a-sister-in-the-accounting-department).",
+      "followups": [
+        "Which relatives does the SEC call close family?",
+        "What if the brother owned some of Panda's shares?",
+        "Does the rule cover relatives of tax staff?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02121.mcq-explain-choices": 1,
+    "MCQ-AUD-02121.mcq-concept": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02080",
+  "hash": "048c3b8ed4aa",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02080.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "Sloth's results enter Polar's statements through the equity method, although Polar does not control Sloth. That makes the investment part of the group audit.\n\n**Sloth is outside the group audit, because Polar does not control it.** This mixes up two questions. Control decides whether Polar **consolidates** Sloth line by line. The group audit is wider. Polar reports an investment and a share of Sloth's income, and the group auditor needs evidence on both.\n\n**Sloth's results enter the statements, although Polar has no control.** This is the answer. In the standard's terms, a consolidation process includes the equity method. No control means less access for the auditor, not less responsibility for the number.\n\n**Sloth's auditor becomes a member of the engagement team for the group.** The auditor of an investee works for the investee. It joins the engagement team only if it performs work for the group audit, under the group engagement partner's direction. Sloth's auditor has its own client and its own report.\n\n**Polar's report must make reference to the audit of Sloth by the other firm.** Making reference is always a choice. The group auditor can read Sloth's audited statements and use them as evidence, and then the report does not mention Sloth's auditor. If it prefers to make reference, the conditions for that have to be met first.\n\nTwo words in the wrong choices should make you stop: \"becomes\" and \"must\". Neither happens by itself just because another firm audits the investee.",
+      "followups": [
+        "What evidence does the group auditor need on the investment?",
+        "What if Sloth's statements are not audited?",
+        "When would making reference to Sloth's auditor be useful?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02080.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how far a group reaches, and what the auditor does at its edge.\n\n**Group financial statements** include the financial information of more than one entity through a consolidation process, and that process covers the **equity method**. Polar owns 25% of Sloth. It does not add Sloth's assets and liabilities to its own, but one line of its balance sheet and one line of its income statement depend on how Sloth did.\n\nSo the group auditor assesses the risk that those lines are wrong. Then it has a practical problem. A parent can open a subsidiary's books to its auditor. An investor with 25% usually cannot. AU-C 600 therefore offers other routes:\n\n- **Use the investee's audited statements as evidence.** Read them and the auditor's report, look at the period-ends, and explain any material difference between the carrying amount and the share of equity.\n- **Look further, if that is not enough.** Talk with the investee's auditor, or read its working papers or the investee's interim statements.\n- **Make reference** to the investee's auditor, when the conditions are met.\n\nThe first route leaves the group auditor responsible for its conclusion, and the report says nothing about another firm. The third divides responsibility, and the report says so.\n\nWhich one fits depends on how much the investment matters to Polar and on what the group auditor can get to see. See [An Investee With Its Own Auditor](/textbook/aud/audit-evidence-and-procedures/group-audits#an-investee-with-its-own-auditor).",
+      "followups": [
+        "How does the equity method measure Polar's share?",
+        "What if Sloth refuses to share its auditor's papers?",
+        "Would a 60% stake change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02080.mcq-explain-choices": 1,
+    "MCQ-AUD-02080.mcq-concept": 1
+  }
+}

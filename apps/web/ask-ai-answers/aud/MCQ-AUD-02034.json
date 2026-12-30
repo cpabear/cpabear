@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02034",
+  "hash": "c147ae3c3243",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02034.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The auditor may issue the letter and note that a significant deficiency was communicated separately. The statement that no material weaknesses were identified is true and allowed, and the note keeps the agency from reading more into it.\n\n**Decline, because no letter may say that a kind of deficiency was not found.** This stretches a narrower rule. What the auditor may not write is that no **significant deficiencies** were identified. A letter about material weaknesses alone is permitted, and agencies that make grants sometimes ask for one.\n\n**Issue it, noting that a significant deficiency was communicated separately.** This is the answer. The letter also defines a material weakness, explains the limits of the audit, and restricts its use. It may give the date of the separate letter.\n\n**Issue it, adding that Kodiak's internal control is therefore effective.** \"We identified none\" and \"there are none\" are different statements. The auditor considered controls only to plan its audit of the statements. It has no basis for an opinion on whether they are effective.\n\n**Issue it, but only if it also says that no other deficiencies were identified.** This would bring back the statement that is forbidden, in other words. A reader would take it as assurance that the remaining controls are sound, and the audit was not designed to find out.",
+      "followups": [
+        "Why may the auditor not say that no significant deficiencies exist?",
+        "What must a letter on material weaknesses include?",
+        "May the state agency be named in the restriction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02034.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where the line runs between two letters that sound alike.\n\nIn a nonissuer's audit, the auditor **may** state in writing that it identified **no material weaknesses**. It **may not** state in writing that it identified **no significant deficiencies**.\n\nWhy the difference? A material weakness is a deficiency that leaves a reasonable possibility of a material misstatement. The auditor plans its work around material misstatements, so its statement about material weaknesses has something behind it, even though it is no guarantee. Significant deficiencies are less severe, and an audit can easily pass them by. A letter saying that none were identified could be taken as assurance about a level of control that the auditor did not examine.\n\nTo keep the permitted letter from being misread, it includes:\n\n- the definition of a material weakness;\n- an explanation that the auditor considered internal control to design its procedures, not to express an opinion on it, and that the work was not designed to identify every deficiency; and\n- a restriction on who may use it.\n\nWhen significant deficiencies were identified, the letter may say that they were communicated separately. Without that sentence, a reader could take silence to mean that nothing was found.\n\nFor Kodiak, the letter is accurate and allowed. The sentence about the separate letter makes it complete. See [A Letter About Material Weaknesses Only](/textbook/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#a-letter-about-material-weaknesses-only).",
+      "followups": [
+        "Is the rule the same for an issuer's auditor?",
+        "When must the auditor issue this letter?",
+        "What is the definition of a material weakness?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02034.mcq-explain-choices": 1,
+    "MCQ-AUD-02034.mcq-concept": 1
+  }
+}

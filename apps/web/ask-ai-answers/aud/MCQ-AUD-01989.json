@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01989",
+  "hash": "357c8d68f707",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01989.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a cost accountant, who values inventory for monthly reports. The right person is one whose own work is not measured by the standards.\n\n**The purchasing manager, who knows what each material costs today.** This is the most tempting choice, because the knowledge is real. But the price variance measures the buyer. A buyer who sets the standard price high can overpay a supplier and still show no unfavorable variance.\n\n**The production manager, who knows what each unit ought to use.** The quantity variance measures production. A manager who sets the standard quantity high can waste material, or lose it, and the report shows nothing unusual.\n\n**The storekeeper, who sees the materials issued to every order.** The storekeeper has custody of the materials. If the standard allows more than a unit needs, extra materials can leave the storeroom on ordinary orders without standing out.\n\n**A cost accountant, who values inventory for monthly reports.** This is the answer. The accountant buys nothing, runs no machine, and holds no goods, so a loose standard brings no benefit. The accountant also uses the variances, and so has a reason to want the standards to be right.\n\nPurchasing and production should still supply the facts: a new price list, or a change in how a product is made. The control is that they ask for the change and someone else enters it, with approval. Approval alone would not be enough, because an approver sees only the changes that are proposed, and not the ones that a buyer decides to keep quiet about.",
+      "followups": [
+        "How does a high standard price hide a bad purchase?",
+        "How often should standards be reviewed?",
+        "Which general IT controls protect the standard cost file?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01989.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests segregation of duties over a master file, where no transaction takes place.\n\nA standard cost file says what each product should cost: how much material at what price, how many hours of labor, and how much overhead. The system uses it to value every unit made. So a change to one line is not a transaction itself, but it reaches every transaction that follows. That makes the right to change the file more powerful than the right to enter any one order.\n\nThe file is also a yardstick. The price variance compares what the buyers paid with the standard price, and the quantity variance compares what production used with the standard quantity. If the people being measured can move the yardstick, the measurement means nothing. A standard price that is too high hides an overpriced purchase. A standard quantity that is too high hides waste, or materials that were taken.\n\nSo the control has three parts:\n\n1. Someone who neither buys the materials nor runs production keeps the file.\n2. A second person approves each change.\n3. The standards are reviewed on a schedule, because a file that nobody touches goes out of date.\n\nPolar already has the second part. The first decides this question, and it points to accounting. See [Keeping Standard Costs Current](/textbook/aud/internal-control/controls-in-business-processes#keeping-standard-costs-current).",
+      "followups": [
+        "What other master files need the same protection?",
+        "What does a steady unfavorable variance suggest?",
+        "When does U.S. GAAP accept standard costs for inventory?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01989.mcq-explain-choices": 1,
+    "MCQ-AUD-01989.mcq-concept": 1
+  }
+}

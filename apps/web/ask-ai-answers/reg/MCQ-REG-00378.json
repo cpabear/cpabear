@@ -1,6 +1,6 @@
 {
   "question": "MCQ-REG-00378",
-  "hash": "e7fceb5b2db1",
+  "hash": "33fd4635e3a9",
   "answers": [
     {
       "id": "MCQ-REG-00378.mcq-explain-choices.v1",
@@ -17,11 +17,11 @@
     {
       "id": "MCQ-REG-00378.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests the Section 179 business income limit for a corporation and how carryovers move through Form 4562.\n\nIn plain English, Section 179 can bring taxable income down to zero but never below it, so it is figured last, after every other deduction. Bonus depreciation has no such limit and can create a loss.\n\nThe rule: for a corporation, the business income limit is taxable income before the Section 179 deduction, the net operating loss deduction, and special deductions, measured after all other depreciation and amortization. Last year's carryover is added to this year's election, and whatever the limit does not allow carries forward again.\n\n| Form 4562 | Bear |\n|---|---:|\n| Line 9, Section 179 elected this year | $150,000 |\n| Line 10, carryover from 2025 | 30,000 |\n| Line 11, business income limit: $400,000 - $210,000 - $50,000 | 140,000 |\n| Line 12, deduction: lesser of $180,000 and line 11 | 140,000 |\n| Line 13, carryover to 2027: $180,000 - $140,000 | 40,000 |\n\nSo Bear deducts $140,000 and carries $40,000 to 2027. In the Kodiak exercise, the same limit held the roasting line's $300,000 election to $264,182 and left a $35,818 carryover. See [Solution](/textbook/reg/property-transactions/reviewing-a-depreciation-schedule#solution).",
+      "text": "This question tests the Section 179 business income limit for a corporation and how carryovers move through Form 4562.\n\nIn plain English, Section 179 can bring taxable income down to zero but never below it, so it is figured last, after every other deduction. Bonus depreciation has no such limit and can create a loss.\n\nThe rule: for a corporation, the business income limit is taxable income before the Section 179 deduction, the net operating loss deduction, and special deductions, measured after all other depreciation and amortization. Last year's carryover is added to this year's election, and whatever the limit does not allow carries forward again.\n\n| Form 4562 | Bear |\n|---|---:|\n| Line 9, Section 179 elected this year | $150,000 |\n| Line 10, carryover from 2025 | 30,000 |\n| Line 11, business income limit: $400,000 - $210,000 - $50,000 | 140,000 |\n| Line 12, deduction: lesser of $180,000 and line 11 | 140,000 |\n| Line 13, carryover to 2027: $180,000 - $140,000 | 40,000 |\n\nSo Bear deducts $140,000 and carries $40,000 to 2027. See [Solution](/textbook/reg/property-transactions/reviewing-a-depreciation-schedule#solution).",
       "followups": [
         "Does the carryover still reduce the equipment's basis now?",
         "What if Bear also had $20,000 of amortization?",
-        "Why did Kodiak's corrected taxable income come to zero?"
+        "Why does Bear's taxable income come to zero?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -29,7 +29,7 @@
     {
       "id": "MCQ-REG-00378.mcq-steps.v1",
       "preset": "mcq-steps",
-      "text": "1. **Find the business income limit.** Start with taxable income before depreciation, amortization, and Section 179: $400,000. Subtract every other deduction: $400,000 - $210,000 of bonus depreciation - $50,000 of MACRS = $140,000. There is no amortization.\n2. **Find the Section 179 amount available.** This year's election plus last year's carryover: $150,000 + $30,000 = $180,000.\n3. **Apply the limit.** The dollar limit does not bind, so the deduction is the lesser of $180,000 and $140,000: $140,000.\n4. **Compute the carryover.** $180,000 - $140,000 = $40,000 to 2027.\n5. **Answer in the order asked.** Deduction, then carryover: $140,000; $40,000.\n\nOn the exam, do Section 179 last. Every other deduction, including bonus depreciation, comes off before you know the limit.",
+      "text": "1. **Find the business income limit.** Start with taxable income before depreciation, amortization, and Section 179: $400,000. Subtract every other deduction: $400,000 - $210,000 of bonus depreciation - $50,000 of MACRS = $140,000.\n2. **Find the Section 179 amount available.** This year's election plus last year's carryover: $150,000 + $30,000 = $180,000.\n3. **Apply the limit.** The dollar limit does not bind, so the deduction is the lesser of $180,000 and $140,000: $140,000.\n4. **Compute the carryover.** $180,000 - $140,000 = $40,000 to 2027.\n5. **Answer in the order asked.** Deduction, then carryover: $140,000; $40,000.\n\nOn the exam, do Section 179 last. Every other deduction, including bonus depreciation, comes off before you know the limit.",
       "followups": [
         "What if Bear had no 2025 carryover?",
         "Where does the $40,000 appear on the 2027 Form 4562?",

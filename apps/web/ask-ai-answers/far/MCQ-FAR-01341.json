@@ -1,6 +1,6 @@
 {
   "question": "MCQ-FAR-01341",
-  "hash": "e24d3280a68b",
+  "hash": "1db2ebe1268b",
   "answers": [
     {
       "id": "MCQ-FAR-01341.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-FAR-01341.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests how a foreign currency payable and the inventory bought with it are measured.\n\nThe idea: when Bear buys inventory on account in yen, two items appear. The inventory is something Bear owns, with a cost fixed when it was bought. The payable is a promise to pay yen, and its dollar amount moves with the rate. Only the promise is exposed.\n\nThe rule: on the transaction date, record both the asset and the payable at the spot rate. After that, the payable is a monetary item, remeasured at each balance sheet date, with the change reported as a transaction gain or loss in net income. The inventory is nonmonetary and stays at its historical dollar cost, so the cost of goods sold drawn from it uses that cost too.\n\nApplied to Bear: the goods and the payable are recorded at ¥30,000,000 × $0.0070 = $210,000. Bear sold 70%, so cost of goods sold is $147,000, and $63,000 stays in inventory. At December 31, the payable rises to ¥30,000,000 × $0.0074 = $222,000, a separate $12,000 transaction loss. That loss does not flow into cost of goods sold or inventory.\n\nThe chapter walks through the same pattern in [A Foreign Currency Payable](/textbook/far/special-topics-and-transactions/foreign-currency-issues#a-foreign-currency-payable).",
+      "text": "The question tests how a foreign currency payable and the inventory bought with it are measured.\n\nThe idea: when Bear buys inventory on account in yen, two items appear. The inventory is something Bear owns, with a cost fixed when it was bought. The payable is a promise to pay yen, and its dollar amount moves with the rate. Only the promise is exposed.\n\nThe rule: on the transaction date, record both the asset and the payable at the spot rate. After that, the payable is a monetary item, remeasured at each balance sheet date, with the change reported as a transaction gain or loss in net income. The inventory is nonmonetary and stays at its historical dollar cost, so the cost of goods sold drawn from it uses that cost too.\n\nApplied to Bear: the goods and the payable are recorded at ¥30,000,000 × $0.0070 = $210,000. Bear sold 70%, so cost of goods sold is $147,000, and $63,000 stays in inventory. At December 31, the payable rises to ¥30,000,000 × $0.0074 = $222,000, a separate $12,000 transaction loss. That loss does not flow into cost of goods sold or inventory.\n\nSee [A Foreign Currency Payable](/textbook/far/special-topics-and-transactions/foreign-currency-issues#a-foreign-currency-payable).",
       "followups": [
         "Why does a stronger yen cause a loss on the payable?",
         "What is Bear's gross profit on the goods sold?",

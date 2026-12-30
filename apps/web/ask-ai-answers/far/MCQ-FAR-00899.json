@@ -1,6 +1,6 @@
 {
   "question": "MCQ-FAR-00899",
-  "hash": "1f190e380516",
+  "hash": "8caeffe3ef04",
   "answers": [
     {
       "id": "MCQ-FAR-00899.mcq-explain-choices.v1",
@@ -29,7 +29,7 @@
     {
       "id": "MCQ-FAR-00899.mcq-steps.v1",
       "preset": "mcq-steps",
-      "text": "1. **Beginning balance.** $3,200 in supplies on hand at January 1, Year 2.\n2. **Add supplies received.** $18,500, including the $1,500 still unpaid. What matters is receipt, not payment. Available for use: $3,200 + $18,500 = $21,700.\n3. **Leave out supplies on order.** The $2,000 ordered on December 28 had not arrived and was not recorded.\n4. **Subtract the year-end count.** $21,700 - $2,700 = $19,000 used.\n5. **Record the adjustment.** Debit supplies expense and credit supplies on hand for $19,000, leaving the account at $2,700.\n\nSupplies expense for Year 2 is $19,000.\n\nOn the exam, treat supplies like inventory: beginning balance plus what was received, less what is left, equals what was used.",
+      "text": "1. **Beginning balance.** $3,200 in supplies on hand at January 1, Year 2.\n2. **Add supplies received.** $18,500, including the $1,500 still unpaid. What matters is receipt, not payment. Available for use: $3,200 + $18,500 = $21,700.\n3. **Leave out supplies on order.** The $2,000 on order had not arrived.\n4. **Subtract the year-end count.** $21,700 - $2,700 = $19,000 used.\n5. **Record the adjustment.** Debit supplies expense and credit supplies on hand for $19,000, leaving the account at $2,700.\n\nSupplies expense for Year 2 is $19,000.\n\nOn the exam, treat supplies like inventory: beginning balance plus what was received, less what is left, equals what was used.",
       "followups": [
         "What if the count had found $3,500 on hand?",
         "What if Panda never made this adjustment?",

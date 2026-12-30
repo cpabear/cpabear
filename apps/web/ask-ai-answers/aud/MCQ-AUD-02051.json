@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02051",
+  "hash": "bc4cec4e1273",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02051.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is March 5, the original date. The auditor did no work on a note that is labeled unaudited, so its work still ends where it ended before.\n\n**March 5, the original date.** This is the answer. The label tells readers that the note about the sale is the company's own statement. The report keeps the date that matches the auditor's evidence.\n\n**March 5, except for the note, dated in June.** This is how the report would be dated if the auditor had audited the note. It could have done that: read the sale agreement, check the amounts, and then give the note a June date. But a second date on an unaudited note would tell readers that the auditor stands behind it.\n\n**In May, on the date of the sale.** The date of an event is never the date of a report. The report date shows when the auditor had enough evidence. Even for an audited note, the later date is the day the auditor finished its work on the note, not the day of the event.\n\n**In June, when the statements are issued again.** A June date for the whole report would say that the auditor looked for subsequent events of every kind through June. It did not.\n\nThe unaudited note is possible only because the sale needs disclosure and no adjustment. An event that called for an adjustment would change the audited amounts themselves. The auditor would then have to audit the change and give its report a later date, for the change alone or as a whole.",
+      "followups": [
+        "What heading should the unaudited note have?",
+        "What work would an audited note need?",
+        "Is the rule the same for a nonissuer's report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02051.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "When a later event needs disclosure only, the company can describe it in a note labeled unaudited, and then the auditor's report keeps its original date.\n\nThe problem comes up when statements are issued again and the auditor has learned of something since its report date. Readers should be told about the event, but the auditor's evidence stops at the original date. There are two ways to deal with that:\n\n- **Audit the note.** The auditor performs procedures on the event and dates the report later, for the note alone or as a whole.\n- **Label the note unaudited.** The company puts the event in a separate note, with a heading that says it is unaudited and came after the date of the report. The auditor does no work on it, so the report keeps its date.\n\nThe idea behind both is the same: a report's date must match the evidence behind it. A later date without later work would mislead readers.\n\nThe second way has a limit. It works for an event that only has to be disclosed. If the event calls for an adjustment, the audited amounts change, and no label can cover that.\n\nPolar's sale of a division needs disclosure only, and its note is labeled unaudited. The auditor's work still ends on March 5, and so does its report. AU-C 560 allows the same treatment for a nonissuer. See [Reissuing a Report With Its Original Date](/textbook/aud/completing-the-audit-and-reporting/subsequent-events#reissuing-a-report-with-its-original-date).",
+      "followups": [
+        "Why might a company choose an unaudited note?",
+        "What if the auditor had not known of the sale?",
+        "How does this differ from dual dating?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02051.mcq-explain-choices": 1,
+    "MCQ-AUD-02051.mcq-concept": 1
+  }
+}

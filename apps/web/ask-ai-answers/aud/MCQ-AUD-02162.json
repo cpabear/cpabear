@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02162",
+  "hash": "7d375e6ca16e",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02162.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is reconciliation of the perpetual records to the general ledger. The count makes the perpetual records right, and the balance sheet is prepared from the ledger, so something has to connect the two.\n\n**Access to the perpetual records limited to the inventory accountant.** This is a useful protection. It keeps anyone else from changing the records after the count. But the records could be locked and perfect while the ledger shows another amount.\n\n**A second count of the same goods by a different group of employees.** It might catch a miscounted shelf, so it adds comfort about the quantities. It repeats a link that Koala already has, between the goods and the perpetual records, and leaves the missing link missing.\n\n**Approval of each purchase order before it goes to the vendor.** Approval comes at the very start, before there are any goods to count. It addresses purchases that Koala doesn't need or that nobody authorized.\n\n**Reconciliation of the perpetual records to the general ledger.** This is the answer. It would show, for example, that a correction from the count was entered in the perpetual records and never in the ledger. Somebody then finds the reason and corrects whichever record is wrong.\n\nThe words \"on its balance sheet\" decide the question. Follow the amount backward, from the balance sheet to the ledger to the perpetual records to the goods, and look for the step that nobody checks.",
+      "followups": [
+        "What could make the two records differ?",
+        "Would a reconciliation without a count be enough?",
+        "Who should prepare the reconciliation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02162.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how far a control reaches.\n\nAn amount in the financial statements usually passes through several records. For inventory, the goods are on the shelves, the perpetual records list them, and the general ledger holds one total, which goes to the balance sheet. A misstatement can enter at each step, and a control that covers one step says nothing about the next.\n\n- **The count** compares the goods with the perpetual records. It finds goods that are missing or unrecorded.\n- **The reconciliation** compares the perpetual records with the ledger. It finds an entry that reached only one of them, such as a manual journal entry to inventory or a count correction that was never posted to the ledger.\n\nEach has a blind spot that the other covers. After a theft, the goods are gone and both records still show them, so the reconciliation finds nothing. After a wrong journal entry, the goods and the perpetual records agree, so the count finds nothing.\n\nThat is why Koala's careful count, by people from outside the warehouse, is only half of what the balance sheet needs. The auditor would give the difference between the two records a row of its own in the matrix, with the reconciliation beside it, and would want both controls if it planned to rely on them for the inventory balance.\n\nSee [The Control That Only Seems to Fit](/textbook/aud/internal-control/risk-and-control-matrices#the-control-that-only-seems-to-fit).",
+      "followups": [
+        "Which assertions does the reconciliation address?",
+        "How does this chain look for accounts receivable?",
+        "Does either control address inventory's valuation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02162.mcq-explain-choices": 1,
+    "MCQ-AUD-02162.mcq-concept": 1
+  }
+}

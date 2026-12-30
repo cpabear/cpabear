@@ -19,7 +19,7 @@ Most venture capital funds are organized as a **limited partnership** or as an *
 
 <MultipleChoice id="MCQ-REG-00884">
 
-Kodiak Ventures is being organized to pool money from 40 individual investors, all U.S. citizens, and invest it in startups. Its sponsors want the fund's income taxed only once. They want the managers to run the fund while the investors stay passive and risk no more than they invest, and they want the managers to receive a larger share of profits than their own capital would earn. Which structure best fits these goals?
+The sponsors of Kodiak Ventures, a fund for 40 U.S. citizens, want its income taxed only once. The investors are to stay passive and risk only what they invest, and the managers are to run the fund and receive a larger share of profits than their own capital would earn. Which of the following structures best fits these goals?
 
 - A C corporation
   > A C corporation's income is taxed to the corporation and again to the investors when it is distributed as dividends, so the fund's income would not be taxed only once.
@@ -50,7 +50,7 @@ The management fee is separately stated too, and that matters to individual inve
 
 <MultipleChoice id="MCQ-REG-00885">
 
-Kodiak Ventures LP, a venture capital fund, sells stock of a portfolio company it has held for four years, for a \$10,000,000 long-term capital gain; the stock is not qualified small business stock. The fund also pays a \$2,000,000 management fee to its manager, an affiliate of the general partner. It makes no distributions during the year. Sarah, an individual, is a limited partner who is allocated 5% of every item. What amounts of long-term capital gain and deductible management fee does Sarah report for the year, respectively?
+Kodiak Ventures LP, a venture capital fund, sells portfolio stock held for four years, which is not qualified small business stock, for a \$10,000,000 long-term capital gain. It also pays a \$2,000,000 management fee to its manager and makes no distributions. Sarah, an individual limited partner, is allocated 5% of every item. What amounts of long-term capital gain and deductible management fee does Sarah report for the year, respectively?
 
 - \$0; \$0
   > This waits for a distribution. A partner reports her share of the partnership's items in the year the partnership earns them, whether or not it distributes cash.
@@ -110,7 +110,7 @@ The gain on each company's stock that is eligible for the exclusion is also capp
 
 <MultipleChoice id="MCQ-REG-00887">
 
-Each of the following investors buys stock after July 4, 2025, and plans to hold it for more than five years. Each issuing company is a domestic corporation whose gross assets have never exceeded \$40 million. Which investor holds qualified small business stock?
+Four investors each buy stock after July 4, 2025, and plan to hold it for more than five years. Each issuing company is a domestic corporation whose gross assets have never exceeded \$40 million. Which of the following investors holds qualified small business stock?
 
 - Sarah, who buys shares of a robotics C corporation from one of its founders
   > Shares bought from another shareholder fail the original issuance requirement. Only stock acquired from the corporation itself can qualify.
@@ -171,7 +171,7 @@ An LLC taxed as a partnership can work at an early stage, but it becomes less at
 
 <MultipleChoice id="MCQ-REG-00890">
 
-Cub Robotics is being formed to build warehouse robots. Its first outside investors will be a university endowment that is exempt from federal income tax and a foreign pension fund, and both want convertible preferred stock. Cub expects operating losses for several years and plans to grant stock options to its employees. Which structure best fits Cub Robotics?
+Cub Robotics is being formed to build warehouse robots. Its first outside investors will be a university endowment that is exempt from federal income tax and a foreign pension fund, and both want convertible preferred stock. Cub expects operating losses for several years and plans to grant stock options to its employees. Which of the following structures best fits Cub Robotics?
 
 - A limited partnership
   > A partnership passes its operating income through to its partners, giving a tax-exempt investor unrelated business income and a foreign investor income effectively connected with a U.S. business.
@@ -238,7 +238,7 @@ The OBBBA's tiered exclusion (50% after 3 years, 75% after 4, and 100% after 5) 
 
 <MultipleChoice id="MCQ-REG-00892">
 
-In 2018, Kodiak Ventures LP, a venture capital fund taxed as a partnership, bought newly issued common stock of Cub Robotics Inc. for \$2,000,000. The stock meets every requirement for qualified small business stock. In 2026 the fund sells it for \$12,000,000 and allocates the \$10,000,000 gain to its partners in proportion to their interests. Three of the partners are Sarah, an individual who has held a 10% interest since 2017; Polar Inc., a C corporation that has held a 20% interest since 2017; and Marcus, an individual who bought a 5% interest from another partner in 2022. What total amount of gain do Sarah, Polar, and Marcus exclude from gross income?
+In 2018, Kodiak Ventures LP, a fund taxed as a partnership, paid \$2,000,000 for newly issued stock that meets every requirement for qualified small business stock. In 2026, it sells the stock for \$12,000,000 and allocates the \$10,000,000 gain to its partners by interest. Since 2017, Sarah, an individual, has held 10%, and Polar Inc., a C corporation, 20%. Marcus, an individual, bought 5% from another partner in 2022. What total amount of gain do Sarah, Polar, and Marcus exclude from gross income?
 
 - \$0
   > This treats stock held through a partnership as ineligible. The exclusion passes through to the fund's noncorporate partners who meet the holding requirement.
@@ -272,7 +272,7 @@ An S corporation may have no more than 100 shareholders, only eligible sharehold
 
 <MultipleChoice id="MCQ-REG-00894">
 
-Ursa University, a private university exempt under Section 501(c)(3), earns the following items from its endowment's investments. None of the investments is debt-financed, and the university does not make or sell robots itself. Which item is unrelated business taxable income to the university?
+Ursa University, a private university exempt under Section 501(c)(3), does not make or sell robots itself, and none of its endowment's investments is debt-financed. Which of the following items from those investments is unrelated business taxable income to the university?
 
 - Its share of the gain when Kodiak Ventures LP sells portfolio company stock
   > Gains from selling property other than inventory are excluded from unrelated business taxable income, and a partnership's gain keeps that character when it passes through.

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01937",
+  "hash": "b7e0e464b3ce",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01937.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The two misstatements should be summarized in the representation letter or in an attachment to it. There, management says in writing whether it believes that their effects are immaterial.\n\n**The representation letter, or an attachment to it.** This is the answer. Bear's management is responsible for the statements, and it has decided to leave two errors in them. In the letter, it states whether it believes that the effects are immaterial, individually and in the aggregate. The summary shows which errors that statement is about, so nobody can say later that they were never mentioned.\n\n**An emphasis-of-matter paragraph in the review report.** This kind of paragraph draws users' attention to something that is properly presented or disclosed and is important to understanding the statements. Two immaterial errors are neither. The report on Bear needs no mention of them.\n\n**The notes to Bear's financial statements.** Notes hold the disclosures that GAAP requires. GAAP does not ask a company to list its immaterial errors. A list like that would worry readers about amounts that cannot change their decisions.\n\n**The engagement letter for the review.** Both are letters that management signs, which makes them easy to mix up. The engagement letter comes first and sets the terms of the work. The representation letter comes last, dated the same as the review report, when the misstatements are known.",
+      "followups": [
+        "What if the misstatements were material together?",
+        "What else does management state in the representation letter?",
+        "What if management will not sign the letter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01937.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens to small misstatements that stay in the statements at the end of a review.\n\nThe accountant asks management to correct misstatements, but management may leave immaterial ones as they are. That choice belongs to management, which is responsible for the statements. So management also has to stand behind it, and the place for that is the **representation letter**.\n\nThree things happen to the misstatements:\n\n1. **The accountant keeps a list** of them as the review goes on.\n2. **The accountant evaluates them,** each one alone and all of them together, with those left over from the previous year. If they are material, the conclusion has to be modified.\n3. **Management takes a position in writing.** The letter says whether management believes that the effects are immaterial, individually and in the aggregate. A summary of the misstatements is included in the letter or attached to it.\n\nThe summary makes the statement specific. Without it, management would be calling \"the errors\" immaterial without saying which ones.\n\nNone of this reaches the users. When the misstatements are immaterial, the report needs no paragraph about them, and the notes do not list them.\n\nAt Bear, the errors in accrued wages and prepaid insurance are immaterial alone and together. The accountant can give an unmodified conclusion, and the summary goes with the representation letter. See [Finishing the Review](/textbook/aud/attestation-and-review-engagements/accounting-and-review-services#finishing-the-review).",
+      "followups": [
+        "What date does the representation letter carry?",
+        "Why do last year's uncorrected misstatements matter?",
+        "Does a compilation need a representation letter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01937.mcq-explain-choices": 1,
+    "MCQ-AUD-01937.mcq-concept": 1
+  }
+}

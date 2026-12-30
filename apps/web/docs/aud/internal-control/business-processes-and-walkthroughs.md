@@ -14,7 +14,7 @@ The 2027 AUD blueprint tests this in Area II, Group C, Topic 3, "Business proces
 
 It also starts on the **Analysis** task, "Identify and document the relevant automated and manual controls within the flow of an entity's transactions for a significant business process and consider the effect of these controls on the completeness, accuracy and reliability of an entity's data," by asking what could go wrong at each step of a process and what that does to the entity's data.
 
-This page follows the first half of the auditor's order of work: identifying significant processes and data flows, documenting a process, performing a walkthrough, and finding what could go wrong. It ends with a summary and practice questions. [Controls in Business Processes](./controls-in-business-processes.md) continues with the second half: recognizing the controls that address what could go wrong, organizing both in a risk and control matrix, and reaching and documenting a conclusion on design and implementation, the blueprint's Evaluation task, with a full case on Bear Co.'s order-to-cash process. The COSO components are covered in [COSO Framework](./coso-framework.md), IT general controls in [Information Technology Controls](./information-technology-controls.md), and tests of operating effectiveness in [Tests of Controls](../audit-evidence-and-procedures/tests-of-controls.md).
+This page follows the first half of the auditor's order of work: identifying significant processes and data flows, documenting a process, performing a walkthrough, and finding what could go wrong. It ends with a summary and practice questions. [Controls in Business Processes](./controls-in-business-processes.md) continues with the controls that address what could go wrong, and [Risk and Control Matrices](./risk-and-control-matrices.md) organizes both in a matrix and reaches and documents a conclusion on design and implementation, the blueprint's Evaluation task, with a full case on Bear Co.'s order-to-cash process. The COSO components are covered in [COSO Framework](./coso-framework.md), IT general controls in [Information Technology Controls](./information-technology-controls.md), and tests of operating effectiveness in [Tests of Controls](../audit-evidence-and-procedures/tests-of-controls.md).
 
 ---
 
@@ -25,7 +25,7 @@ A **business process** is the set of activities that turns an economic event int
 ```drawing
 # Every sale goes through five steps
 text: Five steps in a row. A sale is initiated when the customer places an order, authorized when credit is approved, recorded when an order and an invoice are entered, processed when the system prices and posts it, and reported when it reaches the financial statements.
-slide: aud/6.5/money/2
+slide: aud/6.6/money/2
 svg h=412
 <trail y="236" stops="160, 500, 840, 1180, 1520" />
 <g><picture name="form" x="160" y="196" width="220" height="190" /><text x="160" y="306" text-anchor="middle" font-weight="500">Initiated</text><text x="160" y="354" text-anchor="middle" class="ax">The customer</text><text x="160" y="398" text-anchor="middle" class="ax">places an order</text></g>
@@ -115,7 +115,7 @@ The auditor starts from the significant classes of transactions and asks which p
 
 <MultipleChoice id="MCQ-AUD-00364">
 
-Ursa Security runs many business processes, including order to cash, purchase to pay, payroll, an employee training program, and the scheduling of building maintenance. Its auditor is deciding which processes to understand and document as part of risk assessment. Which approach should the auditor take?
+Ursa Security runs many business processes, including order to cash, purchase to pay, payroll, an employee training program, and the scheduling of building maintenance. Its auditor is deciding which processes to understand and document as part of risk assessment. Which of the following approaches should the auditor take?
 
 - Document every process Ursa runs, so that no possible source of misstatement is missed
   > The auditor does not document every process. A process that creates no significant transactions or data, such as the training program, adds work without addressing a risk of material misstatement.
@@ -137,7 +137,7 @@ The blueprint asks for the data flows that **directly or indirectly** affect the
 ```drawing
 # Every step relies on data from somewhere else
 text: Four steps of a sale carry data that becomes an amount: the order with its credit check, the invoice, the ledger with the allowance, and the statements and notes. Each one relies on other data, in the same order: the credit limits, the price master file, the receivables aging, and the sales-by-product report.
-slide: aud/6.5/money/3
+slide: aud/6.6/money/3
 svg h=490
 <text x="0" y="34" font-weight="500">Indirect: data that other steps rely on</text>
 <g><path d="M0 86V174A180 16 0 0 0 360 174V86" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" /><ellipse cx="180" cy="86" rx="180" ry="16" fill="#ffffff" stroke="var(--quiet)" stroke-width="4" stroke-linejoin="round" /><text x="180" y="154.2" text-anchor="middle">Credit limits</text></g>
@@ -196,7 +196,7 @@ A direct data flow carries data that becomes an amount in the financial statemen
 
 <MultipleChoice id="MCQ-AUD-00366">
 
-Kodiak Corp.'s warehouse management system records each shipment. Each evening, a billing clerk exports the day's shipments to a spreadsheet, adds freight charges, and keys the totals into the billing system, which creates the invoices and posts them to the general ledger automatically. The automatic posting has run without error for years. At which point in this flow are shipments most likely to be lost, duplicated, or changed?
+A billing clerk at Kodiak Corp. exports each day's shipments from the warehouse system to a spreadsheet, adds freight charges, and keys the totals into the billing system, which posts the invoices to the ledger automatically. At which point are shipments most likely to be lost, duplicated, or changed?
 
 - The warehouse system's recording of each shipment
   > This confuses where data originates with where it is most at risk. No data moves between people or systems when the warehouse system records a shipment.
@@ -207,7 +207,7 @@ Kodiak Corp.'s warehouse management system records each shipment. Each evening, 
 - The ledger's summary of sales for the financial statements
   > Summarizing ledger balances changes no underlying data and involves no transfer between people or systems.
 
-The auditor maps the data flows that directly or indirectly affect the statements, including the hand-offs, where data moves between people or systems through an interface, a file upload, or a spreadsheet re-keyed into another system. Those are the points where transactions get lost, duplicated, or changed. At Kodiak, the evening export and re-keying is a manual hand-off, so the auditor looks there for a control, such as a comparison of shipment counts and totals in the warehouse system with the invoices created.
+The auditor maps the data flows that directly or indirectly affect the statements, including the hand-offs, where data moves between people or systems through an interface, a file upload, or a spreadsheet re-keyed into another system. Those are the points where transactions get lost, duplicated, or changed. At Kodiak, the daily export and re-keying is a manual hand-off, so the auditor looks there for a control, such as a comparison of shipment counts and totals in the warehouse system with the invoices created.
 
 </MultipleChoice>
 
@@ -259,7 +259,7 @@ The three inputs map neatly to what could go wrong. The **method** is the measur
 
 <MultipleChoice id="MCQ-AUD-00369">
 
-Bear Co. estimates its allowance for credit losses in a spreadsheet by applying a loss rate to each aging category of the receivables aging report that its ERP produces at month-end. Which control most directly addresses the risk that the data used in the estimate are incomplete?
+Bear Co. estimates its allowance for credit losses in a spreadsheet by applying a loss rate to each aging category of the receivables aging report that its ERP produces at month-end. Which of the following controls most directly addresses the risk that the data used in the estimate are incomplete?
 
 - [o] Agreeing the aging report's total to the receivables control account
   > Agreeing the report's total to the general ledger shows that every receivable reached the aging, which addresses the completeness of the data the method uses.
@@ -308,7 +308,7 @@ Flowcharts use a few standard symbols: a rounded box for the start or end, a rec
 ```drawing
 # Five shapes, and what each one means
 text: Five flowchart symbols. A rounded box is the start or the end. A rectangle is a step. A diamond is a decision. A parallelogram is a document or other input or output. A cylinder is a file or a database.
-slide: aud/6.5/draw/3
+slide: aud/6.6/draw/3
 svg h=306
 <g><rect x="2" y="18" width="230" height="110" rx="55" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="2" y="206" font-weight="500">Rounded box</text><text x="2" y="254" class="ax">The start</text><text x="2" y="298" class="ax">or the end</text></g>
 <g><rect x="340" y="18" width="230" height="110" rx="4" fill="#ffffff" stroke="var(--text)" stroke-width="4" stroke-linejoin="round" /><text x="340" y="206" font-weight="500">Rectangle</text><text x="340" y="254" class="ax">A step</text></g>
@@ -348,7 +348,7 @@ A process diagram of the same purchase gives each department a lane of its own, 
 ```drawing
 # The purchase changes hands three times
 text: Four lanes, one for each department. The requester's requisition goes to purchasing, which issues the purchase order. Receiving counts the goods and writes the receiving report. Accounts payable makes the three-way match and posts the invoice. The three arrows that cross from one lane to the next are hand-offs.
-slide: aud/6.5/forms/2
+slide: aud/6.6/forms/2
 svg h=600
 <text x="0" y="88" font-weight="500">Requester</text>
 <text x="0" y="238" font-weight="500">Purchasing</text>
@@ -405,7 +405,7 @@ A flowchart makes gaps visible: a document that goes nowhere, a decision with no
 
 <MultipleChoice id="MCQ-AUD-00372">
 
-Grizzly Inc.'s auditor is drawing a flowchart of the payroll process with the standard symbols. In the process, a payroll clerk enters approved time sheets, the system looks up each employee's pay rate in the employee master file, and the payroll manager decides whether to release the payroll run. Which symbol should represent the employee master file?
+Grizzly Inc.'s auditor is drawing a flowchart of the payroll process with the standard symbols. In the process, a payroll clerk enters approved time sheets, the system looks up each employee's pay rate in the employee master file, and the payroll manager decides whether to release the payroll run. Which of the following symbols should represent the employee master file?
 
 - [o] A cylinder
   > A cylinder represents a file or database, such as a master file that the system reads.
@@ -441,7 +441,7 @@ A **walkthrough** follows a transaction from origination through the entity's pr
 ```drawing
 # Ask, and then do one of the other three
 text: Four procedures of a walkthrough: inquiry, which asks the person who does the work; observation, which watches it done; inspection, which looks at the record it leaves; and reperformance, which does it again. Inquiry needs at least one of the other three beside it, under AICPA and PCAOB standards alike.
-slide: aud/6.6/why/3
+slide: aud/6.7/why/3
 cards h=220
 - ![phonecall] Inquiry ;; Ask the person who does it
 - ![typing] Observation ;; Watch them do it
@@ -499,7 +499,7 @@ A good answer still needs a look at the latest example. The city of Baltimore se
 
 <MultipleChoice id="MCQ-AUD-00375">
 
-Kodiak Corp.'s ERP is set to hold any sales order that would take a customer's balance over its credit limit until the credit manager releases it. During the walkthrough, the credit manager describes this automated control. Which procedure would best corroborate her description?
+Kodiak Corp.'s ERP is set to hold any sales order that would take a customer's balance over its credit limit until the credit manager releases it. During the walkthrough, the credit manager describes this automated control. Which of the following procedures would best corroborate her description?
 
 - [o] Having a clerk enter an order over a customer's limit to see whether it is held
   > For an automated control, the auditor can reperform it in the walkthrough: try the transaction the control should stop and see whether the system stops it.
@@ -516,7 +516,7 @@ A walkthrough corroborates inquiry at each control point by inspecting evidence 
 
 <MultipleChoice id="MCQ-AUD-00376">
 
-Polar Inc.'s auditor is planning a walkthrough of Polar's sales process. Which approach follows the steps of a walkthrough?
+Polar Inc.'s auditor is planning a walkthrough of Polar's sales process. Which of the following approaches follows the steps of a walkthrough?
 
 - Select a sale from the revenue account and trace it back to the customer's order
   > This runs the path backward from the ledger. A walkthrough starts at origination, with the source document, and follows the transaction forward through each step.
@@ -538,7 +538,7 @@ A walkthrough can confirm the auditor's understanding of the flow, show what cou
 ```drawing
 # One day in October says nothing about March
 text: A timeline of the year under audit. The auditor sees the review performed on October 8. Nobody has seen whether it was performed in March.
-slide: aud/6.6/proves
+slide: aud/6.7/proves
 timeline 0..12
 - year gray 0..12 The year under audit
 - 2.5 w=340 March ;; Was it performed?
@@ -572,7 +572,7 @@ A walkthrough confirms the auditor's understanding and supports conclusions on d
 
 <MultipleChoice id="MCQ-AUD-00378">
 
-In a walkthrough at Kodiak Corp., a nonissuer, the auditor inspects the ERP's configuration and watches the system reject a sales order entered below the approved price. The auditor wants these procedures to serve also as the test of the control's operating effectiveness for the year, and they meet the requirements of a test of controls. What else must be true for them to serve as that test?
+The auditor of Kodiak Corp., a nonissuer, inspects the ERP's configuration and watches it reject an order below the approved price, procedures that meet the requirements of a test of controls. What else must be true for this walkthrough to serve as that test for the whole year?
 
 - [o] General IT controls provide for its consistent operation
   > Under AU-C 315, design and implementation procedures on an automated control can serve as a test of operating effectiveness only if general IT controls, such as those over program changes and access, keep it operating the same way all period.
@@ -593,7 +593,7 @@ A walkthrough of one current transaction shows the process as it runs today. If 
 
 The changeover is a step of its own. Data moved from the old system to the new one, such as open invoices, customer and vendor master records, inventory quantities, and ledger balances, can be lost, duplicated, or changed in the move. Typical **conversion controls** reconcile record counts and control totals from the old system to the new one at cutover, compare account balances before and after, clear the exception reports from the data load, and have someone independent of the project approve the results before the old system is retired.
 
-<Logos of="hershey" />
+<RealExample logos="hershey" title="New software before the Halloween season" />
 
 A new system can also break a link in the process itself. In July 1999, Hershey switched on new software for its sales orders, warehouse messages, transportation, and billing. Orders came in, but in its peak season before Halloween the company had trouble filling them. Its [Form 10-K for 1999](https://www.sec.gov/Archives/edgar/data/0000047111/000004711100000070/0000047111-00-000070.txt) described problems with "customer service, warehousing and order fulfillment," and "lost sales, longer turnaround times." No fraud or misstatement was involved. But an auditor who had walked a sale through in the spring would have seen a process that was gone by the fall.
 
@@ -602,7 +602,7 @@ A new system can also break a link in the process itself. In July 1999, Hershey 
 ```drawing
 # Polar ran on two systems this year
 text: A timeline of the year. The old system runs until July 1, and the auditor inspects a sale from March. On July 1, 4,812 open invoices for $9,630,000 agree between the two systems. The new ERP runs from then on, and the auditor walks a November sale through it.
-slide: aud/6.5/fix/3
+slide: aud/6.6/fix/3
 timeline 0..12
 - span gray 0..6 The old system
 - span green 6..12 The new ERP
@@ -613,7 +613,7 @@ timeline 0..12
 
 <MultipleChoice id="MCQ-AUD-00379">
 
-Kodiak Corp., a nonissuer, replaced its purchasing and payables system on June 1. In October, the auditor walks a current purchase through the new system and concludes that its identified controls are effectively designed and implemented. Purchases are a significant class of transactions for the year ending December 31, and the auditor plans a substantive approach to them. What else should the auditor do about the process?
+On June 1, Kodiak Corp., a calendar-year nonissuer, replaced its system for purchases, a significant class of transactions. The auditor plans a substantive approach and finds in a walkthrough that the new controls are effectively designed and implemented. What else should the auditor do about the process?
 
 - Nothing more, because the walkthrough shows the process now in use
   > The walkthrough shows how purchases are processed since June 1. Purchases from January through May were processed in the old system, and they are in the financial statements too.
@@ -630,7 +630,7 @@ A walkthrough of a current transaction shows the process as it runs now. When th
 
 <MultipleChoice id="MCQ-AUD-00380">
 
-When Ursa Security moved its receivables to a new ERP, the project team loaded 6,200 open invoices from the old billing system. Which control most directly addresses the risk that invoices were lost or changed in the conversion?
+When Ursa Security moved its receivables to a new ERP, the project team loaded 6,200 open invoices from the old billing system. Which of the following controls most directly addresses the risk that invoices were lost or changed in the conversion?
 
 - Training customer service clerks on the new ERP before go-live
   > Training helps people use the new system correctly from the start. It does nothing to show that the invoices already in the old system arrived intact.
@@ -663,7 +663,7 @@ Each WCGW also affects the **data** the entity produces, which is how the bluepr
 
 <MultipleChoice id="MCQ-AUD-00381">
 
-At Grizzly Inc.'s warehouse, dock workers sometimes accept deliveries when the receiving clerk is away. Those deliveries are not entered in the receiving system until the clerk returns, sometimes weeks later. At each month-end, Grizzly accrues goods received but not invoiced from a report of receipts in the receiving system. Which assertion about accounts payable is most directly at risk?
+When the receiving clerk is away, Grizzly Inc.'s dock workers sometimes accept deliveries that are not entered in the receiving system until weeks later. Grizzly accrues goods received but not invoiced from that system's month-end report. Which assertion about accounts payable is most directly at risk?
 
 - [o] Completeness
   > Deliveries missing from the receiving system are missing from the report Grizzly uses to accrue payables, so liabilities for goods already received can go unrecorded at month-end and at year-end.
@@ -680,7 +680,7 @@ A what-could-go-wrong analysis ties a step in the process to an assertion. Recei
 
 <MultipleChoice id="MCQ-AUD-00382">
 
-At Grizzly Inc., accounts payable clerks choose the general ledger account for each vendor invoice when they enter it, and no one reviews the coding. The auditor finds that a \$90,000 invoice for legal services received, billed, and recorded in November was coded to advertising expense. Which assertion is most directly at risk from this weakness?
+At Grizzly Inc., accounts payable clerks choose the general ledger account for each vendor invoice when they enter it, and no one reviews the coding. The auditor finds that a \$90,000 invoice for legal services received, billed, and recorded in November was coded to advertising expense. Which of the following assertions is most directly at risk from this weakness?
 
 - [o] Classification
   > A purchase coded to the wrong account is the posting risk tied to classification: whether transactions are recorded in the proper accounts.
@@ -705,7 +705,7 @@ The processes in this chapter handle **routine** transactions: thousands of sale
 
 <MultipleChoice id="MCQ-AUD-00383">
 
-Grizzly Inc. sold a warehouse building this year, its first property sale in a decade, and the controller recorded the sale and the gain with a manual journal entry. Grizzly's routine controls include the ERP's three-way match for purchases, a credit check on sales orders, and a monthly reconciliation of the receivables subledger. Which control would most directly address the risk that the sale is misstated?
+Grizzly Inc.'s controller recorded the sale of a warehouse building, its first property sale in a decade, with a manual journal entry. Which of the following controls would most directly address the risk that the sale is misstated?
 
 - The ERP's three-way match of invoices, receipts, and purchase orders
   > The match works on vendor invoices in the purchasing process. The building sale never passes through it.
@@ -778,7 +778,7 @@ Every business process has the same skeleton. A transaction is initiated (the cu
 
 <MultipleChoice id="MCQ-AUD-00385">
 
-Ursa Security's purchase-to-pay process passes through purchasing, receiving, accounts payable, and treasury, and through three separate IT systems. The auditor wants documentation that shows at a glance where each hand-off between departments and systems occurs. Which form of documentation is best suited?
+Ursa Security's purchase-to-pay process passes through purchasing, receiving, accounts payable, and treasury, and through three separate IT systems. The auditor wants documentation that shows at a glance where each hand-off between departments and systems occurs. Which of the following forms of documentation is best suited?
 
 - [o] A process diagram with a lane for each department and system
   > A process diagram with a lane for each department or system shows every activity in its lane, so each hand-off appears where the flow crosses from one lane to another.

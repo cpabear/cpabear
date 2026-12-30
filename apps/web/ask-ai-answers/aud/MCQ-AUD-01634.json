@@ -1,11 +1,11 @@
 {
   "question": "MCQ-AUD-01634",
-  "hash": "c905a35a1764",
+  "hash": "a1ee43c1cc69",
   "answers": [
     {
       "id": "MCQ-AUD-01634.mcq-explain-choices.v1",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $6,000,000. The common stock account carries the par value of every share issued, and buying back shares under the cost method does not change it.\n\n**$5,100,000.** This subtracts the $900,000 cost of the treasury shares from common stock: $6,000,000 - $900,000. Under the cost method, the repurchase is recorded at cost in a separate treasury stock account, a contra-equity account. Common stock is untouched.\n\n**$5,700,000.** This applies the $5 par to the 1,140,000 shares outstanding. Treasury shares are issued but not outstanding, and they stay in the issued count that the common stock account reflects. Outstanding shares matter for dividends, not for the par value carried in common stock.\n\n**$6,000,000.** This is the answer: 1,200,000 issued shares × $5 par. The articles of incorporation give the par value, and the transfer agent confirms the shares issued.\n\n**$10,000,000.** This applies par to the 2,000,000 shares authorized in the articles. Authorization is a ceiling on what Kodiak may issue. Only shares actually issued are recorded, and the auditor uses the authorized number to check that no issuance went past it.\n\nThe $12 average issue price does not enter the calculation either: the amount received above par was recorded as additional paid-in capital.",
+      "text": "The answer is $6,000,000. The common stock account carries the par value of every share issued, and buying back shares under the cost method does not change it.\n\n**$5,100,000.** This subtracts the $900,000 cost of the treasury shares from common stock: $6,000,000 - $900,000. Under the cost method, the repurchase is recorded at cost in a separate treasury stock account, a contra-equity account. Common stock is untouched.\n\n**$5,700,000.** This applies the $5 par to the 1,140,000 shares outstanding. Treasury shares are issued but not outstanding, and they stay in the issued count that the common stock account reflects. Outstanding shares matter for dividends, not for the par value carried in common stock.\n\n**$6,000,000.** This is the answer: 1,200,000 issued shares × $5 par. The articles of incorporation give the par value, and the transfer agent confirms the shares issued.\n\n**$10,000,000.** This applies par to the 2,000,000 shares authorized in the articles. Authorization is a ceiling on what Kodiak may issue. Only shares actually issued are recorded, and the auditor uses the authorized number to check that no issuance went past it.",
       "followups": [
         "How is the treasury stock account shown in equity?",
         "Why confirm shares with the transfer agent instead of testing records?",
@@ -29,9 +29,9 @@
     {
       "id": "MCQ-AUD-01634.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Find the par value.** The articles of incorporation give $5 par per share.\n2. **Find the shares issued.** The transfer agent confirms 1,200,000 issued. The 60,000 treasury shares are part of that count; shares outstanding are 1,200,000 - 60,000 = 1,140,000.\n3. **Compute the expected balance.** Common stock = shares issued × par = 1,200,000 × $5 = $6,000,000.\n4. **Set aside the facts that do not change it.** Under the cost method, the $900,000 repurchase goes to treasury stock, not common stock. The $12 average issue price affects additional paid-in capital. The 2,000,000 authorized shares are only a ceiling.\n5. **Compare with the ledger.** The auditor agrees the common stock balance to $6,000,000 and investigates any difference.\n\nThe answer is $6,000,000. On the exam, multiply par by the shares issued, never by the shares outstanding or authorized.",
+      "text": "1. **Find the par value.** The articles of incorporation give $5 par per share.\n2. **Find the shares issued.** The transfer agent confirms 1,200,000 issued. The 60,000 treasury shares are part of that count; shares outstanding are 1,200,000 - 60,000 = 1,140,000.\n3. **Compute the expected balance.** Common stock = shares issued × par = 1,200,000 × $5 = $6,000,000.\n4. **Set aside the facts that do not change it.** Under the cost method, the $900,000 repurchase goes to treasury stock, not common stock. The 2,000,000 authorized shares are only a ceiling.\n5. **Compare with the ledger.** The auditor agrees the common stock balance to $6,000,000 and investigates any difference.\n\nThe answer is $6,000,000. On the exam, multiply par by the shares issued, never by the shares outstanding or authorized.",
       "followups": [
-        "What would additional paid-in capital be at $12 per share?",
+        "Where is the amount received above par recorded?",
         "How is the $900,000 of treasury stock presented?",
         "How would the auditor test the $900,000 repurchase?"
       ],

@@ -1,6 +1,6 @@
 {
   "question": "MCQ-FAR-00137",
-  "hash": "413af8cd3b5b",
+  "hash": "25747407fbb7",
   "answers": [
     {
       "id": "MCQ-FAR-00137.mcq-explain-choices.v1",
@@ -29,7 +29,7 @@
     {
       "id": "MCQ-FAR-00137.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Correct the beginning balance.** The $40,000 of missed depreciation overstated Year 1 income. Net of tax: $40,000 × (1 - 25%) = $30,000. Restated beginning retained earnings: $900,000 - $30,000 = $870,000.\n2. **Add net income.** $870,000 + $300,000 = $1,170,000.\n3. **Subtract the cash dividend declared.** It was declared in December, so it counts even though it is paid in Year 3: $1,170,000 - $60,000 = $1,110,000.\n4. **Subtract the stock dividend.** It is recorded at fair value: $1,110,000 - $80,000 = $1,030,000.\n5. **Leave out OCI and the split.** The $12,000 of OCI goes to AOCI, and the split moves no amounts.\n\nRetained earnings at December 31, Year 2, is $1,030,000.\n\nOn the exam, remember that a stock dividend changes retained earnings and a stock split does not; questions often include both to test the difference.",
+      "text": "1. **Correct the beginning balance.** The $40,000 of missed depreciation overstated Year 1 income. Net of tax: $40,000 × (1 - 25%) = $30,000. Restated beginning retained earnings: $900,000 - $30,000 = $870,000.\n2. **Add net income.** $870,000 + $300,000 = $1,170,000.\n3. **Subtract the cash dividend declared.** It was declared in Year 2, so it counts even though it is paid in Year 3: $1,170,000 - $60,000 = $1,110,000.\n4. **Subtract the stock dividend.** It is recorded at fair value: $1,110,000 - $80,000 = $1,030,000.\n5. **Leave out OCI and the split.** The $12,000 of OCI goes to AOCI, and the split moves no amounts.\n\nRetained earnings at December 31, Year 2, is $1,030,000.\n\nOn the exam, remember that a stock dividend changes retained earnings and a stock split does not; questions often include both to test the difference.",
       "followups": [
         "What if Year 1 depreciation had been overstated instead?",
         "Is the unpaid $60,000 dividend a liability at year-end?",

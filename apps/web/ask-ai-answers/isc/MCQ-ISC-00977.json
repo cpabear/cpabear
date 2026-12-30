@@ -21,7 +21,7 @@
       "followups": [
         "Why would a SOC 2® report not suit outsourced payroll?",
         "What does an internal shared-service center change?",
-        "Which tasks stay with Polar if it outsources invoice entry?"
+        "Which other payroll tasks stay with Grizzly after outsourcing?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"

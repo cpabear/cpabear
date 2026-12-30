@@ -15,7 +15,7 @@ Some vocabulary first. The entity being audited is the **user entity**, and its 
 
 When a user entity outsources a process that is significant to its financial reporting, the controls over that process may sit partly or entirely at the service organization. The user auditor must understand them, and may need evidence that they worked, just as if they were the user entity's own controls. Visiting every service organization would be impractical for both sides, so service organizations engage a service auditor once and provide the resulting report to all their customers and their auditors.
 
-<Logos of="adp" />
+<RealExample logos="adp" title="One payroll company, more than a million clients" />
 
 ADP, which runs payroll for other companies, shows the size of the problem. In the year ended June 30, 2026, it had more than 1.1 million clients, paid one in six workers in the United States, and moved \$3.5 trillion ([Form 10-K](https://s205.q4cdn.com/887941133/files/content_files/Q4-FY26-Form-10K.pdf)). If the auditor of every client came to test the controls of a company like that, it would have time for nothing else.
 
@@ -24,7 +24,7 @@ ADP, which runs payroll for other companies, shows the size of the problem. In t
 ```drawing
 # Two companies, each with an auditor of its own
 text: Four parties. On the left, Bear Co. is the user entity, and below it is its auditor, the user auditor, who audits Bear's financial statements. On the right, the payroll processor is the service organization, and below it is the CPA it hires, the service auditor, who examines the processor's controls. Bear outsources its payroll to the processor. The service auditor's SOC 1 report goes, by way of the processor, to the user auditor.
-slide: aud/6.10/who/2
+slide: aud/6.13/who/2
 svg h=750 w=1660
 <picture name="office" x="250" y="200" width="230" height="200" /><text x="250" y="250" text-anchor="middle" font-weight="500">Bear Co.</text><text class="ax" x="250" y="298" text-anchor="middle">User entity</text>
 <picture name="pay-stubs" x="1410" y="200" width="230" height="200" /><text x="1410" y="250" text-anchor="middle" font-weight="500">Payroll processor</text><text class="ax" x="1410" y="298" text-anchor="middle">Service organization</text>
@@ -83,7 +83,7 @@ cards h=200
 
 <MultipleChoice id="MCQ-AUD-00425">
 
-Polar Inc. uses four outside providers. For which arrangement is Polar's auditor most likely to need evidence about controls at the provider, because Polar has little practical ability to control the processing itself?
+Polar Inc. uses four outside providers. For which of the following arrangements is Polar's auditor most likely to need evidence about controls at the provider, because Polar has little practical ability to control the processing itself?
 
 - A payroll processor pays employees using hours and rates that Polar approves
   > Polar authorizes each payroll input and can review what the processor produces, a high degree of interaction. Polar's own controls can address much of the risk.
@@ -137,7 +137,7 @@ A **SOC 2** report addresses broader questions about a system, such as whether i
 
 <MultipleChoice id="MCQ-AUD-00427">
 
-Kodiak Partners' cloud hosting provider engages a service auditor for a SOC 2 report. Its customers care most about whether the system is available when needed and whether their data is kept confidential. Besides availability and confidentiality, which Trust Services category must the report cover?
+Kodiak Partners' cloud hosting provider engages a service auditor for a SOC 2 report. Its customers care most about whether the system is available when needed and whether their data is kept confidential. Besides availability and confidentiality, which of the following Trust Services categories must the report cover?
 
 - None, because the provider chooses which categories to include
   > The provider chooses the other categories based on what is relevant to its service, but security is not optional.
@@ -169,7 +169,7 @@ A **Type 1** report alone cannot support reliance on controls, because it says n
 
 <MultipleChoice id="MCQ-AUD-00428">
 
-Grizzly Inc., whose year ends December 31, outsources payroll processing to a service organization. Payroll is a significant class of transactions, and Grizzly's auditor plans to assess control risk for payroll below the maximum by relying on controls at the service organization. Which report would best support that assessment?
+Grizzly Inc., whose year ends December 31, outsources payroll processing to a service organization. Payroll is a significant class of transactions, and Grizzly's auditor plans to assess control risk for payroll below the maximum by relying on controls at the service organization. Which of the following reports would best support that assessment?
 
 - A SOC 1 Type 1 report on the controls as of September 30
   > A Type 1 report covers the description and the suitability of the design at a point in time. With no tests of operating effectiveness, it cannot support reliance.
@@ -262,7 +262,7 @@ Service organizations rarely time their reports to each customer's year-end. A S
 
 A bridge letter is useful, but it is a representation by the service organization's management, not a report by the service auditor. No one has examined it, and it carries no opinion. The user auditor therefore treats it as inquiry evidence and decides what else is needed, considering how long the gap is, how significant the risks are, how much it plans to rely on the controls, and what controls the user entity itself has over the outsourced processing. A short gap and modest reliance may call for little more than the bridge letter and the user entity's own monitoring, such as its review of the reports the service organization sends. A long gap, or heavy reliance, calls for more, such as tests of the user entity's controls over the processing or more substantive procedures for the gap months.
 
-<Logos of="aws" />
+<RealExample logos="aws" title="A SOC 1 report with a three-month gap" />
 
 Amazon Web Services, which runs other companies' systems, shows how the pieces fit together. As of late 2026, it puts out a SOC 1 report every quarter, each covering 12 months, and [describes its readers](https://aws.amazon.com/compliance/soc-faqs/) as "Customer management and their auditors." A report comes out about nine or ten weeks after its period ends. The [one from fall 2026](https://aws.amazon.com/blogs/security/fall-2026-soc-1-2-and-3-reports-are-now-available-with-188-services-in-scope/) covers October 1, 2025, to September 30, 2026, so it leaves a gap of three months for a customer whose year ends in December. For the time since then, AWS writes a bridge letter of its own.
 
@@ -271,7 +271,7 @@ Amazon Web Services, which runs other companies' systems, shows how the pieces f
 ```drawing
 # The report ends three months before Panda's year does
 text: Two bars. Panda's year runs from January 1 to December 31, Year 2. The processor's SOC 1 Type 2 report covers October 1, Year 1, to September 30, Year 2. The last three months of Panda's year are the gap, with a bridge letter and the auditor's own test of Panda's monthly review.
-slide: aud/6.10/gap
+slide: aud/6.13/gap
 svg h=480 w=1640
 <text x="328" y="36" font-weight="500">Panda's year</text><bar x="328" y="60" width="1312" class="gray" /><text class="ax" x="328" y="184">January 1, Year 2</text><text class="ax" x="1640" y="184" text-anchor="end">December 31, Year 2</text>
 <text x="0" y="276" font-weight="500">The SOC 1 Type 2 report</text><bar x="0" y="300" width="1304" class="green" /><text class="ax" x="0" y="424">October 1, Year 1</text><text class="ax" x="1304" y="424" text-anchor="end">September 30, Year 2</text>
@@ -289,7 +289,7 @@ timeline 0..15
 
 <MultipleChoice id="MCQ-AUD-00432">
 
-Bear Co.'s payroll processor provides a SOC 1 Type 2 report for January 1 through September 30 and a bridge letter, signed by the processor's management, stating that its controls did not change significantly from October 1 through December 31, Bear's year-end. Which statement about the bridge letter is correct?
+Bear Co.'s payroll processor provides a SOC 1 Type 2 report for January 1 through September 30 and a bridge letter, signed by the processor's management, stating that its controls did not change significantly from October 1 through December 31, Bear's year-end. Which of the following statements about the bridge letter is correct?
 
 - It extends the service auditor's opinion through December 31
   > The service auditor's opinion covers only the report period. The bridge letter comes from the processor's management, and no CPA has examined it.
@@ -332,7 +332,7 @@ The user auditor cannot stop at the opinion. Its question is narrower than the s
 ```drawing
 # The opinion is clean, and one month is still a problem
 text: The custodian's SOC 1 Type 2 report has an unmodified opinion. Of 40 trades sampled, 3 had no review of the trade confirmation, all in the same month. The service auditor asks whether the control objective was achieved, and the answer is yes. Kodiak's auditor asks whether it can rely on this review, and the answer is not for that month.
-slide: aud/6.10/tests
+slide: aud/6.13/tests
 [left 46]
 doc SOC 1 Type 2 report ;; Review of trade confirmations
 - Opinion | Unmodified
@@ -349,7 +349,7 @@ list plain
 
 <MultipleChoice id="MCQ-AUD-00434">
 
-Panda Industries' auditor plans to rely on a control at Panda's payroll processor that requires a second employee to approve each new employee added to the payroll file. The processor's SOC 1 Type 2 report contains an unmodified opinion, but the description of tests shows that 3 of the 40 additions tested lacked the second approval. What should Panda's auditor do?
+The SOC 1 Type 2 report of Panda Industries' payroll processor has an unmodified opinion but shows that 3 of 40 employee additions tested lacked a required second approval. Panda's auditor had planned to rely on that control. What should the auditor do?
 
 - Rely on the control as planned, because the opinion is unmodified
   > The opinion addresses whether control objectives were achieved. Deviations in a specific control the auditor relies on still matter for its own risk assessment.
@@ -381,7 +381,7 @@ If Kodiak Partners does not perform these controls, the control objectives in th
 ```drawing
 # The objective rests on both sides
 text: One control objective stands on two supports. On the left are the custodian's controls, which the service auditor tests. On the right are Kodiak's own controls, the CUECs, which are not tested in the report. Kodiak's auditor tests them if it plans to rely on them.
-slide: aud/6.10/half
+slide: aud/6.13/half
 svg h=480 w=1640
 <rect x="0" y="0" width="1640" height="110" fill="var(--tint)" /><text x="820" y="68" text-anchor="middle" font-weight="500">The control objective is achieved</text>
 <rect x="0" y="122" width="810" height="340" fill="var(--track)" /><rect x="830" y="122" width="810" height="340" fill="var(--track)" />
@@ -397,7 +397,7 @@ svg h=690
 
 <MultipleChoice id="MCQ-AUD-00435">
 
-Kodiak Partners' investment custodian provides a SOC 1 Type 2 report covering Kodiak's full year, with no deviations. The report lists a complementary user entity control: each customer reconciles its investment records to the custodian's statements monthly. Kodiak's auditor, who had planned to rely on the custodian's controls, learns that Kodiak stopped performing the reconciliations in March, when its investment accountant left. What is the most likely effect?
+The SOC 1 Type 2 report of Kodiak Partners' investment custodian shows no deviations and lists a complementary user entity control, monthly reconciliations to the custodian's statements, that Kodiak stopped performing in March. What is the most likely effect on the auditor's planned reliance on the custodian's controls?
 
 - None, because the service auditor found no deviations in the custodian's controls
   > The service auditor tests the custodian's controls, not Kodiak's. The control objectives assume Kodiak's reconciliations, so a clean report is not enough when they are missing.
@@ -430,7 +430,7 @@ Under the carve-out method, the description also identifies **complementary subs
 ```drawing
 # What the administrator's report covers
 text: The same two companies twice, with a dashed line around what the benefits administrator's SOC 1 report covers. The administrator is the service organization, and the claims processor is the subservice organization. Under the inclusive method, the line goes around both. Under the carve-out method, which Honey's administrator uses, it goes around the administrator alone, so Honey's auditor may need evidence about the claims processor from somewhere else.
-slide: aud/6.10/half/3
+slide: aud/6.13/half/3
 svg h=510 w=1660
 <text x="0" y="36" font-weight="500">Inclusive method</text><text x="880" y="36" font-weight="500">Carve-out method</text>
 <rect x="4" y="66" width="772" height="300" rx="14" fill="none" stroke="var(--green)" stroke-width="5" stroke-dasharray="16 12" />
@@ -452,7 +452,7 @@ svg h=976
 
 <MultipleChoice id="MCQ-AUD-00436">
 
-Kodiak Partners uses a payroll processor whose SOC 1 Type 2 report covers its payroll calculation controls. The processor runs its system in a data center operated by another company, and its report uses the carve-out method for the data center. The data center's controls over access to the payroll system are relevant to Kodiak's audit. How should Kodiak's auditor obtain evidence about those controls?
+The SOC 1 Type 2 report of Kodiak Partners' payroll processor uses the carve-out method for the data center, run by another company, that hosts its system. How should Kodiak's auditor obtain evidence about the data center's access controls, which are relevant to the audit?
 
 - From the processor's report, because its service auditor tested the data center's controls
   > That describes the inclusive method. Under the carve-out method, the data center's controls are excluded from the description and from the service auditor's tests.
@@ -508,7 +508,7 @@ The user auditor should **not refer** to the work of the service auditor in a re
 ```drawing
 # Three answers lead Panda's auditor to a qualified opinion
 text: Three questions in order. Is there a suitable SOC 1 report? If yes, use it. For Panda, no. Is there enough evidence from another source? If yes, use that. For Panda, no, which is a scope limitation. Are the possible effects pervasive as well as material? For Panda, no, so the opinion is qualified. If they were pervasive, it would be a disclaimer of opinion.
-slide: aud/6.10/none/2
+slide: aud/6.13/none/2
 fork
 - Is there a suitable // SOC 1 report? | Yes > Use the report
 - Is there enough evidence // from another source? | Yes > Use that evidence
@@ -524,7 +524,7 @@ A user auditor never divides responsibility with a **service auditor**. Do not c
 
 <MultipleChoice id="MCQ-AUD-00438">
 
-Polar Inc., a nonissuer, uses a service organization to process all of its sales, receivables, and cash receipts. The service organization has no SOC 1 report and will not let Polar's auditor perform procedures there, and Polar keeps no records of its own that would let the auditor test these accounts substantively. The auditor concludes that the possible effects are material and pervasive. Which opinion should the auditor express?
+A service organization processes all sales, receivables, and cash receipts of Polar Inc., a nonissuer. No SOC 1 report, procedures there, or records at Polar can provide evidence about them, and the possible effects are material and pervasive. Which opinion should the auditor express?
 
 - [o] A disclaimer of opinion
   > When the auditor cannot obtain sufficient appropriate evidence and the possible effects are both material and pervasive, the auditor disclaims an opinion.
@@ -562,7 +562,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-AUD-00440">
 
-The cloud provider that hosts Ursa Security's customer data wants to post a report on its public website so that anyone considering its services can see that an independent CPA examined its controls over security and availability. Which report fits this purpose?
+The cloud provider that hosts Ursa Security's customer data wants to post a report on its public website so that anyone considering its services can see that an independent CPA examined its controls over security and availability. Which of the following reports fits this purpose?
 
 - A SOC 1 Type 1 report
   > SOC 1 reports address controls relevant to user entities' financial reporting, and their use is restricted to the service organization, its user entities, and their auditors.
@@ -630,7 +630,7 @@ Under the inclusive method, the subservice organization's relevant controls are 
 
 <MultipleChoice id="MCQ-AUD-00444">
 
-Ursa Security, a nonissuer, uses a service organization to process its fixed asset additions and calculate depreciation. The service organization has no SOC 1 report. Ursa keeps copies of every purchase invoice and of the depreciation schedules the service organization sends, and the auditor vouches the additions to the invoices and recalculates depreciation, obtaining sufficient appropriate evidence. No misstatements are found. Which opinion should the auditor express?
+Ursa Security, a nonissuer, has a service organization with no SOC 1 report process its fixed asset additions and depreciation. The auditor vouches the additions to Ursa's invoices and recalculates depreciation, obtaining sufficient appropriate evidence and finding no misstatements. Which opinion should the auditor express?
 
 - A disclaimer of opinion, because no controls could be tested
   > A disclaimer is for a scope limitation whose possible effects are material and pervasive. The auditor obtained sufficient appropriate evidence substantively, so there is no scope limitation.

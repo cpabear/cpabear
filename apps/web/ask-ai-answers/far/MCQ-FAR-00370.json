@@ -1,11 +1,11 @@
 {
   "question": "MCQ-FAR-00370",
-  "hash": "020d7dc63c01",
+  "hash": "975cbf5214b5",
   "answers": [
     {
       "id": "MCQ-FAR-00370.mcq-explain-choices.v1",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $300,000; $150,000. Polar accrued the minimum of the range in Year 1, and the settlement after the statements were issued is a change in estimate in Year 2.\n\n**$0; $450,000.** This waits for the settlement to record any loss. At December 31, Year 1, the loss was probable and the $300,000 minimum of the range was a reasonable estimate, so it had to be accrued then.\n\n**$300,000; $150,000.** This is the answer. With no best estimate in the $300,000 to $800,000 range, Polar accrued the $300,000 minimum in Year 1. The July settlement came after the March 1, Year 2, issuance date, so it does not adjust Year 1. The difference, $450,000 - $300,000 = $150,000, is a Year 2 loss.\n\n**$300,000; $450,000.** This counts $300,000 of the loss twice. The settlement first uses up the $300,000 liability already accrued, so only the excess is a Year 2 expense.\n\n**$450,000; $0.** This restates Year 1 with hindsight. The settlement came after the Year 1 statements were issued, so it is new information. The $300,000 accrual was the best estimate available then, not an error, so Year 1 stands.\n\nThat the cash was paid in August, not July, does not matter for either year's loss.",
+      "text": "The answer is $300,000; $150,000. Polar accrued the minimum of the range in Year 1, and the settlement after the statements were issued is a change in estimate in Year 2.\n\n**$0; $450,000.** This waits for the settlement to record any loss. At December 31, Year 1, the loss was probable and the $300,000 minimum of the range was a reasonable estimate, so it had to be accrued then.\n\n**$300,000; $150,000.** This is the answer. With no best estimate in the $300,000 to $800,000 range, Polar accrued the $300,000 minimum in Year 1. The July settlement came after the March 1, Year 2, issuance date, so it does not adjust Year 1. The difference, $450,000 - $300,000 = $150,000, is a Year 2 loss.\n\n**$300,000; $450,000.** This counts $300,000 of the loss twice. The settlement first uses up the $300,000 liability already accrued, so only the excess is a Year 2 expense.\n\n**$450,000; $0.** This restates Year 1 with hindsight. The settlement came after the Year 1 statements were issued, so it is new information. The $300,000 accrual was the best estimate available then, not an error, so Year 1 stands.",
       "followups": [
         "What if the suit settled before March 1, Year 2?",
         "What if the settlement had been $250,000?",
@@ -29,7 +29,7 @@
     {
       "id": "MCQ-FAR-00370.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Find the Year 1 accrual.** At December 31, Year 1, the loss was probable with a $300,000 to $800,000 range and no best estimate, so Polar accrued the minimum. Year 1 loss: $300,000.\n2. **Check whether the settlement falls in the Year 1 window.** The statements were issued March 1, Year 2. The settlement came in July, Year 2, after that, so Year 1 is not adjusted.\n3. **Compute the Year 2 loss.** The settlement first uses the $300,000 liability already recorded: $450,000 - $300,000 = $150,000.\n4. **Ignore the payment date.** Paying in August rather than July changes when cash leaves, not which year bears the loss.\n5. **Answer in the order asked.** Year 1, then Year 2: $300,000; $150,000.\n\nOn the exam, check the total: $300,000 + $150,000 = $450,000, the settlement amount. The two years together should never recognize more than the final loss.",
+      "text": "1. **Find the Year 1 accrual.** At December 31, Year 1, the loss was probable with a $300,000 to $800,000 range and no best estimate, so Polar accrued the minimum. Year 1 loss: $300,000.\n2. **Check whether the settlement falls in the Year 1 window.** The statements were issued March 1, Year 2. The settlement came in July, Year 2, after that, so Year 1 is not adjusted.\n3. **Compute the Year 2 loss.** The settlement first uses the $300,000 liability already recorded: $450,000 - $300,000 = $150,000.\n4. **Answer in the order asked.** Year 1, then Year 2: $300,000; $150,000.\n\nOn the exam, check the total: $300,000 + $150,000 = $450,000, the settlement amount. The two years together should never recognize more than the final loss.",
       "followups": [
         "What if counsel had named $500,000 as the best estimate?",
         "What if Polar paid the settlement in Year 3?",

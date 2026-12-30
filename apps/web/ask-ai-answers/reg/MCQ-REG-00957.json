@@ -1,6 +1,6 @@
 {
   "question": "MCQ-REG-00957",
-  "hash": "757a9d491665",
+  "hash": "cdbc063e2809",
   "answers": [
     {
       "id": "MCQ-REG-00957.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-REG-00957.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests when an acceptance takes effect. Once an offeree sends its acceptance in a way the offeror invited, it has done all it can, so the law treats the contract as formed at that moment, and the risk of a lost letter falls on the offeror, who chose to deal by mail.\n\nThe rule is the **mailbox rule**: an acceptance sent by an authorized means is effective when it is **dispatched**, not when it arrives. Every other communication, including offers, revocations, rejections, and counteroffers, is effective only when **received**.\n\nApplied here: Kodiak made its offer by mail, so a mailed acceptance was authorized. Bear mailed its acceptance on April 5, well before the offer's April 20 deadline. The contract was formed on April 5, even though the letter was lost and Kodiak never learned of it. When Kodiak signed up another customer on April 25 and refused to do Bear's work, it was breaching an existing contract, not declining an offer.\n\nThe same rule decides races between an acceptance and a revocation: a mailed acceptance beats a revocation that has been sent but not yet received. See [Acceptance](/textbook/reg/business-law/contracts#acceptance) for the mirror image rule and an example of that race.",
+      "text": "The question tests when an acceptance takes effect. Once an offeree sends its acceptance in a way the offeror invited, it has done all it can, so the law treats the contract as formed at that moment, and the risk of a lost letter falls on the offeror, who chose to deal by mail.\n\nThe rule is the **mailbox rule**: an acceptance sent by an authorized means is effective when it is **dispatched**, not when it arrives. Every other communication, including offers, revocations, rejections, and counteroffers, is effective only when **received**.\n\nApplied here: Kodiak made its offer by mail, so a mailed acceptance was authorized. Bear mailed its acceptance on April 5, well before the offer's April 20 deadline. The contract was formed on April 5, even though the letter was lost and Kodiak never learned of it. When Kodiak refused on April 25 to do Bear's work, it was breaching an existing contract, not declining an offer.\n\nThe same rule decides races between an acceptance and a revocation: a mailed acceptance beats a revocation that has been sent but not yet received. See [Acceptance](/textbook/reg/business-law/contracts#acceptance) for the mirror image rule and an example of that race.",
       "followups": [
         "What if the revocation reached Bear before it mailed its acceptance?",
         "How does the mirror image rule affect acceptance?",

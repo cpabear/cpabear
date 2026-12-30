@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-02046",
+  "hash": "db834927c883",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02046.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000. Cub's own entries leave the allowance at $70,000, and the tests support $110,000, so $40,000 of expense is missing.\n\n**$40,000.** This is the answer. The recorded allowance at year-end is $60,000 - $45,000 + $3,000 + $52,000 = $70,000. Raising it to $110,000 takes a $40,000 debit to credit loss expense, which lowers income before taxes by that amount.\n\n**$50,000.** This sets the year-end allowance against the balance at the start of the year: $110,000 - $60,000. It skips everything that happened in between. Write-offs used up $45,000, recoveries put back $3,000, and Cub added $52,000 of expense.\n\n**$58,000.** This subtracts the expense from the allowance: $110,000 - $52,000. The two are different kinds of amounts. The allowance is a balance at one date, and the expense is what was added to it during the year.\n\n**$92,000.** This is what credit loss expense should be for all of Year 2: $110,000 - $60,000 + $45,000 - $3,000. It is a useful number, but Cub already recorded $52,000 of it. Income is overstated only by the rest: $92,000 - $52,000 = $40,000.\n\nNet receivables are overstated by the same $40,000. Whether an uncorrected amount affects the auditor's opinion depends on whether it is material, alone or together with other misstatements.",
+      "followups": [
+        "What entry corrects the allowance?",
+        "Which tests could support the $110,000?",
+        "What if management refuses to correct the $40,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02046.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A misstatement of the allowance at year-end is also a misstatement of the year's expense, and the rollforward shows the link.\n\nThe allowance changes for three reasons during a year. Write-offs reduce it, recoveries of earlier write-offs restore it, and credit loss expense adds to it. Write-offs and recoveries are things that happened. Expense is whatever it takes to reach the estimate at year-end. So when the tests show that the estimate should be higher, the expense has to rise by the same amount.\n\nTo measure the error, the auditor compares two balances at the same date: the allowance that the company recorded at year-end and the one that the tests support. Comparing balances at different dates, or a balance with an expense, mixes in the year's activity.\n\nFor Cub, the recorded balance is $70,000 and the supported one is $110,000. The correction is one entry:\n\n```journal\nDec 31, Year 2\nDr. Credit loss expense[x] 40,000\nCr. Allowance for credit losses[ca] 40,000\n```\n\nIt lowers income before taxes and net receivables together. It does not touch gross receivables, because customers still owe what they owed.\n\nThe auditor asks Cub to record it, weighs it with other misstatements if Cub does not, and considers what caused it, including whether the errors all lean toward higher income. See [From the Tests to a Misstatement](/textbook/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#from-the-tests-to-a-misstatement).",
+      "followups": [
+        "When does an uncorrected allowance change the opinion?",
+        "What would errors all in one direction suggest?",
+        "Why don't write-offs change net receivables?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02046.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the beginning allowance.** $60,000.\n2. **Subtract the write-offs.** $60,000 - $45,000 = $15,000.\n3. **Add the recoveries.** $15,000 + $3,000 = $18,000.\n4. **Add the expense that Cub recorded.** $18,000 + $52,000 = $70,000. This is the allowance on Cub's books at year-end.\n5. **Compare it with the supported balance.** $110,000 - $70,000 = $40,000 too low.\n6. **Carry it to income.** The missing $40,000 is credit loss expense, so income before taxes is $40,000 too high.\n\nAs a check, the right expense for the year is $110,000 - $18,000 = $92,000, and $92,000 - $52,000 = $40,000.\n\nThe slip to avoid is answering $92,000. The question asks how much income is overstated, not what the whole expense should be.",
+      "followups": [
+        "What if recoveries had been recorded as other income?",
+        "What would expense be with no write-offs?",
+        "How does the $40,000 affect net receivables?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02046.mcq-explain-choices": 1,
+    "MCQ-AUD-02046.mcq-concept": 1,
+    "MCQ-AUD-02046.mcq-steps": 1
+  }
+}

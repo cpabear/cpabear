@@ -1,6 +1,6 @@
 {
   "question": "MCQ-ISC-00200",
-  "hash": "859b4efb4c79",
+  "hash": "377cc04c9a57",
   "answers": [
     {
       "id": "MCQ-ISC-00200.mcq-explain-choices.v3",
@@ -9,7 +9,7 @@
       "followups": [
         "Why is VendorPhones keyed by both VendorID and PhoneNumber?",
         "How does a repeating group hide in numbered columns?",
-        "Would Polar's two bank account fields need the same fix?"
+        "Would fields named BankAccount1 and BankAccount2 need the same fix?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -17,10 +17,10 @@
     {
       "id": "MCQ-ISC-00200.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests first normal form (1NF), the first and most basic test of table design.\n\nThe idea: a table is a grid, and each cell should hold one fact. When something can come in any number, such as a vendor's phone numbers, it needs rows of its own, not more cells. Squeezing it into one row fails in one of two ways: a list in one field, or numbered columns (Phone1, Phone2, Phone3) that sooner or later run out.\n\nThe rule: a table is in first normal form when every field holds a single, atomic value, there are no repeating groups, and each row is identified by a key. The chapter treats numbered columns as the same problem as a list, in another shape: the next item has nowhere to go.\n\nKodiak's Vendors table has both problems. Phone1 to Phone3 are a repeating group, and the comma-separated entries in Phone3 have already broken the one-value rule. The fix moves the numbers to a child table:\n\n| Table | Primary key | Other fields |\n|---|---|---|\n| Vendors | VendorID | VendorName |\n| VendorPhones | VendorID, PhoneNumber | None |\n\nVendorID in VendorPhones is a foreign key to Vendors. Any count of numbers fits, every field holds one value, and a search for a phone number reads one column. That is why the answer is a VendorPhones table with one row per phone number: more columns, a wider field, or a one-to-one table only enlarge the repeating group or move it. See [First Normal Form](/textbook/isc/data-management/normalization-and-database-review#first-normal-form).",
+      "text": "This question tests first normal form (1NF), the first and most basic test of table design.\n\nThe idea: a table is a grid, and each cell should hold one fact. When something can come in any number, such as a vendor's phone numbers, it needs rows of its own, not more cells. Squeezing it into one row fails in one of two ways: a list in one field, or numbered columns (Phone1, Phone2, Phone3) that sooner or later run out.\n\nThe rule: a table is in first normal form when every field holds a single, atomic value, there are no repeating groups, and each row is identified by a key. Numbered columns are the same problem as a list, in another shape: the next item has nowhere to go.\n\nKodiak's Vendors table has both problems. Phone1 to Phone3 are a repeating group, and the comma-separated entries in Phone3 have already broken the one-value rule. The fix moves the numbers to a child table:\n\n| Table | Primary key | Other fields |\n|---|---|---|\n| Vendors | VendorID | VendorName |\n| VendorPhones | VendorID, PhoneNumber | None |\n\nVendorID in VendorPhones is a foreign key to Vendors. Any count of numbers fits, every field holds one value, and a search for a phone number reads one column. That is why the answer is a VendorPhones table with one row per phone number: more columns, a wider field, or a one-to-one table only enlarge the repeating group or move it. See [First Normal Form](/textbook/isc/data-management/normalization-and-database-review#first-normal-form).",
       "followups": [
         "Can a table with no fields outside its key be normalized?",
-        "How did Bear Co.'s Items column break first normal form?",
+        "Would one field that lists several items break first normal form?",
         "What makes a value atomic?"
       ],
       "model": "claude-code",

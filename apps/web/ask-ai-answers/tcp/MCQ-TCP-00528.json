@@ -1,6 +1,6 @@
 {
   "question": "MCQ-TCP-00528",
-  "hash": "f735a19f835c",
+  "hash": "9b990ca2006f",
   "answers": [
     {
       "id": "MCQ-TCP-00528.mcq-explain-choices.v4",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-TCP-00528.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "This question tests how the §1202 exclusion works for an LLC that incorporates later, a planning move the chapter flags.\n\nThe idea: only stock issued by a C corporation can qualify for the §1202 exclusion, so owners of an LLC or partnership who want it must incorporate. The law lets them, but it does not let the exclusion reach gain that built up before the stock existed. Two rules do that:\n\n1. Stock received for property is treated as acquired on the date of the exchange, so the holding period for the exclusion starts then, not when the business began.\n2. The stock's basis, for the exclusion only, is no lower than the FMV of the property contributed, so the gain up to that value stays taxable.\n\nFor stock acquired after July 4, 2025, the exclusion is 50% after 3 years, 75% after 4, and 100% after 5.\n\n| Kim's sale | Amount |\n|---|---:|\n| Sale price | $9,000,000 |\n| §1202 basis: FMV of the assets contributed | (2,000,000) |\n| Gain eligible for the exclusion | $7,000,000 |\n| Holding period: January 2, 2027, to July 1, 2031 | 4 years, not 5 |\n| Exclusion: 75% × $7,000,000 | $5,250,000 |\n\nKim's actual stock basis is still the $500,000 substituted basis from the §351 exchange, so her total gain is $8,500,000, and the other $3,250,000 is taxable. See [How OBBBA Changed the Comparison](/textbook/tcp/entity-tax-planning/formation-and-liquidation#how-obbba-changed-the-comparison).",
+      "text": "This question tests how the §1202 exclusion works for an LLC that incorporates later.\n\nThe idea: only stock issued by a C corporation can qualify for the §1202 exclusion, so owners of an LLC or partnership who want it must incorporate. The law lets them, but it does not let the exclusion reach gain that built up before the stock existed. Two rules do that:\n\n1. Stock received for property is treated as acquired on the date of the exchange, so the holding period for the exclusion starts then, not when the business began.\n2. The stock's basis, for the exclusion only, is no lower than the FMV of the property contributed, so the gain up to that value stays taxable.\n\nFor stock acquired after July 4, 2025, the exclusion is 50% after 3 years, 75% after 4, and 100% after 5.\n\n| Kim's sale | Amount |\n|---|---:|\n| Sale price | $9,000,000 |\n| §1202 basis: FMV of the assets contributed | (2,000,000) |\n| Gain eligible for the exclusion | $7,000,000 |\n| Holding period: January 2, 2027, to July 1, 2031 | 4 years, not 5 |\n| Exclusion: 75% × $7,000,000 | $5,250,000 |\n\nKim's actual stock basis is still the $500,000 substituted basis from the §351 exchange, so her total gain is $8,500,000, and the other $3,250,000 is taxable. See [How OBBBA Changed the Comparison](/textbook/tcp/entity-tax-planning/formation-and-liquidation#how-obbba-changed-the-comparison).",
       "followups": [
         "Why did Kim's stock take a $500,000 basis?",
         "Could an S corporation's stock ever qualify for §1202?",

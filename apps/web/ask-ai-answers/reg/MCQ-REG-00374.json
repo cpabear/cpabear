@@ -1,6 +1,6 @@
 {
   "question": "MCQ-REG-00374",
-  "hash": "ac746762ac73",
+  "hash": "f0cbab361589",
   "answers": [
     {
       "id": "MCQ-REG-00374.mcq-explain-choices.v4",
@@ -20,7 +20,7 @@
       "text": "This question tests when the mid-quarter convention replaces the half-year convention, and what counts in the 40% test that decides it.\n\nThe half-year convention treats every asset as placed in service at mid-year. That is generous to an asset bought in December, so the Code limits it: if a taxpayer places most of its property in service late in the year, each asset instead gets depreciation from the midpoint of its own quarter.\n\nThe rule: if more than 40% of the year's depreciable basis was placed in service in the fourth quarter, the mid-quarter convention applies to all property placed in service that year other than residential rental and nonresidential real property. For the test:\n\n- Leave out residential rental and nonresidential real property, land, intangibles, and assets from earlier years.\n- Measure basis after any Section 179 deduction and any personal-use portion, but **before** bonus depreciation.\n\n| Sun Bear's additions | Quarter | Basis in the test |\n|---|---|---:|\n| Machinery (7-year) | First | $100,000 |\n| Qualified improvement property (15-year) | Fourth | $150,000 |\n| **Total** | | **$250,000** |\n\nQIP counts because it is 15-year property, not nonresidential real property, and it counts at its full $150,000 even though bonus depreciation will deduct all of it. The fourth quarter holds $150,000 ÷ $250,000 = 60%, more than 40%. The machinery, placed in service in February, therefore gets the first-quarter rate: $100,000 × 25.00% = $25,000. See [Solution](/textbook/reg/property-transactions/reviewing-a-depreciation-schedule#solution).",
       "followups": [
         "Does the mid-quarter convention also apply in later years?",
-        "Why did Kodiak's roasting line get only 3.57%?",
+        "When does an asset get the 3.57% rate?",
         "Are amounts expensed under Section 179 left out of the test?"
       ],
       "model": "claude-code",

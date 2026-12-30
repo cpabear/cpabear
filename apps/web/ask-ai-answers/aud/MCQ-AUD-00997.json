@@ -1,6 +1,6 @@
 {
   "question": "MCQ-AUD-00997",
-  "hash": "01928577a917",
+  "hash": "b4b6dbe07665",
   "answers": [
     {
       "id": "MCQ-AUD-00997.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-AUD-00997.mcq-concept.v1",
       "preset": "mcq-concept",
-      "text": "This question combines two rules from the chapter: when an issuer's report mentions RSI, and what an RSI problem does to the opinion.\n\n**When the report mentions RSI.** Under AS 2705, an issuer's report refers to required supplementary information only when there is an exception: the information is omitted, departs materially from the guidelines, could not be subjected to the limited procedures, or leaves the auditor with unresolved doubts about whether it follows the guidelines. A nonissuer's report, by contrast, always has an RSI paragraph.\n\n**What it does to the opinion.** Nothing. RSI is not part of the financial statements, and the auditor gives no assurance on it, so an RSI exception is described, never turned into a qualification or a disclaimer.\n\n| Grizzly's facts | Result |\n|---|---|\n| Issuer, presenting RSI that the FASB requires | AS 2705 applies |\n| Unresolved doubts after the limited procedures, and management will not change the information | An exception, so the report describes it |\n| Sufficient appropriate evidence that the statements are fairly presented | Opinion on the statements not affected |\n\nSo the report describes the doubts, and the opinion is not affected. See [Reporting on RSI](/textbook/aud/completing-the-audit-and-reporting/supplementary-information#reporting-on-rsi).",
+      "text": "This question combines two rules: when an issuer's report mentions RSI, and what an RSI problem does to the opinion.\n\n**When the report mentions RSI.** Under AS 2705, an issuer's report refers to required supplementary information only when there is an exception: the information is omitted, departs materially from the guidelines, could not be subjected to the limited procedures, or leaves the auditor with unresolved doubts about whether it follows the guidelines. A nonissuer's report, by contrast, always has an RSI paragraph.\n\n**What it does to the opinion.** Nothing. RSI is not part of the financial statements, and the auditor gives no assurance on it, so an RSI exception is described, never turned into a qualification or a disclaimer.\n\n| Grizzly's facts | Result |\n|---|---|\n| Issuer, presenting RSI that the FASB requires | AS 2705 applies |\n| Unresolved doubts after the limited procedures, and management will not change the information | An exception, so the report describes it |\n| Sufficient appropriate evidence that the statements are fairly presented | Opinion on the statements not affected |\n\nSo the report describes the doubts, and the opinion is not affected. See [Reporting on RSI](/textbook/aud/completing-the-audit-and-reporting/supplementary-information#reporting-on-rsi).",
       "followups": [
         "How does the nonissuer RSI paragraph read when all is well?",
         "What if management blocked the limited procedures instead?",

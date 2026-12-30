@@ -143,12 +143,12 @@ note @r3 One later date ;; We answer for __@r3c* everything up to March 11__
 # One later date __@ti3=yellow takes more work__
 table From March 5 to March 11 | Two dates | One later date
 - @c1 Questions, minutes, interim statements | @c1 No | @c1 __@c1b* Again__
-- @c2 Representation letter | @c2 Perhaps, about Note 15 | @c2 __@c2b* A new one__
+- @c2 What management tells us | @c2 __@c2a What has changed__ | @c2 __@c2b* A whole new letter__
 - @c3 The lawyer | @c3 No | @c3 Usually, __@c3b* an update__
 text @us Two dates are __@us2 the usual choice__
 ```
 
-Bear adds the note, [d0] and we test it on [d0b] March 11. So which date goes on the report? It can have [ti1] both. It says [one] [one2] March 5, [two] "except for [two2] Note 15, as to which the date is [two3] March 11." [dd] That's called [dd2] dual dating. [reach] A date tells readers [ti2] how far our work reaches. [r1] With two dates, [r1b] everything else stops on March 5, [r2] and only [r2b] [r2c] Note 15 goes on to March 11. [r3] The other way is to put one later date on [r3b] the whole report. Then we answer for [r3c] everything up to March 11. [cost] And that [ti3] takes more work. [c1] We ask our questions [c1b] again, and we read any new minutes. [c2] We get [c2b] a new representation letter, dated March 11. [c3] And we usually get [c3b] an update from the lawyer. [us] So two dates are [us2] the usual choice.
+Bear adds the note, [d0] and we test it on [d0b] March 11. So which date goes on the report? It can have [ti1] both. It says [one] [one2] March 5, [two] "except for [two2] Note 15, as to which the date is [two3] March 11." [dd] That's called [dd2] dual dating. [reach] A date tells readers [ti2] how far our work reaches. [r1] With two dates, [r1b] everything else stops on March 5, [r2] and only [r2b] [r2c] Note 15 goes on to March 11. [r3] The other way is to put one later date on [r3b] the whole report. Then we answer for [r3c] everything up to March 11. [cost] And that [ti3] takes more work. [c1] We ask our questions [c1b] again, and we read any new minutes. [c2] With two dates, management only tells us [c2a] whether anything has changed since its letter. With one, we get [c2b] a whole new letter, dated March 11. [c3] And we usually get [c3b] an update from the lawyer. [us] So two dates are [us2] the usual choice.
 
 ## After the report goes out (after)
 

@@ -1,6 +1,6 @@
 {
   "question": "MCQ-FAR-00671",
-  "hash": "1ecce6b2ad58",
+  "hash": "7d10ebd995f7",
   "answers": [
     {
       "id": "MCQ-FAR-00671.mcq-explain-choices.v1",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-FAR-00671.mcq-concept.v1",
       "preset": "mcq-concept",
-      "text": "This review question combines the transaction date rule with ordinary depreciation.\n\nA foreign currency purchase records both the asset and the payable at the spot rate on the transaction date. After that, the two part ways. The payable is a monetary item, so its changes until settlement are transaction gains or losses. The equipment is nonmonetary, so it stays at its historical dollar cost, and depreciation is based on that cost.\n\nFor Grizzly:\n\n```journal\nApr 1, Year 2\nDr. Equipment[a] 440,000\nCr. Accounts payable[l] 440,000\n```\n\nOn May 1, the euro has risen to $1.12, so paying costs €400,000 × $1.12 = $448,000. The extra $8,000 is a loss, not added cost:\n\n```journal\nMay 1, Year 2\nDr. Accounts payable[l] 440,000\nDr. Foreign currency loss[lo] 8,000\nCr. Cash[a] 448,000\n```\n\nDepreciation runs from April, the month of purchase, through December, nine months: $440,000 ÷ 10 = $44,000 a year, and $44,000 × 9/12 = $33,000. The carrying amount is $440,000 - $33,000 = $407,000. See [When the Transaction Is Recorded](/textbook/far/special-topics-and-transactions/foreign-currency-issues#when-the-transaction-is-recorded).",
+      "text": "This question combines the transaction date rule with ordinary depreciation.\n\nA foreign currency purchase records both the asset and the payable at the spot rate on the transaction date. After that, the two part ways. The payable is a monetary item, so its changes until settlement are transaction gains or losses. The equipment is nonmonetary, so it stays at its historical dollar cost, and depreciation is based on that cost.\n\nFor Grizzly:\n\n```journal\nApr 1, Year 2\nDr. Equipment[a] 440,000\nCr. Accounts payable[l] 440,000\n```\n\nOn May 1, the euro has risen to $1.12, so paying costs €400,000 × $1.12 = $448,000. The extra $8,000 is a loss, not added cost:\n\n```journal\nMay 1, Year 2\nDr. Accounts payable[l] 440,000\nDr. Foreign currency loss[lo] 8,000\nCr. Cash[a] 448,000\n```\n\nDepreciation runs from April, the month of purchase, through December, nine months: $440,000 ÷ 10 = $44,000 a year, and $44,000 × 9/12 = $33,000. The carrying amount is $440,000 - $33,000 = $407,000. See [When the Transaction Is Recorded](/textbook/far/special-topics-and-transactions/foreign-currency-issues#when-the-transaction-is-recorded).",
       "followups": [
         "What if the equipment had been shipped FOB destination?",
         "Does depreciation expense change when the euro moves?",

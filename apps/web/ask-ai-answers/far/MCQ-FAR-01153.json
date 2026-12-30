@@ -1,6 +1,6 @@
 {
   "question": "MCQ-FAR-01153",
-  "hash": "e86e5945406a",
+  "hash": "cdbbdf227b00",
   "answers": [
     {
       "id": "MCQ-FAR-01153.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-FAR-01153.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests the accounting for an asset acquisition: buying several assets together, for one price, in a deal that is not the purchase of a business.\n\nThe idea is that Grizzly bought a basket of assets, and what it paid is the cost of the basket. There is no business, so there is nothing for goodwill to represent. The cost simply has to be split among the assets in a sensible way, and their fair values provide the key.\n\nThe rule has two parts. First, the assets are recorded at cost, which includes the direct costs of the acquisition, such as legal fees, and that total is allocated to the assets in proportion to their relative fair values. Second, an asset acquisition never creates goodwill or a gain: if the cost is above or below the assets' total fair value, the allocation spreads the difference over them. A business combination works differently: the identifiable assets go on the books at fair value, transaction costs are expensed, and any excess of the price is goodwill.\n\nFor Grizzly, total cost is $270,000 + $6,000 = $276,000, which is $36,000 more than the $240,000 total fair value. The patent is half of the total fair value, so it takes half of the cost, $138,000, including its share of the excess. Goodwill is $0.\n\nThe chapter explains this under [Intangibles Bought with Other Assets](/textbook/far/assets/intangible-assets#intangibles-bought-with-other-assets).",
+      "text": "The question tests the accounting for an asset acquisition: buying several assets together, for one price, in a deal that is not the purchase of a business.\n\nThe idea is that Grizzly bought a basket of assets, and what it paid is the cost of the basket. There is no business, so there is nothing for goodwill to represent. The cost simply has to be split among the assets in a sensible way, and their fair values provide the key.\n\nThe rule has two parts. First, the assets are recorded at cost, which includes the direct costs of the acquisition, such as legal fees, and that total is allocated to the assets in proportion to their relative fair values. Second, an asset acquisition never creates goodwill or a gain: if the cost is above or below the assets' total fair value, the allocation spreads the difference over them. A business combination works differently: the identifiable assets go on the books at fair value, transaction costs are expensed, and any excess of the price is goodwill.\n\nFor Grizzly, total cost is $270,000 + $6,000 = $276,000, which is $36,000 more than the $240,000 total fair value. The patent is half of the total fair value, so it takes half of the cost, $138,000, including its share of the excess. Goodwill is $0.\n\nSee [Intangibles Bought with Other Assets](/textbook/far/assets/intangible-assets#intangibles-bought-with-other-assets).",
       "followups": [
         "Why does an asset acquisition never create goodwill?",
         "How is the customer list's cost amortized?",

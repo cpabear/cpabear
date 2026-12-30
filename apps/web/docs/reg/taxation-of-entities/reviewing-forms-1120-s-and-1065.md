@@ -26,7 +26,7 @@ The one thing a reviewer never does is make the message go away without fixing i
 
 <MultipleChoice id="MCQ-REG-00806">
 
-A reviewer runs the checks on a draft 2026 Form 1120-S. One message reports that Schedule M-1, line 8, which the preparer built from the book-tax workpaper, is \$7,000 higher than Schedule K, line 18. Which response is most appropriate?
+A reviewer runs the checks on a draft 2026 Form 1120-S. One message reports that Schedule M-1, line 8, which the preparer built from the book-tax workpaper, is \$7,000 higher than Schedule K, line 18. Which of the following responses is most appropriate?
 
 - Add a \$7,000 "other" reconciling item to Schedule M-1
   > A plug makes the schedules agree without explaining the difference, so whatever caused it stays in the return.
@@ -252,7 +252,7 @@ The software allocates by the percentages entered, so the reviewer checks them a
 
 <MultipleChoice id="MCQ-REG-00814">
 
-Grizzly Inc., a calendar-year S corporation, has 1,000 shares outstanding throughout 2026. Dana owned 400 shares until she sold all of them to Lee on April 30, 2026, so for 2026 Dana is treated as holding them for 120 days and Lee for 245 days of the 365-day year. Grizzly's 2026 ordinary business income is \$365,000, of which \$100,000 was earned through April 30. Grizzly did not elect to close its books. What amount of ordinary business income should Dana's 2026 Schedule K-1 report?
+Grizzly Inc., a calendar-year S corporation, has 1,000 shares outstanding throughout 2026. Dana sold all 400 of her shares to Lee on April 30, so she is treated as holding them for 120 days of the 365-day year and Lee for 245. Grizzly's 2026 ordinary business income is \$365,000, with \$100,000 earned through April 30. It did not elect to close its books. What amount of ordinary business income should Dana's 2026 Schedule K-1 report?
 
 - \$40,000
   > This allocates the \$100,000 actually earned through April 30, which is the result of electing to close the books. Grizzly made no election, so income is allocated per share, per day.
@@ -341,7 +341,7 @@ Tax capital is not outside basis. Outside basis also includes the partner's shar
 
 <MultipleChoice id="MCQ-REG-00818">
 
-Jordan's tax capital account in Kodiak Partners was \$50,000 on January 1, 2026. During 2026, Jordan contributed equipment with an adjusted basis of \$20,000 and a fair market value of \$32,000, not subject to any liability. His Schedule K-1 shows a \$30,000 share of ordinary business income, \$2,000 of tax-exempt interest, \$1,000 of nondeductible expenses, and \$25,000 of cash distributions, and his share of partnership liabilities rose from \$40,000 to \$55,000. What ending capital account should Jordan's K-1 report in item L?
+Jordan's tax capital account in Kodiak Partners was \$50,000 on January 1, 2026. During 2026, he contributed equipment with an adjusted basis of \$20,000, a fair market value of \$32,000, and no liability. His Schedule K-1 shows \$30,000 of ordinary business income, \$2,000 of tax-exempt interest, \$1,000 of nondeductible expenses, and \$25,000 of cash distributions. His share of partnership liabilities rose from \$40,000 to \$55,000. What ending capital account should his K-1 report in item L?
 
 - \$74,000
   > This leaves out the tax-exempt interest. Tax capital includes every income item, taxable or not, just as outside basis does.
@@ -482,7 +482,7 @@ Schedule K, line 14a, then follows the self-employment rules. A general partner'
 
 <MultipleChoice id="MCQ-REG-00824">
 
-Grizzly Partners' draft 2026 Form 1065 includes in salaries and wages on line 9 \$50,000 that it paid through its payroll to Jordan, a general partner with a 20% share of every item, and its payroll software issued Jordan a Form W-2. The draft reports ordinary business income of \$300,000, after deducting the \$50,000, along with \$4,000 of interest income and a \$10,000 net Section 1231 gain. No other partner was paid for services. After the reviewer corrects the return, what amount should Jordan's Schedule K-1 report as net earnings from self-employment?
+Jordan is a general partner with a 20% share of every item in Grizzly Partners, which paid him \$50,000 for services through payroll and issued him a Form W-2. Grizzly's draft 2026 Form 1065 deducts the \$50,000 as wages on line 9 and reports \$300,000 of ordinary business income after that deduction, \$4,000 of interest income, and a \$10,000 net Section 1231 gain. After the reviewer corrects the return, what amount should Jordan's Schedule K-1 report as net earnings from self-employment?
 
 - \$60,000
   > This is Jordan's share of ordinary business income alone, treating the \$50,000 as wages. A partner cannot be an employee, so the payment is a guaranteed payment and is self-employment income.
@@ -499,7 +499,7 @@ The \$50,000 moves from line 9 to line 10 as a guaranteed payment and goes on Sc
 
 <MultipleChoice id="MCQ-REG-00825">
 
-After review, Polar Partners' 2026 Form 1065 reports ordinary business income of \$240,000. That amount includes \$40,000 of Section 1245 depreciation recapture carried from Form 4797, Part II, and is after deducting a \$30,000 guaranteed payment to Sarah for services. Polar also reports \$6,000 of interest income and a \$20,000 net Section 1231 gain on Schedule K. Sarah is a general partner with a 50% share of every item other than the guaranteed payment. What amount should Sarah's Schedule K-1 report as net earnings from self-employment?
+Polar Partners' 2026 Form 1065 reports ordinary business income of \$240,000, which includes \$40,000 of Section 1245 recapture from Form 4797, Part II, and is after a \$30,000 guaranteed payment to Sarah for services. It also reports \$6,000 of interest income and a \$20,000 net Section 1231 gain. Sarah is a general partner with a 50% share of every item except the guaranteed payment. What amount should her Schedule K-1 report as net earnings from self-employment?
 
 - \$100,000
   > This leaves out the guaranteed payment. A guaranteed payment for services is self-employment income to the partner who receives it.
@@ -790,7 +790,7 @@ Each correction moves an item off page 1: add back the \$20,000 of contributions
 
 <MultipleChoice id="MCQ-REG-00831">
 
-Software flags the draft 2026 Form 1120-S of Bear Co., an S corporation: distributions are reported on Schedule K, line 16d, but compensation of officers on line 7 is zero. Bear's two shareholders are its only officers and work in the business full time. The payroll records show no wages paid to either of them in 2026; instead they took \$180,000 of cash distributions. What should the reviewer do?
+Software raises a message because Bear Co.'s draft 2026 Form 1120-S reports \$180,000 of cash distributions on Schedule K, line 16d, but no compensation of officers on line 7. The company's two shareholders are its only officers and work in the business full time, and payroll records show no wages paid to them. What should the reviewer do?
 
 - [o] Raise the reasonable compensation issue with the client
   > The return reports what happened, but the IRS can recharacterize distributions as wages subject to employment taxes. The client needs to know, and to run payroll for the owners in the future.
@@ -1060,7 +1060,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-REG-00836">
 
-Software raises four messages on the draft 2026 Form 1065 of Polar Partners, a general partnership. The reviewer has traced each amount to the source data, and each message describes the draft accurately. Which message should the reviewer clear with a workpaper note rather than a change to the return?
+Software raises four messages on the draft 2026 Form 1065 of Polar Partners, a general partnership. The reviewer has traced each amount to the source data, and each message describes the draft accurately. Which of the following messages should the reviewer clear with a workpaper note rather than a change to the return?
 
 - [o] Guaranteed payments are on both page 1 and Schedule K
   > A guaranteed payment is deducted on page 1, line 10, and reported as the partner's income on Schedule K, line 4a. That is correct by design, so a note explaining it clears the message.
@@ -1136,7 +1136,7 @@ The rental's net income, \$45,000 - \$15,000 = \$30,000, moves to Form 8825 and 
 
 <MultipleChoice id="MCQ-REG-00839">
 
-Bear Co., a calendar-year S corporation, has 1,000 shares outstanding throughout 2026. Nora owned 250 shares until she sold all of them to Derek on May 26, 2026, so for 2026 Nora is treated as holding them for 146 days and Derek for 219 days of the 365-day year. On November 2, 2026, Bear sold a warehouse it had used in its business for ten years, at a net Section 1231 gain of \$73,000. Bear's 2026 ordinary business income is \$400,000, and it did not elect to close its books. What amount of net Section 1231 gain should Nora's 2026 Schedule K-1 report?
+Bear Co., a calendar-year S corporation, has 1,000 shares outstanding throughout 2026. Nora sold all 250 of her shares to Derek on May 26, so she is treated as holding them for 146 days of the 365-day year and Derek for 219. On November 2, 2026, Bear sold a warehouse it had used for ten years, at a net Section 1231 gain of \$73,000. It did not elect to close its books. What amount of that gain should Nora's 2026 Schedule K-1 report?
 
 - \$0
   > This allocates the gain only to the shareholders on the day of the sale, which is the result of closing the books. Without that election, every item is spread evenly over the year, whenever it occurred.

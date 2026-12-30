@@ -1,6 +1,6 @@
 {
   "question": "MCQ-ISC-00188",
-  "hash": "78f4d9849bdc",
+  "hash": "372c57cd3dcd",
   "answers": [
     {
       "id": "MCQ-ISC-00188.mcq-explain-choices.v3",
@@ -19,7 +19,7 @@
       "preset": "mcq-concept",
       "text": "This question tests the family of key terms: candidate, primary, and alternate.\n\nSome tables have more than one field that could identify each record. Each of those is a candidate for the job. The designer picks one as the primary key; the rest are alternate keys, still able to identify records and still worth protecting.\n\n- A **candidate key** is any field, or minimal set of fields, that could be the primary key: unique and never NULL.\n- The **primary key** is the candidate chosen.\n- An **alternate key** is a candidate key not chosen. It should be declared `UNIQUE`, and here `NOT NULL` too, so the database keeps it unique and required.\n\n| Field | Unique? | Never missing? | Candidate key? | Role |\n|---|---|---|---|---|\n| VendorID | Yes | Yes | Yes | Primary key |\n| TaxID | Yes | Yes | Yes | Alternate key |\n| DUNSNumber | Yes | Yes | Yes | Alternate key |\n| VendorName | No | Not needed to decide | No | Ordinary field |\n\nSo Polar's table has 3 candidate keys and 2 alternate keys. The primary key is counted among the candidates but never among the alternates. Choosing the system-assigned VendorID is the usual design, because natural keys such as a TIN can change and can be missing when a vendor is first set up. Declaring TaxID `UNIQUE` then keeps the same vendor from being set up twice. See [Primary and Candidate Keys](/textbook/isc/data-management/relational-databases#primary-and-candidate-keys).",
       "followups": [
-        "Which sample table has two candidate keys?",
+        "Can a field that allows NULL be a candidate key?",
         "Can a composite key be a candidate key?",
         "Does a primary key need its own UNIQUE constraint?"
       ],

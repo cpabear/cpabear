@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02050",
+  "hash": "d44674ce091c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02050.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to provide the report with its March 8 date and no new procedures. Nothing in the statements has changed, and the auditor knows of no later event.\n\n**Ask management about events since March 8 before providing the report.** The auditor's duty to look for events ended with the report date. Reissuing the report with that date does not bring the duty back, because the date tells the lender that nothing after March 8 was looked at. The lender can ask Grizzly itself for news since then.\n\n**Provide the report with its March 8 date and no new procedures.** This is the answer. The copy says exactly what the first one said, so it needs no more evidence than the first one had.\n\n**Dual date the report, with the later date for the copy to the lender.** A second date is tied to something in the statements that was revised after the first date, such as a new note. Here nothing was revised, so there is nothing for a second date to cover. A new reader is not a new matter.\n\n**Date the copy in July, when it gives the report to Grizzly.** It seems natural to date a document on the day it is handed over. But the date of an auditor's report shows how far its evidence reaches. July would claim that the auditor had searched for events of every kind for four more months.\n\nOne more fact could change the answer. If the auditor had learned of an event that calls for a disclosure, the statements would need a note first, and the report would get a later date for it, unless the note was labeled unaudited.",
+      "followups": [
+        "What if the auditor had heard of a May fire?",
+        "Is the rule the same for a nonissuer?",
+        "What if the report goes into a registration statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02050.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "An auditor can reissue its report with the original date when nothing has changed, because that date already tells readers where the auditor's work ended.\n\nA client may ask for its report again long after the audit, for a bank, a buyer, or a longer document. The auditor's work is the same as before, so the date is too, and the auditor has no responsibility to ask about later events first. For a nonissuer the result is the same, although AU-C 560 does not call another copy a reissuance.\n\nWhat the auditor knows decides whether more is needed:\n\n- **No later event:** original date, no new procedures.\n- **An event that calls for an adjustment or an audited disclosure:** the statements are revised, the auditor works on the revision, and the report gets a later date, for that matter or as a whole.\n- **An event that needs disclosure only, put in a note labeled unaudited:** original date, because the auditor did no work on the note.\n\nTwo situations have rules of their own: a report used in a registration statement under the Securities Act of 1933, and a report reissued by a predecessor auditor.\n\nGrizzly's request falls in the first group. A July date would promise a search that never took place, so the March 8 date is both the easier choice and the honest one. See [Reissuing a Report With Its Original Date](/textbook/aud/completing-the-audit-and-reporting/subsequent-events#reissuing-a-report-with-its-original-date).",
+      "followups": [
+        "How is an unaudited note labeled?",
+        "Why does the lender accept an old date?",
+        "What does a predecessor auditor do before reissuing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02050.mcq-explain-choices": 1,
+    "MCQ-AUD-02050.mcq-concept": 1
+  }
+}

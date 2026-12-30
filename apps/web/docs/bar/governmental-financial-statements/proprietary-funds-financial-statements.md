@@ -183,7 +183,7 @@ A landfill reported in a governmental fund works differently: the fund reports o
 
 <MultipleChoice id="MCQ-BAR-00893">
 
-Grizzly County's landfill, an enterprise fund, has a total estimated capacity of 5,000,000 cubic yards. By the end of Year 1, 1,000,000 cubic yards had been used, the estimated total current cost of closure and postclosure care was \$20,000,000, and the fund had recognized a liability of \$4,000,000. During Year 2, another 750,000 cubic yards were used, and the county revised the estimated total current cost to \$22,000,000. The present value of that estimate, discounted at the county's borrowing rate, is \$14,000,000. What amount should the landfill fund report as closure and postclosure care expense for Year 2?
+Grizzly County's landfill, an enterprise fund, has an estimated capacity of 5,000,000 cubic yards. By the end of Year 1, 1,000,000 had been used, the estimated total current cost of closure and postclosure care was \$20,000,000, and the liability was \$4,000,000. In Year 2, another 750,000 were used, and the estimate was revised to \$22,000,000, with a present value of \$14,000,000. What amount should the fund report as closure and postclosure care expense for Year 2?
 
 - \$900,000
   > This applies the capacity used to the present value of the costs. GASB 18 measures the liability at estimated total current cost, which is not discounted.
@@ -314,7 +314,7 @@ The \$300,000 is amortized over 12 years, \$25,000 a year. At December 31, Year 
 
 <MultipleChoice id="MCQ-BAR-00896">
 
-On January 1, Year 2, Grizzly County's airport fund, an enterprise fund, issued new revenue bonds and placed the proceeds with an escrow agent to defease old revenue bonds. The old bonds had a net carrying amount of \$4,000,000 and 8 years left to maturity, and the amount placed in escrow, the reacquisition price, was \$3,880,000. The new bonds mature in 10 years. How should the airport fund report the \$120,000 difference?
+On January 1, Year 2, Grizzly County's airport fund, an enterprise fund, placed \$3,880,000 of proceeds from new 10-year revenue bonds in escrow to defease old revenue bonds. The old bonds had a net carrying amount of \$4,000,000 and 8 years left to maturity. How should the airport fund report the \$120,000 difference?
 
 - A gain in the operating statement for the year of the refunding
   > This is how a business reports a gain on extinguishment. GASB treats a refunding as replacing one borrowing with another, so the difference is deferred and recognized as part of interest expense.
@@ -331,7 +331,7 @@ When a refunding defeases debt, a proprietary fund reports the difference betwee
 
 <MultipleChoice id="MCQ-BAR-00897">
 
-On January 1, Year 2, Bear City's sewer fund, an enterprise fund, refunded revenue bonds with a face amount of \$9,000,000 and an unamortized premium of \$200,000, which had 10 years left to maturity. The fund paid \$9,800,000 from the proceeds of new revenue bonds to an escrow agent to defease the old bonds. The new bonds mature in 20 years, and the fund amortizes deferred amounts on the straight-line method. What amount should the sewer fund report as a deferred outflow of resources from the refunding in its December 31, Year 2, statement of net position?
+On January 1, Year 2, Bear City's sewer fund, an enterprise fund, placed \$9,800,000 of proceeds from new 20-year revenue bonds in escrow to defease old revenue bonds. The old bonds had a face amount of \$9,000,000, an unamortized premium of \$200,000, and 10 years left to maturity. The fund amortizes deferred amounts straight-line. What deferred outflow of resources should the fund report in its December 31, Year 2, statement of net position?
 
 - \$0
   > This recognizes the difference at once as a loss on extinguishment, as a business would. A proprietary fund defers it and recognizes it in interest expense over time.
@@ -853,7 +853,7 @@ Cr. Charges for Services[r] 45,000
 
 <MultipleChoice id="MCQ-BAR-00909">
 
-On January 1, Year 2, Bear City's water utility fund bought a pump for \$500,000 cash. The pump has a 10-year useful life and no salvage value and is depreciated on the straight-line method. During Year 2, the fund also paid \$200,000 of principal and \$80,000 of interest on its revenue bonds; no interest was accrued at the beginning or end of the year. What total amount of expenses should the water utility fund report for these items in Year 2?
+On January 1, Year 2, Bear City's water utility fund bought a pump for \$500,000 cash, which it depreciates straight-line over 10 years with no salvage value. During Year 2, it also paid \$200,000 of principal and \$80,000 of interest on its revenue bonds; no interest was accrued at the beginning or end of the year. What total amount of expenses should the fund report for these items in Year 2?
 
 - [o] \$130,000
   > Depreciation of \$50,000 (\$500,000 ÷ 10) plus interest expense of \$80,000.
@@ -983,7 +983,7 @@ Operating expenses are everything outside GASB 103's nonoperating categories. Sa
 
 <MultipleChoice id="MCQ-BAR-00913">
 
-During Year 2, Bear City's transit fund, an enterprise fund, received a \$900,000 state grant in cash. The grant is not restricted to capital purposes, and the state receives no goods or services in return; the grant lets the transit fund keep its fares lower than they would otherwise be. How should the fund report the grant in its statement of revenues, expenses, and changes in fund net position and in its statement of cash flows, respectively?
+A \$900,000 cash grant from the state, not restricted to capital purposes, keeps the fares of Bear City's transit fund, an enterprise fund, lower than they would otherwise be. The state receives nothing in return. How should the fund report the grant in its statement of revenues, expenses, and changes in fund net position and in its statement of cash flows, respectively?
 
 - Operating revenue; operating activities
   > This treats the grant like fares. Under GASB 103 a subsidy is nonoperating, and in the statement of cash flows an operating grant is a noncapital financing inflow.

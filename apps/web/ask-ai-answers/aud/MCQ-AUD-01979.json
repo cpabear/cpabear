@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01979",
+  "hash": "208c9d3409ba",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01979.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that a payment in the deposit was not posted to a customer's account. The list and the deposit agree at $18,600, so the money arrived and is in the bank, and only the postings are short, by $18,600 - $17,150 = $1,450.\n\n**A check on the list was taken before the deposit was made.** The check would be on the list and missing from the deposit, so the deposit slip would be the low figure. Here it equals the list. This choice is tempting because theft is the first thing a shortage brings to mind.\n\n**A payment in the deposit was not posted to a customer's account.** This is the answer. The check went from the list to the bank, and the credit to the customer was left out. The customer has paid and still shows as owing $1,450.\n\n**A check was taken from the mail before the list was made.** Nobody wrote the check down, so it is missing from all three records. The three totals would agree, and this comparison would show nothing.\n\n**A payment was posted at its full amount to the wrong customer's account.** One customer was credited too much and another too little, by the same amount. The total of the postings would still be $18,600.\n\nTo read a set like this, start with the list, which is the first record. Whatever falls short of it tells you where the payment stopped: at the bank, or at the customer's account.",
+      "followups": [
+        "Whom should the accountant ask about the $1,450?",
+        "What would the totals show if the cashier took a check?",
+        "How would the company find the check stolen before listing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01979.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how three independent records of the same payments can say where something went wrong.\n\nEach record is made at a different point, by a different party. The remittance list is written as the mail is opened, so it shows what arrived. The validated deposit slip is stamped by the bank, so it shows what the bank received. The postings show what customers were credited with. If every payment goes the whole way, the three totals are equal.\n\nWhen they are not, the one that is short points to a step:\n\n- The deposit is short: a listed payment never reached the bank. The questions start with the cashier.\n- The postings are short: the money is in the bank, and a customer was not credited. The questions go to receivables.\n\nAt Ursa, the list and the deposit are both $18,600 and the postings are $17,150, so $1,450 is in the bank and not in any customer's account. Receivables are too high by that amount until it is posted. It may be only a payment that nobody could identify, but it should not wait.\n\nThe comparison has two conditions. The person who makes it should handle neither cash nor customers' accounts. And it covers only what was listed: a check taken before the list was made is absent from all three totals, so statements to customers have to cover that risk.\n\nSee [Reading the Three Totals](/textbook/aud/internal-control/controls-in-business-processes#reading-the-three-totals).",
+      "followups": [
+        "What if the postings were higher than the list?",
+        "Why does the bank have to stamp the deposit slip?",
+        "Which assertion fails when a payment is not posted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01979.mcq-explain-choices": 1,
+    "MCQ-AUD-01979.mcq-concept": 1
+  }
+}

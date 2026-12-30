@@ -23,7 +23,7 @@ This chapter covers the work before and during a SOC examination. It starts with
 
 <MultipleChoice id="MCQ-ISC-00606">
 
-Grizzly Inc. outsources its payroll to Bear Co., whose payroll servers are hosted by Kingfisher Industries. Bear Co. engages Honeycomb & Hollow LLP to examine its payroll system and issue a SOC 1® Type 2 report. Grizzly's financial statements are audited by a different CPA firm, which obtains Bear Co.'s SOC 1® report and reads the tests of controls in it to assess control risk over payroll. Which role does the CPA firm that audits Grizzly play in this arrangement?
+Bear Co. processes payroll for Grizzly Inc. on servers hosted by Kingfisher Industries. Honeycomb & Hollow LLP issues a SOC 1® Type 2 report on Bear Co.'s system. A different CPA firm, which audits Grizzly's financial statements, uses the report to assess control risk. Which of the following roles does the firm that audits Grizzly play?
 
 - Service auditor
   > The service auditor is the CPA that examines and reports on the service organization's system and controls, here Honeycomb & Hollow. Reading the report does not make a firm the service auditor.
@@ -69,7 +69,7 @@ A Type 1 report says nothing about whether controls **operated** effectively. A 
 
 <MultipleChoice id="MCQ-ISC-00607">
 
-Illini Entertainment outsources its payroll processing to Bear Co. Illini Entertainment's auditor plans to rely on Bear Co.'s controls over payroll processing to reduce control risk in the audit of Illini Entertainment's financial statements for the year ended December 31, Year 2. Which report from Bear Co.'s service auditor would best support that plan?
+Illini Entertainment outsources its payroll processing to Bear Co. Illini Entertainment's auditor plans to rely on Bear Co.'s controls over payroll processing to reduce control risk in the audit of Illini Entertainment's financial statements for the year ended December 31, Year 2. Which of the following reports from Bear Co.'s service auditor would best support that plan?
 
 - [o] A SOC 1® Type 2 report for the year ended December 31, Year 2
   > A SOC 1® report addresses controls relevant to user entities' internal control over financial reporting, and a Type 2 report gives an opinion on operating effectiveness throughout a period, here one that matches the year under audit.
@@ -117,7 +117,7 @@ The two sets of criteria do different jobs: the description criteria measure the
 
 <MultipleChoice id="MCQ-ISC-00609">
 
-Grizzly Inc. engages Honeycomb & Hollow LLP for a SOC for Cybersecurity examination. Grizzly, which has 2,400 employees and no user entities, prepares a description of its cybersecurity risk management program and selects the NIST Cybersecurity Framework as its control criteria. Against which criteria will the practitioner evaluate the description itself?
+Grizzly Inc. engages Honeycomb & Hollow LLP for a SOC for Cybersecurity examination. Grizzly, which has 2,400 employees and no user entities, prepares a description of its cybersecurity risk management program and selects the NIST Cybersecurity Framework as its control criteria. Against which of the following criteria will the practitioner evaluate the description itself?
 
 - The NIST Cybersecurity Framework that management selected
   > The framework management selected is the control criteria, used to evaluate whether the controls were effective to achieve Grizzly's cybersecurity objectives. The description is measured by a different set of criteria.
@@ -134,7 +134,7 @@ A SOC for Cybersecurity examination uses two sets of criteria. The description c
 
 <MultipleChoice id="MCQ-ISC-00610">
 
-Panda Industries engages Honeycomb & Hollow LLP for a SOC for Cybersecurity examination. Panda's security team has used ISO/IEC 27001 to manage information security for years, and management wants to use it, rather than the Trust Services Criteria, as the control criteria. Panda plans to give the report to its investors and lenders. What should the practitioner conclude about management's choice?
+For its SOC for Cybersecurity examination, Panda Industries wants to use ISO/IEC 27001, rather than the Trust Services Criteria, as the control criteria. It plans to give the report to investors and lenders. What should the practitioner conclude about management's choice?
 
 - Panda may not, since the Trust Services Criteria are required
   > The Trust Services Criteria for security, availability, and confidentiality are one suitable choice of control criteria, not the only one.
@@ -159,7 +159,7 @@ A Type 1 report is a starting point, not a substitute. User auditors who plan to
 
 <MultipleChoice id="MCQ-ISC-00611">
 
-Sun Bear Co. began administering employee benefits for employers on a newly built system on October 1, Year 2. Several employers ask for a SOC 1® report on the system before their auditors begin year-end work in January, Year 3, and want to know at least whether Sun Bear's controls are suitably designed and in place. Sun Bear engages Honeycomb & Hollow LLP in November, Year 2. Which report fits Sun Bear's situation?
+Sun Bear Co. began administering employee benefits on a new system on October 1, Year 2. Before their auditors begin work in January, Year 3, employers want a SOC 1® report on whether the controls are suitably designed and in place. Which of the following reports fits Sun Bear's situation?
 
 - A Type 2 report for the year ended December 31, Year 2
   > The system did not exist until October 1, so neither the description nor the controls could cover a year that began nine months earlier.
@@ -258,7 +258,7 @@ The Trust Services Criteria have two layers. The common criteria (CC1 through CC
 
 <MultipleChoice id="MCQ-ISC-00614">
 
-In Kodiak Corp.'s SOC 2® examination covering security, the service auditor maps each of Kodiak's controls to the Trust Services Criteria. Which control maps to the supplemental criteria (CC6 through CC9) rather than to a criterion that restates one of COSO's principles?
+In Kodiak Corp.'s SOC 2® examination covering security, the service auditor maps each of Kodiak's controls to the Trust Services Criteria. Which of the following controls maps to the supplemental criteria (CC6 through CC9) rather than to a criterion that restates one of COSO's principles?
 
 - [o] Each production change is tested and approved before it is deployed
   > Change management is criterion CC8, one of the supplemental criteria that add security detail COSO's principles do not spell out.
@@ -291,7 +291,7 @@ Two pairs are easy to mix up. Availability asks whether the system is up and can
 
 <MultipleChoice id="MCQ-ISC-00615">
 
-Kingfisher Industries keeps backup copies of its hosting customers' databases, which hold the customers' contracts, pricing, and unreleased financial results. Its agreements commit Kingfisher to keep the backups from anyone a customer has not authorized and to destroy them within 30 days after a customer leaves. Kingfisher's SOC 2® examination will cover security. Which other category addresses these commitments?
+Kingfisher Industries keeps backup copies of its hosting customers' databases, which hold the customers' contracts, pricing, and unreleased financial results. Its agreements commit Kingfisher to keep the backups from anyone a customer has not authorized and to destroy them within 30 days after a customer leaves. Kingfisher's SOC 2® examination will cover security. Which of the following other categories addresses these commitments?
 
 - Availability
   > Availability asks whether information and systems are available for operation and use. Kingfisher's commitments are about who may see the backups and how they are destroyed.
@@ -324,7 +324,7 @@ Notice the pattern. A SOC 1® description must **fairly present** the system; a 
 
 <MultipleChoice id="MCQ-ISC-00616">
 
-Bear Co.'s management gives its service auditor a written assertion stating that (a) the description presents Bear Co.'s system as designed and implemented as of June 30, Year 2, in accordance with the description criteria, and (b) the controls stated in the description were suitably designed as of that date to provide reasonable assurance that Bear Co.'s service commitments and system requirements would be achieved based on the applicable trust services criteria. For which engagement is this assertion written?
+Bear Co.'s management asserts that, as of June 30, Year 2, the description presents its system in accordance with the description criteria and the controls were suitably designed to achieve its service commitments and system requirements based on the applicable trust services criteria. For which of the following engagements is this assertion written?
 
 - A SOC 1® Type 1 examination
   > A SOC 1® assertion says that the description fairly presents the system and that controls were suitably designed to achieve the control objectives. It does not refer to description criteria or trust services criteria.
@@ -372,7 +372,7 @@ If a condition is not met, the service auditor explains what is missing and decl
 
 <MultipleChoice id="MCQ-ISC-00618">
 
-Kodiak Corp. processes medical claims for health insurers, deciding each claim and paying providers on the insurers' behalf. It asks Honeycomb & Hollow LLP for a SOC 1® Type 2 report whose only control objectives cover visitor sign-in at its headquarters and the formatting of the monthly statements it mails to insurers. The claims decisions and payments, which determine the claims expense insurers record, would be left out. What should Honeycomb & Hollow do?
+Kodiak Corp., which decides and pays medical claims for health insurers, asks Honeycomb & Hollow LLP for a SOC 1® Type 2 report whose only control objectives cover visitor sign-in at its headquarters and the formatting of statements it mails to insurers. Which of the following should Honeycomb & Hollow do?
 
 - [o] Decline unless the objectives cover the claims services
   > A scope this narrow would make the report unlikely to be useful to user entities and their auditors, which is a reason not to accept. Broadening the objectives to the services that affect insurers' financial reporting would cure it.
@@ -389,7 +389,7 @@ One condition for accepting a SOC 1® engagement is that the scope of the engage
 
 <MultipleChoice id="MCQ-ISC-00619">
 
-Polar Inc. asks Honeycomb & Hollow LLP to perform its first SOC 2® Type 2 examination. In discussing the terms, Polar's CEO says the service auditor may inspect any records it wants, but that Polar's system administrators, who operate most of the access and change controls, are too busy to answer its questions or be observed at work. Polar has 1,850 customers waiting for the report. What should Honeycomb & Hollow do?
+Polar Inc. asks Honeycomb & Hollow LLP to perform its SOC 2® Type 2 examination. Polar's CEO says that the firm may inspect any records but may not question or observe the system administrators, who operate most of the access and change controls. What should Honeycomb & Hollow do?
 
 - Accept and rely on inspection of records in place of inquiry
   > Inquiry and observation of the people who run the controls are part of the evidence the service auditor needs, and management must agree in advance to unrestricted access to them. Inspection cannot make up for what the restriction removes.
@@ -400,7 +400,7 @@ Polar Inc. asks Honeycomb & Hollow LLP to perform its first SOC 2® Type 2 exami
 - Accept if Polar's assertion discloses the restriction on access
   > Disclosing a restriction in the assertion does not remove it. The condition is management's agreement to provide access.
 
-Before accepting a SOC engagement, the service auditor confirms that it has the competence to do the work, that the criteria are suitable and available, that it can obtain sufficient appropriate evidence, that the scope is not too limited to be useful, and that management accepts its responsibilities, including providing access to all relevant information and unrestricted access to the personnel from whom the service auditor determines it needs evidence. Polar's administrators operate the controls being examined, so asking them how the controls work and watching them work is part of that evidence. The customers waiting for the report do not change the requirement. Honeycomb & Hollow should explain it and decline unless Polar agrees.
+Before accepting a SOC engagement, the service auditor confirms that it has the competence to do the work, that the criteria are suitable and available, that it can obtain sufficient appropriate evidence, that the scope is not too limited to be useful, and that management accepts its responsibilities, including providing access to all relevant information and unrestricted access to the personnel from whom the service auditor determines it needs evidence. Polar's administrators operate the controls being examined, so asking them how the controls work and watching them work is part of that evidence. Honeycomb & Hollow should explain the requirement and decline unless Polar agrees.
 
 </MultipleChoice>
 
@@ -423,7 +423,7 @@ The usual threats to independence apply:
 
 <MultipleChoice id="MCQ-ISC-00620">
 
-Last year, Honeycomb & Hollow LLP designed and implemented the physical access controls at Kingfisher Industries' data center in a consulting engagement for Kingfisher. Bear Co., whose payroll servers Kingfisher hosts, now asks Honeycomb & Hollow to perform Bear Co.'s SOC 2® Type 2 examination. Kingfisher is a subservice organization of Bear Co., and Honeycomb & Hollow is independent of Bear Co. Under which approach could Honeycomb & Hollow accept the engagement?
+Last year, Honeycomb & Hollow LLP designed and implemented physical access controls at Kingfisher Industries, a subservice organization that hosts Bear Co.'s payroll servers. The firm, which is independent of Bear Co., is now asked to perform Bear Co.'s SOC 2® Type 2 examination. Under which approach could the firm accept the engagement?
 
 - [o] If Bear Co. presents Kingfisher using the carve-out method
   > Under the carve-out method, Kingfisher's controls are excluded from the examination and not tested, so Honeycomb & Hollow would not evaluate its own work, and independence from Kingfisher is not required.
@@ -472,7 +472,7 @@ The firm also documents its understanding with the client: the objectives of the
 
 <MultipleChoice id="MCQ-ISC-00622">
 
-Kodiak Corp. engages Honeycomb & Hollow LLP for a readiness assessment against the Trust Services Criteria and plans to engage the same firm for its first SOC 2® Type 2 examination next year. The assessment finds that no one reviews changes to Kodiak's firewall rules. Which arrangement for closing the gap would allow Honeycomb & Hollow to remain independent for the examination?
+In a readiness assessment against the Trust Services Criteria, Honeycomb & Hollow LLP finds that no one at Kodiak Corp. reviews changes to firewall rules. The firm will perform Kodiak's first SOC 2® Type 2 examination next year. Which of the following arrangements for closing the gap would allow the firm to remain independent?
 
 - The firm writes and installs a firewall review procedure for Kodiak
   > Designing and implementing a control is a management responsibility. A firm that did so would later be examining its own work, and its independence would be impaired.
@@ -554,7 +554,7 @@ In a SOC engagement, materiality relates to the description and the controls, an
 
 <MultipleChoice id="MCQ-ISC-00625">
 
-Bear Co.'s SOC 1® Type 2 description states a control objective that changes to the payroll master file are authorized. The service auditor learns that Bear Co.'s management never identified the risks that threaten that objective; its controls were carried over unchanged from a prior system. Which matter does this most directly affect?
+Bear Co.'s SOC 1® Type 2 description states a control objective that changes to the payroll master file are authorized. The service auditor learns that Bear Co.'s management never identified the risks that threaten that objective; its controls were carried over unchanged from a prior system. Which of the following matters does this most directly affect?
 
 - [o] Whether the controls are suitably designed for the objective
   > In a SOC 1® engagement, management's identification of the risks that threaten a control objective is one of the criteria for deciding whether the controls are suitably designed to achieve it.
@@ -571,7 +571,7 @@ The service organization's risk assessment matters in both kinds of engagement, 
 
 <MultipleChoice id="MCQ-ISC-00626">
 
-Honeycomb & Hollow LLP is planning Polar Inc.'s SOC 2® Type 2 examination for Year 2 and assessing the risk that Polar's change management controls did not operate effectively. Which finding would most likely lead the service auditor to increase its testing of those controls?
+Honeycomb & Hollow LLP is planning Polar Inc.'s SOC 2® Type 2 examination for Year 2 and assessing the risk that Polar's change management controls did not operate effectively. Which of the following findings would most likely lead the service auditor to increase its testing of those controls?
 
 - Polar's internal audit function tested the controls during Year 2 and found no deviations
   > Competent, objective work by internal audit can help the service auditor plan its own procedures. It does not raise the risk that the controls failed.
@@ -640,7 +640,7 @@ The inclusive method gives users one report that covers the whole chain, but it 
 
 <MultipleChoice id="MCQ-ISC-00628">
 
-Bear Co. is preparing for its first SOC 2® Type 2 examination and must decide how to present each of its subservice organizations. Which circumstance would most likely lead Bear Co. to present a subservice organization by the inclusive method?
+Bear Co. is preparing for its first SOC 2® Type 2 examination and must decide how to present each of its subservice organizations. Which of the following circumstances would most likely lead Bear Co. to present a subservice organization by the inclusive method?
 
 - The subservice organization is a large cloud host with its own SOC 2® report
   > A large cloud host rarely agrees to be tested in a customer's examination, and its own SOC 2® report gives users separate assurance. That points to the carve-out method.
@@ -682,7 +682,7 @@ Once the engagement is under way, the method is not a tool for managing the opin
 
 <MultipleChoice id="MCQ-ISC-00630">
 
-Polar Inc. is preparing for a SOC 2® Type 2 examination of Polar Ledger. Two vendors are subservice organizations: a large cloud host that will not allow customers' service auditors to test its controls but issues its own SOC 2® report, and Polar Ltd., Polar's subsidiary that imports customers' bank transactions, which agrees to be tested and to provide a written assertion. Polar wants its report to cover the subsidiary's controls, which its customers have asked about. How should Polar present them?
+Polar Inc.'s cloud host, which has its own SOC 2® report, will not allow testing of its controls for Polar's SOC 2® Type 2 examination. Polar's subsidiary, Polar Ltd., agrees to be tested and to provide a written assertion, and Polar wants its controls covered. How should Polar present these two subservice organizations?
 
 - [o] Carve out the host and include the subsidiary
   > Each subservice organization gets its own method. The host's refusal to take part calls for the carve-out method, and the cooperating subsidiary can be included, as Polar wants.
@@ -699,7 +699,7 @@ Management chooses the inclusive or carve-out method for each subservice organiz
 
 <MultipleChoice id="MCQ-ISC-00631">
 
-Midway through Bear Co.'s SOC 1® Type 2 examination, Honeycomb & Hollow LLP finds deviations in the controls over the control objective for timely payroll tax deposits. Bear Co. asks to remove that control objective from its description and from the engagement, giving no reason except that it expects the opinion on that objective to be qualified. How should the service auditor respond?
+During Bear Co.'s SOC 1® Type 2 examination, Honeycomb & Hollow LLP finds deviations in the controls over timely payroll tax deposits. Expecting a qualified opinion on that control objective, Bear Co. asks to remove it from the description and from the engagement. How should the service auditor respond?
 
 - Agree, since management specifies the control objectives in SOC 1®
   > Management does specify the control objectives, but once the engagement is under way a change in its terms needs a reasonable justification, and avoiding a modified opinion is not one.
@@ -804,7 +804,7 @@ Complementary user entity controls are controls that management, in designing th
 
 <MultipleChoice id="MCQ-ISC-00635">
 
-Grizzly Inc. uses Bear Co. to process its payroll. Bear Co.'s SOC 1® Type 2 report, which has an unmodified opinion, lists a complementary user entity control: each employer notifies Bear Co. promptly when an employee authorized to use Bear Co.'s client portal leaves. Grizzly's auditor plans to rely on Bear Co.'s controls to reduce control risk over payroll. What should Grizzly's auditor do about this CUEC?
+Bear Co.'s SOC 1® Type 2 report on its payroll system has an unmodified opinion and lists a complementary user entity control (CUEC): employers promptly notify Bear Co. when an authorized portal user leaves. The auditor of Grizzly Inc., an employer, plans to rely on Bear Co.'s controls. What should the auditor do about this CUEC?
 
 - Rely on the report without further work, since the CUEC is disclosed
   > Disclosure tells user entities and their auditors what is expected of them. It does not show that Grizzly does it.
@@ -835,7 +835,7 @@ The common criteria on communication (CC2.2 for internal communication and CC2.3
 
 <MultipleChoice id="MCQ-ISC-00636">
 
-Polar Inc.'s SOC 2® description states that customers report outages and suspected security problems through its help desk portal, which routes each report to the right team for resolution. Which procedure would give the service auditor the best evidence that reports received through the portal reach the right people and are resolved?
+Polar Inc.'s SOC 2® description states that customers report outages and suspected security problems through its help desk portal, which routes each report to the right team for resolution. Which of the following procedures would give the service auditor the best evidence that reports received through the portal reach the right people and are resolved?
 
 - Inspect the support page on Polar's website that tells customers how to report
   > The website shows that external users are told how to report. It says nothing about what happens to a report once it arrives.
@@ -852,7 +852,7 @@ The communication criteria (CC2.2 and CC2.3) expect the service organization to 
 
 <MultipleChoice id="MCQ-ISC-00637">
 
-Polar Inc.'s subscription agreement tells customers how to report outages and suspected security problems to Polar and commits Polar to notify customers of any incident that affects their data. Polar's employee handbook tells staff to report security concerns to a security mailbox. Which criterion do the subscription agreement's reporting procedures most directly address?
+Polar Inc.'s subscription agreement tells customers how to report outages and suspected security problems to Polar and commits Polar to notify customers of any incident that affects their data. Polar's employee handbook tells staff to report security concerns to a security mailbox. Which of the following criteria do the subscription agreement's reporting procedures most directly address?
 
 - CC2.2, internal communication
   > CC2.2 covers communication with the entity's own personnel, such as the handbook's instructions to staff. Customers are external users.
@@ -877,7 +877,7 @@ A separate line works only if it really is separate. Reports should reach someon
 
 <MultipleChoice id="MCQ-ISC-00638">
 
-Bear Co.'s payroll operations staff are told to report concerns about controls, including suspected misconduct, to their shift supervisor, who logs each report in the operations ticket system. Bear Co. has 210 operations staff working three shifts. Which additional mechanism would serve as a separate communication line under the communication criteria?
+Bear Co.'s payroll operations staff are told to report concerns about controls, including suspected misconduct, to their shift supervisor, who logs each report in the operations ticket system. Bear Co. has 210 operations staff working three shifts. Which of the following additional mechanisms would serve as a separate communication line under the communication criteria?
 
 - A new ticket category for control concerns in the same operations system
   > A new category in the same system still depends on the supervisors who log reports. It is the normal channel organized differently, not a separate line.
@@ -908,7 +908,7 @@ A **deviation** is an instance in which a control did not operate as designed. T
 
 <MultipleChoice id="MCQ-ISC-00639">
 
-Polar Inc.'s SOC 2® Type 2 examination covers January 1 to December 31, Year 2. Through June 30, a change advisory board approved each production change at a weekly meeting. On July 1, Polar replaced the board with an automated pipeline that blocks any change without a second engineer's approval. Polar's description presents both controls. Which testing approach is appropriate?
+Polar Inc.'s SOC 2® Type 2 examination covers calendar Year 2. On July 1, an automated pipeline that requires a second engineer's approval replaced the change advisory board's weekly approval of production changes. Polar's description presents both controls. Which of the following testing approaches is appropriate?
 
 - Test only the pipeline, since it was the control in place at the end of the period
   > A Type 2 opinion covers the whole period. Testing only the control in place at year-end would leave the first six months without evidence.
@@ -925,7 +925,7 @@ A Type 2 opinion covers operating effectiveness throughout the period, so testin
 
 <MultipleChoice id="MCQ-ISC-00640">
 
-Honeycomb & Hollow LLP performed Bear Co.'s SOC 2® Type 2 examinations for Year 1 and Year 2 and found that Bear Co.'s quarterly user access review operated without deviations in both years. For the Year 3 examination, a senior on the engagement proposes testing only the fourth-quarter review and relying on the Year 1 and Year 2 results for the rest. Which response is appropriate?
+Bear Co.'s quarterly user access review operated without deviations in its SOC 2® Type 2 examinations for Year 1 and Year 2. For Year 3, a senior proposes testing only the fourth-quarter review and relying on the prior years' results for the rest. Which of the following responses is appropriate?
 
 - [o] Reject it, since prior years' evidence cannot reduce Year 3 testing
   > Evidence from prior examinations about how controls operated in prior periods does not provide a basis for reducing testing in the current period, even when combined with current evidence.
@@ -958,7 +958,7 @@ If management refuses to provide requested representations, the service auditor 
 
 <MultipleChoice id="MCQ-ISC-00641">
 
-Honeycomb & Hollow LLP is performing Polar Inc.'s SOC 2® Type 2 examination for the year ended December 31, Year 1. Polar's management delivered its description and assertion on February 10, Year 2; the engagement team finished its testing on February 20, Year 2; and the service auditor's report is dated March 3, Year 2. As of what date should management's written representations be made?
+In Polar Inc.'s SOC 2® Type 2 examination for the year ended December 31, Year 1, management delivered its assertion on February 10, Year 2, testing ended on February 20, and the service auditor's report is dated March 3. As of what date should management's written representations be made?
 
 - December 31, Year 1, the end of the period
   > The representations address the period, but they must speak as of the end of the service auditor's work, which runs well past the period end. Events up to the report date matter too.
@@ -1009,7 +1009,7 @@ Two time windows follow the end of the period (or the as-of date of a Type 1 rep
 
 <MultipleChoice id="MCQ-ISC-00643">
 
-Honeycomb & Hollow LLP is performing Bear Co.'s SOC 2® Type 2 examination for the year ended December 31, Year 1, and plans to date its report March 6, Year 2. On February 10, Year 2, Bear Co. moves its payroll system to a new hosting provider. The service auditor concludes that users would be misled if they did not know of the move, but Bear Co.'s management declines to mention it in the description. What should the service auditor do?
+Bear Co.'s SOC 2® Type 2 report for the year ended December 31, Year 1, will be dated March 6, Year 2. On February 10, Bear Co. moves its payroll system to a new hosting provider. Users would be misled without knowing of this, but management declines to mention it in the description. What should the service auditor do?
 
 - [o] Disclose the move in the service auditor's report
   > When management does not disclose a subsequent event that users need to know about to avoid being misled, the service auditor discloses it in its own report.
@@ -1026,7 +1026,7 @@ Subsequent events occur between the end of the period and the date of the servic
 
 <MultipleChoice id="MCQ-ISC-00644">
 
-Honeycomb & Hollow LLP dated and issued its report on Polar Inc.'s SOC 2® Type 2 examination for Year 1 on March 3, Year 2. In May, Year 2, a former Polar employee tells the engagement partner that Polar's weekly access reviews in the fourth quarter of Year 1 were never performed and that the sign-offs the service auditor inspected were fabricated. What should the service auditor do first?
+In May, Year 2, after the report on Polar Inc.'s SOC 2® Type 2 examination for Year 1 was issued on March 3, a former employee tells the service auditor that the fourth quarter's weekly access reviews were never performed and their sign-offs were fabricated. What should the service auditor do first?
 
 - Nothing, since its responsibility ended when the report was dated and issued
   > The service auditor has no duty to search for facts after the report date, but once facts like these come to its attention, it must act on them.
@@ -1087,7 +1087,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-ISC-00645">
 
-Bear Co. presents Kingfisher Industries, which hosts its payroll servers, by the carve-out method. Kingfisher engages its own service auditor for a SOC 2® Type 2 examination of its hosting services, and Bear Co. obtains Kingfisher's report each year to monitor it. In Kingfisher's examination, which role does Bear Co. play?
+Bear Co. presents Kingfisher Industries, which hosts its payroll servers, by the carve-out method. Kingfisher engages its own service auditor for a SOC 2® Type 2 examination of its hosting services, and Bear Co. obtains Kingfisher's report each year to monitor it. In Kingfisher's examination, which of the following roles does Bear Co. play?
 
 - Service organization
   > Bear Co. is the service organization in the examination of its own payroll system. In Kingfisher's examination, Kingfisher is the service organization.
@@ -1104,7 +1104,7 @@ Roles belong to an examination, not to a company. In Bear Co.'s own examination,
 
 <MultipleChoice id="MCQ-ISC-00646">
 
-In Polar Inc.'s SOC 2® Type 2 examination, the service auditor maps Polar's controls to criterion CC6.1 on logical access security. Polar's controls address all but one of the points of focus listed for CC6.1; the remaining point concerns a kind of technology Polar does not use. No deviations were found in the controls tested for CC6.1. How does the unaddressed point of focus affect whether CC6.1 is met?
+In a SOC 2® Type 2 examination, Polar Inc.'s controls address all but one of the points of focus for criterion CC6.1 on logical access security. No deviations were found, and the remaining point concerns technology that Polar does not use. How does the unaddressed point affect whether CC6.1 is met?
 
 - CC6.1 cannot be met until Polar adds a control for that point
   > Points of focus are guidance about characteristics often relevant to a criterion, not requirements. A point that does not fit Polar's system needs no control.
@@ -1121,7 +1121,7 @@ Each Trust Services criterion comes with points of focus that describe character
 
 <MultipleChoice id="MCQ-ISC-00647">
 
-Kodiak Corp. wants a report on its claims platform's controls over security and availability that it can post on its public website for anyone to read. Honeycomb & Hollow LLP will examine the controls for the year ended June 30, Year 2. Which statement belongs in the assertion that Kodiak's management provides for that report?
+Kodiak Corp. wants a report on its claims platform's controls over security and availability that it can post on its public website for anyone to read. Honeycomb & Hollow LLP will examine the controls for the year ended June 30, Year 2. Which of the following statements belongs in the assertion that Kodiak's management provides for that report?
 
 - The description fairly presents the system as designed and implemented
   > Fair presentation of the description is part of a SOC 1® assertion. Kodiak's subject is security and availability, and a report for the public has no detailed description.
@@ -1138,7 +1138,7 @@ Two steps lead to the answer. First, the intended users decide the report: SOC 1
 
 <MultipleChoice id="MCQ-ISC-00648">
 
-Honeycomb & Hollow LLP is performing Polar Inc.'s SOC 2® Type 2 examination. Polar's sales director asks the engagement partner to join sales calls with prospective customers to vouch for Polar Ledger's security and urge them to subscribe. Polar would pay a separate fee for the partner's time. Which threat to independence would this create?
+Honeycomb & Hollow LLP is performing Polar Inc.'s SOC 2® Type 2 examination. Polar's sales director asks the engagement partner to join sales calls with prospective customers to vouch for Polar Ledger's security and urge them to subscribe. Polar would pay a separate fee for the partner's time. Which of the following threats to independence would this create?
 
 - [o] Advocacy
   > Promoting an attest client's services to its prospective customers is an advocacy threat: the firm would be championing the client's interests and position, which compromises its objectivity.
@@ -1155,7 +1155,7 @@ The usual independence threats in a SOC engagement are self-review (examining co
 
 <MultipleChoice id="MCQ-ISC-00649">
 
-Polar Inc.'s SOC 2® Type 2 examination covers security and confidentiality. Testing Polar's control that disables a departing employee's accounts within 24 hours, the service auditor finds 1 deviation in a sample of 40 terminations: the account of a departed database administrator, with access to every customer's confidential data, stayed active for 5 weeks. The service auditor's plan allowed up to 2 deviations in the sample for this control. How should the service auditor evaluate the deviation?
+Testing 40 terminations in Polar Inc.'s SOC 2® Type 2 examination of security and confidentiality, the service auditor finds 1 deviation, within the 2 its plan allowed. A departed database administrator's access to every customer's confidential data lasted 5 weeks, not the 24 hours allowed. How should the service auditor evaluate the deviation?
 
 - Treat it as immaterial, since the rate is within the tolerable rate
   > The tolerable rate is the quantitative factor, but qualitative factors carry great weight in a SOC 2® engagement. The nature of this account can matter more than the count.
@@ -1166,13 +1166,13 @@ Polar Inc.'s SOC 2® Type 2 examination covers security and confidentiality. Tes
 - Disregard it, since no misuse of the account has been found
   > A deviation is an instance in which a control did not operate as designed, whether or not harm followed. The exposure it created is what the service auditor weighs.
 
-Two parts of the chapter apply. The testing rules require the service auditor to investigate the nature and cause of every deviation, decide whether the control operated effectively, and report the deviation in the results whatever it concludes. The materiality rules say that in SOC 2® qualitative factors, such as the nature of the criterion, the sensitivity of the data, and the effect on users, carry great weight beside the tolerable rate. One deviation is within the tolerable rate, but an administrator account with access to all customers' confidential data left active for 5 weeks may still be material to whether the access and confidentiality criteria were met.
+Two rules apply. The service auditor investigates the nature and cause of every deviation, decides whether the control operated effectively, and reports the deviation in the results whatever it concludes. And in judging materiality in SOC 2®, qualitative factors, such as the nature of the criterion, the sensitivity of the data, and the effect on users, carry great weight beside the tolerable rate. One deviation is within the tolerable rate, but an administrator account with access to all customers' confidential data left active for 5 weeks may still be material to whether the access and confidentiality criteria were met.
 
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00650">
 
-Polar Inc.'s risk assessment, documented for its SOC 2® Type 2 examination, identifies threats from outside attackers, system failures, and vendor problems. Polar's management did not consider the potential for fraud, such as employees altering customer data or managers overriding controls. Which criterion does this omission most directly affect?
+Polar Inc.'s risk assessment, documented for its SOC 2® Type 2 examination, identifies threats from outside attackers, system failures, and vendor problems. Polar's management did not consider the potential for fraud, such as employees altering customer data or managers overriding controls. Which of the following criteria does this omission most directly affect?
 
 - CC1.1, commitment to integrity and ethical values
   > CC1.1 restates COSO's principle on commitment to integrity and ethical values, part of the control environment. A risk assessment that leaves out fraud falls under the risk assessment criteria.
@@ -1189,7 +1189,7 @@ In a SOC 2® engagement, the service organization's risk assessment is itself ev
 
 <MultipleChoice id="MCQ-ISC-00651">
 
-Planning Bear Co.'s SOC 2® Type 2 examination for Year 2, Honeycomb & Hollow LLP learns that in August, Year 2, Bear Co. moved its payroll database to a new platform. Management says the access and change controls over the database were the same before and after the move. Bear Co.'s Year 1 report showed no exceptions for those controls. How should the move affect the service auditor's plan?
+In August, Year 2, Bear Co. moved its payroll database to a new platform. Management says that the access and change controls over it did not change, and the Year 1 SOC 2® Type 2 report showed no exceptions for them. How should the move affect the plan for the Year 2 examination?
 
 - Test the controls only after the move, on the current platform
   > A Type 2 opinion covers the whole period. Testing only after August would leave the first seven months without evidence.
@@ -1206,7 +1206,7 @@ Among the matters the service auditor considers in assessing risk are significan
 
 <MultipleChoice id="MCQ-ISC-00652">
 
-Bear Co. presents Kingfisher Industries by the carve-out method in its SOC 2® Type 2 examination. Bear Co.'s description states that each year its vendor manager reviews Kingfisher's SOC 2® report, evaluates each exception in it, and follows up on those that affect Bear Co. The service auditor finds that the vendor manager read and signed off on Kingfisher's Year 2 report but never evaluated or followed up on two exceptions in Kingfisher's physical access controls that the report lists. How should the service auditor treat this finding?
+Bear Co.'s SOC 2® Type 2 description, which carves out Kingfisher Industries, says that Bear Co. evaluates each exception in Kingfisher's annual SOC 2® report and follows up on those that affect it. For Year 2, the vendor manager signed off but did neither for two physical access exceptions. How should the service auditor treat this finding?
 
 - As a deviation in Kingfisher's CSOCs, reported in Bear Co.'s results
   > Kingfisher's controls are carved out and not evaluated in Bear Co.'s examination. Kingfisher's own report already presents its exceptions.
@@ -1234,13 +1234,13 @@ Polar Inc.'s SOC 2® description states that Polar tells customers how to report
 - Neither, since incident reporting involves parties outside Polar
   > Polar's mechanisms for telling customers how to report are Polar's own controls, even though customers use them, so they are tested.
 
-Two parts of the chapter meet here. The communication criteria expect Polar to tell its external users how to report failures, incidents, concerns, and complaints, and the service auditor performs procedures on those mechanisms: inspecting the agreement and the support site, asking how reports are received, and tracing reports to resolution. The customers' own reporting is a complementary user entity control: assumed in the system's design, listed in the description, and not tested, because it operates at the user entities. The opinion is conditioned on customers performing it.
+Two rules meet here. The communication criteria expect Polar to tell its external users how to report failures, incidents, concerns, and complaints, and the service auditor performs procedures on those mechanisms: inspecting the agreement and the support site, asking how reports are received, and tracing reports to resolution. The customers' own reporting is a complementary user entity control: assumed in the system's design, listed in the description, and not tested, because it operates at the user entities. The opinion is conditioned on customers performing it.
 
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00654">
 
-Polar Ledger automatically rejects any bank feed file whose record count does not match the count in the file's trailer. Polar Inc.'s SOC 2® Type 2 examination covers the year ended December 31, Year 2, and Polar receives about 9,000 bank feed files a year. The service auditor has tested Polar's change management controls for the whole year, found that they operated effectively, and confirmed that the matching program was not changed during the year. What is the fewest instances of the automated check that could support its operation for the year?
+Polar Inc.'s platform automatically rejects any bank feed file whose record count does not match its trailer. During Polar's SOC 2® Type 2 examination year, the platform checked 9,000 files, change management controls operated effectively, and the program did not change. What is the fewest instances of the check that could support its operation for the year?
 
 - [o] 1 instance
   > An automated control performs the same way every time unless it is changed. With effective general IT controls over changes all year and no changes to the program, testing one instance can support its operation for the period.
@@ -1257,7 +1257,7 @@ Sample sizes for manual controls depend on how often the control operates and ho
 
 <MultipleChoice id="MCQ-ISC-00655">
 
-In Bear Co.'s SOC 1® Type 2 examination, the service auditor tests the control requiring a supervisor's approval before an employee's direct deposit account is changed and finds that 2 of the 40 changes sampled carried approvals forged by a payroll clerk, who used them to redirect \$18,000 of an employer's payroll to accounts the clerk controlled. Bear Co. has since dismissed the clerk, told the employer what happened, and repaid it. Besides reporting the deviations, what should the service auditor do?
+In Bear Co.'s SOC 1® Type 2 examination, 2 of the 40 direct deposit changes sampled carried supervisor approvals forged by a payroll clerk, who redirected \$18,000. Bear Co. has dismissed the clerk and has told and repaid the affected employer. Besides reporting the deviations, what should the service auditor do?
 
 - Nothing more, since Bear Co. has dismissed the clerk
   > Dismissing the clerk does not erase deviations during the period or show that other controls were sound. Fraud calls for more than reporting.
@@ -1308,7 +1308,7 @@ Management's written representations are required in every SOC 1® and SOC 2® e
 
 <MultipleChoice id="MCQ-ISC-00658">
 
-Polar Inc. commits to 99.95% monthly uptime for Polar Ledger. Its SOC 2® Type 2 examination covers security and availability for the year ended December 31, Year 1, and the service auditor's report will be dated February 26, Year 2. On January 20, Year 2, Polar's engineers find that a failover misconfiguration caused a 9-hour outage in October, Year 1, which Polar had recorded as planned maintenance. How should the service auditor treat this discovery?
+Polar Inc. commits to 99.95% monthly uptime. On January 20, Year 2, before the February 26 report date of its SOC 2® Type 2 examination for Year 1, which covers availability, Polar finds that a failover misconfiguration caused a 9-hour outage in October, recorded as planned maintenance. How should the service auditor treat this discovery?
 
 - As a condition arising after the period, disclosed only if users would be misled
   > The outage happened in October, during the period. Finding it after the period ends does not make it a condition that arose after the period.
@@ -1325,7 +1325,7 @@ October has 744 hours, so 99.95% uptime allows about 22 minutes of downtime (744
 
 <MultipleChoice id="MCQ-ISC-00659">
 
-Honeycomb & Hollow LLP is examining Kodiak Corp.'s controls for a SOC 1® Type 1 report as of June 30, Year 2, and expects to date its report August 12, Year 2. On July 25, Kodiak's management tells the service auditor that an automated edit check, which the description presents as in place on June 30, was in fact switched on only on July 10 because of a delayed software release. How should the service auditor treat this information?
+Kodiak Corp.'s description for a SOC 1® Type 1 report as of June 30, Year 2, presents an automated edit check as in place. On July 25, before the August 12 report date, management says that the check was not switched on until July 10. How should the service auditor treat this information?
 
 - As irrelevant, since it came to light after the as-of date
   > Events between the as-of date and the report date are subsequent events, and the service auditor considers them. This one reveals a condition on June 30 itself.
@@ -1342,7 +1342,7 @@ For a Type 1 report, subsequent events occur between the as-of date and the date
 
 <MultipleChoice id="MCQ-ISC-00660">
 
-Honeycomb & Hollow LLP issued its report on Bear Co.'s SOC 2® Type 2 examination for Year 1 on March 6, Year 2. In June, Year 2, it learns that Bear Co.'s monthly firewall reviews were never performed in the second half of Year 1. After discussing the matter with management, it concludes that its opinion on operating effectiveness would have been qualified had it known. Bear Co.'s management refuses to tell its customers. What should the service auditor do?
+In June, Year 2, the service auditor that reported on Bear Co.'s SOC 2® Type 2 examination for Year 1 on March 6 learns that monthly firewall reviews were never performed in the second half of Year 1. Its opinion on operating effectiveness would have been qualified. Management refuses to tell customers. What should the service auditor do?
 
 - [o] Act on its own, with legal advice, to stop reliance on the report
   > When management will not inform users, the service auditor takes its own steps, usually with legal advice, to keep users from continuing to rely on the report.

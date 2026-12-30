@@ -1,6 +1,6 @@
 {
   "question": "MCQ-FAR-01130",
-  "hash": "d5c97e64c22f",
+  "hash": "6ab019d701fc",
   "answers": [
     {
       "id": "MCQ-FAR-01130.mcq-explain-choices.v3",
@@ -29,7 +29,7 @@
     {
       "id": "MCQ-FAR-01130.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Starting amount of the note.** Polar waits two years for its money, so part of the $200,000 is interest even though none is stated. With no cash price to go by, measure the note at present value: $200,000 × 0.841680 = $168,336.\n2. **Year 1 interest.** The effective interest method applies the market rate to the carrying amount at the start of the year: $168,336 × 9% = $15,150.\n3. **Carrying amount at January 1, Year 2.** Bear paid nothing in Year 1, so the interest is added to what it owes: $168,336 + $15,150 = $183,486.\n4. **Year 2 interest.** $183,486 × 9% = **$16,514** (rounded).\n5. **Check.** $183,486 + $16,514 = $200,000, the amount due at the end of Year 2.\n6. **Useful life.** The 10 years stay out, because depreciation is a separate expense on the equipment.\n\nThe most common slip is to stop at Year 1 interest, $15,150. Another is to apply 9% to the $200,000 face amount, which gives $18,000.",
+      "text": "1. **Starting amount of the note.** The seller waits two years for its money, so part of the $200,000 is interest even though none is stated. With no cash price to go by, measure the note at present value: $200,000 × 0.841680 = $168,336.\n2. **Year 1 interest.** The effective interest method applies the market rate to the carrying amount at the start of the year: $168,336 × 9% = $15,150.\n3. **Carrying amount at January 1, Year 2.** Bear paid nothing in Year 1, so the interest is added to what it owes: $168,336 + $15,150 = $183,486.\n4. **Year 2 interest.** $183,486 × 9% = **$16,514** (rounded).\n5. **Check.** $183,486 + $16,514 = $200,000, the amount due at the end of Year 2.\n\nThe most common slip is to stop at Year 1 interest, $15,150. Another is to apply 9% to the $200,000 face amount, which gives $18,000.",
       "followups": [
         "How much of the discount remains at December 31, Year 1?",
         "What if the note were due in three years?",

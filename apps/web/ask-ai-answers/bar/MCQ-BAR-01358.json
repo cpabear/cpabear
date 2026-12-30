@@ -9,7 +9,7 @@
       "followups": [
         "Why is cash breakeven a floor, not a target?",
         "What is Grizzly's margin of safety at budgeted sales?",
-        "What is cash breakeven for Bear Co.'s automated plant?"
+        "When is cash breakeven more useful than ordinary breakeven?"
       ],
       "model": "claude-code",
       "written": "2026-12-11"
@@ -20,7 +20,7 @@
       "text": "The question tests cash breakeven. In plain English, ordinary breakeven asks how much a company must sell to avoid reporting a loss. Cash breakeven asks a narrower question: how much must it sell to avoid running short of cash? Some fixed costs, such as depreciation and amortization, spread money already spent over later years, so this year's sales do not have to cover them in cash.\n\nThe rule: cash breakeven = (fixed costs - noncash fixed costs) ÷ contribution margin, per unit or as a ratio. Income taxes do not enter, because below accounting breakeven there is no operating income to tax.\n\nApplied to Grizzly: of its $900,000 of fixed costs, $180,000 of depreciation and $60,000 of patent amortization use no cash, leaving $660,000 of cash fixed costs. At a 40% CM ratio, cash breakeven is $660,000 ÷ 40% = $1,650,000 of sales, against an accounting breakeven point of $900,000 ÷ 40% = $2,250,000. Between the two, Grizzly reports a loss but covers its cash costs.\n\nCash breakeven measures liquidity, not profitability: a company that only breaks even in cash is not earning back what it spent on its equipment and patent. See [Cash Breakeven](/textbook/bar/business-analysis-prospective/planning-techniques#cash-breakeven).",
       "followups": [
         "Why doesn't the tax rate affect cash breakeven?",
-        "What is Bear Co.'s cash breakeven in coolers?",
+        "How do you compute cash breakeven in units?",
         "Is a loss between the two breakeven points a warning sign?"
       ],
       "model": "claude-code",

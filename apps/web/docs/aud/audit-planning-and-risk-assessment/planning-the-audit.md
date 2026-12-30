@@ -137,7 +137,7 @@ Risk is the main driver. A higher assessed risk in an area ordinarily calls for 
 
 <MultipleChoice id="MCQ-AUD-00179">
 
-Honeycomb & Hollow LLP is planning the audit of Kodiak Corp., a nonissuer, and has assigned a senior to each of four areas. For which area should Honeycomb plan the most extensive direction and supervision and the most detailed review?
+Honeycomb & Hollow LLP is planning the audit of Kodiak Corp., a nonissuer, and has assigned a senior to each of four areas. For which of the following areas should Honeycomb plan the most extensive direction and supervision and the most detailed review?
 
 - Cash, a low-risk area, tested by a senior who has audited Kodiak's cash for four years
   > A low assessed risk and a senior who knows the area well both point to lighter supervision and a routine review.
@@ -184,7 +184,7 @@ Two supporting documents keep the plan practical:
 
 **Example:** Polar Inc. replaced its accounting system in the middle of the year. The auditor adds IT audit work on the new system and the data conversion, increases the budgeted hours for cash and revenue, and adds to the client assistance request list a reconciliation of balances converted from the old system to the new one.
 
-<Logos of="marks-and-spencer" />
+<RealExample logos="marks-and-spencer" title="A cyberattack that remade the audit" />
 
 A change at the client can remake the whole audit. In April 2025, someone broke into the network of Marks & Spencer, a British retailer, and the company took systems offline, its main financial reporting systems among them. The year before, its auditor had relied on controls in a number of processes. For the year ended March 28, 2026, it relied on almost none, brought in more specialists, attended more inventory counts, and confirmed balances directly with suppliers. Its [auditor's report](https://corporate.marksandspencer.com/sites/marksandspencer/files/marksandspencer/annual-report/m-and-s-annual-report-and-financial-statements-2026.pdf), under the United Kingdom's auditing standards, says that the incident "necessitated a change in our audit strategy". In the United States too, the auditor updates the strategy and the plan when the client changes.
 
@@ -241,7 +241,7 @@ The partner's responsibilities include:
 
 <MultipleChoice id="MCQ-AUD-00182">
 
-On the audit of Grizzly Inc., a nonissuer, the engagement partner assigns a senior to design and perform the procedures on revenue and a manager to review the senior's work. An engagement quality reviewer also evaluates the team's significant judgments before the report is released. Under generally accepted auditing standards, who is responsible for being satisfied that sufficient appropriate evidence supports the conclusions on revenue?
+The audit of Grizzly Inc., a nonissuer, is subject to an engagement quality review. The engagement partner assigns the revenue procedures to a senior and their review to a manager. Under generally accepted auditing standards, who is responsible for being satisfied that sufficient appropriate evidence supports the conclusions on revenue?
 
 - The senior, who designed and performed the procedures
   > Performing the work does not transfer responsibility for it. The senior is directed, supervised, and reviewed by others on the team.
@@ -266,7 +266,7 @@ The second is resolving **differences of opinion**. These can arise within the t
 
 <MultipleChoice id="MCQ-AUD-00183">
 
-The audit team for Sloth Security, a nonissuer, cannot agree on whether Sloth controls a new joint venture and so must consolidate it. Following the firm's policy, the engagement partner consults the firm's national accounting office, and the partner and the office agree on a conclusion. Under generally accepted auditing standards, which of the following is the engagement partner responsible for?
+The audit team for Sloth Security, a nonissuer, consults the firm's national accounting office on whether Sloth controls a joint venture, and they agree on a conclusion. Under generally accepted auditing standards, which of the following is the engagement partner responsible for?
 
 - [o] Determining that the conclusion agreed with the national office is implemented
   > The engagement partner determines that the conclusions agreed with the party consulted are carried out on the engagement, here in the audit of Sloth's accounting for the joint venture.
@@ -317,7 +317,7 @@ When differences of opinion arise within the team, or between the team and the e
 
 <MultipleChoice id="MCQ-AUD-00185">
 
-Panda Industries, a nonissuer, engaged Honeycomb & Hollow LLP to audit its financial statements for the year ended December 31, Year 2. Another firm audited Panda's Year 1 statements. Panda operates from a single location, has no subsidiaries, and is not in a regulated industry. Which planning consideration arises mainly because this is Honeycomb's first audit of Panda?
+Panda Industries, a nonissuer, engaged Honeycomb & Hollow LLP to audit its financial statements for the year ended December 31, Year 2. Another firm audited Panda's Year 1 statements. Panda operates from a single location, has no subsidiaries, and is not in a regulated industry. Which of the following planning considerations arises mainly because this is Honeycomb's first audit of Panda?
 
 - Coordinating the work of component auditors
   > Component auditors matter when a group has multiple components. Panda has no subsidiaries and a single location.
@@ -363,7 +363,7 @@ list plain
 
 <MultipleChoice id="MCQ-AUD-00186">
 
-Honeycomb & Hollow LLP audits Polar Inc., an issuer, which operates 20 warehouses. No warehouse holds more than 2% of Polar's inventory, and all of them record transactions in one centralized system that Honeycomb tests at headquarters. Which warehouse should Honeycomb most likely select for additional procedures?
+Honeycomb & Hollow LLP audits Polar Inc., an issuer, which operates 20 warehouses. No warehouse holds more than 2% of Polar's inventory, and all of them record transactions in one centralized system that Honeycomb tests at headquarters. Which of the following warehouses should Honeycomb most likely select for additional procedures?
 
 - A warehouse with the most inventory of the 20, though still under 2% of the total
   > Size alone does not drive audit attention. A warehouse with under 2% of the inventory and no specific risk is no more likely to be materially misstated than the others.
@@ -402,7 +402,7 @@ The PCAOB's 14-day period came with **AS 1000**, which replaced the former 45-da
 
 <MultipleChoice id="MCQ-AUD-00187">
 
-Honeycomb & Hollow LLP audits the financial statements of Bear Co., a nonissuer, for the year ended December 31, Year 1. Its auditor's report is dated March 1, Year 2, and Honeycomb grants Bear permission to use the report on March 15, Year 2, the report release date. What is the latest date by which Honeycomb must assemble the final audit file?
+The auditor's report on Bear Co., a nonissuer, is dated March 1, Year 2, and its report release date is March 15, Year 2. What is the latest date by which the auditor must assemble the final audit file?
 
 - March 29, Year 2
   > This is 14 days after the report release date, the PCAOB's documentation completion period under AS 1000 for issuer audits. Bear is a nonissuer, so AICPA standards apply.
@@ -496,7 +496,7 @@ Under AU-C 220, as revised by SAS 146, the engagement partner makes sure the tea
 
 <MultipleChoice id="MCQ-AUD-00194">
 
-In updating last year's audit plan for Kodiak Corp., a nonissuer, the auditor notes four changes since last year. Which change would most likely lead the auditor to add IT audit work to this year's plan?
+In updating last year's audit plan for Kodiak Corp., a nonissuer, the auditor notes four changes since last year. Which of the following changes would most likely lead the auditor to add IT audit work to this year's plan?
 
 - Kodiak hired a new controller who previously worked at a large CPA firm
   > A change in key personnel is something the plan is updated for, but it does not by itself call for IT audit work.

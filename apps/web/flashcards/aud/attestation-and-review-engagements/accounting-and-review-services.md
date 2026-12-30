@@ -147,6 +147,88 @@ Is materiality determined in a SSARS review?
 
 **Yes.** The accountant determines materiality for the financial statements as a whole and uses it to design the procedures and evaluate the results, even though a review gives only limited assurance.
 
+## unfamiliar-industry-review
+title: Review in an unfamiliar industry
+section: knowing-the-industry-and-the-client
+
+Review client in an unfamiliar industry: accept?
+
+???
+
+**Yes,** if the accountant obtains an understanding of the industry and the accounting practices generally used in it: from AICPA guides, industry publications, other companies' statements, or people who know it well. Earlier experience is not required.
+
+## review-materiality-vs-audit
+title: Size of review materiality
+section: materiality-in-a-review
+
+Materiality: review vs. audit of the same statements
+
+???
+
+**The same.** It depends on what matters to users, not on how much work the accountant does.
+
+It is **revised** when the accountant learns something that would have led to a different amount at the start.
+
+## management-answers-in-a-review
+title: Weighing management's answers
+section: whom-to-ask-and-about-what
+
+Must a review corroborate management's answers?
+
+???
+
+**No,** unlike an audit. But the accountant considers whether each answer is **reasonable**, and whether it is **consistent** with the other procedures and with what the accountant knows about the business.
+
+## steps-before-comparing
+title: Steps before a comparison
+section: expectations-come-first
+
+Analytical procedure in a review: four steps before comparing
+
+???
+
+1. Decide whether the procedure **suits** the item.
+2. Consider how **reliable** the data is.
+3. Develop an **expectation** precise enough to show a possible material misstatement.
+4. Set the **difference** that is acceptable without further investigation.
+
+## review-comparisons
+title: Comparisons to include
+section: expectations-come-first
+
+Four comparisons to include in a review
+
+???
+
+1. The statements with those of the **prior period**.
+2. **Plausible relationships**, including with nonfinancial information.
+3. Recorded amounts or ratios with the accountant's **expectations**.
+4. **Revenue broken down**, such as by month or product line.
+
+## unsettled-difference-in-a-review
+title: Unsettled answers in a review
+section: when-something-looks-wrong
+
+Review: management's answer does not settle a difference
+
+???
+
+Perform **additional procedures** until it is clear that a material misstatement is not likely, or that there is one. They may include a test of details or a confirmation, and the engagement is **still a review**.
+
+If neither can be concluded, **withdraw**.
+
+## suspected-fraud-in-a-review
+title: Suspected fraud in a review
+section: when-something-looks-wrong
+
+Suspected fraud in a review: whom to tell?
+
+???
+
+**Senior management**, above the people involved if possible, or those charged with governance.
+
+Go directly to **those charged with governance** when senior management is involved, or when the fraud results in a material misstatement.
+
 ## review-representation-letter
 title: Representation letter in a review
 section: written-representations
@@ -158,6 +240,18 @@ Two-year review: representation letter covers which years?
 **Both years:** all financial statements and all periods covered by the review report. The **CEO and CFO** usually sign.
 
 A compilation or a preparation engagement needs no representation letter.
+
+## uncorrected-misstatements-in-a-review
+title: Small misstatements left uncorrected
+section: finishing-the-review
+
+Immaterial misstatements left uncorrected in a review
+
+???
+
+Consider them **together**, with those left over from the prior year.
+
+A **summary** goes in the representation letter or is attached to it. In the letter, management states whether it believes that the effects are immaterial, individually and in the aggregate.
 
 ## review-going-concern-doubt
 title: Going concern doubt in a review
@@ -179,10 +273,8 @@ Uncorrected material departure: compilation vs. review
 
 ???
 
-- **Compilation:** a separate paragraph discloses the departure.
-- **Review:** a **qualified** conclusion, or an **adverse** one if the effects are material and pervasive, with a paragraph explaining the basis.
-
-In either one, if modifying the report would not communicate the problem adequately, the accountant withdraws.
+- **Compilation:** a separate paragraph discloses the departure. If that would not be enough, the accountant withdraws.
+- **Review:** a **qualified** conclusion, or an **adverse** one if the effects are material and pervasive, with a paragraph explaining the basis. Withdrawing is allowed but not required.
 
 ## incomplete-review
 title: Unsigned representation letter in a review
@@ -193,6 +285,102 @@ Review, no representation letter: which report?
 ???
 
 **None.** The review is incomplete, so no review report is issued. Unlike an audit, a review has no disclaimer to fall back on.
+
+## departure-disclosed-in-a-note
+title: Departure admitted in a note
+section: one-error-under-three-services
+
+Review: does a note cure a wrong amount?
+
+???
+
+**No.** The statements still depart from the framework, so a material departure still leads to a **qualified** or **adverse** conclusion. A note that admits a misstatement does not correct it.
+
+## departure-amount-unknown
+title: Effects nobody has worked out
+section: when-the-amount-of-a-departure-is-not-known
+
+Departure from GAAP, effects unknown: what the report says
+
+???
+
+That **management has not determined** the effects. The accountant is **not required** to work them out.
+
+The report gives the effects if management has determined them, or if the accountant knows them from the procedures performed. Same rule in a compilation and a review.
+
+## one-note-or-all-missing
+title: One note or all of them
+section: when-notes-are-left-out
+
+Compilation: one note missing vs. substantially all
+
+???
+
+- **One:** a departure from GAAP. A separate paragraph names what is missing.
+- **Substantially all:** management may choose this, and the report has a paragraph that says so. If the statements would **mislead** their users, no report is issued.
+
+## omitted-disclosures-paragraph
+title: Paragraph on omitted disclosures
+section: when-notes-are-left-out
+
+Compilation omits substantially all disclosures: three statements
+
+???
+
+1. Management **elected to omit** them.
+2. If included, they **might influence** the user's conclusions about the company.
+3. So the statements are **not designed for** those who are not informed about such matters.
+
+## going-concern-in-a-compilation
+title: Going concern doubt in a compilation
+section: a-going-concern-note-that-is-missing
+
+Compilation: going concern doubt not disclosed
+
+???
+
+- **Other notes included:** a departure, disclosed in a separate paragraph.
+- **Substantially all notes omitted:** this one is not required either.
+
+If the statements without notes would **mislead** their users, no report is issued.
+
+## no-adverse-compilation-report
+title: Limit on a compilation report
+section: why-there-is-no-adverse-opinion
+
+Compilation report: "The statements are not in accordance with GAAP"?
+
+???
+
+**Not allowed.** It would amount to an **adverse opinion**, which takes an audit. The report may describe each departure.
+
+A review can say it, as an **adverse conclusion**.
+
+## compilation-withdrawal
+title: Withdrawing from a compilation
+section: when-the-accountant-withdraws
+
+Withdraw from a compilation: three reasons
+
+???
+
+1. Management does not provide the **information** needed to finish.
+2. Management will not correct or disclose a **departure**, and the accountant decides not to disclose it in the report.
+3. A paragraph would **not be enough** to show what is wrong with the statements as a whole.
+
+## review-withdrawal
+title: Withdrawing from a review
+section: when-the-accountant-withdraws
+
+Withdraw from a review: three reasons
+
+???
+
+1. Not enough **evidence**, and no way to get it.
+2. No **representation letter**, or representations that may not be reliable.
+3. The accountant's **independence** is impaired.
+
+Statements that are wrong as a whole allow a withdrawal but do not require it.
 
 ## subsequent-discovery-first-step
 title: Facts discovered after the report date

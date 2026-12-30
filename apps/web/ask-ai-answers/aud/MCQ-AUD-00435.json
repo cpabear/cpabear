@@ -1,6 +1,6 @@
 {
   "question": "MCQ-AUD-00435",
-  "hash": "96b419b85062",
+  "hash": "36e4d56a3bf1",
   "answers": [
     {
       "id": "MCQ-AUD-00435.mcq-explain-choices.v3",
@@ -19,7 +19,7 @@
       "preset": "mcq-concept",
       "text": "This question tests complementary user entity controls (CUECs) and why a clean SOC report is not enough on its own.\n\nThe idea: a service organization's controls are designed as one half of a pair. The service organization does its part, and it assumes each customer does a few things of its own, such as reconciling records or limiting access to an online portal. If a customer skips its half, the controls may not achieve their objectives for that customer, no matter how well the service organization performs.\n\nThe rule: the system description lists the CUECs. The user auditor determines whether the user entity has those controls and tests them if it plans to rely on the related controls at the service organization. When they are missing, the auditor cannot rely on those controls without more testing and does more substantive work instead.\n\n| Party | Role with CUECs |\n|---|---|\n| Service organization management | Identifies the CUECs in its description |\n| User entity management | Designs and operates the CUECs |\n| User auditor | Determines whether they are in place, and tests them when relying on the related controls |\n\nKodiak's custodian has a full-year report with no deviations, so the custodian's half is fine. But Kodiak stopped its monthly reconciliations in March, so the control objectives may not be achieved for Kodiak from then on. The auditor cannot rely on the related controls as planned without more work, such as confirming holdings with the custodian at year-end. See [Complementary User Entity Controls](/textbook/aud/internal-control/soc-reports#complementary-user-entity-controls).",
       "followups": [
-        "What CUECs did the chapter's custodian example list?",
+        "What other CUECs might a custodian's report list?",
         "How is a CUEC different from a subservice organization control?",
         "Could a missing CUEC ever change the auditor's opinion?"
       ],

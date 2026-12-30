@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02064",
+  "hash": "7a52733509e7",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02064.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The group auditor should read the subsidiary's statements and Birch & Burrow's report. That is the main thing it does with a referred-to auditor's finished work.\n\n**Determine the performance materiality for Birch & Burrow's audit.** A referred-to auditor performs an audit of its own, with its own materiality. The group auditor sets performance materiality for components where it or a component auditor does the testing.\n\n**Direct Birch & Burrow's work on the subsidiary's significant risks.** Directing the work on significant risks is part of supervising a component auditor. If the group auditor did that here, Birch & Burrow would be part of the engagement team, and the report could not refer to it.\n\n**Read the subsidiary's statements and Birch & Burrow's report.** This is the answer. The statements and the report can hold something that matters to the group: a going concern section, an emphasis paragraph, a modified opinion, or a related party. The group auditor also checks that the numbers it reads are the ones that went into the consolidation.\n\n**Review Birch & Burrow's working papers on the subsidiary.** Reviewing the working papers would be the group auditor's way to satisfy itself about a component auditor's evidence. With a reference, the opinion on that part rests on Birch & Burrow's report, and the group report tells its readers so.\n\nThree of the choices describe supervision: set the limit, direct the work, review the papers. The fourth describes using a finished product. That difference tells you which way the group auditor has chosen.",
+      "followups": [
+        "What does the group auditor ask Birch & Burrow to confirm?",
+        "What if the subsidiary's statements differ from the consolidated numbers?",
+        "Does the group auditor still assess the firm's competence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02064.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how much work is left for the group auditor once it decides to make reference.\n\nMaking reference divides responsibility. The opinion on one part of the group rests on another firm's report, and the group report says so and gives the size of that part. In return, the group auditor does not direct, supervise, or review the audit of that part.\n\nBut it cannot simply attach a sentence to its report. It still:\n\n- tells the referred-to auditor which **ethical requirements** apply and which **related parties** matter\n- asks it to **confirm** that it will cooperate and has complied, and to identify the financial information it reports on\n- **reads** the component's statements and the firm's report, for significant matters\n- **checks** that the information in that report is what went into the group statements\n\nBefore any of that, the group engagement partner has determined that the conditions are met, including the firm's independence and competence.\n\nThe last check catches a simple error. Suppose that Grizzly's staff consolidated an early draft of the subsidiary's trial balance, and the audit then changed several numbers. Birch & Burrow's report would be about statements that are not the ones in the group. Reading both and comparing them takes little time, and nobody else would notice.\n\nIf the firm's report is modified, the group auditor also decides what that means for the group's. See [Making Reference: The Conditions in Full](/textbook/aud/audit-evidence-and-procedures/group-audits#making-reference-conditions-in-full).",
+      "followups": [
+        "How does making reference affect the group's opinion?",
+        "Can the group auditor refer to several firms in one report?",
+        "When may the group report name Birch & Burrow?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02064.mcq-explain-choices": 1,
+    "MCQ-AUD-02064.mcq-concept": 1
+  }
+}

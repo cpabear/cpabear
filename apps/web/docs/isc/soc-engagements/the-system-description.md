@@ -50,7 +50,7 @@ The description is written by service organization management, not the service a
 
 <MultipleChoice id="MCQ-ISC-00662">
 
-Bear Co. is preparing two descriptions of its payroll system for the same period: one for a SOC 1® Type 2 examination and one for a SOC 2® Type 2 examination covering security. Which disclosure must the SOC 2® description include that the minimum criteria the attestation standards set for a SOC 1® description do not require?
+Bear Co. is preparing two descriptions of its payroll system for the same period: one for a SOC 1® Type 2 examination and one for a SOC 2® Type 2 examination covering security. Which of the following disclosures must the SOC 2® description include that the minimum criteria the attestation standards set for a SOC 1® description do not require?
 
 - The complementary user entity controls the system's design assumes
   > Both kinds of description list CUECs: AT-C 320 includes them with the control objectives and controls, and the SOC 2® description criteria in DC6.
@@ -159,7 +159,7 @@ AT-C 320 points the service auditor to four matters in evaluating fair presentat
 
 <MultipleChoice id="MCQ-ISC-00666">
 
-Bear Co. processes payroll for 640 employers. During Bear Co.'s SOC 1® Type 2 examination, the auditor of Grizzly Inc., Bear Co.'s largest client, asks Bear Co. to add to its description a detailed explanation of a custom labor-cost report that Bear Co. prepares only for Grizzly. The description already describes the standard reports Bear Co. prepares for all clients. Must the description include the custom report?
+Bear Co. prepares a custom labor-cost report for one payroll client, Grizzly Inc., whose auditor asks Bear Co. to explain it in detail in its SOC 1® Type 2 description. The description already covers the standard reports prepared for all clients. Must it include the custom report?
 
 - Yes, because the description must cover every report prepared for user entities
   > AT-C 320 asks for the process used to prepare reports for user entities, described for the common needs of users. It does not require every report prepared for a single client.
@@ -184,7 +184,7 @@ Item 4 reaches beyond transactions altogether. Some amounts in user entities' fi
 
 <MultipleChoice id="MCQ-ISC-00667">
 
-Bear Co. is preparing a SOC 1® Type 2 description of its payroll system for 640 employers. The draft explains how employers upload hours through the client portal, how the payroll application calculates pay, and how payroll registers are posted to the portal. About 3% of uploads fail the application's edit checks each pay period, but the draft does not say what happens to them. Which element of the minimum criteria the attestation standards set for a SOC 1® description does the draft fail to address?
+Bear Co.'s draft SOC 1® Type 2 description of its payroll system explains how employers upload hours, how pay is calculated, and how payroll registers are posted to the client portal. It does not say what happens to the uploads, about 3%, that fail edit checks. Which element required by the attestation standards does the draft fail to address?
 
 - [o] The correction of transactions as necessary
   > Item 2 asks how transactions are initiated, authorized, recorded, processed, corrected as necessary, and transferred to the reports for user entities. The rejected uploads, and how they are investigated and resubmitted, are the part the draft skips.
@@ -195,7 +195,7 @@ Bear Co. is preparing a SOC 1® Type 2 description of its payroll system for 640
 - The process used to prepare reports for user entities
   > The draft already describes how payroll registers are prepared and posted to the portal, which is the item 5 process.
 
-AT-C 320.15 asks the description to present the procedures by which services are provided, including how transactions are initiated, authorized, recorded, processed, corrected as necessary, and transferred to the reports prepared for user entities. A draft that follows only the clean path leaves out how the system rejects or suspends inputs that fail its edit checks, who investigates them, and how corrected items are resubmitted. Those procedures keep errors from reaching employers' payroll records, so Bear Co. should add them. The 3% rejection rate shows why the gap matters; the number of employers does not change the answer.
+AT-C 320.15 asks the description to present the procedures by which services are provided, including how transactions are initiated, authorized, recorded, processed, corrected as necessary, and transferred to the reports prepared for user entities. A draft that follows only the clean path leaves out how the system rejects or suspends inputs that fail its edit checks, who investigates them, and how corrected items are resubmitted. Those procedures keep errors from reaching employers' payroll records, so Bear Co. should add them. The 3% rejection rate shows why the gap matters.
 
 </MultipleChoice>
 
@@ -226,7 +226,7 @@ SOC 1® and SOC 2® meet the test in different ways. The SOC 2® description cri
 
 <MultipleChoice id="MCQ-ISC-00669">
 
-Kodiak Corp. services mortgage loans for community banks and is preparing for a SOC 1® Type 2 examination. Its system calculates the daily interest accrual on every loan, and the banks record that interest in their financial statements. Management's draft assertion states criteria for the description that include every element the attestation standards require in a SOC 1® description except how the system captures significant events and conditions other than transactions, because "interest accrues automatically." How should the service auditor view the criteria?
+Kodiak Corp.'s system calculates the daily interest that banks record on their mortgage loans. Management's criteria for its SOC 1® Type 2 description include every element the attestation standards require except how the system captures significant events and conditions other than transactions, because "interest accrues automatically." How should the service auditor view the criteria?
 
 - As suitable, since management selects the criteria in a SOC 1® engagement
   > Management does select the criteria, but AT-C 320 sets a minimum. Criteria that leave out an applicable element are not suitable, whoever chose them.
@@ -283,7 +283,7 @@ DC section 200 says that a description is not presented in accordance with the d
 
 <MultipleChoice id="MCQ-ISC-00672">
 
-Bear Co.'s draft SOC 2® Type 2 description, covering security and availability, states: "Payroll data is replicated each night to a standby site in Denver, which takes over if the primary data center fails." The service auditor learns that Bear Co. has signed a lease for the Denver site but has not installed any equipment there; replication is planned to begin next year. How should the service auditor view the statement?
+Bear Co.'s draft SOC 2® Type 2 description, covering availability, states: "Payroll data is replicated each night to a standby site in Denver, which takes over if the primary data center fails." The Denver site is leased but has no equipment, and replication is planned to begin next year. How should the service auditor view the statement?
 
 - As acceptable, since the lease for the Denver site is signed
   > A signed lease is not a standby site. The description must present the system actually implemented, and nothing is replicated to Denver.
@@ -306,7 +306,7 @@ A description is presented in accordance with the description criteria when it d
 
 <MultipleChoice id="MCQ-ISC-00673">
 
-Polar Inc.'s standard subscription agreement, signed by all 1,850 of its customers, commits Polar to notify customers within 72 hours of a security breach affecting their data. A contract negotiated with one customer also requires Polar to store that customer's data only in Canada. Under description criterion DC2, is Polar's SOC 2® description required to present the breach notification commitment and the Canadian data commitment, respectively?
+Polar Inc.'s standard agreement, signed by all 1,850 customers, commits it to notify them within 72 hours of a breach of their data. One negotiated contract also requires Polar to store that customer's data only in Canada. Under description criterion DC2, is Polar's SOC 2® description required to present the breach notification and Canadian data commitments, respectively?
 
 - Required; required
   > DC2 asks for principal commitments, those that help a broad range of users understand the service. A special promise made to one customer is not principal.
@@ -369,7 +369,7 @@ The boundaries of a system are the specific aspects of its infrastructure, softw
 
 <MultipleChoice id="MCQ-ISC-00676">
 
-Polar Inc.'s SOC 2® examination covers security and confidentiality. Its draft description sets the system's boundaries as the Polar Ledger application and its production databases. Each night, customer data is also copied to backup storage, and when a contract ends, the data operations team runs a script that deletes the customer's data from the production databases and the backups. How should the service auditor evaluate the boundaries?
+Polar Inc.'s SOC 2® examination covers security and confidentiality. Its draft description sets the system's boundaries as the Polar Ledger application and its production databases. Customer data is also copied to backup storage each night and deleted by a script when a contract ends. How should the service auditor evaluate the boundaries?
 
 - Appropriate, since customers use only the application and production databases
   > With confidentiality in scope, the boundaries are not limited to where customers work. The backups and the deletion process handle the same confidential data.
@@ -394,7 +394,7 @@ Disclosing an incident makes the description right but does not cure the control
 
 <MultipleChoice id="MCQ-ISC-00677">
 
-Bear Co. commits to its clients that its payroll system will be available at least 99.9% of each month, excluding maintenance announced 48 hours in advance. The following occurred during Bear Co.'s SOC 2® Type 2 period. Which must the description disclose as a system incident under description criterion DC4?
+Bear Co. commits to its clients that its payroll system will be available at least 99.9% of each month, excluding maintenance announced 48 hours in advance. Which of the following events during its SOC 2® Type 2 period must the description disclose as a system incident under description criterion DC4?
 
 - A phishing email that the mail filter quarantined before delivery
   > The mail filter worked as designed and nothing was compromised. This is an event the controls handled, not an incident.
@@ -411,7 +411,7 @@ DC4 requires disclosure of system incidents that resulted from controls that wer
 
 <MultipleChoice id="MCQ-ISC-00678">
 
-During Year 2, an attacker used a flaw in an unpatched web server to read 1,200 client records at Bear Co. Bear Co.'s SOC 2® Type 2 description for Year 2 will disclose the breach as a system incident under DC4. Which detail should the disclosure leave out?
+During Year 2, an attacker used a flaw in an unpatched web server to read 1,200 client records at Bear Co. Bear Co.'s SOC 2® Type 2 description for Year 2 will disclose the breach as a system incident under DC4. Which of the following details should the disclosure leave out?
 
 - [o] The server's software version and the flaw exploited
   > Technical detail that would help an attacker exploit the same or a similar weakness stays out. The disclosure gives the nature, timing, extent, and disposition without it.
@@ -434,7 +434,7 @@ For each system incident DC4 requires, the description gives its nature, its tim
 
 <MultipleChoice id="MCQ-ISC-00679">
 
-Polar Inc.'s draft SOC 2® description includes four statements about its logical access controls. Which statement describes a control in a way the service auditor can evaluate and test?
+Polar Inc.'s draft SOC 2® description includes four statements about its logical access controls. Which of the following statements describes a control in a way the service auditor can evaluate and test?
 
 - Access to customer data is restricted using industry best practices and strong tools
   > "Industry best practices" and "strong tools" say nothing about who does what, or when. The statement cannot be objectively evaluated.
@@ -451,7 +451,7 @@ DC5 asks for the controls designed to meet the applicable criteria. Only control
 
 <MultipleChoice id="MCQ-ISC-00680">
 
-Bear Co.'s payroll servers are hosted by Kingfisher Industries, which Bear Co. presents by the carve-out method. Bear Co.'s draft SOC 2® description lists four items as complementary user entity controls (CUECs). Which item belongs on that list?
+Bear Co.'s payroll servers are hosted by Kingfisher Industries, which Bear Co. presents by the carve-out method. Bear Co.'s draft SOC 2® description lists four items as complementary user entity controls (CUECs). Which of the following items belongs on that list?
 
 - Bear Co.'s IT team removes access of Bear Co. staff who leave
   > This is Bear Co.'s own control, described under DC5. CUECs are controls the design assumes user entities perform.
@@ -489,7 +489,7 @@ Under the carve-out method, the description identifies the subservice organizati
 
 <MultipleChoice id="MCQ-ISC-00682">
 
-Bear Co. presents Kingfisher Industries, which hosts its payroll servers, by the inclusive method in its SOC 2® Type 2 examination. Bear Co.'s draft description gives the nature of Kingfisher's services, Kingfisher's relevant controls, the relevant aspects of its infrastructure, software, people, procedures, and data, and the portions of the system attributable to Kingfisher, separately identified. What else does DC7 require the description to cover?
+In its SOC 2® Type 2 examination, Bear Co. presents its hosting provider, Kingfisher Industries, by the inclusive method. The draft description gives the nature of Kingfisher's services, its relevant controls and system components, and the portions of the system attributable to it, separately identified. What else does DC7 require the description to cover?
 
 - The CSOCs Bear Co. assumes Kingfisher performs
   > CSOCs are listed under the carve-out method, in place of the subservice organization's controls. Under the inclusive method, Kingfisher's controls themselves are described.
@@ -514,7 +514,7 @@ The most common monitoring control is a review of the vendor's own SOC report, b
 
 <MultipleChoice id="MCQ-ISC-00683">
 
-Panda Industries' servers sit in a data center run by a regional operator that has no SOC report. Panda presents the operator by the carve-out method in its SOC 2® Type 2 description, which covers security, and lists a CSOC for the operator's physical access controls. Panda pays the operator \$180,000 a year. Which of the following could Panda's description present as its monitoring of the operator?
+Panda Industries' servers sit in a data center whose operator has no SOC report. In its SOC 2® Type 2 description, Panda presents the operator by the carve-out method and lists a CSOC for its physical access controls. Which of the following could the description present as Panda's monitoring of the operator?
 
 - A contract clause requiring the operator to restrict physical access
   > A clause is a promise by the operator, not something Panda does to find out whether the promise is kept. It is not a monitoring control.
@@ -525,7 +525,7 @@ Panda Industries' servers sit in a data center run by a regional operator that h
 - The service auditor's tests of the operator's badge access system
   > Under the carve-out method, the service auditor does not test the operator's controls, and tests by the service auditor are never part of management's description.
 
-Under either method, DC7 asks the description to cover the service organization's own monitoring of the subservice organization, described like any other control: who performs it, what it covers, how, and when. With no SOC report to review, Panda must monitor in other ways, such as site visits, questionnaires answered with evidence, and reviews of the operator's performance. Quarterly visits at which Panda inspects the badge logs are such a control. A contract clause is a promise, a CSOC is an assumption, and the service auditor's procedures are not part of the description. The size of the contract does not affect the answer.
+Under either method, DC7 asks the description to cover the service organization's own monitoring of the subservice organization, described like any other control: who performs it, what it covers, how, and when. With no SOC report to review, Panda must monitor in other ways, such as site visits, questionnaires answered with evidence, and reviews of the operator's performance. Quarterly visits at which Panda inspects the badge logs are such a control. A contract clause is a promise, a CSOC is an assumption, and the service auditor's procedures are not part of the description.
 
 </MultipleChoice>
 
@@ -556,7 +556,7 @@ Under infrastructure as a service, the provider secures its facilities, hardware
 
 <MultipleChoice id="MCQ-ISC-00685">
 
-Grizzly Inc. runs its customer database on virtual servers it manages under an infrastructure-as-a-service (IaaS) arrangement. It is considering moving the database to the same cloud provider's managed database service, a platform-as-a-service (PaaS) arrangement, and would present the provider by the carve-out method either way. Which control would Grizzly describe as its own under IaaS but as a CSOC under PaaS?
+Grizzly Inc. may move its customer database from virtual servers it manages under infrastructure as a service (IaaS) to a managed database service, a platform as a service (PaaS), at the same cloud provider, which it carves out. Which of the following controls would Grizzly describe as its own under IaaS but as a CSOC under PaaS?
 
 - Restricting physical access to the provider's data centers
   > Physical security is the provider's under both arrangements, so it is a CSOC either way.
@@ -579,7 +579,7 @@ The shared responsibility line moves with the type of service. Under IaaS, the p
 
 <MultipleChoice id="MCQ-ISC-00686">
 
-Bear Co. processes payroll for employers, and its SOC 2® examination includes privacy. The employers collect their employees' personal information, give the employees notice, and obtain their consent before sending the data to Bear Co. Bear Co.'s draft description lists criteria it considers not relevant to its system. Which stated reason, if accurate, supports treating a criterion as not relevant?
+Bear Co. processes payroll for employers. The employers collect their employees' personal information, give them notice, and obtain their consent before sending it to Bear Co. Bear Co.'s draft SOC 2® description, covering privacy, lists criteria it considers not relevant. Which of the following reasons, if accurate, supports treating a criterion as not relevant?
 
 - [o] Employers, not Bear Co., obtain the individuals' consent
   > When user entities collect the personal information and obtain consent, the choice and consent criterion (P2.1) can be identified as not relevant to Bear Co.'s system, with that reason.
@@ -596,7 +596,7 @@ DC8 asks the description to identify any applicable criterion that is not releva
 
 <MultipleChoice id="MCQ-ISC-00687">
 
-Bear Co. is preparing a SOC 2® Type 1 description of its payroll system as of June 30, Year 2. On March 1, Year 2, it replaced its backup software, and the new software was in operation on June 30. Which statement about how the description should handle the change is accurate?
+Bear Co. is preparing a SOC 2® Type 1 description of its payroll system as of June 30, Year 2. On March 1, Year 2, it replaced its backup software, and the new software was in operation on June 30. Which of the following statements about how the description should handle the change is accurate?
 
 - It gives the date of the change and how backups worked before and after
   > This is what DC9 asks for in a Type 2 description, which covers a period. A Type 1 description covers a single date.
@@ -621,7 +621,7 @@ The question to ask is whether the system does what the criterion is about. If t
 
 <MultipleChoice id="MCQ-ISC-00688">
 
-Panda Industries' SOC 2® Type 2 examination covers security and availability. Panda backs up customer data every night and has a written recovery plan, but it has never tested a restore or any part of the plan. Its draft description lists criterion A1.3, on testing recovery plan procedures, as not relevant, explaining that Panda performs no such testing. Panda has 900 customers. How should the service auditor view the statement?
+Panda Industries backs up customer data nightly and has a written recovery plan but has never tested a restore or the plan. Its draft SOC 2® Type 2 description, covering availability, lists criterion A1.3, on testing recovery plan procedures, as not relevant because Panda performs no such testing. How should the service auditor view this statement?
 
 - [o] As a misstatement, since A1.3 is relevant to Panda's system
   > Panda has backups and a recovery plan, so testing them is part of its system and A1.3 applies. The missing testing is a possible design deficiency for the service auditor to evaluate, not a reason to drop the criterion.
@@ -632,7 +632,7 @@ Panda Industries' SOC 2® Type 2 examination covers security and availability. P
 - As a misstatement, since A1.3 must be met through CSOCs at a vendor
   > Nothing in the facts involves a vendor. CSOCs apply when a subservice organization performs part of the activity; here Panda performs it, or should.
 
-A criterion is not relevant only when the activity or risk it addresses is not part of the system. Panda keeps backups and a recovery plan to meet its availability commitments, so testing the plan is part of its system, and A1.3 applies. That Panda performs no testing makes the criterion likely not met, a possible design deficiency the service auditor evaluates for the opinions on the controls. The DC8 statement is a description misstatement; if management refused to treat A1.3 as relevant, an applicable criterion would be omitted, leading to a disclaimer of opinion or withdrawal. The number of customers does not affect the answer.
+A criterion is not relevant only when the activity or risk it addresses is not part of the system. Panda keeps backups and a recovery plan to meet its availability commitments, so testing the plan is part of its system, and A1.3 applies. That Panda performs no testing makes the criterion likely not met, a possible design deficiency the service auditor evaluates for the opinions on the controls. The DC8 statement is a description misstatement; if management refused to treat A1.3 as relevant, an applicable criterion would be omitted, leading to a disclaimer of opinion or withdrawal.
 
 </MultipleChoice>
 
@@ -656,7 +656,7 @@ A **walkthrough** follows one transaction or event from origination to final dis
 
 <MultipleChoice id="MCQ-ISC-00689">
 
-Polar Inc.'s draft SOC 2® Type 2 description states that no significant system incidents occurred during the period. Which procedure would give the service auditor the best basis for its own expectation of the incidents the description should disclose under DC4?
+Polar Inc.'s draft SOC 2® Type 2 description states that no significant system incidents occurred during the period. Which of the following procedures would give the service auditor the best basis for its own expectation of the incidents the description should disclose under DC4?
 
 - Inquire of the chief information officer whether any incidents occurred
   > Inquiry is a useful start, but it is never enough alone, and here it would simply repeat management's view, which the draft already states.
@@ -673,7 +673,7 @@ Before judging the description, the service auditor builds its own understanding
 
 <MultipleChoice id="MCQ-ISC-00690">
 
-In planning Bear Co.'s SOC 2® Type 2 examination, the service auditor reads the SOC 2® report of Kingfisher Industries, which hosts Bear Co.'s servers and is presented by the carve-out method. Kingfisher's report lists a CUEC: each month, customers review the list of their own staff authorized to enter the data center and ask Kingfisher to remove anyone who no longer needs access. What should the service auditor expect to find?
+Bear Co.'s SOC 2® Type 2 description carves out Kingfisher Industries, which hosts its servers. Kingfisher's own SOC 2® report lists a CUEC: customers review monthly which of their staff may enter the data center and ask Kingfisher to remove those who no longer need access. What should Bear Co.'s service auditor expect to find?
 
 - Bear Co.'s description listing the review as a CUEC for Bear Co.'s own clients
   > Bear Co.'s clients have no role at Kingfisher's data center. The CUEC falls on Kingfisher's customer, which is Bear Co.
@@ -726,7 +726,7 @@ The boundaries of a system are the specific aspects of the infrastructure, softw
 
 <MultipleChoice id="MCQ-ISC-00692">
 
-Polar Inc. is having a SOC 2® examination of Polar Ledger covering security. Polar's human resources system keeps the records of Polar's own 400 employees. Each day it sends Polar's identity management tool a file of departures and job changes, and the tool then disables or adjusts those employees' access to the Polar Ledger production environment. How should Polar's description treat the human resources system?
+Polar Inc.'s SOC 2® examination of Polar Ledger covers security. Each day, the human resources system, which keeps the records of Polar's own employees, sends a file of departures and job changes to an identity management tool that disables or adjusts their access to the Polar Ledger production environment. How should Polar's description treat the human resources system?
 
 - [o] Outside, except for the daily file that triggers access changes
   > The HR system is not part of the service, but the file it sends starts the procedure that removes or adjusts access to production, which the security commitments depend on. That part is inside.
@@ -737,7 +737,7 @@ Polar Inc. is having a SOC 2® examination of Polar Ledger covering security. Po
 - As a subservice organization presented by the carve-out method
   > A subservice organization is a vendor. Polar's own HR system is not a vendor; the question is only where the boundaries lie.
 
-One question decides each item: is it needed to provide the service or to meet the commitments? An HR system that keeps records for the service organization's own employees is not part of the service, so most of it lies outside. The daily file of departures and job changes is different: it starts the procedure that removes or adjusts access to the production environment, which Polar's commitment to restrict access to authorized users depends on. The boundary therefore splits the system, as it does for item 9 in the Bear Co. example.
+One question decides each item: is it needed to provide the service or to meet the commitments? An HR system that keeps records for the service organization's own employees is not part of the service, so most of it lies outside. The daily file of departures and job changes is different: it starts the procedure that removes or adjusts access to the production environment, which Polar's commitment to restrict access to authorized users depends on. The boundary therefore splits the system.
 
 </MultipleChoice>
 
@@ -753,7 +753,7 @@ Some signs point the other way: last year's description rolled forward with only
 
 <MultipleChoice id="MCQ-ISC-00693">
 
-Kodiak Corp. provides managed hosting to 300 customers. During Year 2 it moved its backups to a new storage vendor and reorganized its operations team. Kodiak's compliance director describes how the draft of its Year 2 SOC 2® Type 2 description was prepared. Which fact most increases the risk that the draft omits required disclosures?
+Kodiak Corp. provides managed hosting to 300 customers. During Year 2 it moved its backups to a new storage vendor and reorganized its operations team. Kodiak's compliance director describes how the draft of its Year 2 SOC 2® Type 2 description was prepared. Which of the following facts most increases the risk that the draft omits required disclosures?
 
 - The draft is organized by the components of internal control
   > Management may organize the description however it likes, as long as every required disclosure appears. The structure says nothing about whether disclosures are missing.
@@ -786,7 +786,7 @@ Each record sets an expectation that the description must answer.
 
 <MultipleChoice id="MCQ-ISC-00694">
 
-Grizzly Inc.'s SOC 2® Type 2 examination covers security and availability. Its standard contract commits to 99.9% availability each month and gives customers a service credit for any month below that level. Grizzly's incident log shows no availability incidents during the period, and the draft description discloses none. Grizzly has 2,400 customers. Which record would best help the service auditor test whether the log is complete?
+Grizzly Inc.'s contract commits to 99.9% availability each month and gives customers a service credit for any month below that. Its incident log shows no availability incidents during the period of its SOC 2® Type 2 examination. Which of the following records would best help the service auditor test whether the log is complete?
 
 - [o] The schedule of service credits Grizzly paid during the period
   > A credit is paid only when availability fell below the commitment, so any credit points to an outage that the incident log should show and the description may need to disclose.
@@ -797,13 +797,13 @@ Grizzly Inc.'s SOC 2® Type 2 examination covers security and availability. Its 
 - Management's written representation that the log is complete
   > A representation repeats management's view. Testing completeness calls for a record kept for another purpose that could contradict the log.
 
-The incident log is management's own record, so testing whether it is complete calls for a record kept for another purpose. Because Grizzly pays a credit for any month below 99.9%, the schedule of credits lists every month in which availability fell short, and each one points to an outage the log should contain. If the schedule shows credits, the service auditor expects the related outage in the log and considers whether it was a significant failure that DC4 requires the description to disclose. The number of customers does not affect the answer.
+The incident log is management's own record, so testing whether it is complete calls for a record kept for another purpose. Because Grizzly pays a credit for any month below 99.9%, the schedule of credits lists every month in which availability fell short, and each one points to an outage the log should contain. If the schedule shows credits, the service auditor expects the related outage in the log and considers whether it was a significant failure that DC4 requires the description to disclose.
 
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00695">
 
-Kodiak Corp. provides managed hosting and is having a SOC 2® Type 2 examination covering security. Its change log, which lists 85 changes for the period, records only software and infrastructure changes. Which record would best help the service auditor learn whether Kodiak made significant changes to its organizational structure or its security personnel during the period?
+Kodiak Corp. provides managed hosting and is having a SOC 2® Type 2 examination covering security. Its change log, which lists 85 changes for the period, records only software and infrastructure changes. Which of the following records would best help the service auditor learn whether Kodiak made significant changes to its organizational structure or its security personnel during the period?
 
 - The accounts payable vendor file and new contracts
   > The vendor file and contracts reveal new providers, which bear on DC7. Reorganizations and personnel changes do not appear there.
@@ -846,7 +846,7 @@ Change logs record what goes through change management, typically software and i
 
 <MultipleChoice id="MCQ-ISC-00696">
 
-Polar Inc.'s SOC 2® examination covers security and availability, and Polar is listing its vendors for the description. Its largest vendor contract, \$2 million a year, is with an advertising agency that runs its marketing campaigns. One of its smallest, \$40,000 a year, is with a firm that runs and secures the nightly backups of customer data. Which vendor is most likely a subservice organization that DC7 requires the description to present?
+Polar Inc.'s SOC 2® examination covers security and availability. Its largest vendor contract, \$2 million a year, is with an advertising agency, and one of its smallest, \$40,000 a year, is with a firm that runs and secures nightly backups of customer data. Which of the following vendors is most likely a subservice organization under DC7?
 
 - The advertising agency that runs Polar's campaigns
   > Contract size does not matter. Marketing is not part of the system that provides the service, and no commitment depends on the agency's controls.
@@ -863,7 +863,7 @@ A vendor is a subservice organization when it performs services that are part of
 
 <MultipleChoice id="MCQ-ISC-00697">
 
-Panda Industries' SOC 2® description covers security and availability. Customers report outages and suspected security problems through a help desk portal, which routes each report to Panda's incident response team. The portal is software Panda licenses from another company. Management proposes to place the portal outside the system's boundaries, because Panda did not write it and it "is not part of the product." How should the portal be treated?
+Panda Industries' customers report outages and suspected security problems through a help desk portal, licensed from another company, that routes each report to Panda's incident response team. Management wants the portal outside the boundaries in its SOC 2® description because it "is not part of the product." How should the portal be treated?
 
 - Outside, since the portal is software licensed from another company
   > Who wrote the software does not decide the boundaries. Licensed software that is needed to provide the service or meet the commitments is a component of the system.
@@ -908,7 +908,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-ISC-00698">
 
-Polar Inc. has a SOC 2® Type 2 report on Polar Ledger, and Bear Co. has a SOC 1® Type 2 report on its payroll system. Which reader could be a specified party of Polar's report but could not be an intended user of Bear Co.'s report?
+Polar Inc. has a SOC 2® Type 2 report on Polar Ledger, and Bear Co. has a SOC 1® Type 2 report on its payroll system. Which of the following readers could be a specified party of Polar's report but could not be an intended user of Bear Co.'s report?
 
 - The external auditor of a company that uses the service
   > A user auditor is an intended user of a SOC 1® report: it uses the description to understand the part of its client's information system that runs at the service organization, as AU-C section 402 requires.
@@ -942,7 +942,7 @@ A SOC 2® description is built around the service organization's principal commi
 
 <MultipleChoice id="MCQ-ISC-00700">
 
-During Bear Co.'s SOC 1® Type 2 examination, the service auditor follows one employer's payroll run from the upload of hours to the posting of payroll registers, through the same people, systems, and documents Bear Co.'s staff use, and observes each control the description states for that process. Bear Co. processed 15,000 payroll runs during the period. What does this procedure mainly give the service auditor evidence about?
+In Bear Co.'s SOC 1® Type 2 examination, the service auditor follows one employer's payroll run from the upload of hours to the posting of payroll registers, through the same people, systems, and documents the staff use, and observes each control the description states. What does this procedure mainly give evidence about?
 
 - Whether the controls operated effectively throughout the period
   > A walkthrough follows one run, so it shows that controls exist, not that they operated throughout the period. In a Type 2 examination, tests of operating effectiveness answer that.
@@ -953,13 +953,13 @@ During Bear Co.'s SOC 1® Type 2 examination, the service auditor follows one em
 - Whether the CUECs are complete and adequately described
   > CUECs are controls that user entities perform. Watching Bear Co.'s own staff process a payroll run does not show whether the CUECs are complete.
 
-In evaluating whether a SOC 1® description is fairly presented, AT-C section 320 directs the service auditor to consider, among other matters, whether the controls stated in the description were implemented. A walkthrough is the usual evidence: it follows one transaction through the same people, systems, and documents the staff use and shows that each control exists. Its limit is the one every walkthrough has: a single run shows that a control is in place, not that it operated throughout the period, which tests of operating effectiveness address. The number of payroll runs does not change what one walkthrough shows.
+In evaluating whether a SOC 1® description is fairly presented, AT-C section 320 directs the service auditor to consider, among other matters, whether the controls stated in the description were implemented. A walkthrough is the usual evidence: it follows one transaction through the same people, systems, and documents the staff use and shows that each control exists. Its limit is the one every walkthrough has: a single run shows that a control is in place, not that it operated throughout the period, which tests of operating effectiveness address.
 
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00701">
 
-Kodiak Corp. stores medical claims records for employers' health plans and is having a SOC 2® Type 2 examination for Year 2 covering security and confidentiality. A state law that took effect in Year 2 raised the period for which Kodiak must keep claims records from seven years to ten, and on June 1, Year 2, Kodiak changed its retention and deletion procedures to comply. Kodiak has 300 employer clients. How should the description address the law and Kodiak's response?
+A Year 2 state law raised the period for which Kodiak Corp. must keep medical claims records from seven years to ten, and on June 1, Year 2, Kodiak changed its retention and deletion procedures to comply. How should its SOC 2® Type 2 description for Year 2, covering confidentiality, address the law and Kodiak's response?
 
 - [o] Present the ten-year requirement under DC2 and the June 1 change under DC9
   > The new retention period is a system requirement that comes from law, so DC2 presents it. Changing the procedures on June 1 was a significant change during the period, so DC9 gives its date and how retention worked before and after.
@@ -970,13 +970,13 @@ Kodiak Corp. stores medical claims records for employers' health plans and is ha
 - Disclose the change as a system incident under DC4, with its timing
   > A change is not an incident: nothing failed and no commitment was missed. DC9, not DC4, covers changes, including changes to laws that affect the system requirements.
 
-System requirements include those that arise from laws and regulations, so the ten-year retention period is one of the principal system requirements DC2 asks the description to present. DC9 asks a Type 2 description for the relevant details of significant changes during the period, and its examples include changes to laws that affect the system requirements. Kodiak's description therefore gives the date of the change, June 1, Year 2, and how retention and deletion worked before it (seven years) and after it (ten years). Nothing failed, so DC4 does not apply. The number of clients does not affect the answer.
+System requirements include those that arise from laws and regulations, so the ten-year retention period is one of the principal system requirements DC2 asks the description to present. DC9 asks a Type 2 description for the relevant details of significant changes during the period, and its examples include changes to laws that affect the system requirements. Kodiak's description therefore gives the date of the change, June 1, Year 2, and how retention and deletion worked before it (seven years) and after it (ten years). Nothing failed, so DC4 does not apply.
 
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00702">
 
-Under description criterion DC3, Bear Co.'s SOC 2® description presents the components of its payroll system. Each pay period, Bear Co.'s payroll application produces a payroll register for each of its 640 employers and posts it to the client portal. As which component should the description present the payroll registers?
+Under description criterion DC3, Bear Co.'s SOC 2® description presents the components of its payroll system. Each pay period, Bear Co.'s payroll application produces a payroll register for each of its 640 employers and posts it to the client portal. As which of the following components should the description present the payroll registers?
 
 - Infrastructure
   > Infrastructure is the physical and virtual resources, such as the servers the portal runs on, not the information they hold.
@@ -993,7 +993,7 @@ DC3 asks the description to present the system's components: infrastructure, sof
 
 <MultipleChoice id="MCQ-ISC-00703">
 
-Grizzly Inc.'s SOC 2® Type 2 examination covers security and confidentiality. The four events below occurred during the period, and none resulted from a control that was not suitably designed or not operating effectively. Which event most likely requires disclosure as a system incident under DC4?
+Grizzly Inc.'s SOC 2® Type 2 examination covers security and confidentiality. Four events occurred during the period, and none resulted from a control that was not suitably designed or not operating effectively. Which of the following most likely requires disclosure as a system incident under DC4?
 
 - A denial-of-service attack that its traffic filtering absorbed in full
   > The filtering handled the attack as designed, with no downtime. It is a system event the controls dealt with, not an incident DC4 requires.
@@ -1010,7 +1010,7 @@ DC4 requires disclosure of incidents that resulted from controls not suitably de
 
 <MultipleChoice id="MCQ-ISC-00704">
 
-Grizzly Inc.'s draft SOC 2® Type 2 description for Year 2 states that every change to production is approved by a second engineer and deployed through an automated pipeline that runs the required tests. The service auditor finds that the pipeline went live on August 1, Year 2. Before then, a change advisory board approved changes at weekly meetings; 210 of the year's 500 changes went through the board. Which description criteria does the draft fail to meet because of this?
+Grizzly Inc.'s draft SOC 2® Type 2 description for Year 2 states that a second engineer approves every production change and an automated pipeline deploys it. The pipeline went live on August 1, Year 2; until then, a change advisory board approved changes at weekly meetings, 210 of the year's 500. Which description criteria does the draft therefore fail to meet?
 
 - DC5 only, since the board's approvals are missing from the controls
   > DC5 is not met, but neither is DC9: replacing the board with the pipeline was a significant change, and the description must give its date and how approval worked before and after.
@@ -1027,7 +1027,7 @@ A Type 2 description presents the system throughout the period, not only on its 
 
 <MultipleChoice id="MCQ-ISC-00705">
 
-Kodiak Corp.'s draft SOC 2® description, which covers security, states that its security team monitors alerts 24 hours a day, 7 days a week. The service auditor finds that Kodiak's team covers weekdays from 7 a.m. to 7 p.m. and that a managed security provider covers every other hour of the week, triaging alerts and escalating incidents to Kodiak's on-call engineer within 30 minutes. The provider's controls are necessary, with Kodiak's, to meet the monitoring and incident criteria. Kodiak has 120 employees. What share of the hours in a week does the provider cover, and under which description criterion must the description present the provider?
+Kodiak Corp.'s draft SOC 2® description states that its security team monitors alerts 24 hours a day, 7 days a week. The team covers weekdays from 7 a.m. to 7 p.m., and a managed security provider, whose controls are necessary to meet the monitoring and incident criteria, covers every other hour. What share of the week's hours does the provider cover, and under which description criterion must the description present it?
 
 - 35.7%; DC7
   > 35.7% is Kodiak's own team's share: 60 of the week's 168 hours. The provider covers the other 108.
@@ -1038,13 +1038,13 @@ Kodiak Corp.'s draft SOC 2® description, which covers security, states that its
 - 64.3%; DC8
   > Outsourcing an activity does not make its criteria irrelevant. The monitoring criteria are met partly through the provider, which DC7 presents.
 
-A week has 7 × 24 = 168 hours. Kodiak's team covers 12 hours (7 a.m. to 7 p.m.) on each of 5 weekdays, or 60 hours, so the provider covers 168 - 60 = 108 hours, and 108 ÷ 168 = 64.3%. Because the provider's controls are necessary, with Kodiak's, to meet the monitoring and incident criteria, it is a subservice organization: DC7 asks the description to present it by the inclusive or the carve-out method, and the draft's claim of round-the-clock monitoring by Kodiak's own team must be corrected. The number of employees does not affect the answer.
+A week has 7 × 24 = 168 hours. Kodiak's team covers 12 hours (7 a.m. to 7 p.m.) on each of 5 weekdays, or 60 hours, so the provider covers 168 - 60 = 108 hours, and 108 ÷ 168 = 64.3%. Because the provider's controls are necessary, with Kodiak's, to meet the monitoring and incident criteria, it is a subservice organization: DC7 asks the description to present it by the inclusive or the carve-out method, and the draft's claim of round-the-clock monitoring by Kodiak's own team must be corrected.
 
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00706">
 
-Bear Co.'s SOC 2® description says that Bear Co. monitors Kingfisher Industries, its carved-out hosting provider, by reviewing Kingfisher's SOC 2® Type 2 report each year. This year's report, which covers 12 months, describes deviations in Kingfisher's quarterly review of who may enter its data centers. For Bear Co.'s review to work as a monitoring control, what should it do about the deviations?
+Bear Co.'s SOC 2® description says that it monitors its carved-out hosting provider, Kingfisher Industries, by reviewing Kingfisher's SOC 2® Type 2 report each year. This year's report describes deviations in Kingfisher's quarterly review of who may enter its data centers. For Bear Co.'s review to work as a monitoring control, what should it do about the deviations?
 
 - [o] Assess the deviations' effect on Bear Co. and follow up on them
   > A review that counts as monitoring evaluates each deviation for its effect on Bear Co. and follows up, for example by asking Kingfisher how it corrected the review and checking Bear Co.'s own controls over who may enter.
@@ -1061,7 +1061,7 @@ Under either method, DC7 asks the description to cover Bear Co.'s own monitoring
 
 <MultipleChoice id="MCQ-ISC-00707">
 
-Grizzly Inc. provides a cloud document storage service and is having a SOC 2® examination covering security. Management proposes to say nothing in the description about four items, on the ground that each is outside the boundaries of the system. For which item is silence appropriate?
+Grizzly Inc. provides a cloud document storage service and is having a SOC 2® examination covering security. Management proposes to say nothing in the description about four items, on the ground that each is outside the boundaries of the system. For which of the following items is silence appropriate?
 
 - The migration of new customers' data by a separate team
   > Converting new customers' data with a separate team and tools can lie outside the system, but customers might assume the examination covered it, so the description must say clearly that it is outside.
@@ -1078,7 +1078,7 @@ Items outside the boundaries fall into two groups. Some are close enough to the 
 
 <MultipleChoice id="MCQ-ISC-00708">
 
-Panda Industries processes payroll for 900 employers and is having a SOC 2® examination covering security. After each payroll run, Panda's payroll application creates a direct deposit file with employees' bank account numbers and net pay and transmits it to Panda's bank, which moves the money to the employees' accounts. How should Panda's description treat the direct deposit process in setting the boundaries of the system?
+After each payroll run for a client, Panda Industries' application creates a direct deposit file with employees' bank account numbers and net pay and transmits it to Panda's bank, which moves the money. How should Panda's SOC 2® description, covering security, treat the direct deposit process in setting the boundaries of the system?
 
 - Outside entirely, since the bank is the one that pays the employees
   > Creating the file and sending it are Panda's own processing, and the file holds employees' account numbers and pay. Both are needed to provide the service and to meet Panda's security commitments.
@@ -1089,13 +1089,13 @@ Panda Industries processes payroll for 900 employers and is having a SOC 2® exa
 - Inside through the bank's processing, since employees must be paid
   > The bank's processing is part of the bank's own system. Panda's service ends when the file reaches the bank.
 
-The boundaries include what is needed to provide the service and meet the commitments. Creating the direct deposit file and transmitting it are part of Panda's payroll service, and the file holds sensitive data, so both lie inside the boundaries. Once the bank receives the file, its processing is the bank's own, outside Panda's system. The edges of a payroll system are where data arrives ready to process and where it leaves for the bank, as in the worked example for Bear Co. The number of employers does not affect the answer.
+The boundaries include what is needed to provide the service and meet the commitments. Creating the direct deposit file and transmitting it are part of Panda's payroll service, and the file holds sensitive data, so both lie inside the boundaries. Once the bank receives the file, its processing is the bank's own, outside Panda's system. The edges of a payroll system are where data arrives ready to process and where it leaves for the bank.
 
 </MultipleChoice>
 
 <MultipleChoice id="MCQ-ISC-00709">
 
-Bear Co.'s SOC 1® Type 2 description for the year ended September 30, Year 2, states that Kingfisher Industries hosts its payroll servers, presented by the carve-out method, and that there were no significant changes during the period. The change log shows no significant changes. The minutes of the IT steering committee, however, show that in March, Year 2, Bear Co. moved its payroll servers from Kingfisher to Kodiak Corp., another hosting provider whose controls are also necessary to achieve Bear Co.'s control objectives. What should the service auditor's comparison conclude?
+Bear Co.'s SOC 1® Type 2 description for the year ended September 30, Year 2, carves out Kingfisher Industries, which hosts its payroll servers, and reports no significant changes. The change log shows none, but IT steering committee minutes show that in March, Year 2, the servers moved to Kodiak Corp., whose controls are also necessary to achieve the control objectives. What should the service auditor's comparison conclude?
 
 - Nothing is incomplete, since the change log shows no changes
   > The change log is incomplete: it missed the move. The minutes show a significant change, so the description falls short in two places.

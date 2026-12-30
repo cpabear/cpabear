@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02110",
+  "hash": "c9d698c024de",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02110.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The firm is independent if it signed checks only in Year 1 and another firm audited that year. Signing checks would normally impair independence, so the service has to meet three conditions to be excused, and only this fact meets them all.\n\n**It signed checks until June, Year 2, almost a year before it was hired.** The time since the last check is beside the point. Payments made in the first half of Year 2 are in the statements that the firm is asked to audit, and it approved them.\n\n**It signed checks only in Year 1, and another firm audited that year.** This is the answer. The work came before the engagement and concerns only an earlier period. Another auditor has already examined Year 1, so the balances that open Year 2 do not rest on this firm's word alone.\n\n**It signed checks only in Year 1, and no one has audited that year.** This comes close. But the Year 2 audit starts from the balances at the end of Year 1. With no other auditor to have looked at them, this firm would have to test the results of payments that it authorized.\n\n**It signed checks in Year 2, but only when Ursa's controller was ill.** An emergency is no excuse for a signature, and Year 2 is the period under audit.\n\nThe date of hiring, May, Year 3, matters for the first condition only. The other two look at which period the service belongs to and who has audited it.",
+      "followups": [
+        "Why does it matter who audited Year 1?",
+        "Could this firm audit the Year 1 statements instead?",
+        "Does the same rule cover shares owned in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02110.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when an old service still counts against a new auditor. For nonattest services, the AICPA Code requires independence during two periods: the one that the statements cover, and the professional engagement. A firm that wins a new client therefore has to look back at what it did for that client before.\n\nA service that would impair independence is excused only if all three of these are true:\n\n1. It was provided **before the engagement** began.\n2. It related to periods **before** those that the statements cover.\n3. **Another firm audited** the statements for those earlier periods.\n\nThe third condition is the one that people forget. Its purpose is to break the chain of self-review. This year's opening balances are last year's closing balances. If another firm has audited them, the new auditor is not relying on its own past work.\n\nUrsa's audit covers Year 2. Anything that the firm signed in Year 2 is inside the audited period, so no later date of hiring can help. Anything signed in Year 1 is outside it, and the question becomes whether another auditor stands between that work and the opening balances.\n\nSee [Several Services at Once, and Services Before the Audit](/textbook/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#several-services-at-once-and-services-before-the-audit).",
+      "followups": [
+        "What if the statements covered both Year 1 and Year 2?",
+        "Would ordinary bookkeeping in Year 1 need these conditions?",
+        "How does the SEC treat services before the engagement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02110.mcq-explain-choices": 1,
+    "MCQ-AUD-02110.mcq-concept": 1
+  }
+}

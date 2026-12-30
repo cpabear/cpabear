@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01952",
+  "hash": "c23eb40d29da",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01952.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The auditor tests 60 of the 200 balances. The formula gives a sample of 90, and those balances hold two-thirds of the recorded amount.\n\n**18.** This divides the 90 by the number of balances. The larger ones are 200 of 1,000, or 20%, and 20% of 90 is 18. The question says that the sample is divided by recorded amount, which puts more of the work where the dollars are.\n\n**20.** This sizes the sample as $3,000,000 ÷ $100,000 = 30 and takes two-thirds of it. It leaves out the assurance factor of 3.0, which brings in the assessed risk of material misstatement and the risk that other substantive procedures would miss one.\n\n**45.** This gives each group half of the 90. An even split is right only when each group holds half of the dollars. Here one holds $2,000,000 and the other $1,000,000.\n\n**60.** This is the answer. The sample is $3,000,000 ÷ $100,000 × 3.0 = 90 balances. The share of the larger ones is $2,000,000 ÷ $3,000,000, or two-thirds, and two-thirds of 90 is 60. The 800 smaller balances get the other 30.\n\nAs a result, 30% of the larger balances are tested and fewer than 4% of the smaller ones. Each sample is later projected to its own group, so the different shares do not distort the result.",
+      "followups": [
+        "What if some balances were tested in full first?",
+        "Why might an auditor split a sample evenly instead?",
+        "How are the two groups' results combined?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01952.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two planning steps for a nonstatistical sample: how large it should be, and how to spread it over groups of different sizes.\n\n**Size.** A nonstatistical sample should be about as large as a good statistical one. The AICPA's audit sampling guide divides the recorded amount to be sampled by tolerable misstatement and multiplies the result by an assurance factor. The factor runs from 1.0, when the assessed risk of material misstatement and the risk that other substantive procedures miss one are both low, to 3.0, when both are at the maximum. Items tested in full are left out of the recorded amount.\n\n**Spread.** Sorting the items into groups of similar size makes each group easier to describe with a few items. The auditor then decides how much of the sample each group gets. Dividing by recorded amount sends the effort where most of the dollars, and so most of the possible misstatement, are. This is a matter of judgment, not a fixed rule.\n\nOnce the balances are tested, each group is projected at its own rate, and the projections are added. One rate for everything would let one group hide what is happening in the other.\n\nFor Bear Co., the size is 30 × 3.0 = 90. The group with $2,000,000 of the $3,000,000 gets two-thirds of it, or 60. See [One Nonstatistical Sample from Start to Finish](/textbook/aud/audit-sampling/sampling-for-substantive-tests#one-nonstatistical-sample-from-start-to-finish).",
+      "followups": [
+        "How does the auditor choose the 60 balances?",
+        "What does an assurance factor of 3.0 say about risk?",
+        "Would PPS sampling split the sample by itself?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01952.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the amount to be sampled.** $2,000,000 + $1,000,000 = $3,000,000. Nothing was tested in full, so nothing comes out.\n2. **Divide by tolerable misstatement.** $3,000,000 ÷ $100,000 = 30.\n3. **Multiply by the assurance factor.** 30 × 3.0 = 90 balances in the whole sample.\n4. **Find the group's share of the dollars.** $2,000,000 ÷ $3,000,000 = two-thirds.\n5. **Apply the share.** 90 × 2 ÷ 3 = 60 of the 200 larger balances.\n6. **Check with the other group.** The 800 smaller balances get 90 × 1 ÷ 3 = 30, and 60 + 30 = 90.\n\nThe auditor tests 60 of the 200 balances.\n\nThe slip to avoid is in step 4. Splitting by the number of balances, 200 out of 1,000, gives 18, but the question says to divide by recorded amount. Circle that phrase before you compute.",
+      "followups": [
+        "What if the result had not been a whole number?",
+        "How would a factor of 1.5 change the 60?",
+        "How would I project the misstatements found?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01952.mcq-explain-choices": 1,
+    "MCQ-AUD-01952.mcq-concept": 1,
+    "MCQ-AUD-01952.mcq-steps": 1
+  }
+}

@@ -1,6 +1,6 @@
 {
   "question": "MCQ-TCP-01148",
-  "hash": "27e5635ce908",
+  "hash": "af3370503a5d",
   "answers": [
     {
       "id": "MCQ-TCP-01148.mcq-explain-choices.v4",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-TCP-01148.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "The question tests when the §1033 replacement period begins. Most questions ask when it ends, but it has a start too, and property bought before the start never qualifies.\n\nThe idea: once a condemnation is threatened, the owner knows the property is going, so the law lets it start looking for a replacement right away instead of waiting for the government to act.\n\nThe rule: the period begins on the date the property is destroyed, stolen, or condemned, or on the earlier date when a condemnation was first threatened. It ends 2 years after the close of the first tax year in which any part of the gain is realized, or 3 years for condemned real property held for business or investment.\n\nApplied to Grizzly: the county gave written notice on March 2, 2026, took title on October 1, and paid the award on November 16. The threat came first, so the period opens March 2, 2026. Grizzly realized its gain in 2026, when it received an award exceeding its basis, and the warehouse is condemned business real property, so the period closes 3 years after the end of 2026, on December 31, 2029. Real property bought anywhere in that window qualifies, as long as it is like kind to the old warehouse.\n\nThe chapter explains both ends of the period in [Timing of the Replacement and the Election](/textbook/tcp/property-transactions/nontaxable-disposition-of-assets#timing-of-the-replacement-and-the-election).",
+      "text": "The question tests when the §1033 replacement period begins. Most questions ask when it ends, but it has a start too, and property bought before the start never qualifies.\n\nThe idea: once a condemnation is threatened, the owner knows the property is going, so the law lets it start looking for a replacement right away instead of waiting for the government to act.\n\nThe rule: the period begins on the date the property is destroyed, stolen, or condemned, or on the earlier date when a condemnation was first threatened. It ends 2 years after the close of the first tax year in which any part of the gain is realized, or 3 years for condemned real property held for business or investment.\n\nApplied to Grizzly: the county gave written notice on March 2, 2026, took title on October 1, and paid the award on November 16. The threat came first, so the period opens March 2, 2026. Grizzly realized its gain in 2026, when it received an award exceeding its basis, and the warehouse is condemned business real property, so the period closes 3 years after the end of 2026, on December 31, 2029. Real property bought anywhere in that window qualifies, as long as it is like kind to the old warehouse.\n\nSee [Timing of the Replacement and the Election](/textbook/tcp/property-transactions/nontaxable-disposition-of-assets#timing-of-the-replacement-and-the-election).",
       "followups": [
         "Would a warehouse bought in January 2026 qualify?",
         "How does a sale under threat of condemnation work?",

@@ -1,6 +1,6 @@
 # Companies' logos
 
-The logos of the real companies that the videos and the chapters talk about. A slide shows one, small, to say which company it is about (see Companies' logos in [videos/README.md](../README.md)), and so does a chapter, over the paragraph that tells the example (see Companies' logos in [AGENTS.md](../../AGENTS.md)). Do not rename or remove a file that a chapter names: the site's build fails.
+The logos of the real companies that the videos and the chapters talk about. A slide shows one, small, to say which company it is about (see Companies' logos in [videos/README.md](../README.md)), and so does a chapter, in the heading of the example (see Real examples in [AGENTS.md](../../AGENTS.md)). Do not rename or remove a file that a chapter names: the site's build fails.
 
 ## Disclaimer
 
@@ -8,7 +8,7 @@ The logos of the real companies that the videos and the chapters talk about. A s
 - **Whose they are.** Names, logos, and trademarks belong to their owners. Neither of this repository's licenses covers them ([LICENSE](../../LICENSE), [LICENSE-CONTENT](../../LICENSE-CONTENT)). Before you reuse a file from here, look at its owner's own rules.
 - **What they do not mean.** CPA Bear is not affiliated with, sponsored by, or endorsed by any of these companies or organizations.
 
-The website says the same on its [license page](https://cpabear.com/license#other-companies-names-and-logos), and in the note beside each logo in the textbook. The words are in `apps/web/src/pages/license.md` and `apps/web/src/components/Logos`, so change them together.
+The website says the same on its [license page](https://cpabear.com/license#other-companies-names-and-logos), and in the note beside each logo in the textbook. The words are in `apps/web/src/pages/license.md` and `apps/web/src/components/RealExample`, so change them together.
 
 ## The files
 
@@ -26,6 +26,7 @@ The note beside a logo in the textbook names its owner: the build reads it from 
 | `amazon.svg` | Amazon | logotyp.us |
 | `amc.svg` | AMC Theatres (AMC Entertainment) | Wikimedia Commons |
 | `american-airlines.svg` | American Airlines | logotyp.us |
+| `american-apparel.svg` | American Apparel | worldvectorlogo.com |
 | `american-heart-association.svg` | American Heart Association | logotyp.us |
 | `americanas.svg` | Americanas | companieslogo.com |
 | `apple.svg` | Apple | The SVG Logos set (gilbarbara/logos) |
@@ -83,6 +84,8 @@ The note beside a logo in the textbook names its owner: the build reads it from 
 | `fannie-mae.svg` | Fannie Mae | companieslogo.com |
 | `fedex.svg` | FedEx | logotyp.us, without the word "Corporation" under it |
 | `feeding-america.svg` | Feeding America | logotyp.us |
+| `fidelity.svg` | Fidelity Investments | logotyp.us |
+| `foot-locker.svg` | Foot Locker | logotyp.us |
 | `ford.svg` | Ford | The Simple Icons set, in the color it gives for the company |
 | `gamestop.svg` | GameStop | logotyp.us |
 | `gap.svg` | Gap | logotyp.us |
@@ -126,6 +129,7 @@ The note beside a logo in the textbook names its owner: the build reads it from 
 | `lehman-brothers.svg` | Lehman Brothers | Wikimedia Commons |
 | `lexisnexis.svg` | LexisNexis (RELX) | logotyp.us |
 | `lockheed-martin.svg` | Lockheed Martin | logotyp.us |
+| `lordstown.svg` | Lordstown Motors | companieslogo.com |
 | `los-angeles-dodgers.svg` | Los Angeles Dodgers | logotyp.us |
 | `luckin-coffee.svg` | Luckin Coffee | Wikipedia |
 | `lululemon.svg` | lululemon | logotyp.us |
@@ -136,6 +140,7 @@ The note beside a logo in the textbook names its owner: the build reads it from 
 | `marriott.svg` | Marriott International | logotyp.us |
 | `mattel.svg` | Mattel | logotyp.us |
 | `mcdonalds.svg` | McDonald's | logotyp.us |
+| `mckesson.svg` | McKesson | logotyp.us |
 | `meta.svg` | Meta | The SVG Logos set (gilbarbara/logos) |
 | `mgm-resorts.svg` | MGM Resorts International | companieslogo.com |
 | `microsoft.svg` | Microsoft | The SVG Logos set (gilbarbara/logos) |
@@ -154,6 +159,7 @@ The note beside a logo in the textbook names its owner: the build reads it from 
 | `nfl.svg` | National Football League | logotyp.us |
 | `nike.svg` | Nike | logotyp.us |
 | `norfolk-southern.svg` | Norfolk Southern | companieslogo.com |
+| `norwegian-cruise-line.svg` | Norwegian Cruise Line, an earlier logo | worldvectorlogo.com |
 | `nvidia.svg` | NVIDIA | The SVG Logos set (gilbarbara/logos) |
 | `olive-garden.svg` | Olive Garden (Darden Restaurants) | darden.com |
 | `oracle.svg` | Oracle | The SVG Logos set (gilbarbara/logos) |
@@ -172,8 +178,10 @@ The note beside a logo in the textbook names its owner: the build reads it from 
 | `ralph-lauren.svg` | Ralph Lauren | Wikimedia Commons |
 | `rollins.svg` | Rollins (Orkin) | companieslogo.com |
 | `royal-caribbean-group.svg` | Royal Caribbean Group | royalcaribbeangroup.com |
+| `rsm.webp` | RSM US | rsmus.com |
 | `salesforce.svg` | Salesforce | The SVG Logos set (gilbarbara/logos) |
 | `samsung.svg` | Samsung | The Simple Icons set, in the color it gives for the company |
+| `sealed-air.svg` | Sealed Air (SEE) | companieslogo.com |
 | `sears.svg` | Sears | logotyp.us |
 | `sherwin-williams.svg` | Sherwin-Williams | Wikimedia Commons |
 | `siemens.svg` | Siemens | logotyp.us |
@@ -202,6 +210,7 @@ The note beside a logo in the textbook names its owner: the build reads it from 
 | `tyson-foods.svg` | Tyson Foods | logotyp.us |
 | `uber.svg` | Uber | The Simple Icons set, in the color it gives for the company |
 | `under-armour.svg` | Under Armour | logotyp.us |
+| `unilever.svg` | Unilever | companieslogo.com |
 | `union-pacific.svg` | Union Pacific | up.com |
 | `unitedhealth-group.svg` | UnitedHealth Group (Change Healthcare) | logotyp.us |
 | `valero.svg` | Valero Energy | valero.com |

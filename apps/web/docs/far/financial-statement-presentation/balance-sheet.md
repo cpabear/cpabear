@@ -35,7 +35,7 @@ stack max=5 A winery: a cycle of three years
 - gray 2 Noncurrent
 ```
 
-<Logos of="brown-forman" />
+<RealExample logos="brown-forman" title="Whiskey that ages for years as a current asset" />
 
 Whiskey works the same way. Brown-Forman, the maker of Jack Daniel's, ages most of its whiskey in barrels for three years or more. At April 30, 2026, it had about \$1.6 billion of whiskey in barrels and reported all of it as a current asset. Its [Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/14693/000001469326000024/R10.htm) gives industry practice as the reason, and the operating cycle rule leads to the same answer.
 
@@ -295,7 +295,7 @@ stack max=100 The $100,000 note at December 31
 
 The order matters. If Panda had paid the whole note with cash and issued the new notes afterward, all \$100,000 would be current at December 31, because paying the note used up current assets that the new notes only replaced.
 
-<Logos of="marriott" />
+<RealExample logos="marriott" title="Short-term paper reported as long-term debt" />
 
 An agreement can show the ability too. At the end of 2025, Marriott owed about \$1.2 billion of commercial paper, which generally comes due in 45 days or less, and it reported all of that paper as long-term debt. According to its [Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/1048286/000104828626000007/R18.htm), it intends to refinance the paper on a long-term basis, and a \$4.5 billion bank facility that runs to December 2027 gives it the ability to.
 
@@ -324,7 +324,7 @@ timeline upright 0..18
 
 <MultipleChoice id="MCQ-FAR-00092">
 
-At December 31, Year 2, Polar Co. owed \$2,000,000 on a note payable due in Year 6. On that date Polar was in violation of a debt covenant, which made the note callable by the lender. On February 10, Year 3, before Polar issued its financial statements, the lender waived its right to demand repayment because of the violation until April 1, Year 4. The loan agreement has no grace period. How should Polar classify the note in its December 31, Year 2, balance sheet, and how would it classify the note if the waiver had run only until October 1, Year 3, respectively?
+At December 31, Year 2, Polar Co. was in violation of a covenant, which made its note due in Year 6 callable. The agreement has no grace period. Before Polar issued its financial statements, the lender waived its right to demand repayment until April 1, Year 4. How should Polar classify the note at year-end with this waiver and with one only until October 1, Year 3, respectively?
 
 - [o] Noncurrent; current
   > The actual waiver runs 15 months past the balance sheet date, so the note stays noncurrent. A waiver of only 9 months leaves the lender able to demand repayment within one year, so the note would be current.
@@ -383,7 +383,7 @@ A covenant violation, covered above, is different: there an objective breach has
 
 <MultipleChoice id="MCQ-FAR-00094">
 
-At December 31, Year 2, Kodiak Corp. owes First Bank \$400,000 on a note payable on demand. First Bank has never demanded payment on Kodiak's notes, and Kodiak expects to repay this one in Year 5. Kodiak also owes Second Bank \$900,000 on a note due in Year 8, whose agreement lets the bank demand repayment if, in the bank's judgment, Kodiak's financial condition deteriorates materially. Kodiak is consistently profitable and has ample cash, and Second Bank has never accelerated a loan with a similar clause. How should Kodiak classify the First Bank note and the Second Bank note in its December 31, Year 2, balance sheet, respectively?
+Kodiak Corp. owes First Bank \$400,000 on a demand note that it expects to repay in Year 5. It also owes Second Bank \$900,000 on a note due in Year 8, which the bank may call if it judges that Kodiak's financial condition has deteriorated. Kodiak is consistently profitable with ample cash, and Second Bank has never accelerated a similar loan. How should Kodiak classify the two notes at December 31, Year 2, respectively?
 
 - Current; current
   > This treats the subjective acceleration clause as making the Second Bank note callable. Such a clause makes debt current only when circumstances, such as recurring losses or liquidity problems, make acceleration likely.
@@ -400,7 +400,7 @@ Obligations that are due on demand are current liabilities even if the lender is
 
 <MultipleChoice id="MCQ-FAR-00095">
 
-At December 31, Year 2, Grizzly Inc. reports accounts payable of \$200,000 and accrued interest payable of \$15,000. It also owes \$300,000 on a note payable to First Bank in three annual installments of \$100,000, the first due on December 31, Year 3. The note agreement lets the bank demand immediate repayment if, in the bank's judgment, Grizzly's financial condition deteriorates. Grizzly has reported large losses for three years and is struggling to pay its suppliers. Grizzly also has \$500,000 of bonds payable due in Year 9, whose indenture has no acceleration clause. What amount should Grizzly report as total current liabilities in its December 31, Year 2, balance sheet?
+At December 31, Year 2, Grizzly Inc. has accounts payable of \$200,000, accrued interest of \$15,000, \$500,000 of bonds due in Year 9, and a \$300,000 note due in annual installments of \$100,000 from December 31, Year 3. The note, unlike the bonds, may be called if the lender judges that Grizzly's financial condition has deteriorated. Grizzly has had large losses for three years and is struggling to pay suppliers. What amount should Grizzly report as total current liabilities?
 
 - \$215,000
   > This classifies the whole note by its final installment, counting only \$200,000 + \$15,000. Even apart from the acceleration clause, the \$100,000 installment due on December 31, Year 3, is current.
@@ -659,7 +659,7 @@ Panda Industries sells goods to Polar Co. and also buys services from it. At yea
 
 <MultipleChoice id="MCQ-FAR-00101">
 
-At December 31, Year 2, Grizzly Inc. has the following balances with other companies, all due within 60 days. Grizzly offsets assets and liabilities whenever GAAP permits it to.
+At December 31, Year 2, Grizzly Inc. has the following balances with other companies, all due within 60 days:
 
 | Balance | Amount |
 |---|---:|
@@ -670,7 +670,7 @@ At December 31, Year 2, Grizzly Inc. has the following balances with other compa
 | Receivable from Polar Co. | 50,000 |
 | Payable to Panda Industries | 45,000 |
 
-Grizzly's agreements with Kodiak and with Cub each give Grizzly a legally enforceable right to settle their balances net. Grizzly intends to settle net with Kodiak, but it plans to collect from and pay Cub separately. What amount should Grizzly report as total receivables in its December 31, Year 2, balance sheet?
+Grizzly offsets balances whenever GAAP permits. It has a legally enforceable right to settle net with both Kodiak and Cub, but it intends to do so only with Kodiak. What amount should Grizzly report as total receivables in its December 31, Year 2, balance sheet?
 
 - \$40,000
   > This nets all of the receivables against all of the payables: \$155,000 - \$115,000. Amounts owed to and by different parties are never offset, because no right of setoff exists between them.
@@ -821,7 +821,7 @@ Current liabilities are accounts payable (\$100,000), the Second Bank overdraft 
 
 <MultipleChoice id="MCQ-FAR-00105">
 
-On December 20, Year 2, Grizzly Inc.'s board declared a cash dividend of \$50,000, payable on January 15, Year 3, and a 5% stock dividend, distributable on January 20, Year 3. Grizzly's current ratio before the declarations was 1.6. What effect did the declaration of the cash dividend and the declaration of the stock dividend have on Grizzly's working capital at December 31, Year 2, respectively?
+On December 20, Year 2, Grizzly Inc.'s board declared a \$50,000 cash dividend, payable January 15, Year 3, and a 5% stock dividend, distributable January 20, Year 3. What effect did declaring the cash dividend and the stock dividend have on Grizzly's working capital at December 31, Year 2, respectively?
 
 - No effect; no effect
   > This waits for the payment date. Declaring a cash dividend creates a current liability, dividends payable, so working capital falls on the declaration date.
@@ -832,7 +832,7 @@ On December 20, Year 2, Grizzly Inc.'s board declared a cash dividend of \$50,00
 - [o] Decrease; no effect
   > The cash dividend adds \$50,000 to current liabilities when it is declared, while the stock dividend only moves an amount within equity.
 
-Working capital is current assets minus current liabilities. Declaring the cash dividend creates \$50,000 of dividends payable, a current liability, so working capital falls by \$50,000 on December 20, Year 2, even though no cash leaves until January. Declaring the stock dividend moves an amount from retained earnings to common stock dividend distributable, both within equity, so working capital is unaffected. The current ratio is not needed to answer.
+Working capital is current assets minus current liabilities. Declaring the cash dividend creates \$50,000 of dividends payable, a current liability, so working capital falls by \$50,000 on December 20, Year 2, even though no cash leaves until January. Declaring the stock dividend moves an amount from retained earnings to common stock dividend distributable, both within equity, so working capital is unaffected.
 
 </MultipleChoice>
 

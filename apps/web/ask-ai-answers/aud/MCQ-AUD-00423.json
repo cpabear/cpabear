@@ -1,35 +1,35 @@
 {
   "question": "MCQ-AUD-00423",
-  "hash": "9e28619b4586",
+  "hash": "89804051ad18",
   "answers": [
     {
-      "id": "MCQ-AUD-00423.mcq-explain-choices.v3",
+      "id": "MCQ-AUD-00423.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is matching the year's warehouse shipments to ERP invoices with data analytics. C5 was meant to catch shipments that never got billed, a completeness and cutoff risk, so the response has to start from the shipments and look for an invoice.\n\n**Vouching a sample of recorded sales invoices to shipping documents.** Vouching starts from recorded invoices and tests whether those sales occurred. An unbilled shipment has no invoice, so it can never be selected.\n\n**Matching the year's warehouse shipments to ERP invoices with data analytics.** This is the answer. It starts from every shipment in the warehouse system and looks for a matching invoice, which tests in the right direction and covers the whole population. The case adds that the team would first test the completeness of the WMS data, since the procedure is only as good as the shipment records it starts from, and would expand cutoff testing and accumulate any shipments still unbilled as misstatements.\n\n**Confirming a sample of receivables balances with customers.** A confirmation asks customers about the balances Bear Co. recorded. An unbilled shipment is not in any recorded balance, so customers are unlikely to report it.\n\n**Testing the controller's monthly receivables reconciliations for the last quarter of the year.** An unbilled sale is in neither the subledger nor the ledger, so the reconciliation (C6) cannot detect it, as the case itself points out.",
+      "text": "The answer is matching the year's warehouse shipments to sales invoices with data analytics. The report was there to catch goods that were shipped and never billed, so the work has to start from the shipments and look for an invoice.\n\n**Vouching a sample of recorded sales invoices to shipping documents.** This starts from invoices and asks whether each sale really happened, which tests occurrence. A shipment that was never billed has no invoice, so it can never be picked for the sample.\n\n**Matching the year's warehouse shipments to sales invoices with data analytics.** This is the answer. It takes every shipment in the warehouse system and looks for its invoice, so an unbilled one stands out. It also covers the whole year, including the months when nobody looked at the report. The auditor first tests that the warehouse system's own list of shipments is complete, since the match is only as good as the list it starts from.\n\n**Confirming a sample of receivables balances with customers.** A confirmation asks customers about the balances that Bear Co. recorded. An unbilled shipment is not in any of those balances, and a customer has little reason to point out that it was never charged.\n\n**Testing the controller's monthly receivables reconciliations for the last quarter of the year.** A reconciliation compares the receivables subledger with the general ledger. An unbilled sale is missing from both, so the two still agree, and the test finds nothing. It also covers only one quarter.",
       "followups": [
-        "Why test the completeness of the WMS data first?",
-        "How large could a year-end misstatement get?",
-        "Could C5 be relied on if the review resumed in November?"
+        "Why test the completeness of the shipment records first?",
+        "Would testing shipments just before and after year-end be enough?",
+        "Is a report that nobody reviews a deficiency in design or in operation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-25"
+      "written": "2026-12-29"
     },
     {
-      "id": "MCQ-AUD-00423.mcq-concept.v3",
+      "id": "MCQ-AUD-00423.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "This question combines the Bear Co. case with the direction of testing for completeness.\n\nProcedures run in one of two directions, and the direction decides the assertion:\n\n| Direction | Starts from | Finds | Assertion |\n|---|---|---|---|\n| Recorded sales to shipping documents | Recorded transactions | Recorded sales that did not happen | Occurrence |\n| Shipments to recorded sales | The population that should have been recorded | Sales that happened but were not recorded | Completeness |\n\nTo find what is missing, the auditor must start from where the item does exist. A procedure that begins with recorded invoices or balances cannot reach a shipment that was never invoiced.\n\nIn the case, C5, the billing supervisor's daily review of WMS shipments with no matching invoice, has not been performed since August 21. That deficiency in operation puts control risk for the completeness and cutoff of revenue and receivables at the maximum, and 46 shipments totaling $212,450 were already unbilled. The substantive response has to do C5's job in the auditor's hands: match every WMS shipment for the year to an ERP invoice with data analytics, after testing the completeness of the WMS data. It covers the whole population and runs from shipments to invoices.\n\nVouching invoices, confirming recorded balances, and testing the reconciliation (C6) all start from recorded amounts, so none can find a sale that was never billed. See [Solution](/textbook/aud/internal-control/controls-in-business-processes#solution).",
+      "text": "The question tests the direction of a test. Every procedure starts from one set of records and looks for its match in another, and where it starts decides which errors it can find.\n\n| Starts from | Looks for | Can find | Assertion |\n|---|---|---|---|\n| Recorded sales | Shipping documents | Sales that never happened | Occurrence |\n| Shipments | Recorded sales | Sales that nobody recorded | Completeness |\n\nTo find something that is missing from the books, the auditor has to start where it does exist. An unbilled shipment exists in the warehouse's records and nowhere in the accounting records, so any test that starts from invoices, balances, or ledgers will miss it.\n\nThe daily report was a control over exactly this risk. With nobody reviewing it since August, it was not operating, so the auditor sets control risk for the completeness and cutoff of sales at the maximum and does the report's job at year-end: match every shipment to an invoice, and look into those that have none.\n\nA quick check for questions like this one: name the item you are afraid of missing, ask which record it would still appear in, and pick the procedure that starts there. See [From Seven Controls to Five Assertions](/textbook/aud/internal-control/risk-and-control-matrices#from-seven-controls-to-five-assertions).",
       "followups": [
-        "What should management do about the 46 unbilled shipments?",
-        "Why was C5 not a design deficiency?",
-        "How does expanded cutoff testing fit with the matching?"
+        "Which procedure would test the occurrence of recorded sales?",
+        "How does cutoff differ from completeness here?",
+        "Could the auditor rely on the report if somebody reviewed it again from November?"
       ],
       "model": "claude-code",
-      "written": "2026-12-25"
+      "written": "2026-12-29"
     }
   ],
   "versions": {
-    "MCQ-AUD-00423.mcq-explain-choices": 3,
-    "MCQ-AUD-00423.mcq-concept": 3,
+    "MCQ-AUD-00423.mcq-explain-choices": 4,
+    "MCQ-AUD-00423.mcq-concept": 4,
     "MCQ-AUD-00423.mcq-remember": 1
   }
 }

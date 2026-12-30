@@ -1,11 +1,11 @@
 {
   "question": "MCQ-BAR-00100",
-  "hash": "03ebdcf27db6",
+  "hash": "895744c93917",
   "answers": [
     {
       "id": "MCQ-BAR-00100.mcq-explain-choices.v1",
       "preset": "mcq-explain-choices",
-      "text": "The answer is $71,250. Under the production method, the by-product is recorded in inventory at its NRV, which reduces the joint cost, and the rest is allocated to the main products by relative sales value at split-off.\n\n**$70,000.** This deducts the by-product's full $8,000 sales value: ($120,000 - $8,000) × 62.5% = $70,000. The production method deducts the by-product's net realizable value, $8,000 less $2,000 of selling and delivery costs, or $6,000.\n\n**$71,250.** This is the answer. The joint cost to allocate is $120,000 - $6,000 = $114,000. Product M has $100,000 of the $160,000 sales value at split-off, or 62.5%, and $114,000 × 62.5% = $71,250.\n\n**$75,000.** This allocates the full $120,000 with no deduction for the by-product: $120,000 × 62.5%. That fits the sales method, which records nothing until the by-product is sold. Sun Bear records its by-product when it is produced, which reduces the joint cost.\n\n**$79,800.** This allocates by pounds: 7,000 of the 10,000 pounds, or 70%, of $114,000. Sun Bear allocates by relative sales value at split-off.",
+      "text": "The answer is $71,250. Under the production method, the by-product is recorded in inventory at its NRV, which reduces the joint cost, and the rest is allocated to the main products by relative sales value at split-off.\n\n**$70,000.** This deducts the by-product's full $8,000 sales value: ($120,000 - $8,000) × 62.5% = $70,000. The production method deducts the by-product's net realizable value, $8,000 less $2,000 of costs to sell, or $6,000.\n\n**$71,250.** This is the answer. The joint cost to allocate is $120,000 - $6,000 = $114,000. Product M has $100,000 of the $160,000 sales value at split-off, or 62.5%, and $114,000 × 62.5% = $71,250.\n\n**$75,000.** This allocates the full $120,000 with no deduction for the by-product: $120,000 × 62.5%. That fits the sales method, which records nothing until the by-product is sold. Sun Bear records its by-product when it is produced, which reduces the joint cost.\n\n**$79,800.** This allocates by pounds: 7,000 of the 10,000 pounds, or 70%, of $114,000. Sun Bear allocates by relative sales value at split-off.",
       "followups": [
         "How much joint cost goes to Product N?",
         "How would the sales method report the by-product?",

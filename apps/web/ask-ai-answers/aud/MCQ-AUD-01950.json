@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01950",
+  "hash": "7965fd9d901f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01950.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The sample grows by 50 items, from 75 to 125, because the expected misstatement takes $40,000 out of the $100,000 that the formula divides by.\n\n**25.** This subtracts the expected $25,000 as it is: $2,500,000 × 3.00 ÷ $75,000 = 100, which is 25 more than 75. It leaves out the expansion factor. The $25,000 is multiplied by 1.6 first, to allow for the extra sampling risk that misstatements bring.\n\n**30.** This starts well, with $25,000 × 1.6 = $40,000, or 40% of tolerable misstatement, and then adds 40% to the 75 items. But the $40,000 comes off the amount that the formula divides by. Cutting that amount to 60% of what it was raises the size by two-thirds, not by 40%.\n\n**50.** This is the answer. With none expected, the size is $2,500,000 × 3.00 ÷ $100,000 = 75. With $25,000 expected, it is $2,500,000 × 3.00 ÷ ($100,000 - $40,000) = 125. The difference is 50 items.\n\n**125.** This is the size of the whole sample when $25,000 is expected. The question asks how many more items are needed than when none is expected, so the 75 must be taken off.\n\nThe reliability factor is the same in both computations. It is the one for zero misstatements, and expected misstatement is handled in the denominator only.",
+      "followups": [
+        "Why does the expansion factor depend on the confidence level?",
+        "What sampling interval goes with 125 items?",
+        "What if $50,000 of misstatement were expected?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01950.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how strongly expected misstatement pulls on a PPS sample size. The formula sets aside part of tolerable misstatement for the misstatement that the auditor expects:\n\nSample size = Recorded balance × Reliability factor ÷ (Tolerable misstatement - Expected misstatement × Expansion factor)\n\nTolerable misstatement is all the error that the auditor can accept, found or not. Error that is already expected uses up some of it, and each expected dollar uses more than a dollar, because misstatements in a sample also make the auditor less sure about the untested items. The expansion factor, 1.6 at 95% confidence, allows for that.\n\nThe effect is not proportional. The expected amount shrinks the number that the formula divides by, so each further dollar has less room to come out of and adds more items than the one before. As the room runs out, the sample grows without limit. When a great deal of misstatement is expected, a larger sample or an examination of every item may be appropriate.\n\nFor Sloth Security, $25,000 × 1.6 = $40,000 is set aside, and $60,000 is left. The sample goes from $7,500,000 ÷ $100,000 = 75 items to $7,500,000 ÷ $60,000 = 125. Expecting $25,000, a quarter of the tolerable amount, makes the sample two-thirds larger. See [How Much Each Factor Moves the Size](/textbook/aud/audit-sampling/sampling-for-substantive-tests#how-much-each-factor-moves-the-size).",
+      "followups": [
+        "What makes an auditor expect misstatement in inventory?",
+        "What if the sample finds more than the $25,000 expected?",
+        "How do these factors compare in a test of controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01950.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Multiply the balance by the reliability factor.** $2,500,000 × 3.00 = $7,500,000. Both samples start from this number.\n2. **Size the sample with no misstatement expected.** $7,500,000 ÷ $100,000 = 75 items.\n3. **Set aside room for the expected misstatement.** $25,000 × 1.6 = $40,000. The expansion factor allows for the extra sampling risk that misstatements bring.\n4. **Find what is left of tolerable misstatement.** $100,000 - $40,000 = $60,000.\n5. **Size the sample again.** $7,500,000 ÷ $60,000 = 125 items.\n6. **Subtract.** 125 - 75 = 50 more items.\n\nThe auditor must test 50 more items.\n\nThe easiest slip is to stop at step 5 and choose 125. Read the last line of the question again before you answer: it asks for the increase, not for the new sample size. The next easiest is to skip the expansion factor in step 3, which gives 100 items and an increase of 25.",
+      "followups": [
+        "How would I find the sampling interval for each sample?",
+        "What if the reliability factor were 2.31?",
+        "Does the reliability factor change when misstatement is expected?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01950.mcq-explain-choices": 1,
+    "MCQ-AUD-01950.mcq-concept": 1,
+    "MCQ-AUD-01950.mcq-steps": 1
+  }
+}

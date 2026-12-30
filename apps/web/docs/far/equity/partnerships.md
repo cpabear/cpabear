@@ -15,7 +15,7 @@ $$\text{Ending capital} = \text{Beginning capital} + \text{Contributions} + \tex
 
 Partnerships are **not separate taxable entities**. Income and losses pass through to the partners, who report them on their own tax returns. The partnership files an information return but pays no federal income tax, which is why partnership financial statements show no income tax expense.
 
-<Logos of="goldman-sachs" />
+<RealExample logos="goldman-sachs" title="One year, as a partnership and as a corporation" />
 
 So a partnership's net income is hard to compare with a corporation's. Goldman Sachs was a partnership until May 1999, and it reported net earnings of about \$2.4 billion for 1998. [Its prospectus](https://www.sec.gov/Archives/edgar/data/886982/0000950123-99-004070.txt) estimates the same year as if it had been a corporation, and there net earnings are about \$1.3 billion. Two of the reasons are what the partners were paid, which had been a share of income and not an expense, and income tax, little of which the partnership had paid itself.
 
@@ -319,7 +319,7 @@ timeline 0..12 pad=130
 
 <MultipleChoice id="MCQ-FAR-00490">
 
-Bear and Polar are partners in Kodiak Partners. Their agreement allows each partner interest of 10% on weighted-average capital and divides the remainder equally. Bear's capital balance was \$200,000 on January 1, Year 2. Bear contributed \$60,000 of additional capital on April 1, Year 2, and withdrew \$40,000 of capital on October 1, Year 2. Polar's capital was \$150,000 throughout the year, and Kodiak's Year 2 net income was \$90,000. What amount of interest on capital should be allocated to Bear for Year 2?
+Bear and Polar, partners in Kodiak Partners, are each allowed interest of 10% on weighted-average capital and divide the remainder equally. Bear's capital was \$200,000 on January 1, Year 2, and Bear contributed \$60,000 on April 1 and withdrew \$40,000 on October 1. Polar's capital was \$150,000 all year, and Kodiak's net income was \$90,000. What amount of interest on capital should be allocated to Bear for Year 2?
 
 - \$20,000
   > This uses Bear's beginning capital. The agreement bases interest on weighted-average capital, which reflects the contribution and the withdrawal for the part of the year each was outstanding.
@@ -599,7 +599,7 @@ Bear's capital becomes \$94,000 and Polar's \$46,000.
 
 When a partner withdraws and is paid from partnership assets, the payment rarely equals the partner's capital balance. The difference is handled with either the bonus or the goodwill method.
 
-<Logos of="apple" />
+<RealExample logos="apple" title="The partner who left after 11 days" />
 
 The amount is whatever the partners agree on. Apple began as a partnership of three people, with shares of 45%, 45%, and 10%, under an agreement signed on April 1, 1976. Eleven days later, the partner with 10% withdrew, and the other two [agreed to pay \$800](https://www.christies.com.cn/lot/lot-6570347) for that share.
 
@@ -833,7 +833,7 @@ Bear, Polar, and Panda share profits and losses 50:30:20. After paying all credi
 
 <MultipleChoice id="MCQ-FAR-00500">
 
-Bear, Polar, and Panda share the profits and losses of Kodiak Partners 40:40:20 and are liquidating it in installments. After the sales to date and the payment of all liabilities, Kodiak has \$70,000 of cash and noncash assets with a carrying amount of \$100,000. The capital balances are Bear \$95,000, Polar \$60,000, and Panda \$15,000. The partners hold back \$10,000 of the cash to pay future liquidation costs and distribute the rest now. How much of the cash distributed now should Polar receive?
+Bear, Polar, and Panda share the profits and losses of Kodiak Partners 40:40:20 and are liquidating it in installments. After paying all liabilities, Kodiak has \$70,000 of cash, \$100,000 of noncash assets, and capital balances of \$95,000 for Bear, \$60,000 for Polar, and \$15,000 for Panda. The partners hold back \$10,000 of cash for future liquidation costs and distribute the rest. How much cash should Polar receive now?
 
 - [o] \$12,500
   > A total loss of the \$110,000 of noncash assets and withheld cash would leave Polar with \$16,000, and Polar then absorbs half of Panda's \$7,000 potential deficiency.
@@ -887,7 +887,7 @@ At year-end, the drawing account is closed to Bear's capital account.
 
 <MultipleChoice id="MCQ-FAR-00502">
 
-On January 1, Year 2, Bear and Polar formed Kodiak Partners. Bear contributed \$120,000 of cash. Polar contributed equipment with a fair value of \$90,000 and a carrying amount on Polar's books of \$45,000, and the partnership assumed a \$30,000 note payable on the equipment. The partnership agreement allows each partner interest of 10% on beginning capital and divides the remainder equally. Kodiak's net income for Year 2 was \$50,000. What amount of the net income should be allocated to Polar?
+On January 1, Year 2, Bear and Polar formed Kodiak Partners. Bear contributed \$120,000 of cash, and Polar contributed equipment with a fair value of \$90,000, a carrying amount of \$45,000, and a \$30,000 note that the partnership assumed. The agreement allows each partner interest of 10% on beginning capital and divides the remainder equally. What amount of Kodiak's Year 2 net income of \$50,000 should be allocated to Polar?
 
 - \$19,750
   > This bases Polar's capital on the equipment's \$45,000 carrying amount on Polar's books, so capital is \$15,000 after the note, interest is \$1,500, and Polar gets half of the \$36,500 remainder (\$1,500 + \$18,250). Contributed assets are recorded at fair value, so Polar's capital is \$60,000 after the note.
@@ -980,7 +980,7 @@ Bear's capital becomes \$125,000 and Polar's \$83,000.
 
 <MultipleChoice id="MCQ-FAR-00506">
 
-Bear, Polar, and Panda are partners in Kodiak Partners, whose partnership agreement says nothing about how profits and losses are shared. They decide to liquidate. Before liquidation, Kodiak has cash of \$10,000, noncash assets of \$180,000, and liabilities of \$40,000, and the capital balances are Bear \$70,000, Polar \$60,000, and Panda \$20,000. Kodiak sells the noncash assets for \$90,000 and pays its liabilities. Panda is personally solvent and pays the partnership whatever it owes. How much cash should Polar receive in the final distribution?
+Bear, Polar, and Panda are liquidating Kodiak Partners, whose agreement says nothing about sharing profits and losses. Kodiak has cash of \$10,000, noncash assets of \$180,000, liabilities of \$40,000, and capital balances of \$70,000 for Bear, \$60,000 for Polar, and \$20,000 for Panda. It sells the noncash assets for \$90,000 and pays its liabilities. Panda is solvent and pays in whatever it owes. How much cash should Polar receive in the final distribution?
 
 - \$24,000
   > This allocates the \$90,000 loss in the ratio of the capital balances. With no agreed ratio, partners share profits and losses equally, whatever their capital balances.

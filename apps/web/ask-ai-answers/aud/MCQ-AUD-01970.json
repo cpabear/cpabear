@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01970",
+  "hash": "ed72d231feeb",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01970.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a manager's review of a report from the royalty system, because it is the only one of the four controls that gets its facts from the system with the weak general IT controls.\n\n**The payroll system's automated limit on overtime hours.** Automated controls depend on general IT controls, so this one looks exposed. But it depends on those of its own system, and payroll's are effective. A weakness reaches the applications that the failed control covers. It does not spread to one that is controlled separately.\n\n**A manager's review of a report from the royalty system.** This is the answer. The manager may be careful and may sign every report on time. Still, if the program behind the report could have been changed unseen, the report may leave out a contract or show a wrong rate, and the review would be careful work on wrong facts. The control is manual, but it stands on the affected system.\n\n**A storekeeper's monthly count of the goods in the warehouse.** The facts here are the goods on the shelves. No program supplies them, so a weakness in the royalty system has no way to change the result of the count.\n\n**The payroll manager's review of the payroll register.** This choice has the same form as the right one: a person who reviews a system report. What differs is the source. The register comes from the payroll system, whose general IT controls work, so this weakness gives no reason to doubt it.\n\nTo answer a question like this one, trace each control back to the place where its information comes from.",
+      "followups": [
+        "What would make the manager's royalty review reliable again?",
+        "What if both systems shared the same change process?",
+        "Which royalty system controls are in doubt too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-01970.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how far a weakness in a general IT control reaches.\n\nThe reach follows dependence. A general IT control, such as control over program changes, protects a set of applications. When it fails, everything that relies on those applications loses its support:\n\n- **Automated controls** in those applications, since their programs could have been changed.\n- **Reports** that those applications produce, since a report comes from a program too.\n- **Manual controls that use those reports.** This is the group that is easy to miss. A person can review a list with great care and still approve something wrong, because the list was wrong.\n\nThe reach also has an edge. Another application with its own effective general IT controls is not affected. Neither is a control that takes no information from the affected system, such as a physical count or a comparison of two outside documents.\n\nSo \"automated or manual\" is the wrong way to sort the controls. The useful question is where each control gets its facts. Two reviews may look alike, and only one of them may rest on a system that nobody can trust.\n\nAt Panda Records, the royalty system is weak and the payroll system is sound. The overtime limit and the review of the payroll register both rest on payroll, and the storekeeper's count rests on no system at all. The review of the royalty report is the only one of the four that rests on the weak system.\n\nSee [What the Weakness Touches](/textbook/aud/internal-control/information-technology-controls#what-the-weakness-touches).",
+      "followups": [
+        "How would the auditor test the royalty report itself?",
+        "Do spreadsheets built from royalty data carry the same doubt?",
+        "What if the payroll system took data from the royalty system?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01970.mcq-explain-choices": 1,
+    "MCQ-AUD-01970.mcq-concept": 1
+  }
+}

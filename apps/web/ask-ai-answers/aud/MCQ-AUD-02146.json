@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-02146",
+  "hash": "a55286e20df3",
+  "answers": [
+    {
+      "id": "MCQ-AUD-02146.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The exception can reach Ursa, the parent, and Cub, the sister company. The audit of Polar does not cover their numbers, so a service to them need not lead the firm to test its own work.\n\n**Polar or Bruin.** Polar is the client itself, and Bruin is its subsidiary. Both are inside the consolidated statements, so whatever the firm did for them could come back to it in the audit.\n\n**Bruin only.** The word \"affiliate\" fits Bruin, which makes this tempting. But the exception is for certain affiliates only, and a subsidiary is not among them, because its sales and assets are a part of Polar's.\n\n**Ursa or Cub.** This is the answer. Ursa sits above Polar, and Cub sits beside it. The firm must still conclude that the results will not be subject to its audit procedures, and that any other threat, such as acting as management of the group, is at an acceptable level.\n\n**No company in the group.** This would be the result if the AICPA Code simply treated every affiliate like the client. It starts from that position and then makes this exception.\n\nDraw the group as a family tree. Everything from the audited company down is in the statements. Everything above it or beside it is not. The exception follows that picture.",
+      "followups": [
+        "What other threats could a service to Ursa create?",
+        "Does the SEC have the same exception?",
+        "What if the firm audited Ursa too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    },
+    {
+      "id": "MCQ-AUD-02146.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how far the AICPA Code's independence rules follow the client's corporate family. For an audit of financial statements, the rules extend to the client's **affiliates**, such as its subsidiaries, its parent, and sister companies. The firm cannot avoid a rule by providing a service one company away.\n\nApplied without limit, that would be harsh. A firm that audits one small subsidiary of a large group would have to avoid prohibited services for the whole group. So the Code makes an exception for certain affiliates, such as the client's parent or a sister company. The firm may provide an otherwise prohibited service there if:\n\n- it is reasonable to conclude that the results **will not be subject to the audit's procedures**, and\n- any **other threats** are at an acceptable level.\n\nA subsidiary is left out of the exception. Its numbers are consolidated into the client's, so the audit covers them, and the threat of self-review is as strong as at the client.\n\nFor Polar's group, that splits the four companies into two pairs: Polar and Bruin, whose numbers are audited, and Ursa and Cub, whose numbers are not. It would be different if the firm audited Ursa's consolidated statements, since Polar, Bruin, and Cub would then all be subsidiaries of the audited company.\n\nSee [Network Firms and the Client's Affiliates](/textbook/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#network-firms-and-the-clients-affiliates).",
+      "followups": [
+        "Would a loan from Ursa to the firm matter?",
+        "How do the SEC's rules treat a sister company?",
+        "Which company's managers count as the client's?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-29"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-02146.mcq-explain-choices": 1,
+    "MCQ-AUD-02146.mcq-concept": 1
+  }
+}

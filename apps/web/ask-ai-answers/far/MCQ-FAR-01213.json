@@ -1,6 +1,6 @@
 {
   "question": "MCQ-FAR-01213",
-  "hash": "856039180b32",
+  "hash": "367cb2a1b4e7",
   "answers": [
     {
       "id": "MCQ-FAR-01213.mcq-explain-choices.v3",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-FAR-01213.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "The question tests the first step in reviewing supporting documentation: find the condition and its date. Documents found during the year-end review are dated after December 31, but what matters is when the event behind them happened, not when the paper arrived.\n\nThe rule: a loss is recognized in the year-end statements when the condition that causes it existed at the balance sheet date and the evidence, even evidence received after year-end, arrives before the statements are issued. A condition that arose after year-end cannot be accrued; if it is material, it is disclosed instead.\n\nApplied to Bear's four losses:\n\n- **Fine for November, Year 1, discharges.** The discharges happened before year-end, so the February assessment is evidence about a Year 1 condition. Bear accrues it.\n- **Suit over a January, Year 2, injury.** The injury happened after year-end, so there is no Year 1 condition.\n- **Warehouse fire in February, Year 2.** An event after year-end.\n- **Credit loss after a January, Year 2, flood.** The flood that ruined the customer came after year-end.\n\nThe chapter's exercise uses the same reasoning for Grizzly's environmental notice: it arrived in January, but the contamination happened years earlier, so the cost was accrued.\n\nSee [Reviewing Supporting Documentation](/textbook/far/liabilities/commitments-and-warranties#reviewing-supporting-documentation).",
+      "text": "The question tests the first step in reviewing supporting documentation: find the condition and its date. Documents found during the year-end review are dated after December 31, but what matters is when the event behind them happened, not when the paper arrived.\n\nThe rule: a loss is recognized in the year-end statements when the condition that causes it existed at the balance sheet date and the evidence, even evidence received after year-end, arrives before the statements are issued. A condition that arose after year-end cannot be accrued; if it is material, it is disclosed instead.\n\nApplied to Bear's four losses:\n\n- **Fine for November, Year 1, discharges.** The discharges happened before year-end, so the February assessment is evidence about a Year 1 condition. Bear accrues it.\n- **Suit over a January, Year 2, injury.** The injury happened after year-end, so there is no Year 1 condition.\n- **Warehouse fire in February, Year 2.** An event after year-end.\n- **Credit loss after a January, Year 2, flood.** The flood that ruined the customer came after year-end.\n\nThe same reasoning applies when an agency's notice of contamination arrives in January but the contamination happened years earlier: the cost is accrued.\n\nSee [Reviewing Supporting Documentation](/textbook/far/liabilities/commitments-and-warranties#reviewing-supporting-documentation).",
       "followups": [
         "What other documents reveal conditions that existed at year-end?",
         "What does a lawyer's response letter usually reveal?",

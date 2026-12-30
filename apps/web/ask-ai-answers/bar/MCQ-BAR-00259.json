@@ -1,6 +1,6 @@
 {
   "question": "MCQ-BAR-00259",
-  "hash": "8d04b2500771",
+  "hash": "d7d0074e6cd2",
   "answers": [
     {
       "id": "MCQ-BAR-00259.mcq-explain-choices.v1",
@@ -17,7 +17,7 @@
     {
       "id": "MCQ-BAR-00259.mcq-concept.v3",
       "preset": "mcq-concept",
-      "text": "This question tests how the cutoff of a classification model trades precision against recall.\n\nThe idea: a classification model usually gives each customer a score, such as an estimated chance of paying late, and the user picks the cutoff above which a customer is flagged. Moving the cutoff changes who is flagged, and the two measures respond differently.\n\n- **Recall** is the share of actual late payers that the model flags. A lower cutoff keeps every old flag and adds new ones, so recall can only rise or stay the same.\n- **Precision** is the share of flagged customers who actually pay late. The new flags go to customers with lower scores, more of whom will pay on time, so precision usually falls.\n\n| Cutoff | Customers flagged | Recall | Precision |\n|---|---|---|---|\n| Lowered | More | Rises | Usually falls |\n| Raised | Fewer | Falls | Usually rises |\n\nNo cutoff is right in general: the best one depends on what each error costs. The chapter's Bear Co. example shows the trade. A lower cutoff on its dealer model raised the flags from 45 to 70 and recall from 75% to 92%, cut precision from 60% to 47%, and still lowered the total cost from $225,000 to $130,000, because a lost dealer costs far more than a visit. The answer is decrease; increase. See [Choosing a Cutoff: The Cost of Each Error](/textbook/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#choosing-a-cutoff-the-cost-of-each-error).",
+      "text": "This question tests how the cutoff of a classification model trades precision against recall.\n\nThe idea: a classification model usually gives each customer a score, such as an estimated chance of paying late, and the user picks the cutoff above which a customer is flagged. Moving the cutoff changes who is flagged, and the two measures respond differently.\n\n- **Recall** is the share of actual late payers that the model flags. A lower cutoff keeps every old flag and adds new ones, so recall can only rise or stay the same.\n- **Precision** is the share of flagged customers who actually pay late. The new flags go to customers with lower scores, more of whom will pay on time, so precision usually falls.\n\n| Cutoff | Customers flagged | Recall | Precision |\n|---|---|---|---|\n| Lowered | More | Rises | Usually falls |\n| Raised | Fewer | Falls | Usually rises |\n\nNo cutoff is right in general: the best one depends on what each error costs. When a missed late payer costs far more than a wasted call, a lower cutoff can reduce the total cost even though precision falls. The answer is decrease; increase. See [Choosing a Cutoff: The Cost of Each Error](/textbook/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#choosing-a-cutoff-the-cost-of-each-error).",
       "followups": [
         "How is the total cost of a cutoff computed?",
         "What is a false negative for Sun Bear?",

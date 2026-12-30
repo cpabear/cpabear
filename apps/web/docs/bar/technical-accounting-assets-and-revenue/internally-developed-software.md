@@ -253,7 +253,7 @@ Cr. Accumulated Amortization (Software)[ca] 136,000
 
 <MultipleChoice id="MCQ-BAR-00482">
 
-Polar Inc. is building a warehouse management system for its own use and has no plan to market it. Before choosing a design, Polar spent \$30,000 evaluating vendors and technologies. After the preliminary project stage ended, and management authorized and committed to funding the project, which it considered probable of completion, Polar incurred these costs:
+Polar Inc. is building a warehouse management system for its own use. In the preliminary project stage, it spent \$30,000 evaluating vendors and technologies. After that stage ended and management committed to funding the project, which it considered probable of completion, Polar incurred these costs:
 
 | Cost | Amount |
 |---|---:|
@@ -263,7 +263,7 @@ Polar Inc. is building a warehouse management system for its own use and has no 
 | Training warehouse staff to use the system | 25,000 |
 | Converting and cleaning data from the old system | 35,000 |
 
-The system was ready for its intended use and placed in service on July 1, Year 1. Polar amortizes it on a straight-line basis over 4 years with no residual value. What amount should Polar report as the carrying amount of the software in its December 31, Year 1, balance sheet?
+The system was ready for its intended use on July 1, Year 1, and Polar amortizes it straight-line over 4 years with no residual value. What amount should Polar report as the carrying amount of the software in its December 31, Year 1, balance sheet?
 
 - \$360,000
   > This takes a full year of amortization (\$120,000). Amortization begins when the software is ready for its intended use, July 1, so Year 1 has six months, \$60,000.
@@ -280,7 +280,7 @@ Only three kinds of cost are capitalized for internal-use software: external dir
 
 <MultipleChoice id="MCQ-BAR-00483">
 
-Panda Industries capitalized \$720,000 of costs to develop a reporting system for its own use. On April 1, Year 1, all substantial testing was complete and the system was ready for its intended use. Because a move to new offices was delayed, Panda did not place the system in service until October 1, Year 1. Panda amortizes the system on a straight-line basis over 6 years with no residual value. What amount of amortization should Panda report for Year 1?
+Panda Industries capitalized \$720,000 of costs to develop a reporting system for its own use. On April 1, Year 1, all substantial testing was complete and the system was ready for its intended use, but a delayed office move kept Panda from placing it in service until October 1, Year 1. Panda amortizes the system straight-line over 6 years with no residual value. What amount of amortization should Panda report for Year 1?
 
 - \$0
   > This waits for the first full year of use. Amortization begins when the software is ready for its intended use, April 1, Year 1, so Year 1 has nine months of it.
@@ -305,7 +305,7 @@ Suppose Bear Co. capitalizes \$240,000 for an inventory module that is ready on 
 
 <MultipleChoice id="MCQ-BAR-00484">
 
-Grizzly Inc. is developing a sales system for its own use in two modules, each of which works on its own. It capitalized \$600,000 for the order-entry module, which was ready for its intended use on April 1, Year 1, and \$300,000 for the billing module, which was ready on October 1, Year 1. To avoid disrupting its year-end close, Grizzly plans to place the whole system in service on January 1, Year 2. Grizzly amortizes each module on a straight-line basis over 5 years with no residual value. What amount of amortization should Grizzly report for Year 1?
+Grizzly Inc. is developing a two-module sales system for its own use. The order-entry module, capitalized at \$600,000, was ready for its intended use on April 1, Year 1, and the billing module, capitalized at \$300,000, on October 1, Year 1. Each works on its own, but Grizzly will place both in service after its year-end close, on January 1, Year 2. It amortizes each module straight-line over 5 years with no residual value. What amount of amortization should Grizzly report for Year 1?
 
 - \$0
   > This waits until the system is placed in service. Amortization begins when software is ready for its intended use, whether or not it is in service.
@@ -322,7 +322,7 @@ ASC 350-40 applies the amortization rule module by module: each module is amorti
 
 <MultipleChoice id="MCQ-BAR-00485">
 
-Panda Industries is building a production planning system for its own use. Its scheduling module, capitalized at \$240,000, was ready for its intended use on May 1, Year 1, but it can operate only on data from the plant monitoring module, which was ready on September 1, Year 1. Panda will place the whole system in service on January 2, Year 2. Panda amortizes each module on a straight-line basis over 4 years with no residual value. What amount of amortization should Panda report for the scheduling module for Year 1?
+Panda Industries is building a production system for its own use. Its scheduling module, capitalized at \$240,000, was ready for its intended use on May 1, Year 1, but can operate only on data from the plant monitoring module, which was ready on September 1, Year 1. Panda will place the system in service on January 2, Year 2, and amortizes each module straight-line over 4 years with no residual value. What amount of amortization should Panda report for the scheduling module for Year 1?
 
 - \$0
   > This waits until the system is placed in service in Year 2. Amortization begins when the module and the module it depends on are both ready for their intended use, September 1, Year 1.
@@ -408,7 +408,7 @@ Grizzly keeps amortizing the remaining \$60,000 over the rest of the system's us
 
 <MultipleChoice id="MCQ-BAR-00487">
 
-Panda Industries finished a logistics system for its own use several years ago and had no plan to market it while developing it. The system's carrying amount was \$600,000 on January 1, Year 3, and Panda recorded \$150,000 of amortization for Year 3. On December 31, Year 3, after recording that amortization, Panda licensed the system to three other companies for \$520,000 in total and paid \$40,000 of sales commissions and reproduction costs. What amount of revenue should Panda recognize from the licenses in Year 3?
+Panda Industries developed a logistics system for its own use, with no plan to market it. The system's carrying amount was \$600,000 on January 1, Year 3. On December 31, Year 3, after recording \$150,000 of amortization for the year, Panda licensed the system to three other companies for \$520,000 in total and paid \$40,000 of sales commissions and reproduction costs. What amount of revenue should Panda recognize from the licenses in Year 3?
 
 - \$0
   > This compares the net proceeds with the carrying amount at the start of the year. Year 3 amortization had already reduced the carrying amount to \$450,000, so the net proceeds more than cover it.
@@ -628,7 +628,7 @@ Return to Bear Co.'s tax product. At the start of Year 2 its unamortized cost is
 
 <MultipleChoice id="MCQ-BAR-00492">
 
-Kodiak Corp. capitalized \$700,000 of costs for a software product that it sells, which became available for general release on January 1, Year 1. At release, Kodiak estimated an economic life of 4 years and total gross revenue of \$2,000,000. Revenue was \$800,000 in Year 1 and \$300,000 in Year 2. At the end of Year 2, after a competitor released a similar product, Kodiak lowered its estimate of revenue for Years 3 and 4 to \$300,000. Kodiak expects future costs of completing and disposing of the product to be \$40,000. What amount of amortization should Kodiak recognize for Year 2?
+Kodiak Corp. capitalized \$700,000 of costs for a software product that it sells, released on January 1, Year 1, with an estimated economic life of 4 years and total revenue of \$2,000,000. Revenue was \$800,000 in Year 1 and \$300,000 in Year 2. At the end of Year 2, Kodiak cut its estimate of revenue for Years 3 and 4 to \$300,000 and expected \$40,000 of costs to complete and dispose of the product. What amount of amortization should Kodiak recognize for Year 2?
 
 - \$140,000
   > This keeps the original estimate, under which \$1,200,000 of revenue was still expected at the start of Year 2. The revenue-based amount would then be 25%, below the straight-line floor of \$420,000 ÷ 3. The ratio uses the latest estimate of future revenue.
@@ -656,7 +656,7 @@ Cr. Capitalized Software Costs[a] 70,000
 
 <MultipleChoice id="MCQ-BAR-00493">
 
-Polar Inc. capitalized \$1,200,000 of costs for a software product it sells, which became available for general release on January 1, Year 1. At release, Polar estimated an economic life of 5 years and total gross revenue of \$3,000,000. Year 1 revenue was \$400,000. In December, Year 1, a competitor's better product leads Polar to cut its estimate of revenue after Year 1 to \$600,000, with future costs of \$60,000 to sell and distribute the product and \$240,000 for maintenance and customer support. What amount should Polar report as the carrying amount of the capitalized software costs in its December 31, Year 1, balance sheet?
+Polar Inc. capitalized \$1,200,000 of costs for a software product that it sells, released on January 1, Year 1, with an estimated economic life of 5 years and total revenue of \$3,000,000. Year 1 revenue was \$400,000. In December, Year 1, Polar cut its estimate of later revenue to \$600,000, with future costs of \$60,000 to sell and distribute the product and \$240,000 for maintenance and customer support. What amount should Polar report as the carrying amount of the software costs in its December 31, Year 1, balance sheet?
 
 - [o] \$300,000
   > After Year 1 amortization of \$480,000, the unamortized cost of \$720,000 exceeds net realizable value of \$600,000 - \$60,000 - \$240,000 = \$300,000, so it is written down to \$300,000.
@@ -714,7 +714,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 
 <MultipleChoice id="MCQ-BAR-00495">
 
-Polar Inc. is developing a purchasing system for its own use and has no plan to market it. The preliminary project stage ended on March 31, Year 1, and on April 1 management with the relevant authority committed to funding the project, which it judged probable of completion. The system was ready for its intended use on October 1, Year 1. Polar's Year 1 payroll costs included:
+Polar Inc. is developing a purchasing system for its own use. The preliminary project stage ended on March 31, Year 1. On April 1, management committed to funding the project, which it judged probable of completion, and the system was ready for its intended use on October 1. Year 1 payroll costs included:
 
 | Payroll cost | Amount |
 |---|---:|
@@ -741,7 +741,7 @@ Payroll of employees who work directly on internal-use software is capitalized d
 
 <MultipleChoice id="MCQ-BAR-00496">
 
-Bear Co. capitalized \$900,000 of costs for a customer service system for its own use. The system was ready for its intended use on January 1, Year 1, and Bear amortizes it on a straight-line basis over 6 years with no residual value. At December 31, Year 3, after recording Year 3 amortization, a change in how Bear uses the system indicates that its carrying amount may not be recoverable. The system's expected undiscounted future cash flows are \$390,000, and its fair value is \$300,000. Its remaining useful life is still 3 years. What amount of amortization should Bear recognize for Year 4?
+Bear Co. capitalized \$900,000 of costs for a system for its own use, which it has amortized straight-line since January 1, Year 1, over 6 years with no residual value. At December 31, Year 3, after that year's amortization, a change in use indicates that the carrying amount may not be recoverable. Undiscounted future cash flows are \$390,000, fair value is \$300,000, and the remaining useful life is still 3 years. What amount of amortization should Bear recognize for Year 4?
 
 - \$50,000
   > This spreads the new cost basis over the original 6-year life. After an impairment, the written-down amount is amortized over the remaining useful life, 3 years.
@@ -820,7 +820,7 @@ Amortization starts when each kind of software's capitalization period ends. Int
 
 <MultipleChoice id="MCQ-BAR-00500">
 
-Polar Inc. capitalized \$1,000,000 of costs for a software product it sells, which became available for general release on January 1, Year 1. At release, Polar estimated an economic life of 4 years and total gross revenue of \$1,250,000. Year 1 revenue was \$500,000. At December 31, Year 1, after recording Year 1 amortization, a competitor's new product led Polar to cut its estimate of revenue for Years 2 through 4 to \$500,000, with \$140,000 of future costs of completing and disposing of the product, including customer support. Year 2 revenue was \$300,000, and Polar's estimate of \$200,000 of revenue for Years 3 and 4 did not change. What amount of amortization should Polar recognize for Year 2?
+Polar Inc. capitalized \$1,000,000 of costs for a software product that it sells, released on January 1, Year 1, with an estimated economic life of 4 years and total revenue of \$1,250,000. Year 1 revenue was \$500,000. At December 31, Year 1, after recording amortization, Polar cut its estimate of revenue for Years 2 through 4 to \$500,000 and expected \$140,000 of costs to complete, dispose of, and support the product. Year 2 revenue was \$300,000, with \$200,000 still expected in Years 3 and 4. What amount of amortization should Polar recognize for Year 2?
 
 - \$120,000
   > This is the straight-line amount, \$360,000 ÷ 3. Amortization is the greater of that amount and the revenue-based amount.

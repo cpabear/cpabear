@@ -14,7 +14,7 @@ These questions test [Symmetric and Asymmetric Encryption](/textbook/isc/confide
 
 <MultipleChoice id="MCQ-ISC-01083">
 
-Grizzly Inc. backs up its 3-terabyte customer database every night to a cloud storage service, and it must encrypt each backup before the backup leaves its data center. Only Grizzly will ever restore the backups, so no other party needs to decrypt them. Each backup must finish within a four-hour overnight window. Which algorithm should Grizzly use to encrypt the backups?
+Grizzly Inc. must encrypt a 3-terabyte database backup every night, within a four-hour window, before sending it to a cloud storage service. Only Grizzly will ever restore the backups. Which of the following algorithms should Grizzly use to encrypt them?
 
 - RSA
   > RSA is asymmetric, and asymmetric encryption is slow and computationally heavy. It suits exchanging keys and signing, not encrypting terabytes of data in a four-hour window.
@@ -56,7 +56,7 @@ These questions test [Storing Passwords as Salted Hashes](/textbook/isc/confiden
 
 <MultipleChoice id="MCQ-ISC-01085">
 
-Polar Inc.'s customer portal stores each password as a SHA-256 hash, computed with a random salt that is different for each user and stored beside the hash. Polar's security team is concerned that an attacker who copied the password table could use graphics processors that compute billions of SHA-256 hashes a second to guess each user's password in turn. The portal has 120,000 accounts. Which change best addresses this concern?
+Polar Inc. stores each password as a salted SHA-256 hash, with each user's own random salt beside it. Polar is concerned that an attacker who copied the table could compute billions of hashes a second to guess each password in turn. Which of the following changes best addresses this concern?
 
 - Encrypt each password with AES instead of hashing it
   > Encryption is reversible: an attacker who obtained the key could decrypt every password at once. A system only needs to check passwords, so it should hash them.
@@ -67,7 +67,7 @@ Polar Inc.'s customer portal stores each password as a SHA-256 hash, computed wi
 - Replace SHA-256 with SHA-3, the newer hashing standard
   > SHA-3 is a newer general-purpose hash, but like SHA-256 it is quick to compute. Switching to it leaves each guess just as cheap.
 
-A salt defeats rainbow tables, because it makes every stored hash unique, but it does not stop an attacker from guessing one user's password at a time: hash a likely password with that user's salt and compare the result with the stored hash. With a fast function like SHA-256, billions of guesses a second are possible. Password hashing functions such as bcrypt, scrypt, Argon2, and PBKDF2 are deliberately slow, so each guess costs far more. Polar should keep a unique salt for each user and move to one of these functions. The number of accounts does not change the answer.
+A salt defeats rainbow tables, because it makes every stored hash unique, but it does not stop an attacker from guessing one user's password at a time: hash a likely password with that user's salt and compare the result with the stored hash. With a fast function like SHA-256, billions of guesses a second are possible. Password hashing functions such as bcrypt, scrypt, Argon2, and PBKDF2 are deliberately slow, so each guess costs far more. Polar should keep a unique salt for each user and move to one of these functions.
 
 </MultipleChoice>
 
@@ -77,7 +77,7 @@ These questions test [Data at Rest and Data in Transit](/textbook/isc/confidenti
 
 <MultipleChoice id="MCQ-ISC-01086">
 
-Bear Co. backs up its customer database to magnetic tapes each week. A courier carries the tapes by van to an offsite vault, where they are kept for one year behind guards and cameras. Bear is concerned that a tape could be lost or stolen on the way to the vault. Which control best protects the customer data on the tapes?
+Each week, a courier takes backup tapes of Bear Co.'s customer database by van to an offsite vault with guards and cameras. Bear is concerned that a tape could be lost or stolen on the way. Which of the following controls best protects the customer data on the tapes?
 
 - [o] Encryption of each backup as it is written
   > A tape is backup media, so its data is at rest even while the tape is moving. Encrypted backups keep a lost or stolen tape unreadable to anyone without the key.
@@ -98,7 +98,7 @@ These questions test [Key Management](/textbook/isc/confidentiality-privacy-and-
 
 <MultipleChoice id="MCQ-ISC-01087">
 
-Kingfisher Industries encrypts its archived sales records under a key generated inside a hardware security module. Two members of its security team must act together to use the key, the key is stored apart from the records, and it is replaced every year. When the module fails beyond repair, Kingfisher finds that it kept no other copy of the current key, and the records encrypted under that key can no longer be decrypted. Which key management practice would have prevented this loss?
+Kingfisher Industries replaces its archive's encryption key every year, stores it apart from the records, and requires two people to use it. The hardware security module that holds the only copy fails, and the records can no longer be decrypted. Which of the following practices would have prevented this loss?
 
 - Replacing the key more often than once a year
   > Rotation limits how much data any one key protects. However often Kingfisher rotated, the records under the latest key would still be lost with the only copy of that key.
@@ -140,7 +140,7 @@ These questions test [Protecting Confidential Data in Applications](/textbook/is
 
 <MultipleChoice id="MCQ-ISC-01089">
 
-Polar Inc. is building a new customer billing application. During design, Polar classified the data the application will use, and its developers built tokenization and encryption into the code. The application has now passed testing with masked test data and will move into production next week. Which protection step belongs to the stage Polar is now entering?
+Polar Inc. is building a new customer billing application. During design, Polar classified the data the application will use, and its developers built tokenization and encryption into the code. The application has now passed testing with masked test data and will move into production next week. Which of the following protection steps belongs to the stage Polar is now entering?
 
 - Classifying each data field the application uses
   > Classification belongs to the design stage, where Polar decides how each class of data must be protected. Polar has already done it.
@@ -161,7 +161,7 @@ These questions test [Tokenization and PCI DSS Scope](/textbook/isc/confidential
 
 <MultipleChoice id="MCQ-ISC-01090">
 
-Grizzly Inc. stores customers' card numbers in its order system, encrypted with AES-256. The keys are held in a hardware security module that Grizzly administers, on a network segment separate from the order system. Grizzly processes about 2 million card payments a year. Its IT director argues that the order system falls outside the scope of PCI DSS because every stored card number is encrypted. Is the order system within the scope of PCI DSS?
+Grizzly Inc.'s order system stores customers' card numbers encrypted with AES-256. Grizzly holds the keys in a hardware security module that it administers on a separate network segment. Is the order system within the scope of PCI DSS?
 
 - No, because AES-256 makes the stored numbers unreadable
   > Strong encryption keeps the numbers from outsiders, but an encrypted card number is still cardholder data for an entity that holds the key.
@@ -172,7 +172,7 @@ Grizzly Inc. stores customers' card numbers in its order system, encrypted with 
 - Yes, because every system that stores tokens is in scope
   > A system that holds only tokens, cannot exchange them for card numbers, and is segmented can fall outside scope. Tokens are what could take the order system out.
 
-PCI DSS applies to the cardholder data environment, the systems that store, process, or transmit card data, and to the systems that could affect its security. Encryption does not take card data out of scope, because anyone with the key can turn an encrypted card number back into the real number, and Grizzly has the key. Tokenization works differently: a random token has no mathematical relationship to the card number, and only the vault can map it back. To shrink its scope, Grizzly could replace the stored numbers with tokens; the order system, once segmented and unable to retrieve card numbers, could then fall outside scope. The payment volume does not change the answer.
+PCI DSS applies to the cardholder data environment, the systems that store, process, or transmit card data, and to the systems that could affect its security. Encryption does not take card data out of scope, because anyone with the key can turn an encrypted card number back into the real number, and Grizzly has the key. Tokenization works differently: a random token has no mathematical relationship to the card number, and only the vault can map it back. To shrink its scope, Grizzly could replace the stored numbers with tokens; the order system, once segmented and unable to retrieve card numbers, could then fall outside scope.
 
 </MultipleChoice>
 
@@ -182,7 +182,7 @@ These questions test [Data Loss Prevention (DLP)](/textbook/isc/confidentiality-
 
 <MultipleChoice id="MCQ-ISC-01091">
 
-Bear Co.'s policy lets its HR staff email files of employees' Social Security numbers to Bear's benefits administrator, provided the data never leaves Bear unencrypted. HR staff send such files several times a day, and any delay holds up employees' benefit enrollments. Bear's network DLP tool already recognizes Social Security numbers and the administrator's email domain. Which action should the DLP rule take on these emails?
+Bear Co.'s policy lets HR staff email employees' Social Security numbers to its benefits administrator, but never unencrypted. Any delay holds up enrollments. Bear's network DLP tool recognizes both the numbers and the administrator's email domain. Which of the following actions should the DLP rule take on these emails?
 
 - Block each email and tell the sender to find another channel
   > Blocking stops a transfer the policy allows. The policy limits how the data may leave, not whether it may go to the administrator.
@@ -203,7 +203,7 @@ These questions test [What DLP Cannot See](/textbook/isc/confidentiality-privacy
 
 <MultipleChoice id="MCQ-ISC-01092">
 
-Illini Security's network DLP blocks outbound email that contains Social Security numbers, and its mail gateway inspects every outbound message and attachment. An employee takes a screenshot of a report listing 200 customers' Social Security numbers and emails the image file to a personal address. The email leaves without an alert. Which change best closes this gap?
+Illini Security's network DLP blocks outbound email that contains Social Security numbers, and its mail gateway inspects every outbound message and attachment. An employee takes a screenshot of a report listing 200 customers' Social Security numbers and emails the image file to a personal address. The email leaves without an alert. Which of the following changes best closes this gap?
 
 - Turn on TLS inspection at the web proxy
   > TLS inspection lets DLP read encrypted web traffic. The gateway already reads every outbound email; the numbers were hidden in an image, not by encryption.
@@ -224,7 +224,7 @@ These questions test [Financial and Operational Implications of a Data Breach](/
 
 <MultipleChoice id="MCQ-ISC-01093">
 
-A Polar Inc. sales laptop holding the names and Social Security numbers of 15,000 customers is stolen from a hotel room. The laptop's drive uses full-disk encryption, but the employee kept the drive's recovery key on a printed card in the laptop case, which the thief took along with the laptop. The breach laws that apply exempt encrypted personal information unless the key was acquired as well. Which of the following best describes Polar's duty to notify the affected customers?
+A thief steals a Polar Inc. laptop holding 15,000 customers' Social Security numbers, along with a printed card that shows the recovery key to its full-disk encryption. The applicable laws exempt encrypted personal information unless the key was also acquired. Which of the following best describes Polar's duty to notify the customers?
 
 - No notices, since the drive used full-disk encryption
   > Encryption exempts data from notification only when the key stays safe. Here the key went with the laptop, so the encryption no longer protects the data.
@@ -245,7 +245,7 @@ These questions test [Putting a Number on Breach Risk](/textbook/isc/confidentia
 
 <MultipleChoice id="MCQ-ISC-01094">
 
-Grizzly Inc. values its customer database at \$2,000,000. It estimates that a breach would destroy 40% of that value, and it expects a breach once every two years. Encrypting the database would cost \$160,000 a year. Encryption would not change how often a breach is expected, but by removing most notification costs, it would cut the share of the database's value that a breach destroys to 25%. The database holds 60,000 customer records. Measured with annualized loss expectancy, what is the annual value of encrypting the database?
+Grizzly Inc. values its customer database at \$2,000,000 and expects a breach once every two years that would destroy 40% of that value. Encrypting the database would cost \$160,000 a year and cut the share destroyed to 25%, without changing how often a breach is expected. Measured with annualized loss expectancy, what is the annual value of encrypting the database?
 
 - [o] (\$10,000)
   > The ALE falls from \$400,000 to \$250,000, a reduction of \$150,000, which is \$10,000 less than the \$160,000 annual cost. On these estimates, encryption costs more than the risk it removes.
@@ -256,7 +256,7 @@ Grizzly Inc. values its customer database at \$2,000,000. It estimates that a br
 - \$440,000
   > This treats once every two years as two breaches a year, an ARO of 2 rather than 0.5, which makes both ALEs four times too large.
 
-A control's value is the ALE before it, less the ALE after it, less its annual cost. Before encryption, the SLE is \$2,000,000 × 40% = \$800,000, and a breach once every two years is an ARO of 0.5, so the ALE is \$800,000 × 0.5 = \$400,000. Encryption lowers the exposure factor, not the ARO: the SLE becomes \$2,000,000 × 25% = \$500,000, and the ALE \$500,000 × 0.5 = \$250,000. The value is \$400,000 - \$250,000 - \$160,000 = (\$10,000), so on these estimates the cost of encryption exceeds the risk it removes. The number of records is already reflected in the estimates.
+A control's value is the ALE before it, less the ALE after it, less its annual cost. Before encryption, the SLE is \$2,000,000 × 40% = \$800,000, and a breach once every two years is an ARO of 0.5, so the ALE is \$800,000 × 0.5 = \$400,000. Encryption lowers the exposure factor, not the ARO: the SLE becomes \$2,000,000 × 25% = \$500,000, and the ALE \$500,000 × 0.5 = \$250,000. The value is \$400,000 - \$250,000 - \$160,000 = (\$10,000), so on these estimates the cost of encryption exceeds the risk it removes.
 
 </MultipleChoice>
 
@@ -287,7 +287,7 @@ These questions test [Legal Holds](/textbook/isc/confidentiality-privacy-and-inc
 
 <MultipleChoice id="MCQ-ISC-01096">
 
-Bear Co., which is subject to the GDPR, receives a request from a former client to erase all of her personal data. She has also sued Bear over the engagement, and Bear's general counsel has placed a legal hold on the engagement's files. Apart from the hold, she is entitled to have all of her data erased, including her entry on Bear's marketing mailing list. What should Bear do?
+A former client who is suing Bear Co. asks it to erase all of her personal data, including her entry on its marketing mailing list. Bear is subject to the GDPR, and a legal hold covers the files of her engagement. Apart from the hold, she is entitled to the erasure. What should Bear do?
 
 - Erase all of her data, since the right to erasure overrides the hold
   > The right to erasure does not apply to data needed to establish, exercise, or defend legal claims. Destroying the held files would be spoliation of evidence.
@@ -308,7 +308,7 @@ These questions test [Confidentiality (C1)](/textbook/isc/confidentiality-privac
 
 <MultipleChoice id="MCQ-ISC-01097">
 
-Polar Inc.'s SOC 2® examination includes the confidentiality category. Polar's policy requires each client's confidential files to be kept for seven years after the engagement ends and then securely deleted. The files hold clients' business plans and pricing and contain no personal information. The auditor finds that a cleanup script deleted the files of 12 clients only two years after their engagements ended, while files older than seven years are deleted on schedule. To which criterion, if any, does the early deletion most directly relate?
+A script deleted the confidential files of 12 Polar Inc. clients two years after their engagements ended, although Polar's policy is to keep them for seven years. Older files are deleted on schedule, and no files hold personal information. To which SOC 2® criterion, if any, does the early deletion most directly relate?
 
 - [o] C1.1, since the files had to be kept for the full period
   > C1.1 covers identifying and maintaining confidential information, including setting its retention period and protecting it until then. Files erased five years early were not protected for their retention period.
@@ -329,7 +329,7 @@ These questions test [Privacy (P1-P8)](/textbook/isc/confidentiality-privacy-and
 
 <MultipleChoice id="MCQ-ISC-01098">
 
-Bear Co. sets each customer's credit limit from the annual income the customer reported when opening the account. Bear's privacy notice says that it collects income for this purpose, and customers can view and correct their data online, though few do. Bear never asks customers to update their incomes, and a review finds that 60% of the incomes on file are more than five years old, so many credit limits rest on figures that no longer hold. Bear's SOC 2® examination includes the privacy category. To which group of privacy criteria does this finding most directly relate?
+Bear Co. sets credit limits from the incomes customers reported when opening their accounts, as its privacy notice says. Customers can correct their data online, but Bear never asks for updates, and 60% of the incomes are more than five years old. To which group of SOC 2® privacy criteria does this finding most directly relate?
 
 - Collection (P3)
   > P3 requires collecting personal information only for the purposes identified. Bear collects income for the purpose its notice states.
@@ -350,7 +350,7 @@ These questions test [Walking Through a Data Subject Request](/textbook/isc/conf
 
 <MultipleChoice id="MCQ-ISC-01099">
 
-Kingfisher Industries, a controller subject to the GDPR, receives a request on March 10 from a customer who wants a copy of all the personal data it holds about her. She sent the request through her online account, so her identity is not in doubt. Because her data sits in 14 systems, the request is complex, and on March 30 Kingfisher tells her that it is extending the period for its response, and why. Kingfisher has about 50,000 customers in the European Union. Under the GDPR, what is the latest date by which Kingfisher must respond?
+On March 10, Kingfisher Industries receives a customer's request for a copy of her personal data. On March 30, it tells her that it is extending the period for its response because the request is complex. Under the GDPR, what is the latest date by which Kingfisher must respond?
 
 - April 10
   > This is one month from receipt, the normal limit. Kingfisher extended it in time, which the GDPR allows for complex requests.
@@ -361,6 +361,6 @@ Kingfisher Industries, a controller subject to the GDPR, receives a request on M
 - [o] June 10
   > One month from receipt, April 10, plus two further months is June 10. Kingfisher told her of the extension and its reasons within the first month, as required.
 
-Under Article 12(3), a controller acts on a request without undue delay and within one month of receiving it. When requests are complex or numerous, it may extend that period by two further months, provided it tells the person of the extension, and the reasons, within the first month. Kingfisher received the request on March 10, so the first month ends on April 10. It told her of the extension on March 30, within that month, so it has two further months, to June 10. The number of customers does not matter; the complexity of this request does.
+Under Article 12(3), a controller acts on a request without undue delay and within one month of receiving it. When requests are complex or numerous, it may extend that period by two further months, provided it tells the person of the extension, and the reasons, within the first month. Kingfisher received the request on March 10, so the first month ends on April 10. It told her of the extension on March 30, within that month, so it has two further months, to June 10.
 
 </MultipleChoice>
