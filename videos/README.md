@@ -273,7 +273,7 @@ Arrows, measures, and notes stay, so by the end the chart tells the whole story.
 
 ### Pictures
 
-A video's own pictures are 3D isometric scenes in the look of the site's bears (3D bears in [DESIGN.md](../DESIGN.md)). In Antigravity sessions using a Gemini model, generate them with the built-in Nano Banana tool (`generate_image`) using the site's existing bear references, matching the 3D isometric style, bear characters, and video color palette, then remove the solid white background to transparent alpha, trim, scale to 960px on the longer side, and save as `.webp` alongside `pictures.json` (see Generated images in [AGENTS.md](../AGENTS.md)). Outside Antigravity with Gemini, `tools/pictures.py` makes them with GPT Image 2.6 from `pictures.json` in the video's folder, one of each, for about 2 cents:
+A video's own pictures are 3D isometric scenes in the look of the site's bears (3D bears in [DESIGN.md](../DESIGN.md)). In Antigravity sessions using a Gemini model, generate them with the built-in Nano Banana tool (`generate_image`) on a transparent background using the site's existing bear references, matching the 3D isometric style, bear characters, and video color palette, then verify the alpha channel, trim, scale to 960px on the longer side, and save as `.webp` alongside `pictures.json` (see Generated images in [AGENTS.md](../AGENTS.md)). Outside Antigravity with Gemini, `tools/pictures.py` makes them with GPT Image 2.6 from `pictures.json` in the video's folder, one of each, for about 2 cents:
 
 ```bash
 python videos/tools/pictures.py send far/2-3-discontinued-operations    # asks for the ones that are missing, in one batch
