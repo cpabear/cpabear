@@ -90,7 +90,7 @@ columns h=330
 
 Spouses filing jointly report all of their income and deductions on one return. To file jointly, the taxpayers must be married on December 31 (or one spouse must have died during the year), both must agree and sign, and neither may be a nonresident alien at any time during the year unless the couple elects to treat that spouse as a resident. Without that election, a U.S. citizen or resident married to a nonresident alien files as married filing separately, or as head of household if he or she has a qualifying person, because a nonresident alien spouse is disregarded for head of household purposes.
 
-Both spouses are **jointly and severally liable** for the tax on a joint return, which means the IRS can collect the entire tax from either one. A spouse who did not know about an understatement may qualify for innocent spouse relief under §6015.
+Both spouses are **jointly and severally liable** for the tax on a joint return, which means the IRS can collect the entire tax from either one. A spouse who did not know about an understatement may qualify for innocent spouse relief.
 
 > **Example:** Jordan marries Alex on December 30, 2026. Although they were married for only two days, they may file a joint return for all of 2026.
 
@@ -117,7 +117,7 @@ A couple may file jointly only if neither spouse was a nonresident alien at any 
 
 A taxpayer whose spouse dies during the year is treated as married for that year, because marital status is tested at the spouse's death rather than on December 31, and may file a joint return with the deceased spouse. The joint return reports the decedent's income and deductions from January 1 through the date of death and the survivor's for the whole year, and it gets the full MFJ brackets and standard deduction. The decedent's executor or other personal representative decides whether the decedent joins in the return; if none has been appointed by the return's due date, the survivor may file the joint return alone.
 
-Remarriage changes the result. A survivor who remarries before the end of the year may not file jointly with the deceased spouse (§6013(a)(2)). The survivor files with the new spouse instead, jointly or separately, and the decedent's final return is filed as married filing separately, because the decedent was married at death but has no joint return to join.
+Remarriage changes the result. A survivor who remarries before the end of the year may not file jointly with the deceased spouse. The survivor files with the new spouse instead, jointly or separately, and the decedent's final return is filed as married filing separately, because the decedent was married at death but has no joint return to join.
 
 > **Example:** Nell's husband, Abe, dies on April 10, 2026. If Nell is still unmarried on December 31, she may file a 2026 joint return that includes Abe's income through April 10 and her own for the full year. If she instead marries Gus on November 20, 2026, she may file jointly with Gus, and Abe's final 2026 return is married filing separately.
 
@@ -311,7 +311,7 @@ Filing separately can help a spouse with large medical expenses, because the 7.5
 
 <Picture name="couple" />
 
-The choice between separate and joint returns can be changed later, but mostly in one direction. Spouses who filed separate returns may replace them with a joint return within **3 years after the original due date** of the returns, not counting any extension (§6013(b)). The window closes early if either spouse petitions the Tax Court after receiving a notice of deficiency for the year, sues for a refund, or settles the year's tax with the IRS. The switch often pays when the spouses later find that filing separately cost them credits or a lower bracket.
+The choice between separate and joint returns can be changed later, but mostly in one direction. Spouses who filed separate returns may replace them with a joint return within **3 years after the original due date** of the returns, not counting any extension. The window closes early if either spouse petitions the Tax Court after receiving a notice of deficiency for the year, sues for a refund, or settles the year's tax with the IRS. The switch often pays when the spouses later find that filing separately cost them credits or a lower bracket.
 
 Going from a joint return to separate returns is far more limited. Once spouses file a joint return, they cannot change to separate returns after the due date of the return. The one exception belongs to a decedent's personal representative, who may replace a joint return filed by the surviving spouse with a separate return for the decedent within one year after the due date, including extensions.
 
@@ -344,7 +344,7 @@ Gil and Hana, who are married, obtained extensions and filed separate 2026 retur
 - October 15, 2030
   > This counts the 3 years from the extended due date. The period runs from the original due date, and extensions do not lengthen it.
 
-Spouses who filed separately may file a joint return for the same year within 3 years after the last day for filing, determined without regard to any extension (§6013(b)). Gil and Hana's 2026 returns were originally due April 15, 2027, so they have until April 15, 2030, and none of the events that close the window early has happened. The rule runs one way: had they filed jointly, they could not have changed to separate returns after the due date.
+Spouses who filed separately may file a joint return for the same year within 3 years after the last day for filing, determined without regard to any extension. Gil and Hana's 2026 returns were originally due April 15, 2027, so they have until April 15, 2030, and none of the events that close the window early has happened. The rule runs one way: had they filed jointly, they could not have changed to separate returns after the due date.
 
 </MultipleChoice>
 
@@ -374,7 +374,7 @@ flowchart TD
 
 <Picture name="family" />
 
-The personal exemption deduction is permanently zero under the One Big Beautiful Bill Act (OBBBA, P.L. 119-21), so claiming a dependent no longer produces a deduction by itself. Dependency still matters because it unlocks HOH and QSS status and several credits: the child tax credit, the \$500 credit for other dependents, the child and dependent care credit, and (through the qualifying child rules) the earned income credit.
+The personal exemption deduction is permanently zero under the One Big Beautiful Bill Act (OBBBA), so claiming a dependent no longer produces a deduction by itself. Dependency still matters because it unlocks HOH and QSS status and several credits: the child tax credit, the \$500 credit for other dependents, the child and dependent care credit, and (through the qualifying child rules) the earned income credit.
 
 A person can be a dependent in one of two ways: as a **qualifying child** or as a **qualifying relative**. A few rules apply to both. The dependent generally cannot file a joint return (except one filed only to claim a refund), must be a U.S. citizen, national, or resident (or a resident of Canada or Mexico), and a taxpayer who is someone else's dependent cannot claim dependents of his or her own.
 
@@ -489,7 +489,7 @@ A qualifying person generally must live with the taxpayer for more than half the
 | Test | Requirement |
 |---|---|
 | Not a qualifying child | The person is not the qualifying child of the taxpayer or of anyone else |
-| Relationship or household | A relative listed in §152(d)(2) (children and descendants, siblings, parents and ancestors, stepparents, nieces, nephews, aunts, uncles, and in-laws), **or** any person who lives with the taxpayer all year as a member of the household |
+| Relationship or household | A close relative (children and descendants, siblings, parents and ancestors, stepparents, nieces, nephews, aunts, uncles, and in-laws), **or** any person who lives with the taxpayer all year as a member of the household |
 | Gross income | Less than the exemption amount, which still exists for this test even though the deduction is zero (indexed; \$5,300 for 2026, \$5,500 for 2027) |
 | Support | The taxpayer provides more than half of the person's total support |
 
@@ -530,7 +530,7 @@ No sibling gave more than half of the mother's support, so none passes the suppo
 
 <Picture name="retired" />
 
-A qualifying relative's gross income must be less than the exemption amount (\$5,300 for 2026). Gross income here means income that is not exempt from tax, so the test ignores tax-exempt interest, gifts, and Social Security benefits that are not taxable, however large they are. A relative who lives on nontaxable Social Security benefits can pass easily, while one with modest taxable income may fail.
+A qualifying relative's gross income must be less than the exemption amount (\$5,300 for 2026, \$5,500 for 2027). Gross income here means income that is not exempt from tax, so the test ignores tax-exempt interest, gifts, and Social Security benefits that are not taxable, however large they are. A relative who lives on nontaxable Social Security benefits can pass easily, while one with modest taxable income may fail.
 
 Two kinds of income count before expenses. Rental income counts at its **gross receipts**, with no deduction for taxes, repairs, or depreciation, and business income counts at gross sales less the cost of goods sold. A partner counts his or her share of the partnership's gross income, not its net income. Gross income also includes taxable unemployment compensation, the taxable part of Social Security benefits, and the taxable part of a scholarship.
 
@@ -716,7 +716,7 @@ Kim and Lee's 2026 joint return left out \$30,000 of consulting income that Kim 
 - Kim owes nothing, because the divorce decree assigns the tax to Lee
   > A divorce decree binds the former spouses, not the IRS. Kim may be able to recover from Lee under the decree, but the IRS can still collect from her.
 
-Both spouses on a joint return are jointly and severally liable for the entire tax, including a later deficiency, so the IRS may collect the full \$7,200 from either Kim or Lee. Innocent spouse relief under §6015 can protect a spouse who did not know about an understatement, but Kim knew about Lee's consulting income. The divorce decree that assigns the tax to Lee is an agreement between the former spouses and does not limit the IRS.
+Both spouses on a joint return are jointly and severally liable for the entire tax, including a later deficiency, so the IRS may collect the full \$7,200 from either Kim or Lee. Innocent spouse relief can protect a spouse who did not know about an understatement, but Kim knew about Lee's consulting income. The divorce decree that assigns the tax to Lee is an agreement between the former spouses and does not limit the IRS.
 
 </MultipleChoice>
 

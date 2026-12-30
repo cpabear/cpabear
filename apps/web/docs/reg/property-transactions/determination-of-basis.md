@@ -88,13 +88,18 @@ For purchased property, the holding period starts the **day after** the acquisit
 
 ### Digital Assets {/* #digital-assets */}
 
-<Picture name="digital-coin" />
+<Picture name="digital-asset-wallets" />
 
-The same cost rule applies to **digital assets** such as cryptocurrency, stablecoins, and NFTs. Basis is generally the amount paid in U.S. dollars, plus fees and commissions. A digital asset received as **income**, such as payment for services or a staking reward, takes a basis equal to the fair market value that was included in income.
+The same property basis framework applies to **digital assets**, including cryptocurrency, stablecoins, and NFTs. When a taxpayer buys a digital asset, its cost basis is the amount paid in U.S. dollars plus acquisition fees and commissions. Starting January 1, 2025, basis is tracked **wallet by wallet** (or account by account) rather than pooled across all holdings. When units in a wallet or account were acquired at different prices, the taxpayer may use **specific identification** only if the specific units are identified contemporaneously at or before the time of the sale; otherwise, the default method is **FIFO** (first in, first out) within that specific wallet or account. Custodial brokers report digital asset sales on **Form 1099-DA**, showing gross proceeds starting with 2025 sales and also showing cost basis starting in 2026 for covered assets acquired in that account on or after January 1, 2026. Taxpayers must still track basis and report all taxable dispositions on **Form 8949** and **Schedule D** even when no Form 1099-DA is issued.
 
-When a taxpayer holds units of the same asset bought at different prices, basis is tracked **wallet by wallet** (or account by account) starting January 1, 2025. The taxpayer identifies which units were sold by **specific identification**; otherwise, the units held longest in that wallet or account are treated as sold first (**FIFO**).
+How basis and holding period are determined for digital assets acquired without a purchase follows the same principles as other investment property:
 
-> **Example:** Priya buys 2 units of a cryptocurrency in her exchange account for \$30,000, paying a \$150 fee. Her basis is \$30,150, or \$15,075 per unit. If she later receives a third unit as a staking reward when it is worth \$16,000, she includes \$16,000 in income and takes a \$16,000 basis in that unit.
+- **Payment for services, mining rewards, staking rewards, and hard-fork airdrops:** Treated as **ordinary income** equal to the asset's fair market value on the date the taxpayer receives dominion and control (the ability to transfer, sell, or otherwise dispose of the units). That fair market value included in income becomes the initial cost basis.
+- **Gifted digital assets:** Follow the same carryover basis and **dual-basis rule** as gifted stock. If FMV on the date of the gift equals or exceeds the donor's adjusted basis, the recipient takes the donor's basis (plus any gift tax attributable to appreciation). If FMV is below the donor's basis, the gain basis is the donor's basis, the loss basis is FMV on the gift date, and a sale between those two amounts produces no gain or loss.
+- **Inherited digital assets:** Follow the same **FMV at date of death** rule as inherited stock, so basis steps up (or steps down) to fair market value at death (or the alternate valuation date, if validly elected).
+- **Holding period:** For purchased units, the holding period begins the day after purchase; for mined, staked, airdropped, or earned units, it begins the day after dominion and control begins. For gifted digital assets, the donor's holding period tacks on when carryover basis applies, while a loss computed with gift-date FMV starts on the date of the gift. Inherited digital assets are automatically **long-term**, regardless of how long the decedent or heir held them.
+
+> **Example:** Priya buys 2 units of a cryptocurrency in her exchange account for \$30,000, paying a \$150 fee. Her basis is \$30,150, or \$15,075 per unit. If she later receives a third unit as a staking reward or hard-fork airdrop when it is worth \$16,000, she includes \$16,000 in ordinary income, takes a \$16,000 basis in that unit, and begins its holding period the next day.
 
 <MultipleChoice id="MCQ-REG-00266">
 
@@ -503,7 +508,7 @@ $$\text{Basis of Replacement Shares} = \text{Cost of Replacement Shares} + \text
 
 > **Example:** Sarah sells 100 shares of Grizzly Inc. for \$4,000. Her basis was \$7,000, so she has a \$3,000 loss. Fifteen days later she buys 100 shares of Grizzly Inc. for \$4,500. The loss is disallowed, and her basis in the new shares is \$4,500 + \$3,000 = **\$7,500**.
 
-If the taxpayer buys back **fewer** shares than were sold, only the loss on the number of shares bought back is disallowed and added to their basis; the loss on the rest is recognized. The 61-day window also runs across year-end, so a sale in December and a purchase in January can be a wash sale.
+If the taxpayer buys back **fewer** shares than were sold, only the loss on the number of shares bought back is disallowed and added to their basis; the loss on the rest is recognized. The 61-day window also runs across year-end, so a sale in December and a purchase in January can be a wash sale. In addition, the rule looks across all of the taxpayer's accounts and reaches purchases made by the taxpayer's **spouse** or **IRA**: buying substantially identical stock through a spouse's account or an IRA within the 61-day window also triggers a wash sale.
 
 If Sarah had bought back only 25 of her 100 shares, 25% of her \$3,000 loss, or \$750, would be disallowed and added to the basis of those 25 shares. She would deduct the other \$2,250 now.
 
@@ -528,9 +533,9 @@ Sarah's loss is \$7,000 - \$4,000 = \$3,000, or \$30 a share. Buying substantial
 
 <Picture name="ira-shares" />
 
-The wash sale rule also reaches purchases made through the taxpayer's **individual retirement account**. If an individual sells stock at a loss in a taxable account and, within 30 days before or after the sale, their traditional or Roth IRA buys substantially identical stock, the loss is disallowed just as if the individual had bought the shares directly.
+The wash sale rule also reaches purchases made through the taxpayer's **individual retirement account**, as well as purchases made in a **spouse's** account. If an individual sells stock at a loss in a taxable account and, within 30 days before or after the sale, their traditional or Roth IRA buys substantially identical stock, the loss is disallowed just as if the individual had bought the shares directly.
 
-But the usual cure does not work. The IRS has ruled that a loss disallowed because of an IRA purchase is **not added** to the basis of the shares in the IRA or to the individual's basis in the IRA. Nothing carries the loss forward, so it is lost for good.
+But for an IRA purchase, the usual cure does not work. The IRS has ruled that a loss disallowed because of an IRA purchase is **not added** to the basis of the shares in the IRA or to the individual's basis in the IRA. Nothing carries the loss forward, so it is lost for good.
 
 > **Example:** Jordan sells 200 shares of Kodiak Corp. stock in his brokerage account for \$9,000. His basis was \$15,000. Ten days later, his IRA buys 200 Kodiak shares for \$9,200. Jordan's \$6,000 loss is disallowed, and no one ever deducts it. Had he bought the shares in his brokerage account instead, his basis in them would have been \$9,200 + \$6,000 = \$15,200.
 
@@ -617,7 +622,7 @@ A purchased intangible, such as a patent, trademark, customer list, or goodwill,
 
 <Picture name="hugo-store" />
 
-When a buyer pays one price for the assets of a business, the buyer and the seller must allocate it under the **residual method** of §1060. The price is assigned to the assets class by class, in a fixed order, and no asset receives more than its fair market value. Whatever is left after the first six classes goes to goodwill and going-concern value:
+When a buyer pays one price for the assets of a business, the buyer and the seller must allocate it under the **residual method**. The price is assigned to the assets class by class, in a fixed order, and no asset receives more than its fair market value. Whatever is left after the first six classes goes to goodwill and going-concern value:
 
 | Class | Assets |
 |---|---|
@@ -776,6 +781,23 @@ On October 1, 2026, Grizzly Partners, a calendar-year partnership, pays \$9,000 
 Loan costs are amortized over the term of the loan: \$9,000 ÷ 36 months = \$250 a month. Grizzly deducted 3 months, \$750, in 2026. In 2027 it amortizes 6 more months, \$1,500, and when it pays the loan off on June 30, it deducts the unamortized balance of \$9,000 - \$750 - \$1,500 = \$6,750. The 2027 total is \$8,250, all of the fees not deducted in 2026.
 
 </MultipleChoice>
+
+---
+
+## Summary {/* #summary */}
+
+| Topic | Key Rule |
+|---|---|
+| Purchased property | Cost (purchase price + debt assumed + acquisition costs); allocate combined land/building price by FMV; adjusted basis = cost + capital improvements - depreciation and Section 179 |
+| Capitalize vs. expense | Capitalize improvements; expense routine repairs; materials/supplies ≤ \$200 or ≤ 12 months; de minimis safe harbor up to \$5,000 with audited statements or \$2,500 without |
+| Digital assets | Property; cost + fees tracked wallet by wallet (FIFO default unless contemporaneous specific ID); mining, staking, and hard-fork airdrops are ordinary income at FMV (= basis); gifts use carryover/dual basis; inheritances use FMV at death and are long-term; reported on Form 1099-DA, Form 8949, and Schedule D |
+| Stock splits and nontaxable stock dividends | Spread existing basis over total shares (evenly for same class; by FMV for different class); holding period tacks |
+| Gifted property | FMV ≥ donor's basis: carryover basis (+ gift tax on appreciation) and holding period tacks; FMV < donor's basis: dual-basis rule (gain basis = donor's basis, loss basis = gift-date FMV, between = no gain or loss) |
+| Transfers between spouses | No gain or loss recognized; carryover basis always (even with a built-in loss); holding period tacks |
+| Inherited property | FMV at date of death (or alternate valuation date); always long-term; IRD keeps decedent's basis; joint spouses step up 50%, community property steps up 100% |
+| Wash sale stock | Disallowed loss adds to replacement basis and holding period tacks; partial replacement splits pro rata; spousal and IRA purchases trigger the rule, and an IRA purchase loses the deduction permanently |
+| Personal-to-business conversion | Depreciation and loss basis = lesser of adjusted basis or FMV at conversion (minus later depreciation); gain basis = adjusted basis minus later depreciation |
+| Business purchases and intangibles | Residual method across Classes I-VII (Form 8594); Section 197 amortized over 15 years; start-up and organizational costs each allow up to \$5,000 immediate deduction (phased out above \$50,000) plus 180-month amortization; loan costs amortized over loan term |
 
 ---
 

@@ -331,7 +331,7 @@ Most contracts may be oral. The **Statute of Frauds** lists the exceptions: cont
 | **Y** | Year | Contracts that **cannot** be performed within one year from the date they are made |
 | **L** | Land | Contracts to sell or transfer an interest in real property |
 | **E** | Executor | An executor's promise to pay the estate's debts from the executor's own funds |
-| **G** | Goods | Sales of goods for **\$500 or more** (UCC §2-201) |
+| **G** | Goods | Sales of goods for **\$500 or more** (under UCC Article 2) |
 | **S** | Surety | A promise to pay the debt of another person |
 
 The one-year rule applies only if performance within one year is **impossible** under the contract's terms. If the contract could possibly be completed within a year, it falls outside the rule.
@@ -415,6 +415,12 @@ Cub Mills is weaving custom fabric for which Bear Co. has prepaid \$80,000. Cub'
 The surety category of the Statute of Frauds covers a promise to pay the debt of another, but only when the promisor acts mainly to help the debtor. When the promisor's main purpose is its own economic benefit, the promise is enforceable even if oral. Bear promised to pay Cub's bill so that Cub could finish the fabric Bear had paid \$80,000 for, so its main purpose was its own advantage. Kodiak's resuming shipments was consideration for the promise, and Kodiak may enforce it.
 
 </MultipleChoice>
+
+### Electronic Signatures and the E-SIGN Act {/* #electronic-signatures-and-the-e-sign-act */}
+
+The writing required by the Statute of Frauds does not need to be a formal contract. It can be a letter, receipt, invoice, or series of messages, as long as it states the essential terms and is signed by the party against whom enforcement is sought. If only one party signs, the non-signing party may enforce the contract against the signer, but the signer cannot enforce it against the non-signing party.
+
+Under the federal **Electronic Signatures in Global and National Commerce Act (E-SIGN Act)**, a contract, record, or signature may not be denied legal effect, validity, or enforceability solely because it is in electronic form. Electronic records (such as emails or online terms) and electronic signatures (such as a typed name, a click-to-accept button, or a digital signature) generally satisfy the Statute of Frauds writing and signature requirements. The E-SIGN Act provides another way to satisfy the writing rule, not a way around it. Certain documents remain excluded and still require traditional state-law formalities, including **wills, codicils, and testamentary trusts**, **family law matters** (such as adoption and divorce), **court orders and official court documents**, and **certain consumer notices** (such as utility shutoffs, foreclosure or eviction from a primary residence, and cancellation of health or life insurance).
 
 ---
 
@@ -506,7 +512,7 @@ The ice house failed the third. Two of the seven judges disagreed about how the 
 
 <Picture name="warehouse" />
 
-For a sale of goods, the UCC starts from the same place: a final writing may not be contradicted by an earlier agreement, or by an oral one made at the same time. It does let the parties explain or supplement the writing with their **course of performance**, their **course of dealing**, or a **usage of trade**. It also lets in consistent additional terms, unless the writing was meant to be the complete and exclusive statement of the deal ([UCC 2-202](https://www.law.cornell.edu/ucc/2/2-202)).
+For a sale of goods, the UCC starts from the same place: a final writing may not be contradicted by an earlier agreement, or by an oral one made at the same time. It does let the parties explain or supplement the writing with their **course of performance**, their **course of dealing**, or a **usage of trade**. It also lets in consistent additional terms, unless the writing was meant to be the complete and exclusive statement of the deal.
 
 <MultipleChoice id="MCQ-REG-01346">
 
@@ -702,7 +708,7 @@ An assignment needs no consent from the obligor, but until the obligor receives 
 
 #### What the Obligor Can Hold Against the Assignee {/* #what-the-obligor-can-hold-against-the-assignee */}
 
-An assignee stands in the assignor's shoes: it gets the assignor's right, with whatever is wrong with it. The obligor may use two kinds of claims to pay the assignee less ([UCC 9-404](https://www.law.cornell.edu/ucc/9/9-404)):
+An assignee stands in the assignor's shoes: it gets the assignor's right, with whatever is wrong with it. Under the UCC, the obligor may use two kinds of claims to pay the assignee less:
 
 - Those that arise from the **same contract**, whenever they come up
 - **Other claims** against the assignor, but only if they arose **before** the obligor received notice of the assignment
@@ -732,9 +738,9 @@ bridge h=430 $
 
 <Picture name="bank" />
 
-A contract may take these defenses away. If Vera had agreed with Gus not to raise them against an assignee, a bank that paid value in good faith, without notice of the problem, could generally enforce that promise and collect in full ([UCC 9-403](https://www.law.cornell.edu/ucc/9/9-403)). Consumers have more protection.
+A contract may take these defenses away. If Vera had agreed with Gus not to raise them against an assignee, a bank that paid value in good faith, without notice of the problem, could generally enforce that promise and collect in full. Consumers have more protection.
 
-A letter may also be a fraud. An obligor that is told to pay a stranger may ask for **reasonable proof** of the assignment. Until the assignee provides it, the obligor may go on paying the assignor ([UCC 9-406](https://www.law.cornell.edu/ucc/9/9-406)). Without that request, the letter counts: if Vera forgets it and pays Gus on June 8, she has to pay the bank as well.
+A letter may also be a fraud. An obligor that is told to pay a stranger may ask for **reasonable proof** of the assignment. Until the assignee provides it, the obligor may go on paying the assignor. Without that request, the letter counts: if Vera forgets it and pays Gus on June 8, she has to pay the bank as well.
 
 <MultipleChoice id="MCQ-REG-01351">
 
@@ -772,7 +778,7 @@ Once an obligor has notice of an assignment, it generally has to pay the assigne
 
 #### Rights That Cannot Be Assigned {/* #rights-that-cannot-be-assigned */}
 
-A right to be paid money is the easiest to assign, since it costs the obligor no more to pay one party than another. Under the UCC, even a clause in the contract that forbids the assignment is generally ineffective against the assignment of a business's right to be paid for goods or services ([UCC 9-406](https://www.law.cornell.edu/ucc/9/9-406)).
+A right to be paid money is the easiest to assign, since it costs the obligor no more to pay one party than another. Under the UCC, even a clause in the contract that forbids the assignment is generally ineffective against the assignment of a business's right to be paid for goods or services.
 
 Other rights change with the person who holds them. An assignment is not allowed if it would materially change the obligor's duty, increase its burden or risk, or reduce its chance of getting what it was promised in return.
 
@@ -831,7 +837,7 @@ A contract right can generally be assigned without the consent of the party who 
 
 Most business duties can be delegated, because most of them do not depend on one person's talent. In December 1967, Macke, a large vending company, bought the assets of a small one, Virginia Coffee Service, and took over its contracts for cold drink machines in six Maryland pizza shops. The shops tried to get out, and said that they had picked Virginia for its personal service. In 1970, [Maryland's highest court](https://static.case.law/md/259/html/0479-01.html) held them to the contracts. The contracts did not forbid an assignment, and keeping a machine working and full does not take a rare skill. The court quoted a California case from 1866: "Rare genius and extraordinary skill are not transferable," but they are not needed to dig down a sand hill, so a contract for that can pass to somebody else.
 
-After a delegation, the other party has **two** people to look to. The delegating party is still liable on its promise. The delegate who agreed to do the work is liable too, because its promise was made for the other party's benefit, which makes the other party an intended beneficiary. It can be paid for its loss only once. In a sale of goods, a party that is worried about the delegate may also demand assurances from it, without giving up its rights against the delegating party ([UCC 2-210](https://www.law.cornell.edu/ucc/2/2-210)).
+After a delegation, the other party has **two** people to look to. The delegating party is still liable on its promise. The delegate who agreed to do the work is liable too, because its promise was made for the other party's benefit, which makes the other party an intended beneficiary. It can be paid for its loss only once. In a sale of goods under UCC Article 2, a party that is worried about the delegate may also demand assurances from it, without giving up its rights against the delegating party.
 
 > **Example:** Gus is busy, so he delegates Rosa's landing to Hal, another builder, who agrees to build it. Vera hears of it and does not object. The landing is crooked, and it costs \$2,000 to fix. Gus is liable, because letting Hal do the work did not release him. Hal is liable too, because he agreed to do it. If Vera, Gus, and Hal had all agreed, before Rosa's rights vested, that Hal would take Gus's place, that would have been a **novation**, and only Hal would be liable.
 
@@ -1008,7 +1014,7 @@ Compensatory damages put Panda where it would have been if Cub had performed, wh
 | Mailbox rule | Acceptance generally effective on dispatch; everything else on receipt |
 | Consideration | Bargained-for legal value; not past consideration or a preexisting duty |
 | Defective assent | Fraud in the inducement, misrepresentation, mutual mistake, duress, undue influence make a contract voidable; fraud in the execution makes it void |
-| Statute of Frauds | MY LEGS contracts need a signed writing |
+| Statute of Frauds | MY LEGS contracts need a signed writing; electronic records and signatures generally count under the E-SIGN Act |
 | Parol evidence | Cannot contradict a final writing, with exceptions; later modifications are provable |
 | Intended beneficiary | Can enforce once rights vest |
 | Delegation | Delegating party stays liable unless there is a novation |

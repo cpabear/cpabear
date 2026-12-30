@@ -82,7 +82,7 @@ Ordinary business income is the net of items that every owner treats the same wa
 
 <Picture name="lunch-half" />
 
-Three rules need particular care in 2026. Business meals with clients remain **50%** deductible, entertainment is not deductible, and meals an employer provides on its premises for its own convenience are **not deductible at all** starting in 2026 (§274(o)), even though employees still exclude them from income. An S corporation or partnership takes **no charitable deduction** of its own, so the 10% cap and the new 1% floor that limit a [C corporation's](./c-corporation.md#charitable-contributions) deduction do not apply to it; each owner applies his or her own individual limits, including the 0.5%-of-AGI floor for itemizers described in [Adjustments and Deductions](../taxation-of-individuals/adjustments-and-deductions.md). And **§179** expense is separately stated because its dollar limit (\$2,560,000 for 2026, phased out above \$4,090,000) and business income limit apply again at the owner level, while **bonus depreciation** has no owner-level limit and stays in ordinary business income. See [Cost Recovery, Depreciation, and Amortization](../property-transactions/cost-recovery-depreciation-and-amortization.md) for both.
+Three rules need particular care in 2026 and 2027. Business meals with clients remain **50%** deductible, entertainment is not deductible, and meals an employer provides on its premises for its own convenience are **not deductible at all** starting in 2026, even though employees still exclude them from income. An S corporation or partnership takes **no charitable deduction** of its own, so the 10% cap and the new 1% floor that limit a [C corporation's](./c-corporation.md#charitable-contributions) deduction do not apply to it; each owner applies his or her own individual limits, including the 0.5%-of-AGI floor for itemizers described in [Adjustments and Deductions](../taxation-of-individuals/adjustments-and-deductions.md). And **§179** expense is separately stated because its dollar limit (\$2,560,000 for 2026, phased out above \$4,090,000; \$2,640,000 for 2027, phased out above \$4,230,000) and business income limit apply again at the owner level, while **bonus depreciation** has no owner-level limit and stays in ordinary business income. See [Cost Recovery, Depreciation, and Amortization](../property-transactions/cost-recovery-depreciation-and-amortization.md) for both.
 
 Payments that benefit the owners need the same care. Health insurance premiums a partnership pays for a partner are **guaranteed payments**: deducted on page 1, line 10, and reported to that partner on Schedule K, line 4a. An S corporation that pays premiums for a more-than-2% shareholder includes them in the shareholder's W-2 wages. Either way the premiums stay in ordinary business income; what a reviewer checks is that they are reported as the owner's compensation rather than buried in other deductions.
 
@@ -124,7 +124,7 @@ What amounts should Polar deduct on page 1 and report as nondeductible expenses 
 - \$10,000; \$10,000
   > This applies the 50% limit to all three. Only the client meals are 50% deductible in 2026; the entertainment and the on-premises meals are fully nondeductible.
 
-In 2026, business meals with clients remain 50% deductible, entertainment is not deductible, and meals an employer provides on its premises for its own convenience are not deductible either (§274(o)). Polar deducts \$6,000 on page 1 and reports \$6,000 + \$5,000 + \$3,000 = \$14,000 on Schedule K, line 18c, where it reduces the partners' bases. Moving the \$14,000 increases ordinary business income by the same amount and, unlike moving a separately stated item, also changes the total that Schedule M-1 reconciles to.
+In 2026, business meals with clients remain 50% deductible, entertainment is not deductible, and meals an employer provides on its premises for its own convenience are not deductible either. Polar deducts \$6,000 on page 1 and reports \$6,000 + \$5,000 + \$3,000 = \$14,000 on Schedule K, line 18c, where it reduces the partners' bases. Moving the \$14,000 increases ordinary business income by the same amount and, unlike moving a separately stated item, also changes the total that Schedule M-1 reconciles to.
 
 </MultipleChoice>
 
@@ -679,7 +679,7 @@ Outside basis and the tax capital account move together for contributions, incom
 
 Form 1120-S and Form 1065 are due on the 15th day of the 3rd month after the tax year ends, March 15 for a calendar year, and Form 7004 extends the due date by six months. Some returns can skip the balance sheet schedules. An S corporation whose total receipts for the year and total assets at year end are both under \$250,000 need not complete Schedules L and M-1. A partnership may skip Schedules L, M-1, and M-2, and item L of the K-1s, only if it meets all four conditions in Schedule B: total receipts under \$250,000, total assets at year end under \$1 million, Schedules K-1 filed and furnished to the partners on time, and no requirement to file Schedule M-3.
 
-A partnership or S corporation that files late, or files a return missing required information, owes a penalty for each month or part of a month the failure continues, up to 12 months, multiplied by the number of persons who were partners or shareholders at any time during the year. The base amount, \$195 per person per month in the statute, is indexed for inflation. For a return due in 2027 it is [\$260](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf), and the exam gives you the amount. The penalty applies even though the entity owes no income tax, and only reasonable cause excuses it.
+A partnership or S corporation that files late, or files a return missing required information, owes a penalty for each month or part of a month the failure continues, up to 12 months, multiplied by the number of persons who were partners or shareholders at any time during the year. The base amount (\$195 per person per month in the statute) is indexed for inflation: \$260 per owner per month for a return due in 2027 (a 2026 return) and \$265 per owner per month for a return due in 2028 (a 2027 return). The exam gives you the amount. The penalty applies even though the entity owes no income tax, and only reasonable cause excuses it.
 
 <MultipleChoice id="MCQ-REG-00820">
 
@@ -719,7 +719,7 @@ A Form 1065 for a calendar year is due March 15. Filed on May 20 with no extensi
 
 <Picture name="calendar" />
 
-An accrual-method business normally deducts an expense in the year it is incurred, even when it pays after year end. Amounts owed to the owners are an exception. Under §267(a)(2), an accrual-method payer cannot deduct an amount owed to a related person who uses the cash method until the day the payee includes it in income, which for a cash-method individual is the day it is paid. For most C corporations, a shareholder is related only if he or she owns more than 50% of the stock. For an S corporation or a partnership, §267(e) treats every shareholder or partner as related, however small the interest. So a bonus, interest, or rent that an S corporation or partnership accrues to an owner at year end and pays the next year is deducted the next year.
+An accrual-method business normally deducts an expense in the year it is incurred, even when it pays after year end. Amounts owed to the owners are an exception. Under the related-party matching rule, an accrual-method payer cannot deduct an amount owed to a related person who uses the cash method until the day the payee includes it in income, which for a cash-method individual is the day it is paid. For most C corporations, a shareholder is related only if he or she owns more than 50% of the stock. For an S corporation or a partnership, every shareholder or partner is treated as related, however small the interest. So a bonus, interest, or rent that an S corporation or partnership accrues to an owner at year end and pays the next year is deducted the next year.
 
 Two kinds of payment follow different rules. Guaranteed payments to partners are excepted: the partnership deducts them in the year it accrues them, and the partner reports them for that same year. And a bonus to an employee who owns no interest is deductible when accrued only if it is paid within 2½ months after year end; paid later, it is deferred compensation, deductible when paid. A reviewer therefore compares the year-end accrued liabilities with the list of owners.
 
@@ -747,7 +747,7 @@ What amount of these accruals may Panda deduct for 2026?
 - \$27,000
   > This deducts the amounts owed to Lin and Ana as well as the employee's bonus, ignoring the related party rule. Amounts owed to shareholders are deductible only when the shareholders include them in income.
 
-Panda's shareholders are related persons under §267(e), whatever their percentage, and they use the cash method, so the bonus to Lin and the interest to Ana are deductible in 2027, when they are paid and included in income. The bonus to the employee who owns no stock, paid February 10, is within 2½ months after year end, so the \$8,000 is deductible for 2026. The sales manager's bonus, paid April 30, is deferred compensation, deductible in 2027.
+Panda's shareholders are related persons under the pass-through matching rules, whatever their percentage, and they use the cash method, so the bonus to Lin and the interest to Ana are deductible in 2027, when they are paid and included in income. The bonus to the employee who owns no stock, paid February 10, is within 2½ months after year end, so the \$8,000 is deductible for 2026. The sales manager's bonus, paid April 30, is deferred compensation, deductible in 2027.
 
 </MultipleChoice>
 
@@ -772,7 +772,7 @@ What amount of these accruals may Kodiak deduct for 2026?
 - \$47,000
   > This deducts every accrual, ignoring the related party rule. Interest and rent owed to partners are deductible only when the partners include them in income.
 
-For a partnership, §267(e) treats every partner as related, so interest, rent, and other amounts accrued to a cash-method partner are deductible when paid. Kodiak deducts Sarah's interest and Ben's rent in 2027. Guaranteed payments are the exception: the partnership deducts the \$30,000 for 2026, and Jordan includes it in income for 2026 as well, even though it is paid in January.
+For a partnership, every partner is treated as related, so interest, rent, and other amounts accrued to a cash-method partner are deductible when paid. Kodiak deducts Sarah's interest and Ben's rent in 2027. Guaranteed payments are the exception: the partnership deducts the \$30,000 for 2026, and Jordan includes it in income for 2026 as well, even though it is paid in January.
 
 </MultipleChoice>
 
@@ -884,7 +884,7 @@ The owners report the income, but the entity makes the choices. Almost every ele
 
 <Picture name="signpost" />
 
-Limits split the same way. A limit on the business's own deductions applies at the entity level, before ordinary business income is computed: the 50% limit on business meals, the disallowance of entertainment, and the limit on business interest expense. Limits that depend on the owner's own situation apply on the owner's return: the percentage-of-AGI limits on charitable contributions, the investment interest limit, and the basis, at-risk, passive activity, and excess business loss limits. The §179 limits apply at both levels. A reviewer expects page 1 to reflect the entity-level limits already and the owner-level items to pass through in full, for each owner to limit.
+Limits split the same way. A limit on the business's own deductions applies at the entity level, before ordinary business income is computed: the 50% limit on business meals, the disallowance of entertainment (and, starting in 2026, on-premises meals for the employer's convenience), and the **Section 163(j) business interest limitation** (30% of adjusted taxable income, which OBBBA permanently restored to an EBITDA-like base before depreciation and amortization, with a small-business exemption for average annual gross receipts of \$32 million or less for 2026 and \$33 million or less for 2027). Limits that depend on the owner's own situation apply on the owner's return: the percentage-of-AGI limits on charitable contributions, the investment interest limit, and the basis, at-risk, passive activity, and excess business loss limits. The §179 limits apply at both levels. A reviewer expects page 1 to reflect the entity-level limits already and the owner-level items to pass through in full, for each owner to limit.
 
 > **Example:** Kodiak Partners elects out of bonus depreciation for its 2026 equipment purchases. Jordan, a partner who would rather have the larger deduction now, must use the depreciation Kodiak computed. He does decide for himself whether to deduct or credit his \$2,000 share of the foreign taxes Kodiak paid.
 
@@ -918,7 +918,7 @@ Grizzly Inc., an S corporation, is computing its 2026 ordinary business income. 
 - [o] The 50% limit on deductions for business meals
   > The meals limit shapes the business's own deduction, so Grizzly applies it on page 1 and reports the disallowed half as a nondeductible expense.
 
-A limit on the business's own deductions, such as the 50% limit on business meals, the disallowance of entertainment, or the business interest limitation, is applied by the S corporation in computing ordinary business income. Limits that depend on the owner's situation, including the charitable contribution limits, the investment interest limit, and the passive activity, at-risk, basis, and excess business loss limits, are applied by each shareholder.
+A limit on the business's own deductions, such as the 50% limit on business meals, the disallowance of entertainment, or the Section 163(j) business interest limitation (when average annual gross receipts exceed the \$32 million threshold for 2026 or \$33 million for 2027, using an EBITDA-like ATI base), is applied by the S corporation in computing ordinary business income. Limits that depend on the owner's situation, including the charitable contribution limits, the investment interest limit, and the passive activity, at-risk, basis, and excess business loss limits, are applied by each shareholder.
 
 </MultipleChoice>
 
@@ -1304,7 +1304,7 @@ Before reading the solution, work each message: find its cause in the source dat
 
 **Message 5: Schedule M-1 does not reconcile.** The M-1 was prepared from the book-tax workpaper: \$233,000 of book income, plus \$9,000 of nondeductible meals (line 3b) and the \$3,000 penalty (line 3), less \$55,000 of excess tax depreciation (\$85,000 tax minus \$30,000 book, line 6a), for \$190,000. Line 18 is lower by **\$12,000**, which is exactly the nondeductible amount the workpaper added back but page 1 deducted:
 
-- The **penalty** is a fine paid to a government, which is never deductible (§162(f)).
+- The **penalty** is a fine paid to a government, which is never deductible.
 - Of the **meals**, the \$10,000 of customer meals is 50% deductible, so \$5,000 is deductible and \$5,000 is not. The \$4,000 of meals provided on the premises for the corporation's convenience is not deductible at all in 2026.
 
 <Picture name="calculator-tape" />
@@ -1494,7 +1494,7 @@ As before, work each message yourself before reading on.
 
 **Message 1: guaranteed payment missing from Schedule K.** A guaranteed payment appears in three places by design. It is **deducted on page 1**, line 10, in computing ordinary business income; it is **reported on Schedule K**, line 4a (services), and on Jamie's K-1 as ordinary income; and because it pays for services, it is part of Jamie's **self-employment earnings** on line 14a. That is not double counting: at the partnership level the deduction and the income offset, and what remains is Jamie's \$60,000 of income on top of her share of ordinary business income. The draft took the deduction but never reported the income, so \$60,000 of compensation would have disappeared from every return. Enter \$60,000 on Schedule K, lines 4a and 4c, and allocate it entirely to Jamie, not by profit shares. Ordinary business income does not change.
 
-**Message 2: tax-exempt interest reported as taxable.** Note 3 shows that \$5,000 of the \$7,000 on line 5 is municipal bond interest, which is excluded from income (§103). Move it to Schedule K, line 18a, leaving \$2,000 on line 5. The partners still increase their basis by their shares, so the exclusion is permanent. Ordinary business income does not change.
+**Message 2: tax-exempt interest reported as taxable.** Note 3 shows that \$5,000 of the \$7,000 on line 5 is municipal bond interest, which is excluded from federal income tax. Move it to Schedule K, line 18a, leaving \$2,000 on line 5. The partners still increase their basis by their shares, so the exclusion is permanent. Ordinary business income does not change.
 
 **Message 3: land sale in ordinary income.** Note 2 shows land used in the business and held more than one year, which is §1231 property. Land is not depreciated, so there is no recapture, and the whole \$30,000 is §1231 gain. Report the sale on Form 4797, Part I, carry the net §1231 gain to Schedule K, line 10, and remove it from line 7. Each partner nets it with his or her own §1231 gains and losses, and it is not self-employment income. Ordinary business income **decreases \$30,000**.
 
@@ -1631,7 +1631,7 @@ Bear Co. is an S corporation. Its Schedule M-1, prepared from a book-tax workpap
 - \$6,000 of officer wages reported on line 8 instead of line 7
   > Both lines are deductions on page 1, so the mistake changes neither ordinary business income nor line 18.
 
-Schedule K, line 18, adds up the income and deduction items on Schedule K, so moving an item between page 1 and Schedule K changes ordinary business income but not line 18. Of these errors, only the one that deducts a nondeductible expense changes line 18. A penalty is never deductible (§162(f)); deducting it lowers line 18 by \$6,000, while Schedule M-1 correctly adds it back.
+Schedule K, line 18, adds up the income and deduction items on Schedule K, so moving an item between page 1 and Schedule K changes ordinary business income but not line 18. Of these errors, only the one that deducts a nondeductible expense changes line 18. A penalty is never deductible; deducting it lowers line 18 by \$6,000, while Schedule M-1 correctly adds it back.
 
 </MultipleChoice>
 
@@ -1662,6 +1662,23 @@ After the reviewer corrects the classification of these accounts, by how much do
 Read each account in other deductions against the rules. The charitable contributions are separately stated (\$8,000), and the political contribution is nondeductible (\$3,000), so ordinary business income rises by \$11,000. The partners' health insurance moves from line 21 to line 10 as guaranteed payments and onto the partners' K-1s, and the interest on the business loan moves to the interest line, but both remain deductions in computing ordinary business income.
 
 </MultipleChoice>
+
+## Summary {/* #summary */}
+
+| Review Area | Key Rule on Form 1120-S and Form 1065 |
+| --- | --- |
+| Software messages | Fix input errors first, then recheck computed-result messages; clear correct-as-reported items with a workpaper note |
+| Page 1 vs. Schedule K | Bonus depreciation and Section 1245 recapture stay on page 1; Section 179 (\$2,560,000/\$4,090,000 for 2026; \$2,640,000/\$4,230,000 for 2027), Section 1231, capital gains/losses, interest/dividends, and charitable gifts go on Schedule K |
+| Nondeductible expenses | Government penalties, political contributions, entertainment, 50% of client meals, and (from 2026) 100% of employer-convenience on-premises meals go to Schedule K nondeductible expenses |
+| Rentals (Form 8825) | Rental real estate moves off page 1 to Form 8825 and Schedule K line 2, unless an exception applies (average stay 7 days or less, or 30 days or less with significant personal services) |
+| Asset sales (Form 4797) | Section 1245 recapture flows from Part II to page 1; Section 1231 gains/losses and unrecaptured Section 1250 gain flow separately to Schedule K |
+| Interest tracing | Follows the use of loan proceeds: trade/business stays on page 1, investment goes to Schedule K investment interest, rental goes to Form 8825 |
+| Owner pay and benefits | S corp: officer/shareholder wages on line 7 (W-2), >2% health insurance in W-2 Box 1 (FICA-exempt if under a general plan). Partnership: guaranteed payments on line 10 and Schedule K line 4; partner draws are distributions, never expenses |
+| Accrued owner payments | Accrual-method pass-through cannot deduct an unpaid year-end bonus or interest to a cash-method related owner (any partner or S corp shareholder) until the year the owner includes it |
+| Mid-year ownership change | S corp: per-share, per-day default (closing-of-books only by election). Partnership: closing-of-books default, with extraordinary items allocated on the date they occur |
+| Capital accounts & AAA | Form 1120-S tracks AAA on Schedule M-2 (never adjusted for tax-exempt income); Form 1065 reports tax-basis capital accounts in Item L (can go negative from debt-financed losses or distributions) |
+| Schedule L & late penalties | Small-return balance sheet exemption applies under \$250,000 receipts and assets (Form 1120-S) or \$250,000 receipts and \$1,000,000 assets (Form 1065); late/incomplete penalty is \$260 per owner per month (due in 2027) or \$265 (due in 2028), up to 12 months |
+| Entity vs. owner limits | Section 163(j) (30% of EBITDA under OBBBA; exempt at or below \$32M for 2026 / \$33M for 2027) and Section 179 caps apply at the entity level (and Section 179 again at the owner level); QBI/Section 199A is computed by owners using K-1 statements |
 
 ## Review Questions {/* #review-questions */}
 
@@ -1706,7 +1723,7 @@ What amounts should Panda report as ordinary business income and on Schedule K, 
 - \$226,000; \$228,000
   > This deducts the §179 expense on page 1. It is separately stated, so it reduces line 18 but not ordinary business income.
 - \$241,000; \$223,000
-  > This deducts the penalty on page 1. A penalty paid to a government is never deductible (§162(f)); it goes on Schedule K, line 16c.
+  > This deducts the penalty on page 1. A penalty paid to a government is never deductible; it goes on Schedule K, line 16c.
 - \$246,000; \$223,000
   > This subtracts the penalty in computing line 18. Nondeductible expenses on line 16c are not part of the line 18 total.
 - [o] \$246,000; \$228,000

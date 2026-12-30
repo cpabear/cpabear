@@ -187,7 +187,7 @@ list plain
 - @en It was enough to __@enw* charge it__
 ```
 
-Any fee can also be [ti1] too much. [re] A practitioner prepared two amended returns for one client, and together they claimed [rew] $171,707. [fe] The fee was [few] $161,500. [pc] That's [pcw] 94% of the money. [un] A judge called it [ti2] unconscionable, which means far beyond what's fair. [pa] The client had paid [paw] only part of it, [nf] and the returns were [nfw] never filed. [en] That didn't matter. It was enough to [enw] charge it, and it was one of the reasons for a disbarment in 2018.
+Any fee can also be [ti1] too much. [re] A practitioner prepared two amended returns for one client, and together they claimed [rew] $171,707. [fe] The fee was [few] $161,500. [pc] That's [pcw] 94% of the money. [un] A judge called it [ti2] unconscionable, which means far beyond what's fair. [pa] The client had paid [paw] only part of it, [nf] and the returns were [nfw] never filed. [en] That didn't matter. It was enough to [enw] charge it, and it was one of the reasons for a disbarment in 2018, upheld on appeal in 2019.
 
 ## Who gets the papers? (box)
 

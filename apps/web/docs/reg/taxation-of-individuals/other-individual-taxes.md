@@ -64,6 +64,12 @@ stack max=184500 Medicare: no limit
 
 Tips and overtime are earnings like any other for these taxes. The income tax deductions for qualified tips and qualified overtime do not reduce FICA or SE tax.
 
+<RealExample logos="etsy" title="Businesses of one, running from home">
+
+Self-employment tax reaches millions of small sellers who have no payroll at all. At the end of 2025, Etsy reported 5.6 million active sellers in its [Form 10-K for 2025](https://investors.etsy.com/_assets/_00ce1b62c9dddcc346d8c8749d03c62f/etsy/db/1016/10068/pdf/ETSY+12.31.2025+10K.pdf); in its latest survey of sellers across six countries, 89% were businesses of one and 97% ran the business from home. A U.S. sole proprietor with \$400 or more of net earnings from such a business reports the profit on Schedule C and pays self-employment tax on Schedule SE.
+
+</RealExample>
+
 <MultipleChoice id="MCQ-REG-00575">
 
 In 2026, Ivy, who files single, earns \$160,000 of W-2 wages as an employee of Polar Co. and has \$50,000 of net profit on Schedule C from a consulting business she runs on the side. For 2026, the Social Security wage base is \$184,500. What is Ivy's self-employment tax for 2026?
@@ -539,6 +545,20 @@ Ada runs a commercial fishing boat, and 90% of her gross income for both 2025 an
 At least two-thirds of Ada's gross income comes from fishing, so she makes one installment, due January 15, 2027. Her required payment is the lesser of two-thirds of her 2026 tax (\$18,000) or 100% of her 2025 tax (\$20,000); the 110% rule for high-income taxpayers does not apply to fishermen. Paying \$18,000 by January 15 avoids the penalty, even though she will owe \$9,000 more with her return. Had she filed and paid in full by March 1, 2027, she would need no estimate at all.
 
 </MultipleChoice>
+
+---
+
+## Summary {/* #summary */}
+
+| Tax or Rule | Rate or Threshold | Key Rule |
+|---|---|---|
+| **Self-employment (SE) tax** | 15.3% (12.4% Social Security up to \$184,500 for 2026 and \$192,300 for 2027; 2.9% Medicare uncapped) | Applies to 92.35% of net SE earnings (minimum \$400); W-2 wages use the SS base first; deduct half of SE tax on Schedule 1; computed per spouse |
+| **Additional Medicare tax** | 0.9% over \$250,000 MFJ, \$125,000 MFS, \$200,000 others | Applies to wages and SE income combined; SE losses do not offset wages; no employer match; not deductible |
+| **Net investment income tax (NIIT)** | 3.8% over \$250,000 MFJ/QSS, \$125,000 MFS, \$200,000 others | Applies to lesser of net investment income or MAGI over threshold; excludes wages, tax-exempt interest, retirement distributions, and excluded §121 home-sale gain |
+| **Kiddie tax** | Parent's marginal rate above 2 × base amount (\$2,700 for 2026; \$2,800 for 2027) | Applies to unearned income of dependent children under 18, age 18, or full-time students ages 19-23 not providing over half their own support; earned income stays at the child's rate |
+| **Estimated tax safe harbors** | Lesser of 90% of current-year tax or 100% of prior-year tax (110% if prior-year AGI > \$150,000, or \$75,000 MFS) | Due April 15, June 15, Sept. 15, Jan. 15; no penalty if < \$1,000 owed or \$0 prior-year tax; withholding counts evenly all year; farmers/fishermen use 66 2/3% or 100% (Jan. 15 or file and pay by March 1) |
+
+---
 
 ## Review Questions {/* #review-questions */}
 

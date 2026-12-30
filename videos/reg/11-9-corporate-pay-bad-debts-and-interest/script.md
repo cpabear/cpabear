@@ -314,13 +314,13 @@ strip 3
 [left 38]
 image opening 1:1 w=480
 [right]
-big @sm1 Gross receipts of // __@sm1b* $32 million or less__, for 2026
+big @sm1 Gross receipts of // __@sm1b* $32 million__ (2026) // or __@sm1c* $33 million__ (2027)
 list plain
 - @sm2 The average of __@sm2b the three years before__
 - @sm3 Grizzly Inc. sells __@sm3b=yellow far more than that__
 ```
 
-Grizzly earned no interest in 2026, so $900,000 is the limit. [r1] It paid [r1b] $1.1 million. [r2] It deducts the $900,000, [r3] and $200,000 doesn't fit. But it's [ti1] not lost. [r4] It carries forward, with [r4b] no time limit. [am] {AMC|A M C}, the movie theater chain, borrows heavily, and it has [ti2] a lot of interest waiting. [am1] On its books, the tax value of that interest was [am1b] $663 million at the end of 2024, [am2] and [am2b] $785 million a year later. [am3] That's [am3b] the tax it might save one day, and it may never use it all. [y0] Now watch how Grizzly uses its [ti3] old interest. [y1] In 2027, it pays $950,000. [y2] Add the [y2b] $200,000 from last year, [y9] because it's treated as [y9b] interest of the new year. That's [y3] $1,150,000 to deduct. [yl] Now [ti9] the limit. [y4] This time, Grizzly also earned $30,000 of interest. [y5] 30% of its {ATI|A T I} is $990,000, [y6] so the limit is [ti5] $1,020,000. [y7] And $130,000 [y7b] waits for 2028. [y8] If you forget the old $200,000, [y8b] you'd think that everything fits. [sm] And one group of companies has [ti4] no limit at all: the small ones. [sm1] For 2026, that means gross receipts of [sm1b] $32 million or less, [sm2] on average, over [sm2b] the three years before. [sm3] Grizzly [sm3b] sells far more than that.
+Grizzly earned no interest in 2026, so $900,000 is the limit. [r1] It paid [r1b] $1.1 million. [r2] It deducts the $900,000, [r3] and $200,000 doesn't fit. But it's [ti1] not lost. [r4] It carries forward, with [r4b] no time limit. [am] {AMC|A M C}, the movie theater chain, borrows heavily, and it has [ti2] a lot of interest waiting. [am1] On its books, the tax value of that interest was [am1b] $663 million at the end of 2024, [am2] and [am2b] $785 million a year later. [am3] That's [am3b] the tax it might save one day, and it may never use it all. [y0] Now watch how Grizzly uses its [ti3] old interest. [y1] In 2027, it pays $950,000. [y2] Add the [y2b] $200,000 from last year, [y9] because it's treated as [y9b] interest of the new year. That's [y3] $1,150,000 to deduct. [yl] Now [ti9] the limit. [y4] This time, Grizzly also earned $30,000 of interest. [y5] 30% of its {ATI|A T I} is $990,000, [y6] so the limit is [ti5] $1,020,000. [y7] And $130,000 [y7b] waits for 2028. [y8] If you forget the old $200,000, [y8b] you'd think that everything fits. [sm] And one group of companies has [ti4] no limit at all: the small ones. [sm1] That means average gross receipts of [sm1b] $32 million or less for 2026, or [sm1c] $33 million or less for 2027, [sm2] measured over [sm2b] the three years before. [sm3] Grizzly [sm3b] sells far more than that.
 
 ## All three on one return (total)
 

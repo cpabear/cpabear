@@ -231,7 +231,7 @@ And what if nobody signs? A former IRS employee ran a tax business in San Antoni
 # Which steps are __@ti1 only for the signer__?
 table The step | Signing | Nonsigning
 - @d1 Sign, with a PTIN | @d1a Yes | @d1b __@d1w=yellow No__
-- @d2 Give a copy, and keep one | @d2a Yes | @d2b __@d2w=yellow No__
+- @d2 Give a copy, and keep one | @d2a Signer or firm | @d2b __@d2w=yellow No__
 - @d3 Never cash the client's refund check | @d3a Yes | @d3b __@d3w* Yes__
 - @d4 Enough support for each position | @d4a Yes | @d4b __@d4w* Yes__
 --- @mi
@@ -252,7 +252,7 @@ eq @i4 100 returns | @i5 × $260 | @i6 = ((@i6w $26,000))
 text @i7 And that is __@i7w* before any penalty__ // for what the returns say
 ```
 
-So who had to do what? Some steps are [ti1] only for the signing preparer. [d1] They sign, and put their preparer number, or {PTIN|P tin}, on it. [d1a] [d1b] A nonsigning preparer [d1w] doesn't. [d2] They give the client a copy, and keep one. [d2a] [d2b] Again, [d2w] only the signer. [d3] But nobody may cash the client's refund check, [d3a] [d3b] [d3w] signer or not. [d4] And everybody needs [d4a] [d4b] [d4w] enough support for what goes on the return. [mi] Now, what did [ti2] each one miss, on Judith's return? [e1] Faye left off [e1w] her {PTIN|P tin}, [e1x] so she owes $65. [e2] Her firm never gave Judith [e2w] a copy. [e2x] That's $65 for the firm. [e3] Anton [e3w] didn't sign, [e3x] and he owes nothing, because that isn't his job. [e4] And in the second ending, the lawyer cashed [e4w] Judith's refund check. [e4x] That's $665. A question will give you these amounts. [gc] What about [ti3] a ghost? No signature, no preparer number, no copy for the client, and no copy kept. [i1] That's four steps, [i2] at $65 each, [i3] so it's [i3w] $260 for one return. [i4] For 100 returns, [i5] [i6] it's [i6w] $26,000. [i7] And that's [i7w] before any penalty for what the returns say.
+So who had to do what? Some steps are [ti1] only for the signing preparer. [d1] They sign, and put their preparer number, or {PTIN|P tin}, on it. [d1a] [d1b] A nonsigning preparer [d1w] doesn't. [d2] Somebody also has to give the client a copy, and keep a copy or a list. [d2a] When the signer works for a firm, the firm holds that duty. [d2b] Either way, a nonsigning preparer [d2w] doesn't. [d3] But nobody may cash the client's refund check, [d3a] [d3b] [d3w] signer or not. [d4] And everybody needs [d4a] [d4b] [d4w] enough support for what goes on the return. [mi] Now, what did [ti2] each one miss, on Judith's return? [e1] Faye left off [e1w] her {PTIN|P tin}, [e1x] so she owes $65. [e2] Her firm never gave Judith [e2w] a copy. [e2x] That's $65 for the firm. [e3] Anton [e3w] didn't sign, [e3x] and he owes nothing, because that isn't his job. [e4] And in the second ending, the lawyer cashed [e4w] Judith's refund check. [e4x] That's $665. A question will give you these amounts. [gc] What about [ti3] a ghost? No signature, no preparer number, no copy for the client, and no copy kept. [i1] That's four steps, [i2] at $65 each, [i3] so it's [i3w] $260 for one return. [i4] For 100 returns, [i5] [i6] it's [i6w] $26,000. [i7] And that's [i7w] before any penalty for what the returns say.
 
 ## Who answers for the mistake? (inside)
 

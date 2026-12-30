@@ -244,10 +244,10 @@ const sidebars: SidebarsConfig = {
       items: [
         "reg/business-law/agency",
         "reg/business-law/contracts",
+        "reg/business-law/sales-article-of-the-ucc",
         "reg/business-law/debtor-creditor-relationships",
         "reg/business-law/government-regulation-of-business",
         "reg/business-law/business-structures",
-        "reg/business-law/sales-article-of-the-ucc",
       ],
     },
     {
@@ -290,7 +290,6 @@ const sidebars: SidebarsConfig = {
         "reg/taxation-of-entities/reviewing-forms-1120-s-and-1065",
         "reg/taxation-of-entities/tax-exempt-organizations",
         "reg/taxation-of-entities/state-and-local-taxation",
-        "reg/taxation-of-entities/venture-capital-and-emerging-growth-structures",
       ],
     },
   ],

@@ -154,7 +154,7 @@ table For 2026 | The limit
 - @who1 Under age 50 | ((@who1b $7,500))
 - @who2 Age 50 or older | ((@who2b $8,600))
 text @per It is not __@per2=yellow for each account__
-small IRS, Notice 2025-67
+small IRS, 2026 limits
 --- @one
 # Both of his IRAs __@ti1* share one jar__
 [left 60]
@@ -223,7 +223,7 @@ table 2026: who has a plan at work? | The deduction shrinks between
 - @z2 You, and you are single | __@z2b $81,000 and $91,000__
 - @z3 You, on a joint return | __@z3b $129,000 and $149,000__
 - @z4 Only your spouse | __@z4b* $242,000 and $252,000__
-small IRS, Notice 2025-67
+small IRS, 2026 limits
 --- @ch
 # Lars has a plan, so his deduction __@ti2* phases out__
 chart h=520 x=75..97 y=0..7500:2500 $ xt="81 $81 thousand, 91 $91 thousand"
@@ -231,7 +231,7 @@ chart h=520 x=75..97 y=0..7500:2500 $ xt="81 $81 thousand, 91 $91 thousand"
 - @p2 line green 81,7500 91,0 dur=1.6
 - @p3 line green 91,0 97,0 at=93,1900 to=94.5 ;; Nothing
 - @dot dot dark 87,3000 at=88,3600 ;; Lars, $87,000
-small Up: the most he can deduct. Across: modified AGI. Single, 2026: IRS, Notice 2025-67.
+small Up: the most he can deduct. Across: modified AGI. Single, 2026, IRS.
 --- @stp
 # Lars keeps __@ti6 40%__ of it
 [left 40]

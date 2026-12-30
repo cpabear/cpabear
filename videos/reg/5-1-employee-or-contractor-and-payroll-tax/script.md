@@ -108,9 +108,18 @@ table Grizzly Inc.'s cost for the year | Employee | Contractor
 - @y2 Its share of FICA, 7.65% | ((@s8 4,590)) | 0
 - @y3 FUTA, 0.6% of $7,000 | ((@s9 42)) | 0
 - (total) @y4 __@y4+0.15=arrow Total__ | ((@tha $64,632)) | ((@tha+0.4=black $60,000))
+--- @tip
+# Tips and overtime still owe __@ti3* FICA__
+[left 38]
+image overtime 1:1 w=460
+[right]
+big @obb Under __@obb2 OBBBA__ (2025 to 2028)
+list plain
+- @inc Income tax gets // __@inc2* a new deduction__
+- @fic __@fic2=yellow* FICA still applies__ to qualified // tips and overtime
 ```
 
-Now the four taxes, one at a time. The exam likes to ask where each one starts and stops. [ss] Social Security is [f1] 6.2% from each side, but only up to a limit. For 2026, that's [s1] the first $184,500 of wages. [med] Medicare is [f2] 1.45% from each side, and it [s2] never stops. Put [ti1] the two together, and you've got the 7.65%. [ext] [ti2] The other two aren't shared. Once wages pass [s3] $200,000, there's another 0.9% of Medicare tax, and it comes [exr] [s4] only from the employee. Grizzly withholds it, but it doesn't match it. [fut] And the last one is [eon] only Grizzly's. It's [ftx] FUTA, for [unm] unemployment. [frate] The rate is [six] 6% of the first [s5] $7,000, but there's [crd] a credit for state unemployment tax, so it's usually [fur] [s6] 0.6%. [non] Nothing comes out of [mpy] Mia's pay for it. [year] So here's Grizzly's year. [y1] Mia's [y60] $60,000. [y2] Its share of FICA is [s8] $4,590. [y3] FUTA is [s9] $42. [y4] That's [s7] $4,632 more [tha] than a contractor would cost.
+Now the four taxes, where each starts and stops. [ss] Social Security is [f1] 6.2% each, up to a limit: for 2026, [s1] the first $184,500. [med] Medicare is [f2] 1.45% each, and [s2] never stops. Together, [ti1] that's 7.65%. [ext] [ti2] The other two aren't shared. Over [s3] $200,000, another 0.9% Medicare tax comes [exr] [s4] only from the employee. Grizzly withholds it, without matching it. [fut] The last is [eon] only Grizzly's: [ftx] FUTA, for [unm] unemployment. [frate] It's [six] 6% on the first [s5] $7,000, minus [crd] a state credit, usually [fur] [s6] 0.6%. [non] Nothing leaves [mpy] Mia's pay. [year] So Grizzly's year: [y1] Mia's [y60] $60,000, [y2] FICA of [s8] $4,590, [y3] FUTA of [s9] $42. [y4] That's [s7] $4,632 more [tha] than a contractor. [tip] One trap under [obb] [obb2] {OBBBA|O B B B A}: [inc] qualified tips and overtime get [inc2] an income tax deduction, [fic] but they [ti3] [fic2] still owe FICA.
 
 ## A salary above the limits (ceo)
 
@@ -351,9 +360,18 @@ list plain
 - @omt What it should have withheld
 - @pai What it __@pai should have paid__
 - @l5 And __@l5=yellow penalties and interest__
+--- @tfr
+# Willfully keep the tax? __@ti2=yellow* 100% personal penalty__
+[left 38]
+image gavel 1:1 w=460
+[right]
+big @trp Trust Fund Recovery Penalty
+list plain
+- @rsp Hits __@rsp2* responsible officers__ // who willfully fail to pay
+- @wit Equals 100% of __@wit2* withheld income // tax and employee FICA__
 ```
 
-That decides [ti1] what Grizzly has to do. [e] For Mia, [e1] it withholds [t1] income tax and FICA. [e2] It pays [t2] its own share of FICA, and the FUTA. [e3] And after the year ends, she gets a [t3] Form W-2. [c] For Owen, [c1] it withholds [t4] nothing, [c2] and it pays [t5] no payroll tax. [c3] It just reports what it paid him, on [t6] Form {1099-NEC|ten ninety-nine N E C}, if that's [lim] $2,000 or more in 2026. It used to be [old] $600, so watch for the old number. [w] And if Grizzly treats Mia like Owen? Then it can owe [omt] all the tax that it should've withheld [pai] and paid, with [l5] penalties and interest on top.
+That decides [ti1] Grizzly's paperwork. [e] For Mia, [e1] withhold [t1] income tax and FICA, [e2] pay [t2] employer FICA and FUTA, [e3] and issue [t3] Form W-2. [c] For Owen, [c1] withhold [t4] nothing, [c2] pay [t5] no payroll tax, [c3] and file [t6] Form {1099-NEC|ten ninety-nine N E C} if paid [lim] $2,000 or more in 2026, up from [old] $600. [w] Treat Mia like Owen? Grizzly owes [omt] all missed withholdings [pai] and taxes, plus [l5] penalties and interest. [tfr] Worse, under the [trp] Trust Fund Recovery Penalty, [rsp] [rsp2] responsible officers who willfully fail to remit withheld taxes face [ti2] 100% personal liability. [wit] That hits [wit2] withheld income tax and employee FICA, not employer taxes.
 
 ## The whole thing on one screen (recap)
 

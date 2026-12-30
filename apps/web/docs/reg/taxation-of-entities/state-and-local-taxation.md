@@ -86,11 +86,22 @@ Two questions decide the answer: whether State W has nexus, and whether P.L. 86-
 
 </MultipleChoice>
 
+### P.L. 86-272 and Internet Activities {/* #pl-86-272-internet-activities */}
+
+<Picture name="pl86272-border" />
+
+P.L. 86-272 was written in 1959, long before online commerce, so states have had to apply its line between protected solicitation and unprotected business activity to websites and apps. Under modern Multistate Tax Commission (MTC) guidance adopted by several states, when a business interacts with an in-state customer through its website or app, the business is treated as engaging in an activity inside the customer's state. Whether that activity breaks P.L. 86-272 protection depends on whether it stays within solicitation of orders for tangible goods or steps beyond it.
+
+- **Protected online activities:** posting static frequently asked questions (FAQs) to help customers select products, displaying passive product catalogs and online order forms, and placing cookies strictly to support solicitation (such as remembering items placed in a shopping cart).
+- **Unprotected activities that break P.L. 86-272 immunity:** providing interactive **post-sale customer support** through live chat or email (such as troubleshooting or warranty assistance), placing cookies that gather non-solicitation data for **market research or product development**, accepting **online job applications** for non-sales roles, and selling **digital goods, software subscriptions, or streaming services** (because P.L. 86-272 protects only **tangible personal property**).
+
+Not every state has adopted the MTC's internet guidance, so on the exam follow the facts given in the question and watch closely for services, post-sale support, or digital products that fall outside tangible personal property.
+
 ### Sales and use taxes {/* #sales-and-use-taxes */}
 
 <RealExample logos="wayfair" title="The end of the physical presence rule">
 
-Nexus matters for sales taxes too, but the question is different: whether a state can make an out-of-state **seller** collect its sales tax. For decades the Supreme Court required the seller to have a physical presence in the state. In *South Dakota v. Wayfair* (2018), the Court dropped that requirement, so a state may now require a remote seller to collect its tax once the seller's sales into the state pass an economic threshold, such as \$100,000 a year. P.L. 86-272 does not help here, because it limits only net income taxes.
+Nexus matters for sales taxes too, but the question is different: whether a state can make an out-of-state **seller** collect its sales tax. For decades the Supreme Court required the seller to have a physical presence in the state. In *South Dakota v. Wayfair* (2018), the Court dropped that requirement, upholding South Dakota's economic threshold of **\$100,000 in annual sales or 200 separate transactions** delivered into the state. Many states copied that two-prong test and later dropped the 200-transaction count, keeping only a dollar threshold, so always use the threshold given in the question. P.L. 86-272 does not help here, because it limits only net income taxes.
 
 </RealExample>
 
@@ -551,7 +562,7 @@ Combined reporting treats the unitary group as one business. The members' income
 
 Most states tax partnerships and S corporations through their owners, just as the federal system does. Because individuals' federal deduction for state and local taxes is capped, many states also let a partnership or S corporation elect to pay the state income tax at the **entity level**, a **pass-through entity tax (PTET)**. The entity deducts that tax in computing its federal ordinary business income, so it is not limited by the owners' cap, and the owners usually receive a state credit or exclusion so the income is not taxed twice.
 
-IRS Notice 2020-75 allows the entity-level deduction. The One Big Beautiful Bill Act (OBBBA, P.L. 119-21) raised the individual cap starting in 2025 but phases the higher cap back down to \$10,000 for high-income taxpayers, and it did not restrict PTET deductions, so the election remains valuable, especially for high-income owners (see [Adjustments and Deductions](../taxation-of-individuals/adjustments-and-deductions.md#the-salt-cap)).
+IRS guidance allows the entity-level deduction. The One Big Beautiful Bill Act (OBBBA) raised the individual cap starting in 2025 but phases the higher cap back down to \$10,000 for high-income taxpayers, and it did not restrict PTET deductions, so the election remains valuable, especially for high-income owners (see [Adjustments and Deductions](../taxation-of-individuals/adjustments-and-deductions.md#the-salt-cap)).
 
 > **Example:** Grizzly Partners, owned equally by two partners, elects its state's PTET and pays \$50,000 of state tax on its \$1,000,000 of income. It deducts the \$50,000 in computing ordinary business income, so each partner's K-1 shows \$475,000 instead of \$500,000. Had the partners paid the tax themselves, it would have counted toward their capped itemized deductions for state and local taxes.
 
@@ -579,7 +590,7 @@ With a PTET election, the S corporation pays the state tax and deducts it in com
 | Concept | Key Rule |
 |---------|----------|
 | **Nexus** | The minimum connection required before a state can impose its tax |
-| **P.L. 86-272** | Bars a state net income tax when the only in-state activity is soliciting orders for tangible personal property approved and filled from outside the state |
+| **P.L. 86-272** | Bars a state net income tax when the only in-state activity is soliciting orders for tangible personal property approved and filled from outside the state; does not protect interactive post-sale online support, non-solicitation cookies, or digital goods |
 | **Allocation** | Nonbusiness income goes to one state: real property income to its location; nonbusiness interest and dividends to commercial domicile |
 | **Apportionment** | Business income is divided by formula (property, payroll, and sales, often weighted toward sales) |
 | **Single sales factor** | Apportions by the sales ratio alone, favoring companies with in-state property and payroll but out-of-state customers |

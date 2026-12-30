@@ -121,6 +121,7 @@ list plain
 - @f2 Theo filed late __@f2b and paid late__
 - @f3 Is that __@f3b=yellow 5.5%__?
 - @f4 No: the 0.5% __@f4b* comes out of the 5%__
+small If failing to file is fraudulent, the rate triples to 15% a month, up to 75%
 --- @sl
 # What one month costs, with __@ti4 both of them__
 stack max=5.5 Right: __@sl2* 5%__
@@ -146,7 +147,7 @@ table | Lucy | Theo
 - (total) @g3 In all | ((@g3+0.3=black $150)) | @g3b ((@g3b+0.3 $1,500))
 ```
 
-Now Theo. [f1] Filing late costs [f1b] 5% a month, so it's [ti1] ten times as fast. [f2] But he filed late [f2b] and paid late. [f3] So is it [f3b] 5.5%? [f4] No. The paying part [f4b] comes out of the filing part. [sl] So in a month with [ti4] both of them, he pays [sl2] 5%. [sl3] That's [sl3b] 4.5% for filing late, [sl4] and [sl4b] 0.5% for paying late. [sl5] The wrong answer adds them up, and gets [sl6] 5.5%. [sm] Now put in the money. [s4] 5% of $10,000 is [s4b] $500. [s1] Of that, [s1b] $50 is for paying late, [s1c] and the other $450 is for filing late. [s2] The second month [ti2] costs the same, [s3] and so does the third. [cm] Now add it up. [g1] For filing late, Lucy has nothing, [g1b] and Theo has $1,350. [g2] For paying late, she has $150, [g2b] and so does he. [g3] So she pays $150, [g3b] and he pays $1,500. [ti3] It's ten times the penalty, for the same debt, paid on the same day.
+Now Theo. [f1] Filing late costs [f1b] 5% a month, so it's [ti1] ten times as fast. If failing to file is fraudulent, that triples to 15% a month, up to 75%. [f2] But Theo filed late [f2b] and paid late. [f3] So is it [f3b] 5.5%? [f4] No. The paying part [f4b] comes out of the filing part. [sl] So in a month with [ti4] both of them, he pays [sl2] 5%. [sl3] That's [sl3b] 4.5% for filing late, [sl4] and [sl4b] 0.5% for paying late. [sl5] The wrong answer adds them up, and gets [sl6] 5.5%. [sm] Now put in the money. [s4] 5% of $10,000 is [s4b] $500. [s1] Of that, [s1b] $50 is for paying late, [s1c] and the other $450 is for filing late. [s2] The second month [ti2] costs the same, [s3] and so does the third. [cm] Now add it up. [g1] For filing late, Lucy has nothing, [g1b] and Theo has $1,350. [g2] For paying late, she has $150, [g2b] and so does he. [g3] So she pays $150, [g3b] and he pays $1,500. [ti3] It's ten times the penalty, for the same debt, paid on the same day.
 
 ## What happens over a year (time)
 
@@ -199,7 +200,8 @@ big @u4 __@u4b $535__, or all of the unpaid tax, // whichever is __@u4c* less__
 list plain
 - @u6 Uma owes less than $535
 - @u7 So her minimum is __@u7b all of it, $300__
-small $535 is for returns due in 2027
+- @u8 Paying late still applies __@u8b separately__
+small $535 for returns due in 2027 ($555 in 2028), indexed for inflation
 --- @mt
 # When does __@ti2 the minimum__ matter?
 table Unpaid tax | 5% for 3 months | The minimum | Which one counts?
@@ -208,7 +210,7 @@ table Unpaid tax | 5% for 3 months | The minimum | Which one counts?
 - @v3 $10,000 | $1,500 | $535 | @v3c __@v3c+0.2=yellow* The 5% a month__
 ```
 
-[um] Uma's debt is small. She owes only $300, and [ti1] she files three months late. [u1] 5% for three months is [u2] $45. [u5] That's not much of [u5b] a reason to hurry. [u3] So when a return is more than 60 days late, there's [ti3] a minimum. [u4] For returns due in 2027, it's [u4b] $535, or all of the unpaid tax, whichever is [u4c] less. [u6] Uma's whole debt is less than $535, [u7] so her minimum is [u7b] all of it, $300. [mt] So when does [ti2] the minimum matter? [v1] For Uma, [v1b] $300 is more than $45. [v1c] So the minimum counts, and the penalty is as big as the tax. [v2] Say she'd owed $2,000. Then 5% for three months is $300. [v2b] The minimum is $535, [v2c] so that one counts again. [v3] With a debt like Theo's, $1,500 is already more, [v3c] so the minimum doesn't change anything.
+[um] Uma's debt is small. She owes only $300, and [ti1] she files three months late. [u1] 5% for three months is [u2] $45. [u5] That's not much of [u5b] a reason to hurry. [u3] So when a return is more than 60 days late, there's [ti3] a minimum. [u4] It moves with inflation: [u4b] $535 for returns due in 2027, $555 in 2028, or all of the unpaid tax, whichever is [u4c] less. [u6] Uma's whole debt is less than $535, [u7] so her minimum filing penalty is [u7b] all of it, $300, [u8] and the paying-late penalty still applies [u8b] separately. [mt] So when does [ti2] the minimum matter? [v1] For Uma, [v1b] $300 is more than $45. [v1c] So the minimum counts, and the penalty is as big as the tax. [v2] Say she'd owed $2,000. Then 5% for three months is $300. [v2b] The minimum is $535, [v2c] so that one counts again. [v3] With a debt like Theo's, $1,500 is already more, [v3c] so the minimum doesn't change anything.
 
 ## More time to file, not to pay (extend)
 

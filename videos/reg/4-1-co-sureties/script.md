@@ -35,7 +35,7 @@ image government 1:1 w=470
 [right]
 big @own Own __@own2* 20% or more__?
 text @q "Holders of at least a 20 percent ownership interest __@gen=line generally must guarantee__ the loan."
-small SBA rule, 13 CFR 120.160
+small SBA rules
 ```
 
 A [su] surety is somebody who promises to pay another person's debt. [two] When two or more of them sign for the same debt, they're [co] co-sureties. And then there are two questions. [dec] Who pays the lender? [hm] And how much does each one bear in the end? [sba] For small businesses, [ti2] this happens all the time. [ag] A government agency, the [ag2] Small Business Administration, [bk] backs loans that banks make to them. [num] In its last fiscal year, its main program approved about [n56] 56,000 loans. [rul] And it has a rule about [ti3] the owners. [own] If you own [own2] at least 20% of the business, [q] [gen] you generally have to guarantee the loan. [title] In this video, [sign] three owners sign for one loan, and the business stops paying. We'll see [call limits] who the bank can ask, and for how much, [shares back] what each owner bears in the end, and [koala] what they can get from the borrower. Then the bank [release] lets one of them go. And at the end, [excuses] we'll see which reasons not to pay really work.

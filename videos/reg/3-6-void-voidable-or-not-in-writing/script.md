@@ -252,11 +252,11 @@ table Who goes to court? | Can they win?
 --- @esg
 # An __@ti3 electronic signature__ counts, too
 text @esq "... may not be denied legal effect, // validity, or enforceability // __@esw=line solely because__ it is in electronic form"
-small E-SIGN Act, 2000 (15 U.S.C. 7001)
+small Federal E-SIGN Act, 2000
 text @eml It is __@emw another way to sign__. // It is __@emx=yellow not a way around__ the writing rule
 ```
 
-So what does the writing need? It doesn't have to be [ti1] fancy. Think of that restaurant check. [s1] It has to say [s1w] what the deal is. [s2] And it needs the signature of [s2w] the person that you want to hold to it. [onl] So say that [ti2] only Emil signs. [f1] If Kate goes to court, she can win, [f1y] because [f1w] his name is on the paper. [f2] But if Emil sues Kate, [f2y] he can't, because [f2w] hers isn't. [esg] And the signature can be [ti3] electronic. [esq] Since 2000, federal law has said that a contract can't be refused [esw] just because it's electronic. [eml] That gives you [emw] another way to sign, but it's [emx] not a way around the rule.
+So what does the writing need? It doesn't have to be [ti1] fancy. Think of that restaurant check. [s1] It has to say [s1w] what the deal is. [s2] And it needs the signature of [s2w] the person that you want to hold to it. [onl] So say that [ti2] only Emil signs. [f1] If Kate goes to court, she can win, [f1y] because [f1w] his name is on the paper. [f2] But if Emil sues Kate, [f2y] he can't, because [f2w] hers isn't. [esg] And the signature can be [ti3] electronic. [esq] Since 2000, the federal {E-SIGN|E sign} Act has said that a contract can't be refused [esw] just because it's electronic. [eml] That gives you [emw] another way to sign, but it's [emx] not a way around the rule.
 
 ## When a handshake is enough (exceptions)
 

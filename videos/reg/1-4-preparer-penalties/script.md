@@ -273,12 +273,12 @@ image pass-file 1:1 w=480
 [right]
 big @c1 ((@c1w $250)) each time, // up to $10,000 a year
 list plain
-- @c2 Not without __@c2w* the client's consent__
+- @c2 Not without __@c2w* the client's written consent__
 - @c3 If she knows, or is reckless, // it is also __@c3w=yellow a crime__
 - @c4 Up to __@c4w 1 year__ in prison
 ```
 
-Two more penalties go further. The first one isn't only for preparers. [h1] Say that a clerk writes [h1w] a false invoice, [h5] and [h6] knows that it'll be used to cut Polar's tax. Anybody can owe a penalty for [ti1] knowingly helping like that. [pr] [h2] It's [h2w] $1,000 if it's about a person's tax. [h3] But Polar's [ti3] a corporation, so it's [h3w] $10,000. [h4] And it's only charged [h4w] once for the same taxpayer and the same year. [dc] The second is for a preparer who [ti2] passes on what a client told her. Say that Wanda tells a mortgage broker what the farmer earns, [c2] and she doesn't have [c2w] the farmer's consent. [c1] That's [c1w] $250 each time, up to $10,000 a year. [c3] And if she does it knowingly, or recklessly, it's also [c3w] a crime, [c4] with up to [c4w] a year in prison.
+Two more penalties go further. The first one isn't only for preparers. [h1] Say that a clerk writes [h1w] a false invoice, [h5] and [h6] knows that it'll be used to cut Polar's tax. Anybody can owe a penalty for [ti1] knowingly helping like that. [pr] [h2] It's [h2w] $1,000 if it's about a person's tax. [h3] But Polar's [ti3] a corporation, so it's [h3w] $10,000. [h4] And it's only charged [h4w] once for the same taxpayer and the same year. [dc] The second is for a preparer who [ti2] passes on what a client told her. Say that Wanda tells a mortgage broker what the farmer earns, [c2] and she doesn't have [c2w] the farmer's written consent. [c1] That's [c1w] $250 each time, up to $10,000 a year. [c3] And if she does it knowingly, or recklessly, it's also [c3w] a crime, [c4] with up to [c4w] a year in prison.
 
 ## When money isn't enough (stop)
 

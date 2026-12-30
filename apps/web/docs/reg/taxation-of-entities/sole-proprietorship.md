@@ -36,6 +36,10 @@ tree
   - Schedule SE ;; Self-employment tax
 ```
 
+### Accounting methods {/* #accounting-methods */}
+
+A sole proprietor may generally use either the **cash method** (reporting income when received and expenses when paid) or the **accrual method** (reporting income when earned and expenses when incurred). A business that maintains **inventory** generally must use the accrual method for purchases and sales unless it meets the **small business gross receipts test**: average annual gross receipts for the prior three tax years of **\$32,000,000 or less for 2026** (**\$33,000,000 or less for 2027**). A qualifying small business may use the cash method even if it holds inventory.
+
 ### Income {/* #income */}
 
 <Picture name="dentist" />
@@ -221,7 +225,7 @@ What total amount may Jamie deduct for these items on Schedule C?
 - \$7,700
   > This deducts every meal in full and excludes only the tickets. Client and travel meals are 50% deductible, and the on-premises lunches are not deductible at all.
 
-Client meals and meals while traveling are 50% deductible: \$1,500 + \$600 = \$2,100. A holiday party for all employees is fully deductible: \$2,500. Entertainment, such as sports tickets for clients, is never deductible, and from 2026 meals provided on the premises for the employer's convenience are not deductible either (§274(o)). The deduction is \$2,100 + \$2,500 = \$4,600.
+Client meals and meals while traveling are 50% deductible: \$1,500 + \$600 = \$2,100. A holiday party for all employees is fully deductible: \$2,500. Entertainment, such as sports tickets for clients, is never deductible, and from 2026 meals provided on the premises for the employer's convenience are not deductible either. The deduction is \$2,100 + \$2,500 = \$4,600.
 
 </MultipleChoice>
 
@@ -231,7 +235,7 @@ Client meals and meals while traveling are 50% deductible: \$1,500 + \$600 = \$2
 
 Gifts to clients and customers are deductible, but only up to \$25 per recipient per year, however many gifts the recipient receives. Costs incidental to a gift, such as engraving, packaging, and shipping, do not count toward the \$25. Items that cost \$4 or less, have the business's name permanently imprinted, and are handed out widely, such as pens or calendars, are not treated as gifts at all and are fully deductible, as are signs and display racks given to a retailer to use on its premises.
 
-Travel, gifts, and the use of a car also face strict substantiation rules under §274(d). The owner needs adequate records, such as a log or account book kept at or near the time, showing the amount, the time and place, and the business purpose (for a gift, also the business relationship with the recipient). A receipt or other documentary evidence is also required for every lodging expense and for any other expense of \$75 or more. An estimate made later, however reasonable, does not meet these rules, and an expense that fails them is not deductible at all.
+Travel, gifts, and the use of a car also face strict substantiation rules. The owner needs adequate records, such as a log or account book kept at or near the time, showing the amount, the time and place, and the business purpose (for a gift, also the business relationship with the recipient). A receipt or other documentary evidence is also required for every lodging expense and for any other expense of \$75 or more. An estimate made later, however reasonable, does not meet these rules, and an expense that fails them is not deductible at all.
 
 > **Example:** Jamie sends each of 20 clients a holiday gift basket that costs \$40, plus \$6 to ship it. She deducts \$25 + \$6 = \$31 per client, or \$620.
 
@@ -275,7 +279,7 @@ Sarah operates Polar Co. as a sole proprietorship. Each log entry described belo
 - [o] A \$60 cab fare on a business trip, logged with its purpose
   > An expense under \$75, other than lodging, needs no receipt. A log made at the time showing the amount, date, place, and business purpose substantiates it.
 
-Under §274(d), travel, gifts, and car expenses need adequate records, made at or near the time, of the amount, the time and place, and the business purpose. A receipt is also required for all lodging and for any other expense of \$75 or more. The \$60 cab fare, logged when it was paid, meets every requirement. The hotel bill lacks a receipt, the mileage lacks records made at the time, and the airfare lacks a business purpose, so none of them is deductible.
+Travel, gifts, and car expenses need adequate records, made at or near the time, of the amount, the time and place, and the business purpose. A receipt is also required for all lodging and for any other expense of \$75 or more. The \$60 cab fare, logged when it was paid, meets every requirement. The hotel bill lacks a receipt, the mileage lacks records made at the time, and the airfare lacks a business purpose, so none of them is deductible.
 
 </MultipleChoice>
 
@@ -406,7 +410,7 @@ Net earnings from the business are subject to **self-employment (SE) tax** in ad
 
 1. Start with Schedule C net profit.
 2. Multiply by **92.35%**.
-3. Apply **12.4%** Social Security (up to the indexed wage base) and **2.9%** Medicare (no cap).
+3. Apply **12.4%** Social Security (up to the indexed wage base: \$184,500 for 2026, \$192,300 for 2027) and **2.9%** Medicare (no cap).
 4. If combined wages and SE income exceed \$200,000 (\$250,000 MFJ), the owner also owes the **0.9%** additional Medicare tax.
 
 The owner deducts **half** of the SE tax as an adjustment to income on Schedule 1, not on Schedule C. Adjustments to income, such as that deduction and the self-employed health insurance deduction, do not reduce net earnings from self-employment, which start from Schedule C net profit.
@@ -449,7 +453,7 @@ Net earnings from self-employment are 92.35% of Schedule C net profit: \$80,000 
 
 ## QBI deduction {/* #qbi-deduction */}
 
-Schedule C net profit from a qualified trade or business is **qualified business income**, so a sole proprietor may claim the §199A deduction of up to 20% of it on the same return. The deduction does not reduce net profit for SE tax purposes. See [Adjustments and Deductions](../taxation-of-individuals/adjustments-and-deductions.md).
+Schedule C net profit from a qualified trade or business is **qualified business income**, so a sole proprietor may claim the **Section 199A (QBI)** deduction of up to 20% of it on the same return. **OBBBA** made the 20% QBI deduction permanent. The deduction does not reduce net profit for SE tax purposes. See [Adjustments and Deductions](../taxation-of-individuals/adjustments-and-deductions.md).
 
 ### Figuring QBI from Schedule C {/* #figuring-qbi-from-schedule-c */}
 
@@ -482,9 +486,9 @@ Lee's QBI starts with \$80,000 of net profit and is reduced by the deductions at
 
 ## Losses and hobby activities {/* #losses-and-hobby-activities */}
 
-A Schedule C loss can offset the owner's other income, subject to the at-risk limit, the passive activity rules (if the owner does not materially participate), and the **excess business loss** limit, which the One Big Beautiful Bill Act (OBBBA, P.L. 119-21) made permanent. Any excess business loss becomes an NOL carryforward. See [Loss Limitations](../taxation-of-individuals/loss-limitations.md).
+A Schedule C loss can offset the owner's other income, subject to the at-risk limit, the passive activity rules (if the owner does not materially participate), and the **excess business loss** limit, which OBBBA made permanent (\$256,000 single / \$512,000 MFJ for 2026; \$264,000 / \$528,000 for 2027). Any excess business loss becomes an NOL carryforward. See [Loss Limitations](../taxation-of-individuals/loss-limitations.md).
 
-If the activity is not engaged in for profit, it is a **hobby** under §183. Hobby income is fully taxable, but hobby expenses are not deductible at all, so a hobby can produce tax on its income with no offsetting deductions. Whether an activity is a business depends on nine factors, and a profit in 3 of the last 5 years creates a presumption of a profit motive; both are covered in [Loss Limitations](../taxation-of-individuals/loss-limitations.md).
+If the activity is not engaged in for profit, it is a **hobby**. Hobby gross income is fully taxable as other income on Schedule 1. For a hobby that sells goods, **cost of goods sold (COGS)** still reduces gross receipts in computing hobby gross income, because COGS is a recovery of capital rather than a deduction. All other hobby expenses are permanently disallowed (they were formerly miscellaneous itemized deductions subject to the 2% floor, which OBBBA permanently eliminated), so a hobby can produce tax on its gross income with no offsetting deductions. Whether an activity is a business depends on nine factors, and a profit in 3 of the last 5 years creates a presumption of a profit motive; both are covered in [Loss Limitations](../taxation-of-individuals/loss-limitations.md).
 
 <MultipleChoice id="MCQ-REG-00684">
 
@@ -497,9 +501,9 @@ Derek is a dentist who also plays guitar in a band. The band is not an activity 
 - \$9,000
   > This lets the expenses offset the hobby income. Hobby income is fully taxable, and the expenses cannot be netted against it.
 - \$12,000
-  > This treats the band as a business, whose expenses would be deductible on Schedule C. An activity not engaged in for profit is a hobby under §183.
+  > This treats the band as a business, whose expenses would be deductible on Schedule C. An activity not engaged in for profit is a hobby.
 
-Because the band is not engaged in for profit, it is a hobby under §183. Derek includes the \$9,000 of performance income in gross income, but none of the \$12,000 of expenses is deductible, either against that income or as an itemized deduction. His AGI and his itemizing do not change the answer.
+Because the band is not engaged in for profit, it is a hobby. Derek includes the \$9,000 of performance income in gross income, but none of the \$12,000 of expenses is deductible, either against that income or as an itemized deduction. His AGI and his itemizing do not change the answer.
 
 </MultipleChoice>
 
@@ -573,17 +577,33 @@ The sale is treated as a sale of each asset. The inventory's \$10,000 gain is or
 ## REG quick hits {/* #reg-quick-hits */}
 
 - No separate tax return; report on **Schedule C**.
-- SE tax: multiply net profit by 92.35%, then apply 15.3%; deduct half as an adjustment.
+- Cash or accrual method allowed; businesses with inventory generally need accrual unless 3-year average gross receipts are at or below \$32,000,000 (2026) / \$33,000,000 (2027).
+- SE tax: multiply net profit by 92.35%, then apply 12.4% Social Security (up to \$184,500 for 2026 / \$192,300 for 2027) and 2.9% Medicare; deduct half as an adjustment.
 - Business meals are **50%** deductible; entertainment is **0%**; on-premises meals for the employer's convenience are **0%** starting in 2026.
 - Bad debts from uncollected receivables are deductible only by **accrual-method** taxpayers.
-- Business interest is limited to 30% of ATI (now computed before depreciation and amortization), but small businesses under the gross receipts threshold are exempt.
+- Business interest is limited to 30% of ATI (computed before depreciation and amortization), but small businesses under the gross receipts threshold are exempt.
 - Fines, penalties, political contributions, club dues, personal expenses, and federal income taxes are **never** deductible.
-- Hobby income is taxable; hobby expenses are not deductible.
+- Hobby gross income (sales less COGS) is taxable; other hobby expenses are permanently disallowed.
 - Selling the business is a sale of its assets, not of an ownership interest.
 
 ## Bottom line {/* #bottom-line */}
 
 A sole proprietorship is easy to start and easy to report, but it offers no liability protection and no way to bring in investors. On the REG exam, expect Schedule C deductions, the meals rules, SE tax, the hobby rules, and the line between deductible and nondeductible expenses.
+
+## Summary {/* #summary */}
+
+| Topic | Key Rule |
+|---|---|
+| **Tax reporting** | No separate business return; report on **Schedule C** (Form 1040); same rules apply to a disregarded single-member LLC |
+| **Accounting method** | Cash or accrual; inventory requires accrual unless 3-year average gross receipts are \$32,000,000 or less (2026) / \$33,000,000 or less (2027) |
+| **Home office** | Regular and exclusive use; simplified (\$5/sq ft, max 300 sq ft = \$1,500, no carryover) or regular (Form 8829, disallowed expenses carry forward) |
+| **Meals, gifts, and entertainment** | Client/travel meals 50%; employee holiday party 100%; entertainment 0%; employer-convenience on-premises meals 0% (from 2026); gifts max \$25 per recipient per year |
+| **Bad debts** | Uncollected receivables deductible only on accrual method; business cash loans deductible under either method; nonbusiness bad debts are short-term capital losses when wholly worthless |
+| **Section 163(j) interest limit** | Business interest income + 30% of ATI (EBITDA-like base); exempt if 3-year average gross receipts do not exceed \$32M (2026) / \$33M (2027) |
+| **Self-employment tax** | Schedule C net profit × 92.35% × 15.3% (12.4% up to \$184,500 for 2026 / \$192,300 for 2027; 2.9% uncapped); deduct half on Schedule 1 |
+| **Section 199A (QBI)** | Up to 20% of QBI (net profit minus deductible half of SE tax, self-employed health insurance, and SEP/retirement contributions); permanent under OBBBA |
+| **Losses and hobbies** | Schedule C losses face at-risk, passive, and excess business loss limits (\$256k/\$512k for 2026; \$264k/\$528k for 2027); hobby COGS reduces gross income, other hobby expenses permanently disallowed |
+| **Sale of business** | Treated as a sale of each individual asset (ordinary on inventory and §1245 recapture, §1231 on business property, capital on goodwill) |
 
 ## Review Questions {/* #review-questions */}
 

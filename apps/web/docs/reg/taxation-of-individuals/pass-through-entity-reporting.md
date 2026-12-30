@@ -22,7 +22,7 @@ On the exam, this shows up as a translation task: given a **Schedule K-1** or a 
 | **Partnership** (including a multi-member LLC) | Form 1065 (information return) | Schedule K-1 (Form 1065) | Schedule E and other schedules by item |
 | **S corporation** | Form 1120-S (information return) | Schedule K-1 (Form 1120-S) | Schedule E and other schedules by item |
 
-A **disregarded entity** is a single-member LLC that has not elected to be taxed as a corporation (Reg. §301.7701-3). It files no income tax return of its own, and all of its income and expenses appear on the owner's return. Each activity goes where it would go if the owner ran it directly: a business on Schedule C, subject to self-employment tax, and rental real estate on Schedule E, which is not self-employment income.
+A **disregarded entity** is a single-member LLC that has not elected to be taxed as a corporation. It files no income tax return of its own, and all of its income and expenses appear on the owner's return. Each activity goes where it would go if the owner ran it directly: a business on Schedule C, subject to self-employment tax, and rental real estate on Schedule E, which is not self-employment income.
 
 <MultipleChoice id="MCQ-REG-00501">
 
@@ -45,7 +45,7 @@ A single-member LLC that does not elect corporate status is a disregarded entity
 
 ## Why Items Are Separately Stated {/* #why-items-are-separately-stated */}
 
-The K-1 is the bridge between the entity's return and the owner's Form 1040. It reports two kinds of figures. **Ordinary business income (loss)** is the net of everything that is treated the same way for every owner: sales, cost of goods sold, salaries, rent, and regular depreciation. **Separately stated items** are reported one by one because they can affect owners differently: a capital gain is taxed at a preferential rate, a charitable contribution depends on the owner's AGI, and a §179 deduction is subject to owner-level limits (§702(a) for partnerships and §1366(a) for S corporations).
+The K-1 is the bridge between the entity's return and the owner's Form 1040. It reports two kinds of figures. **Ordinary business income (loss)** is the net of everything that is treated the same way for every owner: sales, cost of goods sold, salaries, rent, and regular depreciation. **Separately stated items** are reported one by one because they can affect owners differently: a capital gain is taxed at a preferential rate, a charitable contribution depends on the owner's AGI, and a §179 deduction is subject to owner-level limits.
 
 > **Example:** Grizzly Partners earns \$200,000 of ordinary business income and \$30,000 of long-term capital gain. The capital gain is separately stated, because each partner taxes it at preferential rates and nets it against his or her own capital losses.
 
@@ -142,18 +142,18 @@ The K-1 states the \$15,000 net §1231 gain separately so that Opal can net it w
 | Dividends (ordinary and qualified) | **Schedule B** |
 | Short-term and long-term capital gains and losses | **Schedule D** |
 | §1231 gains and losses | **Form 4797**, then Schedule D if a net gain |
-| Charitable contributions | **Schedule A** if itemizing |
+| Charitable contributions | **Schedule A** if itemizing; starting in 2026, qualifying **cash** contributions also qualify for the non-itemizer deduction (up to \$1,000, or \$2,000 MFJ) |
 | §179 deduction | **Form 4562**, then Schedule E |
 | Foreign taxes paid | **Form 1116** (credit) or Schedule A (deduction) |
 | Tax-exempt interest | **Form 1040, line 2a** (reported but not taxed) |
 | Self-employment earnings | **Schedule SE** |
 | QBI information (QBI, W-2 wages, UBIA, SSTB status) | **Form 8995 or 8995-A** for the QBI deduction |
 
-> **Example:** Salmon Entertainment, an S corporation, sends shareholder Dana a K-1 showing \$80,000 of ordinary business income, \$5,000 of qualified dividends, \$12,000 of charitable contributions, and a \$3,000 short-term capital loss. Dana reports the \$80,000 on Schedule E, the dividends on Schedule B, the contributions on Schedule A (if she itemizes), and the capital loss on Schedule D.
+> **Example:** Salmon Entertainment, an S corporation, sends shareholder Dana a K-1 showing \$80,000 of ordinary business income, \$5,000 of qualified dividends, \$12,000 of cash charitable contributions, and a \$3,000 short-term capital loss. Dana reports the \$80,000 on Schedule E, the dividends on Schedule B, and the capital loss on Schedule D. She reports the \$12,000 of contributions on Schedule A if she itemizes (subject to the 0.5%-of-AGI floor starting in 2026); if she takes the standard deduction in 2026 or later, up to \$1,000 (\$2,000 MFJ) of qualifying cash contributions flowing through on a K-1 still qualifies for the non-itemizer charitable deduction, whereas noncash property contributions require itemizing on Schedule A.
 
 ```drawing
 # Where each line of Dana's K-1 goes
-text: Dana's Schedule K-1 with a pointer from each line to where it goes. The $80,000 of ordinary business income goes to Schedule E, the $5,000 of qualified dividends to Schedule B, the $12,000 of contributions to Schedule A if she itemizes, and the $3,000 short-term loss to Schedule D.
+text: Dana's Schedule K-1 with a pointer from each line to where it goes. The $80,000 of ordinary business income goes to Schedule E, the $5,000 of qualified dividends to Schedule B, the $12,000 of contributions to Schedule A if she itemizes (or up to $1,000 as a non-itemizer cash deduction starting in 2026), and the $3,000 short-term loss to Schedule D.
 slide: reg/9.7/send/3
 svg h=500
 <rect x="2" y="2" width="880" height="490" rx="10" fill="none" stroke="var(--line)" stroke-width="4" />
@@ -164,7 +164,7 @@ svg h=500
 <g><text x="48" y="450">Short-term capital loss</text><text x="836" y="450" text-anchor="end">(3,000)</text></g>
 <pointer from="930 168" to="1070 168" class="green" bend="0" /><g><text x="1110" y="180" font-weight="500">Schedule E</text></g>
 <pointer from="930 258" to="1070 258" class="green" bend="0" /><g><text x="1110" y="270" font-weight="500">Schedule B</text></g>
-<pointer from="930 348" to="1070 348" class="green" bend="0" /><g><text x="1110" y="360" font-weight="500">Schedule A</text><text class="ax" x="1340" y="360">If she itemizes</text></g>
+<pointer from="930 348" to="1070 348" class="green" bend="0" /><g><text x="1110" y="360" font-weight="500">Schedule A</text><text class="ax" x="1340" y="360">Or 2026 cash limit</text></g>
 <pointer from="930 438" to="1070 438" class="green" bend="0" /><g><text x="1110" y="450" font-weight="500">Schedule D</text></g>
 [phone]
 svg h=690 w=820
@@ -281,7 +281,7 @@ QBI starts with the business's net profit, \$80,000, and is reduced by the owner
 
 ## Guaranteed Payments {/* #guaranteed-payments */}
 
-Under §707(c), a **guaranteed payment** is a payment to a partner for services or for the use of capital that is determined without regard to partnership income.
+A **guaranteed payment** is a payment to a partner for services or for the use of capital that is determined without regard to partnership income.
 
 | Party | Treatment |
 |---|---|
@@ -335,7 +335,7 @@ Kodiak deducts the \$50,000 guaranteed payment in figuring ordinary business inc
 |---|---|
 | **Sole proprietor or owner of a disregarded entity** | All net profit on Schedule C |
 | **General partner** | Distributive share of ordinary business income plus guaranteed payments |
-| **Limited partner** | Only guaranteed payments for services (§1402(a)(13)), unless the partner plays a significant role in running the business ([Limited Partnership](../taxation-of-entities/limited-partnership.md)) |
+| **Limited partner** | Only guaranteed payments for services, unless the partner plays a significant role in running the business ([Limited Partnership](../taxation-of-entities/limited-partnership.md)) |
 | **S corporation shareholder** | None; flow-through income is not SE income, but a shareholder who works for the corporation must receive **reasonable compensation** as W-2 wages subject to payroll taxes |
 
 :::caution
@@ -417,7 +417,7 @@ A disregarded LLC files no return of its own, so Rita reports the business on Sc
 
 ### Spouses Who Own a Business Together {/* #spouses-who-own-a-business-together */}
 
-A business that a married couple owns and runs together is generally a partnership, with a Form 1065 to file and a K-1 for each spouse. Spouses can avoid that by electing to treat the business as a **qualified joint venture** under §761(f), if they file a joint return, are its only owners, and both materially participate in it. The business then files no partnership return. Each spouse reports his or her share of its income and expenses, in proportion to ownership, on a separate Schedule C, and each files a Schedule SE, so each earns Social Security credit for his or her share. The election is not available for a business held through a state law entity such as an LLC, which files as a partnership; in a community property state, though, spouses who own an LLC as community property may treat it as a disregarded entity instead.
+A business that a married couple owns and runs together is generally a partnership, with a Form 1065 to file and a K-1 for each spouse. Spouses can avoid that by electing to treat the business as a **qualified joint venture**, if they file a joint return, are its only owners, and both materially participate in it. The business then files no partnership return. Each spouse reports his or her share of its income and expenses, in proportion to ownership, on a separate Schedule C, and each files a Schedule SE, so each earns Social Security credit for his or her share. The election is not available for a business held through a state law entity such as an LLC, which files as a partnership; in a community property state, though, spouses who own an LLC as community property may treat it as a disregarded entity instead.
 
 > **Example:** Kai and Ana file jointly and own a bakery 50-50 as an unincorporated business, not through an LLC. Both work in it full time, and it earns \$90,000 of net profit. If they elect to treat it as a qualified joint venture, each reports \$45,000 on his or her own Schedule C and pays self-employment tax on it on his or her own Schedule SE. Without the election, the bakery files Form 1065.
 
@@ -449,7 +449,7 @@ Partners and S corporation shareholders report their share of entity items in th
 | December 31, 2026 | 2026 return |
 | January 31, 2027 (fiscal-year partnership) | 2027 return |
 
-An S corporation generally must use a calendar year. A partnership generally must use the tax year of its majority partners. Either one may elect a fiscal year under §444, limited to a three-month deferral and conditioned on a required payment.
+An S corporation generally must use a calendar year. A partnership generally must use the tax year of its majority partners. Either one may elect a fiscal year without a business purpose, limited to a three-month deferral and conditioned on a required payment.
 
 <MultipleChoice id="MCQ-REG-00511">
 
@@ -472,7 +472,7 @@ A partner reports guaranteed payments, like the distributive share, in the partn
 
 <Picture name="handshake" />
 
-The timing rule has an exception for a partner who leaves. Under §706(c)(2), a partnership's tax year closes for a partner whose entire interest ends, whether by sale, liquidation, or death. That partner's share of the partnership's items for the short period ending on that date goes on the partner's return for the year that includes the date, without waiting for the partnership's year to end. With a fiscal-year partnership, this can put more than 12 months of partnership income on one return.
+The timing rule has an exception for a partner who leaves. A partnership's tax year closes for a partner whose entire interest ends, whether by sale, liquidation, or death. That partner's share of the partnership's items for the short period ending on that date goes on the partner's return for the year that includes the date, without waiting for the partnership's year to end. With a fiscal-year partnership, this can put more than 12 months of partnership income on one return.
 
 The year does not close for a partner who sells or gives away only part of an interest, or whose share shrinks when a new partner joins. That partner keeps reporting on the partnership's normal schedule, in the year in which the partnership's year ends.
 
@@ -531,7 +531,7 @@ Rob reports his share for the partnership year that ends within his tax year: \$
 
 <Picture name="shares" />
 
-Each pass-through item is also classified as **passive** or **nonpassive** on the owner's return under §469. Income or loss from a business is passive if the owner does not **materially participate**, and rental activities are generally passive regardless of participation (with an exception for real estate professionals). Passive losses can offset only passive income. See [Loss Limitations](./loss-limitations.md) for the material participation tests and the full ordering of the basis, at-risk, passive, and excess business loss rules.
+Each pass-through item is also classified as **passive** or **nonpassive** on the owner's return. Income or loss from a business is passive if the owner does not **materially participate**, and rental activities are generally passive regardless of participation (with an exception for real estate professionals). Passive losses can offset only passive income. See [Loss Limitations](./loss-limitations.md) for the material participation tests and the full ordering of the basis, at-risk, passive, and excess business loss rules.
 
 > **Example:** Taylor owns 30% of Kodiak Inc., an S corporation, but does not work in the business. Taylor's \$25,000 share of its ordinary loss (assuming enough basis and amount at risk) is a **passive loss** that can offset only Taylor's passive income from other sources.
 
@@ -607,13 +607,13 @@ Wes has no other capital gains or losses. By what amount do these items increase
 - \$30,000
   > This counts only the ordinary business income on Schedule E. The separately stated interest, dividends, and capital gain are also income, reported on Schedules B and D.
 - \$38,000
-  > This subtracts the charitable contributions. They pass through as a separately stated item and are deductible only on Schedule A, below AGI, if Wes itemizes.
+  > This subtracts the charitable contributions. They pass through as a separately stated item and are deducted below AGI (on Schedule A if Wes itemizes, or under the 2026 non-itemizer deduction for qualifying cash gifts), so they do not reduce AGI.
 - [o] \$39,000
-  > AGI includes the ordinary business income (\$30,000), interest (\$2,000), dividends (\$3,000), and capital gain (\$4,000). The contributions are an itemized deduction, and distributions are not income.
+  > AGI includes the ordinary business income (\$30,000), interest (\$2,000), dividends (\$3,000), and capital gain (\$4,000). Charitable contributions are deducted below AGI, and distributions are not income.
 - \$59,000
   > This adds the cash distributions. A distribution reduces Wes's basis; he is taxed on his share of income whether or not it is distributed.
 
-Each K-1 item goes where it would go if Wes had earned it directly. The \$30,000 of ordinary business income goes on Schedule E, the \$2,000 of interest and \$3,000 of dividends on Schedule B, and the \$4,000 capital gain on Schedule D, so AGI rises by \$39,000. The \$1,000 of charitable contributions is deductible only as an itemized deduction on Schedule A, after AGI, and the \$20,000 of distributions only reduces his basis.
+Each K-1 item goes where it would go if Wes had earned it directly. The \$30,000 of ordinary business income goes on Schedule E, the \$2,000 of interest and \$3,000 of dividends on Schedule B, and the \$4,000 capital gain on Schedule D, so AGI rises by \$39,000. The \$1,000 of charitable contributions is a below-the-line deduction after AGI (on Schedule A if Wes itemizes, or under the non-itemizer charitable deduction starting in 2026 for qualifying cash gifts; noncash property gifts require itemizing), so it does not reduce AGI. The \$20,000 of distributions only reduces his basis.
 
 </MultipleChoice>
 
@@ -630,7 +630,7 @@ Lia is a limited partner in Kodiak Partners. She invested cash and takes no part
 - \$60,000
   > This applies the rule for a general partner, who adds the distributive share of ordinary business income to guaranteed payments for services.
 
-Under §1402(a)(13), a limited partner's distributive share of partnership income is not self-employment income, but guaranteed payments for services actually rendered are. Lia's net earnings from self-employment are the \$24,000 guaranteed payment, which she also reports as ordinary income on Schedule E. The \$36,000 distributive share is income but not self-employment income, the interest is investment income, and the distributions are not income at all.
+A limited partner's distributive share of partnership income is not self-employment income, but guaranteed payments for services actually rendered are. Lia's net earnings from self-employment are the \$24,000 guaranteed payment, which she also reports as ordinary income on Schedule E. The \$36,000 distributive share is income but not self-employment income, the interest is investment income, and the distributions are not income at all.
 
 </MultipleChoice>
 
@@ -656,15 +656,15 @@ A shareholder who works for an S corporation is its employee. Bea's \$70,000 sal
 Bruin Partners is formed in 2026, and all of its partners are calendar-year individuals. It has no business purpose for using a fiscal year, but it wants one, so it makes the fiscal-year election available to a partnership without a business purpose. Which of the following tax years may Bruin adopt?
 
 - A year ending January 31
-  > A year ending January 31 defers 11 months of income for calendar-year partners. A §444 election allows a deferral of no more than three months.
+  > A year ending January 31 defers 11 months of income for calendar-year partners. The fiscal-year election allows a deferral of no more than three months.
 - A year ending February 28
-  > A year ending February 28 defers 10 months of income for calendar-year partners, far beyond the three-month limit of a §444 election.
+  > A year ending February 28 defers 10 months of income for calendar-year partners, far beyond the three-month limit of the fiscal-year election.
 - A year ending August 31
-  > A year ending August 31 defers four months (September through December), one more than a §444 election allows.
+  > A year ending August 31 defers four months (September through December), one more than the fiscal-year election allows.
 - [o] A year ending October 31
-  > A year ending October 31 defers two months of income for calendar-year partners, within the three-month limit of a §444 election.
+  > A year ending October 31 defers two months of income for calendar-year partners, within the three-month limit of the fiscal-year election.
 
-A partnership generally must use the tax year of its majority partners, here the calendar year. Under §444, it may elect a fiscal year instead only if the deferral, the months between the fiscal year-end and December 31, is three months or less, and it must make a required payment that offsets the benefit of the deferral. A year ending September 30, October 31, or November 30 qualifies; the others defer too much.
+A partnership generally must use the tax year of its majority partners, here the calendar year. It may elect a fiscal year without a business purpose only if the deferral, the months between the fiscal year-end and December 31, is three months or less, and it must make a required payment that offsets the benefit of the deferral. A year ending September 30, October 31, or November 30 qualifies; the others defer too much.
 
 </MultipleChoice>
 

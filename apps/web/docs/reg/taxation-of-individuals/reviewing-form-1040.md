@@ -110,11 +110,11 @@ Before reading the solution, work each message: find its cause in the source dat
 
 <Picture name="w2" />
 
-**Message 1: municipal bond interest reported as taxable.** Box 8 of Form 1099-INT reports interest on state and local bonds, which §103 excludes. Move the \$6,000 from Schedule B to line 2a, leaving \$3,000 on line 2b. Line 2a is not part of total income, but it is still reported, because it counts in provisional income for taxing Social Security benefits. Gross income **decreases \$6,000**.
+**Message 1: municipal bond interest reported as taxable.** Box 8 of Form 1099-INT reports interest on state and local bonds, which is excluded from gross income. Move the \$6,000 from Schedule B to line 2a, leaving \$3,000 on line 2b. Line 2a is not part of total income, but it is still reported, because it counts in provisional income for taxing Social Security benefits. Gross income **decreases \$6,000**.
 
-**Message 2: life insurance proceeds included.** Proceeds paid because of the insured's death are excluded under §101, and the Form 1040 instructions list them as nontaxable income that does not belong on line 8z. The missing information return is the clue: an insurer reports any taxable part, such as interest on proceeds paid in installments, on Form 1099-INT or 1099-R. Nina received a lump sum, so remove the \$200,000. Gross income **decreases \$200,000**. The \$30,000 gift from Owen's mother is excluded under §102, and the draft correctly leaves it off.
+**Message 2: life insurance proceeds included.** Proceeds paid because of the insured's death are excluded from gross income, and the Form 1040 instructions list them as nontaxable income that does not belong on line 8z. The missing information return is the clue: an insurer reports any taxable part, such as interest on proceeds paid in installments, on Form 1099-INT or 1099-R. Nina received a lump sum, so remove the \$200,000. Gross income **decreases \$200,000**. The \$30,000 gift from Owen's mother is excluded from income, and the draft correctly leaves it off.
 
-**Message 3: punitive damages omitted.** The preparer treated the whole \$70,000 settlement as damages for a physical injury. The \$50,000 of compensatory damages for Owen's broken leg is excluded under §104(a)(2), but the \$20,000 of **punitive damages is taxable** even in a physical injury case, which is why Arctic Freight Co. issued a Form 1099-MISC. Enter the form and report the \$20,000 on Schedule 1, line 8z. Gross income **increases \$20,000**.
+**Message 3: punitive damages omitted.** The preparer treated the whole \$70,000 settlement as damages for a physical injury. The \$50,000 of compensatory damages for Owen's broken leg is excluded from gross income, but the \$20,000 of **punitive damages is taxable** even in a physical injury case, which is why Arctic Freight Co. issued a Form 1099-MISC. Enter the form and report the \$20,000 on Schedule 1, line 8z. Gross income **increases \$20,000**.
 
 <Picture name="cash" />
 
@@ -271,7 +271,7 @@ Notes from the client file:
 | 2 | Form 8949, Part II, box F: "Fishing boat," loss of \$11,000. No Form 1099-B or 1099-K was received for this sale. |
 | 3 | Schedule D, line 6, short-term carryover (\$20,000) does not agree with the 2025 Capital Loss Carryover Worksheet (short-term \$0, long-term \$20,000). |
 | 4 | Form 1040, line 7a (\$41,000 loss) does not equal Schedule D, line 21 (\$3,000 loss). |
-| 5 | Schedule C, "Honey and candles," reports a net loss for the fifth year in a row. Review whether the activity is engaged in for profit (§183). |
+| 5 | Schedule C, "Honey and candles," reports a net loss for the fifth year in a row. Review whether the activity is engaged in for profit. |
 | 6 | Schedule E, line 28: a loss from an S corporation (\$50,000) is reported, but no basis computation (Form 7203) is attached and column (e) is not checked. |
 | 7 | Schedule E, line 28: the S corporation loss is reported as nonpassive and Form 8582 was not completed. Confirm material participation. |
 
@@ -609,7 +609,7 @@ What total amount of these items should be included in gross income?
 - [o] \$11,000
   > The punitive damages (\$8,000) and the fees from the hobby (\$3,000) are taxable. The inheritance and the damages for the physical injury are excluded.
 
-Reading the "other income" lines against the source documents sorts these items. The inheritance is excluded under §102 and the compensatory damages for a physical injury under §104(a)(2), so both come off the return. Punitive damages are taxable even when they arise from a physical injury, and income from an activity not engaged in for profit is taxable in full while its expenses are not deductible. Gross income from these items is \$8,000 + \$3,000 = \$11,000, with the hobby income moving to its own line (Schedule 1, line 8j).
+Reading the "other income" lines against the source documents sorts these items. The inheritance and the compensatory damages for a physical injury are both excluded from gross income, so both come off the return. Punitive damages are taxable even when they arise from a physical injury, and income from an activity not engaged in for profit is taxable in full while its expenses are not deductible. Gross income from these items is \$8,000 + \$3,000 = \$11,000, with the hobby income moving to its own line (Schedule 1, line 8j).
 
 </MultipleChoice>
 

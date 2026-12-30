@@ -27,7 +27,7 @@ columns h=330 $
 - @p97 May 1997 | ((@p97b=black 141000))
 - @p26 November 2026 | ((@p26b=black 411800))
 text @lm The limit in 1997: $250,000. __@lm2* The limit today: $250,000__
-small Taxpayer Relief Act of 1997, section 312; U.S. Census Bureau and HUD, new residential sales (early estimate)
+small Taxpayer Relief Act of 1997; U.S. Census Bureau and HUD, new residential sales (early estimate)
 ```
 
 When you sell the house you live in, the law lets you [ti1] keep a big part of the gain, with no tax on it at all. [lim] It's up to [l25] $250,000 if you're single, [l5] and [l50] $500,000 for a married couple. [nw] It isn't taxed now, and it isn't taxed later. [an] You don't have to buy another house, either. [law] Congress set those limits [ti2] in 1997, and it has never raised them. House prices are another story. [p97] In May of that year, the typical new house sold for [p97b] $141,000. [p26] In November 2026, it was [p26b] about $411,800. [lm] The limit is on your gain, and not on the price. But it's [lm2] the same $250,000, so it's easier to go over it now. [title] In this video, we'll see [tests] how you qualify, and [parts] cut a gain into its parts. Then we'll look at [joint] a married couple, [early] somebody who has to leave early, and [before] a cabin that wasn't always a home. At the end, [whole] we'll work one sale with everything in it.

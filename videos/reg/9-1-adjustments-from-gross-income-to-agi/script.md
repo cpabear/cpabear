@@ -273,15 +273,23 @@ cards h=200
 - @d2 ![overtime] __@d2b Overtime__
 - @d3 ![retired] __@d3b 65 or older__
 - @d4 ![new-suv] __@d4b Car loan // interest__
-text @d5 No need to itemize, but they come off __@d5b=yellow* after AGI__
+--- @s1a
+# They go on __@ti6 Schedule 1-A__, after AGI
+[left 48]
+image schedule-1a-deductions 3:2 w=600
+[right]
+list plain
+- @d5 __@d5b No need to itemize__, so they sound like adjustments
+- @d6 They come off __@d6b=yellow* after AGI__, on Schedule 1-A
+- @d7 Lower taxable income; __@d7b AGI stays the same__
 --- @lim
 # Each one has __@ti2 its own limit__
-table On a single return | Up to | Shrinks above this income
-- @l1 Tips | $25,000 | __@l1b $150,000__
-- @l2 Overtime | $12,500 | __@l2b $150,000__
-- @l3 65 or older | $6,000 | __@l3b $75,000__
-- @l4 Car loan interest | $10,000 | __@l4b $100,000__
-text @l5 Married? For the first three, __@l5b* file jointly__
+table Single / joint | Max | Shrinks above | Phase-out
+- @l1 Tips | $25k / $25k | __@l1b $150k / $300k__ | $100 per $1k
+- @l2 Overtime | $12.5k / $25k | __@l2b $150k / $300k__ | $100 per $1k
+- @l3 65 or older | $6,000 each | __@l3b $75k / $150k__ | 6% of excess
+- @l4 Car loan interest | $10k / $10k | __@l4b $100k / $200k__ | $200 per $1k
+text @l5 Married? First three require __@l5b* a joint return__; car loan interest allows filing separately
 --- @ot
 # Only __@ti3 the "half" in time and a half__ counts
 stack @o1 max=6000 100 hours of overtime, at $60 an hour: __@o1b $6,000__
@@ -309,7 +317,7 @@ buckets h=200
 small Volkswagen Newsroom, plant pages, August and February 2026
 ```
 
-There are also four newer deductions, for [ti1] 2025 through 2028, that are easy to put in the wrong place. [d1] They're for [d1b] tips, [d2] [d2b] overtime, [d3] people who are [d3b] 65 or older, [d4] and [d4b] interest on a car loan. You don't have to itemize, so they sound like adjustments. [d5] But they come off [d5b] after AGI. They lower taxable income, and AGI stays the same. [lim] Each one has [ti2] its own limit, and each one shrinks at higher incomes. [l1] Tips and overtime [l1b] [l2] shrink above [l2b] $150,000, [l3] the one for age above [l3b] $75,000, [l4] and car loans above [l4b] $100,000. [l5] For the first three, a married couple [l5b] has to file jointly. [ot] Overtime has a trap. [o1] Say somebody earns $40 an hour, and $60 for overtime. For 100 hours, that's [o1b] $6,000. [o2] But [o2b] $4,000 of it is only the regular rate. [o3] What's deducted is [ti3] the half in time and a half, [o3b] $2,000. [o4] And the whole $6,000 is [o4b] still in gross income. [hi] What if their income is $160,000? Then it [ti4] shrinks. [i1] They're [i1b] $10,000 over. [i2] The deduction loses $100 for each $1,000, so that's [i2b] [i2c] $1,000, [i3] and they keep [i3b] [i3c] $1,000. [vw] For a car loan, the car has to be new, for personal use, and its [ti5] final assembly has to be in the United States. [v1] Volkswagen builds the Atlas in Chattanooga, [v1b] Tennessee, [v2] and the Jetta in Puebla, [v2b] Mexico. [v3] So the interest on a new Atlas [v3b] can count. [v4] On a Jetta from Puebla, it [v4b] doesn't.
+There are also four newer deductions, for [ti1] 2025 through 2028, that are easy to put in the wrong place. [d1] They're for [d1b] tips, [d2] [d2b] overtime, [d3] people who are [d3b] 65 or older, [d4] and [d4b] interest on a car loan. [s1a] [d5] You [d5b] don't have to itemize, so they sound like adjustments. [d6] But they go on [ti6] Schedule 1-A, [d6b] after AGI. [d7] They lower taxable income, and [d7b] AGI stays the same. [lim] Each one has [ti2] its own limit, and each one shrinks at higher incomes. [l1] Tips cap at $25,000 and drop $100 per $1,000 above [l1b] $150,000 single or $300,000 joint. [l2] Overtime caps at $12,500 single or $25,000 joint, with the same [l2b] $150,000 and $300,000 phase-out. [l3] The age deduction is $6,000 each and shrinks by 6% above [l3b] $75,000 single or $150,000 joint. [l4] Car loan interest caps at $10,000 and drops $200 per $1,000 above [l4b] $100,000 single or $200,000 joint. [l5] For the first three, a married couple must [l5b] file jointly, while married separate filers can still claim car loan interest. [ot] Overtime has a trap. [o1] Say somebody earns $40 an hour, and $60 for overtime. For 100 hours, that's [o1b] $6,000. [o2] But [o2b] $4,000 of it is only the regular rate. [o3] What's deducted is [ti3] the half in time and a half, [o3b] $2,000. [o4] And the whole $6,000 is [o4b] still in gross income. [hi] What if their income is $160,000? Then it [ti4] shrinks. [i1] They're [i1b] $10,000 over. [i2] The deduction loses $100 for each $1,000, so that's [i2b] [i2c] $1,000, [i3] and they keep [i3b] [i3c] $1,000. [vw] For a car loan, the car has to be new, for personal use, and its [ti5] final assembly has to be in the United States. [v1] Volkswagen builds the Atlas in Chattanooga, [v1b] Tennessee, [v2] and the Jetta in Puebla, [v2b] Mexico. [v3] So the interest on a new Atlas [v3b] can count. [v4] On a Jetta from Puebla, it [v4b] doesn't.
 
 ## What comes off first (recap)
 

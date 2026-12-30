@@ -204,12 +204,14 @@ text @s3 A tax-free exchange is __@s3b=yellow only for real property__ now
 table The old press |
 - @g1 Sold for | $18,000
 - @g2 Cost | $40,000
-- @g2 Depreciation, 2023 to 2026 | (25,006)
+- @g2a Prior depreciation, 2023 to 2025 | (22,508)
+- @g2b 2026 depreciation, half a year | (2,498)
 - @g3 Adjusted basis | ((@g3b=black 14,994))
 - (total) @g4 Gain: ordinary income | ((@g4b $3,006))
+small @g5 Depreciation recapture rules are tested in TCP
 ```
 
-Message 4 asks if the old press is [ti1] still in use. [o1] It takes [o1b] a full year of depreciation. [o2] But this year, Bram bought [o2b] a new one. [in] So where's the old one? The dealer's invoice says he [ti2] traded it in. [i1] The new press was [i1b] $70,000. [i2] The dealer took the old one for [i2b] $18,000. [i3] So Bram paid [i3b] $52,000 in cash, [i4] and that's all the draft has. [tw] But a trade-in like this is [ti3] a sale and a purchase. [s1] He sold the old press for [s1b] $18,000. [s2] And he bought a new one, with cash and a press that are worth [s2b] $70,000 together. [s3] A tax-free exchange is [s3b] only for real property now. [n1] So the new press takes bonus on [n1b] all $70,000, [n2] and the old one gets half a year, [n2b] $2,498. [gn] Then report the sale on [ti5] Form 4797. [g1] He got $18,000. [g2] The press cost $40,000, less all of its depreciation, [g3] and that leaves [g3b] $14,994. [g4] So he has a gain of [g4b] $3,006, and under Section 1245, all of it is ordinary income.
+Message 4 asks if the old press is [ti1] still in use. [o1] It takes [o1b] a full year of depreciation. [o2] But this year, Bram bought [o2b] a new one. [in] So where's the old one? The dealer's invoice says he [ti2] traded it in. [i1] The new press was [i1b] $70,000. [i2] The dealer took the old one for [i2b] $18,000. [i3] So Bram paid [i3b] $52,000 in cash, [i4] and that's all the draft has. [tw] But a trade-in like this is [ti3] a sale and a purchase. [s1] He sold the old press for [s1b] $18,000. [s2] And he bought a new one, with cash and a press that are worth [s2b] $70,000 together. [s3] A tax-free exchange is [s3b] only for real property now. [n1] So the new press takes bonus on [n1b] all $70,000, [n2] and the old one gets half a year, [n2b] $2,498. [gn] Then report the sale on [ti5] Form 4797. [g1] He got $18,000. [g2] The press cost $40,000. [g2a] Subtract $22,508 of prior 7-year depreciation from 2023 to 2025, [g2b] plus $2,498 for this half year, [g3] and that leaves [g3b] $14,994. [g4] So he has a gain of [g4b] $3,006, taxed as ordinary income under depreciation recapture, [g5] which TCP tests in detail.
 
 ## The wrong line, and a right number (fence)
 

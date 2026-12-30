@@ -209,11 +209,12 @@ columns h=330 $ bare lines=2
 - @k1 gray 2024 // __@k1b $10,000__ | 10000
 - @k2 gray 2025 // __@k2b $40,000__ | 40000
 - @k3 green 2026 // __@k3b $40,400__ | 40400
+- @k3c green 2027 // __@k3d $40,804__ | 40804
 - @k4 gray 2030 // __@k4b=yellow $10,000__ | 10000
 text @k5 Elsa and Ralph: $13,200, so __@k5b* all of it counts__
 ```
 
-The medical costs had a floor, and these taxes [ti3] have a cap. [fc1] A floor [fc1b] cuts off the bottom, [fc2] and a cap [fc2b] cuts off the top. [old23] How much can that be? [q1] For 2023, people who itemized listed about [q1b] $332 billion of state and local taxes. [q2] But they could only deduct about [q2b] $121 billion. [q3] The cap of that time [ti1] cut off most of it, [q3b] about $211 billion. [now] Now the cap [ti2] is higher. [k1] It was [k1b] $10,000 through 2024. [k2] For 2025, it went up to [k2b] $40,000, [k3] and for 2026, it's [k3b] $40,400. It grows by 1% a year through 2029. [k4] Then in 2030, it goes back to [k4b] $10,000. [k5] Elsa and Ralph have $13,200, so [k5b] all of it counts.
+The medical costs had a floor, and these taxes [ti3] have a cap. [fc1] A floor [fc1b] cuts off the bottom, [fc2] and a cap [fc2b] cuts off the top. [old23] How much can that be? [q1] For 2023, people who itemized listed about [q1b] $332 billion of state and local taxes. [q2] But they could only deduct about [q2b] $121 billion. [q3] The cap of that time [ti1] cut off most of it, [q3b] about $211 billion. [now] Now the cap [ti2] is higher. [k1] It was [k1b] $10,000 through 2024. [k2] For 2025, it went up to [k2b] $40,000, [k3] for 2026 it's [k3b] $40,400, [k3c] and for 2027 it's [k3d] $40,804. It grows by 1% a year through 2029. [k4] Then in 2030, it goes back to [k4b] $10,000. [k5] Elsa and Ralph have $13,200, so [k5b] all of it counts.
 
 ## When a high income shrinks the cap (shrink)
 
@@ -225,7 +226,7 @@ image joan 1:1 w=520 | @jo Joan
 table Joan and her husband, 2026 |
 - @j1 Modified AGI | __@j1b $575,000__
 - @j2 State and local taxes | __@j2b $52,000__
-text @j3 Above __@j3b=yellow* $505,000__, the cap shrinks
+text @j3 Above __@j3b=yellow* $505,000__ (2026) or __@j3c $510,050__ (2027), the cap shrinks
 --- @steps
 # The cap loses __@ti2* 30% of what is over__
 [left 40]
@@ -264,7 +265,7 @@ flow
 - @en3 The owners ;; __@en3b* Nothing under the cap__
 ```
 
-But for people with high incomes, the cap shrinks. [jo] Joan is a dentist with her own clinic. She and her husband file jointly, and [ti1] their income is much higher. [j1] Their modified AGI is [j1b] $575,000, [j2] and they paid [j2b] $52,000 of state and local taxes. [j3] For 2026, the cap starts to shrink above [j3b] $505,000. [steps] It loses [ti2] 30% of what's over. [e1] They're over [e1b] by $70,000. [e2] 30% of that [e2b] is [e2c] $21,000. [e3] So their cap isn't $40,400 anymore. [e3b] It's [e3c] $19,400, and that's all they can deduct. [ch] Here's the whole picture. [v1] Up to $505,000, they'd have the whole cap. [v2] Then it goes down, [v3] but it stops [ti3] at $10,000, a little above $606,000. [v4] And Joan and her husband are here, [v4b] at $19,400. [half] What if a couple files separately? Then [ti4] cut all three numbers in half. [m1] Each one has a cap of [m1b] $20,200. [m2] It shrinks above [m2b] $252,500, [m3] and it stops at [m3b] $5,000. [biz] And one more thing. The cap is only [ti5] for personal taxes. [i1] The property tax on Joan's house is [i1b] under the cap. [i2] But the property tax on her clinic is [i2b] a business cost, so it has no cap. [i3] It's the same for [i3b] a rental. [ent] In many states, a partnership or an S corporation can even [ti6] pay its owners' state income tax itself. [en1] The business pays it, [en2] so its income is [en2b] already lower [en3] when it reaches the owners, and that tax [en3b] never meets their cap.
+But for people with high incomes, the cap shrinks. [jo] Joan is a dentist with her own clinic. She and her husband file jointly, and [ti1] their income is much higher. [j1] Their modified AGI is [j1b] $575,000, [j2] and they paid [j2b] $52,000 of state and local taxes. [j3] For 2026, the cap starts to shrink above [j3b] $505,000, and for 2027 above [j3c] $510,050. [steps] It loses [ti2] 30% of what's over. [e1] They're over [e1b] by $70,000. [e2] 30% of that [e2b] is [e2c] $21,000. [e3] So their cap isn't $40,400 anymore. [e3b] It's [e3c] $19,400, and that's all they can deduct. [ch] Here's the whole picture. [v1] Up to $505,000, they'd have the whole cap. [v2] Then it goes down, [v3] but it stops [ti3] at $10,000, a little above $606,000. [v4] And Joan and her husband are here, [v4b] at $19,400. [half] What if a couple files separately? Then [ti4] cut all three numbers in half. [m1] Each one has a cap of [m1b] $20,200. [m2] It shrinks above [m2b] $252,500, [m3] and it stops at [m3b] $5,000. [biz] And one more thing. The cap is only [ti5] for personal taxes. [i1] The property tax on Joan's house is [i1b] under the cap. [i2] But the property tax on her clinic is [i2b] a business cost, so it has no cap. [i3] It's the same for [i3b] a rental. [ent] In many states, a partnership or an S corporation can even [ti6] pay its owners' state income tax itself. [en1] The business pays it, [en2] so its income is [en2b] already lower [en3] when it reaches the owners, and that tax [en3b] never meets their cap.
 
 ## The family, both ways (both)
 

@@ -24,7 +24,7 @@ For REG, the partnership rules come down to three skills: computing ordinary bus
 
 ### Contributions to the partnership {/* #contributions-to-the-partnership */}
 
-When a partner contributes cash or property in exchange for a partnership interest, neither the partner nor the partnership generally recognizes gain or loss (§721).
+When a partner contributes cash or property in exchange for a partnership interest, neither the partner nor the partnership generally recognizes gain or loss.
 
 <RealExample logos="verizon" title="The businesses that became Verizon Wireless">
 
@@ -51,15 +51,15 @@ cards h=220
 Four people form Kodiak Partners. For a 30% interest each, Jamie contributes land worth \$80,000 with a basis of \$30,000, Pat contributes equipment worth \$100,000 with a basis of \$60,000, subject to a \$20,000 loan that Kodiak assumes, and Sarah contributes \$80,000 of cash. For agreeing to manage the business, Jordan receives a fully vested 10% interest in capital and profits, worth \$24,000. Which of the partners recognizes income or gain on the formation?
 
 - Jamie, who contributes land that has appreciated by \$50,000
-  > A contribution of property for a partnership interest is tax free under §721, however much the property has appreciated. Jamie's basis in her interest starts with the land's \$30,000 basis.
+  > A contribution of property for a partnership interest is generally tax free, however much the property has appreciated. Jamie's basis in her interest starts with the land's \$30,000 basis.
 - Pat, who contributes equipment subject to a \$20,000 loan
   > Pat is relieved of \$20,000 of debt and takes on a 30% share of it, \$6,000, a net \$14,000 deemed distribution. That is less than her \$60,000 basis in the equipment, so she recognizes no gain.
 - Sarah, who contributes \$80,000 of cash
   > A cash contribution produces no gain or loss. Sarah's basis starts with the \$80,000 she contributed.
 - [o] Jordan, who receives his interest for services
-  > Section 721 applies only to contributions of money or property. A capital interest received for services is compensation, so Jordan has \$24,000 of ordinary income.
+  > Nonrecognition applies only to contributions of money or property. A capital interest received for services is compensation, so Jordan has \$24,000 of ordinary income.
 
-Section 721 makes a contribution of money or property in exchange for a partnership interest tax free, even when the property is worth more than its basis, as Jamie's land is. Pat's net deemed distribution of \$14,000 from the debt relief does not exceed her basis, so she has no gain either. Jordan, however, contributes only services, which are not property. A fully vested capital interest received for services is taxed as ordinary income at its \$24,000 fair market value, and that amount, plus his share of partnership liabilities, is his outside basis. (A stricter view, which no regulation has settled, also treats Kodiak as paying Jordan with 10% of its appreciated assets, which would give the other partners a small gain; the usual treatment, followed here, taxes only Jordan.)
+A contribution of money or property in exchange for a partnership interest is generally tax free, even when the property is worth more than its basis, as Jamie's land is. Pat's net deemed distribution of \$14,000 from the debt relief does not exceed her basis, so she has no gain either. Jordan, however, contributes only services, which are not property. A fully vested capital interest received for services is taxed as ordinary income at its \$24,000 fair market value, and that amount, plus his share of partnership liabilities, is his outside basis. (A stricter view, which no regulation has settled, also treats Kodiak as paying Jordan with 10% of its appreciated assets, which would give the other partners a small gain; the usual treatment, followed here, taxes only Jordan.)
 
 </MultipleChoice>
 
@@ -98,7 +98,7 @@ Morgan contributes a building to Polar Partners, a general partnership, for a 25
 - \$20,000; \$0
   > This ignores the mortgage. When the partnership assumes it, the net decrease in Morgan's share of liabilities is treated as a cash distribution, which reduces his basis.
 - \$55,000; \$0
-  > This starts from the building's \$100,000 fair market value. Under §721, Morgan's basis starts with the building's \$20,000 adjusted basis.
+  > This starts from the building's \$100,000 fair market value. Morgan's basis starts with the building's \$20,000 adjusted basis.
 
 Morgan's basis starts at the building's \$20,000 adjusted basis. He is relieved of the \$60,000 mortgage and takes on a 25% share of it, \$15,000, so the net decrease in his liabilities, \$45,000, is a deemed cash distribution. A cash distribution reduces basis but not below zero, and the \$45,000 - \$20,000 = \$25,000 excess is recognized as gain. Morgan's basis in his interest is \$0, and the partnership's inside basis in the building is \$20,000.
 
@@ -146,9 +146,9 @@ Sarah contributes land to Grizzly Partners, a general partnership, for a 25% int
 - \$30,000; \$30,000
   > The land's basis is right, but this ignores the mortgage. Sarah is relieved of \$20,000 of debt and takes on a \$5,000 share, and the net \$15,000 decrease is a deemed cash distribution that reduces her outside basis.
 - \$50,000; \$15,000
-  > This gives the partnership a fair market value basis. Because the contribution is tax free under §721, Grizzly takes the land at Sarah's \$30,000 adjusted basis, which preserves the \$20,000 of built-in gain for later.
+  > This gives the partnership a fair market value basis. Because the contribution is tax free, Grizzly takes the land at Sarah's \$30,000 adjusted basis, which preserves the \$20,000 of built-in gain for later.
 
-Because the contribution is tax free under §721, Grizzly's inside basis in the land is Sarah's carryover basis, \$30,000, and her holding period carries over with it. Sarah's outside basis starts with the same \$30,000. The partnership's assumption of the \$20,000 mortgage is treated as a distribution of cash to her, and her 25% share of the partnership's liability, \$5,000, as a contribution of cash: \$30,000 - \$20,000 + \$5,000 = \$15,000. The net deemed distribution of \$15,000 does not exceed her \$30,000 basis, so she recognizes no gain. The mortgage changes her outside basis but not the partnership's basis in the land.
+Because the contribution is tax free, Grizzly's inside basis in the land is Sarah's carryover basis, \$30,000, and her holding period carries over with it. Sarah's outside basis starts with the same \$30,000. The partnership's assumption of the \$20,000 mortgage is treated as a distribution of cash to her, and her 25% share of the partnership's liability, \$5,000, as a contribution of cash: \$30,000 - \$20,000 + \$5,000 = \$15,000. The net deemed distribution of \$15,000 does not exceed her \$30,000 basis, so she recognizes no gain. The mortgage changes her outside basis but not the partnership's basis in the land.
 
 </MultipleChoice>
 
@@ -190,6 +190,16 @@ Cub Partners, a general partnership, has a fiscal tax year that ends on October 
 Form 1065 is due by the 15th day of the 3rd month after the end of the partnership's tax year. Counting from October 31, 2026, the months are November, December, and January, so the return is due January 15, 2027. A six-month extension would move the deadline to July 15, 2027.
 
 </MultipleChoice>
+
+### Required tax year {/* #required-tax-year */}
+
+A partnership cannot pick any tax year it likes; to prevent partners from deferring income, it must follow a three-step hierarchy in order:
+
+1. **Majority-interest taxable year:** The tax year of one or more partners who together own **more than 50%** of partnership profits and capital.
+2. **Principal partners' taxable year:** If there is no majority-interest tax year, the tax year shared by **all principal partners** (each partner owning **5% or more** of profits or capital).
+3. **Least aggregate deferral method:** If the first two rules do not produce a single tax year, the tax year of one of the partners that results in the **least aggregate deferral** of income to all partners.
+
+A partnership may use a different tax year only if it establishes a valid **business purpose** (such as a natural business year) or makes a **fiscal-year election** (limiting deferral to three months or less and making required tax deposits).
 
 ### Ordinary business income vs. separately stated items {/* #ordinary-business-income-vs-separately-stated-items */}
 
@@ -283,7 +293,8 @@ Ordinary business income nets the items every partner treats the same way: \$500
 Some of a partnership's costs are not deductible by anyone. They are left out of ordinary business income, and they are not separately stated as deductions either, because no partner can deduct them. The partnership reports them on Schedule K and each K-1 as **nondeductible expenses**, and each partner reduces outside basis by his or her share (the S in BASE). The ones that come up most often are:
 
 - Fines and penalties paid to a government for breaking a law
-- Half of the cost of business meals
+- Half of the cost of business meals with clients or while traveling
+- Meals provided to employees on the business premises for the employer's convenience or through an on-site eating facility (**0% deductible** starting in 2026, even though employees may still exclude them from income)
 - Entertainment, such as tickets to sporting events, even when business is discussed
 - Political contributions and lobbying costs
 - Premiums on life insurance covering a partner or employee when the partnership is the beneficiary
@@ -359,14 +370,16 @@ The machine's adjusted basis is \$40,000 - \$25,000 = \$15,000, so the gain is \
 
 ## Guaranteed payments {/* #guaranteed-payments */}
 
-A **guaranteed payment** is a payment to a partner for services or for the use of capital, determined **without regard** to the partnership's income (§707(c)).
+A **guaranteed payment** is a payment to a partner for services or for the use of capital, determined **without regard** to the partnership's income.
 
 | Aspect | Treatment |
 |--------|-----------|
 | To the **partnership** | Deductible as an ordinary business expense (reduces ordinary income) |
 | To the **receiving partner** | **Ordinary income**, whether or not the partnership has income |
-| Self-employment tax | A payment for services is **subject to SE tax** |
+| Self-employment tax | Payments for **services** are **subject to SE tax** (for both general and limited partners); payments for the **use of capital** are ordinary income, **not** SE income |
 | Timing | Included in the partner's tax year in which the partnership's tax year ends |
+
+Schedule K separates guaranteed payments for **services** (line 4a) from guaranteed payments for the **use of capital** (line 4b) because their self-employment tax treatment differs. A guaranteed payment for services is subject to SE tax whether received by a general partner or a limited partner. A guaranteed payment for the use of capital (such as a fixed annual return on a partner's capital balance, owed regardless of partnership profit) is deductible by the partnership and ordinary income to the partner, but it is **not** self-employment income.
 
 > **Example:** Jamie receives the \$60,000 guaranteed payment from Grizzly Partners for management services. Grizzly Partners deducts the \$60,000. Jamie reports \$60,000 of ordinary income, and it is self-employment income to her, even if Grizzly Partners has a loss for the year.
 
@@ -416,11 +429,11 @@ A guaranteed payment is ordinary income to the partner whether or not the partne
 
 ### Health insurance premiums paid for a partner {/* #health-insurance-premiums-paid-for-a-partner */}
 
-A partner is not an employee of the partnership, so the exclusion an employee gets for health insurance paid by an employer does not apply. When a partnership pays accident and health insurance premiums for a partner in return for services, without regard to its income, the premiums are a **guaranteed payment** (Rev. Rul. 91-26). The partnership deducts them in computing ordinary business income, and the partner includes them in gross income and in self-employment income, along with any other guaranteed payment.
+A partner is not an employee of the partnership, so the exclusion an employee gets for health insurance paid by an employer does not apply. When a partnership pays accident and health insurance premiums for a partner in return for services, without regard to its income, the premiums are a **guaranteed payment**. The partnership deducts them in computing ordinary business income, and the partner includes them in gross income and in self-employment income, along with any other guaranteed payment.
 
 <Picture name="doctor" />
 
-The partner usually gets the income tax back through the **self-employed health insurance deduction** (§162(l)), an adjustment in computing AGI. The deduction cannot exceed the partner's earned income from the partnership, and it is not allowed for any month in which the partner could join a subsidized health plan offered by an employer of the partner or of the partner's spouse. A partner who cannot take it may count the premiums only as a medical expense, deductible as an itemized deduction to the extent his or her medical expenses exceed 7.5% of AGI. Either way, the deduction does not reduce self-employment income, so the premiums still bear self-employment tax.
+The partner usually gets the income tax back through the **self-employed health insurance deduction**, an adjustment in computing AGI. The deduction cannot exceed the partner's earned income from the partnership, and it is not allowed for any month in which the partner could join a subsidized health plan offered by an employer of the partner or of the partner's spouse. A partner who cannot take it may count the premiums only as a medical expense, deductible as an itemized deduction to the extent his or her medical expenses exceed 7.5% of AGI. Either way, the deduction does not reduce self-employment income, so the premiums still bear self-employment tax.
 
 > **Example:** Grizzly Partners pays \$12,000 of health insurance premiums for Jamie for her services, on top of her \$60,000 guaranteed payment. Grizzly deducts both, and Jamie's K-1 shows \$72,000 of guaranteed payments, all of it gross income and self-employment income to her. She has no other coverage available, so she also deducts the \$12,000 in computing AGI, which offsets the \$12,000 of premiums included in her income.
 
@@ -495,7 +508,7 @@ The legal fees for the partnership agreement and the accounting fees for setting
 
 <Picture name="gerald-mail" />
 
-Partners may claim the **§199A QBI deduction** of up to **20%** of the qualified business income that flows through from the partnership. The One Big Beautiful Bill Act (OBBBA, P.L. 119-21) made the deduction permanent. It is computed on each partner's own return, using QBI, W-2 wage, and property information from the K-1. A partner's **guaranteed payments are not QBI**.
+Partners may claim the **§199A QBI deduction** of up to **20%** of the qualified business income that flows through from the partnership. OBBBA made the deduction permanent. It is computed on each partner's own return, using QBI, W-2 wage, and property information from the K-1. A partner's **guaranteed payments are not QBI**.
 
 For partners with taxable income above the threshold, the deduction can be limited by the W-2 wages the partnership paid, by the unadjusted basis of its qualified property, and by whether the business is a **specified service trade or business (SSTB)**. See [Adjustments and Deductions](../taxation-of-individuals/adjustments-and-deductions.md) for the full computation.
 
@@ -617,7 +630,7 @@ Losses suspended for lack of basis are **lost** if the partner sells or otherwis
 
 <Picture name="hurdles" />
 
-Order matters within the year. Outside basis is first increased by the year's income items and any increase in the partner's share of liabilities, then reduced by distributions, including deemed distributions from a decrease in liabilities, and by the partner's share of nondeductible expenses, such as fines (Reg. §1.704-1(d)(2)). Losses come last. They are deductible only against the basis that remains, so a distribution or a nondeductible expense in a loss year can push part of the loss into the suspended carryforward.
+Order matters within the year. Outside basis is first increased by the year's income items and any increase in the partner's share of liabilities, then reduced by distributions, including deemed distributions from a decrease in liabilities, and by the partner's share of nondeductible expenses, such as fines. Losses come last. They are deductible only against the basis that remains, so a distribution or a nondeductible expense in a loss year can push part of the loss into the suspended carryforward.
 
 In the example, suppose that Jamie had also taken a \$5,000 cash distribution during the year. It would have used up \$5,000 of her \$15,000 of basis first. She could then have deducted only \$10,000 of the loss, and \$12,000 would have been suspended.
 
@@ -633,7 +646,7 @@ stack max=22000 With a $5,000 distribution
 - (hatch) 12000 $12,000 ;; Suspended
 ```
 
-A loss that passes the basis test must then clear the at-risk limit (§465), the passive activity limit (§469), and the excess business loss limit (§461(l)), in that order. See [Loss Limitations](../taxation-of-individuals/loss-limitations.md).
+A loss that passes the basis test must then clear the at-risk limit, the passive activity limit, and the excess business loss limit (\$256,000 single / \$512,000 MFJ for 2026; \$264,000 / \$528,000 for 2027), in that order. See [Loss Limitations](../taxation-of-individuals/loss-limitations.md).
 
 <MultipleChoice id="MCQ-REG-00706">
 
@@ -656,7 +669,7 @@ Jamie's basis is increased by the \$8,000 increase in her share of liabilities a
 
 ## Self-employment tax {/* #self-employment-tax */}
 
-A general partner's distributive share of ordinary business income is **self-employment income**, and so is any guaranteed payment for services. A **limited partner's** distributive share is generally not self-employment income, although guaranteed payments for services still are.
+A general partner's distributive share of ordinary business income is **self-employment income**, and so is any guaranteed payment for **services**. A guaranteed payment for the **use of capital** is ordinary income to the partner, **not** self-employment income. A **limited partner's** distributive share is generally not self-employment income, although guaranteed payments for services still are.
 
 In the Grizzly Partners example, Jamie's self-employment income is her \$100,000 share of ordinary business income plus her \$60,000 guaranteed payment, or \$160,000, and Sarah's is her \$100,000 share. Their shares of the capital gain are not self-employment income.
 
@@ -681,7 +694,7 @@ A general partner's self-employment income is his distributive share of ordinary
 
 <Picture name="apartments" />
 
-A general partner's self-employment income comes from the partnership's trade or business, not from everything on the K-1. Even for a general partner who works full time in the business, three kinds of income are left out (§1402(a)):
+A general partner's self-employment income comes from the partnership's trade or business, not from everything on the K-1. Even for a general partner who works full time in the business, three kinds of income are left out:
 
 - Rents from real estate, unless the partnership is a real estate dealer or provides hotel-type services
 - Interest and dividends on the partnership's investments
@@ -718,7 +731,7 @@ Her share of ordinary business income includes \$3,000 of Section 1245 recapture
 - \$101,000
   > This counts the net rental real estate income. Rents from real estate are excluded from self-employment income unless the partnership is a dealer.
 
-A general partner's self-employment income is the share of ordinary business income plus guaranteed payments for services, with the §1402(a) exclusions removed. The \$3,000 of recapture is gain on the sale of equipment, which is not inventory, so it comes out of the \$48,000: \$48,000 - \$3,000 + \$50,000 = \$95,000. The rental real estate income, the interest, and the §1231 gain are excluded entirely. Schedule SE then multiplies the \$95,000 by 92.35%.
+A general partner's self-employment income is the share of ordinary business income plus guaranteed payments for services, with the statutory exclusions (rents, investment income, and property gains) removed. The \$3,000 of recapture is gain on the sale of equipment, which is not inventory, so it comes out of the \$48,000: \$48,000 - \$3,000 + \$50,000 = \$95,000. The rental real estate income, the interest, and the §1231 gain are excluded entirely. Schedule SE then multiplies the \$95,000 by 92.35%.
 
 </MultipleChoice>
 
@@ -837,6 +850,24 @@ In a liquidating distribution, cash reduces outside basis first. Inventory and u
 
 A general partnership combines pass-through taxation with management flexibility, at the cost of unlimited liability for the partners. On the exam, the recurring themes are separately stated items, guaranteed payments, basis (including liability shares), the loss limits, SE tax, and the treatment of distributions.
 
+## Summary {/* #summary */}
+
+| Topic | General Partnership Rule |
+| --- | --- |
+| Return and due date | Form 1065 (information return); calendar-year due date is **March 15** (six-month extension to September 15); Schedule K-1 to each partner |
+| Required tax year | 3-step hierarchy: (1) majority-interest partners (>50%), (2) principal partners (5% or more) sharing a year, (3) least aggregate deferral |
+| Formation and basis | No gain or loss on property contributed for a partnership interest; carryover inside and outside basis; services for a capital interest are ordinary income at FMV |
+| Ordinary vs. separately stated | Page 1 nets trade or business items; capital gains/losses, Section 1231, dividends/interest, charitable gifts, and Section 179 flow separately on Schedule K |
+| Nondeductible items | Penalties, entertainment, 50% of client meals, and (from 2026) 100% of employer-convenience on-premises meals reduce outside basis without a deduction |
+| Guaranteed payments | Deductible on Form 1065 page 1, ordinary income to partner; **services** are subject to SE tax (line 4a), **use of capital** is not SE income (line 4b); excluded from QBI |
+| Partner health insurance | Deducted as a guaranteed payment by the partnership; included in partner income; eligible for above-the-line self-employed health insurance deduction |
+| Org / start-up / syndication | Up to \$5,000 each for organizational and start-up costs (phased out dollar for dollar above \$50,000), remainder amortized over 180 months; syndication costs never deductible |
+| QBI (Section 199A) | Up to 20% deduction claimed by partners (made permanent by OBBBA); guaranteed payments are excluded from QBI |
+| Outside basis (BASE) | Beginning + contributions + income + debt share increases - distributions - debt share decreases - nondeductible expenses - losses (never below \$0) |
+| Loss limits (in order) | (1) Outside basis, (2) At-risk, (3) Passive activity, (4) Excess business loss (\$256,000/\$512,000 for 2026; \$264,000/\$528,000 for 2027) |
+| Self-employment tax | General partners pay SE tax on ordinary business income and guaranteed payments for services; excludes rentals, interest, dividends, capital/Section 1231 gains, and guaranteed payments for capital |
+| Distributions | Current: generally tax free, property takes carryover basis capped at outside basis, no loss recognized. Liquidating: outside basis shifts to distributed property; loss only if cash, unrealized receivables, and inventory are received |
+
 ## Review Questions {/* #review-questions */}
 
 These questions review the whole chapter. Some combine rules from more than one section.
@@ -852,7 +883,7 @@ Panda Partners, a general partnership, owes \$45,000 to a bank. Dana joins the p
 - \$65,000
   > This adds Dana's share of the liabilities but does not subtract the \$30,000 mortgage the partnership assumed. Relief of her own debt is treated as a cash distribution to her.
 - \$75,000
-  > This starts from the land's \$80,000 fair market value. Under §721, Dana's basis carries over from the land's \$40,000 adjusted basis.
+  > This starts from the land's \$80,000 fair market value. Dana's basis carries over from the land's \$40,000 adjusted basis.
 
 After the contribution, Panda's liabilities are the \$45,000 bank loan plus the \$30,000 mortgage it assumed, or \$75,000, and Dana's one-third share is \$25,000. Her basis is the land's \$40,000 adjusted basis, less the \$30,000 of her own debt the partnership assumed, plus her \$25,000 share of all partnership liabilities: \$35,000. The net decrease in her liabilities, \$5,000, is a deemed distribution that does not exceed her basis, so she recognizes no gain.
 

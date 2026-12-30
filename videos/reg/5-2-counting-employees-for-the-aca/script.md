@@ -86,8 +86,8 @@ Let's count for a made-up company. [ti1] Polar Inc. runs four cafes. [fpp] In ev
 
 ```screen
 # 42 is under 50, but __@ti1=yellow the count is not done__
-[left 38]
-image hourjar 1:1 w=480
+[left 44]
+image aca-fte-scale 3:2 w=540
 [right]
 big @cn The 24 part-timers __@cn2* count, too__
 list plain
@@ -203,9 +203,10 @@ list ticks
 - (v@av3) __@av4* The average__ of the year
 - (x@mis) The __@ms2=yellow busiest month__
 - (x@dcm) The __@dc2=yellow last month__
+text @sea __@se2* Seasonal exception__: over 50 for __@se3 120 days or fewer__ // only from seasonal workers? __@se4 Not an ALE__.
 ```
 
-Now change one fact. Say the part-timers come in only [ti1] for the holidays, [oct] from October to December. [oth] For the other nine months, Polar has just [ot2] its 42 full-time people. [bsy] For those three, the count is [bs2] 52, and that's over the line. So is it large? [avg] The law takes [ti2] the average of all twelve months. [m9] Nine months at 42, [m3] and three at 52. [s1] They add up to [s1x] 534, [s2] and over twelve months, that's [s2x] 44 and a half. [not] So this time, Polar is [ti3] not a large employer. [av3] What counts is [av4] the average. [mis] The mistake is to use [ms2] the busiest month, [dcm] or [dc2] the last one.
+Now change one fact. Say the part-timers come in only [ti1] for the holidays, [oct] from October to December. [oth] For the other nine months, Polar has just [ot2] its 42 full-time people. [bsy] For those three, the count is [bs2] 52, and that's over the line. So is it large? [avg] The law takes [ti2] the average of all twelve months. [m9] Nine months at 42, [m3] and three at 52. [s1] They add up to [s1x] 534, [s2] and over twelve months, that's [s2x] 44 and a half. [not] So this time, Polar is [ti3] not a large employer. [av3] What counts is [av4] the average. [mis] The mistake is to use [ms2] the busiest month, [dcm] or [dc2] the last one. [sea] There's also a [se2] seasonal worker exception: if a company exceeds 50 for [se3] 120 days or fewer solely because of seasonal workers, it's [se4] not an {ALE|A L E}.
 
 ## What if it offers nothing? (none)
 
@@ -232,7 +233,7 @@ table Polar Inc. offers nothing | Employees
 - @p2 The __@p2x first 30__ are free | (30)
 - (total) @p3 It pays for | ((@p12 12))
 eq @p4 12 × ((@p4x=black $3,340)) | @p5 = ((@p5x $40,080))
-text @nof The 10 FTEs are __@no2=yellow* not in this count__
+text @nof The 10 FTEs are __@no2=yellow* not in this count__. // For 2027, the rate rises to __@r27 $3,780__.
 --- @n95
 # How many have to __@ti3 get an offer__?
 stack max=100 Full-time employees
@@ -241,7 +242,7 @@ stack max=100 Full-time employees
 text @els With fewer, it counts as __@el2=yellow* no offer__
 ```
 
-Back to the Polar that counted 52. It's 2026, and Polar [ti1] offers no coverage at all. Does it owe something? Ask three questions. [s1] Is it [s1x] an {ALE|A L E}? Yes. [s2] Did it leave out [s2x] its full-time employees? Yes. [s3] And did at least one of them [s3x] get a tax credit for buying coverage somewhere else? Only then [s4] does it owe a payment. [exc] So it all starts with [ti2] one person. [mar] An exchange is [ma2] a marketplace for health insurance. [buy] One [bu2] full-time employee buys coverage there, [get] and gets the [ge2] premium tax credit. [pay] Then Polar pays for nearly everyone. [p1] It has [p42] 42 full-time employees. [p2] [p2x] The first 30 are free, [p3] and that leaves [p12] 12. [p4] The amount for 2026 is [p4x] $3,340 each, [p5] so it owes [p5x] $40,080 for the year. [nof] Notice that the ten equivalents [no2] aren't in there. [n95] And what if Polar covers some people, but not all? [ti3] The offer has to reach [n95x] at least 95% of them, and [dep] their dependents. [els] Below that, it's treated as [el2] no offer.
+Back to the Polar that counted 52. It's 2026, and Polar [ti1] offers no coverage at all. Does it owe something? Ask three questions. [s1] Is it [s1x] an {ALE|A L E}? Yes. [s2] Did it leave out [s2x] its full-time employees? Yes. [s3] And did at least one of them [s3x] get a tax credit for buying coverage somewhere else? Only then [s4] does it owe a payment. [exc] So it all starts with [ti2] one person. [mar] An exchange is [ma2] a marketplace for health insurance. [buy] One [bu2] full-time employee buys coverage there, [get] and gets the [ge2] premium tax credit. [pay] Then Polar pays for nearly everyone. [p1] It has [p42] 42 full-time employees. [p2] [p2x] The first 30 are free, [p3] and that leaves [p12] 12. [p4] The amount for 2026 is [p4x] $3,340 each, [p5] so it owes [p5x] $40,080 for the year. [nof] Notice that the ten equivalents [no2] aren't in there. For 2027, that rate rises to [r27] $3,780. [n95] And what if Polar covers some people, but not all? [ti3] The offer has to reach [n95x] at least 95% of them, and [dep] their dependents. [els] Below that, it's treated as [el2] no offer.
 
 ## What if the offer costs too much? (costly)
 
@@ -252,8 +253,8 @@ image bills 1:1 w=470
 [right]
 big @mad Polar Inc. made an offer, but
 list plain
-- @una It is __@un4* not affordable__
-- @min Or it covers too little: // it is below __@mi2* minimum value__
+- @una __@un4* Not affordable__: self-only cost over // __@af6 9.96%__ (2026) or __@af7 10.22%__ (2027)
+- @min Below __@mi2* minimum value__: plan pays // under __@mv6* 60%__ of expected costs
 text @who Then it pays only for the people // who __@wh2* got the tax credit__
 --- @cha
 # Each one costs __@ti2 $5,010__, up to a limit
@@ -264,10 +265,10 @@ chart h=520 x=0..12 y=0..60000:20000 $ xt="0 0, 3 3 people, 8 8 people"
 - @lim dot green 8,40080 at=6.1,46000 ;; $40,080
 --- @cap
 # The second is never more than __@ti3* the first__
-table Got the tax credit | At $5,010 each | Polar Inc. pays
+table Got the tax credit | At $5,010 each (2026) | Polar Inc. pays
 - @c1 3 people | $15,030 | ((@c1x $15,030))
 - @c2 10 people | ((@c2x=black $50,100)) | @c3 ((@c3x $40,080))
-text @nst And an employer __@ns2=yellow* never owes both__
+text @nst An employer __@ns2=yellow* never owes both__. // For 2027, this rate rises to __@b27 $5,670__.
 --- @how
 # How does the IRS know? __@ti4 Two forms__
 [left 38]
@@ -280,7 +281,7 @@ list plain
 - @ans Polar Inc. gets __@an2* at least 90 days__ // to answer it
 ```
 
-Now say Polar does make an offer. There's [ti1] a second payment, [mad] for an offer that [una] [un4] isn't affordable, [min] or that covers too little. The law calls that below [mi2] minimum value. [who] This one counts only the people who [wh2] got the tax credit. [cha] The amount per person is higher, [ti2] $5,010 for 2026. [t3] If three people get the credit, that's $15,030. [lim] At eight people, it reaches $40,080, and there it stops, [t10] even if more people get the credit. [cap] That's because a company that made an offer never pays more than [ti3] it would for no offer at all. [c1] So for three people, Polar pays [c1x] the full amount. [c2] For ten, it would be [c2x] $50,100, [c3] but the limit comes in, and it pays [c3x] $40,080. [nst] And it [ns2] never owes both payments. It's one or the other. [how] How would the IRS know? Every large employer files [ti4] two forms, [fms] [fm2] {1094-C|ten ninety-four C} and {1095-C|ten ninety-five C}, that [fm3] say who got an offer. [six] From then on, the IRS has [sx2] six years to ask for a payment. [ltr] The first letter only [lt2] proposes one, [ans] and Polar gets [an2] at least 90 days to answer.
+Now say Polar does make an offer. There's [ti1] a second payment, [mad] for an offer that [una] [un4] isn't affordable, meaning self-only coverage costs more than [af6] 9.96% of household income for 2026, or [af7] 10.22% for 2027, [min] or that falls below [mi2] minimum value, where the plan covers less than [mv6] 60% of expected medical costs. [who] This one counts only the people who [wh2] got the tax credit. [cha] The amount per person is higher, [ti2] $5,010 for 2026. [t3] If three people get the credit, that's $15,030. [lim] At eight people, it reaches $40,080, and there it stops, [t10] even if more people get the credit. [cap] That's because a company that made an offer never pays more than [ti3] it would for no offer at all. [c1] So for three people, Polar pays [c1x] the full amount. [c2] For ten, it would be [c2x] $50,100, [c3] but the limit comes in, and it pays [c3x] $40,080. [nst] And it [ns2] never owes both payments. For 2027, that per-person rate rises to [b27] $5,670. [how] How would the IRS know? Every large employer files [ti4] two forms, [fms] [fm2] {1094-C|ten ninety-four C} and {1095-C|ten ninety-five C}, that [fm3] say who got an offer. [six] From then on, the IRS has [sx2] six years to ask for a payment. [ltr] The first letter only [lt2] proposes one, [ans] and Polar gets [an2] at least 90 days to answer.
 
 ## The credit that starts it (ptc)
 

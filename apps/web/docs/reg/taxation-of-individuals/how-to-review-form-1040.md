@@ -118,7 +118,7 @@ Nico's draft 2026 return reports only the \$52,000 of wages on his Form W-2. His
 - [o] \$54,050
   > Gross income includes the wages, the cash tips, and the staking rewards, none of which needs a form to be taxable. The gift is excluded.
 - \$57,050
-  > This includes the gift from his grandmother. Gifts are excluded from gross income under §102.
+  > This includes the gift from his grandmother. Gifts are excluded from gross income.
 
 A missing Form 1099 is never a reason to leave income off the return. Cash tips are compensation whether or not they were reported to the employer, and staking rewards are ordinary income when received, even though no Form 1099-DA reports them. Gross income is \$52,000 + \$1,800 + \$250 = \$54,050. The gift is excluded, so it does not appear on the return at all.
 
@@ -169,7 +169,7 @@ stack max=35305 The contractor's Form 1099: $35,305
 - (hatch) 21380 $21,380 ;; "Cash," with no records
 ```
 
-Congress has since written a rule of its own. When a taxpayer reasonably disputes a form in court and has cooperated fully with the IRS, the IRS must bring "reasonable and probative information" beyond the form itself ([26 U.S.C. 6201(d)](https://www.law.cornell.edu/uscode/text/26/6201)).
+Congress has since written a rule of its own. When a taxpayer reasonably disputes a form in court and has cooperated fully with the IRS, the IRS must bring "reasonable and probative information" beyond the form itself ([the Internal Revenue Code](https://www.law.cornell.edu/uscode/text/26/6201)).
 
 Neither rule makes it safe to ignore a form. The painter still owed tax on the \$3,125, and lost a deduction for \$7,462 of supplies because there were no receipts. When a form is wrong, the taxpayer takes four steps:
 
@@ -356,13 +356,13 @@ The One Big Beautiful Bill Act (OBBBA) shows up on several forms. **Schedule 1-A
 A taxpayer received each of the following in 2026. Which of them is excluded from gross income but must still be reported on Form 1040?
 
 - A cash gift from a parent
-  > Gifts are excluded under §102 and are not reported on the recipient's Form 1040. A large gift may require the donor to file a gift tax return.
+  > Gifts are excluded from gross income and are not reported on the recipient's Form 1040. A large gift may require the donor to file a gift tax return.
 - Life insurance proceeds paid at death
-  > Life insurance proceeds paid because of the insured's death are excluded under §101 and do not appear on Form 1040. Only a taxable part, such as interest on proceeds paid in installments, is reported.
+  > Life insurance proceeds paid because of the insured's death are excluded from gross income and do not appear on Form 1040. Only a taxable part, such as interest on proceeds paid in installments, is reported.
 - Damages received for a broken leg
-  > Compensatory damages for a physical injury are excluded under §104(a)(2) and are not reported on Form 1040.
+  > Compensatory damages for a physical injury are excluded from gross income and are not reported on Form 1040.
 - [o] Interest on bonds issued by a city
-  > Municipal bond interest is excluded under §103, but it is reported on its own line, outside total income, because it counts in provisional income for taxing Social Security benefits.
+  > Municipal bond interest is excluded from federal income tax, but it is reported on its own line, outside total income, because it counts in provisional income for taxing Social Security benefits.
 
 All four items are excluded from gross income. Only tax-exempt interest is still reported: the amount in box 8 of Form 1099-INT goes on line 2a, which is not part of total income. It is reported because it counts in provisional income when Social Security benefits are taxed. Gifts, life insurance paid at death, and physical injury damages are not reported at all, so a reviewer who finds one of them on Schedule 1 should take it off.
 
@@ -516,7 +516,7 @@ Fay was 67 on her annuity starting date, so the table gives 210 expected payment
 
 <Picture name="cash" />
 
-Many 401(k) plans let participants borrow from their own accounts. A loan within the limits of §72(p), generally no more than the lesser of \$50,000 or the greater of half the vested balance or \$10,000, and repaid in level installments within five years, is not a distribution when it is made. It can become one in two ways, and Form 1099-R reports each with its own code in box 7, even though the participant receives no cash.
+Many 401(k) plans let participants borrow from their own accounts. A loan within the statutory limits, generally no more than the lesser of \$50,000 or the greater of half the vested balance or \$10,000, and repaid in level installments within five years, is not a distribution when it is made. It can become one in two ways, and Form 1099-R reports each with its own code in box 7, even though the participant receives no cash.
 
 If the participant stops paying and does not catch up by the end of the plan's cure period, the unpaid balance is a **deemed distribution**, reported with code L. It is taxable, it bears the 10% additional tax if the participant is under 59½ and no exception applies, and it cannot be rolled over.
 
@@ -1159,7 +1159,7 @@ Code G is a direct rollover, and moving money from a 401(k) plan to a traditiona
 
 <Picture name="piano-tuner" />
 
-Linus asks the school for a corrected form and reports what he earned. The \$850 from neighbors came with no form, and it is income all the same. For payments made in 2026, a business generally files a Form 1099-NEC or 1099-MISC only when it pays someone \$2,000 or more in the year, up from \$600 ([26 U.S.C. 6041](https://www.law.cornell.edu/uscode/text/26/6041)). The \$2,000 is adjusted for inflation for payments made after 2026. And a neighbor who pays for a personal service files nothing at all. So more income than before comes with no form.
+Linus asks the school for a corrected form and reports what he earned. The \$850 from neighbors came with no form, and it is income all the same. For payments made in 2026, a business generally files a Form 1099-NEC or 1099-MISC only when it pays someone \$2,000 or more in the year, up from \$600 ([the Internal Revenue Code](https://www.law.cornell.edu/uscode/text/26/6041)). The \$2,000 is adjusted for inflation for payments made after 2026. And a neighbor who pays for a personal service files nothing at all. So more income than before comes with no form.
 
 | Schedule C | Draft | Corrected |
 |---|---:|---:|
@@ -1430,6 +1430,6 @@ Pam's 2026 Form 1099-G reports \$9,000 of unemployment compensation in box 1 and
 - [o] \$20,000
   > Gross income includes the full unemployment compensation, the full gambling winnings, and the punitive damages. Only the compensatory damages are excluded.
 
-Unemployment compensation is taxable in full, so the \$9,000 in box 1 is income, and the \$900 withheld is credited as a payment. The \$6,000 of gambling winnings goes on Schedule 1 in full; the \$4,000 of losses can only be an itemized deduction, at 90% and limited to winnings. The \$10,000 of compensatory damages for the dog bite is excluded under §104(a)(2), but the \$5,000 of punitive damages is taxable. Gross income is \$9,000 + \$6,000 + \$5,000 = \$20,000.
+Unemployment compensation is taxable in full, so the \$9,000 in box 1 is income, and the \$900 withheld is credited as a payment. The \$6,000 of gambling winnings goes on Schedule 1 in full; the \$4,000 of losses can only be an itemized deduction, at 90% and limited to winnings. The \$10,000 of compensatory damages for the dog bite is excluded as physical-injury damages, but the \$5,000 of punitive damages is taxable. Gross income is \$9,000 + \$6,000 + \$5,000 = \$20,000.
 
 </MultipleChoice>

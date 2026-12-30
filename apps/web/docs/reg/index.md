@@ -61,9 +61,9 @@ REG tests the first three skill levels. Remembering and Understanding is concent
 | Analysis | 25%-35% |
 | Evaluation | Not tested in REG |
 
-:::note[Testing in 2026?]
+:::note[What Changed for the 2027 Blueprint]
 
-You can use this book as is. The REG blueprint structure, content areas, and weights for 2027 are the same as for 2026. The only change to a task is that the capital gains task now names digital assets (alongside stocks and bonds) as an example of an investment whose sale you may need to report. The tax law tested is also largely the same: the provisions of the One Big Beautiful Bill Act (OBBBA, P.L. 119-21) with 2024 or 2025 effective dates have been eligible for testing since July 1, 2026, and this book teaches that law. Later changes become eligible on the schedule described below. For a section-by-section summary, see the [2027 blueprint guide](/blueprint/2027).
+The REG blueprint keeps the same five content areas and weights in 2027. The one task update explicitly names **digital assets** (alongside stocks and bonds) in the capital gains and losses task. On the tax-law side, the One Big Beautiful Bill Act (OBBBA) provisions with 2024 or 2025 effective dates (and provisions effective for tax years beginning after December 31, 2025) have been eligible for testing since July 1, 2026, and this book teaches that law throughout. For a section-by-section summary, see the [2027 blueprint guide](/blueprint/2027).
 
 :::
 
@@ -79,7 +79,7 @@ The REG blueprint lists a few assumptions that shape how this book teaches tax:
 
 When does a new law become eligible? Under the AICPA's policy on new pronouncements, a change to the Internal Revenue Code or Treasury regulations is eligible for testing in the calendar quarter that begins six months after the later of its effective date or its enactment date. A change to other federal law follows the same six-month rule from its effective date, and a change to a uniform act, such as the UCC, becomes eligible in the calendar quarter that begins one year after a majority of jurisdictions adopt it. Once a change is eligible, the rule it replaced is no longer tested. OBBBA, enacted July 4, 2025, got a special rule: every provision with a 2024 or 2025 effective date (which the AICPA reads to include provisions effective on enactment and for tax years beginning after December 31, 2025) became eligible on July 1, 2026, and its other provisions follow the normal six-month rule.
 
-The same rule decides which year's inflation-indexed amounts you will see. A REG question supplies any indexed amount it needs, such as a standard deduction or a phase-out threshold, so you do not have to memorize them. The IRS published most of the 2027 amounts in Rev. Proc. 2026-35 on November 5, 2026. They apply to tax years beginning in 2027, so they become eligible in the quarter that begins July 1, 2027, which, because of the July 1-11 testing pause, means from July 12, 2027. Exams from January 1 through June 30, 2027 use the 2026 amounts. That is why, wherever this book states an indexed figure, it gives both years, such as the Section 179 limit of \$2,560,000 for 2026 and \$2,640,000 for 2027.
+The same rule decides which year's inflation-indexed amounts you will see. A REG question supplies any indexed amount it needs, such as a standard deduction or a phase-out threshold, so you do not have to memorize them. The IRS published most of the 2027 amounts in November 2026. They apply to tax years beginning in 2027, so they become eligible in the quarter that begins July 1, 2027, which, because of the July 1-11 testing pause, means from July 12, 2027. Exams from January 1 through June 30, 2027 use the 2026 amounts. That is why, wherever this book states an indexed figure, it gives both years, such as the Section 179 limit of \$2,560,000 for 2026 and \$2,640,000 for 2027.
 
 ---
 
@@ -105,10 +105,10 @@ Business law questions test whether you can spot the legal issue in a short fact
 |---|---|
 | **Agency** | Formation, actual and apparent authority, ratification, duties of agents and principals, liability to third parties, termination |
 | **Contracts** | Offer and acceptance, consideration, capacity and legality, the Statute of Frauds, performance and discharge, breach and remedies |
+| **Sales Article of the UCC** | Contracts for the sale of goods, risk of loss, warranties, and remedies |
 | **Debtor-Creditor Relationships** | Sureties and guarantors, secured transactions under UCC Article 9, bankruptcy and discharge |
 | **Government Regulation of Business** | Employment taxes, worker classification, the Affordable Care Act, the Foreign Corrupt Practices Act |
 | **Business Structures** | Formation, operation, and termination of partnerships, LLCs, and corporations, and the rights and duties of owners and managers |
-| **Sales Article of the UCC** | Contracts for the sale of goods, risk of loss, warranties, and remedies |
 
 The **Uniform Commercial Code (UCC) Article 2** governs the sale of goods and relaxes several common law contract rules. For example, an acceptance that adds terms can still form a contract. Knowing where the UCC departs from common law is one of the most reliable ways to pick up points in Area II.
 
@@ -129,7 +129,7 @@ When a donor gives property whose fair market value (FMV) is *below* the donor's
 Individual taxation follows Form 1040 from gross income to the final tax:
 
 - **Gross income:** wages, interest, dividends, business income, capital gains, retirement income, and the main exclusions (municipal bond interest, life insurance proceeds, gifts, and inheritances)
-- **Adjustments and deductions:** above-the-line deductions, the standard deduction, itemized deductions (including the state and local tax cap, which OBBBA raised to \$40,000 for 2025 and \$40,400 for 2026, with a phase-down at higher incomes), the charitable changes that start in 2026 (a 0.5%-of-AGI floor for itemizers and a deduction for non-itemizers), the QBI deduction, and the temporary 2025-2028 deductions for qualified tips, qualified overtime, car loan interest, and seniors
+- **Adjustments and deductions:** above-the-line deductions, the standard deduction, itemized deductions (including the state and local tax cap, which OBBBA raised to \$40,000 for 2025, \$40,400 for 2026, and \$40,804 for 2027, with a phase-down at higher incomes), the charitable changes that start in 2026 (a 0.5%-of-AGI floor for itemizers and a cash deduction for non-itemizers), the QBI deduction, and the temporary 2025-2028 deductions for qualified tips, qualified overtime, car loan interest, and seniors
 - **Loss limitations, filing status, tax, and credits:** capital loss limits, basis limits for pass-through losses, filing status and dependents, refundable and nonrefundable credits, the net investment income tax, and estimated tax safe harbors
 - **[How to Review Form 1040](./taxation-of-individuals/how-to-review-form-1040.md):** how to work the software's diagnostic messages, and where each item from a W-2, a 1099, or another information return goes on the 2026 Form 1040
 - **[Review Exercise: Form 1040](./taxation-of-individuals/reviewing-form-1040.md):** two prepared 2026 returns with the software's diagnostic and validation messages, worked through to corrected gross income, AGI, taxable income, and losses, the review tasks the blueprint tests at the Analysis level

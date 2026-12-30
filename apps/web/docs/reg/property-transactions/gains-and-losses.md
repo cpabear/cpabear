@@ -59,7 +59,7 @@ The amount realized is everything Polar receives, less its selling expenses: \$1
 
 ### Capital Assets {/* #capital-assets */}
 
-A **capital asset** is defined by exclusion: every asset a taxpayer holds is a capital asset unless §1221 excludes it. Common capital assets include:
+A **capital asset** is defined by exclusion: every asset a taxpayer holds is a capital asset unless the tax law excludes it. Common capital assets include:
 
 - Stocks, bonds, and other investments
 - Digital assets held as investments
@@ -72,11 +72,11 @@ A **capital asset** is defined by exclusion: every asset a taxpayer holds is a c
 |---|---|
 | Inventory and property held for sale to customers | Merchandise in a store |
 | Accounts and notes receivable from sales or services | Amounts customers owe |
-| Depreciable property and real property used in a trade or business | Equipment and buildings (these are **§1231 assets**) |
+| Depreciable property and real property used in a trade or business | Equipment and buildings (Section 1231 business property, tested in TCP) |
 | Copyrights, artistic works, and (since 2018) patents and inventions held by the person who created them | A novel held by its author |
 | Supplies used in a trade or business | Office supplies |
 
-Business property used for more than a year (§1231 property) is not a capital asset, but a net §1231 gain for the year is taxed as a long-term capital gain, while a net §1231 loss is fully deductible as an ordinary loss.
+Depreciable property and real property used in a trade or business for more than a year (Section 1231 property) are not capital assets. On disposition, a net gain on those assets can qualify for long-term capital gain rates (subject to ordinary-income depreciation recapture under Sections 1245 and 1250), while a net loss is deductible as an ordinary loss. Dispositions of depreciable business property, Section 1231 netting, and depreciation recapture rules are tested in TCP rather than REG (see [Gains and Losses on Asset Disposition](../../tcp/property-transactions/gains-and-losses-on-asset-disposition.md)).
 
 <MultipleChoice id="MCQ-REG-00290">
 
@@ -92,15 +92,15 @@ Ray owns and runs a furniture store as a sole proprietor. During the current yea
 What is the total gain from the sale of capital assets?
 
 - [o] \$9,000
-  > Only the stock and the painting are capital assets. The truck is §1231 property used in the business, and the sofas are inventory.
+  > Only the stock and the painting are capital assets. The truck is depreciable business property (Section 1231 property, tested in TCP), and the sofas are inventory.
 - \$13,000
-  > This adds the delivery truck's gain. Depreciable property used in a trade or business is excluded from capital assets; the truck is §1231 property.
+  > This adds the delivery truck's gain. Depreciable property used in a trade or business is excluded from capital assets.
 - \$24,000
   > This adds the inventory's gain because the sofas were held for more than a year. Property held for sale to customers is never a capital asset, however long it is held.
 - \$28,000
   > This treats every asset held for more than a year as a capital asset. The holding period sets whether a capital gain is long-term or short-term, not whether the asset is capital.
 
-Every asset is a capital asset unless §1221 excludes it. The Polar stock is an investment and the painting is personal-use property, so both are capital assets: \$6,000 + \$3,000 = \$9,000. The delivery truck is depreciable property used in a trade or business (§1231 property), and the sofas are inventory held for sale to customers, so neither is a capital asset. The painting's gain is a collectibles gain taxed at up to 28%, but it is still a capital gain.
+Every asset is a capital asset unless the tax law excludes it. The Polar stock is an investment and the painting is personal-use property, so both are capital assets: \$6,000 + \$3,000 = \$9,000. The delivery truck is depreciable property used in a trade or business (Section 1231 business property, whose disposition and recapture rules are tested in TCP), and the sofas are inventory held for sale to customers, so neither is a capital asset. The painting's gain is a collectibles gain taxed at up to 28%, but it is still a capital gain.
 
 </MultipleChoice>
 
@@ -197,7 +197,7 @@ An owner who works for a small company often has two reasons to lend it money: t
 
 The president of a family construction company owned 44% of it, worked there six to eight hours a week, and was paid \$12,000 a year. In 1962 the company could not finish two projects, and he had to pay its bonding company about \$162,000. He deducted that as a business bad debt and said that he had promised it only to protect his job. In 1972 the [Supreme Court](https://static.case.law/us/405/html/0093-01.html) ruled for the government. A small salary could not explain so large a risk by someone who had also bought shares in the company and lent it money. When an owner's main reason is to protect an investment, the loss is a nonbusiness bad debt: a short-term capital loss, with the \$3,000 limit described below.
 
-Under today's law, even winning would get him no deduction. An employee's business bad debt is a miscellaneous itemized deduction, which individuals can no longer take (§67(h)). The ordinary loss is for someone who runs a business, such as a shop owner who lends money to a supplier to keep the shop going.
+Under today's law, even winning would get him no deduction. An employee's business bad debt is a miscellaneous itemized deduction, and miscellaneous itemized deductions are permanently disallowed. The ordinary loss is for someone who runs a business, such as a shop owner who lends money to a supplier to keep the shop going.
 
 <MultipleChoice id="MCQ-REG-01450">
 
@@ -258,25 +258,29 @@ A holding period begins the day after the property is acquired and includes the 
 
 A **digital asset** is a digital representation of value recorded on a cryptographically secured ledger, such as a blockchain. The term covers cryptocurrency, stablecoins, and non-fungible tokens (NFTs). The 2027 REG blueprint names digital assets, alongside stocks and bonds, as investments whose sale you may need to report.
 
-**Property, not currency.** For federal tax purposes, digital assets are **property**. A digital asset held as an investment is a **capital asset**, so its sale produces a capital gain or loss, long-term if the taxpayer held it for **more than one year**. Basis is generally the cost in U.S. dollars plus fees, tracked wallet by wallet (see [Determination of Basis](./determination-of-basis.md#digital-assets)). An NFT that represents a collectible, such as a piece of art, can be a **collectible** taxed at up to 28%.
+**Property, not currency.** For federal tax purposes, digital assets are **property**. A digital asset held as an investment is a **capital asset**, so its disposition produces a capital gain or loss: short-term if held one year or less, and long-term if held **more than one year**. Cost basis is generally the U.S. dollar amount paid plus acquisition fees, tracked **wallet by wallet** (or account by account) starting January 1, 2025, using FIFO within that wallet or account unless specific units are identified contemporaneously. Gifted digital assets follow the carryover and dual-basis rules (with holding-period tacking when carryover basis applies), and inherited digital assets step up or down to fair market value at death and are automatically long-term (see [Determination of Basis](./determination-of-basis.md#digital-assets)). An NFT that represents a collectible, such as a piece of art, can be a **collectible** taxed at up to 28%.
 
-**What triggers a gain or loss.** A taxpayer recognizes gain or loss when they:
+**What triggers a gain or loss.** A taxpayer recognizes capital gain or loss when they:
 
-- **Sell** a digital asset for U.S. dollars or another currency
-- **Exchange** one digital asset for another
+- **Sell** a digital asset for U.S. dollars or another fiat currency
+- **Exchange** (swap) one digital asset for another digital asset
 - **Use** a digital asset to pay for goods or services
+
+<RealExample logos="papa-johns" title="Bitcoin Pizza Day (Papa John's)">
 
 <Picture name="two-pizzas" />
 
-The third one is easy to miss. In May 2010, a member of an online bitcoin forum offered 10,000 bitcoins for a couple of large pizzas, and soon [reported that the trade was done](https://bitcointalk.org/index.php?topic=137.0). Under today's rule, a trade like that is a sale of the coins: the buyer's gain or loss is what the pizzas are worth, less what the coins cost.
+Spending cryptocurrency on everyday items is an easy taxable event to miss. In May 2010, a programmer on an online bitcoin forum offered 10,000 bitcoins for two large Papa John's pizzas, and four days later [reported that the trade was done](https://bitcointalk.org/index.php?topic=137.0). Under today's property rules, paying for goods or services with digital assets is a taxable disposition, just as if the buyer sold the coins for cash and spent the cash on the pizzas. The buyer recognizes a capital gain or loss equal to the fair market value of the pizzas received minus the adjusted basis of the coins spent.
 
-Buying a digital asset with dollars, simply holding it, and moving it between one's own wallets or accounts are **not** taxable events. Exchanges of digital assets do not qualify for like-kind treatment, because §1031 applies only to real property. Digital assets received as **payment** for services or as mining or staking rewards are ordinary income at their FMV when received; that amount becomes their basis.
+</RealExample>
 
-**Reporting.** Brokers, such as custodial trading platforms, report sales of digital assets on **Form 1099-DA**. They report **gross proceeds** for sales on or after January 1, 2025, and also report **basis** for sales on or after January 1, 2026 of assets acquired in the account on or after that date. The taxpayer reports each sale on **Form 8949**, which has separate boxes for digital asset transactions (whether or not a Form 1099-DA was received), and carries the totals to **Schedule D**. Form 1040 also asks every filer whether they received or disposed of any digital asset during the year.
+Buying a digital asset with dollars, simply holding it, and transferring it between one's own wallets or accounts are **not** taxable events. Exchanges of digital assets do not qualify for tax-free like-kind exchange treatment, which applies only to real property. Digital assets received as **payment** for services, or as **mining rewards**, **staking rewards**, or **hard-fork airdrops**, are ordinary income at their fair market value when the taxpayer receives dominion and control; that amount becomes their cost basis, and the holding period starts the next day.
+
+**Reporting.** Custodial brokers report sales of digital assets on **Form 1099-DA**. They report **gross proceeds** for sales on or after January 1, 2025, and also report **cost basis** for sales on or after January 1, 2026 of covered assets acquired in the account on or after that date. The taxpayer reports every taxable disposition on **Form 8949**, which has separate boxes for digital asset transactions (whether or not a Form 1099-DA was received), and carries the totals to **Schedule D**. Form 1040 also asks every filer whether they received or disposed of any digital asset during the year.
 
 > **Example:** In March 2025, Derek buys 2 units of a cryptocurrency for \$8,000, including fees, so each unit has a \$4,000 basis. In June 2026, he exchanges 1 unit for an NFT worth \$6,500. The exchange is a taxable disposition. Derek has a **long-term** capital gain of \$6,500 - \$4,000 = **\$2,500**, because he held the unit for more than a year. His basis in the NFT is \$6,500, and its holding period starts the day after the exchange.
 
-Under current law, the **wash sale rule** applies only to stock and securities. It does not reach digital assets that are not securities, such as bitcoin, so a loss on selling and quickly rebuying such an asset is not disallowed by §1091.
+**Wash sale rule.** Under current law, the **wash sale rule** applies only to stock and securities. It does not currently reach digital assets that are not securities, such as bitcoin, so a loss on selling and quickly rebuying such an asset is not disallowed under the wash sale rule.
 
 <MultipleChoice id="MCQ-REG-00293">
 
@@ -306,14 +310,14 @@ Short-term capital gains are taxed at **ordinary income rates**. Long-term capit
 | Maximum Rate | Applies To |
 |---|---|
 | **0%, 15%, or 20%** | Most long-term capital gains, such as stock held more than a year; the rate depends on taxable income, and the breakpoints are indexed |
-| **25%** | Unrecaptured §1250 gain: the part of a gain on depreciable real estate that reflects straight-line depreciation |
+| **25%** | Unrecaptured Section 1250 gain: the part of a gain on depreciable real estate that reflects straight-line depreciation |
 | **28%** | Gains on **collectibles** (art, antiques, coins, stamps, and collectible NFTs) and the taxable part of gain on qualified small business stock |
 
 Higher-income taxpayers may also owe the **3.8% net investment income tax** on capital gains and other investment income.
 
 <Picture name="buys-direct" />
 
-Gain on **qualified small business stock** held by an individual may be partly or fully excluded under §1202. For stock acquired after July 4, 2025, the exclusion is 50% after 3 years, 75% after 4 years, and 100% after 5 years, and the taxable part of a partial exclusion is taxed at up to 28%. Stock acquired after September 27, 2010 and before July 5, 2025 qualifies only if held more than 5 years, and then its gain is fully excluded. Either way, the exclusion is capped per issuing corporation.
+Gain on **qualified small business stock** held by an individual may be partly or fully excluded under Section 1202. For stock acquired after July 4, 2025, the exclusion is 50% after 3 years, 75% after 4 years, and 100% after 5 years, and the taxable part of a partial exclusion is taxed at up to 28%. Stock acquired after September 27, 2010 and before July 5, 2025 qualifies only if held more than 5 years, and then its gain is fully excluded. Either way, the exclusion is capped per issuing corporation.
 
 <MultipleChoice id="MCQ-REG-00294">
 
@@ -340,7 +344,7 @@ Because long-term gains are taxed at different rates, an individual cannot simpl
 
 - **Short-term:** assets held one year or less
 - **28% group:** long-term gains and losses on collectibles and qualified small business stock
-- **25% group:** unrecaptured §1250 gain
+- **25% group:** unrecaptured Section 1250 gain
 - **0/15/20% group:** all other long-term gains and losses
 
 <Picture name="scale" />
@@ -388,7 +392,7 @@ What amounts of her net gain are taxed at maximum rates of 25% and 28%, respecti
 - \$0; \$5,000
   > This applies the \$30,000 loss to the 25% group first. A net loss in the 0/15/20% group offsets the 28% group first, then the 25% group.
 - [o] \$5,000; \$0
-  > The \$30,000 loss wipes out the \$20,000 collectibles gain, and the remaining \$10,000 reduces the \$15,000 unrecaptured §1250 gain to \$5,000.
+  > The \$30,000 loss wipes out the \$20,000 collectibles gain, and the remaining \$10,000 reduces the \$15,000 unrecaptured Section 1250 gain to \$5,000.
 - \$13,000; \$0
   > This first uses \$8,000 of the long-term loss against the short-term gain. Losses net within the long-term groups first; the short-term gain is a separate net gain taxed at ordinary rates.
 - \$15,000; \$20,000
@@ -483,7 +487,7 @@ The short-term items net to a \$5,000 loss (\$2,000 - \$7,000) and the long-term
 
 #### A Year with Little Income {/* #a-year-with-little-income */}
 
-The deduction uses up the carryforward only as far as there is income for it to reduce (§1212(b)(2)). A taxpayer whose taxable income would be zero without it does not waste the loss.
+The deduction uses up the carryforward only as far as there is income for it to reduce. A taxpayer whose taxable income would be zero without it does not waste the loss.
 
 > **Example:** Sam, who is single, has \$14,000 of wages and an \$8,000 net long-term capital loss for 2026. The return deducts \$3,000, for AGI of \$11,000. But the \$16,100 standard deduction is more than the \$14,000 of wages, so Sam would have owed no tax without the \$3,000. None of the loss is used up, and all \$8,000 carries to 2027.
 
@@ -560,7 +564,7 @@ C corporations follow different rules: their capital gains get no preferential r
 
 <Picture name="worthless" />
 
-When stock or a bond held as a capital asset becomes **wholly worthless**, nothing is sold, but §165(g) treats the security as sold for \$0 on the **last day of the tax year** in which it became worthless. The loss is a capital loss, and that deemed sale date, not the day the company failed, ends the holding period, so it can make the loss long-term. A security that has only fallen in value gives no deduction until it is sold or becomes wholly worthless.
+When stock or a bond held as a capital asset becomes **wholly worthless**, nothing is sold, but the tax law treats the security as sold for \$0 on the **last day of the tax year** in which it became worthless. The loss is a capital loss, and that deemed sale date, not the day the company failed, ends the holding period, so it can make the loss long-term. A security that has only fallen in value gives no deduction until it is sold or becomes wholly worthless.
 
 > **Example:** Nina paid \$10,000 for Grizzly Inc. bonds on September 1, 2025. In May 2026, Grizzly is liquidated and the bonds become worthless. They are treated as sold on December 31, 2026, so Nina has a \$10,000 long-term capital loss.
 
@@ -591,11 +595,11 @@ On March 10, 2025, Elena paid \$12,000 for 1,000 shares of Kodiak Corp. stock on
 - As a short-term capital loss for 2026
   > This ends the holding period on February 15, 2026, the date the shares became worthless. The deemed sale date is the last day of the year, December 31, 2026.
 - As an ordinary loss for 2026
-  > Ordinary treatment under §1244 is only for stock bought directly from a small business corporation. Elena bought widely traded shares on an exchange.
+  > Ordinary treatment under Section 1244 is only for stock bought directly from a small business corporation. Elena bought widely traded shares on an exchange.
 - As a capital loss in a later year when sold
   > A wholly worthless security needs no sale. Elena deducts the loss for the year the shares became worthless.
 
-Under §165(g), a security that becomes wholly worthless is treated as sold for \$0 on the last day of the tax year in which it became worthless. Elena's shares are deemed sold on December 31, 2026, so her holding period runs from March 11, 2025, to that date, more than one year. Her \$12,000 loss is a long-term capital loss for 2026. Section 1244 does not apply, because she did not buy the shares from the corporation.
+A security that becomes wholly worthless is treated as sold for \$0 on the last day of the tax year in which it became worthless. Elena's shares are deemed sold on December 31, 2026, so her holding period runs from March 11, 2025, to that date, more than one year. Her \$12,000 loss is a long-term capital loss for 2026. Section 1244 does not apply, because she did not buy the shares from the corporation.
 
 </MultipleChoice>
 
@@ -606,7 +610,7 @@ In 2022, Leo paid \$150,000 for newly issued stock of Sun Bear Co., a manufactur
 - \$3,000
   > This treats the whole \$130,000 loss as a capital loss subject to the \$3,000 limit. Section 1244 makes up to \$100,000 of it an ordinary loss on a joint return.
 - \$53,000
-  > This uses the \$50,000 limit for a single return. On a joint return, up to \$100,000 of a §1244 loss is ordinary.
+  > This uses the \$50,000 limit for a single return. On a joint return, up to \$100,000 of a Section 1244 loss is ordinary.
 - \$100,000
   > This deducts the ordinary part but leaves out the capital part. The \$30,000 above the limit is a capital loss, and \$3,000 of it is deductible this year.
 - [o] \$103,000
@@ -624,7 +628,7 @@ The loss belongs to the year in which the security became worthless, and the inv
 
 <Picture name="magnifier" />
 
-Because the right year can be hard to see, the law gives more time to fix it. A taxpayer has **7 years** from the due date of that year's return, rather than the usual 3 years from filing, to claim a refund for a worthless security or a bad debt (§6511(d)(1)).
+Because the right year can be hard to see, the law gives more time to fix it. A taxpayer has **7 years** from the due date of that year's return, rather than the usual 3 years from filing, to claim a refund for a worthless security or a bad debt.
 
 Stock that has lost 98% of its value is not worthless. The owner can sell it, or **abandon** it by giving up all rights in it for nothing in return. Abandoned stock is treated like worthless stock, as sold on the last day of the year, if the loss otherwise qualifies.
 
@@ -666,7 +670,7 @@ Stock that has only fallen in value, even by more than 99%, gives no deduction w
 
 - **Money added later.** A contribution to the company's capital, with no new shares for it, raises the owner's basis, but that part of the basis is not Section 1244 stock. If an owner pays \$40,000 for new shares, later adds \$10,000 without getting more, and loses all of it, \$40,000 of the loss can be ordinary and \$10,000 is capital.
 - **A gain is still a capital gain.** Section 1244 changes only losses.
-- **The ordinary part counts as a business loss.** It can create or increase a net operating loss (§1244(d)(3)).
+- **The ordinary part counts as a business loss.** It can create or increase a net operating loss.
 - **Two forms.** The ordinary part goes on Form 4797, line 10. Anything over the limit goes on Form 8949 and Schedule D.
 
 <MultipleChoice id="MCQ-REG-01456">
@@ -812,7 +816,7 @@ The loss on the Section 1244 stock is \$75,000 - \$10,000 = \$65,000. For a sing
 
 ---
 
-## Sale of a Principal Residence (§121) {/* #sale-of-a-principal-residence-121 */}
+## Sale of a Principal Residence (Section 121) {/* #sale-of-a-principal-residence-121 */}
 
 <Picture name="sale-day" />
 
@@ -883,7 +887,7 @@ Two rules keep the exclusion from sheltering gain that does not come from living
 
 <Picture name="reg/6.8/home-office" />
 
-**Depreciation.** Gain equal to any depreciation claimed on the home after May 6, 1997, such as for a home office or a period of rental use, cannot be excluded. It is taxed even when the rest of the gain is excluded, as unrecaptured §1250 gain at up to 25%. When the office was a room inside the house, only the depreciation is taxed; the gain is not split between the office and the rest of the home.
+**Depreciation.** Gain equal to any depreciation claimed on the home after May 6, 1997, such as for a home office or a period of rental use, cannot be excluded. It is taxed even when the rest of the gain is excluded, as unrecaptured Section 1250 gain at up to 25%. When the office was a room inside the house, only the depreciation is taxed; the gain is not split between the office and the rest of the home.
 
 **Nonqualified use.** Gain is also taxed to the extent it belongs to periods of **nonqualified use** after 2008, when neither spouse used the property as a principal residence, such as years it served as a vacation home or rental before the owners moved in. The gain, apart from any depreciation, is allocated by time:
 
@@ -918,7 +922,7 @@ In 2026, Logan, who is single, sells the home he has owned and used as his princ
 - \$150,000
   > This denies the exclusion because part of the home was used in a business. Logan meets the ownership and use tests for the whole home, and only the depreciation is taxed.
 
-Logan owned the home and used it as his principal residence for more than 2 of the 5 years before the sale, so he qualifies for the \$250,000 exclusion. Because the office was part of the house, the gain is not split between business and personal use. The only gain he cannot exclude is the \$20,000 equal to the depreciation he claimed after May 6, 1997, which is taxed as unrecaptured §1250 gain at up to 25%. He excludes the other \$130,000.
+Logan owned the home and used it as his principal residence for more than 2 of the 5 years before the sale, so he qualifies for the \$250,000 exclusion. Because the office was part of the house, the gain is not split between business and personal use. The only gain he cannot exclude is the \$20,000 equal to the depreciation he claimed after May 6, 1997, which is taxed as unrecaptured Section 1250 gain at up to 25%. He excludes the other \$130,000.
 
 </MultipleChoice>
 
@@ -950,6 +954,8 @@ Several losses are disallowed, either permanently or for now. A helpful mnemonic
 <Picture name="calendar" />
 
 A **wash sale** occurs when a taxpayer sells stock or securities at a loss and buys **substantially identical** stock or securities within **30 days before or after** the sale, a 61-day window. The loss is **disallowed**, but it is added to the basis of the replacement shares, so the taxpayer recovers it when those shares are sold. The rule applies only to losses, and only to stock and securities (including options to buy them).
+
+The rule looks across all of the taxpayer's accounts and also applies when the taxpayer's **spouse** or **traditional or Roth IRA** buys substantially identical stock or securities within the 61-day window. When an IRA makes the replacement purchase, the disallowed loss is not added to any basis and is lost permanently (see [Determination of Basis](./determination-of-basis.md#replacement-shares-bought-in-an-ira)).
 
 > **Example:** On November 10, Sarah sells 100 shares of Grizzly Inc. stock for \$4,000, a \$3,000 loss on her \$7,000 basis. On November 25, she buys 100 shares of Grizzly Inc. for \$4,500.
 >
@@ -997,13 +1003,13 @@ The Polar loss is disallowed because Morgan bought identical shares 16 days befo
 
 </MultipleChoice>
 
-### Related Party Losses (§267) {/* #related-party-losses-267 */}
+### Related Party Losses {/* #related-party-losses-267 */}
 
 A loss on a sale or exchange between **related parties** is disallowed. Related parties include:
 
 - Family members: a spouse, brothers and sisters, ancestors, and lineal descendants (but **not** in-laws, aunts, uncles, nieces, nephews, or cousins)
 - An individual and a corporation in which the individual owns, directly or indirectly, more than 50% of the stock
-- Other relationships listed in §267(b), such as a trust's grantor and its fiduciary
+- Other related-party relationships, such as a trust's grantor and its fiduciary
 
 ```drawing
 # Up, down, and to the side, but no farther
@@ -1028,11 +1034,15 @@ svg w=820 h=615
 <g><icon name="user" x="140" y="242" size="56" class="green" /><text x="0" y="345" class="clear">Brothers,</text><text x="0" y="389" class="clear">sisters</text></g>
 <g><icon name="user" x="740" y="242" size="56" class="green" /><text x="740" y="345" text-anchor="middle">Spouse</text></g>
 <g><icon name="users" x="480" y="457" size="56" class="green" /><text x="524" y="485">Children,</text><text x="524" y="529">grandchildren</text></g>
-<g><icon name="user" x="140" y="457" size="56" class="gray" /><text class="ax" x="0" y="560">Nieces,</text><text class="ax" x="0" y="604">nephews</text></g>
+<g><icon name="user" x="140" y="457" size="56" class="gray" /><text class="ax" x="0" y="560">Nieces,</text><text x="0" y="604">nephews</text></g>
 small Green: a related party. Gray: not one. Aunts, uncles, cousins, and in-laws are not, either
 ```
 
-The rule holds even when the two family members never deal with each other. In 1940 and 1941, a man who managed his wife's investments as well as his own told his broker, several times, to sell a stock for one of them and, at the same time, to buy the same number of its shares for the other. Both orders went through the stock exchange, at the market price, so the shares were sold to strangers and bought from strangers. In [*McWilliams v. Commissioner*](https://static.case.law/us/331/html/0694-01.html) (1947), the Supreme Court disallowed the losses. It called the rule "an absolute prohibition," and the exchange in the middle made no difference.
+:::info[Real-world example: McWilliams v. Commissioner]
+
+The related-party loss rule holds even when two family members never deal directly with each other. In 1940 and 1941, a man who managed his wife's investments as well as his own instructed his broker several times to sell a stock for one of them and, at the same time, buy the same number of shares for the other. Both orders went through the stock exchange at the market price, so the shares were sold to strangers and bought from strangers. In [*McWilliams v. Commissioner*](https://static.case.law/us/331/html/0694-01.html) (1947), the Supreme Court disallowed the losses. It called the rule "an absolute prohibition," and routing the trades through the exchange made no difference.
+
+:::
 
 <Picture name="land-deal" />
 
@@ -1075,15 +1085,15 @@ TCP tests related-party transactions in more depth, including constructive owner
 During the current year, Marcus sells shares of four different stocks at a loss, each at its fair market value. Which of the following sales produces a deductible loss?
 
 - A sale to his sister
-  > A sister is a family member under §267, so the loss is disallowed. The buyer may use it later only to reduce a gain on her own sale.
+  > A sister is a related family member, so the loss is disallowed. The buyer may use it later only to reduce a gain on her own sale.
 - A sale to a corporation in which he owns 60% of the stock
   > A corporation in which Marcus owns more than 50% of the stock is a related party, so the loss is disallowed.
 - [o] A sale to his wife's brother
-  > In-laws are not related parties under §267, so a sale at fair market value to a brother-in-law produces a deductible capital loss.
+  > In-laws are not related parties under the related-party loss rule, so a sale at fair market value to a brother-in-law produces a deductible capital loss.
 - A sale on an exchange, with identical shares bought back 20 days later
   > Buying substantially identical shares within 30 days makes this a wash sale. The loss is disallowed and added to the basis of the new shares.
 
-Section 267 disallows losses on sales between related parties: family members (spouse, siblings, ancestors, and lineal descendants) and an individual and a corporation more than 50% owned by that individual, among others. In-laws are not on the list, so the sale to Marcus's brother-in-law produces a deductible loss. The wash sale rule separately disallows the loss on shares bought back within 30 days, deferring it through the basis of the new shares.
+The related-party loss rule disallows losses on sales between related parties: family members (spouse, siblings, ancestors, and lineal descendants) and an individual and a corporation more than 50% owned by that individual, among others. In-laws are not on the list, so the sale to Marcus's brother-in-law produces a deductible loss. The wash sale rule separately disallows the loss on shares bought back within 30 days, deferring it through the basis of the new shares.
 
 </MultipleChoice>
 
@@ -1092,7 +1102,7 @@ Section 267 disallows losses on sales between related parties: family members (s
 Marcus sells shares of Kodiak Corp. stock to his son Jordan for \$30,000, their fair market value. Marcus's adjusted basis in the shares was \$45,000. Two years later, Jordan sells the shares to an unrelated buyer for \$38,000. What amount of Marcus's loss is lost permanently?
 
 - \$0
-  > This treats the disallowed loss like a wash sale loss, carried in full to the buyer's basis. Under §267 the buyer takes a cost basis and may use the loss only to reduce a later gain.
+  > This treats the disallowed loss like a wash sale loss, carried in full to the buyer's basis. Under the related-party rule, the buyer takes a cost basis and may use the loss only to reduce a later gain.
 - [o] \$7,000
   > Jordan's \$8,000 gain absorbs \$8,000 of the \$15,000 disallowed loss, and the other \$7,000 is never deducted by anyone.
 - \$8,000
@@ -1100,7 +1110,7 @@ Marcus sells shares of Kodiak Corp. stock to his son Jordan for \$30,000, their 
 - \$15,000
   > This assumes the disallowed loss is lost entirely. When the related buyer later sells at a gain, the seller's disallowed loss reduces that gain.
 
-Marcus realizes a \$15,000 loss (\$30,000 - \$45,000), which §267 disallows because Jordan is his son. Jordan's basis is his \$30,000 cost, so his sale for \$38,000 produces an \$8,000 realized gain. He may offset that gain with \$8,000 of Marcus's disallowed loss and reports no gain. The other \$15,000 - \$8,000 = \$7,000 of the loss is lost permanently.
+Marcus realizes a \$15,000 loss (\$30,000 - \$45,000), which is disallowed because Jordan is his son. Jordan's basis is his \$30,000 cost, so his sale for \$38,000 produces an \$8,000 realized gain. He may offset that gain with \$8,000 of Marcus's disallowed loss and reports no gain. The other \$15,000 - \$8,000 = \$7,000 of the loss is lost permanently.
 
 </MultipleChoice>
 
@@ -1128,6 +1138,22 @@ During the current year, Taylor, who is single, sold three assets, each held for
 The car loss is nondeductible because the car is personal-use property, but the boat gain is a taxable capital gain. Netting the capital items gives \$4,000 - \$9,000 = a \$5,000 net long-term capital loss. Taylor deducts \$3,000 against ordinary income and carries the remaining \$2,000 forward as a long-term capital loss, with no expiration.
 
 </MultipleChoice>
+
+---
+
+## Summary {/* #summary */}
+
+| Topic | Key Rule |
+|---|---|
+| Gain or loss formula | Amount realized (cash + FMV of property/services + debt assumed/subject to - selling costs) minus adjusted basis |
+| Capital vs. noncapital assets | Every asset is capital unless excluded (inventory, receivables, Section 1231 business property tested in TCP, creator-held copyrights/patents, business supplies) |
+| Bad debts | Nonbusiness bad debt: wholly worthless bona fide debt with basis is a short-term capital loss; business bad debt is an ordinary loss (partial worthlessness allowed), except employee bad debts, which are permanently disallowed miscellaneous itemized deductions |
+| Holding period | Short-term: one year or less; long-term: more than one year; starts day after acquisition; gifts tack with carryover basis; wash sales tack; inherited property is always long-term |
+| Digital assets | Property; sales, crypto-to-crypto swaps, and paying for goods or services trigger capital gain or loss; mining, staking, and hard-fork airdrops are ordinary income at FMV; wash sale rule does not currently apply to non-security digital assets; reported on Form 1099-DA, Form 8949, and Schedule D |
+| Individual capital gain rates & netting | Short-term = ordinary rates; 28% collectibles and taxable Section 1202 QSBS; 25% unrecaptured Section 1250 gain; 0/15/20% most long-term; net within groups then offset highest-rate gains first; \$3,000 annual net loss limit (\$1,500 MFS); indefinite carryforward using short-term first |
+| Worthless securities & Section 1244 | Wholly worthless securities deemed sold December 31 for \$0 (7-year refund window); Section 1244 original-issue small business stock allows up to \$50,000 (\$100,000 joint) ordinary loss per year |
+| Principal residence (Section 121) | Exclude up to \$250,000 (\$500,000 joint) with 2-of-5-year ownership and use; partial exclusion scales the limit for job, health, or unforeseen circumstances; post-May 6, 1997 depreciation and post-2008 pre-residence nonqualified use are taxed |
+| Disallowed losses (WRaP) | Wash sales (61-day window, including spouse and IRA; IRA loss permanently lost); related-party sales (loss disallowed, buyer may offset later gain only); personal-use losses nondeductible while gains are taxable |
 
 ---
 
@@ -1178,11 +1204,11 @@ Rosa, who is single and in the highest tax bracket, sells four assets during the
 - Gain on stock fund shares held for 3 years
   > Long-term gain on stock and mutual fund shares falls in the 0/15/20% group. Rosa's top rate on it is 20%.
 - Unrecaptured Section 1250 gain on a rental house held for 6 years
-  > Gain on real estate that reflects straight-line depreciation is unrecaptured §1250 gain, taxed at a maximum rate of 25%.
+  > Gain on real estate that reflects straight-line depreciation is unrecaptured Section 1250 gain, taxed at a maximum rate of 25%.
 - [o] Gain on rare stamps held for 2 years
   > Stamps are collectibles, and a long-term gain on collectibles is taxed at a maximum rate of 28%.
 
-Long-term capital gains fall into rate groups by kind. Collectibles, such as stamps, coins, art, and antiques, are taxed at up to 28%, and unrecaptured §1250 gain at up to 25%. Most other long-term gains, such as those on stock and fund shares, are taxed at 0%, 15%, or 20%. These preferential rates apply only to long-term gains: the coins were held one year or less, so their gain is short-term and taxed at Rosa's ordinary rate, even though coins are collectibles.
+Long-term capital gains fall into rate groups by kind. Collectibles, such as stamps, coins, art, and antiques, are taxed at up to 28%, and unrecaptured Section 1250 gain at up to 25%. Most other long-term gains, such as those on stock and fund shares, are taxed at 0%, 15%, or 20%. These preferential rates apply only to long-term gains: the coins were held one year or less, so their gain is short-term and taxed at Rosa's ordinary rate, even though coins are collectibles.
 
 </MultipleChoice>
 
@@ -1199,7 +1225,7 @@ In September 2025, Omar paid \$50,000 for stock issued to him by a qualified sma
 - \$100,000
   > This leaves the \$30,000 loss in its own group. A net loss in the 0/15/20% group offsets the 28% group first.
 
-Omar's gain on the stock is \$250,000 - \$50,000 = \$200,000. He acquired the stock after July 4, 2025, and held it for more than 3 but less than 4 years, so 50% of the gain, \$100,000, is excluded under §1202. The taxable \$100,000 is in the 28% group. The \$30,000 loss on the public company's shares is a long-term loss in the 0/15/20% group, and a net loss in that group offsets the 28% group first. That leaves \$100,000 - \$30,000 = \$70,000 taxed at up to 28%.
+Omar's gain on the stock is \$250,000 - \$50,000 = \$200,000. He acquired the stock after July 4, 2025, and held it for more than 3 but less than 4 years, so 50% of the gain, \$100,000, is excluded under Section 1202. The taxable \$100,000 is in the 28% group. The \$30,000 loss on the public company's shares is a long-term loss in the 0/15/20% group, and a net loss in that group offsets the 28% group first. That leaves \$100,000 - \$30,000 = \$70,000 taxed at up to 28%.
 
 </MultipleChoice>
 
@@ -1225,7 +1251,7 @@ The amount realized is \$1,000,000 - \$40,000 = \$960,000, and the adjusted basi
 Grant sells shares of Polar Inc. stock to his daughter, Ivy, for \$25,000, their fair market value. Grant's adjusted basis in the shares was \$40,000. Two years later, Ivy sells all of the shares to an unrelated buyer for \$20,000. Ivy is single and has no other capital gains or losses for the year and no carryforwards. What amount of capital loss may Ivy deduct against ordinary income for the year, and what amount does she carry forward, respectively?
 
 - \$0; \$0
-  > This disallows Ivy's own loss as well. Section 267 disallowed Grant's loss on the sale to his daughter, but Ivy sells to an unrelated buyer, so her loss is allowed.
+  > This disallows Ivy's own loss as well. The related-party rule disallowed Grant's loss on the sale to his daughter, but Ivy sells to an unrelated buyer, so her loss is allowed.
 - [o] \$3,000; \$2,000
   > Ivy's loss is \$25,000 - \$20,000 = \$5,000, measured from her cost. She deducts \$3,000 and carries \$2,000 forward.
 - \$3,000; \$17,000
@@ -1233,6 +1259,6 @@ Grant sells shares of Polar Inc. stock to his daughter, Ivy, for \$25,000, their
 - \$5,000; \$0
   > This deducts the whole \$5,000 capital loss. An individual may deduct only \$3,000 of a net capital loss against ordinary income each year.
 
-Grant's \$15,000 loss (\$25,000 - \$40,000) is disallowed under §267 because Ivy is his daughter. Ivy takes a cost basis of \$25,000, so her sale for \$20,000 produces a \$5,000 long-term capital loss. Grant's disallowed loss could only have reduced a gain on Ivy's sale; it cannot increase her loss, so it is lost permanently. Ivy deducts \$3,000 against ordinary income and carries \$2,000 forward.
+Grant's \$15,000 loss (\$25,000 - \$40,000) is disallowed under the related-party loss rule because Ivy is his daughter. Ivy takes a cost basis of \$25,000, so her sale for \$20,000 produces a \$5,000 long-term capital loss. Grant's disallowed loss could only have reduced a gain on Ivy's sale; it cannot increase her loss, so it is lost permanently. Ivy deducts \$3,000 against ordinary income and carries \$2,000 forward.
 
 </MultipleChoice>

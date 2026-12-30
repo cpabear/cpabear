@@ -7,13 +7,13 @@ description: "Section 501(c)(3) and other exempt organizations, and Section 527 
 
 <Picture name="town-fair" />
 
-The Internal Revenue Code exempts many kinds of organizations from federal income tax, most of them under one of the 29 paragraphs of §501(c). The exemption usually covers income related to the organization's exempt purpose; income from an unrelated business can still be taxed. What separates the types, for exam purposes, is what each one does, what restrictions come with its exemption, and whether a donor can deduct a contribution to it.
+The Internal Revenue Code exempts many kinds of organizations from federal income tax, most of them under Section 501(c). The exemption usually covers income related to the organization's exempt purpose; income from an unrelated business can still be taxed. What separates the types, for exam purposes, is what each one does, what restrictions come with its exemption, and whether a donor can deduct a contribution to it.
 
-The REG blueprint asks candidates to recall the different types of tax-exempt organizations, so this chapter is organized by type. It starts with the most important one, the §501(c)(3) charity and its split into public charities and private foundations, then covers the other common §501(c) organizations and §527 political organizations. The detailed rules for obtaining exemption and for unrelated business income are TCP topics.
+The REG blueprint asks candidates to recall the different types of tax-exempt organizations, so this chapter is organized by type. It starts with the most important one, the Section 501(c)(3) charity and its split into public charities and private foundations, covers annual filing rules and unrelated business income tax (UBIT), and then turns to the other common Section 501(c) organizations and Section 527 political organizations. The detailed rules for obtaining exemption and computing UBTI are TCP topics.
 
 :::info
 
-Exempt status does not mean exempt from **every** tax. An exempt organization owes tax on **unrelated business taxable income (UBTI)**: income from a trade or business it regularly carries on that is not substantially related to its exempt purpose. UBTI is taxed at the corporate rate (or the trust rates, for an organization set up as a trust) and reported on Form 990-T. The full rules are covered in TCP's [Tax-Exempt Organizations](../../tcp/entity-tax-compliance/tax-exempt-organizations.md#unrelated-business-income).
+Exempt status does not mean exempt from **every** tax. An exempt organization owes **unrelated business income tax (UBIT)** on net income from a trade or business it regularly carries on that is not substantially related to its exempt purpose, reported on **Form 990-T** when gross unrelated business income is \$1,000 or more. The full rules are covered in TCP's [Tax-Exempt Organizations](../../tcp/entity-tax-compliance/tax-exempt-organizations.md#unrelated-business-income).
 
 :::
 
@@ -23,7 +23,7 @@ Exempt status does not mean exempt from **every** tax. An exempt organization ow
 
 ### Exempt purposes {/* #exempt-purposes */}
 
-A §501(c)(3) organization must be organized and operated **exclusively** for one or more of these purposes: religious, charitable, scientific, testing for public safety, literary, educational, fostering national or international amateur sports competition, or preventing cruelty to children or animals. Gifts to a group that tests for public safety are not deductible, because §170 leaves that purpose out of its own list.
+A Section 501(c)(3) organization must be organized and operated **exclusively** for one or more of these purposes: religious, charitable, scientific, testing for public safety, literary, educational, fostering national or international amateur sports competition, or preventing cruelty to children or animals. Gifts to a group that tests for public safety are not deductible as charitable contributions, because the charitable deduction rules leave that purpose out of their list.
 
 ### Key characteristics {/* #key-characteristics */}
 
@@ -33,11 +33,11 @@ A §501(c)(3) organization must be organized and operated **exclusively** for on
 | **Political campaigns** | Participation in any political campaign for or against a candidate is **prohibited** |
 | **Lobbying** | Allowed only if it is not a **substantial part** of the organization's activities |
 | **Private benefit** | No part of net earnings may benefit any private individual (no private inurement) |
-| **Annual filing** | Most public charities file **Form 990**; smaller ones file Form 990-EZ or the Form 990-N e-postcard; churches are exempt from filing. Every private foundation files **Form 990-PF**, whatever its size |
+| **Annual filing** | Most public charities file **Form 990**; smaller ones file Form 990-EZ or the Form 990-N e-Postcard; churches are exempt from filing. Every private foundation files **Form 990-PF**, whatever its size |
 
-These limits differ in how strictly they apply. The ban on campaign activity is absolute: endorsing or opposing a candidate, even once, can cost the organization its exemption, and the political spending is also subject to an excise tax (§4955). Lobbying is allowed as long as it stays an insubstantial part of the organization's activities. Unrelated business income is taxed, but it threatens exemption only if the business grows so large that the organization is no longer operated primarily for its exempt purpose.
+These limits differ in how strictly they apply. The ban on campaign activity is absolute: endorsing or opposing a candidate, even once, can cost the organization its exemption, and the political spending is also subject to an excise tax. Lobbying is allowed as long as it stays an insubstantial part of the organization's activities. For public charities and social welfare organizations, the IRS can also impose **intermediate sanctions** (excise taxes on insiders who receive an excess benefit transaction, such as unreasonable pay, and on managers who approve it) instead of automatically revoking the organization's exempt status. Unrelated business income is taxed, but it threatens exemption only if the business grows so large that the organization is no longer operated primarily for its exempt purpose.
 
-Every §501(c)(3) organization is either a **public charity** or a **private foundation**. Private foundation status is the default; an organization must show that it qualifies as a public charity to avoid it.
+Every Section 501(c)(3) organization is either a **public charity** or a **private foundation**. Private foundation status is the default; an organization must show that it qualifies as a public charity to avoid it.
 
 ```drawing
 # Two kinds of 501(c)(3) organization
@@ -57,15 +57,15 @@ buckets h=200
 Bruin Community Foundation is a Section 501(c)(3) public charity. Which of the following activities would most likely cause it to lose its tax-exempt status?
 
 - Lobbying for a state literacy bill as a small part of its work
-  > Lobbying is allowed as long as it is not a substantial part of a §501(c)(3) organization's activities. A small amount does not threaten exemption.
+  > Lobbying is allowed as long as it is not a substantial part of a Section 501(c)(3) organization's activities. A small amount does not threaten exemption.
 - Earning a small amount of unrelated income from a gift shop
   > Unrelated business income is taxed and reported on Form 990-T, but a small business does not cost the organization its exemption.
 - Paying its director a salary in line with similar charities
   > Reasonable pay for services is not private inurement. Inurement arises when net earnings benefit an insider beyond the fair value of what the insider provides.
 - [o] Endorsing a candidate for mayor in a newsletter to the public
-  > The ban on participating in political campaigns has no exception for small amounts. A single endorsement of a candidate can cost a §501(c)(3) organization its exemption.
+  > The ban on participating in political campaigns has no exception for small amounts. A single endorsement of a candidate can cost a Section 501(c)(3) organization its exemption.
 
-A §501(c)(3) organization may not participate in any political campaign for or against a candidate, and the ban has no threshold: an endorsement can cost the organization its exemption and triggers an excise tax on the political spending. Lobbying, by contrast, is allowed if it is not substantial; unrelated business income is taxed but does not by itself end exemption; and reasonable pay is not private inurement.
+A Section 501(c)(3) organization may not participate in any political campaign for or against a candidate, and the ban has no threshold: an endorsement can cost the organization its exemption and triggers an excise tax on the political spending. Lobbying, by contrast, is allowed if it is not substantial; unrelated business income is taxed but does not by itself end exemption; and reasonable pay is not private inurement.
 
 </MultipleChoice>
 
@@ -90,7 +90,7 @@ Which of the following organizations, all exempt under Section 501(c)(3), is mos
 - A university with a faculty and enrolled students
   > Schools that carry on their own educational activity qualify as public charities.
 
-Every §501(c)(3) organization is a private foundation unless it shows that it qualifies as a public charity. Churches, schools, hospitals, and organizations with broad public support all qualify, because the public either funds them or benefits directly from programs they run. A grant-making fund financed and controlled by one family has neither feature, so it is a private foundation, subject to the excise tax on net investment income and the other private foundation rules.
+Every Section 501(c)(3) organization is a private foundation unless it shows that it qualifies as a public charity. Churches, schools, hospitals, and organizations with broad public support all qualify, because the public either funds them or benefits directly from programs they run. A grant-making fund financed and controlled by one family has neither feature, so it is a private foundation, subject to the excise tax on net investment income and the other private foundation rules.
 
 </MultipleChoice>
 
@@ -133,16 +133,16 @@ A gift to a donor-advised fund is a completed gift to the sponsoring organizatio
 
 ### Private foundations {/* #private-foundations */}
 
-A **private foundation** is a §501(c)(3) organization that is not a public charity. It is typically funded by one individual, family, or company, and its main activity is **making grants** to other organizations rather than running programs itself. Because a small group controls it, the Code surrounds it with excise taxes that police how it uses its money:
+A **private foundation** is a Section 501(c)(3) organization that is not a public charity. It is typically funded by one individual, family, or company, and its main activity is **making grants** to other organizations rather than running programs itself. Because a small group controls it, tax law surrounds it with excise taxes that police how it uses its money:
 
 | Rule | Description |
 |------|-------------|
-| **Excise tax on net investment income** (§4940) | **1.39%** of net investment income |
-| **Self-dealing** (§4941) | Most transactions between the foundation and disqualified persons (substantial contributors, managers, and their families) are prohibited |
-| **Minimum distributions** (§4942) | Must distribute about **5%** of the value of its investment assets each year for charitable purposes |
-| **Excess business holdings** (§4943) | Limits on how much of a business the foundation and its insiders can own |
-| **Jeopardizing investments** (§4944) | Investments may not jeopardize the foundation's exempt purposes |
-| **Taxable expenditures** (§4945) | Lobbying, political spending, and certain grants are penalized |
+| **Excise tax on net investment income** | **1.39%** of net investment income |
+| **Self-dealing** | Most transactions between the foundation and disqualified persons (substantial contributors, managers, and their families) are prohibited |
+| **Minimum distributions** | Must distribute about **5%** of the value of its investment assets each year for charitable purposes |
+| **Excess business holdings** | Limits on how much of a business the foundation and its insiders can own |
+| **Jeopardizing investments** | Investments may not jeopardize the foundation's exempt purposes |
+| **Taxable expenditures** | Lobbying, political spending, and certain grants are penalized |
 
 The Gates Foundation calls itself a private foundation. Each year it has to pay out an amount for charity that is based on the size of its assets, and it owes the 1.39% excise tax on its net investment income. Beside it is Gates Philanthropy Partners, which uses donors' gifts to fund grants that fit the foundation's mission. That one is a public charity, with neither the payout nor the tax ([2025 guide to its tax returns](https://docs.gatesfoundation.org/documents/9.0_guide_to_financials%20and%20tax%20returns_may%202025.pdf)).
 
@@ -172,11 +172,11 @@ Which of the following requirements applies to a private foundation but not to a
 - A tax on its unrelated business taxable income
   > Every exempt organization, public charity or private foundation, is subject to the tax on unrelated business taxable income and reports it on Form 990-T.
 - A ban on intervening in political campaigns
-  > The ban on campaign activity applies to every §501(c)(3) organization, so public charities are bound by it too.
+  > The ban on campaign activity applies to every Section 501(c)(3) organization, so public charities are bound by it too.
 - [o] A minimum annual charitable distribution
-  > Section 4942 requires a private foundation to distribute about 5% of the value of its investment assets each year. Public charities have no payout requirement.
+  > Tax law requires a private foundation to distribute about 5% of the value of its investment assets each year. Public charities have no payout requirement.
 
-Every §501(c)(3) organization must stay out of political campaigns, is taxed on unrelated business income, and, with few exceptions, files an annual return. Because a private foundation is controlled by a small group, the Code adds excise taxes that public charities do not face: the tax on net investment income, the self-dealing rules, the minimum distribution requirement, and the rules on excess business holdings, jeopardizing investments, and taxable expenditures.
+Every Section 501(c)(3) organization must stay out of political campaigns, is taxed on unrelated business income, and, with few exceptions, files an annual return. Because a private foundation is controlled by a small group, tax law adds excise taxes that public charities do not face: the tax on net investment income, the self-dealing rules, the minimum distribution requirement, and the rules on excess business holdings, jeopardizing investments, and taxable expenditures.
 
 </MultipleChoice>
 
@@ -201,7 +201,7 @@ What is the foundation's excise tax on net investment income for 2026?
 - \$11,954
   > This counts the contributions as investment income. Gifts the foundation receives are not investment income, so they are not part of the \$360,000 base.
 - \$75,600
-  > This applies the 21% corporate rate. The §4940 excise tax on a private foundation's net investment income is 1.39%.
+  > This applies the 21% corporate rate. The excise tax on a private foundation's net investment income is 1.39%.
 
 Net investment income is the foundation's interest, dividends, and net capital gains from investments, less the expenses of producing that income: \$300,000 + \$100,000 - \$40,000 = \$360,000. Contributions received are not investment income, and grants paid are charitable distributions, not investment expenses, so neither affects the base. The tax is 1.39% × \$360,000 = \$5,004.
 
@@ -251,10 +251,10 @@ Donors to a private operating foundation are treated as if they gave to a public
 
 ### Excise taxes on large organizations {/* #excise-taxes-on-large-organizations */}
 
-Two excise taxes changed under the One Big Beautiful Bill Act (OBBBA, P.L. 119-21) starting in 2026:
+Two excise taxes changed under the One Big Beautiful Bill Act (OBBBA) starting in 2026:
 
-- **Excess compensation (§4960).** An exempt organization pays a 21% excise tax on compensation above \$1,000,000 paid to a covered employee. Pay to a licensed medical professional, such as a doctor, nurse, or veterinarian, for medical or veterinary services does not count. Before 2026, a covered employee was one of the organization's five highest-paid employees for the year or anyone who had been a covered employee in an earlier year after 2016. A covered employee now includes **any** current employee, and any former employee who was employed in a year after 2016.
-- **College endowments (§4968).** Private colleges with at least 3,000 tuition-paying students (up from 500; more than half of them in the U.S.) and an endowment of at least \$500,000 per student pay a tiered tax on net investment income: 1.4%, 4%, or 8%, rising with endowment per student.
+- **Excess compensation.** An exempt organization pays a 21% excise tax on compensation above \$1,000,000 paid to a covered employee. Pay to a licensed medical professional, such as a doctor, nurse, or veterinarian, for medical or veterinary services does not count. Before 2026, a covered employee was one of the organization's five highest-paid employees for the year or anyone who had been a covered employee in an earlier year after 2016. A covered employee now includes **any** current employee, and any former employee who was employed in a year after 2016.
+- **College endowments.** Private colleges with at least 3,000 tuition-paying students (up from 500; more than half of them in the U.S.) and an endowment of at least \$500,000 per student pay a tiered tax on net investment income: 1.4%, 4%, or 8%, rising with endowment per student.
 
 <MultipleChoice id="MCQ-REG-00853">
 
@@ -269,29 +269,55 @@ At each of four private colleges, more than half of the tuition-paying students 
 - 8,000 tuition-paying students, 70% of them abroad, and \$900,000 of endowment per student
   > This overlooks the location test. More than half of a college's tuition-paying students must be in the United States for the tax to apply.
 
-Starting in 2026, the §4968 tax applies to a private college with at least 3,000 tuition-paying students, more than half of them in the United States, and an endowment of at least \$500,000 per student. Only the college with 5,000 students and \$600,000 per student meets all three tests. The rate it pays, 1.4%, 4%, or 8%, depends on how large its endowment is per student.
+Starting in 2026, the endowment excise tax applies to a private college with at least 3,000 tuition-paying students, more than half of them in the United States, and an endowment of at least \$500,000 per student. Only the college with 5,000 students and \$600,000 per student meets all three tests. The rate it pays, 1.4%, 4%, or 8%, depends on how large its endowment is per student.
 
 </MultipleChoice>
+
+### Annual Filing Requirements and Automatic Revocation {/* #annual-filing-and-revocation */}
+
+Most tax-exempt organizations (public charities and other Section 501(c) organizations alike) must file an annual information return or electronic notice with the IRS. Which form is required depends on the organization's type and size:
+
+| Form | Who Files It |
+|---|---|
+| **Form 990** | Exempt organizations (other than private foundations) with gross receipts of **\$200,000 or more** OR total assets of **\$500,000 or more** at year end |
+| **Form 990-EZ** | Exempt organizations (other than private foundations) with gross receipts **under \$200,000** AND total assets **under \$500,000** at year end (may file Form 990 instead) |
+| **Form 990-N (e-Postcard)** | Small exempt organizations (other than private foundations) whose annual gross receipts are **normally \$50,000 or less** (for organizations at least 3 years old, the 3-year average including the current year is \$50,000 or less) |
+| **Form 990-PF** | **All private foundations**, regardless of gross receipts or total assets |
+| **Not required to file** | **Churches** and their integrated auxiliaries |
+
+- **Due date and extension:** Form 990-series returns are due on the **15th day of the 5th month** after the close of the organization's tax year (**May 15** for a calendar-year organization). An automatic **6-month extension** is available.
+- **Automatic revocation:** If an exempt organization fails to file its required Form 990, Form 990-EZ, Form 990-PF, or Form 990-N for **3 consecutive years**, its tax-exempt status is **automatically revoked** as of the filing due date of the third year, and it must reapply to the IRS to be reinstated.
+
+### Unrelated Business Income Tax (UBIT) {/* #unrelated-business-income-tax */}
+
+Tax-exempt status does not shield an organization from tax on an unrelated business. **Unrelated business income tax (UBIT)** applies to net income from a trade or business that is **regularly carried on** and **not substantially related** to the organization's exempt purpose.
+
+- **Threshold, deduction, and rate:** An organization with **\$1,000 or more** of gross unrelated business income must file **Form 990-T**. It deducts directly connected business expenses plus a **\$1,000 specific deduction**, and pays tax on the remaining unrelated business taxable income (UBTI) at the regular **21% corporate rate** (or trust rates if organized as a trust).
+- **Core exclusions:** Several common activities are excluded from UBIT:
+  - Businesses in which **substantially all** of the work is performed by **unpaid volunteers**
+  - Activities carried on primarily for the **convenience** of the organization's members, students, patients, officers, or employees (such as a hospital cafeteria or university laundry)
+  - Selling **donated merchandise** (such as a charity thrift shop or donated used-book sale)
+  - Passive investment income, including **dividends, interest, royalties, and rents from real property**, unless the income comes from **debt-financed property**
 
 ---
 
 ## Other Section 501(c) Organizations {/* #other-section-501c-organizations */}
 
-| Code Section | Organization Type | Examples |
+| Organization Type | Code Reference | Examples |
 |---|---|---|
-| §501(c)(1) | Corporations organized under an Act of Congress | Federal credit unions |
-| §501(c)(2) | Title-holding corporations | Corporations that hold title to property for an exempt organization |
-| §501(c)(4) | Civic leagues and social welfare organizations | Community associations, social welfare advocacy groups |
-| §501(c)(5) | Labor, agricultural, and horticultural organizations | Labor unions, farm bureaus |
-| §501(c)(6) | Business leagues | Chambers of commerce, trade and professional associations |
-| §501(c)(7) | Social and recreational clubs | Country clubs, hobby clubs |
-| §501(c)(19) | Veterans' organizations | Veterans' posts |
+| **Civic leagues and social welfare organizations** | Section 501(c)(4) | Community associations, social welfare advocacy groups |
+| **Labor, agricultural, and horticultural organizations** | Section 501(c)(5) | Labor unions, farm bureaus |
+| **Business leagues** | Section 501(c)(6) | Chambers of commerce, trade and professional associations |
+| **Social and recreational clubs** | Section 501(c)(7) | Country clubs, hobby clubs |
+| **Corporations organized under an Act of Congress** | Other Section 501(c) | Federal credit unions |
+| **Title-holding corporations** | Other Section 501(c) | Corporations that hold title to property for an exempt organization |
+| **Veterans' organizations** | Other Section 501(c) | Veterans' posts |
 
-Unlike a §501(c)(3) charity, a §501(c)(4) organization may lobby without limit as long as its primary activity is promoting social welfare.
+Unlike a Section 501(c)(3) charity, a social welfare organization may lobby without limit as long as its primary activity is promoting social welfare.
 
 <RealExample logos="aarp" title="A social welfare organization that lobbies">
 
-AARP, the large membership group for older Americans, [says that it is](https://www.aarp.org/about-aarp/irs-definition/) a social welfare organization under §501(c)(4). It lobbies Congress and the states, and it says that such an organization may do so when the lobbying fits its social mission.
+AARP, the large membership group for older Americans, [says that it is](https://www.aarp.org/about-aarp/irs-definition/) a social welfare organization rather than a charity. It lobbies Congress and the states, and it says that such an organization may do so when the lobbying fits its social mission.
 
 </RealExample>
 
@@ -299,43 +325,43 @@ A question to ask about any of these groups is whom it serves. A charity serves 
 
 ```drawing
 # Whom each kind of group serves
-text: Four pictures. A civic league, under section 501(c)(4), serves its community. A labor union, under section 501(c)(5), serves its workers. A chamber of commerce, under section 501(c)(6), serves local business. A rowing club, under section 501(c)(7), serves its own members.
+text: Four pictures. A civic league serves its community. A labor union serves its workers. A chamber of commerce serves local business. A rowing club serves its own members.
 slide: reg/14.1/club
 cards h=250
-- ![civic-league] Civic league ;; (c)(4): its community
-- ![strike] Labor union ;; (c)(5): its workers
-- ![shops] Chamber of commerce ;; (c)(6): local business
-- ![rowing-club] Rowing club ;; (c)(7): its own members
+- ![civic-league] Civic league ;; Its community
+- ![strike] Labor union ;; Its workers
+- ![shops] Chamber of commerce ;; Local business
+- ![rowing-club] Rowing club ;; Its own members
 ```
 
 :::warning[Donor Deductibility]
 
-Contributions to §501(c)(4), (5), (6), and (7) organizations are generally **not** deductible as charitable contributions. The charitable deduction is available for gifts to §501(c)(3) organizations and to a few others, such as governmental units and veterans' organizations.
+Contributions to social welfare organizations, labor unions, business leagues, and social clubs are generally **not** deductible as charitable contributions. The charitable deduction is available for gifts to Section 501(c)(3) organizations and to a few others, such as governmental units and veterans' organizations.
 
 :::
 
-> **Example:** Polar Co. pays \$15,000 of annual dues to the National Association of Widget Manufacturers, a §501(c)(6) business league. The dues are not a charitable contribution, but they are deductible as an **ordinary and necessary business expense**, except for any part the association spends on lobbying.
+> **Example:** Polar Co. pays \$15,000 of annual dues to the National Association of Widget Manufacturers, a tax-exempt business league. The dues are not a charitable contribution, but they are deductible as an **ordinary and necessary business expense**, except for any part the association spends on lobbying.
 
 <RealExample logos="nfl" title="A tax-exempt office, and 32 teams that paid">
 
-So exempt does not mean charitable. The National Football League's office was exempt from income tax from 1942 until 2015, when [it gave the exemption up](https://www.pbs.org/newshour/nation/national-football-league-surrenders-tax-exempt-status). [Section 501(c)(6)](https://www.law.cornell.edu/uscode/text/26/501) names "professional football leagues" beside business leagues and chambers of commerce, all of which serve their members. The exemption never covered the league's 32 teams, which paid tax on their income.
+So exempt does not mean charitable. The National Football League's office was exempt from income tax from 1942 until 2015, when [it gave the exemption up](https://www.pbs.org/newshour/nation/national-football-league-surrenders-tax-exempt-status). The [business-league exemption](https://www.law.cornell.edu/uscode/text/26/501) names "professional football leagues" beside business leagues and chambers of commerce, all of which serve their members. The exemption never covered the league's 32 teams, which paid tax on their income.
 
 </RealExample>
 
 <MultipleChoice id="MCQ-REG-00854">
 
-Grizzly Inc. pays \$20,000 of annual dues to a state manufacturers' association, a Section 501(c)(6) business league. The association tells its members that 25% of their dues pays for lobbying. Grizzly also contributes \$5,000 to a political action committee that supports candidates for state office. What total amount may Grizzly deduct for these two payments?
+Grizzly Inc. pays \$20,000 of annual dues to a state manufacturers' association, a tax-exempt business league. The association tells its members that 25% of their dues pays for lobbying. Grizzly also contributes \$5,000 to a political action committee that supports candidates for state office. What total amount may Grizzly deduct for these two payments?
 
 - \$0
-  > This treats both payments as nondeductible because neither recipient is a §501(c)(3) charity. That rule governs charitable contributions; dues to a business league can still be a business expense.
+  > This treats both payments as nondeductible because neither recipient is a Section 501(c)(3) charity. That rule governs charitable contributions; dues to a business league can still be a business expense.
 - [o] \$15,000
   > The dues are an ordinary and necessary business expense except for the 25% spent on lobbying: 75% × \$20,000 = \$15,000. The political contribution is not deductible.
 - \$20,000
-  > This deducts all of the dues. The part of business league dues that pays for lobbying is not deductible (§162(e)).
+  > This deducts all of the dues. The part of business league dues that pays for lobbying is not deductible.
 - \$25,000
   > This also deducts the contribution to the political action committee. Political contributions are never deductible, as a charitable contribution or as a business expense.
 
-Dues to a §501(c)(6) business league are not charitable contributions, but they are deductible as a business expense, except for the share the league spends on lobbying: \$20,000 - \$5,000 = \$15,000. A contribution to a §527 political organization is not deductible at all. Grizzly deducts \$15,000.
+Dues to a business league are not charitable contributions, but they are deductible as a business expense, except for the share the league spends on lobbying: \$20,000 - \$5,000 = \$15,000. A contribution to a Section 527 political organization is not deductible at all. Grizzly deducts \$15,000.
 
 </MultipleChoice>
 
@@ -343,7 +369,7 @@ Dues to a §501(c)(6) business league are not charitable contributions, but they
 
 <Picture name="statehouse" />
 
-The charitable deduction follows §170(c), not §501(c), so the list of organizations that can receive deductible gifts is not the same as the list of exempt organizations. Besides §501(c)(3) organizations, the Code allows a deduction for gifts to:
+The charitable contribution rules have their own list of eligible recipients, so the organizations that can receive deductible gifts are not identical to the list of tax-exempt organizations. Besides Section 501(c)(3) organizations, the tax law allows a deduction for gifts to:
 
 - The United States, a state, or a political subdivision, such as a city or school district, if the gift is for exclusively public purposes
 - Veterans' organizations
@@ -367,7 +393,7 @@ Sarah itemizes her deductions for 2026. Which of the following payments is deduc
 - [o] A gift to her city for building a public playground in a park
   > Gifts to a state or local government are deductible when they are made for exclusively public purposes, such as a public park.
 
-The charitable deduction covers gifts to the organizations listed in §170(c): §501(c)(3) organizations, governmental units for public purposes, veterans' organizations, fraternal lodges for charitable uses, and nonprofit cemetery companies. The playground gift serves a public purpose of Sarah's city, so it qualifies. The French hospital is not a domestic organization, a banquet is not a charitable use of a gift to a lodge, and care of one family's plot benefits that family.
+The charitable deduction covers gifts to Section 501(c)(3) organizations, governmental units for public purposes, veterans' organizations, fraternal lodges for charitable uses, and nonprofit cemetery companies. The playground gift serves a public purpose of Sarah's city, so it qualifies. The French hospital is not a domestic organization, a banquet is not a charitable use of a gift to a lodge, and care of one family's plot benefits that family.
 
 </MultipleChoice>
 
@@ -377,13 +403,13 @@ The charitable deduction covers gifts to the organizations listed in §170(c): �
 
 <Picture name="campaign-stage" />
 
-A **§527 political organization** is a party, committee, fund, or similar group operated primarily to influence the selection, nomination, election, or appointment of individuals to public office.
+A **Section 527 political organization** is a party, committee, fund, or similar group operated primarily to influence the selection, nomination, election, or appointment of individuals to public office.
 
 - Its **exempt function** income (contributions, membership dues, and political fundraising proceeds) is not taxed.
 - Its other income, such as investment income, **is** taxed at the highest corporate rate, after the costs of earning it and a \$100 specific deduction.
 - Contributions to it are **not** deductible as charitable contributions, and they are not subject to gift tax.
 
-> **Example:** Derek contributes \$10,000 to the Ursa Political Action Committee, a §527 organization supporting candidates for local office. Derek cannot deduct the contribution. The PAC pays no tax on the \$10,000, but if it earns \$2,500 of interest on its bank account, that interest is taxable.
+> **Example:** Derek contributes \$10,000 to the Ursa Political Action Committee, a Section 527 organization supporting candidates for local office. Derek cannot deduct the contribution. The PAC pays no tax on the \$10,000, but if it earns \$2,500 of interest on its bank account, that interest is taxable.
 
 <MultipleChoice id="MCQ-REG-00856">
 
@@ -406,7 +432,7 @@ Before any deductions, what amount of these receipts is subject to federal incom
 - \$38,000
   > This also taxes the membership dues and the dinner proceeds, exempting only contributions. Dues are exempt function income too.
 - \$188,000
-  > This taxes every receipt, as if Ursa were an ordinary corporation. A §527 organization is taxed only on income other than exempt function income.
+  > This taxes every receipt, as if Ursa were an ordinary corporation. A Section 527 organization is taxed only on income other than exempt function income.
 
 A political organization pays no tax on its exempt function income: contributions, membership dues, and proceeds from political fundraising events, here \$182,000. Its other income, such as the \$4,000 of interest and \$2,000 of dividends, is taxed at the highest corporate rate, so \$6,000 is subject to tax before deductions. The individuals who contributed cannot deduct their gifts.
 
@@ -414,16 +440,16 @@ A political organization pays no tax on its exempt function income: contribution
 
 ### Political spending by other exempt organizations {/* #political-spending-by-other-exempt-organizations */}
 
-A §501(c)(3) organization may not intervene in political campaigns at all, but other exempt organizations, such as a §501(c)(4) social welfare organization, a §501(c)(5) labor union, or a §501(c)(6) business league, may spend some of their money supporting or opposing candidates without losing their exemption, as long as that is not their primary activity. The spending carries a tax, though. Under §527(f), a §501(c) organization that spends money to influence the selection or election of candidates for public office includes in income the **lesser** of those political expenditures or its net investment income for the year, and that amount is taxed at the highest corporate rate, 21%. Lobbying for or against legislation is not a political expenditure for this purpose. The rule keeps an exempt organization from paying for campaigns with investment income that would have been taxed had a §527 organization earned it.
+A Section 501(c)(3) organization may not intervene in political campaigns at all, but other exempt organizations, such as a social welfare organization, a labor union, or a business league, may spend some of their money supporting or opposing candidates without losing their exemption, as long as that is not their primary activity. The spending carries a tax, though. An exempt organization that spends money to influence the selection or election of candidates for public office includes in income the **lesser** of those political expenditures or its net investment income for the year, and that amount is taxed at the highest corporate rate, 21%. Lobbying for or against legislation is not a political expenditure for this purpose. The rule keeps an exempt organization from paying for campaigns with investment income that would have been taxed had a Section 527 organization earned it.
 
-> **Example:** The Bear Valley Civic League, a §501(c)(4) organization whose primary activity is promoting social welfare, spends \$40,000 on advertisements supporting a candidate for mayor. Its net investment income for the year is \$25,000. It includes \$25,000, the lesser of the two amounts, in income taxed at 21%, and it keeps its exemption.
+> **Example:** The Bear Valley Civic League, a social welfare organization whose primary activity is promoting social welfare, spends \$40,000 on advertisements supporting a candidate for mayor. Its net investment income for the year is \$25,000. It includes \$25,000, the lesser of the two amounts, in income taxed at 21%, and it keeps its exemption.
 
 <MultipleChoice id="MCQ-REG-00857">
 
-During the current year, the Ursa Valley Taxpayers Association, a Section 501(c)(4) social welfare organization, receives \$200,000 of membership dues and has \$50,000 of net investment income. It spends \$30,000 on advertisements supporting a candidate for governor and \$15,000 on lobbying the legislature for a state tax bill. Promoting social welfare remains its primary activity. What amount must the association include in taxable income for the current year?
+During the current year, the Ursa Valley Taxpayers Association, a tax-exempt social welfare organization, receives \$200,000 of membership dues and has \$50,000 of net investment income. It spends \$30,000 on advertisements supporting a candidate for governor and \$15,000 on lobbying the legislature for a state tax bill. Promoting social welfare remains its primary activity. What amount must the association include in taxable income for the current year?
 
 - \$0
-  > This treats the political spending as untaxed because the association keeps its exemption. A §501(c) organization that spends on campaigns is taxed on the lesser of that spending or its net investment income.
+  > This treats the political spending as untaxed because the association keeps its exemption. An exempt organization that spends on campaigns is taxed on the lesser of that spending or its net investment income.
 - [o] \$30,000
   > The political expenditures of \$30,000 are less than the \$50,000 of net investment income, so \$30,000 is included and taxed at 21%.
 - \$45,000
@@ -431,7 +457,7 @@ During the current year, the Ursa Valley Taxpayers Association, a Section 501(c)
 - \$50,000
   > This uses the net investment income. The amount included is the lesser of the political expenditures or the net investment income.
 
-Under §527(f), a §501(c) organization that spends money on political campaigns includes in income the lesser of its political expenditures or its net investment income, taxed at 21%. The association's political expenditures are the \$30,000 of advertisements supporting a candidate; the \$15,000 spent lobbying for a bill is not campaign activity. The lesser of \$30,000 and \$50,000 is \$30,000. The membership dues are not investment income, and the association keeps its exemption because social welfare remains its primary activity.
+An exempt organization that spends money on political campaigns includes in income the lesser of its political expenditures or its net investment income, taxed at 21%. The association's political expenditures are the \$30,000 of advertisements supporting a candidate; the \$15,000 spent lobbying for a bill is not campaign activity. The lesser of \$30,000 and \$50,000 is \$30,000. The membership dues are not investment income, and the association keeps its exemption because social welfare remains its primary activity.
 
 </MultipleChoice>
 
@@ -441,16 +467,16 @@ Under §527(f), a §501(c) organization that spends money on political campaigns
 
 | Organization Type | Exempt From Income Tax? | Contributions Deductible by Donor? |
 |---|---|---|
-| §501(c)(3) public charity | Yes, except on UBTI | **Yes** (60% of AGI for cash) |
-| §501(c)(3) private foundation | Yes, except on UBTI; pays excise taxes | **Yes**, with lower limits (30% of AGI for cash) |
-| §501(c)(4) social welfare | Yes, except on UBTI | **No** (generally) |
-| §501(c)(6) business league | Yes, except on UBTI | **No**, but dues may be a business expense |
-| §501(c)(7) social club | Yes, on member income | **No** |
-| §527 political organization | Yes, on exempt-function income | **No** |
+| Section 501(c)(3) public charity | Yes, except on UBTI | **Yes** (60% of AGI for cash) |
+| Section 501(c)(3) private foundation | Yes, except on UBTI; pays excise taxes | **Yes**, with lower limits (30% of AGI for cash) |
+| Social welfare organization | Yes, except on UBTI | **No** (generally) |
+| Business league | Yes, except on UBTI | **No**, but dues may be a business expense |
+| Social and recreational club | Yes, on member income | **No** |
+| Section 527 political organization | Yes, on exempt-function income | **No** |
 
 :::tip[CPA Exam Takeaway]
 
-The most tested distinction is **donor deductibility**. Only contributions to §501(c)(3) organizations (and a few others, such as governmental units and veterans' organizations) are charitable contributions. Payments to other exempt organizations may be deductible as business expenses if they are ordinary and necessary, but they are never charitable contributions.
+The most tested distinction is **donor deductibility**. Only contributions to Section 501(c)(3) organizations (and a few others, such as governmental units and veterans' organizations) are charitable contributions. Payments to other exempt organizations may be deductible as business expenses if they are ordinary and necessary, but they are never charitable contributions.
 
 :::
 
@@ -458,16 +484,16 @@ The most tested distinction is **donor deductibility**. Only contributions to §
 
 Sarah itemizes her deductions. Which of the following payments, each made to an organization that is exempt from federal income tax, is deductible as a charitable contribution?
 
-- A gift to a Section 501(c)(4) social welfare group
-  > A §501(c)(4) organization may lobby without limit, and contributions to it are generally not deductible as charitable contributions.
+- A gift to a social welfare organization
+  > A social welfare organization may lobby without limit, and contributions to it are generally not deductible as charitable contributions.
 - A gift to a political action committee
   > Contributions to political organizations are never deductible, as charitable contributions or otherwise.
-- [o] A gift to a Section 501(c)(19) veterans' post
-  > Gifts to qualifying veterans' organizations are one of the few exceptions to the rule that only §501(c)(3) organizations receive deductible contributions.
-- Dues paid to a Section 501(c)(7) country club
+- [o] A gift to a qualifying veterans' post
+  > Gifts to qualifying veterans' organizations are one of the few exceptions to the rule that only Section 501(c)(3) organizations receive deductible contributions.
+- Dues paid to a private country club
   > Social clubs are exempt on income from their members, but dues paid to them are personal expenses, not charitable contributions.
 
-Exempt status and donor deductibility are separate questions. Contributions are deductible when made to §501(c)(3) organizations and to a few other recipients the Code lists, such as governmental units and veterans' organizations. Payments to social welfare organizations, social clubs, and political organizations are not charitable contributions, and dues to a business league are at most a business expense.
+Exempt status and donor deductibility are separate questions. Contributions are deductible when made to Section 501(c)(3) organizations and to a few other recipients listed in tax law, such as governmental units and veterans' organizations. Payments to social welfare organizations, social clubs, and political organizations are not charitable contributions, and dues to a business league are at most a business expense.
 
 </MultipleChoice>
 
@@ -480,15 +506,15 @@ These questions review the whole chapter. Some combine rules from more than one 
 Which of the following organizations most likely qualifies for exemption under Section 501(c)(3)?
 
 - [o] A group that tests consumer products for public safety
-  > Testing for public safety is one of the purposes listed in §501(c)(3), along with religious, charitable, scientific, literary, and educational purposes.
+  > Testing for public safety is one of the purposes listed in Section 501(c)(3), along with religious, charitable, scientific, literary, and educational purposes.
 - A trade association that promotes its members' industry
-  > A trade association serves its members' business interests. It is a business league exempt under §501(c)(6), and gifts to it are not charitable contributions.
+  > A trade association serves its members' business interests. It is a business league rather than a charity, and gifts to it are not charitable contributions.
 - A civic group whose main activity is lobbying on local issues
-  > Lobbying may be only an insubstantial part of a §501(c)(3) organization's activities. A group whose main activity is lobbying can qualify under §501(c)(4) instead.
+  > Lobbying may be only an insubstantial part of a Section 501(c)(3) organization's activities. A group whose main activity is lobbying can qualify as a social welfare organization instead.
 - A country club that provides golf and dining to its members
-  > A club that provides recreation for its own members is a social club exempt under §501(c)(7), not a charity.
+  > A club that provides recreation for its own members is a social club, not a charity.
 
-A §501(c)(3) organization must be organized and operated exclusively for a listed purpose: religious, charitable, scientific, testing for public safety, literary, educational, fostering amateur sports competition, or preventing cruelty to children or animals. Product safety testing is on the list. The other three organizations are exempt under other paragraphs, the trade association under §501(c)(6), the lobbying group under §501(c)(4), and the country club under §501(c)(7), and gifts to them are not charitable contributions.
+A Section 501(c)(3) organization must be organized and operated exclusively for a listed purpose: religious, charitable, scientific, testing for public safety, literary, educational, fostering amateur sports competition, or preventing cruelty to children or animals. Product safety testing is on the list. The other three organizations are exempt under other categories (business league, social welfare organization, and social club), and gifts to them are not charitable contributions.
 
 </MultipleChoice>
 
@@ -505,7 +531,7 @@ Bruin Food Pantry, a Section 501(c)(3) public charity, normally has gross receip
 - Form 990-T; Form 990-PF
   > Form 990-T reports unrelated business taxable income, which Bruin does not have. It is not the annual information return.
 
-Public charities file an annual information return whose form depends on their size: Form 990, Form 990-EZ, or, for the smallest, the Form 990-N e-postcard. Private foundations have no size exception, so every one files Form 990-PF. Bruin files the e-postcard, and Cub files Form 990-PF. Form 990-T is needed only by an organization with unrelated business income, and neither has any.
+Public charities file an annual information return whose form depends on their size: Form 990, Form 990-EZ, or, for the smallest, the Form 990-N e-postcard. Private foundations have no size exception, so every one files Form 990-PF. Bruin files the e-postcard, and Cub files Form 990-PF. Form 990-T is needed only by an organization with gross unrelated business income of \$1,000 or more, and neither has any.
 
 </MultipleChoice>
 
@@ -551,7 +577,7 @@ What is Polar's excise tax on excess executive compensation for 2026?
 - \$1,848,000
   > This applies the 21% tax to all of the pay. The tax reaches only the part of each employee's pay above \$1,000,000.
 
-Starting in 2026, every employee is a covered employee for §4960, so the 21% tax applies to each employee's pay above \$1,000,000, not just to the five highest-paid and those covered in earlier years. The excess pay is \$500,000 + \$400,000 + \$300,000 + \$200,000 + \$200,000 + \$100,000 + \$100,000 = \$1,800,000, and 21% × \$1,800,000 = \$378,000. The university, not the employees, owes the tax.
+Starting in 2026, every employee is a covered employee for the exempt-organization excess compensation excise tax, so the 21% tax applies to each employee's pay above \$1,000,000, not just to the five highest-paid and those covered in earlier years. The excess pay is \$500,000 + \$400,000 + \$300,000 + \$200,000 + \$200,000 + \$100,000 + \$100,000 = \$1,800,000, and 21% × \$1,800,000 = \$378,000. The university, not the employees, owes the tax.
 
 </MultipleChoice>
 
@@ -561,13 +587,13 @@ Four organizations each earn \$5,000 of interest on a bank account during the cu
 
 - A Section 501(c)(3) public charity
   > Interest is investment income, not income from an unrelated trade or business, so a charity owes no tax on it.
-- A Section 501(c)(4) social welfare organization
-  > Interest is not unrelated business income, and because the organization spends nothing on campaigns, §527(f) does not tax its investment income either.
-- A Section 501(c)(6) business league
+- A social welfare organization
+  > Interest is not unrelated business income, and because the organization spends nothing on campaigns, the campaign-spending tax on investment income does not apply either.
+- A trade association or business league
   > A business league is taxed only on unrelated business income, and interest on its bank account is not unrelated business income.
 - [o] A political action committee
   > A political organization is exempt only on its exempt function income, such as contributions and dues. Its investment income is taxed at the highest corporate rate.
 
-Most exempt organizations are taxed only on unrelated business taxable income, and interest on a bank account is investment income rather than income from a trade or business, so the charity, the social welfare organization, and the business league owe nothing on it. A §527 political organization is different: only its exempt function income is exempt, so its interest is taxed at the highest corporate rate. The §501(c)(4) organization would be taxed on its investment income too, up to the amount of its political expenditures, if it spent money on campaigns.
+Most exempt organizations are taxed only on unrelated business taxable income, and interest on a bank account is investment income rather than income from a trade or business, so the charity, the social welfare organization, and the business league owe nothing on it. A Section 527 political organization is different: only its exempt function income is exempt, so its interest is taxed at the highest corporate rate. The social welfare organization would be taxed on its investment income too, up to the amount of its political expenditures, if it spent money on campaigns.
 
 </MultipleChoice>

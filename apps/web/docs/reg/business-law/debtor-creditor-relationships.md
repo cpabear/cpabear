@@ -26,6 +26,12 @@ A **guarantor** promises to pay if the debtor does not, and the terms of the gua
 
 A promise to answer for another person's debt must be **in writing** under the Statute of Frauds, unless the promisor's main purpose is to benefit itself (the **main purpose rule**).
 
+:::info[Real-world example: SBA Form 148 Unconditional Guarantee]
+
+Under Small Business Administration (SBA) rules, owners who hold at least a 20% ownership interest in a small business borrowing through the SBA's main loan program generally must personally guarantee the loan. SBA Form 148 (*Unconditional Guarantee*) states primary liability plainly: "Lender is not required to seek payment from any other source before demanding payment from Guarantor." Signing Form 148 makes the business owner a **guarantor of payment** (liable immediately upon default, just like a surety), not a guarantor of collection.
+
+:::
+
 <MultipleChoice id="MCQ-REG-00143">
 
 Grizzly Inc. guarantees payment of Kodiak Corp.'s \$90,000 loan from Polar Bank, and Panda Industries guarantees its collection, both in writing. Kodiak, which has enough assets to pay, misses a payment and is in default. Without suing Kodiak or notifying either guarantor, from which guarantor may Polar Bank collect now?
@@ -365,6 +371,25 @@ A security interest attaches when the secured party has given value, the debtor 
 
 </MultipleChoice>
 
+#### Filing a Financing Statement {/* #filing-a-financing-statement */}
+
+The **security agreement** and the **financing statement (UCC-1)** do two different jobs and follow different rules:
+
+| Requirement | Security Agreement | Financing Statement (UCC-1) |
+|---|---|---|
+| **Purpose** | Creates the security interest between the debtor and the secured party (attachment) | Gives public notice to third parties (perfection) |
+| **Debtor's sign-off** | Must be **signed (authenticated)** by the debtor (electronic signature counts) | Does **not** require the debtor's signature, only the debtor's **authorization** (automatically granted by signing the security agreement) |
+| **Collateral description** | Must **reasonably identify** the collateral (by item or UCC type, such as "all equipment"); a supergeneric description like "all assets" is **not** enough | **May** use a supergeneric description such as "all assets" or "all personal property" |
+
+**Where to file.** A financing statement is generally filed centrally (usually with the Secretary of State) in the state where the **debtor is located**, not where the collateral is kept:
+
+- For a **registered organization** (such as a corporation, LLC, or limited partnership), file in the **state of organization** (for example, Delaware for a Delaware corporation, even if its factory is in Ohio).
+- For an **individual**, file in the state of the individual's **principal residence**.
+- For an unregistered business organization, file in the state of its place of business (or its chief executive office if it has more than one).
+- **Real-estate exception:** filings for **fixtures**, timber to be cut, and as-extracted minerals are made in the local county real-estate records where the real property is located.
+
+**Five-year life and continuation.** A financing statement is effective for **5 years** from its filing date. To keep perfection uninterrupted, the secured party may file a **continuation statement** within the **6-month window** before the 5-year period expires, extending effectiveness for another 5 years. Filing before the 6-month window opens, or after the 5-year period lapses, is ineffective.
+
 ### Priority {/* #priority */}
 
 <Picture name="tug" />
@@ -408,6 +433,14 @@ On February 1, Polar Bank filed a financing statement covering its security inte
 Polar Bank's interest attached to the machine when Panda acquired it, because its security agreement covers after-acquired equipment, and its February 1 filing perfected that interest. Ordinarily the first to file wins. But a purchase money security interest in equipment has priority over an earlier perfected interest if it is perfected within 20 days after the debtor receives the goods. Kodiak filed on May 15, 14 days after delivery, so Kodiak has priority in the machine, and Polar Bank is junior to it.
 
 </MultipleChoice>
+
+#### Fixtures, Judicial Liens, and Possessory Liens {/* #fixtures-judicial-liens-and-possessory-liens */}
+
+Three other priority contests come up often under UCC Article 9:
+
+- **Fixture filings:** A **fixture** is personal property attached to real estate so that an interest in it arises under real-estate law, such as a built-in furnace or commercial HVAC system. A secured party perfects against real-estate mortgages by making a **fixture filing** in the county real-estate records. A **PMSI in a fixture** takes priority over an earlier recorded real-estate mortgage (other than a construction mortgage) if the secured party makes a fixture filing before the goods become fixtures or within **20 days** afterward.
+- **Judicial lien creditors:** A **perfected** security interest beats a later **judicial lien** creditor (including a bankruptcy trustee, who holds the rights of a hypothetical judicial lien creditor on the filing date). An **unperfected** security interest loses to a judicial lien that arises before perfection, except that a **PMSI** perfected within **20 days** after the debtor receives the collateral beats a judicial lien arising in the gap.
+- **Statutory possessory artisan's or mechanic's liens:** A repair shop or artisan that furnishes services or materials for goods in the ordinary course of business and holds a statutory lien while **retaining possession** of the goods generally has **priority even over an earlier perfected security interest**, unless the state statute expressly states otherwise.
 
 ### Default {/* #default */}
 
@@ -504,9 +537,9 @@ Filing a petition creates an automatic stay that immediately halts most collecti
 
 <Picture name="auction" />
 
-**Chapter 7 (liquidation).** A **trustee** collects the debtor's nonexempt property, sells it, and distributes the proceeds to creditors in the order of priority below. An individual debtor keeps **exempt property** (such as a homestead exemption, household goods, and tools of the trade) and usually receives a **discharge** of most remaining debts. Under the **Bankruptcy Abuse Prevention and Consumer Protection Act of 2005 (BAPCPA)**, an individual with primarily consumer debts whose income is above the state median must pass a **means test**. A debtor who can afford to repay a meaningful part of the debts is presumed to be abusing Chapter 7 and is generally steered to Chapter 13.
+**Chapter 7 (liquidation).** A **trustee** collects the debtor's nonexempt property, sells it, and distributes the proceeds to creditors in the order of priority below. An individual debtor keeps **exempt property** needed for a fresh start, typically including a **homestead** exemption (equity in a primary residence), limited **personal property** (such as household goods, a motor vehicle, and tools of the trade), and **tax-qualified retirement accounts** (such as 401(k) plans and IRAs, subject to statutory limits). The Bankruptcy Code lists federal exemptions, and an individual chooses between federal and state exemptions unless the debtor's state has **opted out** of the federal list, in which case state exemptions govern. After liquidation, an eligible individual usually receives a **discharge** of most remaining debts. Under the **Bankruptcy Abuse Prevention and Consumer Protection Act of 2005 (BAPCPA)**, an individual with primarily consumer debts whose income is above the state median must pass a **means test**. A debtor who can afford to repay a meaningful part of the debts is presumed to be abusing Chapter 7 and is generally steered to Chapter 13.
 
-**Chapter 11 (reorganization).** Used mainly by businesses to restructure their debts while continuing to operate. The debtor usually stays in control as **debtor in possession**. A **plan of reorganization** must be proposed and confirmed by the court. Small businesses can use a simpler version under **Subchapter V**.
+**Chapter 11 (reorganization).** Used mainly by businesses to restructure their debts while continuing to operate. The debtor usually stays in control as **debtor in possession**. A **plan of reorganization** must be proposed and confirmed by the court. Small businesses with noncontingent, liquidated debts up to **\$3,424,000** (for cases filed on or after April 1, 2025, adjusted every three years) can elect the streamlined **Subchapter V** process, which eliminates the creditors' committee in most cases, lets only the debtor propose a plan, and allows owners to keep their equity without paying unsecured creditors in full if projected disposable income is committed for 3 to 5 years.
 
 <RealExample logos="delta" title="An airline's way through Chapter 11">
 
@@ -516,7 +549,7 @@ Delta Air Lines filed under Chapter 11 in September 2005 and kept flying while i
 
 </RealExample>
 
-**Chapter 13 (adjustment of debts of an individual).** Available only to **individuals with regular income** whose debts fall under limits that are adjusted every three years. The debtor keeps their property and pays creditors from future income under a **3- to 5-year plan**.
+**Chapter 13 (adjustment of debts of an individual).** Available only to **individuals with regular income** whose noncontingent, liquidated debts on the filing date do not exceed **\$526,700** in unsecured debt and **\$1,580,125** in secured debt (for cases filed on or after April 1, 2025, adjusted every three years). The debtor keeps their property and pays creditors from future income under a **3- to 5-year plan**.
 
 <MultipleChoice id="MCQ-REG-00157">
 
@@ -595,22 +628,26 @@ The two chapters draw the estate differently. A Chapter 7 estate is the debtor's
 
 ### Distribution of the Debtor's Property {/* #distribution-of-the-debtors-property */}
 
-**Secured creditors** are paid first from their collateral, up to its value. Any shortfall becomes an unsecured claim. Unsecured claims are then paid in a statutory order, and each class is paid in full before the next receives anything:
+<Picture name="bankruptcy-waterfall" />
 
-| Rank (simplified) | Claim |
-|---|---|
-| 1 | **Domestic support obligations** (alimony and child support) |
-| 2 | **Administrative expenses** of the case (trustee and professional fees) |
-| 3 | **Gap claims** in an involuntary case (ordinary-course debts arising between the filing and the order for relief) |
-| 4 | **Wages, salaries, and commissions** earned within 180 days before filing, up to a per-person cap |
-| 5 | **Contributions to employee benefit plans**, within the same period and cap |
-| 6 | **Consumer deposits** for goods or services never provided, up to a per-person cap |
-| 7 | **Certain taxes** owed to governments |
-| 8 | **General unsecured claims** |
+Bankruptcy distributes assets like a waterfall, filling each class in full before anything spills down to the next. **Secured creditors** are paid first from the proceeds of their specific collateral, up to its value; any shortfall drops to the bottom as a general unsecured claim. The estate's remaining unencumbered property then pays unsecured claims in a strict statutory priority order, remembered as **SAGWEGCTI** (Support, Administrative, Gap, Wages, Employee benefits, Grain and fishermen, Consumer deposits, Taxes, Injury from DUI), before general unsecured creditors share whatever remains:
+
+| Rank | Mnemonic | Claim |
+|---|---|---|
+| 1 | **S** | **Domestic support obligations** (alimony and child support) |
+| 2 | **A** | **Administrative expenses** of the case (trustee, attorney, and accountant fees) |
+| 3 | **G** | **Gap claims** in an involuntary case (ordinary-course debts arising between the filing and the order for relief) |
+| 4 | **W** | **Wages, salaries, and commissions** earned within 180 days before filing (or before business cessation, if earlier), up to **\$17,150** per person |
+| 5 | **E** | **Contributions to employee benefit plans** for services within 180 days before filing, up to **\$17,150 per covered employee minus priority wages already paid** to those employees |
+| 6 | **G** | **Grain producers and U.S. fishermen** claims against grain storage or fish processing facilities, up to **\$8,425** per person |
+| 7 | **C** | **Consumer deposits** paid by individuals for personal, family, or household goods or services never provided, up to **\$3,800** per individual (business deposits do not qualify) |
+| 8 | **T** | **Certain taxes** owed to governmental units (such as recent income taxes and trust-fund payroll taxes) |
+| 9 | **I** | **Personal injury or death claims** caused by unlawful operation of a motor vehicle, vessel, or aircraft while intoxicated (DUI) |
+| 10 | General | **General unsecured claims** (including secured shortfalls, amounts above a priority cap, wages earned before the 180-day window, business deposits, and trade payables) |
 
 <Picture name="three-workers" />
 
-The wage cap, like other bankruptcy dollar amounts, is adjusted every three years; for cases filed on or after April 1, 2025, it is \$17,150 per person. Any amount above a cap is a general unsecured claim.
+Bankruptcy dollar caps are adjusted every three years for inflation; the amounts above (\$17,150 for wages and employee benefit plans, \$8,425 for grain producers and fishermen, and \$3,800 for consumer deposits) apply to cases filed on or after April 1, 2025. Watch two frequent exam traps: first, the **employee benefit-plan cap is offset** by priority wage claims already paid to the covered employees (so total wage plus benefit priority cannot exceed \$17,150 per covered employee); second, the **consumer deposit priority covers only individuals** buying for personal, family, or household use, so a business customer's deposit drops straight to general unsecured claims. Any amount above a cap, or earned outside the 180-day window, becomes a general unsecured claim.
 
 When the money runs out inside a class, the creditors in that class share what is left in proportion to their claims. Suppose that a trustee has \$126,850 of cash, priority claims of \$76,850, and general unsecured claims of \$200,000. The priority claims are paid in full. That leaves \$50,000 for the general claims, or 25% of them, so each general creditor gets 25 cents for every dollar it is owed.
 
@@ -663,15 +700,14 @@ The bank is paid \$90,000 from its collateral, and its \$30,000 deficiency becom
 
 <Picture name="student" />
 
-A **discharge** releases the debtor from personal liability for most debts that arose before the case. In Chapter 7, only **individuals** receive a discharge; a corporation or partnership is liquidated and simply goes out of business with its unpaid debts. Some debts are **not dischargeable**, including:
+A **discharge** releases the debtor from personal liability for most debts that arose before the case. In Chapter 7, only **individuals** receive a discharge; a corporation or partnership is liquidated and simply goes out of business with its unpaid debts. Some debts are **not dischargeable**, commonly remembered as **WAFTED**:
 
-- **Domestic support obligations**
-- Most **student loans**, unless repaying them would impose an undue hardship
-- Recent **income taxes** (generally those for which a return was due within 3 years before filing) and taxes for which no return or a fraudulent return was filed
-- Debts obtained by **fraud** or false pretenses
-- Debts for **willful and malicious injury** to another person or property
-- **Fines and penalties** owed to a government
-- Debts the debtor failed to list in the bankruptcy schedules
+- **W - Willful and malicious injury and DUI injury/death:** debts for **willful and malicious injury** to another person or property, and debts for **personal injury or death** caused by operating a motor vehicle, vessel, or aircraft while intoxicated (DUI)
+- **A - Alimony and child support:** all **domestic support obligations**
+- **F - Fraud, embezzlement, larceny, and fiduciary defalcation:** debts obtained by **fraud** or false pretenses, or arising from **embezzlement, larceny, or fraud or defalcation while acting in a fiduciary capacity**. Consumer debts owed to a single creditor for **luxury goods or services** exceeding **\$900** incurred within **90 days** before filing, and **cash advances** exceeding **\$1,250** within **70 days** before filing (effective April 1, 2025), are presumed fraudulent and nondischargeable
+- **T - Taxes:** recent **income taxes** (generally those for which a return was due within 3 years before filing), taxes for which no return or a fraudulent return was filed, and trust-fund payroll taxes
+- **E - Educational loans:** most **student loans**, unless repaying them would impose an undue hardship
+- **D - Debts unlisted and governmental fines:** debts the debtor failed to list in the bankruptcy schedules in time for the creditor to file a claim (unless the creditor had actual notice), as well as **fines and penalties** owed to a government
 
 Some conduct costs the debtor the whole discharge. If the trustee or a creditor objects and proves one of the grounds in the Bankruptcy Code, the court must **deny** the discharge entirely. The grounds include concealing or destroying property, making fraudulent transfers, and failing to explain a loss of assets. A debtor also gets no discharge after an earlier Chapter 7 discharge in a case filed within **8 years** before the new one. The 8 years run from filing to filing, not from the date of the earlier discharge.
 
@@ -753,7 +789,14 @@ timeline -25..1
 - span row=1 gray -3..0 Preference, anyone else: 90 days
 ```
 
-Two kinds of payments within the window are not preferences. A payment to a **fully secured** creditor gives it no more than it would receive from its collateral in a Chapter 7 case. A **contemporaneous exchange**, such as paying cash for supplies when they are delivered, is not a payment on an existing debt.
+Several transfers inside the look-back window are **not recoverable as preferences**:
+
+- **Payment to a fully secured creditor:** the creditor receives no more than its collateral would pay in Chapter 7.
+- **Contemporaneous exchange for new value:** both parties intend a contemporaneous exchange and it occurs substantially at the same time, such as paying cash on delivery for supplies.
+- **Ordinary course of business:** paying a debt incurred in the ordinary course of business of both debtor and creditor, paid according to their usual course of dealing or ordinary business terms (such as paying routine monthly bills on time, as opposed to paying an overdue invoice after a threat to sue).
+- **Subsequent new value:** if the creditor extends new unsecured credit or ships new goods to the debtor after receiving a preferential payment, the trustee's recovery is reduced by the unpaid new value added to the estate.
+- **Purchase money security interest (enabling loan):** a security interest given for new value that lets the debtor acquire the collateral is protected if perfected within **30 days** after the debtor receives possession of the property.
+- **Domestic support obligations:** bona fide payments of alimony or child support cannot be recovered as preferences.
 
 <MultipleChoice id="MCQ-REG-00163">
 
@@ -781,16 +824,17 @@ A preference is a transfer to a creditor on an existing debt, made while the deb
 | Surety | Primarily liable; can use the debtor's contract defenses but not personal ones |
 | Guarantor of collection | Liable only after the creditor fails to collect from the debtor |
 | Surety's rights | Exoneration, reimbursement, subrogation, contribution |
-| Attachment | Value, rights in the collateral, and a signed security agreement (or possession or control) |
-| Perfection | Filing, possession, control, or automatic (PMSI in consumer goods) |
-| Priority | Perfected beats unperfected; first to file or perfect; PMSI exceptions |
+| Attachment | Value, rights in the collateral, and a signed security agreement (or possession or control); no supergeneric "all assets" in the security agreement |
+| Perfection | Filing (debtor's location, 5-year life, 6-month continuation window, "all assets" allowed), possession, control, or automatic (PMSI in consumer goods) |
+| Priority | Perfected beats unperfected; first to file or perfect; PMSI (20 days for equipment/fixtures; notice before delivery for inventory); possessory artisan's lien generally beats prior perfected interest |
 | Default | Peaceful repossession; commercially reasonable sale; debtor gets the surplus and owes the deficiency |
 | Automatic stay | Halts most collection actions on filing |
-| Chapter 7 | Liquidation; means test for above-median individual consumer debtors; discharge for individuals only |
-| Chapter 11 | Reorganization; debtor in possession |
-| Chapter 13 | Individuals with regular income; 3- to 5-year plan |
-| Nondischargeable debts | Support obligations, most student loans, recent taxes, fraud, willful injury |
-| Preferences | 90 days before filing (1 year for insiders) |
+| Chapter 7 | Liquidation; exemptions (federal or state opt-out); means test for above-median individual consumer debtors; discharge for individuals only |
+| Chapter 11 | Reorganization; debtor in possession; Subchapter V debt cap \$3,424,000 (eff. April 1, 2025) |
+| Chapter 13 | Individuals with regular income; 3- to 5-year plan; debt limits \$526,700 unsecured / \$1,580,125 secured (eff. April 1, 2025) |
+| Priority waterfall | Secured collateral first, then SAGWEGCTI (wages/benefits \$17,150 with offset, grain/fishermen \$8,425, consumer deposits \$3,800), then general unsecured pro rata |
+| Nondischargeable debts | WAFTED: willful injury and DUI, alimony/support, fraud/embezzlement/fiduciary defalcation (plus \$900/90-day luxury goods and \$1,250/70-day cash advances), recent taxes, student loans, unlisted debts and fines |
+| Preferences | 90 days (1 year for insiders); exceptions for contemporaneous exchange, ordinary course, subsequent new value, and 30-day PMSI |
 | Fraudulent transfers | 2 years before filing |
 
 ## Review Questions {/* #review-questions */}

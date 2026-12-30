@@ -88,7 +88,7 @@ Ava's FICA wages start with her \$104,000 salary. Her \$20,000 of elective defer
 
 The **Federal Unemployment Tax Act (FUTA)** tax is paid **only by the employer**, and it applies to an employer that paid \$1,500 or more in wages in any calendar quarter or had an employee in at least 20 weeks of the year. Nothing is withheld from employees. The rate is **6.0%** on the first **\$7,000** of each employee's wages each year. Employers receive a credit of up to **5.4%** for state unemployment taxes paid, so the usual net rate is **0.6%**, or \$42 per employee. FUTA is reported annually on **Form 940**.
 
-Each of these taxes reaches a different part of a worker's pay. In 2026, Social Security tax stops at \$184,500, Medicare tax never stops, the additional Medicare tax is withheld only from pay above \$200,000, and FUTA covers only the first \$7,000.
+Each of these taxes reaches a different part of a worker's pay. In 2026, Social Security tax stops at \$184,500 (\$192,300 in 2027), Medicare tax never stops, the additional Medicare tax is withheld only from pay above \$200,000, and FUTA covers only the first \$7,000.
 
 ```drawing
 # Which part of the pay each tax reaches
@@ -291,6 +291,12 @@ An employer that accumulates \$100,000 or more of withheld income tax and FICA o
 
 For an **employee**, the business must withhold income tax and FICA, pay the employer's share of FICA and FUTA, and issue a Form W-2. For an **independent contractor**, it does none of these. It simply reports the payments on **Form 1099-NEC** once they reach the reporting threshold, which rose from \$600 to **\$2,000** for payments made after 2025 (and is indexed after 2026, to \$2,100 for payments made in 2027). The contractor pays self-employment tax. Misclassifying an employee as a contractor can leave the business owing the employment taxes it should have withheld and paid, plus penalties and interest.
 
+<RealExample logos="uber" title="Why classification matters in Uber's annual report">
+
+The cost of employee status is large enough to appear as a major business risk for platform companies. Uber treats its drivers as independent contractors rather than employees. In its Form 10-K for 2025, Uber warns investors that its business would be adversely affected if drivers were classified as employees, workers, or quasi-employees, because reclassification would bring payroll tax withholding, employer FICA and FUTA obligations, and benefit costs across its workforce.
+
+</RealExample>
+
 <MultipleChoice id="MCQ-REG-00178">
 
 In 2026, Polar Co. pays a freelance graphic designer \$9,000 for a new logo and website graphics. The designer works in her own studio with her own equipment, sets her own hours, and serves many other clients, so she is an independent contractor. Which of the following must Polar do with respect to the payments?
@@ -325,6 +331,12 @@ No single factor decides the question, and a contract that calls the worker an "
 <Picture name="reg/5.1/van" />
 
 FedEx Ground's drivers in California had signed agreements that called them independent contractors, and on paper nobody at FedEx could set their hours or their route. But FedEx told them which packages to deliver and when, required a uniform and neat, trimmed hair, and planned loads that filled 9.5 to 11 hours a day. In [*Alexander v. FedEx Ground*](https://static.case.law/f3d/765/html/0981-01.html) (2014), a federal appeals court held that the drivers, about 2,300 of them, were employees. The court applied California's test, not the IRS's, but both turn on who has the right to control how the work is done.
+
+</RealExample>
+
+<RealExample logos="microsoft" title="When misclassified freelancers claimed benefits">
+
+Misclassification can cost a company more than back payroll taxes. Around 1990, Microsoft engaged freelancers who signed agreements stating they were independent contractors responsible for their own taxes, yet they worked alongside regular employees on the same teams, under the same supervisors, and on the same schedules. After an IRS audit concluded that many of them were common law employees, a federal appeals court held in *Vizcaino v. Microsoft* (1997) that the misclassified workers were also eligible to participate in Microsoft's employee stock purchase plan.
 
 </RealExample>
 
@@ -414,12 +426,29 @@ The **Patient Protection and Affordable Care Act (ACA)** shapes health coverage 
 
 ### The Employer Mandate {/* #the-employer-mandate */}
 
-An **applicable large employer (ALE)**, one with **50 or more** full-time employees (including full-time equivalents) in the prior year, must offer health coverage to its full-time employees (those averaging **30 or more** hours a week) or risk a payment under the employer shared responsibility rules (§4980H). The payment is triggered only when at least one full-time employee buys coverage on an exchange and receives a premium tax credit. There are two versions:
+<Picture name="aca-fte-scale" />
 
-- **No offer of coverage:** if the ALE fails to offer minimum essential coverage to at least 95% of its full-time employees and their dependents, it owes an annual amount for each full-time employee, minus the first 30.
-- **Coverage that is unaffordable or below minimum value:** if the ALE offers coverage, but it is not affordable or does not provide minimum value, it owes an amount for each full-time employee who receives a premium tax credit. This per-employee amount is larger, but the total can never exceed what the ALE would have owed for offering no coverage at all.
+An **applicable large employer (ALE)**, one with **50 or more** full-time employees (including full-time equivalents) in the prior year, must offer health coverage to its full-time employees (those averaging **30 or more** hours a week) or risk an **employer shared responsibility payment**. The payment is triggered only when at least one full-time employee buys coverage on an exchange and receives a premium tax credit. There are two versions:
 
-The two payments do not stack: an ALE that offers coverage to at least 95% of its full-time employees can owe only the second. The dollar amounts are indexed each year. ALEs report their offers of coverage to the IRS and employees on **Forms 1094-C and 1095-C**. The IRS has **6 years** after the due date of those forms (or the date they were filed, if later) to assess a §4980H payment, and an employer has at least **90 days** to respond to the IRS's first letter proposing one.
+- **The no-coverage penalty (Penalty A):** if the ALE fails to offer minimum essential coverage to at least 95% of its full-time employees and their dependents, it owes an annual amount for each full-time employee, minus the first 30.
+- **The unaffordable-or-inadequate coverage penalty (Penalty B):** if the ALE offers coverage to at least 95% of its full-time employees, but the coverage is not affordable or does not provide minimum value, it owes an annual amount for each full-time employee who receives a premium tax credit. This per-employee amount is larger, but the total can never exceed what the ALE would have owed under Penalty A for offering no coverage at all.
+
+The two penalties do not stack: an ALE that offers coverage to at least 95% of its full-time employees can owe only Penalty B. Both penalty amounts and the affordability percentage are indexed each year for inflation:
+
+| Year | No-Coverage Penalty (Penalty A) | Unaffordable-or-Inadequate Coverage Penalty (Penalty B) | Affordability Percentage |
+|---|---:|---:|---:|
+| **2026** | \$3,340 per full-time employee (after first 30) | \$5,010 per full-time employee receiving a credit | 9.96% |
+| **2027** | \$3,780 per full-time employee (after first 30) | \$5,670 per full-time employee receiving a credit | 10.22% |
+
+Two standards decide whether an employer's offer avoids Penalty B:
+
+- **Minimum value:** a plan provides minimum value if it is designed to pay at least **60%** of the total expected medical costs for a standard population and includes substantial coverage of inpatient hospital and physician services.
+- **Affordability and safe harbors:** coverage is affordable if the employee's required contribution for the lowest-cost **self-only** minimum-value plan offered does not exceed the indexed percentage of the employee's **household income** (9.96% for 2026; 10.22% for 2027). Because an employer rarely knows an employee's full household income, IRS rules provide **three employer affordability safe harbors**:
+  1. **Form W-2 wages safe harbor:** testing the employee's required self-only premium against Box 1 wages on Form W-2.
+  2. **Rate-of-pay safe harbor:** testing the monthly self-only premium against the employee's monthly salary (or hourly rate multiplied by 130 hours for hourly workers).
+  3. **Federal Poverty Line (FPL) safe harbor:** testing the monthly self-only premium against the federal poverty line for a single individual divided by 12.
+
+ALEs report their offers of coverage to the IRS and employees on **Forms 1094-C and 1095-C**. The IRS has **6 years** after the due date of those forms (or the date they were filed, if later) to assess an employer shared responsibility payment, and an employer has at least **90 days** to respond to the IRS's first letter proposing one.
 
 ```drawing
 # Which payment does an employer owe?
@@ -447,7 +476,7 @@ Throughout 2026, Bear Co., an applicable large employer, offers its 100 full-tim
 - \$233,800
   > This is the no-offer payment, (100 - 30) × \$3,340. Bear offered coverage to all of its full-time employees, so that amount serves only as a cap.
 
-An applicable large employer that offers minimum essential coverage to at least 95% of its full-time employees cannot owe the no-offer payment. If the coverage is unaffordable or lacks minimum value, the employer owes the §4980H(b) amount for each full-time employee who buys exchange coverage and receives a premium tax credit, but never more than the no-offer amount. Bear owes 5 × \$5,010 = \$25,050, well below the \$233,800 cap. The 10 employees with unaffordable offers who did not receive a credit trigger nothing.
+An applicable large employer that offers minimum essential coverage to at least 95% of its full-time employees cannot owe the no-coverage penalty (Penalty A). If the coverage is unaffordable or lacks minimum value, the employer owes the unaffordable-or-inadequate coverage penalty (Penalty B) for each full-time employee who buys exchange coverage and receives a premium tax credit, but never more than the no-coverage penalty. Bear owes 5 × \$5,010 = \$25,050, well below the \$233,800 cap. The 10 employees with unaffordable offers who did not receive a credit trigger nothing.
 
 </MultipleChoice>
 
@@ -455,9 +484,9 @@ An applicable large employer that offers minimum essential coverage to at least 
 
 <Picture name="hourjar" />
 
-Whether an employer is an ALE for a year depends on its workforce in the **prior** calendar year. For each month of that year, count the full-time employees (those with at least 130 hours of service in the month, the monthly equivalent of 30 hours a week) and add the **full-time equivalents**: the total hours of all other employees for the month, counting no more than 120 hours for any one employee, divided by 120. If the average of the 12 monthly totals is 50 or more, the employer is an ALE for the current year. Part-time employees count toward ALE status, but the mandate concerns offers of coverage to full-time employees only.
+Whether an employer is an ALE for a year depends on its workforce in the **prior** calendar year. For each month of that year, count the full-time employees (those with at least 130 hours of service in the month, the monthly equivalent of 30 hours a week) and add the **full-time equivalents**: the total hours of all other employees for the month, counting no more than 120 hours for any one employee, divided by 120. Independent contractors are not employees and are excluded from the count. If the average of the 12 monthly totals is 50 or more, the employer is an ALE for the current year, unless the **seasonal worker exception** applies. Under that exception, an employer is **not** an ALE if its workforce exceeded 50 full-time employees and FTEs for **120 days or fewer** (or 4 calendar months) during the prior year and the employees pushing the total over 50 during that period were **seasonal workers**. Part-time employees count toward ALE status, but the mandate concerns offers of coverage to full-time employees only.
 
-> **Example:** In every month of 2025, Grizzly Inc. had 40 full-time employees and 30 part-time employees who each worked 80 hours. The part-time hours total 2,400 a month, or 20 full-time equivalents, so Grizzly averaged 60 and is an ALE for 2026. It risks a §4980H payment if it does not offer coverage to its full-time employees, but it need not offer coverage to the part-time ones.
+> **Example:** In every month of 2025, Grizzly Inc. had 40 full-time employees and 30 part-time employees who each worked 80 hours. The part-time hours total 2,400 a month, or 20 full-time equivalents, so Grizzly averaged 60 and is an ALE for 2026. It risks an employer shared responsibility payment if it does not offer coverage to its full-time employees, but it need not offer coverage to the part-time ones.
 
 ```drawing
 # Part-time hours take Grizzly over the line
@@ -487,7 +516,7 @@ In every month of 2025, Panda Industries had 44 full-time employees and 20 part-
 - 64
   > This counts each part-time employee as a full-time employee. Part-time hours are pooled and divided by 120, so 20 employees working 60 hours each make 10 equivalents.
 
-ALE status for 2026 depends on Panda's workforce in 2025. Each month, Panda had 44 full-time employees, and its part-time employees worked 20 × 60 = 1,200 hours, which divided by 120 is 10 full-time equivalents, for a total of 54. Because 54 is at least 50, Panda is an applicable large employer for all of 2026, even though it now has only 40 employees, and it risks a §4980H payment if it does not offer them affordable coverage.
+ALE status for 2026 depends on Panda's workforce in 2025. Each month, Panda had 44 full-time employees, and its part-time employees worked 20 × 60 = 1,200 hours, which divided by 120 is 10 full-time equivalents, for a total of 54. Because 54 is at least 50, Panda is an applicable large employer for all of 2026, even though it now has only 40 employees, and it risks an employer shared responsibility payment if it does not offer them affordable coverage.
 
 </MultipleChoice>
 
@@ -495,7 +524,7 @@ ALE status for 2026 depends on Panda's workforce in 2025. Each month, Panda had 
 
 <Picture name="exchange" />
 
-The **premium tax credit (§36B)** is a **refundable** credit that helps individuals and families with household income of at least 100% of the federal poverty line pay for coverage bought on an exchange. A person who is offered affordable employer coverage that provides minimum value is not eligible. Most people receive the credit in advance, paid directly to the insurer, and reconcile it on **Form 8962** when they file.
+The **premium tax credit** is a **refundable** credit that helps individuals and families with household income of at least 100% of the federal poverty line pay for coverage bought on an exchange. A person who is offered affordable employer coverage that provides minimum value is not eligible. Most people receive the credit in advance, paid directly to the insurer, and reconcile it on **Form 8962** when they file.
 
 Several changes now apply:
 
@@ -730,7 +759,7 @@ The FCPA's anti-bribery provisions apply to U.S. companies, public or private, a
 | Trust fund recovery penalty | 100% of unpaid withheld taxes, assessed against responsible persons |
 | Worker classification | Common law right-to-control test: behavioral, financial, relationship |
 | Form 1099-NEC threshold | \$2,000 for payments made after 2025, indexed for inflation after 2026 (\$2,100 for 2027) |
-| Employer mandate | ALEs (50 or more full-time employees, counting full-time equivalents) must offer affordable coverage or face §4980H payments |
+| Employer mandate | ALEs (50 or more full-time employees, counting full-time equivalents, subject to the 120-day seasonal worker exception) must offer affordable, minimum-value (60%) coverage or face Penalty A (no coverage) or Penalty B (unaffordable or inadequate coverage) |
 | Premium tax credit | Refundable; reconciled on Form 8962; no repayment cap from 2026 |
 | FCPA anti-bribery | No corrupt payments to foreign officials to obtain business; facilitating payment exception |
 | FCPA accounting | Issuers must keep accurate books and adequate internal controls |
@@ -803,7 +832,7 @@ Throughout 2026, Panda Industries, an applicable large employer, offers minimum 
 - \$267,200
   > This charges \$3,340 for all 80 full-time employees. The no-offer payment excludes the first 30.
 
-An applicable large employer that fails to offer minimum essential coverage to at least 95% of its full-time employees and their dependents owes the §4980H(a) payment if at least one full-time employee receives a premium tax credit. Panda offered coverage to 70 of 80, or 87.5%, and four employees received credits, so the payment applies. It is figured on all full-time employees, not just those without an offer, minus the first 30: (80 - 30) × \$3,340 = \$167,000.
+An applicable large employer that fails to offer minimum essential coverage to at least 95% of its full-time employees and their dependents owes the no-coverage penalty (Penalty A) if at least one full-time employee receives a premium tax credit. Panda offered coverage to 70 of 80, or 87.5%, and four employees received credits, so the payment applies. It is figured on all full-time employees, not just those without an offer, minus the first 30: (80 - 30) × \$3,340 = \$167,000.
 
 </MultipleChoice>
 

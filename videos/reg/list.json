@@ -902,10 +902,11 @@
     "minutes": 10,
     "visual": "A schedule beside its invoices, with each message pinned to a line and cleared",
     "question": "MCQ-REG-01464",
-    "chapter": "Review Exercise: Depreciation Schedule",
+    "chapter": "How to Review a Depreciation Schedule",
     "sources": [
-      "/textbook/reg/property-transactions/reviewing-a-depreciation-schedule#messages-raised-by-the-software",
-      "/textbook/reg/property-transactions/how-to-review-a-depreciation-schedule#errors-from-earlier-years"
+      "/textbook/reg/property-transactions/how-to-review-a-depreciation-schedule#worked-example-brams-cider-house",
+      "/textbook/reg/property-transactions/how-to-review-a-depreciation-schedule#errors-from-earlier-years",
+      "/textbook/reg/property-transactions/reviewing-a-depreciation-schedule#messages-raised-by-the-software"
     ]
   },
   {

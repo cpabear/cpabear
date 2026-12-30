@@ -38,7 +38,7 @@ big @i1 One owner's loan, paid back: __@i1b $500,000__
 list plain
 - @i2 The gain, for the IRS: __@i2b=yellow* all of it__
 - @i3 In 2005, the Tax Court __@i3b ruled for the owners__
-small Brooks v. Commissioner, T.C. Memo. 2005-204
+small Brooks v. Commissioner, U.S. Tax Court, 2005
 ```
 
 If you own an S corporation, your basis [ti1] moves every year. [a0] And you can have two accounts. [a1] Stock basis is [a1b] what you put into your stock. [a2] Debt basis is [a2b] what you lent to the company. [a3] A loss uses them up, and [a3b] income brings them back. So the order of the years matters. [two] Two owners of a company in Alabama found that out. In 1997, each of them lent it [ti2] $500,000. [b0] It was an S corporation, [b1] and in two years, its losses [b1b] used up all of that basis. [b2] In January 1999, the company [b2b] paid the loans back. [irs] That was their own money. But the IRS said that it was [ti3] a gain, [i1] and for one owner, that meant [i1b] all $500,000, [i2] or [i2b] every dollar. [i3] In 2005, the Tax Court [i3b] ruled for the owners. The rule has changed since then, and we'll see how. [title] In this video, we'll follow one owner, with [meet] two accounts, for three years. In [first] the first, a loss is bigger than both. We'll [change] change the facts twice, and then [second] income comes back. In [third] the third year, part of the loan is paid back, and [cash] a distribution makes a difference. And at the end, we'll see [kind] what kind of gain it is, and [form] where it all goes on the tax form.
@@ -264,7 +264,7 @@ timeline 0..12
 - @t2 6.4 ^ Jan 3, 2000 ;; $800,000 paid back
 - @t3 11 Dec 29, 2000 ;; $1.1 million lent
 text @t4 For the court, the new loans // __@t4b covered the repayments__
-small Brooks v. Commissioner, T.C. Memo. 2005-204
+small Brooks v. Commissioner, U.S. Tax Court, 2005
 --- @now
 # Since 2008, that has __@ti3* a limit__
 [left 38]

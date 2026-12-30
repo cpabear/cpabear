@@ -121,7 +121,7 @@ Polar is a merchant, its offer was a signed writing, and it gave assurance that 
 
 <Picture name="invoice" />
 
-The UCC rejects the common law mirror image rule. Under **UCC §2-207**, a definite and timely expression of acceptance is an acceptance **even if it adds or changes terms**, unless it is expressly conditioned on the offeror's agreement to those terms. What happens to the additional terms depends on who the parties are:
+The UCC rejects the common law mirror image rule. Under **UCC Article 2**, a definite and timely expression of acceptance is an acceptance **even if it adds or changes terms**, unless it is expressly conditioned on the offeror's agreement to those terms. What happens to the additional terms depends on who the parties are:
 
 - **Between merchants**, additional terms automatically become part of the contract **unless** (1) the offer expressly limits acceptance to its terms, (2) the new terms **materially alter** the contract, or (3) the offeror objects within a reasonable time.
 - **If either party is not a merchant**, additional terms are only **proposals** and become part of the contract only if the offeror agrees.
@@ -157,7 +157,7 @@ Polar Co., an appliance dealer, sends Ann a signed written offer to sell her a r
 - [o] A contract was formed, and free installation is part of it only if Polar agrees.
   > Because Ann is not a merchant, her additional term is only a proposal. The contract is on Polar's terms unless Polar accepts the proposal.
 
-Under UCC §2-207, Ann's definite and timely acceptance formed a contract even though it added a term, because it was not expressly conditioned on Polar's agreement to that term. What happens to the added term depends on the parties. Between merchants, it would become part of the contract unless an exception applied. Because Ann is a consumer, the free delivery and installation term is only a proposal for an addition to the contract, and it becomes part of the deal only if Polar agrees. Polar's silence is not agreement.
+Under UCC Article 2, Ann's definite and timely acceptance formed a contract even though it added a term, because it was not expressly conditioned on Polar's agreement to that term. What happens to the added term depends on the parties. Between merchants, it would become part of the contract unless an exception applied. Because Ann is a consumer, the free delivery and installation term is only a proposal for an addition to the contract, and it becomes part of the deal only if Polar agrees. Polar's silence is not agreement.
 
 </MultipleChoice>
 
@@ -643,7 +643,7 @@ To exclude the implied warranty of merchantability, the language must mention me
 
 <Picture name="house" />
 
-A warranty is a term of the contract, so the traditional rule let only a party to the contract, someone in **privity** with the seller, sue for its breach. That left out the people most often hurt by defective consumer goods: the buyer's family and guests. **UCC §2-318** extends warranties beyond the buyer, and it comes in three alternatives that states choose among.
+A warranty is a term of the contract, so the traditional rule let only a party to the contract, someone in **privity** with the seller, sue for its breach. That left out the people most often hurt by defective consumer goods: the buyer's family and guests. **UCC Article 2** extends warranties beyond the buyer, and the rule comes in three alternatives that states choose among.
 
 Under **Alternative A**, the version most states use, a seller's express or implied warranty extends to any **natural person** who is in the buyer's **family or household** or is a **guest in the buyer's home**, if it is reasonable to expect that person to use, consume, or be affected by the goods and the person is **injured in person** by the breach. The seller cannot exclude or limit this extension. Alternative B reaches any natural person reasonably expected to use or be affected by the goods, and Alternative C reaches any person, including a business, and covers damage to property as well as injury to the person. A person outside the statute's reach may still have a claim in negligence or strict product liability, which are tort claims rather than warranty claims.
 
@@ -662,7 +662,7 @@ Grizzly Inc., an appliance dealer, sells Ava a defective pressure cooker that is
 - Ava's friend, burned while using the borrowed cooker in the friend's own home
   > The statute covers guests in the buyer's home, not people who borrow the goods and use them elsewhere.
 
-Under the version of UCC §2-318 that most states use, a seller's warranty extends to any natural person in the buyer's family or household, or a guest in the buyer's home, who can reasonably be expected to use, consume, or be affected by the goods and who is injured in person by the breach. Grizzly, an appliance dealer, gave Ava the implied warranty of merchantability, and the defect breached it. Ava's son is in her household and was injured using the cooker, so he can recover. The neighbor and the friend who borrowed the cooker fall outside the listed groups, and the houseguest suffered only property damage.
+Under the version of the UCC Article 2 warranty-extension rule that most states use, a seller's warranty extends to any natural person in the buyer's family or household, or a guest in the buyer's home, who can reasonably be expected to use, consume, or be affected by the goods and who is injured in person by the breach. Grizzly, an appliance dealer, gave Ava the implied warranty of merchantability, and the defect breached it. Ava's son is in her household and was injured using the cooker, so he can recover. The neighbor and the friend who borrowed the cooker fall outside the listed groups, and the houseguest suffered only property damage.
 
 </MultipleChoice>
 
@@ -833,7 +833,7 @@ When the buyer breaches while the goods are unfinished, the seller may use reaso
 
 #### The Lost-Volume Seller {/* #the-lost-volume-seller */}
 
-Subtracting the resale price assumes that the second buyer took the first buyer's place. A dealer or manufacturer that can get or build as many as it can sell would have sold to both, so the breach cost it a whole sale. **UCC §2-708(2)** gives such a **lost-volume seller** its **lost profit**, including reasonable overhead, plus incidental damages. The profit is normally the list price less the dealer's cost, or less the manufacturer's cost of making the goods.
+Subtracting the resale price assumes that the second buyer took the first buyer's place. A dealer or manufacturer that can get or build as many as it can sell would have sold to both, so the breach cost it a whole sale. **UCC Article 2** gives such a **lost-volume seller** its **lost profit**, including reasonable overhead, plus incidental damages. The profit is normally the list price less the dealer's cost, or less the manufacturer's cost of making the goods.
 
 <Picture name="coins" />
 
@@ -982,7 +982,7 @@ A seller that learns that its buyer is insolvent may stop goods in transit and r
 
 #### Reclaiming Goods from an Insolvent Buyer {/* #reclaiming-goods-from-an-insolvent-buyer */}
 
-A seller that learns the buyer is insolvent **before delivery** is protected by the remedies above: it may refuse to deliver except for cash, and it may stop goods in transit. The harder case is a credit sale in which the goods have already reached the buyer. Normally the seller is then just an unsecured creditor for the price, but **UCC §2-702** gives it a narrow right to take the goods back.
+A seller that learns the buyer is insolvent **before delivery** is protected by the remedies above: it may refuse to deliver except for cash, and it may stop goods in transit. The harder case is a credit sale in which the goods have already reached the buyer. Normally the seller is then just an unsecured creditor for the price, but **UCC Article 2** gives it a narrow right to take the goods back.
 
 <Picture name="bills" />
 
@@ -1230,7 +1230,7 @@ A buyer that does not cover recovers the market price when it learned of the bre
 
 #### Installment Contracts {/* #installment-contracts */}
 
-The perfect tender rule has an important exception. An **installment contract** calls for the goods to be delivered in separate lots, each to be separately accepted, such as monthly shipments over a year. Rejecting a whole shipment for a small flaw would disrupt an ongoing relationship, so **UCC §2-612** replaces perfect tender with a substantial impairment test.
+The perfect tender rule has an important exception. An **installment contract** calls for the goods to be delivered in separate lots, each to be separately accepted, such as monthly shipments over a year. Rejecting a whole shipment for a small flaw would disrupt an ongoing relationship, so **UCC Article 2** replaces perfect tender with a substantial impairment test.
 
 <Picture name="calendar" />
 
@@ -1251,7 +1251,7 @@ Bear Co. contracts to buy 6,000 office chairs from Kodiak Inc. in six monthly lo
 - [o] Bear must accept the second lot, and the contract continues
   > When the seller gives adequate assurance of cure and the whole contract is not impaired, the buyer must accept the nonconforming installment.
 
-Under UCC §2-612, the buyer in an installment contract may reject an installment only if its nonconformity substantially impairs the value of that installment and cannot be cured, and it must accept the installment if the seller gives adequate assurance of cure. The buyer may cancel the whole contract only if the defect substantially impairs the value of the whole. Kodiak has given adequate assurance that it will replace the 30 chairs, and the later lots are unaffected, so Bear must accept the second lot and the contract continues. Bear keeps its right to damages if the replacement chairs do not arrive.
+Under UCC Article 2, the buyer in an installment contract may reject an installment only if its nonconformity substantially impairs the value of that installment and cannot be cured, and it must accept the installment if the seller gives adequate assurance of cure. The buyer may cancel the whole contract only if the defect substantially impairs the value of the whole. Kodiak has given adequate assurance that it will replace the 30 chairs, and the later lots are unaffected, so Bear must accept the second lot and the contract continues. Bear keeps its right to damages if the replacement chairs do not arrive.
 
 </MultipleChoice>
 
@@ -1263,7 +1263,7 @@ Both parties must take reasonable steps to **mitigate** their losses. The partie
 
 <Picture name="phone-return" />
 
-Sellers often replace the UCC's remedies with a narrower one of their own, most commonly a promise to repair or replace defective parts. **UCC §2-719** allows this. A limited remedy is in addition to the UCC remedies unless the contract expressly makes it **exclusive**, in which case it is the buyer's only remedy.
+Sellers often replace the UCC's remedies with a narrower one of their own, most commonly a promise to repair or replace defective parts. **UCC Article 2** allows this. A limited remedy is in addition to the UCC remedies unless the contract expressly makes it **exclusive**, in which case it is the buyer's only remedy.
 
 An exclusive remedy has two limits. First, if it **fails of its essential purpose**, as when the seller tries to repair the goods but cannot make them work within a reasonable time, the buyer may use the general UCC remedies instead. Second, the contract may limit or exclude **consequential damages** unless doing so is **unconscionable**. Excluding damages for **injury to the person** from **consumer goods** is presumed unconscionable, while excluding damages for commercial loss, such as lost profits, is not.
 
@@ -1282,7 +1282,7 @@ Polar Co. sells Bear Co. a commercial freezer under a contract that makes repair
 - Bear could have ignored the limitation from the start, because it is unenforceable
   > The parties may make repair or replacement the buyer's exclusive remedy. The clause was enforceable until it failed of its essential purpose.
 
-Under UCC §2-719, the parties may make a limited remedy, such as repair or replacement, the buyer's exclusive remedy. If that remedy fails of its essential purpose, the buyer may use the general UCC remedies instead. Polar has tried five times over three months and has not made the freezer work, so the repair remedy has failed, and Bear may seek damages or revoke acceptance under the general rules. Punitive damages remain unavailable for breach of contract.
+Under UCC Article 2, the parties may make a limited remedy, such as repair or replacement, the buyer's exclusive remedy. If that remedy fails of its essential purpose, the buyer may use the general UCC remedies instead. Polar has tried five times over three months and has not made the freezer work, so the repair remedy has failed, and Bear may seek damages or revoke acceptance under the general rules. Punitive damages remain unavailable for breach of contract.
 
 </MultipleChoice>
 
@@ -1307,7 +1307,7 @@ The UCC lets the parties limit remedies and exclude consequential damages, unles
 
 ## Entrusting {/* #entrusting */}
 
-**Entrusting** means handing goods to a **merchant who deals in goods of that kind**, for any reason, such as repair. Under **UCC §2-403**, the merchant then has the power to transfer **all of the entruster's rights** to a **buyer in the ordinary course of business**, even though the merchant had no right to sell.
+**Entrusting** means handing goods to a **merchant who deals in goods of that kind**, for any reason, such as repair. Under **UCC Article 2**, the merchant then has the power to transfer **all of the entruster's rights** to a **buyer in the ordinary course of business**, even though the merchant had no right to sell.
 
 | Element | Requirement |
 |---|---|
@@ -1364,7 +1364,7 @@ Under the entrusting rule, a merchant who deals in goods of the kind can transfe
 
 ### Voidable Title {/* #voidable-title */}
 
-Entrusting is one way a buyer can get better title than its seller had. **Voidable title** is the other. A person who buys goods from the owner by fraud, or with a check that later bounces, gets title the owner can undo, or avoid. Until the owner does, the buyer holds **voidable title**, and under **UCC §2-403** it has the power to pass **good title** to a **good-faith purchaser for value**. The rule applies even if the owner was deceived about who the buyer was, the buyer paid with a check that was later dishonored, or the sale was agreed to be for cash.
+Entrusting is one way a buyer can get better title than its seller had. **Voidable title** is the other. A person who buys goods from the owner by fraud, or with a check that later bounces, gets title the owner can undo, or avoid. Until the owner does, the buyer holds **voidable title**, and under **UCC Article 2** it has the power to pass **good title** to a **good-faith purchaser for value**. The rule applies even if the owner was deceived about who the buyer was, the buyer paid with a check that was later dishonored, or the sale was agreed to be for cash.
 
 The purchaser must act in good faith and must give **value**, which means any consideration that would support a contract, not necessarily the full price. Someone who receives the goods as a **gift** gives no value, so takes only what the giver had: voidable title, which the owner can still avoid. The comparison with theft and entrusting:
 
@@ -1401,7 +1401,7 @@ Ava sells her piano to Ben for \$5,000 and takes his personal check. Ben's bank 
 - Ava, because Cara paid less than the price Ben had agreed to pay
   > Value means any consideration that would support a contract, not the full price. Cara's \$4,800 is value.
 
-Ben received the piano in a sale, paid with a check that was later dishonored, and so had voidable title. Under UCC §2-403, a person with voidable title can pass good title to a good-faith purchaser for value. Cara paid \$4,800 and knew nothing of the bad check, so she owns the piano. Ava's remedy is to sue Ben for the \$5,000 price.
+Ben received the piano in a sale, paid with a check that was later dishonored, and so had voidable title. Under UCC Article 2, a person with voidable title can pass good title to a good-faith purchaser for value. Cara paid \$4,800 and knew nothing of the bad check, so she owns the piano. Ava's remedy is to sue Ben for the \$5,000 price.
 
 </MultipleChoice>
 
@@ -1418,7 +1418,7 @@ Ben uses a forged cashier's check to buy a forklift from Grizzly Inc., an equipm
 - Dan may keep the forklift, because Grizzly is a dealer in forklifts
   > Grizzly's status as a dealer matters only under the entrusting rule, which protects buyers from a merchant to whom goods were entrusted. Grizzly sold the forklift to Ben; it did not entrust it to anyone.
 
-Ben obtained the forklift by fraud, so he had voidable title. Under UCC §2-403, a person with voidable title can pass good title only to a good-faith purchaser for value. Dan acted in good faith, but he received the forklift as a gift and gave no value, so he took only Ben's voidable title. Grizzly may avoid that title and recover the forklift from Dan.
+Ben obtained the forklift by fraud, so he had voidable title. Under UCC Article 2, a person with voidable title can pass good title only to a good-faith purchaser for value. Dan acted in good faith, but he received the forklift as a gift and gave no value, so he took only Ben's voidable title. Grizzly may avoid that title and recover the forklift from Dan.
 
 </MultipleChoice>
 
@@ -1479,7 +1479,7 @@ Polar Co. and Kodiak Inc. both deal in shelving. Polar's reply to Kodiak's purch
 - Both terms
   > The disclaimer meets the form rules, since it is conspicuous and mentions merchantability, but it still materially alters the contract, so it does not become part of it without Kodiak's agreement.
 
-Under UCC §2-207, Polar's definite acceptance formed a contract even though it added terms. Between merchants, an added term becomes part of the contract unless the offer limited acceptance to its terms, the term materially alters the contract, or the offeror objects. A term that would cause surprise or hardship if added without the other party's express agreement, such as a disclaimer of the implied warranty of merchantability, is a material alteration, so it drops out even though its wording would satisfy the disclaimer rules. Interest on overdue invoices within the range of trade practice is not a material alteration, so that term became part of the contract.
+Under UCC Article 2, Polar's definite acceptance formed a contract even though it added terms. Between merchants, an added term becomes part of the contract unless the offer limited acceptance to its terms, the term materially alters the contract, or the offeror objects. A term that would cause surprise or hardship if added without the other party's express agreement, such as a disclaimer of the implied warranty of merchantability, is a material alteration, so it drops out even though its wording would satisfy the disclaimer rules. Interest on overdue invoices within the range of trade practice is not a material alteration, so that term became part of the contract.
 
 </MultipleChoice>
 

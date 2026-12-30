@@ -13,7 +13,7 @@ A **C corporation** is a separate legal and taxable entity. It pays tax on its o
 
 - **Owners:** Shareholders, with no limit on number or type.
 - **Liability:** Shareholders generally have limited liability.
-- **Federal return:** **Form 1120**, due the 15th day of the 4th month after year end (April 15 for a calendar-year corporation).
+- **Federal return:** **Form 1120**, due the 15th day of the 4th month after year end (April 15 for a calendar-year corporation). Filing **Form 7004** grants an automatic **6-month extension** to file (to October 15 for a calendar-year corporation), but it does **not** extend the time to pay tax due.
 - **Tax character:** Entity-level tax, with a second level of tax when shareholders receive dividends.
 
 ---
@@ -168,9 +168,15 @@ $$
 
 <Picture name="loan" />
 
-**ATI** is taxable income computed **without** business interest expense and income, NOL deductions, and, for tax years beginning after 2024, **depreciation, amortization, and depletion**. In other words, ATI is roughly EBITDA. Interest disallowed in one year carries forward **indefinitely**. Corporations that meet the gross receipts test described above are exempt.
+**ATI** is taxable income computed **without** business interest expense and income, NOL deductions, and, for tax years beginning after 2024 (restored by OBBBA), **depreciation, amortization, and depletion**. Adding back depreciation and amortization returns ATI to roughly EBITDA rather than EBIT. Interest disallowed in one year carries forward **indefinitely**. Corporations that meet the three-year average gross receipts test (**\$32,000,000** or less for 2026; **\$33,000,000** or less for 2027) are exempt from Section 163(j).
 
 > **Example:** Panda Industries has \$500,000 of business interest expense, \$20,000 of business interest income, and ATI of \$1,200,000, computed before \$300,000 of depreciation. The limit is \$20,000 + (30% × \$1,200,000) = **\$380,000**, and the remaining \$120,000 carries forward. Because ATI is computed before depreciation, the \$300,000 of depreciation does not reduce the limit.
+
+<RealExample logos="amc" title="Disallowed interest piling up">
+
+Heavily leveraged companies can build up large interest carryforwards under Section 163(j). In its 2025 Form 10-K, AMC Entertainment reported deferred tax assets for disallowed business interest carryforwards of \$663 million at the end of 2024, rising to \$785 million at the end of 2025. That figure represents the potential future tax benefit, not the underlying interest expense itself, and the company can realize it only in future years with enough ATI room under the 30% limit.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-REG-00746">
 
@@ -185,13 +191,13 @@ Grizzly Inc., a C corporation, has average annual gross receipts of \$90 million
 - \$400,000
   > This deducts all the interest. The small business exemption applies only when average gross receipts are at or below the threshold, and Grizzly's \$90 million is well above it.
 
-Grizzly is not a small business, so §163(j) applies. ATI is taxable income computed without business interest expense or income and before depreciation: \$710,000 - \$10,000 + \$300,000 = \$1,000,000. The deduction is limited to business interest income plus 30% of ATI: \$10,000 + \$300,000 = \$310,000. The other \$90,000 carries forward indefinitely.
+Grizzly is not a small business, so Section 163(j) applies. ATI is taxable income computed without business interest expense or income and before depreciation: \$710,000 - \$10,000 + \$300,000 = \$1,000,000. The deduction is limited to business interest income plus 30% of ATI: \$10,000 + \$300,000 = \$310,000. The other \$90,000 carries forward indefinitely.
 
 </MultipleChoice>
 
 ### Charitable contributions {/* #charitable-contributions */}
 
-A corporation may deduct charitable contributions up to **10%** of its taxable income computed **before** the charitable deduction, the dividends-received deduction, and any NOL or capital loss carryback. Beginning in 2026, the One Big Beautiful Bill Act (OBBBA, P.L. 119-21) adds a **1% floor**: contributions are deductible only to the extent they exceed 1% of that same taxable income and do not exceed the 10% cap. Only the contributions between 1% and 10% of modified taxable income are deductible, so the deduction can be no more than 9% of it. That is how the staff of the Joint Committee on Taxation explains the provision, and this book follows it, though the staff has said a technical correction may be needed to make the statute say so clearly, and some practitioners read the statute to allow up to 10% once contributions reach 11%.
+A corporation may deduct charitable contributions up to **10%** of its taxable income computed **before** the charitable deduction, the dividends-received deduction, and any NOL or capital loss carryback. Beginning in 2026, the One Big Beautiful Bill Act (OBBBA) adds a **1% floor**: contributions are deductible only to the extent they exceed 1% of that same taxable income and do not exceed the 10% cap. Only the contributions between 1% and 10% of modified taxable income are deductible, so the deduction can be no more than 9% of it. That is how the staff of the Joint Committee on Taxation explains the provision, and this book follows it, though the staff has said a technical correction may be needed to make the statute say so clearly, and some practitioners read the statute to allow up to 10% once contributions reach 11%.
 
 | Rule | Detail |
 |------|--------|
@@ -514,7 +520,7 @@ For business property that is damaged but not destroyed, the loss before reimbur
 
 <Picture name="globe" />
 
-For tax years beginning after 2024, a corporation may again deduct **domestic** research and experimental expenditures in the year it pays or incurs them (§174A, added by OBBBA), or elect to amortize them over at least 60 months. **Foreign** research costs must still be amortized over 15 years. The details, including the transition rules for costs capitalized in 2022 through 2024, are in [Cost Recovery, Depreciation, and Amortization](../property-transactions/cost-recovery-depreciation-and-amortization.md#research-and-experimental-expenditures).
+For tax years beginning after 2024, a corporation may again deduct **domestic** research and experimental expenditures in the year it pays or incurs them (restored by OBBBA), or elect to amortize them over at least 60 months. **Foreign** research costs must still be amortized over 15 years. The details, including the transition rules for costs capitalized in 2022 through 2024, are in [Cost Recovery, Depreciation, and Amortization](../property-transactions/cost-recovery-depreciation-and-amortization.md#research-and-experimental-expenditures).
 
 ### Net operating losses {/* #net-operating-losses */}
 
@@ -647,7 +653,17 @@ The dividends Kodiak pays are not deductible. Taxable income before the charitab
 
 ### Book-to-tax differences {/* #book-to-tax-differences */}
 
-Because GAAP and the tax law differ, a corporation reconciles book income to taxable income on Schedule M-1 or M-3. Permanent and temporary differences, the reconciliation formats, and trial balance review are covered in [Book-Tax Differences](./book-tax-differences.md).
+Because GAAP and the tax law differ, a corporation reconciles book income to taxable income on Schedule M-1 (total assets under \$10 million) or Schedule M-3 (\$10 million or more). Common permanent differences include tax-exempt interest, federal income tax expense, government fines, entertainment (0% deductible), business meals (50% deductible), and **employer-provided meals** at an on-site eating facility or for the employer's convenience, which dropped from 50% to **0% deductible starting in 2026** following the TCJA sunset and OBBBA (with narrow exceptions). Permanent and temporary differences, the M-1 and M-3 formats, and trial balance review are covered in [Book-Tax Differences](./book-tax-differences.md#permanent-differences).
+
+### Schedule M-2: Reconciling Retained Earnings {/* #schedule-m-2 */}
+
+While Schedule M-1 and Schedule M-3 reconcile book income to **taxable income**, **Schedule M-2 (Analysis of Unappropriated Retained Earnings per Books)** reconciles the corporation's **book retained earnings** from the beginning of the year to the end of the year:
+
+$$\text{Ending Retained Earnings} = \text{Beginning Retained Earnings} + \text{Net Income per Books} + \text{Other Increases} - \text{Distributions} - \text{Other Decreases}$$
+
+- **Net income (loss) per books** comes straight from the financial statements (the same book figure that starts Schedule M-1), **not** from taxable income.
+- **Distributions** include cash dividends, stock dividends, and property distributions declared out of retained earnings.
+- **Other increases and decreases** capture items posted directly to unappropriated retained earnings, such as prior-period adjustments or appropriations of retained earnings.
 
 ---
 
@@ -678,6 +694,12 @@ Credits reduce the tax dollar for dollar:
 The general business credit for a year cannot exceed the corporation's net income tax minus 25% of the part of that tax above \$25,000.
 
 > **Example:** Panda Industries' \$420,000 tax allows up to \$420,000 - 25% × (\$420,000 - \$25,000) = \$420,000 - \$98,750 = **\$321,250** of general business credits this year. Any excess carries back 1 year and forward 20.
+
+<RealExample logos="nvidia" title="Credits that lowered a 21% tax bill">
+
+In its fiscal year 2026, NVIDIA reported \$141.5 billion of income before tax; 21% of that is \$29.7 billion. According to its fiscal 2026 Form 10-K, tax credits reduced its book income tax expense by \$1.9 billion, alongside a \$4.2 billion reduction from a lower rate on income from foreign customers and \$2.2 billion of other items, bringing total tax expense to \$21.4 billion.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-REG-00759">
 
@@ -766,7 +788,7 @@ The credit is the lesser of the foreign income tax paid and the limit: \$210,000
 
 <Picture name="four-envelopes" />
 
-A corporation that expects to owe **\$500 or more** of tax must pay estimated tax in four installments, due on the 15th day of the **4th, 6th, 9th, and 12th months** of the tax year (April 15, June 15, September 15, and December 15 for a calendar-year corporation).
+A corporation that expects to owe **\$500 or more** of tax must pay estimated tax in four installments, due on the 15th day of the **4th, 6th, 9th, and 12th months** of the tax year (April 15, June 15, September 15, and December 15 for a calendar-year corporation). Any remaining balance is due by the original due date of Form 1120 (April 15 for a calendar-year corporation), even if the corporation files **Form 7004** for an automatic 6-month extension to file the return. Form 7004 extends only the time to file, never the time to pay.
 
 To avoid an underpayment penalty, each installment must be at least 25% of the **lesser** of:
 
@@ -869,7 +891,7 @@ When one or more persons transfer property to a corporation for its stock and to
 
 Two things a founder often brings to a new corporation, a debt and personal work, can be taxed even though the rest of the exchange is not:
 
-- **Debt greater than basis.** When a corporation takes over a shareholder's debt, the relief is generally not boot. But if the debt assumed exceeds the total basis of the property the shareholder transfers, the excess is gain under **Section 357(c)**. Debt assumed also lowers the shareholder's stock basis, which cannot go below zero, and any gain the shareholder recognizes raises both the stock basis and the corporation's basis in the property.
+- **Debt greater than basis.** When a corporation takes over a shareholder's debt, the relief is generally not boot. But if the debt assumed exceeds the total basis of the property the shareholder transfers, the excess is recognized as **gain** by the shareholder. Debt assumed also lowers the shareholder's stock basis, which cannot go below zero, and any gain the shareholder recognizes raises both the stock basis and the corporation's basis in the property.
 - **Stock for services.** Services are not property, so Section 351 does not cover them. A person who receives stock for services has **ordinary income** equal to the stock's fair market value and takes that value as basis. Unless that person also transfers property, those shares do not count toward the 80% control test.
 
 > **Example:** Taylor, Morgan, and Casey form Cub Supply, which also takes over the mortgage on Taylor's land.
@@ -921,20 +943,38 @@ Businesses often choose a C corporation when they need several classes of stock,
 
 ## REG quick hits {/* #reg-quick-hits */}
 
-- C corporations file Form 1120 and pay a flat **21%** tax.
-- The 163(j) limit is business interest income plus **30% of ATI**, and ATI is computed before depreciation, amortization, and depletion.
+- C corporations file **Form 1120** (automatic 6-month filing extension on **Form 7004**, which does not extend payment) and pay a flat **21%** tax.
+- The Section 163(j) limit is business interest income plus **30% of ATI**, with ATI computed before depreciation, amortization, and depletion (EBITDA); small businesses at or below **\$32,000,000** (2026) or **\$33,000,000** (2027) in average gross receipts are exempt.
 - Charitable contributions are deductible only above a **1% floor** (from 2026) and up to a **10% cap** of modified taxable income, which an NOL carryforward reduces; excess over the cap carries forward 5 years.
 - Capital losses offset only capital gains; they carry back 3 years and forward 5 years as short-term losses.
 - The DRD is 50%, 65%, or 100%, subject to a taxable income limit that does not apply when the full DRD creates or increases an NOL.
 - Compute the charitable deduction first; the DRD limit is tested against taxable income after the charitable deduction.
 - Post-2017 NOLs carry forward indefinitely but are limited to **80%** of taxable income.
-- Accrued bonuses must be paid within 2½ months of year end to be deducted.
+- Accrued bonuses must be paid within 2½ months of year end to be deducted; starting in 2026, employer-provided meals for the employer's convenience are **0%** deductible.
 - Large corporations may use the prior-year estimated tax safe harbor only for the first installment.
-- Book-to-tax differences are reconciled on Schedule M-1 (smaller corporations) or M-3 (assets of \$10 million or more).
+- Book-to-tax income differences are reconciled on Schedule M-1 (assets under \$10 million) or Schedule M-3 (\$10 million or more), while **Schedule M-2** reconciles unappropriated book retained earnings.
 
 ## Bottom line {/* #bottom-line */}
 
-A C corporation offers strong liability protection and the most flexible way to raise capital, but its profits are taxed at the corporate level and again when distributed. On REG, expect to compute taxable income with its special limits (interest, charitable contributions, capital losses, NOLs, and the DRD), apply credits and the 21% rate, and reconcile book income to taxable income.
+A C corporation offers strong liability protection and the most flexible way to raise capital, but its profits are taxed at the corporate level and again when distributed. On REG, expect to compute taxable income with its special limits (interest, charitable contributions, capital losses, NOLs, and the DRD), apply credits and the 21% rate, and reconcile book income and retained earnings.
+
+## Summary {/* #summary */}
+
+| Rule or Topic | Key C Corporation Treatment |
+|---|---|
+| **Tax rate & return** | Flat **21%** on Form 1120 (due 15th day of 4th month; **Form 7004** gives a 6-month filing extension, not a payment extension) |
+| **Gross receipts test** | Cash method and Section 163(j) exemption if 3-year average gross receipts are **\$32,000,000 or less** (2026) or **\$33,000,000 or less** (2027) |
+| **Executive pay & bonuses** | Public company pay capped at \$1 million per covered employee; accrued bonuses must be paid within **2½ months**; related cash-method pay deducted when paid |
+| **Meals & entertainment** | Business meals 50% deductible; entertainment 0%; employer-provided convenience meals **0%** deductible starting in 2026 |
+| **Bad debts & worthless stock** | Direct write-off only (no allowance); worthless stock is a capital loss unless an 80%-owned operating subsidiary |
+| **Section 163(j) interest** | Business interest income + **30% of ATI** (EBITDA under OBBBA); excess carries forward indefinitely |
+| **Charitable contributions** | **1% floor** and **10% cap** of modified taxable income (max 9% from 2026); 5-year carryforward |
+| **Capital losses** | Offset capital gains only; mandatory **3-year carryback** and **5-year carryforward** as short-term losses |
+| **Dividends-received deduction** | **50%** (under 20%), **65%** (20% to under 80%), **100%** (80% or more); taxable income limit waived if full DRD creates or increases an NOL |
+| **Net operating losses** | Post-2017 NOLs: no carryback, **indefinite carryforward**, limited to **80%** of taxable income (after pre-2018 NOLs) |
+| **Tax credits** | General business credit limited to tax minus 25% of tax over \$25,000 (back 1, forward 20); FTC limited to U.S. tax on foreign income (back 1, forward 10) |
+| **Estimated tax** | Required if tax is \$500 or more (months 4, 6, 9, 12); 100% of current or prior year's tax; large corporations (\$1M+ TI in prior 3 years) use prior year only for 1st installment |
+| **Schedules M-1, M-2, M-3** | M-1 (assets under \$10M) or M-3 (\$10M or more) reconciles book income to taxable income; **M-2** reconciles book unappropriated retained earnings |
 
 ## Review Questions {/* #review-questions */}
 

@@ -9,7 +9,7 @@ description: "Regular tax, the AMT, and individual tax credits, both refundable 
 
 Once taxable income is known, two steps remain: compute the tax, then subtract credits. The tax comes from the rate schedule, with lower rates for long-term capital gains and qualified dividends, and with the alternative minimum tax as a backstop. Credits then reduce the tax dollar for dollar, and some of them can produce a refund even when no tax is owed.
 
-This chapter covers the rate structure, the AMT, and the individual credits the exam tests most. It reflects the One Big Beautiful Bill Act (OBBBA, P.L. 119-21), whose provisions with 2024 or 2025 effective dates have been eligible for REG testing since July 1, 2026. Two related topics live elsewhere: the QBI deduction is in [Adjustments and Deductions](./adjustments-and-deductions.md), and the other taxes on Form 1040 (self-employment tax, the additional Medicare tax, the net investment income tax, the kiddie tax) and the estimated tax safe harbors are in [Other Individual Taxes](./other-individual-taxes.md).
+This chapter covers the rate structure, the AMT, and the individual credits the exam tests most. It reflects the One Big Beautiful Bill Act (OBBBA, signed July 4, 2025), whose provisions with effective dates through 2026 have been eligible for REG testing since July 1, 2026. Two related topics live elsewhere: the QBI deduction is in [Adjustments and Deductions](./adjustments-and-deductions.md), and the other taxes on Form 1040 (self-employment tax, the additional Medicare tax, the net investment income tax, the kiddie tax) and the estimated tax safe harbors are in [Other Individual Taxes](./other-individual-taxes.md).
 
 ---
 
@@ -599,7 +599,7 @@ Qualified expenses are the \$8,000 of tuition and required fees less the \$5,000
 
 <Picture name="adopted" />
 
-The adoption credit covers qualified adoption expenses up to an indexed maximum per child (\$17,670 for 2026, \$18,250 for 2027), and it phases out over an indexed MAGI range. For a child with special needs, meaning a U.S. citizen or resident whom a state has determined to have special needs, the full credit is allowed in the year the adoption becomes final, whatever the actual expenses. Starting in 2025, up to \$5,000 of the credit is **refundable** (indexed after 2025; \$5,120 for 2026 and \$5,280 for 2027). The rest is nonrefundable and carries forward up to 5 years. The refundable part comes first: it is paid out whether or not the taxpayer owes tax, and only the nonrefundable part is applied against the tax and carried forward.
+The adoption credit covers qualified adoption expenses up to an indexed maximum per child (\$17,670 for 2026, \$18,250 for 2027), and it phases out over an indexed MAGI range. For a child with special needs, meaning a U.S. citizen or resident whom a state has determined to have special needs, the full credit is allowed in the year the adoption becomes final, whatever the actual expenses. Starting in 2025, up to \$5,000 of the credit is **refundable** (indexed after 2025; \$5,120 for 2026 and \$5,280 for 2027). The refundable part comes first: it is paid out whether or not the taxpayer owes tax and **cannot carry forward**. Only the remaining nonrefundable part is applied against the tax, and any unused nonrefundable portion carries forward up to 5 years.
 
 <MultipleChoice id="MCQ-REG-00566">
 
@@ -661,32 +661,56 @@ For a U.S. child, expenses paid before the year the adoption becomes final are t
 
 </MultipleChoice>
 
+### Foreign Tax Credit {/* #foreign-tax-credit */}
+
+U.S. citizens and residents are taxed on their worldwide income, so income earned abroad can be taxed by both the foreign country and the United States. The **foreign tax credit (FTC)** prevents double taxation by letting the taxpayer credit foreign income taxes paid or accrued against U.S. income tax.
+
+**Credit or itemized deduction.** A taxpayer may either claim foreign income taxes as a nonrefundable credit or deduct them as an itemized deduction on Schedule A (not both for the same year). The credit almost always wins: a credit reduces U.S. tax dollar for dollar and is available even to taxpayers who take the standard deduction, whereas a deduction saves only the taxpayer's marginal rate and requires itemizing.
+
+**Overall limitation.** The credit cannot exceed the U.S. tax attributable to foreign-source taxable income, so foreign taxes paid at a higher rate cannot offset U.S. tax on U.S.-source income:
+
+$$
+\text{FTC Limit} = \text{U.S. Tax Before Credits} \times \frac{\text{Foreign-Source Taxable Income}}{\text{Worldwide Taxable Income}}
+$$
+
+**Carryback and carryforward.** Foreign income taxes that exceed the current-year limit are not lost. Excess foreign tax credits carry back **1 year** and then carry forward up to **10 years**, subject to the limitation in each carryover year.
+
+**Direct-credit exemption (no Form 1116).** Taxpayers normally compute the credit and its limitation on **Form 1116**. However, an individual whose only foreign-source income is passive income (such as dividends and interest reported on Forms 1099-DIV or 1099-INT) and whose creditable foreign taxes are **\$300 or less (\$600 MFJ)** may elect to claim the credit directly on Form 1040 (Schedule 3) without filing Form 1116. Electing out of Form 1116 gives up any carryback or carryforward for that year.
+
+> **Example:** In 2026, Nora, who files single, has \$100,000 of worldwide taxable income, including \$20,000 of foreign-source dividends, and her U.S. income tax before credits is \$15,000. She paid \$3,500 of foreign income tax on those dividends.
+>
+> 1. **Overall limitation:** \$15,000 × (\$20,000 ÷ \$100,000) = **\$3,000**
+> 2. **Current-year credit:** lesser of \$3,500 paid or \$3,000 limit = **\$3,000**
+> 3. **Excess credit:** \$3,500 - \$3,000 = **\$500**, which carries back 1 year and forward up to 10 years
+>
+> Because Nora's foreign taxes exceed \$300, she must file Form 1116. Had she paid only \$250 of foreign tax on passive dividends reported on Form 1099-DIV, she could claim the \$250 credit directly without filing Form 1116.
+
 ### Energy Credits That Have Ended {/* #energy-credits-that-have-ended */}
 
 <Picture name="house" />
 
-OBBBA ended the main individual energy credits early. The energy efficient home improvement credit (§25C) is not available for property placed in service after December 31, 2025, and the residential clean energy credit (§25D, for solar panels and similar systems) is not available for expenditures made after that date. An expenditure is "made" when installation is complete, so a 2025 payment for a system installed in 2026 gets no credit. The new and previously owned clean vehicle credits (§§30D and 25E) are not available for vehicles acquired after September 30, 2025, and the credit for alternative fuel vehicle refueling property (§30C), which covered home electric vehicle chargers, is not available for property placed in service after June 30, 2026.
+OBBBA ended the main individual energy credits early. The energy efficient home improvement credit is not available for property placed in service after December 31, 2025, and the residential clean energy credit (for solar panels and similar systems) is not available for expenditures made after that date. An expenditure is "made" when installation is complete, so a 2025 payment for a system installed in 2026 gets no credit. The new and previously owned clean vehicle credits are not available for vehicles acquired after September 30, 2025, and the credit for alternative fuel vehicle refueling property, which covered home electric vehicle chargers, is not available for property placed in service after June 30, 2026.
 
 <MultipleChoice id="MCQ-REG-00568">
 
 Assume each of the following items would otherwise meet every requirement of the individual energy credit that covers it. Which of them produces a credit on its owner's 2026 return?
 
 - A heat pump placed in service in the owner's home in March 2026
-  > The energy efficient home improvement credit (§25C) is not available for property placed in service after December 31, 2025.
+  > The energy efficient home improvement credit is not available for property placed in service after December 31, 2025.
 - Solar panels paid for in December 2025 and installed in February 2026
-  > An expenditure for the residential clean energy credit (§25D) is made when installation is complete, here in 2026, after the credit ended. Paying in 2025 does not help.
+  > An expenditure for the residential clean energy credit is made when installation is complete, here in 2026, after the credit ended. Paying in 2025 does not help.
 - A new electric car bought and placed in service in January 2026
-  > The new clean vehicle credit (§30D) is not available for vehicles acquired after September 30, 2025.
+  > The new clean vehicle credit is not available for vehicles acquired after September 30, 2025.
 - [o] A home electric vehicle charger placed in service in April 2026
-  > The credit for alternative fuel vehicle refueling property (§30C) covers property placed in service through June 30, 2026, so an April 2026 charger still qualifies.
+  > The credit for alternative fuel vehicle refueling property covers property placed in service through June 30, 2026, so an April 2026 charger still qualifies.
 
-OBBBA ended the individual energy credits on different dates. The §25C credit stopped for property placed in service after 2025, the §25D credit for expenditures made after 2025 (and an expenditure is made when installation is complete), and the clean vehicle credits for vehicles acquired after September 30, 2025. The §30C credit for refueling property, which covers a home charger, lasted longest: it applies to property placed in service through June 30, 2026.
+OBBBA ended the individual energy credits on different dates. The energy efficient home improvement credit stopped for property placed in service after 2025, the residential clean energy credit for expenditures made after 2025 (and an expenditure is made when installation is complete), and the clean vehicle credits for vehicles acquired after September 30, 2025. The credit for alternative fuel vehicle refueling property, which covers a home charger, lasted longest: it applies to property placed in service through June 30, 2026.
 
 </MultipleChoice>
 
 ### A Credit That Starts in 2027 {/* #a-credit-that-starts-in-2027 */}
 
-For tax years ending after 2026, new §25F allows a credit of up to \$1,700 per taxpayer for cash contributions to scholarship granting organizations in states that choose to participate. Under the AICPA's six-month rule, it should become eligible for testing on July 1, 2027.
+For tax years ending after 2026, OBBBA allows a new credit of up to \$1,700 per taxpayer for cash contributions to scholarship granting organizations in states that choose to participate. Under the AICPA's six-month rule, it should become eligible for testing on July 1, 2027.
 
 ---
 
@@ -698,13 +722,14 @@ For tax years ending after 2026, new §25F allows a credit of up to \$1,700 per 
 | Capital gains and qualified dividends | 0%, 15%, or 20% (25% unrecaptured §1250; 28% collectibles), stacked on top of ordinary income |
 | AMT | Tentative minimum tax minus regular tax, if positive; exemption phases out at 50 cents per dollar starting in 2026 |
 | Refundable vs. nonrefundable | Refundable credits can create a refund; nonrefundable credits stop at zero tax |
-| Child tax credit | \$2,200 per child under 17; partly refundable; phase-out at \$200,000 (\$400,000 MFJ) |
+| Child tax credit | \$2,200 per child under 17 (\$2,300 for 2027); partly refundable; phase-out at \$200,000 (\$400,000 MFJ) |
 | Child and dependent care credit | 50% to 20% of up to \$3,000 or \$6,000 of expenses (starting in 2026) |
 | AOTC | \$2,500 per student; 40% refundable |
 | Lifetime learning credit | \$2,000 per return; nonrefundable |
 | EIC | Fully refundable; indexed income and investment income limits |
-| Adoption credit | Up to \$5,000 refundable starting in 2025; rest carries forward 5 years |
-| Energy credits | §§25C and 25D ended after 2025; clean vehicle credits ended for vehicles acquired after September 30, 2025; §30C ended for property placed in service after June 30, 2026 |
+| Adoption credit | Up to \$5,000 refundable starting in 2025 (\$5,120 for 2026, \$5,280 for 2027; does not carry forward); rest carries forward 5 years |
+| Foreign tax credit | Nonrefundable credit (usually better than a Schedule A deduction); capped at U.S. tax × foreign / worldwide taxable income; 1-year carryback, 10-year carryforward; no Form 1116 needed for passive foreign taxes of \$300 or less (\$600 MFJ) |
+| Energy credits | Home improvement and residential clean energy credits ended after 2025; clean vehicle credits ended for vehicles acquired after September 30, 2025; refueling property credit ended for property placed in service after June 30, 2026 |
 
 :::info
 

@@ -209,9 +209,12 @@ stack max=6000 In 2028, Grizzly Inc. breaks even, and pays Roger __@d0 $6,000__
 text @d7 Grizzly Inc. was __@d8* never a C corporation__
 --- @wh
 # So __@ti4 which basis__ do you use?
-table The question | Stock basis | Debt basis
-- @d5 How much loss can he deduct? | __@d5b Counts__ | __@d5c* Counts__
-- @d6 How much cash is tax free? | __@d6b Counts__ | __@d6c=yellow* Does not count__
+[left 36]
+image basis-two-way-tanks 1:1 w=450
+[right]
+table | Stock | Debt
+- @d5 For a loss | __@d5b Counts__ | __@d5c* Counts__
+- @d6 For cash | __@d6b Counts__ | __@d6c=yellow* Does not__
 text @d3 Roger's loan still has __@d3b $40,000__ of basis
 ```
 

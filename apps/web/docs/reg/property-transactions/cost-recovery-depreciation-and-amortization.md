@@ -392,7 +392,7 @@ An asset enters the 40% test in the quarter in which it is **placed in service**
 
 <Picture name="cabin-table" />
 
-On December 30, 2003, an insurance salesman took ownership of a \$22 million jet in Portland, Oregon, and flew in it the same day to Seattle, to Chicago, and back. A few days later the plane went to a plant in Illinois for a conference table and larger screens, which took until the end of January 2004. He deducted almost \$11.2 million of bonus depreciation, then 50% of the cost, for 2003. The IRS agreed to the deduction, but for 2004. In 2013 the Tax Court agreed with the IRS, because he had testified that his business needed the table and the screens ([Brown v. Commissioner, T.C. Memo. 2013-275](https://dawson.ustaxcourt.gov/case-detail/1097-07), entry 106 on the court's docket). The case was about bonus depreciation, but the same date decides an asset's quarter for the 40% test.
+On December 30, 2003, an insurance salesman took ownership of a \$22 million jet in Portland, Oregon, and flew in it the same day to Seattle, to Chicago, and back. A few days later the plane went to a plant in Illinois for a conference table and larger screens, which took until the end of January 2004. He deducted almost \$11.2 million of bonus depreciation, then 50% of the cost, for 2003. The IRS agreed to the deduction, but for 2004. In 2013 the Tax Court agreed with the IRS, because he had testified that his business needed the table and the screens ([*Brown v. Commissioner*](https://dawson.ustaxcourt.gov/case-detail/1097-07)). The case was about bonus depreciation, but the same date decides an asset's quarter for the 40% test.
 
 Property can also be ready without being in use yet. Stine, a chain of building supply stores, had finished two new stores by December 31, 2008. It was allowed to put in shelves and goods, but not yet to let customers in. In 2015 a federal judge in Louisiana held that the stores were in service in 2008, because "whether a building is open for business is of no moment" ([Stine, LLC v. United States](https://cases.justia.com/federal/district-courts/louisiana/lawdce/2:2013cv03224/134839/43/0.pdf)). That is one trial court's decision, and the IRS has said that it [will not follow it](https://www.irs.gov/irb/2017-15_IRB) elsewhere. A store building stays out of the 40% test, so the case helps only with the question of when property is ready.
 
@@ -642,7 +642,7 @@ An asset that takes 100% [bonus depreciation](#bonus-depreciation) has no basis 
 
 Cost deducted as bonus depreciation stays in the test, so it can change the convention for other property. Say that a company claims bonus depreciation on \$300,000 of furniture placed in service in November and elects out for \$200,000 of 5-year property placed in service in February. The last quarter holds \$300,000 ÷ \$500,000 = 60%, so the 5-year property gets the mid-quarter rate of 35%, not 20%.
 
-Companies plan around this test. In an ordinary year they have to live with the result, but in November 2001 the IRS allowed an exception. After September 11 of that year, many businesses could not put equipment to use when they had planned to. The IRS let those whose third quarter included that day use the half-year convention for the whole year, and later those whose fourth quarter did. Its notice explained: "Many taxpayers time the acquisition and placing in service of property within a taxable year to avoid application of the mid-quarter convention" ([Notice 2001-70](https://www.irs.gov/pub/irs-drop/n-01-70.pdf) and [Notice 2001-74](https://www.irs.gov/pub/irs-drop/n-01-74.pdf)). The relief covered that tax year only.
+Companies plan around this test. In an ordinary year they have to live with the result, but in November 2001 the IRS allowed an exception. After September 11 of that year, many businesses could not put equipment to use when they had planned to. The IRS let those whose third quarter included that day use the half-year convention for the whole year, and later those whose fourth quarter did. Its [guidance](https://www.irs.gov/pub/irs-drop/n-01-70.pdf) explained: "Many taxpayers time the acquisition and placing in service of property within a taxable year to avoid application of the mid-quarter convention." The relief covered that tax year only.
 
 <MultipleChoice id="MCQ-REG-01426">
 
@@ -702,11 +702,11 @@ An office building is 39-year nonresidential real property, depreciated straight
 
 ### The Rule {/* #the-rule */}
 
-**Bonus depreciation** (§168(k)), also called the special depreciation allowance, lets a business deduct a percentage of an eligible asset's cost in the year it is placed in service, before regular MACRS depreciation. OBBBA restored a **permanent 100%** rate for property **acquired after January 19, 2025**. Property counts as acquired before that date if a written binding contract for it was entered into before January 20, 2025.
+**Bonus depreciation**, also called the special depreciation allowance, lets a business deduct a percentage of an eligible asset's cost in the year it is placed in service, before regular MACRS depreciation. OBBBA restored a **permanent 100%** rate for eligible property **acquired and placed in service** after January 19, 2025. Property counts as acquired before that date if a written binding contract for it was entered into before January 20, 2025.
 
 <Picture name="harvester" />
 
-Property acquired **before** January 20, 2025 stays on the old phase-down schedule: 40% if placed in service in 2025, 20% in 2026, and nothing after that. For the first tax year ending after January 19, 2025, a taxpayer may also elect a reduced 40% rate on property acquired after January 19, 2025.
+Property acquired **before** January 20, 2025 stays on the old phase-down schedule: 40% if placed in service in 2025, 20% in 2026, and nothing after that. For the first tax year ending after January 19, 2025, a taxpayer may also elect a reduced 40% rate on property acquired and placed in service after January 19, 2025.
 
 Say that Grizzly Inc. signed a binding contract for a harvester in December 2024, and the harvester arrived and went to work in June 2026. It counts as acquired in December 2024, so its rate is 20%, the old schedule's rate for 2026, and not 100%.
 
@@ -750,9 +750,7 @@ Property is treated as acquired before January 20, 2025, if a written binding co
 - Off-the-shelf computer software
 - **Used** property, if the taxpayer did not use it before and did not buy it from a related party
 
-<Picture name="factory" />
-
-Buildings themselves (27.5-year and 39-year property) are not eligible. OBBBA added a separate, elective 100% allowance for **qualified production property**: the part of a new nonresidential building used as an integral part of manufacturing, production, or refining, if construction begins after January 19, 2025 and before 2029 and the building is placed in service before 2031. Offices and other non-production space in the building do not qualify, and the deduction is recaptured if the use changes within 10 years. Qualified production property is also treated as §1245 property, so on a sale the deduction is recaptured as ordinary income, not just the excess over straight-line.
+Buildings themselves (27.5-year and 39-year property) are not eligible for regular bonus depreciation (though OBBBA added a separate elective allowance for qualified production property, explained below).
 
 Bonus depreciation has **no dollar limit** and **no taxable income limit**, so it can create or increase a net operating loss.
 
@@ -786,6 +784,35 @@ Grizzly had never used the forklift before buying it, and it does not elect out 
   > This adds the roof. A roof is part of the 39-year building and is not QIP, which covers only interior improvements. It can be expensed under Section 179 instead.
 
 Bonus depreciation covers MACRS property with a recovery period of 20 years or less, qualified improvement property, and used property the taxpayer did not use before and did not buy from a related party. The forklift, the QIP, and the parking lot qualify: \$80,000 + \$60,000 + \$40,000 = \$180,000. The warehouse is 39-year property, and the new roof is a structural component of the office building, also 39-year property. A roof is one of the building improvements Section 179 allows, so Grizzly could still expense it that way.
+
+</MultipleChoice>
+
+#### Qualified Production Property {/* #qualified-production-property */}
+
+<Picture name="factory" />
+
+Although 39-year buildings do not qualify for regular bonus depreciation, OBBBA added a separate, **elective 100% special depreciation allowance** for **qualified production property (QPP)**: the portion of U.S. nonresidential real property used as an integral part of a qualified manufacturing, production, or refining activity. To qualify, construction must begin after January 19, 2025 and before 2029, and the property must be placed in service before 2031. Unlike regular bonus depreciation, which broadly covers used equipment, QPP must **generally be new** property whose original use begins with the taxpayer (with a narrow exception for certain acquired existing buildings that were not used in a qualified production activity during the prior 10-year lookback period).
+
+Non-production space inside the same facility does not qualify:
+
+- **Excluded space:** offices, administrative areas, lodging, parking, sales, research, software development, and engineering spaces do not qualify and stay 39-year property.
+- **Retail food and beverage exclusion:** facilities that prepare or sell food or beverages at retail, such as **restaurants, grocery stores, and retail bakeries**, do not qualify as qualified production property.
+- **Recapture:** if the property stops being used in a qualified production activity within 10 years of being placed in service, the deduction is recaptured as ordinary income. On a later sale, QPP is also subject to ordinary-income depreciation recapture (tested in TCP under Section 1245 rather than the general real estate recapture rules).
+
+<MultipleChoice id="MCQ-REG-01495">
+
+In 2026, Grizzly Corp. begins constructing four new nonresidential facilities in the United States, each expected to be placed in service in 2028. Grizzly wants to elect the 100% special depreciation allowance for qualified production property. Which of the following facilities qualifies?
+
+- A new restaurant kitchen and dining hall selling freshly baked bread directly to retail customers
+  > Facilities that prepare food or beverages for retail sale, such as restaurants, grocery stores, and retail bakeries, are excluded from qualified production property.
+- [o] A new factory floor used directly to assemble machinery
+  > The portion of a newly constructed U.S. nonresidential building used as an integral part of manufacturing, production, or refining qualifies when construction begins after January 19, 2025 and before 2029 and it is placed in service before 2031.
+- A new corporate headquarters housing the company's executive offices, accounting team, and legal staff
+  > Offices and administrative spaces are excluded from qualified production property and remain 39-year nonresidential real property.
+- A new retail grocery store that cuts meat and prepares deli meals for walk-in shoppers
+  > Retail food and beverage operations, including grocery stores, do not qualify as a qualified production activity.
+
+OBBBA created a separate, elective 100% special depreciation allowance for qualified production property: the portion of generally new U.S. nonresidential real property used as an integral part of manufacturing, production, or refining, when construction begins after January 19, 2025 and before 2029 and the building is placed in service before 2031. The factory assembly floor qualifies. Offices, administrative space, and retail food and beverage facilities such as restaurants, retail bakeries, and grocery stores are excluded.
 
 </MultipleChoice>
 
@@ -850,25 +877,25 @@ Section 179 property includes tangible personal property used more than 50% in a
 1. **Dollar limit with phase-out.** The deduction is capped at a maximum amount, and the cap is reduced **dollar for dollar** by the cost of Section 179 property placed in service during the year above an investment threshold. OBBBA set the cap at **\$2,500,000** and the threshold at **\$4,000,000** for 2025; both are indexed after 2025 (\$2,560,000 and \$4,090,000 for 2026; \$2,640,000 and \$4,230,000 for 2027).
 2. **Business income limit.** The deduction cannot exceed the taxpayer's taxable income from all active trades or businesses, figured after bonus depreciation and regular MACRS but before the Section 179 deduction itself. Any amount disallowed by this limit carries forward indefinitely.
 
-> **Example:** In 2025, Grizzly Partners places \$4,050,000 of equipment in service. The cost exceeds the \$4,000,000 threshold by \$50,000, so the maximum Section 179 deduction is \$2,500,000 - \$50,000 = **\$2,450,000**. If the partnership's business income is only \$1,000,000, the deduction is limited to \$1,000,000, and \$1,450,000 carries forward.
+> **Example:** In 2026, Grizzly Partners places \$4,290,000 of equipment in service. The cost exceeds the \$4,090,000 threshold by \$200,000, so the maximum Section 179 deduction is \$2,560,000 - \$200,000 = **\$2,360,000**. If the partnership's business income is only \$2,000,000, the deduction is limited to \$2,000,000, and \$360,000 carries forward.
 
 ```drawing
-# The cap falls as purchases pass $4 million
-text: A line of the 2025 dollar limit, by the cost of Section 179 property placed in service. It is $2.5 million for costs up to $4 million, then falls dollar for dollar to zero at $6.5 million. Grizzly Partners, at $4.05 million, has a limit of $2.45 million.
+# The cap falls as purchases pass $4.09 million
+text: A line of the 2026 dollar limit, by the cost of Section 179 property placed in service. It is $2.56 million for costs up to $4.09 million, then falls dollar for dollar to zero at $6.65 million. Grizzly Partners, at $4.29 million, has a limit of $2.36 million.
 slide: reg/7.2/dollar/2
-chart h=520 x=0..7.5 y=0..3:1 $ xt="0 $0, 2 $2, 4 $4, 6.5 $6.5 million" right=60
-- line green 0,2.5 4,2.5
-- line green 4,2.5 6.5,0
-- line gray 6.5,0 7.5,0
-- dot dark 4.05,2.45 at=4.35,2.55 ;; Grizzly Partners: $2.45 million
-small The dollar limit for 2025, in millions, by the cost of the property placed in service
+chart h=520 x=0..7.5 y=0..3:1 $ xt="0 $0, 2 $2, 4.09 $4.09, 6.65 $6.65 million" right=60
+- line green 0,2.56 4.09,2.56
+- line green 4.09,2.56 6.65,0
+- line gray 6.65,0 7.5,0
+- dot dark 4.29,2.36 at=4.65,2.60 ;; Grizzly Partners: $2.36 million
+small The dollar limit for 2026, in millions, by the cost of the property placed in service
 [phone]
-chart h=520 x=2..7 y=0..3:1 $ xt="2 $2, 4 $4, 6.5 $6.5 million" right=60
-- line green 2,2.5 4,2.5
-- line green 4,2.5 6.5,0
-- line gray 6.5,0 7,0
-- dot dark 4.05,2.45 at=4.4,2.55 ;; $2.45 million
-small Grizzly Partners' 2025 limit, in millions, by the cost of property placed in service
+chart h=520 x=2..7 y=0..3:1 $ xt="2 $2, 4.09 $4.09, 6.65 $6.65 million" right=60
+- line green 2,2.56 4.09,2.56
+- line green 4.09,2.56 6.65,0
+- line gray 6.65,0 7,0
+- dot dark 4.29,2.36 at=4.65,2.60 ;; $2.36 million
+small Grizzly Partners' 2026 limit, in millions, by the cost of property placed in service
 ```
 
 A taxpayer may revoke a Section 179 election for any property on an amended return, but a revocation cannot later be undone.
@@ -917,11 +944,15 @@ The Section 179 deduction cannot exceed the taxpayer's taxable income from the a
 
 ### Combining Section 179, Bonus, and MACRS {/* #combining-section-179-bonus-and-macrs */}
 
-When a taxpayer uses more than one provision on the same asset, they apply in this order:
+<Picture name="obbba-cost-recovery-flow" />
 
-1. **Section 179** first, on the amount elected
-2. **Bonus depreciation** on the remaining basis
-3. **Regular MACRS** on whatever basis is left
+When a taxpayer uses more than one cost-recovery provision on the same asset, the rules apply in a strict three-step order:
+
+1. **Section 179** first, on the dollar amount elected for that asset
+2. **Bonus depreciation** second, on the remaining basis
+3. **Regular MACRS** last, on whatever basis is left over
+
+Each step reduces the depreciable basis passed to the next step, so no dollar of cost is ever deducted twice. Because Section 179 is chosen asset by asset and capped by dollar and business-income limits, businesses often apply Section 179 to assets that do not qualify for 100% bonus depreciation (such as nonresidential roofs, HVAC units, or property bought under pre-2025 binding contracts) and let bonus depreciation or regular MACRS recover the rest.
 
 > **Example:** In June 2026, Salmon Entertainment places in service \$200,000 of 5-year studio equipment it bought that year (its only purchase of the year, so the half-year convention applies), and it elects to expense \$50,000 under Section 179.
 >
@@ -1336,7 +1367,7 @@ A license or permit from a government generally takes 15 years, even when the ta
 
 <Picture name="lab" />
 
-Starting with tax years beginning after 2024, **domestic** research and experimental expenditures, including software development costs, can again be **deducted currently** under new §174A. A taxpayer may instead elect to capitalize them and amortize them over at least 60 months. **Foreign** research costs must still be amortized over **15 years**, starting at the **midpoint** of the tax year in which they are paid or incurred, so the first year gets half a year's amortization. A taxpayer that capitalized domestic research costs in 2022 through 2024, as the law then required (over 5 years, also from the midpoint of the year), may deduct the unamortized balance in its first tax year beginning after 2024 or spread it over two years. A business that claims the research credit must coordinate it with the deduction.
+Starting with tax years beginning after 2024, **domestic** research and experimental expenditures, including software development costs, can again be **deducted currently** under OBBBA. A taxpayer may instead elect to capitalize them and amortize them over at least 60 months. **Foreign** research costs must still be amortized over **15 years**, starting at the **midpoint** of the tax year in which they are paid or incurred, so the first year gets half a year's amortization. A taxpayer that capitalized domestic research costs in 2022 through 2024, as the law then required (over 5 years, also from the midpoint of the year), may deduct the unamortized balance in its first tax year beginning after 2024 or spread it over two years. A business that claims the research credit must coordinate it with the deduction.
 
 > **Example:** In 2026, Grizzly Inc. incurs \$450,000 of research costs at its U.S. laboratory and \$150,000 for research performed in Canada. It deducts the \$450,000 of domestic costs in 2026. The foreign costs are amortized at \$150,000 ÷ 15 = \$10,000 a year, and the first year gets half of that, \$5,000, for a 2026 deduction of **\$455,000**.
 
@@ -1353,7 +1384,7 @@ In 2026, Bear Co., a calendar-year C corporation, pays \$600,000 of wages to emp
 - \$900,000
   > This deducts the foreign research costs currently too. Only domestic research costs can be deducted currently; foreign costs must be amortized over 15 years.
 
-Under §174A, domestic research or experimental expenditures paid or incurred in tax years beginning after 2024 are deductible currently unless the taxpayer elects to capitalize them. Foreign research costs remain under §174 and must be amortized over 15 years, beginning at the midpoint of the tax year in which they are paid or incurred. Bear deducts \$600,000 for its U.S. research and \$300,000 ÷ 15 × 1/2 = \$10,000 of amortization for the research done in Germany, a total of \$610,000.
+Domestic research or experimental expenditures paid or incurred in tax years beginning after 2024 are deductible currently unless the taxpayer elects to capitalize them. Foreign research costs must still be amortized over 15 years, beginning at the midpoint of the tax year in which they are paid or incurred. Bear deducts \$600,000 for its U.S. research and \$300,000 ÷ 15 × 1/2 = \$10,000 of amortization for the research done in Germany, a total of \$610,000.
 
 </MultipleChoice>
 
@@ -1478,16 +1509,17 @@ The blueprint asks candidates to review a depreciation and amortization schedule
 
 | Topic | Key Rule |
 |---|---|
-| MACRS methods | 200% declining balance for 3- to 10-year property; 150% for 15- and 20-year; straight-line for real property |
+| MACRS methods | 200% declining balance for 3- to 10-year property; 150% declining balance for 15- and 20-year property (except 15-year qualified improvement property, which uses straight-line); straight-line for 27.5- and 39-year real property |
 | Half-year convention | Default for all property except 27.5- and 39-year real property |
 | Mid-quarter convention | Required when more than 40% of the year's basis in property other than 27.5- and 39-year real property is placed in service in the fourth quarter |
 | Mid-month convention | Real property |
-| Bonus depreciation | 100% for property acquired after January 19, 2025; no dollar or income limit; election out by class |
-| Section 179 | Elective; dollar cap with phase-out (\$2,500,000 and \$4,000,000 for 2025, then indexed); limited to business income |
+| Bonus depreciation | 100% for eligible property acquired and placed in service after January 19, 2025; no dollar or income limit; election out by class |
+| Qualified production property | Elective 100% special depreciation allowance for generally new U.S. nonresidential real property used integrally in manufacturing, production, or refining (construction after January 19, 2025 and before 2029; placed in service before 2031); excludes offices and retail food/beverage facilities; 10-year change-of-use recapture |
+| Section 179 | Elective; dollar cap with phase-out (\$2,560,000 cap / \$4,090,000 phase-out for 2026; \$2,640,000 / \$4,230,000 for 2027; heavy SUV cap \$32,000 for 2026, \$33,100 for 2027); limited to active business income |
 | Order | Section 179, then bonus, then MACRS |
 | Listed property | 50% or less business use requires ADS straight-line; passenger auto caps apply |
 | Section 197 | 15-year straight-line amortization |
-| Domestic research costs | Deductible currently under §174A (or elect 60-month amortization); foreign research over 15 years |
+| Domestic research costs | Deductible currently (or elect 60-month amortization); foreign research amortized over 15 years from year's midpoint |
 
 ---
 
@@ -1610,6 +1642,6 @@ In 2024, Bear Co., a calendar-year C corporation, paid \$400,000 of domestic res
 - [o] \$180,000
   > The unamortized balance at the start of 2025 was \$400,000 - \$40,000 = \$360,000, deducted ratably over 2025 and 2026: \$180,000 a year.
 
-Domestic research costs paid in 2022 through 2024 had to be capitalized and amortized over 5 years from the midpoint of the year they were paid, so Bear deducted \$400,000 ÷ 5 × 1/2 = \$40,000 for 2024. For its first tax year beginning after 2024, a taxpayer may deduct the unamortized balance all at once or spread it over that year and the next. Bear's balance was \$360,000, so it deducts \$180,000 in 2025 and \$180,000 in 2026. The \$250,000 of new 2026 research costs is deducted separately under §174A.
+Domestic research costs paid in 2022 through 2024 had to be capitalized and amortized over 5 years from the midpoint of the year they were paid, so Bear deducted \$400,000 ÷ 5 × 1/2 = \$40,000 for 2024. For its first tax year beginning after 2024, a taxpayer may deduct the unamortized balance all at once or spread it over that year and the next. Bear's balance was \$360,000, so it deducts \$180,000 in 2025 and \$180,000 in 2026. The \$250,000 of new 2026 domestic research costs is deducted separately under OBBBA.
 
 </MultipleChoice>

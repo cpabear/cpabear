@@ -83,8 +83,8 @@ list plain
 - @b3 The other __@b3b=yellow $40,000__ has nothing behind it
 --- @line
 # After that, there is __@ti2 a line__
-[left 36]
-image waiting-line 1:1 w=460
+[left 40]
+image bankruptcy-waterfall 7:6 w=520
 [right]
 big @eac Each group is __@eac2* paid in full__ // before the next one
 list numbers

@@ -29,10 +29,10 @@ list plain
 big @c2 ((@c2b $260)) for each partner, // for each month
 list plain
 - @c3 For __@c3b up to 12 months__
-small Returns due in 2027, with no reasonable cause. // IRS Rev. Proc. 2025-32. The exam gives the amount.
+small 2026 returns due in 2027 ($265 due in 2028), // with no reasonable cause. The exam gives the amount.
 ```
 
-When a partnership's tax return is drafted, software checks it, and [ti1] sends you messages. [h1] Each message is really [h1b] a question about the return. [h2] But the software sees [h2b] only the numbers. [h3] The answer is [h3b] on a paper: a contract, an invoice, or a bill of sale. [pen] And you can't just leave a question open, because an unfinished return [ti2] can cost money. [c1] There's a penalty for a return that's late, or [c1b] missing something that has to be there. [c2] For one that's due in 2027, it's [c2b] $260 for each partner, for each month, [c3] [c3b] up to 12 months. [title] In this video, we'll meet [draft] a print shop with eight messages. We'll find the paper behind [pay] a partner's pay, [rent] two apartments, [press] an old press, [roof] and a new roof. We'll see [shares] what happens when the partners' shares change. Then we'll [rerun] run the checks again, [note] look at a balance below zero, [ties] and prove that the return agrees.
+When a partnership's tax return is drafted, software checks it, and [ti1] sends you messages. [h1] Each message is really [h1b] a question about the return. [h2] But the software sees [h2b] only the numbers. [h3] The answer is [h3b] on a paper: a contract, an invoice, or a bill of sale. [pen] And you can't just leave a question open, because an unfinished return [ti2] can cost money. [c1] There's a penalty for a return that's late, or [c1b] missing something that has to be there. [c2] For a 2026 return due in 2027, it's [c2b] $260 for each partner, for each month, or $265 for a 2027 return, [c3] [c3b] up to 12 months. [title] In this video, we'll meet [draft] a print shop with eight messages. We'll find the paper behind [pay] a partner's pay, [rent] two apartments, [press] an old press, [roof] and a new roof. We'll see [shares] what happens when the partners' shares change. Then we'll [rerun] run the checks again, [note] look at a balance below zero, [ties] and prove that the return agrees.
 
 ## A print shop and eight messages (draft)
 

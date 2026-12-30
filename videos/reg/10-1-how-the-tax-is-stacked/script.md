@@ -194,11 +194,12 @@ small Rounded, from IRS Statistics of Income, Table 3.4, tax year 2023
 buckets h=210
 - @p6 ![ladder] A return that reaches 37%
   - @p6b It __@p6c still has // the lower layers__
+  - @p6d From 2026, itemized deductions // cap at a __@p6e=yellow 35% benefit__
 - @p7 ![coins] The returns that are missing
   - @p7b Taxed at __@p7c* special rates__, // such as those for gains
 ```
 
-So how high do most people go? The IRS sorted the returns for 2023 by the highest rate that each one reached. [p1] About [p1b] two thirds of them stopped [ti1] at 12% or lower. [p2] About [p2b] 21% stopped at 22%, as Bram did. [p3] For [p3b] 7%, the top was 24%. [p4] For [p4b] 3%, it was higher, [p5] and fewer than [p5b] 1 return in 100 reached 37%. [pp] There are [ti2] two things to add. [p6] A return that reaches 37% [p6b] [p6c] still has all the lower layers. [p7] And the chart doesn't add up to 100%, [p7b] because some returns were taxed at [p7c] special rates, such as the ones for long-term gains. Those come next.
+So how high do most people go? The IRS sorted the returns for 2023 by the highest rate that each one reached. [p1] About [p1b] two thirds of them stopped [ti1] at 12% or lower. [p2] About [p2b] 21% stopped at 22%, as Bram did. [p3] For [p3b] 7%, the top was 24%. [p4] For [p4b] 3%, it was higher, [p5] and fewer than [p5b] 1 return in 100 reached 37%. [pp] There are [ti2] two things to add. [p6] A return that reaches 37% [p6b] [p6c] still has all the lower layers. [p6d] And starting in 2026, the tax benefit of itemized deductions caps at [p6e] 35% in that top bracket. [p7] And the chart doesn't add up to 100%, [p7b] because some returns were taxed at [p7c] special rates, such as the ones for long-term gains. Those come next.
 
 ## Long-term gain goes on top (top)
 
@@ -343,9 +344,10 @@ list plain
 - @am2 The tax again, with // __@am2b fewer deductions__
 - @am3 Two rates: __@am3b 26%, then 28%__
 - @am4 Paid only if it comes out // __@am4b higher than the regular tax__
+- @am5 From 2026, exemption phases out at __@am5b 50%__ // above __@am5c $500,000__ ($1,000,000 joint)
 ```
 
-So what goes [ti1] on top? [f1] First, [f1b] net capital gain. That's her long-term gain, less any net short-term loss. [f2] And [f2b] qualified dividends, which use the same line and the same three rates. [f3] A [f3b] short-term gain stays off the top. It goes in with her pay, [f4] and so do interest, and [f4b] dividends that aren't qualified. [sh] So say that Della had sold her stock [ti2] after one year or less. [x4] The gain would go through the ordinary brackets, and her tax would be [x4b] $7,791, [x5] instead of [x5b] $5,386. [x6] Waiting saved her [x6b] $2,405. [am] And for some people, there's [ti3] a second count. [am1] It's the [am1b] alternative minimum tax, or AMT. [am2] They work out the tax again, with [am2b] fewer deductions, [am3] at [am3b] 26%, and then 28%. Long-term gains keep their lower rates. [am4] If the answer is [am4b] higher than the regular tax, they pay the difference, too.
+So what goes [ti1] on top? [f1] First, [f1b] net capital gain. That's her long-term gain, less any net short-term loss. [f2] And [f2b] qualified dividends, which use the same line and the same three rates. [f3] A [f3b] short-term gain stays off the top. It goes in with her pay, [f4] and so do interest, and [f4b] dividends that aren't qualified. [sh] So say that Della had sold her stock [ti2] after one year or less. [x4] The gain would go through the ordinary brackets, and her tax would be [x4b] $7,791, [x5] instead of [x5b] $5,386. [x6] Waiting saved her [x6b] $2,405. [am] And for some people, there's [ti3] a second count. [am1] It's the [am1b] alternative minimum tax, or AMT. [am2] They work out the tax again, with [am2b] fewer deductions, [am3] at [am3b] 26%, and then 28%. Long-term gains keep their lower rates. [am4] If the answer is [am4b] higher than the regular tax, they pay the difference, too. [am5] Starting in 2026, the exemption phases out twice as fast, at [am5b] 50%, starting at [am5c] $500,000 single or $1,000,000 on a joint return.
 
 ## The stack on one screen (recap)
 

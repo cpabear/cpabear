@@ -198,6 +198,7 @@ list
 - (v@m1) @m1 She can work there on // __@m1w the license she has__
 - (v@m2) @m2 It has to be __@m2w in good standing__
 - (v@m3) @m3 __@m3w No notice, and no fee__
+- (v@m4) @m4 2025 update: __@m4w individual-based mobility__
 --- @pri
 # But now __@ti2 two boards__ can discipline her
 svg h=480
@@ -218,7 +219,7 @@ list plain
 - @mov8 She does __@mov9 not take the exam again__
 ```
 
-Then Lena gets a client [ti1] across the river, in the next state. Does she need a second license? In most states, no, [mob] because of a rule called [mob2] mobility, or the practice privilege. [m1] She can work there on [m1w] the license that she already has, [m2] as long as it's [m2w] in good standing. [m3] She [m3w] doesn't have to tell anybody, or pay a fee. [pri] But now, [ti2] two boards can discipline her. [h1] Her [h1w] own board still can, for work that she does anywhere. [h2] And so can [h2w] the board across the river. [h3] But that one can only take [h3w] her right to work there. [h4] Her own board is the only one that can take [h4w] her license. [mov] What if she [ti3] moves her main office across the river? [mov2] Then mobility [mov3] doesn't help her there. [mov4] She needs [mov5] a license from the new state. [mov6] The new board can give her one because of the license that she has. That's [mov7] reciprocity, [mov8] and she [mov9] doesn't take the exam again.
+Then Lena gets a client [ti1] across the river, in the next state. Does she need a second license? In most states, no, [mob] because of [mob2] mobility, or the practice privilege. [m1] She can work there on [m1w] her current license, [m2] if it's [m2w] in good standing, [m3] with [m3w] no notice and no fee. [m4] And a 2025 model update shifts to [m4w] individual-based mobility, tied to Lena's own credentials. [pri] Now [ti2] two boards can discipline her. [h1] Her [h1w] own board still can, for work anywhere. [h2] And so can [h2w] the board across the river, [h3] which can revoke [h3w] her right to work there. [h4] Only her own board can take [h4w] her license. [mov] What if she [ti3] moves her main office across the river? [mov2] Mobility [mov3] doesn't help there. [mov4] She needs [mov5] a license from the new state. [mov6] The new board grants one based on her current license. That's [mov7] reciprocity, [mov8] and she [mov9] doesn't retake the exam.
 
 ## A firm needs a permit, too (firm)
 
@@ -231,6 +232,7 @@ big @f1 It has an office in the state, and it
 list plain
 - @f2 Does __@f2w* audits, or other attest work__
 - @f3 Or __@f3w* calls itself a CPA firm__
+text @f4 No office there? __@f4w Firm mobility__ often lets it // practice without a second permit
 --- @own
 # Five owners, with __@ti2 20% each__
 stack @own max=100 Lena's new firm
@@ -256,7 +258,7 @@ table __@pr2 Peer review__, every __@pr3* three years__ | The review it gets
 - @r3 Only __@r3w tax and consulting__ | @r3a __@r3a+0.2 None__
 ```
 
-Next, Lena starts her own firm. Her license covers only her. [ti1] A firm needs a license of its own, called a permit. [f1] It needs one if it has an office in the state, and it [f2] does [f2w] audits, or other attest work, [f3] or it [f3w] calls itself a CPA firm. [own] Lena's firm has five owners, with [ti2] 20% each. [o1] [o1w] Three are CPAs, and that's 60%. [o2] [o2w] Cole isn't a CPA, but he works on taxes there. [o3] And [o3w] Pat isn't a CPA, either. Can they get the permit? [c1] CPAs have to own [c1w] more than half, with more than half of the votes, [c1a] and they do. [c2] But all the other owners have to [c2w] work in the firm. Cole does. [c2a] Pat doesn't. [pat] [pt] Pat only put in money, and [ti3] comes to the holiday party. [pt2] [pt3] That isn't enough. [pt4] So Pat has to [pt4w] sell that 20%, or [pt5] start working there. [pr] And a firm has to let somebody [ti4] check its work. That's [pr2] peer review, and it comes [pr3] every three years. [r1] If the firm does [r1w] audits, [r1a] it gets a system review, which looks at the whole firm. [r2] If it goes no higher than [r2w] reviews or compilations, [r2a] it gets an engagement review, of a few finished jobs. [r3] And if it only does [r3w] tax and consulting, [r3a] it doesn't need one.
+Next, Lena starts her own firm. Her license covers only her. [ti1] A firm needs a permit of its own. [f1] It needs one if it has an office in the state and [f2] does [f2w] audits or other attest work, [f3] or [f3w] calls itself a CPA firm. [f4] Without an office in another state, [f4w] firm mobility often lets a permitted firm practice there without a second permit. [own] Lena's firm has five owners, with [ti2] 20% each. [o1] [o1w] Three are CPAs, 60% in all. [o2] [o2w] Cole isn't a CPA, but he works on taxes there. [o3] [o3w] Pat isn't a CPA, either. Can they get the permit? [c1] CPAs must own [c1w] more than half, with over half the votes, [c1a] and they do. [c2] But all other owners must [c2w] work in the firm. Cole does. [c2a] Pat doesn't. [pat] [pt] Pat only put in money, and [ti3] comes to the holiday party. [pt2] [pt3] That isn't enough. [pt4] Pat must [pt4w] sell that 20%, or [pt5] start working there. [pr] A firm also has somebody [ti4] check its work through [pr2] peer review [pr3] every three years. [r1] If it does [r1w] audits, [r1a] it gets a system review of the whole firm. [r2] If it goes no higher than [r2w] reviews or compilations, [r2a] it gets an engagement review of a few finished jobs. [r3] If it only does [r3w] tax and consulting, [r3a] it needs none.
 
 ## Lena keeps a client's money (trouble)
 
@@ -310,12 +312,16 @@ Then Lena does something terrible. A client gives her [ti1] $12,000 to send to t
 
 ```screen
 # Each one __@ti1 controls something different__
+[left 42]
+image who-takes-the-license 16:9 w=620
+[right]
 table | The most that it can do
-- @w1 The state board | __@w1w* Take the license__
-- @w2 The AICPA | End __@w2w a membership__
-- @w3 The SEC | Stop you from __@w3w practicing before it__
-- @w5 The IRS | Stop you from __@w5w representing taxpayers__
-- @w4 The PCAOB (Public Company // Accounting Oversight Board) | Punish __@w4w a firm that // audits public companies__
+- @w1 State board | __@w1w* Take the license__
+- @w2 AICPA | End __@w2w a membership__
+- @w3 SEC | Stop __@w3w SEC practice__
+- @w5 IRS | Stop __@w5w IRS representation__
+- @w4 PCAOB | Punish __@w4w public-company auditors__
+small PCAOB: Public Company Accounting Oversight Board
 --- @one
 # After each one, is Lena __@ti2 still a CPA__?
 table What happens to her | She can no longer | Still a CPA?

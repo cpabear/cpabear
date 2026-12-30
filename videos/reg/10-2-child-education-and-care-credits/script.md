@@ -238,15 +238,16 @@ buckets h=230
   - @q6 __@q6b=yellow Nothing__ comes back
 --- @ph
 # Both of them __@ti6 phase out as income goes up__
-chart h=380 left=130 x=140..200 y=0..100:50 % xt="140 $140, 160 $160, 170 $170, 180 $180, 200 $200"
+chart h=340 left=130 x=140..200 y=0..100:50 % xt="140 $140, 160 $160, 170 $170, 180 $180, 200 $200"
 - @ph1 line gray 140,100 160,100 180,0 200,0
 - @ph3 at=166,112 dot gray 160,100 ;; Starts here
 - @ph4 at=186,20 dot gray 180,0 ;; Nothing is left
 - @ph2 at=177,64 dot green 170,50 ;; Half is left
+text @ph5 Single: __@ph5b $80,000 to $90,000__. From 2026, both require __@ph5c Social Security numbers__.
 small How much of the credit is left, by joint income in thousands
 ```
 
-Now the twins. They're in [ti1] their first year of college, so they get [ao] the [aob] American opportunity credit. [f1] For each student, it covers all of [f1b] the first $2,000 of tuition and books, [f2] and 25% of [f2b] the next $2,000. [f3] So $4,000 of costs brings [f3b] $2,500, and that's the most for one student. [sp] For both twins, that's $5,000, and this credit [ti2] is split, too. [sp1] 40% of it can come back, which is [sp1b] $2,000. [sp2] The other [sp2b] $3,000 stops at zero. [wt] Be careful with which costs [ti3] count. [w1] [w1b] Tuition does, and [w1c] books do. [w2] So does tuition paid with [w2b] a student loan. [w3] [w3b] Room and board don't, [w4] and neither does anything that a tax-free [w4b] scholarship paid for. [two] There's also [ti4] a second college credit, called [llb] lifetime learning. [q1] The first one has a limit for [q1b] each student. This one has a limit for [q1c] the whole return: 20% of up to $10,000. [q2] The first one is for [q2b] the first four years, and this one is for [q2c] any year. [cl] And only one of them [ti7] can come back. [q3] The first one needs a student who's working on a degree, at least [q3b] half time, [q4] and [q4b] 40% of it can come back. [q5] This one works for [q5b] even one class to help you in your job, [q6] but [q6b] nothing comes back. [ph] Both of them [ti6] phase out as income goes up. [ph1] On a joint return, that starts [ph3] at $160,000. [ph4] At $180,000, nothing is left. [ph2] So a couple with $170,000 gets half.
+Now the twins. They're in [ti1] their first year of college, so they get [ao] the [aob] American opportunity credit. [f1] For each student, it covers all of [f1b] the first $2,000 of tuition and books, [f2] and 25% of [f2b] the next $2,000. [f3] So $4,000 of costs brings [f3b] $2,500, and that's the most for one student. [sp] For both twins, that's $5,000, and this credit [ti2] is split, too. [sp1] 40% of it can come back, which is [sp1b] $2,000. [sp2] The other [sp2b] $3,000 stops at zero. [wt] Be careful with which costs [ti3] count. [w1] [w1b] Tuition does, and [w1c] books do. [w2] So does tuition paid with [w2b] a student loan. [w3] [w3b] Room and board don't, [w4] and neither does anything that a tax-free [w4b] scholarship paid for. [two] There's also [ti4] a second college credit, called [llb] lifetime learning. [q1] The first one has a limit for [q1b] each student. This one has a limit for [q1c] the whole return: 20% of up to $10,000. [q2] The first one is for [q2b] the first four years, and this one is for [q2c] any year. [cl] And only one of them [ti7] can come back. [q3] The first one needs a student who's working on a degree, at least [q3b] half time, [q4] and [q4b] 40% of it can come back. [q5] This one works for [q5b] even one class to help you in your job, [q6] but [q6b] nothing comes back. [ph] Both of them [ti6] phase out as income goes up. [ph1] On a joint return, that starts [ph3] at $160,000. [ph4] At $180,000, nothing is left. [ph2] So a couple with $170,000 gets half. [ph5] For a single filer, the phase-out is [ph5b] $80,000 to $90,000, and starting in 2026 both credits require valid [ph5c] Social Security numbers for the taxpayer and student.
 
 ## Down to zero, and past it (zero)
 
@@ -299,7 +300,16 @@ So what do they get back? First, split the credits [ti1] into two parts. [z1] Al
 # Two more credits __@ti1 can pay out__
 cards h=280
 - @v1 ![pay-stubs] __@v1b* Earned income credit__ ;; All of it __@v2 can come back__, // but not with too much // __@v3=yellow investment income__
-- @u1 ![adopted] __@u1b* Adoption credit__ ;; __@u2 Up to $5,120__ comes back, // and the rest carries forward // __@u3 up to five years__
+- @u1 ![adopted] __@u1b* Adoption credit__ ;; __@u2 Up to $5,120__ comes back (no carryover), // rest carries forward __@u3 up to five years__
+--- @ftc
+# Foreign taxes: __@ti4 credit or deduction__
+buckets h=210
+- @ft1 ![globe] Foreign tax credit
+  - @ft1 Usually beats a __@ft1b* Schedule A__ deduction
+  - @ft2 Excess carries __@ft2b 1 year back__, // __@ft2c 10 years forward__
+- @ft3 ![tax-return] Limits and Form 1116
+  - @ft3 Capped at __@ft3b foreign share__ of U.S. tax
+  - @ft4 Skip Form 1116 if passive taxes are // __@ft4b $300 or less__ ($600 joint)
 --- @xx
 # The energy credits __@ti2=yellow have ended__
 [left 36]
@@ -323,9 +333,10 @@ buckets
   - @i5 Other dependents
   - @i6 Child and dependent care
   - @i7 Lifetime learning
+  - @i8 Foreign tax credit
 ```
 
-Two more credits [ti1] can pay out, too. [v1] The [v1b] earned income credit is for people who work and don't earn much, and all of it [v2] can come back. But with too much [v3] investment income, they lose the whole credit. [u1] The [u1b] adoption credit is split. [u2] Up to $5,120 comes back in 2026, and the rest carries forward for [u3] up to five years. [xx] And watch the dates, because the energy credits [ti2] have ended. [x4] The ones for work on a home, such as solar panels, ended after [x4b] 2025. [x5] For clean vehicles, it was [x5b] September 30, 2025. [x6] For a charger at home, it was [x6b] June 30, 2026. [x7] And with solar panels, what counts is when they were [x7b] installed, not when they were paid for. [so] So sort the credits by [ti3] what can come back. [i1] [i1b] All of the earned income credit. [i2] [i2b] Part of the child tax credit, [i3] the American opportunity credit, [i4] and the adoption credit. [i5] And [i5b] none of the credit for other dependents, [i6] the one for care, [i7] or lifetime learning.
+Two more credits [ti1] can pay out, too. [v1] The [v1b] earned income credit is for lower-income workers, and all of it [v2] can come back, unless [v3] investment income is too high. [u1] The [u1b] adoption credit is split. [u2] Up to $5,120 comes back in 2026 with no carryover; the rest carries forward [u3] up to five years. [ftc] Paid foreign tax on overseas dividends or interest? Choose a [ti4] credit or deduction. [ft1] The credit usually beats a [ft1b] Schedule A deduction. [ft2] Excess carries [ft2b] one year back, [ft2c] ten forward. [ft3] It caps at the [ft3b] foreign share of U.S. tax, [ft4] and you skip Form 1116 at [ft4b] $300 or less, or $600 joint. [xx] And watch the dates, because the energy credits [ti2] have ended. [x4] The ones for home work, like solar panels, ended after [x4b] 2025. [x5] Clean vehicles ended [x5b] September 30, 2025. [x6] Home chargers ended [x6b] June 30, 2026. [x7] For solar panels, the day they were [x7b] installed counts. [so] So sort them by [ti3] what can come back. [i1] [i1b] All of the earned income credit. [i2] [i2b] Part of the child tax credit, [i3] American opportunity, [i4] and adoption. [i5] And [i5b] none of other dependents, [i6] care, [i7] lifetime learning, [i8] or the foreign tax credit.
 
 ## The credits on one screen (recap)
 
