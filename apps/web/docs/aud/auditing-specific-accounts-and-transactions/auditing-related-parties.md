@@ -7,7 +7,7 @@ description: "Auditing related parties: finding them and their transactions, res
 
 <Picture name="sibling-deal" />
 
-A related party transaction is a deal between an entity and someone who can influence it, such as an owner, an officer, or a company they control. Such deals are legal and often ordinary, but they may not be negotiated at arm's length, and they can be used to dress up results: a sale to a company owned by the CEO looks like revenue even if it will never be collected. The auditing difficulty is that management knows its related parties far better than the auditor does and may not volunteer them. This chapter follows AU-C 550 (nonissuers) and PCAOB AS 2410 (issuers). It covers who counts as a related party, how the auditor identifies relationships and transactions, how the auditor responds to the transactions found, and the reporting and representation issues that follow.
+A related party transaction is a deal between an entity and someone who can influence it, such as an owner, an officer, or a company they control. Such deals are legal and often ordinary, but they may not be negotiated at arm's length, and they can be used to dress up results: a sale to a company owned by the CEO looks like revenue even if it will never be collected. The auditing difficulty is that management knows its related parties far better than the auditor does and may not volunteer them. This chapter follows AICPA auditing standards (GAAS) for nonissuers and PCAOB standards for issuers. It covers who counts as a related party, how the auditor identifies relationships and transactions, how the auditor responds to the transactions found, and the reporting and representation issues that follow.
 
 ---
 
@@ -149,11 +149,11 @@ Two kinds of transactions deserve special attention. **Significant unusual trans
 
 Other warning signs include prices or terms far from market (a loan to an officer at no interest, a purchase at twice the going rate), complex structures or entities with no apparent economic substance, and sales to or purchases from parties that share an address, owner, or officer with the entity.
 
-Suppose that Honey Entertainment, which runs movie theaters, sells 40 old projectors to a company called Juniper LLC for \$600,000. They were on its books at \$150,000, so the sale adds a gain of \$450,000. The auditor reads the agreement line by line and asks whether a stranger would have signed it:
+Suppose that Cub Entertainment, which runs movie theaters, sells 40 old projectors to a company called Juniper LLC for \$600,000. They were on its books at \$150,000, so the sale adds a gain of \$450,000. The auditor reads the agreement line by line and asks whether a stranger would have signed it:
 
 ```drawing
-# Every line of Honey's sale raises a question
-text: A sale agreement with five lines and a remark beside each. The date is December 29, two days before year-end. The price is $600,000, when a dealer would pay about $200,000. Payment is due in 18 months with no interest, so nobody has paid yet. The buyer is Juniper LLC, which was formed in November. The CEO signed, and nobody else approved it.
+# Every line of Cub's sale raises a question
+text: A sale agreement with five lines and a remark beside each. The date is December 29, two days before year-end. The price is $600,000, when a dealer would pay about $200,000. Payment is due in 18 months with no interest, so nobody has paid yet. The buyer is Juniper LLC, which was formed in November. Rosa Vega, the CEO, signed, and nobody else approved it.
 slide: aud/11.7/strange
 svg h=580
 <rect x="10" y="2" width="820" height="562" rx="8" fill="#ffffff" stroke="var(--line)" stroke-width="2" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
@@ -162,7 +162,7 @@ svg h=580
 <text x="50" y="262">Price</text><text x="790" y="262" text-anchor="end">$600,000</text>
 <text x="50" y="346">Payment</text><text x="790" y="346" text-anchor="end">In 18 months, no interest</text>
 <text x="50" y="430">Buyer</text><text x="790" y="430" text-anchor="end">Juniper LLC</text>
-<text x="50" y="514">Signed by</text><text x="790" y="514" text-anchor="end">The CEO</text>
+<text x="50" y="514">Signed by</text><text x="790" y="514" text-anchor="end">Rosa Vega, CEO</text>
 <text x="900" y="178">Two days before year-end</text>
 <text x="900" y="262">A dealer would pay about $200,000</text>
 <text x="900" y="346">Nobody has paid anything yet</text>
@@ -174,32 +174,32 @@ list
 - A price of $600,000 ;; A dealer would pay about $200,000
 - Payment in 18 months, no interest ;; Nobody has paid anything yet
 - The buyer is Juniper LLC ;; Formed in November
-- Signed by the CEO ;; Nobody else approved it
+- Signed by Rosa Vega, CEO ;; Nobody else approved it
 ```
 
-Juniper is not on management's list of related parties, and the CEO describes it as just a buyer. But its address in the state's records is also the address that the CEO gave for a brother on last year's conflict-of-interest questionnaire. The brother owns all of Juniper, so Honey has sold to a related party that nobody told the auditor about:
+Juniper is not on management's list of related parties, and Rosa Vega describes it as just a buyer. But Juniper's address in the state's records (14 Alder Lane) is also the address that Rosa gave for her brother, Leo Vega, on last year's conflict-of-interest questionnaire. Leo owns all of Juniper, while Rosa runs Cub and owns 60% of it, so Cub has sold to a related party that nobody told the auditor about:
 
 ```drawing
 # The buyer looks like a stranger until you ask who owns it
-text: Honey Entertainment sold 40 projectors to Juniper LLC for $600,000. Above the two companies are two people. Honey's CEO runs Honey, and the CEO's brother owns all of Juniper. The two are siblings, so the companies are related.
+text: Cub Entertainment sold 40 projectors to Juniper LLC for $600,000. Above the two companies are two people. Rosa Vega runs Cub and owns 60% of it, and her brother Leo Vega owns all of Juniper. The two are siblings, so the companies are related.
 slide: aud/11.7/behind
 svg h=560
-<picture name="theater" x="330" y="500" width="230" height="200" /><text x="330" y="550" text-anchor="middle" font-weight="500">Honey Entertainment</text>
+<picture name="theater" x="330" y="500" width="230" height="200" /><text x="330" y="550" text-anchor="middle" font-weight="500">Cub Entertainment</text>
 <picture name="mailbox" x="1350" y="500" width="230" height="190" /><text x="1350" y="550" text-anchor="middle" font-weight="500">Juniper LLC</text>
 <path d="M480 420H1210" stroke="var(--quiet)" stroke-width="4" stroke-dasharray="14 10" /><text class="ax" x="845" y="474" text-anchor="middle">40 projectors, $600,000</text>
-<icon name="user" x="330" y="66" size="72" /><text x="330" y="36" text-anchor="middle" font-weight="500">Honey's CEO</text>
-<path d="M330 154V296" stroke="var(--green)" stroke-width="6" /><text x="362" y="236">Runs it</text>
-<icon name="user" x="1350" y="66" size="72" /><text x="1350" y="36" text-anchor="middle" font-weight="500">The CEO's brother</text>
+<icon name="user" x="330" y="66" size="72" /><text x="330" y="36" text-anchor="middle" font-weight="500">Rosa Vega, CEO</text>
+<path d="M330 154V296" stroke="var(--green)" stroke-width="6" /><text x="362" y="236">Runs it, owns 60%</text>
+<icon name="user" x="1350" y="66" size="72" /><text x="1350" y="36" text-anchor="middle" font-weight="500">Leo Vega</text>
 <path d="M394 102H1286" stroke="var(--green)" stroke-width="6" /><text x="840" y="76" text-anchor="middle">Siblings</text>
 <path d="M1350 154V296" stroke="var(--green)" stroke-width="6" /><text x="1318" y="236" text-anchor="end">Owns all of it</text>
 [phone]
 svg h=600
-<picture name="theater" x="170" y="500" width="210" height="180" /><text x="170" y="550" text-anchor="middle" font-weight="500">Honey</text>
+<picture name="theater" x="170" y="500" width="210" height="180" /><text x="170" y="550" text-anchor="middle" font-weight="500">Cub</text>
 <picture name="mailbox" x="650" y="500" width="210" height="174" /><text x="650" y="550" text-anchor="middle" font-weight="500">Juniper LLC</text>
 <path d="M300 420H530" stroke="var(--quiet)" stroke-width="4" stroke-dasharray="14 10" /><text class="ax" x="410" y="470" text-anchor="middle">$600,000</text>
-<icon name="user" x="170" y="66" size="72" /><text x="170" y="36" text-anchor="middle" font-weight="500">Honey's CEO</text>
-<path d="M170 154V300" stroke="var(--green)" stroke-width="6" /><text x="202" y="240">Runs it</text>
-<icon name="user" x="650" y="66" size="72" /><text x="650" y="36" text-anchor="middle" font-weight="500">The CEO's brother</text>
+<icon name="user" x="170" y="66" size="72" /><text x="170" y="36" text-anchor="middle" font-weight="500">Rosa Vega</text>
+<path d="M170 154V300" stroke="var(--green)" stroke-width="6" /><text x="202" y="240">Runs it, 60%</text>
+<icon name="user" x="650" y="66" size="72" /><text x="650" y="36" text-anchor="middle" font-weight="500">Leo Vega</text>
 <path d="M234 102H586" stroke="var(--green)" stroke-width="6" /><text x="410" y="84" text-anchor="middle">Siblings</text>
 <path d="M650 154V300" stroke="var(--green)" stroke-width="6" /><text x="618" y="240" text-anchor="end">Owns it</text>
 ```
@@ -230,7 +230,7 @@ Polar Inc., an issuer, pays its chief executive officer a salary, an annual bonu
 - Determine whether the CEO's total pay is reasonable compared with peer companies
   > The PCAOB requires the auditor to understand these arrangements, not to judge whether the compensation is reasonable or appropriate.
 - [o] Obtain an understanding of Polar's financial relationships with the CEO
-  > Under AS 2410, the auditor obtains an understanding of the company's financial relationships and transactions with its executive officers, such as employment and bonus arrangements and special perquisites, by reading employment contracts and the proxy statement, for example.
+  > Under PCAOB standards, the auditor obtains an understanding of the company's financial relationships and transactions with its executive officers, such as employment and bonus arrangements and special perquisites, by reading employment contracts and the proxy statement, for example.
 - Recalculate the personal income tax due on the CEO's perquisites
   > The CEO's personal tax is not part of the audit of Polar's financial statements. The auditor's concern is the arrangements' effect on the risks of material misstatement.
 - Confirm the bonus amount in writing directly with the CEO
@@ -244,7 +244,7 @@ For issuers, PCAOB standards require the auditor to obtain an understanding of t
 
 <Picture name="quiet-board" />
 
-A related party with **dominant influence** over the entity, such as a founder who owns a controlling stake and still runs the company, raises the risk of fraud, because one person can push through transactions that no one else reviews. AU-C 550 requires the auditor to take this into account: when the auditor identifies fraud risk factors, including a related party with dominant influence, it considers them in identifying and assessing the risks of material misstatement due to fraud.
+A related party with **dominant influence** over the entity, such as a founder who owns a controlling stake and still runs the company, raises the risk of fraud, because one person can push through transactions that no one else reviews. AICPA auditing standards (GAAS) require the auditor to take this into account: when the auditor identifies fraud risk factors, including a related party with dominant influence, it considers them in identifying and assessing the risks of material misstatement due to fraud.
 
 Ownership alone does not show dominance; behavior does. Signs that a related party exercises dominant influence include:
 
@@ -268,7 +268,7 @@ Kodiak Corp., a nonissuer, was founded by its chief executive officer, who owns 
 - Kodiak's audit committee is made up of two independent directors
   > Independent directors on an audit committee are a check on a dominant owner, not a sign of dominance.
 
-Dominant influence shows in how decisions are made: a related party that has vetoed significant decisions, has significant transactions referred to it for final approval, faces little or no debate on its proposals, or has its transactions rarely reviewed independently. A board that approves the CEO's proposals without debate is one of those signs. Under AU-C 550, the auditor considers a related party with dominant influence, like other fraud risk factors, when it identifies and assesses the risks of material misstatement due to fraud. The 60% stake makes the CEO a principal owner, but behavior, not ownership alone, shows dominance.
+Dominant influence shows in how decisions are made: a related party that has vetoed significant decisions, has significant transactions referred to it for final approval, faces little or no debate on its proposals, or has its transactions rarely reviewed independently. A board that approves the CEO's proposals without debate is one of those signs. Under AICPA auditing standards (GAAS), the auditor considers a related party with dominant influence, like other fraud risk factors, when it identifies and assesses the risks of material misstatement due to fraud. The 60% stake makes the CEO a principal owner, but behavior, not ownership alone, shows dominance.
 
 </MultipleChoice>
 

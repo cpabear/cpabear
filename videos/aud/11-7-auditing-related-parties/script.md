@@ -330,12 +330,12 @@ list plain
 image ticker 1:1 w=480
 [right]
 table Whose rules? |
-- @pu1 Not public | __@pu1+0.4 AU-C 550__, from the AICPA
-- @pu2 Public | __@pu2+0.4 AS 2410__, from the PCAOB
+- @pu1 Not public | __@pu1+0.4 AICPA auditing standards (GAAS)__
+- @pu2 Public | __@pu2+0.4 PCAOB standards__
 text @pu3 For a public company, we also look at // how it __@pu3b pays its executives__, // and __@pu3c* lends to them__
 ```
 
-In the end, there are [ti1] three ways this can go. [o1] If the number and the note are right, the opinion is [o1b] unmodified, even for a very large deal. [o2] If one of them is wrong, and Cub won't fix it, it's [o2b] qualified, or adverse. [o3] And if Cub won't show us the records, it's [o3b] qualified, or a disclaimer. [de] Now, back to Adelphia. The SEC found that Deloitte [ti2] asked for a better note. [dr] It put in the amount of the family's debt, quote, [dr2] "in at least six drafts" of the annual report. [fin] Management resisted, Deloitte stopped asking, [fin2] and the report came out without it. [les] So finding it [ti3] isn't enough. [le0] Deloitte's opinion that year was unqualified. [le1] It paid $50 million, without admitting or denying what the SEC found. [le2] If the note is wrong, and it stays wrong, the opinion has to change. [pub] One last thing. Cub [ti4] isn't public, [pu1] so we used AU-C 550. [pu2] For a public company, it's AS 2410. [pu3] There, we also look at how the company [pu3b] pays its executives, and at [pu3c] any loans that it makes to them.
+In the end, there are [ti1] three ways this can go. [o1] If the number and the note are right, the opinion is [o1b] unmodified, even for a very large deal. [o2] If one of them is wrong, and Cub won't fix it, it's [o2b] qualified, or adverse. [o3] And if Cub won't show us the records, it's [o3b] qualified, or a disclaimer. [de] Now, back to Adelphia. The SEC found that Deloitte [ti2] asked for a better note. [dr] It put in the amount of the family's debt, quote, [dr2] "in at least six drafts" of the annual report. [fin] Management resisted, Deloitte stopped asking, [fin2] and the report came out without it. [les] So finding it [ti3] isn't enough. [le0] Deloitte's opinion that year was unqualified. [le1] It paid $50 million, without admitting or denying what the SEC found. [le2] If the note is wrong, and it stays wrong, the opinion has to change. [pub] One last thing. Cub [ti4] isn't public, [pu1] so we used AICPA auditing standards. [pu2] For a public company, it's PCAOB standards. [pu3] There, we also look at how the company [pu3b] pays its executives, and at [pu3c] any loans that it makes to them.
 
 ## The whole thing on one screen (recap)
 

@@ -129,7 +129,7 @@ list numbers
 - @wa __@wa+0.7* Confirm__: ask the warehouse
 - @wb Or __@wb+0.3* do other work__ of our own
 text @either We can use __@either+0.2 one, or both__
-small @either AICPA standards, for a nonissuer (AU-C 501)
+small @either AICPA and PCAOB standards
 --- @more
 # What __@ti5 other work__ can you do?
 cards h=240

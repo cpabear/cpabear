@@ -7,19 +7,19 @@ description: "Single audits under the Uniform Guidance: the threshold, the SEFA,
 
 <Picture name="many-auditors" />
 
-A university or a large nonprofit may receive dozens of federal awards from different agencies. If every agency sent its own auditor, the entity would face a stream of overlapping audits. The **Single Audit Act** solves that problem by requiring one audit of the whole entity that serves every federal agency at once. The audit requirements are set by the Office of Management and Budget (OMB) in the **Uniform Guidance**, 2 CFR Part 200, **Subpart F**. This chapter follows a single audit in the order the auditor works: deciding whether one is required, the layers of standards that apply, the schedule of federal expenditures, choosing major programs, testing compliance and internal control over compliance, and reporting. The blueprint tests when a single audit is required and how major programs are identified (Area II), the testing of federal award transactions (Area III), and the single audit reports (Area IV).
+A university or a large nonprofit may receive dozens of federal awards from different agencies. If every agency sent its own auditor, the entity would face a stream of overlapping audits. The **Single Audit Act** solves that problem by requiring one audit of the whole entity that serves every federal agency at once. The audit requirements are set by the Office of Management and Budget (OMB) in the **Uniform Guidance**. This chapter follows a single audit in the order the auditor works: deciding whether one is required, the layers of standards that apply, the schedule of federal expenditures, choosing major programs, testing compliance and internal control over compliance, and reporting. The blueprint tests when a single audit is required and how major programs are identified (Area II), the testing of federal award transactions (Area III), and the single audit reports (Area IV).
 
 ---
 
 ## Legal Background {/* #legal-background */}
 
-The Single Audit Act was passed in 1984 and amended in 1996. The Uniform Guidance consolidated several older OMB circulars (including Circular A-133, the former audit circular) into one set of administrative, cost, and audit requirements. OMB revised the Uniform Guidance in 2024. The revised audit requirements in Subpart F apply to **auditee fiscal years beginning on or after October 1, 2024**. The two changes that matter most for the exam are the higher single audit threshold and the new Type A program table, both covered below.
+The Single Audit Act was passed in 1984 and amended in 1996. The Uniform Guidance consolidated several older OMB circulars into one set of administrative, cost, and audit requirements. OMB revised the Uniform Guidance in 2024, and the revised audit requirements apply to **auditee fiscal years beginning on or after October 1, 2024**. The changes that matter most for the exam are the higher \$1,000,000 single audit threshold, the updated Type A program table, and the increase in the de minimis indirect cost rate to 15%, all covered below.
 
 ---
 
 ## When Is a Single Audit Required? {/* #when-is-a-single-audit-required */}
 
-Subpart F applies to non-federal entities: states, local governments, Indian tribes, institutions of higher education, and nonprofit organizations. The trigger is the total amount of federal awards the entity **expends** during its fiscal year, not the amount it is awarded or receives, and not the number of programs.
+The Uniform Guidance audit requirements apply to non-federal entities: states, local governments, Indian tribes, institutions of higher education, and nonprofit organizations. The trigger is the total amount of federal awards the entity **expends** during its fiscal year, not the amount it is awarded or receives, and not the number of programs.
 
 | Federal Awards Expended in the Fiscal Year | Audit Requirement |
 |---|---|
@@ -30,7 +30,7 @@ The \$1,000,000 threshold applies to fiscal years beginning on or after October 
 
 <Picture name="soup-kitchen" />
 
-Federal awards include awards received directly from a federal agency and awards received as a **subrecipient** through a **pass-through entity**, such as a state agency that passes federal money on to local nonprofits. Payments an entity earns as a **contractor** (a vendor selling goods or services under someone else's award) are not federal awards to it. Noncash assistance, such as donated property or food commodities, counts at fair market value when received, and a loan program counts new loans made during the year plus beginning balances of earlier loans that still carry compliance requirements. Subpart F does not apply to for-profit entities. An entity below the threshold is exempt from federal audit requirements for that year, but its records must remain available to federal agencies, pass-through entities, and the GAO.
+Federal awards include awards received directly from a federal agency and awards received as a **subrecipient** through a **pass-through entity**, such as a state agency that passes federal money on to local nonprofits. Payments an entity earns as a **contractor** (a vendor selling goods or services under someone else's award) are not federal awards to it. Noncash assistance, such as donated property or food commodities, counts at fair market value when received, and a loan program counts new loans made during the year plus beginning balances of earlier loans that still carry compliance requirements. The Uniform Guidance audit requirements do not apply to for-profit entities. An entity below the threshold is exempt from federal audit requirements for that year, but its records must remain available to federal agencies, pass-through entities, and the GAO.
 
 **Example:** Panda Community Clinic, a nonprofit, is awarded a \$2 million federal grant but spends only \$820,000 of it during its fiscal year. Because expenditures are below \$1,000,000, no single audit is required, even though the award is larger. The next year the clinic spends \$1.1 million of federal awards, and a single audit is required for that year.
 
@@ -64,7 +64,7 @@ Under the current Uniform Guidance, which of the following entities must have a 
 - A city that was awarded a \$3,000,000 federal grant and expended \$900,000 of it
   > The test is federal awards expended, not awarded. The city's \$900,000 of expenditures is below the \$1,000,000 threshold.
 - A for-profit company that expended \$5,000,000 under federal research contracts
-  > Subpart F applies to non-federal entities such as governments, tribes, universities, and nonprofits, not to for-profit companies.
+  > The Uniform Guidance single audit requirements apply to non-federal entities such as governments, tribes, universities, and nonprofits, not to for-profit companies.
 - A nonprofit that expended \$700,000 of federal grants and earned \$500,000 as a vendor
   > Payments earned as a contractor selling goods or services are not federal awards to the vendor. Only the \$700,000 counts, which is below the threshold.
 
@@ -207,7 +207,7 @@ An auditee that expends \$1,000,000 or more of federal awards normally has a sin
 
 A single audit stacks three sets of requirements:
 
-1. **GAAS** (the AICPA's auditing standards) for the financial statement audit, plus **AU-C 935** for the compliance audit
+1. **GAAS** (the AICPA's auditing standards) for both the financial statement audit and the compliance audit
 2. **Government Auditing Standards** (the Yellow Book), which add ethics, competence, quality management, and the GAGAS reports on internal control and compliance
 3. The **Uniform Guidance**, which adds major program determination, compliance testing of each major program, the schedule of expenditures of federal awards, and the schedule of findings and questioned costs
 
@@ -215,17 +215,17 @@ All three apply at the same time. GAAS is the foundation, the Yellow Book sits o
 
 ```drawing
 # A single audit rests on three layers of rules
-text: Three layers, one on top of the other. At the bottom is GAAS, from the AICPA: the opinion on the statements, and AU-C 935 for the compliance audit. On it sits the Yellow Book, from the GAO: ethics, competence, quality management, and the GAGAS reports. On top is the Uniform Guidance, from the OMB: major programs, the SEFA, and the schedule of findings and questioned costs.
+text: Three layers, one on top of the other. At the bottom is GAAS, from the AICPA: the opinion on the statements and the compliance audit rules. On it sits the Yellow Book, from the GAO: ethics, competence, quality management, and the GAGAS reports. On top is the Uniform Guidance, from the OMB: major programs, the SEFA, and the schedule of findings and questioned costs.
 slide: aud/15.8/layers/3
 svg h=440
 <g><rect x="300" y="2" width="1080" height="136" rx="10" fill="none" stroke="var(--quiet)" stroke-width="3" /><text x="840" y="58" text-anchor="middle" font-weight="500">The Uniform Guidance, from the OMB</text><text class="ax" x="840" y="106" text-anchor="middle">Major programs, the SEFA, and the schedule of findings</text></g>
 <g><rect x="150" y="150" width="1380" height="136" rx="10" fill="none" stroke="var(--quiet)" stroke-width="3" /><text x="840" y="206" text-anchor="middle" font-weight="500">The Yellow Book, from the GAO</text><text class="ax" x="840" y="254" text-anchor="middle">Ethics, competence, quality management, and the GAGAS reports</text></g>
-<g><rect x="2" y="298" width="1676" height="136" rx="10" fill="none" stroke="var(--quiet)" stroke-width="3" /><text x="840" y="354" text-anchor="middle" font-weight="500">GAAS, from the AICPA</text><text class="ax" x="840" y="402" text-anchor="middle">The opinion on the statements, and AU-C 935 for the compliance audit</text></g>
+<g><rect x="2" y="298" width="1676" height="136" rx="10" fill="none" stroke="var(--quiet)" stroke-width="3" /><text x="840" y="354" text-anchor="middle" font-weight="500">GAAS, from the AICPA</text><text class="ax" x="840" y="402" text-anchor="middle">The opinion on the statements, and the compliance audit rules</text></g>
 [phone]
 svg h=574
 <g><rect x="80" y="2" width="600" height="182" rx="10" fill="none" stroke="var(--quiet)" stroke-width="3" /><text x="380" y="58" text-anchor="middle" font-weight="500">The Uniform Guidance (OMB)</text><text class="ax" x="380" y="106" text-anchor="middle">Major programs, the SEFA, and</text><text class="ax" x="380" y="152" text-anchor="middle">the schedule of findings</text></g>
 <g><rect x="41" y="196" width="678" height="182" rx="10" fill="none" stroke="var(--quiet)" stroke-width="3" /><text x="380" y="252" text-anchor="middle" font-weight="500">The Yellow Book (GAO)</text><text class="ax" x="380" y="300" text-anchor="middle">Ethics, competence, quality</text><text class="ax" x="380" y="346" text-anchor="middle">management, and the GAGAS reports</text></g>
-<g><rect x="2" y="390" width="756" height="182" rx="10" fill="none" stroke="var(--quiet)" stroke-width="3" /><text x="380" y="446" text-anchor="middle" font-weight="500">GAAS (AICPA)</text><text class="ax" x="380" y="494" text-anchor="middle">The opinion on the statements, and</text><text class="ax" x="380" y="540" text-anchor="middle">AU-C 935 for the compliance audit</text></g>
+<g><rect x="2" y="390" width="756" height="182" rx="10" fill="none" stroke="var(--quiet)" stroke-width="3" /><text x="380" y="446" text-anchor="middle" font-weight="500">GAAS (AICPA)</text><text class="ax" x="380" y="494" text-anchor="middle">The opinion on the statements, and</text><text class="ax" x="380" y="540" text-anchor="middle">the compliance audit rules</text></g>
 ```
 
 <MultipleChoice id="MCQ-AUD-01216">
@@ -241,7 +241,7 @@ Honeycomb & Hollow LLP performs a single audit of Grizzly County, a county. Whic
 - CPE of 80 hours every two years for the audit staff
   > The CPE requirement comes from Government Auditing Standards, which add ethics, competence, and quality management requirements to GAAS.
 
-A single audit stacks three layers that apply at the same time. GAAS, with AU-C 935 for the compliance audit, is the foundation and supplies the opinion on the financial statements. Government Auditing Standards add ethics, competence (including the CPE requirement), quality management, and the GAGAS report on internal control and compliance. The Uniform Guidance adds the federal program layer: the risk-based selection of major programs, compliance testing of each, the SEFA, and the schedule of findings and questioned costs.
+A single audit stacks three layers that apply at the same time. GAAS, including its compliance audit requirements, is the foundation and supplies the opinion on the financial statements. Government Auditing Standards add ethics, competence (including the CPE requirement), quality management, and the GAGAS report on internal control and compliance. The Uniform Guidance adds the federal program layer: the risk-based selection of major programs, compliance testing of each, the SEFA, and the schedule of findings and questioned costs.
 
 </MultipleChoice>
 
@@ -258,7 +258,7 @@ The **SEFA** lists every federal award the auditee expended during the period. *
 - Total federal awards expended for each program
 - Amounts the auditee **passed through to subrecipients**
 - For loan and loan guarantee programs, balances outstanding at year-end
-- Notes describing the significant accounting policies used and whether the auditee elected the **de minimis indirect cost rate** (up to 15% under the 2024 revision)
+- Notes describing the significant accounting policies used and whether the auditee elected to use the **15% de minimis indirect cost rate** (increased from 10% under the 2024 revision, for eligible entities without a negotiated indirect cost rate)
 
 The auditor reports on whether the SEFA is fairly stated, in all material respects, **in relation to the financial statements as a whole** (an "in relation to" opinion, the same approach used for supplementary information).
 
@@ -273,7 +273,7 @@ Polar University, a state university, prepares a schedule of expenditures of fed
 - No report, since the university prepares the schedule
   > The auditee prepares the SEFA, just as it prepares the financial statements, but the auditor still audits it and reports on it.
 - Negative assurance that nothing suggests it is misstated
-  > Negative assurance is the form used in a review or an AU-C 806 compliance report. The SEFA receives an opinion.
+  > Negative assurance is the form used in a review or a compliance report issued in connection with a financial statement audit. The SEFA receives an opinion.
 - A stand-alone opinion that it is fairly stated in all material respects
   > The SEFA is audited in relation to the financial statements as a whole, not as a separate subject with its own opinion.
 
@@ -412,7 +412,7 @@ A Type A program can be low risk only if it was audited as a major program in at
 
 ### Step 3: Identify High-Risk Type B Programs {/* #step-3-identify-high-risk-type-b-programs */}
 
-The auditor assesses risk only for Type B programs that exceed **25% of the Type A threshold**; smaller programs are not risk-assessed. The auditor is not required to identify more high-risk Type B programs than **one-fourth of the number of low-risk Type A programs**.
+The auditor assesses risk only for Type B programs that exceed **25% of the Type A threshold**; smaller programs are not risk-assessed. The auditor is not required to identify more high-risk Type B programs as major programs than **at least one-fourth of the number of low-risk Type A programs** identified in Step 2, **rounded up to the next whole number** (for example, 5 low-risk Type A programs ÷ 4 = 1.25, which rounds up to 2). If there are **zero low-risk Type A programs**, the auditor is **not required to perform risk assessments on Type B programs** at all.
 
 <MultipleChoice id="MCQ-AUD-01221">
 
@@ -853,10 +853,10 @@ The reporting package is due by the earlier of 30 calendar days after the audite
 | Topic | Key Point |
 |---|---|
 | **Threshold** | Single audit required at **\$1,000,000 or more** of federal awards expended (fiscal years beginning on or after October 1, 2024; \$750,000 before) |
-| **Governing rules** | Single Audit Act; Uniform Guidance, 2 CFR Part 200, Subpart F; GAAS, AU-C 935, and GAGAS also apply |
-| **SEFA** | Prepared by the auditee; audited in relation to the financial statements as a whole |
+| **Governing rules** | Single Audit Act and OMB Uniform Guidance; AICPA auditing standards (GAAS) and Government Auditing Standards (GAGAS) also apply |
+| **SEFA** | Prepared by the auditee (including notes on whether the 15% de minimis indirect cost rate was elected); audited in relation to the financial statements as a whole |
 | **Type A threshold** | \$1,000,000 for total expenditures up to \$34 million, rising on a sliding scale above that |
-| **Major programs** | High-risk Type A, high-risk Type B, plus enough programs to reach 40% coverage (20% for a low-risk auditee) |
+| **Major programs** | High-risk Type A, high-risk Type B (capped at one-fourth of low-risk Type A, rounded up; none if zero low-risk Type A), plus enough programs to reach 40% coverage (20% for a low-risk auditee) |
 | **Compliance requirements** | 12 types in the Compliance Supplement; test those that are direct and material to each major program |
 | **Internal control over compliance** | Plan and perform tests to support a low assessed level of control risk |
 | **Reports** | Financial statement and SEFA opinions, GAGAS report, opinion on each major program, report on internal control over compliance |
@@ -872,15 +872,15 @@ These questions review the whole chapter. Some combine rules from more than one 
 Honeycomb & Hollow LLP is planning the single audit of Bear County, a county. Which AICPA standards set the auditor's requirements for the audit of Bear County's compliance with the requirements of each major program?
 
 - [o] The GAAS requirements for compliance audits
-  > GAAS is the foundation of a single audit, and its compliance audit section (AU-C 935) adds the requirements for the compliance audit of the major programs.
+  > GAAS is the foundation of a single audit, and its compliance audit standards add the requirements for the compliance audit of the major programs.
 - The GAAS requirements for compliance reports on contracts
-  > This GAAS section (AU-C 806) covers a report, given with audited financial statements, on compliance with aspects of contracts or regulations, in the form of negative assurance. A single audit gives an opinion on each major program.
+  > Those GAAS standards cover a report, given with audited financial statements, on compliance with aspects of contracts or regulations, in the form of negative assurance. A single audit gives an opinion on each major program.
 - The SSAEs' requirements for compliance examinations
-  > The attestation standards (AT-C 315) govern compliance examinations and agreed-upon procedures performed as attestation engagements. A single audit's compliance audit is performed under GAAS.
+  > The attestation standards (SSAEs) govern compliance examinations and agreed-upon procedures performed as attestation engagements. A single audit's compliance audit is performed under GAAS.
 - The SSARSs' requirements for review engagements
-  > The accounting and review standards (AR-C 90) govern reviews of financial statements, which give limited assurance. A single audit tests compliance to support an opinion on each major program.
+  > The accounting and review standards (SSARSs) govern reviews of financial statements, which give limited assurance. A single audit tests compliance to support an opinion on each major program.
 
-A single audit stacks three layers. GAAS is the foundation, with AU-C 935 for the compliance audit; Government Auditing Standards add ethics, competence, quality management, and the GAGAS reports; and the Uniform Guidance adds major program determination, the SEFA, and the schedule of findings and questioned costs. The audit of compliance with each major program's requirements therefore follows the GAAS requirements for compliance audits (AU-C 935), not the attestation standards (the SSAEs, Statements on Standards for Attestation Engagements) or the accounting and review standards (the SSARSs).
+A single audit stacks three layers. GAAS is the foundation, including its compliance audit standards; Government Auditing Standards add ethics, competence, quality management, and the GAGAS reports; and the Uniform Guidance adds major program determination, the SEFA, and the schedule of findings and questioned costs. The audit of compliance with each major program's requirements therefore follows the GAAS requirements for compliance audits, not the attestation standards (SSAEs) or the accounting and review standards (SSARSs).
 
 </MultipleChoice>
 
@@ -908,13 +908,13 @@ In a single audit, 8 of Bear County's 12 Type A programs are low risk. Of six Ty
 - 1
   > This is one-fourth of the 4 Type A programs that are not low risk. The limit is based on the number of low-risk Type A programs.
 - [o] 2
-  > The auditor need not identify more high-risk Type B programs than one-fourth of the number of low-risk Type A programs: 8 ÷ 4 = 2.
+  > The auditor need not identify more high-risk Type B programs than at least one-fourth of the number of low-risk Type A programs (rounded up to the next whole number): 8 ÷ 4 = 2.
 - 3
   > This is one-fourth of all 12 Type A programs. The limit counts only the low-risk Type A programs.
 - 5
-  > This ignores the limit. The auditor is not required to identify more high-risk Type B programs than one-fourth of the number of low-risk Type A programs.
+  > This ignores the limit. The auditor is not required to identify more high-risk Type B programs than at least one-fourth of the number of low-risk Type A programs, rounded up.
 
-In Step 3, the auditor risk-assesses the Type B programs that exceed 25% of the Type A threshold, but is not required to identify more high-risk Type B programs than one-fourth of the number of low-risk Type A programs identified in Step 2. Bear County has 8 low-risk Type A programs, so the auditor must identify no more than 2 high-risk Type B programs, even though five could qualify.
+In Step 3, the auditor risk-assesses the Type B programs that exceed 25% of the Type A threshold, but is not required to identify more high-risk Type B programs as major programs than at least one-fourth of the number of low-risk Type A programs identified in Step 2, rounded up to the next whole number (and if there are zero low-risk Type A programs, no Type B risk assessments are required). Bear County has 8 low-risk Type A programs, so the auditor must identify no more than 2 high-risk Type B programs, even though five could qualify.
 
 </MultipleChoice>
 

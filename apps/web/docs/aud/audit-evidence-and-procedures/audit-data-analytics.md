@@ -7,7 +7,7 @@ description: "Audit data analytics: preparing data, the four kinds of analytics,
 
 <Picture name="exhibits" />
 
-For most of auditing's history, the auditor looked at a sample because looking at everything was impossible. **Audit data analytics (ADAs)** change that: with the right data and software, the auditor can analyze every transaction in a population, find the handful that look wrong, and focus the work there. This chapter covers what ADAs are and the process for performing them, the data skills the blueprint tests (how relational databases are structured, measurement scales, requesting and transforming data), the four categories of analytics, how ADAs are used at each stage of the audit, and how to read and act on the results. The reliability of the underlying data is covered in [Reliability of Data and Information](./reliability-of-data-and-information.md).
+For most of auditing's history, the auditor looked at a sample because looking at everything was impossible. **Audit data analytics (ADAs)** change that: with the right data and software, the auditor can analyze every transaction in a population, find the handful that look wrong, and focus the work there. This chapter covers what ADAs are and the process for performing them, core data skills (how relational databases are structured, measurement scales, requesting and transforming data), the four categories of analytics, how ADAs are used at each stage of the audit, and how to read and act on the results. The reliability of the underlying data is covered in [Reliability of Data and Information](./reliability-of-data-and-information.md).
 
 ---
 
@@ -211,6 +211,8 @@ table tight Check | <What is wrong | Amount
 
 Loading can lose records, too. In eight days in the fall of 2020, [15,841 COVID-19 cases](https://www.gov.uk/government/news/phe-statement-on-delayed-reporting-of-covid-19-cases) were missing from England's daily count. The laboratories' files were loaded into a spreadsheet template in an old format, [the BBC reported](https://www.bbc.com/news/technology-54423988), which had room for about 1,400 cases: "When that total was reached, further cases were simply left off." Nothing was wrong with the files, or with the rows that got in. A count of the records before and after the load is what shows that some are missing.
 
+Blank fields are just as easy to misread during transformation. In March 2015, the Social Security Administration's Office of the Inspector General (report A-06-14-34030) found about 6.5 million people in its files aged 112 or older with no date of death recorded, at a time when only 35 people that old were known to be living worldwide. Almost none of those numbers were receiving benefits: payments went to 266 of them, of which 13 were probably right and 253 reflected mistakes in the records. A blank field is a question about the data first, not automatic proof of improper payments, so the auditor checks the source rather than deleting the row or jumping to conclusions.
+
 <MultipleChoice id="MCQ-AUD-00544">
 
 An auditor removes apparent duplicates from Bear Co.'s vendor payment file and standardizes its dates and names. The source system reported 18,400 payments of \$62.5 million; the cleaned file holds 18,150 of \$61.9 million. Tolerable misstatement is \$900,000. What should the auditor do next?
@@ -387,22 +389,22 @@ ADAs can test a control across the whole population instead of a sample: checkin
 
 <Picture name="delivery-truck" />
 
-ADAs can provide direct evidence about assertions: matching the full revenue population to shipping records (occurrence and cutoff), comparing the inventory master file to the general ledger, or recalculating depreciation for every asset Bear Co. owns. When an analysis covers the whole population and the data are reliable, the auditor may not need a separate sample for that assertion. Under PCAOB amendments effective for fiscal years beginning on or after December 15, 2025, the auditor must investigate the items such an analysis flags, consider whether the items not flagged could still be materially misstated, and, if one analysis serves several purposes, achieve the objective of each (see [Substantive Procedures](./substantive-procedures.md)).
+ADAs can provide direct evidence about assertions: matching the full revenue population to shipping records (occurrence and cutoff), comparing the inventory master file to the general ledger, or recalculating depreciation for every asset Bear Co. owns. When an analysis covers the whole population and the data are reliable, the auditor may not need a separate sample for that assertion. Under PCAOB standards, the auditor must investigate the items such an analysis flags, consider whether the items not flagged could still be materially misstated, and, if one analysis serves several purposes, achieve the objective of each (see [Substantive Procedures](./substantive-procedures.md)).
 
 <MultipleChoice id="MCQ-AUD-00549">
 
 To test the occurrence of sales, the auditor of Kodiak Corp., an issuer, matches all 250,000 recorded sales to reliable shipping data. The analysis flags 30 sales with no match. Under PCAOB auditing standards, which of the following must the auditor do?
 
 - Rely on the matched sales without considering them further
-  > The amended PCAOB standards also require the auditor to consider whether items the analysis did not flag could still be materially misstated, for example sales matched to the wrong shipment.
+  > PCAOB standards also require the auditor to consider whether items the analysis did not flag could still be materially misstated, for example sales matched to the wrong shipment.
 - Vouch a random sample of the matched sales as well
   > When an analysis covers the whole population and the data are reliable, the auditor may not need a separate sample for that assertion.
 - [o] Investigate the flagged sales and consider the others too
-  > The amended PCAOB standards require the auditor to investigate the items an analysis flags and to consider whether items not flagged could still be materially misstated.
+  > PCAOB standards require the auditor to investigate the items an analysis flags and to consider whether items not flagged could still be materially misstated.
 - Treat the 30 flagged sales as misstatements and project them
   > A flagged item may be a misstatement, a legitimate transaction, or a data problem, so each is investigated first. Projection is for samples, and here the whole population was tested.
 
-ADAs can provide direct evidence about assertions, and a full-population match using reliable data may make a separate sample unnecessary. Under the PCAOB's amendments, the auditor must investigate the items such an analysis flags, consider whether the items not flagged could still be materially misstated, and, if one analysis serves several purposes, achieve the objective of each. Each of the 30 flagged sales may prove to be a misstatement, a legitimate transaction, or a data problem, and what the investigation finds decides whether more procedures are needed.
+ADAs can provide direct evidence about assertions, and a full-population match using reliable data may make a separate sample unnecessary. Under PCAOB standards, the auditor must investigate the items such an analysis flags, consider whether the items not flagged could still be materially misstated, and, if one analysis serves several purposes, achieve the objective of each. Each of the 30 flagged sales may prove to be a misstatement, a legitimate transaction, or a data problem, and what the investigation finds decides whether more procedures are needed.
 
 </MultipleChoice>
 
@@ -412,7 +414,7 @@ ADAs sharpen analytical procedures: a regression of Polar Inc.'s monthly revenue
 
 ### Journal Entry Analytics {/* #journal-entry-analytics */}
 
-In every audit, AU-C 240 requires the auditor to test the appropriateness of journal entries, as a response to the risk of [management override](../audit-planning-and-risk-assessment/fraud-risk.md#management-override-a-fraud-risk-in-every-audit). Analytics let the auditor examine every entry in the year and pick out those with fraud characteristics, but two steps make the selection trustworthy.
+In every audit, AICPA auditing standards (GAAS) and PCAOB standards require the auditor to test the appropriateness of journal entries, as a response to the risk of [management override](../audit-planning-and-risk-assessment/fraud-risk.md#management-override-a-fraud-risk-in-every-audit). Analytics let the auditor examine every entry in the year and pick out those with fraud characteristics, but two steps make the selection trustworthy.
 
 <Picture name="hidden-page" />
 

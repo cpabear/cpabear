@@ -39,37 +39,7 @@ For an auditor, Part 1 matters most. Its main rules are summarized below. Indepe
 
 <Picture name="law-books" />
 
-The Code cites its guidance by section number (ET sec.). In the current numbering, used since the Code was reorganized in 2014, the first digit is the part: ET sec. 1.200.001 is the Independence Rule in Part 1, ET sec. 1.210.010 is the Conceptual Framework for Independence, and ET sec. 1.700.001 is the Confidential Client Information Rule. Older study materials use the earlier rule numbers, such as Rule 101 for independence and Rule 301 for confidentiality, which no longer appear in the Code.
-
-The fee rules turn on the kind of client. The prohibitions on contingent fees and commissions reach clients for whom the firm performs an audit, review, examination of prospective financial information, or a compilation that third parties will use without an independence disclosure, during the engagement and the period its financial statements cover. For other clients, a contingent fee is allowed (except for tax returns and refund claims), and a commission is allowed if the member discloses it to the client. Referral fees for recommending a CPA's services are allowed for any client, attest clients included, if the member discloses them.
-
-```drawing
-# When does the AICPA allow a contingent fee?
-text: Under the AICPA's Code, a contingent fee is never allowed if the firm audits or reviews the client, or does an examination of prospective financial information or a compilation for third parties with no independence disclosure. It is never allowed for a tax return or a refund claim either. For any other client and any other work, it is allowed.
-slide: aud/2.3/share/5
-flow
-- Does the firm audit or review the client? | Yes > Never
-- Is it for a tax return or a refund claim? | Yes > Never
-- (end) Allowed
-small An examination of prospective financial information counts like an audit. // So does a compilation for third parties with no independence disclosure.
-```
-
-<MultipleChoice id="MCQ-AUD-00001">
-
-Honeycomb & Hollow LLP audits the financial statements of Bear Co. It also prepares the income tax returns of Polar Inc., for which it performs no audit, review, compilation, or examination services. Which of the following fee arrangements is permitted under the AICPA Code of Professional Conduct?
-
-- [o] A fee from Polar for a cost-reduction study equal to 25% of the savings
-  > Polar is not an attest client, and the study is not a tax return or refund claim, so a fee based on the savings achieved is permitted.
-- A fee from Polar for an amended tax return equal to 20% of the refund obtained
-  > A contingent fee for preparing an original or amended tax return or a claim for a tax refund is prohibited for every client, attest or not.
-- A fee from Bear for a cost-reduction study equal to 25% of the savings achieved
-  > Bear is an audit client, so the firm may not charge it a contingent fee for any service while it performs the audit.
-- A commission from a software vendor for recommending its product to Bear
-  > A member may not accept a commission involving a client for whom the firm performs an audit, so the commission is prohibited even if disclosed.
-
-The Contingent Fees Rule prohibits contingent fees for any service to a client for whom the firm performs an audit, review, examination of prospective financial information, or compilation used by third parties without an independence disclosure, and for preparing an original or amended tax return or a refund claim for any client. The Commissions and Referral Fees Rule prohibits commissions involving the same attest clients and requires disclosure of those it permits. Polar is only a tax client, and the cost-reduction study is not tax return preparation, so the contingent fee is allowed.
-
-</MultipleChoice>
+The Code was reorganized in 2014 into its current three-part structure (public practice, business, and other members), replacing older rule numbers with topic-based sections grouped by role. On the exam, questions refer to the rules and interpretations by their subject matter and requirements, such as the Independence Rule, the Confidential Client Information Rule, or the Accounting Principles Rule, rather than by section number.
 
 <MultipleChoice id="MCQ-AUD-00002">
 
@@ -88,98 +58,6 @@ The Accounting Principles Rule prohibits a member from stating that financial st
 
 </MultipleChoice>
 
-### Client Records Requests {/* #client-records-requests */}
-
-When a client asks for its records, often because it is changing accountants, an interpretation of the Acts Discreditable Rule decides what the member must hand over and how soon. Holding records hostage to collect a fee is the classic violation, but the rule does not treat every document alike. It sorts what the member holds into four kinds:
-
-| Kind of record | Examples | Must the member provide it? |
-|---|---|---|
-| **Client-provided records** | Contracts, invoices, and bank statements the client gave the member | Yes, even if fees are unpaid |
-| **Client records prepared by the member** | A general ledger, journals, or tax returns the member was engaged to prepare | Yes, but the member may first require payment of fees due for that work |
-| **Supporting records** | Adjusting or consolidating entries, not in the client's books, needed to complete them | Yes, but the member may first require payment of fees due for that work |
-| **Working papers** | Audit documentation and other papers prepared solely for the engagement | No; they are the member's property |
-
-<Picture name="ruth-folders" />
-
-The member responds as soon as practicable and, absent extenuating circumstances, no later than **45 days** after the request. It may charge a reasonable fee for the time and expense of retrieving and copying the records.
-
-**Example:** Panda Records changes accountants and asks the firm that kept its books for its records. The firm holds Panda's original vendor invoices and the general ledger it prepared, and Panda has not paid \$9,000 for the bookkeeping that produced the ledger. The firm must return the invoices within 45 days whether or not Panda pays. It may hold the ledger until the \$9,000 is paid, and its own working papers stay with the firm.
-
-<MultipleChoice id="MCQ-AUD-00003">
-
-Bear Co. dismisses its CPA firm without paying the \$12,000 fee for its Year 2 audit. It requests the contracts and bank statements it provided, along with the firm's audit documentation. Under the AICPA Code of Professional Conduct, which of the following must the firm provide?
-
-- The contracts and bank statements, but only once Bear pays the \$12,000
-  > Unpaid fees can justify holding records the member prepared, but never records the client provided. Withholding them is an act discreditable.
-- [o] The contracts and bank statements, within 45 days of the request
-  > Client-provided records must be returned whether or not fees are owed, as soon as practicable and no later than 45 days after the request.
-- The contracts, the bank statements, and its Year 2 audit documentation
-  > Audit documentation is the member's working papers, which are the firm's property. The firm need not provide it.
-- Nothing until Bear pays the \$12,000 it owes for the Year 2 audit
-  > Records the client provided must be returned regardless of unpaid fees, so the firm cannot hold everything until it is paid.
-
-The records requests interpretation of the Acts Discreditable Rule sorts records by who prepared them. The contracts and bank statements are client-provided records, which the firm must return in response to the request, absent extenuating circumstances within 45 days, even though Bear owes \$12,000. Records the firm prepared for Bear and supporting records could be held until fees due for that specific work are paid. The firm's audit documentation is its own working papers, which it need not provide.
-
-</MultipleChoice>
-
-### Referral Fees {/* #referral-fees */}
-
-A referral fee and a commission sound alike, but the Commissions and Referral Fees Rule treats them differently. A **commission** is compensation for recommending or referring a product or service supplied by someone else, such as a software vendor or an insurance company, or for recommending a client's product or service. A member may not accept a commission involving a client for whom the firm performs an audit, review, examination of prospective financial information, or a compilation that third parties will use without an independence disclosure.
-
-<Picture name="offer" />
-
-A **referral fee** is compensation for recommending or referring the **services of a CPA**, or a payment made to obtain a client. The rule does not prohibit referral fees for any kind of client, attest clients included. Its only requirement is **disclosure**: a member who accepts a referral fee for recommending a CPA's services, or who pays one to obtain a client, discloses it to the client.
-
-**Example:** Honeycomb & Hollow LLP audits Kodiak Partners and refers Kodiak to another CPA firm that specializes in state sales tax, which pays Honeycomb \$1,500 for the referral. Honeycomb may accept the fee if it discloses it to Kodiak. By contrast, if an insurance broker offered Honeycomb a commission for recommending a policy to Kodiak, Honeycomb could not accept it, disclosed or not, because Kodiak is an audit client.
-
-<MultipleChoice id="MCQ-AUD-00004">
-
-Honeycomb & Hollow LLP audits Grizzly Industries, a nonissuer. At Grizzly's request, the firm refers Grizzly to another CPA firm for a cost segregation study, a service Honeycomb does not offer. The other firm will pay Honeycomb \$2,000 for the referral, and Grizzly's study will cost \$40,000. Under the Commissions and Referral Fees Rule, may Honeycomb accept the \$2,000?
-
-- No, because Grizzly is an audit client of the firm
-  > The attest client prohibition applies to commissions for recommending products or services of others. A referral fee for recommending a CPA's services is not prohibited for any client.
-- No, because a CPA may not be paid for referring clients
-  > The rule permits referral fees for recommending the services of a CPA. It requires only that they be disclosed.
-- [o] Yes, if Honeycomb discloses the fee to Grizzly
-  > A member who accepts a referral fee for recommending or referring the services of a CPA must disclose it to the client, and with that disclosure the fee is permitted.
-- Yes, and Honeycomb need not tell Grizzly about the fee
-  > Disclosure to the client is the one condition the rule places on referral fees, so the fee must be disclosed.
-
-The Commissions and Referral Fees Rule draws a line between commissions and referral fees. Commissions, for recommending products or services supplied by others, are prohibited for clients for whom the firm performs audits, reviews, and similar attest services, and must be disclosed when permitted. Referral fees, for recommending the services of a CPA or paid to obtain a client, are not prohibited for any client but must be disclosed. Because the \$2,000 is a referral fee for another CPA firm's services, Honeycomb may accept it once it discloses the fee to Grizzly. The cost of the study does not change the answer.
-
-</MultipleChoice>
-
-### Form of Organization and Firm Names {/* #form-of-organization-and-firm-names */}
-
-The Form of Organization and Name Rule lets a member practice public accounting only in a form of organization permitted by resolutions of the AICPA's Council, and only under a firm name that is not misleading. A firm can be a proprietorship, partnership, limited liability partnership or company, or professional corporation, and non-CPAs may own part of it, within limits:
-
-- CPAs must own a **majority** of the firm, in both financial interests and voting rights;
-- each non-CPA owner must be **actively engaged** in providing services to the firm's clients as his or her principal occupation, so passive outside investors cannot be owners; and
-- a CPA must have ultimate responsibility for the firm's attest work.
-
-<Picture name="business-card" />
-
-The name rule is about not misleading the public. A firm name may include the names of **past owners**, so a firm can keep a retired or deceased founder's name. A firm may describe itself as "Members of the American Institute of Certified Public Accountants" only if **all of its CPA owners** are AICPA members.
-
-**Example:** Ursa & Cub CPAs is owned by four CPA partners. It adds as a fifth owner, with a 10% interest, a non-CPA information technology specialist who works full time serving the firm's clients. That is permitted, because CPAs keep 90% of the firm and the new owner is actively engaged in its work. Selling the same 10% to a private investor who would not work in the firm would not be permitted.
-
-<MultipleChoice id="MCQ-AUD-00005">
-
-Honeycomb & Hollow LLP is owned entirely by CPA partners, all of whom are AICPA members except one. Hollow, one of the two founding partners, has retired and sold her interest back to the firm. The partners are considering several changes. Which of the following is permitted under the Form of Organization and Name Rule?
-
-- Selling 60% of its voting rights to non-CPA employees of the firm
-  > CPAs must hold a majority of the firm's financial interests and voting rights. Non-CPA owners holding 60% of the votes would leave CPAs in the minority.
-- Selling 30% of its equity to investors who do not work for the firm
-  > Non-CPA owners must be actively engaged in providing services to the firm's clients as their principal occupation. Passive investors cannot own part of the firm.
-- Adding "Members of the AICPA" though one CPA partner is not a member
-  > A firm may designate itself as members of the AICPA only if all of its CPA owners are members. One partner is not.
-- [o] Keeping a retired founding partner's name in the firm name
-  > The names of one or more past owners may be included in the firm name, so the firm may keep Hollow's name after her retirement.
-
-A member may practice only in a firm whose form and ownership follow Council's resolutions, under a name that is not misleading. CPAs must own a majority of the financial interests and voting rights, and non-CPA owners must be actively engaged in serving the firm's clients, so neither the sale of 60% of the votes nor the sale of equity to outside investors is permitted. The "Members of the AICPA" designation requires every CPA owner to be a member. A firm name may include past owners, so keeping Hollow's name is permitted.
-
-</MultipleChoice>
-
 ---
 
 ## The Six Principles {/* #the-six-principles */}
@@ -187,6 +65,8 @@ A member may practice only in a firm whose form and ownership follow Council's r
 The principles describe the kind of professional the rules are trying to produce. Members should exercise sensitive professional and moral judgment in all their activities (**Responsibilities**) and act in a way that serves the public, which includes clients, investors, creditors, employers, and governments (**The Public Interest**). They should perform their work with **Integrity**, which means being honest and candid within the limits of client confidentiality and never putting personal gain ahead of the public trust. They should be objective and free of conflicts of interest and, in public practice, independent when providing attest services (**Objectivity and Independence**). They should follow technical and ethical standards and keep improving their competence (**Due Care**). Finally, members in public practice should consider all of these principles when deciding which services to offer a client (**Scope and Nature of Services**).
 
 Independence has two sides, and the exam tests both. **Independence of mind** (sometimes called independence in fact) is the auditor's actual state of mind: free of influences that would compromise judgment. **Independence in appearance** means avoiding circumstances that would lead a reasonable, informed third party to conclude that the auditor's objectivity has been compromised. An auditor who is perfectly objective but owns stock in the client still lacks independence in appearance.
+
+The collapse of Enron showed how heavily appearance matters. In 2000, Enron paid its auditor, Arthur Andersen, about \$25 million for the audit and about \$27 million more for consulting, roughly \$52 million in all, or about \$1 million a week. A July 2002 U.S. Senate Permanent Subcommittee on Investigations report did not conclude that those fees by themselves caused the audit to fail, but it emphasized that fees of that scale raised serious doubts about whether the auditor could stay independent. That is why the Code calls on members to weigh all six principles before deciding which nonaudit services to offer an audit client.
 
 <MultipleChoice id="MCQ-AUD-00006">
 
@@ -218,7 +98,7 @@ No list of rules can anticipate every situation. The Code therefore includes **c
 3. **Identifies and applies safeguards** to eliminate the threat or reduce it to an acceptable level. Safeguards can be created by the profession or by law, applied by the client, or applied by the firm (for example, an additional partner review).
 4. **Declines or ends the service** if no safeguard reduces the threat to an acceptable level. For an attest client, that means independence is impaired.
 
-The order matters. If a specific rule or interpretation addresses the situation, the member follows it, and safeguards cannot rescue a relationship that a rule prohibits. The framework fills the gaps between the rules.
+The order matters. If a specific rule or interpretation addresses the situation, the member follows it, and safeguards cannot rescue a relationship that a rule prohibits. The framework fills the gaps between the rules. Note also that **safeguards implemented by the client alone cannot eliminate or reduce a significant threat to an acceptable level**; client safeguards (such as governance oversight or internal controls) are effective only alongside safeguards created by the profession, law, or the firm, and they cannot on their own cure self-review or management-participation threats.
 
 ```drawing
 # The AICPA's framework, one question at a time
@@ -381,6 +261,8 @@ text Green is covered. So is __the firm itself__, with its employee benefit plan
 
 A covered member's **immediate family** (spouse, spousal equivalent, and dependents) is generally subject to the same rules as the covered member. **Close relatives** (parents, siblings, and nondependent children) are treated more leniently, as described below.
 
+In addition, one financial interest rule reaches **every partner and professional employee of the firm** (even those who are not covered members, such as a partner in another office or a staff accountant with no role on the audit), together with their immediate families: independence is impaired if any such individual or immediate family member owns **more than 5%** of an attest client's outstanding equity securities or other ownership interests.
+
 ```drawing
 # Two circles of family in the AICPA's Code
 text: Immediate family is a spouse, a spousal equivalent, and dependents, and generally the same rules apply to them as to the covered member. Close relatives are parents, siblings, and children who are not dependents, and the rules for them are more lenient.
@@ -508,6 +390,8 @@ timeline -6..56 pad=0
 
 **Loans** between a covered member and an attest client also impair independence, with narrow exceptions for loans from a financial institution client made under its normal lending procedures. Home mortgages, other secured loans, student loans, and unsecured loans that are not material to the member's net worth may be kept ("grandfathered") if they were obtained before the lender became an attest client, or before the borrower became a covered member, and stay current under their original terms. A covered member may also obtain certain low-risk loans at any time, such as auto loans collateralized by the vehicle, loans secured by the cash surrender value of an insurance policy or by cash deposits, and consumer loans, such as credit cards and home improvement loans, with a combined balance of \$10,000 or less by the payment due date.
 
+For worked examples of specialized financial-interest and banking rules, see [Independence Cases](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases): [covered vs. non-covered holdings](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#ten-shares-four-owners), [diversified and non-diversified mutual funds](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#a-fund-that-holds-the-client), [serving as a trustee](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#the-partner-who-is-a-trustee), [shares sold before an engagement](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#shares-sold-before-the-engagement), [mortgages and changed loan terms](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#two-mortgages), [bank deposits above insured limits](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#a-savings-account-at-a-client-bank), [joint closely held investments](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#the-cabin-shared-with-the-cfo), and [loans from a lender holding client shares](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#the-lender-that-owns-the-clients-shares).
+
 <MultipleChoice id="MCQ-AUD-00014">
 
 Honeycomb & Hollow LLP audits Cub Savings Bank, a nonissuer. A senior who has worked on the audit since the bank first became a client has the loans below from Cub Savings Bank, each made under the bank's normal lending procedures, terms, and requirements and kept current. Which of the following loans impairs the firm's independence?
@@ -566,6 +450,8 @@ The Code also limits working for an attest client while working for the firm. Un
 When a **former partner or professional employee** joins an attest client in a key position or as a board member, the firm's independence is impaired unless the individual has truly separated from the firm. The amounts owed to the individual (capital balances and retirement benefits) must be immaterial to the firm, the formula used to calculate the payments must stay fixed during the payout period, and the individual may not participate, or appear to participate, in the firm's business or be in a position to influence it. The firm also considers whether the familiarity threat requires safeguards, such as changing the engagement team.
 
 **Example:** A senior manager who worked on the Honey Entertainment audit leaves the firm to become Honey Entertainment's controller. If her retirement balance with the firm will vary with the firm's future profits, the amount is not fixed, and independence is impaired. If the balance is fixed, immaterial, and paid on a set schedule, and she has no further involvement with the firm, independence can be preserved, although the firm should consider modifying the audit plan because she knows the firm's approach.
+
+For worked examples comparing the AICPA and SEC rules on family and employment ties, see [Independence Cases](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases): [a close relative in accounting](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#a-sister-in-the-accounting-department), [a job offer during the audit](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#a-job-offer-in-the-middle-of-the-audit), [a former client employee joining the firm](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#the-clients-accountant-joins-the-firm), and [board seats and honorary directors at not-for-profits](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#a-seat-on-the-museums-board).
 
 <MultipleChoice id="MCQ-AUD-00016">
 
@@ -1017,7 +903,7 @@ Fees can create self-interest threats, and several rules address them.
 
 <Picture name="waiting-bill" />
 
-**Example:** Panda Records' auditor plans to issue its report on the Year 1 financial statements on March 15, Year 2. Panda Records still owes \$85,000 for tax work the firm performed in January, Year 1, more than one year before the report date. The amount is significant to the firm, so unless Panda Records pays before the report is issued, or the firm applies other safeguards that bring the threat down to an acceptable level, independence is impaired.
+**Example:** Panda Records' auditor plans to issue its report on the Year 1 financial statements on March 15, Year 2. Panda Records still owes \$85,000 for tax work the firm performed in January, Year 1, more than one year before the report date. The amount is significant to the firm, so unless Panda Records pays before the report is issued, or the firm applies other safeguards that bring the threat down to an acceptable level, independence is impaired. For a side-by-side comparison of unpaid fee timing under AICPA and SEC rules, see [Last Year's Bill](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#last-years-bill).
 
 ```drawing
 # Is Panda's unpaid bill too old for the AICPA?
@@ -1061,6 +947,8 @@ Under the interpretation on unpaid fees, a threat is not at an acceptable level 
 
 Independence is impaired when the firm, a member of the attest engagement team, or an individual in a position to influence the engagement accepts a **gift** from an attest client, unless its value is **clearly insignificant** to the recipient, meaning trivial and inconsequential. **Entertainment**, such as a dinner or a sporting event attended with client personnel, has a gentler test that applies to every covered member: it does not impair independence as long as it is reasonable in the circumstances. The member considers its nature, cost, frequency, and the occasion, and whether client representatives attend.
 
+The rule also works in the other direction: **offering** a gift or entertainment to an attest client (or to someone in a key position or able to influence decisions there) impairs independence if the gift or entertainment is not **reasonable in the circumstances** (for example, sending a holiday gift basket is reasonable, whereas paying for a client executive's luxury resort trip or club membership is not). See [A Watch and a Ball Game](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#a-watch-and-a-ball-game) for a worked comparison of both directions.
+
 <MultipleChoice id="MCQ-AUD-00021">
 
 Members of Honeycomb & Hollow LLP's engagement team on the audit of Polar Inc., a nonissuer, receive the following from Polar during the year. Which of them impairs the firm's independence?
@@ -1088,7 +976,7 @@ Independence is impaired when the client's present management **starts litigatio
 
 Other litigation is weighed more calmly. A dispute that has nothing to do with the attest work, such as a quarrel over a bill for a nonattest service, ordinarily does not impair independence when the amount is not material to the firm or to the client. And when the client's shareholders bring a class action naming both the client and the firm as defendants, that does not by itself impair independence, because the firm and the client are on the same side of the suit.
 
-**Example:** Honey Entertainment's CEO, angry that the audit did not uncover an employee's embezzlement, tells the engagement partner that Honey will sue the firm for negligence and has already hired a law firm. The firm concludes that a suit is probable, so its independence is impaired.
+**Example:** Honey Entertainment's CEO, angry that the audit did not uncover an employee's embezzlement, tells the engagement partner that Honey will sue the firm for negligence and has already hired a law firm. The firm concludes that a suit is probable, so its independence is impaired. See [Three Disputes With One Client](/textbook/aud/ethics-professional-responsibilities-and-general-principles/independence-cases#three-disputes-with-one-client) for additional worked scenarios.
 
 <MultipleChoice id="MCQ-AUD-00022">
 
@@ -1212,8 +1100,9 @@ A member in public practice may not disclose confidential client information wit
 
 - complying with professional standards (for example, the Accounting Principles Rule);
 - complying with a validly issued and enforceable subpoena or summons, or with applicable laws and regulations;
-- having the work reviewed in a peer review or similar quality review; or
-- responding to an inquiry by, or filing a complaint with, the AICPA, a state society, or a board of accountancy.
+- having the work reviewed in a peer review or similar quality review;
+- responding to an inquiry by, or filing a complaint with, the AICPA, a state society, or a board of accountancy; or
+- allowing a review of the firm's practice in connection with a **prospective purchase, sale, or merger** of all or part of the CPA practice, provided the member takes appropriate precautions (such as a written confidentiality agreement) so the prospective buyer does not disclose the information.
 
 <RealExample logos="herbalife" title="A leak that undid three years of audits">
 
@@ -1259,7 +1148,157 @@ Honeycomb & Hollow LLP audits Bear Co., a nonissuer. Without Bear's consent, the
 - Answering a state board of accountancy's inquiry about the Bear audit
   > Responding to an inquiry by a board of accountancy, the AICPA, or a state society is an exception to the rule.
 
-A member in public practice may not disclose confidential client information without the client's specific consent. The rule does not prevent the member from complying with professional standards, a validly issued and enforceable subpoena or summons, or applicable laws and regulations; from having work reviewed in a peer review; or from responding to an inquiry by, or filing a complaint with, the AICPA, a state society, or a board of accountancy. Sharing Bear's projections with its bank fits none of these, so it requires Bear's consent.
+A member in public practice may not disclose confidential client information without the client's specific consent. The rule does not prevent the member from complying with professional standards, a validly issued and enforceable subpoena or summons, or applicable laws and regulations; from having work reviewed in a peer review or a prospective purchase, sale, or merger of a practice with appropriate confidentiality precautions; or from responding to an inquiry by, or filing a complaint with, the AICPA, a state society, or a board of accountancy. Sharing Bear's projections with its bank fits none of these, so it requires Bear's consent.
+
+</MultipleChoice>
+
+---
+
+## Contingent Fees, Commissions, and Referral Fees {/* #contingent-fees-commissions-and-referral-fees */}
+
+The fee rules turn on the kind of client and the nature of the service. The prohibitions on contingent fees and commissions reach clients for whom the firm performs an audit, review, examination of prospective financial information, or a compilation that third parties will use without an independence disclosure, during the engagement and the period its financial statements cover. For other clients, a contingent fee is allowed (except for preparing an original or amended tax return or a claim for a tax refund), and a commission is allowed if the member discloses it to the client.
+
+One important exception narrows what counts as a contingent fee: a fee is **not** considered contingent if it is fixed by a **court or other public authority**, or, in tax matters, if it is determined based on the results of **judicial proceedings or the findings of governmental agencies** (for example, representing a client in an IRS examination where the member reasonably expects a substantive review by the tax authority).
+
+<RealExample logos="ey, cintas" title="Tax credit fees that broke independence">
+
+<Picture name="uniform-rack" />
+
+Contingent fees can hide behind hourly wording. EY audited Cintas, a uniform rental company, while also searching for tax credits on its behalf. Although the engagement letters stated that EY would bill based on its time, the SEC found that for nine years EY billed a share of the credits it identified: about 10% of the federal tax credits and about 15% of the state and local credits. In December 2021 orders against four individuals (who settled without admitting or denying the findings), the SEC stated that EY "was not independent of Cintas during that time period." Those orders enforced SEC rules, and the AICPA Code prohibits contingent fees for audit clients in the same way.
+
+</RealExample>
+
+```drawing
+# When does the AICPA allow a contingent fee?
+text: Under the AICPA's Code, a contingent fee is never allowed if the firm audits or reviews the client, or does an examination of prospective financial information or a compilation for third parties with no independence disclosure. It is never allowed for a tax return or a refund claim either. For any other client and any other work, it is allowed.
+slide: aud/2.3/share/5
+flow
+- Does the firm audit or review the client? | Yes > Never
+- Is it for a tax return or a refund claim? | Yes > Never
+- (end) Allowed
+small An examination of prospective financial information counts like an audit. // So does a compilation for third parties with no independence disclosure.
+```
+
+<MultipleChoice id="MCQ-AUD-00001">
+
+Honeycomb & Hollow LLP audits the financial statements of Bear Co. It also prepares the income tax returns of Polar Inc., for which it performs no audit, review, compilation, or examination services. Which of the following fee arrangements is permitted under the AICPA Code of Professional Conduct?
+
+- [o] A fee from Polar for a cost-reduction study equal to 25% of the savings
+  > Polar is not an attest client, and the study is not a tax return or refund claim, so a fee based on the savings achieved is permitted.
+- A fee from Polar for an amended tax return equal to 20% of the refund obtained
+  > A contingent fee for preparing an original or amended tax return or a claim for a tax refund is prohibited for every client, attest or not.
+- A fee from Bear for a cost-reduction study equal to 25% of the savings achieved
+  > Bear is an audit client, so the firm may not charge it a contingent fee for any service while it performs the audit.
+- A commission from a software vendor for recommending its product to Bear
+  > A member may not accept a commission involving a client for whom the firm performs an audit, so the commission is prohibited even if disclosed.
+
+The Contingent Fees Rule prohibits contingent fees for any service to a client for whom the firm performs an audit, review, examination of prospective financial information, or compilation used by third parties without an independence disclosure, and for preparing an original or amended tax return or a refund claim for any client. The Commissions and Referral Fees Rule prohibits commissions involving the same attest clients and requires disclosure of those it permits. Polar is only a tax client, and the cost-reduction study is not tax return preparation, so the contingent fee is allowed.
+
+</MultipleChoice>
+
+### Referral Fees {/* #referral-fees */}
+
+A referral fee and a commission sound alike, but the Commissions and Referral Fees Rule treats them differently. A **commission** is compensation for recommending or referring a product or service supplied by someone else, such as a software vendor or an insurance company, or for recommending a client's product or service. A member may not accept a commission involving a client for whom the firm performs an audit, review, examination of prospective financial information, or a compilation that third parties will use without an independence disclosure.
+
+<Picture name="offer" />
+
+A **referral fee** is compensation for recommending or referring the **services of a CPA**, or a payment made to obtain a client. The rule does not prohibit referral fees for any kind of client, attest clients included. Its only requirement is **disclosure**: a member who accepts a referral fee for recommending a CPA's services, or who pays one to obtain a client, discloses it to the client.
+
+**Example:** Honeycomb & Hollow LLP audits Kodiak Partners and refers Kodiak to another CPA firm that specializes in state sales tax, which pays Honeycomb \$1,500 for the referral. Honeycomb may accept the fee if it discloses it to Kodiak. By contrast, if an insurance broker offered Honeycomb a commission for recommending a policy to Kodiak, Honeycomb could not accept it, disclosed or not, because Kodiak is an audit client.
+
+<MultipleChoice id="MCQ-AUD-00004">
+
+Honeycomb & Hollow LLP audits Grizzly Industries, a nonissuer. At Grizzly's request, the firm refers Grizzly to another CPA firm for a cost segregation study, a service Honeycomb does not offer. The other firm will pay Honeycomb \$2,000 for the referral, and Grizzly's study will cost \$40,000. Under the Commissions and Referral Fees Rule, may Honeycomb accept the \$2,000?
+
+- No, because Grizzly is an audit client of the firm
+  > The attest client prohibition applies to commissions for recommending products or services of others. A referral fee for recommending a CPA's services is not prohibited for any client.
+- No, because a CPA may not be paid for referring clients
+  > The rule permits referral fees for recommending the services of a CPA. It requires only that they be disclosed.
+- [o] Yes, if Honeycomb discloses the fee to Grizzly
+  > A member who accepts a referral fee for recommending or referring the services of a CPA must disclose it to the client, and with that disclosure the fee is permitted.
+- Yes, and Honeycomb need not tell Grizzly about the fee
+  > Disclosure to the client is the one condition the rule places on referral fees, so the fee must be disclosed.
+
+The Commissions and Referral Fees Rule draws a line between commissions and referral fees. Commissions, for recommending products or services supplied by others, are prohibited for clients for whom the firm performs audits, reviews, and similar attest services, and must be disclosed when permitted. Referral fees, for recommending the services of a CPA or paid to obtain a client, are not prohibited for any client but must be disclosed. Because the \$2,000 is a referral fee for another CPA firm's services, Honeycomb may accept it once it discloses the fee to Grizzly. The cost of the study does not change the answer.
+
+</MultipleChoice>
+
+---
+
+## Acts Discreditable {/* #acts-discreditable */}
+
+The Acts Discreditable Rule prohibits conduct that brings discredit to the accounting profession. Beyond withholding client records, key interpretations address:
+
+- **Discrimination and harassment** in employment practices (when determined by a final, nonappealable administrative or judicial proceeding);
+- **Failure to file tax returns or pay tax liabilities**, including the member's own federal, state, or local income tax returns or payroll taxes;
+- **Negligence in preparing financial statements or records**, such as making, permitting, or directing materially false and misleading entries in an entity's financial statements or accounting records;
+- **Failure to follow government audit standards or regulatory requirements** when engaged to perform an audit of a governmental body or grant recipient; and
+- **Soliciting or knowingly disclosing CPA Examination questions or answers** without written AICPA authorization.
+
+### Client Records Requests {/* #client-records-requests */}
+
+When a client asks for its records, often because it is changing accountants, an interpretation of the Acts Discreditable Rule decides what the member must hand over and how soon. Holding records hostage to collect a fee is the classic violation, but the rule does not treat every document alike. It sorts what the member holds into four current categories:
+
+| Category of record | What it includes | Must the member provide it? |
+|---|---|---|
+| **Client-provided records** | Accounting or other records belonging to the client that were provided by or on behalf of the client (contracts, invoices, bank statements) | Yes, even if fees are unpaid |
+| **Member-prepared records** | Records the member was not specifically engaged to prepare that are not in the client's books and are needed to make the client's financial information complete (such as adjusting, closing, combining, or consolidating entries and supporting schedules) | Yes, though the member may withhold them if fees due for that specific work product are unpaid |
+| **Member's work products** | Deliverables set forth in the engagement letter (such as tax returns, general ledgers, or financial statements the member was engaged to prepare) | Yes, though the member may withhold them if fees due for that specific work product are unpaid, the work product is incomplete, withholding is needed to comply with professional standards, or threatened or pending litigation exists concerning the engagement or the member's work |
+| **Working papers** | Audit documentation, audit programs, analytical schedules, and other items prepared solely for the engagement | No; they are the member's property |
+
+<Picture name="ruth-folders" />
+
+The member responds as soon as practicable and, absent extenuating circumstances, no later than **45 days** after the request. It may charge a reasonable fee for the time and expense of retrieving and copying the records.
+
+**Example:** Panda Records changes accountants and asks the firm that kept its books for its records. The firm holds Panda's original vendor invoices (client-provided records), an adjusting journal entry schedule not yet posted to Panda's books (member-prepared records), the general ledger it was engaged to prepare (the member's work product), and its own engagement documentation (working papers). Panda has not paid \$9,000 for the bookkeeping engagement. The firm must return the invoices within 45 days whether or not Panda pays. It may withhold both the adjusting entry schedule and the general ledger until the \$9,000 for that work is paid, and it could also withhold the general ledger if the work were incomplete or subject to pending litigation. Its working papers stay with the firm.
+
+<MultipleChoice id="MCQ-AUD-00003">
+
+Bear Co. dismisses its CPA firm without paying the \$12,000 fee for its Year 2 audit. It requests the contracts and bank statements it provided, along with the firm's audit documentation. Under the AICPA Code of Professional Conduct, which of the following must the firm provide?
+
+- The contracts and bank statements, but only once Bear pays the \$12,000
+  > Unpaid fees can justify withholding member-prepared records or the member's work products, but never client-provided records. Withholding them is an act discreditable.
+- [o] The contracts and bank statements, within 45 days of the request
+  > Client-provided records must be returned whether or not fees are owed, as soon as practicable and no later than 45 days after the request.
+- The contracts, the bank statements, and its Year 2 audit documentation
+  > Audit documentation is the member's working papers, which are the firm's property. The firm need not provide it.
+- Nothing until Bear pays the \$12,000 it owes for the Year 2 audit
+  > Records the client provided must be returned regardless of unpaid fees, so the firm cannot hold everything until it is paid.
+
+The records requests interpretation of the Acts Discreditable Rule sorts records into four categories. The contracts and bank statements are client-provided records, which the firm must return in response to the request, absent extenuating circumstances within 45 days, even though Bear owes \$12,000. Member-prepared records (such as adjusting entry schedules needed to complete the client's books) and the member's work products (deliverables the firm was engaged to prepare) may be withheld if fees due for that specific work are unpaid, and work products may also be withheld if the work is incomplete, to comply with professional standards, or because of threatened or pending litigation. The firm's audit documentation is its own working papers, which it need not provide.
+
+</MultipleChoice>
+
+---
+
+## Form of Organization and Firm Names {/* #form-of-organization-and-firm-names */}
+
+The Form of Organization and Name Rule lets a member practice public accounting only in a form of organization permitted by resolutions of the AICPA's Council, and only under a firm name that is not misleading. A firm can be a proprietorship, partnership, limited liability partnership or company, or professional corporation, and non-CPAs may own part of it, within limits:
+
+- CPAs must own a **majority** of the firm, in both financial interests and voting rights;
+- each non-CPA owner must be **actively engaged** in providing services to the firm's clients as his or her principal occupation, so passive outside investors cannot be owners; and
+- a CPA must have ultimate responsibility for the firm's attest work.
+
+<Picture name="business-card" />
+
+The name rule is about not misleading the public. A firm name may include the names of **past owners**, so a firm can keep a retired or deceased founder's name. A firm may describe itself as "Members of the American Institute of Certified Public Accountants" only if **all of its CPA owners** are AICPA members.
+
+**Example:** Ursa & Cub CPAs is owned by four CPA partners. It adds as a fifth owner, with a 10% interest, a non-CPA information technology specialist who works full time serving the firm's clients. That is permitted, because CPAs keep 90% of the firm and the new owner is actively engaged in its work. Selling the same 10% to a private investor who would not work in the firm would not be permitted.
+
+<MultipleChoice id="MCQ-AUD-00005">
+
+Honeycomb & Hollow LLP is owned entirely by CPA partners, all of whom are AICPA members except one. Hollow, one of the two founding partners, has retired and sold her interest back to the firm. The partners are considering several changes. Which of the following is permitted under the Form of Organization and Name Rule?
+
+- Selling 60% of its voting rights to non-CPA employees of the firm
+  > CPAs must hold a majority of the firm's financial interests and voting rights. Non-CPA owners holding 60% of the votes would leave CPAs in the minority.
+- Selling 30% of its equity to investors who do not work for the firm
+  > Non-CPA owners must be actively engaged in providing services to the firm's clients as their principal occupation. Passive investors cannot own part of the firm.
+- Adding "Members of the AICPA" though one CPA partner is not a member
+  > A firm may designate itself as members of the AICPA only if all of its CPA owners are members. One partner is not.
+- [o] Keeping a retired founding partner's name in the firm name
+  > The names of one or more past owners may be included in the firm name, so the firm may keep Hollow's name after her retirement.
+
+A member may practice only in a firm whose form and ownership follow Council's resolutions, under a name that is not misleading. CPAs must own a majority of the financial interests and voting rights, and non-CPA owners must be actively engaged in serving the firm's clients, so neither the sale of 60% of the votes nor the sale of equity to outside investors is permitted. The "Members of the AICPA" designation requires every CPA owner to be a member. A firm name may include past owners, so keeping Hollow's name is permitted.
 
 </MultipleChoice>
 
@@ -1269,8 +1308,9 @@ A member in public practice may not disclose confidential client information wit
 
 | Area | Rule |
 |---|---|
-| Conceptual framework | Identify threats, evaluate significance, apply safeguards; if threats remain, decline or end the service. A specific rule overrides the framework. |
-| Direct financial interest | Always impairs independence (unsolicited interests must be disposed of within 30 days) |
+| Conceptual framework | Identify threats, evaluate significance, apply safeguards; if threats remain, decline or end the service. A specific rule overrides the framework, and client safeguards alone cannot cure a significant threat. |
+| Direct financial interest | Always impairs independence for covered members and immediate family (unsolicited interests must be disposed of within 30 days) |
+| Non-covered personnel (>5% equity) | Any partner or professional employee of the firm (or immediate family) owning more than 5% of an attest client's equity impairs independence |
 | Indirect financial interest | Impairs independence only if material to the covered member |
 | Network firms | Must be independent of other network firms' audit and review clients when the report's use is not restricted |
 | Immediate family in key position | Impairs independence |
@@ -1280,10 +1320,12 @@ A member in public practice may not disclose confidential client information wit
 | Nonattest services | Permitted if the client assumes management responsibilities and an individual with suitable skill, knowledge, or experience oversees the service |
 | Payroll, bookkeeping, and systems | The firm may compute the payroll, prepare entries that the client approves, and install and configure a vendor's software; it may not sign checks, change source documents, keep the client's only records, or write or run a financial system |
 | Unpaid fees | Significant fees for services more than one year before the report date must be paid, or dealt with by other safeguards, before the report is issued |
-| Gifts and entertainment | Gifts must be clearly insignificant; entertainment must be reasonable |
+| Gifts and entertainment | Gifts accepted must be clearly insignificant; entertainment accepted and any gift or entertainment offered to a client must be reasonable |
 | Loans | Generally prohibited, except grandfathered and permitted loans from financial institution clients |
 | NOCLAR | Understand, discuss, communicate to governance, then decide on further action |
-| Confidentiality | No disclosure without consent; third-party tools, including AI, require a confidentiality agreement or client consent |
+| Confidentiality | No disclosure without consent, except for standards, subpoenas, peer review, regulatory inquiries, or prospective practice purchase, sale, or merger with confidentiality precautions; third-party tools, including AI, require a confidentiality agreement or client consent |
+| Contingent fees and referral fees | Contingent fees banned for attest clients and tax returns/refund claims (court/agency-determined fees are not contingent); referral fees allowed for any client if disclosed |
+| Client records | Return client-provided records within 45 days even if fees are unpaid; member-prepared records may be withheld for unpaid fees; work products may be withheld for unpaid fees, incompleteness, standards compliance, or litigation; working papers stay with the firm |
 
 :::tip[Exam Tip]
 

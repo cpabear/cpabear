@@ -162,7 +162,7 @@ list plain
 --- @bi
 # __@ti2* Bias__ is about what you believe
 [left 38]
-image megaphone 1:1 w=460
+image gagas-bias-threat 1:1 w=460
 [right]
 big @bi1 Your politics or your beliefs // decide __@bi1+1.6=yellow before the evidence does__
 --- @ny
@@ -241,7 +241,7 @@ list numbers
 # Until 2022, __@od+2.2=yellow one share__ was too many
 big @od1 A firm couldn't take the job
 text @od2 "...if even __@od2+0.4=line one partner__ of the firm held a __@od2+2.0=line single share__ // of the publicly traded stock of the sponsor // __@od2+5.2=line at any time__ during 2020, the year under audit"
-small @od1 The department's own example, in Interpretive Bulletin 2022-01
+small @od1 The department's own example, in its 2022 ERISA independence guidance
 ```
 
 So [ti1] Carl sells his shares. [o1] He does it in October, Year 4. [o2] We start the audit in March, Year 5, so he's owned nothing for months. Is that enough? [o3] No, because the Labor Department also looks at the year that the statements cover. That's Year 4, [o5] and he owned the shares for most of it. [o4] It looks at the time of the audit, too, up to the date of our opinion. [nw] There's one exception, for [ti2] a new auditor. [w1] We didn't audit the plan the year before. [w2] The shares are publicly traded. [w3] And they're sold before we [w3b] sign the first letter, or [w3c] start any work, whichever comes first. We audit this plan every year, so that doesn't help us. [od] That exception came in 2022. Before that, one share could cost a firm the job. [od1] The department gave this example itself. [od2] A firm couldn't take the audit "if even one partner of the firm held a single share" of the employer "at any time" in the year under audit.
@@ -289,7 +289,7 @@ big @z0 A city that spends // federal grants
 list
 - (v@z1) @z1 AICPA
 - (v@z2) @z2 __@z2+0.3 GAO__
-- (x@z3) @z3 SEC and PCAOB: __@z3+0.6=yellow not a company__
+- (x@z3) @z3 SEC and PCAOB: __@z3+0.6=yellow not an issuer__
 ```
 
 So how do you know which rulebooks you need? You start with the AICPA's, and [ti1] ask three questions. [e1] Does the client file with the SEC, like a public company? [e1b] Add the SEC and the PCAOB. [e2] Is the audit under the Yellow Book, like a government's? [e2b] Add the GAO. [e3] Is it a retirement plan under ERISA? [e3b] Add the Labor Department. [e4] The AICPA is always there, and the state that gave you your license can [e4b] add rules of its own. [ex] Now try [ti2] two more. [u0] Sun Bear Foods has a retirement plan, too. [u1] It's the AICPA, [u2] not the SEC, because the company is private, [u3] and the Labor Department. [z0] And here's a city that spends federal grants, so its audit has to follow the Yellow Book. [z1] It's the AICPA, [z2] and the GAO. [z3] The SEC's rules stay out, however big the city is.

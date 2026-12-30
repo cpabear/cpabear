@@ -86,7 +86,7 @@ list
 - (x@gua) @gua Does __@gua+0.3=yellow not guarantee__ it
 - (x@leg) @leg Does __@leg+0.4=yellow not decide__ if somebody broke the law
 - (v@mw) @mw Looks for fraud that makes the statements __@mw+0.1 materially wrong__
-small @ra1 AU-C 240 for a nonissuer, and AS 2401 for an issuer
+small @ra1 AICPA standards for a nonissuer, and PCAOB standards for an issuer
 ```
 
 For an auditor, there are two kinds of fraud. [fr] One is fraudulent financial reporting. [fs] It's things like sales that never happened, [mg] and it's usually management that does it. [nob] Nobody has to take any money. They just make the company [bet] look better than it is. [ma] The other one is misappropriation of assets. [st] That's stealing, and [any] any employee can do it, at any level. It's what happened at Koss, and it's what our clerk does. [too] And somebody has to cover up the missing money, so the statements can go wrong, too. [hard] Both kinds are [ti1] harder to find than an error, because [cov] somebody hides them. [col] Sometimes a few people work together. [top] And the hardest one to find is fraud by management, because they can [goc] go around the controls, and tell other people what to do. [ra] So what does an auditor [ti2] promise? [ra1] Reasonable assurance that there's no material misstatement in the statements, from [fe] fraud or from error. [gua] That isn't a guarantee. [leg] And you don't decide if somebody broke the law. You look for fraud that makes the statements [mw] materially wrong.

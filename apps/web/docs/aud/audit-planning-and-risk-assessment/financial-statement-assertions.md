@@ -9,7 +9,7 @@ description: "Audit assertions for the AUD CPA exam: existence, completeness, ri
 
 When a company hands its auditor a balance sheet, it is making claims. A line that says inventory is \$2 million claims that the goods are there, that they belong to the company, that none were left out, and that they are worth that much. These claims are the **assertions**. An auditor doesn't test "the inventory" so much as each claim about it, which is why nearly every procedure in this book has the name of an assertion beside it.
 
-This chapter explains what assertions are and how the two sets of standards group them. It then takes them one at a time: what each claims, how it can be false, and how an auditor checks it. The last sections show which way each kind of error runs, how to tell similar assertions apart, and how to match an assertion with a procedure. The AICPA's list is in AU-C 315, and the PCAOB's is in AS 1105.
+This chapter explains what assertions are and how the two sets of standards group them. It then takes them one at a time: what each claims, how it can be false, and how an auditor checks it. The last sections show which way each kind of error runs, how to tell similar assertions apart, and how to match an assertion with a procedure. AICPA auditing standards (GAAS) and PCAOB standards group these assertions slightly differently, though they cover the same risks.
 
 ---
 
@@ -45,7 +45,7 @@ Not every assertion matters for every account. An assertion is **relevant** when
 
 <Picture name="watched-count" />
 
-The auditor decides which assertions are relevant **before considering any related controls**, so the decision rests on inherent risk. A good control may lower control risk for the existence of inventory, but it does not make existence any less relevant. PCAOB standards (AS 2201) leave controls out of the decision too.
+The auditor decides which assertions are relevant **before considering any related controls**, so the decision rests on inherent risk. A good control may lower control risk for the existence of inventory, but it does not make existence any less relevant. PCAOB standards leave controls out of the decision too.
 
 **Example:** Bear Co. has \$900,000 in a U.S. dollar checking account and \$3,000,000 of outdoor gear in two warehouses.
 
@@ -65,7 +65,7 @@ In planning the audit of Panda Industries, a nonissuer, the auditor judges that 
 - Yes, because every assertion is relevant for a material account
   > An account can be large and still have assertions with no identified risk of material misstatement, such as the valuation of cash in a U.S. dollar account.
 
-An assertion is relevant when it has an identified risk of material misstatement, and SAS 145 has the auditor decide this before considering any related controls, on the basis of inherent risk. Here the goods are easy to steal, and there is a reasonable possibility of a material misstatement, so existence is relevant and inventory is a significant account balance. The monthly counts matter at the next step, when the auditor assesses control risk and decides how much substantive work to do.
+An assertion is relevant when it has an identified risk of material misstatement, and AICPA auditing standards have the auditor decide this before considering any related controls, on the basis of inherent risk. Here the goods are easy to steal, and there is a reasonable possibility of a material misstatement, so existence is relevant and inventory is a significant account balance. The monthly counts matter at the next step, when the auditor assesses control risk and decides how much substantive work to do.
 
 </MultipleChoice>
 
@@ -73,7 +73,7 @@ An assertion is relevant when it has an identified risk of material misstatement
 
 ## The Two Groups of Assertions {/* #the-two-groups-of-assertions */}
 
-Under AU-C 315, as revised by SAS 145, the assertions fall into two groups: those about classes of transactions and events, and those about account balances. Each group includes the related disclosures. The parentheses say which group an assertion is in:
+Under AICPA auditing standards (GAAS), the assertions fall into two groups: those about classes of transactions and events, and those about account balances. Each group includes the related disclosures. The parentheses say which group an assertion is in:
 
 | Assertion | Meaning |
 |---|---|
@@ -105,15 +105,15 @@ The auditor of Kodiak Corp., a nonissuer, is listing the assertions to consider 
 - Cutoff
   > Cutoff is the reverse: it applies to transactions, which have to fall in the correct period, and not to balances.
 
-Under AU-C 315, two assertions are for transactions only, occurrence and cutoff, and two are for balances only, existence and rights and obligations. Completeness, accuracy, classification, and presentation are in both groups, though for balances accuracy becomes accuracy, valuation, and allocation. The logic is the calendar: transactions happen over a period, while a balance is what the entity owns or owes on one date.
+Under AICPA auditing standards, two assertions are for transactions only, occurrence and cutoff, and two are for balances only, existence and rights and obligations. Completeness, accuracy, classification, and presentation are in both groups, though for balances accuracy becomes accuracy, valuation, and allocation. The logic is the calendar: transactions happen over a period, while a balance is what the entity owns or owes on one date.
 
 </MultipleChoice>
 
 ### The PCAOB's Five Assertions {/* #the-pcaobs-five-assertions */}
 
-PCAOB standards (AS 1105) group the assertions into five. The ideas are the same; only the grouping differs:
+PCAOB standards group the assertions into five. The ideas are the same; only the grouping differs:
 
-| PCAOB (AS 1105) | What it takes in from the AICPA's list |
+| PCAOB Standards | What it takes in from the AICPA's list |
 |---|---|
 | **Existence or occurrence** | Existence; occurrence |
 | **Completeness** | Completeness |
@@ -313,14 +313,16 @@ The cutoff assertion is that transactions are recorded in the correct period. A 
 
 <Picture name="aud/1.4/wrong-tray" />
 
-**Is it in the right account?** The transaction happened, and its amount and its period are right, but it was put in the wrong place.
+**Is it in the right account?** The transaction or balance is real, and its amount and period are right, but it was put in the wrong place.
 
-- **How it goes wrong:** a repair is recorded as equipment, a gain on an old truck is included in sales, or a whole loan payment is charged to interest expense.
-- **How the auditor checks:** read the invoices and descriptions behind large or unusual entries, above all in accounts where mistakes tend to collect, such as repairs, legal fees, and other income.
+- **How it goes wrong:** a repair is recorded as equipment, a gain on an old truck is included in sales, a whole loan payment is charged to interest expense, a loan due in six months is reported as long-term debt, or restricted cash is included in unrestricted cash.
+- **How the auditor checks:** read the invoices, loan agreements, and descriptions behind large or unusual entries and balances, above all in accounts where mistakes tend to collect, such as repairs, legal fees, other income, cash restrictions, and debt maturities.
 
 A classification error can leave net income alone and still mislead. **Example:** Polar Inc. sells an old delivery truck at a gain of \$18,000 and records the gain in sales revenue. Net income is the same either way. But sales and gross profit are \$18,000 too high, and a lender who watches Polar's gross margin sees a better business than there is.
 
 Other classification errors do change net income. A \$30,000 repair recorded as equipment moves an expense of this year into later years, so this year's income is too high.
+
+Classification applies to balance sheet accounts as well as transactions. **Balance sheet example:** Bear Co. owes \$250,000 on a bank loan that matures in six months, with no agreement to refinance it, and reports the entire loan as long-term debt. Total liabilities do not change, but current liabilities are \$250,000 too low and Bear's current ratio looks stronger than it is. Including cash restricted under a debt covenant inside unrestricted cash creates the same kind of balance sheet classification error.
 
 <MultipleChoice id="MCQ-AUD-01901">
 
@@ -352,7 +354,7 @@ Classification is about the account in which something was **recorded**. Present
 
 ### Assertions About Disclosures {/* #assertions-about-disclosures */}
 
-Disclosures carry assertions too, and a misstatement in a note can matter as much as one in a balance. Under SAS 145, each assertion also covers the related disclosures, and the auditor can adapt the assertions for disclosures that do not tie to a recorded amount, such as the description of a pending lawsuit. Applied to disclosures, the main assertions mean:
+Disclosures carry assertions too, and a misstatement in a note can matter as much as one in a balance. Under AICPA auditing standards, each assertion also covers the related disclosures, and the auditor can adapt the assertions for disclosures that do not tie to a recorded amount, such as the description of a pending lawsuit. Applied to disclosures, the main assertions mean:
 
 - **Occurrence** (and rights and obligations): the events and transactions disclosed actually happened and pertain to the entity.
 - **Completeness:** every disclosure the framework requires has been included.
@@ -378,7 +380,7 @@ Near the end of the audit of Sloth Security, a nonissuer, the auditor reads the 
 - Accuracy, valuation, and allocation
   > This assertion concerns whether disclosed amounts are appropriately measured. A guarantee missing from the notes is not mismeasured; it is not disclosed at all.
 
-Under SAS 145, each assertion covers the related disclosures. Completeness means every disclosure the framework requires has been included. Because an omitted disclosure leaves nothing in the records to vouch, the auditor looks for what should be there, in board minutes, significant contracts, and the lawyers' responses. Occurrence, accuracy, and presentation concern disclosures that were made.
+Under AICPA auditing standards, each assertion covers the related disclosures. Completeness means every disclosure the framework requires has been included. Because an omitted disclosure leaves nothing in the records to vouch, the auditor looks for what should be there, in board minutes, significant contracts, and the lawyers' responses. Occurrence, accuracy, and presentation concern disclosures that were made.
 
 </MultipleChoice>
 

@@ -77,7 +77,7 @@ GAGAS covers three kinds of engagements. Financial audits follow GAAS plus GAGAS
 
 GAGAS sets out five ethical principles (the public interest; integrity; objectivity; proper use of government information, resources, and positions; and professional behavior) and an **independence conceptual framework**: the auditor identifies threats to independence, evaluates their significance, and applies safeguards to eliminate them or reduce them to an acceptable level. If safeguards cannot do that, the auditor declines or withdraws.
 
-GAGAS is stricter than the AICPA Code in places, particularly for **nonaudit services**. An auditor may never assume management responsibilities for the audited entity. Before providing any nonaudit service, the auditor must determine that management has designated an individual with suitable skill, knowledge, or experience to oversee the service and accept responsibility for its results.
+GAGAS is stricter than the AICPA Code in places, particularly for **nonaudit services**. An auditor may never assume management responsibilities for the audited entity. Before providing any nonaudit service, the auditor must determine and document that management will assume all management responsibilities and has designated an individual with suitable skill, knowledge, or experience (SKE) to oversee the service and accept responsibility for its results. Under the Yellow Book, **preparing the financial statements in their entirety** from a client-provided trial balance or underlying accounting records creates a **significant threat** to independence: the auditor must evaluate and document the threat and apply safeguards to reduce it to an acceptable level. If management lacks the skill, knowledge, or experience to oversee the service, or otherwise cannot take responsibility for it, no safeguard can cure the impairment and the auditor may not perform the service. See [Government Auditing Standards (GAO)](../ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules.md#government-auditing-standards-gao) for more on GAGAS independence and its seven threat categories.
 
 <MultipleChoice id="MCQ-AUD-01199">
 
@@ -182,7 +182,7 @@ GAGAS lets an audit organization prorate CPE for an auditor hired or assigned to
 
 ### Quality Management and Peer Review {/* #quality-management-and-peer-review */}
 
-The 2024 revision replaced the Yellow Book's system of quality control with a **system of quality management**, built around a quality risk assessment like the one in the AICPA's quality management standards. Audit organizations had to design and implement the system by December 15, 2025, and to complete their first evaluation of it by December 15, 2026. A CPA firm that already follows the quality management standards of the AICPA, the IAASB, or the PCAOB does not need a second system: it complies with those standards plus a few GAGAS-specific requirements. Each audit organization must also obtain an **external peer review at least once every three years**.
+The 2024 revision replaced the Yellow Book's rules-based system of quality control with a **risk-based system of quality management**, aligned with the AICPA's Statements on Quality Management Standards (SQMSs). Under this approach, each audit organization establishes quality objectives, identifies and assesses quality risks, designs and implements responses to address those risks, and monitors and remediates deficiencies, evaluating the system at least annually. Audit organizations had to design and implement the system by December 15, 2025, and complete their first annual evaluation by December 15, 2026. A CPA firm that already complies with the AICPA's SQMSs (or the quality management standards of the IAASB or PCAOB) does not need a separate system: it complies with those standards plus a few GAGAS-specific requirements. Each audit organization must also obtain an **external peer review at least once every three years**.
 
 #### Peer Review Ratings and Reports {/* #peer-review-ratings-and-reports */}
 
@@ -370,7 +370,7 @@ GAGAS requires auditors to obtain and report the views of responsible officials 
 
 ## Single Audits in Brief {/* #single-audits-in-brief */}
 
-The **Single Audit Act** (as amended) and OMB's **Uniform Guidance** (2 CFR Part 200, Subpart F) require a **single audit** of any non-federal entity that **expends \$1,000,000 or more** in federal awards during its fiscal year. The \$1,000,000 threshold applies to fiscal years beginning on or after October 1, 2024; the threshold for earlier years was \$750,000.
+The **Single Audit Act** (as amended) and OMB's **Uniform Guidance** require a **single audit** of any non-federal entity that **expends \$1,000,000 or more** in federal awards during its fiscal year. The \$1,000,000 threshold applies to fiscal years beginning on or after October 1, 2024; the threshold for earlier years was \$750,000.
 
 <Picture name="bear-city" />
 
@@ -416,9 +416,9 @@ small In a single audit, the first opinion comes with one on the schedule of fed
 |---|---|
 | **Yellow Book (GAGAS)** | Issued by the Comptroller General through the GAO; builds on GAAS for financial audits |
 | **Engagement types** | Financial audits; attestation engagements and reviews of financial statements; performance audits |
-| **Independence** | Conceptual framework; stricter limits on nonaudit services; never assume management responsibilities |
+| **Independence** | Conceptual framework; stricter limits on nonaudit services; preparing financial statements in their entirety is a significant threat requiring documented safeguards; never assume management responsibilities |
 | **CPE** | 80 hours every two years (at least 20 each year), including 24 hours directly related to government |
-| **Quality** | System of quality management (2024 revision); external peer review at least every three years |
+| **Quality** | Risk-based system of quality management aligned with AICPA SQMSs (2024 revision); external peer review at least every three years |
 | **Extra GAGAS reports** | Internal control over financial reporting and compliance; issued even with no findings; no opinion |
 | **Single audit** | Required at \$1,000,000 or more of federal awards expended (fiscal years beginning on or after October 1, 2024) |
 

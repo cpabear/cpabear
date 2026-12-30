@@ -153,10 +153,10 @@ image calendar 1:1 w=460
 list plain
 - @g4 __@g4b Every year__ in our report
 - @g5 Even a year __@g5b before these managers came__
-- @g6 If one note gets a later date, // we may ask for __@g6b one more line__
+- @g6 If a note gets a later date, // we get __@g6b* an updated letter__
 ```
 
-We write the draft, and [ti1] they sign it. That usually means [ceo] the chief executive, and [cfo] the chief financial officer. [s1] They're [s1b] responsible for the statements, and they [s1c] know what's in them. [s2] It goes on [s2b] Panda's letterhead, and it's addressed [s3] to us. [s4] And the letter from Panda's lawyer is [s4b] a separate one. [kn] But in a big company, nobody [ti3] knows everything. [e1] So the letter can say "to [e1b] the best [e1c] of our knowledge and belief, having made such inquiries as we [e1d] considered necessary." [e2] They may [e2b] ask other people first. [e3] But they [e3b] sign it themselves, [e4] and they can't use those words to [e4b] leave a line out. [dt] Now, what date [ti2] goes on it? [g1] If it's December 31, the letter stops there. [g2] That leaves out [g2b] nine weeks, and we search all of them for new events. [g3] So the letter gets [g3b] the same date as our report, March 6. [yr] And which years [ti4] does it cover? [g4] It covers [g4b] every year that our report covers, [g5] even a year [g5b] before these managers came. [g6] And if we give one note a later date, we may ask for [g6b] one more line about it.
+We write the draft, and [ti1] they sign it. That usually means [ceo] the chief executive, and [cfo] the chief financial officer. [s1] They're [s1b] responsible for the statements, and they [s1c] know what's in them. [s2] It goes on [s2b] Panda's letterhead, and it's addressed [s3] to us. [s4] And the letter from Panda's lawyer is [s4b] a separate one. [kn] But in a big company, nobody [ti3] knows everything. [e1] So the letter can say "to [e1b] the best [e1c] of our knowledge and belief, having made such inquiries as we [e1d] considered necessary." [e2] They may [e2b] ask other people first. [e3] But they [e3b] sign it themselves, [e4] and they can't use those words to [e4b] leave a line out. [dt] Now, what date [ti2] goes on it? [g1] If it's December 31, the letter stops there. [g2] That leaves out [g2b] nine weeks, and we search all of them for new events. [g3] So the letter gets [g3b] the same date as our report, March 6. [yr] And which years [ti4] does it cover? [g4] It covers [g4b] every year that our report covers, [g5] even a year [g5b] before these managers came. [g6] And if we dual-date the report for a later note, for a nonissuer like Panda we must get [g6b] an updated representation letter covering that event and confirming whether anything else changed.
 
 ## Four lines that hold up the audit (four)
 
@@ -267,11 +267,11 @@ fork
 - (end) @l4 The letter is __@l4b complete__
 --- @pc
 # At a public company, __@ti4 it is one rule__
-table Public: PCAOB, AS 2805 | Any line that they refuse
+table Public: PCAOB standards | Any line that they refuse
 - @o5 A clean opinion | __@o5b=yellow* Not possible__
 - @o6 Usually | __@o6b* Disclaim, or withdraw__
 - @o7 Sometimes, depending on the line // and the circumstances | __@o7b* Qualified__
-small @o8 Not public: AICPA, __@o8b AU-C 580__
+small @o8 Not public: __@o8b AICPA auditing standards__
 --- @cf
 # The CEO signs, and __@ti3=yellow the CFO refuses__
 [left 40]
@@ -284,7 +284,7 @@ list plain
 text @k4 A qualified opinion __@k4b=yellow cannot fix this__
 ```
 
-And what if they won't sign? First, [ti1] we talk. [b1] We ask management [b1b] why. [b2] We think again about its [b2b] integrity, and what else it told us. [b3] And we decide what it does to [b3b] our opinion. [wl] Panda isn't public, so we go by the AICPA's rule, and it asks [ti2] which line is missing. [l1] Did we get [l1b] all four? [l1c] If not, we [l1d] disclaim an opinion, or withdraw. [l2] Do we [l2b] believe them? [l2c] If we seriously doubt management's integrity, we can't, and [l2d] the answer is the same. [l3] And did we get [l3b] the other lines? [l3c] If one is missing, we ask how important it is. The opinion may be [l3d] qualified, or a disclaimer. [l4] And if it's all there, the letter is [l4b] complete. [pc] At a public company, the signers and the date are the same. But the PCAOB has [ti4] one rule for any line that they refuse. [o5] With a refusal, a clean opinion is [o5b] not possible. [o6] Usually, we [o6b] disclaim or withdraw. [o7] And sometimes, depending on the line and the circumstances, the opinion can be [o7b] qualified. [o8] That's in AS 2805, and the AICPA's rule is in [o8b] AU-C 580. [cf] Here's a case. The CEO signs, and [cf2] the CFO [ti3] refuses, for personal legal reasons. [k1] But the CFO is [k1b] responsible for the statements. [k2] So we talk to [k2b] the audit committee, and if nothing changes, [k3] we [k3b] disclaim. [k4] A qualified opinion [k4b] can't fix this.
+And what if they won't sign? First, [ti1] we talk. [b1] We ask management [b1b] why. [b2] We think again about its [b2b] integrity, and what else it told us. [b3] And we decide what it does to [b3b] our opinion. [wl] Panda isn't public, so we go by the AICPA's rule, and it asks [ti2] which line is missing. [l1] Did we get [l1b] all four? [l1c] If not, we [l1d] disclaim an opinion, or withdraw. [l2] Do we [l2b] believe them? [l2c] If we seriously doubt management's integrity, we can't, and [l2d] the answer is the same. [l3] And did we get [l3b] the other lines? [l3c] If one is missing, we ask how important it is. The opinion may be [l3d] qualified, or a disclaimer. [l4] And if it's all there, the letter is [l4b] complete. [pc] At a public company, the signers and the date are the same. But the PCAOB has [ti4] one rule for any line that they refuse. [o5] With a refusal, a clean opinion is [o5b] not possible. [o6] Usually, we [o6b] disclaim or withdraw. [o7] And sometimes, depending on the line and the circumstances, the opinion can be [o7b] qualified. [o8] That's under PCAOB standards, while private companies follow [o8b] AICPA auditing standards. [cf] Here's a case. The CEO signs, and [cf2] the CFO [ti3] refuses, for personal legal reasons. [k1] But the CFO is [k1b] responsible for the statements. [k2] So we talk to [k2b] the audit committee, and if nothing changes, [k3] we [k3b] disclaim. [k4] A qualified opinion [k4b] can't fix this.
 
 ## Who else needs a letter? (more)
 

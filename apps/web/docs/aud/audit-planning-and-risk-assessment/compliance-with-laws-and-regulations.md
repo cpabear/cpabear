@@ -7,7 +7,7 @@ description: "Noncompliance with laws and regulations: direct and indirect effec
 
 <Picture name="law-books" />
 
-Every entity operates under laws: tax codes, pension rules, environmental and workplace safety regulations, anti-bribery laws, licensing requirements. Some of these laws determine amounts in the financial statements directly. Others govern how the business operates and affect the statements only when they are broken, through fines, penalties, or lawsuits. The auditor is not a lawyer and cannot be expected to spot every violation, so the standards set a different level of responsibility for each kind of law. This chapter explains the two categories, the procedures the auditor performs, what happens when noncompliance is found or suspected (including the AICPA Code's NOCLAR requirements), the auditor's communication and reporting duties, and the effect on the auditor's report. The AICPA standard is AU-C 250; the PCAOB standard is AS 2405, *Illegal Acts by Clients*.
+Every entity operates under laws: tax codes, pension rules, environmental and workplace safety regulations, anti-bribery laws, licensing requirements. Some of these laws determine amounts in the financial statements directly. Others govern how the business operates and affect the statements only when they are broken, through fines, penalties, or lawsuits. The auditor is not a lawyer and cannot be expected to spot every violation, so the standards set a different level of responsibility for each kind of law. This chapter explains the two categories, the procedures the auditor performs, what happens when noncompliance is found or suspected (including the AICPA Code's NOCLAR requirements), the auditor's communication and reporting duties, and the effect on the auditor's report. AICPA auditing standards (GAAS) govern nonissuer audits, while PCAOB standards govern issuer audits (where noncompliance is termed *illegal acts*).
 
 ---
 
@@ -35,7 +35,7 @@ buckets h=190
   - They decide how Bear operates
 ```
 
-PCAOB AS 2405 draws the same distinction between illegal acts with a direct and material effect and those with an indirect effect. In 2023 the PCAOB proposed replacing AS 2405 with a new standard on noncompliance, but it has not adopted one, so AS 2405 remains the standard for issuer audits.
+PCAOB standards draw the same distinction between illegal acts with a direct and material effect and those with an indirect effect. Although the PCAOB previously proposed expanding auditor responsibilities for noncompliance, it has not adopted a replacement, so its longstanding illegal-acts framework remains the standard for issuer audits.
 
 <MultipleChoice id="MCQ-AUD-00276">
 
@@ -50,7 +50,7 @@ Kodiak Corp., a nonissuer, manufactures industrial equipment. It is subject to e
 - Anti-bribery provisions of the FCPA
   > Anti-corruption laws are other laws. Bribery could lead to material fines, but the law does not determine how much Kodiak records, so the auditor performs the specified procedures rather than testing compliance directly.
 
-AU-C 250 sets two levels of responsibility. For laws generally recognized to have a direct effect on the determination of material amounts and disclosures, such as tax and pension laws, the auditor obtains sufficient appropriate evidence about compliance. For other laws, whose violation could still bring material fines, the auditor performs specified procedures (inquiry of management and those charged with governance and inspection of regulatory correspondence) and stays alert. The size of a possible fine does not change the category.
+AICPA auditing standards set two levels of responsibility. For laws generally recognized to have a direct effect on the determination of material amounts and disclosures, such as tax and pension laws, the auditor obtains sufficient appropriate evidence about compliance. For other laws, whose violation could still bring material fines, the auditor performs specified procedures (inquiry of management and those charged with governance and inspection of regulatory correspondence) and stays alert. The size of a possible fine does not change the category.
 
 </MultipleChoice>
 
@@ -58,7 +58,7 @@ AU-C 250 sets two levels of responsibility. For laws generally recognized to hav
 
 It is **management**, with the oversight of those charged with governance, that is responsible for making sure the entity's operations comply with laws and regulations. The auditor's responsibilities for the two categories exist to support the opinion on the financial statements, not to police the entity's compliance.
 
-AU-C 250 defines **noncompliance** broadly: acts of omission or commission, intentional or unintentional, that are contrary to laws or regulations, including acts carried out by the entity or on its behalf by those charged with governance, management, or employees. It does not include personal misconduct unrelated to the entity's business. AS 2405 draws the same line for illegal acts.
+AICPA auditing standards define **noncompliance** broadly: acts of omission or commission, intentional or unintentional, that are contrary to laws or regulations, including acts carried out by the entity or on its behalf by those charged with governance, management, or employees. It does not include personal misconduct unrelated to the entity's business. PCAOB standards draw the same line for illegal acts.
 
 <Picture name="hides-letter" />
 
@@ -88,7 +88,7 @@ During the audit of Polar Inc., a nonissuer, the auditor learns of four matters 
 - Polar's misapplication of GAAP in measuring the cost of its inventory
   > Misapplying the reporting framework is an error (or, if intentional, fraud) in the financial statements. GAAP is not a law or regulation.
 
-AU-C 250 treats as noncompliance acts of omission or commission, intentional or unintentional, that are contrary to laws or regulations, including acts carried out by the entity or on its behalf by those charged with governance, management, or employees. Filing Polar's sales tax returns late breaks a tax law on Polar's behalf, even though the clerk did not intend it. A director's personal tax return is personal misconduct unrelated to Polar's business, a customer's import violation is not Polar's act, and a misapplication of GAAP is a misstatement of the statements, not a breach of law.
+AICPA auditing standards treat as noncompliance acts of omission or commission, intentional or unintentional, that are contrary to laws or regulations, including acts carried out by the entity or on its behalf by those charged with governance, management, or employees. Filing Polar's sales tax returns late breaks a tax law on Polar's behalf, even though the clerk did not intend it. A director's personal tax return is personal misconduct unrelated to Polar's business, a customer's import violation is not Polar's act, and a misapplication of GAAP is a misstatement of the statements, not a breach of law.
 
 </MultipleChoice>
 
@@ -105,7 +105,7 @@ In the audit of Bear Co., a nonissuer, which of the following instances of nonco
 - Income tax expense computed with a tax rate other than the enacted rate
   > Tax law determines income tax expense directly, so the auditor recalculates the provision under the law and would expect to find this.
 
-AU-C 250 recognizes that inherent limitations weigh more heavily on detecting noncompliance than on detecting other misstatements. Many laws relate to the entity's operations, do not affect the statements, and are not captured by the information system that produces them; noncompliance may be concealed; and whether an act is noncompliance is ultimately a legal question. The further an act is from the transactions reflected in the statements, the less likely the auditor is to notice it. Payroll taxes, grant costs, and income taxes are direct-effect matters tested in the normal course of the audit. A missing injury log is not.
+AICPA auditing standards recognize that inherent limitations weigh more heavily on detecting noncompliance than on detecting other misstatements. Many laws relate to the entity's operations, do not affect the statements, and are not captured by the information system that produces them; noncompliance may be concealed; and whether an act is noncompliance is ultimately a legal question. The further an act is from the transactions reflected in the statements, the less likely the auditor is to notice it. Payroll taxes, grant costs, and income taxes are direct-effect matters tested in the normal course of the audit. A missing injury log is not.
 
 </MultipleChoice>
 
@@ -143,9 +143,9 @@ Panda Industries, a nonissuer, is subject to environmental regulations that do n
 - Test compliance in the same way as for income tax laws
   > Income tax laws have a direct effect on amounts in the statements, so compliance with them is tested like any other assertion. Environmental rules are other laws, which carry a narrower responsibility.
 - [o] Inspect correspondence with the relevant regulatory authorities
-  > For other laws and regulations, AU-C 250 requires inquiry of management and those charged with governance and inspection of any correspondence with the relevant licensing or regulatory authorities.
+  > For other laws and regulations, AICPA auditing standards require inquiry of management and those charged with governance and inspection of any correspondence with the relevant licensing or regulatory authorities.
 
-Environmental regulations are other laws and regulations: they do not determine amounts in the statements, but noncompliance could bring material fines. For these laws, AU-C 250 requires two specified procedures, inquiring of management and those charged with governance about compliance and inspecting correspondence with the relevant licensing or regulatory authorities, and the auditor stays alert for noncompliance throughout the audit. It does not require procedures designed to detect all noncompliance.
+Environmental regulations are other laws and regulations: they do not determine amounts in the statements, but noncompliance could bring material fines. For these laws, AICPA auditing standards require two specified procedures, inquiring of management and those charged with governance about compliance and inspecting correspondence with the relevant licensing or regulatory authorities, and the auditor stays alert for noncompliance throughout the audit. It does not require procedures designed to detect all noncompliance.
 
 </MultipleChoice>
 
@@ -153,7 +153,7 @@ Environmental regulations are other laws and regulations: they do not determine 
 
 <Picture name="finds-letter" />
 
-Staying alert means knowing what noncompliance looks like when it surfaces in ordinary audit work. AU-C 250 lists information that may indicate noncompliance, and AS 2405 gives a similar list for issuers. Some indicators come from outside: investigations by regulators or government departments, payments of fines or penalties, and adverse media comment. Others show up in the transactions the auditor tests:
+Staying alert means knowing what noncompliance looks like when it surfaces in ordinary audit work. AICPA auditing standards list information that may indicate noncompliance, and PCAOB standards give a similar list for issuers. Some indicators come from outside: investigations by regulators or government departments, payments of fines or penalties, and adverse media comment. Others show up in the transactions the auditor tests:
 
 - Payments for unspecified services, or loans to consultants, related parties, employees, or government employees
 - Sales commissions or agent's fees that appear excessive compared with those the entity or its industry ordinarily pays, or with the services actually received
@@ -193,7 +193,7 @@ While testing the expenses of Grizzly Inc., a nonissuer, the auditor notes four 
 - [o] A \$90,000 cash payment to a consultant for unspecified services
   > Unusual payments in cash and payments to consultants for unspecified services are both indicators of possible noncompliance, such as bribery, that call for follow-up.
 
-AU-C 250 lists information that may indicate noncompliance, including payments for unspecified services or loans to consultants, related parties, employees, or government employees; sales commissions or agent's fees that appear excessive; unusual payments in cash; purchases at prices well above or below market; and payments of fines or penalties. A cash payment to a consultant with no description of the services has two of these features. An indicator is not proof, so the auditor obtains an understanding of the matter and further information to evaluate its possible effect.
+AICPA auditing standards list information that may indicate noncompliance, including payments for unspecified services or loans to consultants, related parties, employees, or government employees; sales commissions or agent's fees that appear excessive; unusual payments in cash; purchases at prices well above or below market; and payments of fines or penalties. A cash payment to a consultant with no description of the services has two of these features. An indicator is not proof, so the auditor obtains an understanding of the matter and further information to evaluate its possible effect.
 
 </MultipleChoice>
 
@@ -232,7 +232,9 @@ When the auditor becomes aware of possible noncompliance, it obtains an understa
 
 Since June 30, 2023, the AICPA Code of Professional Conduct has included interpretations on **Responding to Noncompliance With Laws and Regulations (NOCLAR)**, under the Integrity and Objectivity Rule, for members in public practice and members in business. A member who encounters NOCLAR during an audit must obtain an understanding of the matter, discuss it with the appropriate level of management and, where appropriate, those charged with governance, and then consider whether further action is needed. Further action can include withdrawing from the engagement.
 
-NOCLAR also affects new engagements. Under **SAS 147**, before accepting an engagement the successor auditor must ask the predecessor auditor about any identified or suspected fraud and noncompliance with laws and regulations, and must document those inquiries.
+A critical exam distinction separates U.S. ethics rules from international rules on **external disclosure**. Unlike international ethics standards (the IESBA Code), which permit a member to disclose severe noncompliance to an outside authority in the public interest, the **AICPA Code does not override client confidentiality**. A CPA may **not** disclose client noncompliance to regulators or other outside parties without the client's consent unless disclosure is required by law, regulation, or a specific legal exception, such as **Exchange Act Section 10A** for issuers, **GAGAS or Single Audit** reporting requirements, or a validly issued **subpoena**.
+
+NOCLAR also affects new engagements. Under AICPA auditing standards, before accepting an engagement the successor auditor must ask the predecessor auditor about any identified or suspected fraud and noncompliance with laws and regulations, and must document those inquiries.
 
 ---
 
@@ -267,7 +269,7 @@ During the audit of Bear Co., a nonissuer with an independent audit committee, t
 - Include the matter in the written communications issued after the audit
   > Matters involving intentional and material noncompliance are not held for routine end-of-audit communications. They are communicated as soon as practicable.
 
-AU-C 250 requires the auditor to communicate identified or suspected noncompliance to those charged with governance unless it is clearly inconsequential, and to do so as soon as practicable when the noncompliance appears intentional and material. When management may be involved, the auditor goes to the next higher level of authority, such as the audit committee, and considers obtaining legal advice if there is none. The auditor also reconsiders management's integrity and the reliability of its representations.
+AICPA auditing standards require the auditor to communicate identified or suspected noncompliance to those charged with governance unless it is clearly inconsequential, and to do so as soon as practicable when the noncompliance appears intentional and material. When management may be involved, the auditor goes to the next higher level of authority, such as the audit committee, and considers obtaining legal advice if there is none. The auditor also reconsiders management's integrity and the reliability of its representations.
 
 </MultipleChoice>
 
@@ -389,7 +391,7 @@ The effect of noncompliance on the report depends on what the auditor knows. If 
 
 ### Evaluating the Accounting for Fines and Penalties {/* #evaluating-the-accounting-for-fines-and-penalties */}
 
-Before deciding on the opinion, the auditor has to know whether the statements reflect the noncompliance properly, and that is an accounting question. A possible fine, penalty, or damages award is a **loss contingency**, so the auditor compares management's accounting with what ASC 450 requires:
+Before deciding on the opinion, the auditor has to know whether the statements reflect the noncompliance properly, and that is an accounting question. A possible fine, penalty, or damages award is a **loss contingency**, so the auditor compares management's accounting with what U.S. GAAP requires:
 
 | Likelihood of the loss | Required accounting |
 |---|---|
@@ -400,9 +402,9 @@ Before deciding on the opinion, the auditor has to know whether the statements r
 
 <Picture name="dirty-water" />
 
-The difference between what management recorded or disclosed and what ASC 450 requires is a misstatement, and an omitted disclosure counts as much as a missing accrual. If management will not correct a material misstatement, the opinion is qualified or adverse, as the table above shows.
+The difference between what management recorded or disclosed and what U.S. GAAP requires is a misstatement, and an omitted disclosure counts as much as a missing accrual. If management will not correct a material misstatement, the opinion is qualified or adverse, as the table above shows.
 
-**Example:** A state environmental agency has cited Bear Co. for discharges from its plant. Bear's lawyers say a fine is probable and will fall between \$300,000 and \$900,000, with no amount in the range more likely than another. Bear has recorded nothing. ASC 450 requires an accrual of the minimum, \$300,000, and disclosure that the fine could be up to \$600,000 more, so Bear's liability is understated by \$300,000.
+**Example:** A state environmental agency has cited Bear Co. for discharges from its plant. Bear's lawyers say a fine is probable and will fall between \$300,000 and \$900,000, with no amount in the range more likely than another. Bear has recorded nothing. U.S. GAAP requires an accrual of the minimum, \$300,000, and disclosure that the fine could be up to \$600,000 more, so Bear's liability is understated by \$300,000.
 
 ```drawing
 # Bear records the low end and discloses the rest
@@ -430,9 +432,9 @@ Kodiak Corp.'s legal counsel estimates a probable penalty at between \$200,000 a
 - \$450,000
   > This is the full best estimate. Kodiak has already accrued \$200,000, so the understatement is the difference.
 - \$500,000
-  > This accrues the top of the range (\$700,000 - \$200,000). ASC 450 accrues the best estimate, not the maximum.
+  > This accrues the top of the range (\$700,000 - \$200,000). U.S. GAAP accrues the best estimate, not the maximum.
 
-A probable penalty that can be reasonably estimated is accrued under ASC 450 at the best estimate within the range, or at the minimum only if no amount is a better estimate than another. Counsel's best estimate is \$450,000 and Kodiak has accrued \$200,000, so the liability is understated by \$450,000 - \$200,000 = \$250,000, which exceeds overall materiality of \$180,000. Kodiak must also disclose the reasonably possible loss above the accrual, up to \$250,000 more. If Kodiak will not correct the misstatement, the auditor considers a qualified or adverse opinion.
+A probable penalty that can be reasonably estimated is accrued under U.S. GAAP at the best estimate within the range, or at the minimum only if no amount is a better estimate than another. Counsel's best estimate is \$450,000 and Kodiak has accrued \$200,000, so the liability is understated by \$450,000 - \$200,000 = \$250,000, which exceeds overall materiality of \$180,000. Kodiak must also disclose the reasonably possible loss above the accrual, up to \$250,000 more. If Kodiak will not correct the misstatement, the auditor considers a qualified or adverse opinion.
 
 </MultipleChoice>
 
@@ -449,7 +451,7 @@ Panda Industries, a nonissuer, is being investigated for violating state wage la
 - [o] A qualified opinion, because the required disclosure is omitted
   > A reasonably possible fine must be disclosed. Its omission is a material misstatement that management will not correct, and because it is not pervasive, the opinion is qualified.
 
-Under ASC 450, a loss contingency that is reasonably possible is not accrued but must be disclosed, with an estimate of the possible loss or range or a statement that no estimate can be made. Panda's omission is therefore a misstatement, and the auditor has the evidence to evaluate it. Because management will not correct a material misstatement whose effects are not pervasive, the opinion is qualified. An emphasis-of-matter paragraph applies only to matters already properly disclosed, and a disclaimer responds to a lack of evidence, not to an uncertainty the auditor can evaluate.
+Under U.S. GAAP, a loss contingency that is reasonably possible is not accrued but must be disclosed, with an estimate of the possible loss or range or a statement that no estimate can be made. Panda's omission is therefore a misstatement, and the auditor has the evidence to evaluate it. Because management will not correct a material misstatement whose effects are not pervasive, the opinion is qualified. An emphasis-of-matter paragraph applies only to matters already properly disclosed, and a disclaimer responds to a lack of evidence, not to an uncertainty the auditor can evaluate.
 
 </MultipleChoice>
 
@@ -470,10 +472,10 @@ Two other parts of the audit often surface noncompliance. The **letter of audit 
 | **Direct-effect laws** | Same responsibility as for other material misstatements |
 | **Other laws** | Inquiry of management and governance, inspection of regulatory correspondence, and alertness |
 | **Identified noncompliance** | Understand it, evaluate the effect, discuss with management, consider integrity and representations |
-| **NOCLAR** | AICPA Code interpretations since June 30, 2023; SAS 147 requires successor inquiries about fraud and NOCLAR |
+| **NOCLAR** | AICPA Code requires understanding and internal escalation but does not override client confidentiality; AICPA standards require successor inquiries about fraud and NOCLAR |
 | **Communication** | To those charged with governance unless clearly inconsequential; next higher level if management is involved |
 | **Section 10A** | Auditor reports to the board; board notifies the SEC within one business day; otherwise the auditor does |
-| **PCAOB** | AS 2405 remains the issuer standard |
+| **PCAOB** | PCAOB illegal-acts standards apply to issuer audits |
 
 ## Review Questions {/* #review-questions */}
 
@@ -484,7 +486,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 During the audit of Kodiak Corp., a nonissuer, the auditor asks management for written representations about laws and regulations. Which of the following representations is the auditor required to request?
 
 - [o] That it has disclosed all known or suspected noncompliance to the auditor
-  > AU-C 250 has the auditor request a written representation that all known or suspected noncompliance whose effects should be considered in preparing the statements has been disclosed to the auditor.
+  > AICPA auditing standards have the auditor request a written representation that all known or suspected noncompliance whose effects should be considered in preparing the statements has been disclosed to the auditor.
 - That Kodiak has complied with all laws and regulations that apply to it
   > Representations are about what management knows. The standard asks management to confirm that it has disclosed known or suspected noncompliance, not to guarantee compliance with every law.
 - That Kodiak's lawyers have found no violations of law during the year
@@ -492,7 +494,7 @@ During the audit of Kodiak Corp., a nonissuer, the auditor asks management for w
 - That the auditor has tested Kodiak's compliance with every law that applies to it
   > Written representations concern management's own responsibilities and knowledge. And the auditor tests compliance only with direct-effect laws, not every law.
 
-Among its procedures for laws and regulations, the auditor obtains written representations: AU-C 250 has the auditor ask management, and where appropriate those charged with governance, to state in writing that all known or suspected noncompliance whose effects should be considered in preparing the statements has been disclosed to the auditor. Representations support, but do not replace, the other procedures: inquiry, inspection of regulatory correspondence, reading minutes and contracts, and the letter of audit inquiry to the client's lawyers.
+Among its procedures for laws and regulations, the auditor obtains written representations: AICPA auditing standards have the auditor ask management, and where appropriate those charged with governance, to state in writing that all known or suspected noncompliance whose effects should be considered in preparing the statements has been disclosed to the auditor. Representations support, but do not replace, the other procedures: inquiry, inspection of regulatory correspondence, reading minutes and contracts, and the letter of audit inquiry to the client's lawyers.
 
 </MultipleChoice>
 
@@ -501,7 +503,7 @@ Among its procedures for laws and regulations, the auditor obtains written repre
 Grizzly Inc., a nonissuer, asks Honeycomb & Hollow LLP to replace its auditor. As the auditing standards require, before accepting the engagement Honeycomb asks the predecessor auditor about any identified or suspected fraud and noncompliance with laws and regulations at Grizzly. What must happen before the predecessor answers?
 
 - Honeycomb must first accept the engagement and sign the engagement letter
-  > SAS 147 requires the inquiries before the successor accepts the engagement, so that what it learns can affect the decision to accept.
+  > AICPA auditing standards require the inquiries before the successor accepts the engagement, so that what it learns can affect the decision to accept.
 - [o] Grizzly must give the predecessor permission to respond
   > The predecessor's duty of confidentiality still applies. It responds to the successor's inquiries once the client gives permission.
 - The predecessor must first report any noncompliance to the relevant regulator
@@ -509,7 +511,7 @@ Grizzly Inc., a nonissuer, asks Honeycomb & Hollow LLP to replace its auditor. A
 - Honeycomb must sign a letter limiting its use of the predecessor's working papers
   > A letter like that may be requested when a successor reviews the predecessor's working papers after accepting. It is not a condition for answering the required inquiries.
 
-Under SAS 147, a successor must ask the predecessor about identified or suspected fraud and noncompliance with laws and regulations before accepting the engagement, and must document the inquiries. The predecessor's duty of confidentiality means it answers once the client gives permission; the successor's inquiries are one of the recognized ways information about noncompliance leaves the entity. If Grizzly refused permission, Honeycomb would consider what the refusal means for accepting the engagement.
+Under AICPA auditing standards, a successor must ask the predecessor about identified or suspected fraud and noncompliance with laws and regulations before accepting the engagement, and must document the inquiries. The predecessor's duty of confidentiality means it answers once the client gives permission; the successor's inquiries are one of the recognized ways information about noncompliance leaves the entity. If Grizzly refused permission, Honeycomb would consider what the refusal means for accepting the engagement.
 
 </MultipleChoice>
 
@@ -526,7 +528,7 @@ Sloth Security, a nonissuer with no audit committee, is owned and managed by its
 - Holding the matter for the written communications after the audit
   > Noncompliance the auditor believes is intentional and material is communicated as soon as practicable, not held until the end of the audit.
 
-AU-C 250 requires the auditor to communicate noncompliance to those charged with governance, as soon as practicable when it appears intentional and material. When the auditor suspects that management or those charged with governance are involved, it goes to the next higher level of authority, such as an audit committee. Sloth has none: its founder is both management and the whole board, so the auditor considers obtaining legal advice. Confidentiality still rules out reporting to outside parties unless law, regulation, or the type of engagement requires it, and the auditor reconsiders management's integrity and its representations.
+AICPA auditing standards require the auditor to communicate noncompliance to those charged with governance, as soon as practicable when it appears intentional and material. When the auditor suspects that management or those charged with governance are involved, it goes to the next higher level of authority, such as an audit committee. Sloth has none: its founder is both management and the whole board, so the auditor considers obtaining legal advice. Confidentiality still rules out reporting to outside parties unless law, regulation, or the type of engagement requires it, and the auditor reconsiders management's integrity and its representations.
 
 </MultipleChoice>
 

@@ -7,7 +7,7 @@ description: "What auditors must tell the audit committee, with AICPA and PCAOB 
 
 <Picture name="review-talk" />
 
-The auditor works for the shareholders, but day to day the auditor deals with management, the very people whose financial statements are being audited. The audit committee closes that gap. It oversees the financial reporting process, and it can do so only if the auditor tells it what the audit found. This chapter covers what the auditor must communicate under AU-C 260 (nonissuers) and PCAOB AS 1301 (issuers), the special rules for uncorrected misstatements and independence, and the form and timing of the communications.
+The auditor works for the shareholders, but day to day the auditor deals with management, the very people whose financial statements are being audited. The audit committee closes that gap. It oversees the financial reporting process, and it can do so only if the auditor tells it what the audit found. This chapter covers what the auditor must communicate under AICPA auditing standards (GAAS) for nonissuers and PCAOB auditing standards for issuers, the special rules for uncorrected misstatements and independence, and the form and timing of the communications.
 
 **Those charged with governance** are the people responsible for overseeing the entity's strategic direction and its accountability, including the financial reporting process. In a public company this is usually the **audit committee** of the board. In a small private company it may be the full board, or even the owner who also runs the business.
 
@@ -44,11 +44,7 @@ Setting expectations early matters. If a board member believes the auditor guara
 
 ### Planned Scope and Timing {/* #planned-scope-and-timing */}
 
-<Picture name="explains-books" />
-
-The auditor gives an overview of the audit: how it plans to address the **significant risks** it has identified, including the risk of fraud; its approach to internal control; the timing of the work; how it applies the concept of materiality (the factors it considers, not specific amounts); and its use of specialists or other auditors. The auditor keeps this overview general enough that it does not undermine the audit. Telling the committee exactly which locations will receive surprise inventory counts, for example, would make the counts predictable.
-
-**Example.** Polar Inc.'s auditor tells the audit committee that it will take a fully substantive approach to accounts receivable this year, rather than relying on controls, because turnover in the billing department has raised the risk of error.
+Early in the audit, the auditor communicates a general overview of the planned scope and timing (including significant risks, approach to internal control, materiality factors without specific amounts, and use of specialists or other auditors) while keeping specific procedures, such as surprise inventory count locations, unpredictable. For the full discussion of planning communications, presentation materials, and significant changes to the audit strategy, see [Planned Scope and Timing](/textbook/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#planned-scope-and-timing).
 
 ### Significant Findings from the Audit {/* #significant-findings-from-the-audit */}
 
@@ -60,7 +56,7 @@ This is the heart of the communication. The auditor discusses:
 - **Uncorrected misstatements** (discussed below).
 - **Other significant matters**, such as circumstances that will change the form or content of the auditor's report, difficult or contentious matters on which the auditor consulted outside the engagement team, the auditor's views on significant matters on which management consulted other accountants, the written representations the auditor is requesting, and matters discussed with management about the auditor's appointment or retention.
 
-AU-C 260 requires four of these communications only when someone charged with governance does not also manage the entity: material corrected misstatements (discussed below), significant findings discussed with management, management's consultations with other accountants, and the written representations requested.
+AICPA auditing standards require four of these communications only when someone charged with governance does not also manage the entity: material corrected misstatements (discussed below), significant findings discussed with management, management's consultations with other accountants, and the written representations requested.
 
 <Picture name="aud/3.6/council" />
 
@@ -79,9 +75,9 @@ Honeycomb & Hollow LLP audits Kodiak Partners, a nonissuer whose board has an au
 - [o] A disagreement over revenue recognition, resolved in the auditor's favor
   > Disagreements with management about accounting, the scope of the audit, or the report are significant findings whether or not they were resolved, because they show how management approaches its financial reporting.
 - A written affirmation of independence like the one PCAOB rules require
-  > The written affirmation comes from PCAOB Rule 3526, which applies only to auditors of issuers. AU-C 260 has no comparable requirement for a nonissuer, although the auditor may discuss independence matters with the committee.
+  > The written affirmation comes from PCAOB independence rules, which apply only to auditors of issuers. AICPA auditing standards have no comparable requirement for a nonissuer, although the auditor may discuss independence matters with the committee.
 
-Under AU-C 260, the significant findings the auditor communicates to those charged with governance include disagreements with management, whether or not they were satisfactorily resolved. A disagreement that ended with management adopting the auditor's view still tells the committee how management approaches its reporting. The other three are not required: the overview of planned scope and timing stays general so that procedures such as surprise counts remain unpredictable, misstatements below the clearly trivial threshold are not accumulated or communicated, and the written independence communication under Rule 3526 is an issuer requirement.
+Under AICPA auditing standards, the significant findings the auditor communicates to those charged with governance include disagreements with management, whether or not they were satisfactorily resolved. A disagreement that ended with management adopting the auditor's view still tells the committee how management approaches its reporting. The other three are not required: the overview of planned scope and timing stays general so that procedures such as surprise counts remain unpredictable, misstatements below the clearly trivial threshold are not accumulated or communicated, and the written independence communication is a PCAOB requirement for issuers.
 
 </MultipleChoice>
 
@@ -89,7 +85,7 @@ Under AU-C 260, the significant findings the auditor communicates to those charg
 
 <Picture name="scale" />
 
-The auditor's views on the qualitative aspects of accounting practices go beyond whether each policy is allowed. GAAP often permits more than one method, and a method can be acceptable under the framework yet a poor fit for the entity's circumstances. When the auditor considers a significant accounting practice acceptable but not the most appropriate for the entity, AU-C 260 has the auditor explain to those charged with governance why.
+The auditor's views on the qualitative aspects of accounting practices go beyond whether each policy is allowed. GAAP often permits more than one method, and a method can be acceptable under the framework yet a poor fit for the entity's circumstances. When the auditor considers a significant accounting practice acceptable but not the most appropriate for the entity, AICPA auditing standards have the auditor explain to those charged with governance why.
 
 This is a communication, not a misstatement. An acceptable practice, correctly applied, does not misstate the financial statements, so the auditor does not propose an adjustment or modify the opinion because of it. The point is to give the committee the auditor's candid view of the quality of the entity's reporting, not only its acceptability, so that the committee can take the matter up with management.
 
@@ -120,30 +116,30 @@ Panda Industries, a nonissuer, bases its allowance for credit losses on industry
 - Say nothing further, since the method is acceptable under GAAP
   > Acceptability settles whether the statements are misstated, not what the auditor communicates. The auditor still explains why it considers the practice not the most appropriate for Panda.
 - [o] Explain to the audit committee why the method is not the best fit
-  > When the auditor considers a significant accounting practice acceptable under the framework but not the most appropriate to the entity's circumstances, AU-C 260 has the auditor explain why to those charged with governance.
+  > When the auditor considers a significant accounting practice acceptable under the framework but not the most appropriate to the entity's circumstances, GAAS has the auditor explain why to those charged with governance.
 
-Under AU-C 260, the auditor's views about the qualitative aspects of the entity's significant accounting practices include, when applicable, an explanation of why the auditor considers a practice that is acceptable under the applicable financial reporting framework not to be the most appropriate to the entity's circumstances. Panda's allowance is within the auditor's range, so there is nothing to adjust and no reason to modify the opinion. The matter still goes to the audit committee, because it says something about the quality, not only the acceptability, of Panda's financial reporting.
+Under GAAS, the auditor's views about the qualitative aspects of the entity's significant accounting practices include, when applicable, an explanation of why the auditor considers a practice that is acceptable under the applicable financial reporting framework not to be the most appropriate to the entity's circumstances. Panda's allowance is within the auditor's range, so there is nothing to adjust and no reason to modify the opinion. The matter still goes to the audit committee, because it says something about the quality, not only the acceptability, of Panda's financial reporting.
 
 </MultipleChoice>
 
 ### Additional Communications for Issuers {/* #additional-communications-for-issuers */}
 
-AS 1301 requires a longer list for issuers. Among other items, the auditor communicates the company's **critical accounting policies and practices** and **critical accounting estimates** and its evaluation of the company's related party transactions. The auditor also provides the audit committee with a **draft of the auditor's report**, including the critical audit matters, and discusses it. Some items on the issuer list are not extra, though: significant unusual transactions, difficult or contentious matters on which the auditor consulted outside the engagement team, and management's consultations with other accountants are communicated under AU-C 260 as well.
+PCAOB auditing standards require a longer list for issuers. Among other items, the auditor communicates the company's **critical accounting policies and practices** and **critical accounting estimates** and its evaluation of the company's related party transactions. The auditor also provides the audit committee with a **draft of the auditor's report**, including the critical audit matters, and discusses it. Some items on the issuer list are not extra, though: significant unusual transactions, difficult or contentious matters on which the auditor consulted outside the engagement team, and management's consultations with other accountants are communicated under GAAS as well.
 
 <MultipleChoice id="MCQ-AUD-01025">
 
 Honeycomb & Hollow LLP audits Polar Inc., an issuer, and Kodiak Partners, a nonissuer. Which of the following must the auditor communicate to Polar's audit committee under PCAOB standards but is not required to communicate to Kodiak's audit committee under generally accepted auditing standards?
 
 - Disagreements with management, whether or not they were resolved
-  > AU-C 260 requires this too. Disagreements about accounting, the scope of the audit, or the wording of the report are significant findings for nonissuers and issuers alike.
+  > GAAS requires this too. Disagreements about accounting, the scope of the audit, or the wording of the report are significant findings for nonissuers and issuers alike.
 - [o] A draft of the auditor's report, with its critical audit matters
-  > AS 1301 requires the auditor of an issuer to provide a draft of its report, including the critical audit matters, to the audit committee and to discuss it. AU-C 260 has no such requirement, and critical audit matters are a PCAOB requirement.
+  > PCAOB standards require the auditor of an issuer to provide a draft of its report, including the critical audit matters, to the audit committee and to discuss it. GAAS has no such requirement, and critical audit matters are a PCAOB requirement.
 - Significant difficulties encountered in performing the audit
-  > Significant difficulties, such as long delays in getting information or an unreasonably short deadline, are significant findings under AU-C 260 as well.
+  > Significant difficulties, such as long delays in getting information or an unreasonably short deadline, are significant findings under GAAS as well.
 - Uncorrected misstatements other than those that are clearly trivial
   > Both sets of standards require the auditor to communicate uncorrected misstatements, and in both the cutoff is clearly trivial, not materiality.
 
-AU-C 260 and AS 1301 share a core of significant findings: disagreements with management, whether or not resolved; significant difficulties encountered during the audit; and uncorrected misstatements other than clearly trivial ones. AS 1301 adds communications that only issuer audits call for, among them the company's critical accounting policies and practices and critical accounting estimates, and a draft of the auditor's report, including the critical audit matters, which the auditor provides to the audit committee and discusses with it.
+AICPA and PCAOB auditing standards share a core of significant findings: disagreements with management, whether or not resolved; significant difficulties encountered during the audit; and uncorrected misstatements other than clearly trivial ones. PCAOB standards add communications that only issuer audits call for, among them the company's critical accounting policies and practices and critical accounting estimates, and a draft of the auditor's report, including the critical audit matters, which the auditor provides to the audit committee and discusses with it.
 
 </MultipleChoice>
 
@@ -151,7 +147,7 @@ AU-C 260 and AS 1301 share a core of significant findings: disagreements with ma
 
 <Picture name="pass-file" />
 
-For issuers, the communication about accounting choices goes a step further. Under Rule 2-07 of the SEC's Regulation S-X, which AS 1301 builds on, when the auditor and management have discussed alternative treatments that GAAP permits for policies and practices related to material items, the auditor tells the audit committee about those alternatives, the ramifications of using each of them, and the treatment the auditor prefers. The auditor also passes along other material written communications with management, such as a management letter or the schedule of unadjusted differences.
+For issuers, the communication about accounting choices goes a step further. Under SEC rules and PCAOB auditing standards, when the auditor and management have discussed alternative treatments that GAAP permits for policies and practices related to material items, the auditor tells the audit committee about those alternatives, the ramifications of using each of them, and the treatment the auditor prefers. The auditor also passes along other material written communications with management, such as a management letter or the schedule of unadjusted differences.
 
 The purpose is to show the committee a discussion it would not otherwise see. Management chooses the treatment, but the audit committee oversees that choice, and it can do so only if it knows which alternatives were on the table and where the auditor came down. The communication does not mean anything is wrong: the statements can be fairly presented under the method management chose.
 
@@ -170,7 +166,7 @@ The auditor and the CFO of Grizzly Industries, an issuer, discussed two methods 
 - The alternatives discussed, but only if the auditor's report will be modified
   > The communication does not depend on the opinion. It covers alternatives discussed with management whether or not anything is wrong with the statements.
 
-Rule 2-07 of Regulation S-X and AS 1301 require the auditor of an issuer to tell the audit committee about the alternative treatments within GAAP, for policies and practices related to material items, that the auditor discussed with management, together with the ramifications of each and the treatment the auditor prefers. Grizzly's statements are fairly presented under the method it chose, so the opinion is unaffected. The communication lets the committee oversee an accounting choice that it would otherwise not see.
+SEC rules and PCAOB auditing standards require the auditor of an issuer to tell the audit committee about the alternative treatments within GAAP, for policies and practices related to material items, that the auditor discussed with management, together with the ramifications of each and the treatment the auditor prefers. Grizzly's statements are fairly presented under the method it chose, so the opinion is unaffected. The communication lets the committee oversee an accounting choice that it would otherwise not see.
 
 </MultipleChoice>
 
@@ -201,7 +197,7 @@ timeline 0..15.4 pad=0
 
 <Picture name="lamp-dispute" />
 
-Not every argument is a disagreement. AS 1301 leaves out a difference of opinion that rested on incomplete facts or preliminary information and was resolved once the auditor obtained more facts, before the report was issued.
+Not every argument is a disagreement. PCAOB standards leave out a difference of opinion that rested on incomplete facts or preliminary information and was resolved once the auditor obtained more facts, before the report was issued.
 
 When there is a question about **going concern**, the committee hears which conditions and events raised substantial doubt. If management's plans take the doubt away, it hears the basis for that conclusion, including the parts of the plans that matter most. If the doubt remains, it hears the effects on the statements, the disclosures, and the auditor's report.
 
@@ -231,7 +227,7 @@ The auditor of Bear Co., an issuer, differed with management over four significa
 - The scope of the inventory counts, still unsettled when the report was issued
   > Disagreements about the scope of the audit count as well as those about accounting, and an unresolved one is communicated too.
 
-For an issuer, the auditor communicates disagreements with management about significant matters, whether or not they were satisfactorily resolved. AS 1301 leaves out differences of opinion that were based on incomplete facts or preliminary information and that were resolved when the auditor obtained more facts before the report was issued. The auditor and management differed about the date of the sale only because the auditor had not yet seen the contract. In the other three, each side knew the facts and still held its own view.
+For an issuer, the auditor communicates disagreements with management about significant matters, whether or not they were satisfactorily resolved. PCAOB auditing standards leave out differences of opinion that were based on incomplete facts or preliminary information and that were resolved when the auditor obtained more facts before the report was issued. The auditor and management differed about the date of the sale only because the auditor had not yet seen the contract. In the other three, each side knew the facts and still held its own view.
 
 </MultipleChoice>
 
@@ -248,7 +244,7 @@ A loan coming due raised substantial doubt about whether Polar Inc., an issuer, 
 - A request that the committee approve the auditor's conclusion on the plan
   > The conclusion is the auditor's own. The committee is told about it and the reasons for it, and is not asked to approve it.
 
-When there is a question about going concern, AS 1301 has the auditor of an issuer tell the audit committee which conditions and events led it to believe that there was substantial doubt. What comes next depends on the outcome. If management's plans alleviate the doubt, the auditor communicates the basis for that conclusion, including the elements of the plans that are most significant. If the doubt remains, it communicates the effects on the financial statements, the adequacy of the disclosures, and the effects on the auditor's report. Polar's plan alleviated the doubt, so the auditor communicates the loan coming due and why the refinancing resolves it.
+When there is a question about going concern, PCAOB auditing standards have the auditor of an issuer tell the audit committee which conditions and events led it to believe that there was substantial doubt. What comes next depends on the outcome. If management's plans alleviate the doubt, the auditor communicates the basis for that conclusion, including the elements of the plans that are most significant. If the doubt remains, it communicates the effects on the financial statements, the adequacy of the disclosures, and the effects on the auditor's report. Polar's plan alleviated the doubt, so the auditor communicates the loan coming due and why the refinancing resolves it.
 
 </MultipleChoice>
 
@@ -343,7 +339,7 @@ What total effect on pretax income, if any, points to possible management bias t
 - \$650,000
   > This is the total that Panda recorded. The possible bias lies in the differences between the recorded amounts and those best supported by the evidence.
 
-Estimates that are each reasonable may still lean in one direction as a group. AS 1301 has the auditor of an issuer communicate its evaluation of differences between the estimates best supported by the audit evidence and those in the financial statements, when the differences are individually reasonable but indicate possible management bias. Panda recorded less than the best-supported amount three times: \$260,000 - \$220,000 = \$40,000, \$155,000 - \$130,000 = \$25,000, and \$380,000 - \$300,000 = \$80,000. Lower liabilities and a lower allowance mean lower expenses, so pretax income is higher by \$40,000 + \$25,000 + \$80,000 = \$145,000.
+Estimates that are each reasonable may still lean in one direction as a group. PCAOB auditing standards have the auditor of an issuer communicate its evaluation of differences between the estimates best supported by the audit evidence and those in the financial statements, when the differences are individually reasonable but indicate possible management bias. Panda recorded less than the best-supported amount three times: \$260,000 - \$220,000 = \$40,000, \$155,000 - \$130,000 = \$25,000, and \$380,000 - \$300,000 = \$80,000. Lower liabilities and a lower allowance mean lower expenses, so pretax income is higher by \$40,000 + \$25,000 + \$80,000 = \$145,000.
 
 </MultipleChoice>
 
@@ -351,7 +347,7 @@ Estimates that are each reasonable may still lean in one direction as a group. A
 
 For a **significant unusual transaction**, the committee hears what it was, how management accounted for it, and the auditor's understanding of its **business purpose, or the lack of one**.
 
-**Related parties** add to that. Under AS 2410, the auditor asks the audit committee, or its chair, what it knows about the company's significant relationships and transactions with related parties, and whether any member has concerns about them. Later, the auditor communicates its evaluation of how the company identified, accounted for, and disclosed them, along with other significant matters, such as:
+**Related parties** add to that. Under PCAOB auditing standards for related parties, the auditor asks the audit committee, or its chair, what it knows about the company's significant relationships and transactions with related parties, and whether any member has concerns about them. Later, the auditor communicates its evaluation of how the company identified, accounted for, and disclosed them, along with other significant matters, such as:
 
 - related parties, or transactions with them, that nobody had disclosed to the auditor;
 - significant transactions that were not authorized or approved under the company's own policies, or for which an exception was granted;
@@ -381,7 +377,7 @@ Two days before year-end, Grizzly Industries, an issuer, sold its headquarters t
 - Its approval of the price that the investor paid for the building
   > Setting and approving the price belongs to management and the board. The auditor reports on what it found and approves no transaction.
 
-AS 1301 has the auditor of an issuer communicate significant transactions that are outside the normal course of business or that otherwise appear to be unusual because of their timing, size, or nature, along with the policies and practices management used to account for them. The auditor also communicates its understanding of the business purpose of these transactions, or the lack of one. A large sale two days before year-end may have a sound reason, such as raising cash to repay a loan, or it may serve only to improve the year's figures. The committee can judge that only if it hears about the purpose as well as the accounting.
+PCAOB auditing standards have the auditor of an issuer communicate significant transactions that are outside the normal course of business or that otherwise appear to be unusual because of their timing, size, or nature, along with the policies and practices management used to account for them. The auditor also communicates its understanding of the business purpose of these transactions, or the lack of one. A large sale two days before year-end may have a sound reason, such as raising cash to repay a loan, or it may serve only to improve the year's figures. The committee can judge that only if it hears about the purpose as well as the accounting.
 
 </MultipleChoice>
 
@@ -398,7 +394,7 @@ The notes of Polar Inc., an issuer, say that it rents a warehouse from its CEO's
 - Only the rent paid, so that the committee can judge the terms
   > The rent alone does not tell the committee that comparable warehouses cost less. The auditor passes on the evidence it obtained.
 
-Under AS 2410, the auditor of an issuer communicates to the audit committee its evaluation of how the company identified, accounted for, and disclosed its related party relationships and transactions, and other significant matters arising from the audit. One of these is a statement in the financial statements that a transaction with a related party was made on terms equivalent to arm's length, together with the evidence obtained that supports or contradicts it. Polar pays its CEO's sister well above the market rent, so the evidence contradicts the note. Management would also have to correct the note, or the auditor would consider the effect on its opinion.
+Under PCAOB auditing standards for related parties, the auditor of an issuer communicates to the audit committee its evaluation of how the company identified, accounted for, and disclosed its related party relationships and transactions, and other significant matters arising from the audit. One of these is a statement in the financial statements that a transaction with a related party was made on terms equivalent to arm's length, together with the evidence obtained that supports or contradicts it. Polar pays its CEO's sister well above the market rent, so the evidence contradicts the note. Management would also have to correct the note, or the auditor would consider the effect on its opinion.
 
 </MultipleChoice>
 
@@ -425,7 +421,7 @@ Two other accounting firms will audit the subsidiaries of Bear Co., an issuer, i
 - That it takes no responsibility for the work of either firm
   > The auditor does not settle its responsibility for other auditors' work by a statement to the committee. What it has to explain is why it can lead the audit.
 
-As part of the overall audit strategy, AS 1301 has the auditor of an issuer tell the audit committee the names, locations, and planned responsibilities of other independent accounting firms, and of other persons not employed by the auditor, that will perform audit procedures. If other auditors will perform significant parts of the audit, it also communicates the basis for its determination that it can serve as lead auditor. The report carries one firm's name, so the committee should know how much of the work that firm does itself and why that is enough for it to lead.
+As part of the overall audit strategy, PCAOB auditing standards have the auditor of an issuer tell the audit committee the names, locations, and planned responsibilities of other independent accounting firms, and of other persons not employed by the auditor, that will perform audit procedures. If other auditors will perform significant parts of the audit, it also communicates the basis for its determination that it can serve as lead auditor. The report carries one firm's name, so the committee should know how much of the work that firm does itself and why that is enough for it to lead.
 
 </MultipleChoice>
 
@@ -439,7 +435,7 @@ Most of the communications on the issuer's list may be made orally, as long as t
 - the letter on the auditor's **independence** (see [Independence Communications](#independence-communications));
 - the **schedule of uncorrected misstatements** that the auditor presented to management. The auditor discusses why they were judged immaterial, including the qualitative factors, or determines that management has discussed it adequately. It also says that the misstatements, or what lies behind them, could cause future statements to be materially misstated;
 - **other material written communications** between the auditor and management, such as a management letter;
-- a copy of management's **representation letter**, if management has not already provided it (AS 2805);
+- a copy of management's **representation letter**, if management has not already provided it;
 - the written communication of **significant deficiencies and material weaknesses**; and
 - a **draft of the auditor's report**.
 
@@ -477,7 +473,7 @@ The management of Grizzly Industries, an issuer, signs the representation letter
 - [o] Give the audit committee a copy of the signed letter
   > If management has not already provided the representation letter to the audit committee, the auditor of an issuer gives the committee a copy.
 
-Most communications with an issuer's audit committee may be oral, as long as they are documented, but some papers should reach the committee itself. One is management's representation letter: under AS 2805, the auditor provides a copy to the audit committee if management has not already done so. Others are the engagement letter, the independence letter, the schedule of uncorrected misstatements, other material written communications with management, the letter on significant deficiencies and material weaknesses, and a draft of the auditor's report. The committee can then compare what management told the auditor in writing with what management has told the committee.
+Most communications with an issuer's audit committee may be oral, as long as they are documented, but some papers should reach the committee itself. One is management's representation letter: under PCAOB auditing standards, the auditor provides a copy to the audit committee if management has not already done so. Others are the engagement letter, the independence letter, the schedule of uncorrected misstatements, other material written communications with management, the letter on significant deficiencies and material weaknesses, and a draft of the auditor's report. The committee can then compare what management told the auditor in writing with what management has told the committee.
 
 </MultipleChoice>
 
@@ -512,7 +508,7 @@ The auditor accumulates every misstatement found during the audit other than tho
 
 **Example.** The auditor of Kodiak Partners finds three misstatements totaling \$85,000 that management declines to correct. Each is immaterial, and so is their total. The auditor still communicates all three to the audit committee, with the reasoning for treating them as immaterial. The committee may direct management to correct them anyway.
 
-Some **corrected** misstatements are communicated too, because they say something about the entity's own financial reporting process. Under AU-C 260, unless everyone charged with governance also manages the entity, the auditor communicates the material corrected misstatements that its audit procedures brought to management's attention. For issuers, AS 1301 goes further on two points. The auditor gives the audit committee the schedule of uncorrected misstatements that was presented to management, and it communicates every corrected misstatement, other than clearly trivial ones, that might not have been detected except through the audit procedures, material or not.
+Some **corrected** misstatements are communicated too, because they say something about the entity's own financial reporting process. Under AICPA auditing standards, unless everyone charged with governance also manages the entity, the auditor communicates the material corrected misstatements that its audit procedures brought to management's attention. For issuers, PCAOB standards go further on two points. The auditor gives the audit committee the schedule of uncorrected misstatements that was presented to management, and it communicates every corrected misstatement, other than clearly trivial ones, that might not have been detected except through the audit procedures, material or not.
 
 ```drawing
 # Which misstatements does the committee hear about?
@@ -539,13 +535,13 @@ Honeycomb & Hollow LLP audits Polar Inc., an issuer. Management corrected some o
 - Uncorrected misstatements, but only if material individually or in total
   > The cutoff for communicating uncorrected misstatements is clearly trivial, not materiality. Immaterial uncorrected misstatements are communicated too, through the schedule presented to management.
 - Corrected misstatements that Polar's own controls had already caught
-  > Misstatements that Polar's controls detected on their own show the controls working. AS 1301 targets corrected misstatements that might not have been detected except through the audit.
+  > Misstatements that Polar's controls detected on their own show the controls working. PCAOB standards target corrected misstatements that might not have been detected except through the audit.
 - [o] Corrected misstatements, other than clearly trivial ones, found by the audit
-  > For issuers, AS 1301 adds corrected misstatements, other than clearly trivial ones, that might not have been detected except through the audit procedures. They reveal weaknesses in Polar's own financial reporting process.
+  > For issuers, PCAOB standards add corrected misstatements, other than clearly trivial ones, that might not have been detected except through the audit procedures. They reveal weaknesses in Polar's own financial reporting process.
 - Every uncorrected misstatement, including any the auditor judged clearly trivial
   > Clearly trivial misstatements are not accumulated in the first place, so they are not part of what is communicated.
 
-Under both AICPA standards (AU-C 450 and AU-C 260) and AS 1301, the auditor communicates the uncorrected misstatements, other than clearly trivial ones, whether or not they are material, and for issuers the auditor gives the audit committee the schedule of uncorrected misstatements presented to management. For corrected misstatements, AU-C 260 asks only for the material ones that the audit brought to management's attention. AS 1301 goes further: the auditor communicates corrected misstatements, other than clearly trivial ones, that might not have been detected except through the auditing procedures performed, and discusses what they imply about the company's financial reporting process. A corrected misstatement no longer affects the statements, but the fact that only the auditor found it tells the committee something about the company's controls.
+Under both AICPA auditing standards (GAAS) and PCAOB auditing standards, the auditor communicates the uncorrected misstatements, other than clearly trivial ones, whether or not they are material, and for issuers the auditor gives the audit committee the schedule of uncorrected misstatements presented to management. For corrected misstatements, GAAS asks only for the material ones that the audit brought to management's attention. PCAOB standards go further: the auditor communicates corrected misstatements, other than clearly trivial ones, that might not have been detected except through the auditing procedures performed, and discusses what they imply about the company's financial reporting process. A corrected misstatement no longer affects the statements, but the fact that only the auditor found it tells the committee something about the company's controls.
 
 </MultipleChoice>
 
@@ -555,7 +551,7 @@ Under both AICPA standards (AU-C 450 and AU-C 260) and AS 1301, the auditor comm
 
 <Picture name="handshake" />
 
-For **issuers**, PCAOB Rule 3526 requires the auditor, before accepting an initial engagement and at least annually after that, to:
+For **issuers**, PCAOB independence rules require the auditor, before accepting an initial engagement and at least annually after that, to:
 
 - Describe **in writing** all relationships between the firm (and its affiliates) and the company (or persons in financial reporting oversight roles) that may reasonably be thought to bear on independence
 - **Discuss** with the audit committee the potential effects of those relationships on independence
@@ -571,14 +567,14 @@ Investors can read that this took place. In Costco's [proxy statement of Decembe
 
 </RealExample>
 
-For **nonissuers**, AU-C 260 contains no comparable requirement for a written independence communication. Auditors of nonissuers may still discuss independence matters with those charged with governance, for example when nonattest services raise threats that the auditor has addressed with safeguards.
+For **nonissuers**, AICPA auditing standards contain no comparable requirement for a written independence communication. Auditors of nonissuers may still discuss independence matters with those charged with governance, for example when nonattest services raise threats that the auditor has addressed with safeguards.
 
 <MultipleChoice id="MCQ-AUD-01028">
 
 Honeycomb & Hollow LLP has been offered its first engagement to audit Polar Inc., an issuer. The firm provides no nonaudit services to Polar, and one of its managers has a brother who works in Polar's treasury department. Before the firm accepts the engagement, what do PCAOB rules require it to do?
 
 - Discuss independence orally, since a written description is needed only annually
-  > Rule 3526 requires the written description before an initial engagement is accepted, not only in the annual communications that follow.
+  > PCAOB independence rules require the written description before an initial engagement is accepted, not only in the annual communications that follow.
 - Wait until the first annual communication, after the audit has begun
   > The rule applies before the firm accepts an initial engagement, so that the audit committee can weigh the relationships before the firm is engaged.
 - Obtain a written statement from Polar's audit committee that the firm is independent
@@ -586,7 +582,7 @@ Honeycomb & Hollow LLP has been offered its first engagement to audit Polar Inc.
 - [o] Describe in writing, and discuss, relationships that may bear on independence
   > Before accepting an initial engagement, the firm describes in writing all relationships with Polar and persons in financial reporting oversight roles that may reasonably be thought to bear on independence, discusses their potential effects with the audit committee, and documents the discussion.
 
-For issuers, PCAOB Rule 3526 applies before the firm accepts an initial engagement and at least annually after that. Each time, the firm describes in writing all relationships between the firm or its affiliates and the company or persons in financial reporting oversight roles that may reasonably be thought to bear on independence, discusses the potential effects of those relationships with the audit committee, and documents the discussion. In the annual communication, the firm also affirms in writing that it is independent. AU-C 260 has no comparable written requirement for nonissuers.
+For issuers, PCAOB independence rules apply before the firm accepts an initial engagement and at least annually after that. Each time, the firm describes in writing all relationships between the firm or its affiliates and the company or persons in financial reporting oversight roles that may reasonably be thought to bear on independence, discusses the potential effects of those relationships with the audit committee, and documents the discussion. In the annual communication, the firm also affirms in writing that it is independent. GAAS has no comparable written requirement for nonissuers.
 
 </MultipleChoice>
 
@@ -602,7 +598,7 @@ In 2014, Sealed Air, which makes Bubble Wrap, asked EY and three other firms to 
 
 The SEC's order calls the company only "Issuer." The name comes from Sealed Air's own filing: the order quotes those same words from the Form 8-K that the issuer filed on August 12, 2019, and both date the dismissal August 7. The filing adds that EY believed there had been no independence violation.
 
-The case shows why Rule 3526 has the auditor write to the audit committee and not to management: here, a member of management was part of the matter. It also shows how wide the rule is. A relationship need not be a loan or an investment. It is whatever may reasonably be thought to bear on independence.
+The case shows why PCAOB independence rules have the auditor write to the audit committee and not to management: here, a member of management was part of the matter. It also shows how wide the rule is. A relationship need not be a loan or an investment. It is whatever may reasonably be thought to bear on independence.
 
 </RealExample>
 
@@ -619,18 +615,18 @@ Honeycomb & Hollow LLP is deciding which of its relationships to describe in its
 - Those that Bear's management agrees should be disclosed
   > Management has no say in what the letter covers. The letter goes to the audit committee because members of management may be part of the matter.
 
-PCAOB Rule 3526 requires the auditor of an issuer to describe in writing to the audit committee all relationships between the firm or its affiliates and the company, or persons in financial reporting oversight roles there, that may reasonably be thought to bear on independence. The firm does this before accepting an initial engagement and at least annually afterward, discusses the potential effects with the committee, and documents the discussion. In the annual communication, it also affirms in writing that it is independent. The test is wide on purpose: the committee, not the firm or management, should be able to judge how a relationship looks.
+PCAOB independence rules require the auditor of an issuer to describe in writing to the audit committee all relationships between the firm or its affiliates and the company, or persons in financial reporting oversight roles there, that may reasonably be thought to bear on independence. The firm does this before accepting an initial engagement and at least annually afterward, discusses the potential effects with the committee, and documents the discussion. In the annual communication, it also affirms in writing that it is independent. The test is wide on purpose: the committee, not the firm or management, should be able to judge how a relationship looks.
 
 </MultipleChoice>
 
 ### What the Committee Weighs Before It Approves a Service {/* #what-the-committee-weighs-before-it-approves-a-service */}
 
-The audit committee approves the auditor's services in advance, and for two kinds of permitted services, PCAOB rules say what the auditor must give the committee first.
+The audit committee approves the auditor's services in advance, and for two kinds of permitted services, PCAOB independence rules say what the auditor must give the committee first.
 
 | Service | In writing | Then |
 |---|---|---|
-| **Tax services** (Rule 3524) | The scope of the service, the fee structure, any side letter or other agreement about the service, and any arrangement to pay or share fees with someone else for promoting a transaction | Discuss the potential effects on the firm's independence, and document the discussion |
-| **Non-audit services related to internal control over financial reporting** (Rule 3525) | The scope of the service | The same |
+| **Tax services** | The scope of the service, the fee structure, any side letter or other agreement about the service, and any arrangement to pay or share fees with someone else for promoting a transaction | Discuss the potential effects on the firm's independence, and document the discussion |
+| **Non-audit services related to internal control over financial reporting** | The scope of the service | The same |
 
 <Picture name="tax-return" />
 
@@ -649,7 +645,7 @@ The auditor of Polar Inc., an issuer, proposes a tax service and a nonaudit serv
 - The approval that Polar's CFO has given for the service
   > Neither rule asks for management's approval, and it is no substitute for the audit committee's approval of either service.
 
-An issuer's audit committee approves the auditor's services in advance, and for two kinds of permitted services PCAOB rules say what the committee must receive first. Rule 3524 covers tax services: the firm describes in writing the scope, the fee structure, any side letter or other agreement about the service, and any arrangement to pay or share fees with someone else for promoting a transaction. Rule 3525 covers nonaudit services related to internal control over financial reporting, for which only the scope has to be described in writing. For both, the firm then discusses with the committee the potential effects on its independence and documents the discussion.
+An issuer's audit committee approves the auditor's services in advance, and for two kinds of permitted services PCAOB independence rules say what the committee must receive first. For tax services, the firm describes in writing the scope, the fee structure, any side letter or other agreement about the service, and any arrangement to pay or share fees with someone else for promoting a transaction. For nonaudit services related to internal control over financial reporting, only the scope has to be described in writing. For both, the firm then discusses with the committee the potential effects on its independence and documents the discussion.
 
 </MultipleChoice>
 
@@ -674,13 +670,13 @@ During the audit of Kodiak Partners, a nonissuer, the chair of Kodiak's audit co
 - Take no action, since the auditor's duty is only to report its own findings
   > Communication runs both ways. The auditor must evaluate whether the communication from those charged with governance has been adequate for the purpose of the audit.
 
-Under AU-C 260, communication between the auditor and those charged with governance runs both ways, and the auditor evaluates whether it has been adequate. A committee that will not meet or answer questions about fraud withholds information the auditor needs, and management's answers cannot stand in for those of the body that oversees management. The auditor considers the effect on its assessment of the risks of material misstatement and on its ability to obtain sufficient appropriate evidence. If the situation cannot be resolved, the auditor may need to modify the opinion for a scope limitation or withdraw from the engagement.
+Under GAAS, communication between the auditor and those charged with governance runs both ways, and the auditor evaluates whether it has been adequate. A committee that will not meet or answer questions about fraud withholds information the auditor needs, and management's answers cannot stand in for those of the body that oversees management. The auditor considers the effect on its assessment of the risks of material misstatement and on its ability to obtain sufficient appropriate evidence. If the situation cannot be resolved, the auditor may need to modify the opinion for a scope limitation or withdraw from the engagement.
 
 </MultipleChoice>
 
 ### Who Receives the Communication {/* #who-receives-the-communication */}
 
-The right recipient depends on how the entity is governed and on what the matter concerns, and AU-C 260 addresses three situations.
+The right recipient depends on how the entity is governed and on what the matter concerns, and AICPA auditing standards address three situations.
 
 When the auditor communicates with a **subgroup** of those charged with governance, such as the audit committee, it also determines whether it needs to communicate with the governing body as a whole. A matter the full board should hear, such as a serious fraud involving a senior executive, should not stop at the committee.
 
@@ -719,7 +715,7 @@ The sole owner of Cub Entertainment, a nonissuer, is its chief executive and the
 - Ask the owner to appoint an audit committee to receive them
   > The standard adapts to the entity's governance structure. It does not require a small entity to create an audit committee so that the auditor has someone else to tell.
 
-AU-C 260 recognizes that in some entities everyone charged with governance is also involved in managing the entity. When matters are communicated to persons with management responsibilities who also have governance responsibilities, the auditor need not communicate them again to the same persons in their governance role, as long as it is satisfied that the communication adequately informs everyone it would otherwise communicate with in a governance capacity. Cub's owner is the only person charged with governance, so the discussion is enough.
+AICPA auditing standards recognize that in some entities everyone charged with governance is also involved in managing the entity. When matters are communicated to persons with management responsibilities who also have governance responsibilities, the auditor need not communicate them again to the same persons in their governance role, as long as it is satisfied that the communication adequately informs everyone it would otherwise communicate with in a governance capacity. Cub's owner is the only person charged with governance, so the discussion is enough.
 
 </MultipleChoice>
 
@@ -746,7 +742,7 @@ Before communicating matters with those charged with governance, the auditor may
 
 <Picture name="signing" />
 
-Under AICPA standards, significant findings must be communicated **in writing** when, in the auditor's judgment, oral communication would not be adequate. Significant deficiencies and material weaknesses are always communicated in writing. Other matters, such as the planned scope and timing, may be communicated orally, but the auditor documents what was said, to whom, and when. Under PCAOB standards, communications may be oral or written unless a rule requires writing (as Rule 3526 does for independence), and they must be made before the auditor's report is issued.
+Under AICPA standards, significant findings must be communicated **in writing** when, in the auditor's judgment, oral communication would not be adequate. Significant deficiencies and material weaknesses are always communicated in writing. Other matters, such as the planned scope and timing, may be communicated orally, but the auditor documents what was said, to whom, and when. Under PCAOB standards, communications may be oral or written unless a rule requires writing (such as PCAOB independence rules), and they must be made before the auditor's report is issued.
 
 | Matter | Timing |
 |---|---|
@@ -760,7 +756,7 @@ Under AICPA standards, significant findings must be communicated **in writing** 
 Honeycomb & Hollow LLP audits Kodiak Partners, a nonissuer. The auditor judges that oral communication would be adequate for every matter that the auditing standards do not specifically require to be communicated in writing. Which of the following must the auditor communicate to Kodiak's audit committee in writing?
 
 - [o] A material weakness in controls over inventory
-  > AU-C 265 requires significant deficiencies and material weaknesses to be communicated in writing, whatever the auditor thinks of oral communication.
+  > AICPA auditing standards require significant deficiencies and material weaknesses to be communicated in writing, whatever the auditor thinks of oral communication.
 - The planned scope and timing of the audit
   > The overview of planned scope and timing may be given orally, as long as the auditor documents what was said, to whom, and when.
 - A disagreement with management that was later resolved
@@ -768,13 +764,13 @@ Honeycomb & Hollow LLP audits Kodiak Partners, a nonissuer. The auditor judges t
 - Significant difficulties encountered during the audit
   > Significant difficulties are also significant findings. They must be put in writing only when oral communication would not be adequate, which is not the case here.
 
-Under AU-C 260, the auditor communicates significant findings from the audit in writing when, in the auditor's judgment, oral communication would not be adequate, and may communicate other matters, such as the planned scope and timing, orally, documenting what was said, to whom, and when. AU-C 265 sets a firmer rule for internal control: significant deficiencies and material weaknesses are always communicated in writing, no later than 60 days after the report release date. For issuers, communications may be oral or written unless a rule requires writing, and they must be made before the auditor's report is issued.
+Under GAAS, the auditor communicates significant findings from the audit in writing when, in the auditor's judgment, oral communication would not be adequate, and may communicate other matters, such as the planned scope and timing, orally, documenting what was said, to whom, and when. For internal control, GAAS sets a firmer rule: significant deficiencies and material weaknesses are always communicated in writing, no later than 60 days after the report release date. For issuers, communications may be oral or written unless a rule requires writing, and they must be made before the auditor's report is issued.
 
 </MultipleChoice>
 
 ### When Management Has Already Told the Committee {/* #when-management-has-already-told-the-committee */}
 
-Management often presents its own accounting policies and estimates to the audit committee, and the auditor does not have to repeat the whole presentation in the same detail. It may rely on what management said about them if it (1) **took part in the discussion** and (2) **affirmatively confirmed** to the committee that management had communicated the matters adequately. Anything that management left out or described poorly, the auditor communicates itself. AU-C 260 has the same two conditions for nonissuers. For an issuer, there is a third: the auditor (3) **identifies which policies and practices the auditor considers critical**, because management may have a different list.
+Management often presents its own accounting policies and estimates to the audit committee, and the auditor does not have to repeat the whole presentation in the same detail. It may rely on what management said about them if it (1) **took part in the discussion** and (2) **affirmatively confirmed** to the committee that management had communicated the matters adequately. Anything that management left out or described poorly, the auditor communicates itself. AICPA auditing standards have the same two conditions for nonissuers. For an issuer, there is a third: the auditor (3) **identifies which policies and practices the auditor considers critical**, because management may have a different list.
 
 ```drawing
 # Can management tell the committee for the auditor?
@@ -812,7 +808,7 @@ When management communicates its accounting policies and estimates to the audit 
 
 Some matters should not wait for the next meeting. During the audit of an issuer, the auditor may communicate with **only the chair** of the audit committee if that gets the matter across in time. The rest of the committee still has to hear it from the auditor **before the report is issued**.
 
-The rule for the quarters is similar. When the auditor reviews an issuer's interim financial information and identifies matters of the kind that AS 1301 lists, or becomes aware of a significant deficiency or a material weakness, it tells the audit committee, or at least its chair, in a timely manner and before the company files its quarterly report with the SEC.
+The rule for the quarters is similar. When the auditor reviews an issuer's interim financial information and identifies required audit committee communication matters, or becomes aware of a significant deficiency or a material weakness, it tells the audit committee, or at least its chair, in a timely manner and before the company files its quarterly report with the SEC.
 
 **Example.** Honeycomb & Hollow LLP audits Polar Inc., an issuer, for Year 1.
 
@@ -832,7 +828,7 @@ timeline 0..46 pad=0
 - span green 6..36 Only the chair knows
 ```
 
-The call on January 20 was timely, but it was not enough by itself. Under AS 1301, the rest of the committee has to hear about the matter too before the report is issued on February 28.
+The call on January 20 was timely, but it was not enough by itself. Under PCAOB auditing standards, the rest of the committee has to hear about the matter too before the report is issued on February 28.
 
 <MultipleChoice id="MCQ-AUD-02026">
 
@@ -847,7 +843,7 @@ On January 9, the auditor of Bear Co., an issuer, tells only the chair of the au
 - [o] Tell the whole committee itself before it issues the report
   > The auditor may tell only the chair first in order to communicate in time, but it must communicate the matter to the audit committee before the report is issued.
 
-For an issuer, the communications that AS 1301 requires are made in a timely manner and before the auditor's report is issued. When a matter should not wait for the next meeting, the auditor may communicate with only the chair of the audit committee. That call is a first step. The auditor still has to communicate the matter to the committee before it issues the report, so Bear's committee must hear about the disagreement before February 26. The auditor also documents the oral communications, including what was said and when.
+For an issuer, required audit committee communications under PCAOB standards are made in a timely manner and before the auditor's report is issued. When a matter should not wait for the next meeting, the auditor may communicate with only the chair of the audit committee. That call is a first step. The auditor still has to communicate the matter to the committee before it issues the report, so Bear's committee must hear about the disagreement before February 26. The auditor also documents the oral communications, including what was said and when.
 
 </MultipleChoice>
 
@@ -896,7 +892,7 @@ When the auditor communicates its responsibilities, it explains that it forms an
 During interim fieldwork, the controller of Kodiak Partners, a nonissuer, repeatedly fails to provide requested schedules, and the audit falls weeks behind. The auditor judges this a significant difficulty. When should the auditor communicate it to Kodiak's audit committee?
 
 - No later than 60 days after the report release date
-  > The 60-day deadline applies to the written communication of significant deficiencies and material weaknesses under AU-C 265, not to significant findings such as difficulties encountered.
+  > The 60-day deadline applies to the written communication of significant deficiencies and material weaknesses under GAAS, not to significant findings such as difficulties encountered.
 - At the planning meeting for the following year's audit
   > A difficulty that affects this year's audit is a significant finding of this audit. Waiting a year would leave the committee unable to help resolve it.
 - [o] On a timely basis, while the audit is still in progress
@@ -939,14 +935,14 @@ The auditor accumulates misstatements other than those that are clearly trivial 
 Honeycomb & Hollow LLP audits Polar Inc., an issuer. The engagement partner plans to communicate four matters to Polar's audit committee before the auditor's report is issued and wants to put in writing only what PCAOB standards and rules require to be written. Which of the following matters must be communicated in writing?
 
 - [o] Relationships with Polar that may bear on the firm's independence
-  > PCAOB Rule 3526 requires the firm to describe in writing all relationships with the company that may reasonably be thought to bear on independence, and to discuss them with the audit committee.
+  > PCAOB independence rules require the firm to describe in writing all relationships with the company that may reasonably be thought to bear on independence, and to discuss them with the audit committee.
 - Polar's critical accounting estimates and the auditor's conclusions
-  > Critical accounting estimates are an AS 1301 matter. Under PCAOB standards, such communications may be oral or written, as long as oral ones are documented.
+  > Critical accounting estimates are a PCAOB audit committee communication matter. Under PCAOB standards, such communications may be oral or written, as long as oral ones are documented.
 - A disagreement with management over the scope of the audit
   > Disagreements with management must be communicated before the report is issued, but no rule requires writing. An oral communication, documented, is acceptable.
 - Matters on which the team consulted outside the engagement team
-  > Difficult or contentious matters on which the auditor consulted are AS 1301 communications, which may be oral or written.
+  > Difficult or contentious matters on which the auditor consulted are PCAOB audit committee communications, which may be oral or written.
 
-Under PCAOB standards, communications with the audit committee may be oral or written unless a rule requires writing, and they must be made before the auditor's report is issued; oral communications are documented. Rule 3526 is such a rule: before accepting an initial engagement and at least annually after that, the firm describes in writing the relationships that may reasonably be thought to bear on independence, discusses them with the committee, and, in the annual communication, affirms its independence in writing. The other three matters are AS 1301 communications with no writing requirement.
+Under PCAOB standards, communications with the audit committee may be oral or written unless a rule requires writing, and they must be made before the auditor's report is issued; oral communications are documented. PCAOB independence rules require writing: before accepting an initial engagement and at least annually after that, the firm describes in writing the relationships that may reasonably be thought to bear on independence, discusses them with the committee, and, in the annual communication, affirms its independence in writing. The other three matters have no writing requirement under PCAOB auditing standards.
 
 </MultipleChoice>

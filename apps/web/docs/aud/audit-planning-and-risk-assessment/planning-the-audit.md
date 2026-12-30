@@ -7,7 +7,7 @@ description: "Audit planning: preliminary activities, the overall strategy, the 
 
 <Picture name="planning-table" />
 
-A well-planned audit finds the material misstatements, puts experienced people on the hard areas, and finishes on time. Planning is not a phase that ends when fieldwork begins. It is **iterative**: the plan is revised whenever new information changes the auditor's view of the risks. This chapter follows the planning process in order: the preliminary engagement activities, the overall audit strategy and the detailed audit plan, the working materials that support the plan, the engagement partner's responsibilities, the factors that shape planning, the basics of audit documentation, and the place of assertions in the plan. The AICPA standard is AU-C 300; the PCAOB standard is AS 2101.
+A well-planned audit finds the material misstatements, puts experienced people on the hard areas, and finishes on time. Planning is not a phase that ends when fieldwork begins. It is **iterative**: the plan is revised whenever new information changes the auditor's view of the risks. This chapter follows the planning process in order: the preliminary engagement activities, the overall audit strategy and the detailed audit plan, the working materials that support the plan, the engagement partner's responsibilities, the factors that shape planning, the basics of audit documentation, and the place of assertions in the plan. Both AICPA auditing standards (GAAS) for nonissuers and PCAOB standards for issuers govern audit planning.
 
 ---
 
@@ -67,7 +67,7 @@ The audit plan is more detailed. It describes:
 
 :::tip[Exam Tip]
 
-Think of the strategy as the "what and why" and the plan as the "how." The strategy is set first and guides the plan, but both are documented and both are updated as the audit progresses.
+Think of the strategy as the "what and why" and the plan as the "how." The strategy is set first and guides the plan, but both are documented and both are updated as the audit progresses. Watch a common exam trap: **timing** appears in both documents, at different levels of detail. The overall audit strategy sets the broad calendar, reporting deadlines, and key communication dates, while the audit plan sets the specific timing of planned risk assessment procedures and further audit procedures (such as whether to confirm receivables at interim or year-end).
 
 :::
 
@@ -128,7 +128,7 @@ Planning does not end when fieldwork begins. The auditor revises the overall aud
 
 ### Planning Direction, Supervision, and Review {/* #planning-direction-supervision-and-review */}
 
-Deciding who works on the audit is only part of the resources question. AU-C 300 also requires the auditor to plan the nature, timing, and extent of the **direction and supervision** of team members and the **review** of their work. In plain terms, direction is telling people what to do and what risks to watch for, supervision is following their progress and dealing with problems as they arise, and review is checking that the finished work supports the conclusions reached.
+Deciding who works on the audit is only part of the resources question. AICPA auditing standards also require the auditor to plan the nature, timing, and extent of the **direction and supervision** of team members and the **review** of their work. In plain terms, direction is telling people what to do and what risks to watch for, supervision is following their progress and dealing with problems as they arise, and review is checking that the finished work supports the conclusions reached.
 
 This planning is part of the resources side of the overall audit strategy, and it is a requirement of its own. How much direction, supervision, and review the auditor plans depends on:
 
@@ -139,7 +139,7 @@ This planning is part of the resources side of the overall audit strategy, and i
 
 <Picture name="tutoring" />
 
-Risk is the main driver. A higher assessed risk in an area ordinarily calls for more extensive and timelier direction and supervision of the people working there, and a more detailed review of their work. Less experienced team members call for more as well. PCAOB AS 1201 states the same principle for issuer audits: the extent of supervision takes into account, among other things, the risks of material misstatement and the knowledge, skill, and ability of each team member.
+Risk is the main driver. A higher assessed risk in an area ordinarily calls for more extensive and timelier direction and supervision of the people working there, and a more detailed review of their work. Less experienced team members call for more as well. PCAOB standards state the same principle for issuer audits: the extent of supervision takes into account, among other things, the risks of material misstatement and the knowledge, skill, and ability of each team member.
 
 **Example:** For the audit of Bear Co., the engagement partner plans for the manager to review the cash and prepaid expense work once it is finished, a routine review. Revenue from Bear's new long-term contracts is a significant risk, so the partner plans to brief the senior on that area before testing begins, meet with the senior each week while the work is under way, and personally review the revenue working papers in detail.
 
@@ -156,7 +156,7 @@ Honeycomb & Hollow LLP is planning the audit of Kodiak Corp., a nonissuer, and h
 - Payroll, a low-risk area with effective controls, tested by a senior who designed last year's tests
   > Effective controls, a low assessed risk, and a senior who knows the work all call for less supervision, not more.
 
-AU-C 300 requires the auditor to plan the nature, timing, and extent of the direction and supervision of team members and the review of their work. The extent depends on the size and complexity of the entity, the area of the audit, the assessed risks of material misstatement, and the capabilities and competence of the people doing the work. A higher assessed risk ordinarily calls for more extensive and timelier direction and supervision and a more detailed review, so the warranty reserve, a significant risk tested by a senior new to the client, needs the most.
+AICPA auditing standards require the auditor to plan the nature, timing, and extent of the direction and supervision of team members and the review of their work. The extent depends on the size and complexity of the entity, the area of the audit, the assessed risks of material misstatement, and the capabilities and competence of the people doing the work. A higher assessed risk ordinarily calls for more extensive and timelier direction and supervision and a more detailed review, so the warranty reserve, a significant risk tested by a senior new to the client, needs the most.
 
 </MultipleChoice>
 
@@ -209,7 +209,7 @@ The auditor also communicates an overview of the **planned scope and timing** of
 Before fieldwork begins, the auditor of Polar Inc., a nonissuer, meets with Polar's audit committee, two of whose members are also executives of the company, to communicate an overview of the planned scope and timing of the audit. Which of the following would the auditor most likely include in that communication?
 
 - [o] The significant risks the auditor has identified
-  > AU-C 260 requires the overview of the planned scope and timing to include the significant risks the auditor has identified.
+  > AICPA auditing standards require the overview of the planned scope and timing to include the significant risks the auditor has identified.
 - The locations chosen for unannounced inventory counts
   > Surprise counts work only if the entity does not know where they will happen. Disclosing the locations, especially to members who are also executives, would defeat their purpose.
 - The specific journal entries selected for fraud testing
@@ -242,7 +242,7 @@ Two documents keep the audit plan practical. The client assistance request list,
 
 ## Engagement Partner Responsibilities {/* #engagement-partner-responsibilities */}
 
-The **engagement partner** is responsible for the audit and its quality. Under AU-C 220, as revised by **SAS 146** for engagements for periods beginning on or after December 15, 2025, the engagement partner takes **overall responsibility for managing and achieving quality** on the engagement and must be sufficiently and appropriately involved throughout it. PCAOB AS 1000 sets out the engagement partner's responsibilities for issuer audits in similar terms. The partner may assign tasks to others but cannot assign away that responsibility.
+The **engagement partner** is responsible for the audit and its quality. Under AICPA auditing standards, the engagement partner takes **overall responsibility for managing and achieving quality** on the engagement and must be sufficiently and appropriately involved throughout it. PCAOB standards set out the engagement partner's responsibilities for issuer audits in similar terms. The partner may assign tasks to others but cannot assign away that responsibility.
 
 The partner's responsibilities include:
 
@@ -266,7 +266,7 @@ The audit of Grizzly Inc., a nonissuer, is subject to an engagement quality revi
 - [o] The engagement partner, who assigned the work
   > The engagement partner has overall responsibility for managing and achieving quality on the engagement, including being satisfied that sufficient appropriate evidence supports the conclusions and the report.
 
-Under AU-C 220, as revised by SAS 146, the engagement partner takes overall responsibility for managing and achieving quality on the engagement and must be sufficiently and appropriately involved throughout it. The partner may assign the design and performance of procedures, and reviews, to other team members, but remains responsible for being satisfied that the evidence is sufficient and the auditor's report appropriate. An engagement quality review is an objective evaluation, not a transfer of that responsibility.
+Under AICPA auditing standards, the engagement partner takes overall responsibility for managing and achieving quality on the engagement and must be sufficiently and appropriately involved throughout it. The partner may assign the design and performance of procedures, and reviews, to other team members, but remains responsible for being satisfied that the evidence is sufficient and the auditor's report appropriate. An engagement quality review is an objective evaluation, not a transfer of that responsibility.
 
 </MultipleChoice>
 
@@ -293,7 +293,7 @@ The audit team for Sloth Security, a nonissuer, consults the firm's national acc
 - Leaving the consultation out of the audit documentation, since it is internal to the firm
   > Consultations on difficult or contentious matters, and the conclusions they reach, are documented like the rest of the significant judgments on the engagement.
 
-Under AU-C 220, as revised by SAS 146, the engagement partner takes responsibility for the team consulting on difficult or contentious matters, determines that the nature and scope of the consultation and its conclusions are agreed with the party consulted, and determines that those conclusions are implemented. The consultation and its conclusions are documented, and the partner keeps overall responsibility for the engagement.
+Under AICPA auditing standards, the engagement partner takes responsibility for the team consulting on difficult or contentious matters, determines that the nature and scope of the consultation and its conclusions are agreed with the party consulted, and determines that those conclusions are implemented. The consultation and its conclusions are documented, and the partner keeps overall responsibility for the engagement.
 
 </MultipleChoice>
 
@@ -327,7 +327,7 @@ When differences of opinion arise within the team, or between the team and the e
 | **Identified risks** | Higher-risk areas get more experienced staff and more persuasive evidence |
 | **Information technology** | The IT environment shapes both the entity's controls and the auditor's approach, including data analytics |
 | **Going concern indicators** | Conditions that suggest doubt call for additional procedures |
-| **Group structure** | Multiple components require coordinating with component auditors |
+| **Group structure** | Multiple components require risk-based scoping of where and what audit work to perform, along with directing, supervising, and reviewing any component auditors on the engagement team (see [Group Audits](../audit-evidence-and-procedures/group-audits.md)) |
 
 **Example:** Cub Entertainment is a small private company with simple operations, so its audit plan is lean: a small team and a short timeline. Grizzly Inc. is a multinational manufacturer with foreign subsidiaries, complex supply chains, and significant estimates. Its planning is far more extensive, including component auditors and specialists.
 
@@ -352,9 +352,9 @@ Recurring engagements build on prior knowledge. In a first-year audit, the audit
 
 <Picture name="signpost" />
 
-Many companies operate from many places: branches, plants, warehouses, or business units. For an issuer, AS 2101 requires the auditor to decide at which locations or business units to perform procedures, and which procedures, so that it obtains sufficient appropriate evidence about the consolidated statements. The guiding rule is to **correlate audit attention with risk**: the auditor assesses the risks of material misstatement associated with each location or business unit and devotes attention to it in line with that risk, not simply with its size.
+Many companies operate from many places: branches, plants, warehouses, or business units. For an issuer, PCAOB standards require the auditor to decide at which locations or business units to perform procedures, and which procedures, so that it obtains sufficient appropriate evidence about the consolidated statements. The guiding rule is to **correlate audit attention with risk**: the auditor assesses the risks of material misstatement associated with each location or business unit and devotes attention to it in line with that risk, not simply with its size.
 
-The factors AS 2101 lists include:
+The factors PCAOB standards list include:
 
 - The nature and amount of the assets, liabilities, and transactions at the location, including significant transactions that are unusual in their timing, size, or nature
 - The materiality of the location and the specific risks associated with it
@@ -386,13 +386,13 @@ Honeycomb & Hollow LLP audits Polar Inc., an issuer, which operates 20 warehouse
 - A warehouse with the most inventory of the 20, though still under 2% of the total
   > Size alone does not drive audit attention. A warehouse with under 2% of the inventory and no specific risk is no more likely to be materially misstated than the others.
 - [o] A warehouse that recorded a large, unusual sale of inventory in late December
-  > Significant transactions that are unusual in timing, size, or nature are one of the factors AS 2101 names. A large, unusual sale near year-end raises the risk at that location, whatever its size.
+  > Significant transactions that are unusual in timing, size, or nature are one of the factors PCAOB standards name. A large, unusual sale near year-end raises the risk at that location, whatever its size.
 - A warehouse run by a manager whose records have had no misstatements for years
   > A long record without misstatements points to lower risk at that location, not higher.
 - A warehouse that uses the same centralized system and controls as all of the others
   > Shared systems and controls are tested centrally. Nothing about this warehouse sets it apart from the other 19.
 
-AS 2101 requires the auditor to correlate the attention it gives each location or business unit with the risk of material misstatement associated with it. The factors include the nature and amount of the transactions at the location, especially significant transactions that are unusual in timing, size, or nature; the location's materiality and specific risks; the degree of centralization; and the control environment and monitoring. With records centralized and every warehouse small, the unusual year-end sale is what calls for more work.
+PCAOB standards require the auditor to correlate the attention it gives each location or business unit with the risk of material misstatement associated with it. The factors include the nature and amount of the transactions at the location, especially significant transactions that are unusual in timing, size, or nature; the location's materiality and specific risks; the degree of centralization; and the control environment and monitoring. With records centralized and every warehouse small, the unusual year-end sale is what calls for more work.
 
 </MultipleChoice>
 
@@ -411,29 +411,22 @@ Documentation is traditionally organized into two files:
 | **Current file** | Documentation for **this year's** audit | Trial balance, lead schedules, audit programs, confirmations, analytical procedures, adjusting entries, the representation letter |
 | **Permanent file** | Information of **continuing significance** carried from year to year | Articles of incorporation, bylaws, organizational charts, long-term contracts and debt agreements, prior internal control documentation |
 
-After the report is released, the auditor has a limited time to assemble the final file:
-
-| | AICPA (Nonissuers) | PCAOB (Issuers) |
-|---|---|---|
-| **Documentation completion date** | No later than **60 days** after the report release date | No later than **14 days** after the report release date |
-| **Retention** | At least **5 years** from the report release date | **7 years** from the report release date |
-
-The PCAOB's 14-day period came with **AS 1000**, which replaced the former 45-day period for audits of fiscal years beginning on or after December 15, 2024 (one year later for firms that issued audit reports for 100 or fewer issuers in 2024). Older study materials may still show 45 days. After the completion date, nothing may be deleted or discarded before the end of the retention period. The [Engagement Documentation](../ethics-professional-responsibilities-and-general-principles/engagement-documentation.md) chapter covers these rules in depth.
+After the report release date, the auditor must assemble the complete final audit file within a strict deadline (no later than **60 days** for nonissuers under AICPA auditing standards, or **14 days** for issuers under PCAOB standards) and retain it without deleting or discarding documentation (at least **5 years** for nonissuers, **7 years** for issuers). Both clocks run from the **report release date**, not the report date. For full coverage of documentation content, file assembly, post-completion additions, and retention rules, see [Engagement Documentation](../ethics-professional-responsibilities-and-general-principles/engagement-documentation.md).
 
 <MultipleChoice id="MCQ-AUD-00187">
 
 The auditor's report on Bear Co., a nonissuer, is dated March 1, Year 2, and its report release date is March 15, Year 2. What is the latest date by which the auditor must assemble the final audit file?
 
 - March 29, Year 2
-  > This is 14 days after the report release date, the PCAOB's documentation completion period under AS 1000 for issuer audits. Bear is a nonissuer, so AICPA standards apply.
+  > This is 14 days after the report release date, the PCAOB's documentation completion period for issuer audits. Bear is a nonissuer, so AICPA standards apply.
 - April 30, Year 2
   > This counts 60 days from the report date (March 1). The period runs from the report release date, the date the auditor grants permission to use the report.
 - [o] May 14, Year 2
-  > AU-C 230 requires the final audit file to be assembled no later than 60 days after the report release date: 16 days left in March, 30 in April, and 14 in May.
+  > AICPA auditing standards require the final audit file to be assembled no later than 60 days after the report release date: 16 days left in March, 30 in April, and 14 in May.
 - March 15, Year 7
   > This is the end of the 5-year minimum retention period for nonissuer documentation. Assembly must be completed much sooner, within 60 days of the report release date.
 
-For a nonissuer, AU-C 230 sets the documentation completion date no later than 60 days after the report release date, March 15 + 60 days = May 14, Year 2. After that date, nothing may be deleted or discarded before the end of the retention period, at least 5 years from the report release date. For an issuer, the PCAOB's AS 1000 requires assembly within 14 days of the report release date and retention for 7 years.
+For a nonissuer, AICPA auditing standards set the documentation completion date no later than 60 days after the report release date, March 15 + 60 days = May 14, Year 2. After that date, nothing may be deleted or discarded before the end of the retention period, at least 5 years from the report release date. For an issuer, PCAOB standards require assembly within 14 days of the report release date and retention for 7 years.
 
 </MultipleChoice>
 
@@ -471,10 +464,10 @@ Writing the assertion beside each procedure also shows the gaps. A plan with fou
 | Topic | Key Takeaway |
 |---|---|
 | **Preliminary activities** | Acceptance or continuance, ethics and independence, terms of the engagement |
-| **Overall audit strategy** | Scope, reporting objectives, significant factors, resources, and the work of others |
-| **Audit plan** | Nature, timing, and extent of risk assessment and further procedures |
+| **Overall audit strategy** | Scope, reporting objectives and broad calendar, significant factors, resources, and the work of others |
+| **Audit plan** | Specific nature, timing, and extent of risk assessment and further procedures |
 | **Planning materials** | Update the prior-year plan for changes; client assistance request list; time budget |
-| **Engagement partner** | Overall responsibility for managing and achieving quality (SAS 146; AS 1000) |
+| **Engagement partner** | Overall responsibility for managing and achieving quality on the engagement |
 | **Documentation completion** | 60 days (AICPA) or 14 days (PCAOB) after the report release date; retention 5 or 7 years |
 | **Assertions** | Claims in the financial statements; each procedure in the plan tests one or more of them |
 
@@ -512,7 +505,7 @@ Reviewing the planned staffing for the audit of Panda Industries, a nonissuer, t
 - Reviewing the engagement quality reviewer's evaluation of the team's judgments
   > The engagement quality reviewer evaluates the team's significant judgments, not the other way around, and staffing the team is the partner's responsibility.
 
-Under AU-C 220, as revised by SAS 146, the engagement partner makes sure the team collectively has the competence and capabilities, and the time, to perform the audit. Higher-risk areas call for more experienced staff and more persuasive evidence, so an inexperienced senior on Panda's highest-risk area, with too few hours, is a gap the partner closes before fieldwork, for example by assigning someone with manufacturing experience, adding hours, or planning closer supervision.
+Under AICPA auditing standards, the engagement partner makes sure the team collectively has the competence and capabilities, and the time, to perform the audit. Higher-risk areas call for more experienced staff and more persuasive evidence, so an inexperienced senior on Panda's highest-risk area, with too few hours, is a gap the partner closes before fieldwork, for example by assigning someone with manufacturing experience, adding hours, or planning closer supervision.
 
 </MultipleChoice>
 

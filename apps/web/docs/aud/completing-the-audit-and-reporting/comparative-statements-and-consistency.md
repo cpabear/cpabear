@@ -7,7 +7,7 @@ description: "Consistency and comparative statements: accounting changes, prior 
 
 <Picture name="audit" />
 
-Most financial statements show two or more years side by side, and readers compare them. That comparison is only meaningful if the years were prepared on the same basis, so the auditor must evaluate, and sometimes report on, anything that breaks comparability. This chapter covers the consistency evaluation under AU-C 708 (and PCAOB AS 2820 for issuers), the reporting that follows a change in accounting principle or a restatement, how the auditor reports on prior periods in comparative statements, and what changes when the prior period was audited by someone else or was not audited at all.
+Most financial statements show two or more years side by side, and readers compare them. That comparison is only meaningful if the years were prepared on the same basis, so the auditor must evaluate, and sometimes report on, anything that breaks comparability. This chapter covers the consistency evaluation under AICPA auditing standards (GAAS) for nonissuers and PCAOB standards for issuers, the reporting that follows a change in accounting principle or a restatement, how the auditor reports on prior periods in comparative statements, and what changes when the prior period was audited by someone else or was not audited at all.
 
 ---
 
@@ -96,7 +96,7 @@ Grizzly Industries, a nonissuer, had expensed small equipment purchases that wer
 - [o] As the correction of a misstatement, with an emphasis-of-matter paragraph
   > ASC 250 treats a change from a principle that is not generally accepted to one that is as the correction of an error, and the restatement of material previously issued amounts calls for an emphasis-of-matter paragraph.
 
-ASC 250 treats a change from an accounting principle that is not generally accepted to one that is generally accepted as the correction of an error. Grizzly's old practice misstated its statements, so the change corrects a misstatement rather than choosing between acceptable principles, and no preferability justification is involved. Because the restatement of Year 1 is material, AU-C 708 requires an emphasis-of-matter paragraph about the correction of a material misstatement in previously issued financial statements.
+ASC 250 treats a change from an accounting principle that is not generally accepted to one that is generally accepted as the correction of an error. Grizzly's old practice misstated its statements, so the change corrects a misstatement rather than choosing between acceptable principles, and no preferability justification is involved. Because the restatement of Year 1 is material, AICPA auditing standards require an emphasis-of-matter paragraph about the correction of a material misstatement in previously issued financial statements.
 
 </MultipleChoice>
 
@@ -124,32 +124,32 @@ buckets h=210
 
 ## Reporting a Consistency Matter {/* #reporting-a-consistency-matter */}
 
-If a change in accounting principle or the correction of a material misstatement has a material effect on the financial statements, the auditor's report on a nonissuer includes an **emphasis-of-matter paragraph** (AU-C 706, applied through AU-C 708). The paragraph appears in its own section, describes the change or the correction, refers to the note that explains it, and states that the auditor's opinion is not modified. For issuers, AS 2820 requires an **explanatory paragraph** with the same purpose.
+If a change in accounting principle or the correction of a material misstatement has a material effect on the financial statements, the auditor's report on a nonissuer includes an **emphasis-of-matter paragraph** under AICPA auditing standards. The paragraph appears in its own section, describes the change or the correction, refers to the note that explains it, and states that the auditor's opinion is not modified. For issuers, PCAOB standards require an **explanatory paragraph** with the same purpose.
 
 **Example language:**
 
-> *As discussed in Note 4 to the financial statements, in 20X5 the Company changed its method of accounting for inventory from the first-in, first-out method to the weighted-average method. Our opinion is not modified with respect to this matter.*
+> *As discussed in Note 4 to the financial statements, in Year 2 the Company changed its method of accounting for inventory from the first-in, first-out method to the weighted-average method. Our opinion is not modified with respect to this matter.*
 
 <Picture name="calendar" />
 
 How long the paragraph stays depends on how the change was applied. For a change in principle applied **retrospectively** to all periods presented, the paragraph is needed only in the year of the change. For a change that is not applied retrospectively (Grizzly Industries switching from double-declining-balance to straight-line depreciation, for example), the paragraph continues in later years' reports until every period presented uses the new principle.
 
-Suppose that Grizzly presents three years of statements and makes its change in 20X5:
+Suppose that Grizzly presents three years of statements and makes its change in Year 3:
 
 ```drawing
 # How long the paragraph about new depreciation stays
-text: Three reports, each with three years of Grizzly Industries' statements. The report for 20X5 presents two years with the old method and one with the new, so it has the paragraph. The report for 20X6 presents one year with the old method and two with the new, so it still has it. The report for 20X7 presents three years with the new method, so it has none.
+text: Three reports, each with three years of Grizzly Industries' statements. The report for Year 3 presents two years with the old method and one with the new, so it has the paragraph. The report for Year 4 presents one year with the old method and two with the new, so it still has it. The report for Year 5 presents three years with the new method, so it has none.
 slide: aud/14.1/para/3
 svg h=590
 <text class="ax" x="0" y="34">Report for</text><text class="ax" x="400" y="34">Years presented</text><text class="ax" x="1400" y="34">Paragraph?</text>
-<text x="0" y="132" font-weight="500">20X5</text><bar x="400" y="78" width="270" class="gray" /><text x="400" y="204">20X3, old</text><bar x="710" y="78" width="270" class="gray" /><text x="710" y="204">20X4, old</text><bar x="1020" y="78" width="270" class="green" /><text x="1020" y="204">20X5, new</text><text x="1400" y="132" font-weight="500">Yes</text>
-<text x="0" y="312" font-weight="500">20X6</text><bar x="400" y="258" width="270" class="gray" /><text x="400" y="384">20X4, old</text><bar x="710" y="258" width="270" class="green" /><text x="710" y="384">20X5, new</text><bar x="1020" y="258" width="270" class="green" /><text x="1020" y="384">20X6, new</text><text x="1400" y="312" font-weight="500">Yes</text>
-<text x="0" y="492" font-weight="500">20X7</text><bar x="400" y="438" width="270" class="green" /><text x="400" y="564">20X5, new</text><bar x="710" y="438" width="270" class="green" /><text x="710" y="564">20X6, new</text><bar x="1020" y="438" width="270" class="green" /><text x="1020" y="564">20X7, new</text><text x="1400" y="492" font-weight="500">No</text>
+<text x="0" y="132" font-weight="500">Year 3</text><bar x="400" y="78" width="270" class="gray" /><text x="400" y="204">Year 1, old</text><bar x="710" y="78" width="270" class="gray" /><text x="710" y="204">Year 2, old</text><bar x="1020" y="78" width="270" class="green" /><text x="1020" y="204">Year 3, new</text><text x="1400" y="132" font-weight="500">Yes</text>
+<text x="0" y="312" font-weight="500">Year 4</text><bar x="400" y="258" width="270" class="gray" /><text x="400" y="384">Year 2, old</text><bar x="710" y="258" width="270" class="green" /><text x="710" y="384">Year 3, new</text><bar x="1020" y="258" width="270" class="green" /><text x="1020" y="384">Year 4, new</text><text x="1400" y="312" font-weight="500">Yes</text>
+<text x="0" y="492" font-weight="500">Year 5</text><bar x="400" y="438" width="270" class="green" /><text x="400" y="564">Year 3, new</text><bar x="710" y="438" width="270" class="green" /><text x="710" y="564">Year 4, new</text><bar x="1020" y="438" width="270" class="green" /><text x="1020" y="564">Year 5, new</text><text x="1400" y="492" font-weight="500">No</text>
 [phone]
 svg w=760 h=750
-<text x="0" y="44" font-weight="500">Report for 20X5</text><text x="760" y="44" text-anchor="end">A paragraph</text><bar x="0" y="70" width="236" class="gray" /><text x="0" y="196">20X3, old</text><bar x="262" y="70" width="236" class="gray" /><text x="262" y="196">20X4, old</text><bar x="524" y="70" width="236" class="green" /><text x="524" y="196">20X5, new</text>
-<text x="0" y="314" font-weight="500">Report for 20X6</text><text x="760" y="314" text-anchor="end">A paragraph</text><bar x="0" y="340" width="236" class="gray" /><text x="0" y="466">20X4, old</text><bar x="262" y="340" width="236" class="green" /><text x="262" y="466">20X5, new</text><bar x="524" y="340" width="236" class="green" /><text x="524" y="466">20X6, new</text>
-<text x="0" y="584" font-weight="500">Report for 20X7</text><text x="760" y="584" text-anchor="end">No paragraph</text><bar x="0" y="610" width="236" class="green" /><text x="0" y="736">20X5, new</text><bar x="262" y="610" width="236" class="green" /><text x="262" y="736">20X6, new</text><bar x="524" y="610" width="236" class="green" /><text x="524" y="736">20X7, new</text>
+<text x="0" y="44" font-weight="500">Report for Year 3</text><text x="760" y="44" text-anchor="end">A paragraph</text><bar x="0" y="70" width="236" class="gray" /><text x="0" y="196">Year 1, old</text><bar x="262" y="70" width="236" class="gray" /><text x="262" y="196">Year 2, old</text><bar x="524" y="70" width="236" class="green" /><text x="524" y="196">Year 3, new</text>
+<text x="0" y="314" font-weight="500">Report for Year 4</text><text x="760" y="314" text-anchor="end">A paragraph</text><bar x="0" y="340" width="236" class="gray" /><text x="0" y="466">Year 2, old</text><bar x="262" y="340" width="236" class="green" /><text x="262" y="466">Year 3, new</text><bar x="524" y="340" width="236" class="green" /><text x="524" y="466">Year 4, new</text>
+<text x="0" y="584" font-weight="500">Report for Year 5</text><text x="760" y="584" text-anchor="end">No paragraph</text><bar x="0" y="610" width="236" class="green" /><text x="0" y="736">Year 3, new</text><bar x="262" y="610" width="236" class="green" /><text x="262" y="736">Year 4, new</text><bar x="524" y="610" width="236" class="green" /><text x="524" y="736">Year 5, new</text>
 ```
 
 The opinion itself is modified only if something is wrong with the change: the new principle is not generally accepted, the method of accounting for the change is inappropriate, management cannot justify a voluntary change as preferable, or the disclosure is inadequate. If the effect is material, those problems lead to a qualified or adverse opinion.
@@ -167,7 +167,7 @@ Kodiak Partners, a nonissuer, presents comparative financial statements for Year
 - A Year 2 inventory error that the auditor found and Kodiak corrected before issuance
   > Correcting a current-year misstatement before the statements are issued is an ordinary audit adjustment. Only the correction of a material misstatement in previously issued statements is a consistency matter.
 
-Under AU-C 708, two kinds of matters affect consistency and require an emphasis-of-matter paragraph when material: a change in accounting principle and the correction of a material misstatement in previously issued financial statements. A change in depreciation method counts as a change in principle for this purpose even though it is accounted for prospectively, and because it is not applied retrospectively, the paragraph appears in later reports too until every period presented uses straight-line depreciation. Changes in estimates, reclassifications applied to all periods, and corrections of current-year errors before issuance do not affect consistency.
+Under AICPA auditing standards, two kinds of matters affect consistency and require an emphasis-of-matter paragraph when material: a change in accounting principle and the correction of a material misstatement in previously issued financial statements. A change in depreciation method counts as a change in principle for this purpose even though it is accounted for prospectively, and because it is not applied retrospectively, the paragraph appears in later reports too until every period presented uses straight-line depreciation. Changes in estimates, reclassifications applied to all periods, and corrections of current-year errors before issuance do not affect consistency.
 
 </MultipleChoice>
 
@@ -182,9 +182,9 @@ In Year 2, Panda Industries, a nonissuer, made a material change from FIFO to we
 - Yes, but as an other-matter paragraph rather than an emphasis-of-matter one
   > A change in accounting principle is disclosed in the financial statements, so any paragraph about it would be an emphasis-of-matter paragraph. Here none is needed.
 - No, because consistency paragraphs apply only to audits of issuers
-  > Consistency matters are reported for both kinds of entity: nonissuers through an emphasis-of-matter paragraph under AU-C 708, and issuers through an explanatory paragraph under AS 2820.
+  > Consistency matters are reported for both kinds of entity: nonissuers through an emphasis-of-matter paragraph under AICPA auditing standards, and issuers through an explanatory paragraph under PCAOB standards.
 
-Under AU-C 708, a material change in accounting principle calls for an emphasis-of-matter paragraph in the report for the period of the change. How long it stays depends on how the change was applied. A change that is not applied retrospectively, such as a change in depreciation method, keeps the paragraph in later reports until every period presented uses the new principle. A change applied retrospectively to all periods presented, like Panda's, puts every period on the same basis at once, so the paragraph is needed only in the year of the change, and the Year 3 report omits it.
+Under AICPA auditing standards, a material change in accounting principle calls for an emphasis-of-matter paragraph in the report for the period of the change. How long it stays depends on how the change was applied. A change that is not applied retrospectively, such as a change in depreciation method, keeps the paragraph in later reports until every period presented uses the new principle. A change applied retrospectively to all periods presented, like Panda's, puts every period on the same basis at once, so the paragraph is needed only in the year of the change, and the Year 3 report omits it.
 
 </MultipleChoice>
 
@@ -202,7 +202,7 @@ When the same auditor audited both years presented, the current report expresses
 | The prior period was restated to correct a material misstatement | Expresses an opinion on the restated prior period and includes an emphasis-of-matter paragraph about the restatement |
 | The opinion on the prior period now differs from the one originally issued (for example, a qualification has been resolved because the statements were revised) | Expresses the new opinion and adds an **other-matter paragraph** giving the date and type of the earlier opinion, the substantive reasons for the different opinion, and the fact that the updated opinion differs |
 
-**Example.** Kodiak Partners restates its 20X4 financial statements to correct a material revenue recognition error. The same firm audited both years. The 20X5 report expresses an opinion on the restated 20X4 statements and includes an emphasis-of-matter paragraph about the restatement.
+**Example.** Kodiak Partners restates its Year 1 financial statements to correct a material revenue recognition error. The same firm audited both years. The Year 2 report expresses an opinion on the restated Year 1 statements and includes an emphasis-of-matter paragraph about the restatement.
 
 If the auditor learns that previously issued statements are materially misstated and management will not correct them, the auditor takes steps to prevent future reliance on the earlier report, as described in [Subsequent Events](./subsequent-events.md).
 
@@ -219,7 +219,7 @@ The auditor of Grizzly Industries, a nonissuer, qualified its Year 1 opinion for
 - The qualified opinion on Year 1, repeated as it was originally issued
   > A continuing auditor updates its opinion on the prior period in light of what it learned in the current audit. Repeating an opinion it no longer holds would mislead readers.
 
-A continuing auditor reports on both years and updates the opinion on the prior period. Here the evidence that was missing a year ago is now available, so the opinion on Year 1 becomes unmodified. Because that differs from the opinion originally issued, AU-C 700 requires an other-matter paragraph that discloses the date of the previous report, the type of opinion previously expressed, the substantive reasons for the different opinion (the missing evidence is now available), and that the updated opinion differs. No emphasis-of-matter paragraph is needed, because nothing in the statements was restated or changed.
+A continuing auditor reports on both years and updates the opinion on the prior period. Here the evidence that was missing a year ago is now available, so the opinion on Year 1 becomes unmodified. Because that differs from the opinion originally issued, AICPA auditing standards require an other-matter paragraph that discloses the date of the previous report, the type of opinion previously expressed, the substantive reasons for the different opinion (the missing evidence is now available), and that the updated opinion differs. No emphasis-of-matter paragraph is needed, because nothing in the statements was restated or changed.
 
 </MultipleChoice>
 
@@ -257,7 +257,7 @@ small T-Mobile US, Form 10-K for 2023, Item 8
 
 **If the predecessor's report is not reissued**, the successor includes an **other-matter paragraph** stating that the prior-period statements were audited by another auditor, the date of that report, the type of opinion, and, if the opinion was modified, the reasons. If the predecessor's report included an emphasis-of-matter or other-matter paragraph, the successor's paragraph also describes its nature. The successor does not name the predecessor unless the predecessor's practice was acquired by or merged with the successor's.
 
-> *The financial statements of Sloth Security as of and for the year ended December 31, 20X4, were audited by other auditors, whose report dated March 15, 20X5, expressed an unmodified opinion on those statements.*
+> *The financial statements of Sloth Security as of and for the year ended December 31, Year 1, were audited by other auditors, whose report dated March 15, Year 2, expressed an unmodified opinion on those statements.*
 
 If the prior-period statements have since been restated, the other-matter paragraph says that the predecessor reported on the statements **before** the restatement. The successor may also be engaged to audit the restatement adjustments and report on them.
 
@@ -301,7 +301,7 @@ When a predecessor audited the prior period and its report is not reissued, the 
 
 <Picture name="old-folder" />
 
-Sometimes the successor's work turns up evidence that the statements the predecessor reported on are wrong. Under AU-C 510, if the successor becomes aware of information that leads it to believe the prior-period statements may require revision, it asks management to inform the predecessor and to arrange for the three parties to discuss the information and try to resolve the matter. The successor also gives the predecessor any information the predecessor may need to decide whether its report can still be relied on. If management refuses to inform the predecessor, or the successor is not satisfied with how the matter is resolved, the successor evaluates the implications for the current audit and whether to withdraw from the engagement, and it may consult legal counsel.
+Sometimes the successor's work turns up evidence that the statements the predecessor reported on are wrong. Under AICPA auditing standards, if the successor becomes aware of information that leads it to believe the prior-period statements may require revision, it asks management to inform the predecessor and to arrange for the three parties to discuss the information and try to resolve the matter. The successor also gives the predecessor any information the predecessor may need to decide whether its report can still be relied on. If management refuses to inform the predecessor, or the successor is not satisfied with how the matter is resolved, the successor evaluates the implications for the current audit and whether to withdraw from the engagement, and it may consult legal counsel.
 
 ```drawing
 # When the successor thinks the prior period is wrong
@@ -313,7 +313,7 @@ fork
 - (end) Revise the prior period, if needed
 ```
 
-If the prior period is restated and the predecessor does not reissue its report, the successor's other-matter paragraph says that the predecessor reported on the statements before the restatement. The successor may also be engaged to audit the restatement adjustments. If it does and is satisfied with them, its report adds a paragraph stating that it audited the adjustments described in the relevant note, that in its opinion they are appropriate and have been properly applied, and that it was not engaged to audit, review, or apply any procedures to the prior-period statements other than with respect to the adjustments, so it does not express an opinion or any other form of assurance on those statements as a whole. Either way, the restatement corrects a material misstatement in previously issued statements, so the successor's report also includes the emphasis-of-matter paragraph that AU-C 708 requires for it (see [Reporting a Consistency Matter](#reporting-a-consistency-matter)).
+If the prior period is restated and the predecessor does not reissue its report, the successor's other-matter paragraph says that the predecessor reported on the statements before the restatement. The successor may also be engaged to audit the restatement adjustments. If it does and is satisfied with them, its report adds a paragraph stating that it audited the adjustments described in the relevant note, that in its opinion they are appropriate and have been properly applied, and that it was not engaged to audit, review, or apply any procedures to the prior-period statements other than with respect to the adjustments, so it does not express an opinion or any other form of assurance on those statements as a whole. Either way, the restatement corrects a material misstatement in previously issued statements, so the successor's report also includes the emphasis-of-matter paragraph that GAAS requires for it (see [Reporting a Consistency Matter](#reporting-a-consistency-matter)).
 
 <MultipleChoice id="MCQ-AUD-01065">
 
@@ -328,7 +328,7 @@ During its first audit of Bear Co., a nonissuer, Honeycomb & Hollow LLP finds th
 - Withdraw from the engagement before doing any further work
   > Withdrawal is something the successor considers only if management refuses to inform the predecessor or the matter is not resolved to the successor's satisfaction.
 
-Under AU-C 510, a successor that comes across information suggesting the predecessor's statements may require revision asks management to inform the predecessor and to arrange a meeting of the three parties to discuss and attempt to resolve the matter, and gives the predecessor any information it may need. Only if management refuses or the successor is not satisfied with the resolution does the successor evaluate the implications for its own audit and whether to withdraw, possibly with legal advice.
+Under AICPA auditing standards, a successor that comes across information suggesting the predecessor's statements may require revision asks management to inform the predecessor and to arrange a meeting of the three parties to discuss and attempt to resolve the matter, and gives the predecessor any information it may need. Only if management refuses or the successor is not satisfied with the resolution does the successor evaluate the implications for its own audit and whether to withdraw, possibly with legal advice.
 
 </MultipleChoice>
 
@@ -345,7 +345,7 @@ Polar Inc., a nonissuer, restates its Year 1 statements for a material error. Th
 - It names the predecessor and describes the error that firm failed to detect
   > The successor does not name the predecessor, absent an acquisition or merger of the practices, and its report does not comment on the predecessor's audit.
 
-When a restated prior period was audited by a predecessor whose report is not reissued, the successor's other-matter paragraph states that the predecessor reported on the statements before the restatement. If the successor is engaged to audit the restatement adjustments and is satisfied with them, it adds a paragraph stating that it audited the adjustments described in the note, that in its opinion they are appropriate and have been properly applied, and that it was not engaged to audit, review, or apply procedures to the Year 1 statements other than with respect to the adjustments, so it expresses no opinion or other assurance on them as a whole. Because Year 1 was restated to correct a material misstatement, the report also includes the emphasis-of-matter paragraph about the restatement that AU-C 708 requires.
+When a restated prior period was audited by a predecessor whose report is not reissued, the successor's other-matter paragraph states that the predecessor reported on the statements before the restatement. If the successor is engaged to audit the restatement adjustments and is satisfied with them, it adds a paragraph stating that it audited the adjustments described in the note, that in its opinion they are appropriate and properly applied, and that it was not engaged to audit, review, or apply procedures to the Year 1 statements other than with respect to the adjustments, so it expresses no opinion or other assurance on them as a whole. Because Year 1 was restated to correct a material misstatement, the report also includes the emphasis-of-matter paragraph about the restatement that GAAS requires.
 
 </MultipleChoice>
 
@@ -423,7 +423,7 @@ In an initial audit, the auditor needs evidence that opening balances are free o
 
 ### When the Predecessor's Opinion Was Modified {/* #when-the-predecessors-opinion-was-modified */}
 
-An initial audit inherits the predecessor's conclusions as well as its balances. If the predecessor modified its opinion on the prior period, AU-C 510 has the auditor evaluate the effect of the matter that caused the modification when it assesses the risks of material misstatement in the current period. If the matter remains relevant and material to the current period's financial statements, the auditor modifies its own opinion on the current period as well.
+An initial audit inherits the predecessor's conclusions as well as its balances. If the predecessor modified its opinion on the prior period, AICPA auditing standards have the auditor evaluate the effect of the matter that caused the modification when it assesses the risks of material misstatement in the current period. If the matter remains relevant and material to the current period's financial statements, the auditor modifies its own opinion on the current period as well.
 
 Whether a matter carries forward depends on what has happened since. A departure from GAAP that management has not corrected usually still misstates the current statements, so the modification continues under the new auditor. A matter that no longer affects the current statements does not call for a modification of the current opinion. For example, a misstatement that management has corrected by restating the prior period no longer misstates anything, although the restatement itself calls for an emphasis-of-matter paragraph.
 
@@ -444,7 +444,7 @@ A predecessor auditor qualified its Year 1 opinion on Grizzly Industries, a noni
 - Adverse, because the departure has now continued for two years
   > An adverse opinion requires effects that are material and pervasive. How long a departure has lasted does not make it pervasive.
 
-Under AU-C 510, when the predecessor's opinion on the prior period was modified, the auditor evaluates the effect of the matter in assessing the risks of material misstatement in the current period, and if the matter remains relevant and material to the current period's statements, the auditor modifies its opinion on the current period. Grizzly's unrecorded environmental liability is a departure from GAAP that still affects the December 31, Year 2, balance sheet, and its effect is material but not pervasive, so the Year 2 opinion is qualified.
+Under AICPA auditing standards, when the predecessor's opinion on the prior period was modified, the auditor evaluates the effect of the matter in assessing the risks of material misstatement in the current period, and if the matter remains relevant and material to the current period's statements, the auditor modifies its opinion on the current period. Grizzly's unrecorded environmental liability is a departure from GAAP that still affects the December 31, Year 2, balance sheet, and its effect is material but not pervasive, so the Year 2 opinion is qualified.
 
 </MultipleChoice>
 
@@ -470,6 +470,19 @@ Panda Industries, a nonissuer, presents its Year 2 financial statements with Yea
 U.S. practice usually presents comparative financial statements, complete statements for each period, and the auditor's opinion covers each period presented. When prior-period amounts appear only as comparative information within the current statements, the opinion addresses only the current period. The auditor does not ignore the prior-period amounts, though: it evaluates whether they are appropriately presented and agree with the statements they came from. That Honeycomb & Hollow also audited Year 1 does not change what the Year 2 opinion covers.
 
 </MultipleChoice>
+
+---
+
+## Summary {/* #summary */}
+
+| Topic | Key point |
+|---|---|
+| **Consistency matters** | A material change in accounting principle (including a change in depreciation method) or correction of a material misstatement in previously issued statements requires an emphasis-of-matter paragraph (nonissuers) or explanatory paragraph (issuers); estimate changes and reclassifications generally do not |
+| **How long the paragraph stays** | Retrospective change: year of change only; prospective change (such as depreciation method): continues until every period presented uses the new principle |
+| **Continuing auditor** | Updates the prior-period opinion; if the updated opinion differs from the original, adds an other-matter paragraph explaining the date, prior opinion, and substantive reasons |
+| **Predecessor auditor** | If reissued, predecessor reads current statements and gets management and successor letters; if not reissued, successor adds an other-matter paragraph without naming the predecessor |
+| **Prior period not audited** | Reviewed, compiled, or unaudited prior periods are described in an other-matter paragraph, and the opinion covers only the audited period |
+| **Initial audits** | Auditor must obtain evidence on opening balances (often by reviewing predecessor documentation plus current-year tests); an unresolved prior modification carries forward if still relevant and material |
 
 ---
 
@@ -507,7 +520,7 @@ Effective January 1, Year 2, Grizzly Industries, an issuer, makes a justified, m
 - Every year in which Grizzly uses straight-line depreciation
   > The paragraph is not permanent. It is needed only until the new principle is applied in all periods presented.
 
-A change in depreciation method is a change in estimate effected by a change in principle: it is accounted for prospectively but treated as a change in principle for the consistency evaluation, and for an issuer AS 2820 requires an explanatory paragraph. Because the change is not applied retrospectively, the paragraph stays in each later report until every period presented uses the new principle. Grizzly presents three years of income and cash flows, so the Year 3 report, which covers Years 1 through 3, still needs the paragraph, and the Year 4 report, which covers Years 2 through 4, does not.
+A change in depreciation method is a change in estimate effected by a change in principle: it is accounted for prospectively but treated as a change in principle for the consistency evaluation, and for an issuer PCAOB standards require an explanatory paragraph. Because the change is not applied retrospectively, the paragraph stays in each later report until every period presented uses the new principle. Grizzly presents three years of income and cash flows, so the Year 3 report, which covers Years 1 through 3, still needs the paragraph, and the Year 4 report, which covers Years 2 through 4, does not.
 
 </MultipleChoice>
 
@@ -516,7 +529,7 @@ A change in depreciation method is a change in estimate effected by a change in 
 In Year 2, Panda Industries, a nonissuer, properly restates its Year 1 statements, on which the same auditor had expressed an unmodified opinion, to correct a material error. Both years are now fairly stated. What should the report on the comparative statements include about Year 1?
 
 - [o] An opinion on restated Year 1, with an emphasis-of-matter paragraph
-  > The continuing auditor updates its opinion on the prior period, here on the restated statements, and AU-C 708 requires an emphasis-of-matter paragraph about the correction of a material misstatement in previously issued statements.
+  > The continuing auditor updates its opinion on the prior period, here on the restated statements, and AICPA auditing standards require an emphasis-of-matter paragraph about the correction of a material misstatement in previously issued statements.
 - The Year 1 opinion as originally issued, with no reference to the restatement
   > A continuing auditor updates its opinion on the prior period rather than repeating it. The Year 1 statements now presented are the restated ones, and the report must address the restatement.
 - An opinion on Year 2 only, since Year 1 was reported on last year

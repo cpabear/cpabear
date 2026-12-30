@@ -176,6 +176,15 @@ table | Examination | Review
 - @r2 We mostly | Test the numbers | __@r2a Ask and compare__
 - @r3 Assurance | __@r3a Reasonable__ | __@r3b Limited__
 - @r4 It says | __@r4a "In our opinion"__ | __@r4b* "Not aware of"__
+--- @rvr
+# Two rules for __@ti3 an attestation review__
+[left 38]
+image report 1:1 w=460
+[right]
+list plain
+- @ra __@ra2* Assertion-based only__: // no direct review
+- @rb The report includes an // __@rb2 informative summary__ of our work
+- @rc If it is materially wrong: // __@rc2=yellow qualified or adverse__
 --- @rd
 # The board has __@ti2 a choice__
 [left 38]
@@ -187,7 +196,7 @@ list plain
 - @x2 If an investor will rely on it, // __@x2a* an examination says more__
 ```
 
-What if the board wants to spend less? Then it can ask for a review, and [ti1] the report will say less. [r1] It works like [r1a] a review of financial statements. [r2] We mostly [r2a] ask questions, and compare numbers. [r3] So instead of [r3a] reasonable assurance, the board gets [r3b] limited assurance. [r4] And there's no opinion. Instead of [r4a] "in our opinion," the report says that we're [r4b] not aware of any material modifications that should be made to the schedule. [rd] It's the board's [ti2] choice. [x1] If it just wants some comfort for itself, [x1a] a review might be enough. [x2] If a big investor is going to rely on that number, [x2a] an examination says more. For most subjects, we can do either one. But not for all of them.
+What if the board wants to spend less? Then it can ask for a review, and [ti1] the report will say less. [r1] It works like [r1a] a review of financial statements. [r2] We mostly [r2a] ask questions, and compare numbers. [r3] So instead of [r3a] reasonable assurance, the board gets [r3b] limited assurance. [r4] And there's no opinion. Instead of [r4a] "in our opinion," the report says that we're [r4b] not aware of any material modifications that should be made to the schedule. [rvr] Keep two extra rules in mind for [ti3] an attestation review. [ra] First, it's [ra2] assertion-based only, so there's no direct review; management has to measure the schedule and provide an assertion. [rb] Second, the report includes an [rb2] informative summary of the work we performed, [rc] and for material misstatements that aren't corrected, it allows a [rc2] qualified or adverse conclusion. [rd] It's the board's [ti2] choice. [x1] If it just wants some comfort for itself, [x1a] a review might be enough. [x2] If a big investor is going to rely on that number, [x2a] an examination says more. For most subjects, we can do either one. But not for all of them.
 
 ## Three things nobody can review (never)
 

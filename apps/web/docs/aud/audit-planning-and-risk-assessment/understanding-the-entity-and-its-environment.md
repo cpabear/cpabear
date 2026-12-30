@@ -7,7 +7,7 @@ description: "Understanding the entity: industry, regulation, operations, accoun
 
 <Picture name="ask-the-mechanic" />
 
-An auditor cannot judge what might be wrong in the financial statements without first knowing how the business makes money, what pressures it faces, and how its numbers are produced. AU-C 315 (as revised by SAS 145) and PCAOB AS 2110 require that understanding in every audit as the basis for identifying and assessing the risks of material misstatement. This chapter works from the outside in. It starts with the external factors that affect the entity, including the basic economic concepts the blueprint tests, then turns to internal factors such as ownership, governance under the Sarbanes-Oxley Act, strategy, and the use of technology. It closes with accounting policies, internal control and the IT environment, business processes, and the sources the auditor draws on.
+An auditor cannot judge what might be wrong in the financial statements without first knowing how the business makes money, what pressures it faces, and how its numbers are produced. Both AICPA auditing standards (GAAS) and PCAOB standards require that understanding in every audit as the basis for identifying and assessing the risks of material misstatement. This chapter works from the outside in. It starts with the external factors that affect the entity, including the basic economic concepts the blueprint tests, then turns to internal factors such as ownership, governance under the Sarbanes-Oxley Act, strategy, and the use of technology. It closes with accounting policies, internal control and the IT environment, business processes, and the sources the auditor draws on.
 
 ---
 
@@ -309,15 +309,27 @@ For issuers, part of the understanding is the entity's responsibilities under th
 | **301** | The audit committee consists of independent directors, is directly responsible for appointing, compensating, and overseeing the auditor, and sets up procedures for handling complaints, including confidential reports from employees (whistleblowers) |
 | **302** | The CEO and CFO certify each annual and quarterly report: that, based on their knowledge, it contains no material misstatement and the statements fairly present the company's position, and that they are responsible for disclosure controls and internal control and have disclosed significant deficiencies and fraud to the auditor and audit committee |
 | **402** | Personal loans to directors and executive officers are generally prohibited |
-| **404** | Management reports annually on the effectiveness of internal control over financial reporting (404(a)); for larger public companies, the auditor also attests to it (404(b)) |
+| **404** | Management reports annually on the effectiveness of internal control over financial reporting (404(a)); for accelerated and large accelerated filers (not non-accelerated filers or emerging growth companies), the auditor also attests to it (404(b)) |
 | **406** | The company discloses whether it has a code of ethics for its senior financial officers, and if not, why not |
 | **407** | The company discloses whether its audit committee includes at least one financial expert, and if not, why not |
+| **806** | Protects whistleblowers by prohibiting public companies and their contractors from retaliating against employees who report suspected securities fraud |
+| **906** | Requires a separate CEO and CFO criminal certification with periodic financial reports, carrying criminal fines and prison terms for knowing or willful violations |
 
 <Picture name="clubhouse" />
 
 An honest report on weak controls is not enough: the company has to fix them. In January 2019, the SEC [charged four companies](https://www.sec.gov/news/press-release/2019-6) for reporting material weaknesses in their internal control year after year without fixing them. Grupo Simec had done so for 10 years in a row, and Lifeway Foods for 9. An SEC official said, "Disclosure of material weaknesses is not enough without meaningful remediation." All four settled without admitting or denying the SEC's findings.
 
-The provisions that govern auditors themselves, such as the prohibited nonaudit services, are covered in [SEC, PCAOB, and Other Independence Rules](../ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules.md).
+Two exam distinctions around Sections 302 and 404 come up regularly. First, **timing**: **SOX Section 302** CEO and CFO certifications accompany **every quarterly (Form 10-Q) and annual (Form 10-K) report**, whereas **SOX Section 404** internal control reporting is required **annually** with Form 10-K. Second, **who needs an auditor attestation**: every issuer must include management's annual ICFR assessment under Section 404(a), but the independent auditor's ICFR attestation under **Section 404(b)** is required only for **accelerated filers and large accelerated filers**. **Non-accelerated filers** and **emerging growth companies (EGCs)** are exempt from Section 404(b), though they still file management's Section 404(a) report.
+
+#### Criminal Certifications (Section 906) and Whistleblower Protection (Section 806) {/* #sox-criminal-certifications-and-whistleblower-protection */}
+
+<Picture name="sox-civil-criminal" />
+
+While **SOX Section 302** imposes civil certification requirements enforced by the SEC, **SOX Section 906** adds a separate **criminal certification** that the CEO and CFO must provide with each periodic report containing financial statements. The officers certify that the report fully complies with the Securities Exchange Act and fairly presents, in all material respects, the company's financial condition and results of operations. A false Section 906 certification triggers steep criminal penalties: a **knowing** violation carries a fine of up to **\$1 million**, up to **10 years** in prison, or both, while a **willful** violation carries a fine of up to **\$5 million**, up to **20 years** in prison, or both.
+
+To encourage employees to surface fraud before it reaches investors, **SOX Section 806** establishes federal **whistleblower protection**. It prohibits public companies, as well as their officers, employees, contractors, subcontractors, and agents, from retaliating against (discharging, demoting, suspending, threatening, harassing, or discriminating against) an employee who lawfully reports suspected securities fraud or assists in an investigation. An employee who suffers retaliation may pursue remedies including **reinstatement** with the same seniority status, **back pay** with interest, and **special damages** such as litigation costs, expert witness fees, and reasonable attorney fees. Section 806 pairs with Section 301's anonymous audit committee complaint channel to strengthen the company's control environment.
+
+The provisions that govern auditors themselves, such as the prohibited nonaudit services under SOX Section 201, are covered in [SEC, PCAOB, and Other Independence Rules](../ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules.md).
 
 <MultipleChoice id="MCQ-AUD-00204">
 
@@ -415,7 +427,7 @@ Business risk is broader than the risk of material misstatement, and the auditor
 
 ### Measures Used to Assess Financial Performance {/* #measures-used-to-assess-financial-performance */}
 
-AU-C 315 also requires the auditor to understand the **measures used, internally and externally, to assess the entity's financial performance**. Inside the entity, these include key performance indicators, budgets and variance analyses, segment and divisional reports, and the targets behind incentive pay. Outside it, analysts' forecasts, credit rating agencies, lenders' debt covenants, and comparisons with competitors all judge the entity by its numbers.
+Auditing standards also require the auditor to understand the **measures used, internally and externally, to assess the entity's financial performance**. Inside the entity, these include key performance indicators, budgets and variance analyses, segment and divisional reports, and the targets behind incentive pay. Outside it, analysts' forecasts, credit rating agencies, lenders' debt covenants, and comparisons with competitors all judge the entity by its numbers.
 
 The purpose is not to judge how well management runs the business but to see the **pressure** the measures create. People manage what they are measured on, and a target that is hard to reach may push management to improve the business or to misstate the financial statements. A measure can also show unexpected results or trends that the auditor should ask about, such as a division that lands exactly on budget every quarter. Understanding the measures therefore helps the auditor identify risks of material misstatement, including risks due to fraud.
 
@@ -489,17 +501,17 @@ The auditor considers whether the entity's accounting policies are appropriate f
 
 ## Internal Control and the IT Environment {/* #internal-control-and-the-it-environment */}
 
-The auditor obtains an understanding of the entity's **system of internal control**, organized around the five COSO components (covered in detail in the [COSO Framework](../internal-control/coso-framework.md) chapter). SAS 145 distinguishes what the auditor does for each:
+The auditor obtains an understanding of the entity's **system of internal control**, organized around the five COSO components (covered in detail in the [COSO Framework](../internal-control/coso-framework.md) chapter). AICPA auditing standards distinguish what the auditor does for each:
 
 - **Control environment, the entity's risk assessment process, and its process for monitoring controls**: the auditor understands them and evaluates whether they are appropriate for the entity's circumstances. Weaknesses here are often financial statement level risks.
 - **Information system and communication**: the auditor understands how significant transactions are initiated, recorded, processed, and reported, including the IT involved, and how the entity communicates responsibilities, then evaluates whether the system appropriately supports the preparation of the financial statements.
-- **Control activities**: the auditor identifies the controls that address risks at the assertion level: controls over significant risks, controls over journal entries, controls the auditor plans to test, and any others the auditor judges appropriate. (Before SAS 145, these were called "controls relevant to the audit.") For each one, the auditor **evaluates its design** and **determines whether it has been implemented**.
+- **Control activities**: the auditor identifies the controls that address risks at the assertion level: controls over significant risks, controls over journal entries, controls the auditor plans to test, and any others the auditor judges appropriate (formerly called "controls relevant to the audit"). For each one, the auditor **evaluates its design** and **determines whether it has been implemented**.
 
 <Picture name="ceo-cfo-sign" />
 
 Controls that operate across the whole organization rather than within one process are often called **entity-level controls**. Examples are the tone at the top and code of conduct, audit committee oversight, the risk assessment process, controls over management override, the period-end financial reporting process, and monitoring by internal audit. Most entity-level controls work indirectly, by making the process-level controls more reliable, so a weakness in them tends to affect many assertions at once. A few, such as a detailed monthly review of results by location, can be precise enough to catch a misstatement in a specific account.
 
-The auditor also understands the **IT environment**: the IT applications that produce financial information, the supporting infrastructure (including cloud and hosted systems), and the IT processes for managing access, program changes, and operations. From that, the auditor identifies the **risks arising from the use of IT** and the **IT general controls** that address them, and evaluates the design and implementation of those IT general controls as well.
+The auditor also understands the **IT environment**: the IT applications that produce financial information, the supporting infrastructure (including cloud and hosted systems), any automated or AI tools used in financial reporting, and the IT processes for managing access, program changes, and operations. From that, the auditor identifies the **risks arising from the use of IT** and the **IT general controls** that address them, and evaluates the design and implementation of those IT general controls as well. For detailed coverage of IT general controls, automated application controls, and evaluating the reliability of system-generated data and AI-assisted outputs, see [Information Technology Controls](../internal-control/information-technology-controls.md) and [Reliability of Data and Information](../audit-evidence-and-procedures/reliability-of-data-and-information.md).
 
 :::caution
 
@@ -518,9 +530,9 @@ The auditor of Grizzly Inc., a nonissuer, plans a fully substantive approach and
 - Document them without evaluating them, because no reliance is planned
   > The understanding of internal control is required on every audit, and for identified controls it includes evaluating their design and implementation whether or not the auditor relies on them.
 - [o] Evaluate their design and determine whether they are implemented
-  > For each identified control, AU-C 315 requires the auditor to evaluate its design and determine whether it has been implemented, on every audit.
+  > For each identified control, AICPA auditing standards require the auditor to evaluate its design and determine whether it has been implemented, on every audit.
 
-Under AU-C 315, as revised by SAS 145, the auditor identifies the controls that address risks of material misstatement at the assertion level, including controls over significant risks and over journal entries, and for each one evaluates its design and determines whether it has been implemented. That requires more than inquiry: observation, inspection, or a walkthrough. Testing operating effectiveness is a separate step, required only when the auditor plans to rely on the controls or when substantive procedures alone cannot provide sufficient appropriate evidence.
+Under AICPA auditing standards, the auditor identifies the controls that address risks of material misstatement at the assertion level, including controls over significant risks and over journal entries, and for each one evaluates its design and determines whether it has been implemented. That requires more than inquiry: observation, inspection, or a walkthrough. Testing operating effectiveness is a separate step, required only when the auditor plans to rely on the controls or when substantive procedures alone cannot provide sufficient appropriate evidence.
 
 </MultipleChoice>
 
@@ -597,7 +609,7 @@ The understanding comes from many sources: inquiries of management and others, p
 
 <Picture name="notes" />
 
-On a recurring audit, much of what the auditor knows about the client comes from earlier work: prior-year audit documentation, the results of last year's procedures, the misstatements found and whether they were corrected, and the firm's own client continuance procedures. AU-C 315 lets the auditor draw on this information, with three requirements:
+On a recurring audit, much of what the auditor knows about the client comes from earlier work: prior-year audit documentation, the results of last year's procedures, the misstatements found and whether they were corrected, and the firm's own client continuance procedures. AICPA auditing standards let the auditor draw on this information, with three requirements:
 
 - The auditor considers whether information obtained in the firm's **acceptance or continuance** procedures is relevant to identifying and assessing risks.
 - If the engagement partner has performed **other engagements** for the entity, such as a tax engagement, the partner considers whether information from that work is relevant.
@@ -614,13 +626,13 @@ Honeycomb & Hollow LLP is beginning its third audit of Polar Inc., a nonissuer. 
 - Carry it forward unchanged, since the controller says nothing changed
   > Inquiry alone does not show that last year's understanding still holds. The auditor must evaluate whether it remains relevant and reliable, usually with inquiry combined with other procedures, such as a walkthrough.
 - [o] Use it after evaluating whether it remains relevant and reliable
-  > AU-C 315 allows the auditor to use information from previous audits once it has evaluated whether that information remains relevant and reliable as audit evidence for the current audit.
+  > AICPA auditing standards allow the auditor to use information from previous audits once it has evaluated whether that information remains relevant and reliable as audit evidence for the current audit.
 - Set it aside, since evidence from a prior audit can never be used
   > Information from previous audits can be used. It is a good starting point, as long as the auditor evaluates whether it is still relevant and reliable.
 - Use it only if the sales controls are tested for operating effectiveness
   > Testing operating effectiveness is a separate step, required only if the auditor plans to rely on the controls. It is not a condition for using last year's understanding.
 
-On a recurring audit, the auditor may use information from previous audits and its previous experience with the entity, but AU-C 315 requires it first to evaluate whether that information remains relevant and reliable for the current audit. A controller's statement that nothing changed is a start, but the auditor usually confirms it with other procedures, such as a walkthrough of the current year's process. The auditor also considers information from the firm's continuance procedures and from any other engagements the engagement partner has performed for Polar.
+On a recurring audit, the auditor may use information from previous audits and its previous experience with the entity, but AICPA auditing standards require it first to evaluate whether that information remains relevant and reliable for the current audit. A controller's statement that nothing changed is a start, but the auditor usually confirms it with other procedures, such as a walkthrough of the current year's process. The auditor also considers information from the firm's continuance procedures and from any other engagements the engagement partner has performed for Polar.
 
 </MultipleChoice>
 
@@ -634,7 +646,7 @@ On a recurring audit, the auditor may use information from previous audits and i
 | **External factors** | Industry, regulation, economy, technology, supply chain, environment |
 | **Economic concepts** | Supply and demand, elasticity, marginal revenue equals marginal cost, business cycle phases, leading, coincident, and lagging indicators |
 | **Internal factors** | Operations, ownership and governance, investments and financing, accounting policies, strategies, technology and AI |
-| **SOX governance** | Audit committee (301), certifications (302), executive loans (402), internal control reporting (404), code of ethics (406), financial expert (407) |
+| **SOX governance** | Audit committee (301), civil certifications (302), executive loans (402), internal control reporting (404), code of ethics (406), financial expert (407), whistleblower protection (806), criminal certifications (906) |
 | **Internal control** | Understand all components, including entity-level controls; evaluate design and implementation of identified controls and the related ITGCs |
 | **Business processes and walkthroughs** | Follow one transaction from initiation to reporting to confirm the understanding and evaluate the controls; see [Business Processes and Walkthroughs](../internal-control/business-processes-and-walkthroughs.md) |
 

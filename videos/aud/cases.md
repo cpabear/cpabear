@@ -1361,7 +1361,7 @@ Use the two together: the same question, two answers. Both are public companies,
 
 Berkshire Hathaway, the lead in the plan, is weaker: its form shows five other firms, each under 5% of the hours.
 
-## 8.12 A group audit under SAS 149
+## 8.12 Planning and checking a group audit
 
 ### Deloitte's firm in China: the clients picked their own samples (logo: deloitte)
 - What happened: Deloitte's U.S. firm audits American companies that do business in China, and had Deloitte's firm in China audit those parts. In 2022, the SEC found that staff at the Chinese firm had asked clients to pick the items to be tested, and to fill in the papers that showed the testing. It found this in 12 audits: 9 done for the U.S. firm, and 3 of the Chinese firm's own. In one of the 9, it happened at least 21 times, across 18 accounts. The U.S. firm had relied on the work for its opinions. The Chinese firm paid $20 million.

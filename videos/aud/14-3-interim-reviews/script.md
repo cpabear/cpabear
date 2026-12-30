@@ -63,7 +63,7 @@ list numbers
 - @f2 Last year's statements were __@f2a audited__
 - @f3 The quarter uses __@f3a the same accounting rules__ as the year
 note @y1 If one of those is missing ;; It is __@y1a=yellow* another kind of review__, under other standards
-small AICPA standards (AU-C 930), for a company that is not public
+small AICPA auditing standards, for a company that is not public
 --- @why
 # Comparing works if you know __@ti3 what is normal__
 [left 38]

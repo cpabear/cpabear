@@ -13,7 +13,7 @@ Inventory is often one of the largest assets on the balance sheet, and it is har
 
 ## Observing the Physical Count {/* #observing-the-physical-count */}
 
-When inventory is material, AU-C 501 (and PCAOB AS 2510 for issuers) requires the auditor to obtain evidence about its **existence and condition** by **attending the physical count**, unless that is impracticable, and by performing procedures on the final inventory records to confirm that they reflect the count results.
+When inventory is material, AICPA auditing standards (GAAS) and PCAOB standards (for issuers) require the auditor to obtain evidence about its **existence and condition** by **attending the physical count**, unless that is impracticable, and by performing procedures on the final inventory records to confirm that they reflect the count results.
 
 <Picture name="drugstore" />
 
@@ -96,7 +96,7 @@ In March, Year 2, an auditor is engaged to audit the December 31, Year 1, financ
 - [o] Observe a current count and test the transactions back to year-end
   > When attending the count is impracticable, the auditor performs alternative procedures. Observing a count now and testing the receipts and shipments in between can provide evidence about year-end quantities.
 
-An auditor engaged after year-end cannot attend the year-end count, so attendance is impracticable. AU-C 501 then requires alternative procedures that provide evidence about the existence and condition of the inventory, such as observing a current count and reconciling it back to the year-end quantities through the intervening transactions, or examining documentation of later sales of specific items that were on hand at year-end. Kodiak's perpetual records make the rollback practical. Only if no alternative procedure provides sufficient appropriate evidence does the auditor have a scope limitation, which leads to a qualified opinion or a disclaimer.
+An auditor engaged after year-end cannot attend the year-end count, so attendance is impracticable. AICPA auditing standards (GAAS) then require alternative procedures that provide evidence about the existence and condition of the inventory, such as observing a current count and reconciling it back to the year-end quantities through the intervening transactions, or examining documentation of later sales of specific items that were on hand at year-end. Kodiak's perpetual records make the rollback practical. Only if no alternative procedure provides sufficient appropriate evidence does the auditor have a scope limitation, which leads to a qualified opinion or a disclaimer.
 
 </MultipleChoice>
 
@@ -119,7 +119,7 @@ Test counts run in two directions. Starting from the goods on the floor and trac
 
 ### Rolling an Early Count Forward {/* #rolling-an-early-count-forward */}
 
-A count before year-end saves time at the busiest point of the year, but it is only as good as the records that carry it to year-end. It suits an entity whose controls over receiving, shipping, and the perpetual records are effective, with a short gap between the count and the balance sheet date. The weaker those controls and the longer the gap, the more the auditor will want the count at or near year-end. Whenever the count is early, AU-C 501 requires the auditor to obtain evidence that the changes in inventory between the count date and year-end were properly recorded.
+A count before year-end saves time at the busiest point of the year, but it is only as good as the records that carry it to year-end. It suits an entity whose controls over receiving, shipping, and the perpetual records are effective, with a short gap between the count and the balance sheet date. The weaker those controls and the longer the gap, the more the auditor will want the count at or near year-end. Whenever the count is early, AICPA auditing standards (GAAS) require the auditor to obtain evidence that the changes in inventory between the count date and year-end were properly recorded.
 
 The usual tool is a **rollforward**: inventory at the count, plus purchases received between the count and year-end, less the cost of goods shipped in the same period, should equal year-end inventory. The auditor vouches a sample of the purchases and shipments in the gap to receiving reports, shipping documents, and invoices, tests cutoff at both ends of the gap, and investigates any difference between the rollforward and the year-end records.
 
@@ -174,7 +174,7 @@ Some inventory sits outside the entity's own facilities: in a public warehouse, 
 - **Requesting confirmation** from the third party of the quantities and condition of goods held for the entity.
 - **Performing inspection or other procedures**, such as attending the third party's count, reviewing a SOC 1 report or another auditor's report on the warehouse's controls, or examining warehouse receipts.
 
-Confirmation is strongest when the third party is independent and reputable. If the custodian is related to the entity, or the inventory is a large part of total assets, the auditor usually adds procedures beyond the confirmation. If the warehouse receipts have been pledged as collateral, the auditor may also confirm with the lender.
+Confirmation is strongest when the third party is independent and reputable. When the custodian is related to the entity, or when inventory held by third parties represents a significant proportion of **current assets or total assets**, confirmation alone is not enough and the auditor adds supplemental procedures (such as attending a count at the warehouse, evaluating a SOC 1 or other auditor's report on the warehouse's controls, or examining warehouse receipts). If the warehouse receipts have been pledged as collateral, the auditor may also confirm with the lender.
 
 <Picture name="bag-scale" />
 
@@ -403,7 +403,7 @@ Because cost of sales equals beginning inventory plus purchases minus ending inv
 
 ### Opening Inventory in a First-Year Audit {/* #opening-inventory-in-a-first-year-audit */}
 
-Cost of sales depends on two inventory balances, not one. In a first-year audit, the auditor did not observe the count at the beginning of the year, yet an error in opening inventory flows straight into this year's cost of sales and net income. AU-C 510 requires the auditor to obtain sufficient appropriate evidence about whether the opening balances contain misstatements that materially affect the current period's financial statements.
+Cost of sales depends on two inventory balances, not one. In a first-year audit, the auditor did not observe the count at the beginning of the year, yet an error in opening inventory flows straight into this year's cost of sales and net income. AICPA auditing standards (GAAS) require the auditor to obtain sufficient appropriate evidence about whether the opening balances contain misstatements that materially affect the current period's financial statements.
 
 <Picture name="old-folder" />
 
@@ -434,7 +434,7 @@ The predecessor auditor of Panda Industries observed the prior-year inventory co
 - [o] Reviewing the predecessor's working papers on the prior-year count
   > The predecessor observed the count that produced the opening balance, and its working papers on that count are evidence the auditor can review.
 
-In a first-year audit, AU-C 510 requires the auditor to obtain evidence that the opening balances do not contain misstatements that materially affect the current period. Because opening inventory flows into this year's cost of sales, it matters even though the auditor observes only the year-end count. Reviewing the predecessor auditor's working papers on the prior-year count is a direct source of that evidence. The auditor can also test the prior-year records or observe a current count and reconcile it back to the opening quantities.
+In a first-year audit, AICPA auditing standards (GAAS) require the auditor to obtain evidence that the opening balances do not contain misstatements that materially affect the current period. Because opening inventory flows into this year's cost of sales, it matters even though the auditor observes only the year-end count. Reviewing the predecessor auditor's working papers on the prior-year count is a direct source of that evidence. The auditor can also test the prior-year records or observe a current count and reconcile it back to the opening quantities.
 
 </MultipleChoice>
 

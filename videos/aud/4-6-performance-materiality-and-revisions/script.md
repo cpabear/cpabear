@@ -314,13 +314,13 @@ Here's a real one, where both numbers moved. [m0] {M&S|M and S} is a British cha
 
 ```screen
 # The file keeps __@ti1 the old numbers, too__
-doc Workpaper: materiality, revised ;; Grizzly Inc., Year 1, as __@au AU-C 320__ asks
+doc Workpaper: materiality, revised ;; Grizzly Inc., Year 1, under __@au AICPA standards__
 - @w1 In October: materiality $200,000 | We test with __@w1b $140,000__
 - @w2 In February: materiality $150,000 | We test with __@w2b $105,000__
 - @w3 Why we changed it | __@w3b* Lost its biggest customer__
 - @w4 Why 70% | __@w4b Many mistakes in last year's audit__
 - @w5 Related party transactions | $20,000
-- @w6 Clearly trivial (AU-C 450) | Under __@w6b $7,500__, was $10,000
+- @w6 Clearly trivial | Under __@w6b $7,500__, was $10,000
 --- @w7
 # Management __@w7b=yellow does not approve__ the numbers
 [left 38]
@@ -338,7 +338,7 @@ text @u2 A weakness in controls that could // reasonably __@u2b let a material m
 text @u3 It is the __@u3b same materiality__ // as for the financial statements
 ```
 
-Last, we write it down. [au] AU-C 320 asks for each number, and the reasons behind it. [w1] So the page has October, with [w1b] $140,000, [w2] and it has February, with [w2b] $105,000. [ti1] You don't erase the old numbers. [w3] It says why we changed them: [w3b] Grizzly lost its biggest customer. [w4] It says [w4b] why we chose 70%. [w5] It has the number for related parties, [w6] and the clearly trivial amount, which is [w6b] lower now, too. [w7] Grizzly's management [w7b] doesn't approve any of this. [hid] If they knew that we test with [hid2] $105,000, [hid3] what size of mistake would they [hid4] hide? [pub] At a larger public company, we also give an opinion [ti2] on the controls. [u1] So is a weakness in them [u1b] a material weakness? [u2] It is if it could reasonably [u2b] let a material mistake through. [u3] And that's the [u3b] same number.
+Last, we write it down. [au] AICPA auditing standards ask for each number, and the reasons behind it. [w1] So the page has October, with [w1b] $140,000, [w2] and it has February, with [w2b] $105,000. [ti1] You don't erase the old numbers. [w3] It says why we changed them: [w3b] Grizzly lost its biggest customer. [w4] It says [w4b] why we chose 70%. [w5] It has the number for related parties, [w6] and the clearly trivial amount, which is [w6b] lower now, too. [w7] Grizzly's management [w7b] doesn't approve any of this. [hid] If they knew that we test with [hid2] $105,000, [hid3] what size of mistake would they [hid4] hide? [pub] At a larger public company, we also give an opinion [ti2] on the controls. [u1] So is a weakness in them [u1b] a material weakness? [u2] It is if it could reasonably [u2b] let a material mistake through. [u3] And that's the [u3b] same number.
 
 ## The whole thing on one screen (recap)
 

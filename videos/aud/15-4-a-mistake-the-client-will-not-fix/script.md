@@ -249,7 +249,7 @@ list
 timeline 0..10 pad=0
 - @g1 span gray 0..5 Before
 - @g3 span green 5..10 Now
-- @g2 5 w=560 __@g2a Periods ending December 15, 2021, or later__ ;; Statement on Standards for Accounting // and Review Services (SSARS) 25
+- @g2 5 w=560 __@g2a Periods ending December 15, 2021, or later__ ;; Revised AICPA review standards // (SSARSs)
 list
 - (x@g1) @g1 Before: we __@g1a weren't allowed to say it__
 - (v@g3) @g3 Now: __@g3a* an adverse conclusion__
@@ -264,7 +264,7 @@ list plain
 - @y3 So the AICPA dropped the rule: // __@y3a* not in the public interest__
 ```
 
-So when everything is wrong, can we just write, "These statements are [ti1] wrong"? In a compilation, no. [d0] We can describe [d0a] each mistake. [d1] But if we say it about the statements as a whole, that's like giving [d1a] an adverse opinion, [d2] and an opinion [d2a] takes an audit. [sr] [g1] In a review, for a long time, we [g1a] weren't allowed to say it either. [g2] That changed with SSARS 25, for periods ending on or after [g2a] December 15, 2021. [g3] [ti2] Now we can, and it's called [g3a] an adverse conclusion. It isn't an opinion, because it's still a review. [wy] Why did they change it? [y1] Before that, the accountant [y1a] could withdraw. [y2] But then the bank [y2a] might never find out what was wrong. So [ti3] who would tell it? [y3] The AICPA's committee decided that the old rule [y3a] wasn't in the public interest.
+So when everything is wrong, can we just write, "These statements are [ti1] wrong"? In a compilation, no. [d0] We can describe [d0a] each mistake. [d1] But if we say it about the statements as a whole, that's like giving [d1a] an adverse opinion, [d2] and an opinion [d2a] takes an audit. [sr] [g1] In a review, for a long time, we [g1a] weren't allowed to say it either. [g2] That changed under the revised SSARSs, for periods ending on or after [g2a] December 15, 2021. [g3] [ti2] Now we can, and it's called [g3a] an adverse conclusion. It isn't an opinion, because it's still a review. [wy] Why did they change it? [y1] Before that, the accountant [y1a] could withdraw. [y2] But then the bank [y2a] might never find out what was wrong. So [ti3] who would tell it? [y3] The AICPA's committee decided that the old rule [y3a] wasn't in the public interest.
 
 ## When we have to leave (quit)
 

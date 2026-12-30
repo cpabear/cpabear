@@ -7,13 +7,13 @@ description: "Auditing estimates: three ways to respond to the risk, specialists
 
 <Picture name="telescope" />
 
-Many amounts in a set of financial statements cannot be measured precisely. Management has to estimate them: the allowance for credit losses, warranty reserves, depreciation, inventory obsolescence, and the fair value of hard-to-price investments. Because an estimate rests on judgment and forecasts, it is a natural place for honest error and for management bias, and the exam expects you to recognize which estimates are risky and how the auditor tests them. This chapter follows the AICPA standard (AU-C 540, as revised by SAS 143) and notes where the PCAOB standard for issuers (AS 2501) takes the same approach. It covers why estimates carry risk, the three ways the auditor responds, how to handle contradictory evidence and specialists, and the signs of management bias.
+Many amounts in a set of financial statements cannot be measured precisely. Management has to estimate them: the allowance for credit losses, warranty reserves, depreciation, inventory obsolescence, and the fair value of hard-to-price investments. Because an estimate rests on judgment and forecasts, it is a natural place for honest error and for management bias, and the exam expects you to recognize which estimates are risky and how the auditor tests them. This chapter follows AICPA auditing standards (GAAS) for nonissuers and notes where PCAOB standards for issuers take the same approach. It covers why estimates carry risk, the three ways the auditor responds, how to handle contradictory evidence and specialists, and the signs of management bias.
 
 ---
 
 ## Why Estimates Carry Risk {/* #why-estimates-carry-risk */}
 
-AU-C 540 directs the auditor to look at three **inherent risk factors** when assessing an estimate:
+AICPA auditing standards (GAAS) direct the auditor to look at three **inherent risk factors** when assessing an estimate:
 
 - **Estimation uncertainty**: how precisely the amount can be measured at all. A warranty reserve for a product with ten years of claim history is far more predictable than a lawsuit's outcome.
 - **Complexity**: how complicated the method or data is, such as a credit loss model with dozens of inputs or a valuation that needs a specialist.
@@ -64,13 +64,13 @@ Polar Inc. reports the following four accounting estimates at December 31, Year 
 - [o] Fair value of a private company stake from unobservable inputs
   > A Level 3 fair value rests on unobservable inputs and a valuation model, so it is high in estimation uncertainty, complexity, and subjectivity.
 
-AU-C 540 directs the auditor to assess an estimate's inherent risk by considering estimation uncertainty, complexity, and subjectivity. The fair value of an investment measured with unobservable inputs scores high on all three, so it is the most susceptible to error and to management bias. The accrued utilities, the mature warranty reserve, and straight-line depreciation are routine. Because the auditor will not test controls, control risk is at the maximum for each estimate, and the risk of material misstatement equals inherent risk.
+AICPA auditing standards (GAAS) direct the auditor to assess an estimate's inherent risk by considering estimation uncertainty, complexity, and subjectivity. The fair value of an investment measured with unobservable inputs scores high on all three, so it is the most susceptible to error and to management bias. The accrued utilities, the mature warranty reserve, and straight-line depreciation are routine. Because the auditor will not test controls, control risk is at the maximum for each estimate, and the risk of material misstatement equals inherent risk.
 
 </MultipleChoice>
 
 ### Estimates That Are Significant Risks {/* #estimates-that-are-significant-risks */}
 
-Inherent risk is a matter of degree, and SAS 143 asks the auditor to place each estimate on a spectrum from lower to higher inherent risk. An estimate near the top of the spectrum, where estimation uncertainty, complexity, or subjectivity is severe, may be a **significant risk**, and that label brings three requirements an ordinary risk does not.
+Inherent risk is a matter of degree, and AICPA auditing standards (GAAS) ask the auditor to place each estimate on a spectrum from lower to higher inherent risk. An estimate near the top of the spectrum, where estimation uncertainty, complexity, or subjectivity is severe, may be a **significant risk**, and that label brings three requirements an ordinary risk does not.
 
 First, the auditor identifies the controls that address the risk, evaluates their design, and determines whether they have been implemented, even if it does not plan to rely on them. Second, if the auditor does plan to rely on those controls, it tests their operating effectiveness in the current period; evidence from earlier audits is not enough. Third, if the auditor's response consists only of substantive procedures, those procedures must include **tests of details**. Substantive analytical procedures alone cannot answer a significant risk.
 
@@ -99,7 +99,7 @@ An estimate near the top of the spectrum of inherent risk may be a significant r
 
 ## Three Ways to Respond {/* #three-ways-to-respond */}
 
-The auditor's further procedures for an estimate use one or more of three approaches. For a high-risk estimate, the auditor often combines them to obtain more persuasive evidence. PCAOB AS 2501 lists the same three for issuers, in its own words: testing the company's process, developing an independent expectation, and evaluating evidence from events or transactions after the measurement date.
+The auditor's further procedures for an estimate use one or more of three approaches. For a high-risk estimate, the auditor often combines them to obtain more persuasive evidence. PCAOB standards list the same three for issuers, in their own words: testing the company's process, developing an independent expectation, and evaluating evidence from events or transactions after the measurement date.
 
 ```drawing
 # Three ways to test an estimate, and the PCAOB's name for each
@@ -138,7 +138,7 @@ The auditor of Grizzly Industries has a specialist replace the 12% discount rate
 - Performing a retrospective review of the prior year's estimate
   > A retrospective review compares last year's estimate with how it turned out, to assess management's process and look for bias. It does not produce a current-year amount.
 
-Under AU-C 540, as revised by SAS 143, the auditor responds to the risks in an estimate by obtaining evidence from events up to the report date, testing how management made the estimate, developing an auditor's point estimate or range, or a combination. The auditor's point estimate can come from a different model or from management's model run with the auditor's own assumptions or data. Because the specialist substituted an independently developed discount rate and computed a separate value, the procedure develops a point estimate. The auditor remains responsible for the conclusion when a specialist does the work.
+Under AICPA auditing standards (GAAS), the auditor responds to the risks in an estimate by obtaining evidence from events up to the report date, testing how management made the estimate, developing an auditor's point estimate or range, or a combination. The auditor's point estimate can come from a different model or from management's model run with the auditor's own assumptions or data. Because the specialist substituted an independently developed discount rate and computed a separate value, the procedure develops a point estimate. The auditor remains responsible for the conclusion when a specialist does the work.
 
 </MultipleChoice>
 
@@ -273,7 +273,7 @@ Evidence from events up to the date of the auditor's report is useful when the e
 
 Management is expected to understand how uncertain each estimate is and to deal with that uncertainty in two ways: by choosing a point estimate that suits the range of possible outcomes, and by disclosing the uncertainty when the framework calls for it. Sometimes the evidence shows it has done neither. A company might simply book the number its model produces, without asking how different the outcome could be, and say nothing about the uncertainty in its notes.
 
-AU-C 540 tells the auditor what to do. First, the auditor **asks management** to do more: to perform further procedures to understand the uncertainty, to reconsider its point estimate, or to consider more disclosure, and then evaluates management's response. Second, only to the extent that the response still does not address the uncertainty, the auditor **develops its own point estimate or range**, where it can. Third, the auditor evaluates whether management's failure is a deficiency in internal control and, if so, communicates it as AU-C 265 requires.
+AICPA auditing standards (GAAS) tell the auditor what to do. First, the auditor **asks management** to do more: to perform further procedures to understand the uncertainty, to reconsider its point estimate, or to consider more disclosure, and then evaluates management's response. Second, only to the extent that the response still does not address the uncertainty, the auditor **develops its own point estimate or range**, where it can. Third, the auditor evaluates whether management's failure is a deficiency in internal control and, if so, communicates it as auditing standards require.
 
 What the auditor's own work produces decides how any misstatement is measured. If the evidence supports a range, the misstatement runs to the nearest end of the range, as described above. If the evidence supports a **point estimate**, the whole difference between the auditor's point estimate and management's amount is a misstatement. If Bear Co. records a warranty reserve of \$300,000 and the evidence supports the auditor's point estimate of \$340,000, the reserve is understated by \$40,000.
 
@@ -290,7 +290,7 @@ Grizzly Industries records its allowance for credit losses at the amount its mod
 - Qualify the opinion because the estimate lacks sufficient support
   > Nothing prevents the auditor from obtaining evidence, and management has not yet been asked to address the problem. A modified opinion is premature.
 
-When the evidence shows that management has not taken appropriate steps to understand or address estimation uncertainty, AU-C 540 directs the auditor to ask management to perform further procedures to understand the uncertainty, reconsider its point estimate, or consider additional disclosure, and to evaluate the response. Only to the extent that the response does not address the uncertainty does the auditor develop its own point estimate or range. The auditor also evaluates whether a deficiency in internal control exists and, if so, communicates it as AU-C 265 requires.
+When the evidence shows that management has not taken appropriate steps to understand or address estimation uncertainty, AICPA auditing standards (GAAS) direct the auditor to ask management to perform further procedures to understand the uncertainty, reconsider its point estimate, or consider additional disclosure, and to evaluate the response. Only to the extent that the response does not address the uncertainty does the auditor develop its own point estimate or range. The auditor also evaluates whether a deficiency in internal control exists and, if so, communicates it as auditing standards require.
 
 </MultipleChoice>
 
@@ -382,11 +382,11 @@ A pattern can also run through the quarters. The [SEC's complaint](https://sec.g
 
 Indicators of possible bias do not, by themselves, make an estimate misstated. They do affect the auditor's risk assessment and the evaluation of whether the financial statements as a whole are free of material misstatement. If the bias appears intentional, the auditor considers whether it amounts to fraud.
 
-Suppose that Polar Inc.'s auditor has a range for each of four estimates and that overall materiality is \$100,000. Every one of management's amounts is inside its range, so none is a misstatement. But all four sit near the end that raises profit: the low end for the three reserves, since a smaller reserve means a smaller expense, and the high end for the investment, since a higher value means a gain. Together, they are \$125,000 away from the middles of the ranges, which is more than materiality:
+Suppose that Polar Inc.'s auditor has a range for each of four estimates and that overall materiality is \$100,000. Polar records \$200,000 for credit losses (auditor's range \$200,000 to \$260,000), \$310,000 for warranties (range \$300,000 to \$380,000), \$145,000 for slow-moving inventory (range \$140,000 to \$200,000), and \$790,000 for an investment (range \$700,000 to \$800,000). Every one of management's amounts is inside its range, so none is a misstatement. But all four sit near the end that raises profit: the low end for the three reserves, since a smaller reserve means a smaller expense, and the high end for the investment, since a higher value means a gain. Together, they are \$125,000 away from the middles of the ranges, which is more than materiality:
 
 ```drawing
 # All four of Polar's estimates lean toward a higher profit
-text: Four ranges, each with management's amount inside it and near the end that raises profit. Credit losses are $30,000 from the middle of the range, warranties $30,000, slow-moving inventory $25,000, and an investment $40,000. The total is $125,000.
+text: Four ranges, each with management's amount inside it and near the end that raises profit. Credit losses are recorded at $200,000 in a $200,000 to $260,000 range ($30,000 from the middle), warranties at $310,000 in a $300,000 to $380,000 range ($30,000 from the middle), slow-moving inventory at $145,000 in a $140,000 to $200,000 range ($25,000 from the middle), and an investment at $790,000 in a $700,000 to $800,000 range ($40,000 from the middle). The total is $125,000.
 slide: aud/11.4/four/3
 svg h=620
 <path d="M800 60V510" stroke="var(--quiet)" stroke-width="3" /><text x="800" y="36" text-anchor="middle">Middle of the range</text><text x="1660" y="36" text-anchor="end">From the middle</text>
@@ -466,7 +466,7 @@ Near the end of the audit of Bear Co., the auditor requests written representati
 - That the auditor selected the significant assumptions used
   > Management, not the auditor, selects the methods, assumptions, and data for its estimates and is responsible for them.
 - [o] That the methods, assumptions, and data are appropriate
-  > AU-C 540 requires written representations that the methods, significant assumptions, and data used in making the estimates are appropriate.
+  > AICPA auditing standards (GAAS) require written representations that the methods, significant assumptions, and data used in making the estimates are appropriate.
 
 To conclude on estimates, the auditor decides whether each significant estimate and its related disclosures are reasonable or misstated. It also obtains written representations from management that the methods, significant assumptions, and data used in making the estimates are appropriate under the framework. Those representations support, but do not replace, the evidence the auditor obtains about the estimates.
 

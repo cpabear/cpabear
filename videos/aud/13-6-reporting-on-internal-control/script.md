@@ -169,18 +169,11 @@ list
 note @res Every sale is in __@res2* the right year__ ;; So the statements are fair
 --- @both
 # Two opinions, and __@ti2 both are true__
-[left 50]
-doc Opinion on the // Financial Statements
-- @b1 ...the financial statements
-- @b1 __@b1b=line present fairly, in all__
-- @b1 __@b1b+0.4=line material respects__...
+[left 38]
+image icfr-two-opinions 1:1 w=480
 [right]
-doc Opinion on Internal Control // over Financial Reporting
-- @b2 ...because of the effect of
-- @b2 the material weakness... the
-- @b2 Company __@b2b=line has not maintained__
-- @b2 __@b2b+0.4=line effective internal control__...
-[full]
+note @b1 Opinion on the financial statements ;; Unqualified: "__@b1b* present fairly, // in all material respects__"
+note @b2 Opinion on internal control (ICFR) ;; Adverse: "__@b2b=yellow* has not maintained__ // effective internal control"
 text @k The numbers are right, and __@k2* a ship date can still change__
 --- @rep
 # One report, or __@ti3 two reports__

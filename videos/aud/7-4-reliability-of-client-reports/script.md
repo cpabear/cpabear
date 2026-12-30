@@ -228,7 +228,7 @@ So the last question is about bias. [y1] A change like this [ti1] can be right. 
 ```screen
 # Who looks after __@ti1 the tool__?
 [left 38]
-image servers 1:1 w=470
+image ai-black-box 1:1 w=470
 [right]
 list numbers
 - @b1 Who can change __@b1b its prompts and settings__?
@@ -271,7 +271,7 @@ list plain
 - @v1 A bank statement comes from outside, // but __@v1b=yellow the client sends it to you__
 - @v2 Ask how the company __@v2b got it, and kept it__
 - @v3 Test its controls over it, or test it: // __@v3b* compare it with the bank's own copy__
-small @v2 For public companies, PCAOB AS 1105, for years that begin on or after December 15, 2025
+small @v2 For public companies, under PCAOB standards
 ```
 
 You ask the same questions about information from outside, because outside doesn't [ti1] always mean reliable. [b1] A rate from the central bank [b2] is independent, and everybody uses it. [b3] So it [b3b] needs little checking. [b4] But what about a study that the company paid for? [b5] If its managers read the draft before it was finished, they could have changed it. [b6] So that one needs [b6b] a lot more checking. [via] And some things come from outside, but [ti2] through the company, [v1] like a bank statement that [v1b] the client sends you. [v2] For public companies, the PCAOB says to understand how the company [v2b] got it, and what it did with it. [v3] Then you test the controls over it, or you test if it was changed. For example, you [v3b] get the same statement from the bank, and compare.

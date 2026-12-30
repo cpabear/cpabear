@@ -9,7 +9,7 @@ description: "Audit documentation: what it must show, assembly and retention per
 
 If it is not documented, it was not done. That old saying is close to how the standards treat **engagement documentation** (the audit file, or workpapers). Documentation is the record of the procedures performed, the evidence obtained, and the conclusions reached, and it is the main support for the auditor's report. It is also what reviewers, inspectors, and courts look at later to decide whether the audit met the standards. This chapter explains what sufficient documentation looks like, the rules for assembling and retaining the file, what may change after the file is closed, and the differences between AICPA and PCAOB requirements, which the exam tests often.
 
-For nonissuers, the standard is **AU-C 230**. For issuers, it is **AS 1215**. Documentation can be on paper or electronic; the requirements are the same either way.
+AICPA auditing standards (GAAS) govern documentation for nonissuers, and PCAOB auditing standards govern it for issuers. Documentation can be on paper or electronic; the requirements are the same either way.
 
 ---
 
@@ -50,7 +50,7 @@ The documentation of Panda Industries' warranty reserve is brief because, the se
 - Panda's audit committee, which oversees the audit
   > The audit committee receives the auditor's required communications. The audit file is the auditor's record, and the standard for it looks to an experienced auditor.
 
-AU-C 230 requires documentation that would enable an experienced auditor, having no previous connection with the engagement, to understand the nature, timing, and extent of the procedures performed; their results and the evidence obtained; and the significant findings or issues, the conclusions reached, and the significant professional judgments made. An experienced auditor understands audit processes, the standards, the entity's business environment, and the relevant accounting and auditing issues. The senior's view that the team can explain the work if asked does not meet the standard.
+AICPA auditing standards require documentation that would enable an experienced auditor, having no previous connection with the engagement, to understand the nature, timing, and extent of the procedures performed; their results and the evidence obtained; and the significant findings or issues, the conclusions reached, and the significant professional judgments made. An experienced auditor understands audit processes, the standards, the entity's business environment, and the relevant accounting and auditing issues. The senior's view that the team can explain the work if asked does not meet the standard.
 
 </MultipleChoice>
 
@@ -133,7 +133,7 @@ To test sales cutoff for Bear Co., a staff accountant haphazardly selects 25 sal
 - The initials of the staff accountant who tested them and the date
   > The file must show who performed the work and when, but that is a separate requirement. It does not identify the items tested.
 
-AU-C 230 requires the auditor to record the identifying characteristics of the specific items tested, so that another auditor could find the same items, along with who performed the work and when, who reviewed it and when, and the conclusions reached. For a haphazard sample of sales, the invoice numbers and dates identify each item. A statement that 25 sales were tested, or their total, would not let anyone find them.
+AICPA auditing standards require the auditor to record the identifying characteristics of the specific items tested, so that another auditor could find the same items, along with who performed the work and when, who reviewed it and when, and the conclusions reached. For a haphazard sample of sales, the invoice numbers and dates identify each item. A statement that 25 sales were tested, or their total, would not let anyone find them.
 
 </MultipleChoice>
 
@@ -159,6 +159,17 @@ In auditing Ursa Security's allowance for credit losses, a significant risk, the
 Significant findings and issues include matters involving significant risks, results indicating that the financial statements could be materially misstated, circumstances that caused significant difficulty in applying procedures, and findings that could lead to a modified report. Ursa's allowance involves a significant risk and led to an audit adjustment. For such a matter, the file documents the basis for the conclusion, the alternatives considered (here, the alternative loss-rate scenarios), and any consultation with others (the credit risk specialists).
 
 </MultipleChoice>
+
+### Current File and Permanent File {/* #current-file-and-permanent-file */}
+
+Audit firms organize workpapers into two files based on how long the information stays relevant across engagements.
+
+| File | Purpose | Typical contents |
+|---|---|---|
+| **Current file** | Records work performed and evidence gathered for the **current year's** audit | Working trial balance, lead schedules, audit programs, confirmations, tests of balances and transactions, adjusting and reclassifying entries, management representation letter, and current-year memos |
+| **Permanent file** | Keeps information of **continuing significance** that carries forward to future audits | Articles of incorporation and bylaws, organizational charts, charts of accounts, long-term debt and lease agreements, bond indentures, pension plans, and multi-year contracts |
+
+Keeping permanent items in a separate file saves next year's team from collecting the same foundational documents every year, though the team still checks each year whether any permanent document was amended or replaced.
 
 ### What the File Need Not Contain {/* #what-the-file-need-not-contain */}
 
@@ -200,9 +211,15 @@ While reviewing the audit file for Ursa Security, a nonissuer, a newly hired man
 - No, because planning and the engagement terms need not be documented
   > Both must be documented. The point is that the audit plan and the signed engagement letter are that documentation, so a separate checklist adds nothing.
 
-AU-C 230 does not require the auditor to document every matter considered, and it is unnecessary to document separately, as in a checklist, compliance with matters that documents in the file already demonstrate. Ursa's documented audit plan demonstrates that the audit was planned, and the engagement letter signed by its CFO demonstrates that the terms were agreed. The checklist would duplicate what the file already shows.
+AICPA auditing standards do not require the auditor to document every matter considered, and it is unnecessary to document separately, as in a checklist, compliance with matters that documents in the file already demonstrate. Ursa's documented audit plan demonstrates that the audit was planned, and the engagement letter signed by its CFO demonstrates that the terms were agreed. The checklist would duplicate what the file already shows.
 
 </MultipleChoice>
+
+### Ownership and Confidentiality of Working Papers {/* #ownership-and-confidentiality-of-working-papers */}
+
+Working papers are the **property of the auditor**, not the client, even though they contain copies and summaries of the client's records. They cannot serve as a substitute for the client's own accounting records, and the auditor must adopt reasonable procedures to maintain their safe custody and confidentiality.
+
+Because working papers contain confidential client information, the auditor **may not disclose them to outside parties without the client's consent**, except under recognized professional and legal exceptions. Common exceptions include complying with a validly issued and enforceable **subpoena or summons**, submitting files for an authorized **peer review or PCAOB inspection**, or responding to an **AICPA, state board of accountancy, or regulatory ethics or disciplinary inquiry**. Allowing a successor auditor to review working papers is not one of those exceptions and still requires the client's authorization.
 
 ---
 
@@ -210,14 +227,14 @@ AU-C 230 does not require the auditor to document every matter considered, and i
 
 After the auditor's report is released, the team has a limited window to assemble the final audit file. The **report release date** is the date the auditor grants the entity permission to use the report. The deadline for completing the final file is the **documentation completion date**.
 
-| | AICPA (AU-C 230), nonissuers | PCAOB (AS 1215), issuers |
+| | AICPA (GAAS), nonissuers | PCAOB standards, issuers |
 |---|---|---|
 | **Documentation completion date** | No later than **60 days** after the report release date | No later than **14 days** after the report release date |
 | **Minimum retention period** | **5 years** from the report release date | **7 years** from the report release date |
 
 <Picture name="wrap-file" />
 
-The PCAOB window used to be 45 days. **AS 1000**, adopted in 2024, shortened it to 14 days for audits of fiscal years beginning on or after December 15, 2024. Firms that issued audit reports for 100 or fewer issuers in 2024 received one more year, so the 14-day rule applies to them for fiscal years beginning on or after December 15, 2025.
+The PCAOB window used to be 45 days. Updated PCAOB general auditing standards, adopted in 2024, shortened it to 14 days for audits of fiscal years beginning on or after December 15, 2024. Firms that issued audit reports for 100 or fewer issuers in 2024 received one more year, so the 14-day rule applies to them for fiscal years beginning on or after December 15, 2025.
 
 During the assembly period, the team performs administrative work: organizing and cross-referencing the file, signing off on completion checklists, and discarding superseded drafts. Assembly is not a time to perform new procedures or reach new conclusions. Firms may keep files longer than the minimums, and laws or regulators may require them to.
 
@@ -227,7 +244,7 @@ Retention means more than storing the file. Whether the file is on paper or elec
 
 A retention policy is no reason to destroy papers when an investigation is coming. In October 2001, with the SEC asking questions about Enron, its auditor, Arthur Andersen, told its people to follow the firm's document retention policy. What came next, in the [Supreme Court's words](https://www.law.cornell.edu/supct/html/04-368.ZO.html), was "substantial destruction of paper and electronic documents." The policy itself said that "in cases of threatened litigation, ... no related information will be destroyed." A jury convicted Andersen in 2002. In 2005, the Court unanimously reversed the conviction, because the jury had been told wrongly what the crime was.
 
-**Example:** Panda Industries, a private company, receives its audit report on March 15. Under AU-C 230, the team must complete the final file by May 14, 60 days later. If Polar Inc., an issuer, receives its report on the same day, its file must be complete by March 29.
+**Example:** Panda Industries, a private company, receives its audit report on March 15. Under GAAS, the team must complete the final file by May 14, 60 days later. If Polar Inc., an issuer, receives its report on the same day, its file must be complete by March 29.
 
 ```drawing
 # The PCAOB allows 14 days, and the AICPA allows 60
@@ -241,9 +258,11 @@ timeline -8..70 pad=0
 - span gray row=2 0..60 60 days
 ```
 
-:::caution
+:::caution[Watch the deadlines and retention periods]
 
-Watch the entity type. Nonissuer: **60 days and 5 years**. Issuer: **14 days and 7 years**. Older study materials still show 45 days for the PCAOB, which is no longer correct.
+- **Nonissuer audit workpapers (AICPA):** **60 days** to assemble, **5 years** minimum retention from the report release date.
+- **Issuer audit workpapers (PCAOB):** **14 days** to assemble (shortened from the former 45-day rule, which older study materials still show), **7 years** minimum retention from the report release date.
+- **Firm-level quality control documentation (amended PCAOB QC 1000):** Under the September 2026 amendments to QC 1000 (testable starting July 12, 2027), firm-level quality control documentation retention dropped from 7 years to **5 years**. Individual issuer audit engagement workpapers still require **7 years**.
 
 :::
 
@@ -252,13 +271,13 @@ Watch the entity type. Nonissuer: **60 days and 5 years**. Issuer: **14 days and
 The auditor's report on Honey Entertainment, a nonissuer, is dated March 2, Year 2. The auditor gave Honey permission to use it on March 9, and Honey sent the statements to its lenders on March 20. What is the latest date for assembling the final audit file?
 
 - March 23, Year 2
-  > This is 14 days after the report release date, the PCAOB's deadline for audits of issuers. Honey Entertainment is a nonissuer, so AU-C 230's 60 days applies.
+  > This is 14 days after the report release date, the PCAOB's deadline for audits of issuers. Honey Entertainment is a nonissuer, so the AICPA's 60-day rule applies.
 - April 23, Year 2
-  > This is 45 days after the report release date, the PCAOB's former deadline for issuer audits, which AS 1000 shortened to 14 days. It never applied to nonissuers.
+  > This is 45 days after the report release date, the PCAOB's former deadline for issuer audits before it was shortened to 14 days. It never applied to nonissuers.
 - May 1, Year 2
   > This counts 60 days from the date of the report, March 2. The period runs from the report release date, March 9, when the firm gave permission to use the report.
 - [o] May 8, Year 2
-  > AU-C 230 allows 60 days after the report release date: 22 days remain in March after March 9, then 30 in April and 8 in May.
+  > AICPA auditing standards allow 60 days after the report release date: 22 days remain in March after March 9, then 30 in April and 8 in May.
 
 The documentation completion date for an audit of a nonissuer is no later than 60 days after the report release date, which is the date the auditor grants the entity permission to use the report. Here that is March 9, not the report date (March 2) or the date Honey Entertainment sent the statements to its lenders (March 20). Sixty days after March 9, Year 2, is May 8, Year 2. For an issuer audit, the PCAOB would allow only 14 days.
 
@@ -269,21 +288,21 @@ The documentation completion date for an audit of a nonissuer is no later than 6
 The auditor of Polar Inc., an issuer, dated its report March 3, Year 2, gave Polar permission to use it on March 10, and completed the audit file on March 20. Until what date, at a minimum, must the auditor retain the documentation?
 
 - March 10, Year 7
-  > This applies the five-year minimum that AU-C 230 sets for nonissuer audits. Polar is an issuer, so AS 1215's seven years applies.
+  > This applies the five-year minimum that AICPA auditing standards set for nonissuer audits. Polar is an issuer, so the PCAOB's seven-year rule applies.
 - March 3, Year 9
   > This counts seven years from the report date. The retention period runs from the report release date, March 10.
 - [o] March 10, Year 9
-  > AS 1215 requires retention for seven years from the report release date, the date the firm gave Polar permission to use the report: March 10, Year 2, plus seven years.
+  > PCAOB auditing standards require retention for seven years from the report release date, the date the firm gave Polar permission to use the report: March 10, Year 2, plus seven years.
 - March 20, Year 9
   > This counts from the date the firm finished assembling the file. The retention period runs from the report release date.
 
-For an issuer audit, AS 1215 requires the firm to retain audit documentation for at least seven years from the report release date, which is the date the auditor grants the client permission to use the report. Polar's report release date is March 10, Year 2, so the documentation must be kept until at least March 10, Year 9. The file itself had to be complete within 14 days of release, by March 24, Year 2, a deadline the firm met. A nonissuer's file would be kept for at least five years.
+For an issuer audit, PCAOB auditing standards require the firm to retain audit documentation for at least seven years from the report release date, which is the date the auditor grants the client permission to use the report. Polar's report release date is March 10, Year 2, so the documentation must be kept until at least March 10, Year 9. The file itself had to be complete within 14 days of release, by March 24, Year 2, a deadline the firm met. A nonissuer's file would be kept for at least five years.
 
 </MultipleChoice>
 
 ### The Report Date and the Assembly Period {/* #the-report-date-and-the-assembly-period */}
 
-Assembly happens after the report is released, but most of the documentation has to be finished before the report is even dated. Under AU-C 700, the auditor's report is dated no earlier than the date on which the auditor has obtained sufficient appropriate audit evidence for the opinion, including evidence that the **audit documentation has been reviewed**, that all the statements that make up the financial statements, including the related notes, have been prepared, and that management has asserted that it takes responsibility for them. A file still waiting for the engagement partner's review cannot support a dated report.
+Assembly happens after the report is released, but most of the documentation has to be finished before the report is even dated. Under GAAS, the auditor's report is dated no earlier than the date on which the auditor has obtained sufficient appropriate audit evidence for the opinion, including evidence that the **audit documentation has been reviewed**, that all the statements that make up the financial statements, including the related notes, have been prepared, and that management has asserted that it takes responsibility for them. A file still waiting for the engagement partner's review cannot support a dated report.
 
 <Picture name="refile" />
 
@@ -317,7 +336,7 @@ For Polar Inc., a nonissuer, fieldwork ends on February 18, Year 2, the partner 
 - March 3, Year 2
   > This is the report release date, when the firm grants permission to use the report. The report may be dated earlier, and the release date starts the 60-day assembly period.
 
-AU-C 700 requires the report to be dated no earlier than the date on which the auditor has obtained sufficient appropriate evidence, including evidence that the audit documentation has been reviewed, that all the statements, including the related notes, have been prepared, and that management has asserted its responsibility for them. The last of these conditions was met on February 26, Year 2, so that is the earliest report date. The report release date of March 3, Year 2, starts the documentation completion period, which for a nonissuer ends 60 days later, on May 2, Year 2.
+AICPA auditing standards require the report to be dated no earlier than the date on which the auditor has obtained sufficient appropriate evidence, including evidence that the audit documentation has been reviewed, that all the statements, including the related notes, have been prepared, and that management has asserted its responsibility for them. The last of these conditions was met on February 26, Year 2, so that is the earliest report date. The report release date of March 3, Year 2, starts the documentation completion period, which for a nonissuer ends 60 days later, on May 2, Year 2.
 
 </MultipleChoice>
 
@@ -383,19 +402,19 @@ Eight months after the documentation completion date for Ursa Security, a noniss
 - [o] Add a memo on the discussion that shows when, by whom, and why it was added
   > After the documentation completion date, additions are allowed if they show when they were made, who made and reviewed them, and the specific reasons for them.
 - Leave the file as it is, because nothing may be added after that date
-  > The file is locked against deletions, not additions. AU-C 230 permits additions after the documentation completion date if they are properly identified.
+  > The file is locked against deletions, not additions. AICPA auditing standards permit additions after the documentation completion date if they are properly identified.
 - Add a memo on the discussion, dated as of the original report release date
   > Backdating the memo would misrepresent when it was written. An addition must show the date it was actually made.
 
-After the documentation completion date, AU-C 230 forbids deleting or discarding documentation before the end of the retention period, but it permits additions. Each addition must show when it was made, who made and reviewed it, and the specific reasons for it, and the original documentation stays in the file. Here the work was done but not clearly documented, so a dated memo describing the discussion and its conclusion is the appropriate response.
+After the documentation completion date, AICPA auditing standards forbid deleting or discarding documentation before the end of the retention period, but they permit additions. Each addition must show when it was made, who made and reviewed it, and the specific reasons for it, and the original documentation stays in the file. Here the work was done but not clearly documented, so a dated memo describing the discussion and its conclusion is the appropriate response.
 
 </MultipleChoice>
 
 ---
 
-## PCAOB Requirements Beyond AU-C 230 {/* #pcaob-requirements-beyond-au-c-230 */}
+## Additional PCAOB Documentation Requirements {/* #pcaob-requirements-beyond-au-c-230 */}
 
-The two standards share the experienced auditor test and most of the content requirements. The PCAOB adds several features worth knowing:
+AICPA and PCAOB documentation standards share the experienced auditor test and most of the content requirements. The PCAOB adds several features worth knowing:
 
 - **The 14-day and 7-year rules** described above.
 - **A presumption about undocumented work.** If the documentation does not show that a procedure was performed, evidence was obtained, or a conclusion was reached, the auditor must demonstrate with persuasive other evidence that it was. Oral explanation alone is not persuasive other evidence.
@@ -409,15 +428,15 @@ The two standards share the experienced auditor test and most of the content req
 Honeycomb & Hollow LLP audits Polar Inc., an issuer, and Panda Industries, a nonissuer. Which of the following documentation requirements applies to the Polar Inc. audit but not to the Panda Industries audit?
 
 - Recording the identifying characteristics of the specific items tested
-  > Both AU-C 230 and AS 1215 require the file to identify the items tested, so that another auditor could find them.
+  > Both AICPA and PCAOB auditing standards require the file to identify the items tested, so that another auditor could find them.
 - Recording who reviewed the work and the date of the review
-  > Both standards require the file to show who performed the work and who reviewed it, and when.
+  > Both sets of standards require the file to show who performed the work and who reviewed it, and when.
 - [o] Listing significant findings in an engagement completion document
-  > AS 1215 requires an engagement completion document that identifies all significant findings or issues, cross-referenced to the supporting workpapers. AU-C 230 has no such requirement.
+  > PCAOB auditing standards require an engagement completion document that identifies all significant findings or issues, cross-referenced to the supporting workpapers. GAAS has no such requirement.
 - Recording how information inconsistent with a final conclusion was addressed
-  > Both standards require the auditor to document information that is inconsistent with its final conclusion on a significant matter and how the inconsistency was addressed.
+  > Both sets of standards require the auditor to document information that is inconsistent with its final conclusion on a significant matter and how the inconsistency was addressed.
 
-AU-C 230 and AS 1215 share the experienced auditor test and most of the content requirements: the identifying characteristics of the items tested, who performed and reviewed the work and when, and how information inconsistent with a final conclusion on a significant matter was addressed. The PCAOB adds an engagement completion document that identifies all significant findings or issues, a 14-day documentation completion date and 7-year retention, a presumption that undocumented work was not performed, and requirements for documenting the work of other auditors.
+AICPA and PCAOB auditing standards share the experienced auditor test and most of the content requirements: the identifying characteristics of the items tested, who performed and reviewed the work and when, and how information inconsistent with a final conclusion on a significant matter was addressed. The PCAOB adds an engagement completion document that identifies all significant findings or issues, a 14-day documentation completion date and 7-year retention, a presumption that undocumented work was not performed, and requirements for documenting the work of other auditors.
 
 </MultipleChoice>
 
@@ -426,7 +445,7 @@ AU-C 230 and AS 1215 share the experienced auditor test and most of the content 
 A PCAOB inspector finds no documentation that the auditor of Grizzly Industries, an issuer, tested controls over payroll as planned. The senior remembers performing the tests and finding no exceptions. Under PCAOB auditing standards, which of the following is accurate?
 
 - [o] The firm must prove the tests were done with persuasive other evidence
-  > If the documentation does not show that a procedure was performed, AS 1215 requires the auditor to demonstrate with persuasive other evidence that it was.
+  > If the documentation does not show that a procedure was performed, PCAOB auditing standards require the auditor to demonstrate with persuasive other evidence that it was.
 - The senior's oral explanation is enough to show the tests were done
   > Oral explanation alone is not persuasive other evidence. It can clarify what the file shows but cannot replace documentation.
 - The firm may add a memo dated as of the report date describing the tests
@@ -434,7 +453,7 @@ A PCAOB inspector finds no documentation that the auditor of Grizzly Industries,
 - The firm may not offer any evidence once the file is complete
   > The presumption that undocumented work was not done can be overcome, but only with persuasive other evidence.
 
-AS 1215 presumes that work the documentation does not show was not performed. To overcome the presumption, the auditor must demonstrate with persuasive other evidence that the procedures were performed, the evidence was obtained, and appropriate conclusions were reached. The senior's recollection is an oral explanation, which on its own is not persuasive other evidence, and any memo added now must carry its actual date and the reason it was added.
+PCAOB auditing standards presume that work the documentation does not show was not performed. To overcome the presumption, the auditor must demonstrate with persuasive other evidence that the procedures were performed, the evidence was obtained, and appropriate conclusions were reached. The senior's recollection is an oral explanation, which on its own is not persuasive other evidence, and any memo added now must carry its actual date and the reason it was added.
 
 </MultipleChoice>
 
@@ -446,8 +465,9 @@ AS 1215 presumes that work the documentation does not show was not performed. To
 |---|---|
 | **Standard of sufficiency** | An experienced auditor with no previous connection could understand the procedures, results, significant findings, and significant judgments |
 | **Required elements** | Identifying characteristics of items tested, who performed and when, who reviewed and when, conclusions |
-| **Documentation completion date** | 60 days after report release (AICPA); 14 days (PCAOB, under AS 1000) |
-| **Retention** | 5 years (AICPA); 7 years (PCAOB), from the report release date |
+| **Files and ownership** | Current file (this year) vs. permanent file (continuing significance); working papers are the auditor's property and are confidential absent client consent or a recognized exception |
+| **Documentation completion date** | 60 days after report release (AICPA); 14 days (PCAOB) |
+| **Retention** | 5 years for nonissuer workpapers (AICPA); 7 years for issuer workpapers (PCAOB), vs. 5 years for firm-level QC documentation under amended QC 1000 |
 | **After completion** | Nothing deleted; additions show when, who, and why |
 | **PCAOB extras** | Presumption that undocumented work was not done; engagement completion document; documentation of other auditors' work |
 
@@ -477,15 +497,15 @@ Documentation is the main support for the auditor's report. It also helps the te
 A workpaper for Panda Industries' payroll test lists the employee number and pay date of each of the 25 paychecks tested, the staff accountant's initials and completion date, and the conclusion. The senior reviewed it but left no record of the review. What must be added to the workpaper?
 
 - The number of hours the staff accountant spent on the test
-  > Time spent may be tracked for billing or budgets, but AU-C 230 does not require it in the workpaper.
+  > Time spent may be tracked for billing or budgets, but GAAS does not require it in the workpaper.
 - Management's written approval of the workpaper's conclusion
   > The workpaper records the auditor's own work and conclusion. Management does not approve it.
 - The total dollar amount of the 25 paychecks tested
   > The employee numbers and pay dates already identify the items tested, so another auditor could find them. A total adds nothing the requirement calls for.
 - [o] Who reviewed it, and the date and extent of the review
-  > AU-C 230 requires the file to show who reviewed the audit work performed, and the date and extent of that review.
+  > AICPA auditing standards require the file to show who reviewed the audit work performed, and the date and extent of that review.
 
-For the audit procedures performed, AU-C 230 requires the auditor to record the identifying characteristics of the specific items tested, who performed the work and the date it was completed, who reviewed the work and the date and extent of the review, and the conclusions reached. Panda's workpaper has everything except the record of the senior's review, so the senior adds a sign-off showing who reviewed the work, when, and how extensively.
+For the audit procedures performed, AICPA auditing standards require the auditor to record the identifying characteristics of the specific items tested, who performed the work and the date it was completed, who reviewed the work and the date and extent of the review, and the conclusions reached. Panda's workpaper has everything except the record of the senior's review, so the senior adds a sign-off showing who reviewed the work, when, and how extensively.
 
 </MultipleChoice>
 
@@ -502,7 +522,7 @@ The engagement partner and the CFO of Bear Co., a nonissuer, disagree about bill
 - A written confirmation of the call signed by the committee chair
   > Nothing requires the other party to confirm a discussion. The auditor's own documentation of it is what the standard calls for.
 
-A disagreement with management over revenue recognition is a significant finding or issue, so the file documents the basis for the conclusion, the alternatives considered, and any consultation. AU-C 230 also requires documentation of discussions of significant findings or issues with management, those charged with governance, and others, including the matters discussed and when and with whom the discussions took place. Here that means the meetings with the CFO and the call with the audit committee chair.
+A disagreement with management over revenue recognition is a significant finding or issue, so the file documents the basis for the conclusion, the alternatives considered, and any consultation. AICPA auditing standards also require documentation of discussions of significant findings or issues with management, those charged with governance, and others, including the matters discussed and when and with whom the discussions took place. Here that means the meetings with the CFO and the call with the audit committee chair.
 
 </MultipleChoice>
 
@@ -519,7 +539,7 @@ The auditor of Grizzly Industries, an issuer, releases its report on March 2, Ye
 - [o] The March discard is permitted, but the April discard is not
   > March 12 falls within the 14-day assembly period for an issuer. April 10 is after the documentation completion date, when nothing may be deleted or discarded.
 
-For an issuer, AS 1215 requires the complete and final audit file to be assembled within 14 days after the report release date, here by March 16, Year 2. During that period, discarding superseded drafts is ordinary administrative work. After the documentation completion date, audit documentation must not be deleted or discarded before the end of the retention period; information may only be added, with a record of when, by whom, and why. The remaining draft therefore stays in the file.
+For an issuer, PCAOB auditing standards require the complete and final audit file to be assembled within 14 days after the report release date, here by March 16, Year 2. During that period, discarding superseded drafts is ordinary administrative work. After the documentation completion date, audit documentation must not be deleted or discarded before the end of the retention period; information may only be added, with a record of when, by whom, and why. The remaining draft therefore stays in the file.
 
 </MultipleChoice>
 
@@ -528,14 +548,14 @@ For an issuer, AS 1215 requires the complete and final audit file to be assemble
 Honeycomb & Hollow LLP released its report on the Year 1 financial statements of Polar Inc., an issuer, on March 10, Year 2. In Year 5, the firm moves its archived audit files, including Polar's, to a new document management system. Which of the following must the firm do with Polar's audit file?
 
 - [o] Keep the whole file secure and retrievable until at least March 10, Year 9
-  > AS 1215 requires retention for seven years from the report release date, and throughout that period the file must stay complete, protected from unauthorized change, and retrievable.
+  > PCAOB auditing standards require retention for seven years from the report release date, and throughout that period the file must stay complete, protected from unauthorized change, and retrievable.
 - Keep the whole file secure and retrievable until at least March 10, Year 7
-  > This applies the five-year minimum that AU-C 230 sets for nonissuers. Polar is an issuer, so seven years applies.
+  > This applies the five-year minimum that AICPA auditing standards set for nonissuers. Polar is an issuer, so seven years applies.
 - Keep only the engagement completion document and the report until March 10, Year 9
   > Documentation may not be deleted or discarded during the retention period. The whole file is retained, not a summary of it.
 - Move only the workpapers that support the opinion, and delete the rest
   > Nothing may be deleted from the file during the retention period, whatever the reason for the move.
 
-For an issuer, AS 1215 requires the firm to retain audit documentation for at least seven years from the report release date, so Polar's file must be kept until at least March 10, Year 9, and nothing in it may be deleted before then. Retention means more than storage: the firm's policies should keep the file confidential, protect it from unauthorized changes, for example with access controls and an audit trail, and make sure it can still be retrieved and read throughout the period, including after a move to a new system.
+For an issuer, PCAOB auditing standards require the firm to retain audit documentation for at least seven years from the report release date, so Polar's file must be kept until at least March 10, Year 9, and nothing in it may be deleted before then. Retention means more than storage: the firm's policies should keep the file confidential, protect it from unauthorized changes, for example with access controls and an audit trail, and make sure it can still be retrieved and read throughout the period, including after a move to a new system.
 
 </MultipleChoice>

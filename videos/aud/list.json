@@ -1070,7 +1070,7 @@
   },
   {
     "number": "8.12",
-    "title": "A group audit under SAS 149",
+    "title": "Planning and checking a group audit",
     "folder": "8-12-a-group-audit-under-sas-149",
     "type": "worked problem",
     "minutes": 10,
@@ -1247,7 +1247,7 @@
     "visual": "Year-end line on a calendar, with shipments and invoices on each side of it",
     "question": "MCQ-AUD-00684",
     "simulation": "TBS-AUD-00076",
-    "chapter": "Fraud Risk",
+    "chapter": "Auditing Receivables and Revenue",
     "sources": [
       "/textbook/aud/audit-planning-and-risk-assessment/fraud-risk#revenue-recognition-a-presumed-fraud-risk",
       "/textbook/aud/audit-planning-and-risk-assessment/fraud-risk#analytical-procedures-that-point-to-revenue-fraud",

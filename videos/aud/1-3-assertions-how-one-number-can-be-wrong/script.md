@@ -303,7 +303,7 @@ table If you worry about | You can
 --- @pc
 # The PCAOB has __@ti2 five groups__
 [left 38]
-image government 1:1 w=470
+image pcaob-board 1:1 w=470
 [right]
 list numbers
 - @p1 __@p1b Existence or occurrence__
@@ -311,7 +311,7 @@ list numbers
 - @p3 __@p3b Valuation or allocation__
 - @p4 __@p4b Rights and obligations__
 - @p5 __@p5b Presentation and disclosure__
-small @pc AS 1105, for public companies. // The AICPA's two lists are in AU-C 315
+small @pc PCAOB standards, for public companies. // The AICPA's two lists are in GAAS
 ```
 
 So here's what the exam wants you to do. It gives you a worry, and you pick [ti1] the test. [z1] Worried that something isn't real? [z1b] [z1c] Write to the customers, or go and count it. [z2] That it isn't theirs? [z2b] [z2c] Read the contracts. [z3] That something is missing? [z3b] Start [z3c] from the papers. For what a company owes, look at the bills that it paid after the year ended. [z4] That the amount is wrong? [z4b] See [z4c] who's late, and who has paid since. [z5] And for cutoff, [z5b] check the sales [z5c] in the days around the end of the year. [pc] And for a public company, the PCAOB sorts the same ideas into [ti2] five groups. [p1] [p1b] Existence or occurrence, [p2] [p2b] completeness, [p3] [p3b] valuation or allocation, [p4] [p4b] rights and obligations, [p5] and [p5b] presentation and disclosure.

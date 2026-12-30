@@ -7,7 +7,7 @@ description: "Risk assessment and the audit risk model: inherent, control, and d
 
 <Picture name="magnifier" />
 
-The modern audit is **risk-based**. Instead of testing everything equally, the auditor identifies where material misstatements are most likely and concentrates the work there. [Understanding the Entity and Its Environment](./understanding-the-entity-and-its-environment.md) described what the auditor learns about the entity; this chapter explains how the auditor turns that understanding into an assessment of risk. It covers the risk assessment procedures themselves, the audit risk model, inherent risk and the inherent risk factors introduced by SAS 145, control risk, significant risks, the "stand-back" requirement, and how the assessed risk sets the level of detection risk and the substantive work that follows. The AICPA standard is AU-C 315, as revised by SAS 145; the PCAOB standard is AS 2110.
+The modern audit is **risk-based**. Instead of testing everything equally, the auditor identifies where material misstatements are most likely and concentrates the work there. [Understanding the Entity and Its Environment](./understanding-the-entity-and-its-environment.md) described what the auditor learns about the entity; this chapter explains how the auditor turns that understanding into an assessment of risk. It covers the risk assessment procedures themselves, the audit risk model, inherent risk and the inherent risk factors, control risk, significant risks, the "stand-back" requirement, and how the assessed risk sets the level of detection risk and the substantive work that follows. Both AICPA auditing standards (GAAS) for nonissuers and PCAOB standards for issuers govern risk assessment, with a few key differences noted along the way.
 
 ---
 
@@ -42,7 +42,7 @@ Risk assessment procedures consist of inquiries of management and others, analyt
 
 <Picture name="board" />
 
-The engagement team discussion is the one risk assessment procedure the team performs among its own members. AU-C 315 requires the engagement partner and other key members of the team to discuss two things: how the applicable financial reporting framework applies to the entity's facts and circumstances, and how susceptible the entity's financial statements are to material misstatement, whether due to error or fraud. PCAOB AS 2110 requires a similar discussion in an issuer audit. The part of the discussion that deals with fraud is described in [Fraud Risk](./fraud-risk.md).
+The engagement team discussion is the one risk assessment procedure the team performs among its own members. AICPA auditing standards require the engagement partner and other key members of the team to discuss two things: how the applicable financial reporting framework applies to the entity's facts and circumstances, and how susceptible the entity's financial statements are to material misstatement, whether due to error or fraud. PCAOB standards require a similar discussion in an issuer audit. The part of the discussion that deals with fraud is described in [Fraud Risk](./fraud-risk.md).
 
 The point is to pool what the team knows. The partner and the more experienced members share their knowledge of the entity, each member sees how a risk in one area could affect the areas assigned to others, and specialists who attend, such as an IT auditor, add their own view. Not everyone has to be in the room: the engagement partner decides which matters to communicate to team members who were not part of the discussion. Nor is it a single event. The discussion comes early, because it helps identify the risks, and team members keep sharing information about risks as the audit goes on.
 
@@ -57,19 +57,19 @@ Before fieldwork on the audit of Grizzly Inc., a nonissuer, the engagement partn
 - The staff auditors must attend a separate discussion before they begin
   > Not every team member has to take part. The engagement partner decides which matters to pass on to members who were not involved.
 - [o] The partner decides what to communicate to the staff auditors
-  > AU-C 315 requires the engagement partner to determine which matters are communicated to engagement team members not involved in the discussion.
+  > AICPA auditing standards require the engagement partner to determine which matters are communicated to engagement team members not involved in the discussion.
 - The discussion covers fraud only, since error risks are assessed later
   > The discussion covers the susceptibility of the statements to material misstatement whether due to error or fraud, and how the financial reporting framework applies to the entity.
 - The discussion waits until the risks have been assessed and documented
   > The discussion is itself a risk assessment procedure. It helps the team identify the risks, so it comes before they are assessed, not after.
 
-AU-C 315 requires the engagement partner and other key engagement team members to discuss how the applicable financial reporting framework applies to the entity and how susceptible its financial statements are to material misstatement, whether due to error or fraud. Not every member must attend: the engagement partner determines which matters to communicate to members who were not involved, such as staff who join later. The discussion helps identify risks, so it takes place early, and the team keeps sharing information about risks throughout the audit.
+AICPA auditing standards require the engagement partner and other key engagement team members to discuss how the applicable financial reporting framework applies to the entity and how susceptible its financial statements are to material misstatement, whether due to error or fraud. Not every member must attend: the engagement partner determines which matters to communicate to members who were not involved, such as staff who join later. The discussion helps identify risks, so it takes place early, and the team keeps sharing information about risks throughout the audit.
 
 </MultipleChoice>
 
 ### Inquiries Beyond Management {/* #inquiries-beyond-management */}
 
-Management prepares the financial statements, so its answers to the auditor's questions are not independent of what the auditor is testing, and other people in the entity often know things that management does not mention. The auditor therefore directs inquiries to others within the entity when they may have information that helps identify risks of material misstatement. The guidance in AU-C 315 describes what each group is placed to know:
+Management prepares the financial statements, so its answers to the auditor's questions are not independent of what the auditor is testing, and other people in the entity often know things that management does not mention. The auditor therefore directs inquiries to others within the entity when they may have information that helps identify risks of material misstatement. AICPA auditing standards describe what each group is placed to know:
 
 | Whom to ask | What they may tell the auditor |
 |---|---|
@@ -165,7 +165,7 @@ Audit risk equals the risk of material misstatement times detection risk, and th
 
 ## Inherent Risk and the Inherent Risk Factors {/* #inherent-risk-and-the-inherent-risk-factors */}
 
-**Inherent risk** is the susceptibility of an assertion to a misstatement that could be material, **before considering any related controls**. SAS 145 asks the auditor to assess inherent risk by considering the **inherent risk factors**, the characteristics of events or conditions that affect how likely an assertion is to be misstated:
+**Inherent risk** is the susceptibility of an assertion to a misstatement that could be material, **before considering any related controls**. AICPA auditing standards ask the auditor to assess inherent risk by considering the **inherent risk factors**, the characteristics of events or conditions that affect how likely an assertion is to be misstated:
 
 | Inherent Risk Factor | What It Captures | Examples |
 |---|---|---|
@@ -176,6 +176,8 @@ Audit risk equals the risk of material misstatement times detection risk, and th
 | **Susceptibility to misstatement due to management bias or other fraud risk factors** | Pressure or opportunity to shade the numbers or misappropriate assets | Bonus targets tied to earnings, cash and easily sold inventory |
 
 Inherent risk is assessed on a **spectrum**, from lower to higher, by considering the **likelihood** of a misstatement and its potential **magnitude** together. A risk that is both quite likely and potentially large sits near the top of the spectrum. Both do not have to be high, though: a misstatement that is fairly unlikely but would be very large if it occurred can also be assessed near the top.
+
+**IT and AI inherent risk example:** An entity's use of automated systems or artificial intelligence can elevate several inherent risk factors at once. If a lender uses a machine-learning valuation model to estimate credit losses, or if a software company relies on an automated revenue engine to allocate complex multi-element contracts, flawed training data, opaque model assumptions, or a misconfigured pricing rule can introduce **complexity**, **subjectivity**, **management bias**, or **systematic error** across thousands of transactions simultaneously.
 
 <Picture name="vague" />
 
@@ -223,7 +225,7 @@ During Year 2, Panda Industries acquired a competitor, adopted a newly effective
 - Uncertainty
   > Uncertainty applies to amounts that cannot be measured precisely, such as litigation outcomes. Fixed prices can be measured precisely.
 
-SAS 145's inherent risk factors are complexity, subjectivity, change, uncertainty, and susceptibility to misstatement due to management bias or other fraud risk factors. Acquisitions, new accounting standards, new systems, and new regulations are typical sources of change: new processes, and often new people, handle the reporting for the first time. The stem rules out the other factors by describing routine, fixed-price transactions that need little judgment.
+The five inherent risk factors under AICPA auditing standards are complexity, subjectivity, change, uncertainty, and susceptibility to misstatement due to management bias or other fraud risk factors. Acquisitions, new accounting standards, new systems, and new regulations are typical sources of change: new processes, and often new people, handle the reporting for the first time. The stem rules out the other factors by describing routine, fixed-price transactions that need little judgment.
 
 </MultipleChoice>
 
@@ -238,9 +240,9 @@ A single Grizzly Inc. sales contract is worth several times materiality. The aud
 - Near the upper end only if the likelihood is high
   > Both do not have to be high. A fairly unlikely misstatement can still sit near the top when its potential magnitude is very large.
 - Near the middle, after allowing for revenue controls
-  > This lets the controls pull the assessment down. Inherent risk is assessed before considering any related controls, and SAS 145 requires control risk to be assessed separately.
+  > This lets the controls pull the assessment down. Inherent risk is assessed before considering any related controls, and AICPA auditing standards require control risk to be assessed separately.
 
-SAS 145 has the auditor assess inherent risk on a spectrum, from lower to higher, by considering the likelihood of a misstatement and its potential magnitude together. A risk that is both quite likely and potentially large sits near the top, but so can one that is fairly unlikely and would be very large if it occurred, as with a single contract worth several times materiality. Inherent risk is assessed before considering controls; control risk is a separate assessment.
+AICPA auditing standards have the auditor assess inherent risk on a spectrum, from lower to higher, by considering the likelihood of a misstatement and its potential magnitude together. A risk that is both quite likely and potentially large sits near the top, but so can one that is fairly unlikely and would be very large if it occurred, as with a single contract worth several times materiality. Inherent risk is assessed before considering controls; control risk is a separate assessment.
 
 </MultipleChoice>
 
@@ -250,7 +252,9 @@ SAS 145 has the auditor assess inherent risk on a spectrum, from lower to higher
 
 <Picture name="two-counts" />
 
-**Control risk** is the risk that a material misstatement will **not be prevented, or detected and corrected, on a timely basis** by the entity's internal control. SAS 145 requires the auditor to assess control risk **separately** from inherent risk. Control risk can be assessed below the maximum only if the auditor plans to **test** the operating effectiveness of the related controls. If the auditor does not plan to test them, control risk is at the **maximum**, and the risk of material misstatement equals inherent risk. Even effective controls cannot reduce control risk to zero, because all controls have inherent limitations.
+**Control risk** is the risk that a material misstatement will **not be prevented, or detected and corrected, on a timely basis** by the entity's internal control. AICPA auditing standards require the auditor of a nonissuer to assess control risk **separately** from inherent risk. By contrast, **PCAOB standards** allow the auditor of an issuer to assess the risk of material misstatement either **combined** or separately as inherent risk and control risk. Under both frameworks, control risk can be assessed below the maximum only if the auditor plans to **test** the operating effectiveness of the related controls. If the auditor does not plan to test them, control risk is at the **maximum**, and the risk of material misstatement equals inherent risk. Even effective controls cannot reduce control risk to zero, because all controls have inherent limitations.
+
+In most engagements, testing controls is optional when the auditor prefers a substantive strategy with control risk at the maximum. There is one critical exception: **substantive procedures alone are not sufficient** when an entity's routine transactions are initiated, processed, recorded, and reported in a **highly automated IT environment** with little or no paper audit trail (such as an online retailer or telecommunications provider where billing and revenue exist solely in electronic form). In that situation, the auditor **must test the operating effectiveness of the relevant automated controls** and supporting IT general controls, because electronic records can be altered or lost without leaving visible evidence.
 
 **Example:** Sloth Security separates its cash disbursement duties: one person prepares payments, another approves them, and a third reconciles the bank account. The auditor tests these controls, finds them operating effectively, and assesses control risk for the disbursement assertions as low.
 
@@ -275,9 +279,9 @@ A walkthrough at Sloth Security, a nonissuer, shows that payroll controls are su
 - At zero, since effective controls prevent all errors
   > Even controls that are tested and found effective cannot reduce control risk to zero, because all controls have inherent limitations.
 - Jointly with inherent risk, in one combined assessment
-  > SAS 145 requires the auditor to assess control risk separately from inherent risk.
+  > AICPA auditing standards require the auditor of a nonissuer to assess control risk separately from inherent risk.
 
-Control risk is the risk that a material misstatement will not be prevented, or detected and corrected, on a timely basis by internal control. SAS 145 requires it to be assessed separately from inherent risk, and it can be assessed below the maximum only if the auditor plans to test the operating effectiveness of the related controls. Evaluating design and implementation in a walkthrough is not such a test. Control risk is therefore at the maximum, and the risk of material misstatement for the payroll assertions equals the moderate inherent risk.
+Control risk is the risk that a material misstatement will not be prevented, or detected and corrected, on a timely basis by internal control. AICPA auditing standards require it to be assessed separately from inherent risk (whereas PCAOB standards allow a combined or separate RMM assessment for issuers), and it can be assessed below the maximum only if the auditor plans to test the operating effectiveness of the related controls. Evaluating design and implementation in a walkthrough is not such a test. Control risk is therefore at the maximum, and the risk of material misstatement for the payroll assertions equals the moderate inherent risk.
 
 </MultipleChoice>
 
@@ -332,12 +336,12 @@ A weak control environment is a financial statement level risk, because it under
 
 ### When the Risks Raise Doubts About Auditability {/* #when-the-risks-raise-doubts-about-auditability */}
 
-A few financial statement level risks are so severe that they call the whole audit into question. The understanding of the entity and its internal control may raise doubts about whether the financial statements can be audited at all. The guidance in AU-C 315 gives two examples:
+A few financial statement level risks are so severe that they call the whole audit into question. The understanding of the entity and its internal control may raise doubts about whether the financial statements can be audited at all. AICPA auditing standards give two examples:
 
 - **Management's integrity.** Concerns about the integrity of management may be so serious that the auditor concludes the risk of management misrepresenting the financial statements is such that an audit cannot be conducted.
 - **The condition of the records.** Concerns about the condition and reliability of the entity's records may lead the auditor to conclude that sufficient appropriate audit evidence is unlikely to be available to support an unmodified opinion.
 
-More testing does not cure either problem, because the evidence would come from the same doubtful people or records. The auditor instead looks to AU-C 705 to decide whether to express a qualified opinion or disclaim an opinion or, in some cases, to withdraw from the engagement where withdrawal is possible.
+More testing does not cure either problem, because the evidence would come from the same doubtful people or records. The auditor instead follows the reporting standards on opinion modifications to decide whether to express a qualified opinion or disclaim an opinion or, in some cases, to withdraw from the engagement where withdrawal is possible.
 
 <Picture name="lost-records" />
 
@@ -352,11 +356,11 @@ The auditor of Kodiak Corp., a nonissuer, learns that Kodiak's CEO and CFO gave 
 - Assign more experienced staff and increase the supervision of the work
   > These overall responses suit a financial statement level risk that more careful work can address. Doubts about management's integrity this serious may mean that an audit cannot be conducted.
 - [o] Consider whether an audit can be performed, and whether to withdraw
-  > Concerns about management's integrity may be so serious that the risk of management misrepresentation means an audit cannot be conducted. AU-C 705 then guides the auditor toward a disclaimer of opinion or withdrawal where possible.
+  > Concerns about management's integrity may be so serious that the risk of management misrepresentation means an audit cannot be conducted. The reporting standards then guide the auditor toward a disclaimer of opinion or withdrawal where possible.
 - Obtain written representations that no further invoices were altered
   > Representations from officers who have already falsified documents given to the auditor provide no reliable evidence.
 
-Some financial statement level risks raise doubts about whether the statements can be audited at all. When concerns about management's integrity are so serious that the risk of management misrepresentation cannot be overcome, as when the officers who control the records have falsified documents given to the auditor, more testing, staffing changes, and representations do not help. The auditor considers whether an audit can be performed and, under AU-C 705, whether to disclaim an opinion or withdraw from the engagement where withdrawal is possible.
+Some financial statement level risks raise doubts about whether the statements can be audited at all. When concerns about management's integrity are so serious that the risk of management misrepresentation cannot be overcome, as when the officers who control the records have falsified documents given to the auditor, more testing, staffing changes, and representations do not help. The auditor considers whether an audit can be performed and, under the standards on opinion modifications, whether to disclaim an opinion or withdraw from the engagement where withdrawal is possible.
 
 </MultipleChoice>
 
@@ -364,7 +368,7 @@ Some financial statement level risks raise doubts about whether the statements c
 
 ## Significant Risks {/* #significant-risks */}
 
-A **significant risk** is an identified risk of material misstatement for which the assessed inherent risk is **close to the upper end of the spectrum**, or one that another standard says must be treated as significant. The risks that must always be treated as significant include the **fraud risks** (the presumed risk in revenue recognition and the risk of management override, covered in [Fraud Risk](./fraud-risk.md)) and significant related party transactions outside the normal course of business (covered in [Auditing Related Parties](../auditing-specific-accounts-and-transactions/auditing-related-parties.md)). PCAOB AS 2110 defines a significant risk more briefly, as a risk of material misstatement that requires special audit consideration, and also treats every fraud risk as significant.
+A **significant risk** is an identified risk of material misstatement for which the assessed inherent risk is **close to the upper end of the spectrum**, or one that another standard says must be treated as significant. The risks that must always be treated as significant include the **fraud risks** (the presumed risk in revenue recognition and the risk of management override, covered in [Fraud Risk](./fraud-risk.md)) and significant related party transactions outside the normal course of business (covered in [Auditing Related Parties](../auditing-specific-accounts-and-transactions/auditing-related-parties.md)). PCAOB standards define a significant risk more briefly, as a risk of material misstatement that requires special audit consideration, and also treat every fraud risk as significant.
 
 ```drawing
 # Always significant under the AICPA's standards
@@ -381,7 +385,7 @@ cards h=230
 Significant risks carry extra requirements:
 
 - The auditor evaluates the **design and implementation** of the controls that address them.
-- The auditor performs substantive procedures that respond **specifically** to each one. If the response is substantive procedures only, it must include **tests of details**. In an issuer audit, AS 2301 requires tests of details for every significant risk, even when the auditor also tests controls.
+- The auditor performs substantive procedures that respond **specifically** to each one. If the response is substantive procedures only, it must include **tests of details**. In an issuer audit, PCAOB standards require tests of details for every significant risk, even when the auditor also tests controls.
 - If the auditor relies on controls over a significant risk, those controls must be tested in the **current period**.
 
 <MultipleChoice id="MCQ-AUD-00246">
@@ -397,7 +401,7 @@ The auditor of Panda Industries, a nonissuer, identifies a significant risk in t
 - An evaluation of the controls' design, but not of their implementation
   > For a significant risk, the auditor evaluates both the design and the implementation of the related controls.
 
-A significant risk carries extra requirements: the auditor evaluates the design and implementation of the related controls, performs substantive procedures that respond specifically to the risk, and, when the response is substantive procedures only, includes tests of details. Controls over a significant risk must be tested in the current period only if the auditor relies on them. In an issuer audit, AS 2301 requires tests of details for every significant risk, even when the auditor also tests controls.
+A significant risk carries extra requirements: the auditor evaluates the design and implementation of the related controls, performs substantive procedures that respond specifically to the risk, and, when the response is substantive procedures only, includes tests of details. Controls over a significant risk must be tested in the current period only if the auditor relies on them. In an issuer audit, PCAOB standards require tests of details for every significant risk, even when the auditor also tests controls.
 
 </MultipleChoice>
 
@@ -423,6 +427,8 @@ A significant risk is an identified risk of material misstatement whose assessed
 ## The Stand-Back Requirement {/* #the-stand-back-requirement */}
 
 After identifying the significant classes of transactions, account balances, and disclosures, the auditor **stands back** and looks at the material items that were **not** identified as significant. For each one, the auditor evaluates whether that conclusion is still appropriate. This guards against an overlooked risk, and it matters for the work that follows: whatever the assessed risk, the auditor must perform substantive procedures for each relevant assertion of each **significant** class of transactions, account balance, and disclosure. A material item that is left off that list has no such requirement, so the auditor needs to be sure that it belongs off it.
+
+**Worked example:** During planning for Koala Inc. (overall materiality \$1,000,000), two material balances were left off the initial list of significant accounts because inherent risk appeared low: **prepaid insurance** (\$1,200,000, covering a single annual policy) and **customer deposits** (\$1,300,000, historically routine). Applying the AICPA stand-back requirement, the auditor evaluates both material items again. Prepaid insurance has no new risk factors and stays off the significant list. However, inquiries of IT staff reveal that customer deposits moved to a new billing system in October (the **change** inherent risk factor), creating a reasonable possibility of a material completeness or cutoff misstatement. The auditor adds customer deposits to the significant list and plans substantive procedures for its relevant assertions.
 
 ```drawing
 # Which items get a second look under the AICPA's standards?
@@ -461,7 +467,7 @@ The procedure also has to fit what could go wrong. Disney turns much of the cost
 
 </RealExample>
 
-Detection risk can never be zero. Sampling, the choice of procedures, and human error in performing or evaluating them all leave some risk.
+Detection risk can never be zero, because it has two components that cannot be eliminated completely. **Sampling risk** is the risk that the auditor's conclusion based on a sample differs from the conclusion that would be reached if the entire population were tested the same way; the auditor reduces it by increasing sample size and using appropriate sample selection methods. **Nonsampling risk** is the risk of reaching an erroneous conclusion for any reason unrelated to sampling, such as selecting an inappropriate audit procedure, misinterpreting evidence, or failing to recognize a misstatement; the auditor controls it through proper planning, training, supervision, and quality review.
 
 **Example:** Panda Industries licenses its products under contracts with variable consideration. Inherent risk for revenue is high (complexity and subjectivity), and the auditor does not plan to rely on controls, so control risk is at the maximum. With RMM high, the auditor sets detection risk low: it reads and recalculates revenue contract by contract (nature), concentrates the work at year-end (timing), and tests a larger sample of contracts (extent).
 
@@ -500,7 +506,7 @@ Detection risk moves opposite to the assessed risk of material misstatement. Whe
 
 ### Revising the Risk Assessment {/* #revising-the-risk-assessment */}
 
-The risk assessment made in planning is a starting point, not a final answer. AU-C 315 recognizes that the assessment of the risks of material misstatement may change as the audit proceeds. When further audit procedures or new information produce evidence that is inconsistent with the evidence the original assessment rested on, the auditor revises the assessment and modifies the planned further audit procedures. Before the audit ends, AU-C 330 also requires the auditor to evaluate whether the assessments at the relevant assertion level are still appropriate.
+The risk assessment made in planning is a starting point, not a final answer. AICPA auditing standards recognize that the assessment of the risks of material misstatement may change as the audit proceeds. When further audit procedures or new information produce evidence that is inconsistent with the evidence the original assessment rested on, the auditor revises the assessment and modifies the planned further audit procedures. Before the audit ends, the standards also require the auditor to evaluate whether the assessments at the relevant assertion level are still appropriate.
 
 <Picture name="one-count" />
 
@@ -552,7 +558,7 @@ The auditor of Grizzly Inc. assessed the risk of material misstatement for the a
 - [o] Revise the assessment and modify the planned procedures
   > Evidence that is inconsistent with the evidence behind the original assessment requires the auditor to revise the assessment and change the nature, timing, or extent of the planned procedures.
 - Keep the original assessment, because it was completed during planning
-  > The risk assessment is not fixed at planning. AU-C 315 requires it to be revised when later evidence is inconsistent with it.
+  > The risk assessment is not fixed at planning. Auditing standards require it to be revised when later evidence is inconsistent with it.
 - Treat the errors as isolated, since the risk was assessed as low
   > A low assessed risk is not evidence that an error is isolated, and an error's cause never excuses it. The auditor projects the errors in the sample to the population and asks what they say about the assessment.
 - Rely on Grizzly's payroll review to cover the rest of the population
@@ -570,12 +576,12 @@ The assessment of the risks of material misstatement may change as the audit pro
 |---|---|
 | **Risk assessment procedures** | Inquiry, analytical procedures, observation and inspection, plus the team discussion; required in every audit; not sufficient alone |
 | **Audit risk model** | AR = RMM × DR, where RMM = IR × CR |
-| **Inherent risk factors** | Complexity, subjectivity, change, uncertainty, and susceptibility to management bias or other fraud risk factors |
+| **Inherent risk factors** | Complexity, subjectivity, change, uncertainty, and susceptibility to management bias or other fraud risk factors (including IT and AI risks) |
 | **Spectrum of inherent risk** | Likelihood and magnitude assessed together |
-| **Control risk** | Assessed separately; maximum unless controls will be tested, so RMM then equals inherent risk |
+| **Control risk** | Assessed separately under AICPA standards (combined or separate under PCAOB); maximum unless controls are tested; tests of controls are mandatory when highly automated IT leaves no paper audit trail |
 | **Significant risks** | Near the upper end of the spectrum, plus fraud risks; specific responses; tests of details if substantive only (AICPA) or always (PCAOB) |
 | **Stand-back** | Re-evaluate material items not identified as significant |
-| **Detection risk** | Set by the auditor; inversely related to RMM; never zero |
+| **Detection risk** | Set by the auditor; inversely related to RMM; never zero due to sampling risk and nonsampling risk |
 
 ## Review Questions {/* #review-questions */}
 
@@ -656,12 +662,12 @@ Grizzly Inc. is an issuer. Its auditor has identified a fraud risk that sales re
 - No substantive procedures, since the controls were found effective
   > Effective controls never remove the need for substantive procedures on a relevant assertion of a significant account, and a significant risk calls for substantive procedures that respond specifically to it.
 - [o] Tests of details, such as vouching late sales to shipping records
-  > A fraud risk is always a significant risk, and in an issuer audit AS 2301 requires tests of details for every significant risk, even when the auditor relies on controls.
+  > A fraud risk is always a significant risk, and in an issuer audit PCAOB standards require tests of details for every significant risk, even when the auditor relies on controls.
 - Substantive analytical procedures alone, since controls are relied on
   > In an issuer audit, substantive analytical procedures alone are not enough for a significant risk. Tests of details are required whether or not the auditor relies on controls.
 - Tests of details only if the auditor had chosen not to test controls
   > That is the AICPA rule for a nonissuer, which requires tests of details when the response to a significant risk is substantive procedures only. The PCAOB requires them for every significant risk.
 
-Fraud risks are always significant risks. For a significant risk, the auditor evaluates the design and implementation of the related controls, performs substantive procedures that respond specifically to the risk, and tests in the current period any controls it relies on. Under AICPA standards, tests of details are required when the response is substantive procedures only. In an issuer audit, AS 2301 goes further and requires tests of details for every significant risk, so vouching late-year sales to shipping records is required here even though the controls work.
+Fraud risks are always significant risks. For a significant risk, the auditor evaluates the design and implementation of the related controls, performs substantive procedures that respond specifically to the risk, and tests in the current period any controls it relies on. Under AICPA standards, tests of details are required when the response is substantive procedures only. In an issuer audit, PCAOB standards go further and require tests of details for every significant risk, so vouching late-year sales to shipping records is required here even though the controls work.
 
 </MultipleChoice>

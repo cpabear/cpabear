@@ -7,9 +7,7 @@ description: "How an auditor judges whether data is reliable: its source, comple
 
 <Picture name="typing" />
 
-Most audit evidence today begins life as data in a client's system: an aging report, a payroll register, a query result, a reconciliation produced by automation software. An elegant regression model or a full-population match still leads to the wrong conclusion if the data underneath it is incomplete, inaccurate, or manipulated. So before relying on data or information, the auditor performs procedures to validate it. This chapter covers the four attributes of reliable data, how the source affects reliability, the specific validation procedures the blueprint names (agreeing information to original sources and validating query criteria), the role of IT general controls, and information generated using technologies such as artificial intelligence.
-
-The 2027 blueprint task reads: perform procedures to validate the reliability (completeness, accuracy, authenticity, and susceptibility to management bias) of data and information from internal and external sources, with examples that include "analyses, schedules or reconciliations generated using various technologies including artificial intelligence." The 2026 task already included artificial intelligence, so only the wording of the example changed.
+Most audit evidence today begins life as data in a client's system: an aging report, a payroll register, a query result, a reconciliation produced by automation software. An elegant regression model or a full-population match still leads to the wrong conclusion if the data underneath it is incomplete, inaccurate, or manipulated. So before relying on data or information, the auditor performs procedures to validate it. This chapter covers the four attributes of reliable data, how the source affects reliability, specific validation procedures (agreeing information to original sources and validating query criteria), the role of IT general controls, and information generated using technologies such as artificial intelligence.
 
 ---
 
@@ -77,7 +75,7 @@ The source of data strongly affects how much testing it needs.
 
 **Example:** To evaluate Bear Co.'s allowance for doubtful accounts, the auditor needs the receivables aging report. Management exports it from the ERP system. The auditor reconciles its total to the general ledger, agrees a sample of invoices to sales orders and shipping documents (including the aging buckets), and relies on tested IT general controls over the billing module. A credit report on Bear Co.'s largest customer, obtained by the auditor directly from a credit agency, needs much less testing because management did not produce it.
 
-External information that **reaches the auditor through the company** is a middle case. A price file or bank data that the company downloads and hands over could have been altered along the way. PCAOB amendments to AS 1105, effective for fiscal years beginning on or after December 15, 2025, specify the auditor's responsibilities here: the auditor understands where the information came from and how the company received, maintained, and processed it, and then either tests the company's controls over that information or tests the information to determine whether the company modified it, for example by comparing it with the same information obtained directly from the source.
+External information that **reaches the auditor through the company** is a middle case. A price file or bank data that the company downloads and hands over could have been altered along the way. PCAOB standards specify the auditor's responsibilities here: the auditor understands where the information came from and how the company received, maintained, and processed it, and then either tests the company's controls over that information or tests the information to determine whether the company modified it, for example by comparing it with the same information obtained directly from the source.
 
 ```drawing
 # PCAOB: two ways to test what came through the company
@@ -113,7 +111,7 @@ The auditor of Polar Inc., an issuer, receives year-end security prices that Pol
 - [o] Compare a selection of prices with prices obtained directly from the service
   > Comparing the company's prices with the same information the auditor obtains directly from the source tests whether the company modified them.
 
-External information that reaches the auditor through the company sits between internal and external evidence: it started with an independent source but passed through the company's hands. Under the amended AS 1105, the auditor understands where the information came from and how the company received, maintained, and processed it, and then either tests the company's controls over it or tests the information itself for modification. Because the auditor chose not to test controls, it compares a selection of Polar's prices with the same prices obtained directly from the pricing service.
+External information that reaches the auditor through the company sits between internal and external evidence: it started with an independent source but passed through the company's hands. Under PCAOB standards, the auditor understands where the information came from and how the company received, maintained, and processed it, and then either tests the company's controls over it or tests the information itself for modification. Because the auditor chose not to test controls, it compares a selection of Polar's prices with the same prices obtained directly from the pricing service.
 
 </MultipleChoice>
 
@@ -443,7 +441,9 @@ The reliability of electronic data depends on the IT general controls over the s
 
 ## Information Generated Using Technology and AI {/* #information-generated-using-technology-and-ai */}
 
-Entities increasingly use artificial intelligence, robotic process automation, and machine learning to produce analyses, schedules, and reconciliations, and even estimates. The output looks authoritative, but its reliability depends on the same things as any other data, plus a few new risks.
+<Picture name="ai-black-box" />
+
+Entities increasingly use artificial intelligence, robotic process automation, and machine learning to produce analyses, schedules, reconciliations, and estimates. Although the output often looks polished and authoritative, it is still management-produced information whose reliability depends on the same four attributes as any other data (completeness, accuracy, authenticity, and susceptibility to management bias), plus the added risk that a model's inner workings can act as a black box. Before relying on an AI-generated schedule or report, the auditor verifies the source data and tests the output against underlying documents and independent expectations.
 
 | Factor | Auditor's Consideration |
 |---|---|

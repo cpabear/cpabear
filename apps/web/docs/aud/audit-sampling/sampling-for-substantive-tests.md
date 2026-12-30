@@ -89,7 +89,7 @@ The formula divides the recorded amount of the population to be sampled by toler
 
 <Picture name="aging-piles" />
 
-Before sizing a sample, the auditor decides what not to sample. Under PCAOB standards, the auditor examines every item for which it is not willing to accept any sampling risk, such as an item whose misstatement could by itself equal or exceed tolerable misstatement. AU-C 530 adds a reason that has nothing to do with size: the auditor might first examine the items it considers high risk and then sample the rest. A balance with a related party could be one, and so could a balance that is long past due.
+Before sizing a sample, the auditor decides what not to sample. Under PCAOB standards, the auditor examines every item for which it is not willing to accept any sampling risk, such as an item whose misstatement could by itself equal or exceed tolerable misstatement. AICPA auditing standards (GAAS) add a reason that has nothing to do with size: the auditor might first examine the items it considers high risk and then sample the rest. A balance with a related party could be one, and so could a balance that is long past due.
 
 Items chosen this way are not a sample, however many there are. In a sample, every item in the population has a chance of being picked, so the picks can speak for the items left out. Items chosen because they are large speak only for themselves. Their misstatements count as found, and whatever is left still needs evidence of its own, usually from a sample.
 
@@ -246,7 +246,7 @@ The formula also shows how strongly each factor pulls. Start again from Cub Ente
 | \$40,000 of misstatement expected | \$2,000,000 × 3.00 ÷ (\$100,000 - \$64,000) | 167 |
 | 90% confidence | \$2,000,000 × 2.31 ÷ \$100,000 | 47 |
 
-Tolerable misstatement moves the size in inverse proportion: half as much doubles the sample. Expected misstatement moves it faster and faster, because each dollar expected uses up \$1.60 of the \$100,000 that the auditor can tolerate, and the sample grows without limit as the room runs out. When the auditor expects a great deal of misstatement, AU-C 530 says that a larger sample or an examination of all the items may be appropriate.
+Tolerable misstatement moves the size in inverse proportion: half as much doubles the sample. Expected misstatement moves it faster and faster, because each dollar expected uses up \$1.60 of the \$100,000 that the auditor can tolerate, and the sample grows without limit as the room runs out. When the auditor expects a great deal of misstatement, AICPA auditing standards (GAAS) say that a larger sample or an examination of all the items may be appropriate.
 
 The recorded amount matters as well, but only against what the auditor can tolerate. If Cub's receivables were \$4,000,000 and tolerable misstatement stayed at \$100,000, the sample would double to 120. If tolerable misstatement rose to \$200,000 along with them, it would be 60 again. The number of customers behind the \$2,000,000 does not enter the formula at all.
 
@@ -301,6 +301,8 @@ In practice the auditor applies the interval to a running (cumulative) total of 
 | 5 | 3,400 | 15,700 | None |
 
 Customer 2 covers dollars \$901 to \$3,000, so it contains the \$1,200th dollar. Customer 5 covers \$12,301 to \$15,700, and the next selected dollar, \$16,200, falls beyond it, so it is skipped. Customer 3 is larger than the interval, so it would have been selected whatever the random start.
+
+Any logical unit (such as a customer balance or invoice) whose recorded book value equals or exceeds the sampling interval is automatically selected (100% tested), and a large logical unit may be hit by more than one selected monetary dollar. For instance, if Bear Co. had a \$12,000 balance with a \$5,000 interval, at least two selected dollars would land inside that single customer's range (and even Customer 3's \$7,500 balance could catch two selected dollars under a different random start). Because the auditor tests that logical unit only once, the number of **unique physical items** examined can be **fewer** than the calculated monetary-unit sample size.
 
 ```drawing
 # Every 5,000th dollar picks a customer
@@ -455,7 +457,7 @@ PPS is popular because it is efficient when few misstatements are expected. It a
 
 <Picture name="empty-page" />
 
-The weaknesses come from the same design. Items recorded at small amounts are unlikely to be selected, and items recorded at zero (or not recorded at all) cannot be selected, so PPS is poorly suited to finding **understatements**. Credit balances in a debit population need separate treatment. When many misstatements exist, the allowance for sampling risk grows quickly and the projection can be overly conservative.
+The weaknesses come from the same design. Because PPS selects dollars from recorded book values, **zero-balance accounts** (and unrecorded items) have **zero chance of selection**, and **understated balances** have a lower probability of selection in proportion to how much they are understated. When understatement is a primary risk (such as the completeness of accounts payable or understated liabilities), PPS requires special design considerations or separate substantive testing (such as searching unrecorded items, testing zero or small balances separately, or using classical variables sampling). Credit balances in a debit population also need separate treatment. When many misstatements exist, the allowance for sampling risk grows quickly and the projection can be overly conservative.
 
 ```drawing
 # What PPS can and cannot see
@@ -779,11 +781,11 @@ The sample's misstatement rate is \$11,500 ÷ \$500,000 = 2.3%, and projected mi
 
 ### Misstatements That Look Isolated {/* #misstatements-that-look-isolated */}
 
-Now and then a misstatement found in a sample looks like a one-off, such as a pallet counted twice on the one day a scanner malfunctioned. AU-C 530 gives the auditor no option to set it aside. The auditor investigates the **nature and cause** of every deviation and misstatement, evaluates its possible effect on the rest of the audit, and projects the sample's misstatements to the population, the one-off included. PCAOB standards also require projection with no such exception. A convincing explanation from management does not change this, and neither does the misstatement's size.
+Now and then a misstatement found in a sample looks like a one-off, such as a pallet counted twice on the one day a scanner malfunctioned. AICPA auditing standards (GAAS) give the auditor no option to set it aside. The auditor investigates the **nature and cause** of every deviation and misstatement, evaluates its possible effect on the rest of the audit, and projects the sample's misstatements to the population, the one-off included. PCAOB standards also require projection with no such exception. A convincing explanation from management does not change this, and neither does the misstatement's size.
 
 <Picture name="bad-apple" />
 
-The rule is a deliberate difference from the international standard. ISA 530 lets the auditor treat a misstatement as an **anomaly**, and leave it out of the projection, in extremely rare circumstances and with a high degree of certainty that it is not representative of the population. The Auditing Standards Board left that option out because auditors would not read those terms consistently and could misuse them.
+The rule is a deliberate difference from International Standards on Auditing (ISAs), which let the auditor treat a misstatement as an **anomaly**, and leave it out of the projection, in extremely rare circumstances and with a high degree of certainty that it is not representative of the population. The Auditing Standards Board left that option out because auditors would not read those terms consistently and could misuse them.
 
 Knowing the cause is still useful. When several misstatements share a feature, such as a type of transaction, a location, or a period, the auditor may identify every item with that feature and extend its procedures to those items.
 
@@ -805,13 +807,13 @@ Kodiak Partners, a nonissuer, has receivables of \$3,600,000. A nonstatistical s
 - \$18,000
   > This projects the pricing errors (0.5% of \$3,600,000) but drops the duplicate invoice. Every misstatement in the sample counts, even one whose cause seems isolated.
 - \$24,000
-  > This projects the pricing errors and adds the duplicate as found, the way ISA 530 treats a proven anomaly. AU-C 530 has no such exception.
+  > This projects the pricing errors and adds the duplicate as found, the way International Standards on Auditing treat a proven anomaly. AICPA auditing standards (GAAS) have no such exception.
 - [o] \$72,000
   > All of the misstatement in the sample is projected: \$8,000 ÷ \$400,000 = 2%, and 2% of \$3,600,000 is \$72,000.
 - \$78,000
   > This projects the duplicate with the pricing errors and then adds it again as found, counting the invoice twice.
 
-The auditor of a nonissuer follows AU-C 530, which requires the sample's misstatements to be projected and makes no exception for one that looks isolated. The sample's rate is (\$2,000 + \$6,000) ÷ \$400,000 = 2%, and 2% × \$3,600,000 = \$72,000, which the auditor compares with tolerable misstatement. Examining every invoice billed on the day of the power failure helps the auditor understand the cause and its reach, but it does not change the projection.
+The auditor of a nonissuer follows AICPA auditing standards (GAAS), which require the sample's misstatements to be projected and make no exception for one that looks isolated. The sample's rate is (\$2,000 + \$6,000) ÷ \$400,000 = 2%, and 2% × \$3,600,000 = \$72,000, which the auditor compares with tolerable misstatement. Examining every invoice billed on the day of the power failure helps the auditor understand the cause and its reach, but it does not change the projection.
 
 </MultipleChoice>
 
@@ -828,7 +830,7 @@ In a test of details of the receivables of Bear Co., a nonissuer, the auditor fi
 - Add it at its actual amount to the projection of the sample's other misstatements
   > This is how international standards treat a proven anomaly. U.S. standards left that treatment out, so the misstatement is projected with the rest.
 
-Under AU-C 530, the auditor investigates the nature and cause of the misstatements in a sample and projects them to the population, with no exception for one that seems isolated. The cause still guides the work. Every invoice the temporary clerk prepared shares the same possible source of error, so the auditor may identify those invoices and extend its procedures to them, and it considers what the error says about supervision and review in the billing department.
+Under AICPA auditing standards (GAAS), the auditor investigates the nature and cause of the misstatements in a sample and projects them to the population, with no exception for one that seems isolated. The cause still guides the work. Every invoice the temporary clerk prepared shares the same possible source of error, so the auditor may identify those invoices and extend its procedures to them, and it considers what the error says about supervision and review in the billing department.
 
 </MultipleChoice>
 
@@ -937,13 +939,13 @@ A nonstatistical sample gives no allowance for sampling risk to add to the proje
 
 **With tolerable misstatement.** The larger the gap, the less likely it is that the true misstatement is over the limit. The PCAOB's own example is an account of \$1 million with tolerable misstatement of \$50,000: a total projection of \$10,000 may leave the auditor reasonably assured, and one close to \$50,000 may not.
 
-**With the misstatement expected.** Under AU-C 530, if the projection is greater than the misstatement the auditor expected when it set the sample size, the auditor may conclude that the sampling risk is unacceptable, even though the projection is below tolerable misstatement. A nonstatistical test of controls uses the same yardstick (see [Evaluating a Nonstatistical Sample](./sampling-for-tests-of-controls.md#evaluating-a-nonstatistical-sample)).
+**With the misstatement expected.** Under AICPA auditing standards (GAAS), if the projection is greater than the misstatement the auditor expected when it set the sample size, the auditor may conclude that the sampling risk is unacceptable, even though the projection is below tolerable misstatement. A nonstatistical test of controls uses the same yardstick (see [Evaluating a Nonstatistical Sample](./sampling-for-tests-of-controls.md#evaluating-a-nonstatistical-sample)).
 
 Kodiak's \$21,000 is far below its \$60,000, so the sample supports the balance, as long as it is also no more than the auditor expected. An auditor who had expected almost none might need to test more. The projection still counts at the end of the audit, when the auditor adds up the misstatements from every test (see [Accumulating Misstatements](../completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies.md#accumulating-misstatements)). If Kodiak corrects nothing, the whole \$21,000 goes on that list, not only the \$6,480 that the auditor found.
 
 <Picture name="no-answer" />
 
-Now suppose that one small customer in the sample, who owes \$1,200, never answers, and the auditor finds no payment, shipping record, or other evidence for the balance. AU-C 530 treats an item that cannot be tested as a misstatement:
+Now suppose that one small customer in the sample, who owes \$1,200, never answers, and the auditor finds no payment, shipping record, or other evidence for the balance. AICPA auditing standards (GAAS) treat an item that cannot be tested as a misstatement:
 
 - **Misstatement in the sample:** \$480 + \$1,200 = \$1,680
 - **Rate:** \$1,680 ÷ \$24,000 = 7%
@@ -976,7 +978,7 @@ The auditor of Grizzly Inc. planned a nonstatistical sample of receivables with 
 - [o] The \$38,000 is larger than the \$5,000 expected in planning
   > The sample was sized for much less misstatement than it found, so the risk that the true amount is above tolerable misstatement may be unacceptable.
 
-A nonstatistical sample gives no computed allowance for sampling risk, so the auditor makes two comparisons: the projection with tolerable misstatement, and the projection with the misstatement expected when the sample was sized. Here \$38,000 is below \$90,000 but more than seven times the \$5,000 expected. Under AU-C 530, a projection above the expected misstatement may lead the auditor to conclude that the sampling risk is unacceptable, even though the projection is below tolerable misstatement. The auditor can test more items or use other procedures.
+A nonstatistical sample gives no computed allowance for sampling risk, so the auditor makes two comparisons: the projection with tolerable misstatement, and the projection with the misstatement expected when the sample was sized. Here \$38,000 is below \$90,000 but more than seven times the \$5,000 expected. Under AICPA auditing standards (GAAS), a projection above the expected misstatement may lead the auditor to conclude that the sampling risk is unacceptable, even though the projection is below tolerable misstatement. The auditor can test more items or use other procedures.
 
 </MultipleChoice>
 
@@ -993,7 +995,7 @@ A nonstatistical sample of \$50,000 from the \$1,000,000 of receivables of Cub E
 - \$31,500
   > This adds the \$1,500 in the sample to the \$30,000 projection, which already includes it.
 
-An unanswered confirmation leads first to alternative procedures, such as examining cash received after year-end and shipping documents. When none of them gives evidence for a sampled balance, the auditor of a nonissuer treats the balance as a misstatement under AU-C 530. The sample's rate is (\$500 + \$1,000) ÷ \$50,000 = 3%, and the projection is 3% × \$1,000,000 = \$30,000. One balance of \$1,000 adds \$20,000 to it, because each dollar sampled stands for 20.
+An unanswered confirmation leads first to alternative procedures, such as examining cash received after year-end and shipping documents. When none of them gives evidence for a sampled balance, the auditor of a nonissuer treats the balance as a misstatement under AICPA auditing standards (GAAS). The sample's rate is (\$500 + \$1,000) ÷ \$50,000 = 3%, and the projection is 3% × \$1,000,000 = \$30,000. One balance of \$1,000 adds \$20,000 to it, because each dollar sampled stands for 20.
 
 </MultipleChoice>
 

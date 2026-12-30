@@ -15,7 +15,7 @@ None of these paragraphs modifies the opinion. An unmodified opinion with an emp
 
 ## Emphasis-of-Matter Paragraphs (Nonissuers) {/* #emphasis-of-matter-paragraphs-nonissuers */}
 
-Under AU-C 706, an **emphasis-of-matter paragraph** refers to a matter that is **appropriately presented or disclosed** in the financial statements and that, in the auditor's judgment, is fundamental to users' understanding of them. The paragraph:
+Under AICPA auditing standards (GAAS), an **emphasis-of-matter paragraph** refers to a matter that is **appropriately presented or disclosed** in the financial statements and that, in the auditor's judgment, is fundamental to users' understanding of them. The paragraph:
 
 - Appears in a **separate section** of the report with a heading that includes the term "Emphasis of Matter"
 - Clearly **refers to the matter** and to the note where it is disclosed
@@ -46,13 +46,13 @@ An emphasis-of-matter paragraph is used only for a matter that is appropriately 
 
 ### When an Emphasis-of-Matter Paragraph Is Required {/* #when-an-emphasis-of-matter-paragraph-is-required */}
 
-Other AU-C sections require an emphasis-of-matter paragraph in specific situations:
+AICPA auditing standards (GAAS) require an emphasis-of-matter paragraph in specific situations:
 
-| Situation | Source |
+| Situation | Related chapter |
 |---|---|
-| A **change in accounting principle** with a material effect | AU-C 708 (see [Comparative Statements and Consistency](./comparative-statements-and-consistency.md)) |
-| The **correction of a material misstatement** in previously issued statements | AU-C 708 |
-| Financial statements prepared under a **special-purpose framework**, such as the cash or tax basis | AU-C 800 (see [Special-Purpose Frameworks](./special-purpose-frameworks.md)) |
+| A **change in accounting principle** with a material effect | [Comparative Statements and Consistency](./comparative-statements-and-consistency.md) |
+| The **correction of a material misstatement** in previously issued statements | [Comparative Statements and Consistency](./comparative-statements-and-consistency.md) |
+| Financial statements prepared under a **special-purpose framework**, such as the cash or tax basis | [Special-Purpose Frameworks](./special-purpose-frameworks.md) |
 
 Going concern used to appear on this list. Under current AICPA standards, substantial doubt about going concern is reported in its own section, headed "Substantial Doubt About the Entity's Ability to Continue as a Going Concern," rather than in an emphasis-of-matter paragraph (see [Going Concern](./going-concern.md)).
 
@@ -61,15 +61,15 @@ Going concern used to appear on this list. Under current AICPA standards, substa
 Honeycomb & Hollow LLP expresses an unmodified opinion on the financial statements of each of the following nonissuers under current AICPA standards. For which of the following clients do generally accepted auditing standards require an emphasis-of-matter paragraph in the auditor's report?
 
 - Bear Co., whose disclosed losses raise substantial doubt about going concern
-  > Under the current AU-C 570, substantial doubt is reported in a separate section headed "Substantial Doubt About the Entity's Ability to Continue as a Going Concern," not in an emphasis-of-matter paragraph.
+  > Under current AICPA auditing standards, substantial doubt is reported in a separate section headed "Substantial Doubt About the Entity's Ability to Continue as a Going Concern," not in an emphasis-of-matter paragraph.
 - Kodiak Corp., whose prior-year statements were reviewed rather than audited
   > A prior period that was reviewed is described in an other-matter paragraph, because the matter concerns the service performed, not something disclosed in the statements.
 - Panda Industries, which discloses a major lawsuit whose outcome is uncertain
-  > The auditor may add an emphasis-of-matter paragraph for unusually important litigation, but no AU-C section requires one.
+  > The auditor may add an emphasis-of-matter paragraph for unusually important litigation, but GAAS does not require one.
 - [o] Polar Inc., which prepares its statements on the income tax basis
-  > AU-C 800 requires an emphasis-of-matter paragraph for statements prepared under a special-purpose framework, such as the tax basis, that refers to the note describing the framework.
+  > AICPA auditing standards require an emphasis-of-matter paragraph for statements prepared under a special-purpose framework, such as the tax basis, that refers to the note describing the framework.
 
-Some AU-C sections require an emphasis-of-matter paragraph: AU-C 708 for a material change in accounting principle or the correction of a material misstatement in previously issued statements, and AU-C 800 for statements prepared under a special-purpose framework, such as the cash or tax basis. Going concern is no longer on the list, because the current AU-C 570 gives substantial doubt its own section. A reviewed prior period calls for an other-matter paragraph, and an uncertainty about litigation is a matter the auditor may emphasize at its discretion.
+AICPA auditing standards require an emphasis-of-matter paragraph for a material change in accounting principle, the correction of a material misstatement in previously issued statements, and statements prepared under a special-purpose framework, such as the cash or tax basis. Going concern is no longer on the list, because current standards give substantial doubt its own section. A reviewed prior period calls for an other-matter paragraph, and an uncertainty about litigation is a matter the auditor may emphasize at its discretion.
 
 </MultipleChoice>
 
@@ -84,15 +84,15 @@ The auditor may also add an emphasis-of-matter paragraph for other matters that 
 - Significant transactions with related parties
 - An unusually important subsequent event
 
-**Example.** In February, after year-end but before the report date, a fire destroys Panda Industries' main manufacturing plant. Management discloses the fire and its expected effects in Note 15. The auditor adds an emphasis-of-matter paragraph: "As discussed in Note 15 to the financial statements, the Company's principal manufacturing facility was destroyed by fire in February 20X5. Our opinion is not modified with respect to this matter."
+**Example.** In February, after year-end but before the report date, a fire destroys Panda Industries' main manufacturing plant. Management discloses the fire and its expected effects in Note 15. The auditor adds an emphasis-of-matter paragraph: "As discussed in Note 15 to the financial statements, the Company's principal manufacturing facility was destroyed by fire in February, Year 2. Our opinion is not modified with respect to this matter."
 
 ```drawing
 # The fire came after the year that was audited
-text: A timeline for Panda Industries. The audit covers 20X4. The fire is in February 20X5, after the year-end and before the report date. Note 15 to the 20X4 statements discloses it, and the report points to that note.
+text: A timeline for Panda Industries. The audit covers Year 1. The fire is in February, Year 2, after the year-end and before the report date. Note 15 to the Year 1 statements discloses it, and the report points to that note.
 slide: aud/13.5/fire
 timeline 6..18 pad=0
-- year green 6..12 20X4, the year audited
-- year gray 12..18 20X5
+- year green 6..12 Year 1, the year audited
+- year gray 12..18 Year 2
 - 13.5 w=300 February ;; The fire
 - 16 w=460 Report date ;; The report points // to Note 15
 ```
@@ -116,13 +116,13 @@ Kodiak Corp., a nonissuer, describes in Note 9, as GAAP requires, a lawsuit whos
 - A disclaimer of opinion, because the lawsuit's outcome cannot be predicted
   > A disclaimer answers an inability to obtain sufficient appropriate evidence. Here the evidence is sufficient; the outcome is uncertain, and that uncertainty is the subject of the disclosure, not a gap in the audit.
 
-An uncertainty that is properly accounted for and disclosed is neither a misstatement nor a scope limitation, so the opinion stays unmodified. When the auditor considers a disclosed matter fundamental to users' understanding, AU-C 706 calls for an emphasis-of-matter paragraph in its own section, with a heading that includes "Emphasis of Matter," that refers to the matter and the note that discloses it and states that the opinion is not modified with respect to it. Unusually important litigation is one of the matters for which the paragraph is the auditor's choice. Had the engagement included key audit matters and the lawsuit been one of them, the auditor would have described it in the key audit matters section instead.
+An uncertainty that is properly accounted for and disclosed is neither a misstatement nor a scope limitation, so the opinion stays unmodified. When the auditor considers a disclosed matter fundamental to users' understanding, AICPA auditing standards call for an emphasis-of-matter paragraph in its own section, with a heading that includes "Emphasis of Matter," that refers to the matter and the note that discloses it and states that the opinion is not modified with respect to it. Unusually important litigation is one of the matters for which the paragraph is the auditor's choice. Had the engagement included key audit matters and the lawsuit been one of them, the auditor would have described it in the key audit matters section instead.
 
 </MultipleChoice>
 
 #### Emphasis Alongside a Modified Opinion {/* #emphasis-alongside-a-modified-opinion */}
 
-An emphasis-of-matter paragraph does not require an unmodified opinion. The conditions in AU-C 706 concern the matter emphasized: it must be appropriately presented or disclosed, and it must not itself require a modified opinion. So a report whose opinion is qualified for one reason can still emphasize a different, properly disclosed matter.
+An emphasis-of-matter paragraph does not require an unmodified opinion. The conditions under GAAS concern the matter emphasized: it must be appropriately presented or disclosed, and it must not itself require a modified opinion. So a report whose opinion is qualified for one reason can still emphasize a different, properly disclosed matter.
 
 <Picture name="two-books" />
 
@@ -152,7 +152,7 @@ Polar Inc., a nonissuer, has not recorded a store impairment loss, a misstatemen
 - Qualified, with no emphasis paragraph, since none may accompany a qualification
   > An emphasis-of-matter paragraph can appear with a modified opinion. The condition is that the matter emphasized does not itself require a modification, and the lawsuit does not.
 
-AU-C 706 permits an emphasis-of-matter paragraph for a matter that is appropriately presented or disclosed and fundamental to users' understanding, provided that matter does not itself require a modified opinion. Nothing prevents the paragraph from appearing in a report whose opinion is modified for a different reason. Polar's unrecorded impairment is a material but not pervasive misstatement, so the opinion is qualified and the Basis for Qualified Opinion section describes it. The properly disclosed lawsuit goes in a separate Emphasis of Matter section that refers to Note 8 and states that the opinion is not modified with respect to it.
+AICPA auditing standards permit an emphasis-of-matter paragraph for a matter that is appropriately presented or disclosed and fundamental to users' understanding, provided that matter does not itself require a modified opinion. Nothing prevents the paragraph from appearing in a report whose opinion is modified for a different reason. Polar's unrecorded impairment is a material but not pervasive misstatement, so the opinion is qualified and the Basis for Qualified Opinion section describes it. The properly disclosed lawsuit goes in a separate Emphasis of Matter section that refers to Note 8 and states that the opinion is not modified with respect to it.
 
 </MultipleChoice>
 
@@ -175,22 +175,22 @@ An **other-matter paragraph** refers to a matter **other than** those presented 
 
 Information that accompanies the statements is **not** reported in an other-matter paragraph. Each kind has its own section of the report instead:
 
-- **required supplementary information**, such as a government's MD&A, under AU-C 730, and **supplementary information** that the auditor reports on, such as a consolidating schedule, under AU-C 725 (see [Supplementary Information](./supplementary-information.md)); and
-- **other information** in an annual report, such as a letter to shareholders, under AU-C 720 (see [Other Information in Audited Documents](./other-information-in-audited-documents.md)).
+- **required supplementary information**, such as a government's MD&A, and **supplementary information** that the auditor reports on, such as a consolidating schedule (see [Supplementary Information](./supplementary-information.md)); and
+- **other information** in an annual report, such as a letter to shareholders (see [Other Information in Audited Documents](./other-information-in-audited-documents.md)).
 
-**Example.** Cub Entertainment changed auditors this year. The predecessor issued an unmodified opinion on the 20X3 statements dated March 10, 20X4, and is not reissuing it. The successor's 20X4 report includes an other-matter paragraph: "The financial statements of Cub Entertainment as of and for the year ended December 31, 20X3, were audited by other auditors, whose report dated March 10, 20X4, expressed an unmodified opinion on those statements."
+**Example.** Cub Entertainment changed auditors this year. The predecessor issued an unmodified opinion on the Year 1 statements dated March 10, Year 2, and is not reissuing it. The successor's Year 2 report includes an other-matter paragraph: "The financial statements of Cub Entertainment as of and for the year ended December 31, Year 1, were audited by other auditors, whose report dated March 10, Year 2, expressed an unmodified opinion on those statements."
 
 ```drawing
 # Each firm answers for the year it audited
-text: A timeline for Cub Entertainment. Another firm audited 20X3 and dated its report March 10, 20X4. The current auditor audits 20X4, and its report on 20X4 has an other-matter paragraph about the 20X3 audit.
+text: A timeline for Cub Entertainment. Another firm audited Year 1 and dated its report March 10, Year 2. The current auditor audits Year 2, and its report on Year 2 has an other-matter paragraph about the Year 1 audit.
 slide: aud/13.5/last
 timeline 0..24 pad=0
-- year gray 0..12 20X3
-- year gray 12..24 20X4
-- 14.3 w=420 March 10 ;; The other firm's report on 20X3
+- year gray 0..12 Year 1
+- year gray 12..24 Year 2
+- 14.3 w=420 March 10 ;; The other firm's report on Year 1
 - span gray 0..12 Another firm
 - span green 12..24 The current auditor
-text The current auditor mentions 20X3 __in an other-matter paragraph__
+text The current auditor mentions Year 1 __in an other-matter paragraph__
 ```
 
 <RealExample logos="wikipedia" title="Last year's auditor, in an other-matter paragraph">
@@ -204,11 +204,11 @@ The Wikimedia Foundation, the nonprofit behind Wikipedia, also changed auditors,
 Honeycomb & Hollow LLP expresses an unmodified opinion on the financial statements of each of the following clients, all audited under GAAS. Which client's matter does the auditor report in an other-matter paragraph?
 
 - Polar Inc. changed its inventory method, with a material effect
-  > A change in accounting principle is disclosed in the notes, and AU-C 708 requires an emphasis-of-matter paragraph that points to that note.
+  > A change in accounting principle is disclosed in the notes, and GAAS requires an emphasis-of-matter paragraph that points to that note.
 - Kodiak Corp. prepares its statements on the cash basis of accounting
-  > AU-C 800 requires an emphasis-of-matter paragraph that refers to the note describing the special-purpose framework, because the basis is disclosed in the statements.
+  > GAAS requires an emphasis-of-matter paragraph that refers to the note describing the special-purpose framework, because the basis is disclosed in the statements.
 - Bear City presents MD&A as required supplementary information
-  > The auditor's limited procedures on RSI are described in a section of the report headed "Required Supplementary Information," as AU-C 730 requires, not in an other-matter paragraph.
+  > The auditor's limited procedures on RSI are described in a section of the report headed "Required Supplementary Information," not in an other-matter paragraph.
 - [o] Grizzly Industries presents a prior year that was only reviewed
   > The level of service on the prior period is not disclosed in the statements, but readers need it to understand the auditor's report. The paragraph gives the date of the review report and says that a review is substantially less in scope than an audit.
 
@@ -241,7 +241,7 @@ The table covers a prior period that a CPA reviewed or compiled. Sometimes no CP
 
 The wording differs from the other two cases for a reason. A reviewed period gets the statement that a review is substantially less in scope than an audit, and a compiled period gets the statement that the accountant did not provide any assurance, because each describes a service that someone performed. When no one performed a service, there is nothing to describe, so the paragraph instead makes clear that the auditor takes no responsibility for those statements. Either way, the auditor's opinion covers only the period it audited.
 
-**Example.** Cub Entertainment engages Honeycomb & Hollow LLP for its first audit, of 20X4, and presents its internally prepared 20X3 statements, marked "unaudited," for comparison. The report includes an other-matter paragraph such as: "The 20X3 financial statements of Cub Entertainment were not audited, reviewed, or compiled by us, and we assume no responsibility for them."
+**Example.** Cub Entertainment engages Honeycomb & Hollow LLP for its first audit, of Year 2, and presents its internally prepared Year 1 statements, marked "unaudited," for comparison. The report includes an other-matter paragraph such as: "The Year 1 financial statements of Cub Entertainment were not audited, reviewed, or compiled by us, and we assume no responsibility for them."
 
 ```drawing
 # What the paragraph says about a prior year without an audit
@@ -297,7 +297,7 @@ fork
 
 <Picture name="board" />
 
-Neither kind of paragraph should come as a surprise to the client. Under AU-C 706, when the auditor expects to include an emphasis-of-matter or other-matter paragraph in its report, it communicates with those charged with governance about that expectation and about the proposed wording of the paragraph.
+Neither kind of paragraph should come as a surprise to the client. Under AICPA auditing standards, when the auditor expects to include an emphasis-of-matter or other-matter paragraph in its report, it communicates with those charged with governance about that expectation and about the proposed wording of the paragraph.
 
 The communication serves both sides. Those charged with governance learn what the report will say before it is released and why the auditor thinks the matter deserves readers' attention. It may also prompt them to look again at a disclosure, which matters for an emphasis-of-matter paragraph, since that paragraph can only point to information the statements already contain. And the auditor learns whether the committee sees the matter differently, for example whether a note the paragraph will cite is about to change.
 
@@ -312,13 +312,13 @@ Honeycomb & Hollow LLP expects to include an other-matter paragraph in its repor
 - Obtain the audit committee's written approval of the wording
   > The auditor communicates the expected paragraph and its wording to those charged with governance. It does not need their approval; the content of the report is the auditor's decision.
 - [o] Tell the committee to expect it and share the proposed wording
-  > When the auditor expects to include an emphasis-of-matter or other-matter paragraph, AU-C 706 requires it to communicate with those charged with governance about that expectation and the proposed wording.
+  > When the auditor expects to include an emphasis-of-matter or other-matter paragraph, GAAS requires it to communicate with those charged with governance about that expectation and the proposed wording.
 - Obtain a representation from management that the paragraph is accurate
   > Written representations confirm management's own responsibilities and assertions. They are not a sign-off on the wording of the auditor's report.
 - Nothing, because only emphasis-of-matter paragraphs are communicated
   > The requirement covers both kinds of paragraph. An other-matter paragraph is communicated in advance just as an emphasis-of-matter paragraph is.
 
-Under AU-C 706, if the auditor expects to include an emphasis-of-matter or other-matter paragraph in its report, it communicates with those charged with governance regarding that expectation and the proposed wording of the paragraph. The communication gives the committee a chance to understand the paragraph and raise concerns, but the decision to include it, and its wording, remain the auditor's. The paragraph about the reviewed prior year is required whatever the review report said.
+Under AICPA auditing standards, if the auditor expects to include an emphasis-of-matter or other-matter paragraph in its report, it communicates with those charged with governance regarding that expectation and the proposed wording of the paragraph. The communication gives the committee a chance to understand the paragraph and raise concerns, but the decision to include it, and its wording, remain the auditor's. The paragraph about the reviewed prior year is required whatever the review report said.
 
 </MultipleChoice>
 
@@ -328,11 +328,11 @@ Under AU-C 706, if the auditor expects to include an emphasis-of-matter or other
 
 <Picture name="shareholders" />
 
-PCAOB standards do not use the terms "emphasis of matter" or "other matter." Instead, AS 3101 and related standards require **explanatory paragraphs** in specific situations and permit **emphasis paragraphs** at the auditor's discretion. Explanatory language is required, for example, when:
+PCAOB standards do not use the terms "emphasis of matter" or "other matter." Instead, PCAOB standards require **explanatory paragraphs** in specific situations and permit **emphasis paragraphs** at the auditor's discretion. Explanatory language is required, for example, when:
 
-- There is **substantial doubt** about the company's ability to continue as a going concern (AS 2415)
-- A **change in accounting principle** or the **correction of a material misstatement** materially affects comparability (AS 2820)
-- The auditor **divides responsibility** with a referred-to auditor (AS 1206)
+- There is **substantial doubt** about the company's ability to continue as a going concern
+- A **change in accounting principle** or the **correction of a material misstatement** materially affects comparability
+- The auditor **divides responsibility** with a referred-to auditor
 
 The auditor may also add an **emphasis paragraph** to draw attention to a matter such as significant related party transactions, an unusually important subsequent event, or an uncertainty, provided the matter is disclosed in the financial statements. As with the AICPA paragraphs, none of these changes the opinion.
 
@@ -355,15 +355,28 @@ Honeycomb & Hollow LLP audits Grizzly Industries, an issuer, and expresses an un
 - Significant transactions with entities that Grizzly's chief executive controls
   > Significant related party transactions are a typical subject for an emphasis paragraph, which the auditor may add at its discretion. Nothing requires it.
 - [o] Reliance on another firm's audit of a subsidiary, dividing responsibility
-  > When the lead auditor divides responsibility with a referred-to auditor under AS 1206, the report must say so, name that firm, and state the magnitude of the portion it audited. That is required explanatory language.
+  > When the lead auditor divides responsibility with a referred-to auditor under PCAOB standards, the report must say so, name that firm, and state the magnitude of the portion it audited. That is required explanatory language.
 - An unusually important subsequent event that occurred after year-end
   > An unusually important subsequent event is a matter the auditor may emphasize at its discretion. It does not require an explanatory paragraph.
 - An uncertainty about the outcome of a significant pending lawsuit
   > A properly disclosed uncertainty about litigation may be emphasized, but no paragraph is required. Among uncertainties, only substantial doubt about going concern requires explanatory language.
 
-PCAOB standards separate required explanatory language from optional emphasis. Explanatory language is required for substantial doubt about going concern (AS 2415), a change in accounting principle or the correction of a material misstatement that materially affects comparability (AS 2820), and a division of responsibility with a referred-to auditor (AS 1206). An emphasis paragraph is the auditor's choice, for matters such as significant related party transactions, unusually important subsequent events, and uncertainties, provided they are disclosed in the financial statements. None of these paragraphs changes the opinion.
+PCAOB standards separate required explanatory language from optional emphasis. Explanatory language is required for substantial doubt about going concern, a change in accounting principle or the correction of a material misstatement that materially affects comparability, and a division of responsibility with a referred-to auditor. An emphasis paragraph is the auditor's choice, for matters such as significant related party transactions, unusually important subsequent events, and uncertainties, provided they are disclosed in the financial statements. None of these paragraphs changes the opinion.
 
 </MultipleChoice>
+
+---
+
+## Summary {/* #summary */}
+
+| Topic | Key point |
+|---|---|
+| **Effect on the opinion** | Emphasis-of-matter, other-matter, explanatory, and emphasis paragraphs never modify the opinion and cannot substitute for a modified opinion or an omitted disclosure |
+| **Emphasis-of-matter (nonissuers)** | Points to a matter appropriately presented or disclosed in the statements, cites the note, and states that the opinion is not modified; required for consistency matters and special-purpose frameworks, optional for major uncertainties, catastrophes, related parties, or subsequent events |
+| **Other-matter (nonissuers)** | Covers matters outside the statements relevant to the audit, responsibilities, or report; required for a non-reissued predecessor report, reviewed/compiled/unaudited prior periods, an updated opinion that differs, and restricted-use alerts |
+| **Accompanying information** | RSI, supplementary information reported on in relation to the statements, and other information each get their own separate report section under GAAS, not an other-matter paragraph |
+| **Advance communication** | When expecting to include an emphasis-of-matter or other-matter paragraph, the auditor communicates the expectation and proposed wording to those charged with governance |
+| **Issuers (PCAOB)** | Uses required explanatory paragraphs (going concern, consistency, divided responsibility) and optional emphasis paragraphs rather than emphasis-of-matter and other-matter headings |
 
 ---
 
@@ -384,7 +397,7 @@ Honeycomb & Hollow LLP plans to add an emphasis-of-matter paragraph to its repor
 - Explain why the auditor does not consider it a key audit matter
   > Bear's auditor is not reporting key audit matters, so there is nothing to explain. Where key audit matters are reported, a matter that is one of them is described in that section instead.
 
-Under AU-C 706, an emphasis-of-matter paragraph appears in a separate section of the report with a heading that includes "Emphasis of Matter," clearly refers to the matter and to the note where it is disclosed, and states that the auditor's opinion is not modified with respect to the matter. Significant related party transactions that are properly disclosed are among the matters the auditor may choose to emphasize.
+Under AICPA auditing standards, an emphasis-of-matter paragraph appears in a separate section of the report with a heading that includes "Emphasis of Matter," clearly refers to the matter and to the note where it is disclosed, and states that the auditor's opinion is not modified with respect to the matter. Significant related party transactions that are properly disclosed are among the matters the auditor may choose to emphasize.
 
 </MultipleChoice>
 
@@ -399,7 +412,7 @@ The auditor of Kodiak Corp., a nonissuer, will state in its report on the consol
 - In the Other Information section, with the letter to shareholders
   > The Other Information section covers other information in an annual report, which the auditor reads but gives no opinion on. Supplementary information that the auditor reports on is a different category.
 - [o] In a separate section headed "Supplementary Information"
-  > When the auditor reports on supplementary information in its report on the statements, AU-C 725 calls for a separate section, which states whether the information is fairly stated, in all material respects, in relation to the statements as a whole.
+  > When the auditor reports on supplementary information in its report on the statements, AICPA auditing standards call for a separate section, which states whether the information is fairly stated, in all material respects, in relation to the statements as a whole.
 
 Supplementary information, such as a consolidating schedule, accompanies the basic financial statements but is not part of them. When the auditor is engaged to report on it in relation to the financial statements as a whole and does so in the auditor's report rather than in a separate report, the opinion goes in a separate section of the report with the heading "Supplementary Information" or another appropriate heading. The section also says that the schedule is presented for additional analysis and is not a required part of the statements.
 
@@ -410,15 +423,15 @@ Supplementary information, such as a consolidating schedule, accompanies the bas
 Polar Inc., a nonissuer, prepares its financial statements on the income tax basis of accounting and gives them to its bank, its shareholders, and several suppliers. Note 1 describes the basis and how it differs from GAAP. Honeycomb & Hollow LLP expresses an unmodified opinion on the statements. Which of the following should the auditor's report include?
 
 - [o] An emphasis-of-matter paragraph on the basis, and no alert restricting use
-  > AU-C 800 requires an emphasis-of-matter paragraph that refers to the note describing the special-purpose framework. A report on tax-basis statements is not restricted as to use.
+  > AICPA auditing standards require an emphasis-of-matter paragraph that refers to the note describing the special-purpose framework. A report on tax-basis statements is not restricted as to use.
 - An emphasis-of-matter paragraph on the basis, plus an alert restricting use
   > An alert restricting use is required for statements prepared on a contractual basis, or on a regulatory basis not intended for general use, not for tax-basis statements.
 - An other-matter paragraph on the basis, and no alert restricting use
   > The basis is described in Note 1, within the financial statements, so the paragraph that points to it is an emphasis-of-matter paragraph.
 - No paragraph on the basis, since Note 1 already describes it
-  > The note is what the paragraph points to. AU-C 800 requires the emphasis-of-matter paragraph even though the note describes the basis.
+  > The note is what the paragraph points to. GAAS requires the emphasis-of-matter paragraph even though the note describes the basis.
 
-AU-C 800 requires an emphasis-of-matter paragraph for statements prepared under a special-purpose framework such as the tax basis, referring to the note that describes the framework, because readers need to know the statements are not prepared under GAAP. An alert restricting use, which goes in an other-matter paragraph, is required for contractual-basis statements and for regulatory-basis statements not intended for general use. Polar's tax-basis statements are for general use, so they need the emphasis paragraph but no alert.
+AICPA auditing standards require an emphasis-of-matter paragraph for statements prepared under a special-purpose framework such as the tax basis, referring to the note that describes the framework, because readers need to know the statements are not prepared under GAAP. An alert restricting use, which goes in an other-matter paragraph, is required for contractual-basis statements and for regulatory-basis statements not intended for general use. Polar's tax-basis statements are for general use, so they need the emphasis paragraph but no alert.
 
 </MultipleChoice>
 
@@ -427,15 +440,15 @@ AU-C 800 requires an emphasis-of-matter paragraph for statements prepared under 
 Bear Co., a nonissuer, issues an annual report that contains its audited financial statements, the auditor's report, and a letter from its chief executive to shareholders. Honeycomb & Hollow LLP obtained and read the letter before the report date and found no material inconsistency with the financial statements. Where does the auditor's report address the letter?
 
 - In an other-matter paragraph, since the letter is not in the statements
-  > Other information in an annual report has its own section under AU-C 720. It is not reported in an other-matter paragraph, even though it lies outside the financial statements.
+  > Other information in an annual report has its own section under GAAS. It is not reported in an other-matter paragraph, even though it lies outside the financial statements.
 - [o] In a separate Other Information section of the auditor's report
-  > When the auditor has obtained some or all of the other information by the report date, AU-C 720 calls for a separate section, headed "Other Information," that describes the auditor's responsibilities and the results of reading it.
+  > When the auditor has obtained some or all of the other information by the report date, GAAS calls for a separate section, headed "Other Information," that describes the auditor's responsibilities and the results of reading it.
 - In an emphasis-of-matter paragraph that refers readers to the letter
   > An emphasis-of-matter paragraph points to a matter disclosed in the financial statements. The letter is not part of the statements.
 - Nowhere, because the letter is outside the audited statements
   > The auditor does not audit the letter, but it reads it for material inconsistencies with the statements, and the report describes that responsibility in the Other Information section.
 
-Other information, such as a letter to shareholders in an annual report, is neither a matter disclosed in the financial statements nor a matter about the audit that calls for an other-matter paragraph. Under AU-C 720, the auditor reads it, considers whether it is materially inconsistent with the statements, and, when it has obtained some or all of it by the report date, reports in a separate section headed "Other Information."
+Other information, such as a letter to shareholders in an annual report, is neither a matter disclosed in the financial statements nor a matter about the audit that calls for an other-matter paragraph. Under AICPA auditing standards, the auditor reads it, considers whether it is materially inconsistent with the statements, and, when it has obtained some or all of it by the report date, reports in a separate section headed "Other Information."
 
 </MultipleChoice>
 

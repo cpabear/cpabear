@@ -7,7 +7,7 @@ description: "Evaluating misstatements, and telling significant deficiencies fro
 
 <Picture name="audit" />
 
-By the end of fieldwork the auditor has a list of everything that went wrong: amounts that were misstated and controls that did not work. Before forming an opinion, the auditor has to decide what that list adds up to. Do the uncorrected misstatements make the financial statements materially misstated? How serious are the control failures, and who must be told about them? This chapter covers the types of misstatements, how the auditor accumulates them and prepares a summary, how uncorrected misstatements are evaluated, and how control deficiencies are classified and communicated. It follows AU-C 450 and AU-C 265 for nonissuers, with the PCAOB differences noted.
+By the end of fieldwork the auditor has a list of everything that went wrong: amounts that were misstated and controls that did not work. Before forming an opinion, the auditor has to decide what that list adds up to. Do the uncorrected misstatements make the financial statements materially misstated? How serious are the control failures, and who must be told about them? This chapter covers the types of misstatements, how the auditor accumulates them and prepares a summary, how uncorrected misstatements are evaluated, and how control deficiencies are classified and communicated. It follows AICPA auditing standards (GAAS) for nonissuers, with PCAOB differences noted.
 
 ---
 
@@ -144,7 +144,7 @@ Errors found in a sample of Grizzly Industries' inventory price tests project to
 - Accumulate the \$20,000 difference as a projected misstatement
   > The \$20,000 gap between the projection and management's corrections is not a measured misstatement. The projection was an estimate, and what remains is unknown until the auditor tests the repriced inventory.
 
-Asking management to examine a whole class of transactions or account balance is a common response when sampled errors suggest a wider problem. Management's work finds and corrects errors, but it is not evidence that none remain. AU-C 450 therefore requires the auditor to perform additional audit procedures to determine whether misstatements remain, for example by testing a sample of the repriced items. Any misstatement still found is accumulated with the others and evaluated against the \$500,000 materiality at the end of the audit.
+Asking management to examine a whole class of transactions or account balance is a common response when sampled errors suggest a wider problem. Management's work finds and corrects errors, but it is not evidence that none remain. AICPA auditing standards (GAAS) therefore require the auditor to perform additional audit procedures to determine whether misstatements remain, for example by testing a sample of the repriced items. Any misstatement still found is accumulated with the others and evaluated against the \$500,000 materiality at the end of the audit.
 
 </MultipleChoice>
 
@@ -161,7 +161,7 @@ The auditor of Bear Co., a nonissuer, communicates four misstatements to managem
 - Withdraw from the engagement because management declined the corrections
   > Management's refusal to correct misstatements that may well be immaterial is not a reason to withdraw. The auditor evaluates them and modifies the opinion only if they are material.
 
-AU-C 450 requires the auditor to communicate accumulated misstatements to management and request their correction. If management declines some or all of them, the auditor obtains an understanding of management's reasons and considers that understanding in evaluating whether the financial statements as a whole are free from material misstatement. Here the reasons matter: management made the only correction that raised income and declined the three that would lower it, which can indicate bias in its judgments. The \$85,000 of declined corrections stays on the summary of uncorrected misstatements and is evaluated, with any qualitative factors, against \$400,000 of materiality.
+AICPA auditing standards (GAAS) require the auditor to communicate accumulated misstatements to management and request their correction. If management declines some or all of them, the auditor obtains an understanding of management's reasons and considers that understanding in evaluating whether the financial statements as a whole are free from material misstatement. Here the reasons matter: management made the only correction that raised income and declined the three that would lower it, which can indicate bias in its judgments. The \$85,000 of declined corrections stays on the summary of uncorrected misstatements and is evaluated, with any qualitative factors, against \$400,000 of materiality.
 
 </MultipleChoice>
 
@@ -179,15 +179,20 @@ Materiality was set at the planning stage, often using estimated or interim resu
 
 The auditor considers whether the uncorrected misstatements are material **individually or in the aggregate**, considering their size and nature in relation to particular accounts, classes of transactions, and disclosures, and to the financial statements as a whole. The aggregate includes the effect of uncorrected misstatements from **prior periods** that carry into the current year.
 
-That effect can be measured in two ways. Suppose that Panda Industries' warranty liability is \$60,000 too low at the end of the year, and that \$45,000 of it was already missing a year ago. Only \$15,000 went wrong in this year's income, but the year-end balance sheet is wrong by all \$60,000. In Staff Accounting Bulletin 108, the SEC's staff tells public companies to look at it both ways, so that a small error cannot build up, year after year, into a large one that nobody corrects.
+That prior-period carryover can be measured in two ways:
+
+- **Rollover method** (income statement approach): quantifies a misstatement based only on the error originating in the **current-year income statement**, ignoring the carryover effect of prior-year errors sitting on the balance sheet.
+- **Iron curtain method** (balance sheet approach): quantifies a misstatement based on the **cumulative effect** of correcting the entire misstatement remaining on the **year-end balance sheet**, including amounts carried over from prior years.
+
+Suppose that Panda Industries' warranty liability is \$60,000 too low at the end of the year, and that \$45,000 of it was already missing a year ago. Under the **rollover** method, only \$15,000 went wrong in this year's income; under the **iron curtain** method, the year-end balance sheet is wrong by all \$60,000. In Staff Accounting Bulletin 108, the SEC's staff requires public companies to apply a **dual approach** (looking at both methods): if a misstatement is material under **either** the rollover method or the iron curtain method, it is material, so that a small error cannot build up year after year into a large balance sheet misstatement that nobody corrects. Many audit firms apply the same dual approach to nonissuers.
 
 ```drawing
 # One prior-period error, measured two ways
-text: Two bars for Panda's warranty liability. This year's income is wrong by the $15,000 that is new. The year-end balance sheet is wrong by $60,000, which is $45,000 from last year and $15,000 from this year.
+text: Two bars for Panda's warranty liability. Under the rollover method, this year's income is wrong by the $15,000 that is new. Under the iron curtain method, the year-end balance sheet is wrong by $60,000, which is $45,000 from last year and $15,000 from this year.
 slide: aud/12.5/last/2
-stack max=60000 This year's income: what went wrong this year
+stack max=60000 Rollover (this year's income): what went wrong this year
 - green 15000 $15,000
-stack max=60000 The year-end balance sheet: all that is still wrong
+stack max=60000 Iron curtain (year-end balance sheet): all that is still wrong
 - gray 45000 $45,000 ;; From last year
 - green 15000 $15,000 ;; From this year
 ```
@@ -262,11 +267,14 @@ A misstatement below materiality can still be material because of its nature or 
 
 | Qualitative factor | Example |
 |---|---|
-| **Compliance with requirements** | A \$30,000 misstatement lets Bear Co. avoid violating a debt covenant |
+| **Compliance with loan covenants or contracts** | A \$30,000 misstatement lets Bear Co. avoid violating a debt covenant |
+| **Regulatory compliance** | The misstatement affects compliance with regulatory requirements, such as minimum capital ratios or licensing thresholds |
 | **Management compensation** | The misstatement lets management reach a bonus target |
+| **Analysts' consensus expectations** | The misstatement turns earnings into meeting or beating analysts' consensus forecasts (or hides a failure to meet them) |
 | **Trends** | The misstatement turns a loss into a profit, or hides a decline in earnings |
 | **Segments** | The amount is small for the entity but material to a reportable segment |
 | **Fraud** | The misstatement results from an intentional act, which raises questions about management's integrity |
+| **Unlawful transactions** | The misstatement conceals an unlawful transaction, such as an illegal bribe or prohibited payment |
 
 <RealExample logos="fannie-mae" title="Just enough earnings for the top bonus">
 
@@ -416,7 +424,7 @@ The management of Polar Inc., a nonissuer, declines to correct a \$340,000 overs
 - Leave out any request for correction, because management has already declined
   > The auditor asks those charged with governance that the uncorrected misstatements be corrected, even though management has declined. Those charged with governance may direct management to correct them.
 
-AU-C 450 requires the auditor to communicate uncorrected misstatements to those charged with governance, with the effect they may have, individually or in the aggregate, on the opinion, and to request their correction. Material uncorrected misstatements are identified individually: the \$340,000 revenue overstatement exceeds the \$300,000 materiality, so it is described on its own, along with its effect on the opinion. The 25 smaller misstatements, \$60,000 in total, may be reported by their number and overall monetary effect rather than one by one.
+AICPA auditing standards (GAAS) require the auditor to communicate uncorrected misstatements to those charged with governance, with the effect they may have, individually or in the aggregate, on the opinion, and to request their correction. Material uncorrected misstatements are identified individually: the \$340,000 revenue overstatement exceeds the \$300,000 materiality, so it is described on its own, along with its effect on the opinion. The 25 smaller misstatements, \$60,000 in total, may be reported by their number and overall monetary effect rather than one by one.
 
 </MultipleChoice>
 
@@ -426,13 +434,13 @@ AU-C 450 requires the auditor to communicate uncorrected misstatements to those 
 
 ### Definitions {/* #definitions */}
 
-| Classification | Definition |
-|---|---|
-| **Deficiency** | The design or operation of a control does not allow management or employees, in the normal course of their work, to prevent, or detect and correct, misstatements on a timely basis. A deficiency in **design** exists when a needed control is missing or would not work even if operated as designed; a deficiency in **operation** exists when a well-designed control does not operate as designed or is performed by someone without the authority or competence to do it. |
-| **Significant deficiency** | A deficiency, or combination of deficiencies, that is less severe than a material weakness yet important enough to merit the attention of those charged with governance |
-| **Material weakness** | A deficiency, or combination of deficiencies, such that there is a **reasonable possibility** that a **material** misstatement of the financial statements will not be prevented, or detected and corrected, on a timely basis |
+As introduced in [Communication with Management and Governance](../ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance.md#internal-control-deficiencies), control deficiencies are grouped into three ascending levels based on what could slip past the entity's controls:
 
-The three are levels of one problem. Every significant deficiency and every material weakness starts as a deficiency, and what it could let through decides how high it goes.
+| Classification | Core meaning |
+|---|---|
+| **Deficiency** | A control's **design** (a needed control is missing or would not work as designed) or **operation** (a well-designed control does not operate as designed or is performed by someone lacking authority or competence) does not allow timely prevention, or detection and correction, of misstatements |
+| **Significant deficiency** | A deficiency, or combination of deficiencies, less severe than a material weakness yet important enough to merit the attention of those charged with governance |
+| **Material weakness** | A deficiency, or combination of deficiencies, creating a **reasonable possibility** (more than remote) that a **material** misstatement will not be prevented, or detected and corrected, on a timely basis |
 
 <MultipleChoice id="MCQ-AUD-01047">
 
@@ -491,7 +499,7 @@ svg h=500
 <text x="1655" y="58" text-anchor="end" font-weight="500">Material weakness</text>
 <path d="M260 10V430H1680" fill="none" stroke="var(--text)" stroke-width="3" />
 <path d="M260 225H1680M900 10V430" fill="none" stroke="var(--text)" stroke-width="4" stroke-dasharray="4 10" stroke-linecap="round" />
-<text class="ax" x="235" y="44" text-anchor="end">Large</text><text x="235" y="238" text-anchor="end">Material</text><text class="ax" x="235" y="430" text-anchor="end">Small</text>
+<text class="ax" x="235" y="44" text-anchor="end">Large</text><text class="ax" x="235" y="238" text-anchor="end">Material</text><text class="ax" x="235" y="430" text-anchor="end">Small</text>
 <text class="ax" x="260" y="484">Remote</text><text x="900" y="484" text-anchor="middle">More than remote</text><text class="ax" x="1680" y="484" text-anchor="end">Likely</text>
 <circle cx="1480" cy="140" r="15" fill="var(--green)" /><text x="1452" y="153" text-anchor="end">Sloth: one person pays</text>
 <circle cx="330" cy="140" r="15" fill="var(--quiet)" /><text x="358" y="153">Polar: reviewed monthly</text>
@@ -562,7 +570,7 @@ The auditor of Kodiak Partners, a nonissuer, finds two control deficiencies over
 - The two are combined only if each is at least a significant deficiency
   > Evaluating deficiencies in combination matters most for those that are each less severe. Nothing limits it to deficiencies that are already significant.
 
-AU-C 265 defines significant deficiencies and material weaknesses in terms of a deficiency or a combination of deficiencies, so the auditor evaluates deficiencies together as well as one at a time. Kodiak's two deficiencies both affect the valuation of inventory, a material balance: unreviewed standard costs and an unchecked obsolescence report could each let a valuation error through, and together they leave no reliable check on either part of the measurement. The auditor considers how likely it is that the combination lets a material misstatement through; if that is reasonably possible, the combination is a material weakness. The clean substantive results do not change that evaluation.
+AICPA auditing standards (GAAS) define significant deficiencies and material weaknesses in terms of a deficiency or a combination of deficiencies, so the auditor evaluates deficiencies together as well as one at a time. Kodiak's two deficiencies both affect the valuation of inventory, a material balance: unreviewed standard costs and an unchecked obsolescence report could each let a valuation error through, and together they leave no reliable check on either part of the measurement. The auditor considers how likely it is that the combination lets a material misstatement through; if that is reasonably possible, the combination is a material weakness. The clean substantive results do not change that evaluation.
 
 </MultipleChoice>
 
@@ -595,16 +603,16 @@ Control deficiencies change the nature, timing, and extent of the remaining work
 
 <Picture name="letter" />
 
-**Nonissuers (AU-C 265).** The auditor communicates **significant deficiencies and material weaknesses in writing** to those charged with governance, including matters reported in earlier years that remain uncorrected. The auditor also communicates them in writing to management, unless that would be inappropriate (for example, when management is involved in the problem), and communicates other deficiencies that merit management's attention either orally or in writing. The written communication is best made by the report release date (the date the auditor grants the entity permission to use the report, which is often a few days after the report date) and must be made **no later than 60 days after** it. It includes the definitions of the terms used, a description of each deficiency and its potential effects, a statement that the audit was not designed to express an opinion on internal control, and an alert restricting its use to management, those charged with governance, and others within the organization (plus any regulator that requires it). The auditor may **not** issue a written statement that no significant deficiencies were identified, because readers could mistake it for assurance on internal control. A communication stating that no **material weaknesses** were identified is permitted, for example when a regulator asks for one.
+**Nonissuers (AICPA auditing standards / GAAS).** The auditor communicates **significant deficiencies and material weaknesses in writing** to those charged with governance and (unless inappropriate, such as when management is involved) to management, including prior-year items that remain uncorrected, and communicates other deficiencies meriting management's attention orally or in writing. The written communication is best made by the report release date and must be made **no later than 60 days after** it. It defines the terms, describes each deficiency and its potential effects, notes that the audit was not designed to express an opinion on internal control, and restricts use (see [Communication with Management and Governance](../ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance.md#communicating-deficiencies) for full letter drafting details). The auditor may **not** state in writing that no **significant deficiencies** were identified, though a statement that no **material weaknesses** were identified is permitted when requested (for example, by a regulator).
 
-**Issuers (PCAOB).** The auditor communicates significant deficiencies and material weaknesses **in writing** to management and the audit committee **before the auditor's report is issued**. In an integrated audit, the auditor also communicates to management, in writing, all other deficiencies it identified, and tells the audit committee that it has done so. Material weaknesses are also described in the auditor's adverse report on internal control.
+**Issuers (PCAOB standards).** The auditor communicates significant deficiencies and material weaknesses **in writing** to management and the audit committee **before the auditor's report is issued**. In an integrated audit, the auditor also communicates to management, in writing, all other deficiencies it identified, and tells the audit committee that it has done so. Material weaknesses are also described in the auditor's adverse report on internal control. In addition, if the auditor concludes that the **audit committee's oversight** of the company's external financial reporting and internal control over financial reporting is **ineffective**, the auditor must communicate that conclusion **in writing to the board of directors**.
 
 <MultipleChoice id="MCQ-AUD-01051">
 
 The auditor of Polar Inc., a nonissuer, identifies a material weakness, dates its report March 1, Year 2, and grants Polar permission to use it on March 15, Year 2. What is the latest date for communicating the material weakness in writing to those charged with governance?
 
 - March 1, Year 2
-  > This is the report date. AU-C 265 measures the deadline from the report release date, and it allows the written communication to follow the report.
+  > This is the report date. AICPA auditing standards (GAAS) measure the deadline from the report release date, and they allow the written communication to follow the report.
 - March 15, Year 2
   > This is the report release date, by which the communication is best made. It is the latest date only for an issuer, whose auditor must communicate before the report is issued.
 - April 30, Year 2
@@ -612,7 +620,7 @@ The auditor of Polar Inc., a nonissuer, identifies a material weakness, dates it
 - [o] May 14, Year 2
   > The written communication is due no later than 60 days after the report release date of March 15, Year 2: 16 days to the end of March, 30 in April, and 14 in May.
 
-Under AU-C 265, the auditor communicates significant deficiencies and material weaknesses in writing to those charged with governance, and generally to management as well. The communication is best made by the report release date but must be made no later than 60 days after it. The report release date is the date the auditor grants the entity permission to use the report, here March 15, Year 2, so the deadline is May 14, Year 2. The auditor of an issuer has a stricter deadline: before the auditor's report is issued.
+Under AICPA auditing standards (GAAS), the auditor communicates significant deficiencies and material weaknesses in writing to those charged with governance, and generally to management as well. The communication is best made by the report release date but must be made no later than 60 days after it. The report release date is the date the auditor grants the entity permission to use the report, here March 15, Year 2, so the deadline is May 14, Year 2. The auditor of an issuer has a stricter deadline: before the auditor's report is issued.
 
 </MultipleChoice>
 
@@ -621,15 +629,15 @@ Under AU-C 265, the auditor communicates significant deficiencies and material w
 Honeycomb & Hollow LLP has completed its audit of Grizzly Industries, a nonissuer, and identified several control deficiencies, none of them a significant deficiency or a material weakness. Grizzly's lender asks the auditor for a letter stating that the audit identified no significant deficiencies in internal control. What should the auditor do?
 
 - Issue the letter, with an alert restricting its use to the lender
-  > Restricting use does not solve the problem. AU-C 265 does not allow the written statement at all, whoever receives it.
+  > Restricting use does not solve the problem. AICPA auditing standards (GAAS) do not allow the written statement at all, whoever receives it.
 - Issue the letter, since no material weaknesses were identified either
   > A communication that no material weaknesses were identified is permitted in some cases, such as when a regulator asks for one. A statement that no significant deficiencies were identified is not.
 - [o] Decline, because the statement could be read as assurance on controls
-  > AU-C 265 does not allow a written communication stating that no significant deficiencies were identified, because readers could mistake it for assurance on internal control.
+  > AICPA auditing standards (GAAS) do not allow a written communication stating that no significant deficiencies were identified, because readers could mistake it for assurance on internal control.
 - Issue the letter as a report expressing limited assurance on controls
   > An audit of financial statements provides no assurance on internal control, limited or otherwise, so it gives no basis for such a report.
 
-Under AU-C 265, the auditor communicates significant deficiencies and material weaknesses in writing. It may not, however, issue a written communication stating that no significant deficiencies were identified during the audit. An audit of financial statements is not designed to find every significant deficiency, and readers could take the statement as assurance on internal control. A communication stating that no material weaknesses were identified is permitted, for example when a regulator asks for one, but that is not what the lender requested.
+Under AICPA auditing standards (GAAS), the auditor communicates significant deficiencies and material weaknesses in writing. It may not, however, issue a written communication stating that no significant deficiencies were identified during the audit. An audit of financial statements is not designed to find every significant deficiency, and readers could take the statement as assurance on internal control. A communication stating that no material weaknesses were identified is permitted, for example when a regulator asks for one, but that is not what the lender requested.
 
 </MultipleChoice>
 
@@ -648,6 +656,23 @@ Near the end of the audit, the auditor:
 5. Classifies the control deficiencies identified and considers their effect on the remaining procedures.
 6. Communicates uncorrected misstatements and significant control deficiencies to those charged with governance (and to management).
 7. Determines the effect on the opinion.
+
+---
+
+## Summary {/* #summary */}
+
+| Topic | Key point |
+|---|---|
+| **Three misstatement types** | **Factual** (no doubt), **judgmental** (estimate outside auditor's reasonable range, measured to the nearest end, or inappropriate policy), and **projected** (best estimate from a sample) |
+| **Accumulating misstatements** | Accumulate every misstatement above the **clearly trivial** threshold; ask management to correct all of them, and keep records of both corrected and uncorrected items |
+| **Prior-period carryover** | Evaluate under both the **rollover** (current-year income statement) and **iron curtain** (cumulative year-end balance sheet) methods; under SEC SAB 108, material under either method means material |
+| **Quantitative and qualitative materiality** | Reassess materiality for actual results; evaluate uncorrected misstatements individually and in the aggregate; weigh qualitative factors (loan covenants, regulatory compliance, compensation targets, analysts' consensus, earnings trends, segments, fraud, unlawful transactions) |
+| **Classification misstatements** | Evaluate qualitatively by impact on covenants, line items, subtotals, and key ratios rather than overall materiality alone |
+| **Control deficiency severity** | Judged by **likelihood** and **magnitude** of what **could** happen (individually and in combination); a **material weakness** is a reasonable possibility of a material misstatement |
+| **Audit response** | Failed controls raise control risk and require more persuasive substantive procedures; in an integrated audit, a material weakness requires an adverse opinion on ICFR |
+| **Communicating deficiencies** | Nonissuers (GAAS): written to governance and management within 60 days after report release; no written "no significant deficiencies" letter. Issuers (PCAOB): written to management and audit committee before report issuance; ineffective audit committee oversight must be communicated in writing to the **board of directors** |
+
+---
 
 ## Review Questions {/* #review-questions */}
 
@@ -739,10 +764,10 @@ In an audit of Panda Industries, a nonissuer, one employee maintains the vendor 
 - Material weakness; in writing
   > The controller's review is a compensating control that makes a material misstatement not reasonably possible. Without that reasonable possibility, the deficiency is not a material weakness.
 - [o] Significant deficiency; in writing
-  > The deficiency is less severe than a material weakness yet important enough to merit governance's attention, which is a significant deficiency, and AU-C 265 requires it to be communicated in writing.
+  > The deficiency is less severe than a material weakness yet important enough to merit governance's attention, which is a significant deficiency, and AICPA auditing standards (GAAS) require it to be communicated in writing.
 - Significant deficiency; orally or in writing
   > The classification is right, but significant deficiencies and material weaknesses must be communicated in writing. Oral communication is allowed only for other deficiencies communicated to management.
 
-Severity turns on how likely a misstatement is and how large it could be. The controller's weekly review compensates for the lack of segregation, so a material misstatement is not reasonably possible and the deficiency is not a material weakness. Because the auditor judges it important enough to merit the attention of those charged with governance, it is a significant deficiency. Under AU-C 265, significant deficiencies and material weaknesses are communicated in writing to those charged with governance, and generally to management, no later than 60 days after the report release date.
+Severity turns on how likely a misstatement is and how large it could be. The controller's weekly review compensates for the lack of segregation, so a material misstatement is not reasonably possible and the deficiency is not a material weakness. Because the auditor judges it important enough to merit the attention of those charged with governance, it is a significant deficiency. Under AICPA auditing standards (GAAS), significant deficiencies and material weaknesses are communicated in writing to those charged with governance, and generally to management, no later than 60 days after the report release date.
 
 </MultipleChoice>

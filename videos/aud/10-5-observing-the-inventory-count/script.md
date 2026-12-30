@@ -68,7 +68,7 @@ cards h=250
 - @ex ![tent-count] Existence ;; Are the tents __@ex+0.3* there__?
 - @co ![torn-tent] Condition ;; Are any of them __@co2* torn__?
 text @own It doesn't prove __@own+0.4=yellow who owns them__
-small @as Why we attend: AU-C 501 for a nonissuer, AS 2510 for an issuer
+small @as Why we attend: AICPA auditing standards (GAAS) for a nonissuer, PCAOB standards for an issuer
 ```
 
 Our client is [kod] Kodiak Partners, which sells [ti1] camping gear. [mat] Its inventory is material, [dec] and it counts everything on December 31. [att] So we have to be there. But [jobs] [ti2] who does which job? [j1] Before the count, [j1a] Kodiak writes the instructions, [j1b] and we read them. [j2] On the day, [j2a] Kodiak counts everything. [j2b] We watch, to see that people follow those instructions, [j2c] and we test some of it. [j3] After that, [j3a] Kodiak adds up its list, [j3b] and we check it against our tests. [plan] So [ti3] what should those instructions say? [i1] The tags are numbered in advance, so a missing one shows. [i2] People count in teams of two. [i3] Old or damaged gear gets set aside. [i4] And no trucks come or go. [why] A box that moves can be counted twice, or not at all. [as] Then, just [ti4] by being there, we learn two things. [ex] The tents exist, [co] and we can see their condition. Are any of them [co2] torn? [own] It doesn't prove who owns them. That's a separate question.

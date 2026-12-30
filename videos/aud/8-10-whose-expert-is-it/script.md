@@ -87,7 +87,7 @@ list numbers
 - @s1 Look at the expert ;; __@s1b Good at it, and objective?__
 - @s2 Understand the work ;; __@s2b What was asked, and what was done__
 - @s3 Decide if it is good evidence ;; __@s3b For this number__
-small @s1 AICPA, AU-C 501
+small @s1 AICPA auditing standards
 --- @right
 # It has to be __@ti2 the right field__
 [left 38]
@@ -182,7 +182,7 @@ buckets h=200
 - @ex ![consultant] __@ex+0.4 Outside our firm__
   - @x3 Our firm's rules __@x3b=yellow don't__
   - @x4 We __@x4b* must ask__ about ties // to the client
-small @in AICPA, AU-C 620
+small @in AICPA auditing standards
 --- @ask
 # So __@ti3 we ask__ before we hire
 [left 38]
@@ -261,11 +261,14 @@ buckets h=150
   - @y2 __@y2b A range of our own__
 small @h0 Under PCAOB rules: Ernst & Young's report on HCA Healthcare, February 10, 2026
 --- @std
-# The PCAOB has __@ti2 three places__ to look
-table Whose expert? | PCAOB | We treat the expert as
-- @p1 The company's | __@p1b AS 1105__ | A source of evidence, to be tested
-- @p2 Ours: on __@p2b our staff__ | AS 1201 | @p2 __@p2c* A member of our team__
-- @p3 Ours: from __@p3b outside__ | AS 1210 | @p3 Not on the team: __@p3c* check for ties__
+# Under PCAOB rules, __@ti2 three roles__ mean three actions
+[left 38]
+image specialists-three-roles 4:3 w=520
+[right]
+table Whose expert? | What we do
+- @p1 __@p1b Company's specialist__ | Test their work as __@p1c* audit evidence__
+- @p2 __@p2b Employed specialist__ | Supervise as __@p2c* a team member__
+- @p3 __@p3b Engaged specialist__ | __@p3c* Check objectivity__ and agree on scope
 --- @trap
 # These two are __@ti3=yellow not specialists__
 cards h=280
@@ -274,7 +277,7 @@ cards h=280
 text @t3 For the PCAOB, tax and IT __@t3b* are part of auditing__, // so they are ordinary members of the team
 ```
 
-Now go back to {HCA|H C A}. It's [ti1] a public company, so its auditor follows the PCAOB's rules. [h0] {HCA's|H C A's} actuaries work for {HCA|H C A}, so [h1b] their work has to be tested. [h2] Ernst & Young tested [h2b] the claims data that they'd used, [h3] and assessed their [h3b] assumptions. [h4] It also looked back, to see how [h4b] earlier estimates had turned out. [y1] The other actuaries were [y1b] there to help the auditor. [y2] With them, it worked out [y2b] a range of its own, and compared it with {HCA's|H C A's} number. [std] The PCAOB has [ti2] three places for these rules. [p1] For the company's expert, it's [p1b] AS 1105, on audit evidence. [p2] If the expert is on [p2b] our own staff, it's AS 1201. We supervise that person, like [p2c] anybody else on the team. [p3] If we hire one [p3b] from outside, it's AS 1210. That one isn't on the team, so we [p3c] check for ties to the company. [trap] And watch out for two people who are [ti3] not specialists there: [t1] [t1b] a tax expert, [t2] and [t2b] an IT expert. [t3] The PCAOB says that tax and IT [t3b] are part of accounting and auditing.
+Now go back to {HCA|H C A}. It's [ti1] a public company, so its auditor follows the PCAOB's rules. [h0] {HCA's|H C A's} actuaries work for {HCA|H C A}, so [h1b] their work has to be tested. [h2] Ernst & Young tested [h2b] the claims data that they'd used, [h3] and assessed their [h3b] assumptions. [h4] It also looked back, to see how [h4b] earlier estimates had turned out. [y1] The other actuaries were [y1b] there to help the auditor. [y2] With them, it worked out [y2b] a range of its own, and compared it with {HCA's|H C A's} number. [std] Under PCAOB rules, those [ti2] three specialist roles each call for a different action. [p1] For [p1b] the company's specialist, we evaluate their qualifications and test their data, assumptions, and methods as [p1c] audit evidence. [p2] For an [p2b] employed specialist on our own staff, we supervise and review them like any other [p2c] team member. [p3] And for an [p3b] engaged specialist hired from outside, they aren't on our team, so we [p3c] check their objectivity and agree on the scope of their work before they start. [trap] And watch out for two people who are [ti3] not specialists there: [t1] [t1b] a tax expert, [t2] and [t2b] an IT expert. [t3] The PCAOB says that tax and IT [t3b] are part of accounting and auditing.
 
 ## Can the report mention an expert? (report)
 
@@ -287,7 +290,7 @@ big @c1 A clean opinion: __@c1b=yellow* generally, no__
 list plain
 - @c2 It could look like // __@c2b something is wrong__
 - @c3 Or like she __@c3b shares // the responsibility__
-small @c1 AICPA, AU-C 620
+small @c1 AICPA auditing standards
 --- @ref
 # What if Polar Inc. __@ti2=yellow won't record the loss__?
 doc Basis for Qualified Opinion ;; Polar Inc.

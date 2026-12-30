@@ -20,7 +20,7 @@ list plain
 - @hi It __@hi1 hires the auditor__
 - @ov It __@ov1 oversees the audit__
 - @iv It works for __@iv1 the investors__
-small Public Company Accounting Oversight Board (PCAOB), AS 1301
+small Public Company Accounting Oversight Board (PCAOB)
 --- @sa
 # In 2014, four firms wanted __@ti2 one job__
 logo sealed-air
@@ -103,7 +103,7 @@ table | Private: the AICPA | Public: the PCAOB
 - @c1 Errors they fixed | The material ones | @c2 __@c3* Any they might have missed__
 - @d1 Our report | What could change it | @d2 __@d3* A draft__
 - @i1 Our independence | No letter required | @i2 __@i3* A letter, every year__
-small American Institute of CPAs (AICPA), AU-C 260
+small American Institute of CPAs (AICPA)
 ```
 
 The list is long, but it follows [ti1] the audit. [m1] In [m1a] March, it's the terms. [m2] In [m2a] September, it's the plan. [m3] All winter, it's whatever comes up, like a fight with management, or papers that we can't get. [m4] In [m4a] February, it's what we found, [rp] and all of that comes before [rp1] our report. [tb] A private company's board hears about most of these, too, but the PCAOB asks for [ti2] more. [e1] Take the estimates. The AICPA wants the most sensitive ones, [e2] and the PCAOB wants [e3] every critical one. [c1] Say that Polar corrects an error that we found. A private company's board would only have to hear about it if it's material. [c2] This committee hears about [c3] any error that Polar might have missed without us, unless it's clearly trivial. [d1] The committee also gets [d2] [d3] a draft of our report. [i1] And they get [i2] [i3] a letter about our independence.
@@ -147,7 +147,7 @@ buckets h=190
 - @ce ![telescope] __@ce1 A critical estimate__
   - @s1 Is __@s1a* very uncertain__
   - @s2 Could change the results by // __@s2a* a material amount__
-small PCAOB, AS 1301
+small PCAOB auditing standards
 --- @tk
 # Not every number is __@ti3 critical__
 cards h=250
@@ -248,7 +248,7 @@ image draft-talk 1:1 w=520
 [right]
 list plain
 - @r1 We __@r1a talk about it__ together
-- @r2 If a matter is hard, // they hear about it __@r2a before investors do__
+- @r2 Including the // __@r2a* critical audit matters (CAMs)__
 --- @gr
 # A small error can __@ti2 grow__
 stack max=132 Vacation pay that Polar Inc. leaves out, end of Year 1
@@ -260,7 +260,7 @@ stack max=132 Year 3
 - (mark) @mt 100 Materiality, $100,000
 ```
 
-Most of this can be said out loud, as long as we write down that we said it. But some of it is on paper, and we [ti1] hand it over. [a1] They get the list of [a1a] errors that Polar didn't fix, and we talk about why they aren't material. [a2] They get [a2a] important letters that we sent to management. [a3] They get a copy of [a3a] the letter that management signs for us, if management hasn't already given it to them. [a4] And they get [a4a] a draft of our report, [r1] so that we can [r1a] talk about it. [r2] Whatever's in there, they hear it [r2a] before the investors do. [gr] With the errors, there's one more thing to say. A small one can [ti2] grow. [y1] Polar leaves out [y1a] $40,000 of vacation pay that its workers have earned. [mt] Materiality is $100,000, so this year, it's small. [y2] But if it happens again, it's [y2a] 80, [y3] and then [y3a] 120. So we warn them now.
+Most items can be spoken, if documented. Some papers we [ti1] hand over: [a1] the list of [a1a] errors not fixed and why they're immaterial, [a2] [a2a] important letters to management, [a3] and a copy of [a3a] management's signed representation letter if they don't have it. [a4] They also see [a4a] a draft of our report [r1] so we can [r1a] talk about it, [r2] including the [r2a] critical audit matters, or CAMs, before investors do. [gr] And warn them when a small error can [ti2] grow. [y1] Polar omits [y1a] $40,000 of earned vacation pay. [mt] Materiality is $100,000, so it's small now. [y2] Repeat it, and it's [y2a] 80, [y3] then [y3a] 120.
 
 ## The letter that has to be complete (letter)
 
@@ -271,9 +271,9 @@ image left-out 1:1 w=500
 [right]
 list ticks
 - @k1 __@k1a* Before__ the first audit
-- @k2 Then __@k2a* every year__
-- @k4 And each time, __@k4a we talk about it__
-small PCAOB Rule 3526
+- @k2 __@k2a* Every year__, affirming // in writing we are independent
+- @k4 We __@k4a talk about it__, and // __@k4b document the discussion__
+small PCAOB independence rules
 --- @k3
 # It has to list __@k3a* everything that may matter__
 cards h=230
@@ -289,10 +289,10 @@ buckets h=180
 - @ic ![locked-files] __@ic1 Work on internal control__
   - @t3 What we __@t3a would do__
 text @cf The committee decides __@cf1* before we start__, not after
-small PCAOB Rules 3524 and 3525
+small PCAOB independence rules
 ```
 
-One paper has a rule of its own, and it's the letter about [ti1] our independence. [k1] It goes out [k1a] before we take a new client, [k2] and then [k2a] every year. [k4] And each time, [k4a] we talk about it with the committee. [k3] It has to list [k3a] everything between us and Polar that somebody could reasonably think matters. [v1] That could be [v1a] a loan, [v2] or [v2a] shares. [v3] And at Sealed Air, it was [v3a] how the auditor had won the job. [tx] They also have to approve our other work, and for two kinds, they need [ti2] more on paper first. [tx1] Say that Polar wants us to do some tax returns for $30,000. [t1] We write down what [t1a] we'd do, [t2] what [t2a] we'd be paid, and whether there's any side deal. [ic] For [ic1] work on internal control, [t3] we describe [t3a] the work, too. [cf] Then the committee decides, and it does that [cf1] before we start. A quick yes from the finance chief isn't enough.
+One paper has its own rule: the letter about [ti1] our independence. [k1] It goes out [k1a] before a new client, [k2] and [k2a] every year, affirming in writing that we're independent. [k4] Each time, [k4a] we discuss it with the committee and [k4b] document the discussion. [k3] It must list [k3a] everything between us and Polar that could reasonably matter: [v1] [v1a] a loan, [v2] [v2a] shares, [v3] or, at Sealed Air, [v3a] how the firm won the job. [tx] The committee also pre-approves other work, and two kinds need [ti2] more on paper first. [tx1] For $30,000 of tax returns, [t1] we write down what [t1a] we'd do, [t2] [t2a] the fee, and any side deal. [ic] For [ic1] internal control work, [t3] we describe [t3a] the scope too. [cf] Then we discuss independence, document it, and the committee decides [cf1] before we start, not the finance chief.
 
 ## All of it before the report (when)
 

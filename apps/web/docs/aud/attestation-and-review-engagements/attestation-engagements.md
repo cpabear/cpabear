@@ -7,7 +7,7 @@ description: "Attestation under the SSAEs: examinations, reviews, agreed-upon pr
 
 <Picture name="contract" />
 
-CPAs are asked to report on far more than historical financial statements: a company's compliance with a loan agreement, the controls at a service organization, a financial forecast, or the effects of an acquisition shown in pro forma statements. The AICPA's **Statements on Standards for Attestation Engagements (SSAEs)**, codified in the **AT-C sections**, give all of these engagements a common framework. This chapter first sets out the shared vocabulary, then covers the three engagement types (examination, review, and agreed-upon procedures), and finally the special subject matters the exam likes to test: prospective financial information, pro forma information, and compliance.
+CPAs are asked to report on far more than historical financial statements: a company's compliance with a loan agreement, the controls at a service organization, a financial forecast, or the effects of an acquisition shown in pro forma statements. The AICPA's **Statements on Standards for Attestation Engagements (SSAEs)** give all of these engagements a common framework. This chapter first sets out the shared vocabulary, then covers the three engagement types (examination, review, and agreed-upon procedures), and finally the special subject matters the exam likes to test: prospective financial information, pro forma information, and compliance.
 
 ---
 
@@ -160,8 +160,8 @@ The SSAEs offer three levels of service. An examination gives reasonable (high) 
 
 An **examination** gives the highest level of assurance available under the SSAEs: **reasonable assurance**. The practitioner plans and performs procedures to obtain sufficient appropriate evidence and then expresses an **opinion**. There are two kinds of examination:
 
-- In an **assertion-based examination** (AT-C 205), the responsible party measures the subject matter against the criteria and provides a written assertion. The practitioner requests that assertion and may report on either the subject matter or the assertion.
-- In a **direct examination** (AT-C 206, added by SSAE 21), the practitioner does the measuring or evaluating. No assertion from the responsible party is needed, and the opinion conveys the results of the practitioner's own measurement or evaluation.
+- In an **assertion-based examination**, the responsible party measures the subject matter against the criteria and provides a written assertion. The practitioner requests that assertion and may report on either the subject matter or the assertion.
+- In a **direct examination**, the practitioner does the measuring or evaluating. No written assertion is needed, though the responsible party must still acknowledge responsibility for the underlying subject matter, and the opinion conveys the results of the practitioner's own measurement or evaluation.
 
 The examination report includes a title with the word **"independent,"** identifies the subject matter, the criteria, and the responsible party, describes the responsibilities of the responsible party and the practitioner, states that the examination was conducted under AICPA attestation standards and that the practitioner is required to be independent, and gives the opinion, signature, city and state, and date.
 
@@ -169,7 +169,7 @@ When the subject matter is **materially misstated**, the practitioner expresses 
 
 <Picture name="cabinet-guard" />
 
-**Example:** Kodiak Partners, a service organization, engages a CPA firm to examine its description of its system and the design and operating effectiveness of its controls, measured against the AICPA's trust services criteria. This is a SOC 2 engagement, an assertion-based examination, and the firm issues an opinion. A SOC 1 engagement, which covers controls relevant to user entities' financial reporting, is also an examination, performed under AT-C 320; the [SOC Reports](../internal-control/soc-reports.md) chapter compares the two.
+**Example:** Kodiak Partners, a service organization, engages a CPA firm to examine its description of its system and the design and operating effectiveness of its controls, measured against the AICPA's trust services criteria. This is a SOC 2 engagement, an assertion-based examination, and the firm issues an opinion. A SOC 1 engagement, which covers controls relevant to user entities' financial reporting, is also an examination, performed under the AICPA's attestation standards for service organizations; the [SOC Reports](../internal-control/soc-reports.md) chapter compares the two.
 
 <MultipleChoice id="MCQ-AUD-01134">
 
@@ -184,7 +184,7 @@ In examining Grizzly Inc.'s schedule of water usage, a CPA finds a material but 
 - An unmodified opinion, with a paragraph emphasizing the understatement
   > An emphasis paragraph cannot cure a misstatement. When the subject matter is materially misstated and not corrected, the opinion must be modified.
 
-In an assertion-based examination under AT-C 205, the practitioner may usually report either on the subject matter or on the responsible party's assertion about it. Once the practitioner finds a material misstatement that is not corrected, the opinion is modified and is stated directly on the subject matter. The kind of modification follows the same logic as an audit: a qualified opinion when the misstatement is material but not pervasive, and an adverse opinion when it is also pervasive. The report also describes the matter that gives rise to the modification, here the understatement at the one plant.
+In an assertion-based examination under the AICPA attestation standards, the practitioner may usually report either on the subject matter or on the responsible party's assertion about it. Once the practitioner finds a material misstatement that is not corrected, the opinion is modified and is stated directly on the subject matter. The kind of modification follows the same logic as an audit: a qualified opinion when the misstatement is material but not pervasive, and an adverse opinion when it is also pervasive. The report also describes the matter that gives rise to the modification, here the understatement at the one plant.
 
 </MultipleChoice>
 
@@ -193,15 +193,15 @@ In an assertion-based examination under AT-C 205, the practitioner may usually r
 Kodiak Partners engages a CPA to measure its greenhouse gas emissions against a suitable, published protocol and express an opinion on the results. The company accepts responsibility for the emissions but has not measured them and will not provide a written assertion. Which engagement may the CPA perform?
 
 - [o] A direct examination of the emissions
-  > In a direct examination (AT-C 206), the practitioner does the measuring or evaluating against the criteria. No assertion from the responsible party is needed, and the opinion conveys the results of the practitioner's own measurement.
+  > In a direct examination, the practitioner does the measuring or evaluating against the criteria. No written assertion from the responsible party is needed, though the responsible party must still acknowledge responsibility for the underlying subject matter, and the opinion conveys the results of the practitioner's own measurement.
 - An assertion-based examination of the emissions
-  > An assertion-based examination (AT-C 205) requires the responsible party to measure the subject matter and provide a written assertion. Kodiak has done neither.
+  > An assertion-based examination requires the responsible party to measure the subject matter and provide a written assertion. Kodiak has done neither.
 - A review of the emissions
-  > A review (AT-C 210) gives limited assurance and a negative-form conclusion, not the opinion Kodiak asked for.
+  > An attestation review gives limited assurance and a negative-form conclusion, not the opinion Kodiak asked for, and reviews are assertion-based only.
 - No examination, because one requires an assertion
-  > This was true before SSAE 21. Direct examinations under AT-C 206 now let the practitioner examine subject matter without an assertion.
+  > Direct examinations under the SSAEs let the practitioner examine subject matter without a written assertion, as long as the responsible party acknowledges responsibility for the underlying subject matter.
 
-The SSAEs recognize two kinds of examination. In an assertion-based examination (AT-C 205), the responsible party measures the subject matter against the criteria and gives the practitioner a written assertion. In a direct examination (AT-C 206, added by SSAE 21), the practitioner measures or evaluates the subject matter and expresses an opinion on the results, with no assertion needed. Kodiak wants the CPA to do the measuring and wants an opinion, so a direct examination fits.
+The SSAEs recognize two kinds of examination. In an assertion-based examination, the responsible party measures the subject matter against the criteria and gives the practitioner a written assertion. In a direct examination, the practitioner measures or evaluates the subject matter and expresses an opinion on the results, with no written assertion needed, though the responsible party must still acknowledge responsibility for the underlying subject matter. Kodiak accepts responsibility for its emissions, wants the CPA to do the measuring, and wants an opinion, so a direct examination fits.
 
 </MultipleChoice>
 
@@ -209,9 +209,11 @@ The SSAEs recognize two kinds of examination. In an assertion-based examination 
 
 ## Review Engagements {/* #review-engagements */}
 
-A **review** under AT-C 210 (as revised by SSAE 22) provides **limited assurance**. The practitioner performs mainly inquiry and analytical procedures and reports a conclusion in negative-assurance form. Reviews are useful when users want some comfort at a lower cost than an examination.
+A **review** under the AICPA attestation standards (SSAEs) provides **limited assurance**. Unlike examinations, attestation reviews are **assertion-based only**: there is no direct review engagement, so the responsible party must measure or evaluate the subject matter against the criteria and provide a written assertion. The practitioner performs mainly inquiry and analytical procedures and reports a conclusion in negative-assurance form. Reviews are useful when users want some comfort at a lower cost than an examination.
 
-The review report follows the examination report's structure, with two differences in wording. It states that the procedures in a review vary in nature and timing from an examination, and are substantially less in extent, and that no opinion is expressed, and it ends with a negative-form conclusion instead of an opinion: "Based on our review, we are not aware of any material modifications that should be made to [the subject matter] in order for it to be in accordance with [the criteria]." Like the examination report, it has a title with the word "independent" and states that the practitioner is required to be independent.
+The review report follows the examination report's structure, with three important differences. It includes an **informative summary of the work performed** as a basis for the practitioner's conclusion; it states that the procedures in a review vary in nature and timing from an examination, are substantially less in extent, and provide no opinion; and it ends with a negative-form conclusion instead of an opinion: "Based on our review, we are not aware of any material modifications that should be made to [the subject matter] in order for it to be in accordance with [the criteria]." Like the examination report, it has a title with the word "independent" and states that the practitioner is required to be independent.
+
+When the practitioner identifies material misstatements that are not corrected, the practitioner expresses a modified conclusion directly on the subject matter rather than on the assertion: a **qualified conclusion** if the effects are material but not pervasive, or an **adverse conclusion** if the effects are both material and pervasive (the practitioner does not simply withdraw when misstatements are pervasive). If a scope limitation prevents the practitioner from obtaining sufficient appropriate review evidence, the practitioner withdraws from the engagement rather than issuing a disclaimer.
 
 <RealExample logos="google" title="Assurance on emissions and on green bonds">
 
@@ -236,11 +238,11 @@ Panda Industries wants a CPA who is independent of it to provide limited assuran
 - The effectiveness of Panda's internal control over payroll processing
   > The SSAEs do not permit a review of internal control. The practitioner can examine it or perform agreed-upon procedures.
 - Panda's compliance with the covenants of its loan agreement
-  > Compliance with specified requirements cannot be reviewed. Under AT-C 315, the practitioner can examine it or perform agreed-upon procedures.
+  > Compliance with specified requirements cannot be reviewed. Under the SSAEs, the practitioner can examine it or perform agreed-upon procedures.
 - [o] Pro forma financial information reflecting the acquisition
-  > AT-C 310 permits a review of pro forma financial information. The historical statements of Panda and the company it acquired are both audited, so even an examination would be possible.
+  > The SSAEs permit a review of pro forma financial information. The historical statements of Panda and the company it acquired are both audited, so even an examination would be possible.
 
-AT-C 210 allows a review of most subject matters, but not of prospective financial information, internal control, or compliance with specified requirements. For those, the practitioner may perform an examination or an agreed-upon procedures engagement (and, for prospective statements, a compilation). Pro forma financial information may be examined or reviewed under AT-C 310, as long as the assurance does not exceed the assurance on the historical statements it is built on. For an acquisition, that test applies to each significant part of the combined business. Panda's statements and the acquired company's were both audited, so they support either engagement, and a review gives the limited assurance Panda wants.
+The SSAEs allow a review of most subject matters, but not of prospective financial information, internal control, or compliance with specified requirements. For those, the practitioner may perform an examination or an agreed-upon procedures engagement (and, for prospective statements, a compilation). Pro forma financial information may be examined or reviewed under the SSAEs, as long as the assurance does not exceed the assurance on the historical statements it is built on. For an acquisition, that test applies to each significant part of the combined business. Panda's statements and the acquired company's were both audited, so they support either engagement, and a review gives the limited assurance Panda wants.
 
 </MultipleChoice>
 
@@ -248,11 +250,11 @@ AT-C 210 allows a review of most subject matters, but not of prospective financi
 
 ## Agreed-Upon Procedures Engagements {/* #agreed-upon-procedures-engagements */}
 
-In an **agreed-upon procedures (AUP) engagement** under AT-C 215, the practitioner performs specific procedures and reports the **findings**. The **engaging party** agrees to the procedures and acknowledges that they are appropriate for its purpose. The practitioner gives no opinion or conclusion; users draw their own conclusions from the findings. Because the findings must be factual, procedures have to be specific (for example, "compare the invoice total to the amount recorded in the receivables ledger"), not vague ("review the receivables for reasonableness").
+In an **agreed-upon procedures (AUP) engagement** under the SSAEs, the practitioner performs specific procedures and reports the **findings**. The **engaging party** agrees to the procedures and acknowledges that they are appropriate for its purpose. The practitioner gives no opinion or conclusion; users draw their own conclusions from the findings. Because the findings must be factual, procedures have to be specific (for example, "compare the invoice total to the amount recorded in the receivables ledger"), not vague ("review the receivables for reasonableness").
 
 <Picture name="strike-line" />
 
-**SSAE 19** made AUP engagements more flexible. The practitioner may help develop the procedures, and procedures may be added or changed during the engagement, as long as the engaging party acknowledges that they are appropriate before the report is issued. The responsible party no longer has to provide a written assertion. Independence is still required, but the AICPA Code applies a modified version of the independence rules: the practitioner needs to be independent only of the responsible party (the borrower, say, and not the lender that engages the CPA to perform procedures on the borrower's records).
+Under the current AICPA attestation standards, AUP engagements are flexible. The practitioner may help develop the procedures, and procedures may be added or changed during the engagement, as long as the engaging party acknowledges that they are appropriate before the report is issued. The responsible party no longer has to provide a written assertion. Independence is still required, but the AICPA Code applies a modified version of the independence rules: the practitioner needs to be independent only of the responsible party (the borrower, say, and not the lender that engages the CPA to perform procedures on the borrower's records).
 
 ```drawing
 # Three parties, when a lender hires the CPA
@@ -287,15 +289,15 @@ Big college sports programs get reports like this one for the National Collegiat
 A bank engages a CPA to perform agreed-upon procedures on the accounts receivable of Panda Industries, a loan applicant. During the engagement, the bank adds a procedure that the CPA helped word. Which of the following must the CPA obtain before reporting?
 
 - A written assertion from Panda's management about its receivables
-  > Since SSAE 19, the responsible party does not have to provide a written assertion in an agreed-upon procedures engagement.
+  > Under the current attestation standards, the responsible party does not have to provide a written assertion in an agreed-upon procedures engagement.
 - [o] The bank's acknowledgment that the procedures suit its purpose
   > The engaging party must agree to the procedures and acknowledge that they are appropriate for its purpose. A procedure added during the engagement is fine, as long as that acknowledgment covers it before the report is issued.
 - Evidence sufficient to give negative assurance on the receivables
   > An agreed-upon procedures report presents findings only, with no opinion or conclusion, so the CPA does not gather evidence to support negative assurance.
 - A statement from the bank that the CPA did not develop the new procedure
-  > Under SSAE 19 the practitioner may help develop the procedures. What matters is that the engaging party takes responsibility for their appropriateness.
+  > Under the attestation standards, the practitioner may help develop the procedures. What matters is that the engaging party takes responsibility for their appropriateness.
 
-AT-C 215, as revised by SSAE 19, makes the engaging party (the bank) responsible for the procedures: it agrees to them and acknowledges that they are appropriate for its intended purpose. The practitioner may help develop the procedures, and procedures may be added or changed during the engagement, as long as the engaging party acknowledges their appropriateness before the report is issued. The responsible party (Panda) need not give a written assertion, and the report presents procedures and findings without an opinion or a conclusion. The CPA must still be independent of Panda.
+The AICPA attestation standards make the engaging party (the bank) responsible for the procedures: it agrees to them and acknowledges that they are appropriate for its intended purpose. The practitioner may help develop the procedures, and procedures may be added or changed during the engagement, as long as the engaging party acknowledges their appropriateness before the report is issued. The responsible party (Panda) need not give a written assertion, and the report presents procedures and findings without an opinion or a conclusion. The CPA must still be independent of Panda.
 
 </MultipleChoice>
 
@@ -371,7 +373,7 @@ In an agreed-upon procedures engagement, the practitioner reports all findings, 
 
 <Picture name="telescope" />
 
-A practitioner may **examine**, **compile**, or perform **agreed-upon procedures** on prospective financial statements, but may **not review** them. An examination of prospective financial information follows **AT-C 305**. In an examination, the practitioner reports on whether the statements are presented in conformity with AICPA presentation guidelines and whether the assumptions provide a reasonable basis for the forecast (or, for a projection, given the hypothetical assumptions).
+A practitioner may **examine**, **compile**, or perform **agreed-upon procedures** on prospective financial statements, but may **not review** them. An examination of prospective financial information follows the AICPA's **attestation standards (SSAEs)**. In an examination, the practitioner reports on whether the statements are presented in conformity with AICPA presentation guidelines and whether the assumptions provide a reasonable basis for the forecast (or, for a projection, given the hypothetical assumptions).
 
 **Example:** Grizzly Inc. prepares a three-year forecast assuming 8% annual revenue growth under current market conditions and asks its CPA to examine it. The CPA evaluates whether the assumptions are reasonable and the presentation follows AICPA guidelines, then issues an examination opinion. The report also warns that actual results will usually differ from the forecast.
 
@@ -411,11 +413,11 @@ Building a second plant is a hypothetical assumption ("what if we build it?"), s
 
 ### Compiling Prospective Financial Statements {/* #compiling-prospective-financial-statements */}
 
-The compilation option for prospective statements is not an attestation engagement at all. When SSAE 18 removed compilations of prospective information from the attestation standards, **SSARS 23** moved them into **AR-C 80**, alongside compilations of historical statements, and moved the preparation of prospective information into AR-C 70. A compilation of a forecast or projection gives **no assurance**, and the accountant need not be independent, although a lack of independence is disclosed in the report.
+The compilation option for prospective statements is not an attestation engagement at all. Both compilations and preparations of prospective financial information are governed by the **SSARSs**, alongside historical financial statements, rather than by the attestation standards. A compilation of a forecast or projection gives **no assurance**, and the accountant need not be independent, although a lack of independence is disclosed in the report.
 
 <Picture name="what-if" />
 
-The compilation report has the usual AR-C 80 elements, including the statement that the accountant expresses no opinion, conclusion, or assurance, and adds two statements: the **forecasted or projected results may not be achieved**, and the accountant **assumes no responsibility to update the report** for events and circumstances occurring after its date. Two presentation requirements act as gatekeepers. The accountant does not issue a compilation report on prospective information that leaves out the **summary of significant assumptions**, and does not issue one on a projection that leaves out either the **identification of the hypothetical assumptions** or a **description of the limitations** on the presentation's usefulness.
+The compilation report has the usual SSARS compilation report elements, including the statement that the accountant expresses no opinion, conclusion, or assurance, and adds two statements: the **forecasted or projected results may not be achieved**, and the accountant **assumes no responsibility to update the report** for events and circumstances occurring after its date. Two presentation requirements act as gatekeepers. The accountant does not issue a compilation report on prospective information that leaves out the **summary of significant assumptions**, and does not issue one on a projection that leaves out either the **identification of the hypothetical assumptions** or a **description of the limitations** on the presentation's usefulness.
 
 **Example:** Kodiak Corp. asks its CPA to compile a forecast of its next two years' results. Kodiak's draft lists projected sales and expenses but no assumptions, so the CPA asks Kodiak to add the summary of significant assumptions (unit sales growth of 4%, a 2% price increase, and stable labor costs) before issuing any report. Once Kodiak adds it, the CPA's report states that the forecasted results may not be achieved and that the CPA assumes no responsibility to update the report.
 
@@ -428,11 +430,11 @@ Polar Inc., a nonissuer, engages its CPA to compile a financial forecast of its 
 - We will update this report if conditions change
   > This reverses the rule. The report states that the accountant assumes no responsibility to update it for events and circumstances occurring after its date.
 - The assumptions provide a reasonable basis for the forecast
-  > An opinion on the assumptions comes from an examination under AT-C 305. A compilation gives no assurance on the assumptions or on anything else.
+  > An opinion on the assumptions comes from an examination under the SSAEs. A compilation gives no assurance on the assumptions or on anything else.
 - We are not aware of any material modifications to the forecast
   > This is a review conclusion, and prospective financial information cannot be reviewed.
 
-Since SSARS 23, a compilation of prospective financial information is an SSARS engagement under AR-C 80. The report has the usual compilation report elements, including that the accountant expresses no opinion, conclusion, or assurance, and adds two statements: the forecasted results may not be achieved, and the accountant assumes no responsibility to update the report for events and circumstances occurring after its date. Because a compilation gives no assurance, the report says nothing about whether the assumptions are reasonable; that opinion would come from an examination.
+A compilation of prospective financial information is an SSARS engagement. The report has the usual compilation report elements, including that the accountant expresses no opinion, conclusion, or assurance, and adds two statements: the forecasted results may not be achieved, and the accountant assumes no responsibility to update the report for events and circumstances occurring after its date. Because a compilation gives no assurance, the report says nothing about whether the assumptions are reasonable; that opinion would come from an examination.
 
 </MultipleChoice>
 
@@ -441,7 +443,7 @@ Since SSARS 23, a compilation of prospective financial information is an SSARS e
 Bear Co. engages its CPA to compile a projection for Kodiak Bank that assumes an acquisition Bear's board has not approved. Management summarizes the significant assumptions but refuses to identify the acquisition as hypothetical or to describe the limitations on the projection's usefulness. What should the CPA do?
 
 - Issue the compilation report, since a compilation gives no assurance
-  > Giving no assurance does not relax the presentation requirements. AR-C 80 bars a compilation report on a projection that lacks these items.
+  > Giving no assurance does not relax the presentation requirements. The SSARSs bar a compilation report on a projection that lacks these items.
 - [o] Decline to issue a compilation report on the projection
   > No compilation report may be issued on a projection that leaves out either the identification of the hypothetical assumptions or a description of the limitations on its usefulness.
 - Issue the report with a paragraph describing the missing items
@@ -449,7 +451,7 @@ Bear Co. engages its CPA to compile a projection for Kodiak Bank that assumes an
 - Issue the report but restrict its use to Kodiak Bank
   > A projection is already for limited use. Restricting the report does not supply the hypothetical assumption or the limitations that users need.
 
-A compilation of prospective financial information is an SSARS engagement under AR-C 80. Users cannot understand a projection without knowing which assumptions are hypothetical and how its usefulness is limited, so AR-C 80 does not allow a compilation report on a projection that leaves out either item. The same is true of any forecast or projection that leaves out the summary of significant assumptions. Bear's draft has the summary but not the other two items, so the CPA does not issue a report unless management adds them. A paragraph in the report or a restriction on its use cannot fix a presentation that lacks information users need.
+A compilation of prospective financial information is an SSARS engagement. Users cannot understand a projection without knowing which assumptions are hypothetical and how its usefulness is limited, so the SSARSs do not allow a compilation report on a projection that leaves out either item. The same is true of any forecast or projection that leaves out the summary of significant assumptions. Bear's draft has the summary but not the other two items, so the CPA does not issue a report unless management adds them. A paragraph in the report or a restriction on its use cannot fix a presentation that lacks information users need.
 
 </MultipleChoice>
 
@@ -459,7 +461,7 @@ A compilation of prospective financial information is an SSARS engagement under 
 
 <Picture name="two-offices" />
 
-**Pro forma financial information** shows the effects of a transaction, such as an acquisition or divestiture, on historical financial statements as if the transaction had occurred at an earlier date. Under AT-C 310, a practitioner may **examine** or **review** pro forma information. The historical statements it is built on must have been **audited or reviewed**, and the assurance on the pro forma information cannot exceed the assurance on the historical statements: an examination of pro forma information requires audited historical statements. For a business combination, the test applies to each significant constituent part, and the lowest level of assurance among them sets the limit: if the acquirer's statements were audited but a significant acquired company's were only reviewed, the pro forma information can be reviewed but not examined. An accountant can also compile pro forma information, but that is an SSARS engagement (AR-C 120), not an attestation engagement.
+**Pro forma financial information** shows the effects of a transaction, such as an acquisition or divestiture, on historical financial statements as if the transaction had occurred at an earlier date. Under the SSAEs, a practitioner may **examine** or **review** pro forma information. The historical statements it is built on must have been **audited or reviewed**, and the assurance on the pro forma information cannot exceed the assurance on the historical statements: an examination of pro forma information requires audited historical statements. For a business combination, the test applies to each significant constituent part, and the lowest level of assurance among them sets the limit: if the acquirer's statements were audited but a significant acquired company's were only reviewed, the pro forma information can be reviewed but not examined. An accountant can also compile pro forma information, but that is an SSARS engagement, not an attestation engagement.
 
 **Example:** Cub Entertainment acquires a smaller media company and prepares pro forma statements showing combined operations as if the acquisition had occurred at the beginning of the year. Because Cub's historical statements were reviewed, not audited, the CPA can review the pro forma information but cannot examine it.
 
@@ -478,7 +480,7 @@ flow
 Bear Co. prepares pro forma financial information as if it had acquired Polar Inc., a significant business, on January 1, Year 2. Bear's Year 2 statements were audited, but Polar's were only reviewed. What is the highest level of assurance the CPA may provide?
 
 - A compilation, since Polar's statements were not audited
-  > Reviewed statements support more than a compilation, which gives no assurance at all. Compiling pro forma information is also an SSARS engagement under AR-C 120, not an attestation engagement.
+  > Reviewed statements support more than a compilation, which gives no assurance at all. Compiling pro forma information is also an SSARS engagement, not an attestation engagement.
 - An examination, supported by Bear's audited statements
   > For a business combination, the assurance test applies to each significant constituent part. Looking only at the acquirer's audited statements overlooks Polar's.
 - None until Polar's statements are audited
@@ -486,7 +488,7 @@ Bear Co. prepares pro forma financial information as if it had acquired Polar In
 - [o] A review, limited by Polar's reviewed statements
   > The lowest level of assurance among the significant constituent parts sets the limit. Polar's statements were only reviewed, so the pro forma information can be reviewed but not examined.
 
-Under AT-C 310, a practitioner may examine or review pro forma financial information, but the assurance on it cannot exceed the assurance on the historical statements it is built on. For a business combination, each significant constituent part is tested, and the lowest level of assurance among them sets the limit. Bear's statements were audited, but Polar's were only reviewed, so the CPA may review the pro forma information but may not examine it. A compilation of pro forma information is possible too, but under AR-C 120, and it gives no assurance.
+Under the SSAEs, a practitioner may examine or review pro forma financial information, but the assurance on it cannot exceed the assurance on the historical statements it is built on. For a business combination, each significant constituent part is tested, and the lowest level of assurance among them sets the limit. Bear's statements were audited, but Polar's were only reviewed, so the CPA may review the pro forma information but may not examine it. A compilation of pro forma information is possible too, under the SSARSs, and it gives no assurance.
 
 </MultipleChoice>
 
@@ -525,13 +527,13 @@ An examination opinion on pro forma financial information covers three matters: 
 
 ## Compliance Attestation {/* #compliance-attestation */}
 
-Under **AT-C 315**, a practitioner may **examine** an entity's compliance with specified requirements (laws, regulations, contracts, or grants) or perform **agreed-upon procedures** on compliance or on internal control over compliance. A review is not available. The [Reporting on Compliance](./reporting-on-compliance.md) chapter covers these engagements and their reports in detail.
+Under the **SSAEs**, a practitioner may **examine** an entity's compliance with specified requirements (laws, regulations, contracts, or grants) or perform **agreed-upon procedures** on compliance or on internal control over compliance. A review is not available. The [Reporting on Compliance](./reporting-on-compliance.md) chapter covers these engagements and their reports in detail.
 
 ---
 
 ## Using the Work of Other Practitioners {/* #using-the-work-of-other-practitioners */}
 
-Some attestation engagements involve more than one firm. **SSAE 23** aligned the attestation standards with the quality management standards and replaced the old term "other practitioner" with two terms. A **participating practitioner** performs work on the engagement as a member of the engagement team, under the engagement partner's direction and supervision. A **referred-to practitioner** reports on part of the subject matter and is not on the engagement team; the practitioner's report may refer to that work. SSAE 23 applies to engagements beginning on or after December 15, 2025.
+Some attestation engagements involve more than one firm. The AICPA's attestation standards, aligned with the quality management standards, replaced the old term "other practitioner" with two terms. A **participating practitioner** performs work on the engagement as a member of the engagement team, under the engagement partner's direction and supervision. A **referred-to practitioner** reports on part of the subject matter and is not on the engagement team; the practitioner's report may refer to that work. These definitions apply to attestation engagements beginning on or after December 15, 2025.
 
 <MultipleChoice id="MCQ-AUD-01145">
 
@@ -546,7 +548,7 @@ In examining Bear Co.'s emissions, Honeycomb & Hollow LLP directs staff of Thick
 - Referred-to practitioner; referred-to practitioner
   > Thicket & Den issues no report of its own and works under Honeycomb & Hollow's supervision, so there is nothing to refer to. It is part of the engagement team.
 
-SSAE 23 replaced the old term "other practitioner" with two terms. A participating practitioner performs work on the engagement as a member of the engagement team, under the engagement partner's direction and supervision, as Thicket & Den does. A referred-to practitioner reports on part of the subject matter, is not on the engagement team, and may be referred to in the practitioner's report, as Birch & Burrow is.
+The AICPA attestation standards replaced the old term "other practitioner" with two terms. A participating practitioner performs work on the engagement as a member of the engagement team, under the engagement partner's direction and supervision, as Thicket & Den does. A referred-to practitioner reports on part of the subject matter, is not on the engagement team, and may be referred to in the practitioner's report, as Birch & Burrow is.
 
 </MultipleChoice>
 
@@ -556,8 +558,8 @@ SSAE 23 replaced the old term "other practitioner" with two terms. A participati
 
 | Engagement | Assurance | Report Expression | Key Point |
 |---|---|---|---|
-| **Examination** | Reasonable | Opinion | Assertion-based (AT-C 205) or direct (AT-C 206) |
-| **Review** | Limited | Conclusion (negative assurance) | Not allowed for prospective information, internal control, or compliance |
+| **Examination** | Reasonable | Opinion | Assertion-based or direct (responsible party still acknowledges responsibility for underlying subject matter) |
+| **Review** | Limited | Conclusion (negative assurance) | Assertion-based only; report includes informative summary of work performed; allows qualified or adverse conclusion; not allowed for prospective information, internal control, or compliance |
 | **Agreed-upon procedures** | None | Procedures and findings | Engaging party acknowledges the procedures are appropriate; use may be restricted |
 | **Forecast** | Examination, compilation, or AUP | Varies | General use; no review |
 | **Projection** | Examination, compilation, or AUP | Varies | Limited use; no review |
@@ -575,13 +577,13 @@ Kodiak Partners processes payroll for hundreds of employers. The auditors of tho
 - A SOC 2 examination against the trust services criteria
   > A SOC 2 report covers controls relevant to security, availability, processing integrity, confidentiality, or privacy, measured against the trust services criteria. User auditors need controls relevant to financial reporting.
 - [o] A SOC 1 examination of its controls
-  > A SOC 1 engagement (AT-C 320) is an examination of a service organization's controls relevant to user entities' internal control over financial reporting, and it ends in an opinion.
+  > A SOC 1 engagement is an examination of a service organization's controls relevant to user entities' internal control over financial reporting, and it ends in an opinion.
 - A review of its controls
   > The SSAEs do not permit a review of internal control, and a review would give only limited assurance.
 - Agreed-upon procedures on its controls
   > An agreed-upon procedures report presents findings with no opinion, and the user auditors want an opinion.
 
-Controls at a service organization that matter to user entities' financial reporting are reported on in a SOC 1 engagement, an examination under AT-C 320 that gives reasonable assurance and ends in an opinion on the description of the system and on the design and operating effectiveness of the controls. A SOC 2 engagement measures controls against the trust services criteria instead. The SSAEs do not permit a review of internal control, and agreed-upon procedures give findings rather than an opinion.
+Controls at a service organization that matter to user entities' financial reporting are reported on in a SOC 1 engagement, an examination under the SSAEs that gives reasonable assurance and ends in an opinion on the description of the system and on the design and operating effectiveness of the controls. A SOC 2 engagement measures controls against the trust services criteria instead. The SSAEs do not permit a review of internal control, and agreed-upon procedures give findings rather than an opinion.
 
 </MultipleChoice>
 
@@ -611,11 +613,11 @@ Polar Inc. engages a CPA who is independent of it to review its statement of gre
 - We were not required to be independent of Polar for this review
   > Independence is required in every review, and the report states that the practitioner is required to be independent.
 - [o] A review is substantially less in extent than an examination
-  > The review report states that a review is substantially less in extent than an examination and that no opinion is expressed, and then gives a negative-form conclusion.
+  > The review report states that a review is substantially less in extent than an examination and that no opinion is expressed, includes an informative summary of the work performed, and gives a negative-form conclusion.
 - Our procedures and findings are listed below, with no conclusion
   > Procedures and findings with no conclusion make up an agreed-upon procedures report. A review report ends with a conclusion.
 
-A review under AT-C 210 gives limited assurance, mainly through inquiry and analytical procedures. Its report follows the examination report's structure, but it states that a review is substantially less in extent than an examination and that no opinion is expressed, and it ends with a negative-form conclusion: the practitioner is not aware of any material modifications that should be made to the statement for it to be in accordance with the criteria. Like an examination report, it has a title with the word "independent" and states that the practitioner is required to be independent. Emissions can be reviewed because they are not prospective information, internal control, or compliance.
+A review under the SSAEs gives limited assurance, mainly through inquiry and analytical procedures. Its report follows the examination report's structure, but it includes an informative summary of the work performed as a basis for the conclusion, states that a review is substantially less in extent than an examination and that no opinion is expressed, and ends with a negative-form conclusion: the practitioner is not aware of any material modifications that should be made to the statement for it to be in accordance with the criteria. Like an examination report, it has a title with the word "independent" and states that the practitioner is required to be independent. Emissions can be reviewed because they are not prospective information, internal control, or compliance.
 
 </MultipleChoice>
 
@@ -632,7 +634,7 @@ Kodiak Bank engages a CPA to perform agreed-upon procedures on Panda Industries'
 - It must be restricted to Kodiak Bank and Panda, the parties named in it
   > Naming the engaging party and the responsible party in the report does not restrict its use. Restriction depends on the practitioner's judgment.
 
-Under AT-C 215, as revised by SSAE 19, an agreed-upon procedures report includes an alert restricting its use only when the practitioner decides one is needed. Because the CPA sees no need here, the report can be issued without the alert, and Panda's other lenders may read it. The report still states that it may not be suitable for any other purpose and that users are responsible for deciding whether the procedures meet their needs, and it presents procedures and findings, not an opinion or a conclusion.
+Under the AICPA attestation standards, an agreed-upon procedures report includes an alert restricting its use only when the practitioner decides one is needed. Because the CPA sees no need here, the report can be issued without the alert, and Panda's other lenders may read it. The report still states that it may not be suitable for any other purpose and that users are responsible for deciding whether the procedures meet their needs, and it presents procedures and findings, not an opinion or a conclusion.
 
 </MultipleChoice>
 
@@ -649,7 +651,7 @@ Panda Industries engages a CPA who is independent of it to examine its financial
 - Use of this report is restricted to parties negotiating with Panda
   > Restriction to parties negotiating directly with the responsible party applies to a projection. A forecast is suitable for general use, including an offering.
 
-An examination of prospective financial information under AT-C 305 ends in an opinion on two things: whether the forecast is presented in conformity with the AICPA's presentation guidelines, and whether the underlying assumptions provide a reasonable basis for management's forecast. The report also warns that there will usually be differences between forecasted and actual results, and that they may be material. A forecast reflects the conditions management expects and the course of action it expects to take, so it is suitable for general use, including an offering document. Only a projection is limited to the responsible party and parties negotiating directly with it.
+An examination of prospective financial information under the SSAEs ends in an opinion on two things: whether the forecast is presented in conformity with the AICPA's presentation guidelines, and whether the underlying assumptions provide a reasonable basis for management's forecast. The report also warns that there will usually be differences between forecasted and actual results, and that they may be material. A forecast reflects the conditions management expects and the course of action it expects to take, so it is suitable for general use, including an offering document. Only a projection is limited to the responsible party and parties negotiating directly with it.
 
 </MultipleChoice>
 
@@ -666,6 +668,6 @@ Kodiak Bank wants a CPA's examination, review, or agreed-upon procedures report 
 - [o] Decline, because each of these engagements requires independence
   > Every examination, review, and agreed-upon procedures engagement requires independence, and in each the CPA would have to be independent of Panda. Serving on Panda's board rules that out.
 
-The practitioner must be independent in every examination, review, and agreed-upon procedures engagement, and a CPA who serves on a client's board of directors is not independent of it. An examination of compliance under AT-C 315 is therefore out. Agreed-upon procedures use modified independence rules that look only to the responsible party, but Panda is the responsible party whoever engages the CPA. A review of compliance is not available at all. Only a compilation of financial statements under SSARSs lets a CPA who is not independent proceed by disclosing that fact.
+The practitioner must be independent in every examination, review, and agreed-upon procedures engagement, and a CPA who serves on a client's board of directors is not independent of it. An examination of compliance under the SSAEs is therefore out. Agreed-upon procedures use modified independence rules that look only to the responsible party, but Panda is the responsible party whoever engages the CPA. A review of compliance is not available at all. Only a compilation of financial statements under SSARSs lets a CPA who is not independent proceed by disclosing that fact.
 
 </MultipleChoice>

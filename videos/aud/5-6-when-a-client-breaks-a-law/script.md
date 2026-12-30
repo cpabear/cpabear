@@ -19,7 +19,7 @@ big @nc __@nc+0.2* Noncompliance__
 list plain
 - @wh By __@wh+0.3 the boss__, // or by __@wh2 an employee__
 - @mis Even __@mis+0.8=yellow by mistake__
-small @nc For a public company, the standard says "illegal acts" (AS 2405)
+small @nc For a public company, PCAOB standards say "illegal acts"
 --- @wm
 # A bribery law __@ti1 reached the financial statements__
 logo walmart

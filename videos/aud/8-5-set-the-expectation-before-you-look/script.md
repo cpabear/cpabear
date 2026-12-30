@@ -64,7 +64,7 @@ text @w4 Not from __@w4+0.6=yellow* the people who record the expense__
 cards h=250
 - @x1 ![magnifier] It is our only test ;; __@x1+1.4* More exact__
 - @x2 ![bills] We test some bills, too ;; It can be __@x2+1.2 less exact__
-small @xa AICPA: American Institute of CPAs. AU-C 520
+small @xa AICPA: American Institute of CPAs
 ```
 
 First, a rule. [wr] Write your number down [ti1] before you look. [dr] If you've seen the books first, then every choice you make moves your number a little toward them. [src] The rules name [ti2] five places that it can come from. [s1] It can be last year's number, plus what changed. [s2] It can be a budget, as long as that's a real forecast, and not just a goal. [s3] It can be another number from this year, like interest from the debt. [s4] It can be the industry, if the company is like the others. [s5] Or it can be something that isn't money, like pay from the number of employees. [who] Then ask [ti3] who made the data. [w1] For interest, we want the loan agreements, or a letter from the lender. [w2] For payroll, we want the personnel records, and the pay that was approved. [w3] For rent, we want the signed leases. [w4] The best data doesn't come from the people who record the expense. [xa] And [ti4] how exact does your number have to be? The AICPA's rules say that it depends. [x1] If this is your only test of the expense, you need a more exact number. [x2] If you also check some of the bills, it can be less exact.

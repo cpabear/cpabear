@@ -37,7 +37,7 @@ list plain
 small @set It settled without admitting or denying the findings. SEC press release 2024-51
 ```
 
-An auditor checks a company's numbers. So [ti1] who checks the auditor? The answer is quality management. [sy] It's [sy1] a system that covers the whole audit firm, [se] and for some audits, it's [se1] a second look, before the report goes out. Here's what happens without it. [bf] In 2024, the SEC described the work of a firm called {BF Borgers|B F Borgers}. [c1] Its people [c1a] copied last year's papers, and [ti2] only changed the dates. [c2] They wrote up [c2a] planning meetings that never happened. [c3] The [c3a] second looks were missing. [many] And this wasn't [ti3] one bad audit. The firm had [f4] 369 public clients, and the SEC said that [f1] [f1a] at least 75% of their filings used work that didn't follow the standards. [f2] The firm paid [f2a] $12 million, [f3] and it can [f3a] never audit a public company again. [set] It settled, without admitting or denying any of it. [title] In this video, we'll build a system that works, for a small firm. We'll see [firm] who answers for it, [risk parts] what's in it, and [hard] what a team does when it's stuck. Then [which can does] we'll take the second look, and at the end, [yearly outside] we'll check the firm itself.
+An auditor checks a company's numbers. So [ti1] who checks the auditor? Quality management. [sy] It's [sy1] a system covering the whole firm, [se] and for some audits, [se1] a second look before the report goes out. Here's life without it. [bf] In 2024, the SEC described a firm called {BF Borgers|B F Borgers}. [c1] Staff [c1a] copied last year's papers and [ti2] only changed the dates. [c2] They wrote up [c2a] planning meetings that never happened. [c3] The [c3a] second looks were missing. [many] This wasn't [ti3] one bad audit. Across [f4] 369 public clients, the SEC said [f1] [f1a] at least 75% of filings used noncompliant work. [f2] The firm paid [f2a] $12 million [f3] and can [f3a] never audit a public company again. [set] It settled without admitting or denying the findings. [title] In this video, we'll build a working system: [firm] who answers for it, [risk parts] what's in it, [hard] what a stuck team does, [which can does] the second look, and [yearly outside] checking the firm itself.
 
 ## Who answers for quality (firm)
 
@@ -56,10 +56,10 @@ list ticks
 - @e1 Is there __@e1a from start to finish__
 - @e2 Makes sure the team is __@e2a able, and independent__
 - @e3 __@e3a* Steps back__ before dating the report: // was I involved enough?
-small For private companies: AU-C 220
+small For private companies: AICPA auditing standards (GAAS)
 ```
 
-Here's [ti1] our firm, Honeycomb and Hollow. [mp] At the top is [mp1] the managing partner, who answers for the whole system. [ep] Then every audit has [ep1] an engagement partner, who answers for that audit. [rv] And some audits have one more person, [rv1] a quality reviewer, who isn't on the team. [epb] The [ti2] engagement partner can't just sign at the end. [e1] They have to be there [e1a] from start to finish. [e2] They make sure that the people on the team [e2a] know enough, and are independent. [e3] And before they date the report, they [e3a] step back, and ask if they were involved enough to answer for it.
+Here's [ti1] our firm, Honeycomb and Hollow. [mp] At the top, [mp1] the managing partner answers for the whole system. [ep] Every audit has [ep1] an engagement partner who answers for that audit. [rv] Some audits add [rv1] a quality reviewer outside the team. [epb] The [ti2] engagement partner can't just sign at the end. [e1] They're involved [e1a] from start to finish, [e2] ensuring the team [e2a] is able and independent. [e3] Before dating the report, they [e3a] step back and ask if their involvement was enough.
 
 ## Start with what could go wrong (risk)
 
@@ -87,7 +87,7 @@ list numbers
 - @v3 How to __@v3a complain__, or report a problem
 ```
 
-So what's in this system? Say that we just took on [ti1] our first hospital. [o1] First, [o1a] what do we want? People who know the client's business. [o2] [o2a] What could go wrong? Nobody here has ever audited a hospital. [o3] So [o3a] what will we do about it? We train two people, and we call in a specialist. [names] Now, the standards [ti2] have names for these. [w1] What we want is [w1a] a quality objective. [w2] What could go wrong is [w2a] a quality risk. [w3] And what we do about it is [w3a] our response. [w4] Every firm [w4a] starts from its own risks, so if you never do audits, your system can be much simpler. [every] But a few things are there in [ti3] every firm. [v1] It has a policy on which jobs get [v1a] a second look. [v2] It gets people to confirm, in writing, that they're [v2a] independent. [v3] And it has a way to [v3a] complain, or to report a problem.
+Say we just took on [ti1] our first hospital. [o1] First, [o1a] what do we want? People who know the business. [o2] [o2a] What could go wrong? Nobody here has audited a hospital. [o3] So [o3a] what will we do? Train two people and call a specialist. [names] The standards [ti2] have names for these. [w1] What we want is [w1a] a quality objective. [w2] What could go wrong is [w2a] a quality risk. [w3] What we do is [w3a] our response. [w4] Every firm [w4a] starts from its own risks, so smaller practices build simpler systems. [every] Still, [ti3] every firm covers three things: [v1] which jobs get [v1a] a second look, [v2] written confirmations that people are [v2a] independent, [v3] and a way to [v3a] complain or report a problem.
 
 ## The eight parts (parts)
 
@@ -121,7 +121,7 @@ list plain
 small It settled without admitting or denying the findings. // SEC press release 2023-114, June 21, 2023
 ```
 
-That was one risk. The whole system has [ti1] eight parts, and two of them run through all the others. [p1] One is [p1a] the risk assessment, which we just did. [p2] The other is [p2a] monitoring, where you check if the system works, and fix what doesn't. In between, there are six areas. [s1] Governance and leadership. [s2] Ethical requirements, which include independence. [s3] Acceptance and continuance, the clients that you take and keep. [s4] Engagement performance, the work itself. [s5] Resources, which means people, technology, and know-how. [s6] And information, getting to the people who need it. [sort] On the exam, you might have to say [ti2] which part has the problem. [j1] A partner owned a client's stock? [j1a] That's [j1b] ethics. [j2] Nobody was trained on the new forms? [j2a] That's [j2b] resources. [j3] And if we found a mistake, and never asked why, [j3a] that's [j3b] monitoring. [mar] At a firm called Marcum, clients were the problem. It [ti3] grew faster than its system could. [m1] In one year, it took on more than [m1a] 600 new clients. [m2] They were shell companies, set up to [m2a] buy another business. [m3] In 2023, the SEC found failures in how it chose them, and [m3a] in almost every step after that. [m4] Marcum paid [m4a] $10 million, without admitting or denying it.
+The whole system has [ti1] eight parts, and two run through all the others: [p1] [p1a] risk assessment, [p2] and [p2a] monitoring to check the system and fix gaps. Between them sit six areas: [s1] governance and leadership; [s2] ethical requirements, including independence; [s3] acceptance and continuance; [s4] engagement performance; [s5] resources, meaning people, technology, and know-how; [s6] and information and communication. [sort] On the exam, you may identify [ti2] which part failed. [j1] A partner owned client stock? [j1a] [j1b] Ethics. [j2] Nobody was trained on new forms? [j2a] [j2b] Resources. [j3] Found a mistake and never asked why? [j3a] [j3b] Monitoring. [mar] Marcum [ti3] grew faster than its system could. [m1] In one year it added over [m1a] 600 new clients, [m2] shell companies set up to [m2a] buy another business. [m3] In 2023, the SEC found acceptance failures and breakdowns [m3a] at almost every step after. [m4] Marcum paid [m4a] $10 million without admitting or denying it.
 
 ## When the team is stuck (hard)
 
@@ -143,7 +143,7 @@ fork
 - (end) @d5 __@d5a* Date the report__
 ```
 
-Some questions are too hard for the team. [g1] Say that Grizzly Inc. sold some canoes, but the buyer asked it to [g1a] keep them for a while. Is that a sale yet? If you don't know, [ti1] you get advice. [g2] You ask [g2a] somebody who knows. [g3] You make sure that you both [g3a] agree on what the answer was. [g4] And then you [g4a] do it, and write it down. [fight] But [ti2] what if you don't agree? [d1] Maybe the partner thinks one thing, and the expert or the reviewer thinks another. [d2] Then the firm has to [d2a] settle it first. You can't date the report until it does. [d3] The answer also has to be in the file, [d4] and carried out. [d5] Then you can [d5a] date the report.
+Some questions are too hard for the team. [g1] Say Grizzly sold canoes, and the buyer asked it to [g1a] keep them for now. Is that a sale? When unsure, [ti1] get advice: [g2] ask [g2a] somebody who knows, [g3] [g3a] agree on the answer, [g4] and [g4a] carry it out and write it down. [fight] [ti2] What if they don't agree? [d1] Maybe the partner and expert or reviewer disagree. [d2] The firm must [d2a] settle it first. You can't date the report until [d3] the answer is in the file [d4] and carried out. [d5] Only then can you [d5a] date the report.
 
 ## Which audits get a second look (which)
 
@@ -177,7 +177,7 @@ list plain
 - @k4 __@k4a* Our own policy__ decides
 ```
 
-[q0] The second look has a full name: [q0a] an engagement quality review. When do you need one? If the client is public, [ti1] always. [q1] That's for [q1a] every audit, [q2] and for every [q2a] review of its interim statements. [q3] It doesn't matter [q3a] how safe the client looks. [pri] If it's private, [ti2] ask two questions. [q4] Does a law or a regulation require it? [q4y] Then [q4a] you need one. [q5] Does your own firm's policy require it? [q5y] Then [q5a] you need one, too. [q6] If neither of them does, you don't. [riskc] So [ti3] what about Grizzly? [k1] It [k1a] might not last the year. [k2] It's also asking [k2a] a lot of lenders for money. A lot of firms would want a second look at that. [k3] But the standards don't say "always" for a private company. [k4] [k4a] Our own policy decides. So if a question leaves the policy out, Grizzly doesn't need one.
+[q0] The second look is [q0a] an engagement quality review. If the client is public, [ti1] always: [q1] for [q1a] every audit [q2] and every [q2a] interim review, [q3] [q3a] however safe it looks. [pri] For a private client, [ti2] ask two questions. [q4] Does law or regulation require it? [q4y] Then [q4a] you need one. [q5] Does firm policy require it? [q5y] Then [q5a] you need one, too. [q6] Otherwise, no. [riskc] [ti3] What about Grizzly? [k1] It [k1a] might not last the year [k2] and wants money from [k2a] many lenders. [k3] Yet the standards don't say "always" for private companies. [k4] [k4a] Firm policy decides.
 
 ## Who can do it (can)
 
@@ -269,15 +269,27 @@ But is the whole system working? The firm goes back to [ti1] finished audits, so
 ```screen
 # __@ti1 Whose rules__ are these?
 table | Private clients | Public clients
-- @b1 The system | __@b1a SQMS No. 1__ | @b1p __@b1b QC 1000__
+- @b1 The system | __@b1a AICPA quality standards__ | @b1p __@b1b QC 1000__
 - @b2 In effect from | December 15, 2025 | @b2p __@b2a December 15, 2026__
-- @b3 The yearly answer | No report to a regulator | @b3p __@b3a* Goes to the PCAOB__
-- @b4 The second look | SQMS No. 2 | @b4p AS 1220
-small Statement on Quality Management Standards (SQMS), from the AICPA. Public Company Accounting Oversight Board (PCAOB).
+- @b3 The yearly answer | No report to a regulator | @b3p __@b3a* Form QC__ to the PCAOB
+- @b4 The second look | AICPA quality standards | @b4p PCAOB standards
+small American Institute of CPAs (AICPA). Public Company Accounting Oversight Board (PCAOB).
+--- @qc26
+# The 2026 updates to __@ti4 QC 1000__
+[left 38]
+image form-qc-filing 1:1 w=470
+[right]
+list ticks
+- @q7 Pick your own __@q7a yearly date__ for Form QC
+- @q8 Keep QC records __@q8a* 5 years__ // (issuer workpapers stay 7)
+- @q9 Allow __@q9a compensating responses__
+- @q10 Drop the __@q10a external QC function__
+- @q11 Firms with __@q11a no issuer role__ are exempt
+small PCAOB amendments, tested on the CPA exam starting July 12, 2027
 --- @peer
 # In a __@ti2 peer review__, another firm looks
 buckets h=200
-- @h2 ![filing-cabinet] We do audits
+- @h2 ![filing-cabinet] Audits or examinations
   - @h2 We get __@h2a* a system review__
   - @h2b They look at __@h2b the whole system__
 - @h3 ![three-folders] Only reviews, or less
@@ -293,7 +305,7 @@ table Public clients | How often
 - @h6 100 or fewer | __@h6a* At least every 3 years__
 ```
 
-[ti1] Whose rules are these? As usual, there are two sets. [b1] For private clients, the system comes from the AICPA, in [b1a] SQMS 1. [b1p] For public clients, the PCAOB has [b1b] QC 1000. [b2] [b2p] It took effect on [b2a] December 15, 2026. The eight parts are the same in both. [b3] The big difference is the yearly answer. [b3p] With public clients, a firm [b3a] sends it to the PCAOB, on Form QC. [b4] And the second look [b4p] has its own standard on each side. [peer] Last, somebody from outside looks, too. In [ti2] a peer review, it's another firm. [h2] If you do audits, it's [h2a] a system review, and they look at [h2b] the whole system. [h3] If you only do reviews, or something less, it's [h3a] an engagement review, and they look at [h3b] some of your jobs. [insp] And if you audit public companies, [ti3] the PCAOB inspects you. [h5] With more than 100 of those clients, it comes [h5a] every year. [h6] With 100 or fewer, it's [h6a] at least every three years.
+[ti1] Whose rules are these? Two sets. [b1] For private clients, [b1a] AICPA quality management standards govern the firm's system. [b1p] For public clients, the PCAOB has [b1b] QC 1000, with the same eight parts. [b2] The AICPA rules took effect December 15, 2025, [b2p] and QC 1000 took effect [b2a] December 15, 2026. [b3] The big difference: [b3p] firms auditing public clients report their annual evaluation on [b3a] Form QC to the PCAOB. [b4] And the second look [b4p] follows each body's own standard. [qc26] Under the September 2026 amendments to [ti4] QC 1000, tested starting July 12, 2027, [q7] firms pick their own annual [q7a] evaluation date for Form QC, [q8] keep quality control records [q8a] five years while issuer audit workpapers stay seven, [q9] and may use [q9a] compensating responses for deficiencies. [q10] The amendments also eliminate [q10a] the external QC function [q11] and exempt registered firms that have [q11a] no leading or substantial role in issuer or broker-dealer audits. [peer] Outsiders look, too. In [ti2] a peer review, another accounting firm checks your practice. [h2] If you perform audits or examinations, you get [h2a] a system review of [h2b] the whole system. [h3] If you only perform reviews or less, you get [h3a] an engagement review of [h3b] selected jobs. [insp] For public clients, [ti3] the PCAOB inspects you: [h5] [h5a] every year with more than 100 clients, [h6] and [h6a] at least every three years with 100 or fewer.
 
 ## The whole thing on one screen (recap)
 

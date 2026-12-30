@@ -9,7 +9,7 @@ description: "Subsequent events in an audit: the two types, required procedures,
 
 The balance sheet captures one moment, but the auditor's report is usually dated weeks or months later, and business does not stop in between. A customer goes bankrupt, a lawsuit settles, a warehouse burns down. Some of these events tell us more about conditions that already existed at year-end; others are new. The first kind changes the numbers, the second kind may need to be disclosed, and the auditor has to look for both. This chapter explains the two types of subsequent events, the procedures the auditor performs to find them, how the report date limits the auditor's responsibility, what happens when the auditor learns of a fact after the report date, when to dual date the report, and how a registration statement extends the search.
 
-For nonissuers, the standard is **AU-C 560**, *Subsequent Events and Subsequently Discovered Facts*. For issuers, the corresponding standards are **AS 2801**, *Subsequent Events*, and **AS 2905**, *Subsequent Discovery of Facts Existing at the Date of the Auditor's Report*. The concepts are the same.
+Both AICPA auditing standards (GAAS) for nonissuers and PCAOB standards for issuers govern subsequent events and subsequently discovered facts, and their core concepts are the same.
 
 ---
 
@@ -67,7 +67,7 @@ A recognized event can take away a year's profit. Starbucks' fiscal 2013 ended o
 
 </RealExample>
 
-The entity evaluates subsequent events through the date its financial statements are issued (for SEC filers) or available to be issued (for other entities, which must also disclose that date). The auditor's responsibility to search for them runs through the date of the auditor's report.
+Under U.S. GAAP, the period over which management evaluates subsequent events depends on whether the entity is an SEC filer. **SEC filers** evaluate subsequent events through the date the financial statements are **issued** (widely distributed for general use and reliance in a form and format that complies with GAAP) and are not required to disclose that date in the notes. **Entities that are not SEC filers** evaluate subsequent events through the date the financial statements are **available to be issued** (complete in GAAP form and format, with all approvals required for issuance obtained). Because readers cannot otherwise tell how far a nonissuer's evaluation went, a non-SEC filer must disclose in the notes both the date through which subsequent events were evaluated and whether that date is the date the statements were **issued** or **available to be issued**, even if no subsequent events occurred. Meanwhile, the auditor's responsibility to actively search for subsequent events runs through the date of the auditor's report.
 
 ```drawing
 # Two searches, under two sets of rules
@@ -200,7 +200,7 @@ The fire arose after year-end, so it is a nonrecognized subsequent event: Polar 
 
 <Picture name="minutes-table" />
 
-The auditor performs procedures designed to identify subsequent events that require adjustment or disclosure, covering the period from the date of the financial statements through the date of the auditor's report, or as close to it as practicable. Under AU-C 560, these procedures include:
+The auditor performs procedures designed to identify subsequent events that require adjustment or disclosure, covering the period from the date of the financial statements through the date of the auditor's report, or as close to it as practicable. Under AICPA auditing standards (GAAS) and PCAOB standards, these procedures include:
 
 - obtaining an understanding of the procedures management has established to identify subsequent events;
 - **inquiring of management** and, when appropriate, those charged with governance about whether any subsequent events have occurred;
@@ -431,17 +431,28 @@ When a subsequently discovered fact leads management to revise statements that h
 
 </MultipleChoice>
 
-### Omitted Procedures Discovered After the Report Release Date {/* #omitted-procedures-discovered-after-the-report-release-date */}
+### Omitted Procedures and Engagement Deficiencies After Report Release {/* #omitted-procedures-discovered-after-the-report-release-date */}
 
-A subsequently discovered fact is new information about the financial statements. Sometimes the problem is in the auditor's own work instead: a post-issuance inspection or a peer review finds that a procedure the auditor considered necessary at the time of the audit was never performed, though nothing suggests that the statements are misstated. AU-C 585, *Consideration of Omitted Procedures After the Report Release Date* (AS 2901 for issuers), covers this case. The auditor has no duty to look back over released engagements for omissions; these steps apply once it learns of one.
+A subsequently discovered fact is new information about the financial statements. Sometimes the problem is in the auditor's own work instead: a post-issuance inspection or peer review reveals that necessary audit work was missed or did not meet professional standards, even though nothing yet suggests that the financial statements are misstated. How the auditor responds depends on whether the engagement is a nonissuer audit under AICPA auditing standards (GAAS) or an issuer audit under PCAOB standards.
 
 <Picture name="one-missed" />
 
-The auditor first assesses how important the omitted procedure is to its **present ability to support** the opinion it expressed. Other procedures may make up for the omission. If the team did not confirm receivables but traced cash received after year-end to the same accounts, the opinion may still be supported, and nothing more is needed. If the omission does impair the auditor's present ability to support the opinion, and the auditor believes people are relying, or likely to rely, on the report, it **promptly performs the omitted procedure or alternative procedures**. If that work reveals facts that existed at the report date and would have affected the report, the auditor follows the requirements for subsequently discovered facts described above. If the auditor cannot perform the procedures, it consults legal counsel about its responsibilities to the client, regulators, and the people relying on the report.
+For **nonissuers**, AICPA auditing standards (GAAS) focus on **omitted procedures** discovered after the report release date. The auditor has no duty to look back over released engagements for omissions; these steps apply once the auditor learns of one. First, the auditor assesses how important the omitted procedure is to its **present ability to support** the opinion it expressed. Other procedures may make up for the omission: if the team did not confirm receivables but traced cash received after year-end to the same accounts, the opinion may still be supported, and nothing more is needed. If the omission impairs the auditor's present ability to support the opinion, and the auditor believes people are relying, or likely to rely, on the report, it **promptly performs the omitted procedure or alternative procedures**. If that work reveals facts that existed at the report date and would have affected the report, the auditor follows the requirements for subsequently discovered facts described above. If the auditor cannot perform the procedures, it consults legal counsel about its responsibilities to the client, regulators, and the people relying on the report.
+
+<Picture name="post-issuance-deficiency" />
+
+For **issuers**, **PCAOB AS 2901**, *Responding to Engagement Deficiencies After Issuance of the Auditor's Report* (effective December 15, 2026), replaces the narrower omitted-procedures model with a broader framework covering **engagement deficiencies** discovered after the audit report is issued. An engagement deficiency goes beyond a skipped procedure: it includes omitted procedures, insufficient appropriate audit evidence, or any other failure to comply with PCAOB standards on the engagement. When a firm identifies an engagement deficiency after issuing its report, it must take prompt remedial action to assess whether the auditor's opinion is still supported, perform additional audit procedures as needed to address the deficiency, and document both its evaluation and its remedial actions. If the opinion cannot be supported or the additional work reveals that the financial statements were materially misstated, the auditor follows the post-issuance fact-discovery steps: notifying management, the audit committee, and the SEC as appropriate, and taking action to prevent further reliance on the report.
+
+| Feature | Nonissuers (AICPA auditing standards / GAAS) | Issuers (PCAOB AS 2901, effective Dec. 15, 2026) |
+|---|---|---|
+| **Scope** | Omitted procedures considered necessary at the time of the audit | Broader **engagement deficiencies**: omitted procedures, insufficient appropriate audit evidence, or failure to follow PCAOB standards |
+| **Initial response** | Assess whether other procedures compensate and whether the opinion is still supported | Take prompt remedial action to assess whether the opinion is still supported |
+| **Required follow-up** | If support is impaired and users are relying (or likely to rely) on the report, promptly perform the omitted or alternative procedures | Perform additional audit procedures as needed and document the evaluation and remediation |
+| **If the opinion is unsupported** | Follow post-issuance fact-discovery steps (or consult legal counsel if procedures cannot be performed) | Follow post-issuance fact-discovery steps: notify management, the audit committee, and the SEC as appropriate, and prevent further reliance |
 
 ```drawing
-# Does the auditor have to go back?
-text: Two questions in order, the same under AU-C 585 and AS 2901. Does the omission weaken the support for the opinion? If not, other work covers it, and nothing more is needed. Is anyone relying on the report, or likely to? If not, the auditor does not have to go back. After two yes answers, the auditor promptly performs the procedure or an alternative.
+# For a nonissuer, does the auditor have to go back?
+text: Two questions in order for a nonissuer audit under AICPA auditing standards (GAAS). Does the omission weaken the support for the opinion? If not, other work covers it, and nothing more is needed. Is anyone relying on the report, or likely to? If not, the auditor does not have to go back. After two yes answers, the auditor promptly performs the procedure or an alternative.
 slide: aud/12.2/skipped/2
 fork
 - Does the omission weaken the support for the opinion? | No > Other work covers it
@@ -449,7 +460,7 @@ fork
 - (end) Do it now, or an alternative
 ```
 
-**Example:** A year after releasing its report on Ursa Security's statements, the auditor's internal inspection finds that the team never tested the valuation of a material investment, and no other procedure covered it. Ursa's lender still relies on the report, so the auditor promptly obtains evidence about the investment's year-end value.
+**Example:** A year after releasing its report on Ursa Security's statements (a nonissuer), the auditor's internal inspection finds that the team never tested the valuation of a material investment, and no other procedure covered it. Ursa's lender still relies on the report, so the auditor promptly obtains evidence about the investment's year-end value.
 
 <MultipleChoice id="MCQ-AUD-00820">
 
@@ -470,7 +481,7 @@ When an auditor concludes after the report release date that a procedure conside
 
 <MultipleChoice id="MCQ-AUD-00821">
 
-After releasing its report on Panda Industries, an audit firm finds that it performed no procedures on the quantities of Panda's material inventory and can no longer support its opinion. Lenders rely on the report. Nothing suggests that inventory is misstated. What should the firm do?
+After releasing its report on Panda Industries, a nonissuer, an audit firm finds that it performed no procedures on the quantities of Panda's material inventory and can no longer support its opinion. Lenders rely on the report. Nothing suggests that inventory is misstated. What should the firm do?
 
 - Withdraw the report and tell Panda's lenders not to rely on it
   > Preventing reliance is the response to a subsequently discovered fact that management will not address. Here no misstatement has been found; the firm needs evidence first.
@@ -481,7 +492,7 @@ After releasing its report on Panda Industries, an audit firm finds that it perf
 - [o] Promptly perform the omitted or alternative procedures
   > When an omission impairs the auditor's present ability to support its opinion and people rely on the report, the auditor promptly performs the omitted procedure or alternative procedures.
 
-AU-C 585 applies when the auditor learns after the report release date that a necessary procedure was omitted. Because the firm concludes that it can no longer support its opinion, and Panda's lenders rely on the report, it promptly performs the omitted procedure or alternative procedures, such as counting the current inventory and testing the transactions between year-end and the count date. If that work shows that inventory was misstated at the report date, the firm follows the requirements for subsequently discovered facts. If it cannot do the work, it consults legal counsel.
+AICPA auditing standards (GAAS) apply when the auditor of a nonissuer learns after the report release date that a necessary procedure was omitted. Because the firm concludes that it can no longer support its opinion, and Panda's lenders rely on the report, it promptly performs the omitted procedure or alternative procedures, such as counting the current inventory and testing the transactions between year-end and the count date. If that work shows that inventory was misstated at the report date, the firm follows the requirements for subsequently discovered facts. If it cannot do the work, it consults legal counsel.
 
 </MultipleChoice>
 
@@ -491,7 +502,7 @@ AU-C 585 applies when the auditor learns after the report release date that a ne
 
 <Picture name="new-page" />
 
-Suppose a subsequent event comes to the auditor's attention after the report date but before the report is released, and management revises the financial statements to reflect it. The auditor has two choices for dating the report (AU-C 560; for issuers, AS 3110, *Dating of the Independent Auditor's Report*). The same two choices apply to the new report when statements are revised after the original report was released.
+Suppose a subsequent event comes to the auditor's attention after the report date but before the report is released, and management revises the financial statements to reflect it. Under both AICPA auditing standards (GAAS) and PCAOB standards, the auditor has two choices for dating the report. The same two choices apply to the new report when statements are revised after the original report was released.
 
 **Dual dating.** The report keeps its original date for everything except the revised matter, which receives a later date. For example: "March 5, Year 2, except for Note 15, as to which the date is March 22, Year 2." The auditor's procedures after the original date are limited to the revised matter, and so is the auditor's responsibility.
 
@@ -614,7 +625,7 @@ timeline -8..17 pad=0 down=88
 
 The dates decide what the auditor has to look for, not what it may ignore. If the auditor hears about the storm before the report is released, it has to act on it under either date, just as it did on the purchase.
 
-For a nonissuer, two dates come with one more step. AU-C 560 has the auditor request written representations as of the second date, and not only about the note: management says whether anything it represented earlier has to change, and whether any other event has happened that belongs in the statements. For issuers, AS 2805 only has the auditor consider whether to ask for more. If Honey were a nonissuer, an honest answer would have brought up the storm, even with two dates.
+For a nonissuer, two dates come with one more step. AICPA auditing standards (GAAS) require the auditor to request written representations as of the second date, and not only about the note: management says whether anything it represented earlier has to change, and whether any other event has happened that belongs in the statements. For issuers, PCAOB standards only direct the auditor to consider whether to ask for more. If Honey were a nonissuer, an honest answer would have brought up the storm, even with two dates.
 
 <MultipleChoice id="MCQ-AUD-02047">
 
@@ -629,7 +640,7 @@ The auditor of Kodiak Partners, a nonissuer, dual dates its report: March 3, Yea
 - [o] Whether earlier representations changed or other events occurred
   > For a nonissuer, the auditor requests representations as of the second date about whether any earlier representation has to change and whether any other event belongs in the statements.
 
-With two dates, the auditor's procedures after March 3 are limited to the loan and Note 10. But for a nonissuer, AU-C 560 adds one step: the auditor requests written representations as of the second date about whether any earlier representation has to change, and whether any other event has occurred that calls for an adjustment or a disclosure. For an issuer, AS 2805 has the auditor only consider whether to obtain more representations. A complete new letter goes with a single later date for the whole report.
+With two dates, the auditor's procedures after March 3 are limited to the loan and Note 10. But for a nonissuer, AICPA auditing standards (GAAS) add one step: the auditor requests written representations as of the second date about whether any earlier representation has to change, and whether any other event has occurred that calls for an adjustment or a disclosure. For an issuer, PCAOB standards have the auditor only consider whether to obtain more representations. A complete new letter goes with a single later date for the whole report.
 
 </MultipleChoice>
 
@@ -706,9 +717,9 @@ When statements that are already out are issued again with something changed, th
 
 ### Reissuing a Report With Its Original Date {/* #reissuing-a-report-with-its-original-date */}
 
-Sometimes nothing in the statements changes at all. The client asks for another copy of the report for a bank, or puts the audited statements into a longer document. Under AS 3110, the auditor may **reissue** the report with its **original date**. Using that date tells readers that the auditor has not examined or reviewed anything that happened after it, so the auditor has no responsibility to ask about later events before it hands the report over. (Two cases have rules of their own: a report used in a registration statement, covered in the next section, and a report that a [predecessor auditor](./comparative-statements-and-consistency.md#a-predecessor-audited-the-prior-period) reissues.) For a nonissuer, the result is the same. AU-C 560 does not even call another copy a reissuance, and the auditor has no duty to ask about later events before it provides one.
+Sometimes nothing in the statements changes at all. The client asks for another copy of the report for a bank, or puts the audited statements into a longer document. Under PCAOB standards, the auditor may **reissue** the report with its **original date**. Using that date tells readers that the auditor has not examined or reviewed anything that happened after it, so the auditor has no responsibility to ask about later events before it hands the report over. (Two cases have rules of their own: a report used in a registration statement, covered in the next section, and a report that a [predecessor auditor](./comparative-statements-and-consistency.md#a-predecessor-audited-the-prior-period) reissues.) For a nonissuer, the result is the same. AICPA auditing standards (GAAS) do not even call another copy a reissuance, and the auditor has no duty to ask about later events before it provides one.
 
-It is different when the auditor has learned of an event since the original date. Then the statements should be adjusted or a disclosure added, and the revised report is dated in one of the two ways above. (An adjustment is rare by then. Under AS 2801, a later event does not change the amounts in statements that have been issued unless they need the correction of an error or another prior period adjustment.) For an event that needs disclosure only, AS 3110 and AU-C 560 allow one more way: the company may describe it in a separate note labeled as unaudited, with a heading such as "Event (Unaudited) Subsequent to the Date of the Independent Auditor's Report." The auditor has done no work on that note, so the report keeps its original date.
+It is different when the auditor has learned of an event since the original date. Then the statements should be adjusted or a disclosure added, and the revised report is dated in one of the two ways above. (An adjustment is rare by then. Under PCAOB standards, a later event does not change the amounts in statements that have been issued unless they need the correction of an error or another prior period adjustment.) For an event that needs disclosure only, both PCAOB standards and GAAS allow one more way: the company may describe it in a separate note labeled as unaudited, with a heading such as "Event (Unaudited) Subsequent to the Date of the Independent Auditor's Report." The auditor has done no work on that note, so the report keeps its original date.
 
 | What the auditor knows | What happens to the statements | Date of the reissued report |
 |---|---|---|
@@ -774,7 +785,7 @@ There is one important exception to the rule that the search ends on the report 
 
 <Picture name="shareholders" />
 
-The requirements are in **AS 4101** for issuers and **AU-C 925** for nonissuers whose statements appear in a 1933 Act filing. At or near the effective date, the auditor performs the usual subsequent events procedures and also:
+Both PCAOB standards (for issuers) and AICPA auditing standards (for nonissuers whose statements appear in a 1933 Act filing) set out the required procedures. At or near the effective date, the auditor performs the usual subsequent events procedures and also:
 
 - reads the entire prospectus and other pertinent portions of the registration statement; and
 - inquires of, and obtains written representations from, officers and other executives responsible for financial and accounting matters about whether any events have occurred, other than those already reflected or disclosed in the registration statement, that have a material effect on the audited statements or should be disclosed.
@@ -834,7 +845,7 @@ A company cannot put its auditor's report into a registration statement on its o
 
 <Picture name="signs-report" />
 
-Signing a consent is not a formality. An accountant who has consented to be named can be liable under Section 11 of the act if the audited statements in the filing are materially misleading on the effective date. So before consenting, the auditor completes the procedures described above. AS 4101 also has it read the part of the prospectus that names its experts, to make sure that nothing there suggests it takes more responsibility than it means to. The statements are management's, not the auditor's.
+Signing a consent is not a formality. An accountant who has consented to be named can be liable under Section 11 of the act if the audited statements in the filing are materially misleading on the effective date. So before consenting, the auditor completes the procedures described above. PCAOB standards also require the auditor to read the part of the prospectus that names its experts, to make sure that nothing there suggests it takes more responsibility than it means to. The statements are management's, not the auditor's.
 
 If the auditor finds an event or a fact that calls for an adjustment or a disclosure and the company refuses to make it, the auditor considers **withholding its consent**, probably with advice from its lawyer. Without it, the company cannot use the report in the filing.
 
@@ -882,11 +893,13 @@ A registration statement speaks as of its effective date, so the auditor's respo
 |---|---|
 | **Recognized (Type 1) events** | Condition existed at the balance sheet date: **adjust** |
 | **Nonrecognized (Type 2) events** | Condition arose after the balance sheet date: **disclose** if material |
+| **Evaluation period (U.S. GAAP)** | Through the **issued** date (SEC filers) or **available-to-be-issued** date (non-SEC filers, which must disclose the date and whether it is issued or available to be issued) |
 | **Subsequent events procedures** | Inquiry of management, reading minutes and the latest interim statements, understanding management's procedures, plus legal letters and written representations dated near the report date |
 | **Search period** | Balance sheet date through the date of the auditor's report |
 | **After the report date** | No duty to search; respond to subsequently discovered facts that come to the auditor's attention |
 | **After release, management cooperates** | Audit the revision and issue a new report, with an emphasis-of-matter paragraph if the revision corrects a material misstatement |
 | **After release, management refuses** | Notify management and governance, then act to prevent reliance on the report |
+| **Omitted procedures / engagement deficiencies after release** | Nonissuers (GAAS): assess omitted procedures and perform them if support is impaired and users rely; issuers (PCAOB standards): address broader engagement deficiencies promptly, document remediation, and act if the opinion cannot be supported |
 | **Dual dating** | Extends responsibility only for the specific matter |
 | **Single later date** | Extends responsibility for all matters through the later date |
 | **Reissued report, nothing changed** | Keeps its original date, with no new work |

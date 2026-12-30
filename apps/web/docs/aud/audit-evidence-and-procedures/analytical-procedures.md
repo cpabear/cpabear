@@ -7,9 +7,7 @@ description: "Analytical procedures in planning, as substantive tests, and in th
 
 <Picture name="sidewalk" />
 
-**Analytical procedures** evaluate financial information by studying **plausible relationships** among financial and nonfinancial data. The auditor builds an expectation of what an amount or ratio should be and compares it with what was recorded; a large unexplained difference points to a possible misstatement. Few tools are as versatile. Analytical procedures are required when planning the audit, optional as substantive evidence, and required again at the end. This chapter covers the types of analytical procedures, when each use is required, the step-by-step process for a substantive analytical procedure with a worked example, and the final overall review.
-
-The AICPA standards are AU-C 315 (risk assessment) and AU-C 520 (substantive and final analytical procedures). The PCAOB counterparts are AS 2110, AS 2305, and AS 2810.
+**Analytical procedures** evaluate financial information by studying **plausible relationships** among financial and nonfinancial data. The auditor builds an expectation of what an amount or ratio should be and compares it with what was recorded; a large unexplained difference points to a possible misstatement. Few tools are as versatile. Analytical procedures are required when planning the audit, optional as substantive evidence, and required again at the end. This chapter covers the types of analytical procedures, when each use is required under AICPA auditing standards (GAAS) and PCAOB standards, the step-by-step process for a substantive analytical procedure with a worked example, and the final overall review.
 
 ---
 
@@ -159,7 +157,7 @@ At the planning stage, the auditor usually works with high-level data, such as a
 
 <Picture name="coat-returns" />
 
-Because the auditor presumes a risk of fraud in revenue recognition, AU-C 240 requires the planning analytics to include procedures relating to **revenue**, and the auditor evaluates whether any unusual or unexpected relationships they reveal point to a risk of material misstatement due to fraud. PCAOB standards impose a similar requirement in audits of issuers. Three comparisons are especially useful:
+Because the auditor presumes a risk of fraud in revenue recognition, AICPA auditing standards require the planning analytics to include procedures relating to **revenue**, and the auditor evaluates whether any unusual or unexpected relationships they reveal point to a risk of material misstatement due to fraud. PCAOB standards impose a similar requirement in audits of issuers. Three comparisons are especially useful:
 
 - **Revenue by month and by product line** against prior periods, which shows a buildup at year-end that annual totals hide
 - **Sales volume implied by recorded revenue against production capacity**: recording more sales than the plant could have produced suggests fictitious sales
@@ -191,7 +189,7 @@ Planning the audit of Polar Inc., a nonissuer, the auditor performs analytical p
 - Revenue rose 6%, matching a 6% rise in units shipped
   > Revenue that moves with an independent measure of activity is a plausible relationship, not an unusual one.
 
-AU-C 240 requires the risk assessment analytics to include procedures relating to revenue, and the auditor evaluates whether unusual or unexpected relationships point to fraud risks. Comparing returns by month around year-end is one of the most telling: returns of 25% of December sales in January, against a 3% history, suggest that customers took goods they could send back, perhaps under side agreements, so some December revenue may never have been earned. The other results fit expectations.
+AICPA auditing standards require the risk assessment analytics to include procedures relating to revenue, and the auditor evaluates whether unusual or unexpected relationships point to fraud risks. Comparing returns by month around year-end is one of the most telling: returns of 25% of December sales in January, against a 3% history, suggest that customers took goods they could send back, perhaps under side agreements, so some December revenue may never have been earned. The other results fit expectations.
 
 </MultipleChoice>
 
@@ -284,7 +282,7 @@ Precision depends on disaggregation, the predictability of the relationship, the
 
 Write the expectation down before you look at the recorded amount. Once you have seen the books, every choice you make (which rate, which headcount, which month a raise began) tends to drift toward them, and an expectation that borrows from the books proves nothing when it agrees with them.
 
-AU-C 520 and AS 2305 name much the same starting points. An expectation can come from:
+AICPA and PCAOB standards name much the same starting points. An expectation can come from:
 
 - The **prior period**, adjusted for the changes you know about
 - **Budgets and forecasts**, if they are predictions rather than goals
@@ -292,7 +290,7 @@ AU-C 520 and AS 2305 name much the same starting points. An expectation can come
 - **Industry data**, if the entity is comparable
 - **Nonfinancial data**, such as payroll cost to the number of employees
 
-For many expenses, the strongest expectation starts from what drives the cost, taken from a source other than the people who record it. AS 2305 asks exactly that about data from inside the company: is the source independent of those responsible for the amount being audited?
+For many expenses, the strongest expectation starts from what drives the cost, taken from a source other than the people who record it. PCAOB standards ask exactly that about data from inside the company: is the source independent of those responsible for the amount being audited?
 
 | Expense | What drives it | A source outside the account |
 |---|---|---|
@@ -300,7 +298,7 @@ For many expenses, the strongest expectation starts from what drives the cost, t
 | Payroll | Employees, pay rates, and dates of raises | Personnel records and approved pay rates |
 | Rent | Locations, rents, and lease dates | Signed leases |
 
-How precise the expectation must be depends on what else the auditor plans. AU-C 520 accepts a less precise expectation when tests of details will also address the risk, and calls for a more precise one when the analytical procedure is the only test of it.
+How precise the expectation must be depends on what else the auditor plans. AICPA auditing standards accept a less precise expectation when tests of details will also address the risk, and call for a more precise one when the analytical procedure is the only test of it.
 
 <MultipleChoice id="MCQ-AUD-01961">
 
@@ -340,7 +338,7 @@ How precise an expectation must be depends on what else the auditor plans. AICPA
 
 <Picture name="bakery" />
 
-AU-C 520 explains why detail helps: in a large total, an error can be hidden by something that offsets it, so monthly amounts may be more effective than annual ones, and comparisons by location usually are more effective than companywide ones. In practice, start a new piece each time something changes: a loan, a raise, a new location. The examples below are for Cub Co., a private company that runs 10 bakeries.
+Detail helps because in a large total an error can be hidden by something that offsets it: monthly amounts may be more effective than annual ones, and comparisons by location usually are more effective than companywide ones. In practice, start a new piece each time something changes: a loan, a raise, a new location. The examples below are for Cub Co., a private company that runs 10 bakeries.
 
 **Interest.** Cub owed \$4,000,000 at 5% all year and borrowed \$1,000,000 more at 8% on July 1.
 
@@ -425,11 +423,11 @@ Each loan gets a line of its own: \$9,000,000 × 4% = \$360,000, and \$1,000,000
 
 ### Step 4: Set the Threshold and Compare {/* #step-4-set-the-threshold-and-compare */}
 
-Before comparing, the auditor decides how large a difference can be accepted **without further investigation**. The threshold is based on materiality (usually performance materiality) and the assurance the auditor wants from the procedure. The auditor then compares the expectation with the recorded amount.
+Before comparing the expectation with the recorded amount, the auditor sets a threshold for how large a difference can be accepted **without further investigation**. The threshold is grounded in materiality (usually performance materiality), the assurance the auditor wants from the procedure, and the possibility that unexamined differences could add up across accounts.
 
 #### Higher Risk, Lower Threshold {/* #higher-risk-lower-threshold */}
 
-How large a difference the auditor can accept depends on how much the procedure has to prove. AU-C 330 requires more persuasive evidence the higher the assessed risk of material misstatement, so AU-C 520 explains that **as the assessed risk increases, the amount of difference the auditor accepts without further investigation decreases**. The threshold must also be small enough, given materiality, that an unexamined difference of that size, alone or added to other misstatements, could not make the financial statements materially misstated.
+Because higher assessed risk demands more persuasive evidence, **as the assessed risk increases, the amount of difference the auditor accepts without further investigation decreases**.
 
 <Picture name="keys" />
 
@@ -465,13 +463,13 @@ The auditor of Kodiak Corp., a nonissuer, plans a substantive analytical procedu
 - [o] The assessed risk of misstatement in payroll increases
   > Higher assessed risk calls for more persuasive evidence, so the auditor accepts smaller differences without investigating them.
 
-AU-C 330 requires more persuasive evidence as the assessed risk of material misstatement rises. For a substantive analytical procedure, that means a smaller acceptable difference: as the assessed risk increases, the amount of difference the auditor accepts without further investigation decreases. Higher performance materiality would point the other way, a clean prior-year history tends to lower the risk, and adding tests of details reduces the assurance the analytical procedure itself must give. Payroll's size is background.
+Auditing standards require more persuasive evidence as the assessed risk of material misstatement rises. For a substantive analytical procedure, that means a smaller acceptable difference: as the assessed risk increases, the amount of difference the auditor accepts without further investigation decreases. Higher performance materiality would point the other way, a clean prior-year history tends to lower the risk, and adding tests of details reduces the assurance the analytical procedure itself must give. Payroll's size is background.
 
 </MultipleChoice>
 
 #### Setting the Threshold as an Amount {/* #setting-the-threshold-as-an-amount */}
 
-AICPA and PCAOB standards give no percentage for the threshold. AU-C 520 says that it is influenced by materiality and by the assurance the auditor wants, with room for the possibility that several misstatements add up. The federal government's auditors do have a guide. The [Financial Audit Manual](https://www.gao.gov/assets/2026-06/GAO-26-108577%2C%20Financial%20Audit%20Manual%2C%20Volume%201%2C%20June%202026.docx) of June 2026, from the Government Accountability Office (GAO) and the Council of the Inspectors General on Integrity and Efficiency, suggests a limit of 20% or less of performance materiality when the auditor relies on the analytical procedure alone, and 30% or less when tests of details provide part of the evidence. Those percentages are a guide for federal audits, not an AICPA or PCAOB rule, but they show the idea: the more the procedure has to prove, the smaller the difference it can leave unexplained.
+AICPA and PCAOB standards give no fixed formula or percentage for the threshold. As a practical benchmark in federal audits, the [Financial Audit Manual](https://www.gao.gov/assets/2026-06/GAO-26-108577%2C%20Financial%20Audit%20Manual%2C%20Volume%201%2C%20June%202026.docx) of June 2026, from the Government Accountability Office (GAO) and the Council of the Inspectors General on Integrity and Efficiency, suggests a limit of 20% or less of performance materiality when the auditor relies on the analytical procedure alone, and 30% or less when tests of details provide part of the evidence. Although not an AICPA or PCAOB rule, it shows why the threshold is set as a dollar amount tied to materiality rather than a percentage of the account balance.
 
 **Example:** Performance materiality for Cub Co. is \$150,000. The auditor will rely on analytical procedures alone for three expenses with a low assessed risk, and decides before looking to accept differences of up to 20% of it, or \$30,000. The order matters: once you know the difference, it is easy to choose a threshold that fits it.
 
@@ -559,7 +557,7 @@ Comparing by month makes an expectation more precise, but it does not raise the 
 
 <Picture name="manager-says" />
 
-The auditor investigates any difference above the threshold. AU-C 520 also requires investigating fluctuations or relationships that are **inconsistent with other relevant information**, even when the recorded amount is close to expectations. The absence of an expected change is a warning sign too: if Bear Co. doubled its sales force but recorded flat commission expense, the auditor wants to know why. For each such difference, the auditor:
+The auditor investigates any difference above the threshold. AICPA auditing standards also require investigating fluctuations or relationships that are **inconsistent with other relevant information**, even when the recorded amount is close to expectations. The absence of an expected change is a warning sign too: if Bear Co. doubled its sales force but recorded flat commission expense, the auditor wants to know why. For each such difference, the auditor:
 
 1. **Inquires** of management for an explanation
 2. **Corroborates** the explanation with evidence; an explanation alone is not evidence
@@ -567,14 +565,14 @@ The auditor investigates any difference above the threshold. AU-C 520 also requi
 
 A difference that cannot be explained and corroborated means the procedure has not provided the planned assurance. The auditor treats it as a potential misstatement, evaluates it with the other misstatements found in the audit, and usually performs tests of details on the account.
 
-For every substantive analytical procedure, AU-C 520 requires the auditor to document the expectation and the factors considered in developing it, the results of the comparison, and any additional procedures performed on significant differences and their results. PCAOB AS 2305 requires the same documentation when a substantive analytical procedure is the principal procedure for a significant assertion.
+For every substantive analytical procedure, AICPA auditing standards require the auditor to document the expectation and the factors considered in developing it, the results of the comparison, and any additional procedures performed on significant differences and their results. PCAOB standards require the same documentation when a substantive analytical procedure is the principal procedure for a significant assertion.
 
 <MultipleChoice id="MCQ-AUD-00532">
 
 Bear Co. pays its sales staff commissions of 5% of sales. In Year 2, Bear doubled its sales force, and sales rose from \$8,000,000 to \$10,000,000. Recorded commission expense was \$400,000 in Year 1 and \$402,000 in Year 2. The auditor will investigate any change from the prior year greater than \$30,000. What should the auditor do?
 
 - [o] Investigate, since flat commissions conflict with higher sales
-  > AU-C 520 requires investigating relationships that are inconsistent with other relevant information, even when the amount is close to expectations. Commissions of 5% of \$10,000,000 would be about \$500,000.
+  > AICPA auditing standards require investigating relationships that are inconsistent with other relevant information, even when the amount is close to expectations. Commissions of 5% of \$10,000,000 would be about \$500,000.
 - Accept the expense, since its change is within the \$30,000 threshold
   > Passing the trend comparison is not enough. An expected change that did not happen, here commissions that did not rise with sales, is itself a warning sign.
 - Accept the expense once management gives a reasonable explanation
@@ -582,7 +580,7 @@ Bear Co. pays its sales staff commissions of 5% of sales. In Year 2, Bear double
 - Propose an adjustment of \$98,000 to commission expense
   > The \$98,000 gap (\$500,000 - \$402,000) is not yet a misstatement. The auditor first inquires and corroborates; only a difference that cannot be explained is treated as a potential misstatement.
 
-With commissions at 5% of sales, expected commission expense is 5% × \$10,000,000 = \$500,000, yet recorded expense barely moved. The \$2,000 change from Year 1 passes the \$30,000 threshold, but AU-C 520 also requires the auditor to investigate fluctuations or relationships that are inconsistent with other relevant information, and the absence of an expected change is a warning sign. The auditor inquires of management, corroborates the explanation with evidence, and performs other procedures if it cannot be corroborated. A difference that remains unexplained is treated as a potential misstatement.
+With commissions at 5% of sales, expected commission expense is 5% × \$10,000,000 = \$500,000, yet recorded expense barely moved. The \$2,000 change from Year 1 passes the \$30,000 threshold, but AICPA auditing standards also require the auditor to investigate fluctuations or relationships that are inconsistent with other relevant information, and the absence of an expected change is a warning sign. The auditor inquires of management, corroborates the explanation with evidence, and performs other procedures if it cannot be corroborated. A difference that remains unexplained is treated as a potential misstatement.
 
 </MultipleChoice>
 
@@ -599,9 +597,7 @@ An explanation can be true and still not be enough. "We were busy, so there was 
 - **Update the expectation:** \$3,078,000 + \$90,000 = \$3,168,000.
 - **Compare again:** \$3,190,000 - \$3,168,000 = **\$22,000**, inside the threshold.
 
-The government's [Financial Audit Manual](https://www.gao.gov/assets/2026-06/GAO-26-108577%2C%20Financial%20Audit%20Manual%2C%20Volume%201%2C%20June%202026.docx) works through a similar case. The auditor expects interest of \$80 million (average loans of \$1 billion at 8%) and will accept a difference of \$5 million. The books show \$95 million. The explanation that "we borrowed more money this year and interest rates are higher than last year" would not be adequate, the manual says, because it gives a direction and not an amount. This would be: the rate averaged 9% rather than 8%, or \$10 million more, and \$100 million more was borrowed for half the year, or \$4.5 million more (\$50 million on average, at 9%). Together they explain \$14.5 million of the \$15 million, once the auditor has checked them against lenders' correspondence and loan statements.
-
-If the explanation cannot be supported, the manual gives the auditor two ways on: make the expectation more precise and compare again, or put the analytical procedure aside and test the details.
+If management's explanation gives only a direction without a corroborated dollar amount, or cannot be supported, the auditor either refines the expectation and compares again or sets the analytical procedure aside and performs tests of details.
 
 <RealExample logos="netflix" title="Interest that the notes alone do not explain">
 
@@ -738,7 +734,7 @@ Near the end of the audit, the auditor steps back and reads the financial statem
 
 <Picture name="aud/8.6/second-look" />
 
-If the review reveals a previously unrecognized risk of material misstatement, for example an unexplained jump in a ratio that no audit work addressed, the auditor revises the risk assessment and performs additional procedures before issuing the report. The auditor specifically considers whether the results point to a previously unrecognized risk of material misstatement **due to fraud** (AU-C 240), such as revenue that rose sharply in the last month of the year while cash collections did not.
+If the review reveals a previously unrecognized risk of material misstatement, for example an unexplained jump in a ratio that no audit work addressed, the auditor revises the risk assessment and performs additional procedures before issuing the report. The auditor specifically considers whether the results point to a previously unrecognized risk of material misstatement **due to fraud**, such as revenue that rose sharply in the last month of the year while cash collections did not.
 
 <MultipleChoice id="MCQ-AUD-00534">
 
@@ -775,7 +771,7 @@ Data analytics software has made analytical procedures far more powerful. Audito
 | **Suitability** | Best for large volumes with predictable relationships; not enough alone for significant risks |
 | **Precision** | Improved by disaggregation, predictable relationships, reliable data, and more rigorous techniques |
 | **Investigating differences** | Inquire, corroborate, and perform other procedures; unexplained differences are potential misstatements |
-| **Documentation** | AU-C 520: expectation and its basis, comparison results, and follow-up for every substantive analytical procedure |
+| **Documentation** | Expectation and its basis, comparison results, and follow-up for every substantive analytical procedure (under AICPA standards, and for principal procedures under PCAOB standards) |
 | **Final review** | Required near the end of the audit; consider whether results reveal a new risk, including fraud risk |
 
 ## Review Questions {/* #review-questions */}
@@ -838,7 +834,7 @@ A reasonableness test builds the expectation from tested operating data: (120 ×
 The auditor of Panda Industries, a nonissuer, tests interest expense with a substantive analytical procedure. The difference between the expectation and the recorded amount fell within the auditor's threshold. Which of the following must the auditor document for this procedure?
 
 - [o] The expectation and the factors considered in developing it
-  > AU-C 520 requires documenting the expectation and its basis, the results of the comparison, and any additional procedures performed on significant differences.
+  > AICPA auditing standards require documenting the expectation and its basis, the results of the comparison, and any additional procedures performed on significant differences.
 - Management's written approval of the expectation before comparing
   > The expectation is the auditor's own, developed independently. Management does not approve it, and the standard requires no such approval.
 - A comparison of the expectation with industry averages for interest
@@ -846,7 +842,7 @@ The auditor of Panda Industries, a nonissuer, tests interest expense with a subs
 - Tests of details performed on each interest payment made in the year
   > A substantive analytical procedure can provide evidence without tests of details on every item. The standard requires documenting the procedure, not adding tests of details.
 
-For every substantive analytical procedure, AU-C 520 requires the auditor to document the expectation and the factors considered in developing it, the results of the comparison of the expectation with the recorded amount, and any additional procedures performed in response to significant differences, with their results. Because Panda's difference fell within the threshold, there were no significant differences to follow up, but the expectation, its basis, and the comparison must still be documented. PCAOB AS 2305 has a similar requirement when the procedure is the principal procedure for a significant assertion.
+For every substantive analytical procedure, AICPA auditing standards require the auditor to document the expectation and the factors considered in developing it, the results of the comparison of the expectation with the recorded amount, and any additional procedures performed in response to significant differences, with their results. Because Panda's difference fell within the threshold, there were no significant differences to follow up, but the expectation, its basis, and the comparison must still be documented. PCAOB standards have a similar requirement when the procedure is the principal procedure for a significant assertion.
 
 </MultipleChoice>
 

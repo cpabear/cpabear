@@ -122,8 +122,8 @@ svg h=330
 --- @r0
 # Who sends it __@r0b depends on the company__
 table Kind of company | Who sends it? | The rule
-- @r1 Not a public company | __@r1b* The auditor__ | AU-C 501, from the AICPA
-- @r2 A public company | __@r2b* The company__ | AS 2505, from the PCAOB
+- @r1 Not a public company | __@r1b* The auditor__ | AICPA auditing standards (GAAS)
+- @r2 A public company | __@r2b* The company__ | PCAOB standards
 text @r3 Either way, the lawyer __@r3b answers the auditor__
 --- @in
 # What does the letter __@ti2 ask for__?
@@ -322,9 +322,9 @@ Cases don't wait for our report. [yr0] Kodiak's worker was hurt in Year 1, [yr] 
 image empty-mailbox 1:1 w=480
 [right]
 table Who said no? | The opinion
-- @s1 __@s1+0.6 Kodiak Corp.__ | @s1b __@s1b+0.3=yellow* Disclaimer__, or we leave
+- @s1 __@s1+0.6 Kodiak Corp.__ | @s1b __@s1b+0.3=yellow* Qualified__, disclaimer, or withdraw
 - @s2 __@s2+0.4 The lawyer__ | @s2b __@s2b+0.3=yellow* Qualified__, or disclaimer
-small @s2c The lawyer's row: only if we can't find out another way
+small @s2c Either row: when other procedures can't supply the evidence
 --- @lim
 # But __@ti2 some limits are fine__
 [left 38]
@@ -352,7 +352,7 @@ big @qt We __@why* ask why__
 text @qt2 It may be about __@qt2+0.7 advice that // Kodiak Corp. didn't take__
 ```
 
-And sometimes the answer never comes. Then [ti1] the opinion may change. [s1] If Kodiak won't let us ask its lawyer, management is stopping our work, [s1b] so we disclaim the opinion, or we leave. [s2] If the lawyer won't answer, [s2c] and we can't find out any other way, [s2b] it's a qualified opinion, or a disclaimer. [lim] But [ti2] some limits are fine. [s3] The lawyer may skip small cases, under an amount that we agreed on, such as $50,000. [s4] Or nobody can tell how the case ends, and [s4b] the note says so. [in] Two other letters help, but they [ti3] don't replace this one. [i1] One is from the company's own lawyer. [rpm] The SEC said that at {RPM|R P M}, a paint company, [rpm2] the company's lawyer knew about trouble with the government, and [rpm3] didn't tell the audit committee. [i3] The other is management's letter to us, at the end of the audit. [qt] And what if [ti4] the lawyer quits? We [why] ask why. [qt2] Sometimes, it's because the client didn't take the lawyer's advice.
+And sometimes the answer never comes. Then [ti1] the opinion may change. [s1] If Kodiak won't let us ask its lawyer, management is stopping our work, [s1b] so it's a qualified opinion if material, or a disclaimer or withdrawal if pervasive. [s2] If the lawyer won't answer, [s2c] and other procedures can't supply the evidence, [s2b] it's a qualified opinion if material, or a disclaimer of opinion if pervasive. [lim] But [ti2] some limits are fine. [s3] The lawyer may skip small cases, under an amount that we agreed on, such as $50,000. [s4] Or nobody can tell how the case ends, and [s4b] the note says so. [in] Two other letters help, but they [ti3] don't replace this one. [i1] One is from the company's own lawyer. [rpm] The SEC said that at {RPM|R P M}, a paint company, [rpm2] the company's lawyer knew about trouble with the government, and [rpm3] didn't tell the audit committee. [i3] The other is management's letter to us, at the end of the audit. [qt] And what if [ti4] the lawyer quits? We [why] ask why. [qt2] Sometimes, it's because the client didn't take the lawyer's advice.
 
 ## The whole thing on one screen (recap)
 

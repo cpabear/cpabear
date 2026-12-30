@@ -20,7 +20,7 @@ Whatever the assessed risk of material misstatement, the auditor must design and
 Two further requirements apply in every audit:
 
 - **The financial statement closing process.** The auditor agrees or reconciles the financial statements, including the disclosures, to the underlying accounting records, and examines material journal entries and other adjustments made in preparing the statements.
-- **Significant risks.** The auditor performs substantive procedures that respond specifically to each significant risk. If the response to a significant risk consists only of substantive procedures, it must include **tests of details**; substantive analytical procedures alone are not enough. PCAOB AS 2301 goes further: the response to every significant risk includes tests of details, even when the auditor also tests controls.
+- **Significant risks.** The auditor performs substantive procedures that respond specifically to each significant risk. If the response to a significant risk consists only of substantive procedures, it must include **tests of details**; substantive analytical procedures alone are not enough. PCAOB standards go further: the response to every significant risk includes tests of details, even when the auditor also tests controls.
 
 <MultipleChoice id="MCQ-AUD-00508">
 
@@ -29,13 +29,13 @@ Grizzly Inc. is an issuer. Its auditor identified a significant risk of material
 - None, because the controls over the risk operated effectively
   > Substantive procedures are required for each relevant assertion of each significant account, however effective the controls. Effective controls reduce substantive work; they never eliminate it.
 - Substantive analytical procedures alone, since the controls were tested
-  > Under AICPA standards, tests of details are required for a significant risk only when the response consists solely of substantive procedures, so a nonissuer's auditor who tests controls has more latitude. AS 2301 has no such exception.
+  > Under AICPA standards, tests of details are required for a significant risk only when the response consists solely of substantive procedures, so a nonissuer's auditor who tests controls has more latitude. PCAOB standards have no such exception.
 - [o] Tests of details that respond specifically to the risk
-  > AS 2301 requires substantive procedures, including tests of details, that are specifically responsive to each significant risk, whether or not the auditor also tests controls.
+  > PCAOB standards require substantive procedures, including tests of details, that are specifically responsive to each significant risk, whether or not the auditor also tests controls.
 - Tests of details only if the control tests had found deviations
   > Tests of details are not just a fallback for failed controls. For a significant risk, PCAOB standards require them even when the controls work.
 
-Both sets of standards require substantive procedures that respond specifically to each significant risk. AU-C 330 adds that if the response consists only of substantive procedures, those procedures must include tests of details. AS 2301 goes further: for an issuer, the response to every significant risk includes tests of details, even when the auditor relies on controls. For inventory at third-party warehouses, that could mean confirming quantities with the warehouses or observing counts there.
+Both sets of standards require substantive procedures that respond specifically to each significant risk. AICPA standards add that if the response consists only of substantive procedures, those procedures must include tests of details. PCAOB standards go further: for an issuer, the response to every significant risk includes tests of details, even when the auditor relies on controls. For inventory at third-party warehouses, that could mean confirming quantities with the warehouses or observing counts there.
 
 </MultipleChoice>
 
@@ -76,14 +76,14 @@ Tests of details are the natural choice when the risk is high, when an account c
 
 <Picture name="team" />
 
-Technology has blurred the lines between procedures. An auditor can now analyze every transaction in an account and flag items for follow-up, which looks partly like an analytical procedure and partly like a test of details. **PCAOB amendments to AS 1105 and AS 2301**, effective for fiscal years beginning on or after December 15, 2025, address this. They clarify what makes a procedure a test of details, require the auditor to investigate the items such a test identifies for follow-up and determine whether they indicate misstatements or control deficiencies, and provide that when one procedure is designed to serve more than one purpose (for example, both risk assessment and a test of details), the auditor must achieve the objective of each purpose. They also close a gap: when the auditor tests only the items an analysis flagged, the auditor must consider whether the **items not selected** could still contain a material misstatement and, if so, perform substantive procedures on them.
+Technology has blurred the lines between procedures. An auditor can now analyze every transaction in an account and flag items for follow-up, which looks partly like an analytical procedure and partly like a test of details. **PCAOB standards** address this directly. They clarify what makes a procedure a test of details, require the auditor to investigate the items such a test identifies for follow-up and determine whether they indicate misstatements or control deficiencies, and provide that when one procedure is designed to serve more than one purpose (for example, both risk assessment and a test of details), the auditor must achieve the objective of each purpose. They also close a gap: when the auditor tests only the items an analysis flagged, the auditor must consider whether the **items not selected** could still contain a material misstatement and, if so, perform substantive procedures on them.
 
 <MultipleChoice id="MCQ-AUD-00510">
 
 As a test of details, the auditor of Polar Inc., an issuer, uses a data analytic to compare all 60,000 sales transactions with shipping records and contracts. The auditor finds the 85 flagged items properly supported. Under PCAOB auditing standards, what else must the auditor do?
 
 - [o] Consider whether the items not selected could contain a material misstatement
-  > When a test of details covers only the items an analysis flagged, PCAOB standards, as amended for technology-assisted analysis, require the auditor to consider whether the rest of the population could still be materially misstated and, if so, to test it.
+  > When a test of details covers only the items an analysis flagged, PCAOB standards require the auditor to consider whether the rest of the population could still be materially misstated and, if so, to test it.
 - Nothing more, because the analytic compared every transaction in the population
   > Running every transaction through an analysis is not the same as testing every one. The analytic checks only what it was designed to compare, so the unflagged items still need consideration.
 - Project the results of the 85 flagged items to the rest of the population
@@ -91,7 +91,7 @@ As a test of details, the auditor of Polar Inc., an issuer, uses a data analytic
 - Communicate the 85 flagged items to the audit committee as control deficiencies
   > The flagged items turned out to be properly supported, so they indicate neither misstatements nor control deficiencies. Being flagged is not a deficiency.
 
-PCAOB amendments to AS 1105 and AS 2301 clarify what makes a technology-assisted procedure a test of details. The auditor investigates the items the analysis identifies for follow-up and determines whether they indicate misstatements or control deficiencies. When it tests only those items, it must also consider whether the items not selected could still contain a material misstatement and, if so, perform substantive procedures on them. Items picked because they look unusual are not a representative sample whose results can be projected.
+PCAOB standards clarify what makes a technology-assisted procedure a test of details. The auditor investigates the items the analysis identifies for follow-up and determines whether they indicate misstatements or control deficiencies. When it tests only those items, it must also consider whether the items not selected could still contain a material misstatement and, if so, perform substantive procedures on them. Items picked because they look unusual are not a representative sample whose results can be projected.
 
 </MultipleChoice>
 
@@ -135,7 +135,7 @@ Each exception is evaluated before it is projected. The \$6,000 payment was in t
 
 <Picture name="shrug" />
 
-Now and then a misstatement found in a sample looks like a one-time event that could not have happened anywhere else, such as a duplicate invoice created when the power failed on a single day. It is tempting to set that misstatement aside and project only the others. U.S. standards do not allow it. Under AU-C 530, the auditor investigates the **nature and cause** of each misstatement found in the sample and **projects** the sample's results to the population, with no exception for a misstatement that looks isolated. PCAOB standards have no exception either. The international standard, ISA 530, does let an auditor leave a proven **anomaly** out of the projection in extremely rare circumstances, but the Auditing Standards Board left that rule out of U.S. standards to prevent its misuse.
+Now and then a misstatement found in a sample looks like a one-time event that could not have happened anywhere else, such as a duplicate invoice created when the power failed on a single day. It is tempting to set that misstatement aside and project only the others. U.S. standards do not allow it. Under AICPA auditing standards (GAAS), the auditor investigates the **nature and cause** of each misstatement found in the sample and **projects** the sample's results to the population, with no exception for a misstatement that looks isolated. PCAOB standards have no exception either. While international auditing standards allow leaving a proven **anomaly** out of the projection in extremely rare circumstances, U.S. auditing standards deliberately leave that exception out to prevent its misuse.
 
 The cause still matters, because it shows where else to look. When misstatements share a feature, such as a location, a product line, or a period, the auditor may identify every item in the population with that feature and extend its procedures to those items. The cause may also point to a control deficiency or to fraud.
 
@@ -409,15 +409,15 @@ These questions review the whole chapter. Some combine rules from more than one 
 Bear Co. is a nonissuer. Its auditor has identified a significant risk that Bear recorded revenue on bill-and-hold sales before the criteria for recognizing it were met. The auditor has decided not to test controls over these sales. Which of the following substantive approaches meets the requirements of AICPA standards?
 
 - Substantive analytical procedures alone, if the expectation is precise enough
-  > When the response to a significant risk consists only of substantive procedures, AU-C 330 requires tests of details. Analytical procedures alone are not enough, however precise.
+  > When the response to a significant risk consists only of substantive procedures, AICPA standards require tests of details. Analytical procedures alone are not enough, however precise.
 - No substantive procedures, since the controls' design was evaluated
   > Evaluating design and implementation is part of risk assessment. Substantive procedures that respond specifically to the significant risk are required in every case.
 - Inquiry of management, documented in the written representations
   > Inquiry and written representations do not provide the specific substantive response a significant risk requires.
 - [o] Tests of details, alone or combined with substantive analytical procedures
-  > Because the response consists only of substantive procedures, AU-C 330 requires it to include tests of details, which may be combined with substantive analytical procedures.
+  > Because the response consists only of substantive procedures, AICPA standards require it to include tests of details, which may be combined with substantive analytical procedures.
 
-Both sets of standards require substantive procedures that respond specifically to each significant risk. Under AU-C 330, when the response to a significant risk consists only of substantive procedures, as it does when the auditor does not test controls, those procedures must include tests of details, alone or combined with substantive analytical procedures. For bill-and-hold sales, that could mean examining each customer's written request, inspecting the goods set aside, and confirming the terms with the customers. Under PCAOB AS 2301, tests of details would be required even if the auditor had tested controls.
+Both sets of standards require substantive procedures that respond specifically to each significant risk. Under AICPA standards, when the response to a significant risk consists only of substantive procedures, as it does when the auditor does not test controls, those procedures must include tests of details, alone or combined with substantive analytical procedures. For bill-and-hold sales, that could mean examining each customer's written request, inspecting the goods set aside, and confirming the terms with the customers. Under PCAOB standards, tests of details would be required even if the auditor had tested controls.
 
 </MultipleChoice>
 

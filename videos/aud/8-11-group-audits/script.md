@@ -89,16 +89,14 @@ table | What could go wrong? | So we need
 - @g2 Bear Mexico | A lot, almost anywhere | __@g2b* Much more of it__
 note @siz Size still counts ;; A big number can hide __@siz2 a big mistake__
 --- @old
-# The __@ti3=yellow old rule__ is gone
-timeline 0..10 pad=0
-- @old+0.3 span gray 0..5 Find the significant components
-- @new span green 5..10 Start with the risk
-- @d15 5 w=560 __@d15+0.3* December 15, 2026__ ;; AICPA, SAS 149: audits of periods // that end on or after this date
-- @jan 8.6 w=330 __@jan+0.3 January 1, 2027__ ;; It is on the exam
-text @nts Notes that say "significant component" are __@nts2=yellow out of date__
+# Risk sets __@ti3 the scope of work__
+list numbers
+- @new Identify where __@new2* material misstatement__ is likely ;; Under AICPA auditing standards
+- @d15 Match the __@d15b* depth of testing__ to that risk ;; Full audit, specific accounts, or targeted procedures
+- @nts Never rely on __@nts2=yellow size cutoffs alone__ ;; A small component can still carry high risk
 ```
 
-Where should we do more work? [m1] Bear Canada is [m1b] 30% of sales, and nothing's new there this year. [m2] Bear Mexico is only [m2b] 8%. But it got a new system in June, and in July, its controller [m2d] quit. So [ti1] which one worries you more? [go] We start with the risk, [ti2] not with the size. We ask what could be wrong in the group's statements, and where. [g1] In Canada, we may only need [g1b] receivables and inventory. [g2] In Mexico, we need [g2b] much more. [siz] Size still counts, because a big number can hide [siz2] a big mistake. But it isn't where we start. [old] The [ti3] old rule began another way: you had to pick out the significant components first. [new] The new rule is an AICPA standard called SAS 149. [d15] It's for audits of periods that end on or after December 15, 2026, [jan] and it's on the exam from January 1, 2027. [nts] So if your notes talk about significant components, they're [nts2] out of date.
+Where should we do more work? [m1] Bear Canada is [m1b] 30% of sales, and nothing's new there this year. [m2] Bear Mexico is only [m2b] 8%. But it got a new system in June, and in July, its controller [m2d] quit. So [ti1] which one worries you more? [go] We start with the risk, [ti2] not with the size. We ask what could be wrong in the group's statements, and where. [g1] In Canada, we may only need [g1b] receivables and inventory. [g2] In Mexico, we need [g2b] much more. [siz] Size still counts, because a big number can hide [siz2] a big mistake. But it isn't where we start. [old] Under AICPA auditing standards, risk sets [ti3] the scope of work for every part of the group. [new] First, we identify where [new2] material misstatement is likely. [d15] Then we match the [d15b] depth of testing to that risk, from a full audit down to specific accounts or targeted procedures. [nts] We never rely on [nts2] size cutoffs alone, because a small component like Mexico can still carry high risk.
 
 ## Three small mistakes (small)
 
@@ -206,13 +204,14 @@ cards h=300
 - @h1 ![audit] Put them __@h1b on our team__ ;; We direct and review their work, // and __@h1c* we answer for it__
 - @h2 ![two-reports] Refer to __@h2b their report__ ;; They did their own audit, // and __@h2c* they answer for it__
 --- @wrd
-# SAS 149 __@ti4 changed the words__, too
-table In older notes | Now
-- @o1 Component auditor: // __@o1a any other firm__ | @o1b Component auditor: __@o1c* on our team__ // Referred-to auditor: __@o1d* not on it__
-- @o2 __@o2a Assuming responsibility__ // for its work | @o2b __@o2c* Being involved__ // in its work
+# Keep the __@ti4 two roles__ straight
+table | Component auditor | Referred-to auditor
+- @o1 Part of our team? | __@o1c* Yes__ | __@o1d=yellow No__
+- @o2 Our role | __@o2c* Involved__ in its work | __@o2d* Refer__ to its report
+- @o3 Who takes responsibility? | __@o3a* Group auditor__ | __@o3b* Each firm for its part__
 ```
 
-Now, back to Sloth. Its auditor [r1] [r1b] isn't on our team. [ti1] It did its own audit of Sloth, [r2] and [r2b] it has signed its own report. Do we have to do all of that again? Not always. [r3] We may [r3b] refer to that report in ours. [nam] That's called making reference, and the other firm is [nam2] a referred-to auditor. [con] But we have to check four things [ti2] first. [q1] It has to be an audit, under GAAS or the PCAOB's standards. [q1b] A review isn't enough. [q2] The report [q2b] can't be restricted to just a few readers. [q3] Sloth should use the same accounting rules as the group. If it doesn't, [q3b] we have to check the adjustments that convert its numbers. [q4] And [q4b] like any firm that we use, it has to be independent and competent. [cho] Even then, we never have to do it. It's [ti3] our choice. [h1] We could ask them to join [h1b] our team instead, and then [h1c] we answer for their work. [h2] Or we refer to [h2b] their report, and [h2c] they answer for it. [wrd] And if your notes are older, SAS 149 [ti4] changed these words, too. [o1] A component auditor used to be [o1a] any other firm, on the team or not. [o1b] Now it's only one that's [o1c] on our team, and the other kind is [o1d] a referred-to auditor. [o2] And when we answered for the other firm's work, that was called [o2a] assuming responsibility. [o2b] Now we say that we're [o2c] involved in its work.
+Now, back to Sloth. Its auditor [r1] [r1b] isn't on our team. [ti1] It did its own audit of Sloth, [r2] and [r2b] it has signed its own report. Do we have to do all of that again? Not always. [r3] We may [r3b] refer to that report in ours. [nam] That's called making reference, and the other firm is [nam2] a referred-to auditor. [con] But we have to check four things [ti2] first. [q1] It has to be an audit, under GAAS or the PCAOB's standards. [q1b] A review isn't enough. [q2] The report [q2b] can't be restricted to just a few readers. [q3] Sloth should use the same accounting rules as the group. If it doesn't, [q3b] we have to check the adjustments that convert its numbers. [q4] And [q4b] like any firm that we use, it has to be independent and competent. [cho] Even then, we never have to do it. It's [ti3] our choice. [h1] We could ask them to join [h1b] our team instead, and then [h1c] we answer for their work. [h2] Or we refer to [h2b] their report, and [h2c] they answer for it. [wrd] So keep the [ti4] two roles straight. [o1] A component auditor is [o1c] on our engagement team, while a referred-to auditor is [o1d] not. [o2] With a component auditor, we are [o2c] involved in directing, supervising, and reviewing its work. With a referred-to auditor, we [o2d] refer to its own audit report. [o3] That decides who answers for the work: [o3a] the group auditor alone for a component auditor, or [o3b] each firm for its own part when making reference.
 
 ## What the report says (reports)
 
@@ -279,12 +278,13 @@ note @v5 The Dutch firm // worked under it ;; So the report // __@v5b* doesn't m
 --- @led
 # Do we do enough to be __@ti3 the lead auditor__?
 stack max=100 Panda Industries' assets
+- @l2 gray 85 __@l2b 85%__ ;; Referred-to firms abroad
 - @l1 green 15 __@l1b 15%__ ;; Us
-- @l2 gray 85 __@l2b 85%__ ;; Three other firms, abroad
-note @l3 The PCAOB makes us ask ;; Is our part, and the risk in it, __@l3b* big enough for us to sign__?
+- (mark) @l5 50 50% referred-to presumption
+note @l3 Over 50% of assets or revenues referred ;; PCAOB presumes our part is __@l3b=yellow* not sufficient__ to serve as lead auditor
 ```
 
-Public companies follow the PCAOB's rules, so let's go back to our two. For Newmont, {EY|E Y} [ti1] divided the responsibility. [u1] Its report says, [u1b] "We did not audit" the Nevada mines. [u2] For those, its opinion [u2b] "is based solely on the report of" PwC. [u3] It says how big they are, too: [u3b] 13% of assets, and [u3c] 16% of sales. [nmr] But why does it [ti5] name PwC? [e1] Both sets of rules have us say [e1b] how big the other firm's part is. [e2] Under the AICPA's, you'll remember, we name the firm [e2b] only if it agrees. [u4] The PCAOB makes the auditor [u4b] name it. [bk] For Booking, [ti2] one firm takes all of it. [v2] The American firm signed. [v3] The Dutch one [v5] worked under it, as a component auditor does, [v5b] so the report doesn't mention it. [v1] You can only see it in a form that the PCAOB makes the firm file, [v4] which shows its share of the hours. [led] And there's one more question for a public company. Are we doing enough to be [ti3] the lead auditor? That's the PCAOB's name for the firm that signs. [l1] Say that we audit [l1b] 15% of Panda Industries, [l2] and other firms abroad audit [l2b] the other 85%. [l3] Then we have to ask if our part, and the risk in it, is [l3b] big enough for us to sign.
+Public companies follow the PCAOB's rules, so let's go back to our two. For Newmont, {EY|E Y} [ti1] divided the responsibility. [u1] Its report says, [u1b] "We did not audit" the Nevada mines. [u2] For those, its opinion [u2b] "is based solely on the report of" PwC. [u3] It says how big they are, too: [u3b] 13% of assets, and [u3c] 16% of sales. [nmr] But why does it [ti5] name PwC? [e1] Both sets of rules have us say [e1b] how big the other firm's part is. [e2] Under the AICPA's, you'll remember, we name the firm [e2b] only if it agrees. [u4] The PCAOB makes the auditor [u4b] name it. [bk] For Booking, [ti2] one firm takes all of it. [v2] The American firm signed. [v3] The Dutch one [v5] worked under it, as a component auditor does, [v5b] so the report doesn't mention it. [v1] You can only see it in a form that the PCAOB makes the firm file, [v4] which shows its share of the hours. [led] And there's one more question for a public company. Are we doing enough to be [ti3] the lead auditor? That's the PCAOB's name for the firm that signs. [l2] Say that referred-to firms abroad audit [l2b] 85% of Panda Industries' assets, [l1] while we audit only [l1b] 15%. [l5] Under PCAOB rules, when referred-to auditors cover more than 50% of total assets or revenues, [l3] it's ordinarily presumed that our own participation is [l3b] not sufficient to serve as lead auditor. To sign, we'd have to do more of the work ourselves or supervise those firms instead of dividing responsibility.
 
 ## Who does the work, and who signs (recap)
 

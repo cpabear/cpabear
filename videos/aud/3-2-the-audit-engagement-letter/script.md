@@ -174,7 +174,6 @@ list numbers
 - @x1 __@x1+0.4 The fee__, and when it is paid
 - @x2 __@x2+0.4 The dates__ of the work
 - @x3 Help from __@x3b specialists__ or internal auditors
-- @x4 __@x4+0.4 A limit__ on what the auditor could owe
 - @x5 What we need from __@x5b the last auditor__
 --- @fee
 # El Mirage's fee __@ti2 can go up__
@@ -189,7 +188,7 @@ text @y3 Common, but __@y3b* not one of the six__
 small @y0 City of El Mirage, Arizona, audit engagement letter, June 9, 2025
 ```
 
-Those are the six that you must have. Everything else is [ti1] up to you and the client. [x1] The fee, and when it's paid. [x2] The dates of the work. [x3] Any help from [x3b] specialists, or from the client's internal auditors. [x4] A limit on what the auditor could owe if something goes wrong. [x5] And what you need from [x5b] the last auditor. [fee] Look at the fee in the El Mirage letter. It [ti2] can go up, by [y0] at least [y0b] 10%. When? [y1] If the city sends its accounts [y1b] late. [y2] Or if the audit needs [y2b] more than 15 corrections. The city can see that before it signs. [y3] So terms like this are useful and common, but on the exam, [y3b] they're not one of the six.
+Those are the six that you must have. Everything else is [ti1] up to you and the client. [x1] The fee, and when it's paid. [x2] The dates of the work. [x3] Any help from [x3b] specialists, or from the client's internal auditors. [x5] And what you need from [x5b] the last auditor. [fee] Look at the fee in the El Mirage letter. It [ti2] can go up, by [y0] at least [y0b] 10%. When? [y1] If the city sends its accounts [y1b] late. [y2] Or if the audit needs [y2b] more than 15 corrections. The city can see that before it signs. [y3] So terms like this are useful and common, but on the exam, [y3b] they're not one of the six.
 
 ## Do we need a new letter every year? (again)
 
@@ -215,9 +214,10 @@ table | Private company | Public company
 - @z1 Rules | AICPA (American // Institute of CPAs) | PCAOB (Public Company // Accounting Oversight Board)
 - @z2 Terms with | Management, or the board | The __@z2b audit committee__
 - @z3 A letter | When something changes | __@z3b* Every year__
+small @z4 If management signs for a public company, the audit committee still acknowledges the terms
 ```
 
-Do you need a new letter every year? For a private company, [ti1] no. But every year, you do have to ask if the terms still fit. [v1] In Year 1, Bear is new, so it gets [v1b] a letter. [v2] In Year 2, [v2x] nothing changes. You only [v2b] remind management of the terms, out loud or in writing, [v5] and you write down that you did. [v3] In Year 3, there's [v3x] a new chief executive, so you send [v3b] a new letter. [v4] In Year 4, Bear buys a rival and [v4x] doubles in size. That's [v4b] another one. [mis] Or the new chief asks why we don't [ti2] run the inventory count for them. That shows that [n1] they [n1b] misunderstand what an audit is, [n2] and that calls for [n2b] a new letter, too. [pub] For a public company, it's [ti3] every year. [z1] The PCAOB's rules apply there. [z2] You agree on the terms with [z2b] the audit committee, [z3] and it gets a letter [z3b] each year.
+Do you need a new letter every year? For a private company, [ti1] no. But every year, you do have to ask if the terms still fit. [v1] In Year 1, Bear is new, so it gets [v1b] a letter. [v2] In Year 2, [v2x] nothing changes. You only [v2b] remind management of the terms, out loud or in writing, [v5] and you write down that you did. [v3] In Year 3, there's [v3x] a new chief executive, so you send [v3b] a new letter. [v4] In Year 4, Bear buys a rival and [v4x] doubles in size. That's [v4b] another one. [mis] Or the new chief asks why we don't [ti2] run the inventory count for them. That shows that [n1] they [n1b] misunderstand what an audit is, [n2] and that calls for [n2b] a new letter, too. [pub] For a public company, it's [ti3] every year. [z1] The PCAOB's rules apply there. [z2] You agree on the terms with [z2b] the audit committee, [z3] and it gets a letter [z3b] each year. [z4] If management signs instead, you still make sure the audit committee acknowledges and agrees to the terms.
 
 ## "Can we switch to a review?" (lower)
 

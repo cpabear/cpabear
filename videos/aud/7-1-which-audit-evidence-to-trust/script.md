@@ -257,10 +257,11 @@ cards h=180
 - @at2 ![calculator-tape] __@y2* Accuracy__ ;; Is anything wrong?
 - @at3 ![stamp] __@y3* Authenticity__ ;; Is it what it says it is?
 - @at4 ![covered-eyes] __@y4* Susceptibility to // management bias__ ;; Did they shape it?
-small @att AICPA, AU-C 500
+text @ais These apply to __@ais2* system reports, outside data, and AI-generated schedules__
+small @att AICPA auditing standards
 ```
 
-A lot of our evidence is a report from the company's own computer. [ag] Here's what every customer owes Bear, sorted by how late it is. We'd like to use it to check that allowance. We can, but [ti1] we have to test it first. [e1] Is it [e1b] complete? We can agree the total to [e1c] the ledger. [e2] Is it [e2b] accurate? We pick some customers, and check the dates against [e2c] the bills. [e3] And is it [e3b] detailed enough for what we need? [e3c] This one puts everybody who's [e3d] over 30 days late on one line. [e4] We need to see how late they really are, [e5] because [e5b] $12,000 of that is over a year late, and may never be paid. [e6] So we [e6b] ask for a better report. [att] For [ti2] any kind of data, the {AICPA's|A I C P A's} standard names four things to look at. [at1] [y1] Completeness: is anything missing? [at2] [y2] Accuracy: is anything wrong? [at3] [y3] Authenticity: is it really what it says it is? [at4] And [y4] susceptibility to management bias, which asks if management could have shaped it.
+A lot of our evidence is a report from the company's own computer. [ag] Here's what every customer owes Bear, sorted by how late it is. We'd like to use it to check that allowance. We can, but [ti1] we have to test it first. [e1] Is it [e1b] complete? We can agree the total to [e1c] the ledger. [e2] Is it [e2b] accurate? We pick some customers, and check the dates against [e2c] the bills. [e3] And is it [e3b] detailed enough for what we need? [e3c] This one puts everybody who's [e3d] over 30 days late on one line. [e4] We need to see how late they really are, [e5] because [e5b] $12,000 of that is over a year late, and may never be paid. [e6] So we [e6b] ask for a better report. [att] For [ti2] any kind of data, the {AICPA's|A I C P A's} standards name four things to look at. [at1] [y1] Completeness: is anything missing? [at2] [y2] Accuracy: is anything wrong? [at3] [y3] Authenticity: is it really what it says it is? [at4] And [y4] susceptibility to management bias, which asks if management could have shaped it. [ais] Those same four checks apply whether the evidence comes from [ais2] the company's system, an outside source, or an {AI|A I} tool.
 
 ## How much is enough? (enough)
 

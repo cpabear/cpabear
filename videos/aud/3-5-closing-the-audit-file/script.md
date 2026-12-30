@@ -103,7 +103,7 @@ table | Grizzly Inc. | Honey Entertainment
 - @w1 The company is | __@w1a Private__ | @w4 __@w4a Public__
 - @w2 The rule comes from | __@w2a The AICPA__ | @w5 __@w5a The PCAOB__
 - @w3 The file closes within | ((@w3a 60 days)) | @w6 ((@w6a 14 days))
-small American Institute of CPAs (AICPA), AU-C 230. PCAOB, AS 1215.
+small American Institute of CPAs (AICPA). Public Company Accounting Oversight Board (PCAOB).
 --- @old
 # __@ti3=yellow 45 days__ is the old rule
 stack max=45 For public companies
@@ -141,10 +141,10 @@ big @fact A subsequently discovered fact
 list plain
 - @fact2 It was __@fct already true__ on the report date
 - @do You __@doa do the work__
-- @lab You __@laba* label it as an addition__: // __@lw when__ you did it, __@lwh who__ did it, and __@ly why__
+- @lab You __@laba* label it as an addition__: // __@lw when__, __@lwh who did and reviewed it__, and __@ly why__
 ```
 
-So what do you do with those days? Mostly, you [ti1] tidy up. [a1] You put the papers [a1a] in order, [a2] and add [a2a] cross-references, so that one page points to another. [a3] You sign off on [a3a] the checklists. [a4] And you throw out [a4a] old drafts that a newer page has replaced. What you can't do is go back to auditing. [m15] Say that it's [ti2] March 15, and both files are still open. [w1] The senior wants to [w1a] write up a test from February 24. The work was done, and the team talked about it and [w1b] agreed on the result, all before the report date. [y1] So that's fine. [w2] Then the senior wants to test [w2a] ten more shipments. [n1] That isn't tidying up. It's new evidence, for a report that's already out. [need] Now, sometimes you really do [ti3] need new work. [fact] You might find out about [fact2] something that was [fct] already true on the report date, and nobody told you. [do] Then you [doa] do the work, [lab] and you [laba] label it as an addition. You write down [lw] when you did it, [lwh] who did it, and [ly] why.
+So what do you do with those days? Mostly, you [ti1] tidy up. [a1] You put the papers [a1a] in order, [a2] and add [a2a] cross-references, so that one page points to another. [a3] You sign off on [a3a] the checklists. [a4] And you throw out [a4a] old drafts that a newer page has replaced. What you can't do is go back to auditing. [m15] Say that it's [ti2] March 15, and both files are still open. [w1] The senior wants to [w1a] write up a test from February 24. The work was done, and the team talked about it and [w1b] agreed on the result, all before the report date. [y1] So that's fine. [w2] Then the senior wants to test [w2a] ten more shipments. [n1] That isn't tidying up. It's new evidence, for a report that's already out. [need] Now, sometimes you really do [ti3] need new work. [fact] You might find out about [fact2] something that was [fct] already true on the report date, and nobody told you. [do] Then you [doa] do the work, [lab] and you [laba] label it as an addition. You write down [lw] when you made it, [lwh] who did and reviewed it, and [ly] why.
 
 ## What you can do after it closes (late)
 

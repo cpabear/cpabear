@@ -61,7 +61,7 @@ The scheme works because one person can both reach the cash and remove the custo
 
 <Picture name="hidden-note" />
 
-Under AU-C 240 (AICPA) and AS 2401 (PCAOB), the auditor presumes that there are **risks of material misstatement due to fraud in revenue recognition**. The auditor identifies which types of revenue, transactions, or assertions give rise to that risk. Common schemes include recording fictitious sales, recognizing revenue before control transfers to the customer, bill-and-hold arrangements that do not meet the criteria, and side agreements that give customers rights of return the contract does not show. The presumption can be overcome, for example when an entity has a single, simple type of revenue such as rent from one property, but the auditor must document the reasons.
+Under AICPA auditing standards (GAAS) and PCAOB standards, the auditor presumes that there are **risks of material misstatement due to fraud in revenue recognition**. The auditor identifies which types of revenue, transactions, or assertions give rise to that risk. Common schemes include recording fictitious sales, recognizing revenue before control transfers to the customer, bill-and-hold arrangements that do not meet the criteria, and side agreements that give customers rights of return the contract does not show. The presumption can be overcome, for example when an entity has a single, simple type of revenue such as rent from one property, but the auditor must document the reasons.
 
 The response typically combines several procedures: confirming contract terms (including the absence of side agreements) with customers, testing cutoff, examining credit memos and returns recorded after year-end, and analytical procedures such as revenue by month, gross margin, and days sales outstanding. A spike in revenue in the last week of the year, followed by heavy returns in January, is the pattern to look for.
 
@@ -91,7 +91,7 @@ An auditor presumes that there are risks of material misstatement due to fraud i
 - A retailer whose sales rose sharply in the last week of the year
   > A revenue spike at year-end is a warning sign of exactly the fraud the presumption addresses, so it calls for more work, not less.
 
-Under AU-C 240 and AS 2401, the auditor presumes risks of fraud in revenue recognition and identifies which types of revenue, transactions, or assertions give rise to them. The presumption can be overcome only in limited cases, such as an entity with a single, simple type of revenue like rent from one property, and the auditor must document the reasons. Complex arrangements, rights of return, and year-end spikes are reasons to keep the presumption and design responses such as cutoff tests and confirmation of contract terms.
+Under AICPA auditing standards (GAAS) and PCAOB standards, the auditor presumes risks of fraud in revenue recognition and identifies which types of revenue, transactions, or assertions give rise to them. The presumption can be overcome only in limited cases, such as an entity with a single, simple type of revenue like rent from one property, and the auditor must document the reasons. Complex arrangements, rights of return, and year-end spikes are reasons to keep the presumption and design responses such as cutoff tests and confirmation of contract terms.
 
 </MultipleChoice>
 
@@ -321,7 +321,7 @@ Confirmation sends a request directly to the customer and asks the customer to r
 
 The two standard setters both expect receivables to be confirmed, but they frame the rule differently.
 
-**Nonissuers (AICPA).** AU-C 330 presumes that the auditor will use external confirmation procedures for accounts receivable. The auditor may skip confirmation only when one of three conditions applies:
+**Nonissuers (AICPA).** AICPA auditing standards (GAAS) presume that the auditor will use external confirmation procedures for accounts receivable. The auditor may skip confirmation only when one of three conditions applies:
 
 1. The overall account balance is immaterial.
 2. Confirmation would be ineffective (for example, the customers are known not to respond).
@@ -329,7 +329,7 @@ The two standard setters both expect receivables to be confirmed, but they frame
 
 An auditor who does not confirm must document how the presumption was overcome.
 
-**Issuers (PCAOB).** AS 2310 requires the auditor to confirm receivables or to obtain the evidence by **directly accessing** information held by a knowledgeable external source. If neither is feasible, the auditor performs other substantive procedures, including tests of details that obtain external evidence indirectly, such as examining subsequent cash receipts. When a significant risk involves receivables and the auditor neither confirmed nor used direct access, the auditor must tell the audit committee.
+**Issuers (PCAOB).** PCAOB standards require the auditor to confirm receivables or to obtain the evidence by **directly accessing** information held by a knowledgeable external source. If neither is feasible, the auditor performs other substantive procedures, including tests of details that obtain external evidence indirectly, such as examining subsequent cash receipts. When a significant risk involves receivables and the auditor neither confirmed nor used direct access, the auditor must tell the audit committee.
 
 <MultipleChoice id="MCQ-AUD-00688">
 
@@ -344,7 +344,7 @@ Bear Co., a nonissuer, reports material accounts receivable, and the auditor has
 - [o] Bear's customers are agencies known not to answer confirmations
   > When the customers are known not to respond, confirmation would be ineffective, which is one of the three conditions. The auditor performs other substantive procedures and documents how the presumption was overcome.
 
-AU-C 330 presumes that the auditor will confirm accounts receivable. The auditor may skip confirmation only when the balance is immaterial, when confirmation would be ineffective, or when the assessed risk of material misstatement is low and other planned substantive procedures address it. Bear's balance is material and its risk is moderate, so only the ineffectiveness condition can apply, and customers known not to respond meet it. The auditor documents how the presumption was overcome.
+AICPA auditing standards (GAAS) presume that the auditor will confirm accounts receivable. The auditor may skip confirmation only when the balance is immaterial, when confirmation would be ineffective, or when the assessed risk of material misstatement is low and other planned substantive procedures address it. Bear's balance is material and its risk is moderate, so only the ineffectiveness condition can apply, and customers known not to respond meet it. The auditor documents how the presumption was overcome.
 
 </MultipleChoice>
 
@@ -356,7 +356,7 @@ AU-C 330 presumes that the auditor will confirm accounts receivable. The auditor
 | **Blank (a form of positive request)** | The customer fills in the balance without being told the client's amount | When the auditor wants to avoid customers signing without checking; more reliable, but response rates are lower |
 | **Negative** | The customer replies only if it disagrees | Many small, similar balances where little misstatement is expected |
 
-Silence is weak evidence, so negative requests come with limits. Under AICPA standards, negative confirmations may be the **only** substantive procedure for an assertion only when all of these are true: the risk of material misstatement is assessed as low and the auditor has evidence that relevant controls operate effectively; the population consists of a large number of small, homogeneous balances; a very low exception rate is expected; and the auditor has no reason to believe recipients will ignore the request. Under PCAOB AS 2310, negative confirmations are **never sufficient on their own**; they provide evidence only when combined with other substantive procedures.
+Silence is weak evidence, so negative requests come with limits. Under AICPA standards, negative confirmations may be the **only** substantive procedure for an assertion only when all of these are true: the risk of material misstatement is assessed as low and the auditor has evidence that relevant controls operate effectively; the population consists of a large number of small, homogeneous balances; a very low exception rate is expected; and the auditor has no reason to believe recipients will ignore the request. Under PCAOB standards, negative confirmations are **never sufficient on their own**; they provide evidence only when combined with other substantive procedures.
 
 **Example.** The auditor of Kodiak Partners sends **positive** requests to its largest customers, Grizzly Industries and Cub Entertainment, because their balances are material. For several thousand small retail accounts, controls are effective and few errors are expected, so the auditor sends **negative** requests and, because Kodiak Partners is a nonissuer meeting all four conditions, may rely on them for that group.
 
@@ -367,15 +367,15 @@ Exceptions, nonresponses, and the alternative procedures that replace a missing 
 The auditor of Polar Inc., an issuer, plans to send negative confirmation requests for many small, similar receivables. The assessed risk is low, controls are effective, few exceptions are expected, and nothing suggests that customers will ignore the requests. Which of the following is correct?
 
 - The negative requests may be the only substantive procedure for these balances
-  > This is the AICPA rule for a nonissuer that meets all four conditions. Polar is an issuer, and under PCAOB AS 2310 negative confirmations are never sufficient on their own.
+  > This is the AICPA rule for a nonissuer that meets all four conditions. Polar is an issuer, and under PCAOB standards negative confirmations are never sufficient on their own.
 - Negative requests are not permitted for an issuer's receivables
-  > AS 2310 does not prohibit negative requests. It accepts them as evidence when they are combined with other substantive procedures.
+  > PCAOB standards do not prohibit negative requests. They accept them as evidence when they are combined with other substantive procedures.
 - [o] The negative requests must be combined with other substantive procedures
-  > Under AS 2310, negative confirmation requests alone do not provide sufficient appropriate evidence, so the auditor pairs them with other substantive procedures, such as examining cash received after year-end.
+  > Under PCAOB standards, negative confirmation requests alone do not provide sufficient appropriate evidence, so the auditor pairs them with other substantive procedures, such as examining cash received after year-end.
 - Blank requests must be used instead, because the balances are small
   > Blank requests are a form of positive request, chosen when the auditor wants customers to state the balance themselves. Many small, similar balances are the setting where negative requests fit.
 
-The two standard setters treat negative confirmations differently. Under AICPA standards, a nonissuer's auditor may use negative requests as the only substantive procedure for an assertion when all four conditions hold: low assessed risk with evidence that controls operate effectively, a large number of small, homogeneous balances, a very low expected exception rate, and no reason to believe recipients will ignore the requests. Under PCAOB AS 2310, which governs Polar's audit because Polar is an issuer, negative requests are never sufficient on their own; they provide evidence only together with other substantive procedures. Meeting every AICPA condition does not change the PCAOB rule.
+The two standard setters treat negative confirmations differently. Under AICPA standards, a nonissuer's auditor may use negative requests as the only substantive procedure for an assertion when all four conditions hold: low assessed risk with evidence that controls operate effectively, a large number of small, homogeneous balances, a very low expected exception rate, and no reason to believe recipients will ignore the requests. Under PCAOB standards, which govern Polar's audit because Polar is an issuer, negative requests are never sufficient on their own; they provide evidence only together with other substantive procedures. Meeting every AICPA condition does not change the PCAOB rule.
 
 </MultipleChoice>
 
@@ -472,7 +472,7 @@ A loss rate has two parts, and the auditor tests each. The first is **history**:
 
 <Picture name="empty-cafe" />
 
-The second part is the **adjustment** for what is different now. Under the current expected credit loss model, the company adjusts its history for current conditions and for reasonable and supportable forecasts (see [Estimating the Allowance](/textbook/far/assets/cash-and-receivables#estimating-the-allowance)). The auditor compares the forecast with information from outside the company and with the assumptions behind its other estimates and budgets. A company cannot expect its customers to struggle when it estimates the allowance and to thrive when it budgets its sales. AU-C 540 asks whether the assumptions agree with each other and with those that the company uses elsewhere. For issuers, AS 2501 also lists industry and economic conditions, market information, and the company's own plans and experience. (A company that has elected the practical expedient for current receivables assumes that conditions stay as they are at the balance sheet date. It then has no forecast to test, but its history still has to fit current conditions.)
+The second part is the **adjustment** for what is different now. Under the current expected credit loss model, the company adjusts its history for current conditions and for reasonable and supportable forecasts (see [Estimating the Allowance](/textbook/far/assets/cash-and-receivables#estimating-the-allowance)). The auditor compares the forecast with information from outside the company and with the assumptions behind its other estimates and budgets. A company cannot expect its customers to struggle when it estimates the allowance and to thrive when it budgets its sales. AICPA auditing standards (GAAS) ask whether the assumptions agree with each other and with those that the company uses elsewhere. For issuers, PCAOB standards also list industry and economic conditions, market information, and the company's own plans and experience. (A company that has elected the practical expedient for current receivables assumes that conditions stay as they are at the balance sheet date. It then has no forecast to test, but its history still has to fit current conditions.)
 
 **Example, continued.** A trade group's figures show that a quarter more cafes are likely to close next year than in an average year of the last three. Grizzly raises its historical rates by a quarter, and the auditor finds the forecast reasonable and consistent with Grizzly's sales budget. The rate for the oldest group, however, does not follow from its history: it was set five years ago, and nobody has updated it.
 
@@ -906,9 +906,9 @@ Four distributors, two of which disputed invoices last year, owe Grizzly Industr
 - Negative requests to all customers, because the retail balances are low risk
   > The low risk of the retail balances does not extend to the distributors, whose large balances and past disputes call for positive requests that require a reply.
 - No requests, because the controls over receivables have been tested
-  > AU-C 330 presumes confirmation of material receivables. Effective controls over the retail balances do not make the distributors' risk low, so no condition for overcoming the presumption is met for them.
+  > AICPA auditing standards (GAAS) presume confirmation of material receivables. Effective controls over the retail balances do not make the distributors' risk low, so no condition for overcoming the presumption is met for them.
 
-Under AU-C 330, the auditor confirms receivables unless a condition overcomes the presumption. Positive requests fit large balances, higher assessed risk, and expected disputes, so the distributors get positive requests. Negative requests fit many small, homogeneous balances when the risk is low and controls are effective, few exceptions are expected, and recipients are not expected to ignore them. Because Grizzly is a nonissuer and the retail group meets all four conditions, negative requests may even be the only substantive procedure for that group.
+Under AICPA auditing standards (GAAS), the auditor confirms receivables unless a condition overcomes the presumption. Positive requests fit large balances, higher assessed risk, and expected disputes, so the distributors get positive requests. Negative requests fit many small, homogeneous balances when the risk is low and controls are effective, few exceptions are expected, and recipients are not expected to ignore them. Because Grizzly is a nonissuer and the retail group meets all four conditions, negative requests may even be the only substantive procedure for that group.
 
 </MultipleChoice>
 

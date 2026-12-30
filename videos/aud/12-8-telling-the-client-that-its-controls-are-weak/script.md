@@ -50,7 +50,7 @@ table | What we do
 - @a2 One person adds vendors, and pays them | __@a2a* In the letter__
 - @a3 Anyone could change prices, until November | __@a3a* In the letter__
 - @a4 The petty cash box is not locked | __@a4a=black* Just tell someone__
-small Not a public company: American Institute of CPAs (AICPA), AU-C 265
+small Not a public company: American Institute of CPAs (AICPA) auditing standards
 --- @g1
 # It goes to __@ti2 two places__
 buckets h=190
@@ -286,7 +286,7 @@ And what about [ti1] the cash box? [s1] We tell [s1a] the office manager, who ca
 table | Private: the AICPA | Public: the PCAOB
 - @u1 Who | The board, // and management | @u2 __@u2a The audit committee__, // and management
 - @u3 When | Within __@u3a=black 60 days__ // after the release | @u4 __@u4a* Before__ the report // goes out
-small Public Company Accounting Oversight Board (PCAOB), AS 1305
+small Public Company Accounting Oversight Board (PCAOB) auditing standards
 --- @q1
 # What if the committee __@ti2=yellow does not do its job__?
 [left 38]

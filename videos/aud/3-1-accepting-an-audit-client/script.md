@@ -60,7 +60,7 @@ list
 - (v@lea) @lea It __@lea+0.3* leaves__
 ```
 
-Before an audit firm does any work, it [ti1] chooses its client. That decision is called [acc] engagement acceptance. [yes] Do we take this new client? [kee] And every year, do we keep the ones that we have? It matters, because [bad] the best way to avoid a bad audit is to [bad2] avoid a bad client. [sm] And that decision can come back in the middle of an audit. Super Micro makes computer servers. [ey1] In 2023, it hired the audit firm {EY|E Y}. [ey2] And in October 2024, with [ti2] its first audit still not finished, {EY|E Y} [ey3] resigned. [why] An auditor has to [ti3] rely on a lot of what management tells it. [qu] {EY|E Y} wrote that new information had led it to, quote, "no longer be able to rely on [man] management's and the Audit Committee's representations." [dis] Super Micro [ti4] disagreed. [sc] In December, a special committee of its board said that it had found [nof] no evidence of fraud or misconduct by management or the board. By then, it had a new auditor. [bdo] The annual report was filed in February, [bdo2] about eight months after [ye] the year had ended. [les] You don't have to decide who was right. Look at what an auditor does when it [les1] can't rely on management. [les2] It doesn't just test more. [lea] It leaves. [title] In this video, a tent maker wants an audit, and we'll ask three questions about it. [fit signed count] Can this audit be done at all? [firm] Is it right for our firm? [call memo] And what does the last auditor say? Then we'll look at [papers] the last auditor's files, and at what you do if you find something out too late.
+Before doing any work, an audit firm [ti1] chooses its client. That's [acc] engagement acceptance: [yes] do we take a new client, [kee] and do we keep one we have? [bad] The best way to avoid a bad audit is to [bad2] avoid a bad client. [sm] That question can even return mid-audit. Super Micro makes servers. [ey1] In 2023, it hired {EY|E Y}. [ey2] In October 2024, with [ti2] its first audit unfinished, {EY|E Y} [ey3] resigned. [why] Auditors [ti3] rely on what management tells them. [qu] {EY|E Y} wrote that new information led it to, quote, "no longer be able to rely on [man] management's and the Audit Committee's representations." [dis] Super Micro [ti4] disagreed. [sc] In December, a special board committee reported [nof] no evidence of fraud or misconduct by management or the board. By then, it had a new auditor. [bdo] The annual report was filed in February, [bdo2] eight months after [ye] year-end. [les] Whoever was right, notice what an auditor does when it [les1] can't rely on management. [les2] It doesn't just test more. [lea] It leaves. [title] In this video, a tent maker wants an audit, and we'll ask three questions. [fit signed count] Can this audit be done? [firm] Is it right for our firm? [call memo] What does the last auditor say? Then we'll look at [papers] prior files and leaving a client.
 
 ## A tent maker wants an audit (koala)
 
@@ -84,7 +84,7 @@ fork
 - @ok (end) Accept, and put the terms in writing
 ```
 
-Our own client is made up. [k0] Koala makes tents. [aic] It isn't a public company, so our rules come from the AICPA. [bk] Its bank wants audited financial statements, [fee] and Koala will pay $90,000 for them. [own] The owner says that she let the last auditor go [old] because they were [old2] slow and expensive. And she wants [ti1] an answer by Friday. [three] Before you give one, ask [ti2] three questions. [q1] Can this audit be done at all? [x1] If it can't, you say no. [q2] Is it right for our firm? [x2] If it isn't, that's another no. [q3] And what does the last auditor say? [x3] A bad answer there isn't an automatic no, but you weigh it [x3b] heavily. [ok] You accept only after all three.
+Our client is made up. [k0] Koala makes tents. [aic] It's private, so our rules come from the AICPA. [bk] Its bank wants audited statements, [fee] and Koala will pay $90,000. [own] The owner says she let the last auditor go [old] because they were [old2] slow and expensive, and she wants [ti1] an answer by Friday. [three] First, ask [ti2] three questions. [q1] Can this audit be done? [x1] If not, say no. [q2] Is it right for our firm? [x2] If not, say no. [q3] And what does the last auditor say? [x3] A bad answer isn't an automatic no, but weigh it [x3b] heavily. [ok] Accept only after all three.
 
 ## A framework that fits (fit)
 
@@ -112,7 +112,7 @@ list plain
 - @toye And we __@toye+0.5=yellow* decline__
 ```
 
-The first question is about what has to be [ti1] there before an audit can start. There are two things. [p1] An acceptable financial reporting framework, [p2] and management that accepts its part. [pc] The exam calls them the preconditions. [who] Start with the framework. Our report will say that the statements are presented fairly. But fairly by [ti2] whose rules? [f1] For a business, it's [f1b] U.S. GAAP, from the FASB, or IFRS, from the IASB. [f2] A state or a county uses the rules of [f2b] the GASB. [f3] And a federal agency uses those of [f3b] the {FASAB|FAZ-ab}. [pre] All of these are presumed acceptable, but only for [pre2] the kind of entity that they were written for. [toy] What if a toy factory wants to use the GASB's rules? [toyb] They were written for [toyc] governments, not for a toy factory. [toyd] So a precondition is missing, [toye] and you decline.
+First, what must be [ti1] there before an audit starts? Two things: [p1] an acceptable financial reporting framework, [p2] and management accepting its part. [pc] The exam calls these preconditions. [who] Start with the framework. Fair by [ti2] whose rules? [f1] Businesses use [f1b] U.S. GAAP from the FASB, or IFRS from the IASB. [f2] A state or county uses [f2b] the GASB. [f3] A federal agency uses [f3b] the {FASAB|FAZ-ab}. [pre] Each is presumed acceptable only for [pre2] the entity it was written for. [toy] If a toy factory wants the GASB's rules, [toyb] those are for [toyc] governments. [toyd] A precondition is missing, [toye] so you decline.
 
 ## When it is not GAAP (special)
 
@@ -135,11 +135,11 @@ image partners 1:1 w=480
 list ticks
 - @kd1 Only __@kd1+0.3 its partners and its bank__ // read the statements
 - @kd2 The bank __@kd2+0.3 accepts__ the tax basis
-text @kd3 Then __@kd3+0.4* AU-C 800__ adds rules of its own
+text @kd3 Then __@kd3+0.4* special purpose rules__ add extra steps
 text @kg Koala Inc. uses U.S. GAAP, so it __@kg+1.0 passes__
 ```
 
-Can a company use [ti1] the tax basis, the rules for its tax return? Sometimes. [spf] That's called a special purpose framework, and you ask four things. [fa1] What kind of entity is it? [fa2] Who are the statements for, and why do they need them? [fa3] Is it a complete set, or a single statement? [fa4] And does a law or a regulation say which rules to use? [kod] For Kodiak Partners, a private business, [ti2] it works. [kd1] Only its partners and its bank read the statements, [kd2] and the bank accepts the tax basis. [kd3] The audit then follows AU-C 800, too, which adds more rules. [kg] Koala is simpler. It uses U.S. GAAP, so it passes.
+Can a company use [ti1] the tax basis? Sometimes. [spf] That's a special purpose framework, so ask four things. [fa1] What kind of entity is it? [fa2] Who reads the statements, and why? [fa3] A complete set, or a single statement? [fa4] Does a law prescribe the rules? [kod] For Kodiak Partners, [ti2] the tax basis works. [kd1] Only its partners and bank read the statements, [kd2] and the bank accepts it. [kd3] The audit then follows special purpose framework rules, too. [kg] Koala uses U.S. GAAP, so it passes.
 
 ## What management has to accept (signed)
 
@@ -175,7 +175,7 @@ cards h=240
 text @all This time, the owner accepts __@all+0.6* all three__
 ```
 
-The second precondition is about management. It has to accept [ti1] three responsibilities, and understand them. [r1] It prepares the statements, and presents them fairly. [r2] It designs the internal control behind them, and keeps it working. [r3] And it gives us access. [acc] What does [ti3] access mean? [ac1] All the information that matters to the statements. [ac2] Anything more that we ask for. [ac3] And anyone in the company that we need to talk to. [ac4] It's not only what management thinks we need. [cr] Koala's owner reads the list, and crosses out [ti2] the second one. [cr2] "Internal control?" she says. "That's what I'm paying you for." [mo] Can we take the job, and test more? No. [pa] And we can't explain it away in the report. [no] A precondition is missing, so [no2] we decline, [law] unless a law or a regulation requires the audit. [tell] So we tell her [ti4] who does what. [tm] Management answers for the numbers, [ta] and we check them. This time, [all] she accepts all three.
+The second precondition is management. It must accept and understand [ti1] three responsibilities. [r1] Preparing and fairly presenting the statements. [r2] Designing and maintaining internal control. [r3] And giving us access. [acc] What does [ti3] access mean? [ac1] All relevant information. [ac2] Anything else we ask for. [ac3] Anyone in the company we need to talk to. [ac4] Not just what management thinks we need. [cr] Koala's owner crosses out [ti2] the second one. [cr2] "Internal control? That's what I'm paying you for." [mo] Can we just test more? No. [pa] Nor explain it away in the report. [no] A precondition is missing, so [no2] we decline, [law] unless law or regulation requires the audit. [tell] So we explain [ti4] who does what. [tm] Management answers for the numbers; [ta] we check them. This time, [all] she accepts all three.
 
 ## A limit that ends it (count)
 
@@ -316,9 +316,18 @@ svg h=290
 <g data-at="l2"><icon name="message-square" x="790" y="56" size="50" /><text class="sm" x="790" y="204" text-anchor="middle" hl="l2b">The partner tells<tspan x="790" dy="42">the firm, promptly</tspan></text></g>
 <g data-at="l3"><icon name="building-2" x="1350" y="56" size="50" /><text class="sm" x="1350" y="204" text-anchor="middle" hl="l3b">The firm decides<tspan x="1350" dy="42">whether to go on</tspan></text></g>
 text @wd If it withdraws, it tells __@wd+0.7 management and the board__ why
+--- @secn
+# Leaving a public client? __@ti3 Tell the SEC__
+[left 38]
+image sec-termination-notice 1:1 w=480
+[right]
+list plain
+- @sn1 The company should report // the change on __@sn1b Form 8-K__
+- @sn2 If not, the former auditor // writes the __@sn2b SEC Chief Accountant__
+- @sn3 Due within __@sn3b* 5 business days__
 ```
 
-What about the last auditor's files? [ti1] They usually come later. [pp1] The call is before you accept, and [pp1b] it's required. [pp2] The files are usually after, and [pp2b] they aren't. The client has to allow it again, and the predecessor decides what you see. [pp3] They help with the opening balances, [pp4] but your report never relies on the last auditor's work. [late] And what if you [ti2] find out too late? [l1] Say that in the middle of an audit, you learn [l1b] that the chief executive once settled fraud charges, and nobody told you. [l2] The partner in charge [l2b] tells the firm, promptly. [l3] Then the firm decides [l3b] whether to go on. [wd] If it withdraws, it tells management and the board why.
+What about the last auditor's files? [ti1] They usually come later. [pp1] The call is before acceptance, and [pp1b] required. [pp2] The files usually come after, and [pp2b] aren't required, with client permission and the predecessor deciding what you see. [pp3] They help with opening balances, [pp4] though your report never relies on the predecessor's work. [late] What if you [ti2] find out too late? [l1] Suppose mid-audit you learn [l1b] the CEO settled fraud charges and never told you. [l2] The partner [l2b] tells the firm promptly, [l3] and the firm decides [l3b] whether to continue. [wd] If it withdraws, it tells management and the board why. [secn] And if a public client's relationship ends, you may have to [ti3] tell the SEC. [sn1] The company should report the change on [sn1b] Form 8-K. [sn2] If it doesn't, the former auditor writes [sn2b] the SEC Chief Accountant [sn3] within [sn3b] five business days.
 
 ## Recap (recap)
 

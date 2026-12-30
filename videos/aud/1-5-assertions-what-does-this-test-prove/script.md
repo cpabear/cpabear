@@ -140,7 +140,7 @@ doc Blue Lake Rentals ;; Sent straight to the auditor
 # What did that letter __@ti2 prove__?
 table The question | The letter says
 - @a1 Is the debt real? | __@a1b* Yes__
-- @a2 Is it owed to Kodiak Corp.? | __@a2b* Yes__
+- @a2 Is it Kodiak's to keep? | __@a2b Partly__: won't show // if pledged or sold
 - @a3 Will Blue Lake Rentals pay? | __@a3b=yellow Nothing__
 - @a4 Is any customer missing? | __@a4b=yellow Nothing__
 --- @py
@@ -162,7 +162,7 @@ list plain
 - @h2 Evidence for one claim // __@h2b* can't replace evidence for another__
 ```
 
-Blue Lake Rentals bought some canoes, and it hasn't paid for them yet. We write to it, and [ti1] it writes back, straight to us. [b1] It says that it owes Kodiak [b2] $36,000, [b3] at December 31. [wp] So what did that letter [ti2] prove? [a1] Is the debt real? [a1b] Yes. [a2] Does Blue Lake owe it to Kodiak? [a2b] Yes, it does. [a3] Will Blue Lake pay? [a3b] The letter doesn't say. [a4] And is there a customer who's missing from Kodiak's list? [a4b] It can't tell you that, either. So a letter is strong for existence, and weak for the rest. [py] Then how do you test if they'll pay? [y0] At year-end, Blue Lake owes the money. [y1] And on [y1b] February 3, it pays all of it. [ti3] Cash is the best proof that you can get. [y2] So you look at [y2b] how late each customer is, [y3] and at [y3b] who has paid since year-end. [y4] That's how you test [y4b] valuation. [th] Now say that we send 300 letters, and all 300 come back with a yes. Is any customer missing? [ti4] You still don't know, [h1] because you only wrote to customers [h1b] who were on the list. [h2] Strong evidence for one claim [h2b] can't replace evidence for another.
+Blue Lake Rentals bought some canoes, and it hasn't paid for them yet. We write to it, and [ti1] it writes back, straight to us. [b1] It says that it owes Kodiak [b2] $36,000, [b3] at December 31. [wp] So what did that letter [ti2] prove? [a1] Is the debt real? [a1b] Yes. [a2] Is it Kodiak's to keep? [a2b] Only partly. The customer knows whom it bought from, not whether Kodiak has pledged or sold the receivable to a bank. For rights, you still check loan and factoring agreements. [a3] Will Blue Lake pay? [a3b] The letter doesn't say. [a4] And is there a customer who's missing from Kodiak's list? [a4b] It can't tell you that, either. So a letter is strong for existence, and weak for the rest. [py] Then how do you test if they'll pay? [y0] At year-end, Blue Lake owes the money. [y1] And on [y1b] February 3, it pays all of it. [ti3] Cash is the best proof that you can get. [y2] So you look at [y2b] how late each customer is, [y3] and at [y3b] who has paid since year-end. [y4] That's how you test [y4b] valuation. [th] Now say that we send 300 letters, and all 300 come back with a yes. Is any customer missing? [ti4] You still don't know, [h1] because you only wrote to customers [h1b] who were on the list. [h2] Strong evidence for one claim [h2b] can't replace evidence for another.
 
 ## How do you find what isn't there? (miss)
 
@@ -309,7 +309,7 @@ cards h=230
 - @a4 ![calculator-tape] Work out // the interest again ;; @z4! __@z4b* Accuracy__
 - @a5 ![aging-piles] See who is late, // and who has paid ;; @z5! __@z5b* Valuation__
 - @a6 ![shipping-log] Compare // shipping dates ;; @z6! __@z6b* Cutoff__
-small @a4 The names are the AICPA's (AU-C 315)
+small @a4 The names are the AICPA's under GAAS
 ```
 
 Now let's take six tests, one after another. For each one, [ti1] what does it mainly test? [a1] We write to the customers. [z1] That's [z1b] existence. [a2] We look at the bills that were paid in January. [z2] That's [z2b] completeness, for payables. [a3] We read the deed to a building. [z3] That's [z3b] rights. [a0] And [ti2] three more. [a4] We work out the interest again. [z4] That's [z4b] accuracy. [a5] We see which customers are late, and who has paid since. [z5] That's [z5b] valuation. [a6] And we compare shipping dates with the dates in the books. [z6] That's [z6b] cutoff.

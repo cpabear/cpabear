@@ -57,7 +57,7 @@ A risk and control matrix links each what-could-go-wrong and its assertion to th
 
 <Picture name="audit" />
 
-A matrix often shows more than one control for a risk, and one control can appear on several rows. When the auditor tests controls, it does not test everything on the matrix. AS 2201 states the rule for an integrated audit: the auditor tests the controls that are **important to its conclusion** about whether the entity's controls sufficiently address the assessed risk of misstatement for each relevant assertion. It is not necessary to test every control related to a relevant assertion, or to test **redundant** controls, unless redundancy is itself a control objective. Auditors often call the controls they select **key controls**.
+A matrix often shows more than one control for a risk, and one control can appear on several rows. When the auditor tests controls, it does not test everything on the matrix. PCAOB standards state the rule for an integrated audit: the auditor tests the controls that are **important to its conclusion** about whether the entity's controls sufficiently address the assessed risk of misstatement for each relevant assertion. It is not necessary to test every control related to a relevant assertion, or to test **redundant** controls, unless redundancy is itself a control objective. Auditors often call the controls they select **key controls**.
 
 Three habits guide the choice. Prefer a control that addresses the risk directly and precisely over one that touches it only broadly, such as a review of totals against budget. Prefer a control that covers several assertions or locations at once, which makes the testing more efficient. And weigh the evidence each would need: an automated control backed by effective general IT controls may need only one test, while a manual control needs a sample across the period. In a financial statement audit the logic is the same, applied to the controls the auditor plans to rely on.
 
@@ -68,7 +68,7 @@ Three habits guide the choice. Prefer a control that addresses the risk directly
 In an integrated audit of Polar Inc., an issuer, the auditor's risk and control matrix shows three controls over the occurrence of purchases: an automated three-way match, the AP supervisor's review of large payments, and a comparison of purchases with department budgets. The auditor concludes that the match, with effective general IT controls, sufficiently addresses the risk by itself. Which controls must the auditor test?
 
 - All three, because each is mapped to the assertion in the matrix
-  > AS 2201 does not require testing every control related to an assertion. Controls that are redundant to the one the conclusion rests on need not be tested.
+  > PCAOB standards do not require testing every control related to an assertion. Controls that are redundant to the one the conclusion rests on need not be tested.
 - [o] The match, because it is the control important to the conclusion
   > The auditor tests the controls important to its conclusion that the risk is sufficiently addressed. Here the conclusion rests on the match, so the match, along with the general IT controls that support it, is what the auditor tests.
 - The two manual controls, because an automated control needs no testing
@@ -76,7 +76,7 @@ In an integrated audit of Polar Inc., an issuer, the auditor's risk and control 
 - The budget comparison, because it covers every department's purchases
   > Breadth is not precision. A comparison of totals with budget would catch only large patterns, so it is a weak basis for concluding on each invoice.
 
-AS 2201 directs the auditor to test the controls that are important to its conclusion about whether the entity's controls sufficiently address the assessed risk of misstatement for each relevant assertion. It is neither necessary to test all controls related to an assertion nor to test redundant controls, unless redundancy is itself a control objective. A precise automated control with effective general IT controls behind it is often the most efficient key control to test.
+PCAOB standards direct the auditor to test the controls that are important to its conclusion about whether the entity's controls sufficiently address the assessed risk of misstatement for each relevant assertion. It is neither necessary to test all controls related to an assertion nor to test redundant controls, unless redundancy is itself a control objective. A precise automated control with effective general IT controls behind it is often the most efficient key control to test.
 
 </MultipleChoice>
 
@@ -338,7 +338,7 @@ A control that is not tested stays on the matrix. The team doesn't rely on it, s
 
 **If Kodiak were an issuer** in an integrated audit, the choice would be narrower. The auditor must test the controls that are important to its conclusion for each relevant assertion, so P4 would be tested too, as the control over classification. P1 and P2 would still be redundant to the count. And the empty row could decide the opinion: a missing control is a deficiency, and if there is a reasonable possibility that it lets a material misstatement through, it is a material weakness.
 
-The controls would not all need the same evidence, either. Under AS 2201, the evidence depends on the **risk associated with the control**: the risk that it might not be effective and, if it isn't, that a material weakness would result. The factors include the size and nature of the misstatements it addresses, past errors in the account, how much the control depends on other controls, how complex it is and how much judgment it takes, the competence of the person who performs it, and whether a person or the system does ([AS 2201.46-.47](https://pcaobus.org/oversight/standards/auditing-standards/details/AS2201)). The count covers a \$9,600,000 balance, depends on people, and found two errors in June, so it would need more evidence than the table of lives.
+The controls would not all need the same evidence, either. Under PCAOB standards, the evidence depends on the **risk associated with the control**: the risk that it might not be effective and, if it isn't, that a material weakness would result. The factors include the size and nature of the misstatements it addresses, past errors in the account, how much the control depends on other controls, how complex it is and how much judgment it takes, the competence of the person who performs it, and whether a person or the system does. The count covers a \$9,600,000 balance, depends on people, and found two errors in June, so it would need more evidence than the table of lives.
 
 <MultipleChoice id="MCQ-AUD-02163">
 
@@ -378,16 +378,9 @@ Under PCAOB standards, the evidence that the auditor needs for a control depends
 
 ## Design and Implementation Versus Operating Effectiveness {/* #design-and-implementation-versus-operating-effectiveness */}
 
-| | Design and implementation | Operating effectiveness |
-|---|---|---|
-| **Question** | Could the control, as designed, prevent or detect a material misstatement, and is it in use? | Did it operate as designed, consistently, by a competent person, throughout the period of reliance? |
-| **When required** | Every audit, for the identified controls | When relying on the control, when substantive procedures alone are not enough, and in an integrated audit |
-| **Procedures** | Inquiry plus observation, inspection, or reperformance, usually in a walkthrough | The same procedures, applied across the period |
-| **Extent** | One transaction, or one occurrence of a periodic control | A sample of occurrences sized to the control's frequency and the reliance planned; one test for an automated control with effective ITGCs |
-| **Timing** | During risk assessment, often at an interim date | Throughout the period of reliance, rolled forward from any interim date |
-| **What it supports** | The risk assessment and the design of further procedures; control risk stays at the maximum | Control risk below the maximum and less substantive work; the opinion on internal control in an integrated audit |
+As covered in [Business Processes and Walkthroughs](./business-processes-and-walkthroughs.md#what-a-walkthrough-can-and-cannot-show) and [Tests of Controls](../audit-evidence-and-procedures/tests-of-controls.md), evaluating **design and implementation** (required on every audit for identified controls, typically on one transaction) supports the risk assessment while leaving control risk at the maximum. Testing **operating effectiveness** across the period of reliance is a separate step required when the auditor plans to rely on controls, when substantive procedures alone cannot provide sufficient appropriate evidence (such as high-volume electronic processing with no paper trail), or in an integrated audit.
 
-Design and implementation come first. As AU-C 315 puts it, there is little point in assessing the implementation of a control that is not designed effectively, and no benefit in testing a control that is not designed or implemented effectively.
+Design and implementation come first. Under AICPA auditing standards (GAAS), there is little point in assessing the implementation of a control that is not designed effectively, and no benefit in testing a control that is not designed or implemented effectively.
 
 ```drawing
 # Ask about the design first
@@ -398,6 +391,12 @@ fork
 - Is somebody really using it? | No > Not implemented
 - (end) Effectively designed and implemented
 ```
+
+<RealExample logos="equifax" title="A control that was turned on, and stopped working">
+
+A cybersecurity breach rather than a financial reporting failure shows why being in place is not the same as operating effectively all year. Before its 2017 data breach, Equifax had a tool designed to inspect network traffic for signs of an attack, and the tool was installed and turned on. According to a [U.S. Government Accountability Office report](https://www.gao.gov/products/gao-18-559), however, a digital certificate that the tool needed had expired about 10 months before the breach, and "the expired certificate prevented that tool from performing its intended function" of detecting malicious traffic. That is a deficiency in operation: a properly designed control that did not keep operating as designed.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-00399">
 
@@ -518,7 +517,7 @@ Polar Inc., a nonissuer, requires its controller to approve every manual journal
 - Rereading the policy manual to confirm that the \$25,000 threshold is appropriate
   > The manual shows how the control was designed, not that anyone performs it. Judging the threshold is part of evaluating design, not implementation.
 
-AU-C 315 requires the auditor to determine whether each identified control has been implemented by performing procedures in addition to inquiry. One current transaction is usually enough: inspecting evidence that the control was performed, observing it, or reperforming it, as in a walkthrough. That shows the control is in place; it does not show that it operated effectively all year, which takes a test of controls across the period.
+AICPA auditing standards (GAAS) require the auditor to determine whether each identified control has been implemented by performing procedures in addition to inquiry. One current transaction is usually enough: inspecting evidence that the control was performed, observing it, or reperforming it, as in a walkthrough. That shows the control is in place; it does not show that it operated effectively all year, which takes a test of controls across the period.
 
 </MultipleChoice>
 
@@ -543,7 +542,7 @@ A control is implemented, or placed in operation, if it exists and the entity is
 
 <Picture name="notes" />
 
-AU-C 315 requires the auditor to document its evaluation of design and its determination of implementation for each identified control. A good conclusion names the control and the risk and assertion it addresses, states the procedures and documents examined, gives the result and the conclusion on design and on implementation, and says what it means for the audit plan. For control C4 in the Bear Co. case below:
+AICPA auditing standards (GAAS) require the auditor to document its evaluation of design and its determination of implementation for each identified control. A good conclusion names the control and the risk and assertion it addresses, states the procedures and documents examined, gives the result and the conclusion on design and on implementation, and says what it means for the audit plan. For control C4 in the Bear Co. case below:
 
 > C4. The ERP creates each invoice from a confirmed shipment, at shipped quantities and sales-order prices, dated with the ship date (occurrence, accuracy, cutoff). We inspected the invoicing configuration and agreed invoice INV-301562 to shipment SH-90417 and sales order SO-48213. Effectively designed and implemented. Automated; if the ERP general IT controls are tested and effective, this procedure also supports operating effectiveness for the year.
 
@@ -560,7 +559,7 @@ A senior's workpaper on one of Polar Inc.'s controls reads in full: "Bank reconc
 - The names of all employees with access to the bank accounts
   > Access to the accounts may matter when evaluating segregation of duties, but a list of names is not what the conclusion lacks.
 
-AU-C 315 requires the auditor to document its evaluation of design and its determination of implementation for each identified control, and AU-C 230 requires enough detail for an experienced auditor to understand the procedures, the evidence, and the conclusions. A good conclusion names the control and the risk and assertion it addresses, states the procedures performed and the documents examined (for example, the September reconciliation and the controller's dated signature), and gives the result and its effect on the audit plan.
+AICPA auditing standards (GAAS) require the auditor to document its evaluation of design and its determination of implementation for each identified control, with enough detail for an experienced auditor to understand the procedures, the evidence, and the conclusions. A good conclusion names the control and the risk and assertion it addresses, states the procedures performed and the documents examined (for example, the September reconciliation and the controller's dated signature), and gives the result and its effect on the audit plan.
 
 </MultipleChoice>
 
@@ -571,19 +570,19 @@ The auditor of Ursa Security, a nonissuer, identified 14 controls: 4 over signif
 - 5
   > This limits the documentation to the controls the auditor will rely on. Design and implementation are evaluated, and documented, for every identified control, relied on or not.
 - 7
-  > This counts only the controls over significant risks and journal entries, which AU-C 315 requires the auditor to identify in every audit. Once a control is identified for any reason, its evaluation is documented.
+  > This counts only the controls over significant risks and journal entries, which AICPA auditing standards (GAAS) require the auditor to identify in every audit. Once a control is identified for any reason, its evaluation is documented.
 - 12
   > This leaves out the controls identified on the auditor's judgment. They are identified controls too, so the same requirement applies.
 - [o] 14
-  > AU-C 315 requires the auditor to document its evaluation of design and its determination of implementation for each identified control.
+  > AICPA auditing standards (GAAS) require the auditor to document its evaluation of design and its determination of implementation for each identified control.
 
-AU-C 315 requires the auditor to identify controls over significant risks, controls over journal entries, controls whose operating effectiveness it plans to test, and others it judges appropriate, and then to evaluate the design of each and determine whether it has been implemented. The documentation requirement follows the same list: the evaluation and the determination are documented for each identified control, here all 14, in enough detail for an experienced auditor to understand the procedures performed and the conclusions reached.
+AICPA auditing standards (GAAS) require the auditor to identify controls over significant risks, controls over journal entries, controls whose operating effectiveness it plans to test, and others it judges appropriate, and then to evaluate the design of each and determine whether it has been implemented. The documentation requirement follows the same list: the evaluation and the determination are documented for each identified control, here all 14, in enough detail for an experienced auditor to understand the procedures performed and the conclusions reached.
 
 </MultipleChoice>
 
 ### When the Answer Is No {/* #when-the-answer-is-no */}
 
-A design gap is a **deficiency in design**. A **deficiency in operation** is a properly designed control that does not operate as designed, or one performed by someone who lacks the authority or competence to perform it effectively (AU-C 265).
+A design gap is a **deficiency in design**. A **deficiency in operation** is a properly designed control that does not operate as designed, or one performed by someone who lacks the authority or competence to perform it effectively.
 
 ```drawing
 # One gate is badly designed, and the other is not used
@@ -604,7 +603,7 @@ Either way, the auditor:
 4. **Considers fraud**, since a missing segregation of duties or an unreviewed override is an opportunity.
 5. **Evaluates severity**, alone and in combination with other deficiencies affecting the same assertions, and communicates significant deficiencies and material weaknesses in writing to those charged with governance ([Misstatements and Internal Control Deficiencies](../completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies.md#evaluating-severity)).
 
-In an integrated audit of an issuer, AS 2201 also requires tests of operating effectiveness for controls over all relevant assertions, and a material weakness that exists at year-end leads to an adverse opinion on internal control over financial reporting. A control that management fixes before year-end can support that opinion if it operates long enough to be tested, but the financial statement audit still has to deal with the months when it was missing ([Reporting on Internal Control](../completing-the-audit-and-reporting/reporting-on-internal-control.md#the-top-down-risk-based-approach)).
+In an integrated audit of an issuer, PCAOB standards also require tests of operating effectiveness for controls over all relevant assertions, and a material weakness that exists at year-end leads to an adverse opinion on internal control over financial reporting. A control that management fixes before year-end can support that opinion if it operates long enough to be tested, but the financial statement audit still has to deal with the months when it was missing ([Reporting on Internal Control](../completing-the-audit-and-reporting/reporting-on-internal-control.md#the-top-down-risk-based-approach)).
 
 <MultipleChoice id="MCQ-AUD-00407">
 
@@ -630,7 +629,7 @@ The auditor of Polar Inc., an issuer, finds a material weakness in revenue contr
 - An adverse opinion, because the weakness existed for seven months of the year
   > The opinion on internal control speaks as of year-end. A weakness corrected and tested before December 31 does not exist at the date the opinion covers.
 - A qualified opinion, limited to the months in which the weakness existed
-  > AS 2201 does not provide for a qualified opinion because of a material weakness, and this weakness no longer exists at year-end anyway.
+  > PCAOB standards do not provide for a qualified opinion because of a material weakness, and this weakness no longer exists at year-end anyway.
 - [o] An unqualified opinion, because the opinion is as of December 31
   > The opinion on internal control over financial reporting is as of the end of the year. A replacement control that operated long enough to be tested supports it, although the financial statement audit must still deal with January through July.
 - A disclaimer of opinion, because the controls in effect early in the year cannot be tested
@@ -646,7 +645,7 @@ In an integrated audit, a material weakness that exists at year-end leads to an 
 
 <Picture name="camp-gear" />
 
-**Bear Co.**, an outdoor gear manufacturer, is a nonissuer audited by **Honeycomb & Hollow LLP** for the year ending December 31, 2026. It sells to about 600 retailers on credit. Revenue for January through October was \$66,000,000, and overall materiality is \$400,000. Revenue (occurrence, completeness, accuracy, cutoff) and receivables (existence, valuation) are significant, and revenue recognition is a presumed fraud risk ([Fraud Risk](../audit-planning-and-risk-assessment/fraud-risk.md#revenue-recognition-a-presumed-fraud-risk)). Bear Co. uses a packaged ERP system for orders, billing, receivables, and the general ledger, and a separate warehouse management system (WMS) for shipping.
+**Bear Co.**, an outdoor gear manufacturer, is a nonissuer audited by **Honeycomb & Hollow LLP** for the year ending December 31, Year 2. It sells to about 600 retailers on credit. Revenue for January through October was \$66,000,000, and overall materiality is \$400,000. Revenue (occurrence, completeness, accuracy, cutoff) and receivables (existence, valuation) are significant, and revenue recognition is a presumed fraud risk ([Fraud Risk](../audit-planning-and-risk-assessment/fraud-risk.md#revenue-recognition-a-presumed-fraud-risk)). Bear Co. uses a packaged ERP system for orders, billing, receivables, and the general ledger, and a separate warehouse management system (WMS) for shipping.
 
 ### The Client's Process Narrative {/* #the-clients-process-narrative */}
 
@@ -713,7 +712,7 @@ Segregation of duties separates authorization, recordkeeping, and custody of ass
 
 ### Walkthrough Notes: Sales Order SO-48213 {/* #walkthrough-notes-sales-order-so-48213 */}
 
-On November 12, 2026, a senior on the engagement team walked one October sale through the process with the people who perform each step: an order from **Sun Bear Sporting**, a customer for seven years, in the "Established" credit class.
+On November 12, Year 2, a senior on the engagement team walked one October sale through the process with the people who perform each step: an order from **Sun Bear Sporting**, a customer for seven years, in the "Established" credit class.
 
 ```drawing
 # Sun Bear ordered 200 bags, and was billed for the 190 that shipped
@@ -741,7 +740,7 @@ svg h=636 w=760
 4. **Shipment and invoice.** Inspected WMS shipment SH-90417 and bill of lading BOL-77105 (October 8): 120 tents and 190 sleeping bags, with 10 bags backordered. Agreed them to invoice INV-301562 (October 8) for \$34,360: 120 × \$185 = \$22,200 plus 190 × \$64 = \$12,160, billed at the shipped quantity and the order prices. The other 10 bags shipped October 20 on invoice INV-301977 for \$640. Inspected the posting:
 
 ```journal
-Oct 8, 2026
+Oct 8, Year 2
 Dr. Accounts Receivable[a] 34,360
 Cr. Sales Revenue[r] 34,360
 ```
@@ -866,7 +865,7 @@ A subledger-to-ledger reconciliation compares two records of the same balance, s
 
 **C1 and C4: automated pricing and invoicing.** Both address their risks directly, cover every order and shipment, and leave no room for a clerk's judgment, so they are effectively designed. The walkthrough saw both work on a current transaction (the locked price field, and an invoice for the 190 bags shipped rather than the 200 ordered), so they are placed in operation. Their reliability for the rest of the year depends on the ERP's general IT controls, especially over who can change the price master and the invoicing setup. If those ITGCs are tested and effective, the walkthrough can also serve as the test of operating effectiveness of these automated controls, and the team can reduce its testing of invoice prices and quantities. Note C4's limit: it can bill only shipments that reach the ERP.
 
-**C2: credit check, a design gap.** The check works as configured, so it is implemented, but implementing a deficient design does not help. It covers only New-class customers, 6.4% of sales; even operating perfectly, it leaves 93.6% of sales unchecked, as the walkthrough order showed by going \$13,400 over its limit without a hold. The monthly look at the aging is no substitute: it comes after the goods ship and does not compare balances with limits. Sales to customers who cannot pay affect the **valuation** of receivables and the allowance (and, since ASC 606 requires collection to be probable for a contract to exist, can raise occurrence questions). For the data, the credit limits in the master file go unused for most customers, so no one knows who is over the limit. Response: control risk at the maximum for valuation; at year-end, compare every customer's balance with its limit using data analytics (after agreeing the limits to the credit manager's approvals, because of C3), examine cash received after year-end from over-limit and past-due customers, and expand the work on the [allowance](../auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue.md#the-allowance-for-credit-losses).
+**C2: credit check, a design gap.** The check works as configured, so it is implemented, but implementing a deficient design does not help. It covers only New-class customers, 6.4% of sales; even operating perfectly, it leaves 93.6% of sales unchecked, as the walkthrough order showed by going \$13,400 over its limit without a hold. The monthly look at the aging is no substitute: it comes after the goods ship and does not compare balances with limits. Sales to customers who cannot pay affect the **valuation** of receivables and the allowance (and, since GAAP revenue recognition rules require collection to be probable for a contract to exist, can raise occurrence questions). For the data, the credit limits in the master file go unused for most customers, so no one knows who is over the limit. Response: control risk at the maximum for valuation; at year-end, compare every customer's balance with its limit using data analytics (after agreeing the limits to the credit manager's approvals, because of C3), examine cash received after year-end from over-limit and past-due customers, and expand the work on the [allowance](../auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue.md#the-allowance-for-credit-losses).
 
 ```drawing
 # The credit check sees 6.4% of sales
@@ -911,7 +910,7 @@ timeline -24..104
 
 <Picture name="signs-report" />
 
-**C6 and C7: reconciliation and journal entry approval.** Both are effectively designed and were seen operating on October items; C7 is one of the journal entry controls AU-C 315 requires the auditor to evaluate in every audit. Because both are manual and the team saw one month, reliance would require testing a sample of months and entries.
+**C6 and C7: reconciliation and journal entry approval.** Both are effectively designed and were seen operating on October items; C7 is one of the journal entry controls AICPA auditing standards (GAAS) require the auditor to evaluate in every audit. Because both are manual and the team saw one month, reliance would require testing a sample of months and entries.
 
 **Severity and communication.** The deficiencies are evaluated alone and in combination, since C2 and C3 both affect the valuation of receivables and C3 also undermines C2. The final evaluation waits for the year-end results, but the facts already point well beyond minor deficiencies: C5 has let \$212,450 of revenue go unrecorded and could let a material amount through near year-end, and C3 leaves more than twice materiality in credits unapproved, with an opportunity for fraud. Significant deficiencies and material weaknesses are communicated in writing to those charged with governance ([Communicating Deficiencies](../completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies.md#communicating-deficiencies)). Were Bear Co. an issuer in an integrated audit, the team would also test operating effectiveness over all relevant assertions, and C2, C3, and C5 would count against the opinion on internal control unless fixed and tested before December 31.
 
@@ -1133,11 +1132,12 @@ A conclusion on a control that fails has the same parts as one on a control that
 
 | Topic | Key point |
 |---|---|
-| **Standards** | AU-C 315: evaluate design and determine implementation of identified controls with more than inquiry; AS 2110.37-.38; AS 2201.34-.38 in an integrated audit |
-| **Placed in operation** | The same as implemented: the control exists and is in use |
-| **Controls** | Authorization, verification, reconciliation, physical and logical, segregation of duties; automated controls rely on ITGCs; report-based controls need reliable reports |
-| **Conclusion** | Design first (risk, coverage, precision, timing, performer, information, follow-up), then implementation; a "no" is a deficiency, with control risk at the maximum and more substantive work |
-| **Limit** | Design and implementation are not operating effectiveness, except for automated controls with effective ITGCs (AICPA) or possibly lower-risk controls (PCAOB) |
+| **Risk and control matrix (RCM)** | Links each what-could-go-wrong and relevant assertion to the control as it actually operates; every relevant assertion gets a control or an explicit "none" finding |
+| **Choosing key controls** | Test controls important to the conclusion (direct, precise, multi-assertion, or automated with effective ITGCs); redundant controls need not be tested unless redundancy is an objective |
+| **Evidence and risk of the control** | Under PCAOB standards, the evidence needed for a control rises with the risk that it could fail and cause a material weakness (size, past errors, judgment, manual vs. automated) |
+| **Evaluating design and implementation** | Evaluate design first (risk, coverage, precision, timing, performer, information, follow-up), then confirm implementation beyond inquiry; a "no" on either is a deficiency |
+| **Deficiencies and audit response** | Distinguish deficiencies in design from deficiencies in operation (including an unqualified performer); keep control risk at the maximum for failed assertions, look for compensating controls, adjust substantive procedures, and evaluate severity alone and in combination |
+| **Documenting the conclusion** | Record the control, risk and assertion, procedures and items examined, design and implementation conclusions, and the resulting effect on the audit plan |
 
 ---
 
@@ -1172,7 +1172,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 A CPA firm performs an integrated audit of Polar Inc., an issuer. For Panda Industries, a nonissuer, it plans a fully substantive audit, which can provide sufficient evidence for every assertion. What must the firm evaluate or test for the controls over revenue at Polar and at Panda, respectively?
 
 - Design and implementation only; design and implementation only
-  > This understates the integrated audit. AS 2201 requires the auditor to test the operating effectiveness of the controls important to its conclusion for each relevant assertion.
+  > This understates the integrated audit. PCAOB standards require the auditor to test the operating effectiveness of the controls important to its conclusion for each relevant assertion.
 - Design and implementation only; design and operating effectiveness of key controls
   > This reverses the two audits. Testing operating effectiveness is required in the integrated audit, not in a fully substantive nonissuer audit.
 - [o] Design and operating effectiveness of key controls; design and implementation only
@@ -1180,7 +1180,7 @@ A CPA firm performs an integrated audit of Polar Inc., an issuer. For Panda Indu
 - Design and operating effectiveness of key controls; design and operating effectiveness of key controls
   > This applies the integrated audit's requirement to Panda. A nonissuer auditor tests operating effectiveness only when relying on controls or when substantive procedures alone are not enough.
 
-This question combines the standards on walkthroughs, the choice of key controls, and the line between design and implementation and operating effectiveness. In every audit, the auditor evaluates the design and implementation of the controls it identifies. Testing operating effectiveness is required when the auditor relies on controls, when substantive procedures alone are not enough, and in an integrated audit, where AS 2201 calls for tests of the controls important to the conclusion on each relevant assertion.
+This question combines the standards on walkthroughs, the choice of key controls, and the line between design and implementation and operating effectiveness. In every audit, the auditor evaluates the design and implementation of the controls it identifies. Testing operating effectiveness is required when the auditor relies on controls, when substantive procedures alone are not enough, and in an integrated audit, where PCAOB standards call for tests of the controls important to the conclusion on each relevant assertion.
 
 </MultipleChoice>
 
@@ -1257,7 +1257,7 @@ Panda Industries' monthly review of slow-moving inventory is properly designed. 
 - No deficiency, because obsolescence is tested substantively at year-end
   > Substantive procedures respond to the deficiency; they do not remove it. The control itself does not operate effectively.
 
-AU-C 265 distinguishes two kinds of deficiency. A deficiency in design exists when a necessary control is missing or an existing control would not meet its objective even if it operated as designed. A deficiency in operation exists when a properly designed control does not operate as designed, or when the person performing it lacks the authority or competence to perform it effectively. Panda's review is well designed but is performed by someone who cannot do it, so it is a deficiency in operation, and control risk for the valuation of inventory stays at the maximum.
+AICPA auditing standards (GAAS) distinguish two kinds of deficiency. A deficiency in design exists when a necessary control is missing or an existing control would not meet its objective even if it operated as designed. A deficiency in operation exists when a properly designed control does not operate as designed, or when the person performing it lacks the authority or competence to perform it effectively. Panda's review is well designed but is performed by someone who cannot do it, so it is a deficiency in operation, and control risk for the valuation of inventory stays at the maximum.
 
 </MultipleChoice>
 

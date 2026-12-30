@@ -13,26 +13,26 @@ Lenders, regulators, and grantors often care less about whether the financial st
 
 ## Three Settings for Compliance Reporting {/* #three-settings-for-compliance-reporting */}
 
-| Setting | Standard | What the CPA Reports | Typical Example |
+| Setting | Governing Standards | What the CPA Reports | Typical Example |
 |---|---|---|---|
-| **Report in connection with a financial statement audit** | AU-C 806 | Negative assurance on compliance with contract or regulatory terms that relate to accounting matters | A lender asks the auditor to say whether anything suggests the borrower broke its covenants |
-| **Compliance attestation** (compliance is the principal objective) | AT-C 315 | Examination opinion, or agreed-upon procedures findings | A regulator requires an examination of compliance with its rules |
-| **Compliance audit** under a governmental audit requirement | AU-C 935, with GAGAS and the Uniform Guidance | Opinion on compliance for each major program | A single audit of a nonprofit that spends federal awards |
+| **Report in connection with a financial statement audit** | AICPA auditing standards (GAAS) | Negative assurance on compliance with contract or regulatory terms that relate to accounting matters | A lender asks the auditor to say whether anything suggests the borrower broke its covenants |
+| **Compliance attestation** (compliance is the principal objective) | AICPA attestation standards (SSAEs) | Examination opinion, or agreed-upon procedures findings | A regulator requires an examination of compliance with its rules |
+| **Compliance audit** under a governmental audit requirement | GAAS compliance audit standards, with GAGAS and the Uniform Guidance | Opinion on compliance for each major program | A single audit of a nonprofit that spends federal awards |
 
-The key distinction is whether compliance is **incidental** or **principal**. In an AU-C 806 report, compliance is incidental: the auditor relies on the evidence already gathered in the financial statement audit and plans no separate compliance procedures. In AT-C 315 and AU-C 935 engagements, compliance is a principal objective, and the CPA plans and performs procedures aimed directly at it.
+The key distinction is whether compliance is **incidental** or **principal**. In a compliance report issued in connection with a financial statement audit, compliance is incidental: the auditor relies on the evidence already gathered in the financial statement audit and plans no separate compliance procedures. In a compliance attestation engagement or a governmental compliance audit, compliance is a principal objective, and the CPA plans and performs procedures aimed directly at it.
 
 ```drawing
 # A by-product of the audit, or the purpose of the work
-text: Two kinds of work and what comes of them. For an AU-C 806 report, compliance is incidental: the audit of the financial statements leads to the opinion on the statements, which is its purpose, and, as a by-product, to negative assurance on compliance. In AT-C 315 and AU-C 935 engagements, compliance is a principal objective: procedures aimed directly at compliance lead to a report on compliance, which is an opinion, or findings in agreed-upon procedures.
+text: Two kinds of work and what comes of them. For a compliance report in connection with a financial statement audit, compliance is incidental: the audit of the financial statements leads to the opinion on the statements, which is its purpose, and, as a by-product, to negative assurance on compliance. In a compliance attestation engagement or a governmental compliance audit, compliance is a principal objective: procedures aimed directly at compliance lead to a report on compliance, which is an opinion, or findings in agreed-upon procedures.
 slide: aud/15.7/callers/2
 [left 48]
-cap AU-C 806: compliance is __incidental__
+cap Financial audit by-product: __incidental__
 tree
 - Audit of the financial statements
   - Opinion on the statements ;; The purpose
   - Negative assurance on compliance ;; A by-product
 [right]
-cap AT-C 315 or AU-C 935: __a principal objective__
+cap Attestation or compliance audit: __principal__
 tree
 - Procedures aimed at compliance
   - Report on compliance ;; An opinion, or findings
@@ -42,12 +42,12 @@ Two questions usually settle which setting it is. The first is whether a governm
 
 ```drawing
 # Two questions usually settle it
-text: Two questions, in order. Does a governmental audit requirement call for a compliance audit? If so, it falls under AU-C 935, with an opinion on each major program. Is it only about accounting terms, for a CPA who audits the statements? If so, it is an AU-C 806 report, with negative assurance. If both answers are no, it is an attestation engagement under AT-C 315, either an examination or agreed-upon procedures.
+text: Two questions, in order. Does a governmental audit requirement call for a compliance audit? If so, it is a governmental compliance audit under GAAS, GAGAS, and the Uniform Guidance, with an opinion on each major program. Is it only about accounting terms, for a CPA who audits the statements? If so, it is a compliance report in connection with the financial statement audit, with negative assurance. If both answers are no, it is a compliance attestation engagement under the SSAEs, either an examination or agreed-upon procedures.
 slide: aud/15.7/pick
 flow
-- Does a governmental audit requirement call for a compliance audit? | Yes > AU-C 935 ;; An opinion on each major program | No
-- Is it only about accounting terms, and does the CPA audit the statements? | Yes > AU-C 806 ;; Negative assurance | No
-- (end) AT-C 315 ;; An examination, or agreed-upon procedures
+- Does a governmental audit requirement call for a compliance audit? | Yes > Compliance audit ;; An opinion on each major program | No
+- Is it only about accounting terms, and does the CPA audit the statements? | Yes > Report with the audit ;; Negative assurance | No
+- (end) Compliance attestation ;; An examination, or agreed-upon procedures
 ```
 
 <MultipleChoice id="MCQ-AUD-01238">
@@ -55,25 +55,25 @@ flow
 Kodiak Corp., a nonissuer that receives no government awards, is regulated by a state insurance department. The department requires Kodiak to engage a CPA to express an opinion on whether Kodiak complied with the department's claims-handling rules during Year 2. Kodiak's financial statements are audited by another firm. Which of the following engagements should the CPA perform?
 
 - [o] An attestation examination of Kodiak's compliance
-  > Compliance is the principal objective and the department wants an opinion, so the CPA examines compliance with specified requirements under the attestation standards (AT-C 315).
+  > Compliance is the principal objective and the department wants an opinion, so the CPA examines compliance with specified requirements under the AICPA attestation standards (SSAEs).
 - A compliance report given with a financial statement audit
-  > This report (AU-C 806) gives negative assurance on accounting-related terms as a by-product of the auditor's own financial statement audit. This CPA is not Kodiak's auditor, and claims handling is not an accounting matter.
+  > A compliance report in connection with a financial statement audit gives negative assurance on accounting-related terms as a by-product of the auditor's own financial statement audit. This CPA is not Kodiak's auditor, and claims handling is not an accounting matter.
 - A compliance audit of government programs
-  > The GAAS compliance audit section (AU-C 935) applies to audits under a governmental audit requirement, such as a single audit, performed with GAAS and GAGAS. Kodiak administers no government programs.
+  > The GAAS compliance audit standards apply to audits under a governmental audit requirement, such as a single audit, performed with GAAS and GAGAS. Kodiak administers no government programs.
 - An attestation review of Kodiak's compliance
   > The SSAEs (the AICPA's attestation standards) do not permit a review of compliance, and a review would give limited assurance, not the opinion the department requires.
 
-The setting decides the standard. AU-C 806 applies when a financial statement auditor gives negative assurance on accounting-related covenants or regulatory terms, with compliance incidental to the audit. AU-C 935 applies to compliance audits required by a governmental audit requirement, such as the Uniform Guidance, together with GAAS and GAGAS. When compliance with specified requirements is the principal objective outside those settings, AT-C 315 applies: the practitioner may examine compliance and express an opinion, or perform agreed-upon procedures, but may not review it.
+The setting decides the standard. The GAAS rules for compliance reports issued in connection with a financial statement audit apply when the entity's auditor gives negative assurance on accounting-related covenants or regulatory terms, with compliance incidental to the audit. The GAAS compliance audit standards apply to compliance audits required by a governmental audit requirement, such as the Uniform Guidance, together with GAAS and GAGAS. When compliance with specified requirements is the principal objective outside those settings, the AICPA attestation standards (SSAEs) apply: the practitioner may examine compliance and express an opinion, or perform agreed-upon procedures, but may not review it.
 
 </MultipleChoice>
 
 ---
 
-## Reports in Connection With an Audit (AU-C 806) {/* #reports-in-connection-with-an-audit-au-c-806 */}
+## Reports in Connection With an Audit {/* #reports-in-connection-with-an-audit-au-c-806 */}
 
 <Picture name="bank" />
 
-A lender often wants the auditor's comfort that the borrower complied with covenants that are measured from the financial statements, such as a minimum net worth or a maximum debt-to-equity ratio. AU-C 806 allows the auditor to give **negative assurance** on those matters, either in a separate report or in an other-matter paragraph of the auditor's report.
+A lender often wants the auditor's comfort that the borrower complied with covenants that are measured from the financial statements, such as a minimum net worth or a maximum debt-to-equity ratio. AICPA auditing standards (GAAS) allow the auditor to give **negative assurance** on those matters, either in a separate report or in an other-matter paragraph of the auditor's report.
 
 The negative assurance is available only when two conditions hold:
 
@@ -93,23 +93,23 @@ Hollywood Burbank Airport, near Los Angeles, borrowed by selling bonds and promi
 Honeycomb & Hollow LLP has issued an unmodified opinion on the Year 2 financial statements of Polar Inc., a nonissuer. Polar's bank asks the auditor for a report, in connection with the audit, on Polar's compliance with the covenants in its loan agreement. On which of the following covenants may the auditor give negative assurance?
 
 - Maintain casualty insurance on all inventory and equipment
-  > Insurance coverage is not an accounting matter subjected to audit procedures, so the auditor cannot comment on it in an AU-C 806 report.
+  > Insurance coverage is not an accounting matter subjected to audit procedures, so the auditor cannot comment on it in a compliance report issued in connection with the audit.
 - Keep the chief executive officer in office for the loan term
-  > Keeping a particular officer is a nonaccounting covenant. AU-C 806 negative assurance covers only accounting matters tested in the audit.
+  > Keeping a particular officer is a nonaccounting covenant. Negative assurance in connection with a financial statement audit covers only accounting matters tested in the audit.
 - Hold valid environmental permits for each of its plants
-  > Permits are outside the accounting records. Reporting on them would take an engagement aimed at compliance, such as an AT-C 315 examination.
+  > Permits are outside the accounting records. Reporting on them would take an engagement aimed at compliance, such as an attestation examination under the SSAEs.
 - [o] Keep its ratio of total debt to equity at 2.0 or less
   > The ratio is computed from audited balance sheet amounts, so the covenant relates to accounting matters subjected to audit procedures.
 
-AU-C 806 lets an auditor that has expressed an unmodified or qualified opinion give negative assurance on compliance with contractual or regulatory terms that relate to accounting matters subjected to audit procedures. The report states that nothing came to the auditor's attention that caused it to believe the entity failed to comply, notes that the audit was not directed primarily toward obtaining knowledge of compliance, and restricts its use to Polar, its bank, and those charged with governance. A debt-to-equity ratio is measured from the audited statements; insurance, management continuity, and permits are not accounting matters.
+AICPA auditing standards (GAAS) let an auditor that has expressed an unmodified or qualified opinion give negative assurance on compliance with contractual or regulatory terms that relate to accounting matters subjected to audit procedures. The report states that nothing came to the auditor's attention that caused it to believe the entity failed to comply, notes that the audit was not directed primarily toward obtaining knowledge of compliance, and restricts its use to Polar, its bank, and those charged with governance. A debt-to-equity ratio is measured from the audited statements; insurance, management continuity, and permits are not accounting matters.
 
 </MultipleChoice>
 
 ### When the Auditor Finds Noncompliance {/* #when-the-auditor-finds-noncompliance */}
 
-Negative assurance works only when nothing has come to the auditor's attention. When the audit reveals that the entity broke a covenant, the auditor cannot say that nothing came to its attention about that term, so the AU-C 806 report **describes the noncompliance** instead.
+Negative assurance works only when nothing has come to the auditor's attention. When the audit reveals that the entity broke a covenant, the auditor cannot say that nothing came to its attention about that term, so the compliance report **describes the noncompliance** instead.
 
-The violation also matters to the audit itself, because it can change what the financial statements must show. Under GAAP, long-term debt that is **callable** at the balance sheet date because of a covenant violation is classified as a **current liability** unless the lender has waived or lost its right to demand repayment for more than one year from the balance sheet date (or the agreement gives a grace period and a cure within it is probable). A lender's statement that it does not plan to call the loan is not a waiver. The auditor evaluates whether the classification and disclosures are right and whether the violation, together with other conditions, raises substantial doubt about the entity's ability to continue as a going concern. A misstatement the client will not correct leads to a modified opinion, and if the opinion becomes adverse, the auditor can no longer give negative assurance on any covenant. The auditor may still issue an AU-C 806 report, but only to describe the noncompliance it found.
+The violation also matters to the audit itself, because it can change what the financial statements must show. Under GAAP, long-term debt that is **callable** at the balance sheet date because of a covenant violation is classified as a **current liability** unless the lender has waived or lost its right to demand repayment for more than one year from the balance sheet date (or the agreement gives a grace period and a cure within it is probable). A lender's statement that it does not plan to call the loan is not a waiver. The auditor evaluates whether the classification and disclosures are right and whether the violation, together with other conditions, raises substantial doubt about the entity's ability to continue as a going concern. A misstatement the client will not correct leads to a modified opinion, and if the opinion becomes adverse, the auditor can no longer give negative assurance on any covenant. The auditor may still issue a compliance report in connection with the audit, but only to describe the noncompliance it found.
 
 **Example:** Kodiak Corp.'s \$3,000,000 term loan requires net worth of at least \$5 million, and \$300,000 of principal is due within the next year. At December 31, Year 2, Kodiak's net worth is \$4.6 million, which makes the whole loan callable. If the bank has not waived the violation, Kodiak reports all \$3,000,000 as current. If, before the statements are issued, the bank waives its right to call the loan through March 31, Year 4, more than a year after the balance sheet date, only the \$300,000 due within the year is current. Either way, the compliance report describes the net worth violation.
 
@@ -135,17 +135,17 @@ A current ratio covenant violation makes Polar Inc.'s \$2,000,000 term loan call
 - Current; give negative assurance on it
   > The auditor knows Polar failed this covenant, so it cannot say that nothing came to its attention indicating noncompliance. The report describes the violation instead.
 - Current; express a qualified opinion on it
-  > An AU-C 806 report gives no opinion on compliance. An opinion on compliance would come from an examination under AT-C 315.
+  > A compliance report issued in connection with a financial statement audit gives no opinion on compliance. An opinion on compliance would come from an attestation examination under the SSAEs.
 
-A covenant violation affects both the financial statements and the compliance report. Under GAAP, long-term debt that is callable at the balance sheet date because of a covenant violation is classified as current unless the lender has waived or lost its right to demand repayment for more than one year from the balance sheet date. The loan officer's comment is not a waiver, so the full \$2,000,000 is current, and the auditor evaluates that classification and the related disclosure before issuing its opinion. In the AU-C 806 report, the auditor describes the noncompliance with the current ratio covenant rather than giving negative assurance on it. As long as Polar classifies the loan correctly, the opinion can be unmodified, and the AU-C 806 report remains available.
+A covenant violation affects both the financial statements and the compliance report. Under GAAP, long-term debt that is callable at the balance sheet date because of a covenant violation is classified as current unless the lender has waived or lost its right to demand repayment for more than one year from the balance sheet date. The loan officer's comment is not a waiver, so the full \$2,000,000 is current, and the auditor evaluates that classification and the related disclosure before issuing its opinion. In the compliance report issued in connection with the audit, the auditor describes the noncompliance with the current ratio covenant rather than giving negative assurance on it. As long as Polar classifies the loan correctly, the opinion on the financial statements can be unmodified, and the compliance report remains available.
 
 </MultipleChoice>
 
 ---
 
-## Compliance Attestation (AT-C 315) {/* #compliance-attestation-at-c-315 */}
+## Compliance Attestation {/* #compliance-attestation-at-c-315 */}
 
-When compliance is the principal objective, the engagement falls under **AT-C 315**. The practitioner may **examine** compliance with specified requirements, or perform **agreed-upon procedures** on compliance or on internal control over compliance. A review is not permitted. A practitioner can also be engaged to examine the effectiveness of internal control over compliance, but that engagement follows the general examination standard, AT-C 205, rather than AT-C 315.
+When compliance is the principal objective, the engagement falls under the AICPA's **attestation standards (SSAEs)**. The practitioner may **examine** compliance with specified requirements (expressing an opinion), or perform **agreed-upon procedures** on compliance or on internal control over compliance (reporting factual findings with no opinion). A **review** of compliance or of internal control over compliance is **not permitted** under the SSAEs. A practitioner may also be engaged under the SSAEs to examine the effectiveness of internal control over compliance and express an opinion on those controls.
 
 ```drawing
 # Two ways to report on compliance, and one that is not allowed
@@ -161,18 +161,18 @@ Before accepting a compliance engagement, the practitioner needs the responsible
 
 <MultipleChoice id="MCQ-AUD-01241">
 
-A state regulator requires Panda Industries, a nonissuer, to engage a CPA to examine the effectiveness of Panda's internal control over compliance with the regulator's reporting rules and to express an opinion on it. Panda receives no government awards, and its management accepts responsibility for compliance and for internal control over compliance. Which AICPA requirements should the CPA follow?
+A state regulator requires Panda Industries, a nonissuer that receives no government awards, to obtain a CPA's report on its compliance with the regulator's reporting rules. Management asks its CPA for an engagement under the AICPA attestation standards (SSAEs) that provides limited assurance at lower cost than an examination. Which of the following is the CPA permitted to perform under the SSAEs?
 
-- [o] The general examination requirements of the SSAEs
-  > An examination of the effectiveness of internal control over compliance follows the general examination section of the attestation standards (AT-C 205), not the compliance attestation section (AT-C 315).
-- The review requirements of the SSAEs
-  > The SSAEs (AT-C 210) do not permit a review of internal control or compliance, and a review would give a conclusion, not the opinion the regulator requires.
-- The compliance attestation requirements of the SSAEs
-  > The compliance attestation section (AT-C 315) covers examinations of compliance itself and agreed-upon procedures on compliance or on internal control over compliance. An examination of the controls' effectiveness falls under the general examination section (AT-C 205).
-- The GAAS requirements for compliance audits
-  > The GAAS compliance audit section (AU-C 935) applies to compliance audits under a governmental audit requirement, such as a single audit. Panda has no government awards, and this is an examination of controls.
+- A review of Panda's compliance, expressing negative assurance
+  > The SSAEs do not permit a review engagement on compliance with specified requirements or on internal control over compliance, so limited assurance is not available.
+- [o] An examination of compliance or agreed-upon procedures on compliance
+  > Under the SSAEs, a practitioner may examine compliance (giving reasonable assurance and an opinion) or perform agreed-upon procedures on compliance or on internal control over compliance (giving factual findings and no assurance).
+- A review of internal control over compliance, expressing a conclusion
+  > The SSAEs prohibit reviews of internal control as well as reviews of compliance. Controls over compliance may be examined or subjected to agreed-upon procedures, not reviewed.
+- A compliance report giving negative assurance in connection with a review of financial statements
+  > Negative assurance on compliance as a by-product is permitted only in connection with an audit of financial statements (and only for accounting-related terms), not with a financial statement review or under the SSAEs.
 
-When compliance is the principal objective, the compliance attestation section of the SSAEs (the AICPA's Statements on Standards for Attestation Engagements), AT-C 315, lets a practitioner examine compliance with specified requirements, or perform agreed-upon procedures on compliance or on internal control over compliance. An engagement to examine the effectiveness of internal control over compliance is the exception: it follows AT-C 205, the general examination standard. Reviews of compliance and of internal control are not permitted, and AU-C 935 is limited to compliance audits required by a governmental audit requirement.
+When compliance with specified requirements is the principal objective outside a governmental compliance audit, the AICPA attestation standards (SSAEs) allow only two types of compliance engagements: an examination, which provides reasonable assurance and ends in an opinion, or agreed-upon procedures on compliance or on internal control over compliance, which reports factual findings with no opinion or conclusion. A review of compliance or of internal control is prohibited under the SSAEs, so the CPA must decline the request for limited assurance and offer either an examination or agreed-upon procedures instead.
 
 </MultipleChoice>
 
@@ -182,7 +182,7 @@ When compliance is the principal objective, the compliance attestation section o
 
 In an examination, the practitioner obtains **reasonable assurance** about whether the entity complied, in all material respects, with the specified requirements and expresses an **opinion**. The practitioner requests a **written assertion** from the responsible party. The assertion acknowledges management's responsibility for compliance and states whether the entity complied, either as of a point in time or for a period. If the responsible party refuses to provide it, the practitioner ordinarily withdraws from the engagement.
 
-**Example:** Sloth Security holds a government contract that requires specific data handling and security protocols. Management asserts in writing: "Sloth Security complied, in all material respects, with the data security requirements of Contract No. 1234 during the year ended December 31, 20X4." The contracting agency requires an examination, so the CPA tests compliance and issues an opinion.
+**Example:** Sloth Security holds a government contract that requires specific data handling and security protocols. Management asserts in writing: "Sloth Security complied, in all material respects, with the data security requirements of Contract No. 1234 during the year ended December 31, Year 4." The contracting agency requires an examination, so the CPA tests compliance and issues an opinion.
 
 <MultipleChoice id="MCQ-AUD-01242">
 
@@ -220,7 +220,7 @@ When material noncompliance exists, the practitioner reports directly on complia
 
 <RealExample logos="ford" title="An interest rate mistake at Ford's finance company">
 
-One mistake was enough for a qualified opinion on compliance at Ford's finance company, which collects payments on loans and passes the money to investors. SEC rules make it have an accountant examine whether it follows a list of servicing rules. In July 2006, some investors were paid too little interest because of a mistake with an interest rate, and the company [paid them the rest, \$281,110.30](https://www.sec.gov/Archives/edgar/data/1365283/000003800907000029/ex33_1.htm), a week later. PwC's [report for 2006](https://www.sec.gov/Archives/edgar/data/1365283/000003800907000029/ex34_1.htm) said that the company complied "except for the material noncompliance referenced in the preceding paragraph." It followed the PCAOB's attestation standards, not the AICPA's AT-C 315, because the investors' notes were registered with the SEC. The idea is the same under both: the noncompliance was material but not pervasive, and the opinion was on compliance itself.
+One mistake was enough for a qualified opinion on compliance at Ford's finance company, which collects payments on loans and passes the money to investors. SEC rules make it have an accountant examine whether it follows a list of servicing rules. In July 2006, some investors were paid too little interest because of a mistake with an interest rate, and the company [paid them the rest, \$281,110.30](https://www.sec.gov/Archives/edgar/data/1365283/000003800907000029/ex33_1.htm), a week later. PwC's [report for 2006](https://www.sec.gov/Archives/edgar/data/1365283/000003800907000029/ex34_1.htm) said that the company complied "except for the material noncompliance referenced in the preceding paragraph." It followed the PCAOB's attestation standards, not the AICPA's attestation standards, because the investors' notes were registered with the SEC. The idea is the same under both: the noncompliance was material but not pervasive, and the opinion was on compliance itself.
 
 </RealExample>
 
@@ -247,7 +247,7 @@ Compliance opinions follow the same logic as audit opinions. Material noncomplia
 
 <Picture name="government" />
 
-A grantor or contracting agency often requires a compliance examination to be performed under Government Auditing Standards (GAGAS) as well as AT-C 315. GAGAS incorporates the attestation standards by reference and adds reporting requirements, much as it does in a financial audit. The examination report states that the examination was conducted in accordance with GAGAS, and it includes:
+A grantor or contracting agency often requires a compliance examination to be performed under Government Auditing Standards (GAGAS) as well as the AICPA attestation standards (SSAEs). GAGAS incorporates the attestation standards by reference and adds reporting requirements, much as it does in a financial audit. The examination report states that the examination was conducted in accordance with GAGAS, and it includes:
 
 - All **significant deficiencies and material weaknesses** in internal control that the auditor identified, even those already communicated earlier in the engagement
 - Identified or suspected **noncompliance** with provisions of laws, regulations, contracts, or grant agreements that has a **material effect** on the subject matter, and **fraud** that is material to it
@@ -256,7 +256,7 @@ Noncompliance or fraud that is **less than material but warrants the attention o
 
 <Picture name="guard-records" />
 
-GAGAS adds much less to an agreed-upon procedures engagement on compliance. The report states that the engagement was conducted in accordance with GAGAS but otherwise keeps to the elements AT-C 215 requires, with findings and no opinion or conclusion.
+GAGAS adds much less to an agreed-upon procedures engagement on compliance. The report states that the engagement was conducted in accordance with GAGAS but otherwise keeps to the elements the AICPA attestation standards require for agreed-upon procedures, with findings and no opinion or conclusion.
 
 **Example:** Sloth Security's contract requires a GAGAS examination of its compliance with data security requirements. Sloth complied in all material respects, but the auditor finds a significant deficiency in how Sloth controls access to contract data, and two instances in which employees emailed unencrypted contract files, which are not material but warrant the board's attention. The examination report includes the significant deficiency; the two emails go to Sloth's officials in a separate written communication.
 
@@ -284,7 +284,7 @@ In an examination under Government Auditing Standards, Kodiak Corp. complied wit
 - Express a qualified opinion on compliance because of it
   > The opinion is on compliance, and Kodiak complied in all material respects. A control deficiency is reported, but it does not modify the opinion on compliance.
 
-GAGAS incorporates AT-C 315 and adds reporting requirements. The examination report states that the engagement was conducted in accordance with GAGAS and includes all significant deficiencies and material weaknesses in internal control that the auditor identified, even those communicated during the engagement, along with material noncompliance and fraud. Kodiak's significant deficiency therefore goes in the report (or in a separate report that the examination report refers to as an integral part of the GAGAS examination). Because Kodiak complied in all material respects, the opinion on compliance stays unmodified.
+GAGAS incorporates the AICPA attestation standards and adds reporting requirements. The examination report states that the engagement was conducted in accordance with GAGAS and includes all significant deficiencies and material weaknesses in internal control that the auditor identified, even those communicated during the engagement, along with material noncompliance and fraud. Kodiak's significant deficiency therefore goes in the report (or in a separate report that the examination report refers to as an integral part of the GAGAS examination). Because Kodiak complied in all material respects, the opinion on compliance stays unmodified.
 
 </MultipleChoice>
 
@@ -307,9 +307,9 @@ Under GAGAS, the examination report includes identified or suspected noncomplian
 
 ---
 
-## Compliance Audits of Government Programs (AU-C 935) {/* #compliance-audits-of-government-programs-au-c-935 */}
+## Compliance Audits of Government Programs {/* #compliance-audits-of-government-programs-au-c-935 */}
 
-When a governmental audit requirement, such as the Uniform Guidance, calls for an audit of compliance in addition to the financial statement audit, the auditor follows **AU-C 935**, together with GAGAS and the governmental requirement itself. The single audit is the main example. It is required for non-federal entities that expend **\$1,000,000 or more** of federal awards in a fiscal year beginning on or after October 1, 2024 (the threshold was \$750,000 for earlier years).
+When a governmental audit requirement, such as the Uniform Guidance, calls for an audit of compliance in addition to the financial statement audit, the auditor follows the **GAAS compliance audit standards**, together with GAGAS and the governmental requirement itself. The single audit is the main example. It is required for non-federal entities that expend **\$1,000,000 or more** of federal awards in a fiscal year beginning on or after October 1, 2024 (the threshold was \$750,000 for earlier years).
 
 <Picture name="aud/15.7/two-answers" />
 
@@ -351,7 +351,7 @@ In a single audit, the auditor finds \$45,000 of unallowable costs in Bruin Comm
 - An adverse opinion on the food program and an unmodified opinion on housing
   > An adverse opinion is for noncompliance that is material and pervasive. The auditor judged this noncompliance material but not pervasive.
 
-Under AU-C 935, the auditor sets materiality for each major program and expresses a separate opinion on compliance for each one. The \$45,000 of unallowable costs is judged against the \$600,000 food assistance program, where it is material but not pervasive, so the opinion on that program is qualified. The housing program has no reportable noncompliance and receives an unmodified opinion. The noncompliance and the questioned costs are also reported as a finding in the schedule of findings and questioned costs.
+Under the GAAS compliance audit standards, the auditor sets materiality for each major program and expresses a separate opinion on compliance for each one. The \$45,000 of unallowable costs is judged against the \$600,000 food assistance program, where it is material but not pervasive, so the opinion on that program is qualified. The housing program has no reportable noncompliance and receives an unmodified opinion. The noncompliance and the questioned costs are also reported as a finding in the schedule of findings and questioned costs.
 
 </MultipleChoice>
 
@@ -378,7 +378,7 @@ In a single audit, inherent risk of noncompliance with the housing program's all
 - Lower materiality for the financial statements as a whole
   > Financial statement materiality does not govern the compliance opinion. Materiality in a compliance audit is set for each major program.
 
-AU-C 935 applies the audit risk model to compliance. Audit risk of noncompliance depends on the risk of material noncompliance (inherent risk and control risk of noncompliance) and on detection risk of noncompliance, and the auditor assesses the risk of material noncompliance for each applicable compliance requirement. High inherent risk and poorly designed controls make the risk of material noncompliance for allowable costs high, so to keep audit risk low the auditor must accept a lower detection risk. That means more extensive tests of compliance, such as a larger sample.
+The GAAS compliance audit standards apply the audit risk model to compliance. Audit risk of noncompliance depends on the risk of material noncompliance (inherent risk and control risk of noncompliance) and on detection risk of noncompliance, and the auditor assesses the risk of material noncompliance for each applicable compliance requirement. High inherent risk and poorly designed controls make the risk of material noncompliance for allowable costs high, so to keep audit risk low the auditor must accept a lower detection risk. That means more extensive tests of compliance, such as a larger sample.
 
 </MultipleChoice>
 
@@ -388,11 +388,11 @@ AU-C 935 applies the audit risk model to compliance. Audit risk of noncompliance
 
 | Topic | Key Point |
 |---|---|
-| **Incidental vs. principal** | AU-C 806 relies on the financial statement audit; AT-C 315 and AU-C 935 plan procedures aimed at compliance |
-| **AU-C 806** | Negative assurance on accounting-related covenants; only with an unmodified or qualified opinion; restricted use |
-| **AT-C 315** | Examination (opinion) or AUP (findings); no review; written assertion requested in an examination |
+| **Incidental vs. principal** | A compliance report with a financial audit relies on the financial statement audit; compliance attestation (SSAEs) and governmental compliance audits (GAAS/GAGAS) plan procedures aimed directly at compliance |
+| **Report in connection with an audit** | Negative assurance on accounting-related covenants; only with an unmodified or qualified opinion; restricted use |
+| **Compliance attestation (SSAEs)** | Examination (opinion) or AUP (findings); no review; written assertion requested in an examination |
 | **Modified compliance opinions** | Qualified for material, adverse for material and pervasive, disclaimer or qualified for scope limitations |
-| **AU-C 935** | Compliance audits under governmental requirements; materiality per major program |
+| **Governmental compliance audits** | Compliance audits under governmental requirements (GAAS, GAGAS, Uniform Guidance); materiality per major program |
 | **GAGAS vs. single audit** | GAGAS compliance report gives no opinion; single audit gives an opinion on each major program |
 
 ## Review Questions {/* #review-questions */}
@@ -404,15 +404,15 @@ These questions review the whole chapter. Some combine rules from more than one 
 The audit of Bear Co., a nonissuer, found no noncompliance and led to an unmodified opinion. Bear's lender asks the auditor for a separate report, in connection with the audit, on compliance with its accounting covenants. Which of the following statements should the report include?
 
 - [o] Our audit was not directed primarily toward compliance
-  > An AU-C 806 report notes that the audit was not directed primarily toward obtaining knowledge of compliance, because compliance is incidental to the financial statement audit.
+  > A compliance report issued in connection with a financial statement audit notes that the audit was not directed primarily toward obtaining knowledge of compliance, because compliance is incidental to the financial statement audit.
 - In our opinion, Bear complied in all material respects with the covenants
-  > An opinion on compliance comes from an examination under AT-C 315, where compliance is the principal objective. AU-C 806 gives only negative assurance.
+  > An opinion on compliance comes from an attestation examination under the SSAEs, where compliance is the principal objective. A compliance report issued with a financial statement audit gives only negative assurance.
 - We performed separate procedures directed at each covenant
-  > In an AU-C 806 report, compliance is incidental: the auditor relies on the evidence from the financial statement audit and plans no separate compliance procedures.
+  > In a compliance report issued with a financial statement audit, compliance is incidental: the auditor relies on the evidence from the financial statement audit and plans no separate compliance procedures.
 - This report is intended for general use by any interested party
-  > An AU-C 806 report includes an alert restricting its use to management, those charged with governance, and the other parties to the agreement.
+  > A compliance report issued in connection with a financial statement audit includes an alert restricting its use to management, those charged with governance, and the other parties to the agreement.
 
-An AU-C 806 report is a by-product of the financial statement audit. It states that nothing came to the auditor's attention that caused it to believe the entity failed to comply with the specified terms insofar as they relate to accounting matters, notes that the audit was not directed primarily toward obtaining knowledge of compliance, describes any noncompliance found, and restricts its use to management, those charged with governance, and the other parties to the agreement. An opinion on compliance would require an AT-C 315 examination with procedures aimed directly at compliance.
+A compliance report issued in connection with a financial statement audit under GAAS is a by-product of the financial statement audit. It states that nothing came to the auditor's attention that caused it to believe the entity failed to comply with the specified terms insofar as they relate to accounting matters, notes that the audit was not directed primarily toward obtaining knowledge of compliance, describes any noncompliance found, and restricts its use to management, those charged with governance, and the other parties to the agreement. An opinion on compliance would require an attestation examination under the SSAEs with procedures aimed directly at compliance.
 
 </MultipleChoice>
 
@@ -421,13 +421,13 @@ An AU-C 806 report is a by-product of the financial statement audit. It states t
 An auditor expressed an adverse opinion on the financial statements of Panda Industries, a nonissuer, which did not consolidate a material subsidiary. The lender asks the auditor for negative assurance on Panda's compliance with its accounting covenants. What should the auditor do?
 
 - Give negative assurance in a separate report on compliance
-  > The form of the report is not the problem. Negative assurance under AU-C 806 is not available after an adverse opinion, in a separate report or anywhere else.
+  > The form of the report is not the problem. Negative assurance on compliance in connection with a financial statement audit is not available after an adverse opinion, in a separate report or anywhere else.
 - Give negative assurance in an other-matter paragraph
   > An other-matter paragraph is one permitted place for the negative assurance, but only when the opinion on the statements is unmodified or qualified.
 - Give negative assurance on covenants unaffected by the misstatement
   > The condition applies to the opinion as a whole. After an adverse opinion, the auditor gives no negative assurance on any covenant.
 - [o] Decline, because negative assurance is unavailable
-  > AU-C 806 negative assurance is available only when the auditor has expressed an unmodified or qualified opinion. An adverse opinion rules it out.
+  > Under GAAS, negative assurance on covenant compliance in connection with a financial statement audit is available only when the auditor has expressed an unmodified or qualified opinion. An adverse opinion rules it out.
 
 An auditor may give negative assurance on compliance with accounting-related covenants only when it has expressed an unmodified or qualified opinion on the financial statements. After an adverse opinion or a disclaimer, the statements as a whole cannot support a statement that nothing came to the auditor's attention about compliance. The auditor therefore declines, whatever form the report would take.
 
@@ -440,13 +440,13 @@ A state agency engages a CPA, who is not Bruin Community Foundation's auditor, t
 - An opinion on whether Bruin complied in all material respects
   > An opinion comes from an examination of compliance. The agency asked only for specific procedures and wants to draw its own conclusions.
 - A statement that nothing came to the CPA's attention indicating noncompliance
-  > Negative assurance of this kind comes from an AU-C 806 report by the entity's financial statement auditor. This CPA is not Bruin's auditor and gives no assurance.
+  > Negative assurance of this kind comes from a compliance report issued by the entity's financial statement auditor in connection with an audit. This CPA is not Bruin's auditor and gives no assurance.
 - [o] Each procedure performed and its findings, with no opinion or conclusion
-  > Agreed-upon procedures on compliance under AT-C 315 end in a report of the procedures and findings, with no opinion or conclusion.
+  > Agreed-upon procedures on compliance under the SSAEs end in a report of the procedures and findings, with no opinion or conclusion.
 - A conclusion that the CPA is not aware of any needed modifications
   > This is a review conclusion, and the SSAEs do not permit a review of compliance.
 
-Compliance is the principal objective here, so the engagement falls under AT-C 315. Because the agency specifies the procedures and wants only the results, the CPA performs agreed-upon procedures on compliance and reports each procedure and its findings, with no opinion or conclusion. An examination would end in an opinion, a review is not permitted, and AU-C 806 negative assurance is available only to the entity's financial statement auditor.
+Compliance is the principal objective here, so the engagement falls under the AICPA attestation standards (SSAEs). Because the agency specifies the procedures and wants only the results, the CPA performs agreed-upon procedures on compliance and reports each procedure and its findings, with no opinion or conclusion. An examination would end in an opinion, a review is not permitted, and negative assurance in connection with a financial statement audit is available only to the entity's financial statement auditor.
 
 </MultipleChoice>
 
@@ -480,6 +480,6 @@ In a single audit, lost case files prevent testing of most of Grizzly Foundation
 - An adverse opinion on the research program, unmodified on the others
   > An adverse opinion requires evidence of material and pervasive noncompliance. Missing evidence is a scope limitation, not proof of noncompliance.
 
-Under AU-C 935, the auditor sets materiality for each major program and expresses a separate opinion on compliance for each one. Opinions on compliance follow the same logic as audit opinions: material noncompliance leads to a qualified or adverse opinion, and an inability to obtain sufficient appropriate evidence leads to a qualified opinion if the possible effects are material but not pervasive, or a disclaimer if they could be material and pervasive. The lost case files are a scope limitation that could be pervasive to the research program, so the auditor disclaims an opinion on that program and gives unmodified opinions on the two programs that complied.
+Under the GAAS compliance audit standards, the auditor sets materiality for each major program and expresses a separate opinion on compliance for each one. Opinions on compliance follow the same logic as audit opinions: material noncompliance leads to a qualified or adverse opinion, and an inability to obtain sufficient appropriate evidence leads to a qualified opinion if the possible effects are material but not pervasive, or a disclaimer if they could be material and pervasive. The lost case files are a scope limitation that could be pervasive to the research program, so the auditor disclaims an opinion on that program and gives unmodified opinions on the two programs that complied.
 
 </MultipleChoice>

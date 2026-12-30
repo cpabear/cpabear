@@ -66,7 +66,7 @@ big @pol Polar Inc. __@pol+0.4 makes skis__
 list plain
 - @priv It is __@priv+0.3 not a public company__
 - @alw Its allowance for stores // that won't pay is __@m* $180,000__
-small @priv AU-C 540 is the AICPA's standard on estimates. For a public company, it is the PCAOB's AS 2501.
+small @priv AICPA auditing standards (GAAS) govern estimates for a private company; PCAOB standards apply to a public one.
 --- @rg
 # How far off is it? Measure to __@near2* the nearest end__
 svg h=540
