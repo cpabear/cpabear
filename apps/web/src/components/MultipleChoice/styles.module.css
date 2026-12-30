@@ -57,10 +57,11 @@
 
 /* Hidden when the reader turns practice questions off in the reader
    settings panel (src/components/ReaderSettings), unless a link points to
-   this question (its ID is the URL's #fragment). The setting is for the
-   chapters: a practice set (practice/, whose pages Docusaurus marks
-   plugin-id-practice) is nothing but questions, so they always show there. */
-:global([data-questions="hidden"]:not(.plugin-id-practice)) .cardShell:not(:target) {
+   this question (its ID is the URL's #fragment). The setting applies only to
+   textbook chapters (docs/, marked plugin-docs and plugin-id-default), not
+   practice sets (plugin-id-practice) or standalone pages such as the home
+   page (plugin-pages), where the sample questions should always show. */
+:global([data-questions="hidden"].plugin-docs.plugin-id-default) .cardShell:not(:target) {
   display: none;
 }
 
@@ -77,12 +78,12 @@
    not a question. With questions hidden, a question a link points to shows
    alone, so it takes the line too. */
 .cardShell:not(:has(+ .cardShell)),
-:global([data-questions="hidden"]:not(.plugin-id-practice)) .cardShell:target {
+:global([data-questions="hidden"].plugin-docs.plugin-id-default) .cardShell:target {
   margin-bottom: 2.5em;
 }
 
 .cardShell:not(:has(+ .cardShell))::after,
-:global([data-questions="hidden"]:not(.plugin-id-practice)) .cardShell:target::after {
+:global([data-questions="hidden"].plugin-docs.plugin-id-default) .cardShell:target::after {
   content: "";
   display: block;
   height: 1px;
