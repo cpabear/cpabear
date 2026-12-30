@@ -264,7 +264,7 @@ buckets h=210
 --- @intr
 # Later years: interest __@tn comes out, too__
 [left 38]
-image coins 1:1 w=440
+image bond-exchange 1:1 w=460
 [right]
 list plain
 - @i1 Grizzly Inc. records __@i1b interest expense__

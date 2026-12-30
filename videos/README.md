@@ -273,7 +273,7 @@ Arrows, measures, and notes stay, so by the end the chart tells the whole story.
 
 ### Pictures
 
-A video's own pictures are 3D scenes in the look of the site's bears (3D bears in [DESIGN.md](../DESIGN.md)), made with GPT Image 2.6. `pictures.json`, in the video's folder, says what each one shows, and `tools/pictures.py` makes them, one of each, for about 2 cents:
+A video's own pictures are 3D isometric scenes in the look of the site's bears (3D bears in [DESIGN.md](../DESIGN.md)). In Antigravity sessions using a Gemini model, generate them with the built-in Nano Banana tool (`generate_image`) using the site's existing bear references, matching the 3D isometric style, bear characters, and video color palette, then remove the solid white background to transparent alpha, trim, scale to 960px on the longer side, and save as `.webp` alongside `pictures.json` (see Generated images in [AGENTS.md](../AGENTS.md)). Outside Antigravity with Gemini, `tools/pictures.py` makes them with GPT Image 2.6 from `pictures.json` in the video's folder, one of each, for about 2 cents:
 
 ```bash
 python videos/tools/pictures.py send far/2-3-discontinued-operations    # asks for the ones that are missing, in one batch
@@ -281,7 +281,7 @@ python videos/tools/pictures.py collect                                 # takes 
 python videos/tools/pictures.py pick far/2-3-discontinued-operations cafe tea
 ```
 
-It needs `OPENAI_API_KEY`, `ffmpeg`, and Playwright. The style and the colors are in the tool, so a description only says who is there, what they do, and with what. Then use a picture by its name: in `cards`, in an `svg`, or as an `image` beside the words.
+`tools/pictures.py` needs `OPENAI_API_KEY`, `ffmpeg`, and Playwright. The style and the colors are in the tool, so a description only says who is there, what they do, and with what. Then use a picture by its name: in `cards`, in an `svg`, or as an `image` beside the words.
 
 - **One of each.** There will be hundreds, so ask once, look at what came back, and ask again (`send ... --only cafe`) only for one that is wrong, after fixing its description. Ask for a choice (`--count 2`) only when the project's owner wants one.
 - **Shared pictures.** `videos/pictures/` holds about 550 that any video may use by name, such as `courthouse`, `family`, or `tax-return`, with a `pictures.json` that says what each shows. Look there first: they are paid for. A picture by the same name in the video's own folder wins, and `send` skips one that is in either place. To add to them, describe the new ones in that file, then `pictures.py send pictures`, `collect`, and `pick pictures all`.

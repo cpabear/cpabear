@@ -258,7 +258,7 @@ table Settled in February of Year 2 | Year 1 | Year 2
 --- @ip
 # Insurance above a loss is __@ti5* a gain contingency__
 [left 36]
-image warehouse 1:1 w=440
+image warehouse-adjuster 1:1 w=440
 [right]
 stack max=650000 Fire destroys a $400,000 warehouse
 - @p1 gray 400000 __@p1b $400,000__ ;; Year 1: receivable, up to the loss

@@ -23,7 +23,7 @@ list plain
 --- @gov
 # When __@ti2=yellow the list is wrong__
 [left 38]
-image dusty-files 1:1 w=480
+image parts-audit 1:1 w=480
 [right]
 big @g1 U.S. Department of Defense
 list plain

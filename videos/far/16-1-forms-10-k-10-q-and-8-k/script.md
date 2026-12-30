@@ -147,10 +147,13 @@ list plain
 - @n3 Its __@n3b internal control__
 --- @it
 # In __@ti2* Part II of the 10-K__, know three items
+[left 34]
+image annual-report 1:1 w=440
+[right]
 list plain
 - @i7 __@i7b Item 7__ ;; Management's Discussion and Analysis // of Financial Condition and Results of Operations (MD&A)
 - @i7a __@i7c Item 7A__ ;; Quantitative and Qualitative Disclosures // About Market Risk
-- @i8 __@i8b Item 8__ ;; Financial Statements and Supplementary Data
+- @i8 __@i8b Item 8__ ;; Financial Statements and // Supplementary Data
 --- @so
 # Now sort __@ti3 three examples__
 table In Grizzly Inc.'s 10-K | Where it goes
