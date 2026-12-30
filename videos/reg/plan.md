@@ -296,29 +296,21 @@ In December 2026 the owner chose the pilot's format for the whole section (see [
 
 | Video | Room for |
 |---|---|
-| 1.2 | Written advice and best practices |
 | 1.6 | What it takes to get a license, moving it to another state, and the PCAOB |
 | 1.7 | Math error notices, and interest |
 | 3.1 | Ending an agency |
-| 3.6 | Parol evidence |
-| 3.8 | Assignment, and third-party beneficiaries |
 | 3.10 | Auctions |
 | 3.11 | Entrusting goods, and voidable title |
 | 4.4 | Reaffirming a debt |
 | 5.2 | The premium tax credit and the small employer's credit |
 | 5.5 | How a corporation is formed, and what venture investors get |
-| 6.5 | Research costs |
-| 6.6 | Worthless securities, Section 1244 stock, and nonbusiness bad debts |
 | 8.2 | The kiddie tax |
 | 8.4 | Gambling |
 | 8.8 | Who must file |
 | 9.1 | The deductions for tips, overtime, seniors, and car loans |
 | 9.2 | Joining an HSA partway through the year, and Roth conversions |
-| 9.8 | An individual's net operating loss |
-| 9.9 | Vacation homes |
 | 10.1 | The alternative minimum tax, in a sentence or two |
 | 10.2 | The adoption and energy credits |
-| 11.1 | Stock options |
 | 11.3 | Schedule M-3 |
 | 11.10 | The research and foreign tax credits, and the penalty taxes |
 | 12.9 | Changing an LLC's classification |
@@ -326,16 +318,15 @@ In December 2026 the owner chose the pilot's format for the whole section (see [
 | 14.1 | A private foundation's taxes |
 | 14.4 | Combined reporting, and pass-through entity taxes |
 
-A topic whose sections the chapter keeps short stays short in the video too, and one that makes a video run past 11 minutes stays out.
+A topic whose sections the chapter keeps short stays short in the video too, and one that makes a video run past 11 minutes stays out. Written advice (1.3), parol evidence, assignment, and third-party beneficiaries (3.7), worthless securities, Section 1244 stock, and nonbusiness bad debts (6.7), research costs (7.5), an individual's net operating loss (9.10), vacation homes (9.11), and stock options (11.2) were in this table too, until each got a video of its own on December 30, 2026.
 
 ## What stays in the text
 
 These sections have no video of their own. Most are narrow rules, or topics that the REG blueprint does not name:
 
-- **Not named in the blueprint:** the alternative minimum tax and its credit, an individual's net operating loss, forming a corporation (Section 351), corporate distributions and earnings and profits, the corporate penalty taxes, and the chapter on venture capital
-- **Ethics and procedures:** what it takes to get a license, the PCAOB, written advice and best practices in detail, math error notices, interest, and moving a license to another state
-- **Business law:** ending an agency, assignment and third-party beneficiaries, parol evidence, auctions, entrusting and voidable title, reaffirmation agreements, and the health care credits
-- **Property:** worthless securities and Section 1244 stock, nonbusiness bad debts, and research costs
-- **Individuals:** who must file, the kiddie tax, vacation homes, gambling, the deductions for tips, overtime, seniors, and car loans, partial-year HSA rules, Roth conversions, and the adoption and energy credits
-- **Entities:** Schedule M-3 in detail, stock options, the research and foreign tax credits, trusts that may own S corporation stock beyond a mention, a change in an LLC's classification, private foundation taxes in detail, combined reporting, and pass-through entity taxes
+- **Not named in the blueprint:** the alternative minimum tax and its credit, forming a corporation (Section 351), corporate distributions and earnings and profits, the corporate penalty taxes, and the chapter on venture capital
+- **Ethics and procedures:** what it takes to get a license, the PCAOB, math error notices, interest, and moving a license to another state
+- **Business law:** ending an agency, auctions, entrusting and voidable title, reaffirmation agreements, and the health care credits
+- **Individuals:** who must file, the kiddie tax, gambling, the deductions for tips, overtime, seniors, and car loans, partial-year HSA rules, Roth conversions, and the adoption and energy credits
+- **Entities:** Schedule M-3 in detail, the research and foreign tax credits, trusts that may own S corporation stock beyond a mention, a change in an LLC's classification, private foundation taxes in detail, combined reporting, and pass-through entity taxes
 - **Simulations with no video:** TBS-REG-00033, TBS-REG-00039, TBS-REG-00048, TBS-REG-00050, TBS-REG-00056, TBS-REG-00061, TBS-REG-00071. They repeat a topic that has another simulation, or cover one of the topics above. TBS-REG-00048 (Form 1120 from a trial balance) is a good one, but its exhibit has too many lines to read on a screen.

@@ -1,0 +1,8 @@
+{
+  "baseball": {"shape": "square", "shows": "A short wooden bench on a tile of grass with old baseball things on it: a brown leather glove with a white ball in it and a plain green cap. A wooden bat leans against the bench. No logos, no letters, and no numbers."},
+  "radio-studio": {"shape": "square", "heads": [[0.42, 0.12]], "bears": ["brown"], "shows": "A small radio studio, open at the front like a stage set, with gray padded walls. A brown bear with large green headphones sits at a wooden desk and talks into a big silver microphone on a bent arm. A gray mixing board with plain round knobs and one small lamp stands on the desk. No words."},
+  "listeners": {"shape": "square", "shows": "A giant panda and a polar bear sit side by side on a gray sofa on a tile and smile at a small old wooden radio with one round dial that stands on a low table in front of them. The panda holds a green mug. No words and no numbers."},
+  "radio-desk": {"shape": "square", "shows": "Radio studio equipment on its own on a tile: a gray mixing board with rows of plain round knobs and green sliders, a big silver microphone on a bent arm, and one black loudspeaker. No bears, no words, and no numbers."},
+  "radio-tower": {"shape": "square", "shows": "A tall thin red and white radio tower with wires that hold it up, standing in the middle of a square of plain green grass with a low wooden fence around it, on a tile. A tiny white hut stands at its foot. No words."},
+  "app-phone": {"shape": "square", "shows": "A giant panda in a green hooded sweater sits at a white desk with an open gray laptop and holds up one charcoal phone, its screen toward us. The screen shows only one large round green play button on white. No words and no logos."}
+}

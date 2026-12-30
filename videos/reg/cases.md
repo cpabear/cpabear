@@ -761,6 +761,22 @@ Dropped: Twitter v. Musk (it never came to a decision, and it is about a living 
 - Careful: The lettuce went to a company that shreds it for Burger King, Taco Bell, and Pizza Hut. That is a nice detail, but those chains weren't in the case, so show no logos. The buyer had passed on all but $70,000 of its extra cost. The grower didn't have too little lettuce: it sold elsewhere for more.
 - Source: https://static.case.law/cal-app-4th/36/cases/0376-01.json (36 Cal. App. 4th 376, June 30, 1995; opened, yes)
 
+### The laundry that was resold without a word: notice before a resale (no logo)
+- What happened: A woman in North Carolina had a contract to sell a laundry and dry cleaning business for $20,100. The buyer broke it in July 1972. She sold the business to somebody else for less, and never told the buyer that she was going to. The trial judge gave her the contract price less the resale price, $9,355.44. In 1974, a state appeals court threw that out and sent the case back.
+- What it shows: A seller that resells privately has to tell the buyer first. If it doesn't, it loses the resale price as its measure, and is left with the market price at the time and place for tender.
+- Figures: contract price $20,100; award $9,355.44, vacated.
+- For the slide's source line: Miller v. Belk, North Carolina Court of Appeals, 1974
+- Careful: The court treated the sale of the business as a sale of goods because it was "nothing more than a sale of the equipment, furniture, and other movables", so don't say that every sale of a business is under the UCC. It did not decide what the market price was, or how much she got in the end. The parties are private individuals: use no names but the case's own. "Belk" has nothing to do with the department stores here: show no logo. In the chapter, not in the video.
+- Source: https://static.case.law/nc-app/23/cases/0001-01.json (23 N.C. App. 1, September 4, 1974; opened, yes)
+
+### Which day counts when a seller refuses early (no logo)
+- What happened: Cosden, a Texas maker of plastics, agreed to sell polystyrene to Helm, a German trading company, and then canceled orders that were not yet due while the price was rising. In 1984, a federal appeals court treated Helm as a buyer that had not covered, and measured Helm's damages by the market price a commercially reasonable time after Helm was told, and not on the day that it was told or the day of delivery.
+- What it shows: The UCC measures the damages of a buyer that does not cover by the market price "when the buyer learned of the breach". Where the seller refuses before the goods are due, courts read those words in three ways.
+- Quote, exact: "one of the most difficult interpretive problems of the Uniform Commercial Code"
+- For the slide's source line: Cosden Oil & Chemical Co. v. Karl O. Helm AG, federal appeals court in New Orleans, 1984
+- Careful: Other courts have used the day of the refusal, which is the plain reading and the one that the book teaches for the exam. In the chapter, not in the video.
+- Source: https://static.case.law/f2d/736/cases/1064-01.json (736 F.2d 1064, 5th Cir., July 23, 1984; opened, yes)
+
 No case found for stopping goods in transit. Rejection has none of its own here either.
 
 ## 4.1 Co-sureties
@@ -1095,7 +1111,7 @@ No company fits.
 ## 6.7 Three years of capital losses
 
 ### She claimed her worthless stock in two years, and got neither (no logo)
-- What happened: In 1929 an investor paid $32,440 for 1,100 shares of Hartman Corporation, which sold furniture, carpets, and household goods. Receivers took it over in 1932, and it stopped operating in May 1933. She and other stockholders sued its directors. She claimed the loss for 1934. The IRS said that the stock was not worthless in 1934. The lawsuit was settled in 1937, and her share was $12,500. So she claimed the rest of her cost, $19,940, for 1937. The IRS said no again: this time, the stock was already worthless before 1937. In 1945 the Supreme Court agreed with the IRS.
+- What happened: In 1929 an investor paid $32,440 for 1,100 shares of Hartman Corporation, which sold furniture, carpets, and household goods. Receivers took it over in 1932, and it stopped operating in May 1933. She and other stockholders sued its directors. She claimed the loss for 1934. The IRS said that the stock was not worthless in 1934. The lawsuit was settled in 1937, and her share was $12,500. So she claimed the rest of her cost, $19,940, for 1937. The IRS said no again: the loss was not one of 1937. The Tax Court found that the stock was already worthless before 1937, and in 1945 the Supreme Court let that stand.
 - What it shows: a worthless stock is a loss of one year only, the year it became worthless. That is a question of fact, and what the owner believed does not decide it. A company that has stopped, with debts far above its assets, is the kind of fact that counts.
 - Figures: $32,440 cost; $12,500 settlement; $32,440 - $12,500 = $19,940 claimed for 1937 (the opinion's own subtraction). In 1934 the receivers reported claims of $707,430.67 against $39,593.13 in cash. She had claimed $32,302 for 1934.
 - Quote, exact: "a flexible, practical one, varying according to the circumstances of each case" (the standard for the year of the loss)
@@ -1677,7 +1693,7 @@ Not looked for further: a case on research costs under Sections 174 and 174A. Th
 - Careful: Say "a couple"; "the Bolton method" is the usual name and is fine. The IRS has kept its own way: Publication 527 for 2025 still divides expenses by the days of each use, which is the 91/121 kind of share, and does not mention the case. So say "the IRS's way and the courts' way". The chapter does not teach the method yet, or name it. Upkeep itself is split by 91/121 under both (75% of $2,693 is $2,020, of which $1,832 fit). The appeals court's opinion says "80 days" of personal use, a slip: the Tax Court's 30 is right, and so adds up. Limits on Schedule A for interest and taxes are different today. The rule still stands.
 - Source: https://static.case.law/tc/77/cases/0104-01.json (77 T.C. 104) and https://static.case.law/f2d/694/cases/0556-01.json (694 F.2d 556), and https://www.irs.gov/pub/irs-pdf/p527.pdf (all opened, yes)
 
-### Meetings at home, for up to $3,000 a month (no logo)
+### Meetings at home, for about $3,000 a month (no logo)
 - What happened: Three owners of a group of gyms in Louisiana had their company rent their own homes for its monthly business meetings. Each home was rented for fewer than 15 days a year, so the owners left the rent out of their income. The company deducted $290,900 over three years. In 2023 the Tax Court said that a fair rent was $500 a meeting, and allowed $16,500.
 - What it shows: the rule on fewer than 15 days leaves the rent out of the owner's income. It does not make any price a business expense for the one who pays.
 - Figures: $96,400 for 2015, $113,500 for 2016, and $81,000 for 2017 = $290,900. Allowed: $6,000 + $6,000 + $4,500 = $16,500 (the sums are ours).
