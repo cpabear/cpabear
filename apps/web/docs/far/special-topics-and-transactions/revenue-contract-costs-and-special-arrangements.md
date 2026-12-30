@@ -1,15 +1,15 @@
 ---
 uid: far-revenue-contract-costs-and-special-arrangements
-description: "ASC 340-40 contract costs, principal vs. agent, returns, warranties, gift cards, and IP licenses for FAR. Free chapter with practice questions."
+description: "Revenue contract costs, principal vs. agent, returns, warranties, gift cards, and IP licenses for FAR. Free chapter with practice questions."
 ---
 
 # Revenue Recognition: Contract Costs and Special Arrangements
 
-The [Revenue Recognition: The Five-Step Model](./revenue-recognition.md) chapter walks through the core ASC 606 framework, long-term contracts, and contract balances. This chapter covers the rest of revenue accounting tested on FAR: capitalizing and impairing contract costs under ASC 340-40, deciding whether an entity is a principal or an agent, and applying control and allocation rules to special arrangements including repurchase agreements, bill-and-hold sales, consignments, warranties, customer returns, gift cards, licenses of intellectual property, and nonrefundable upfront fees.
+The [Revenue Recognition: The Five-Step Model](./revenue-recognition.md) chapter walks through the core five-step framework, long-term contracts, and contract balances. This chapter covers the rest of revenue accounting tested on FAR: capitalizing and impairing contract costs, deciding whether an entity is a principal or an agent, and applying control and allocation rules to special arrangements including repurchase agreements, bill-and-hold sales, consignments, warranties, customer returns, gift cards, licenses of intellectual property, and nonrefundable upfront fees.
 
 ## Costs to Obtain and Fulfill a Contract {/* #costs-to-obtain-and-fulfill-a-contract */}
 
-Under **ASC 340-40**, **incremental costs of obtaining a contract** (costs the entity would not have incurred if it had not won the contract, such as sales commissions) are capitalized as an asset if the entity expects to recover them. Costs that would be incurred whether or not the contract is obtained, such as legal fees for drafting a bid, are expensed as incurred. As a practical expedient, an entity may expense incremental costs of obtaining a contract immediately if the amortization period would be **one year or less**.
+Under U.S. GAAP, **incremental costs of obtaining a contract** (costs the entity would not have incurred if it had not won the contract, such as sales commissions) are capitalized as an asset if the entity expects to recover them. Costs that would be incurred whether or not the contract is obtained, such as legal fees for drafting a bid, are expensed as incurred. As a practical expedient, an entity may expense incremental costs of obtaining a contract immediately if the amortization period would be **one year or less**.
 
 **Costs to fulfill a contract** that are not covered by another standard (such as inventory or property, plant, and equipment) are capitalized only when all three of the following are met:
 
@@ -58,7 +58,7 @@ Only incremental costs of obtaining a contract, costs Panda would not have incur
 
 ### Impairment of Capitalized Contract Costs {/* #impairment-of-capitalized-contract-costs */}
 
-Under ASC 340-40, capitalized costs to obtain or fulfill a contract are impaired when their carrying amount exceeds the net cash flows the entity still expects to earn from the related goods or services:
+Under U.S. GAAP, capitalized costs to obtain or fulfill a contract are impaired when their carrying amount exceeds the net cash flows the entity still expects to earn from the related goods or services:
 
 $$\text{Recoverable limit} = \text{Remaining consideration expected} - \text{Remaining direct costs to fulfill}$$
 
@@ -95,7 +95,7 @@ Cub Entertainment operates a ticket marketplace. For standard listings, Cub neve
 
 <Picture name="coupon-meal" />
 
-The answer can cut a company's revenue by more than half. When Groupon filed to go public in June 2011, it [reported](https://www.sec.gov/Archives/edgar/data/0001490281/000104746911005613/a2203913zs-1.htm) revenue of about \$713 million for 2010, everything customers had paid for its coupons. In September, it [restated](https://www.sec.gov/Archives/edgar/data/1490281/000104746911008207/a2205238zs-1a.htm) that to about \$313 million, only the part it kept, "because we are acting as an agent of the merchant in the transaction." The restaurants and shops provided the meals and services, and Groupon only arranged the sales. ASC 606 came later, but the question was the same.
+The answer can cut a company's revenue by more than half. When Groupon filed to go public in June 2011, it [reported](https://www.sec.gov/Archives/edgar/data/0001490281/000104746911005613/a2203913zs-1.htm) revenue of about \$713 million for 2010, everything customers had paid for its coupons. In September, it [restated](https://www.sec.gov/Archives/edgar/data/1490281/000104746911008207/a2205238zs-1a.htm) that to about \$313 million, only the part it kept, "because we are acting as an agent of the merchant in the transaction." The restaurants and shops provided the meals and services, and Groupon only arranged the sales. The current revenue recognition standard came later, but the question was the same.
 
 </RealExample>
 
@@ -224,7 +224,7 @@ Delivery to a consignee is not a sale: Bear keeps control of the units, Polar ma
 
 <Picture name="warranty-fix" />
 
-An **assurance-type warranty** (assuring the product works as agreed) is not a separate performance obligation; its expected cost is accrued as a liability at the point of sale. A **service-type warranty** (sold separately, or providing a service beyond assurance) is a separate performance obligation, so part of the transaction price is allocated to it and recognized over the coverage period. A warranty is more likely to be a service-type warranty if it is **not** required by law, its coverage period is **long**, or it promises **specified tasks** beyond fixing defects. If a warranty includes both an assurance component and a service component and the entity cannot reasonably account for them separately, ASC 606 requires accounting for **both together as a single performance obligation**. The journal entries for both kinds are shown in [Commitments and Warranties](../liabilities/commitments-and-warranties.md#warranties).
+An **assurance-type warranty** (assuring the product works as agreed) is not a separate performance obligation; its expected cost is accrued as a liability at the point of sale. A **service-type warranty** (sold separately, or providing a service beyond assurance) is a separate performance obligation, so part of the transaction price is allocated to it and recognized over the coverage period. A warranty is more likely to be a service-type warranty if it is **not** required by law, its coverage period is **long**, or it promises **specified tasks** beyond fixing defects. If a warranty includes both an assurance component and a service component and the entity cannot reasonably account for them separately, U.S. GAAP requires accounting for **both together as a single performance obligation**. The journal entries for both kinds are shown in [Commitments and Warranties](../liabilities/commitments-and-warranties.md#warranties).
 
 Polar Co. sells a laptop for \$1,200 with a standard 1-year warranty (assurance-type) and offers an optional 2-year extended warranty for \$150 (service-type). The \$1,200 is recognized at the point of sale, along with an accrual for estimated costs under the standard warranty. The \$150 is recognized ratably over the 2-year extended period.
 
@@ -456,8 +456,8 @@ Dues for October through December are 400 × \$40 × 3 = \$48,000. The enrollmen
 
 | Topic | Key Rule |
 |---|---|
-| Incremental costs to obtain (ASC 340-40) | Capitalize recoverable costs that would not have been incurred without winning the contract (such as sales commissions); the 1-year practical expedient applies **only** to costs to obtain |
-| Costs to fulfill (ASC 340-40) | Capitalize if not in another ASC topic and directly related to a contract, enhancing future performance resources, and expected to be recovered; the 1-year expedient **never** applies |
+| Incremental costs to obtain | Capitalize recoverable costs that would not have been incurred without winning the contract (such as sales commissions); the 1-year practical expedient applies **only** to costs to obtain |
+| Costs to fulfill | Capitalize if not covered by another standard and directly related to a contract, enhancing future performance resources, and expected to be recovered; the 1-year expedient **never** applies |
 | Contract cost impairment | Recognize an impairment loss when carrying amount exceeds remaining expected consideration minus remaining direct fulfillment costs; reversals are prohibited under U.S. GAAP |
 | Principal vs. agent | Principal controls the good or service before transfer (gross revenue); agent arranges for another party to transfer it (net fee or commission) |
 | Repurchase agreements | Forward or call option = lease (if repurchase price < original price) or financing (if >= original price); put option depends on significant economic incentive to exercise |

@@ -7,7 +7,7 @@ description: "Changes in estimate, principle, and entity, and error corrections:
 
 <Picture name="fresh-pages" />
 
-Financial statements are useful for comparison only if a company applies the same methods period after period. Sometimes, though, something has to change: new information makes an estimate out of date, management adopts a better accounting method, a new standard takes effect, or someone discovers that last year's statements were simply wrong. Accounting Standards Codification (ASC) 250 sorts these situations into four types and prescribes a treatment for each. On the exam you will classify the change, decide whether it is applied prospectively or retrospectively, compute the adjustment, and work out its effect on the statements and notes. This chapter takes the four types in turn, then shows how errors are found and corrected.
+Financial statements are useful for comparison only if a company applies the same methods period after period. Sometimes, though, something has to change: new information makes an estimate out of date, management adopts a better accounting method, a new standard takes effect, or someone discovers that last year's statements were simply wrong. U.S. GAAP sorts these situations into four types and prescribes a treatment for each. On the exam you will classify the change, decide whether it is applied prospectively or retrospectively, compute the adjustment, and work out its effect on the statements and notes. This chapter takes the four types in turn, then shows how errors are found and corrected.
 
 ## The Four Types at a Glance {/* #the-four-types-at-a-glance */}
 
@@ -19,7 +19,7 @@ Financial statements are useful for comparison only if a company applies the sam
 | Change in reporting entity | Presenting consolidated statements instead of individual company statements | Retrospective application | Yes (as adjusted) |
 | Error correction | Discovering that last year's depreciation was never recorded | Restatement (prior period adjustment) | Yes (as restated) |
 
-The pattern is worth remembering. Changes in estimate are a normal part of accounting, so they affect only the current and future periods. Changes in principle and reporting entity are applied retrospectively so that all periods presented are comparable. Errors are corrected by restatement because the earlier statements were wrong. Note the ASC 250 terminology distinction: **restatement** (columns labeled "As restated") applies strictly to **error corrections**, whereas changes in accounting principle and reporting entity use **retrospective application** (columns labeled "As adjusted").
+The pattern is worth remembering. Changes in estimate are a normal part of accounting, so they affect only the current and future periods. Changes in principle and reporting entity are applied retrospectively so that all periods presented are comparable. Errors are corrected by restatement because the earlier statements were wrong. Note the GAAP terminology distinction: **restatement** (columns labeled "As restated") applies strictly to **error corrections**, whereas changes in accounting principle and reporting entity use **retrospective application** (columns labeled "As adjusted").
 
 ```drawing
 # A change goes forward, or it goes back
@@ -81,7 +81,7 @@ Amazon has changed one estimate in both directions. From January 1, 2024, it sai
 
 </RealExample>
 
-A **change in depreciation method** (for example, from double-declining balance to straight-line) is a special case. It is a change in principle, but the reason for it is a new view of how the asset's benefits are consumed, which is an estimate. ASC 250 calls it a **change in estimate effected by a change in principle** and applies it **prospectively**, just like a change in estimate: the remaining book value is depreciated under the new method over the remaining life. Because it is also a change in principle, the new method must be preferable.
+A **change in depreciation method** (for example, from double-declining balance to straight-line) is a special case. It is a change in principle, but the reason for it is a new view of how the asset's benefits are consumed, which is an estimate. U.S. GAAP calls it a **change in estimate effected by a change in principle** and applies it **prospectively**, just like a change in estimate: the remaining book value is depreciated under the new method over the remaining life. Because it is also a change in principle, the new method must be preferable.
 
 <Picture name="bamboo-bender" />
 
@@ -204,7 +204,7 @@ A **change in principle** occurs when an entity switches from one generally acce
 
 Changes in principle are applied **retrospectively**, as if the new principle had always been used:
 
-1. Adjust the prior-period financial statements that are presented (labeled "As adjusted", not "As restated", because ASC 250 reserves restatement for error corrections).
+1. Adjust the prior-period financial statements that are presented (labeled "As adjusted", not "As restated", because U.S. GAAP reserves restatement for error corrections).
 2. Adjust the **beginning balance of retained earnings** for the earliest period presented for the cumulative effect on earlier periods, net of tax.
 3. Disclose the nature of and reason for the change, including why the new principle is preferable.
 
@@ -296,7 +296,7 @@ A change in principle is applied retrospectively: the Year 2 statements are rest
 
 ### When Retrospective Application Is Impracticable {/* #when-retrospective-application-is-impracticable */}
 
-Retrospective application is required unless it is **impracticable**, and ASC 250 allows that conclusion in only three situations: the entity cannot apply the new principle after making every reasonable effort to do so; applying it would require assumptions about management's intent in a prior period that cannot be independently substantiated; or it would require significant estimates of prior-period amounts, and information about conditions that existed then cannot be objectively separated from information that became available later. Cost or inconvenience alone is not enough.
+Retrospective application is required unless it is **impracticable**, and U.S. GAAP allows that conclusion in only three situations: the entity cannot apply the new principle after making every reasonable effort to do so; applying it would require assumptions about management's intent in a prior period that cannot be independently substantiated; or it would require significant estimates of prior-period amounts, and information about conditions that existed then cannot be objectively separated from information that became available later. Cost or inconvenience alone is not enough.
 
 <Picture name="lost-records" />
 

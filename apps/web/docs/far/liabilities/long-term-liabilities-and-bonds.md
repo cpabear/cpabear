@@ -363,7 +363,7 @@ Dr. Debt issue costs[cl]       12,000
 
 The bonds' net carrying amount is then \$449,391 (\$461,391 - \$12,000). The effective rate becomes the rate that discounts the bond payments to that amount, about 5.332% per half-year instead of 5%, so first-period interest expense is \$23,962 (\$449,391 × 5.332%) rather than the \$23,070 computed below, with \$3,962 of combined discount and issue-cost amortization raising the carrying amount to \$453,353. To keep the numbers simple, the rest of the Grizzly example ignores issue costs.
 
-**Line-of-credit exception (ASU 2015-15).** Upfront fees paid to establish a revolving line of credit often arise before any funds are drawn, leaving no debt balance to offset. Under ASU 2015-15 (ASC 835-30-45-3), an entity may present debt issue costs for line-of-credit arrangements as an **asset** and amortize them ratably over the term of the arrangement, regardless of whether there are any outstanding borrowings.
+**Line-of-credit exception.** Upfront fees paid to establish a revolving line of credit often arise before any funds are drawn, leaving no debt balance to offset. Under U.S. GAAP, an entity may present debt issue costs for line-of-credit arrangements as an **asset** and amortize them ratably over the term of the arrangement, regardless of whether there are any outstanding borrowings.
 
 <RealExample logos="apple" title="A bond discount, and the banks' fee">
 
@@ -703,9 +703,9 @@ Bear Co. has violated the interest coverage covenant. A violation matters for cl
 
 Three related classification rules are frequently tested alongside those two exceptions:
 
-- **Subsequent 12-month compliance test (with a waiver).** If a debt agreement requires periodic covenant testing during the next 12 months (for example, quarterly measurement dates), obtaining a waiver for the year-end violation is not enough by itself. Under ASC 470-10-45-11, the debt remains noncurrent only if it is **probable** that the borrower will satisfy the covenant at the future measurement dates within the next 12 months (or the waiver covers those future dates as well). If another breach within the next 12 months is probable and unwaived, the debt is classified as current.
-- **Post-balance-sheet-date covenant breach.** If the borrower is in compliance at the balance sheet date and violates a covenant only **after** year-end (before the financial statements are issued), the breach is a **nonrecognized subsequent event** (ASC 470-10-45-11 and ASC 855). The debt remains **noncurrent** on the year-end balance sheet, with footnote disclosure of the subsequent violation and its expected impact.
-- **Subjective acceleration clauses (ASC 470-10-45-2).** Some long-term debt agreements permit the lender to accelerate repayment based on a subjective judgment, such as a "material adverse change" in the borrower's business, rather than an objective ratio test. Classification depends on the likelihood that the lender will exercise the clause:
+- **Subsequent 12-month compliance test (with a waiver).** If a debt agreement requires periodic covenant testing during the next 12 months (for example, quarterly measurement dates), obtaining a waiver for the year-end violation is not enough by itself. Under U.S. GAAP, the debt remains noncurrent only if it is **probable** that the borrower will satisfy the covenant at the future measurement dates within the next 12 months (or the waiver covers those future dates as well). If another breach within the next 12 months is probable and unwaived, the debt is classified as current.
+- **Post-balance-sheet-date covenant breach.** If the borrower is in compliance at the balance sheet date and violates a covenant only **after** year-end (before the financial statements are issued), the breach is a **nonrecognized subsequent event**. The debt remains **noncurrent** on the year-end balance sheet, with footnote disclosure of the subsequent violation and its expected impact.
+- **Subjective acceleration clauses.** Some long-term debt agreements permit the lender to accelerate repayment based on a subjective judgment, such as a "material adverse change" in the borrower's business, rather than an objective ratio test. Classification depends on the likelihood that the lender will exercise the clause:
   - **Remote:** classify the debt as **noncurrent**; no disclosure of the clause is required.
   - **Reasonably possible:** classify the debt as **noncurrent** and **disclose** the clause and circumstances in the notes.
   - **Probable:** reclassify the debt as a **current liability**.
@@ -782,7 +782,7 @@ fork
 
 <Picture name="melted" />
 
-A **troubled debt restructuring (TDR)** occurs when the creditor, because of the debtor's **financial difficulty**, grants a **concession** it would not otherwise consider. Both elements are required. Signs of financial difficulty include a current or probable default, bankruptcy proceedings, substantial doubt about the debtor's ability to continue as a going concern, and an inability to obtain funds elsewhere at market rates. A concession exists when the debtor's effective borrowing rate on the restructured debt is **lower** than the effective rate on the old debt. The debtor accounts for a TDR under ASC 470-60, and the method depends on how the debt is settled or changed.
+A **troubled debt restructuring (TDR)** occurs when the creditor, because of the debtor's **financial difficulty**, grants a **concession** it would not otherwise consider. Both elements are required. Signs of financial difficulty include a current or probable default, bankruptcy proceedings, substantial doubt about the debtor's ability to continue as a going concern, and an inability to obtain funds elsewhere at market rates. A concession exists when the debtor's effective borrowing rate on the restructured debt is **lower** than the effective rate on the old debt. The debtor follows troubled debt restructuring rules, and the method depends on how the debt is settled or changed.
 
 <MultipleChoice id="MCQ-FAR-00431">
 
@@ -876,7 +876,7 @@ stack max=550000 The debt on Sloth's books: $550,000
 - (hatch) 110000 $110,000 ;; Never to be paid: // __the gain__
 ```
 
-Creditors no longer apply separate TDR accounting. ASU 2022-02 eliminated the creditor TDR recognition and measurement guidance for entities that apply the current expected credit loss (CECL) model in ASC 326. A creditor now accounts for the change under the general loan modification guidance and measures credit losses under CECL. The rules above are for the **debtor**.
+Creditors no longer apply separate TDR accounting. U.S. GAAP eliminated separate creditor TDR recognition and measurement guidance for entities that apply the current expected credit loss (CECL) model. A creditor now accounts for the change under the general loan modification guidance and measures credit losses under CECL. The rules above are for the **debtor**.
 
 <MultipleChoice id="MCQ-FAR-00433">
 
@@ -951,7 +951,7 @@ Dr. Interest payable[l] 90,000
 
 ### Modification or Extinguishment {/* #modification-or-extinguishment */}
 
-If the change is not a TDR, ASC 470-50 asks whether the new terms are **substantially different** from the old ones. They are if the present value of the cash flows under the new terms differs by **at least 10%** from the present value of the remaining cash flows under the original terms, with both discounted at the **original effective interest rate**.
+If the change is not a TDR, debt modification and extinguishment rules ask whether the new terms are **substantially different** from the old ones. They are if the present value of the cash flows under the new terms differs by **at least 10%** from the present value of the remaining cash flows under the original terms, with both discounted at the **original effective interest rate**.
 
 | | Extinguishment (difference of 10% or more) | Modification (difference under 10%) |
 |---|---|---|
@@ -1118,7 +1118,7 @@ Dr. Premium on bonds payable[l] 9,000
 
 ### In-Substance Defeasance {/* #in-substance-defeasance */}
 
-A liability comes off the balance sheet only when it is **extinguished**, and ASC 405-20 recognizes two ways that can happen: the debtor pays the creditor and is relieved of the obligation, or the debtor is legally released from being the primary obligor, by the creditor or by a court. Buying back its own bonds counts as paying the creditor, even if the debtor holds them as treasury bonds rather than canceling them.
+A liability comes off the balance sheet only when it is **extinguished**, and U.S. GAAP recognizes two ways that can happen: the debtor pays the creditor and is relieved of the obligation, or the debtor is legally released from being the primary obligor, by the creditor or by a court. Buying back its own bonds counts as paying the creditor, even if the debtor holds them as treasury bonds rather than canceling them.
 
 <Picture name="locked-box" />
 
@@ -1175,7 +1175,7 @@ Dr. Induced conversion expense[x]   300,000
     Cr. Additional paid-in capital[e]    1,255,000
 ```
 
-ASU 2024-04, eligible for testing since January 1, 2026, clarifies which settlements qualify. A settlement is accounted for as an induced conversion only if the offer gives the holder at least the consideration, in form and amount, issuable under the existing conversion privileges, tested on the date the holder accepts. If the conversion terms were changed within the past year in a modification that was not accounted for as an extinguishment, the comparison uses the terms that existed one year earlier. The guidance also applies to debt with cash conversion features and to debt that is not currently convertible, as long as the conversion feature was substantive both when the debt was issued and when the offer is accepted. A settlement that fails the test is accounted for as a debt extinguishment.
+U.S. GAAP clarifies which settlements qualify as induced conversions. A settlement is accounted for as an induced conversion only if the offer gives the holder at least the consideration, in form and amount, issuable under the existing conversion privileges, tested on the date the holder accepts. If the conversion terms were changed within the past year in a modification that was not accounted for as an extinguishment, the comparison uses the terms that existed one year earlier. The guidance also applies to debt with cash conversion features and to debt that is not currently convertible, as long as the conversion feature was substantive both when the debt was issued and when the offer is accepted. A settlement that fails the test is accounted for as a debt extinguishment.
 
 <MultipleChoice id="MCQ-FAR-00440">
 

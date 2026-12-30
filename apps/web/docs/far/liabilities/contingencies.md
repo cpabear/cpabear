@@ -7,7 +7,7 @@ description: "Loss and gain contingencies: probable, reasonably possible, or rem
 
 <Picture name="gavel" />
 
-On any balance sheet date, some outcomes are still open. A customer injured by a product has sued, a regulator is looking at an old plant site, and the company has guaranteed a dealer's bank loan. None of these is an ordinary payable with a fixed amount and due date, yet each can cost real money. Accounting Standards Codification (ASC) 450 sorts these uncertain situations by how likely a loss or gain is, and ASC 460 fills in the details for guarantees. Mistakes in either direction matter. An unrecorded probable loss overstates income, and so does a recorded gain that never arrives.
+On any balance sheet date, some outcomes are still open. A customer injured by a product has sued, a regulator is looking at an old plant site, and the company has guaranteed a dealer's bank loan. None of these is an ordinary payable with a fixed amount and due date, yet each can cost real money. Contingency accounting rules sort these uncertain situations by how likely a loss or gain is, and guarantee accounting rules fill in the details for guarantees. Mistakes in either direction matter. An unrecorded probable loss overstates income, and so does a recorded gain that never arrives.
 
 The FAR blueprint tests this area at three skill levels, and this page takes up the first two as they apply to contingencies. At **Remembering and Understanding**: "Recall the recognition and disclosure criteria used to identify commitments and contingencies." At **Application**: "Calculate amounts of contingencies and prepare journal entries." The **Analysis** task, reviewing supporting documentation to decide whether a commitment or contingency needs recognition or disclosure, is worked in [Commitments and Warranties](./commitments-and-warranties.md), along with commitments, warranties, and premiums.
 
@@ -19,7 +19,7 @@ This page starts with the rules: what a contingency is, the three likelihood cat
 
 <Picture name="kettle-repair" />
 
-A **contingency** is an existing condition, situation, or set of circumstances involving uncertainty about a possible **gain** or **loss**. The uncertainty is resolved when one or more future events occur or fail to occur (ASC 450). The key point is that the **condition already exists** at the balance sheet date. A lawsuit has been filed, a product has been sold with a warranty, a loan has been guaranteed. Only the **outcome** is uncertain.
+A **contingency** is an existing condition, situation, or set of circumstances involving uncertainty about a possible **gain** or **loss**. The uncertainty is resolved when one or more future events occur or fail to occur. The key point is that the **condition already exists** at the balance sheet date. A lawsuit has been filed, a product has been sold with a warranty, a loan has been guaranteed. Only the **outcome** is uncertain.
 
 Typical loss contingencies are pending or threatened litigation, actual or possible claims and assessments, obligations for product warranties and defects, guarantees of the debts of others, and the threat that a foreign government will expropriate the entity's assets. Not every estimate is a contingency, though. Depreciation uses an estimated useful life, but there is nothing uncertain about the asset wearing out; the estimate only allocates a known cost. Amounts owed for services already received, such as utilities or advertising billed after year-end, are present obligations even when their amounts are estimated, so they are ordinary accrued liabilities. And a general business risk, such as a possible recession, is not a contingency at all, because no condition exists yet (see [What the Notes Disclose](#what-the-notes-disclose)).
 
@@ -48,9 +48,9 @@ Bear Co. is preparing its financial statements for the year ended December 31, Y
 - The estimated useful life of Bear's new fleet of delivery trucks
   > Depreciation involves an estimate, but the trucks' eventual wearing out is not uncertain. An estimate used to allocate a known cost is not a contingency.
 - December utility costs that Bear estimates from meter readings
-  > Amounts owed for services already received are present obligations, even when estimated. Bear accrues them as ordinary liabilities, not under ASC 450.
+  > Amounts owed for services already received are present obligations, even when estimated. Bear accrues them as ordinary liabilities, not as contingencies.
 - A possible increase next year in tariffs on parts that Bear imports
-  > This is a general business risk. No condition exists at year-end that could cause a loss, so it is neither accrued nor disclosed under ASC 450.
+  > This is a general business risk. No condition exists at year-end that could cause a loss, so it is neither accrued nor disclosed under contingency accounting rules.
 
 A contingency is an existing condition involving uncertainty about a possible gain or loss that will be resolved when a future event occurs or fails to occur. The expropriation threat fits: the threat exists now, and only the outcome is uncertain. Estimates used in ordinary accounting, such as useful lives and accruals for services received, are not contingencies, and neither are general business risks.
 
@@ -117,13 +117,13 @@ In accounting for contingencies, which of the following describes a future event
 - The loss has occurred, but its amount cannot be reasonably estimated
   > This describes a measurement problem, not a likelihood. A loss that has occurred is probable; because it cannot be estimated, it is disclosed rather than accrued.
 
-ASC 450 sorts future events into three categories: probable (likely to occur), reasonably possible (more than remote but less than likely), and remote (the chance is slight). For losses, probable and estimable means accrual, reasonably possible means disclosure, and remote generally means neither. Whether an amount can be estimated is a separate question that matters once a loss is probable.
+Contingency accounting rules sort future events into three categories: probable (likely to occur), reasonably possible (more than remote but less than likely), and remote (the chance is slight). For losses, probable and estimable means accrual, reasonably possible means disclosure, and remote generally means neither. Whether an amount can be estimated is a separate question that matters once a loss is probable.
 
 </MultipleChoice>
 
 ### Probable Compared With Other Thresholds {/* #probable-compared-with-other-thresholds */}
 
-"Probable" is not the only likelihood test in U.S. GAAP, and candidates often mix it up with its neighbors. ASC 450 defines probable as "likely to occur" and puts no percentage on it. Other topics use different words on purpose, and the word in each standard decides which test applies:
+"Probable" is not the only likelihood test in U.S. GAAP, and candidates often mix it up with its neighbors. Contingency accounting rules define probable as "likely to occur" and put no percentage on it. Other topics use different words on purpose, and the word in each standard decides which test applies:
 
 | Threshold | Meaning | Where FAR uses it |
 |---|---|---|
@@ -133,22 +133,22 @@ ASC 450 sorts future events into three categories: probable (likely to occur), r
 
 <Picture name="lawyer" />
 
-More likely than not is a lower bar than probable, so an outcome can be more likely than not without being probable. Suppose Bear Co.'s counsel thinks a loss on a lawsuit is somewhat more likely than not but stops short of calling it probable. Bear discloses the suit as a reasonably possible loss and accrues nothing. If Bear reached the same judgment about whether a \$100,000 deferred tax asset will go unrealized, it would record a valuation allowance, because ASC 740 asks only whether that outcome is more likely than not. Same judgment, different standard, different answer.
+More likely than not is a lower bar than probable, so an outcome can be more likely than not without being probable. Suppose Bear Co.'s counsel thinks a loss on a lawsuit is somewhat more likely than not but stops short of calling it probable. Bear discloses the suit as a reasonably possible loss and accrues nothing. If Bear reached the same judgment about whether a \$100,000 deferred tax asset will go unrealized, it would record a valuation allowance, because income tax accounting rules ask only whether that outcome is more likely than not. Same judgment, different standard, different answer.
 
 <MultipleChoice id="MCQ-FAR-00357">
 
 Bear Co. applies several likelihood thresholds in preparing its December 31, Year 1, financial statements. Which of the following does Bear evaluate using a "more likely than not" threshold rather than "probable"?
 
 - The accrual of a loss on a pending product lawsuit
-  > A loss contingency is accrued only when the loss is probable and can be reasonably estimated. ASC 450 uses probable, a higher bar than more likely than not.
+  > A loss contingency is accrued only when the loss is probable and can be reasonably estimated. Contingency accounting rules use probable, a higher bar than more likely than not.
 - The classification of a plant as held for sale
-  > A long-lived asset is classified as held for sale only when, among other criteria, its sale is probable within one year. That is the same word ASC 450 uses, not the lower tax threshold.
+  > A long-lived asset is classified as held for sale only when, among other criteria, its sale is probable within one year. That is the same threshold used for contingencies, not the lower tax threshold.
 - The receivable for an expected insurance recovery
   > A recovery of a recognized loss is recorded as a separate asset only when it is probable, the same threshold used for the loss itself.
 - [o] The valuation allowance for a deferred tax asset
-  > ASC 740 requires a valuation allowance when it is more likely than not, a likelihood of more than 50%, that some or all of a deferred tax asset will not be realized.
+  > Income tax accounting rules require a valuation allowance when it is more likely than not, a likelihood of more than 50%, that some or all of a deferred tax asset will not be realized.
 
-Probable means likely to occur. ASC 450 uses it for accruing loss contingencies and for recognizing recoveries, and the held-for-sale criteria use it for the expected sale. ASC 740 uses the lower more-likely-than-not threshold, a likelihood of more than 50%, for valuation allowances and uncertain tax positions, and lessees use reasonably certain for options. Of the four items, only the valuation allowance turns on more likely than not.
+Probable means likely to occur. Contingency accounting rules use it for accruing loss contingencies and for recognizing recoveries, and the held-for-sale criteria use it for the expected sale. Income tax accounting rules use the lower more-likely-than-not threshold, a likelihood of more than 50%, for valuation allowances and uncertain tax positions, and lessees use reasonably certain for options. Of the four items, only the valuation allowance turns on more likely than not.
 
 </MultipleChoice>
 
@@ -289,7 +289,7 @@ The note cannot wait until a matter is settled. From late 2014, the Justice Depa
 
 <Picture name="rainy-park" />
 
-**General or unspecified business risks** are not contingencies. A possible recession, a tariff increase, or the chance of a future fire creates no present obligation, so it is neither accrued nor disclosed under ASC 450. A board that wants to signal such a risk may **appropriate retained earnings**, but the appropriation stays in equity, and no cost or loss may ever be charged against it.
+**General or unspecified business risks** are not contingencies. A possible recession, a tariff increase, or the chance of a future fire creates no present obligation, so it is neither accrued nor disclosed under contingency accounting rules. A board that wants to signal such a risk may **appropriate retained earnings**, but the appropriation stays in equity, and no cost or loss may ever be charged against it.
 
 <MultipleChoice id="MCQ-FAR-00362">
 
@@ -304,7 +304,7 @@ Bear Co.'s board is concerned that a recession next year could cut sales, and it
 - [o] Appropriate \$1,000,000 of retained earnings within equity
   > An appropriation moves part of retained earnings into a separate equity account to signal the board's concern. It does not affect income or liabilities.
 
-General or unspecified business risks are not contingencies, so ASC 450 permits no accrual and requires no disclosure for them. A board that wants the risk visible may appropriate retained earnings: debit retained earnings and credit retained earnings appropriated, both within equity. When losses do occur, they are charged to income, and the appropriation is later returned to unappropriated retained earnings.
+General or unspecified business risks are not contingencies, so U.S. GAAP permits no accrual and requires no disclosure for them. A board that wants the risk visible may appropriate retained earnings: debit retained earnings and credit retained earnings appropriated, both within equity. When losses do occur, they are charged to income, and the appropriation is later returned to unappropriated retained earnings.
 
 </MultipleChoice>
 
@@ -657,7 +657,7 @@ Polar Co. issued its Year 1 financial statements on March 1, Year 2, with a \$30
 - The settlement amount was above the top of counsel's year-end range
   > A settlement outside the range is still new information that arose after the statements were issued. The accrual was the best estimate then available, so the difference is a change in estimate.
 - The accrual was the minimum of a range with no better estimate in it
-  > Accruing the minimum when no amount in the range is a better estimate is what ASC 450 requires. A higher settlement later is a change in estimate.
+  > Accruing the minimum when no amount in the range is a better estimate is what U.S. GAAP requires. A higher settlement later is a change in estimate.
 - The suit settled after a witness changed testimony in July, Year 2
   > A witness's new testimony in Year 2 is new information. The difference is recognized in Year 2, the period of the settlement.
 
@@ -669,7 +669,7 @@ When a matter settles after the statements are issued for an amount different fr
 
 <Picture name="farm-well" />
 
-Contaminated soil and groundwater are among the most common loss contingencies, and ASC 410-30 applies the ASC 450 rules to them with a few refinements. A company accrues a remediation liability when a loss is probable and can be reasonably estimated. When a claim has been asserted, or is probable of assertion, and the company is associated with the site (it owned or operated the site, or sent or carried hazardous waste there), an unfavorable outcome is presumed to be probable. Being named a potentially responsible party (PRP) for such a site usually settles the question. The estimate often starts as a range and narrows as studies progress, and the best estimate, or the minimum when no amount is better, is accrued as usual.
+Contaminated soil and groundwater are among the most common loss contingencies, and environmental remediation rules apply the general loss contingency framework to them with a few refinements. A company accrues a remediation liability when a loss is probable and can be reasonably estimated. When a claim has been asserted, or is probable of assertion, and the company is associated with the site (it owned or operated the site, or sent or carried hazardous waste there), an unfavorable outcome is presumed to be probable. Being named a potentially responsible party (PRP) for such a site usually settles the question. The estimate often starts as a range and narrows as studies progress, and the best estimate, or the minimum when no amount is better, is accrued as usual.
 
 Three measurement points are specific to cleanups. First, PRPs are usually jointly and severally liable, so the government could collect the whole cost from any one of them. Each accrues its allocable share, plus its share of any amount that other PRPs or the government will not pay, for example because a PRP is insolvent. Second, the estimate includes the incremental direct costs of the remediation (outside engineers and consultants, contractors, government oversight, and post-remediation monitoring the plan requires) and the compensation of employees expected to spend a significant amount of time directly on it. Third, the accrual is not discounted unless the amount and timing of the payments are fixed or reliably determinable, and a probable recovery from an insurer or another party is a separate asset.
 
@@ -967,7 +967,7 @@ A guarantee is a promise to pay someone else's obligation if that party does not
 
 <Picture name="signing" />
 
-**Recognition at inception.** ASC 460 requires the guarantor to recognize a liability at the start of the guarantee for the **fair value** of its stand-ready obligation, even when payment is remote. When the guarantee is issued for a fee in a standalone, arm's-length transaction with an unrelated party, the fee is used as the fair value. The liability is then reduced, with a credit to income, as the guarantor is released from risk, usually by systematic amortization over the term. The contingent part, the chance of actually paying, is accounted for separately: under the credit loss rules of ASC 326 for a guarantee of a loan, and under the loss contingency rules for other guarantees.
+**Recognition at inception.** Guarantee accounting rules require the guarantor to recognize a liability at the start of the guarantee for the **fair value** of its stand-ready obligation, even when payment is remote. When the guarantee is issued for a fee in a standalone, arm's-length transaction with an unrelated party, the fee is used as the fair value. The liability is then reduced, with a credit to income, as the guarantor is released from risk, usually by systematic amortization over the term. The contingent part, the chance of actually paying, is accounted for separately: under the CECL credit loss rules for a guarantee of a loan, and under the loss contingency rules for other guarantees.
 
 Bear Co. guarantees a \$900,000, three-year bank loan of an unrelated distributor and receives a \$27,000 fee:
 
@@ -979,7 +979,7 @@ Dr. Cash[a] 27,000
 
 Each year Bear Co. reduces the liability by \$9,000 (debit guarantee liability, credit guarantee fee income), and it discloses the \$900,000 maximum potential payment.
 
-**Dual-liability mechanics under ASC 460 and CECL (ASC 326).** For a financial guarantee in the scope of ASC 326 (a guarantee of a debt instrument not carried at fair value through net income), the guarantor measures and accounts for the two components **separately** rather than combining them into a single liability. At inception, the guarantor recognizes the **ASC 460 noncontingent stand-ready liability** at fair value (here, \$27,000) and **also** separately assesses and recognizes an **ASC 326 (CECL) contingent credit-loss liability** for lifetime expected credit losses over the contractual period of the guarantee. Suppose at inception Bear Co. estimates lifetime expected credit losses of \$4,500 on the \$900,000 loan; in addition to the \$27,000 stand-ready liability above, Bear separately records:
+**Dual-liability mechanics under guarantee rules and CECL.** For a financial guarantee in the scope of CECL (a guarantee of a debt instrument not carried at fair value through net income), the guarantor measures and accounts for the two components **separately** rather than combining them into a single liability. At inception, the guarantor recognizes the **noncontingent stand-ready liability** at fair value (here, \$27,000) and **also** separately assesses and recognizes a **CECL contingent credit-loss liability** for lifetime expected credit losses over the contractual period of the guarantee. Suppose at inception Bear Co. estimates lifetime expected credit losses of \$4,500 on the \$900,000 loan; in addition to the \$27,000 stand-ready liability above, Bear separately records:
 
 ```journal
 At inception
@@ -987,7 +987,7 @@ Dr. Credit loss expense[x] 4,500
     Cr. Liability for credit losses on guarantees[l] 4,500
 ```
 
-The ASC 460 stand-ready liability is amortized to income as Bear is released from risk, while the ASC 326 credit-loss liability is remeasured each reporting period through credit loss expense as expected credit losses change. (For guarantees outside ASC 326, such as performance guarantees, the contingent obligation instead follows ASC 450 and is recognized only when a loss is probable and reasonably estimable.)
+The stand-ready liability is amortized to income as Bear is released from risk, while the CECL credit-loss liability is remeasured each reporting period through credit loss expense as expected credit losses change. (For guarantees outside CECL, such as performance guarantees, the contingent obligation instead follows loss contingency rules and is recognized only when a loss is probable and reasonably estimable.)
 
 <RealExample logos="ford" title="The most it could pay, and what is on the books">
 
@@ -995,7 +995,7 @@ The two numbers can be very far apart. At December 31, 2025, the most that Ford 
 
 </RealExample>
 
-**Exceptions to recognition, not to disclosure.** In **standalone** financial statements, a parent's guarantee of its subsidiary's debt, a subsidiary's guarantee of its parent's debt, and guarantees between companies under common control are excepted from ASC 460's recognition requirement, though they must still be disclosed. (In consolidated financial statements, intercompany guarantees between a parent and its consolidated subsidiary are eliminated.) Product warranties are a kind of guarantee too, but they follow the warranty rules in [Commitments and Warranties](./commitments-and-warranties.md#warranties).
+**Exceptions to recognition, not to disclosure.** In **standalone** financial statements, a parent's guarantee of its subsidiary's debt, a subsidiary's guarantee of its parent's debt, and guarantees between companies under common control are excepted from the initial recognition requirement, though they must still be disclosed. (In consolidated financial statements, intercompany guarantees between a parent and its consolidated subsidiary are eliminated.) Product warranties are a kind of guarantee too, but they follow the warranty rules in [Commitments and Warranties](./commitments-and-warranties.md#warranties).
 
 <MultipleChoice id="MCQ-FAR-00374">
 
@@ -1264,7 +1264,7 @@ The decision framework ends in "no entry or disclosure" for a remote loss, with 
 | Loss remote | No | No, except guarantees |
 | Unasserted claim | Only if assertion and loss are both probable, and estimable | If assertion is probable and loss at least reasonably possible |
 | Insurance or other recovery | Separate asset when probable, up to the loss | Reported gross |
-| Guarantee of another's debt | Stand-ready liability at fair value (ASC 460) plus separate CECL credit-loss liability (ASC 326) for financial guarantees; recognition exception in standalone statements for parent-subsidiary and common-control guarantees | Always: nature, term, maximum payments, carrying amount |
+| Guarantee of another's debt | Stand-ready liability at fair value plus separate CECL credit-loss liability for financial guarantees; recognition exception in standalone statements for parent-subsidiary and common-control guarantees | Always: nature, term, maximum payments, carrying amount |
 | Gain contingency | No, until realized | May disclose, without misleading |
 | General business risk | No | No |
 | Loss event after year-end | No | Yes, if omission would mislead |
@@ -1299,7 +1299,7 @@ The decision framework ends in "no entry or disclosure" for a remote loss, with 
 
 2. **Neither.** For an unasserted claim, the first question is whether assertion is probable. It is not, so nothing is accrued or disclosed, even though a claim would probably succeed.
 
-3. **No liability**: a parent's guarantee of its subsidiary's debt is excepted from ASC 460's recognition rule. Panda still **discloses** the guarantee, including its nature and term and the \$5,000,000 maximum potential payment, even though default is remote.
+3. **No liability**: a parent's guarantee of its subsidiary's debt is excepted from the guarantee recognition rule. Panda still **discloses** the guarantee, including its nature and term and the \$5,000,000 maximum potential payment, even though default is remote.
 
 4. **Not recognized** in the December 31 statements. At year-end the gain was a contingency, and gains are recognized only when realized, here in February. Polar discloses the settlement as a subsequent event and records the \$400,000 gain in the new year.
 

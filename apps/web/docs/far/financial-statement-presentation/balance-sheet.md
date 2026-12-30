@@ -68,7 +68,7 @@ The dividing line between current and noncurrent is one year from the balance sh
 
 ## Assets {/* #assets */}
 
-An asset is "a present right of an entity to an economic benefit" (Concepts Statement No. 8, Chapter 4).
+Under the FASB Conceptual Framework, an asset is "a present right of an entity to an economic benefit."
 
 ### Current Assets {/* #current-assets */}
 
@@ -268,7 +268,7 @@ Finite-lived intangible assets, such as patents, copyrights, and customer lists,
 
 ## Liabilities {/* #liabilities */}
 
-A liability is "a present obligation of an entity to transfer an economic benefit" (Concepts Statement No. 8, Chapter 4).
+Under the FASB Conceptual Framework, a liability is "a present obligation of an entity to transfer an economic benefit."
 
 ### Current Liabilities {/* #current-liabilities */}
 
@@ -289,7 +289,7 @@ Two classification rules for debt come up often.
 
 <Picture name="note-swap" />
 
-**Short-term debt expected to be refinanced.** A short-term obligation is classified as **current** unless the entity intends to refinance it on a long-term basis **and** demonstrates the ability to do so before the financial statements are issued (or available to be issued). Under ASC 470-10, it demonstrates that ability either by actually refinancing the obligation on a long-term basis after the balance sheet date, or by entering into a qualifying financing agreement that clearly permits long-term refinancing.
+**Short-term debt expected to be refinanced.** A short-term obligation is classified as **current** unless the entity intends to refinance it on a long-term basis **and** demonstrates the ability to do so before the financial statements are issued (or available to be issued). Under GAAP, it demonstrates that ability either by actually refinancing the obligation on a long-term basis after the balance sheet date, or by entering into a qualifying financing agreement that clearly permits long-term refinancing.
 
 Panda Industries, for example, owes \$100,000 on a note due February 15, Year 3. On February 1, it issues \$75,000 of five-year notes, and on February 15 it uses that money and \$25,000 of its own cash to pay the old note. It issues its Year 2 statements on March 10. In its December 31, Year 2, balance sheet, \$75,000 of the old note is noncurrent, and only the \$25,000 that it paid from its own cash is current:
 
@@ -678,7 +678,7 @@ Polar nets the two First Bank accounts, \$50,000 - \$8,000 = \$42,000, and repor
 
 <Picture name="two-debts" />
 
-Assets and liabilities are normally reported gross. Netting them would hide both the company's resources and its obligations, so a receivable from one party is never subtracted from a payable to another, and even amounts owed to and by the same party stay gross unless a **right of setoff** exists. Under ASC 210-20, a right of setoff exists only when all four of these conditions are met:
+Assets and liabilities are normally reported gross. Netting them would hide both the company's resources and its obligations, so a receivable from one party is never subtracted from a payable to another, and even amounts owed to and by the same party stay gross unless a **right of setoff** exists. Under GAAP, a right of setoff exists only when all four of these conditions are met:
 
 1. Each of the two parties owes the other determinable amounts.
 2. The reporting entity has the right to set off the amount it owes against the amount owed to it.
@@ -894,7 +894,7 @@ Dr. Investment in land[a] 90,000
 Cr. Land[a] 90,000
 ```
 
-Both lines are noncurrent, so the current ratio stays at 2.15. Had the lot met the held-for-sale criteria, it would have to be shown on a line of its own (ASC 360-10-45-14). The standard does not say whether that line is current. In practice, it generally is when the sale is probable and the proceeds will be collected within one year, unless they will soon be used to pay off long-term debt, since cash set aside for that is not a current asset either.
+Both lines are noncurrent, so the current ratio stays at 2.15. Had the lot met the held-for-sale criteria, it would have to be shown on a line of its own. GAAP does not say whether that line is current. In practice, it generally is when the sale is probable and the proceeds will be collected within one year, unless they will soon be used to pay off long-term debt, since cash set aside for that is not a current asset either.
 
 <MultipleChoice id="MCQ-FAR-01560">
 

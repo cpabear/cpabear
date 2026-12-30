@@ -144,7 +144,7 @@ stack max=500000 Operating income: $110,000
 - green 71400 $71,400 ;; Net income
 ```
 
-Not every gain or loss is nonoperating, though. A gain or loss on the sale of property, plant, and equipment, and an impairment loss on an asset held for use, must be included in operating income whenever the statement presents that subtotal (ASC 360-10-45-4 and 45-5). The usual other revenues, gains, expenses, and losses are interest, dividends, and gains and losses on investments. Bear Co.'s [income statements](./sample-financial-statements.md#income-statements) in the Sample Financial Statements chapter show a complete multiple-step statement for two years, with the gain on a sale of equipment in operating income and earnings per share at the bottom.
+Not every gain or loss is nonoperating, though. A gain or loss on the sale of property, plant, and equipment, and an impairment loss on an asset held for use, must be included in operating income whenever the statement presents that subtotal. The usual other revenues, gains, expenses, and losses are interest, dividends, and gains and losses on investments. Bear Co.'s [income statements](./sample-financial-statements.md#income-statements) in the Sample Financial Statements chapter show a complete multiple-step statement for two years, with the gain on a sale of equipment in operating income and earnings per share at the bottom.
 
 <RealExample logos="exxonmobil, lululemon" title="One single-step statement, and one multiple-step">
 
@@ -236,7 +236,7 @@ What amount should Grizzly report as operating income in its Year 2 multiple-ste
 | Dividend revenue | 8,000 |
 | **Income before income taxes** | **\$213,000** |
 
-ASC 360 requires gains and losses on the sale of property, plant, and equipment, and impairment losses on assets held for use, to be included in operating income whenever that subtotal is presented. Interest and dividends are nonoperating.
+GAAP requires gains and losses on the sale of property, plant, and equipment, and impairment losses on assets held for use, to be included in operating income whenever that subtotal is presented. Interest and dividends are nonoperating.
 
 </MultipleChoice>
 
@@ -679,16 +679,16 @@ Income from operations is \$800,000 - \$700,000 - \$30,000 = \$70,000, and addin
 
 Two additional presentation rules apply when a component qualifies as a discontinued operation:
 
-- **Balance sheet presentation (ASC 205-20-45-10):** When a discontinued component is classified as held for sale at the balance sheet date, the assets and liabilities of the disposal group are presented **separately** in the asset and liability sections of the balance sheet (for example, "Assets of discontinued operations" and "Liabilities of discontinued operations"). They are **never netted** into a single line item. Prior-period balance sheets presented comparatively also reclassify those assets and liabilities separately, and the major classes of assets and liabilities are disclosed either on the face of the balance sheet or in the notes.
-- **Earnings per share (ASC 260-10-45-3):** An entity required to report earnings per share (EPS) that reports discontinued operations must present per-share amounts for **income from continuing operations** and **net income** on the face of the income statement, and must present per-share amounts for **discontinued operations** either on the face of the income statement or in the notes (see [Earnings Per Share (EPS)](/textbook/far/specialized-reporting/public-company-reporting#earnings-per-share-eps)).
+- **Balance sheet presentation:** When a discontinued component is classified as held for sale at the balance sheet date, the assets and liabilities of the disposal group are presented **separately** in the asset and liability sections of the balance sheet (for example, "Assets of discontinued operations" and "Liabilities of discontinued operations"). They are **never netted** into a single line item. Prior-period balance sheets presented comparatively also reclassify those assets and liabilities separately, and the major classes of assets and liabilities are disclosed either on the face of the balance sheet or in the notes.
+- **Earnings per share:** An entity required to report earnings per share (EPS) that reports discontinued operations must present per-share amounts for **income from continuing operations** and **net income** on the face of the income statement, and must present per-share amounts for **discontinued operations** either on the face of the income statement or in the notes (see [Earnings Per Share (EPS)](/textbook/far/specialized-reporting/public-company-reporting#earnings-per-share-eps)).
 
 ---
 
-## Expense Disaggregation Disclosures (ASU 2024-03) {/* #expense-disaggregation-disclosures-asu-2024-03 */}
+## Expense Disaggregation Disclosures {/* #expense-disaggregation-disclosures-asu-2024-03 */}
 
 <Picture name="notes" />
 
-Most companies present expenses on the face of the income statement **by function**, in captions such as cost of sales and selling, general, and administrative expenses. Investors have long asked what is inside those captions. ASU 2024-03 answers that question in the notes, without changing the face of the statement.
+Most companies present expenses on the face of the income statement **by function**, in captions such as cost of sales and selling, general, and administrative expenses. Investors have long asked what is inside those captions. FASB's expense disaggregation update answers that question in the notes, without changing the face of the statement.
 
 A **public business entity** must disclose, in a tabular note, the amounts of the following that are included in each **relevant expense caption** (any expense caption on the face of the income statement, within continuing operations, that contains one of these categories):
 
@@ -719,7 +719,7 @@ stack max=600000
 - (hatch) 30000 $30,000 ;; Freight and other, described in words
 ```
 
-ASU 2024-03 applies to annual reporting periods beginning after December 15, 2026, and to interim periods within annual reporting periods beginning after December 15, 2027. ASU 2025-01 clarified that wording, so that every public business entity, including one whose fiscal year does not end in December, first applies the disclosures in an annual period. A calendar-year company first includes them in its 2027 annual financial statements and in its quarterly reports in 2028. Under the AICPA's policy on new pronouncements, ASU 2024-03 is eligible for testing starting January 1, 2027, the first calendar quarter after its earliest mandatory effective date. It does not apply to private companies or not-for-profit entities.
+These expense disaggregation requirements apply to annual reporting periods beginning after December 15, 2026, and to interim periods within annual reporting periods beginning after December 15, 2027. A follow-up FASB clarification confirmed that every public business entity, including one whose fiscal year does not end in December, first applies the disclosures in an annual period. A calendar-year company first includes them in its 2027 annual financial statements and in its quarterly reports in 2028. Under the AICPA's policy on new pronouncements, the expense disaggregation disclosures are eligible for testing starting January 1, 2027, the first calendar quarter after their earliest mandatory effective date. They do not apply to private companies or not-for-profit entities.
 
 <MultipleChoice id="MCQ-FAR-00057">
 

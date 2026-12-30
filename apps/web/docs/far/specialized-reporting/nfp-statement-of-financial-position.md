@@ -13,7 +13,7 @@ A not-for-profit's statement of financial position looks like a business balance
 
 ## What the Statement Must Show {/* #what-the-statement-must-show */}
 
-The statement of financial position (ASC 958-210, as amended by ASU 2016-14) gives donors, grantors, creditors, and other readers information about the NFP's **liquidity**, its **financial flexibility**, and the relationship between its assets and liabilities. It focuses on the organization as a whole, so it reports total assets, total liabilities, and **total net assets**, with net assets in two classes:
+The statement of financial position gives donors, grantors, creditors, and other readers information about the NFP's **liquidity**, its **financial flexibility**, and the relationship between its assets and liabilities. It focuses on the organization as a whole, so it reports total assets, total liabilities, and **total net assets**, with net assets in two classes:
 
 - **Net assets without donor restrictions**, including any amounts the governing board has designated for a purpose. A board designation is an internal decision the board can reverse, so it never moves resources into the restricted class. Designations may be shown on the face of the statement or in the notes.
 - **Net assets with donor restrictions**, including purpose restrictions, time restrictions (such as the implied time restriction on a pledge due in a later period), and perpetual endowments. The nature and amounts of the restrictions are disclosed on the face or in the notes.
@@ -38,7 +38,7 @@ stack max=100 The American Heart Association
 
 <Picture name="cash" />
 
-Liquidity shows up in two places. The statement or its notes show how near each asset is to cash and each liability to payment: most NFPs sequence assets and liabilities in that order, and some classify them as current and noncurrent instead. Cash and other assets that donors have limited to long-term purposes, such as an endowment gift, are kept apart from cash available for current use. Then every NFP discloses, in the notes (ASC 958-210-50), qualitative information on how it manages its liquid resources and quantitative information on the financial assets available to meet cash needs for general expenditures within one year of the balance sheet date.
+Liquidity shows up in two places. The statement or its notes show how near each asset is to cash and each liability to payment: most NFPs sequence assets and liabilities in that order, and some classify them as current and noncurrent instead. Cash and other assets that donors have limited to long-term purposes, such as an endowment gift, are kept apart from cash available for current use. Then every NFP discloses, in the notes, qualitative information on how it manages its liquid resources and quantitative information on the financial assets available to meet cash needs for general expenditures within one year of the balance sheet date.
 
 <MultipleChoice id="MCQ-FAR-00749">
 
@@ -53,7 +53,7 @@ Polar University is a nongovernmental, not-for-profit entity. Which of the follo
 - The nature and amount of each type of donor restriction on net assets
   > The nature and amounts of donor restrictions may be presented on the face of the statement or in the notes.
 
-ASC 958-210 requires the statement of financial position to report total assets, total liabilities, and total net assets, and to split net assets into the two classes, with and without donor restrictions. Several other items must be reported but may go either on the face or in the notes: the nature and amounts of donor restrictions, the amounts and purposes of board designations, and information about liquidity, which can come from sequencing, from a current and noncurrent classification, or from the notes.
+U.S. GAAP for not-for-profit entities requires the statement of financial position to report total assets, total liabilities, and total net assets, and to split net assets into the two classes, with and without donor restrictions. Several other items must be reported but may go either on the face or in the notes: the nature and amounts of donor restrictions, the amounts and purposes of board designations, and information about liquidity, which can come from sequencing, from a current and noncurrent classification, or from the notes.
 
 </MultipleChoice>
 
@@ -134,7 +134,7 @@ buckets h=190
 
 ### 1. Discount and Allowance on the Multi-Year Pledge {/* #1-discount-and-allowance-on-the-multi-year-pledge */}
 
-An unconditional promise to give is recognized when it is made. One that will be collected over several years is measured at the present value of the cash the NFP expects to receive (ASC 958-605-30 and ASC 958-310). Grizzly expects to collect 95% of each installment, or \$95,000 a year, so the pledge is worth \$258,704 today (\$95,000 × 2.7232). The receivable stays at its \$300,000 face amount, reduced by a \$15,000 allowance for uncollectible pledges (5% of \$300,000) and a \$26,296 discount (\$285,000 of expected collections less their \$258,704 present value). The bookkeeper chose the right class: the cash arrives in later years and is restricted to the enclosure, so the revenue is with donor restrictions. Only the amount was wrong.
+An unconditional promise to give is recognized when it is made. One that will be collected over several years is measured at the present value of the cash the NFP expects to receive. Grizzly expects to collect 95% of each installment, or \$95,000 a year, so the pledge is worth \$258,704 today (\$95,000 × 2.7232). The receivable stays at its \$300,000 face amount, reduced by a \$15,000 allowance for uncollectible pledges (5% of \$300,000) and a \$26,296 discount (\$285,000 of expected collections less their \$258,704 present value). The bookkeeper chose the right class: the cash arrives in later years and is restricted to the enclosure, so the revenue is with donor restrictions. Only the amount was wrong.
 
 ```drawing
 # The later the installment, the less it is worth today
@@ -232,7 +232,7 @@ Bruin measures the Polar pledge, due within one year, at net realizable value: \
 
 ### 2. Investments at Fair Value {/* #2-investments-at-fair-value */}
 
-NFPs report investments in debt securities, and in equity securities with readily determinable fair values, at fair value (ASC 958-320 and ASC 958-321). An NFP has no other comprehensive income, so the \$60,000 unrealized gain goes to investment return in the statement of activities. It is without donor restrictions because no donor restricted these investments.
+NFPs report investments in debt securities, and in equity securities with readily determinable fair values, at fair value. An NFP has no other comprehensive income, so the \$60,000 unrealized gain goes to investment return in the statement of activities. It is without donor restrictions because no donor restricted these investments.
 
 ```journal
 Dr. Investments[a] 60,000
@@ -265,7 +265,7 @@ An NFP reports debt securities, and equity securities with readily determinable 
 
 ### 3. Contributed Land {/* #3-contributed-land */}
 
-A contributed nonfinancial asset is recognized at its fair value on the date of the gift (ASC 958-605). Unless the donor says how long a long-lived asset must be used, the gift is without donor restrictions. The statement of activities reports it on its own line, apart from contributions of cash and other financial assets.
+A contributed nonfinancial asset is recognized at its fair value on the date of the gift. Unless the donor says how long a long-lived asset must be used, the gift is without donor restrictions. The statement of activities reports it on its own line, apart from contributions of cash and other financial assets.
 
 ```journal
 Dr. Land[a] 180,000
@@ -296,7 +296,7 @@ Dr. Land[a] 180,000
 
 ### 4. Conditional Grant Received in Advance {/* #4-conditional-grant-received-in-advance */}
 
-Kodiak's promise contains both a **barrier** (accreditation by a set date) and a **right of return** of the money advanced, so it is a conditional contribution (ASC 958-605-25). Nothing is revenue until Grizzly overcomes the barrier, and cash received before then is a **refundable advance**, a liability. The unpaid \$60,000 is not recorded at all; Grizzly discloses it in the notes as a conditional promise.
+Kodiak's promise contains both a **barrier** (accreditation by a set date) and a **right of return** of the money advanced, so it is a conditional contribution. Nothing is revenue until Grizzly overcomes the barrier, and cash received before then is a **refundable advance**, a liability. The unpaid \$60,000 is not recorded at all; Grizzly discloses it in the notes as a conditional promise.
 
 ```journal
 Dr. Contributions without donor restrictions[r] 60,000
@@ -395,7 +395,7 @@ A conditional promise is recognized when its barrier is overcome, here in March,
 
 ### 5. Membership Dues Received in Advance {/* #5-membership-dues-received-in-advance */}
 
-Dues that buy benefits of roughly equal value are an exchange transaction, not a contribution, so they follow ASC 606 and are earned over the membership year (ASC 958-605 explains how to tell the two apart). None of the 2027 membership year has passed, so the \$36,000 is a contract liability.
+Dues that buy benefits of roughly equal value are an exchange transaction, not a contribution, so they follow the revenue recognition standard for contracts with customers and are earned over the membership year (not-for-profit accounting rules explain how to tell the two apart). None of the 2027 membership year has passed, so the \$36,000 is a contract liability.
 
 ```journal
 Dr. Membership dues[r] 36,000
@@ -415,7 +415,7 @@ On October 1, Year 1, 400 people joined Grizzly Wildlife Fund, a nongovernmental
 - \$60,000; \$0
   > This treats the dues as a contribution, recognized when received. Members receive benefits worth about what they pay, so the dues are an exchange transaction earned over the membership year.
 
-Dues that buy benefits of roughly equal value are an exchange transaction under ASC 606, earned as Grizzly provides the benefits over the membership year. By December 31, Year 1, three months have passed: \$60,000 × 3/12 = \$15,000 of revenue, and the other \$45,000 is a contract liability, dues received in advance. Had the dues been well above the value of the benefits, the excess would have been a contribution.
+Dues that buy benefits of roughly equal value are an exchange transaction under the revenue recognition standard, earned as Grizzly provides the benefits over the membership year. By December 31, Year 1, three months have passed: \$60,000 × 3/12 = \$15,000 of revenue, and the other \$45,000 is a contract liability, dues received in advance. Had the dues been well above the value of the benefits, the excess would have been a contribution.
 
 </MultipleChoice>
 
@@ -423,7 +423,7 @@ Dues that buy benefits of roughly equal value are an exchange transaction under 
 
 <Picture name="far/15.6/members-gate" />
 
-Grizzly's dues buy benefits worth about what members pay, so they are entirely an exchange. Many NFPs also sell higher levels of membership whose price is well above the value of what members receive. Those dues are part exchange and part contribution, and the NFP splits them. The part equal to the fair value of the benefits is exchange revenue, earned over the membership period under ASC 606. The excess is a contribution, recognized when it is received, and it is without donor restrictions unless the member restricts it.
+Grizzly's dues buy benefits worth about what members pay, so they are entirely an exchange. Many NFPs also sell higher levels of membership whose price is well above the value of what members receive. Those dues are part exchange and part contribution, and the NFP splits them. The part equal to the fair value of the benefits is exchange revenue, earned over the membership period under the revenue recognition standard. The excess is a contribution, recognized when it is received, and it is without donor restrictions unless the member restricts it.
 
 Suppose Bruin Community Foundation sells a patron membership for \$500 a year whose benefits are worth about \$100. When 40 patrons join on July 1, Year 1, Bruin receives \$20,000:
 
@@ -457,7 +457,7 @@ Dues worth more than the benefits they buy are part exchange and part contributi
 
 <Picture name="coin-sprout" />
 
-A gift that the donor requires to be held in perpetuity is a contribution with donor restrictions in the year it is received, however the cash is later invested (ASC 958-605 and ASC 958-205). Two entries fix the error. The first moves the revenue to the right class. The second separates the cash, because cash that a donor has limited to a long-term purpose may not be reported with cash available for current use (ASC 958-210-45).
+A gift that the donor requires to be held in perpetuity is a contribution with donor restrictions in the year it is received, however the cash is later invested. Two entries fix the error. The first moves the revenue to the right class. The second separates the cash, because cash that a donor has limited to a long-term purpose may not be reported with cash available for current use.
 
 ```journal
 Dr. Contributions without donor restrictions[r] 200,000
@@ -540,7 +540,7 @@ Only donors impose restrictions. The term endowment is with donor restrictions u
 
 ### 7. Release for the X-Ray Unit {/* #7-release-for-the-x-ray-unit */}
 
-A purpose restriction on a gift for buying a long-lived asset expires when the asset is placed in service, unless the donor says how long it must be used (ASC 958-205-45). Grizzly placed the unit in service in September, so the \$50,000 restriction has been met. The release is limited to the restricted gift: the other \$8,000 of cost came from unrestricted resources, and there is no restriction on it to release.
+A purpose restriction on a gift for buying a long-lived asset expires when the asset is placed in service, unless the donor says how long it must be used. Grizzly placed the unit in service in September, so the \$50,000 restriction has been met. The release is limited to the restricted gift: the other \$8,000 of cost came from unrestricted resources, and there is no restriction on it to release.
 
 ```journal
 Dr. Net assets with donor restrictions[e] 50,000
@@ -605,7 +605,7 @@ A gift of a long-lived asset that the donor requires to be used for a stated per
 
 <Picture name="check" />
 
-The invoice in entry 7 was easy to match with its gift. Often there is no such match, because the NFP paid the bill from its general account while the gift sat in an account of its own. The restriction can still be met. When an NFP incurs an expense for a purpose, and net assets with and without donor restrictions are both available for that purpose, the expense meets the donor's restriction, up to the amount of the expense (ASC 958-205-45-11). Which bank account paid does not matter. There are two limits:
+The invoice in entry 7 was easy to match with its gift. Often there is no such match, because the NFP paid the bill from its general account while the gift sat in an account of its own. The restriction can still be met. When an NFP incurs an expense for a purpose, and net assets with and without donor restrictions are both available for that purpose, the expense meets the donor's restriction, up to the amount of the expense. Which bank account paid does not matter. There are two limits:
 
 - **Another outside source paid for it.** An expense that is directly attributable to another specific source of outside revenue, such as a state grant that covers those same costs, does not release the gift.
 - **The gift is for a later time.** Money with a time restriction is not available until that time comes. An expense in Year 1 does not release a gift that the donor gave for Year 2.
@@ -663,7 +663,7 @@ An expense releases a donor's gift when it is for the purpose the donor named, t
 
 ### 8. Board Designation {/* #8-board-designation */}
 
-Only a donor, or a law, can impose a restriction. The land reserve stays in net assets without donor restrictions, shown on the face of Grizzly's statement as board-designated (ASC 958-210-45). The entry reverses the bookkeeper's.
+Only a donor, or a law, can impose a restriction. The land reserve stays in net assets without donor restrictions, shown on the face of Grizzly's statement as board-designated. The entry reverses the bookkeeper's.
 
 ```journal
 Dr. Net assets with donor restrictions[e] 150,000
@@ -944,9 +944,9 @@ The note starts from financial assets: \$250,000 + \$30,000 + \$40,000 + \$100,0
 
 **Conditional is not the same as restricted.** A condition needs a barrier plus a right of return or release, and cash received before the barrier is met is a refundable advance, a liability. A restriction only limits how or when the money is used; it changes the class of net assets but not the timing of the revenue. Panda's pledge is unconditional and restricted; Kodiak's grant is conditional and, once earned, unrestricted.
 
-**Dues paid in advance are a liability, not a restriction.** Exchange revenue received before it is earned is a contract liability under ASC 606. Recording it as net assets with donor restrictions is a common error: no donor has restricted anything, and Grizzly still owes its members a year of benefits.
+**Dues paid in advance are a liability, not a restriction.** Exchange revenue received before it is earned is a contract liability under the revenue recognition standard. Recording it as net assets with donor restrictions is a common error: no donor has restricted anything, and Grizzly still owes its members a year of benefits.
 
-**Discount accretion is contribution revenue, not interest.** As time passes, the discount on Panda's pledge unwinds, and the increase is reported as contribution revenue in the pledge's original class (ASC 958-310). At the end of 2027, the accretion is 5% of the \$258,704 carrying amount:
+**Discount accretion is contribution revenue, not interest.** As time passes, the discount on Panda's pledge unwinds, and the increase is reported as contribution revenue in the pledge's original class. At the end of 2027, the accretion is 5% of the \$258,704 carrying amount:
 
 ```journal
 Dec 31, 2027

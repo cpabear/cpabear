@@ -7,7 +7,7 @@ description: "Not-for-profit financial statements for FAR: net assets, statement
 
 <Picture name="animal-rescue" />
 
-Private colleges, museums, charities, and nongovernmental hospitals have no owners and no profit motive, but they still need financial statements. Their readers, mainly donors, grantors, creditors, and members, want to know what resources the organization has, what restrictions donors have placed on them, and how much of its spending goes to its mission. Nongovernmental not-for-profit entities (NFPs) follow generally accepted accounting principles (GAAP) set by the Financial Accounting Standards Board (FASB), mainly Topic 958 of the Accounting Standards Codification (ASC), and they use the **full accrual basis**. FAR tests the NFP financial statements, how contributions are recognized and classified, contributed services, and transfers through intermediaries. This chapter starts with the three statements, then covers contributions and the other revenue streams, and ends with a worked statement of activities.
+Private colleges, museums, charities, and nongovernmental hospitals have no owners and no profit motive, but they still need financial statements. Their readers, mainly donors, grantors, creditors, and members, want to know what resources the organization has, what restrictions donors have placed on them, and how much of its spending goes to its mission. Nongovernmental not-for-profit entities (NFPs) follow U.S. generally accepted accounting principles (U.S. GAAP) set by the Financial Accounting Standards Board (FASB), and they use the **full accrual basis**. FAR tests the NFP financial statements, how contributions are recognized and classified, contributed services, and transfers through intermediaries. This chapter starts with the three statements, then covers contributions and the other revenue streams, and ends with a worked statement of activities.
 
 ---
 
@@ -159,7 +159,7 @@ Expenses are reported by **function**:
 | **Supporting services: management and general** | Accounting, human resources, the executive office |
 | **Supporting services: fundraising** | Donor solicitation, special events, grant writing |
 
-Many natural expenses, such as salaries, occupancy, and depreciation, benefit more than one function and must be allocated across program and supporting services on a reasonable and consistent basis (for example, salaries based on estimates of time and effort, and occupancy or depreciation based on square footage). Under **ASC 958-720-50-1(d)**, every NFP must disclose in its notes a description of the **methods used to allocate costs** among program and supporting functions.
+Many natural expenses, such as salaries, occupancy, and depreciation, benefit more than one function and must be allocated across program and supporting services on a reasonable and consistent basis (for example, salaries based on estimates of time and effort, and occupancy or depreciation based on square footage). Under U.S. GAAP for not-for-profit entities, every NFP must disclose in its notes a description of the **methods used to allocate costs** among program and supporting functions.
 
 <MultipleChoice id="MCQ-FAR-00714">
 
@@ -229,7 +229,7 @@ Joint costs of an activity with both program and fundraising elements may be all
 
 ## Statement of Cash Flows {/* #statement-of-cash-flows */}
 
-NFPs follow the same **ASC 230** rules as businesses and classify cash flows as operating, investing, or financing. Either the direct or the indirect method may be used.
+NFPs follow the same statement of cash flows rules as businesses and classify cash flows as operating, investing, or financing. Either the direct or the indirect method may be used.
 
 | Activity | Examples |
 |---|---|
@@ -245,7 +245,7 @@ Contributions that donors restrict for the **acquisition of long-lived assets** 
 
 <Picture name="library-site" />
 
-Polar University receives a \$500,000 unrestricted donation, and the board votes to set it aside for a new library wing. The \$500,000 is an operating cash inflow, because the restriction is internal, not donor-imposed. Likewise, under ASU 2023-08, crypto assets received as a contribution and converted into cash nearly immediately produce an operating cash inflow, unless the donor restricted them for a long-term purpose (then the cash is a financing inflow).
+Polar University receives a \$500,000 unrestricted donation, and the board votes to set it aside for a new library wing. The \$500,000 is an operating cash inflow, because the restriction is internal, not donor-imposed. Likewise, under the FASB's crypto asset accounting rules, crypto assets received as a contribution and converted into cash nearly immediately produce an operating cash inflow, unless the donor restricted them for a long-term purpose (then the cash is a financing inflow).
 
 For any gift of cash, then, ask who restricted it, and for what:
 
@@ -463,7 +463,7 @@ The \$60,000 Year 1 gain was never appropriated, so it remained in net assets wi
 
 <Picture name="apple-fence" />
 
-A gift to be kept forever does its work through its return. On a donor-restricted endowment, the return belongs to the fund: the gift, any later gifts to it, and all of the investment return stay in **net assets with donor restrictions** until two things have happened (ASC 958-205-45-13D and 45-13E):
+A gift to be kept forever does its work through its return. On a donor-restricted endowment, the return belongs to the fund: the gift, any later gifts to it, and all of the investment return stay in **net assets with donor restrictions** until two things have happened:
 
 1. The governing board **appropriates** an amount, which means that it approves it for spending.
 2. The **purpose** that the donor gave the return, if there is one, has been met.
@@ -667,7 +667,7 @@ Falling below the original gift does not by itself stop the spending. The act te
 
 #### The Note on Endowments {/* #the-note-on-endowments */}
 
-On the statement of financial position, an endowment is part of investments, and its net assets are part of one class or the other. The note brings each fund's story together (ASC 958-205-50-1B and 50-2). For the donor's funds and the board's funds, it gives:
+On the statement of financial position, an endowment is part of investments, and its net assets are part of one class or the other. The note brings each fund's story together. For the donor's funds and the board's funds, it gives:
 
 - **What the endowment is made of** at year-end: donor-restricted funds apart from board-designated funds, by class of net assets.
 - **How it changed:** the beginning balance, investment return (net), contributions, amounts appropriated for spending, other changes, and the ending balance, in total and by class.
@@ -736,7 +736,7 @@ An endowment is underwater when its fair value is below the original gift or the
 
 <Picture name="heart-screening" />
 
-**Health care.** NFP hospitals follow ASC 606 for patient revenue, reported at the amount the provider expects to be entitled to: gross charges less contractual adjustments with insurers, discounts, and **implicit price concessions** (amounts the provider does not expect to collect at the time of service). **Charity care**, service provided to patients who are not expected to pay, is **never recognized as revenue**; the notes disclose the charity care policy and its cost. **Bad debt expense** arises only when a patient's ability to pay declines after the service.
+**Health care.** NFP hospitals follow the revenue recognition standard for patient revenue, reported at the amount the provider expects to be entitled to: gross charges less contractual adjustments with insurers, discounts, and **implicit price concessions** (amounts the provider does not expect to collect at the time of service). **Charity care**, service provided to patients who are not expected to pay, is **never recognized as revenue**; the notes disclose the charity care policy and its cost. **Bad debt expense** arises only when a patient's ability to pay declines after the service.
 
 Bear Valley Hospital has gross charges of \$5,000,000, contractual adjustments of \$1,200,000, and \$150,000 it expects not to collect from self-pay patients at the time of service. Charity care at standard rates would have been \$300,000.
 
@@ -772,7 +772,7 @@ What amount should Bear Valley report as net patient service revenue for Year 1?
 - \$6,300,000
   > This leaves the charity care charges in revenue. Charity care is never recognized as revenue, because the hospital never expected to collect for it.
 
-Under ASC 606, patient service revenue is the amount the hospital expects to be entitled to: gross charges less contractual adjustments and implicit price concessions. Charity care is excluded from revenue entirely and disclosed at cost. A decline in a patient's ability to pay after the service is a credit loss, reported as bad debt expense. \$8,000,000 - \$400,000 - \$1,500,000 - \$200,000 = \$5,900,000.
+Under the revenue recognition standard, patient service revenue is the amount the hospital expects to be entitled to: gross charges less contractual adjustments and implicit price concessions. Charity care is excluded from revenue entirely and disclosed at cost. A decline in a patient's ability to pay after the service is a credit loss, reported as bad debt expense. \$8,000,000 - \$400,000 - \$1,500,000 - \$200,000 = \$5,900,000.
 
 </MultipleChoice>
 
@@ -922,7 +922,7 @@ Dr. Contributions (with donor restrictions)[r] 70,000
     Cr. Refundable advance[l] 70,000
 ```
 
-2. **External investment fees reported as an expense:** Grizzly paid \$12,000 to an outside investment adviser for its unrestricted portfolio. The draft reported investment return gross at \$50,000 and included the \$12,000 fee in management and general expense. Under ASC 958-220-45-14, investment return must be reported net of external and direct internal investment expenses (\$50,000 - \$12,000 = \$38,000), which leaves the change in net assets unchanged:
+2. **External investment fees reported as an expense:** Grizzly paid \$12,000 to an outside investment adviser for its unrestricted portfolio. The draft reported investment return gross at \$50,000 and included the \$12,000 fee in management and general expense. Under not-for-profit accounting rules, investment return must be reported net of external and direct internal investment expenses (\$50,000 - \$12,000 = \$38,000), which leaves the change in net assets unchanged:
 
 ```journal
 Dr. Investment return (without donor restrictions)[r] 12,000
@@ -986,11 +986,11 @@ FAR also tests reviewing draft NFP footnotes against supporting schedules to spo
 
 | Note Topic | Draft Note Excerpt | Supporting Schedule Facts | Required Correction |
 |---|---|---|---|
-| **Liquidity and availability** (ASC 958-210-50-1A) | "Grizzly holds \$450,000 of cash and receivables at December 31, Year 2." | Financial assets of \$450,000 include \$280,000 cash, \$110,000 pledges due within one year, and \$60,000 pledges due in 2-3 years. Of the cash, \$90,000 is donor-restricted for a new animal clinic and \$50,000 is a board-designated operating reserve. Grizzly also holds a \$100,000 committed bank line of credit. | Add a **quantitative reconciliation** showing financial assets available for general expenditures within one year: \$450,000 - \$60,000 (due after one year) - \$90,000 (donor-restricted for capital) - \$50,000 (board-designated) = **\$250,000**. Add a **qualitative disclosure** explaining how Grizzly manages liquidity, including the \$100,000 line of credit and the board's power to undesignate the \$50,000 reserve if needed. |
-| **Underwater endowments** (ASC 958-205-50-2) | "Grizzly's two donor-restricted endowments have a combined fair value of \$1,020,000 against combined original gifts of \$1,000,000, so no underwater disclosure is required." | Research Fund: original gift \$600,000, fair value \$540,000 (deficiency of \$60,000). Habitat Fund: original gift \$400,000, fair value \$480,000. Board policy prohibits spending from underwater funds unless required by the donor. | Remove the netting. Gains in the Habitat Fund cannot offset the Research Fund's deficiency. Disclose in aggregate for underwater funds: **fair value (\$540,000)**, **original gift amount (\$600,000)**, **aggregate deficiency (\$60,000)** reported in net assets with donor restrictions, and the board's **spending policy** for underwater funds. |
-| **Contributed nonfinancial assets (GIK)** (ASU 2020-07 / ASC 958-605-50-1A) | "Grizzly received \$85,000 of donated goods and space during Year 2, recorded at fair value." | Veterinary medicines (\$45,000, unrestricted, utilized in Wildlife Rescue, valued at U.S. wholesale prices) and donated warehouse space (\$40,000, donor-restricted for rescue equipment storage, utilized in Wildlife Rescue, valued at local market rents per square foot). Grizzly's policy is to utilize rather than monetize gifts in kind. | Add all three mandatory ASU 2020-07 disclosures: (1) **disaggregation by category** (\$45,000 veterinary medicines and \$40,000 warehouse space), stating that both were **utilized** in the Wildlife Rescue program; (2) Grizzly's **monetization policy** (utilizes rather than sells); and (3) **donor restrictions** (unrestricted medicines; equipment storage restriction on space), **valuation techniques and inputs** (U.S. wholesale prices; local market rents per square foot), and principal market where applicable. |
+| **Liquidity and availability** | "Grizzly holds \$450,000 of cash and receivables at December 31, Year 2." | Financial assets of \$450,000 include \$280,000 cash, \$110,000 pledges due within one year, and \$60,000 pledges due in 2-3 years. Of the cash, \$90,000 is donor-restricted for a new animal clinic and \$50,000 is a board-designated operating reserve. Grizzly also holds a \$100,000 committed bank line of credit. | Add a **quantitative reconciliation** showing financial assets available for general expenditures within one year: \$450,000 - \$60,000 (due after one year) - \$90,000 (donor-restricted for capital) - \$50,000 (board-designated) = **\$250,000**. Add a **qualitative disclosure** explaining how Grizzly manages liquidity, including the \$100,000 line of credit and the board's power to undesignate the \$50,000 reserve if needed. |
+| **Underwater endowments** | "Grizzly's two donor-restricted endowments have a combined fair value of \$1,020,000 against combined original gifts of \$1,000,000, so no underwater disclosure is required." | Research Fund: original gift \$600,000, fair value \$540,000 (deficiency of \$60,000). Habitat Fund: original gift \$400,000, fair value \$480,000. Board policy prohibits spending from underwater funds unless required by the donor. | Remove the netting. Gains in the Habitat Fund cannot offset the Research Fund's deficiency. Disclose in aggregate for underwater funds: **fair value (\$540,000)**, **original gift amount (\$600,000)**, **aggregate deficiency (\$60,000)** reported in net assets with donor restrictions, and the board's **spending policy** for underwater funds. |
+| **Contributed nonfinancial assets (GIK)** | "Grizzly received \$85,000 of donated goods and space during Year 2, recorded at fair value." | Veterinary medicines (\$45,000, unrestricted, utilized in Wildlife Rescue, valued at U.S. wholesale prices) and donated warehouse space (\$40,000, donor-restricted for rescue equipment storage, utilized in Wildlife Rescue, valued at local market rents per square foot). Grizzly's policy is to utilize rather than monetize gifts in kind. | Add all three mandatory gift-in-kind disclosures: (1) **disaggregation by category** (\$45,000 veterinary medicines and \$40,000 warehouse space), stating that both were **utilized** in the Wildlife Rescue program; (2) Grizzly's **monetization policy** (utilizes rather than sells); and (3) **donor restrictions** (unrestricted medicines; equipment storage restriction on space), **valuation techniques and inputs** (U.S. wholesale prices; local market rents per square foot), and principal market where applicable. |
 
-If the draft notes also omitted how shared costs (such as salaries, occupancy, and depreciation) were split across program services, management and general, and fundraising, add the **functional expense allocation method disclosure** required by ASC 958-720-50-1(d).
+If the draft notes also omitted how shared costs (such as salaries, occupancy, and depreciation) were split across program services, management and general, and fundraising, add the required **functional expense allocation method disclosure**.
 
 ---
 

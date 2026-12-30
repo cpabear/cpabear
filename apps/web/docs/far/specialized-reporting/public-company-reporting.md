@@ -153,9 +153,9 @@ Part II of the 10-Q covers other information, such as legal proceedings and mate
 
 <Picture name="thick-thin" />
 
-The interim statements in Item 1 follow ASC 270, which treats each quarter as an **integral part of the year** rather than a stand-alone period. Most revenues and expenses are recognized just as they would be in the annual statements, but costs that benefit the whole year, such as annual property taxes, may be spread across the quarters, and each quarter's income tax expense applies the **estimated annual effective tax rate** to year-to-date pretax income.
+The interim statements in Item 1 follow U.S. GAAP interim reporting rules, which treat each quarter as an **integral part of the year** rather than a stand-alone period. Most revenues and expenses are recognized just as they would be in the annual statements, but costs that benefit the whole year, such as annual property taxes, may be spread across the quarters, and each quarter's income tax expense applies the **estimated annual effective tax rate** to year-to-date pretax income.
 
-Coming change: ASU 2025-11, eligible for testing January 1, 2028, gives a complete list of the disclosures required in interim financial statements and adds a principle that interim reports disclose events since the last annual period that have a material effect on the entity.
+Coming change: a FASB update to interim reporting, eligible for testing January 1, 2028, gives a complete list of the disclosures required in interim financial statements and adds a principle that interim reports disclose events since the last annual period that have a material effect on the entity.
 
 <MultipleChoice id="MCQ-FAR-00821">
 
@@ -187,7 +187,7 @@ Polar Co. reported pretax income of \$400,000 for the first quarter of Year 2 an
 - \$250,000
   > This is the tax on year-to-date income. The first quarter's \$120,000 was already reported, so the second quarter reports only the difference.
 
-Under ASC 270, each quarter applies the estimated annual effective tax rate to year-to-date pretax income and then subtracts the tax already reported in earlier quarters. Year-to-date tax at the end of the second quarter is (\$400,000 + \$600,000) × 25% = \$250,000. Subtracting the \$120,000 reported for the first quarter leaves \$130,000 for the second. The first quarter is not restated; the change in estimate is absorbed in the quarter in which it is made.
+Under interim reporting rules, each quarter applies the estimated annual effective tax rate to year-to-date pretax income and then subtracts the tax already reported in earlier quarters. Year-to-date tax at the end of the second quarter is (\$400,000 + \$600,000) × 25% = \$250,000. Subtracting the \$120,000 reported for the first quarter leaves \$130,000 for the second. The first quarter is not restated; the change in estimate is absorbed in the quarter in which it is made.
 
 </MultipleChoice>
 
@@ -199,7 +199,7 @@ The condensed statements in Item 1 compare each period with the same period a ye
 |---|---|
 | Balance sheet | The end of the current quarter and the end of the preceding fiscal year |
 | Income statement and statement of comprehensive income | The current quarter and the year to date, and the same periods of the preceding year |
-| Statement of changes in stockholders' equity (or note analysis) | The current quarter and the year to date, and the same periods of the preceding year (Reg S-X 10-01(a)(7)) |
+| Statement of changes in stockholders' equity (or note analysis) | The current quarter and the year to date, and the same periods of the preceding year (under Regulation S-X) |
 | Statement of cash flows | The year to date and the same period of the preceding year |
 
 A balance sheet at the end of the same quarter of the preceding year is added only when it is needed to understand the effect of seasonal swings on the company's financial condition.
@@ -243,7 +243,7 @@ Item 1 of Form 10-Q presents an interim balance sheet at the end of the most rec
 
 <Picture name="beans" />
 
-ASC 270 has two inventory rules that keep a quarter from showing a loss or a profit that the year as a whole will not have.
+Interim reporting rules include two inventory rules that keep a quarter from showing a loss or a profit that the year as a whole will not have.
 
 **Declines in value.** A drop in inventory's value below cost (net realizable value, or market for inventory measured by LIFO or the retail method) is recognized as a loss in the quarter it occurs, not spread over the rest of the year. If the value of the same inventory recovers in a later quarter of the same fiscal year, the recovery is a gain in that quarter, but only up to the losses recognized earlier in the year, so the inventory never goes back above cost. A decline that is temporary, one reasonably expected to reverse before year-end, need not be recognized at all.
 
@@ -264,7 +264,7 @@ At March 31, Year 2, the net realizable value of one line of Bear Co.'s inventor
 - \$60,000; \$75,000
   > This recognizes the whole recovery. A recovery gain cannot exceed the losses recognized earlier in the year, so the inventory is not written up above cost.
 
-Under ASC 270, an inventory loss from a decline in value is recognized in the interim period in which it occurs unless the decline is temporary. A recovery in a later interim period of the same year is a gain, limited to the losses recognized earlier: \$60,000. The inventory returns to its original cost, and the \$15,000 by which its value now exceeds cost is not recognized.
+Under interim reporting rules, an inventory loss from a decline in value is recognized in the interim period in which it occurs unless the decline is temporary. A recovery in a later interim period of the same year is a gain, limited to the losses recognized earlier: \$60,000. The inventory returns to its original cost, and the \$15,000 by which its value now exceeds cost is not recognized.
 
 </MultipleChoice>
 
@@ -363,7 +363,7 @@ Form 8-K reports material events between periodic filings, generally within four
 
 ## Earnings Per Share (EPS) {/* #earnings-per-share-eps */}
 
-EPS is governed by **ASC 260**, *Earnings Per Share*. Public entities report EPS on the **face of the income statement**, for both **income from continuing operations** and **net income**.
+Under U.S. GAAP, public entities report EPS on the **face of the income statement**, for both **income from continuing operations** and **net income**.
 
 | Structure   | Description                                                                              | EPS Reported                      |
 | ----------- | ---------------------------------------------------------------------------------------- | --------------------------------- |
@@ -404,7 +404,7 @@ Start with **net income** and subtract the dividends that belong to preferred sh
 | **Cumulative preferred** | Subtract the **current year's dividend** whether or not it was declared (prior-year dividends in arrears are not subtracted again) |
 | **Noncumulative preferred** | Subtract dividends **only if declared** |
 
-The cumulative rule is the most commonly tested nuance. A cumulative preferred dividend that the board skipped is still owed to preferred shareholders before common shareholders get anything, so it reduces income available to common shareholders this year. Dividends paid in additional preferred shares (paid-in-kind, or PIK, dividends) are subtracted the same way; under ASU 2026-01, effective in 2027, they are measured at the stated PIK rate times the liquidation preference.
+The cumulative rule is the most commonly tested nuance. A cumulative preferred dividend that the board skipped is still owed to preferred shareholders before common shareholders get anything, so it reduces income available to common shareholders this year. Dividends paid in additional preferred shares (paid-in-kind, or PIK, dividends) are subtracted the same way; under updated FASB guidance effective in 2027, they are measured at the stated PIK rate times the liquidation preference.
 
 <MultipleChoice id="MCQ-FAR-00829">
 
@@ -711,7 +711,7 @@ Under the treasury stock method, options and warrants are dilutive only when the
 
 ### Contingently Issuable Shares {/* #contingently-issuable-shares */}
 
-**Contingently issuable shares** are common shares issuable for little or no cash consideration upon satisfaction of specified conditions, such as reaching an earnings target, opening a number of stores, or meeting a share-price threshold (ASC 260-10-45-48 through 45-57).
+**Contingently issuable shares** are common shares issuable for little or no cash consideration upon satisfaction of specified conditions, such as reaching an earnings target, opening a number of stores, or meeting a share-price threshold.
 
 - **Basic EPS:** Include contingently issuable shares **only as of the date all necessary conditions have been satisfied** (so no contingency remains, or issuance depends solely on the passage of time).
 - **Diluted EPS:** Include contingently issuable shares from the beginning of the period (or the date of the contingent share agreement, if later) **if the conditions are satisfied as of the reporting date, treating the reporting date as if it were the end of the contingency period**. If the condition is not satisfied as of the reporting date, exclude the shares from diluted EPS.
@@ -917,7 +917,7 @@ Basic EPS is (\$750,000 - \$30,000) ÷ 300,000 = \$2.40. Each security is tested
 
 <Picture name="report" />
 
-ASC 260 requires basic and diluted EPS on the face of the income statement for income from continuing operations and net income; EPS for discontinued operations, on the face of the income statement or in the notes; a **reconciliation** of the numerators and denominators of basic and diluted EPS; and a description of potentially dilutive securities that were excluded because they were antidilutive.
+U.S. GAAP EPS rules require basic and diluted EPS on the face of the income statement for income from continuing operations and net income; EPS for discontinued operations, on the face of the income statement or in the notes; a **reconciliation** of the numerators and denominators of basic and diluted EPS; and a description of potentially dilutive securities that were excluded because they were antidilutive.
 
 ## Review Questions {/* #review-questions */}
 
@@ -953,7 +953,7 @@ Polar Co. is preparing its Form 10-Q for the first quarter of Year 2. First-quar
 - \$132,500
   > This leaves the property tax out of the first quarter. The bill covers the whole year, so a quarter of it, \$30,000, is an expense of the first quarter.
 
-Under ASC 270, each quarter is an integral part of the year. A cost that benefits the whole year, such as an annual property tax bill, is spread across the quarters, so the first quarter bears \$120,000 ÷ 4 = \$30,000, and its pretax income is \$530,000 - \$30,000 = \$500,000. Income tax expense applies the estimated annual effective tax rate to year-to-date pretax income: \$500,000 × 25% = \$125,000. The 21% statutory rate is not used.
+Under interim reporting rules, each quarter is an integral part of the year. A cost that benefits the whole year, such as an annual property tax bill, is spread across the quarters, so the first quarter bears \$120,000 ÷ 4 = \$30,000, and its pretax income is \$530,000 - \$30,000 = \$500,000. Income tax expense applies the estimated annual effective tax rate to year-to-date pretax income: \$500,000 × 25% = \$125,000. The 21% statutory rate is not used.
 
 </MultipleChoice>
 
@@ -1032,12 +1032,12 @@ Panda Industries has a complex capital structure. For Year 2, some of its stock 
 - Diluted EPS recomputed to include the antidilutive options
   > Antidilutive securities are excluded from diluted EPS, and no figure that includes them is required. Panda describes the excluded securities instead.
 - The average market price of its stock for each quarter
-  > The average market price is an input to the treasury stock method, but ASC 260 does not require it to be disclosed.
+  > The average market price is an input to the treasury stock method, but EPS rules do not require it to be disclosed.
 - Basic and diluted EPS for each of its operating segments
   > EPS is reported for the entity as a whole, on the face of the income statement. Segment disclosures do not include EPS.
 - [o] The options left out of diluted EPS as antidilutive
-  > ASC 260 requires a description of securities that could dilute EPS in the future but were excluded because they were antidilutive for the period.
+  > U.S. GAAP requires a description of securities that could dilute EPS in the future but were excluded because they were antidilutive for the period.
 
-Along with basic and diluted EPS on the face of the income statement, ASC 260 requires a reconciliation of the numerators and denominators of the basic and diluted computations and a description of potentially dilutive securities excluded from diluted EPS because they were antidilutive for the periods presented. Panda describes the excluded options so that readers can judge future dilution.
+Along with basic and diluted EPS on the face of the income statement, EPS rules require a reconciliation of the numerators and denominators of the basic and diluted computations and a description of potentially dilutive securities excluded from diluted EPS because they were antidilutive for the periods presented. Panda describes the excluded options so that readers can judge future dilution.
 
 </MultipleChoice>

@@ -10,19 +10,19 @@ description: "The acquisition method for FAR: goodwill, bargain purchases, nonco
 A **business combination** occurs when one company, the **acquirer**, obtains control of a business. FAR tests consolidated financial statements, and every consolidation of an acquired subsidiary starts from numbers set on the acquisition date: the fair value of what was acquired, the noncontrolling interest, and goodwill. This chapter covers those foundations and the elimination entry they produce, which the [Consolidated Financial Statements](./consolidated-financial-statements.md) chapter then builds on. The topic as a whole, including business versus asset acquisitions, the consideration transferred, contingent consideration, and measurement period adjustments, is tested in the BAR section and covered in depth in the BAR [Business Combinations](../../bar/technical-accounting-combinations-and-reporting/business-combinations.md) chapter.
 
 :::note[FAR vs. BAR scope]
-Detailed ASC 805 acquisition-method accounting, including bargain purchases, measurement period adjustments, in-process research and development (IPR&D), acquisition-related costs, contingent consideration, and goodwill impairment testing, is tested on the **BAR** exam. **FAR** tests consolidation procedures (Blueprint Area I.A.6) that build on acquisition-date fair values, goodwill, and noncontrolling interests. Read this chapter as the foundation for [Consolidated Financial Statements](./consolidated-financial-statements.md), and consult BAR's [Business Combinations](../../bar/technical-accounting-combinations-and-reporting/business-combinations.md) if you are preparing for BAR.
+Detailed acquisition-method accounting, including bargain purchases, measurement period adjustments, in-process research and development (IPR&D), acquisition-related costs, contingent consideration, and goodwill impairment testing, is tested on the **BAR** exam. **FAR** tests consolidation procedures (Blueprint Area I.A.6) that build on acquisition-date fair values, goodwill, and noncontrolling interests. Read this chapter as the foundation for [Consolidated Financial Statements](./consolidated-financial-statements.md), and consult BAR's [Business Combinations](../../bar/technical-accounting-combinations-and-reporting/business-combinations.md) if you are preparing for BAR.
 :::
 
 ## The Acquisition Method {/* #the-acquisition-method */}
 
-Under Accounting Standards Codification (ASC) 805, every business combination is accounted for using the **acquisition method**. (The older pooling-of-interests method is no longer permitted.) The acquirer:
+Under U.S. GAAP, every business combination is accounted for using the **acquisition method**. (The older pooling-of-interests method is no longer permitted.) The acquirer:
 
 1. Identifies the **acquirer**
 2. Determines the **acquisition date**, the date it obtains control
 3. Recognizes and measures the **identifiable assets acquired**, the **liabilities assumed**, and any **noncontrolling interest (NCI)**
 4. Recognizes and measures **goodwill** or a **gain from a bargain purchase**
 
-In most FAR questions the acquirer is obvious: it is the company that pays for and gains control of the other. Harder cases, such as share exchanges in which the legal acquirer is not the accounting acquirer, and the ASU 2025-03 change for acquisitions of variable interest entities that takes effect in 2027, are BAR topics.
+In most FAR questions the acquirer is obvious: it is the company that pays for and gains control of the other. Harder cases, such as share exchanges in which the legal acquirer is not the accounting acquirer, and the updated GAAP rules for identifying the acquirer in acquisitions of variable interest entities (taking effect in 2027), are BAR topics.
 
 The guiding idea is that the acquirer has bought the acquiree's assets and liabilities at current prices. Identifiable assets acquired and liabilities assumed are therefore measured at **fair value (FV)** on the acquisition date, with limited exceptions such as deferred taxes and employee benefits, which follow their own standards. The acquiree's old book values do not carry over.
 
@@ -520,7 +520,7 @@ Dr. Acquisition expense[x] 35,000
 
 ## Later Adjustments: A Preview of BAR {/* #later-adjustments-a-preview-of-bar */}
 
-Two features of ASC 805 can change the acquisition-date numbers after the deal closes. They are covered fully in BAR, but the basic rules are short.
+Two features of business combination accounting can change the acquisition-date numbers after the deal closes. They are covered fully in BAR, but the basic rules are short.
 
 **Contingent consideration**, such as an earn-out tied to future revenue targets, is measured at **fair value** on the acquisition date and included in the consideration transferred. If it is classified as a liability, it is remeasured to fair value each period, with changes reported in **earnings**, not goodwill. If it is classified as equity, it is not remeasured.
 

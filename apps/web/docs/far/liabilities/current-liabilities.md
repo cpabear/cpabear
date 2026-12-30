@@ -16,12 +16,12 @@ At the end of every period a business owes someone something: suppliers, employe
 
 ### Liabilities Defined {/* #liabilities-defined */}
 
-A **liability** is a present obligation of an entity to transfer an economic benefit. This is the definition in Financial Accounting Standards Board (FASB) Concepts Statement No. 8, Chapter 4, issued in 2021. It has two parts:
+A **liability** is a present obligation of an entity to transfer an economic benefit. This is the definition in the Financial Accounting Standards Board's (FASB's) updated conceptual framework, issued in 2021. It has two parts:
 
 1. A **present obligation** exists at the balance sheet date. It was created by a past transaction or event, and the entity has little or no discretion to avoid it.
 2. Settling the obligation requires the entity to **transfer or provide an economic benefit** to others, such as cash, goods, or services.
 
-Older materials use the Concepts Statement No. 6 definition, "probable future sacrifices of economic benefits." The current definition drops the word "probable": uncertainty about the outflow affects whether a liability is recognized and how it is measured, not whether one exists. In practice the test is the same under either definition. If there is no present obligation created by a past event, there is no liability. That one idea explains several rules later in this chapter, such as why self-insurance and an approved exit plan do not create liabilities by themselves.
+Older materials use the prior conceptual framework definition, "probable future sacrifices of economic benefits." The current definition drops the word "probable": uncertainty about the outflow affects whether a liability is recognized and how it is measured, not whether one exists. In practice the test is the same under either definition. If there is no present obligation created by a past event, there is no liability. That one idea explains several rules later in this chapter, such as why self-insurance and an approved exit plan do not create liabilities by themselves.
 
 <MultipleChoice id="MCQ-FAR-00313">
 
@@ -44,7 +44,7 @@ A liability is a present obligation to transfer an economic benefit, created by 
 
 <Picture name="register" />
 
-Cash received before a company performs is a liability, not revenue. A publisher that sells a three-year subscription, a theme park that sells annual passes, and a contractor that takes an advance all owe their customers goods or services, or the money back. The advance is reported as **unearned revenue** (a contract liability under ASC 606) and moves to revenue as the company performs. Like any liability, it is current to the extent the company expects to settle it, here by performing, within one year or the operating cycle, whichever is longer, and noncurrent for the rest.
+Cash received before a company performs is a liability, not revenue. A publisher that sells a three-year subscription, a theme park that sells annual passes, and a contractor that takes an advance all owe their customers goods or services, or the money back. The advance is reported as **unearned revenue** (a contract liability under revenue recognition rules) and moves to revenue as the company performs. Like any liability, it is current to the extent the company expects to settle it, here by performing, within one year or the operating cycle, whichever is longer, and noncurrent for the rest.
 
 A **refundable deposit** is different, because the company expects to give the money back rather than earn it. A beverage distributor that charges a deposit on kegs, or a utility that collects a security deposit from new customers, holds cash it must return. The deposit is a liability from the day it is received until it is refunded or forfeited. A forfeited deposit, such as one on a keg the customer never returns, is no longer owed: it comes out of the liability, and the distributor accounts for it as the price of the keg the customer kept.
 
@@ -156,7 +156,7 @@ Current liabilities are \$120,000 + \$50,000 + \$100,000 + \$50,000 = \$320,000.
 
 <Picture name="contract" />
 
-A company that has not refinanced by the time it issues its statements can still show the ability to refinance with a financing agreement, but only with one the lender cannot easily walk away from. Under ASC 470-10, the agreement must clearly permit refinancing on a long-term basis on terms that are readily determinable, and three conditions must hold:
+A company that has not refinanced by the time it issues its statements can still show the ability to refinance with a financing agreement, but only with one the lender cannot easily walk away from. Under U.S. GAAP, the agreement must clearly permit refinancing on a long-term basis on terms that are readily determinable, and three conditions must hold:
 
 1. The agreement does not expire within one year of the balance sheet date (or the operating cycle, if longer), and during that period the lender cannot cancel it or call the borrowings under it, except for a violation of a provision whose compliance is objectively determinable or measurable, such as a minimum current ratio. A clause that lets the lender cancel on its own judgment, such as a material adverse change it alone decides has occurred, disqualifies the agreement.
 2. No provision of the agreement was violated at the balance sheet date or afterward, before the statements are issued, unless the lender has waived the violation.
@@ -275,7 +275,7 @@ Dr. Purchase discounts lost[x] 1,000
 
 The net method is considered theoretically better because it records the purchase at its cash price and shows a missed discount for what it is, a cost of paying late. The gross method is more common in practice.
 
-Some buyers pay their suppliers through a **supplier finance program** (sometimes called reverse factoring): a bank pays the supplier early, and the buyer pays the bank on the original due date. ASC 405-50 does not change how the buyer recognizes or presents the obligation. It requires disclosure of the program's key terms, the amount outstanding at period-end and where it appears on the balance sheet, and an annual rollforward of that amount.
+Some buyers pay their suppliers through a **supplier finance program** (sometimes called reverse factoring): a bank pays the supplier early, and the buyer pays the bank on the original due date. U.S. GAAP does not change how the buyer recognizes or presents the obligation. Instead, supplier finance program rules require disclosure of the program's key terms, the amount outstanding at period-end and where it appears on the balance sheet, and an annual rollforward of that amount.
 
 <MultipleChoice id="MCQ-FAR-00319">
 
@@ -299,15 +299,15 @@ Under the net method, purchases and payables are recorded net of the discount, \
 Bear Co. pays many of its suppliers through a supplier finance program. A bank pays each invoice Bear confirms early, at a discount the supplier bears, and Bear pays the bank the full invoice amount on the original due date, 60 days after purchase. Confirmed invoices of \$400,000 are unpaid at December 31, Year 1. Which of the following does U.S. GAAP require of Bear for this program?
 
 - [o] Disclosing the program's key terms and the \$400,000 outstanding at year-end
-  > The guidance on supplier finance programs (ASC 405-50) only adds disclosures. The buyer discloses the program's key terms, the amount outstanding and where it is presented, and an annual rollforward of that amount.
+  > The guidance on supplier finance programs only adds disclosures. The buyer discloses the program's key terms, the amount outstanding and where it is presented, and an annual rollforward of that amount.
 - Reclassifying the \$400,000 from accounts payable to short-term bank borrowings
-  > ASC 405-50 does not change how the buyer presents the obligation. It adds disclosures, including the balance sheet line where the amount appears.
+  > Supplier finance program rules do not change how the buyer presents the obligation. They add disclosures, including the balance sheet line where the amount appears.
 - Recording the \$400,000 at the discounted amount the bank paid the suppliers
   > The discount is a cost the suppliers bear in exchange for early payment. Bear's obligation is the full invoice amount it will pay the bank.
 - Removing the \$400,000 from accounts payable, since the bank has already paid the suppliers
   > Bear still owes the full \$400,000, now to the bank, on the original due dates. The bank's payment does not settle Bear's obligation.
 
-A supplier finance program, sometimes called reverse factoring, changes whom Bear pays but not how much or when. ASC 405-50 leaves the recognition and presentation of the obligation alone. It requires disclosure of the program's key terms, the \$400,000 outstanding at year-end and the balance sheet line where it appears, and a rollforward of the amount during the year.
+A supplier finance program, sometimes called reverse factoring, changes whom Bear pays but not how much or when. U.S. GAAP leaves the recognition and presentation of the obligation alone. It requires disclosure of the program's key terms, the \$400,000 outstanding at year-end and the balance sheet line where it appears, and a rollforward of the amount during the year.
 
 </MultipleChoice>
 
@@ -863,7 +863,7 @@ Payroll tax expense is the employer's own taxes: matching FICA of \$22,950, FUTA
 
 <Picture name="hammock" />
 
-Employees who have earned paid time off have, in effect, been paid partly in future days off. Under Accounting Standards Codification (ASC) 710-10, the employer accrues a liability for **compensated absences** when all four conditions are met:
+Employees who have earned paid time off have, in effect, been paid partly in future days off. Under U.S. GAAP, the employer accrues a liability for **compensated absences** when all four conditions are met:
 
 1. The obligation relates to services **already rendered**.
 2. The rights **vest** or **accumulate**.
@@ -908,13 +908,13 @@ Which of the following must Kodiak Corp. accrue as a liability for compensated a
 - [o] Sick days earned this year that are paid in cash when an employee leaves
   > These sick days vest: Kodiak must pay for them even if the employee leaves. Vested rights for services already rendered meet all four conditions, so they must be accrued.
 - Sick days earned this year that carry forward but are lost when an employee leaves
-  > These sick days accumulate but do not vest. ASC 710 permits accruing such sick pay but does not require it.
+  > These sick days accumulate but do not vest. U.S. GAAP permits accruing such sick pay but does not require it.
 - Vacation days employees will earn for their services in Year 2
   > The first condition is that the obligation relates to services already rendered. Days earned by work in Year 2 relate to future services, so nothing is owed at December 31, Year 1.
 - Unused vacation days that lapse on December 31 if employees have not taken them
   > Days that lapse at year-end neither vest nor accumulate. Once they lapse, Kodiak owes nothing for them.
 
-ASC 710 requires accrual of compensated absences when the obligation relates to services already rendered, the rights vest or accumulate, payment is probable, and the amount is reasonably estimable. Sick pay has one exception: sick pay that accumulates but does not vest need not be accrued. Sick pay that vests, like the days Kodiak pays in cash when employees leave, falls outside the exception and must be accrued.
+U.S. GAAP requires accrual of compensated absences when the obligation relates to services already rendered, the rights vest or accumulate, payment is probable, and the amount is reasonably estimable. Sick pay has one exception: sick pay that accumulates but does not vest need not be accrued. Sick pay that vests, like the days Kodiak pays in cash when employees leave, falls outside the exception and must be accrued.
 
 </MultipleChoice>
 
@@ -922,7 +922,7 @@ ASC 710 requires accrual of compensated absences when the obligation relates to 
 
 <Picture name="sailing-leave" />
 
-Some employers grant a paid sabbatical, months of leave at full pay, after a set number of years of service. Whether the employer accrues it depends on what the leave pays for. If the employee is free to spend the time as they wish, with no duties to the employer, the sabbatical pay is compensation for the years already worked. ASC 710-10 then treats the right as accumulating, so when the other conditions for compensated absences are met, the employer accrues the cost over the required service period, even though the employee cannot take the leave until that service is complete. This applies when the benefit does not grow with additional years of service.
+Some employers grant a paid sabbatical, months of leave at full pay, after a set number of years of service. Whether the employer accrues it depends on what the leave pays for. If the employee is free to spend the time as they wish, with no duties to the employer, the sabbatical pay is compensation for the years already worked. U.S. GAAP then treats the right as accumulating, so when the other conditions for compensated absences are met, the employer accrues the cost over the required service period, even though the employee cannot take the leave until that service is complete. This applies when the benefit does not grow with additional years of service.
 
 If instead the sabbatical is granted only so that the employee can do research or public service that benefits the employer, the pay is for that future work, not for past service. Nothing is accrued in advance; the cost is recognized as the employee performs the work during the leave.
 
@@ -1003,9 +1003,9 @@ A self-insurer accrues claims for loss events that occurred before the balance s
 
 ---
 
-### Exit or Disposal Activities (ASC 420) {/* #exit-or-disposal-activities-asc-420 */}
+### Exit or Disposal Activities {/* #exit-or-disposal-activities-asc-420 */}
 
-When a company closes a plant or exits a business line, it is tempting to book all the expected costs on the day management approves the plan. ASC 420 does not allow that. A plan is only an intention, so the company recognizes a liability for each cost, at fair value, when the cost is **incurred**:
+When a company closes a plant or exits a business line, it is tempting to book all the expected costs on the day management approves the plan. Exit or disposal cost rules do not allow that. A plan is only an intention, so the company recognizes a liability for each cost, at fair value, when the cost is **incurred**:
 
 | Cost Type | Recognition Point |
 |---|---|
@@ -1017,14 +1017,14 @@ When a company closes a plant or exits a business line, it is tempting to book a
 
 The **minimum retention period** cannot exceed the legal notification period, or 60 days if there is no legal requirement. If employees must work beyond it to receive their termination benefits, the cost is measured at the communication date and recognized **ratably** over the future service period.
 
-A one-time termination benefit plan reaches its **communication date** only when all four criteria under ASC 420-10-25-4 are met and communicated to affected employees:
+A one-time termination benefit plan reaches its **communication date** only when all four U.S. GAAP criteria are met and communicated to affected employees:
 
 1. Management having the authority to approve the action commits to a plan of termination.
 2. The plan identifies the number of employees to be terminated, their job classifications or functions and their locations, and the expected completion date.
 3. The plan establishes the terms of the benefit arrangement in sufficient detail for employees to determine the type and amount of benefits they will receive if they are involuntarily terminated.
 4. Actions required to complete the plan indicate that it is unlikely that significant changes to the plan will be made or that the plan will be withdrawn.
 
-ASC 420 covers only involuntary **one-time** termination benefits. Two other kinds of termination benefits fall under **ASC 712** instead:
+Exit or disposal cost rules cover only involuntary **one-time** termination benefits. Two other kinds of termination benefits follow separate **postemployment and special termination benefit rules** instead:
 
 - **Ongoing benefit plans or established practices:** severance paid under an ongoing plan or an established practice is accrued when payment is probable and the amount can be reasonably estimated, even before specific employees are notified.
 - **Voluntary (special) termination benefits:** benefits offered for a short window to encourage voluntary departures (such as an early-retirement offer) are recognized only when the employee **accepts** the offer and the amount can be reasonably estimated, not when management announces the offer.
@@ -1059,7 +1059,7 @@ $$
 \text{Liability} = \text{Fair value of the remaining payments} - \text{Expected recoveries}
 $$
 
-Leases are handled differently. Under ASC 842, a lessee already reports a liability for an operating lease. When it stops using leased property, it tests the right-of-use asset for impairment instead of recording a separate ASC 420 liability.
+Leases are handled differently. Under lease accounting rules, a lessee already reports a liability for an operating lease. When it stops using leased property, it tests the right-of-use asset for impairment instead of recording a separate exit cost liability.
 
 **Non-accruable exit costs.** Many costs linked to a restructuring relate to future operations rather than a present obligation and **cannot be accrued** when the plan is approved or communicated. Expected **future operating losses** before a plant closes are recognized only as they occur. Costs to **relocate** or **retrain** continuing employees, costs to move equipment or close facilities, and **consulting or professional fees** are likewise expensed only as incurred.
 
@@ -1093,21 +1093,21 @@ Because employees must stay six months, longer than the minimum retention period
 Under an established practice known to employees, Grizzly Inc. pays two weeks' severance for each year of service when it closes a plant. On November 1, Year 1, it decided to close a plant on March 31, Year 2. Severance of \$180,000 is probable, but the employees have not been told. In January, it will announce a one-time bonus of \$90,000 for employees who stay until the closing. What amount should Grizzly report as a liability for termination benefits at December 31, Year 1?
 
 - \$0
-  > This waits until employees are notified. That rule applies to one-time benefits under ASC 420; severance under an established practice is accrued when it is probable and reasonably estimable.
+  > This waits until employees are notified. That rule applies to one-time termination benefits; severance under an established practice is accrued when it is probable and reasonably estimable.
 - \$72,000
-  > This spreads the severance over the five months to the closing date (\$180,000 × 2/5), as ASC 420 does for one-time benefits that require service beyond the minimum retention period. Severance under an established practice is accrued in full once it is probable and estimable.
+  > This spreads the severance over the five months to the closing date (\$180,000 × 2/5), which is the rule for one-time benefits that require service beyond the minimum retention period. Severance under an established practice is accrued in full once it is probable and estimable.
 - \$90,000
   > This accrues the one-time bonus instead of the severance, applying each rule to the wrong benefit. The bonus is not a liability until it is communicated, while the severance is accrued now.
 - [o] \$180,000
-  > Severance paid under an established practice falls under ASC 712, so it is accrued when payment is probable and the amount is reasonably estimable, as both are at year-end.
+  > Severance paid under an established practice falls under ongoing termination benefit rules, so it is accrued when payment is probable and the amount is reasonably estimable, as both are at year-end.
 
-Termination benefits follow one of two standards. Benefits under an ongoing plan or an established practice fall under ASC 712 and are accrued when payment is probable and the amount is reasonably estimable, even before specific employees are notified: \$180,000 here. One-time benefits fall under ASC 420 and are recognized only once they are communicated to employees, so Grizzly begins recognizing the \$90,000 bonus in Year 2, once it communicates it.
+Termination benefits follow one of two sets of rules. Benefits under an ongoing plan or an established practice are accrued when payment is probable and the amount is reasonably estimable, even before specific employees are notified: \$180,000 here. One-time termination benefits follow exit cost rules and are recognized only once they are communicated to employees, so Grizzly begins recognizing the \$90,000 bonus in Year 2, once it communicates it.
 
 </MultipleChoice>
 
 #### Changes in Exit Cost Liabilities {/* #changes-in-exit-cost-liabilities */}
 
-An exit cost liability measured at present value changes after it is recognized for two reasons, and ASC 420 treats each in its own way. The first is the passage of time. As the payment dates draw closer, the discount unwinds, so the company increases the liability and recognizes **accretion expense**. As with an asset retirement obligation, accretion is not interest cost, so it is never capitalized as interest.
+An exit cost liability measured at present value changes after it is recognized for two reasons, and exit cost rules treat each in its own way. The first is the passage of time. As the payment dates draw closer, the discount unwinds, so the company increases the liability and recognizes **accretion expense**. As with an asset retirement obligation, accretion is not interest cost, so it is never capitalized as interest.
 
 The second is a revision of the estimated cash flows, such as a change in the amount or timing of the payments. The company remeasures the liability using the **credit-adjusted risk-free rate it used when it first measured the liability**, whether the estimate goes up or down. It recognizes the cumulative effect as an adjustment to the liability in the period of the change, reported in the same income statement line item as the original cost. This differs from an asset retirement obligation, where an increase in the estimate is discounted at the current rate.
 
@@ -1125,7 +1125,7 @@ On closing a plant on December 31, Year 1, Grizzly Inc. recognized a liability f
 By what amount should Grizzly increase the liability on January 1, Year 3?
 
 - \$17,833
-  > This discounts the increase at the current 8% rate, the rule for an increase in an asset retirement obligation. ASC 420 remeasures exit cost liabilities at the rate used when the liability was first measured.
+  > This discounts the increase at the current 8% rate, the rule for an increase in an asset retirement obligation. Exit cost rules remeasure exit cost liabilities at the rate used when the liability was first measured.
 - [o] \$18,594
   > The two \$10,000 increases are discounted at the original 5% rate: \$10,000 × 1.859410.
 - \$20,000
@@ -1139,7 +1139,7 @@ A revision of the estimated cash flows is measured at the credit-adjusted risk-f
 
 ---
 
-### Asset Retirement Obligations (ASC 410-20) {/* #asset-retirement-obligations-asc-410-20 */}
+### Asset Retirement Obligations {/* #asset-retirement-obligations-asc-410-20 */}
 
 <Picture name="dock-crew" />
 
@@ -1163,7 +1163,7 @@ Dr. Oil platform (ARC)[a] 1,559,024
     Cr. Asset retirement obligation[l] 1,559,024
 ```
 
-After initial recognition, two things happen each period. The liability grows through **accretion expense** (classified under ASC 410-20-35-5 as an operating expense, not interest expense), and the asset retirement cost is **depreciated** over the asset's useful life.
+After initial recognition, two things happen each period. The liability grows through **accretion expense** (classified under U.S. GAAP as an operating expense, not interest expense), and the asset retirement cost is **depreciated** over the asset's useful life.
 
 **Year 1 accretion expense:**
 
@@ -1311,7 +1311,7 @@ From Year 5 on, accretion is computed on the reduced liability, and depreciation
 
 #### Conditional Asset Retirement Obligations {/* #conditional-asset-retirement-obligations */}
 
-Some retirement obligations are certain to exist but uncertain in timing or method. A building with asbestos is the classic case: the law requires special handling of the asbestos whenever the building is renovated or demolished, but the owner may not know when that will be. ASC 410-20 calls this a **conditional asset retirement obligation**. The condition is about when and how the company will settle, not whether it must, because the legal duty already exists. So the company recognizes the liability at fair value when it is incurred if the fair value can be reasonably estimated. Uncertainty about timing is built into the measurement, usually by weighting each possible settlement date by its probability in an expected present value, rather than being a reason to wait.
+Some retirement obligations are certain to exist but uncertain in timing or method. A building with asbestos is the classic case: the law requires special handling of the asbestos whenever the building is renovated or demolished, but the owner may not know when that will be. Asset retirement obligation rules call this a **conditional asset retirement obligation**. The condition is about when and how the company will settle, not whether it must, because the legal duty already exists. So the company recognizes the liability at fair value when it is incurred if the fair value can be reasonably estimated. Uncertainty about timing is built into the measurement, usually by weighting each possible settlement date by its probability in an expected present value, rather than being a reason to wait.
 
 When the company lacks the information to estimate fair value, for example because it cannot estimate the range of possible settlement dates, it recognizes no liability yet. It discloses the obligation and the reasons its fair value cannot be reasonably estimated, and it recognizes the liability in the first period in which a reasonable estimate can be made.
 
@@ -1377,8 +1377,8 @@ Some obligations are uncertain. A lawsuit may or may not be lost, a guaranteed l
 | **Sales and payroll taxes** | Sales taxes and employee withholdings are liabilities, not revenue or expense; employer FICA and unemployment taxes are payroll tax expense |
 | **Compensated absences** | Accrue vacation when earned, vested or accumulating, probable, and estimable; sick pay is accrued only if vested (otherwise optional when accumulating) |
 | **Self-insurance** | No accrual for future uninsured losses; accrue only losses from events that have already occurred (including IBNR claims) |
-| **Exit or disposal activities (ASC 420)** | Recognize one-time termination benefits at communication date (or ratably if service exceeds 60-day minimum retention); voluntary benefits (ASC 712) at employee acceptance; future operating losses, relocation, and consulting only when incurred |
-| **Asset retirement obligations (ASC 410-20)** | Recognize initial PV at credit-adjusted risk-free rate as ARO liability and capitalize ARC; record accretion as operating expense (ASC 410-20-35-5) and depreciate ARC; upward revisions use current rate, downward revisions use original rate |
+| **Exit or disposal activities** | Recognize one-time termination benefits at communication date (or ratably if service exceeds 60-day minimum retention); voluntary benefits at employee acceptance; future operating losses, relocation, and consulting only when incurred |
+| **Asset retirement obligations** | Recognize initial PV at credit-adjusted risk-free rate as ARO liability and capitalize ARC; record accretion as operating expense (not interest) and depreciate ARC; upward revisions use current rate, downward revisions use original rate |
 
 ## Review Questions {/* #review-questions */}
 
@@ -1547,7 +1547,7 @@ What amount should Panda report as a liability for these exit costs in its Decem
 - \$112,321
   > This uses the annuity due factor, as if the first payment were due on December 31, Year 1. The first payment is due a year after the cease-use date.
 - \$120,000
-  > This records the undiscounted payments. ASC 420 measures the liability at fair value, generally the present value of the remaining payments.
+  > This records the undiscounted payments. Exit cost rules measure the liability at fair value, generally the present value of the remaining payments.
 - \$134,973
   > This adds the \$30,000 relocation. Other exit costs, such as moving equipment, are recognized when incurred, in March, Year 2.
 

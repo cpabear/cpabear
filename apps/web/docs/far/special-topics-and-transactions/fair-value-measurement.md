@@ -1,17 +1,17 @@
 ---
 uid: far-fair-value-measurement
-description: "Fair value under ASC 820: principal market, valuation approaches, and the Level 1, 2, and 3 hierarchy. Free FAR chapter with practice questions."
+description: "Fair value measurement under U.S. GAAP: principal market, valuation approaches, and the Level 1, 2, and 3 hierarchy. Free FAR chapter with practice questions."
 ---
 
 # Fair Value Measurement
 
 <Picture name="marked" />
 
-Fair value appears all over the financial statements: investments in securities, assets and liabilities acquired in a business combination, impaired long-lived assets, and items measured under the fair value option. Accounting Standards Codification (ASC) 820 gives one definition of fair value and one framework for measuring it, used wherever another standard calls for fair value. FAR asks you to identify the valuation techniques, apply the key assumptions (market participants, highest and best use, and unit of account), and classify a measurement within the fair value hierarchy. This chapter follows that order: the definition, the assumptions, the approaches, and the hierarchy.
+Fair value appears all over the financial statements: investments in securities, assets and liabilities acquired in a business combination, impaired long-lived assets, and items measured under the fair value option. U.S. GAAP provides one definition of fair value and one framework for measuring it, used wherever another standard calls for fair value. FAR asks you to identify the valuation techniques, apply the key assumptions (market participants, highest and best use, and unit of account), and classify a measurement within the fair value hierarchy. This chapter follows that order: the definition, the assumptions, the approaches, and the hierarchy.
 
 ## What Fair Value Means {/* #what-fair-value-means */}
 
-ASC 820 defines **fair value** as:
+U.S. GAAP defines **fair value** as:
 
 > The price that would be received to sell an asset or paid to transfer a liability in an **orderly transaction** between **market participants** at the **measurement date**.
 
@@ -74,7 +74,7 @@ Each of the three features of the definition rules out one price. Fair value is 
 
 ### Transaction Price and Fair Value {/* #transaction-price-and-fair-value */}
 
-When an entity buys an asset or takes on a liability, the price it pays or receives is an **entry price**, while fair value is an exit price. In many cases the two are the same at initial recognition: an asset bought in the market where it would be sold, in an orderly deal with an independent party, is usually worth what was just paid for it. ASC 820 names four situations in which the transaction price may **not** equal fair value at initial recognition:
+When an entity buys an asset or takes on a liability, the price it pays or receives is an **entry price**, while fair value is an exit price. In many cases the two are the same at initial recognition: an asset bought in the market where it would be sold, in an orderly deal with an independent party, is usually worth what was just paid for it. The fair value framework names four situations in which the transaction price may **not** equal fair value at initial recognition:
 
 1. The transaction is between **related parties** (although the price may still be used as an input if it was on market terms).
 2. The transaction takes place under **duress**, or the seller is forced to accept the price, as when it is in financial difficulty.
@@ -96,7 +96,7 @@ Bear Co. made the following purchases. In which of them is the price Bear paid m
 - A patent bought with a machine and a customer list for a single price
   > One price for several items is a different unit of account from the patent alone, so the patent's fair value must be measured separately.
 
-Fair value is an exit price, and a transaction price is an entry price. The two usually match when an item is bought in an orderly transaction between independent parties in the market where it would be sold. Related-party prices, forced sales, prices that cover a different unit of account, and purchases in a market other than the principal market are the four situations ASC 820 flags in which they may differ.
+Fair value is an exit price, and a transaction price is an entry price. The two usually match when an item is bought in an orderly transaction between independent parties in the market where it would be sold. Related-party prices, forced sales, prices that cover a different unit of account, and purchases in a market other than the principal market are the four situations U.S. GAAP flags in which they may differ.
 
 </MultipleChoice>
 
@@ -495,11 +495,11 @@ A nonfinancial asset may be worth the most in combination with other assets. Its
 
 <Picture name="machine-tags" />
 
-The **unit of account** is the level at which an asset or liability is aggregated or disaggregated for measurement: a single share, a block of shares, a single machine, or a group of assets. Other standards set the unit of account; ASC 820 then measures the fair value of that unit.
+The **unit of account** is the level at which an asset or liability is aggregated or disaggregated for measurement: a single share, a block of shares, a single machine, or a group of assets. Other standards set the unit of account; the fair value framework then measures the fair value of that unit.
 
 For securities with a quoted price in an active market (Level 1, described below), the unit of account is the individual security. Fair value is the quoted price times the quantity held. No **blockage factor** (a discount for holding a block too large for the market to absorb at once) is allowed, at Level 1 or any other level, because the size of the holding is a characteristic of the holder, not of the asset.
 
-The same logic applies to restrictions on sale. A restriction that is a characteristic of the security itself, and would pass to any buyer, is reflected in fair value. A **contractual sale restriction** that the holder agreed to, such as an underwriter's lock-up agreement, is a separate agreement, not part of the unit of account, so it is **not** considered in measuring fair value (ASU 2022-03). Coming change: ASU 2026-03, eligible for testing January 1, 2028, will require investment companies to consider contractual sale restrictions; other entities will continue to ignore them.
+The same logic applies to restrictions on sale. A restriction that is a characteristic of the security itself, and would pass to any buyer, is reflected in fair value. A **contractual sale restriction** that the holder agreed to, such as an underwriter's lock-up agreement, is a separate agreement, not part of the unit of account, so it is **not** considered in measuring fair value. Coming change: updated GAAP guidance (eligible for testing January 1, 2028) will require investment companies to consider contractual sale restrictions; other entities will continue to ignore them.
 
 Polar Co. holds 1,000,000 shares of a listed stock that closes at \$45 per share. Polar agreed to a 180-day lock-up when the shares were issued, and its block is large compared with the stock's daily trading volume. Fair value is still 1,000,000 × \$45 = **\$45,000,000**, with no discount for the block size or the lock-up.
 
@@ -524,7 +524,7 @@ Fair value is measured for the unit of account, here the individual share, using
 
 ## Valuation Approaches {/* #valuation-approaches */}
 
-ASC 820 describes three approaches for measuring fair value. The entity uses whichever technique is appropriate and for which sufficient data are available, and it maximizes the use of observable inputs.
+U.S. GAAP describes three approaches for measuring fair value. The entity uses whichever technique is appropriate and for which sufficient data are available, and it maximizes the use of observable inputs.
 
 ```drawing
 # Three approaches, three questions
@@ -613,7 +613,7 @@ The income approach discounts the expected cash flows to a single present value 
 
 <Picture name="coins" />
 
-The patent example used one set of cash flows, the most likely amounts, discounted at a rate that includes a premium for the risk that they will turn out differently. That is the **discount rate adjustment technique**. When the amount or timing of the cash flows is uncertain, ASC 820 also describes an **expected present value technique**, which starts from the **expected cash flow**: the probability-weighted average of the possible outcomes. Risk is then reflected once, either by discounting the expected cash flows at a rate that adds market participants' risk premium to the risk-free rate, or by deducting a risk adjustment from the cash flows and discounting at the risk-free rate. Counting risk twice, or leaving it out, misstates fair value.
+The patent example used one set of cash flows, the most likely amounts, discounted at a rate that includes a premium for the risk that they will turn out differently. That is the **discount rate adjustment technique**. When the amount or timing of the cash flows is uncertain, U.S. GAAP also describes an **expected present value technique**, which starts from the **expected cash flow**: the probability-weighted average of the possible outcomes. Risk is then reflected once, either by discounting the expected cash flows at a rate that adds market participants' risk premium to the risk-free rate, or by deducting a risk adjustment from the cash flows and discounting at the risk-free rate. Counting risk twice, or leaving it out, misstates fair value.
 
 Panda Industries expects a contract to pay it \$100,000, \$200,000, or \$400,000 in one year, with probabilities of 20%, 50%, and 30%. The expected cash flow is \$20,000 + \$100,000 + \$120,000 = \$240,000. If market participants would discount expected cash flows like these at 5%, the risk-free rate plus a risk premium, fair value is \$240,000 × 0.952381 = \$228,571. The most likely amount, \$200,000, plays no part in this technique.
 
@@ -680,7 +680,7 @@ A change in valuation technique made because it gives a more representative meas
 
 ## Fair Value Hierarchy {/* #fair-value-hierarchy */}
 
-Not all fair values are equally reliable. A quoted price for the identical asset in an active market leaves little room for judgment; a model built on management's own forecasts leaves a lot. ASC 820 ranks the **inputs** to a measurement in three levels:
+Not all fair values are equally reliable. A quoted price for the identical asset in an active market leaves little room for judgment; a model built on management's own forecasts leaves a lot. U.S. GAAP ranks the **inputs** to a measurement in three levels:
 
 | Level | Inputs | Examples |
 |---|---|---|
@@ -746,7 +746,7 @@ The approach comes from the technique: converting future amounts to a single pre
 
 ### Level 1 Adjustments and Bid-Ask Spreads {/* #level-1-adjustments-and-bid-ask-spreads */}
 
-Two pricing rules under ASC 820 frequently appear on the exam alongside the hierarchy:
+Two pricing rules under the fair value framework frequently appear on the exam alongside the hierarchy:
 
 - **Level 1 adjustment rule:** A quoted price in an active market for an identical asset or liability is the most reliable evidence of fair value and must be used **without adjustment** whenever available. An entity **never** adjusts a Level 1 quoted price for a **blockage factor** (a discount for selling a large block of securities at once). Except in narrow circumstances (such as when a significant event occurs after market close but before the measurement date), **any adjustment to a Level 1 quoted price drops the entire measurement to a lower level** of the hierarchy: **Level 2** if the adjustment uses observable inputs, or **Level 3** if it relies on significant unobservable inputs.
 - **Bid-ask spread:** When an asset or liability has both a bid price (what buyers will pay) and an ask price (what sellers will accept), the entity measures fair value using the **price within the bid-ask spread that is most representative of fair value** in the circumstances, regardless of whether the input is Level 1, Level 2, or Level 3. Using the bid price for asset positions and the ask price for liability positions is permitted but not required. **Mid-market pricing** (the midpoint of the bid-ask spread) or another pricing convention used by market participants is also **permitted as a practical expedient**.
@@ -776,11 +776,11 @@ Disclosure grows with judgment. Every class measured at fair value is disclosed 
 
 ---
 
-## Scope of ASC 820 and the NAV Practical Expedient {/* #scope-exceptions-and-the-nav-practical-expedient */}
+## Scope Exceptions and the NAV Practical Expedient {/* #scope-exceptions-and-the-nav-practical-expedient */}
 
-Some measurements that look like fair value are outside ASC 820. Share-based payment awards (ASC 718) and lease classification and measurement (ASC 842) follow their own standards, and measurements such as net realizable value for inventory resemble fair value but are not fair value.
+Some measurements that look like fair value are outside the fair value framework. Share-based payment awards and lease classification and measurement follow their own standards, and measurements such as net realizable value for inventory resemble fair value but are not fair value.
 
-Within its scope, ASC 820 offers one practical expedient. For investments in certain funds without readily determinable fair values, such as hedge funds and private equity funds, an entity may measure fair value at the fund's **net asset value (NAV) per share**. Investments measured this way are **not** classified within the fair value hierarchy.
+Within its scope, the fair value framework offers one practical expedient. For investments in certain funds without readily determinable fair values, such as hedge funds and private equity funds, an entity may measure fair value at the fund's **net asset value (NAV) per share**. Investments measured this way are **not** classified within the fair value hierarchy.
 
 <MultipleChoice id="MCQ-FAR-00702">
 
@@ -895,7 +895,7 @@ A fund's net asset value per unit is the fair value of what it owns, less what i
 
 <Picture name="cement-paw" />
 
-Under ASC 825, an entity may **elect** to measure many financial assets and financial liabilities at fair value, with changes in fair value reported in earnings. The election is made instrument by instrument, generally when the instrument is first recognized, and it is **irrevocable**.
+Under U.S. GAAP, an entity may **elect** to measure many financial assets and financial liabilities at fair value, with changes in fair value reported in earnings. The election is made instrument by instrument, generally when the instrument is first recognized, and it is **irrevocable**.
 
 Cub Entertainment elects the fair value option for a \$500,000 note payable. At year-end, the note's fair value is \$480,000. The entire decline is caused by a rise in market interest rates, not by a change in Cub's own credit risk:
 
@@ -1117,7 +1117,7 @@ Dr. Other comprehensive income, own credit risk[oci] 10,000
 
 <RealExample logos="morgan-stanley" title="When weaker credit counted as revenue">
 
-In the third quarter of 2011, investors trusted Morgan Stanley's debt less, so the debt that it carried at fair value lost value. Under the rule at the time, the whole decrease counted in earnings. The bank's net revenues of \$9.9 billion included "positive revenue of \$3.4 billion, or \$1.12 per diluted share" from it, and its income from continuing operations was \$1.14 a diluted share ([earnings release of October 19, 2011](https://www.sec.gov/Archives/edgar/data/0000895421/000115752311005775/a50030597_ex991.htm)). ASU 2016-01 then sent that part of the change to OCI. When it happened again in the first quarter of 2020, about \$3.8 billion after tax went to OCI. Net income was \$1.8 billion, and with OCI of \$5.0 billion in all, comprehensive income was \$6.8 billion ([Form 10-Q for the first quarter of 2020](https://www.sec.gov/Archives/edgar/data/895421/000089542120000323/R3.htm)).
+In the third quarter of 2011, investors trusted Morgan Stanley's debt less, so the debt that it carried at fair value lost value. Under the rule at the time, the whole decrease counted in earnings. The bank's net revenues of \$9.9 billion included "positive revenue of \$3.4 billion, or \$1.12 per diluted share" from it, and its income from continuing operations was \$1.14 a diluted share ([earnings release of October 19, 2011](https://www.sec.gov/Archives/edgar/data/0000895421/000115752311005775/a50030597_ex991.htm)). Later GAAP rules then sent that part of the change to OCI. When it happened again in the first quarter of 2020, about \$3.8 billion after tax went to OCI. Net income was \$1.8 billion, and with OCI of \$5.0 billion in all, comprehensive income was \$6.8 billion ([Form 10-Q for the first quarter of 2020](https://www.sec.gov/Archives/edgar/data/895421/000089542120000323/R3.htm)).
 
 </RealExample>
 
@@ -1250,15 +1250,15 @@ Bear uses an income approach technique, and the level comes from its inputs. A m
 Kodiak Corp. made each of the following measurements during Year 2. Which of them is a nonrecurring measurement under the fair value measurement guidance, for which Kodiak must disclose the reason for the measurement?
 
 - The grant-date value of stock options awarded to employees
-  > Share-based payment awards are measured under their own standard, ASC 718, which is outside ASC 820.
+  > Share-based payment awards are measured under their own standard, outside the fair value framework.
 - The net realizable value used to measure its inventory
-  > Net realizable value resembles fair value but is a different measure, outside ASC 820.
+  > Net realizable value resembles fair value but is a different measure, outside the fair value framework.
 - The fair value of equipment used to classify a lease
-  > Fair value used to classify or measure a lease follows ASC 842, which is outside ASC 820.
+  > Fair value used to classify or measure a lease follows lease accounting rules, outside the fair value framework.
 - [o] The fair value of a building written down for impairment
-  > An impaired long-lived asset is written down to fair value measured under ASC 820, and only when an impairment occurs, so the measurement is nonrecurring.
+  > An impaired long-lived asset is written down to fair value under the fair value framework, and only when an impairment occurs, so the measurement is nonrecurring.
 
-ASC 820 applies wherever another standard calls for fair value, with exceptions: share-based payment awards and lease classification and measurement follow their own standards, and net realizable value for inventory is not fair value. The impaired building is measured at fair value under ASC 820 in the period of the impairment only, which makes it a nonrecurring measurement. Besides its level and, for Level 2 and Level 3, the techniques and inputs used, Kodiak discloses the reason for the measurement.
+The fair value framework applies wherever another standard calls for fair value, with exceptions: share-based payment awards and lease classification and measurement follow their own standards, and net realizable value for inventory is not fair value. The impaired building is measured at fair value in the period of the impairment only, which makes it a nonrecurring measurement. Besides its level and, for Level 2 and Level 3, the techniques and inputs used, Kodiak discloses the reason for the measurement.
 
 </MultipleChoice>
 

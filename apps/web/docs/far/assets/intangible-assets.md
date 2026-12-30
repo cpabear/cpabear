@@ -29,7 +29,7 @@ Whether an intangible is recognized depends mainly on how it was obtained:
 
 <Picture name="customer-cards" />
 
-The logic for expensing internally developed intangibles is that their costs are hard to separate from the cost of running the business. Under ASC 350-30, costs of developing, maintaining, or restoring intangibles that are not specifically identifiable, that have indeterminate lives, or that are inherent in a continuing business are expensed as incurred. That is why internally generated **goodwill**, **brands**, and **customer lists** are never capitalized under U.S. generally accepted accounting principles (GAAP). The direct costs of obtaining legal protection for an internally developed intangible, such as the legal and registration fees for a patent, are capitalized. So are the legal costs of successfully defending a patent; if the defense fails, the legal costs are expensed, and the patent is written off (or tested for impairment) if the ruling invalidates the patent or impairs its value. Merely failing to prove that a competitor infringed a still-valid patent expenses the legal fees without automatically writing off the patent.
+The logic for expensing internally developed intangibles is that their costs are hard to separate from the cost of running the business. Under U.S. GAAP, costs of developing, maintaining, or restoring intangibles that are not specifically identifiable, that have indeterminate lives, or that are inherent in a continuing business are expensed as incurred. That is why internally generated **goodwill**, **brands**, and **customer lists** are never capitalized under U.S. generally accepted accounting principles (GAAP). The direct costs of obtaining legal protection for an internally developed intangible, such as the legal and registration fees for a patent, are capitalized. So are the legal costs of successfully defending a patent; if the defense fails, the legal costs are expensed, and the patent is written off (or tested for impairment) if the ruling invalidates the patent or impairs its value. Merely failing to prove that a competitor infringed a still-valid patent expenses the legal fees without automatically writing off the patent.
 
 Suppose Bear Co. pays an inventor \$120,000 for a patent and \$5,000 in legal fees to register it. Cub Co. spends \$120,000 in its own lab on a similar invention and \$5,000 in legal fees to patent it. Each has spent \$125,000 and owns a patent, but Bear reports an asset of \$125,000 and Cub one of \$5,000:
 
@@ -184,7 +184,7 @@ A change in useful life is a change in estimate, applied prospectively. Bear amo
 
 <Picture name="contract" />
 
-The statement that intangibles usually have no residual value is more than a habit: ASC 350-30 requires it unless specific conditions are met. The residual value of a finite-lived intangible is assumed to be **zero** unless the asset is expected to have a useful life to another entity at the end of its useful life to the company **and** either a third party has **committed to buy** it at that time or its residual value can be determined from an **existing market** for the asset that is expected to still exist then. Management's own estimate of what it could sell the asset for is not enough. When a residual value is allowed, it is the expected fair value at the end of the useful life less any disposal costs, and it is deducted from cost before amortizing.
+The statement that intangibles usually have no residual value is more than a habit: U.S. GAAP requires it unless specific conditions are met. The residual value of a finite-lived intangible is assumed to be **zero** unless the asset is expected to have a useful life to another entity at the end of its useful life to the company **and** either a third party has **committed to buy** it at that time or its residual value can be determined from an **existing market** for the asset that is expected to still exist then. Management's own estimate of what it could sell the asset for is not enough. When a residual value is allowed, it is the expected fair value at the end of the useful life less any disposal costs, and it is deducted from cost before amortizing.
 
 Grizzly Inc. pays \$300,000 for a 10-year license to distribute a product line. It expects to use the license for 6 years, and a competitor has signed an agreement to buy the license from Grizzly for \$60,000 at the end of Year 6. Annual amortization is \$40,000 ((\$300,000 - \$60,000) ÷ 6). Without the competitor's commitment, and with no market for such licenses, the residual value would be zero, and amortization would be \$50,000 (\$300,000 ÷ 6), whatever Grizzly expected to sell the license for.
 
@@ -209,7 +209,7 @@ The license costs \$360,000 + \$20,000 = \$380,000. It is amortized over the sho
 
 <Picture name="hourglass" />
 
-Finite-lived intangibles follow the **same two-step test** as property, plant, and equipment (PP&E) under Accounting Standards Codification (ASC) 360. When a triggering event suggests the carrying amount may not be recoverable, compare the carrying amount with the **undiscounted** future cash flows. If the cash flows are lower, write the asset down to **fair value**.
+Finite-lived intangibles follow the **same two-step impairment test** as property, plant, and equipment (PP&E). When a triggering event suggests the carrying amount may not be recoverable, compare the carrying amount with the **undiscounted** future cash flows. If the cash flows are lower, write the asset down to **fair value**.
 
 Grizzly Inc. holds a patent with a carrying amount of \$80,000. After a competitor's breakthrough, expected undiscounted future cash flows are \$60,000 and fair value is \$45,000. The patent fails the recoverability test (\$60,000 is less than \$80,000), so the loss is \$35,000 (\$80,000 - \$45,000):
 
@@ -331,7 +331,7 @@ Indefinite-lived intangibles are not amortized, but each period the entity reass
 
 <Picture name="software-box" />
 
-Software that a company buys or licenses from a vendor to run its own business is **internal-use software** (ASC 350-40), an intangible asset. Its cost includes the purchase or license price and the external costs of getting the software ready for use, such as installation, configuration, coding, and testing. Training and data conversion are expensed as incurred, because they prepare the company's people and records, not the software. The capitalized cost is amortized on a straight-line basis over the software's estimated useful life, starting when the software is ready for its intended use, and it is tested for impairment like other long-lived assets.
+Software that a company buys or licenses from a vendor to run its own business is **internal-use software**, an intangible asset. Its cost includes the purchase or license price and the external costs of getting the software ready for use, such as installation, configuration, coding, and testing. Training and data conversion are expensed as incurred, because they prepare the company's people and records, not the software. The capitalized cost is amortized on a straight-line basis over the software's estimated useful life, starting when the software is ready for its intended use, and it is tested for impairment like other long-lived assets.
 
 Polar Co. buys a perpetual license for warehouse software for \$60,000. It pays a consultant \$15,000 to configure and test the software, spends \$5,000 training employees, and spends \$3,000 converting old data. It capitalizes \$75,000 (\$60,000 + \$15,000) and expenses the \$8,000 of training and data conversion:
 
@@ -347,7 +347,7 @@ Over a five-year useful life, annual amortization is \$15,000 (\$75,000 ÷ 5).
 
 The impairment test matters when a system does not work out. In 2013, Avon Products tried a new system for handling its orders in Canada, where it caused significant disruption to the business. That December, Avon stopped the rollout and [wrote off](https://www.sec.gov/Archives/edgar/data/8868/000000886813000082/a1220138-k.htm) about \$117 million of capitalized internal-use software, before tax.
 
-Software a company **develops** itself, whether for internal use or for sale to customers, follows separate capitalization rules (ASC 350-40 and ASC 985-20) that are tested in BAR; see [Internally Developed Software](../../bar/technical-accounting-assets-and-revenue/internally-developed-software.md).
+Software a company **develops** itself, whether for internal use or for sale to customers, follows separate capitalization rules that are tested in BAR; see [Internally Developed Software](../../bar/technical-accounting-assets-and-revenue/internally-developed-software.md).
 
 <MultipleChoice id="MCQ-FAR-00297">
 
@@ -368,7 +368,7 @@ The cost of purchased internal-use software is the license price plus the extern
 
 ### Software Bought with Maintenance and Training {/* #software-bought-with-maintenance-and-training */}
 
-Vendors often sell a software license as a package with other elements, such as a year of maintenance (help desk support and fixes), training, or data conversion, all for one price. Only the license is internal-use software. ASC 350-40 requires the buyer to allocate the price among all the elements in proportion to their fair values, based on objective evidence such as the prices at which the vendor sells each element separately, not necessarily the separate prices the contract happens to list. The license's share is capitalized and amortized. Training and data conversion are expensed as incurred, and maintenance is expensed over the period it covers, so a year of maintenance paid in advance is a prepaid expense until then.
+Vendors often sell a software license as a package with other elements, such as a year of maintenance (help desk support and fixes), training, or data conversion, all for one price. Only the license is internal-use software. U.S. GAAP for software costs requires the buyer to allocate the price among all the elements in proportion to their fair values, based on objective evidence such as the prices at which the vendor sells each element separately, not necessarily the separate prices the contract happens to list. The license's share is capitalized and amortized. Training and data conversion are expensed as incurred, and maintenance is expensed over the period it covers, so a year of maintenance paid in advance is a prepaid expense until then.
 
 <Picture name="packages" />
 
@@ -408,7 +408,7 @@ stairs
 - (end) Software // license
 ```
 
-Even in a service contract, the customer often pays significant **implementation costs** to configure and integrate the hosted software. Under ASU 2018-15, the customer applies the internal-use software stage model to those costs:
+Even in a service contract, the customer often pays significant **implementation costs** to configure and integrate the hosted software. Under U.S. GAAP for cloud computing arrangements, the customer applies the internal-use software stage model to those costs:
 
 | Stage | Treatment |
 |-------|-----------|
@@ -479,9 +479,9 @@ WD-40 Company's [Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/d
 
 </RealExample>
 
-:::note[Coming change: ASU 2025-06]
+:::note[Coming change: 2025 FASB software update]
 
-ASU 2025-06 removes the project stages from the internal-use software guidance, including for CCA implementation costs. Capitalization will start when management has authorized and committed to funding the project and it is probable that the project will be completed and the software will perform its intended function. When **significant development uncertainty** exists (such as novel, unproven features or substantially changing performance requirements), capitalization does not begin until that uncertainty is resolved. ASU 2025-06 is eligible for testing starting January 1, 2028. Through December 31, 2027, the stage model above is the tested rule.
+FASB's 2025 update on software costs removes the project stages from the internal-use software guidance, including for CCA implementation costs. Capitalization will start when management has authorized and committed to funding the project and it is probable that the project will be completed and the software will perform its intended function. When **significant development uncertainty** exists (such as novel, unproven features or substantially changing performance requirements), capitalization does not begin until that uncertainty is resolved. This updated guidance is eligible for testing starting January 1, 2028. Through December 31, 2027, the stage model above is the tested rule.
 
 :::
 
@@ -563,7 +563,7 @@ Purchased internal-use software is an intangible asset, and cash paid to acquire
 
 ## Impairment of Purchased Software and Cloud Computing Arrangements {/* #impairment-of-purchased-software-and-cloud-computing-arrangements */}
 
-Both purchased internal-use software and capitalized implementation costs of a cloud computing service contract are tested for impairment under **ASC 350-40** and the long-lived asset model in **ASC 360-10**. In addition to general long-lived asset triggers, ASC 350-40 identifies specific indicators that software or a cloud implementation project may be impaired:
+Both purchased internal-use software and capitalized implementation costs of a cloud computing service contract are tested for impairment under GAAP for software costs and the general long-lived asset impairment model. In addition to general long-lived asset triggers, software guidance identifies specific indicators that software or a cloud implementation project may be impaired:
 
 - The software or hosted system is **not expected to provide substantive service potential**.
 - A **significant change** occurs in the extent or manner in which the software or hosted system is used or expected to be used.
@@ -573,8 +573,8 @@ Both purchased internal-use software and capitalized implementation costs of a c
 
 How the loss is measured depends on whether the company will keep using the asset or abandon it:
 
-- **Held for use (not abandoned).** Test the software or capitalized implementation costs (often as part of an asset group) under the two-step ASC 360-10 model: if undiscounted expected future cash flows are below the carrying amount, write the asset down to **fair value**. The impairment loss equals carrying amount minus fair value, establishes a new cost basis amortized over the remaining life, and is never reversed.
-- **Abandoned or probable abandonment before completion.** When it is no longer probable that a project in progress will be completed and placed in service, or when an entity abandons a software asset, hosting arrangement, or individual module, the asset is reported at the lower of its carrying amount or **fair value, if any**. ASC 350-40 establishes a **rebuttable presumption** that uncompleted or abandoned software and cloud implementation costs have a **fair value of zero**, so the entire remaining carrying amount is written off immediately as an impairment loss (as in Avon Products' 2013 write-off above).
+- **Held for use (not abandoned).** Test the software or capitalized implementation costs (often as part of an asset group) under the two-step long-lived asset impairment model: if undiscounted expected future cash flows are below the carrying amount, write the asset down to **fair value**. The impairment loss equals carrying amount minus fair value, establishes a new cost basis amortized over the remaining life, and is never reversed.
+- **Abandoned or probable abandonment before completion.** When it is no longer probable that a project in progress will be completed and placed in service, or when an entity abandons a software asset, hosting arrangement, or individual module, the asset is reported at the lower of its carrying amount or **fair value, if any**. U.S. GAAP establishes a **rebuttable presumption** that uncompleted or abandoned software and cloud implementation costs have a **fair value of zero**, so the entire remaining carrying amount is written off immediately as an impairment loss (as in Avon Products' 2013 write-off above).
 
 **Example 1: Purchased software impaired while held for use.** Return to Polar Co.'s warehouse software, capitalized at \$75,000 and amortized straight-line over five years (\$15,000 a year). At December 31, Year 2, accumulated amortization is \$30,000 and the carrying amount is \$45,000. A warehouse redesign leaves the software with limited service potential; expected undiscounted future cash flows are \$30,000 and fair value is \$20,000. Because \$30,000 is below \$45,000, Polar recognizes a \$25,000 impairment loss (\$45,000 - \$20,000) and amortizes the \$20,000 new basis over the remaining three years:
 
@@ -659,9 +659,9 @@ The initial franchise fee is capitalized at the present value of the payments: \
 
 Two categories of cost look like they create long-term benefits but are expensed as incurred.
 
-**Start-up and organization costs** (ASC 720), such as the costs of opening a new facility or forming a new entity, are expensed as incurred for financial reporting, even though tax law allows part of them to be amortized.
+**Start-up and organization costs**, such as the costs of opening a new facility or forming a new entity, are expensed as incurred for financial reporting, even though tax law allows part of them to be amortized.
 
-**Research and development costs** (ASC 730) are expensed as incurred, including salaries, materials, contract research performed by others, and a reasonable allocation of indirect costs. Equipment and facilities bought for R&D are capitalized only if they have an **alternative future use**; the depreciation on them is then R&D expense. Items with no alternative future use are expensed when acquired. Intangible R&D acquired in a business combination is the main exception: it is recognized at fair value as an indefinite-lived intangible until the project is completed or abandoned. R&D is covered in depth in BAR; see [Research and Development Costs](../../bar/technical-accounting-assets-and-revenue/research-and-development-costs.md).
+**Research and development costs** are expensed as incurred, including salaries, materials, contract research performed by others, and a reasonable allocation of indirect costs. Equipment and facilities bought for R&D are capitalized only if they have an **alternative future use**; the depreciation on them is then R&D expense. Items with no alternative future use are expensed when acquired. Intangible R&D acquired in a business combination is the main exception: it is recognized at fair value as an indefinite-lived intangible until the project is completed or abandoned. R&D is covered in depth in BAR; see [Research and Development Costs](../../bar/technical-accounting-assets-and-revenue/research-and-development-costs.md).
 
 <MultipleChoice id="MCQ-FAR-00303">
 
@@ -684,13 +684,13 @@ On its tax return, Kodiak will amortize the training and rent over 15 years as s
 - \$365,000
   > This treats the equipment as a start-up cost. The cost of buying long-lived assets is capitalized as property, plant, and equipment, even when the assets are bought for a new facility.
 
-Start-up costs, such as training new employees and paying rent before a new facility opens, are expensed as incurred under ASC 720, even though tax law lets them be amortized. The equipment is not a start-up cost: Kodiak capitalizes it as property, plant, and equipment at \$300,000 and depreciates it once it is placed in service.
+Start-up costs, such as training new employees and paying rent before a new facility opens, are expensed as incurred under U.S. GAAP, even though tax law lets them be amortized. The equipment is not a start-up cost: Kodiak capitalizes it as property, plant, and equipment at \$300,000 and depreciates it once it is placed in service.
 
 </MultipleChoice>
 
 ### Advertising Costs {/* #advertising-costs */}
 
-Advertising builds brands and customer lists, but those are internally developed intangibles, so advertising does not create an intangible asset. Apart from a narrow exception for some direct-response advertising, ASC 720-35 leaves only one question: **when** it is expensed. The answer depends on the kind of cost.
+Advertising builds brands and customer lists, but those are internally developed intangibles, so advertising does not create an intangible asset. Apart from a narrow exception for some direct-response advertising, U.S. GAAP leaves only one question: **when** it is expensed. The answer depends on the kind of cost.
 
 <Picture name="film-crew" />
 
@@ -753,7 +753,7 @@ Grizzly Inc. expenses advertising production costs as incurred. During Year 1, i
 - Magazine space for an advertisement that ran in the December issue
   > The advertisement has run, so the cost of the space has been used and is expensed in Year 1.
 
-Advertising does not create an intangible asset; ASC 720-35 decides only when it is expensed. Production costs are expensed as incurred or the first time the advertising takes place, as the company's policy dictates, and Grizzly's policy is as incurred. Communication costs, such as airtime and magazine space, are expensed when the advertising runs. So the only asset at December 31, Year 1, is the airtime for January's commercials, reported as prepaid advertising.
+Advertising does not create an intangible asset; U.S. GAAP decides only when it is expensed. Production costs are expensed as incurred or the first time the advertising takes place, as the company's policy dictates, and Grizzly's policy is as incurred. Communication costs, such as airtime and magazine space, are expensed when the advertising runs. So the only asset at December 31, Year 1, is the airtime for January's commercials, reported as prepaid advertising.
 
 </MultipleChoice>
 
@@ -761,7 +761,7 @@ Advertising does not create an intangible asset; ASC 720-35 decides only when it
 
 <Picture name="digital-coin" />
 
-A **crypto asset** (such as bitcoin or ether) is a digital asset recorded on a blockchain. Because it is not cash, a financial instrument, or tangible property, it is an **intangible asset**. Under ASC 350-60, added by ASU 2023-08 and eligible for testing since January 1, 2025, a crypto asset is measured at **fair value**, with changes recognized in **net income**, when it meets **all** of the following conditions:
+A **crypto asset** (such as bitcoin or ether) is a digital asset recorded on a blockchain. Because it is not cash, a financial instrument, or tangible property, it is an **intangible asset**. Under FASB's crypto asset guidance (eligible for testing since January 1, 2025), a crypto asset is measured at **fair value**, with changes recognized in **net income**, when it meets **all** of the following conditions:
 
 1. It meets the definition of an intangible asset.
 2. It does **not** give the holder enforceable rights to underlying goods, services, or other assets.
@@ -778,13 +778,13 @@ Dr. Crypto assets[a] 25,000
     Cr. Unrealized gain on crypto assets[g] 25,000
 ```
 
-Before ASC 350-60, a crypto asset was carried at cost less impairment, so its carrying amount could go down but not up. Strategy, the company formerly named MicroStrategy, shows the difference. At December 31, 2024, its bitcoin was on the balance sheet at about \$23.9 billion. When it [adopted the new standard](https://www.sec.gov/Archives/edgar/data/1050446/000105044626000020/R12.htm) the next day, the same bitcoin went to its fair value, about \$41.8 billion, and the increase, net of tax, went to opening equity rather than income. When the price fell in 2025, an unrealized loss of about \$5.4 billion went through net income.
+Before FASB's crypto asset guidance, a crypto asset was carried at cost less impairment, so its carrying amount could go down but not up. Strategy, the company formerly named MicroStrategy, shows the difference. At December 31, 2024, its bitcoin was on the balance sheet at about \$23.9 billion. When it [adopted the new standard](https://www.sec.gov/Archives/edgar/data/1050446/000105044626000020/R12.htm) the next day, the same bitcoin went to its fair value, about \$41.8 billion, and the increase, net of tax, went to opening equity rather than income. When the price fell in 2025, an unrealized loss of about \$5.4 billion went through net income.
 
 <Picture name="digital-art" />
 
 Crypto assets measured at fair value are presented separately from other intangibles on the balance sheet, and their remeasurement gains and losses are presented separately from changes in other intangibles in the income statement. A crypto asset that does **not** meet all six conditions, such as a non-fungible token (NFT), follows the general intangible asset guidance: it is carried at cost less impairment.
 
-**Statement of cash flows classification.** Cash paid to buy crypto assets and cash received from selling them are normally **investing** cash flows, like other intangible assets. Under ASU 2023-08 (ASC 230-10-45-21A), however, if an entity receives crypto assets as **noncash consideration in the ordinary course of business** (for example, from customers for goods or services, or as a contribution for a not-for-profit entity) and converts them **nearly immediately into cash** (within hours or days rather than weeks), the cash received from the sale is classified as an **operating** cash flow.
+**Statement of cash flows classification.** Cash paid to buy crypto assets and cash received from selling them are normally **investing** cash flows, like other intangible assets. Under GAAP for crypto assets, however, if an entity receives crypto assets as **noncash consideration in the ordinary course of business** (for example, from customers for goods or services, or as a contribution for a not-for-profit entity) and converts them **nearly immediately into cash** (within hours or days rather than weeks), the cash received from the sale is classified as an **operating** cash flow.
 
 <MultipleChoice id="MCQ-FAR-00306">
 
@@ -799,7 +799,7 @@ At December 31, Year 2, Bear Co. holds each of the following digital assets. Whi
 - [o] Bitcoin bought on a crypto exchange as an investment
   > Bitcoin meets all six conditions: it is an intangible asset, gives no claim on underlying assets, resides on a blockchain, is secured through cryptography, is fungible, and was not created by Bear or its related parties.
 
-ASC 350-60 measures a crypto asset at fair value through net income only when it meets all six conditions: it is an intangible asset; it gives no enforceable rights to underlying goods, services, or other assets; it resides on a blockchain or similar distributed ledger; it is secured through cryptography; it is fungible; and it was not created or issued by the entity or its related parties. A holding that fails any condition follows the general intangible asset guidance and is carried at cost less impairment.
+GAAP for crypto assets measures a crypto asset at fair value through net income only when it meets all six conditions: it is an intangible asset; it gives no enforceable rights to underlying goods, services, or other assets; it resides on a blockchain or similar distributed ledger; it is secured through cryptography; it is fungible; and it was not created or issued by the entity or its related parties. A holding that fails any condition follows the general intangible asset guidance and is carried at cost less impairment.
 
 </MultipleChoice>
 
@@ -902,7 +902,7 @@ On January 1, Year 1, Kodiak Corp. paid \$40,000 for a 10-year restaurant franch
 - [o] \$36,000
   > Amortization of \$4,000 (\$40,000 ÷ 10), the \$12,000 of training, and the \$20,000 continuing fee (4% × \$500,000).
 
-The initial franchise fee is capitalized and amortized over the 10-year term: \$40,000 ÷ 10 = \$4,000. The training before the opening is a start-up cost, expensed as incurred under ASC 720. The continuing fee, 4% × \$500,000 = \$20,000, is an expense as the sales occur. Total expense: \$4,000 + \$12,000 + \$20,000 = \$36,000.
+The initial franchise fee is capitalized and amortized over the 10-year term: \$40,000 ÷ 10 = \$4,000. The training before the opening is a start-up cost, expensed as incurred under U.S. GAAP. The continuing fee, 4% × \$500,000 = \$20,000, is an expense as the sales occur. Total expense: \$4,000 + \$12,000 + \$20,000 = \$36,000.
 
 </MultipleChoice>
 

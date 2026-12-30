@@ -61,7 +61,7 @@ image ledger 1:1 w=480
 [right]
 list plain
 - @s2 GAAP from __@s2b the FASB__, the Financial // Accounting Standards Board
-- @s5 Its own rules: mainly __@s5b Topic 958__
+- @s5 Its own rules for __@s5b not-for-profit entities__
 - @s3 The __@s3b* accrual basis__
 - @s4 The same three kinds of __@s4b cash flows__
 --- @g0
@@ -74,7 +74,7 @@ buckets h=200
 text @g3 The exam says __@g3b "nongovernmental, not-for-profit"__
 ```
 
-Start with who's reading. [a1] A business belongs to its stockholders, and what they mostly want to know is [a2] [a2b] how much it earned. [a3] A not-for-profit's readers are donors, grantors, creditors, and members, and they have [ti1] other questions. [a4] What does it [a4b] have? [a5] What have donors [a5b] restricted? [a6] And how much of its spending goes to [a6b] its mission? [s0] But if you know a business's statements, most of that [ti2] still works here. [s2] A private not-for-profit follows GAAP from [s2b] the FASB, [s5] and its own rules are mainly in [s5b] Topic 958. [s3] It uses the [s3b] accrual basis. [s4] And its [s4b] cash flows are still operating, investing, and financing. [g0] One thing to check first is [ti3] who runs it. [g1] A private, not-for-profit hospital [g1b] follows [g1c] the FASB. [g2] A hospital that the county runs [g2b] follows [g2c] the GASB, which writes the rules for governments. [g3] So when the exam says [g3b] nongovernmental, not-for-profit, it's telling you which rules to use.
+Start with who's reading. [a1] A business belongs to its stockholders, and what they mostly want to know is [a2] [a2b] how much it earned. [a3] A not-for-profit's readers are donors, grantors, creditors, and members, and they have [ti1] other questions. [a4] What does it [a4b] have? [a5] What have donors [a5b] restricted? [a6] And how much of its spending goes to [a6b] its mission? [s0] But if you know a business's statements, most of that [ti2] still works here. [s2] A private not-for-profit follows GAAP from [s2b] the FASB, [s5] with specialized rules for [s5b] not-for-profit entities. [s3] It uses the [s3b] accrual basis. [s4] And its [s4b] cash flows are still operating, investing, and financing. [g0] One thing to check first is [ti3] who runs it. [g1] A private, not-for-profit hospital [g1b] follows [g1c] the FASB. [g2] A hospital that the county runs [g2b] follows [g2c] the GASB, which writes the rules for governments. [g3] So when the exam says [g3b] nongovernmental, not-for-profit, it's telling you which rules to use.
 
 ## Four statements become three (names)
 

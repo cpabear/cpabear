@@ -7,7 +7,7 @@ description: "Subsequent events: recognized (Type I) and nonrecognized (Type II)
 
 <Picture name="courthouse" />
 
-Financial statements describe the company at the balance sheet date, but they are not finished until weeks or months later. Things happen in that gap: a lawsuit settles, a customer goes bankrupt, a warehouse burns down. Some of these events tell us more about conditions that already existed at year-end, and some are entirely new. Accounting Standards Codification (ASC) 855 sorts them into two types. The first type changes the numbers in the statements; the second is at most disclosed. FAR asks you to identify a subsequent event, classify it, and compute any adjustment or disclosure. This chapter covers the evaluation period, the two types with examples, and what happens when statements are reissued.
+Financial statements describe the company at the balance sheet date, but they are not finished until weeks or months later. Things happen in that gap: a lawsuit settles, a customer goes bankrupt, a warehouse burns down. Some of these events tell us more about conditions that already existed at year-end, and some are entirely new. U.S. GAAP subsequent events rules sort them into two types. The first type changes the numbers in the statements; the second is at most disclosed. FAR asks you to identify a subsequent event, classify it, and compute any adjustment or disclosure. This chapter covers the evaluation period, the two types with examples, and what happens when statements are reissued.
 
 ```drawing
 # Two questions about anything that happens after year-end
@@ -48,7 +48,7 @@ timeline 0..60 pad=130
 - span row=2 green 0..60 SEC filers
 ```
 
-State and local governments follow a similar rule under GASB Statement No. 105 (eligible for testing since July 1, 2026): they evaluate events through the date the statements are available to be issued and disclose that date.
+State and local governments follow a similar rule under GASB subsequent events rules (eligible for testing since July 1, 2026): they evaluate events through the date the statements are available to be issued and disclose that date.
 
 <MultipleChoice id="MCQ-FAR-00674">
 
@@ -63,7 +63,7 @@ Cub Entertainment is privately held and is not an SEC filer. Its December 31, Ye
 - [o] March 3, Year 2; yes
   > On March 3 the statements were complete, complied with GAAP, and had every approval needed for issuance, so they were available to be issued. Cub evaluates events through that date and discloses it.
 
-Under ASC 855, an SEC filer evaluates subsequent events through the date its financial statements are issued and need not disclose that date. Other entities, such as Cub, generally evaluate them through the date the statements are available to be issued, when they are complete in a form that complies with GAAP and all approvals for issuance have been obtained. They then disclose that date and whether it is the date the statements were issued or the date they were available to be issued. Cub's statements were available to be issued on March 3, Year 2, so its evaluation period ends on that date, and events after it fall outside these statements.
+Under subsequent events rules, an SEC filer evaluates subsequent events through the date its financial statements are issued and need not disclose that date. Other entities, such as Cub, generally evaluate them through the date the statements are available to be issued, when they are complete in a form that complies with GAAP and all approvals for issuance have been obtained. They then disclose that date and whether it is the date the statements were issued or the date they were available to be issued. Cub's statements were available to be issued on March 3, Year 2, so its evaluation period ends on that date, and events after it fall outside these statements.
 
 </MultipleChoice>
 
@@ -117,7 +117,7 @@ Announcing the year's earnings does not end the evaluation period. Morgan Stanle
 
 <Picture name="new-roof" />
 
-The rule is not only for lawsuits. ASC 855 also covers assets that turn out to be worth less, such as inventory, and **estimated liabilities** that are settled after year-end, when the settlement is the end of something that was already going on before it. The adjustment can go either way. Suppose that Bear Co. accrued \$50,000 at year-end for repairs done in December, and the final bill arrives in February for \$45,000. The liability at year-end, and the expense, both come down by \$5,000.
+The rule is not only for lawsuits. Subsequent events rules also cover assets that turn out to be worth less, such as inventory, and **estimated liabilities** that are settled after year-end, when the settlement is the end of something that was already going on before it. The adjustment can go either way. Suppose that Bear Co. accrued \$50,000 at year-end for repairs done in December, and the final bill arrives in February for \$45,000. The liability at year-end, and the expense, both come down by \$5,000.
 
 <MultipleChoice id="MCQ-FAR-00676">
 
@@ -198,7 +198,7 @@ A **nonrecognized** (Type II, or nonadjusting) subsequent event provides evidenc
 | Stock split or stock dividend declared after year-end | New corporate action |
 | Settlement of an uncertain tax position, or a change in tax law enacted after year-end | Income taxes follow a special rule (see below) |
 
-Income taxes are the trap in this list. A tax dispute about a prior-year position existed at year-end, so it looks like a Type I event. But ASC 740 measures tax positions and deferred taxes using the facts and the tax law in effect at the balance sheet date, and it records later changes in the period they occur. A settlement with the tax authority after year-end, or a new tax rate enacted after year-end, is therefore not recognized in the year-end statements; it is disclosed if significant.
+Income taxes are the trap in this list. A tax dispute about a prior-year position existed at year-end, so it looks like a Type I event. But income tax accounting rules measure tax positions and deferred taxes using the facts and the tax law in effect at the balance sheet date, and they record later changes in the period they occur. A settlement with the tax authority after year-end, or a new tax rate enacted after year-end, is therefore not recognized in the year-end statements; it is disclosed if significant.
 
 <Picture name="ski-warehouse" />
 
@@ -247,7 +247,7 @@ Kodak sold to Kmart on credit. Kmart [filed for bankruptcy](https://sec.gov/Arch
 
 </RealExample>
 
-ASC 855 itself no longer lists a customer's bankruptcy among its examples of recognized events. The standard that brought in expected credit losses, [ASU 2016-13](https://storage.fasb.org/ASU%202016-13.pdf), took the example out. The answer for a customer like Kmart stays as it was: facts about that customer that were already there at year-end, such as falling sales or late payments, still go into the year-end allowance, even if the company learns of them later ([SEC staff remarks](https://www.sec.gov/news/speech/speech-vaughn-121018), December 2018). A change in expected losses that comes from something new after year-end does not.
+The subsequent events guidance itself no longer lists a customer's bankruptcy among its examples of recognized events. The [expected credit losses standard](https://storage.fasb.org/ASU%202016-13.pdf) took the example out. The answer for a customer like Kmart stays as it was: facts about that customer that were already there at year-end, such as falling sales or late payments, still go into the year-end allowance, even if the company learns of them later ([SEC staff remarks](https://www.sec.gov/news/speech/speech-vaughn-121018), December 2018). A change in expected losses that comes from something new after year-end does not.
 
 <MultipleChoice id="MCQ-FAR-00677">
 
@@ -262,7 +262,7 @@ At December 31, Year 1, Bear Co. had a \$400,000 taxable temporary difference th
 - \$120,000
   > This applies the new 30% rate to the whole difference. The law was enacted after the balance sheet date, and even under the new law the Year 2 reversal is taxed at 25%.
 
-Income taxes follow a special subsequent events rule. ASC 740 measures deferred taxes using the tax law enacted at the balance sheet date and recognizes the effect of a new law in the period that includes its enactment date. So the February rate change is a nonrecognized subsequent event: Bear measures the liability at the rates enacted at December 31, Year 1 (\$25,000 + \$60,000 = \$85,000) and discloses the change if it is significant. The effect of the new rate, \$300,000 × 10% = \$30,000, will be part of Bear's Year 2 income tax expense.
+Income taxes follow a special subsequent events rule. Income tax accounting rules measure deferred taxes using the tax law enacted at the balance sheet date and recognize the effect of a new law in the period that includes its enactment date. So the February rate change is a nonrecognized subsequent event: Bear measures the liability at the rates enacted at December 31, Year 1 (\$25,000 + \$60,000 = \$85,000) and discloses the change if it is significant. The effect of the new rate, \$300,000 × 10% = \$30,000, will be part of Bear's Year 2 income tax expense.
 
 </MultipleChoice>
 
@@ -287,7 +287,7 @@ For the allowance, as for other estimates, ask when the condition arose, not whe
 
 <Picture name="bond" />
 
-A note that describes a nonrecognized event in words is usually enough. Occasionally, though, an event after year-end is so significant that readers cannot judge it without numbers: a bond issue that doubles the company's debt, say, or an acquisition of a business larger than the company itself. For such an event, ASC 855 says the disclosure may best be made with **pro forma financial data**.
+A note that describes a nonrecognized event in words is usually enough. Occasionally, though, an event after year-end is so significant that readers cannot judge it without numbers: a bond issue that doubles the company's debt, say, or an acquisition of a business larger than the company itself. For such an event, U.S. GAAP says the disclosure may best be made with **pro forma financial data**.
 
 Pro forma data give effect to the event **as if it had occurred on the balance sheet date**. They are presented alongside the historical statements, not in place of them: the historical balance sheet still reports the company as it was at year-end, without the event. The entity may also consider supplementing the historical statements with full pro forma financial statements, often shown as an extra column beside the historical balance sheet.
 
@@ -312,13 +312,13 @@ On February 15, Year 2, Kodiak Corp. issued \$40,000,000 of bonds at face value,
 - [o] As if the bonds had been issued on December 31, Year 1
   > Pro forma data for a nonrecognized subsequent event give effect to the event as if it had occurred on the balance sheet date.
 - As if the bonds had been issued on January 1, Year 1
-  > This gives effect to the bonds as of the start of the year. ASC 855 has pro forma data present the event as if it had occurred on the balance sheet date, December 31, Year 1.
+  > This gives effect to the bonds as of the start of the year. U.S. GAAP has pro forma data present the event as if it had occurred on the balance sheet date, December 31, Year 1.
 - As if the bonds had been issued on March 20, Year 2
   > March 20, Year 2, is the date the statements were issued, the end of the evaluation period. Pro forma data are prepared as of the balance sheet date that the statements describe.
 - As an adjustment to the December 31, Year 1, balance sheet
   > The bond issue is a nonrecognized subsequent event, so the historical statements are not adjusted. Pro forma data are presented alongside them.
 
-The bonds were issued after the balance sheet date, so they are a nonrecognized subsequent event: Kodiak's December 31, Year 1, balance sheet does not include them. When an event is significant enough, ASC 855 says the disclosure may best be made with pro forma financial data that give effect to the event as if it had occurred on the balance sheet date. Kodiak's pro forma data therefore show the December 31, Year 1, balance sheet with \$40,000,000 more cash and \$40,000,000 more bonds payable, beside the unadjusted historical statements.
+The bonds were issued after the balance sheet date, so they are a nonrecognized subsequent event: Kodiak's December 31, Year 1, balance sheet does not include them. When an event is significant enough, U.S. GAAP says the disclosure may best be made with pro forma financial data that give effect to the event as if it had occurred on the balance sheet date. Kodiak's pro forma data therefore show the December 31, Year 1, balance sheet with \$40,000,000 more cash and \$40,000,000 more bonds payable, beside the unadjusted historical statements.
 
 </MultipleChoice>
 
@@ -376,7 +376,7 @@ The stock dividend and the share sale are both nonrecognized subsequent events, 
 
 The Type I rule has a one-sided limit. A lawsuit in which the company is the **defendant** is a loss contingency, and a settlement after year-end is evidence about an obligation that existed at the balance sheet date, so the accrual is adjusted. A lawsuit in which the company is the **plaintiff** is a gain contingency, and gain contingencies are not recognized until they are **realized**. A settlement reached after year-end is realized after year-end, so it is not recognized in the year-end statements, even though the suit existed at the balance sheet date. The company discloses it as a subsequent event, and the gain is recognized in the period of the settlement.
 
-The asymmetry comes from ASC 450 itself: reflecting a gain contingency in the statements might recognize income before it is realized, while a loss that existed at year-end belongs in the year-end statements once its amount is known.
+The asymmetry comes from the contingency rules themselves: reflecting a gain contingency in the statements might recognize income before it is realized, while a loss that existed at year-end belongs in the year-end statements once its amount is known.
 
 Grizzly Inc. sued a competitor in Year 1 for infringing its patent. On February 10, Year 2, before Grizzly's Year 1 statements are issued, the competitor agrees to pay Grizzly \$300,000 to settle. Grizzly records no receivable and no gain at December 31, Year 1. It discloses the settlement in its Year 1 statements and recognizes the \$300,000 gain in Year 2. Had Grizzly been the defendant and agreed to pay \$300,000, it would have adjusted its Year 1 accrual.
 
@@ -456,7 +456,7 @@ A cash dividend is a liability from its declaration date. The December 10 divide
 
 <Picture name="handover" />
 
-A long-lived asset is classified as held for sale only when a list of criteria is met, beginning with management's commitment to a plan to sell it. When the criteria are first met **after** the balance sheet date but before the statements are issued (or available to be issued), the decision is a new development, not evidence about year-end. ASC 360 therefore keeps the asset **held and used** in the year-end statements: it stays in property, plant, and equipment, is depreciated through year-end, and is not remeasured to fair value less costs to sell.
+A long-lived asset is classified as held for sale only when a list of criteria is met, beginning with management's commitment to a plan to sell it. When the criteria are first met **after** the balance sheet date but before the statements are issued (or available to be issued), the decision is a new development, not evidence about year-end. U.S. GAAP therefore keeps the asset **held and used** in the year-end statements: it stays in property, plant, and equipment, is depreciated through year-end, and is not remeasured to fair value less costs to sell.
 
 The plan is disclosed instead. The notes describe the facts and circumstances leading to the expected sale and its expected manner and timing. The asset is reclassified as held for sale in the period the criteria are met, when depreciation stops and the asset is measured at the lower of its carrying amount and its fair value less costs to sell.
 
@@ -485,7 +485,7 @@ New shares can appear after year-end in two ways, and only one of them reaches b
 
 <Picture name="split-share" />
 
-In a **stock split** or a **stock dividend**, nobody pays for the new shares. The same company is cut into more pieces, so EPS is restated for every period presented, as if the shares had always been there. A company that files with the SEC also gives the change retroactive effect in its balance sheet, which shows the new number of shares, and a note explains it and gives its date (SEC [Staff Accounting Bulletin Topic 4.C](https://www.sec.gov/interps/account/sabcodet4.htm)).
+In a **stock split** or a **stock dividend**, nobody pays for the new shares. The same company is cut into more pieces, so EPS is restated for every period presented, as if the shares had always been there. A company that files with the SEC also gives the change retroactive effect in its balance sheet, which shows the new number of shares, and a note explains it and gives its date (under [SEC staff guidance](https://www.sec.gov/interps/account/sabcodet4.htm)).
 
 In a **sale of shares**, the buyers bring in cash. That is new financing, a nonrecognized event. The year-end balance sheet shows neither the cash nor the shares, and the new shares are not in the year's EPS. The company discloses the sale if it matters.
 
@@ -526,7 +526,7 @@ New shares reach back into the year-end statements only when nobody pays for the
 
 <Picture name="note-swap" />
 
-Two events after year-end can change **where** a debt is shown in the year-end balance sheet, though not how much is owed. They have rules of their own in ASC 470-10, which are explained with [current liabilities](../liabilities/current-liabilities.md#current-vs-non-current-classification) and [debt covenants](../liabilities/long-term-liabilities-and-bonds.md#debt-covenants):
+Two events after year-end can change **where** a debt is shown in the year-end balance sheet, though not how much is owed. They have debt classification rules of their own, which are explained with [current liabilities](../liabilities/current-liabilities.md#current-vs-non-current-classification) and [debt covenants](../liabilities/long-term-liabilities-and-bonds.md#debt-covenants):
 
 - **A short-term note is refinanced.** If the company replaces the note with long-term debt before the statements are issued (or available to be issued), the amount refinanced is noncurrent at year-end, although the new loan did not exist then. Any part paid from the company's own cash stays current.
 - **A broken covenant is waived.** If the company broke a covenant by year-end, so that the lender could demand its money, the loan is current. It stays noncurrent if, before the statements are issued, the lender gives up that right for more than a year from the balance sheet date.
@@ -729,7 +729,7 @@ timeline 0..8 pad=130
 - span gray 2..8 Not recognized in the reissued statements
 ```
 
-**Revised** financial statements, such as statements restated to correct an error or retrospectively adjusted for a change in accounting principle, are a form of reissued statements. Under **ASC 855-10-50-5**, disclosure of subsequent-events evaluation dates for reissued or revised financial statements follows the same SEC versus non-SEC split:
+**Revised** financial statements, such as statements restated to correct an error or retrospectively adjusted for a change in accounting principle, are a form of reissued statements. Under U.S. GAAP, disclosure of subsequent-events evaluation dates for reissued or revised financial statements follows the same SEC versus non-SEC split:
 
 - **Non-SEC entities:** When financial statements are revised and reissued, an entity that is not an SEC filer must disclose **both** (1) the date through which subsequent events were evaluated for the **original** financial statements (stating whether that was the issued or available-to-be-issued date) and (2) the date through which subsequent events were evaluated for the **revised or reissued** financial statements. For example, if a private company's original Year 1 statements were available to be issued on March 1, Year 2, and revised statements correcting an error were available to be issued on September 1, Year 2, the revised statements disclose both March 1 and September 1.
 - **SEC filers:** An SEC filer does **not** disclose the date through which subsequent events were evaluated in either its original financial statements or its reissued or revised financial statements.
@@ -805,9 +805,9 @@ At December 31, Year 3, Bear Co. had a \$40,000 liability for unrecognized tax b
 - \$25,000
   > This adjusts the liability to the settlement amount, as for a lawsuit that existed at year-end. Income taxes follow a special rule: a settlement after year-end is recognized in the period it occurs.
 - [o] \$40,000
-  > ASC 740 measures tax positions on the information available at the balance sheet date, so the February settlement does not change the Year 3 liability; Bear discloses it if significant.
+  > Income tax accounting rules measure tax positions on the information available at the balance sheet date, so the February settlement does not change the Year 3 liability; Bear discloses it if significant.
 
-Although the tax position existed at year-end, ASC 740 requires uncertain tax positions to be measured using the information available at the reporting date and the effect of a later settlement to be recognized in the period of the settlement. The February settlement is therefore a nonrecognized subsequent event. Bear reports the \$40,000 liability at December 31, Year 3, discloses the settlement if significant, and recognizes the \$15,000 benefit in its Year 4 income tax expense.
+Although the tax position existed at year-end, income tax accounting rules require uncertain tax positions to be measured using the information available at the reporting date and the effect of a later settlement to be recognized in the period of the settlement. The February settlement is therefore a nonrecognized subsequent event. Bear reports the \$40,000 liability at December 31, Year 3, discloses the settlement if significant, and recognizes the \$15,000 benefit in its Year 4 income tax expense.
 
 </MultipleChoice>
 

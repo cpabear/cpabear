@@ -10,7 +10,7 @@ import TabItem from '@theme/TabItem';
 
 <Picture name="contract" />
 
-Some obligations hinge on no uncertain event at all. A signed contract for a new assembly line, a take-or-pay agreement that commits a company to buy batteries for three more years, and a lease of a store that is still being finished are promises to act in the future. Neither party has performed yet, so they are generally disclosed rather than recorded, with one exception: a firm purchase commitment whose goods have lost value. Warranties and premium offers run the other way. The sale has already happened, a future cost is probable, and experience gives its amount, so the cost is accrued at the sale, much as a probable loss contingency is. ASC 440 covers commitments, and ASC 606 decides which warranties are costs to accrue and which are revenue to defer.
+Some obligations hinge on no uncertain event at all. A signed contract for a new assembly line, a take-or-pay agreement that commits a company to buy batteries for three more years, and a lease of a store that is still being finished are promises to act in the future. Neither party has performed yet, so they are generally disclosed rather than recorded, with one exception: a firm purchase commitment whose goods have lost value. Warranties and premium offers run the other way. The sale has already happened, a future cost is probable, and experience gives its amount, so the cost is accrued at the sale, much as a probable loss contingency is. U.S. GAAP commitment rules cover those disclosures, and revenue recognition rules decide which warranties are costs to accrue and which are revenue to defer.
 
 This page builds on [Contingencies](./contingencies.md), which covers the three likelihood categories, loss and gain contingencies, and guarantees. It starts with commitments: unconditional purchase obligations, losses on firm purchase commitments, and leases signed but not yet commenced. Then come warranties, premium offers, and cash rebates. The rest of the page takes up the blueprint's **Analysis** task: "Review supporting documentation to determine whether a commitment or contingency requires recognition and/or disclosure in the financial statements." A simulation for this task hands you a lawyer's letter, board minutes, contracts, and claims data, and asks what belongs in the statements, so it draws on the rules from both pages. This page shows how to review the documents and works a full exercise for Grizzly Inc.: eight documents at year-end, a staff accountant's draft accruals and note with errors, and the corrected versions. A summary table, common traps, and practice questions close the page.
 
@@ -71,7 +71,7 @@ A signed contract to acquire plant creates no liability until the contractor per
 
 <Picture name="locked-files" />
 
-Under a **take-or-pay** or **throughput** contract, the buyer must pay for a minimum quantity whether or not it takes delivery. Suppliers often use such contracts to finance the plant that will make the goods. ASC 440 requires disclosure of an unrecorded unconditional purchase obligation that has three features:
+Under a **take-or-pay** or **throughput** contract, the buyer must pay for a minimum quantity whether or not it takes delivery. Suppliers often use such contracts to finance the plant that will make the goods. U.S. GAAP requires disclosure of an unrecorded unconditional purchase obligation that has three features:
 
 1. It is **noncancelable**, or cancelable only on a remote contingency, with the other party's permission, by signing a replacement agreement, or by paying a penalty large enough that continuing is reasonably assured.
 2. It was negotiated as part of arranging **financing** for the facilities that will provide the goods or services.
@@ -119,7 +119,7 @@ At December 31, Year 1, Grizzly Inc. has four unrecorded take-or-pay contracts w
 - [o] A noncancelable contract with 18 months left, negotiated so the supplier could finance its plant
   > This contract has all three features: it is noncancelable, it was negotiated as part of the supplier's financing, and more than one year remains.
 
-ASC 440 requires disclosure of an unrecorded unconditional purchase obligation that is noncancelable (or cancelable only on a remote contingency or with a penalty large enough that continuing is reasonably assured), was negotiated as part of arranging financing for the facilities that will provide the goods or services, and has a remaining term of more than one year. Only the 18-month contract has all three. Grizzly discloses its nature and term, the fixed and determinable portion in total and for each of the next five years, any variable components, and the amounts purchased in each year presented.
+U.S. GAAP requires disclosure of an unrecorded unconditional purchase obligation that is noncancelable (or cancelable only on a remote contingency or with a penalty large enough that continuing is reasonably assured), was negotiated as part of arranging financing for the facilities that will provide the goods or services, and has a remaining term of more than one year. Only the 18-month contract has all three. Grizzly discloses its nature and term, the fixed and determinable portion in total and for each of the next five years, any variable components, and the amounts purchased in each year presented.
 
 </MultipleChoice>
 
@@ -193,7 +193,7 @@ Kodiak recognizes a loss on a firm, noncancelable purchase commitment when the m
 
 <Picture name="half-storeroom" />
 
-A signed lease is a commitment until the lessee gets the asset. Under ASC 842, a lessee recognizes its right-of-use asset and lease liability at the **commencement date**, the date the lessor makes the asset available for the lessee to use, not the date the lease is signed. A store lease signed in November for space the landlord will finish and hand over in March is not on the December balance sheet. Until commencement, the lessee discloses leases that have not yet commenced but create significant rights and obligations for it, as part of its lease disclosures.
+A signed lease is a commitment until the lessee gets the asset. Under lease accounting rules, a lessee recognizes its right-of-use asset and lease liability at the **commencement date**, the date the lessor makes the asset available for the lessee to use, not the date the lease is signed. A store lease signed in November for space the landlord will finish and hand over in March is not on the December balance sheet. Until commencement, the lessee discloses leases that have not yet commenced but create significant rights and obligations for it, as part of its lease disclosures.
 
 Everything is then measured as of the commencement date: the lease term, the lease payments, the classification, and the discount rate. When the rate implicit in the lease is not readily determinable, the lessee uses its incremental borrowing rate at commencement, not the rate on the day it signed.
 
@@ -263,7 +263,7 @@ Product warranties and premium offers create estimated liabilities that are accr
 
 <Picture name="kettle-line" />
 
-Revenue recognition (ASC 606) sorts warranties into two kinds. An **assurance-type warranty** promises only that the product works as intended, so its expected cost is accrued as an expense at the time of sale. A **service-type warranty** is sold separately or provides a service beyond that assurance. It is a separate performance obligation, so part of the price is deferred and recognized as revenue over the coverage period. The [Revenue Recognition](../special-topics-and-transactions/revenue-recognition.md) chapter lists the indicators that separate the two.
+Revenue recognition rules sort warranties into two kinds. An **assurance-type warranty** promises only that the product works as intended, so its expected cost is accrued as an expense at the time of sale. A **service-type warranty** is sold separately or provides a service beyond that assurance. It is a separate performance obligation, so part of the price is deferred and recognized as revenue over the coverage period. The [Revenue Recognition](../special-topics-and-transactions/revenue-recognition.md) chapter lists the indicators that separate the two.
 
 ```drawing
 # Does it come with the product, or is it something more?
@@ -519,7 +519,7 @@ Grizzly Inc. sells scooters with a three-year warranty that covers defects and a
 - As a cost to expense when tune-ups and repairs are performed
   > Neither kind of warranty waits for the work to be done. The cost of assurance coverage is accrued at the sale, and service coverage takes part of the price.
 
-A warranty that only assures a product works is accrued as a cost at the sale, and coverage beyond that is a separate performance obligation that takes part of the price. When a warranty includes both and the company cannot reasonably account for them separately, ASC 606 treats both together as one performance obligation, so Grizzly defers part of each scooter's price and recognizes it over the three years.
+A warranty that only assures a product works is accrued as a cost at the sale, and coverage beyond that is a separate performance obligation that takes part of the price. When a warranty includes both and the company cannot reasonably account for them separately, revenue recognition rules treat both together as one performance obligation, so Grizzly defers part of each scooter's price and recognizes it over the three years.
 
 </MultipleChoice>
 
@@ -574,7 +574,7 @@ stack max=24000 Premium expense in Year 1: $24,000
 - green 8000 $8,000 ;; 4,000 toys still owed
 ```
 
-This cost-accrual approach is the traditional way to account for premiums, and older questions use it. Under ASC 606, a promise of free goods that a company's own customers earn by buying from it is often a **material right** instead: part of the sale price is deferred as a contract liability and recognized as revenue when the premiums are redeemed, as shown in [Customer Options and Gift Cards](../special-topics-and-transactions/revenue-contract-costs-and-special-arrangements.md#customer-options-and-gift-cards). Follow the method the question describes.
+This cost-accrual approach is the traditional way to account for premiums, and older questions use it. Under revenue recognition rules, a promise of free goods that a company's own customers earn by buying from it is often a **material right** instead: part of the sale price is deferred as a contract liability and recognized as revenue when the premiums are redeemed, as shown in [Customer Options and Gift Cards](../special-topics-and-transactions/revenue-contract-costs-and-special-arrangements.md#customer-options-and-gift-cards). Follow the method the question describes.
 
 When customers must send cash along with their box tops or coupons, such as a fee for shipping, that cash offsets the cost, so the expense and the liability are measured at the **net cost** per premium.
 
@@ -631,7 +631,7 @@ Premium expense for Year 1 is the full expected cost, 30,000 × \$3 = \$90,000: 
 
 #### Cash Rebates {/* #cash-rebates */}
 
-A mail-in rebate looks like a premium offer, but what the customer gets back is cash, and that changes the accounting. A cash rebate refunds part of the price, so under ASC 606 it is variable consideration: it reduces revenue rather than creating an expense. At the sale, the company estimates the rebates it expects to pay, using an expected value or the most likely amount, recognizes revenue net of them, and records a **refund liability**. Rebates paid reduce the liability. At each reporting date the company updates its estimate, and a change adjusts revenue, not expense.
+A mail-in rebate looks like a premium offer, but what the customer gets back is cash, and that changes the accounting. A cash rebate refunds part of the price, so under revenue recognition rules it is variable consideration: it reduces revenue rather than creating an expense. At the sale, the company estimates the rebates it expects to pay, using an expected value or the most likely amount, recognizes revenue net of them, and records a **refund liability**. Rebates paid reduce the liability. At each reporting date the company updates its estimate, and a change adjusts revenue, not expense.
 
 Bear Co. sells 40,000 space heaters during Year 1 for \$75 each, each with a \$15 mail-in rebate. Bear expects 25% of buyers to claim the rebate, or 10,000 rebates, and it pays 6,000 of them by year-end:
 
@@ -694,7 +694,7 @@ Contingencies arrive as documents, not as labeled facts. A lawyer's letter never
 
 1. **Find the condition and its date.** What happened, and when? A condition that existed at the balance sheet date can be accrued even if the evidence arrives later; a condition that arose after year-end cannot.
 2. **Classify it.** Is it a loss contingency, a gain contingency, a guarantee, a commitment, an estimate such as a warranty, or a general business risk that is not a contingency at all?
-3. **Read the likelihood in the source's own words.** Lawyers and engineers use the ASC 450 terms (probable, reasonably possible, remote) or close equivalents. "We are unable to predict the outcome" does not mean probable, and it does not mean remote either.
+3. **Read the likelihood in the source's own words.** Lawyers and engineers use the contingency terms (probable, reasonably possible, remote) or close equivalents. "We are unable to predict the outcome" does not mean probable, and it does not mean remote either.
 4. **Measure.** Use the best estimate, or the minimum of the range if no amount is better. Measure any recovery separately, and only when it is probable.
 5. **Decide the disclosure.** The note may need the nature of the matter, the amount accrued, the range or reasonably possible excess, the maximum payments under a guarantee, or the fixed portion of a purchase obligation by year.
 6. **Write the entry and compare it with the draft.** Check the amount, the accounts, and the presentation: gross, not net.
@@ -784,7 +784,7 @@ One paper can lead to both. The part that has already happened gets an entry, an
 | "pledged as security for the loan" | A lender can take the asset | A note, beside the loan that is already on the books |
 | "we are pleased to offer" | One side has made a proposal | Neither, until the company accepts |
 
-Loan papers and a bank's letter often hold promises that are easy to miss, because the loan itself is on the books. ASC 440 requires disclosure of unused letters of credit, of assets pledged as security for loans, and of promises to reduce debt, to keep a certain amount of working capital, or to limit dividends. It requires the same for commitments to acquire plant and for cumulative preferred dividends in arrears.
+Loan papers and a bank's letter often hold promises that are easy to miss, because the loan itself is on the books. U.S. GAAP requires disclosure of unused letters of credit, of assets pledged as security for loans, and of promises to reduce debt, to keep a certain amount of working capital, or to limit dividends. It requires the same for commitments to acquire plant and for cumulative preferred dividends in arrears.
 
 <MultipleChoice id="MCQ-FAR-01569">
 
@@ -1077,7 +1077,7 @@ If the board wants the risk visible, it can appropriate \$500,000 of retained ea
 
 **5. Battery contract (document 3): disclose only.** The contract is noncancelable, supports the supplier's financing of a dedicated line, and has three years left, so it is an unconditional purchase obligation that must be disclosed. There is no loss to record: the \$95 market price is above the \$90 contract price, and Grizzly will use every pack. The draft's \$7,200,000 counts all four years, including Year 2, which is complete. The fixed and determinable portion at December 31, Year 2, is \$1,800,000 (20,000 × \$90) for each of Year 3, Year 4, and Year 5, or \$5,400,000 in total, and the note must also give Year 2 purchases of \$1,800,000.
 
-**6. Loan guarantee (document 4): recognize a \$50,000 liability and disclose.** A guarantee of an unrelated company's loan is in the scope of ASC 460, so Grizzly recognizes the \$60,000 arm's-length fee as a guarantee liability at inception and reduces it as it is released from risk. Six of the 36 months have passed, so \$10,000 (\$60,000 × 6/36) is earned in Year 2 and \$50,000 remains. A remote chance of default does not excuse the disclosure; it is exactly the case the remote-guarantee rule covers. The draft took the whole fee into income:
+**6. Loan guarantee (document 4): recognize a \$50,000 liability and disclose.** A guarantee of an unrelated company's loan falls under guarantee accounting rules, so Grizzly recognizes the \$60,000 arm's-length fee as a guarantee liability at inception and reduces it as it is released from risk. Six of the 36 months have passed, so \$10,000 (\$60,000 × 6/36) is earned in Year 2 and \$50,000 remains. A remote chance of default does not excuse the disclosure; it is exactly the case the remote-guarantee rule covers. The draft took the whole fee into income:
 
 ```journal
 Dec 31, Year 2

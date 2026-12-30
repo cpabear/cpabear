@@ -1,15 +1,15 @@
 ---
 uid: far-lease-accounting
-description: "Lessee accounting under ASC 842: finance and operating leases, the lease liability, and the ROU asset. Free FAR chapter with practice questions."
+description: "Lessee accounting under U.S. GAAP: finance and operating leases, the lease liability, and the ROU asset. Free FAR chapter with practice questions."
 ---
 
 # Lease Accounting
 
-Before Accounting Standards Codification (ASC) 842, a lessee could keep most of its leases off the balance sheet. Today a lessee recognizes almost every lease as an asset and a liability, and the classification question (finance lease or operating lease) decides only how the cost shows up in the income statement. FAR tests lessee accounting: classifying the lease, measuring the lease liability and right-of-use asset, recording the entries, computing lease cost, and handling residual value guarantees, purchase options, and variable payments. Lessor accounting is a BAR topic, covered in the BAR [Leases](../../bar/technical-accounting-combinations-and-reporting/leases.md) chapter.
+Under older lease rules, a lessee could keep most of its leases off the balance sheet. Today a lessee recognizes almost every lease as an asset and a liability, and the classification question (finance lease or operating lease) decides only how the cost shows up in the income statement. FAR tests lessee accounting: classifying the lease, measuring the lease liability and right-of-use asset, recording the entries, computing lease cost, and handling residual value guarantees, purchase options, and variable payments. Lessor accounting is a BAR topic, covered in the BAR [Leases](../../bar/technical-accounting-combinations-and-reporting/leases.md) chapter.
 
 <RealExample logos="walgreens" title="Store leases that came onto the balance sheet">
 
-The change was large for companies that rent their stores. When Walgreens adopted ASC 842 on September 1, 2019, it recorded \$24 billion of lease liabilities, and its total assets went from \$67.6 billion to \$89.1 billion ([Form 10-K for fiscal 2020](https://www.sec.gov/Archives/edgar/data/1618921/000161892120000082/R47.htm)).
+The change was large for companies that rent their stores. When Walgreens adopted the current lease standard on September 1, 2019, it recorded \$24 billion of lease liabilities, and its total assets went from \$67.6 billion to \$89.1 billion ([Form 10-K for fiscal 2020](https://www.sec.gov/Archives/edgar/data/1618921/000161892120000082/R47.htm)).
 
 </RealExample>
 
@@ -101,7 +101,7 @@ A lessee classifies a lease as a **finance lease** if it meets **any one** of th
 
 <Picture name="railcars" />
 
-If **none** of the criteria are met, the lease is an **operating lease**. (ASC 842 says "substantially all" and "major part"; 90% and 75% are the commonly used thresholds. The economic life test is skipped when the lease begins at or near the end of the asset's economic life, commonly read as its last 25%.) Both kinds of leases put a **right-of-use (ROU) asset** and a **lease liability** on the balance sheet. The difference is in how expense is recognized.
+If **none** of the criteria are met, the lease is an **operating lease**. (U.S. GAAP says "substantially all" and "major part"; 90% and 75% are the commonly used thresholds. The economic life test is skipped when the lease begins at or near the end of the asset's economic life, commonly read as its last 25%.) Both kinds of leases put a **right-of-use (ROU) asset** and a **lease liability** on the balance sheet. The difference is in how expense is recognized.
 
 <MultipleChoice id="MCQ-FAR-00548">
 
@@ -678,7 +678,7 @@ A lessee remeasures its lease liability (without a contract modification) when a
 - **Resolution of a contingency:** A contingency is resolved so that some or all variable lease payments become fixed payments for the remainder of the lease term.
 
 :::warning[Index or rate changes alone do not trigger remeasurement]
-Under ASC 842, a change in a reference index or rate (such as CPI or SOFR) **by itself does not trigger remeasurement** of the lease liability. The lessee records the extra (or lower) rent in current-period lease cost as a variable lease payment. However, **when the lease liability is remeasured for another reason** (such as a change in the lease term), the lessee **must update** the index- or rate-based payments using the index or rate in effect on the remeasurement date.
+Under U.S. GAAP, a change in a reference index or rate (such as CPI or SOFR) **by itself does not trigger remeasurement** of the lease liability. The lessee records the extra (or lower) rent in current-period lease cost as a variable lease payment. However, **when the lease liability is remeasured for another reason** (such as a change in the lease term), the lessee **must update** the index- or rate-based payments using the index or rate in effect on the remeasurement date.
 :::
 
 ### Updating the Discount Rate and Reassessing Classification {/* #updating-the-discount-rate-and-reassessing-classification */}
@@ -768,7 +768,7 @@ A short-term lease has a lease term of 12 months or less at commencement, counti
 
 ## Leasehold Improvements and Common Control Leases {/* #leasehold-improvements-and-common-control-leases */}
 
-Improvements a lessee makes to leased property, such as interior build-outs, are normally amortized over the **shorter** of their useful life and the remaining lease term. ASU 2023-01 established two distinct rules for leases between entities under **common control** (for example, two companies owned by the same parent), and the exam tests who may use each one:
+Improvements a lessee makes to leased property, such as interior build-outs, are normally amortized over the **shorter** of their useful life and the remaining lease term. U.S. GAAP establishes two distinct rules for leases between entities under **common control** (for example, two companies owned by the same parent), and the exam tests who may use each one:
 
 - **Leasehold improvement amortization (applies to ALL entities, both public and private):** In a common-control lease, the lessee amortizes leasehold improvements over their useful life to the common control group, regardless of the lease term, for as long as it controls the use of the leased asset. If the lessee later stops controlling the asset, the remaining improvements are accounted for as a transfer between entities under common control, through equity.
 - **Written-terms practical expedient (applies ONLY to non-public business entities):** Private companies and not-for-profit entities that are not conduit bond obligors may elect to use the written terms and conditions of a common-control arrangement to determine whether a lease exists and how to classify and account for it. Public business entities cannot elect this practical expedient; they must still evaluate all legally enforceable terms and conditions, whether written or unwritten.

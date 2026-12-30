@@ -1,13 +1,13 @@
 ---
 uid: far-revenue-recognition
-description: "Revenue recognition under ASC 606: the five-step model, variable consideration, and contract balances. Free FAR chapter with practice questions."
+description: "U.S. GAAP revenue recognition: the five-step model, variable consideration, and contract balances. Free FAR chapter with practice questions."
 ---
 
 # Revenue Recognition: The Five-Step Model
 
 <Picture name="shopkeeper" />
 
-Revenue is usually the largest number on the income statement, and for decades the rules for recognizing it differed by industry. Accounting Standards Codification (ASC) 606, _Revenue from Contracts with Customers_, replaced them with one model for all industries. Its **core principle**: recognize revenue when (or as) the entity transfers promised goods or services to a customer, in the amount of consideration the entity expects to be entitled to in exchange. FAR asks you to recall the five-step model, determine the amount and timing of revenue and prepare the journal entries, and account for the costs of obtaining and fulfilling contracts. This chapter takes the five steps in order, then covers contract assets and liabilities, contract costs, and the special arrangements that appear most often on the exam. Contributions received by not-for-profit entities follow different rules and are covered in [Not-for-Profit Accounting](../specialized-reporting/not-for-profit-financial-statements.md).
+Revenue is usually the largest number on the income statement, and for decades the rules for recognizing it differed by industry. The GAAP revenue recognition standard replaced them with one model for all industries. Its **core principle**: recognize revenue when (or as) the entity transfers promised goods or services to a customer, in the amount of consideration the entity expects to be entitled to in exchange. FAR asks you to recall the five-step model, determine the amount and timing of revenue and prepare the journal entries, and account for the costs of obtaining and fulfilling contracts. This chapter takes the five steps in order, then covers contract assets and liabilities, contract costs, and the special arrangements that appear most often on the exam. Contributions received by not-for-profit entities follow different rules and are covered in [Not-for-Profit Accounting](../specialized-reporting/not-for-profit-financial-statements.md).
 
 ```mermaid
 graph TD
@@ -21,7 +21,7 @@ graph TD
 
 ## Step 1: Identify the Contract {/* #step-1-identify-the-contract */}
 
-A **contract** is an agreement that creates enforceable rights and obligations. It falls under ASC 606 only when all five criteria are met:
+A **contract** is an agreement that creates enforceable rights and obligations. It is accounted for under the revenue recognition model only when all five criteria are met:
 
 1. Both parties have **approved** the contract and are committed to perform
 2. Each party's **rights** regarding the goods or services are identifiable
@@ -44,7 +44,7 @@ Panda Industries has agreed to build and deliver custom equipment to a customer.
 - [o] Collection of substantially all of the price is not probable
   > Probable collection of substantially all of the consideration is one of the five criteria. Without it, any amounts received are recorded as a liability until the criteria are met or the obligations end.
 
-An agreement is a contract under ASC 606 only when all five criteria are met: approval and commitment by both parties, identifiable rights, identifiable payment terms, commercial substance, and probable collection of substantially all of the consideration. Oral approval, payment after delivery, and a bonus for early delivery are all consistent with those criteria. Doubtful collection is not, so Panda would record any cash it received as a liability rather than revenue.
+An agreement is a contract under the revenue recognition model only when all five criteria are met: approval and commitment by both parties, identifiable rights, identifiable payment terms, commercial substance, and probable collection of substantially all of the consideration. Oral approval, payment after delivery, and a bonus for early delivery are all consistent with those criteria. Doubtful collection is not, so Panda would record any cash it received as a liability rather than revenue.
 
 </MultipleChoice>
 
@@ -186,7 +186,7 @@ stack max=220500 Paid before delivery: revenue of $220,500
 - green 20500 $20,500 ;; Interest expense
 ```
 
-Not every gap between payment and delivery requires a financing adjustment. Under ASC 606, a contract does **not** have a significant financing component (or no adjustment is needed) in four situations:
+Not every gap between payment and delivery requires a financing adjustment. Under U.S. GAAP, a contract does **not** have a significant financing component (or no adjustment is needed) in four situations:
 
 - **One-year practical expedient:** At contract inception, the entity expects the period between customer payment and transfer of the promised good or service to be **one year or less**.
 - **Customer controls the timing of transfer:** The customer paid in advance, and the timing of when the good or service transfers is at the **customer's discretion** (such as a prepaid phone card or customer loyalty points).
@@ -222,7 +222,7 @@ Dr. Contract liability[l] 112,360
 
 Noncash consideration, such as goods, services, or shares received from the customer, is measured at **fair value at contract inception**. If fair value cannot be reasonably estimated, it is measured by reference to the standalone selling price of the goods or services promised. Later changes in fair value that come only from the form of the consideration, such as a change in a share price, do not change the transaction price.
 
-ASU 2025-07, eligible for testing January 1, 2027, addresses payment in equity instruments. When an entity receives shares or share options from a customer as payment, it applies this Topic 606 noncash consideration guidance, and not the derivatives guidance (ASC 815) or the equity securities guidance (ASC 321), until its right to receive or keep the instruments is unconditional. Only then does the entity account for them as an investment under that other guidance. For example, Polar Co. agrees to provide a year of consulting in exchange for 1,000 shares of its customer's stock, worth \$20 per share at contract inception. The transaction price is \$20,000, recognized as Polar performs, and a rise or fall in the share price does not change it. Once Polar's right to the shares is unconditional, it accounts for them as an equity investment under ASC 321.
+Specific GAAP guidance (eligible for testing January 1, 2027) addresses payment in equity instruments. When an entity receives shares or share options from a customer as payment, it applies this noncash consideration guidance, and not the derivatives or equity securities rules, until its right to receive or keep the instruments is unconditional. Only then does the entity account for them as an investment under those other rules. For example, Polar Co. agrees to provide a year of consulting in exchange for 1,000 shares of its customer's stock, worth \$20 per share at contract inception. The transaction price is \$20,000, recognized as Polar performs, and a rise or fall in the share price does not change it. Once Polar's right to the shares is unconditional, it accounts for them as an equity investment under the equity securities rules.
 
 <MultipleChoice id="MCQ-FAR-00512">
 
@@ -254,7 +254,7 @@ Dr. Revenue (contra)[cr]       50,000
     Cr. Cash[a]                        50,000
 ```
 
-Some companies pay customers in equity, for example warrants that vest as the customer buys more. This **share-based consideration payable to a customer** is measured under the stock compensation guidance (ASC 718) and also reduces the transaction price. ASU 2025-04, eligible for testing January 1, 2027, clarifies three points for these awards: vesting conditions based on the customer's purchases (including purchases by the customer's own customers) are **performance conditions**; the entity must **estimate forfeitures** rather than recognize them as they occur; and the variable consideration constraint does not apply. Awards to employees and other nonemployees are unaffected.
+Some companies pay customers in equity, for example warrants that vest as the customer buys more. This **share-based consideration payable to a customer** is measured under the stock compensation rules and also reduces the transaction price. Clarified GAAP guidance (eligible for testing January 1, 2027) highlights three points for these awards: vesting conditions based on the customer's purchases (including purchases by the customer's own customers) are **performance conditions**; the entity must **estimate forfeitures** rather than recognize them as they occur; and the variable consideration constraint does not apply. Awards to employees and other nonemployees are unaffected.
 
 <MultipleChoice id="MCQ-FAR-00513">
 
@@ -864,7 +864,7 @@ Measuring progress needs reliable information, such as a dependable estimate of 
 
 <Picture name="vague" />
 
-ASC 606 takes a middle path. A performance obligation satisfied over time produces revenue only when progress can be reasonably measured. When the company cannot yet measure progress but **expects to recover the costs it incurs**, it recognizes revenue **equal to the costs incurred**, so the contract shows no gross profit. It continues this way until it can measure progress. From then on, it measures progress normally, and the first year of measurement catches up the profit on all the work done to date.
+U.S. GAAP takes a middle path. A performance obligation satisfied over time produces revenue only when progress can be reasonably measured. When the company cannot yet measure progress but **expects to recover the costs it incurs**, it recognizes revenue **equal to the costs incurred**, so the contract shows no gross profit. It continues this way until it can measure progress. From then on, it measures progress normally, and the first year of measurement catches up the profit on all the work done to date.
 
 Grizzly Inc. agrees to build a prototype for \$3,000,000. The design is new, and at the end of Year 1 Grizzly cannot reliably estimate total costs, but it expects to recover its costs. It incurs \$600,000 in Year 1 and recognizes \$600,000 of revenue, with zero gross profit. By the end of Year 2, Grizzly has incurred \$1,200,000 in total and can now estimate total costs at \$2,400,000. Progress is 50%, so cumulative revenue is \$1,500,000, and Year 2 revenue is \$900,000 (\$1,500,000 - \$600,000). Against Year 2 costs of \$600,000, Year 2 gross profit is \$300,000, the profit on all the work done so far.
 
@@ -916,9 +916,9 @@ Costs of a significant inefficiency that the price did not allow for do not show
 
 </MultipleChoice>
 
-#### Loss Contracts (ASC 605-35) {/* #loss-contracts-asc-605-35 */}
+#### Loss Contracts {/* #loss-contracts-asc-605-35 */}
 
-ASC 606 does not contain general loss-contract guidance, so U.S. GAAP retained **ASC 605-35** for **construction-type and production-type contracts** (such as buildings, bridges, ships, and custom-built industrial equipment). When total estimated contract costs exceed total contract revenue, the entity must recognize the **entire expected contract loss immediately** in the period the loss becomes evident, regardless of the percentage complete and whether revenue is recognized over time or at a point in time.
+The core revenue recognition standard does not contain general loss-contract guidance, so U.S. GAAP retained separate loss-contract rules for **construction-type and production-type contracts** (such as buildings, bridges, ships, and custom-built industrial equipment). When total estimated contract costs exceed total contract revenue, the entity must recognize the **entire expected contract loss immediately** in the period the loss becomes evident, regardless of the percentage complete and whether revenue is recognized over time or at a point in time.
 
 For an over-time contract, cost-to-cost entries already reflect the percentage of the loss corresponding to work completed to date. An additional loss accrual is required for the remaining uncompleted portion so that cumulative profit or loss on the contract equals the full expected loss.
 
@@ -1061,7 +1061,7 @@ The liability runs down with the service. If the 12 months begin on October 1, C
 
 A contract asset arises when the entity has performed but its right to be paid still depends on something other than the passage of time, most often on delivering something else in the same contract. When that condition is met, and only time stands between the entity and payment, the contract asset becomes a receivable.
 
-Like accounts receivable, contract assets are tested for expected credit losses (CECL) under ASC 326. Under **ASU 2025-05**, current contract assets arising from ASC 606 contracts qualify for the same CECL practical expedient as current trade receivables: entities may assume conditions at the balance sheet date persist over the asset's remaining life (and nonpublic entities may also elect to reflect subsequent cash collections before financial statements are available to be issued; see [Trade Receivables](/textbook/far/assets/cash-and-receivables#trade-receivables)).
+Like accounts receivable, contract assets are tested for expected credit losses (CECL) under U.S. GAAP. Current contract assets arising from revenue contracts with customers qualify for the same CECL practical expedient as current trade receivables: entities may assume conditions at the balance sheet date persist over the asset's remaining life (and nonpublic entities may also elect to reflect subsequent cash collections before financial statements are available to be issued; see [Trade Receivables](/textbook/far/assets/cash-and-receivables#trade-receivables)).
 
 <MultipleChoice id="MCQ-FAR-00524">
 
@@ -1515,7 +1515,7 @@ When a construction contract is expected to lose money, the entire loss is recog
 
 <Picture name="tenth-bundle" />
 
-A customer may hold back part of each bill, such as 10%, until the building is finished or has passed an inspection. The amount held back is called **retainage**. ASC 606 has no rule of its own for it. As the FASB's staff explained in a [2025 paper](https://storage.fasb.org/FASB%20Staff%20Educational%20Paper%E2%80%94Topic%20606%E2%80%94Presentation%20and%20Disclosure%20of%20Retainage%20for%20Construction%20Contractors.pdf), the usual question decides: what still stands between the contractor and the money?
+A customer may hold back part of each bill, such as 10%, until the building is finished or has passed an inspection. The amount held back is called **retainage**. The GAAP revenue recognition standard has no rule of its own for it. As the FASB's staff explained in a [2025 paper](https://storage.fasb.org/FASB%20Staff%20Educational%20Paper%E2%80%94Topic%20606%E2%80%94Presentation%20and%20Disclosure%20of%20Retainage%20for%20Construction%20Contractors.pdf), the usual question decides: what still stands between the contractor and the money?
 
 - **Something other than time,** such as finishing the building or passing the inspection. The right is conditional, so the retainage is part of that contract's contract asset or contract liability, even though it has been billed.
 - **Only time,** such as a payment due 60 days after the customer has accepted the finished building. The right is unconditional, so the retainage is a receivable.
@@ -1586,7 +1586,7 @@ Lockheed Martin works on many long contracts at once, so its balance sheet has a
 
 **The names may differ.** A company does not have to use the words "contract asset" and "contract liability". Many call a contract liability deferred revenue, and a contractor may write "revenue in excess of billings" and "billings in excess of revenue". But if a contract asset goes by another name, the statements must give readers enough information to tell it from a receivable, because it carries a risk that a receivable does not: the company still has something to do, or something still has to happen, before the money is due.
 
-**Both assets can go bad.** Receivables and contract assets are both tested for expected credit losses under ASC 326, as [Cash and Receivables](../assets/cash-and-receivables.md#the-allowance-for-credit-losses-cecl) explains, and the credit losses on contracts with customers are disclosed. Under **ASU 2025-05**, current contract assets arising under ASC 606 also qualify for the CECL practical expedient alongside current trade receivables (see [Trade Receivables](/textbook/far/assets/cash-and-receivables#trade-receivables)). A contract liability needs no such test, because the customer is not the one who owes.
+**Both assets can go bad.** Receivables and contract assets are both tested for expected credit losses under the CECL model, as [Cash and Receivables](../assets/cash-and-receivables.md#the-allowance-for-credit-losses-cecl) explains, and the credit losses on contracts with customers are disclosed. Current contract assets arising from revenue contracts with customers also qualify for the CECL practical expedient alongside current trade receivables (see [Trade Receivables](/textbook/far/assets/cash-and-receivables#trade-receivables)). A contract liability needs no such test, because the customer is not the one who owes.
 
 **What the notes say.** The company gives the opening and closing balances of receivables, contract assets, and contract liabilities, unless the statements already show them. A public business entity also discloses how much of the year's revenue was in the opening contract liability, explains how the timing of its work compares with the timing of its payments, and explains the significant changes in the balances, such as a cumulative catch-up from a new cost estimate. [Notes to Financial Statements](../financial-statement-presentation/notes-to-financial-statements.md#revenue-from-contracts-with-customers) works through an example.
 
@@ -1652,8 +1652,8 @@ A company may choose its own names for contract assets and contract liabilities,
 | Step 3: Transaction price | Estimate variable consideration (expected value or most likely amount) subject to the constraint (probable no significant reversal); adjust for significant financing unless an exception applies (1-year expedient, customer controls timing, substantial variable consideration, or non-financing purpose like retainage) |
 | Step 4: Allocate transaction price | Allocate by relative standalone selling prices; changes in transaction price use inception SSPs, recognizing shares for satisfied obligations immediately |
 | Step 5: Over-time vs. point-in-time | Over time if any of 3 criteria is met (simultaneous consumption, customer controls asset as created/enhanced, or no alternative use plus enforceable right to payment); otherwise point in time when control transfers |
-| Loss contracts (ASC 605-35) | For construction-type and production-type contracts, recognize the **entire expected loss immediately** regardless of percentage complete |
-| Contract assets, receivables, and liabilities | Unconditional right (only time) = receivable; conditional right = contract asset (current ASC 606 contract assets qualify for the ASU 2025-05 CECL expedient); advance payment/amount due = contract liability; net per contract (CIP vs. Billings on Construction), never across contracts |
+| Loss contracts | For construction-type and production-type contracts, recognize the **entire expected loss immediately** regardless of percentage complete |
+| Contract assets, receivables, and liabilities | Unconditional right (only time) = receivable; conditional right = contract asset (current customer contract assets qualify for the CECL practical expedient); advance payment/amount due = contract liability; net per contract (CIP vs. Billings on Construction), never across contracts |
 
 ## Review Questions {/* #review-questions */}
 

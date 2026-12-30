@@ -1182,9 +1182,9 @@ Roll the liability forward with the schedule setting the ending balance: \$40,00
 
 <Picture name="calendar" />
 
-An accrual is an estimate, and the invoice that settles it rarely matches to the dollar. What to do with the difference depends on when the information arrives. An invoice received after year-end but before the financial statements are issued (or available to be issued) shows the amount of a liability that existed at the balance sheet date. It is a recognized subsequent event under ASC 855, covered in [Type I: Recognized Subsequent Events](../special-topics-and-transactions/subsequent-events.md#type-i-recognized-subsequent-events), so the year-end accrual is adjusted to it.
+An accrual is an estimate, and the invoice that settles it rarely matches to the dollar. What to do with the difference depends on when the information arrives. An invoice received after year-end but before the financial statements are issued (or available to be issued) shows the amount of a liability that existed at the balance sheet date. It is a recognized subsequent event under U.S. GAAP, covered in [Type I: Recognized Subsequent Events](../special-topics-and-transactions/subsequent-events.md#type-i-recognized-subsequent-events), so the year-end accrual is adjusted to it.
 
-An invoice that arrives after the statements have been issued is a different matter. If the accrual was a reasonable estimate from the information available when the statements were prepared, the difference is a change in accounting estimate under ASC 250: it goes into the period in which the invoice arrives, with no restatement. Only an accrual that ignored information available at the time, or contained a mistake in arithmetic, is an error to be corrected by restatement.
+An invoice that arrives after the statements have been issued is a different matter. If the accrual was a reasonable estimate from the information available when the statements were prepared, the difference is a change in accounting estimate: it goes into the period in which the invoice arrives, with no restatement. Only an accrual that ignored information available at the time, or contained a mistake in arithmetic, is an error to be corrected by restatement.
 
 <Picture name="power-plant" />
 

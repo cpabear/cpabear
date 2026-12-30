@@ -177,7 +177,7 @@ table What is the building worth? |
 - 5,000 shares at $30 ;; What buyers pay | __$150,000__
 ```
 
-By contrast, stock issued to **nonemployees** for goods or services is a share-based payment under ASC 718 (as amended by ASU 2018-07) and is measured at the **grant-date fair value of the equity instruments issued**, rather than choosing whichever fair value is more readily determinable. If Sloth Security issues 500 shares of \$1 par common stock (market price \$40 per share) to an attorney for legal services billed at \$19,000, it records legal expense of \$20,000 (500 × \$40), Common Stock of \$500, and APIC of \$19,500. Share-based payments in general, including employee stock options, are a BAR topic, covered in the BAR [Stock Compensation](../../bar/technical-accounting-assets-and-revenue/stock-compensation.md) chapter.
+By contrast, stock issued to **nonemployees** for goods or services is a share-based payment under share-based compensation rules and is measured at the **grant-date fair value of the equity instruments issued**, rather than choosing whichever fair value is more readily determinable. If Sloth Security issues 500 shares of \$1 par common stock (market price \$40 per share) to an attorney for legal services billed at \$19,000, it records legal expense of \$20,000 (500 × \$40), Common Stock of \$500, and APIC of \$19,500. Share-based payments in general, including employee stock options, are a BAR topic, covered in the BAR [Stock Compensation](../../bar/technical-accounting-assets-and-revenue/stock-compensation.md) chapter.
 
 <MultipleChoice id="MCQ-FAR-00452">
 
@@ -340,7 +340,7 @@ Preferred stock carries **preferential rights** over common stock, usually to di
 | **Callable**               | The corporation can redeem the stock at a specified call price                                               |
 | **Mandatorily redeemable** | Must be redeemed on a specified date or upon an event certain to occur |
 
-One feature changes the classification entirely. Under ASC 480, **mandatorily redeemable** preferred stock is a **liability**, not equity, because the issuer has an unconditional obligation to pay it off. Dividends on it are reported as **interest expense**. Callable and convertible preferred stock remain equity, because redemption or conversion is not certain.
+One feature changes the classification entirely. Under U.S. GAAP, **mandatorily redeemable** preferred stock is a **liability**, not equity, because the issuer has an unconditional obligation to pay it off. Dividends on it are reported as **interest expense**. Callable and convertible preferred stock remain equity, because redemption or conversion is not certain.
 
 Panda Industries issues 2,000 shares of \$100 par, 6% cumulative preferred stock at \$108 per share:
 
@@ -444,14 +444,14 @@ stack max=200000 The dividend: $200,000
 - green 20000 $20,000 ;; 3. Common, whatever is left
 ```
 
-Some preferred stock pays **paid-in-kind (PIK) dividends**: additional preferred shares instead of cash. Under ASU 2026-01, a PIK dividend on equity-classified preferred stock is initially measured using the PIK rate in the preferred stock agreement, for example the PIK rate times the liquidation value of the preferred shares outstanding. If Polar's 10,000 shares of \$100 par preferred stock instead paid a 6% PIK dividend on a \$1,000,000 liquidation value (600 additional \$100 par preferred shares), the dividend would be measured at \$60,000. Issuing the shares reclassifies \$60,000 within stockholders' equity (with any excess of the measured amount over par credited to APIC (Preferred)):
+Some preferred stock pays **paid-in-kind (PIK) dividends**: additional preferred shares instead of cash. Under U.S. GAAP, a PIK dividend on equity-classified preferred stock is initially measured using the PIK rate in the preferred stock agreement, for example the PIK rate times the liquidation value of the preferred shares outstanding. If Polar's 10,000 shares of \$100 par preferred stock instead paid a 6% PIK dividend on a \$1,000,000 liquidation value (600 additional \$100 par preferred shares), the dividend would be measured at \$60,000. Issuing the shares reclassifies \$60,000 within stockholders' equity (with any excess of the measured amount over par credited to APIC (Preferred)):
 
 ```journal
 Dr. Retained Earnings[e]        60,000
     Cr. Preferred Stock[e]          60,000
 ```
 
-ASU 2026-01 is eligible for testing starting January 1, 2027; before that, GAAP had no specific guidance and practice varied.
+This updated GAAP guidance on PIK dividends is eligible for testing starting January 1, 2027; before that, GAAP had no specific guidance and practice varied.
 
 <MultipleChoice id="MCQ-FAR-00458">
 
@@ -539,7 +539,7 @@ The market price of the common stock plays no part in the allocation.
 
 <Picture name="buy-back-date" />
 
-Mandatorily redeemable preferred stock is a liability because the issuer cannot avoid paying it off. Preferred stock that the **holder** can require the issuer to redeem for cash (often called puttable preferred stock), or that becomes redeemable on an event outside the issuer's control, such as a change in control, falls short of that test: redemption is possible but not certain, so ASC 480 does not make it a liability. A company that is not a Securities and Exchange Commission (SEC) registrant reports it in stockholders' equity and discloses its redemption terms.
+Mandatorily redeemable preferred stock is a liability because the issuer cannot avoid paying it off. Preferred stock that the **holder** can require the issuer to redeem for cash (often called puttable preferred stock), or that becomes redeemable on an event outside the issuer's control, such as a change in control, falls short of that test: redemption is possible but not certain, so U.S. GAAP does not make it a liability. A company that is not a Securities and Exchange Commission (SEC) registrant reports it in stockholders' equity and discloses its redemption terms.
 
 SEC registrants follow an added rule. Because the issuer cannot prevent the redemption, SEC guidance requires the stock to be presented outside permanent equity, as **temporary equity** (also called mezzanine equity), in a separate caption between liabilities and stockholders' equity. It is still equity, not a liability, so its dividends reduce retained earnings rather than being reported as interest expense. If redemption later becomes certain, for example because a holder exercises the right to redeem, those shares are reclassified as a liability.
 
@@ -564,7 +564,7 @@ Grizzly Inc., an SEC registrant, has outstanding 7% cumulative preferred stock w
 - Stockholders' equity; reduction of retained earnings
   > This is the presentation for a company that is not an SEC registrant, or for stock that only Grizzly can call. Because the holders can force redemption, SEC guidance moves the stock out of permanent equity.
 
-Preferred stock is a liability under ASC 480 only when the issuer is unconditionally obligated to redeem it. Grizzly's stock is redeemable at the holders' option, so it is not a liability, but because redemption is outside Grizzly's control, an SEC registrant presents it as temporary equity, between liabilities and stockholders' equity. Its dividends are still dividends, charged to retained earnings. If a holder exercises the right to redeem, Grizzly will reclassify those shares as a liability.
+Preferred stock is a liability under U.S. GAAP only when the issuer is unconditionally obligated to redeem it. Grizzly's stock is redeemable at the holders' option, so it is not a liability, but because redemption is outside Grizzly's control, an SEC registrant presents it as temporary equity, between liabilities and stockholders' equity. Its dividends are still dividends, charged to retained earnings. If a holder exercises the right to redeem, Grizzly will reclassify those shares as a liability.
 
 </MultipleChoice>
 
@@ -630,7 +630,7 @@ Dr. Retained Earnings[e]         2,000
     Cr. Treasury Stock[ce]           7,000
 ```
 
-This entry allocates the excess between APIC and retained earnings. GAAP also lets an entity charge the entire excess over par to retained earnings, and ASU 2025-12 (eligible for testing starting January 1, 2027) restores a third option: charging it entirely to APIC, as long as APIC does not become negative. Unless a question says otherwise, use the allocation shown above.
+This entry allocates the excess between APIC and retained earnings. GAAP also lets an entity charge the entire excess over par to retained earnings, and updated GAAP guidance (eligible for testing starting January 1, 2027) restores a third option: charging it entirely to APIC, as long as APIC does not become negative. Unless a question says otherwise, use the allocation shown above.
 
 If a shareholder **donates** shares back to the corporation, only a memo entry is made, because the corporation gives up nothing. When the shares are later resold, the proceeds are credited to APIC (Donated Capital).
 
@@ -707,7 +707,7 @@ APIC is \$340,000 - \$68,000 + \$16,000 = \$288,000. Neither net income nor reta
 
 <Picture name="far/9.3/shred-shares" />
 
-The par value method treats a repurchase as if the shares were retired. Treasury stock is recorded at **par value**, and the original APIC on those shares is removed. If the purchase price is **below** the original issue price, the difference is credited to **APIC (Treasury Stock)**. If the purchase price **exceeds** the original issue price, the excess is charged **first to any existing credit balance in APIC (Treasury Stock)** (from earlier treasury stock transactions of the same class of stock), and only any remaining excess is debited to **Retained Earnings** (ASC 505-30-30-8).
+The par value method treats a repurchase as if the shares were retired. Treasury stock is recorded at **par value**, and the original APIC on those shares is removed. If the purchase price is **below** the original issue price, the difference is credited to **APIC (Treasury Stock)**. If the purchase price **exceeds** the original issue price, the excess is charged **first to any existing credit balance in APIC (Treasury Stock)** (from earlier treasury stock transactions of the same class of stock), and only any remaining excess is debited to **Retained Earnings**.
 
 Grizzly Inc. reacquires 500 shares of its own \$10 par common stock, originally issued at \$28 per share, at \$32 per share, when it has an existing \$500 credit balance in APIC (Treasury Stock). The purchase price exceeds the original issue price by \$2,000 (500 × \$4), so Grizzly uses up the \$500 of APIC (Treasury Stock) first and debits the remaining \$1,500 to Retained Earnings:
 
@@ -1073,7 +1073,7 @@ As the treasury stock entries showed, retained earnings also absorbs certain cha
 
 ### Prior Period Adjustments {/* #prior-period-adjustments */}
 
-**Prior period adjustments** correct errors in previously issued financial statements (ASC 250). The correction is reported, net of tax, as an adjustment to the **beginning balance** of retained earnings for the earliest period presented, and any prior periods presented are restated.
+**Prior period adjustments** correct errors in previously issued financial statements. The correction is reported, net of tax, as an adjustment to the **beginning balance** of retained earnings for the earliest period presented, and any prior periods presented are restated.
 
 Bear Co. discovers in Year 3 that it failed to record \$30,000 of depreciation expense in Year 1. Its tax return correctly deducted the depreciation, and the tax rate is 25%. Because book income was overstated, Bear recorded \$7,500 too much deferred tax expense and a deferred tax liability it should not have. The correction is:
 
@@ -1238,7 +1238,7 @@ When a parent consolidates a subsidiary that it does not wholly own, the portion
 | Topic                                  | Key Rule                                                |
 | -------------------------------------- | ------------------------------------------------------- |
 | Common stock issuance                  | Credit par to Common Stock, excess to APIC; issue costs reduce APIC |
-| Noncash issuance                       | Property exchanges: fair value of stock or property, whichever is more readily determinable; nonemployee goods or services (ASC 718): grant-date fair value of equity issued |
+| Noncash issuance                       | Property exchanges: fair value of stock or property, whichever is more readily determinable; nonemployee goods or services (share-based payments): grant-date fair value of equity issued |
 | Mandatorily redeemable preferred stock | Classify as a **liability**; dividends are interest expense |
 | Cumulative preferred arrears           | Disclose in notes; not a liability until declared       |
 | Treasury stock (cost method)           | Record at reacquisition cost; shortfalls on reissue hit APIC (Treasury Stock), then retained earnings |

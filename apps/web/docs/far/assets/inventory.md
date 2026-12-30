@@ -210,7 +210,7 @@ Goods belong to whoever holds title: \$500,000 - \$35,000 + \$40,000 + \$18,000 
 
 ### Repurchase Agreements and Bill-and-Hold Sales {/* #repurchase-agreements-and-bill-and-hold-sales */}
 
-The rule that goods belong to whoever holds title has two exceptions worth knowing. Both come from ASC 606, which asks whether the buyer has obtained **control** of the goods.
+The rule that goods belong to whoever holds title has two exceptions worth knowing. Both come from the revenue recognition standard, which asks whether the buyer has obtained **control** of the goods.
 
 <Picture name="loan" />
 
@@ -507,7 +507,7 @@ Suppose Polar Co. uses LIFO, faces a 25% tax rate, and reports Year 2 LIFO cost 
 
 ## Subsequent Measurement {/* #subsequent-measurement */}
 
-Inventory is recorded at cost, but it may not stay there. ASC 330 requires a departure from cost when the goods' utility falls below their cost, through damage, obsolescence, or falling prices, because inventory should not be carried above what the company can recover by selling it. Which test applies depends on the cost flow method:
+Inventory is recorded at cost, but it may not stay there. U.S. GAAP requires a departure from cost when the goods' utility falls below their cost, through damage, obsolescence, or falling prices, because inventory should not be carried above what the company can recover by selling it. Which test applies depends on the cost flow method:
 
 | Cost flow method | Measurement rule |
 | --- | --- |
@@ -519,7 +519,7 @@ Inventory is recorded at cost, but it may not stay there. ASC 330 requires a dep
 Panda Industries uses LIFO for its camping stoves and the weighted-average method for its tents. Which measurement rule should Panda apply to the stoves and to the tents, respectively?
 
 - Lower of cost and NRV; lower of cost and NRV
-  > This applies the newer test to all inventory. ASC 330 kept lower of cost or market for inventory measured using LIFO or the retail inventory method.
+  > This applies the newer test to all inventory. U.S. GAAP kept lower of cost or market for inventory measured using LIFO or the retail inventory method.
 - Lower of cost and NRV; lower of cost or market
   > This reverses the rule. Lower of cost or market survives only for LIFO and the retail inventory method, and weighted average uses lower of cost and NRV.
 - [o] Lower of cost or market; lower of cost and NRV
@@ -568,7 +568,7 @@ chart h=480 x=0..2 y=36..52:4 $ right=150 xt="0 Bought, 1 End of Year 1, 2 End o
 small In thousands of dollars
 ```
 
-**Aggregation level.** Under ASC 330, a company may apply lower of cost and NRV (and likewise lower of cost or market) on an **item-by-item** basis, by **major category**, or to **total inventory**, as long as it uses the chosen level consistently from period to period. **Item-by-item** always produces the lowest ending inventory and the largest write-down, because an excess of NRV over cost on one item cannot offset a shortfall on another. **Total inventory** produces the highest ending inventory and the smallest write-down, with category-level testing in between. For example, suppose a company holds Item A (cost \$10,000, NRV \$12,000) and Item B (cost \$10,000, NRV \$7,000):
+**Aggregation level.** Under U.S. GAAP, a company may apply lower of cost and NRV (and likewise lower of cost or market) on an **item-by-item** basis, by **major category**, or to **total inventory**, as long as it uses the chosen level consistently from period to period. **Item-by-item** always produces the lowest ending inventory and the largest write-down, because an excess of NRV over cost on one item cannot offset a shortfall on another. **Total inventory** produces the highest ending inventory and the smallest write-down, with category-level testing in between. For example, suppose a company holds Item A (cost \$10,000, NRV \$12,000) and Item B (cost \$10,000, NRV \$7,000):
 
 - **Item-by-item:** \$10,000 + \$7,000 = **\$17,000** (\$3,000 write-down).
 - **Total inventory:** lower of \$20,000 total cost and \$19,000 total NRV = **\$19,000** (\$1,000 write-down).
@@ -736,7 +736,7 @@ The further decline to \$4.80 happened after the balance sheet date, so it belon
 
 ### Commitments Protected by Sales Contracts {/* #commitments-protected-by-sales-contracts */}
 
-A fall in the market price of goods under a purchase commitment hurts the company only if it will not get its money back when it uses or sells the goods. ASC 330 says there is no loss when the amounts the company will realize from the goods are **adequately protected by firm sales contracts**: for example, when it has already agreed to sell the goods, or the products it will make from them, at a price that covers the contract price and the remaining costs. The commitment's price is still above market, but the goods are worth what they cost to the company, so it records no loss and no liability, and the goods go into inventory at the contract price when they arrive. The protection reaches only the goods the sales contract covers. A commitment for other materials is still tested on its own.
+A fall in the market price of goods under a purchase commitment hurts the company only if it will not get its money back when it uses or sells the goods. Under U.S. GAAP, there is no loss when the amounts the company will realize from the goods are **adequately protected by firm sales contracts**: for example, when it has already agreed to sell the goods, or the products it will make from them, at a price that covers the contract price and the remaining costs. The commitment's price is still above market, but the goods are worth what they cost to the company, so it records no loss and no liability, and the goods go into inventory at the contract price when they arrive. The protection reaches only the goods the sales contract covers. A commitment for other materials is still tested on its own.
 
 Return to Polar Co.'s \$90,000 commitment, whose market value fell to \$74,000. Suppose that before the decline, Polar had signed a noncancelable contract to sell the finished products made from the materials for \$140,000, and it expects \$30,000 of further costs to make and deliver them. Polar will realize \$110,000 from materials that cost it \$90,000, so the commitment is protected. Polar records no loss, and it records the materials at \$90,000 when they are delivered.
 

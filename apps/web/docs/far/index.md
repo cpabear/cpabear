@@ -61,7 +61,7 @@ The blueprint also weights questions by skill level. FAR tests the first three l
 
 :::note[What changed for 2027?]
 
-The only reference change in the 2027 FAR blueprint adds National Council on Governmental Accounting (NCGA) Statements and Interpretations to the state and local government references. The AICPA says this does not significantly change what is tested, and the content areas and weights are the same as in 2026. Recent FASB updates testable in 2027, including ASU 2023-09 on income tax disclosures, ASU 2024-03 on expense disaggregation, and ASU 2025-05 on short-term credit losses, are covered in their chapters.
+The only reference change in the 2027 FAR blueprint adds National Council on Governmental Accounting (NCGA) Statements and Interpretations to the state and local government references. The AICPA says this does not significantly change what is tested, and the content areas and weights are the same as in 2026. Recent FASB updates testable in 2027, including expanded income tax disclosures, disaggregation of income statement expenses, and practical expedients for short-term credit losses, are covered in their chapters.
 
 :::
 
@@ -71,17 +71,17 @@ For a section-by-section summary, see the [2027 blueprint guide](/blueprint/2027
 
 ## Where the Rules Come From {/* #where-the-rules-come-from */}
 
-The FAR blueprint lists the sources its questions are drawn from: the FASB Accounting Standards Codification and the FASB Concepts Statements; the Securities Exchange Act of 1934 and the SEC's Regulations S-X and S-K; AU-C Section 800, which describes special purpose frameworks; the GASB Codification, GASB Statements, and NCGA Statements and Interpretations; and current accounting textbooks. The sections below explain how these fit together.
+The FAR blueprint lists the sources its questions are drawn from: the FASB Accounting Standards Codification and the FASB Concepts Statements; the Securities Exchange Act of 1934 and the SEC's Regulations S-X and S-K; AICPA auditing standards for special purpose frameworks; the GASB Codification, GASB Statements, and NCGA Statements and Interpretations; and current accounting textbooks. The sections below explain how these fit together.
 
 ### U.S. GAAP and the FASB {/* #us-gaap-and-the-fasb */}
 
 <Picture name="law-books" />
 
-U.S. GAAP is the body of authoritative standards for financial reporting by nongovernmental entities in the United States. The **Financial Accounting Standards Board (FASB)** sets these standards and publishes them in the **Accounting Standards Codification (ASC)**, a single source that organizes all authoritative GAAP by topic. You will see ASC topic numbers throughout this book, such as ASC 606 (Revenue from Contracts with Customers), ASC 842 (Leases), ASC 820 (Fair Value Measurement), and ASC 450 (Contingencies).
+U.S. GAAP is the body of authoritative standards for financial reporting by nongovernmental entities in the United States. The **Financial Accounting Standards Board (FASB)** sets these standards and publishes them in the **Accounting Standards Codification (ASC)**, a single source that organizes all authoritative GAAP by topic. The CPA Exam tests the accounting rules themselves rather than ASC topic numbers, Accounting Standards Update (ASU) numbers, or GASB statement numbers, so this book teaches the rules in plain terms without asking you to memorize citations.
 
-ASC 105 recognizes only two levels of GAAP. **Authoritative** GAAP is the ASC, plus, for SEC registrants, the rules and interpretive releases of the Securities and Exchange Commission (SEC). Everything else is **nonauthoritative**, including widely recognized industry practice, FASB Concepts Statements, AICPA Issues Papers, International Financial Reporting Standards (IFRS), and textbooks. When the ASC does not address a transaction, first look for ASC guidance on similar transactions and apply it by analogy. Turn to nonauthoritative sources only after that.
+The Codification recognizes only two levels of GAAP. **Authoritative** GAAP is the ASC, plus, for SEC registrants, the rules and interpretive releases of the Securities and Exchange Commission (SEC). Everything else is **nonauthoritative**, including widely recognized industry practice, FASB Concepts Statements, AICPA Issues Papers, International Financial Reporting Standards (IFRS), and textbooks. When the ASC does not address a transaction, first look for ASC guidance on similar transactions and apply it by analogy. Turn to nonauthoritative sources only after that.
 
-On the exam, apply the ASC unless the question tells you to use another framework, such as the cash basis or the income tax basis. These special purpose frameworks are described in AU-C Section 800 and covered in the chapter on the modified cash basis and other special purpose frameworks.
+On the exam, apply U.S. GAAP unless the question tells you to use another framework, such as the cash basis or the income tax basis. These special purpose frameworks are defined in AICPA auditing standards and covered in the chapter on the modified cash basis and other special purpose frameworks.
 
 ### The SEC {/* #the-sec */}
 

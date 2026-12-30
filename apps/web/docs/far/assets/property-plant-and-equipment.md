@@ -183,7 +183,7 @@ Dr. Building[a]                   500,000
     Cr. Contribution revenue[r]       500,000
 ```
 
-The rule comes from Accounting Standards Codification (ASC) 958-605, which covers contributions received by business entities as well as by not-for-profit entities. Grants from governments to business entities will get their own model under ASU 2025-10 (Topic 832), which is not eligible for testing until January 1, 2029.
+This rule comes from U.S. GAAP for contributions received, which covers business entities as well as not-for-profit entities. Grants from governments to business entities will get their own model under a 2025 FASB update on government grants, which is not eligible for testing until January 1, 2029.
 
 <MultipleChoice id="MCQ-FAR-00235">
 
@@ -198,7 +198,7 @@ On March 1, Year 2, a private foundation gave Grizzly Inc. an office building wi
 - No amount; disclosure in the notes only
   > This applies historical cost literally because Grizzly paid nothing. The building is a resource Grizzly controls and uses, so it is recognized at fair value.
 
-Under ASC 958-605, which covers contributions received by business entities as well as by not-for-profit entities, Grizzly records the building at its \$500,000 fair value and recognizes \$500,000 of contribution revenue:
+Under U.S. GAAP for contributions received, which covers business entities as well as not-for-profit entities, Grizzly records the building at its \$500,000 fair value and recognizes \$500,000 of contribution revenue:
 
 ```journal
 Mar 1, Year 2
@@ -405,7 +405,7 @@ A machine bought with a noninterest-bearing note is recorded at the present valu
 
 ### Nonmonetary Exchanges {/* #nonmonetary-exchanges */}
 
-Companies sometimes trade one nonmonetary asset for another, with or without cash (**boot**) to equalize the values. Under **ASC 845**, the accounting turns on whether the exchange has **commercial substance**: whether the company's future cash flows are expected to change significantly in risk, timing, or amount (or in entity-specific value relative to the fair values exchanged) as a result of the trade.
+Companies sometimes trade one nonmonetary asset for another, with or without cash (**boot**) to equalize the values. Under U.S. GAAP for nonmonetary transactions, the accounting turns on whether the exchange has **commercial substance**: whether the company's future cash flows are expected to change significantly in risk, timing, or amount (or in entity-specific value relative to the fair values exchanged) as a result of the trade.
 
 | Type of exchange | New asset recorded at | Gain or loss recognized |
 |---|---|---|
@@ -457,7 +457,7 @@ Dr. Accumulated depreciation[ca]   70,000
     Cr. Gain on exchange[g]             3,750
 ```
 
-Had the cash boot been \$20,000 or more (at least 25% of the \$80,000 total consideration), ASC 845 would treat the entire deal as a **monetary transaction** for both the payer and the receiver of boot, requiring both parties to measure the new asset at fair value and recognize the full gain or loss immediately.
+Had the cash boot been \$20,000 or more (at least 25% of the \$80,000 total consideration), U.S. GAAP would treat the entire deal as a **monetary transaction** for both the payer and the receiver of boot, requiring both parties to measure the new asset at fair value and recognize the full gain or loss immediately.
 
 ## Costs After Acquisition {/* #costs-after-acquisition */}
 
@@ -604,7 +604,7 @@ Under **sum-of-the-years'-digits (SYD)**, partial-year depreciation splits each 
 
 This pattern continues through the first six months of Calendar Year 6 (\$6,000 × 6/12 = \$3,000), so total depreciation still equals \$90,000.
 
-**Changes in depreciation method, useful life, or salvage value.** Revising an asset's useful life or salvage value is a change in accounting estimate, and switching depreciation methods (such as moving from DDB to straight-line) is treated under ASC 250 as a **change in accounting estimate effected by a change in accounting principle**. All three are applied **prospectively**, spreading the current carrying amount (less any revised salvage value) over the remaining useful life with no prior-period restatement (see [Changes in Accounting Estimate](/textbook/far/special-topics-and-transactions/accounting-changes-and-error-corrections#changes-in-accounting-estimate)).
+**Changes in depreciation method, useful life, or salvage value.** Revising an asset's useful life or salvage value is a change in accounting estimate, and switching depreciation methods (such as moving from DDB to straight-line) is treated under U.S. GAAP as a **change in accounting estimate effected by a change in accounting principle**. All three are applied **prospectively**, spreading the current carrying amount (less any revised salvage value) over the remaining useful life with no prior-period restatement (see [Changes in Accounting Estimate](/textbook/far/special-topics-and-transactions/accounting-changes-and-error-corrections#changes-in-accounting-estimate)).
 
 <MultipleChoice id="MCQ-FAR-00243">
 
@@ -705,7 +705,7 @@ The depletion base is \$4,800,000 + \$600,000 + \$400,000 - \$300,000 = \$5,500,
 
 <Picture name="lone-rider" />
 
-An asset's carrying amount should not exceed what the company can recover from it. Under ASC 360, a long-lived asset held for use is tested for impairment whenever events or changes in circumstances (**triggering events**) indicate that its carrying amount may not be recoverable. Examples include a significant drop in the asset's market price, a major adverse change in how it is used, or a history of operating losses tied to it. The test has two steps:
+An asset's carrying amount should not exceed what the company can recover from it. Under U.S. GAAP, a long-lived asset held for use is tested for impairment whenever events or changes in circumstances (**triggering events**) indicate that its carrying amount may not be recoverable. Examples include a significant drop in the asset's market price, a major adverse change in how it is used, or a history of operating losses tied to it. The test has two steps:
 
 ```mermaid
 graph TD
@@ -740,7 +740,7 @@ columns h=400 $
 small The cash flows are undiscounted
 ```
 
-The \$500,000 carrying amount becomes the asset's new cost basis, and depreciation continues over the remaining useful life. Impairment losses on assets held for use are reported in **income from continuing operations**, within **operating income** if the company presents an operating subtotal on its income statement (ASC 360-10-45-4). For assets held for use, impairment losses are **never reversed** under U.S. GAAP, even if fair value later recovers.
+The \$500,000 carrying amount becomes the asset's new cost basis, and depreciation continues over the remaining useful life. Impairment losses on assets held for use are reported in **income from continuing operations**, within **operating income** if the company presents an operating subtotal on its income statement. For assets held for use, impairment losses are **never reversed** under U.S. GAAP, even if fair value later recovers.
 
 <RealExample logos="kroger" title="Automated warehouses written down to fair value">
 
@@ -785,7 +785,7 @@ Most assets do not earn anything alone, so the first question is what to test to
 - **A chain of stores.** Each store usually is a group of its own, because its sales and costs depend little on the other stores.
 - **A headquarters.** An office building where nothing is sold has no cash flows of its own: the rest of the company pays for it. It is usually tested together with all of the company's assets and liabilities.
 
-A group can also hold assets that ASC 360 does not cover, such as inventory and accounts receivable. Those are brought to the right amount under their own rules **before** the group is tested. Goodwill goes in only when the group is, or includes, a whole reporting unit, and it is tested after the group. Operating liabilities, such as accounts payable, usually go in too. Debt normally stays out, because how a company pays for its assets should not decide whether they are impaired.
+A group can also hold assets outside the long-lived asset impairment rules, such as inventory and accounts receivable. Those are brought to the right amount under their own rules **before** the group is tested. Goodwill goes in only when the group is, or includes, a whole reporting unit, and it is tested after the group. Operating liabilities, such as accounts payable, usually go in too. Debt normally stays out, because how a company pays for its assets should not decide whether they are impaired.
 
 <RealExample logos="gap" title="A store and the right to use its space">
 
@@ -923,7 +923,7 @@ The estimate runs for the remaining life of the group's primary asset, the one a
 
 <Picture name="three-dishes" />
 
-When the test is applied to an asset group, the loss is measured for the group as a whole: the group's carrying amount minus the group's fair value. The loss then has to be spread over the assets in the group, and ASC 360 sets three rules:
+When the test is applied to an asset group, the loss is measured for the group as a whole: the group's carrying amount minus the group's fair value. The loss then has to be spread over the assets in the group, following three rules:
 
 1. Only the group's **long-lived assets** absorb the loss. Current assets in the group, such as receivables and inventory, are measured under their own standards before the test and are not written down by it.
 2. The loss is allocated to the long-lived assets **pro rata**, using their **relative carrying amounts**.
@@ -1074,7 +1074,7 @@ cards h=180
 - ![locked-files] Not likely // to change
 ```
 
-An asset held for sale is measured at the **lower of its carrying amount or fair value less costs to sell**, and it is presented separately on the balance sheet. When a **disposal group** is held for sale, its assets and its liabilities must be presented **separately** in the asset and liability sections of the balance sheet; they are **never netted** and presented as a single amount (ASC 360-10-45-14). Depreciation stops once the asset is classified as held for sale. Write-down losses, subsequent gains from recoveries, and gains or losses on disposal are reported in **income from continuing operations**, within **operating income** if the company presents an operating subtotal (ASC 360-10-45-5), unless the disposal group qualifies as a discontinued operation.
+An asset held for sale is measured at the **lower of its carrying amount or fair value less costs to sell**, and it is presented separately on the balance sheet. When a **disposal group** is held for sale, its assets and its liabilities must be presented **separately** in the asset and liability sections of the balance sheet; they are **never netted** and presented as a single amount. Depreciation stops once the asset is classified as held for sale. Write-down losses, subsequent gains from recoveries, and gains or losses on disposal are reported in **income from continuing operations**, within **operating income** if the company presents an operating subtotal, unless the disposal group qualifies as a discontinued operation.
 
 | Feature | Held for Use | Held for Sale |
 |---------|-------------|-------------------|
@@ -1342,7 +1342,7 @@ stack max=50 What the buyer pays: $20,000
 - green 5 $5,000 ;; Gain
 ```
 
-A fully depreciated asset that is scrapped with no proceeds produces no gain or loss; the entry simply removes the cost and the accumulated depreciation. Gains and losses on disposals of PP&E are reported in **income from continuing operations**, within **operating income** if the company presents an operating subtotal (ASC 360-10-45-5), unless the disposal qualifies as a discontinued operation.
+A fully depreciated asset that is scrapped with no proceeds produces no gain or loss; the entry simply removes the cost and the accumulated depreciation. Gains and losses on disposals of PP&E are reported in **income from continuing operations**, within **operating income** if the company presents an operating subtotal, unless the disposal qualifies as a discontinued operation.
 
 <Picture name="burned-machine" />
 
@@ -1462,7 +1462,7 @@ Roll each column forward. Cost: \$900,000 + \$150,000 - disposals = \$980,000, s
 | Initial measurement            | Historical cost (all costs to ready for use)    |
 | Land                           | Never depreciated                               |
 | Basket purchase                | Allocate by relative fair value                 |
-| Nonmonetary exchanges (ASC 845) | Commercial substance or boot ≥ 25%: fair value, full gain/loss; lacking commercial substance: recognize losses, defer gains (partial gain if boot received < 25%) |
+| Nonmonetary exchanges          | Commercial substance or boot ≥ 25%: fair value, full gain/loss; lacking commercial substance: recognize losses, defer gains (partial gain if boot received < 25%) |
 | Capitalized interest           | WAAE × interest rate; capped at actual interest |
 | Ordinary repairs               | Expense                                         |
 | Improvements and extraordinary repairs | Capitalize                              |

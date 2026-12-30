@@ -11,21 +11,21 @@ The **FASB Conceptual Framework** is the set of objectives and fundamental conce
 
 ## The Concepts Statements {/* #the-concepts-statements */}
 
-The framework is set out in **Statements of Financial Accounting Concepts (SFACs)**, also called Concepts Statements. Since 2010 the FASB has been replacing the older statements with chapters of a single statement, SFAC No. 8, *Conceptual Framework for Financial Reporting*. With the measurement chapter issued in 2024, all of the older statements covered in this chapter have now been replaced:
+The framework is published in the FASB's **Concepts Statements** (officially *Statements of Financial Accounting Concepts*). Since 2010, the FASB has modernized and consolidated its older Concepts Statements into a single unified Conceptual Framework, finishing the measurement guidance in 2024. The current framework covers eight core areas:
 
-| SFAC No. 8 chapter | Topic | Replaced |
-|---|---|---|
-| Chapter 1 (2010) | Objective of general purpose financial reporting | SFAC No. 1 |
-| Chapter 3 (2010) | Qualitative characteristics of useful financial information | SFAC No. 2 |
-| Chapter 4 (December 2021) | Elements of financial statements | SFAC No. 6 |
-| Chapter 5 (August 2023) | Recognition and derecognition | The recognition guidance in SFAC No. 5 |
-| Chapter 6 (July 2024) | Measurement | SFAC No. 5 and SFAC No. 7 |
+| Framework area | What it addresses |
+|---|---|
+| **Objective of general purpose financial reporting** | Who the primary users are and what decisions financial reports support |
+| **Qualitative characteristics** | The fundamental and enhancing qualities that make financial information useful |
+| **Elements of financial statements** | Definitions of the ten building blocks, from assets and liabilities to comprehensive income |
+| **Recognition and derecognition** | The three criteria for recording an item in the financial statements, and when to remove it |
+| **Measurement** | The entry price and exit price systems for assigning dollar amounts to items |
 
-Three further chapters address the reporting entity (Chapter 2, June 2023), presentation (Chapter 7, December 2021), and notes to financial statements (Chapter 8, August 2018), summarized later in this chapter.
+Three additional parts of the framework address the **reporting entity**, **presentation**, and **notes to financial statements**, summarized later in this chapter.
 
 <Picture name="law-books" />
 
-Concepts Statements are **not** authoritative GAAP (generally accepted accounting principles). The FASB has also removed references to them from the Codification itself (ASU 2024-02), which underlines that they guide standard setting rather than govern individual transactions. When no Codification topic addresses a transaction, an entity first looks for guidance on similar transactions within authoritative GAAP, and only then considers nonauthoritative sources such as the Concepts Statements, widely followed industry practice, and textbooks (ASC 105-10-05-2). Even then, a Concepts Statement helps the entity reason; it does not become GAAP. The Concepts Statements are still testable: the FAR blueprint lists the FASB Concepts Statements among its references.
+Concepts Statements are **not** authoritative GAAP (generally accepted accounting principles). The FASB has also removed references to them from the Codification itself, which underlines that they guide standard setting rather than govern individual transactions. When no Codification topic addresses a transaction, an entity first looks for guidance on similar transactions within authoritative GAAP, and only then considers nonauthoritative sources such as the Concepts Statements, widely followed industry practice, and textbooks. Even then, a Concepts Statement helps the entity reason; it does not become GAAP. The Concepts Statements are still testable: the FAR blueprint lists the FASB Concepts Statements among its references.
 
 ```drawing
 # Where to look for an answer, in order
@@ -58,7 +58,7 @@ The Concepts Statements are the FASB's tools for setting standards, and they are
 
 ## Objective of General Purpose Financial Reporting {/* #objective-of-general-purpose-financial-reporting */}
 
-The objective of general purpose financial reporting (Chapter 1) is to provide **financial information about the reporting entity that is useful to existing and potential investors, lenders, and other creditors** in making decisions about providing resources to the entity.
+The objective of general purpose financial reporting is to provide **financial information about the reporting entity that is useful to existing and potential investors, lenders, and other creditors** in making decisions about providing resources to the entity.
 
 To make those decisions, users need to assess the entity's prospects for future net cash inflows and how well management has discharged its stewardship of the entity's resources. That in turn requires information about the entity's economic resources and the claims against them (financial position) and about changes in those resources and claims (financial performance).
 
@@ -87,7 +87,7 @@ The objective of general purpose financial reporting is to provide financial inf
 
 ### Limits of General Purpose Reports {/* #limits-of-general-purpose-reports */}
 
-Chapter 1 is just as clear about what general purpose financial reports cannot do, and some exam questions turn on these limits.
+The Conceptual Framework is just as clear about what general purpose financial reports cannot do, and some exam questions turn on these limits.
 
 First, the reports do not and cannot provide all of the information that investors, lenders, and other creditors need. Users also have to consider information from other sources, such as general economic conditions, political events, and the outlook for the industry and the company.
 
@@ -131,7 +131,7 @@ The framework says that general purpose financial reports are not designed to sh
 
 ## Qualitative Characteristics of Useful Information {/* #qualitative-characteristics-of-useful-information */}
 
-Chapter 3 describes the qualities that make financial information useful. They come in two tiers. The **fundamental** characteristics, relevance and faithful representation, are required: information without both is not useful. The **enhancing** characteristics make information that is already relevant and faithfully represented more useful.
+The Conceptual Framework describes the qualities that make financial information useful. They come in two tiers. The **fundamental** characteristics, relevance and faithful representation, are required: information without both is not useful. The **enhancing** characteristics make information that is already relevant and faithfully represented more useful.
 
 ```mermaid
 graph LR
@@ -157,7 +157,7 @@ graph LR
 
 Information is **relevant** if it can make a difference in a user's decision. It does so by having **predictive value** (it helps users form expectations about future outcomes), **confirmatory value** (it gives feedback on earlier evaluations), or both.
 
-**Materiality** is discussed alongside relevance, because both turn on what makes a difference to a decision maker, but the two can be distinguished: relevance is about what type of information is useful, while materiality is entity specific. Under Chapter 3 as amended in 2018, an omission or misstatement is material if, in light of the surrounding circumstances, its size makes it probable that the judgment of a reasonable person relying on the report would have been changed or influenced by including or correcting it. Because materiality depends on the entity's own circumstances, there is no universal dollar threshold: an amount that is material for a small company like Kodiak Partners may be immaterial for a large public company.
+**Materiality** is discussed alongside relevance, because both turn on what makes a difference to a decision maker, but the two can be distinguished: relevance is about what type of information is useful, while materiality is entity specific. Under the current Conceptual Framework, an omission or misstatement is material if, in light of the surrounding circumstances, its size makes it probable that the judgment of a reasonable person relying on the report would have been changed or influenced by including or correcting it. Because materiality depends on the entity's own circumstances, there is no universal dollar threshold: an amount that is material for a small company like Kodiak Partners may be immaterial for a large public company.
 
 <MultipleChoice id="MCQ-FAR-00016">
 
@@ -188,7 +188,7 @@ An SEC case shows why "complete" is on the list. In 2021, the [SEC found](https:
 
 </RealExample>
 
-"Faithful representation" replaced the older term "reliability" when Chapter 3 was issued in 2010. Expect the newer term on the exam.
+"Faithful representation" replaced the older term "reliability" when the FASB updated the Conceptual Framework. Expect the newer term on the exam.
 
 <MultipleChoice id="MCQ-FAR-00017">
 
@@ -340,7 +340,7 @@ The benefits of reporting financial information should justify the costs of prov
 
 ## Elements of Financial Statements {/* #elements-of-financial-statements */}
 
-The framework defines **ten elements**, the building blocks of every financial statement. Since December 2021 the definitions have appeared in Chapter 4, which replaced SFAC No. 6.
+The framework defines **ten elements**, the building blocks of every financial statement, updated by the FASB in 2021.
 
 ```drawing
 # Ten elements, in three groups
@@ -368,22 +368,22 @@ buckets h=170
 | **Liabilities** | A present obligation of an entity to transfer an economic benefit |
 | **Equity (Net Assets)** | The residual interest in the assets of an entity after deducting its liabilities: $\text{Equity} = \text{Assets} - \text{Liabilities}$ |
 
-These definitions replaced the SFAC No. 6 versions, which described assets and liabilities as "probable" future economic benefits and sacrifices. You may still see the older wording in some study materials.
+These definitions replaced the older framework versions, which described assets and liabilities as "probable" future economic benefits and sacrifices. You may still see the older wording in some study materials.
 
 <MultipleChoice id="MCQ-FAR-00021">
 
 Under the FASB's current conceptual framework, which of the following is the definition of an asset?
 
 - Probable future economic benefits obtained or controlled as a result of past events
-  > This is the older SFAC No. 6 wording, which SFAC No. 8 replaced. The current definition drops the word "probable."
+  > This is the older wording, which the current Conceptual Framework replaced. The current definition drops the word "probable."
 - [o] A present right of an entity to an economic benefit
-  > This is the definition in SFAC No. 8. It looks at a right that exists now; how likely the benefit is affects recognition and measurement, not the definition.
+  > This is the current Conceptual Framework definition. It looks at a right that exists now; how likely the benefit is affects recognition and measurement, not the definition.
 - The residual interest in an entity's assets after deducting its liabilities
   > This defines equity (net assets), the element that remains after liabilities are subtracted from assets.
 - A resource to which the entity holds legal title
   > Legal title is neither required nor enough. A lessee has an asset in its right to use leased property without owning it, and title to something with no economic benefit is not an asset.
 
-SFAC No. 8 defines an asset as a present right of an entity to an economic benefit, and a liability as a present obligation of an entity to transfer an economic benefit. The older SFAC No. 6 definitions spoke of "probable" future benefits and sacrifices, and that wording still appears in some study materials. Whether an asset is recognized, and at what amount, are separate questions of recognition and measurement.
+The current FASB Conceptual Framework defines an asset as a present right of an entity to an economic benefit, and a liability as a present obligation of an entity to transfer an economic benefit. The older definitions spoke of "probable" future benefits and sacrifices, and that wording still appears in some study materials. Whether an asset is recognized, and at what amount, are separate questions of recognition and measurement.
 
 </MultipleChoice>
 
@@ -438,7 +438,7 @@ A liability is a present obligation of an entity to transfer an economic benefit
 | **Gains**    | Increases in equity from transactions and other events and circumstances, except those that result from revenues or investments by owners |
 | **Losses**   | Decreases in equity from transactions and other events and circumstances, except those that result from expenses or distributions to owners |
 
-Chapter 4 dropped two phrases from the SFAC No. 6 definitions: "ongoing major or central operations" for revenues and expenses, and "peripheral or incidental" for gains and losses. Gains and losses are now defined by what they are not. The older phrases still appear in many study materials, and the Codification's definition of revenue in ASC 606 still refers to an entity's ongoing major or central operations, so the familiar distinction holds. The difference between revenue and a gain is the nature of the activity, not the effect on net assets. For Bear Co., a retailer, selling merchandise produces **revenue**, while selling a delivery truck at a profit produces a **gain**.
+The updated Conceptual Framework dropped two phrases from the older definitions: "ongoing major or central operations" for revenues and expenses, and "peripheral or incidental" for gains and losses. Gains and losses are now defined by what they are not. The older phrases still appear in many study materials, and the Codification's revenue recognition guidance still refers to an entity's ongoing major or central operations, so the familiar distinction holds. The difference between revenue and a gain is the nature of the activity, not the effect on net assets. For Bear Co., a retailer, selling merchandise produces **revenue**, while selling a delivery truck at a profit produces a **gain**.
 
 <MultipleChoice id="MCQ-FAR-00023">
 
@@ -492,7 +492,7 @@ Comprehensive income is the change in equity from nonowner sources: \$950,000 - 
 
 **Recognition** means depicting an item in the financial statements in both words and numbers, with the amount included in the statement totals. Disclosing an amount in the notes is not a substitute for recognizing it.
 
-Chapter 5, issued in August 2023, sets out **three recognition criteria**. An item is recognized when:
+The current Conceptual Framework (updated in 2023) sets out **three recognition criteria**. An item is recognized when:
 
 1. **Definitions**: it meets the definition of an element of financial statements.
 2. **Measurability**: it is measurable and has a relevant measurement attribute.
@@ -511,7 +511,7 @@ stairs
 - (end) Recognized
 ```
 
-The older SFAC No. 5 list had four criteria, with relevance as a separate one. Chapter 5 drops relevance as a separate test, because an item that meets the three criteria is already relevant. If your study materials list four recognition criteria, they are out of date.
+The older Conceptual Framework listed four criteria, with relevance as a separate one. The current framework drops relevance as a separate test, because an item that meets the three criteria is already relevant. If your study materials list four recognition criteria, they are out of date.
 
 **Derecognition** is the reverse: removing an asset, liability, or equity item from the statements. It occurs when an item no longer meets any one of the three recognition criteria. For example, a receivable that has been collected no longer meets the definition of an asset.
 
@@ -520,15 +520,15 @@ The older SFAC No. 5 list had four criteria, with relevance as a separate one. C
 Under the FASB's current conceptual framework, which of the following is one of the criteria an item must meet to be recognized in the financial statements?
 
 - It is relevant to the decisions of investors and creditors
-  > Relevance was a separate criterion in the older SFAC No. 5 list of four. The current framework drops it as a separate test, because an item that meets the three current criteria is already relevant.
+  > Relevance was a separate criterion in the older list of four. The current framework drops it as a separate test, because an item that meets the three current criteria is already relevant.
 - It is probable that economic benefits will flow to or from the entity
-  > Probability is not one of the current criteria. The word "probable" came from the old SFAC No. 6 definitions of assets and liabilities, which SFAC No. 8 replaced.
+  > Probability is not one of the current criteria. The word "probable" came from the older framework's definitions of assets and liabilities, which the current framework replaced.
 - It is verifiable by independent observers
   > Verifiability is an enhancing qualitative characteristic, not a recognition criterion. Enhancing characteristics make useful information more useful; an item need not have them to be recognized.
 - [o] It is measurable and has a relevant measurement attribute
   > This is the measurability criterion. The other two are that the item meets the definition of an element and that it can be depicted and measured with faithful representation.
 
-SFAC No. 8 lists three recognition criteria: the item meets the definition of an element, it is measurable with a relevant measurement attribute, and it can be depicted and measured with faithful representation. All three are subject to the cost constraint and materiality. Study materials that list four criteria, including relevance, describe the superseded SFAC No. 5.
+The current FASB Conceptual Framework lists three recognition criteria: the item meets the definition of an element, it is measurable with a relevant measurement attribute, and it can be depicted and measured with faithful representation. All three are subject to the cost constraint and materiality. Study materials that list four criteria, including relevance, describe the superseded framework.
 
 </MultipleChoice>
 
@@ -538,7 +538,7 @@ SFAC No. 8 lists three recognition criteria: the item meets the definition of an
 
 <Picture name="scale" />
 
-Chapter 6, issued in July 2024, says that measurement is anchored in **prices**. When an exchange takes place, the price is an entry price to one party and an exit price to the other:
+The Conceptual Framework's measurement guidance (issued in 2024) says that measurement is anchored in **prices**. When an exchange takes place, the price is an entry price to one party and an exit price to the other:
 
 - An **entry price** is the price paid to acquire an asset or received to assume a liability.
 - An **exit price** is the price received to sell an asset or paid to transfer or settle a liability.
@@ -591,7 +591,7 @@ In the Codification, these systems appear as specific **measurement attributes**
 | **Current cost (replacement cost)** | Cost to acquire an equivalent asset today | "Market" in the lower of cost or market rule (used with last-in, first-out or the retail inventory method) |
 | **Present value of future cash flows** | Discounted value of expected cash flows, used to estimate a price when none is observable | Long-term notes receivable and bonds payable at issuance |
 
-Fair value measurement (ASC 820) is covered in its own chapter. In brief, it ranks inputs in a three-level hierarchy: Level 1 (quoted prices in active markets for identical items), Level 2 (other observable inputs), and Level 3 (unobservable inputs). Level 3 requires the most judgment.
+Fair value measurement is covered in its own chapter. In brief, it ranks inputs in a three-level hierarchy: Level 1 (quoted prices in active markets for identical items), Level 2 (other observable inputs), and Level 3 (unobservable inputs). Level 3 requires the most judgment.
 
 <MultipleChoice id="MCQ-FAR-00026">
 
@@ -628,7 +628,7 @@ Four assumptions underlie financial reporting under GAAP.
 
 <Picture name="factory" />
 
-**Going concern.** The entity is assumed to continue operating long enough to carry out its existing commitments. This assumption justifies reporting assets at cost rather than at liquidation value. Under ASC 205-40, management must evaluate whether there is **substantial doubt** about the entity's ability to continue as a going concern within one year after the date the financial statements are issued (or available to be issued). If substantial doubt exists, management considers whether its plans alleviate it. Disclosure is required either way. If the plans alleviate the doubt, the entity discloses the conditions and the plans. If they do not, the entity must also state that there is substantial doubt.
+**Going concern.** The entity is assumed to continue operating long enough to carry out its existing commitments. This assumption justifies reporting assets at cost rather than at liquidation value. Under GAAP, management must evaluate whether there is **substantial doubt** about the entity's ability to continue as a going concern within one year after the date the financial statements are issued (or available to be issued). If substantial doubt exists, management considers whether its plans alleviate it. Disclosure is required either way. If the plans alleviate the doubt, the entity discloses the conditions and the plans. If they do not, the entity must also state that there is substantial doubt.
 
 **Monetary unit.** Financial statements are expressed in a stable monetary unit, such as U.S. dollars, and ignore changes in purchasing power. A \$100,000 building purchased twenty years ago is still reported at its \$100,000 cost less accumulated depreciation.
 
@@ -647,7 +647,7 @@ At December 31, Year 1, Panda Industries' management identifies conditions that 
 - The conditions alone, because plans are disclosed only if doubt remains
   > Management's plans are part of the disclosure in both cases. When they alleviate the doubt, they are the reason no explicit statement of substantial doubt is needed.
 
-Under ASC 205-40, management evaluates whether conditions raise substantial doubt about the entity's ability to continue as a going concern within one year after the date the statements are issued (or available to be issued). If they do, disclosure is required either way. When management's plans alleviate the doubt, Panda discloses the principal conditions, management's evaluation of them, and the plans. Only if the plans do not alleviate the doubt must the notes also state that there is substantial doubt.
+Under GAAP, management evaluates whether conditions raise substantial doubt about the entity's ability to continue as a going concern within one year after the date the statements are issued (or available to be issued). If they do, disclosure is required either way. When management's plans alleviate the doubt, Panda discloses the principal conditions, management's evaluation of them, and the plans. Only if the plans do not alleviate the doubt must the notes also state that there is substantial doubt.
 
 </MultipleChoice>
 
@@ -672,7 +672,7 @@ The monetary unit assumption treats the dollar as a stable unit of measure. That
 
 <Picture name="hourglass" />
 
-ASC 205-40 gives the going concern evaluation a defined threshold and a defined horizon. **Substantial doubt** exists when conditions and events, considered in the aggregate, indicate that it is **probable** that the entity will be unable to meet its obligations as they become due within **one year after the date the financial statements are issued** (or available to be issued). Probable means likely to occur, as in the contingencies guidance. Management makes this evaluation for every annual and interim reporting period.
+GAAP gives the going concern evaluation a defined threshold and a defined horizon. **Substantial doubt** exists when conditions and events, considered in the aggregate, indicate that it is **probable** that the entity will be unable to meet its obligations as they become due within **one year after the date the financial statements are issued** (or available to be issued). Probable means likely to occur, as in the contingencies guidance. Management makes this evaluation for every annual and interim reporting period.
 
 The horizon runs from the issuance date, not from the balance sheet date. Suppose Bear Co.'s December 31, Year 1, statements are issued on March 15, Year 2. Management looks ahead through March 15, Year 3, so a \$2,000,000 loan that matures on February 28, Year 3, falls inside the period even though it is due more than a year after the balance sheet date.
 
@@ -704,11 +704,11 @@ Polar Co., an SEC filer, issues its December 31, Year 1, financial statements on
 - March 31, Year 2, the end of the next quarter
   > Polar will evaluate going concern again for its quarterly statements, but each evaluation covers a full year after that set of statements is issued.
 - December 31, Year 2, one year after year-end
-  > This measures the year from the balance sheet date. ASC 205-40 measures it from the date the statements are issued, which here adds more than two months.
+  > This measures the year from the balance sheet date. GAAP measures it from the date the statements are issued, which here adds more than two months.
 - [o] March 10, Year 3, one year after issuance
   > Management looks ahead one year after the date the financial statements are issued, so obligations due through March 10, Year 3, are part of the evaluation.
 
-Under ASC 205-40, substantial doubt exists when it is probable that the entity will be unable to meet its obligations as they become due within one year after the date the financial statements are issued (or available to be issued). Polar is an SEC filer, so the issuance date, March 10, Year 2, starts the period, and management must look through March 10, Year 3.
+Under GAAP, substantial doubt exists when it is probable that the entity will be unable to meet its obligations as they become due within one year after the date the financial statements are issued (or available to be issued). Polar is an SEC filer, so the issuance date, March 10, Year 2, starts the period, and management must look through March 10, Year 3.
 
 </MultipleChoice>
 
@@ -798,11 +798,11 @@ Dr. Equipment[a]               80,000
     Cr. Cash[a]                    80,000
 ```
 
-### Revenue Recognition (ASC 606) {/* #revenue-recognition-asc-606 */}
+### Revenue Recognition {/* #revenue-recognition-asc-606 */}
 
 <Picture name="packages" />
 
-Revenue is recognized when (or as) the entity satisfies a **performance obligation** by transferring a promised good or service to a customer. ASC 606 applies a five-step model:
+Revenue is recognized when (or as) the entity satisfies a **performance obligation** by transferring a promised good or service to a customer. GAAP applies a five-step model:
 
 1. Identify the contract with a customer.
 2. Identify the performance obligations in the contract.
@@ -837,7 +837,7 @@ On October 1, Year 1, Cub Entertainment sold 600 annual streaming subscriptions 
 - \$54,000; \$18,000
   > This reverses the two amounts, recognizing the nine months still to come as revenue. Only the months of service already provided are earned.
 - \$72,000; \$0
-  > This recognizes revenue when the cash is collected. Under ASC 606, revenue is recognized as the performance obligation is satisfied, not when the customer pays.
+  > This recognizes revenue when the cash is collected. Under GAAP, revenue is recognized as the performance obligation is satisfied, not when the customer pays.
 
 Cub collects \$72,000 (600 × \$120) and records it as unearned revenue, then recognizes \$6,000 a month as it provides the service. By December 31, Year 1, three months have passed, so Year 1 revenue is \$18,000 and the remaining \$54,000 is unearned revenue, a liability. The \$9,000 of marketing costs is an expense; it does not change the revenue.
 
@@ -872,7 +872,7 @@ Costs that benefit several periods without a direct link to particular revenue, 
 
 ### Full Disclosure {/* #full-disclosure */}
 
-Financial statements should include all information needed to keep them from being misleading, whether on the face of the statements, in the notes, or in supplementary schedules. The notes are an integral part of the financial statements, not optional appendices. The first note typically describes significant accounting policies (ASC 235).
+Financial statements should include all information needed to keep them from being misleading, whether on the face of the statements, in the notes, or in supplementary schedules. The notes are an integral part of the financial statements, not optional appendices. The first note typically describes significant accounting policies.
 
 ---
 
@@ -963,13 +963,13 @@ Accrual-basis revenue is cash collected plus the increase in accounts receivable
 
 ## Reporting Entity, Presentation, and Notes {/* #reporting-entity-presentation-and-notes */}
 
-Three additional chapters of SFAC No. 8 guide how the FASB draws boundaries around an entity, organizes items on the face of the statements, and decides what belongs in the notes.
+Three additional parts of the Conceptual Framework guide how the FASB draws boundaries around an entity, organizes items on the face of the statements, and decides what belongs in the notes.
 
-**Chapter 2: The Reporting Entity (June 2023).** A **reporting entity** is a circumscribed area of economic activities that can be represented by general purpose financial reports useful to existing and potential investors, lenders, and other resource providers. Chapter 2 identifies three features of a reporting entity: economic activities have been conducted, those activities can be distinguished from those of other entities, and the financial information in general purpose reports faithfully represents those activities and is useful in making resource-allocation decisions. A reporting entity does not have to be a single legal entity. It can be a portion of a legal entity (such as a division or branch), a single legal entity, or two or more entities combined in consolidated or combined financial statements. When one entity controls another, consolidated financial statements are generally most likely to provide useful information, while combined financial statements may be appropriate for entities under common control.
+**The Reporting Entity.** A **reporting entity** is a circumscribed area of economic activities that can be represented by general purpose financial reports useful to existing and potential investors, lenders, and other resource providers. The framework identifies three features of a reporting entity: economic activities have been conducted, those activities can be distinguished from those of other entities, and the financial information in general purpose reports faithfully represents those activities and is useful in making resource-allocation decisions. A reporting entity does not have to be a single legal entity. It can be a portion of a legal entity (such as a division or branch), a single legal entity, or two or more entities combined in consolidated or combined financial statements. When one entity controls another, consolidated financial statements are generally most likely to provide useful information, while combined financial statements may be appropriate for entities under common control.
 
-**Chapter 7: Presentation (December 2021).** Presentation governs how recognized items are grouped into line items, subtotals, and totals on the face of the financial statements so users can assess the amount, timing, and uncertainty of future net cash flows. Chapter 7 directs the FASB to group items with similar characteristics into homogeneous lines and separate items that respond differently to economic events, such as operating versus nonoperating items, recurring versus unusual or infrequent items, and current versus noncurrent balances. Useful presentation balances summarization against keeping detail that matters to users, and shows clear relationships across statements (such as linking net income to equity and operating cash flows).
+**Presentation.** Presentation governs how recognized items are grouped into line items, subtotals, and totals on the face of the financial statements so users can assess the amount, timing, and uncertainty of future net cash flows. The framework directs the FASB to group items with similar characteristics into homogeneous lines and separate items that respond differently to economic events, such as operating versus nonoperating items, recurring versus unusual or infrequent items, and current versus noncurrent balances. Useful presentation balances summarization against keeping detail that matters to users, and shows clear relationships across statements (such as linking net income to equity and operating cash flows).
 
-**Chapter 8: Notes to Financial Statements (August 2018).** Notes explain and supplement recognized line items, provide information about unrecognized items (such as loss contingencies and commitments), and describe events or conditions affecting the entity's prospects for future cash flows. Two guardrails matter on FAR. First, **disclosure is not a substitute for recognition**: an item that meets the recognition criteria must be recorded on the face of the statements, not merely described in a note. Second, notes focus on past events, current conditions, and existing plans or assumptions underlying recognized amounts; they generally exclude general economic or industry information available outside the entity and speculative predictions about matters outside management's knowledge or control.
+**Notes to Financial Statements.** Notes explain and supplement recognized line items, provide information about unrecognized items (such as loss contingencies and commitments), and describe events or conditions affecting the entity's prospects for future cash flows. Two guardrails matter on FAR. First, **disclosure is not a substitute for recognition**: an item that meets the recognition criteria must be recorded on the face of the statements, not merely described in a note. Second, notes focus on past events, current conditions, and existing plans or assumptions underlying recognized amounts; they generally exclude general economic or industry information available outside the entity and speculative predictions about matters outside management's knowledge or control.
 
 ---
 
@@ -981,9 +981,9 @@ Three additional chapters of SFAC No. 8 guide how the FASB draws boundaries arou
 | **Fundamental qualities** | Relevance (predictive value, confirmatory value, materiality) and faithful representation (complete, neutral, free from error) |
 | **Enhancing qualities**   | Comparability, verifiability, timeliness, understandability |
 | **Elements**              | Assets, liabilities, equity, revenues, expenses, gains, losses, comprehensive income, investments by owners, distributions to owners |
-| **Recognition**           | Meets an element definition, is measurable with a relevant attribute, and can be faithfully represented (Chapter 5) |
-| **Measurement**           | Entry price system (cost, then allocation) or exit price system (remeasurement each period) (Chapter 6) |
-| **Entity, presentation, and notes** | Reporting entity boundary (Chapter 2), homogeneous grouping and subtotals (Chapter 7), and notes supplementing, never replacing, recognition (Chapter 8) |
+| **Recognition**           | Meets an element definition, is measurable with a relevant attribute, and can be faithfully represented |
+| **Measurement**           | Entry price system (cost, then allocation) or exit price system (remeasurement each period) |
+| **Entity, presentation, and notes** | Reporting entity boundary, homogeneous grouping and subtotals, and notes supplementing, never replacing, recognition |
 | **Assumptions**           | Economic entity, going concern, monetary unit, periodicity |
 | **Principles**            | Historical cost, revenue recognition, matching (expense recognition), full disclosure |
 | **Constraint**            | Cost-benefit |
