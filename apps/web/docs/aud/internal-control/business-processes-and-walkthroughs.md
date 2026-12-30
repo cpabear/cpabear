@@ -24,7 +24,7 @@ This page follows the first half of the auditor's order of work: identifying sig
 
 <Picture name="invoice" />
 
-A **business process** is the set of activities that turns an economic event into recorded information. Every process has the same skeleton. A transaction is **initiated** (a customer places an order), **authorized** (credit is approved), **recorded** (a sales order and an invoice are entered), **processed** (the system prices, posts, and summarizes it, and errors are corrected), and **reported** (it reaches the general ledger, the financial statements, and the disclosures). AU-C 315 (as revised by SAS 145) requires the auditor to understand that flow, and the accounting records and IT that support it, for each significant class of transactions, account balance, and disclosure. PCAOB AS 2110 asks the same of an issuer's auditor.
+A **business process** is the set of activities that turns an economic event into recorded information. Every process has the same skeleton. A transaction is **initiated** (a customer places an order), **authorized** (credit is approved), **recorded** (a sales order and an invoice are entered), **processed** (the system prices, posts, and summarizes it, and errors are corrected), and **reported** (it reaches the general ledger, the financial statements, and the disclosures). AICPA auditing standards (GAAS) require the auditor to understand that flow, and the accounting records and IT that support it, for each significant class of transactions, account balance, and disclosure. PCAOB standards ask the same of an issuer's auditor.
 
 ```drawing
 # Every sale goes through five steps
@@ -46,7 +46,7 @@ svg h=876 w=760
 <g><picture name="report" x="110" y="854" width="190" height="146" /><text x="270" y="782" font-weight="500">Reported</text><text x="270" y="826" class="ax">It reaches the statements</text></g>
 ```
 
-The controls inside these flows are what the blueprint calls **transaction-level controls**. SAS 145 calls them **information-processing controls**, also known as transaction controls: controls in IT applications or manual processes that directly address risks to the integrity of information, meaning its completeness, accuracy, and validity. Entity-level controls such as the tone at the top work differently, by making process controls more reliable (see [Understanding the Entity and Its Environment](../audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment.md#internal-control-and-the-it-environment)).
+The controls inside these flows are what the blueprint calls **transaction-level controls**. AICPA auditing standards (GAAS) call them **information-processing controls**, also known as transaction controls: controls in IT applications or manual processes that directly address risks to the integrity of information, meaning its completeness, accuracy, and validity. Entity-level controls such as the tone at the top work differently, by making process controls more reliable (see [Understanding the Entity and Its Environment](../audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment.md#internal-control-and-the-it-environment)).
 
 <MultipleChoice id="MCQ-AUD-00361">
 
@@ -61,7 +61,7 @@ In the audit of Grizzly Inc., a nonissuer, which of the following is an informat
 - [o] An ERP edit check that rejects orders with no valid customer number
   > Information-processing controls are controls in IT applications or manual processes that directly address risks to the completeness, accuracy, and validity of information. An edit check on each order is one.
 
-SAS 145 calls the transaction-level controls inside a business process information-processing controls: controls in IT applications or manual processes that directly address risks to the integrity of information, meaning its completeness, accuracy, and validity. Entity-level controls, such as the tone at the top, board oversight, and monitoring, work differently, by making the process controls more reliable.
+AICPA auditing standards (GAAS) call the transaction-level controls inside a business process information-processing controls: controls in IT applications or manual processes that directly address risks to the integrity of information, meaning its completeness, accuracy, and validity. Entity-level controls, such as the tone at the top, board oversight, and monitoring, work differently, by making the process controls more reliable.
 
 </MultipleChoice>
 
@@ -72,13 +72,13 @@ Bear Co. is a nonissuer. Its ERP rejects any sales order without a valid custome
 - Its confidentiality, integrity, and availability
   > These are the objectives of information security (the CIA triad). They describe whether systems and data are protected, not the qualities of financial data that information-processing controls address.
 - [o] Its completeness, accuracy, and validity
-  > SAS 145 defines information-processing controls as controls that directly address risks to the integrity of information, meaning its completeness, accuracy, and validity. The edit check protects validity, and the comparison of shipping documents with invoices protects completeness.
+  > AICPA auditing standards (GAAS) define information-processing controls as controls that directly address risks to the integrity of information, meaning its completeness, accuracy, and validity. The edit check protects validity, and the comparison of shipping documents with invoices protects completeness.
 - Its existence, rights and obligations, and valuation
   > These are assertions about account balances. Information-processing controls help address assertion-level risks, but the definition describes the integrity of the information itself.
 - Its relevance, faithful representation, and comparability
   > These are qualitative characteristics of useful financial information in the FASB's conceptual framework, not the auditing standards' description of information integrity.
 
-AU-C 315, as revised by SAS 145, calls transaction-level controls information-processing controls: controls in IT applications or manual processes that directly address risks to the integrity of information, meaning its completeness, accuracy, and validity. An edit check that rejects orders with no valid customer number protects validity, and comparing shipping documents with invoices protects completeness. Entity-level controls support these controls but do not act on the data of individual transactions.
+AICPA auditing standards (GAAS) call transaction-level controls information-processing controls: controls in IT applications or manual processes that directly address risks to the integrity of information, meaning its completeness, accuracy, and validity. An edit check that rejects orders with no valid customer number protects validity, and comparing shipping documents with invoices protects completeness. Entity-level controls support these controls but do not act on the data of individual transactions.
 
 </MultipleChoice>
 
@@ -219,22 +219,22 @@ The auditor maps the data flows that directly or indirectly affect the statement
 
 ### The Financial Close and Journal Entry Process {/* #the-financial-close-and-journal-entry-process */}
 
-One process is significant in every audit: **financial close and reporting**, which covers how transaction totals reach the general ledger, how journal entries are initiated, authorized, recorded, and processed, and how the statements and disclosures are prepared. Under AU-C 315, controls over journal entries are always among the controls the auditor must identify and evaluate, because management override usually works through entries made outside the normal flow (see [Limitations of Controls and Management Override](./limitations-of-controls-and-management-override.md#1-test-the-appropriateness-of-journal-entries-and-other-adjustments)). In an integrated audit, AS 2201 requires the auditor to evaluate the period-end financial reporting process, including its inputs and outputs, the IT involved, who participates, and the types of adjusting and consolidating entries.
+One process is significant in every audit: **financial close and reporting**, which covers how transaction totals reach the general ledger, how journal entries are initiated, authorized, recorded, and processed, and how the statements and disclosures are prepared. Under AICPA auditing standards (GAAS), controls over journal entries are always among the controls the auditor must identify and evaluate, because management override usually works through entries made outside the normal flow (see [Limitations of Controls and Management Override](./limitations-of-controls-and-management-override.md#1-test-the-appropriateness-of-journal-entries-and-other-adjustments)). In an integrated audit, PCAOB standards require the auditor to evaluate the period-end financial reporting process, including its inputs and outputs, the IT involved, who participates, and the types of adjusting and consolidating entries.
 
 <MultipleChoice id="MCQ-AUD-00367">
 
 The auditor of Ursa Security, a nonissuer, plans a substantive approach for every account and does not plan to test the operating effectiveness of any control. Which of the following controls must the auditor nonetheless identify and evaluate for design and implementation?
 
 - [o] Controls over journal entries, including nonstandard entries
-  > AU-C 315 always includes controls over journal entries among the controls the auditor identifies, because management override usually works through entries made outside the normal flow.
+  > AICPA auditing standards (GAAS) always include controls over journal entries among the controls the auditor identifies, because management override usually works through entries made outside the normal flow.
 - Controls over every relevant assertion for each significant account
-  > Evaluating and testing controls over every relevant assertion is the scope of an integrated audit under AS 2201. AU-C 315 requires the auditor to evaluate only the controls it identifies.
+  > Evaluating and testing controls over every relevant assertion is the scope of an integrated audit under PCAOB standards. AICPA auditing standards (GAAS) require the auditor to evaluate only the controls it identifies.
 - Controls over the safeguarding of the entity's physical assets
-  > Safeguarding controls matter when they affect the financial statements, but AU-C 315 does not single them out for evaluation on every audit.
+  > Safeguarding controls matter when they affect the financial statements, but AICPA auditing standards (GAAS) do not single them out for evaluation on every audit.
 - None, because design and implementation matter only when relying on controls
   > Evaluating the design and implementation of identified controls is required on every audit, whether or not the auditor plans to rely on them, because it informs the risk assessment.
 
-Under AU-C 315, the auditor identifies the controls that address risks of material misstatement at the assertion level: controls over significant risks, controls over journal entries (including nonstandard entries for nonrecurring or unusual transactions), controls whose operating effectiveness the auditor plans to test, and others it judges appropriate. It then evaluates their design and determines whether they are implemented. Controls over journal entries are on the list in every audit, even a fully substantive one, because management override usually works through them.
+Under AICPA auditing standards (GAAS), the auditor identifies the controls that address risks of material misstatement at the assertion level: controls over significant risks, controls over journal entries (including nonstandard entries for nonrecurring or unusual transactions), controls whose operating effectiveness the auditor plans to test, and others it judges appropriate. It then evaluates their design and determines whether they are implemented. Controls over journal entries are on the list in every audit, even a fully substantive one, because management override usually works through them.
 
 </MultipleChoice>
 
@@ -245,13 +245,13 @@ Polar Inc. is an issuer, and its auditor is performing an integrated audit. Pola
 - The controls over the standard entries that post automatically from the subledgers
   > Routine postings from the subledgers belong to the transaction processes. The period-end evaluation reaches the topside and consolidating entries, which are made outside the normal flow and are where override is most likely.
 - The controls over the disclosures, since the amounts are tested through other processes
-  > Disclosures are one output of the period-end process, but AS 2201 also requires evaluating its inputs, the entries made at period-end, and how the statements are prepared.
+  > Disclosures are one output of the period-end process, but PCAOB standards also require evaluating its inputs, the entries made at period-end, and how the statements are prepared.
 - The controls that internal audit has already tested and found effective this year
   > The auditor may use the work of others in some tests, but the standard, not internal audit's plan, sets what the auditor must evaluate.
 - [o] Its inputs, outputs, IT, participants, and adjusting and consolidating entries
-  > AS 2201 requires the auditor to evaluate the period-end financial reporting process, including its inputs and outputs, the extent of IT involvement, who from management participates, and the types of adjusting and consolidating entries.
+  > PCAOB standards require the auditor to evaluate the period-end financial reporting process, including its inputs and outputs, the extent of IT involvement, who from management participates, and the types of adjusting and consolidating entries.
 
-Financial close and reporting is significant in every audit because every account passes through it. In an integrated audit, AS 2201 requires the auditor to evaluate the period-end financial reporting process: its inputs, procedures, and outputs; the extent of IT involvement; who participates from management; the locations involved; the types of adjusting and consolidating entries; and the oversight by management, the board, and the audit committee. Polar's spreadsheets and topside entries are exactly the kind of period-end activity that evaluation covers.
+Financial close and reporting is significant in every audit because every account passes through it. In an integrated audit, PCAOB standards require the auditor to evaluate the period-end financial reporting process: its inputs, procedures, and outputs; the extent of IT involvement; who participates from management; the locations involved; the types of adjusting and consolidating entries; and the oversight by management, the board, and the audit committee. Polar's spreadsheets and topside entries are exactly the kind of period-end activity that evaluation covers.
 
 </MultipleChoice>
 
@@ -259,7 +259,7 @@ Financial close and reporting is significant in every audit because every accoun
 
 <Picture name="boss" />
 
-Some significant accounts come from an estimate rather than a stream of transactions: the allowance for credit losses, a warranty reserve, an inventory write-down. An estimate has a process too, and AU-C 540 (as revised by SAS 143) requires the auditor to understand it: how management identifies the need for estimates, how it selects the **methods**, **assumptions**, and **data** it uses, how it addresses estimation uncertainty, the controls over the process, and how management reviews the outcomes of past estimates. PCAOB AS 2501 has a similar requirement for issuers.
+Some significant accounts come from an estimate rather than a stream of transactions: the allowance for credit losses, a warranty reserve, an inventory write-down. An estimate has a process too, and AICPA auditing standards (GAAS) require the auditor to understand it: how management identifies the need for estimates, how it selects the **methods**, **assumptions**, and **data** it uses, how it addresses estimation uncertainty, the controls over the process, and how management reviews the outcomes of past estimates. PCAOB standards have a similar requirement for issuers.
 
 The three inputs map neatly to what could go wrong. The **method** is the measurement technique, such as a spreadsheet model that applies a loss rate to each aging category; it can be the wrong technique or contain a broken formula. The **data** are the facts the method works on, such as the balances and invoice dates in the aging report; they can be incomplete or inaccurate. The **assumptions** are management's judgments about uncertain matters, such as how a coming slowdown will change loss rates; they can be unreasonable or biased. A well-designed process has a control over each: approval and protection of the model, agreement of the data to the ledger, and review of the assumptions by someone with the authority and expertise to challenge them. Comparing last year's estimate with what actually happened tells management, and the auditor, how good the process is.
 
@@ -278,7 +278,7 @@ Bear Co. estimates its allowance for credit losses in a spreadsheet by applying 
 - Locking the spreadsheet's formulas against changes
   > Protecting the formulas addresses the method. A locked model still produces a wrong answer from incomplete data.
 
-AU-C 540 requires the auditor to understand how management makes its estimates, including the methods, assumptions, and data it uses and the controls over them. Each input has its own risk and its own control: the method (protected and approved formulas), the assumptions (review and approval of the loss rates management selects), and the data (agreeing the aging report to the receivables control account). Only the last addresses whether the data are complete.
+AICPA auditing standards (GAAS) require the auditor to understand how management makes its estimates, including the methods, assumptions, and data it uses and the controls over them. Each input has its own risk and its own control: the method (protected and approved formulas), the assumptions (review and approval of the loss rates management selects), and the data (agreeing the aging report to the receivables control account). Only the last addresses whether the data are complete.
 
 </MultipleChoice>
 
@@ -295,7 +295,7 @@ Panda Industries estimates its allowance for credit losses by sorting receivable
 - The invoice dates that determine each balance's age
   > Invoice dates are data recorded in the system. They decide which category a balance falls in, but no judgment is involved.
 
-AU-C 540 has the auditor understand the methods, assumptions, and data management uses in making an estimate. The method is the measurement technique (here, the spreadsheet that applies rates to aging categories), the data are the facts it works on (balances and invoice dates), and assumptions are management's judgments about matters such as future conditions. The forecast adjustment is an assumption, and controls over it, such as review by someone with authority to challenge it, matter because judgments are where bias enters.
+AICPA auditing standards (GAAS) have the auditor understand the methods, assumptions, and data management uses in making an estimate. The method is the measurement technique (here, the spreadsheet that applies rates to aging categories), the data are the facts it works on (balances and invoice dates), and assumptions are management's judgments about matters such as future conditions. The forecast adjustment is an assumption, and controls over it, such as review by someone with authority to challenge it, matter because judgments are where bias enters.
 
 </MultipleChoice>
 
@@ -438,13 +438,13 @@ Flowcharts use a few standard symbols: a rounded box for the start or end, a rec
 
 <Picture name="walk-beside" />
 
-A **walkthrough** follows a transaction from origination through the entity's processes, including its information systems, until it is reflected in the financial records, using the same documents and IT that the entity's personnel use. Walkthrough procedures usually combine inquiry, observation, inspection of relevant documentation, and reperformance of controls. AU-C 315, AS 2110, and AS 2201 describe a walkthrough in almost the same words.
+A **walkthrough** follows a transaction from origination through the entity's processes, including its information systems, until it is reflected in the financial records, using the same documents and IT that the entity's personnel use. Walkthrough procedures usually combine inquiry, observation, inspection of relevant documentation, and reperformance of controls. AICPA auditing standards (GAAS) and PCAOB standards describe a walkthrough in almost the same words.
 
-**Nonissuers (AU-C 315).** Within the control activities component, the auditor identifies the controls that address risks of material misstatement at the assertion level: controls over **significant risks**, controls over **journal entries** and other adjustments, controls whose **operating effectiveness the auditor plans to test** (including controls over risks that substantive procedures alone cannot address), and **others** the auditor judges appropriate. The auditor then identifies the related IT applications and general IT controls. For each identified control, the auditor must **evaluate whether it is designed effectively** and **determine whether it has been implemented by performing procedures in addition to inquiry**. A walkthrough is not required, but a walkthrough that goes beyond inquiry ordinarily is sufficient for both.
+**Nonissuers (AICPA auditing standards, or GAAS).** Within the control activities component, the auditor identifies the controls that address risks of material misstatement at the assertion level: controls over **significant risks**, controls over **journal entries** and other adjustments, controls whose **operating effectiveness the auditor plans to test** (including controls over risks that substantive procedures alone cannot address), and **others** the auditor judges appropriate. The auditor then identifies the related IT applications and general IT controls. For each identified control, the auditor must **evaluate whether it is designed effectively** and **determine whether it has been implemented by performing procedures in addition to inquiry**. A walkthrough is not required, but a walkthrough that goes beyond inquiry ordinarily is sufficient for both.
 
 <Picture name="checklist" />
 
-**Issuers (AS 2110 and AS 2201).** AS 2110 requires the auditor to evaluate the design of controls relevant to the audit and determine whether they have been implemented, and paragraphs .37-.38 describe walkthroughs as a way to do it. In an integrated audit, AS 2201 paragraph .34 requires the auditor to understand the flow of transactions for each relevant assertion, verify that it has identified the points where a material misstatement (including one due to fraud) could arise, and identify the controls management has implemented over those misstatements and over the safeguarding of assets. The auditor must do this personally or supervise those providing direct assistance (paragraph .35), and walkthroughs will frequently be the most effective way to do it (paragraph .37).
+**Issuers (PCAOB standards).** PCAOB risk assessment standards require the auditor to evaluate the design of controls relevant to the audit and determine whether they have been implemented, and describe walkthroughs as a way to do it. In an integrated audit, PCAOB standards require the auditor to understand the flow of transactions for each relevant assertion, verify that it has identified the points where a material misstatement (including one due to fraud) could arise, and identify the controls management has implemented over those misstatements and over the safeguarding of assets. The auditor must do this personally or supervise those providing direct assistance, and walkthroughs will frequently be the most effective way to do it.
 
 :::tip[Exam Tip]
 
@@ -469,15 +469,15 @@ text Inquiry needs __at least one of the other three__
 Polar Inc. is an issuer, and its auditor is performing an integrated audit. Polar's internal audit department has prepared detailed walkthroughs of each significant process. Under PCAOB auditing standards, how may the auditor meet the requirement to understand the flow of transactions and identify the points at which a material misstatement could arise?
 
 - By relying on internal audit's walkthroughs after evaluating its competence and objectivity
-  > AS 2201 lets the auditor use the work of others in some tests of controls, but it requires the auditor to achieve these objectives personally or by supervising those who provide direct assistance.
+  > PCAOB standards let the auditor use the work of others in some tests of controls, but require the auditor to achieve these objectives personally or by supervising those who provide direct assistance.
 - [o] By performing the procedures itself or supervising those who provide direct assistance
-  > AS 2201 paragraph .35 requires the auditor to perform these procedures personally or to supervise the work of others, such as internal auditors, who provide direct assistance to the auditor.
+  > PCAOB standards require the auditor to perform these procedures personally or to supervise the work of others, such as internal auditors, who provide direct assistance to the auditor.
 - By relying on management's documentation, since management is responsible for controls
   > Management's responsibility for internal control does not shift the auditor's responsibility for understanding the flow of transactions. Management's documentation is a starting point, not evidence.
 - By obtaining the audit committee's approval to use internal audit's walkthroughs
   > The audit committee cannot waive a requirement of the auditing standards.
 
-In an integrated audit, AS 2201 paragraph .34 requires the auditor to understand the flow of transactions for each relevant assertion, verify the points at which a material misstatement could arise, and identify the controls over them. Paragraph .35 requires the auditor to do this personally or to supervise others who provide direct assistance, so internal auditors may help only in that supervised role. Walkthroughs are frequently the most effective way to meet these objectives.
+In an integrated audit, PCAOB standards require the auditor to understand the flow of transactions for each relevant assertion, verify the points at which a material misstatement could arise, and identify the controls over them. The auditor must do this personally or supervise others who provide direct assistance, so internal auditors may help only in that supervised role. Walkthroughs are frequently the most effective way to meet these objectives.
 
 </MultipleChoice>
 
@@ -486,7 +486,7 @@ In an integrated audit, AS 2201 paragraph .34 requires the auditor to understand
 Panda Industries is a nonissuer. Its auditor has identified the controls in Panda's revenue process that address risks of material misstatement at the assertion level, and plans a fully substantive approach with no reliance on any of them. Which of the following is correct about the auditor's work on those controls?
 
 - A walkthrough of each significant process is required in every audit
-  > AU-C 315 does not require a walkthrough. A walkthrough is the usual way to go beyond inquiry, but other procedures, such as inspecting evidence that a control was performed, can serve.
+  > AICPA auditing standards (GAAS) do not require a walkthrough. A walkthrough is the usual way to go beyond inquiry, but other procedures, such as inspecting evidence that a control was performed, can serve.
 - No work is required on them, because the auditor plans no reliance
   > Evaluating design and determining implementation of identified controls is required in every audit, because it informs the risk assessment, whether or not the auditor plans to rely on the controls.
 - Inquiry of the people who perform them is enough to show implementation
@@ -494,7 +494,7 @@ Panda Industries is a nonissuer. Its auditor has identified the controls in Pand
 - [o] Procedures beyond inquiry are needed; a walkthrough usually suffices
   > For each identified control, the auditor evaluates design and determines implementation by performing procedures in addition to inquiry. A walkthrough that goes beyond inquiry ordinarily is sufficient for both.
 
-Under AU-C 315, the auditor identifies the controls that address risks of material misstatement at the assertion level, then evaluates whether each is designed effectively and determines whether it has been implemented by performing procedures in addition to inquiry. This is required in every audit, even a fully substantive one, because it shapes the risk assessment. A walkthrough is not required, but a walkthrough that goes beyond inquiry ordinarily is sufficient for both design and implementation.
+Under AICPA auditing standards (GAAS), the auditor identifies the controls that address risks of material misstatement at the assertion level, then evaluates whether each is designed effectively and determines whether it has been implemented by performing procedures in addition to inquiry. This is required in every audit, even a fully substantive one, because it shapes the risk assessment. A walkthrough is not required, but a walkthrough that goes beyond inquiry ordinarily is sufficient for both design and implementation.
 
 </MultipleChoice>
 
@@ -563,10 +563,10 @@ timeline 0..12
 
 The two sets of standards differ a little on what a walkthrough can show.
 
-| Point | AICPA (AU-C 315) | PCAOB (AS 2110, AS 2201) |
+| Point | AICPA auditing standards (GAAS) | PCAOB standards |
 |---|---|---|
 | Controls evaluated | The identified controls listed above, plus related general IT controls | Controls relevant to the audit; in an integrated audit, controls for each relevant assertion |
-| Walkthrough required? | No, but usually the practical way to go beyond inquiry | No in a financial statement audit; in an integrated audit the paragraph .34 objectives are required, and walkthroughs are the usual way to meet them |
+| Walkthrough required? | No, but usually the practical way to go beyond inquiry | No in a financial statement audit; in an integrated audit the transaction-flow understanding objectives are required, and walkthroughs are the usual way to meet them |
 | Walkthrough as evidence of operating effectiveness | Only for an automated control, if the procedures meet the requirements of a test of controls and general IT controls provide for its consistent operation | Might be enough for a lower-risk control, depending on the procedures performed and their results |
 
 <MultipleChoice id="MCQ-AUD-00377">
@@ -574,7 +574,7 @@ The two sets of standards differ a little on what a walkthrough can show.
 In a walkthrough, an auditor observes a supervisor perform one month's review of vendor statement reconciliations, a lower-risk manual control, and performs no other procedures on it. Could the walkthrough by itself provide sufficient evidence of the control's operating effectiveness in a nonissuer audit under AICPA standards and in an integrated audit of an issuer under PCAOB standards, respectively?
 
 - No; no
-  > This is right for AICPA standards but too strict for the PCAOB's: AS 2201 allows that a walkthrough might be enough for a lower-risk control, depending on the procedures performed and their results.
+  > This is right for AICPA standards but too strict for the PCAOB's: PCAOB standards allow that a walkthrough might be enough for a lower-risk control, depending on the procedures performed and their results.
 - [o] No; possibly
   > Under AICPA standards, only an automated control backed by effective general IT controls can have its walkthrough serve as a test of operating effectiveness. Under PCAOB standards, a walkthrough might suffice for a lower-risk control.
 - Yes; no
@@ -582,7 +582,7 @@ In a walkthrough, an auditor observes a supervisor perform one month's review of
 - Yes; possibly
   > Under AICPA standards, seeing a manual control performed once says nothing about the other months. The auditor would test a sample of months.
 
-A walkthrough confirms the auditor's understanding and supports conclusions on design and implementation, but seeing a manual control performed once says little about the rest of the period. Under AU-C 315, design and implementation procedures can double as a test of operating effectiveness only for an automated control, when they meet the requirements of a test of controls and general IT controls provide for its consistent operation. AS 2201 allows that a walkthrough might provide sufficient evidence of operating effectiveness for a lower-risk control, depending on the procedures performed and their results.
+A walkthrough confirms the auditor's understanding and supports conclusions on design and implementation, but seeing a manual control performed once says little about the rest of the period. Under AICPA auditing standards (GAAS), design and implementation procedures can double as a test of operating effectiveness only for an automated control, when they meet the requirements of a test of controls and general IT controls provide for its consistent operation. PCAOB standards allow that a walkthrough might provide sufficient evidence of operating effectiveness for a lower-risk control, depending on the procedures performed and their results.
 
 </MultipleChoice>
 
@@ -591,7 +591,7 @@ A walkthrough confirms the auditor's understanding and supports conclusions on d
 The auditor of Kodiak Corp., a nonissuer, inspects the ERP's configuration and watches it reject an order below the approved price, procedures that meet the requirements of a test of controls. What else must be true for this walkthrough to serve as that test for the whole year?
 
 - [o] General IT controls provide for its consistent operation
-  > Under AU-C 315, design and implementation procedures on an automated control can serve as a test of operating effectiveness only if general IT controls, such as those over program changes and access, keep it operating the same way all period.
+  > Under AICPA auditing standards (GAAS), design and implementation procedures on an automated control can serve as a test of operating effectiveness only if general IT controls, such as those over program changes and access, keep it operating the same way all period.
 - The control addresses a risk that the auditor has assessed as lower
   > This borrows the PCAOB's view, under which a walkthrough might be enough for a lower-risk control. AICPA standards tie the exception to automated controls backed by effective general IT controls.
 - The walkthrough was performed during the last month of the year
@@ -599,7 +599,7 @@ The auditor of Kodiak Corp., a nonissuer, inspects the ERP's configuration and w
 - Internal audit has also tested the control during the same year
   > Internal audit's work can add to the auditor's evidence, but it is not the condition that lets a walkthrough stand as the test of an automated control.
 
-A walkthrough confirms the auditor's understanding and supports conclusions on design and implementation, but it ordinarily does not show that a control operated throughout the period. AU-C 315 makes one exception: for an automated control, design and implementation procedures can also serve as a test of operating effectiveness if they meet the requirements of a test of controls and general IT controls provide for the control's consistent operation. Without effective controls over program changes and access, no one could be sure the price check worked the same way all year.
+A walkthrough confirms the auditor's understanding and supports conclusions on design and implementation, but it ordinarily does not show that a control operated throughout the period. AICPA auditing standards (GAAS) make one exception: for an automated control, design and implementation procedures can also serve as a test of operating effectiveness if they meet the requirements of a test of controls and general IT controls provide for the control's consistent operation. Without effective controls over program changes and access, no one could be sure the price check worked the same way all year.
 
 </MultipleChoice>
 
@@ -609,7 +609,7 @@ A walkthrough confirms the auditor's understanding and supports conclusions on d
 
 A walkthrough of one current transaction shows the process as it runs today. If the entity replaced a system or redesigned a process during the year, today's process is not the one that recorded the earlier months. Transactions processed under both versions end up in the financial statements, so the auditor's understanding has to cover each version that processed a significant class of transactions during the period, and the evaluation of design and implementation applies to the identified controls in each. The auditing standards list the installation of significant new IT systems related to financial reporting among the events and conditions that may indicate risks of material misstatement.
 
-The changeover is a step of its own. Data moved from the old system to the new one, such as open invoices, customer and vendor master records, inventory quantities, and ledger balances, can be lost, duplicated, or changed in the move. Typical **conversion controls** reconcile record counts and control totals from the old system to the new one at cutover, compare account balances before and after, clear the exception reports from the data load, and have someone independent of the project approve the results before the old system is retired.
+The changeover itself is also a key risk point: the auditor understands and evaluates the entity's **conversion controls** (such as reconciling record counts and control totals from the old system to the new one at cutover and clearing load exceptions), covered in full in [Data Conversion](./information-technology-controls.md#data-conversion).
 
 <RealExample logos="hershey" title="New software before the Halloween season">
 
@@ -619,17 +619,17 @@ A new system can also break a link in the process itself. In July 1999, Hershey 
 
 </RealExample>
 
-**Example:** Polar Inc. moved its billing from an old system to a new ERP on July 1. The auditor walks a November sale through the new ERP, updates its understanding of the old system by inquiry and by inspecting a March sale and the evidence of its controls, and inspects the July 1 reconciliation showing that the 4,812 open invoices and \$9,630,000 of receivables in the old system agreed to the new one.
+**Example:** Polar Inc. replaced its billing system with a new ERP on July 1 (see [Data Conversion](./information-technology-controls.md#data-conversion) for the conversion controls over its 4,812 open invoices totaling \$9,630,000). To cover the full year's process, the auditor walks a November sale through the new ERP, updates its understanding of the old system by inquiry and by inspecting a March sale and its control evidence, and inspects the July 1 conversion reconciliation.
 
 ```drawing
 # Polar ran on two systems this year
-text: A timeline of the year. The old system runs until July 1, and the auditor inspects a sale from March. On July 1, 4,812 open invoices for $9,630,000 agree between the two systems. The new ERP runs from then on, and the auditor walks a November sale through it.
+text: A timeline of the year. The old system runs until July 1, and the auditor inspects a sale from March. On July 1, the auditor inspects the conversion reconciliation ($9,630,000). The new ERP runs from then on, and the auditor walks a November sale through it.
 slide: aud/6.6/fix/3
 timeline 0..12
 - span gray 0..6 The old system
 - span green 6..12 The new ERP
 - 2.5 w=330 March ;; Inspect one sale
-- 6 w=420 July 1 ;; 4,812 open invoices and $9,630,000 agree
+- 6 w=420 July 1 ;; Conversion reconciliation ($9,630,000)
 - 10.5 w=330 November ;; Walk one sale through
 ```
 
@@ -756,7 +756,7 @@ Nonroutine transactions are unusual in size or nature and occur infrequently. Th
 | **Significant processes** | Start from significant accounts and relevant assertions; include indirect data flows, hand-offs, and the financial close |
 | **Documentation** | Narratives, flowcharts, and process diagrams that show systems, hand-offs, and control points |
 | **Walkthrough** | One transaction from origination to the statements with the entity's own documents and IT; inquiry plus observation, inspection, and reperformance; probing questions |
-| **Standards** | AU-C 315: evaluate design and determine implementation of identified controls with more than inquiry; AS 2110.37-.38; AS 2201.34-.38 in an integrated audit |
+| **Standards** | AICPA auditing standards (GAAS): evaluate design and determine implementation of identified controls with more than inquiry; PCAOB standards: same in a financial statement audit, plus understanding transaction flows for every relevant assertion in an integrated audit |
 | **Placed in operation** | The same as implemented: the control exists and is in use |
 | **What could go wrong** | Ties each step to an assertion and to the completeness, accuracy, and reliability of data |
 | **Limit** | Design and implementation are not operating effectiveness, except for automated controls with effective ITGCs (AICPA) or possibly lower-risk controls (PCAOB) |
@@ -777,7 +777,7 @@ Nonroutine transactions are unusual in size or nature and occur infrequently. Th
 
 2. A clerk could release payment for goods never received, at the wrong price, or twice, affecting the **occurrence** and **accuracy** of purchases and payables and opening a door to theft. Because an unreviewed override can bypass the automated match, the control as a whole is **not effectively designed**, and an invoice's "matched" status no longer means it matched. A sound design limits overrides to a supervisor and has someone independent review an override report.
 
-3. **Yes for the duplicate check.** Under AU-C 315, design and implementation procedures on an automated control can serve as its test of operating effectiveness for the period if they meet the requirements of a test of controls and the ITGCs provide for its consistent operation, as they do here. **No for the monthly review.** Seeing a manual control performed once says nothing about the other months, so the auditor would test a sample of months. (Under PCAOB standards, a walkthrough might suffice for a lower-risk control.)
+3. **Yes for the duplicate check.** Under AICPA auditing standards (GAAS), design and implementation procedures on an automated control can serve as its test of operating effectiveness for the period if they meet the requirements of a test of controls and the ITGCs provide for its consistent operation, as they do here. **No for the monthly review.** Seeing a manual control performed once says nothing about the other months, so the auditor would test a sample of months. (Under PCAOB standards, a walkthrough might suffice for a lower-risk control.)
 
 :::
 

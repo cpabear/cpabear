@@ -201,16 +201,16 @@ list numbers
 - @h4 Anything that could __@h4b change the report__
 text @h5 Write __@h5b* why__, what else you considered, and who you asked
 --- @de
-# And if you __@ti4=yellow skip a requirement__?
+# And if you __@ti4=yellow depart from a requirement__?
 text @k0 The standards say "should": __@k0b a presumptively mandatory requirement__
 svg h=280
 <trail y="130" stops="k1 230, k2 790, k3 1350" />
-<g data-at="k1"><icon name="skip-forward" x="230" y="46" size="50" /><text class="sm" x="230" y="194" text-anchor="middle" hl="k1b">It didn't fit<tspan x="230" dy="42">this audit</tspan></text></g>
+<g data-at="k1"><icon name="skip-forward" x="230" y="46" size="50" /><text class="sm" x="230" y="194" text-anchor="middle" hl="k1b">Rare case:<tspan x="230" dy="42">ineffective here</tspan></text></g>
 <g data-at="k2"><icon name="message-circle-question-mark" x="790" y="46" size="50" /><text class="sm" x="790" y="194" text-anchor="middle" hl="k2b">Write down<tspan x="790" dy="42">why</tspan></text></g>
 <g data-at="k3"><icon name="target" x="1350" y="46" size="50" /><text class="sm" x="1350" y="194" text-anchor="middle" hl="k3b">And how your other test<tspan x="1350" dy="42">reached the same goal</tspan></text></g>
 ```
 
-Some pages need more than a list. [m1] Grizzly says that [ti1] the canoe mold will last 10 years. [m2] But the maker's manual says 6. [m3] And our own number is 12. So do we throw the manual away? No. [me] When the evidence disagrees, we write [ti2] a short memo. [e1] The manual says [e1b] 6 years, for a company that makes 1,000 canoes a year. [e2] Grizzly makes [e2b] 500, so the mold should last about 12. Grizzly's 10 is close to that. [e3] We talked with the controller, and we write [e3b] the date. [e4] So our conclusion is that [e4b] 10 years is reasonable. [wh] Which matters need [ti3] this much? [h1] [h1b] Significant risks. [h2] Signs that the statements [h2b] may be wrong. [h3] A test that was [h3b] very hard to do. [h4] And anything that could [h4b] change the report. [h5] For each one, write [h5b] why you decided what you did, what else you considered, and who you asked. [de] And what if you [ti4] skip a requirement? [k0] When the standards say that you "should" do something, that's [k0b] a presumptively mandatory requirement. You can skip one, but only in rare cases. [k1] Say that a required step [k1b] didn't fit this audit. [k2] Then the file has to say [k2b] why, [k3] and how your other test [k3b] reached the same goal.
+Some pages need more than a list. [m1] Grizzly says that [ti1] the canoe mold will last 10 years. [m2] But the maker's manual says 6. [m3] And our own number is 12. So do we throw the manual away? No. [me] When the evidence disagrees, we write [ti2] a short memo. [e1] The manual says [e1b] 6 years, for a company that makes 1,000 canoes a year. [e2] Grizzly makes [e2b] 500, so the mold should last about 12. Grizzly's 10 is close to that. [e3] We talked with the controller, and we write [e3b] the date. [e4] So our conclusion is that [e4b] 10 years is reasonable. [wh] Which matters need [ti3] this much? [h1] [h1b] Significant risks. [h2] Signs that the statements [h2b] may be wrong. [h3] A test that was [h3b] very hard to do. [h4] And anything that could [h4b] change the report. [h5] For each one, write [h5b] why you decided what you did, what else you considered, and who you asked. [de] And what if you [ti4] depart from a requirement? [k0] When the standards say that you "should" do something, that's [k0b] a presumptively mandatory requirement. You can depart from one only in rare cases [k1] when the step would be [k1b] ineffective here. [k2] Then the file has to justify [k2b] why, [k3] and show how your alternative test [k3b] reached the same goal.
 
 ## When you work alone (small)
 
@@ -271,7 +271,7 @@ So do you keep [ti1] everything? No. [g1] For the canoe mold, [g1a] the maker's 
 ## If the client is a public company (public)
 
 ```screen
-# Two things that __@ti1 the PCAOB adds__
+# Two major things that __@ti1 the PCAOB adds__
 list numbers
 - @x1 Work that is not in the file: // __@x1b=yellow prove it__, with persuasive other evidence
 - @x2 One document that lists __@x2b* every significant finding__, // and points to the pages behind it
@@ -287,7 +287,7 @@ list
 text @o3 The list of significant findings: // __@o3b* the engagement completion document__
 ```
 
-Everything so far is true for any audit. But for a public company, [ti1] [x0] the PCAOB adds two things to the file. It also gives you less time to close it, and that's for the next video. [x1] First, say that a test isn't in the file. Then it's up to you to [x1b] prove that you did it. [x2] Second, one document has to list [x2b] every significant finding, and point to the pages behind it. [say] Take the first one. "We did it, but we [ti2] didn't write it down." [o1] Saying "I remember it" [o1b] isn't enough by itself. [o2] You need [o2b] something else that shows it. [o3] And the list of significant findings has a name that the exam likes: [o3b] the engagement completion document.
+Everything so far is true for any audit. But for a public company, [ti1] [x0] the PCAOB adds two major things to what goes in the file. It also gives you less time to close it, and that's for the next video. [x1] First, say that a test isn't in the file. Then it's up to you to [x1b] prove that you did it. [x2] Second, one document has to list [x2b] every significant finding, and point to the pages behind it. [say] Take the first one. "We did it, but we [ti2] didn't write it down." [o1] Saying "I remember it" [o1b] isn't enough by itself. [o2] You need [o2b] something else that shows it. [o3] And the list of significant findings has a name that the exam likes: [o3b] the engagement completion document.
 
 ## Recap (recap)
 

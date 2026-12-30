@@ -298,7 +298,7 @@ In attribute sampling, the confidence level and the expected deviation rate move
 
 <Picture name="two-pots" />
 
-It feels as if a company with more invoices should need a larger sample. For a test of controls, AU-C 530 lists the number of items in the population as a factor only "if the population is very small," and the reason is in how a sample works. Suppose that 5% of a company's invoices lack approval. Whether it has 1,000 invoices or 1,000,000, each one that the auditor picks has about a 5% chance of being one of them. So a sample of a given size is about as likely to catch a problem in either population.
+It feels as if a company with more invoices should need a larger sample. For a test of controls, AICPA auditing standards (GAAS) list the number of items in the population as a factor only "if the population is very small," and the reason is in how a sample works. Suppose that 5% of a company's invoices lack approval. Whether it has 1,000 invoices or 1,000,000, each one that the auditor picks has about a 5% chance of being one of them. So a sample of a given size is about as likely to catch a problem in either population.
 
 These are the smallest samples that have a 95% chance of catching at least one deviation when 5% of the items are deviations. We worked them out from the exact odds:
 

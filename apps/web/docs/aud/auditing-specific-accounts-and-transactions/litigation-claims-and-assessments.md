@@ -7,7 +7,7 @@ description: "Auditing litigation and claims: the letter of audit inquiry, the l
 
 <Picture name="gavel" />
 
-A pending lawsuit can turn into a large liability or vanish when the case is dismissed, and management is often the party least eager to talk about it. The auditor's task is to find out what litigation, claims, and assessments exist, to evaluate their likely outcome, and to decide whether the financial statements account for and disclose them properly. The governing standards are AU-C 501 for nonissuers and PCAOB AS 2505 for issuers, and they work the same way in substance. This chapter starts with the accounting the auditor is evaluating, then covers the procedures that detect legal matters, the letter of inquiry to the client's lawyers, and the effect on the auditor's report.
+A pending lawsuit can turn into a large liability or vanish when the case is dismissed, and management is often the party least eager to talk about it. The auditor's task is to find out what litigation, claims, and assessments exist, to evaluate their likely outcome, and to decide whether the financial statements account for and disclose them properly. The governing standards are AICPA auditing standards (GAAS) for nonissuers and PCAOB standards for issuers, and they work the same way in substance. This chapter starts with the accounting the auditor is evaluating, then covers the procedures that detect legal matters, the letter of inquiry to the client's lawyers, and the effect on the auditor's report.
 
 ---
 
@@ -211,11 +211,11 @@ Management may leave out unfavorable legal matters, so the auditor does not rely
 
 <Picture name="letter-desk" />
 
-The **letter of audit inquiry** (often called the attorney letter or legal letter) is the auditor's primary means of corroborating management's information. Unless the other procedures show that no actual or potential legal matters exist, the auditor seeks direct communication with each external lawyer the entity consulted about litigation, claims, or assessments. **Management prepares** the letter, on its own letterhead, because the attorney-client relationship belongs to the client. Under AU-C 501 the auditor then sends it; under AS 2505 the auditor asks management to send it. Either way, the letter asks the lawyer to reply **directly to the auditor**, so the response does not pass through management's hands.
+The **letter of audit inquiry** (often called the attorney letter or legal letter) is the auditor's primary means of corroborating management's information. Unless the other procedures show that no actual or potential legal matters exist, the auditor seeks direct communication with each external lawyer the entity consulted about litigation, claims, or assessments. **Management prepares** the letter, on its own letterhead, because the attorney-client relationship belongs to the client. Under AICPA auditing standards (GAAS) the auditor then sends it; under PCAOB standards the auditor asks management to send it. Either way, the letter asks the lawyer to reply **directly to the auditor**, so the response does not pass through management's hands.
 
 ```drawing
 # The client writes the letter, and the lawyer answers the auditor
-text: Four steps on a line. The client prepares the letter. Under the AICPA's AU-C 501 the auditor sends it, and under the PCAOB's AS 2505 the client does. The lawyer writes the reply, and it goes straight to the auditor.
+text: Four steps on a line. The client prepares the letter. Under AICPA auditing standards (GAAS) the auditor sends it, and under PCAOB standards the client does. The lawyer writes the reply, and it goes straight to the auditor.
 slide: aud/11.6/send
 svg h=280
 <trail y="100" stops="170, 600, 1060, 1490" />
@@ -244,7 +244,7 @@ Bear Co., a nonissuer, consulted an outside law firm during Year 1 about a pendi
 - [o] Bear's management; the auditor
   > Management prepares the letter on its own letterhead, because the attorney-client relationship is Bear's, and the lawyer replies directly to the auditor.
 
-The letter of audit inquiry is the auditor's primary means of corroborating management's information about litigation, claims, and assessments. Management prepares it, on its own letterhead, because the attorney-client relationship belongs to the client. Under AU-C 501 the auditor then sends it; under AS 2505 the auditor asks management to send it. Either way, the lawyer is asked to reply directly to the auditor, so the response does not pass through management's hands.
+The letter of audit inquiry is the auditor's primary means of corroborating management's information about litigation, claims, and assessments. Management prepares it, on its own letterhead, because the attorney-client relationship belongs to the client. Under AICPA auditing standards (GAAS) the auditor then sends it; under PCAOB standards the auditor asks management to send it. Either way, the lawyer is asked to reply directly to the auditor, so the response does not pass through management's hands.
 
 </MultipleChoice>
 
@@ -408,8 +408,8 @@ The management representation letter states that management has disclosed all kn
 
 | Situation | Effect on the report |
 |---|---|
-| Management **refuses to send** the inquiry letter, or will not let the auditor communicate with the lawyer | A scope limitation imposed by management: the opinion must be modified, and AU-C 501 points to a disclaimer or, when practicable, withdrawal from the engagement |
-| The lawyer **refuses to furnish** the requested information, in writing or orally | A scope limitation sufficient to preclude an unmodified opinion: qualified opinion or disclaimer (under AU-C 501, when alternative procedures cannot provide the evidence instead) |
+| Management **refuses to send** the inquiry letter, or will not let the auditor communicate with the lawyer | A scope limitation imposed by management: when alternative procedures cannot provide sufficient appropriate evidence, a **qualified opinion** (if material, not pervasive) or a **disclaimer of opinion** (or withdrawal, when practicable, if material and pervasive) |
+| The lawyer **refuses to furnish** the requested information, in writing or orally | A scope limitation sufficient to preclude an unmodified opinion (when alternative procedures cannot provide the evidence): a **qualified opinion** (if material, not pervasive) or a **disclaimer of opinion** (if material and pervasive) |
 | The lawyer limits the response to an **agreed materiality threshold** | Not a scope limitation |
 | The lawyer **cannot evaluate** the outcome because of inherent uncertainty | Not a scope limitation; the auditor evaluates the disclosure |
 
@@ -432,20 +432,20 @@ Management of Cub Entertainment, a nonissuer, gives a written representation abo
 - [o] A disclaimer of opinion because of the scope limitation
   > Management's refusal is a scope limitation it imposed, and the possible effects are material and pervasive. An auditor that does not withdraw disclaims an opinion.
 
-The letter of audit inquiry is the auditor's primary means of corroborating management's information about litigation, and management's written representations cannot take its place. When management will not let the auditor communicate with its lawyer, the limitation is imposed by management, and AU-C 501 requires the auditor to modify the opinion if alternative procedures cannot supply the evidence. With possible effects that are material and pervasive, the auditor disclaims an opinion or, where practicable, withdraws. If the possible effects were material but not pervasive, the opinion would be qualified.
+The letter of audit inquiry is the auditor's primary means of corroborating management's information about litigation, and management's written representations cannot take its place. When management will not let the auditor communicate with its lawyer, the limitation is imposed by management, and AICPA auditing standards (GAAS) require the auditor to modify the opinion if alternative procedures cannot supply the evidence. With possible effects that are material and pervasive, the auditor disclaims an opinion or, where practicable, withdraws. If the possible effects were material but not pervasive, the opinion would be qualified.
 
 </MultipleChoice>
 
 ### Issuers {/* #issuers */}
 
-For issuers, the procedures under AS 2505 are the same, and an integrated audit adds a controls dimension: the auditor tests the company's controls over identifying, evaluating, accruing, and disclosing legal matters, and evaluates whether any deficiency in them is a significant deficiency or material weakness. A large, judgmental litigation reserve is also a common **critical audit matter** in an issuer's report.
+For issuers, the procedures under PCAOB standards are the same, and an integrated audit adds a controls dimension: the auditor tests the company's controls over identifying, evaluating, accruing, and disclosing legal matters, and evaluates whether any deficiency in them is a significant deficiency or material weakness. A large, judgmental litigation reserve is also a common **critical audit matter** in an issuer's report.
 
 <MultipleChoice id="MCQ-AUD-00786">
 
 Polar Inc., an issuer, is the defendant in several lawsuits, and Honeycomb & Hollow LLP performs an integrated audit of its financial statements and internal control over financial reporting. Compared with an audit of a nonissuer's financial statements, what additional work does the auditor perform on Polar's legal matters?
 
 - Sending the letter of audit inquiry itself instead of through management
-  > This reverses the two standards. Under AS 2505 the auditor asks management to send the letter; under AU-C 501 the auditor sends it. Either way, the lawyer replies directly to the auditor.
+  > This reverses the two standards. Under PCAOB standards the auditor asks management to send the letter; under AICPA auditing standards (GAAS) the auditor sends it. Either way, the lawyer replies directly to the auditor.
 - Obtaining a legal opinion from the firm's own counsel on each lawsuit
   > Neither standard calls for the auditor's own legal opinion on the lawsuits. The auditor corroborates management's information through the company's lawyers.
 - [o] Testing Polar's controls over identifying and accruing legal matters
@@ -453,13 +453,13 @@ Polar Inc., an issuer, is the defendant in several lawsuits, and Honeycomb & Hol
 - Relying on management's representations in place of a lawyer's letter
   > Under both standards, management's representations supplement the lawyer's response; they never replace it.
 
-For issuers, the procedures under AS 2505 are the same in substance as those under AU-C 501. An integrated audit adds the controls dimension: the auditor tests the company's controls over identifying, evaluating, accruing, and disclosing legal matters, and evaluates whether any deficiency in them is a significant deficiency or material weakness. A large, judgmental litigation reserve is also a common critical audit matter in an issuer's report.
+For issuers, the procedures under PCAOB standards are the same in substance as those under AICPA auditing standards (GAAS). An integrated audit adds the controls dimension: the auditor tests the company's controls over identifying, evaluating, accruing, and disclosing legal matters, and evaluates whether any deficiency in them is a significant deficiency or material weakness. A large, judgmental litigation reserve is also a common critical audit matter in an issuer's report.
 
 </MultipleChoice>
 
 ### Litigation That Threatens Going Concern {/* #litigation-that-threatens-going-concern */}
 
-A lawsuit or claim large enough to exceed the entity's resources is one of the conditions that can raise substantial doubt about its ability to continue as a going concern for a reasonable period, which under U.S. GAAP is one year after the date the financial statements are issued (or available to be issued). The auditor then works under AU-C 570 as well as AU-C 501. It considers management's plans, such as insurance coverage, a settlement, or new financing, and whether they alleviate the doubt.
+A lawsuit or claim large enough to exceed the entity's resources is one of the conditions that can raise substantial doubt about its ability to continue as a going concern for a reasonable period, which under U.S. GAAP is one year after the date the financial statements are issued (or available to be issued). The auditor then applies the going concern auditing standards alongside the litigation standards. It considers management's plans, such as insurance coverage, a settlement, or new financing, and whether they alleviate the doubt.
 
 <Picture name="coin-jar" />
 
@@ -480,7 +480,7 @@ The lawyer for Cub Entertainment, a nonissuer, responds fully to the letter of a
 - A disclaimer because the lawyer cannot evaluate the outcome
   > A lawyer's inability to evaluate the outcome is an inherent uncertainty, not a refusal to provide information. The auditor has the evidence it needs about the suit.
 
-Litigation large enough to threaten Cub's survival is a condition that can raise substantial doubt about going concern, so the auditor evaluates it under AU-C 570 as well as AU-C 501. The lawyer answered the inquiry, so there is no scope limitation; the outcome is simply uncertain. With the suit and the going concern matter adequately disclosed, the opinion is unmodified, and because substantial doubt remains, the report includes a separate section headed "Substantial Doubt About the Entity's Ability to Continue as a Going Concern". Inadequate disclosure would instead lead to a qualified or adverse opinion.
+Litigation large enough to threaten Cub's survival is a condition that can raise substantial doubt about going concern, so the auditor evaluates it under the going concern auditing standards as well as the litigation standards. The lawyer answered the inquiry, so there is no scope limitation; the outcome is simply uncertain. With the suit and the going concern matter adequately disclosed, the opinion is unmodified, and because substantial doubt remains, the report includes a separate section headed "Substantial Doubt About the Entity's Ability to Continue as a Going Concern". Inadequate disclosure would instead lead to a qualified or adverse opinion.
 
 </MultipleChoice>
 
@@ -579,6 +579,6 @@ Grizzly Industries, an issuer but not an emerging growth company, has a material
 - A disclaimer of opinion, because the outcome cannot be predicted
   > An uncertain outcome is not a scope limitation. The auditor obtained sufficient appropriate evidence, so there is no basis for a disclaimer.
 
-For an issuer that is not an emerging growth company, the report must communicate critical audit matters (CAMs). AS 3101 defines a critical audit matter as "any matter arising from the audit of the financial statements that was communicated or required to be communicated to the audit committee and that: (1) relates to accounts or disclosures that are material to the financial statements; and (2) involved especially challenging, subjective, or complex auditor judgment." A large, judgmental litigation reserve is a common CAM. Because the reserve is properly accounted for and disclosed and the auditor has the evidence it needs, the opinion is unqualified; the CAM section identifies the reserve, describes why it was a CAM and how it was addressed, and refers to the litigation note.
+For an issuer that is not an emerging growth company, the report must communicate critical audit matters (CAMs). PCAOB standards define a critical audit matter as "any matter arising from the audit of the financial statements that was communicated or required to be communicated to the audit committee and that: (1) relates to accounts or disclosures that are material to the financial statements; and (2) involved especially challenging, subjective, or complex auditor judgment." A large, judgmental litigation reserve is a common CAM. Because the reserve is properly accounted for and disclosed and the auditor has the evidence it needs, the opinion is unqualified; the CAM section identifies the reserve, describes why it was a CAM and how it was addressed, and refers to the litigation note.
 
 </MultipleChoice>

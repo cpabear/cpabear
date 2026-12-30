@@ -51,7 +51,7 @@ list numbers
 - @a2 Was it done __@a2+0.3 the same way__, all year?
 - @a3 __@a3+0.2 By whom__?
 text @a4 A signature helps with __@a4+0.6=yellow* the last one__
-small @aic AICPA: American Institute of CPAs. AU-C 330
+small @aic AICPA: American Institute of CPAs
 --- @six
 # A signature leaves __@ti2 six questions__ open
 list numbers

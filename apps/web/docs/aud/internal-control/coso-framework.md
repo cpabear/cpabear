@@ -108,6 +108,8 @@ The five components, in the order COSO presents them, are the control environmen
 
 COSO often draws the framework as a cube. One face shows the three objective categories, another the five components, and the third the entity's organizational structure (entity, division, operating unit, function). The picture makes a simple point: every component applies to every objective at every level of the organization.
 
+Auditors also distinguish controls by the level at which they operate. **Entity-level controls (ELCs)** are pervasive controls that operate across the whole company, such as board oversight, tone at the top, risk assessment, monitoring, and controls over period-end financial reporting, whereas **transaction-level (activity-level) controls** operate inside specific business processes, such as approving purchase orders or matching invoices to receiving reports. Because pervasive entity-level controls shape the reliability of transaction-level controls throughout the company, auditors evaluate entity-level controls first in an audit of internal control over financial reporting (ICFR) to determine how much testing process-level controls will need.
+
 ```drawing
 # Every component meets every objective at every level
 text: A cube. On top are the three kinds of objectives: operations, reporting, and compliance. In front are the five components: control environment, risk assessment, control activities, information and communication, and monitoring activities. On the side are the levels of the organization: entity, division, operating unit, and function. Reporting is in green, because it is the objective that matters most to an auditor of financial statements.
@@ -631,7 +633,7 @@ COSO leaves the mix of ongoing and separate evaluations to management's judgment
 
 ## Why the Auditor Obtains an Understanding of Internal Control {/* #why-the-auditor-obtains-an-understanding-of-internal-control */}
 
-On every audit, under both AU-C 315 and PCAOB AS 2110, the auditor must obtain an understanding of the entity's system of internal control. The auditor does not do this to grade the client's controls. The purpose is to identify and assess the **risks of material misstatement** and to design further audit procedures that respond to them. Knowing where controls are strong or weak tells the auditor where misstatements are most likely and what kind of evidence will be needed.
+On every audit, under both AICPA auditing standards (GAAS) and PCAOB standards, the auditor must obtain an understanding of the entity's system of internal control. The auditor does not do this to grade the client's controls. The purpose is to identify and assess the **risks of material misstatement** and to design further audit procedures that respond to them. Knowing where controls are strong or weak tells the auditor where misstatements are most likely and what kind of evidence will be needed.
 
 <Picture name="audit" />
 
@@ -661,7 +663,7 @@ Bear Co. is a nonissuer. Its auditor plans to take a substantive approach to eve
 - To give management a list of deficiencies to fix before year-end
   > The auditor communicates significant deficiencies and material weaknesses it identifies, but finding them for management is not the purpose of the understanding.
 
-The auditor obtains an understanding of internal control on every audit, under both AU-C 315 and AS 2110, not to grade the client's controls but to identify and assess the risks of material misstatement and to design further audit procedures that respond to them. That includes evaluating the design and implementation of identified controls with procedures beyond inquiry. Testing operating effectiveness is a separate step, required only when the auditor relies on controls, when substantive procedures alone are not enough, or in an integrated audit.
+The auditor obtains an understanding of internal control on every audit, under both AICPA auditing standards (GAAS) and PCAOB standards, not to grade the client's controls but to identify and assess the risks of material misstatement and to design further audit procedures that respond to them. That includes evaluating the design and implementation of identified controls with procedures beyond inquiry. Testing operating effectiveness is a separate step, required only when the auditor relies on controls, when substantive procedures alone are not enough, or in an integrated audit.
 
 </MultipleChoice>
 
@@ -673,6 +675,7 @@ The auditor obtains an understanding of internal control on every audit, under b
 |---|---|
 | **Definition** | A process effected by the board, management, and other personnel, providing reasonable assurance about operations, reporting, and compliance objectives |
 | **Structure** | 5 components, 17 principles, and points of focus; effective control requires every component and relevant principle to be present and functioning, and the components to operate together |
+| **Entity-level vs. transaction-level** | Pervasive entity-level controls (ELCs) such as board oversight, tone at the top, and period-end reporting controls shape the reliability of transaction-level controls; auditors evaluate ELCs first in an ICFR audit |
 | **Control environment (1-5)** | Integrity and ethics, board independence and oversight, structure and authority, competence, accountability |
 | **Risk assessment (6-9)** | Objectives, risk identification, fraud risk, significant change |
 | **Control activities (10-12)** | Control activities, general controls over technology, policies and procedures |

@@ -92,7 +92,7 @@ How do you know if a mistake is likely? There are [ti1] five things to look for,
 # Insurance: __@ti1 one bill__
 [left 57]
 doc Insurance bill ;; Koala Inc.
-- @l1 January 1 to December 31, Year 3 |
+- @l1 Prepaid insurance (for Year 3) |
 - @l2 Premium, paid in full | ((@l3 $1,200,000))
 [right]
 list plain

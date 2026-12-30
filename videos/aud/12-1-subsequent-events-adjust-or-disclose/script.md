@@ -243,7 +243,7 @@ cards h=230
 - @g2 ![minutes-table] __@g2b The minutes__ // since year-end
 - @g3 ![ledger] The latest // __@g3b interim statements__
 - @g4 ![phonecall] __@g4b Questions__ for // management
-text @std The rules: __@st1 AU-C 560__ (AICPA), and __@st2 AS 2801__ (PCAOB)
+text @std The same four procedures apply under __@st1 AICPA__ and __@st2 PCAOB__ standards
 --- @ask
 # __@ti3 What do we ask__ management?
 [left 38]
@@ -263,7 +263,7 @@ cards h=250
 text @cut Cutoff tests use January's papers, too, but they are __@cut2 about December__
 ```
 
-And how did we even hear about the fire? [ti1] It was in the minutes. The board met on [d0] February 24, [d1] and it talked about [d1b] the fire of [d1c] February 16. [nm] If a meeting has no minutes yet, we [nm2] ask what happened there. [four] In all, there are [ti2] four procedures. [g1] We learn how [g1b] management looks for these events. [g2] We read [g2b] the minutes since year-end. [g3] We read [g3b] the latest interim statements. [g4] And we [g4b] ask questions. [std] That's [st1] AU-C 560 from the AICPA, and [st2] AS 2801 from the PCAOB has the same ideas for public companies. [ask] [ti3] What do we ask about? [k1] New [k1b] loans, guarantees, and commitments. [k2] New [k2b] stock, or a merger. [k3] Things that Polar sold, bought, or [k3b] lost. [k4] News about [k4b] lawsuits and estimates. [k5] And any [k5b] unusual adjustments since year-end. [two] Then two letters come [ti4] at the end. [h1] One is from the lawyer, dated [h1b] close to our report. [h2] The other is from management, dated [h2b] the same day as our report. And here's a trap. [cut] Cutoff tests look at January's papers, too, but they aren't part of this search. They're [cut2] about December's balances.
+And how did we even hear about the fire? [ti1] It was in the minutes. The board met on [d0] February 24, [d1] and it talked about [d1b] the fire of [d1c] February 16. [nm] If a meeting has no minutes yet, we [nm2] ask what happened there. [four] In all, there are [ti2] four procedures. [g1] We learn how [g1b] management looks for these events. [g2] We read [g2b] the minutes since year-end. [g3] We read [g3b] the latest interim statements. [g4] And we [g4b] ask questions. [std] Those same four procedures apply under [st1] AICPA auditing standards, and under [st2] PCAOB standards for public companies. [ask] [ti3] What do we ask about? [k1] New [k1b] loans, guarantees, and commitments. [k2] New [k2b] stock, or a merger. [k3] Things that Polar sold, bought, or [k3b] lost. [k4] News about [k4b] lawsuits and estimates. [k5] And any [k5b] unusual adjustments since year-end. [two] Then two letters come [ti4] at the end. [h1] One is from the lawyer, dated [h1b] close to our report. [h2] The other is from management, dated [h2b] the same day as our report. And here's a trap. [cut] Cutoff tests look at January's papers, too, but they aren't part of this search. They're [cut2] about December's balances.
 
 ## Five events, one at a time (sort)
 

@@ -5,7 +5,7 @@ subtitle: Follow the shipments across the year-end line
 bear: hourglass
 voice: Rob
 spoken: shine
-links: Fraud Risk: the chapter, practice questions, and simulations
+links: Auditing Receivables and Revenue: the chapter, practice questions, and simulations
 ---
 
 ## Sold, and still in the warehouse (hook)
@@ -44,8 +44,8 @@ image audit 1:1 w=490
 [right]
 big @a0 The auditor presumes that there is a risk // of fraud in __@a0b* how revenue is recognized__
 list
-- @a1 Private company (AICPA): __@a1b AU-C 240__
-- @a2 Public company (PCAOB): __@a2b AS 2401__
+- @a1 Private company: __@a1b AICPA auditing standards (GAAS)__
+- @a2 Public company: __@a2b PCAOB standards__
 --- @why
 # Why is it __@ti2 always revenue__?
 cards h=250

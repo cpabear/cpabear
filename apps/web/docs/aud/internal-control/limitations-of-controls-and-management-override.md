@@ -9,7 +9,7 @@ description: "Why internal control has limits, how management overrides it, and 
 
 Even an excellent system of internal control can fail. People make mistakes, employees can work together to get around a control, and the managers who designed the controls can simply decide not to follow them. That last limitation, **management override**, is serious enough that auditing standards treat it as a risk of material misstatement due to fraud on every audit, with specific procedures the auditor must always perform. This chapter explains the inherent limitations of internal control and how they affect the risk of material misstatement, then turns to management override: why it is always presumed, how it typically happens, the required audit procedures, and how it shapes the audit strategy and documentation.
 
-The governing standards are **AU-C 240** for nonissuers and **AS 2401** for issuers. The Auditing Standards Board has approved **SAS 151**, which will replace AU-C 240 for audits of periods ending on or after December 15, 2028. It is not eligible for testing before January 1, 2029, so study the current AU-C 240.
+The governing requirements are set out in **AICPA auditing standards (GAAS)** for nonissuers and **PCAOB standards** for issuers.
 
 ---
 
@@ -103,7 +103,7 @@ Limitations in internal control raise the risk of material misstatement at two l
 
 **Management override** is management's ability to manipulate accounting records and prepare fraudulent financial statements by overriding controls that otherwise appear to be operating effectively. It cannot be prevented by the control system, because management sits above the system.
 
-AU-C 240 and AS 2401 recognize that the risk of management override is present in **every entity**. Although its level varies from entity to entity, the risk is a risk of material misstatement due to fraud and therefore a **significant risk**. Unlike the presumed fraud risk in revenue recognition, which the auditor may conclude does not apply in particular circumstances, the risk of management override cannot be set aside. Several reasons explain why the standards take this position: management controls the system and knows its weaknesses, override can happen at any time and in unpredictable ways, and the major frauds of recent decades have almost always involved it.
+AICPA auditing standards (GAAS) and PCAOB standards recognize that the risk of management override is present in **every entity**. Although its level varies from entity to entity, the risk is a risk of material misstatement due to fraud and therefore a **significant risk**. Unlike the presumed fraud risk in revenue recognition, which the auditor may conclude does not apply in particular circumstances, the risk of management override cannot be set aside. Several reasons explain why the standards take this position: management controls the system and knows its weaknesses, override can happen at any time and in unpredictable ways, and the major frauds of recent decades have almost always involved it.
 
 <Picture name="around-gate" />
 
@@ -124,7 +124,7 @@ Bear Co. is a small nonissuer whose owner-manager has run the business for 20 ye
 - The auditor must assess control risk at the maximum for every relevant assertion
   > Override risk calls for specific procedures and skepticism, not a blanket conclusion that no control can be relied on.
 
-AU-C 240 and AS 2401 treat the risk of management override as present in every entity. Its level varies, but it is a risk of material misstatement due to fraud and therefore a significant risk, and the auditor always tests journal entries, reviews estimates for bias, and evaluates the business rationale for significant unusual transactions. Unlike the presumed fraud risk in revenue recognition, it cannot be set aside, however trustworthy management seems. An owner-manager who is involved in everything has, if anything, more opportunity to override controls.
+AICPA auditing standards (GAAS) and PCAOB standards treat the risk of management override as present in every entity. Its level varies, but it is a risk of material misstatement due to fraud and therefore a significant risk, and the auditor always tests journal entries, reviews estimates for bias, and evaluates the business rationale for significant unusual transactions. Unlike the presumed fraud risk in revenue recognition, it cannot be set aside, however trustworthy management seems. An owner-manager who is involved in everything has, if anything, more opportunity to override controls.
 
 </MultipleChoice>
 
@@ -317,7 +317,7 @@ Significant unusual transactions are outside the normal course of business or ot
 
 ### Other Override Techniques {/* #other-override-techniques */}
 
-The three methods above are the ones the required procedures target, but AU-C 240 lists other techniques management can use to override controls. Management can **omit, advance, or delay** the recognition of transactions and events that occurred during the period, for example by keeping the books open after year-end so that January shipments are recorded as December sales, or by holding December vendor invoices until January. It can **conceal or fail to disclose** facts that affect the amounts recorded, such as a side agreement that lets a customer return goods it cannot resell. And it can enter into complex transactions structured to misrepresent the entity's financial position or performance, or alter the records and terms of significant and unusual transactions.
+The three methods above are the ones the required procedures target, but AICPA auditing standards (GAAS) list other techniques management can use to override controls. Management can **omit, advance, or delay** the recognition of transactions and events that occurred during the period, for example by keeping the books open after year-end so that January shipments are recorded as December sales, or by holding December vendor invoices until January. It can **conceal or fail to disclose** facts that affect the amounts recorded, such as a side agreement that lets a customer return goods it cannot resell. And it can enter into complex transactions structured to misrepresent the entity's financial position or performance, or alter the records and terms of significant and unusual transactions.
 
 <Picture name="side-letter" />
 
@@ -338,7 +338,7 @@ Polar Inc. records goods shipped from January 1 through January 8, Year 3, as Ye
 - \$500,000
   > This counts the revenue but ignores the \$350,000 cost of goods sold that was also moved into Year 2.
 
-Keeping the books open after year-end advances the next year's sales into the current year, one of the override techniques AU-C 240 describes. Year 2 revenue is overstated by \$500,000 and Year 2 cost of goods sold by \$350,000, so Year 2 pretax income is overstated by \$500,000 - \$350,000 = \$150,000, and Year 3 pretax income is understated by the same amount. Cutoff tests that compare shipping dates with recording dates for sales near year-end are the usual way to detect it.
+Keeping the books open after year-end advances the next year's sales into the current year, one of the override techniques auditing standards describe. Year 2 revenue is overstated by \$500,000 and Year 2 cost of goods sold by \$350,000, so Year 2 pretax income is overstated by \$500,000 - \$350,000 = \$150,000, and Year 3 pretax income is understated by the same amount. Cutoff tests that compare shipping dates with recording dates for sales near year-end are the usual way to detect it.
 
 </MultipleChoice>
 
@@ -363,7 +363,7 @@ Concealing facts that affect recorded amounts, such as a side agreement that gra
 
 ## Required Audit Procedures {/* #required-audit-procedures */}
 
-Because the risk of management override exists on every audit, AU-C 240 and AS 2401 require the auditor to perform three procedures on every engagement, whatever the auditor's assessment of other fraud risks.
+Because the risk of management override exists on every audit, AICPA auditing standards (GAAS) and PCAOB standards require the auditor to perform three procedures on every engagement, whatever the auditor's assessment of other fraud risks.
 
 ### 1. Test the Appropriateness of Journal Entries and Other Adjustments {/* #1-test-the-appropriateness-of-journal-entries-and-other-adjustments */}
 
@@ -437,7 +437,7 @@ To respond to the risk of management override, the auditor tests journal entries
 
 Journal entry testing can find an inappropriate entry only if the entry is in the population the auditor selects from, and management that wants to hide an entry has every reason to keep it out of the listing the auditor receives. So before selecting entries, the auditor obtains evidence that the population is **complete**. The listing is information produced by the entity, and a common test is a roll-forward: for each account, the auditor starts with the opening balance, adds the activity in the listing, and agrees the result to the closing balance in the trial balance. An account that does not roll forward means that entries are missing from the listing, or that the listing contains entries that never posted.
 
-The population is also wider than the general ledger. AU-C 240 requires the auditor to test journal entries recorded in the general ledger **and other adjustments** made in preparing the financial statements, including entries posted directly to financial statement drafts. Consolidating entries, eliminations, reclassifications, and top-side adjustments often live in a spreadsheet or a consolidation system rather than in the ledger. They are made late, by senior people, with little review, which is the profile of the entries that override produces.
+The population is also wider than the general ledger. Auditing standards require the auditor to test journal entries recorded in the general ledger **and other adjustments** made in preparing the financial statements, including entries posted directly to financial statement drafts. Consolidating entries, eliminations, reclassifications, and top-side adjustments often live in a spreadsheet or a consolidation system rather than in the ledger. They are made late, by senior people, with little review, which is the profile of the entries that override produces.
 
 **Example:** Polar Inc.'s auditor rolls the year's journal entry listing forward from the opening trial balance and finds that the activity in the revenue account falls \$410,000 short of the change in its balance. The IT department explains that one batch of manual entries was left out of the export. The auditor obtains the missing batch and adds it to the population before running its selection criteria.
 
@@ -476,13 +476,13 @@ Kodiak Corp., a nonissuer, prepares its consolidated financial statements in a s
 - Exclude them, because the test covers only general ledger entries
   > The test also covers other adjustments made in preparing the financial statements, including entries posted directly to financial statement drafts.
 - [o] Include them as other adjustments made in preparing the statements
-  > AU-C 240 requires testing journal entries in the general ledger and other adjustments made in preparing the financial statements, so consolidating entries and top-side adjustments are part of the population.
+  > AICPA auditing standards (GAAS) require testing journal entries in the general ledger and other adjustments made in preparing the financial statements, so consolidating entries and top-side adjustments are part of the population.
 - Include only the reclassification, since it is the only one over \$1 million
   > No dollar threshold keeps an adjustment out of the population. The auditor gathers every entry and adjustment and then applies its selection criteria.
 - Exclude them, unless the engagement is an integrated audit
-  > The requirement applies to every audit under AU-C 240, not just integrated audits of issuers.
+  > The requirement applies to every audit under AICPA auditing standards (GAAS), not just integrated audits of issuers.
 
-The population for journal entry testing is wider than the general ledger. Consolidating entries, eliminations, reclassifications, and top-side adjustments recorded only in a consolidation spreadsheet are other adjustments made in preparing the financial statements, and AU-C 240 specifically includes entries posted directly to financial statement drafts. These adjustments are often made late, by senior people, with little review, which is the profile of the entries override produces, so the auditor includes all of them.
+The population for journal entry testing is wider than the general ledger. Consolidating entries, eliminations, reclassifications, and top-side adjustments recorded only in a consolidation spreadsheet are other adjustments made in preparing the financial statements, and AICPA auditing standards (GAAS) specifically include entries posted directly to financial statement drafts. These adjustments are often made late, by senior people, with little review, which is the profile of the entries override produces, so the auditor includes all of them.
 
 </MultipleChoice>
 
@@ -509,7 +509,7 @@ As part of its audit of Polar Inc.'s Year 2 financial statements, the auditor co
 - To replace substantive testing of the Year 2 warranty liability
   > The review informs the auditor's assessment of risk and its response, but the current-year estimate still needs its own substantive procedures.
 
-AU-C 240 requires a retrospective review of the judgments and assumptions behind significant estimates in the prior year's financial statements as one of the three procedures that respond to the risk of management override. Estimates that turn out consistently too low, or consistently too high, suggest management bias, which calls for more skepticism and more evidence about the current estimates. The review is not intended to call into question the prior year's judgments, which were based on the information available then.
+Auditing standards require a retrospective review of the judgments and assumptions behind significant estimates in the prior year's financial statements as one of the three procedures that respond to the risk of management override. Estimates that turn out consistently too low, or consistently too high, suggest management bias, which calls for more skepticism and more evidence about the current estimates. The review is not intended to call into question the prior year's judgments, which were based on the information available then.
 
 </MultipleChoice>
 
@@ -546,7 +546,7 @@ For significant transactions outside the normal course of business, the auditor 
 
 #### Procedures for Significant Unusual Transactions {/* #procedures-for-significant-unusual-transactions */}
 
-Evaluating the business rationale takes more than asking management for it. PCAOB AS 2401 spells out the procedures, and the same work supports the evaluation under AU-C 240. The auditor reads the underlying documentation, such as contracts and board minutes, and evaluates whether the terms are consistent with management's explanations and the other evidence. It determines whether the transaction was **authorized and approved** in accordance with the entity's established policies and procedures. And when the entity depends on the other party to pay a significant receivable, honor a guarantee, or perform under a loan commitment or supply arrangement, it evaluates that party's **financial capability**. A sale to a buyer that has no way to pay except with money from the seller, or by reselling the asset it bought, may have no economic substance at all.
+Evaluating the business rationale takes more than asking management for it. PCAOB standards spell out the procedures, and the same work supports the evaluation under AICPA auditing standards (GAAS). The auditor reads the underlying documentation, such as contracts and board minutes, and evaluates whether the terms are consistent with management's explanations and the other evidence. It determines whether the transaction was **authorized and approved** in accordance with the entity's established policies and procedures. And when the entity depends on the other party to pay a significant receivable, honor a guarantee, or perform under a loan commitment or supply arrangement, it evaluates that party's **financial capability**. A sale to a buyer that has no way to pay except with money from the seller, or by reselling the asset it bought, may have no economic substance at all.
 
 **Example:** In December, Panda Industries sells a warehouse with a carrying amount of \$2.5 million for \$4 million, receiving \$200,000 in cash and a \$3.8 million note. The buyer was formed in November and has no other assets. Panda's auditor reads the sale agreement and the board minutes and finds that the board never approved the sale, although Panda's policy requires board approval for any sale of property over \$1 million. The buyer's financial information shows that it could pay the note only by reselling the warehouse. The auditor questions whether the sale, and its \$1.5 million gain, has substance, and raises the matter with those charged with governance.
 
@@ -661,7 +661,6 @@ The auditor documents the fraud risk assessment and the response to it: the sign
 | **Methods of override** | Inappropriate journal entries, biased estimates, and significant unusual transactions |
 | **Required procedures** | Test journal entries and adjustments, review estimates for bias (including a retrospective review), and evaluate the business rationale for significant unusual transactions |
 | **Strategy** | Heightened override risk changes the nature, timing, and extent of procedures |
-| **Coming change** | SAS 151 replaces AU-C 240 for periods ending on or after December 15, 2028; not tested before 2029 |
 
 ## Review Questions {/* #review-questions */}
 
@@ -706,15 +705,15 @@ Limitations in internal control raise the risk of material misstatement at two l
 In testing the appropriateness of journal entries and other adjustments for Bear Co., a nonissuer, which of the following is the auditor required to do?
 
 - Test every manual entry above performance materiality
-  > AU-C 240 sets no dollar threshold and does not require testing every entry above any amount. The auditor chooses selection criteria based on the characteristics of fraudulent entries.
+  > AICPA auditing standards (GAAS) set no dollar threshold and do not require testing every entry above any amount. The auditor chooses selection criteria based on the characteristics of fraudulent entries.
 - Test a sample of entries from every month of the year in every audit
   > The auditor must consider the need to test entries made throughout the period, but testing every month is not required on every audit.
 - [o] Select entries and adjustments made at the end of the period
-  > Override often happens at the end of a period, so AU-C 240 requires the auditor to select entries and other adjustments made at the end of the reporting period.
+  > Override often happens at the end of a period, so AICPA auditing standards (GAAS) require the auditor to select entries and other adjustments made at the end of the reporting period.
 - Have the CFO approve in writing each entry the auditor selects
   > Management's approval adds nothing to the auditor's evidence, and the CFO may be the person overriding controls.
 
-AU-C 240 requires the auditor to understand the financial reporting process and the controls over journal entries, to ask people involved in financial reporting about inappropriate or unusual activity, to select entries and other adjustments made at the end of the reporting period, and to consider the need to test entries made throughout the period. The auditor then looks for the characteristics associated with fraudulent entries, such as round amounts, unusual accounts, and entries by people who do not normally make them.
+AICPA auditing standards (GAAS) require the auditor to understand the financial reporting process and the controls over journal entries, to ask people involved in financial reporting about inappropriate or unusual activity, to select entries and other adjustments made at the end of the reporting period, and to consider the need to test entries made throughout the period. The auditor then looks for the characteristics associated with fraudulent entries, such as round amounts, unusual accounts, and entries by people who do not normally make them.
 
 </MultipleChoice>
 

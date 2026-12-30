@@ -7,21 +7,21 @@ description: "The auditor's duties for other information in an annual report, an
 
 <Picture name="annual-report" />
 
-Audited financial statements rarely travel alone. They usually sit in an annual report next to a letter from the CEO, management's discussion and analysis, operating highlights, and charts. Readers do not always notice where the audited part ends, so if the surrounding material contradicts the financial statements, it undermines them. The auditor does not audit this **other information**, but it does have to read it. This chapter covers what counts as other information, the auditor's responsibilities under AU-C 720 (nonissuers) and PCAOB AS 2710 (issuers), how the auditor responds to problems, and how the auditor's report describes the work.
+Audited financial statements rarely travel alone. They usually sit in an annual report next to a letter from the CEO, management's discussion and analysis, operating highlights, and charts. Readers do not always notice where the audited part ends, so if the surrounding material contradicts the financial statements, it undermines them. The auditor does not audit this **other information**, but it does have to read it. This chapter covers what counts as other information, the auditor's responsibilities under AICPA auditing standards (GAAS) for nonissuers and PCAOB standards for issuers, how the auditor responds to problems, and how the auditor's report describes the work.
 
-For nonissuers, AU-C 720 as revised by SAS 137 sets the auditor's responsibilities, and the "Other Information" section of the auditor's report comes from that standard together with the AICPA's reporting model in SAS 134. Both apply to audits of financial statements for periods ending on or after December 15, 2021.
+For nonissuers, current AICPA auditing standards set the auditor's responsibilities for other information and require an "Other Information" section in the auditor's report when the auditor obtains some or all of that information by the report date.
 
 ---
 
 ## What Counts as Other Information {/* #what-counts-as-other-information */}
 
-Under AU-C 720, **other information** is financial or nonfinancial information, other than the financial statements and the auditor's report, that is included in the entity's **annual report**. An annual report is a document, or a combination of documents, that management or those charged with governance prepare each year to tell owners (or similar stakeholders) about the entity's operations and financial results.
+Under AICPA auditing standards, **other information** is financial or nonfinancial information, other than the financial statements and the auditor's report, that is included in the entity's **annual report**. An annual report is a document, or a combination of documents, that management or those charged with governance prepare each year to tell owners (or similar stakeholders) about the entity's operations and financial results.
 
 | Other information | Not other information |
 |---|---|
 | Management's discussion and analysis (MD&A) | The financial statements and notes |
-| Letter to shareholders or the CEO's letter | Required supplementary information (covered by AU-C 730) |
-| Financial highlights, operating statistics, and charts | Supplementary information the auditor reports on (covered by AU-C 725) |
+| Letter to shareholders or the CEO's letter | Required supplementary information (covered by the RSI standards) |
+| Financial highlights, operating statistics, and charts | Supplementary information the auditor reports on (covered by the supplementary-information standards) |
 | Selected financial data | Standalone press releases and other documents outside the annual report |
 | Corporate governance and sustainability summaries in the annual report | Offering documents such as prospectuses (covered by other standards) |
 
@@ -48,13 +48,13 @@ Kodiak Partners, a nonissuer, sends its owners an annual report that includes it
 - The notes to Kodiak's audited financial statements
   > The notes are part of the financial statements, which the auditor audits. Other information is what the annual report contains besides the statements and the auditor's report.
 - The press release on annual results, issued separately
-  > A press release issued outside the annual report is not part of it, so it is not other information under AU-C 720.
+  > A press release issued outside the annual report is not part of it, so it is not other information under AICPA auditing standards.
 - [o] Operating statistics included in the annual report
   > Operating statistics in the annual report are information other than the financial statements and the auditor's report, so the auditor reads them and considers whether they are materially inconsistent with the statements or the auditor's knowledge.
 - Supplementary schedules on which the auditor reports
-  > Supplementary information on which the auditor reports in relation to the financial statements as a whole is covered by AU-C 725, not AU-C 720.
+  > Supplementary information on which the auditor reports in relation to the financial statements as a whole is covered by the supplementary-information standard, not the other-information standard.
 
-Other information is financial or nonfinancial information, other than the financial statements and the auditor's report, included in the entity's annual report: MD&A, the letter to shareholders, financial highlights, operating statistics, and similar material. It excludes the financial statements and notes, required supplementary information (AU-C 730), supplementary information the auditor reports on (AU-C 725), and documents issued outside the annual report, such as standalone press releases. The auditor reads the other information and considers whether it is materially inconsistent with the statements or the auditor's knowledge, without providing any assurance on it.
+Other information is financial or nonfinancial information, other than the financial statements and the auditor's report, included in the entity's annual report: MD&A, the letter to shareholders, financial highlights, operating statistics, and similar material. It excludes the financial statements and notes, required supplementary information, supplementary information the auditor reports on, and documents issued outside the annual report, such as standalone press releases. The auditor reads the other information and considers whether it is materially inconsistent with the statements or the auditor's knowledge, without providing any assurance on it.
 
 </MultipleChoice>
 
@@ -64,29 +64,29 @@ Other information is financial or nonfinancial information, other than the finan
 
 Whether a document is an annual report does not depend on its title. A document, or a combination of documents, is an annual report when it is prepared each year, usually by management or those charged with governance, to tell owners or similar stakeholders about the entity's operations and its financial results and position, and it contains, accompanies, or incorporates by reference the audited financial statements and the auditor's report. A not-for-profit's "Year in Review" that includes the audited statements is an annual report; a fundraising brochure mailed on its own, with no link to the statements, is not.
 
-A government's annual report shows how the categories fit together. A state or local government's annual comprehensive financial report (ACFR) has an introductory section, a financial section, and a statistical section, and AU-C 720 reaches only part of it:
+A government's annual report shows how the categories fit together. A state or local government's annual comprehensive financial report (ACFR) has an introductory section, a financial section, and a statistical section, and the other-information requirements reach only part of it:
 
 | ACFR content | Treatment |
 |---|---|
-| Introductory section (letter of transmittal, organization chart, list of officials) | Other information (AU-C 720) |
+| Introductory section (letter of transmittal, organization chart, list of officials) | Other information (read and consider) |
 | Basic financial statements and notes | Audited |
-| MD&A, budgetary comparison schedules presented as RSI, and other required supplementary information | RSI (AU-C 730) |
-| Combining and individual fund statements and schedules | Supplementary information, usually reported on in relation to the financial statements as a whole (AU-C 725) |
-| Statistical section (ten-year trends, demographic and economic data) | Other information (AU-C 720) |
+| MD&A, budgetary comparison schedules presented as RSI, and other required supplementary information | RSI (limited procedures) |
+| Combining and individual fund statements and schedules | Supplementary information, usually reported on in relation to the financial statements as a whole |
+| Statistical section (ten-year trends, demographic and economic data) | Other information (read and consider) |
 
-Note the contrast with a business. A company's MD&A is other information, but GASB requires a government's MD&A, so it is RSI, and the auditor applies the limited procedures of AU-C 730 to it instead of reading it under AU-C 720.
+Note the contrast with a business. A company's MD&A is other information, but GASB requires a government's MD&A, so it is RSI, and the auditor applies limited procedures for RSI to it instead of merely reading it as other information.
 
 ```drawing
 # The same title, MD&A, and a different duty
-text: Two kinds of MD&A. A company's MD&A is other information under AU-C 720, and the auditor reads and considers it. A government's MD&A is required by the GASB, so it is required supplementary information under AU-C 730, and the auditor applies limited procedures. Neither one gets any assurance.
+text: Two kinds of MD&A. A company's MD&A is other information, and the auditor reads and considers it. A government's MD&A is required by the GASB, so it is required supplementary information, and the auditor applies limited procedures. Neither one gets any assurance.
 slide: aud/14.2/city/3
 buckets h=200
 - ![office] A company's MD&A
   - Other information
-  - Under AU-C 720, __read and consider__
+  - Duty: __read and consider__
 - ![statehouse] A government's MD&A
   - Required by the GASB, so it is RSI
-  - Under AU-C 730, __limited procedures__
+  - Duty: __limited procedures__
 ```
 
 **Example.** Bear City's ACFR includes a letter of transmittal, MD&A, the basic financial statements, a budgetary comparison schedule for the general fund presented as RSI, combining statements for nonmajor funds, and a statistical section. The auditor reads and considers the letter of transmittal and the statistical section as other information and identifies them in the Other Information section of its report.
@@ -113,15 +113,15 @@ An annual report is a document, or combination of documents, prepared each year 
 Bear City's annual comprehensive financial report (ACFR) includes each of the following. Which of the following is other information that the auditor reads and considers?
 
 - Management's discussion and analysis
-  > For a business, MD&A is other information. For a government, GASB requires MD&A, so it is required supplementary information, to which the auditor applies the limited procedures of AU-C 730.
+  > For a business, MD&A is other information. For a government, GASB requires MD&A, so it is required supplementary information, to which the auditor applies limited procedures.
 - [o] The statistical section's ten-year revenue trends
   > The statistical section, like the introductory section, is other information in the ACFR. The auditor reads it and considers whether it is materially inconsistent with the statements or its knowledge.
 - The combining statements for nonmajor governmental funds
-  > Combining and individual fund statements are supplementary information that the auditor usually reports on in relation to the financial statements as a whole under AU-C 725.
+  > Combining and individual fund statements are supplementary information that the auditor usually reports on in relation to the financial statements as a whole.
 - The budgetary comparison schedule for the general fund, presented as RSI
-  > A budgetary comparison schedule presented as required supplementary information falls under AU-C 730, not AU-C 720.
+  > A budgetary comparison schedule presented as required supplementary information falls under the RSI rules, not the other-information rules.
 
-An ACFR has introductory, financial, and statistical sections. The basic financial statements and notes are audited. MD&A and other required supplementary information, such as budgetary comparison schedules presented as RSI, fall under AU-C 730. Combining and individual fund statements are supplementary information usually reported on in relation to the financial statements as a whole under AU-C 725. The introductory and statistical sections are other information: the auditor reads and considers them under AU-C 720 and identifies them in the Other Information section of its report.
+An ACFR has introductory, financial, and statistical sections. The basic financial statements and notes are audited. MD&A and other required supplementary information, such as budgetary comparison schedules presented as RSI, receive limited procedures as RSI. Combining and individual fund statements are supplementary information usually reported on in relation to the financial statements as a whole. The introductory and statistical sections are other information: the auditor reads and considers them under GAAS and identifies them in the Other Information section of its report.
 
 </MultipleChoice>
 
@@ -138,7 +138,7 @@ The auditor does **not** audit or review the other information and provides **no
 3. **Consider** whether there is a material inconsistency between the other information and the **auditor's knowledge** obtained in the audit.
 4. **Remain alert** for signs that other information unrelated to the statements or to the auditor's knowledge appears to be materially misstated.
 
-Under the revised AU-C 720, the umbrella term is a **misstatement of the other information**: other information that is incorrectly stated or otherwise misleading, including because it leaves out or obscures something needed to understand it properly. PCAOB AS 2710 still uses the older pair of terms: a **material inconsistency** with the financial statements and a **material misstatement of fact**.
+Under current AICPA auditing standards, the umbrella term is a **misstatement of the other information**: other information that is incorrectly stated or otherwise misleading, including because it leaves out or obscures something needed to understand it properly. PCAOB standards still use the older pair of terms: a **material inconsistency** with the financial statements and a **material misstatement of fact**.
 
 <Picture name="ceo-bike" />
 
@@ -159,7 +159,7 @@ The CEO's letter in the annual report of Cub Entertainment, a nonissuer, says th
 - Modify the opinion on the financial statements because of the error
   > The statements are not misstated; the letter is. A misstatement of the other information does not modify the opinion on the financial statements.
 
-Under AU-C 720, the auditor reads the other information and considers whether it is materially inconsistent with the financial statements or with the auditor's knowledge obtained in the audit, and stays alert for other information that otherwise appears to be materially misstated. The auditor provides no assurance on it. Cub's letter conflicts with what the payroll testing showed, so the auditor discusses the apparent misstatement with management, even though headcount appears nowhere in the statements.
+Under AICPA auditing standards, the auditor reads the other information and considers whether it is materially inconsistent with the financial statements or with the auditor's knowledge obtained in the audit, and stays alert for other information that otherwise appears to be materially misstated. The auditor provides no assurance on it. Cub's letter conflicts with what the payroll testing showed, so the auditor discusses the apparent misstatement with management, even though headcount appears nowhere in the statements.
 
 </MultipleChoice>
 
@@ -213,7 +213,7 @@ When the auditor identifies an apparent material inconsistency, or other informa
 - **If the financial statements are wrong**, the problem is a misstatement of the financial statements. If management does not correct it, the auditor evaluates it like any other misstatement and modifies the opinion if it is material.
 - **If the other information is wrong**, the auditor asks management to correct it. If management refuses, the auditor communicates the matter to those charged with governance and requests the correction. If it remains uncorrected, the auditor takes appropriate action: **describing the uncorrected material misstatement in the "Other Information" section of the report**, or, in more serious cases, withholding the report or withdrawing from the engagement. The auditor also considers what management's refusal says about its integrity and its other representations.
 
-Both cases come from the same two questions. For a nonissuer, under AU-C 720:
+Both cases come from the same two questions. For a nonissuer, under AICPA auditing standards:
 
 ```drawing
 # First, find out which one is wrong
@@ -240,7 +240,7 @@ A letter in the annual report of Bear Co., a nonissuer, says that operating inco
 - Add an emphasis-of-matter paragraph that refers readers to the letter to shareholders
   > An emphasis-of-matter paragraph points to a matter appropriately presented or disclosed in the financial statements. The letter is not part of the statements, and it is not appropriately presented.
 - [o] Describe the uncorrected misstatement in the report's Other Information section
-  > When the other information remains materially misstated after the auditor has gone to management and to those charged with governance, AU-C 720 calls for the auditor to describe the misstatement in the Other Information section.
+  > When the other information remains materially misstated after the auditor has gone to management and to those charged with governance, AICPA auditing standards call for the auditor to describe the misstatement in the Other Information section.
 
 The auditor reads the other information and considers whether it is materially inconsistent with the financial statements. Here the statements are right and the letter is wrong, so the other information is materially misstated. The auditor asks management to correct it and, when management refuses, communicates with those charged with governance. If it is still uncorrected, the auditor takes appropriate action: usually describing the uncorrected material misstatement in the Other Information section of the report, or, in more serious cases, withholding the report or withdrawing. The opinion on the financial statements is not modified, because they are not misstated.
 
@@ -303,7 +303,7 @@ Honeycomb & Hollow LLP audits the financial statements of Bear Co., a nonissuer,
 - That the auditor provides limited assurance on the other information
   > The auditor provides no assurance of any kind on the other information. The section says the opinion does not cover it and that no opinion or any form of assurance is expressed.
 - That the other information is fairly stated in relation to the statements
-  > That is the wording for supplementary information the auditor reports on under AU-C 725, not for other information under AU-C 720.
+  > That is the wording for supplementary information the auditor reports on under the supplementary-information standard, not for other information.
 - That the auditor audited the other information along with the statements
   > The auditor reads and considers the other information but does not audit or review it.
 - [o] That management is responsible for the other information
@@ -322,11 +322,11 @@ Bear Co., a nonissuer, represents in writing that it will provide all the other 
 - [o] Omit the Other Information section from the report
   > Because the auditor obtained none of the other information by the report date, the report has no Other Information section. The auditor still reads the documents when they arrive and responds if they contain a material misstatement.
 - Add an other-matter paragraph saying the information was unavailable
-  > Other information is never reported in an other-matter paragraph. It has its own section under AU-C 720, used when the information is obtained by the report date.
+  > Other information is never reported in an other-matter paragraph. It has its own section under AICPA auditing standards, used when the information is obtained by the report date.
 - Delay dating the report until the auditor has read the information
   > The report date depends on when the auditor obtains sufficient appropriate evidence for the opinion on the financial statements. The other information is not evidence for that opinion, so its timing does not move the report date.
 
-Under AU-C 720, the auditor's report includes an Other Information section when the auditor has obtained some or all of the other information by the report date. If none has been obtained by then, the section is left out, and the auditor relies on management's written representation that the documents will be provided. When they arrive, the auditor reads them and, if it finds a material misstatement that management will not correct, takes appropriate steps, such as communicating with those charged with governance. For an issuer, AS 2710 never calls for a separate section in the report.
+Under AICPA auditing standards, the auditor's report includes an Other Information section when the auditor has obtained some or all of the other information by the report date. If none has been obtained by then, the section is left out, and the auditor relies on management's written representation that the documents will be provided. When they arrive, the auditor reads them and, if it finds a material misstatement that management will not correct, takes appropriate steps, such as communicating with those charged with governance. For an issuer, PCAOB standards never call for a separate section in the report.
 
 </MultipleChoice>
 
@@ -334,7 +334,7 @@ Under AU-C 720, the auditor's report includes an Other Information section when 
 
 <Picture name="signing-no" />
 
-PCAOB AS 2710 imposes the same read-and-consider duty but does **not** require a separate section in the auditor's report. If a material inconsistency is not resolved, the auditor considers adding an explanatory paragraph to the report describing it, withholding the report, or withdrawing from the engagement. For a material misstatement of fact that management will not correct, the auditor considers steps such as notifying the company in writing of its views and consulting its own legal counsel.
+PCAOB standards impose the same read-and-consider duty but do **not** require a separate section in the auditor's report. If a material inconsistency is not resolved, the auditor considers adding an explanatory paragraph to the report describing it, withholding the report, or withdrawing from the engagement. For a material misstatement of fact that management will not correct, the auditor considers steps such as notifying the company in writing of its views and consulting its own legal counsel.
 
 :::warning[Exam Trap]
 
@@ -349,19 +349,19 @@ Grizzly Industries, an issuer, includes its audited financial statements in its 
 - Expressing a qualified opinion on the financial statements
   > The financial statements are correct, so there is no basis for modifying the opinion on them.
 - Describing the inconsistency in a required Other Information section
-  > A required Other Information section belongs to AU-C 720 for nonissuers. AS 2710 does not require a separate section in the report.
+  > A required Other Information section belongs to AICPA auditing standards for nonissuers. PCAOB standards do not require a separate section in the report.
 - [o] Adding an explanatory paragraph that describes the inconsistency
-  > When a material inconsistency is not resolved, AS 2710 has the auditor consider revising the report to include an explanatory paragraph describing it, withholding the report, or withdrawing from the engagement.
+  > When a material inconsistency is not resolved, PCAOB standards have the auditor consider revising the report to include an explanatory paragraph describing it, withholding the report, or withdrawing from the engagement.
 - Taking no action, since the opinion does not cover the MD&A
   > The opinion does not cover the MD&A, but the auditor's duty to read and consider the other information calls for a response to an unresolved material inconsistency.
 
-PCAOB AS 2710 gives the auditor of an issuer the same duty to read the other information and consider whether it is materially inconsistent with the financial statements, but it does not require an Other Information section in the report. When the statements are correct and management will not revise the other information, the auditor considers other actions: revising the report to include an explanatory paragraph describing the material inconsistency, withholding the report, or withdrawing from the engagement. The opinion on the statements is not modified.
+PCAOB standards give the auditor of an issuer the same duty to read the other information and consider whether it is materially inconsistent with the financial statements, but they do not require an Other Information section in the report. When the statements are correct and management will not revise the other information, the auditor considers other actions: revising the report to include an explanatory paragraph describing the material inconsistency, withholding the report, or withdrawing from the engagement. The opinion on the statements is not modified.
 
 </MultipleChoice>
 
-#### Documents Covered by AS 2710 {/* #documents-covered-by-as-2710 */}
+#### Documents Covered Under PCAOB Standards {/* #documents-covered-by-as-2710 */}
 
-AS 2710 applies to other information in annual reports to holders of securities or beneficial interests, in annual reports of charitable or philanthropic organizations distributed to the public, and in annual reports filed with regulators under the Securities Exchange Act of 1934, such as Form 10-K. It also applies to other documents to which the auditor devotes attention at the company's request. It does **not** apply when the financial statements and the auditor's report appear in a registration statement filed under the Securities Act of 1933, such as one for a new stock offering. The auditor's responsibilities for those filings come from AS 4101, *Responsibilities Regarding Filings Under Federal Securities Statutes*, which has its own procedures, including extending subsequent events procedures up to, or close to, the registration statement's effective date.
+The PCAOB other-information standard applies to other information in annual reports to holders of securities or beneficial interests, in annual reports of charitable or philanthropic organizations distributed to the public, and in annual reports filed with regulators under the Securities Exchange Act of 1934, such as Form 10-K. It also applies to other documents to which the auditor devotes attention at the company's request. It does **not** apply when the financial statements and the auditor's report appear in a registration statement filed under the Securities Act of 1933, such as one for a new stock offering. The auditor's responsibilities for those filings come from the PCAOB standard on filings under federal securities statutes, which has its own procedures, including extending subsequent events procedures up to, or close to, the registration statement's effective date.
 
 <RealExample logos="lyft" title="A forecast with one zero too many">
 
@@ -371,26 +371,41 @@ A press release that stands alone is not an annual report, so the auditor has no
 
 </RealExample>
 
-Within its scope, AS 2710 asks no more of the auditor than AU-C 720 does. The auditor's responsibility does not extend beyond the financial information identified in its report, and it has no obligation to perform procedures to corroborate the other information. It reads the other information and considers whether that information, or the manner of its presentation, is materially inconsistent with the information, or the manner of its presentation, in the financial statements.
+Within its scope, the PCAOB standard asks no more of the auditor than AICPA auditing standards do. The auditor's responsibility does not extend beyond the financial information identified in its report, and it has no obligation to perform procedures to corroborate the other information. It reads the other information and considers whether that information, or the manner of its presentation, is materially inconsistent with the information, or the manner of its presentation, in the financial statements.
 
-**Example.** Polar Inc., an issuer, includes its audited financial statements and its MD&A in its Form 10-K. Later in the year, it files a registration statement under the Securities Act of 1933 for a new stock offering that includes the same statements. The auditor reads and considers the MD&A in the Form 10-K under AS 2710; for the registration statement, it follows AS 4101.
+**Example.** Polar Inc., an issuer, includes its audited financial statements and its MD&A in its Form 10-K. Later in the year, it files a registration statement under the Securities Act of 1933 for a new stock offering that includes the same statements. The auditor reads and considers the MD&A in the Form 10-K under the PCAOB other-information standard; for the registration statement, it follows the PCAOB standard on filings under federal securities statutes.
 
 <MultipleChoice id="MCQ-AUD-01086">
 
 Panda Industries, an issuer, includes its audited financial statements and MD&A in its Form 10-K and, later, in a registration statement filed under the Securities Act of 1933. Which standards govern the auditor's responsibilities for the Form 10-K and for the registration statement, respectively?
 
 - PCAOB other-information standard; PCAOB other-information standard
-  > This extends the PCAOB standard on other information (AS 2710) to the registration statement. That standard does not apply when the statements and the auditor's report appear in a registration statement filed under the Securities Act of 1933.
+  > This extends the PCAOB standard on other information to the registration statement. That standard does not apply when the statements and the auditor's report appear in a registration statement filed under the Securities Act of 1933.
 - [o] PCAOB other-information standard; PCAOB securities-filings standard
-  > The PCAOB standard on other information (AS 2710) covers annual reports filed under the Securities Exchange Act of 1934, such as Form 10-K. For a registration statement under the Securities Act of 1933, the standard on filings under federal securities statutes (AS 4101) applies.
+  > The PCAOB standard on other information covers annual reports filed under the Securities Exchange Act of 1934, such as Form 10-K. For a registration statement under the Securities Act of 1933, the PCAOB standard on filings under federal securities statutes applies.
 - PCAOB securities-filings standard; PCAOB other-information standard
-  > This reverses the two. The Form 10-K is an annual report filed under the Securities Exchange Act of 1934, which the other-information standard (AS 2710) covers; the registration statement falls under the securities-filings standard (AS 4101).
+  > This reverses the two. The Form 10-K is an annual report filed under the Securities Exchange Act of 1934, which the other-information standard covers; the registration statement falls under the securities-filings standard.
 - AICPA other-information standard; PCAOB securities-filings standard
-  > The AICPA standard on other information (AU-C 720) applies to audits of nonissuers. Panda is an issuer, so its auditor follows PCAOB standards, and the PCAOB's other-information standard (AS 2710) covers the Form 10-K.
+  > The AICPA standard on other information applies to audits of nonissuers. Panda is an issuer, so its auditor follows PCAOB standards, and the PCAOB's other-information standard covers the Form 10-K.
 
-AS 2710, the PCAOB's standard on other information, applies to other information in annual reports to security holders, annual reports of charitable organizations distributed to the public, annual reports filed under the Securities Exchange Act of 1934 such as Form 10-K, and other documents to which the auditor devotes attention at the company's request. It does not apply when the statements and the auditor's report appear in a registration statement filed under the Securities Act of 1933. AS 4101, the PCAOB's standard on filings under federal securities statutes, governs those filings, including extending subsequent events procedures toward the effective date. Panda's Form 10-K falls under AS 2710, and its registration statement under AS 4101.
+The PCAOB's standard on other information applies to other information in annual reports to security holders, annual reports of charitable organizations distributed to the public, annual reports filed under the Securities Exchange Act of 1934 such as Form 10-K, and other documents to which the auditor devotes attention at the company's request. It does not apply when the statements and the auditor's report appear in a registration statement filed under the Securities Act of 1933. The PCAOB's standard on filings under federal securities statutes governs those filings, including extending subsequent events procedures toward the effective date. Panda's Form 10-K falls under the other-information standard, and its registration statement under the securities-filings standard.
 
 </MultipleChoice>
+
+---
+
+## Summary {/* #summary */}
+
+| Topic | Key point |
+|---|---|
+| **What it is** | Financial or nonfinancial information (other than the financial statements and auditor's report) included in an entity's annual report (such as CEO letter, company MD&A, highlights); excludes RSI, supplementary information reported on, and standalone press releases |
+| **Auditor's duty & assurance** | Read and consider for material inconsistencies with the statements or the auditor's knowledge, and remain alert for material misstatements; provides **no assurance** |
+| **If statements are wrong** | Treat as a financial statement misstatement; modify the opinion if material and uncorrected |
+| **If other information is wrong** | Ask management (and then governance) to correct it; if uncorrected before issuance, describe it in the Other Information section (nonissuers) or consider an explanatory paragraph (issuers), or withhold/withdraw |
+| **Reporting (nonissuers)** | Separate "Other Information" section required whenever some or all other information is obtained by the report date; omitted if none is obtained by then (still read when received) |
+| **Reporting (issuers)** | No separate section required; covers Form 10-K and annual reports, while 1933 Act registration statements follow separate securities-filings standards |
+
+---
 
 ## Review Questions {/* #review-questions */}
 
@@ -454,12 +469,12 @@ Grizzly Industries, an issuer, says in its Form 10-K that all of its products ar
 - Expressing a qualified opinion on the financial statements
   > The financial statements are not misstated, so there is no basis for modifying the opinion on them.
 - [o] Notifying Grizzly in writing of its views and consulting its own legal counsel
-  > For a material misstatement of fact that remains after discussion with the company, AS 2710 has the auditor consider steps such as notifying the company in writing of its views and consulting its own legal counsel.
+  > For a material misstatement of fact that remains after discussion with the company, PCAOB standards have the auditor consider steps such as notifying the company in writing of its views and consulting its own legal counsel.
 - Describing the misstatement in a required Other Information section
-  > A required Other Information section comes from AU-C 720 for nonissuers. AS 2710 does not call for one.
+  > A required Other Information section comes from AICPA auditing standards for nonissuers. PCAOB standards do not call for one.
 - Taking no action, since the statement is not inconsistent with the financial statements
-  > AS 2710 covers material misstatements of fact as well as material inconsistencies with the statements. The auditor responds even though the statements say nothing about where products are made.
+  > PCAOB standards cover material misstatements of fact as well as material inconsistencies with the statements. The auditor responds even though the statements say nothing about where products are made.
 
-AS 2710 uses two terms. A material inconsistency conflicts with the financial statements; a material misstatement of fact is wrong in some other way, here contradicting what the auditor learned in the audit. For a misstatement of fact, the auditor discusses the matter with the company and may suggest that it consult a qualified party such as legal counsel. If the misstatement remains, the auditor considers steps such as notifying the company in writing of its views and consulting its own legal counsel. The opinion on the statements is not modified, because they are not misstated.
+PCAOB standards use two terms. A material inconsistency conflicts with the financial statements; a material misstatement of fact is wrong in some other way, here contradicting what the auditor learned in the audit. For a misstatement of fact, the auditor discusses the matter with the company and may suggest that it consult a qualified party such as legal counsel. If the misstatement remains, the auditor considers steps such as notifying the company in writing of its views and consulting its own legal counsel. The opinion on the statements is not modified, because they are not misstated.
 
 </MultipleChoice>

@@ -65,11 +65,11 @@ This book is written for the **2027 CPA Exam Blueprints**, which take effect Jan
 - **Sampling techniques** now pairs the methods with the procedures: attribute sampling for tests of controls and variables sampling for tests of details.
 - **Investments in securities** now focuses on the audit considerations for measuring and disclosing the fair value of investments, rather than on the accounting itself.
 
-Several new standards also become eligible for testing on January 1, 2027: the PCAOB's **QC 1000**, *A Firm's System of Quality Control* (except the provisions the PCAOB amended in September 2026, which become eligible on July 12, 2027, the first day of testing in the third quarter); **SAS 149** on audits of group financial statements; and **SSARS 27**, which clarifies that the preparation standard does not apply to financial statements prepared as part of certain consulting engagements. Each is covered on the relevant page.
+Several new standards also become eligible for testing in 2027: the PCAOB's **QC 1000**, *A Firm's System of Quality Control* (with its September 2026 amendments becoming eligible on July 12, 2027, the first day of testing in the third quarter); **EI 1000** on integrity and objectivity; **AS 2901** on responding to engagement deficiencies after report issuance; **AS 1310** on notifying the SEC when an auditor-issuer relationship ends; **SAS 149** on audits of group financial statements; and **SSARS 27**, which clarifies that the preparation standard does not apply to financial statements prepared as part of certain consulting engagements. Each is covered on the relevant page.
 
-:::note[Testing before January 1, 2027?]
+:::note[QC 1000 timing during 2027]
 
-This book still works for you. The 2026 and 2027 AUD blueprints are nearly identical, and the standards taught here are the ones in force. The exceptions are QC 1000, SAS 149, and SSARS 27, which are not tested until January 1, 2027. Until then, the exam tests the rules they replace, such as the earlier group audit standard (extant AU-C 600) and the PCAOB's interim quality control standards. Each affected page points out the difference.
+Unamended QC 1000 is eligible for testing starting January 1, 2027. The September 2026 amendments to QC 1000 (approved by the SEC in November 2026) become eligible on July 12, 2027, when third-quarter testing resumes. The quality management chapter notes both rules clearly.
 
 :::
 
@@ -113,7 +113,7 @@ svg h=960
 
 **Audit Evidence and Procedures**, **Audit Sampling**, and **Auditing Specific Accounts and Transactions** (Area III) are the heart of fieldwork: what makes evidence sufficient and appropriate, tests of controls and substantive procedures, analytical procedures, data analytics, confirmations, using the work of others, group audits, sampling, and the audit approach for cash, receivables, inventory, estimates, litigation, related parties, and other accounts.
 
-**Completing the Audit and Reporting** (Areas III and IV) covers subsequent events, going concern, written representations, forming an opinion, modified reports, emphasis-of-matter and other-matter paragraphs, reporting on internal control, and the other reporting topics the blueprint lists: consistency, other information, interim reviews, supplementary information, and special-purpose frameworks.
+**Completing the Audit** and **Audit Reporting** (Areas III and IV) separate wrap-up from reporting: first subsequent events, going concern, written representations, evaluating misstatements and control deficiencies, and audit committee communications; then forming an opinion, modified reports, emphasis-of-matter and other-matter paragraphs, reporting on internal control, consistency, other and supplementary information, interim reviews, and special-purpose frameworks.
 
 **Attestation and Review Engagements** (Areas I, II, and IV) covers SSAE examinations, reviews, and agreed-upon procedures; SSARS preparation, compilation, and review engagements; reporting on compliance; and audits under Government Auditing Standards and the Uniform Guidance for single audits.
 
@@ -123,11 +123,11 @@ svg h=960
 
 | Abbreviation | Full name | Applies to |
 |---|---|---|
-| **GAAS** (AU-C sections) | Statements on Auditing Standards, issued by the AICPA Auditing Standards Board | Audits of nonissuers |
-| **PCAOB standards** (AS sections) | Auditing standards and ethics and independence rules of the Public Company Accounting Oversight Board | Audits of issuers and SEC-registered broker-dealers |
-| **SSAEs** (AT-C sections) | Statements on Standards for Attestation Engagements | Examinations, reviews, and agreed-upon procedures |
-| **SSARSs** (AR-C sections) | Statements on Standards for Accounting and Review Services | Preparation, compilation, and review of nonissuer financial statements |
-| **SQMSs** | Statements on Quality Management Standards | A firm's system of quality management |
+| **GAAS** | Statements on Auditing Standards, issued by the AICPA Auditing Standards Board | Audits of nonissuers |
+| **PCAOB standards** | Auditing, quality control (QC 1000), and ethics and independence (EI 1000) standards of the Public Company Accounting Oversight Board | Audits of issuers and SEC-registered broker-dealers |
+| **SSAEs** | Statements on Standards for Attestation Engagements | Examinations, reviews, and agreed-upon procedures |
+| **SSARSs** | Statements on Standards for Accounting and Review Services | Preparation, compilation, and review of nonissuer financial statements |
+| **SQMSs** | Statements on Quality Management Standards | An AICPA firm's system of quality management |
 | **GAGAS** (the Yellow Book) | Government Auditing Standards, issued by the GAO | Audits of governments and entities receiving government awards |
 
 :::caution[Issuer or nonissuer?]

@@ -9,7 +9,7 @@ description: "Accepting an audit: preconditions, the engagement letter, and chan
 
 The most effective way for an audit firm to avoid a bad audit is to avoid a bad client. Before any planning begins, the auditor decides whether to accept (or continue) the engagement and then agrees with the client, in writing, on exactly what the engagement involves. This step protects the firm, but it also protects users: an auditor who accepts an engagement without the right conditions in place may end up unable to form an opinion at all. This chapter covers the preconditions for an audit, the other factors in the acceptance decision (including communication with a predecessor auditor), the engagement letter, recurring engagements, and requests to change the engagement after it has started.
 
-For nonissuers, the governing standard is AU-C 210. For issuers, AS 2101 treats acceptance and the terms of the engagement as preliminary engagement activities, and AS 1301 requires the auditor to establish the terms with the audit committee.
+For nonissuers, AICPA auditing standards (GAAS) govern engagement acceptance and terms. For issuers, PCAOB standards treat acceptance and engagement terms as preliminary engagement activities and require the auditor to establish the terms with the audit committee.
 
 ---
 
@@ -78,11 +78,11 @@ Meeting the two preconditions, an acceptable framework and management's acknowle
 
 The first precondition is settled before acceptance, not discovered during fieldwork. Without an acceptable financial reporting framework, management has no proper basis for preparing the statements, and the auditor has no suitable criteria for evaluating them.
 
-AU-C 210 points the auditor to several factors: the **nature of the entity** (a business, a not-for-profit, or a government); the **purpose of the financial statements**, meaning whether they are meant to meet the common financial information needs of a wide range of users or the needs of specific users; the **nature of the financial statements** (a complete set or a single statement); and whether **law or regulation prescribes** the framework.
+AICPA auditing standards point the auditor to several factors: the **nature of the entity** (a business, a not-for-profit, or a government); the **purpose of the financial statements**, meaning whether they are meant to meet the common financial information needs of a wide range of users or the needs of specific users; the **nature of the financial statements** (a complete set or a single statement); and whether **law or regulation prescribes** the framework.
 
 <Picture name="law-books" />
 
-For general purpose financial statements, the frameworks established by recognized standard setters, the FASB, the GASB, the FASAB, and the IASB, are presumed acceptable for the kinds of entities they were written for. The GASB's standards fit a county, not a privately held manufacturer. A **special purpose framework**, such as the cash basis, the tax basis, a regulatory basis, or a contractual basis, can also be acceptable when it suits the purpose of the statements and the needs of their intended users. When the statements use one, AU-C 800 adds its own requirements, starting with an understanding of the purpose of the statements, their intended users, and the steps management took to decide that the framework is acceptable.
+For general purpose financial statements, the frameworks established by recognized standard setters, the FASB, the GASB, the FASAB, and the IASB, are presumed acceptable for the kinds of entities they were written for. The GASB's standards fit a county, not a privately held manufacturer. A **special purpose framework**, such as the cash basis, the tax basis, a regulatory basis, or a contractual basis, can also be acceptable when it suits the purpose of the statements and the needs of their intended users. When the statements use one, GAAS adds specific requirements for special purpose frameworks, starting with an understanding of the purpose of the statements, their intended users, and the steps management took to decide that the framework is acceptable.
 
 ```drawing
 # Each recognized framework has its own kind of entity
@@ -94,7 +94,7 @@ cards h=220
 - ![government] A federal agency ;; The FASAB's standards
 ```
 
-**Example:** Kodiak Partners prepares its financial statements on the basis it uses to file its federal income tax return. The statements go only to its partners and its bank, which accepts tax-basis statements. The tax basis is a special purpose framework that suits that purpose and those users, so the framework precondition can be met, and the audit follows AU-C 800 as well as the rest of GAAS.
+**Example:** Kodiak Partners prepares its financial statements on the basis it uses to file its federal income tax return. The statements go only to its partners and its bank, which accepts tax-basis statements. The tax basis is a special purpose framework that suits that purpose and those users, so the framework precondition can be met, and the audit follows GAAS requirements for special purpose frameworks as well as the rest of GAAS.
 
 <MultipleChoice id="MCQ-AUD-00101">
 
@@ -107,7 +107,7 @@ Grizzly Industries, a privately held manufacturer, asks Honeycomb & Hollow LLP t
 - [o] U.S. GAAP issued by the GASB
   > The GASB writes standards for state and local governments. A recognized framework is presumed acceptable for the kinds of entities it was designed for, and a privately held manufacturer is not one of them.
 - The income tax basis of accounting
-  > The tax basis is a special purpose framework. It can be acceptable when it suits the purpose of the statements and their intended users, such as owners and a lender, and the audit then also follows AU-C 800.
+  > The tax basis is a special purpose framework. It can be acceptable when it suits the purpose of the statements and their intended users, such as owners and a lender, and the audit then also follows GAAS requirements for special purpose frameworks.
 
 In deciding whether a framework is acceptable, the auditor considers the nature of the entity, the purpose and nature of the financial statements, and whether law or regulation prescribes a framework. Frameworks established by the FASB, the GASB, the FASAB, and the IASB are presumed acceptable for the general purpose statements of the kinds of entities they were written for, and special purpose frameworks can be acceptable when they suit the statements' purpose and users. The GASB's standards are written for state and local governments, so they do not fit a privately held manufacturer.
 
@@ -144,9 +144,9 @@ When an entity changes auditors, the **successor auditor** must communicate with
 
 <Picture name="two-calls" />
 
-The inquiries about fraud and noncompliance were made explicit by **SAS 147**, effective for periods beginning on or after June 30, 2023, which also requires the successor to document the inquiries and the predecessor's responses.
+AICPA auditing standards explicitly require inquiries about fraud and noncompliance with laws and regulations, and also require the successor to document both the inquiries and the predecessor's responses.
 
-The predecessor should respond promptly and fully unless unusual circumstances, such as pending litigation, prevent it; if the response is limited, the predecessor should say so. If management refuses to let the predecessor respond, or limits the response, the successor should ask why and weigh that refusal heavily in deciding whether to accept the engagement. Issuer audits follow the same sequence under AS 2610, which also requires the successor to make these inquiries before accepting the engagement.
+The predecessor should respond promptly and fully unless unusual circumstances, such as pending litigation, prevent it; if the response is limited, the predecessor should say so. If management refuses to let the predecessor respond, or limits the response, the successor should ask why and weigh that refusal heavily in deciding whether to accept the engagement. Issuer audits follow the same sequence under PCAOB standards, which also require the successor to make these inquiries before accepting the engagement.
 
 ```drawing
 # The call comes before acceptance, and the workpapers after
@@ -178,7 +178,7 @@ Grizzly Industries, a nonissuer, will authorize its predecessor auditor to respo
 - Accept, and review the predecessor's workpapers after acceptance instead
   > Reviewing workpapers after acceptance helps with opening balances but does not replace the inquiries the successor must make, and evaluate, before deciding whether to accept.
 - Accept, because the inquiry about fraud is required only for issuer audits
-  > AU-C 210, as amended by SAS 147, requires nonissuer auditors to ask the predecessor about communications on fraud and noncompliance.
+  > AICPA auditing standards require nonissuer auditors to ask the predecessor about communications on fraud and noncompliance with laws and regulations.
 - [o] Ask why and weigh the limitation heavily in deciding whether to accept
   > When management refuses to authorize the predecessor to respond, or limits the response, the successor inquires about the reasons and considers the implications in deciding whether to accept the engagement.
 
@@ -207,7 +207,7 @@ Before accepting, the successor initiates communication with the predecessor, af
 
 <Picture name="pass-file" />
 
-The required inquiry comes before acceptance. Once the engagement is accepted, the successor usually wants something more: a look at the predecessor's audit documentation for the prior year, which can help with the opening balances, the consistency of accounting policies, and the planning of the first audit. Under AU-C 510, the successor asks management to authorize the predecessor to allow the review.
+The required inquiry comes before acceptance. Once the engagement is accepted, the successor usually wants something more: a look at the predecessor's audit documentation for the prior year, which can help with the opening balances, the consistency of accounting policies, and the planning of the first audit. Under AICPA auditing standards for initial audits, the successor asks management to authorize the predecessor to allow the review.
 
 The predecessor decides, as a matter of judgment, which documentation to make available and which, if any, may be copied. It ordinarily lets the successor see documentation of matters of continuing significance, such as its analyses of balance sheet accounts and its work on contingencies. Before granting access, the predecessor may ask the client for a **consent and acknowledgment letter** and ask the successor for a letter acknowledging how the documentation will be used.
 
@@ -249,13 +249,21 @@ The predecessor's documentation is a source of information for the successor, no
 
 </MultipleChoice>
 
+### Notification of Termination of Auditor-Issuer Relationship {/* #notification-of-termination-of-auditor-issuer-relationship */}
+
+<Picture name="sec-termination-notice" />
+
+When an auditor-issuer relationship ends, whether the auditor resigns, declines to stand for reelection, or is dismissed, investors and regulators need prompt notice. Ordinarily, the issuer reports the change publicly on Form 8-K (or Form 20-F or Form 40-F for foreign private issuers). Under **PCAOB AS 1310** (effective December 15, 2026, and testable starting in 2027), if the issuer has not filed a timely Form 8-K (or Form 20-F or Form 40-F) reporting the termination, the former auditor must submit written notice directly to the **SEC Chief Accountant** within **5 business days** after the end of the relationship, with a copy sent to the issuer's audit committee or management.
+
+The rule closes a gap that arises when an issuer delays or avoids disclosing a sensitive auditor departure. Even when the issuer disputes the reason for the departure, the former auditor does not wait indefinitely for the company to file: if the company misses its filing window, the auditor notifies the SEC directly so regulators are alerted promptly.
+
 ---
 
 ## The Engagement Letter {/* #the-engagement-letter */}
 
 The auditor and management (or those charged with governance, as appropriate) must agree on the terms of the engagement, and the agreed terms must be documented in an **engagement letter** or other suitable written agreement. The letter prevents misunderstandings about what the auditor will and will not do.
 
-AU-C 210 requires the letter to include:
+AICPA auditing standards require the letter to include:
 
 | Element | What it says |
 |---|---|
@@ -279,15 +287,15 @@ Some cities publish these letters. When El Mirage, Arizona, engaged its auditor 
 A draft engagement letter for the audit of Polar Inc., a nonissuer, states the audit's objective and scope, the auditor's and management's responsibilities, the financial reporting framework, the fee schedule, and the expected form and content of the report, which may differ. Which of the following must the firm add?
 
 - [o] A statement that an audit has inherent limitations
-  > AU-C 210 requires the letter to state that, because of the inherent limitations of an audit and of internal control, some material misstatements may not be detected. The draft omits it.
+  > AICPA auditing standards require the letter to state that, because of the inherent limitations of an audit and of internal control, some material misstatements may not be detected. The draft omits it.
 - The planned materiality amount for the financial statements as a whole
   > Materiality amounts are not a required element of the engagement letter, and auditors generally do not share them, to keep their procedures from becoming predictable.
 - The names and roles of the members of the engagement team
-  > The letter may describe staffing as an additional term, but AU-C 210 does not require it.
+  > The letter may describe staffing as an additional term, but GAAS does not require it.
 - An estimate of the hours each staff level will spend on the audit
-  > Fee and staffing details are optional terms. The draft's fee schedule is already more than AU-C 210 requires.
+  > Fee and staffing details are optional terms. The draft's fee schedule is already more than GAAS requires.
 
-AU-C 210 requires the engagement letter to include the objective and scope of the audit, the auditor's responsibilities, management's responsibilities, a statement about the inherent limitations of an audit, the applicable financial reporting framework, and the expected form and content of the reports, with a statement that a report may differ from what is expected. Polar's draft has everything except the inherent limitations statement. Fees, fieldwork dates, staffing, and similar terms are commonly included but optional.
+AICPA auditing standards require the engagement letter to include the objective and scope of the audit, the auditor's responsibilities, management's responsibilities, a statement about the inherent limitations of an audit, the applicable financial reporting framework, and the expected form and content of the reports, with a statement that a report may differ from what is expected. Polar's draft has everything except the inherent limitations statement. Fees, fieldwork dates, staffing, and similar terms are commonly included but optional.
 
 </MultipleChoice>
 
@@ -306,7 +314,7 @@ For a continuing client, the auditor does not have to issue a new engagement let
 
 **Example:** Grizzly Industries has used the same firm for five years. In year six, it acquires a business that doubles its size and adds a new segment. The auditor issues a revised engagement letter that reflects the larger scope.
 
-Issuer audits work differently. Under AS 1301, the auditor establishes the terms of the engagement with the **audit committee**, records them in an engagement letter, and provides the letter to the audit committee **every year**.
+Issuer audits work differently. Under PCAOB standards, the auditor establishes the terms of the engagement with the **audit committee**, records them in an engagement letter, and provides the letter to the audit committee **every year**. If someone other than the audit committee (such as an officer in management) signs the engagement letter on the company's behalf, the auditor must determine that the audit committee has **acknowledged and agreed to** the terms.
 
 ```drawing
 # A private client's letter lasts until something changes
@@ -335,15 +343,15 @@ svg w=760 h=560
 A CPA firm has audited Bear Co., an issuer, and Grizzly Industries, a nonissuer, for several years. Nothing about either has changed, and both understand the terms of their audits. Must the firm provide an engagement letter for the current-year audit of Bear and of Grizzly, respectively?
 
 - Yes; yes
-  > This applies the issuer rule to Grizzly. For a nonissuer, AU-C 210 does not require a new letter each year when nothing calls for revising the terms.
+  > This applies the issuer rule to Grizzly. For a nonissuer, GAAS does not require a new letter each year when nothing calls for revising the terms.
 - [o] Yes; no
-  > AS 1301 requires the auditor to provide the engagement letter to Bear's audit committee annually. For Grizzly, the auditor assesses each year whether the terms need revising. Nothing here calls for that, so a documented reminder of the terms is enough.
+  > PCAOB standards require the auditor to provide the engagement letter to Bear's audit committee annually. For Grizzly, the auditor assesses each year whether the terms need revising. Nothing here calls for that, so a documented reminder of the terms is enough.
 - No; yes
   > This reverses the rules. The annual letter is the PCAOB requirement for issuers, while a nonissuer's recurring audit may continue under the existing terms.
 - No; no
-  > This applies the nonissuer rule to Bear. Under AS 1301, an issuer's auditor provides the engagement letter to the audit committee every year, even when nothing has changed.
+  > This applies the nonissuer rule to Bear. Under PCAOB standards, an issuer's auditor provides the engagement letter to the audit committee every year, even when nothing has changed.
 
-For a recurring nonissuer audit, AU-C 210 does not require a new engagement letter every year. The auditor assesses whether circumstances, such as a change in management, ownership, the business, or the reporting framework, or signs that management misunderstands the audit, require revising the terms. If not, it reminds management of the terms and documents the reminder. For an issuer, AS 1301 requires the auditor to establish the terms with the audit committee, record them in an engagement letter, and provide that letter to the audit committee annually.
+For a recurring nonissuer audit, GAAS does not require a new engagement letter every year. The auditor assesses whether circumstances, such as a change in management, ownership, the business, or the reporting framework, or signs that management misunderstands the audit, require revising the terms. If not, it reminds management of the terms and documents the reminder. For an issuer, PCAOB standards require the auditor to establish the terms with the audit committee, record them in an engagement letter, and provide that letter to the audit committee annually.
 
 </MultipleChoice>
 
@@ -360,7 +368,7 @@ Honeycomb & Hollow LLP has audited Kodiak Partners, a nonissuer, for six years u
 - Kodiak renews its bank loan on the same terms
   > A renewal on the same terms changes neither the business nor the users' needs, so it gives no reason to revise the terms of the audit.
 
-For a recurring nonissuer audit, AU-C 210 does not require a new engagement letter every year, but the auditor assesses each year whether the terms need revising, and reminds management of them when they do not. A new or revised letter is usually appropriate after a change in senior management or those charged with governance, a significant change in ownership or in the nature or size of the business, a change in legal or regulatory requirements or in the financial reporting framework, or a sign that management misunderstands the audit. Replacing the CEO and CFO is a change in senior management.
+For a recurring nonissuer audit, GAAS does not require a new engagement letter every year, but the auditor assesses each year whether the terms need revising, and reminds management of them when they do not. A new or revised letter is usually appropriate after a change in senior management or those charged with governance, a significant change in ownership or in the nature or size of the business, a change in legal or regulatory requirements or in the financial reporting framework, or a sign that management misunderstands the audit. Replacing the CEO and CFO is a change in senior management.
 
 </MultipleChoice>
 
@@ -444,7 +452,7 @@ buckets h=190
   - Does not mention the audit
 ```
 
-The change itself is judged the same way as any other: the auditor needs reasonable justification, such as a change in what the users of the report need. The new engagement then follows the attestation standard for agreed-upon procedures, AT-C 215, which calls for a written agreement on the terms and for the engaging party's acknowledgment that the procedures are appropriate for its purpose.
+The change itself is judged the same way as any other: the auditor needs reasonable justification, such as a change in what the users of the report need. The new engagement then follows AICPA attestation standards for agreed-upon procedures, which call for a written agreement on the terms and for the engaging party's acknowledgment that the procedures are appropriate for its purpose.
 
 <Picture name="banker" />
 
@@ -475,9 +483,10 @@ When an auditor agrees to a justified change in the engagement, the report is th
 |---|---|
 | **Preconditions** | An acceptable financial reporting framework, and management's acknowledgment of its responsibilities for the financial statements, internal control, and access |
 | **Acceptance decision** | Integrity of management, firm competence and resources, independence |
-| **Predecessor auditor** | Successor inquires before acceptance, with the client's permission, including about fraud and noncompliance (SAS 147) |
+| **Predecessor auditor** | Successor inquires before acceptance, with the client's permission, including about fraud and noncompliance with laws and regulations |
+| **Termination notice (issuers)** | Under PCAOB AS 1310, if an issuer does not timely report the end of an auditor relationship on Form 8-K (or Form 20-F/40-F), the former auditor notifies the SEC Chief Accountant in writing within 5 business days |
 | **Engagement letter** | Objective and scope, responsibilities of both parties, inherent limitations, framework, expected report |
-| **Recurring engagements** | New letter not required annually for nonissuers, but terms are reassessed; issuers provide a letter to the audit committee every year |
+| **Recurring engagements** | New letter not required annually for nonissuers, but terms are reassessed; issuers provide a letter to the audit committee every year and confirm audit committee acknowledgment if management signs |
 | **Changes in terms** | Only with reasonable justification; the new report does not mention the original engagement |
 
 ## Review Questions {/* #review-questions */}
@@ -548,7 +557,7 @@ Grizzly Industries, a nonissuer and longtime audit client of a CPA firm, replace
 - [o] Decline to continue, because a precondition for the audit is missing
   > The auditor accepts or continues an audit only when the preconditions are present. Management's acknowledgment of its responsibility for internal control is one of them.
 
-For a recurring audit, the auditor assesses each year whether the terms need revising, and a change in senior management usually calls for a revised letter. AU-C 210's objective applies to continuing an engagement as well as accepting one: the auditor proceeds only when the preconditions are present and the terms are agreed. The new CFO's refusal to acknowledge management's responsibility for internal control means a precondition is missing, and because no law or regulation requires the audit, the firm should not continue the engagement.
+For a recurring audit, the auditor assesses each year whether the terms need revising, and a change in senior management usually calls for a revised letter. GAAS applies the same acceptance objective to continuing an engagement: the auditor proceeds only when the preconditions are present and the terms are agreed. The new CFO's refusal to acknowledge management's responsibility for internal control means a precondition is missing, and because no law or regulation requires the audit, the firm should not continue the engagement.
 
 </MultipleChoice>
 

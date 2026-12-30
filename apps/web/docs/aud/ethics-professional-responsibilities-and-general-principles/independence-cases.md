@@ -67,7 +67,7 @@ Each of these people owns 10 shares of Polar Inc., worth \$400 in all, during th
 
 **Why:** The senior is on the team, and a spouse is immediate family, so his shares count as hers. The Denver partner is covered because of the office, with no work on Polar at all. That category is only for partners, so the Denver staff accountant is outside it, and so is the Boston partner, who is in the wrong office.
 
-**What would change it:** If the Boston partner gave Polar 10 hours of tax advice this year, she would become a covered member, and she would have to sell. If the audit were of Polar's 401(k) plan, subject to ERISA, she would count without any work, because the DOL's rules reach every partner of the firm for shares in the plan's sponsor.
+**What would change it:** If the Boston partner gave Polar 10 hours of tax advice this year, she would become a covered member, and she would have to sell. If the audit were of Polar's 401(k) plan, subject to ERISA, she would count without any work, because the DOL's rules reach every partner of the firm for shares in the plan's sponsor. Even without becoming a covered member, if the Denver staff accountant or the Boston partner (or their immediate family) owned **more than 5%** of Polar's equity, independence would be impaired under both the AICPA Code and the SEC's rules.
 
 <MultipleChoice id="MCQ-AUD-02113">
 
@@ -544,7 +544,7 @@ Most questions about services are about bookkeeping, payroll, systems, and valua
 Grizzly Inc.'s CFO asks the firm to prepare the CFO's personal income tax return, and will pay for it.
 
 - **Private client (AICPA):** Independent. No rule in the Code prohibits a tax return for a client's officer. The firm considers whether the relationship creates a threat that needs safeguards.
-- **Issuer (PCAOB):** Not independent. PCAOB Rule 3523 bars tax services for a person in a **financial reporting oversight role** at the client, or for that person's immediate family. Preapproval by the audit committee does not help.
+- **Issuer (PCAOB):** Not independent. PCAOB ethics and independence rules bar tax services for a person in a **financial reporting oversight role** at the client, or for that person's immediate family. Preapproval by the audit committee does not help.
 
 **What would change it:** A director who has that role only because they sit on the board is outside the rule. So is a new CFO whose return was already under way before the promotion, if the firm finishes it within 180 days.
 
@@ -561,7 +561,7 @@ Polar Inc., an issuer, has an audit committee that will preapprove any service t
 - [o] A director of Polar who serves only on its board
   > A person who has a financial reporting oversight role only because of a seat on the board is outside the rule.
 
-PCAOB Rule 3523 bars tax services for a person in a financial reporting oversight role at an issuer audit client, or for that person's immediate family. The audit committee cannot preapprove its way around the rule. One exception is for a person who has such a role only because they serve on the client's board, so the auditor may prepare the director's return. For a nonissuer, no rule in the AICPA Code prohibits a return for an officer.
+PCAOB ethics and independence rules bar tax services for a person in a financial reporting oversight role at an issuer audit client, or for that person's immediate family. The audit committee cannot preapprove its way around the rule. One exception is for a person who has such a role only because they serve on the client's board, so the auditor may prepare the director's return. For a nonissuer, no rule in the AICPA Code prohibits a return for an officer.
 
 </MultipleChoice>
 
@@ -692,7 +692,7 @@ So on the exam, a lawsuit in the facts is only the start. Ask what the suit is a
 | Voting seat on the client's board | Impairs | Impairs | A key position, paid or not |
 | Significant unpaid bill | Tested at the report date | Tested at the start of the audit | How old, and when |
 | Expensive watch from the CFO | Impairs | General standard | Clearly insignificant, or not |
-| CFO's personal tax return | Independent | Impairs | PCAOB Rule 3523 |
+| CFO's personal tax return | Independent | Impairs | PCAOB tax independence rules |
 | Client probably will sue over the audit | Impairs | General standard, plus the AICPA's test | About the audit, and probable |
 
 For a plan under ERISA, keeping the plan's records impairs independence whatever the AICPA Code allows. Under GAGAS, preparing a government's statements in their entirety from its trial balance is a significant threat that needs safeguards on the record.

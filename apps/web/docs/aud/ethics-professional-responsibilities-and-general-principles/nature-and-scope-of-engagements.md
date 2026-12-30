@@ -17,13 +17,15 @@ The applicable standards depend on two things: what kind of entity the client is
 
 | Engagement | Standard-setter | Standards |
 |---|---|---|
-| **Audits of nonissuers** | AICPA Auditing Standards Board (ASB) | Statements on Auditing Standards (SASs), codified as AU-C sections |
-| **Audits of issuers** | Public Company Accounting Oversight Board (PCAOB) | PCAOB auditing standards (AS sections) |
-| **Attestation engagements** | AICPA ASB | Statements on Standards for Attestation Engagements (SSAEs), codified as AT-C sections |
-| **Preparation, compilation, and review of nonissuer financial statements** | AICPA Accounting and Review Services Committee (ARSC) | Statements on Standards for Accounting and Review Services (SSARSs), codified as AR-C sections |
+| **Audits of nonissuers** | AICPA Auditing Standards Board (ASB) | Statements on Auditing Standards (SASs), which make up GAAS |
+| **Audits of issuers and SEC-registered broker-dealers** | Public Company Accounting Oversight Board (PCAOB) | PCAOB auditing standards |
+| **Attestation engagements** | AICPA ASB | Statements on Standards for Attestation Engagements (SSAEs) |
+| **Preparation, compilation, and review of nonissuer financial statements** | AICPA Accounting and Review Services Committee (ARSC) | Statements on Standards for Accounting and Review Services (SSARSs) |
 | **Audits of governments and entities receiving government awards** | U.S. Government Accountability Office (GAO) | Government Auditing Standards (GAGAS), which build on the SASs and SSAEs |
 
-An **issuer** is, broadly, an entity whose securities are registered with the SEC or that must file reports with the SEC. Every other entity (private companies, most not-for-profits, and governments) is a **nonissuer**.
+<Picture name="pcaob-board" />
+
+An **issuer** is, broadly, an entity whose securities are registered with the SEC or that must file reports with the SEC. Audits of issuers and of **SEC-registered broker-dealers** fall under the jurisdiction of the PCAOB and follow PCAOB auditing standards. Every other entity (private companies, most not-for-profits, and governments) is a **nonissuer**, whose audits follow AICPA auditing standards (GAAS).
 
 **Example:** Grizzly Industries is publicly traded, so its audit follows PCAOB standards. Bear Co. is privately held, so its audit follows GAAS. If Bear Co. decides it needs only a review or a compilation, the engagement follows the SSARSs instead.
 
@@ -37,22 +39,22 @@ fork
 - (end) GAAS, as for Bear Co.'s audit
 ```
 
-One review of a nonissuer does not follow the SSARSs. When the firm that audits a nonissuer's annual financial statements also reviews its **interim financial information** (quarterly statements, for example) prepared under the same framework, the review follows **AU-C 930**, a SAS, not the SSARSs. The SSARSs' review standard, AR-C 90, covers the other reviews of a nonissuer's financial statements, such as a quarterly review by an accountant who does not audit the entity. For an issuer, the PCAOB's AS 4105 governs interim reviews.
+One review of a nonissuer does not follow the SSARSs. When the firm that audits a nonissuer's annual financial statements also reviews its **interim financial information** (quarterly statements, for example) prepared under the same framework, the review follows **AICPA auditing standards (GAAS)** rather than the SSARSs. The SSARSs' review standard covers the other reviews of a nonissuer's financial statements, such as a quarterly review by an accountant who does not audit the entity. For an issuer, PCAOB auditing standards govern interim reviews.
 
 <MultipleChoice id="MCQ-AUD-00079">
 
 Honeycomb & Hollow LLP audits the annual financial statements of Panda Industries, a nonissuer, and is asked to review Panda's first-quarter financial information, prepared under the same framework. Which of the following standards govern the review?
 
 - SSARSs, issued by the ARSC
-  > The SSARSs' review standard, AR-C 90, governs reviews of a nonissuer's financial statements by an accountant who is not engaged to audit them. When the entity's auditor reviews its interim information, AU-C 930 applies instead.
+  > The SSARSs' review standard governs reviews of a nonissuer's financial statements by an accountant who is not engaged to audit them. When the entity's auditor reviews its interim information, AICPA auditing standards apply instead.
 - [o] SASs, issued by the ASB
-  > A review of interim financial information by the auditor of the entity's annual financial statements, prepared under the same framework, is performed under AU-C 930, which is part of GAAS.
+  > A review of interim financial information by the auditor of the entity's annual financial statements, prepared under the same framework, is performed under AICPA auditing standards (GAAS).
 - SSAEs, issued by the ASB
-  > The SSAEs' review standard, AT-C 210, covers attestation reviews of subject matter other than historical financial statements, such as compliance with a contract. Interim financial information is historical financial information.
+  > The SSAEs' review standard covers attestation reviews of subject matter other than historical financial statements, such as compliance with a contract. Interim financial information is historical financial information.
 - PCAOB auditing standards, issued by the PCAOB
-  > The PCAOB's AS 4105 governs reviews of an issuer's interim financial information. Panda is a nonissuer.
+  > PCAOB auditing standards govern reviews of an issuer's interim financial information. Panda is a nonissuer.
 
-The standard depends on the kind of entity and on who performs the review. When the firm that audits a nonissuer's annual financial statements reviews its interim financial information, prepared under the same framework, the review follows AU-C 930, a SAS issued by the Auditing Standards Board. An accountant who is not the entity's auditor reviews its financial statements under the SSARSs (AR-C 90). The PCAOB's AS 4105 applies only to issuers.
+The standard depends on the kind of entity and on who performs the review. When the firm that audits a nonissuer's annual financial statements reviews its interim financial information, prepared under the same framework, the review follows AICPA auditing standards (the SASs issued by the Auditing Standards Board). An accountant who is not the entity's auditor reviews its financial statements under the SSARSs. PCAOB auditing standards apply only to issuers.
 
 </MultipleChoice>
 
@@ -61,7 +63,7 @@ The standard depends on the kind of entity and on who performs the review. When 
 Bear City receives a federal grant whose terms require an audit of the city's financial statements under Government Auditing Standards. The city's general obligation bonds are held by the public. Honeycomb & Hollow LLP accepts the engagement. Which of the following describes the standards that govern the audit?
 
 - PCAOB standards, because the city's bonds are publicly held
-  > PCAOB standards govern audits of issuers. A government is a nonissuer, even when its bonds are held by the public.
+  > PCAOB standards govern audits of issuers and SEC-registered broker-dealers. A government is a nonissuer, even when its bonds are held by the public.
 - SSARSs, issued by the ARSC, because the city is a nonissuer
   > The SSARSs cover preparation, compilation, and review of a nonissuer's financial statements, not audits.
 - [o] GAGAS, issued by the GAO, which build on the SASs
@@ -77,7 +79,7 @@ The standards depend on the kind of entity and the kind of engagement. A grant t
 
 <Picture name="two-books" />
 
-The SASs are not the only auditing guidance an auditor of a nonissuer reads. AU-C 200 sorts the rest into two tiers below the standards themselves, and the tier decides how much weight a publication carries.
+The SASs are not the only auditing guidance an auditor of a nonissuer reads. GAAS sort the rest into two tiers below the standards themselves, and the tier decides how much weight a publication carries.
 
 **Interpretive publications** are recommendations on how to apply GAAS in specific circumstances, including audits of entities in specialized industries. They include auditing interpretations of the SASs, exhibits to the SASs, the auditing guidance in AICPA Audit and Accounting Guides, and AICPA auditing Statements of Position. They are not auditing standards, but they are issued under the authority of the ASB, so the auditor should consider the applicable ones in planning and performing the audit. An auditor who does not apply the auditing guidance in an applicable interpretive publication should document how it complied with the requirements of GAAS in the circumstances that guidance addresses.
 
@@ -115,7 +117,7 @@ During the audit of Grizzly Industries, a nonissuer, a senior on the Honeycomb &
 - [o] As nonauthoritative guidance, used if relevant and appropriate
   > A journal article is an other auditing publication. It has no authoritative status, so the auditor uses its guidance only after judging that it is relevant and appropriate to the audit.
 
-AU-C 200 recognizes three tiers of auditing guidance: the SASs, which the auditor must comply with; interpretive publications, which the auditor should consider; and other auditing publications, which have no authoritative status. Journal articles, textbooks, continuing education materials, audit programs, and checklists are other auditing publications. They may help the auditor apply GAAS, but the auditor first judges whether their guidance is relevant and appropriate in the circumstances.
+GAAS recognize three tiers of auditing guidance: the SASs, which the auditor must comply with; interpretive publications, which the auditor should consider; and other auditing publications, which have no authoritative status. Journal articles, textbooks, continuing education materials, audit programs, and checklists are other auditing publications. They may help the auditor apply GAAS, but the auditor first judges whether their guidance is relevant and appropriate in the circumstances.
 
 </MultipleChoice>
 
@@ -211,13 +213,13 @@ Inherent limitations keep an audit from providing absolute assurance: amounts in
 
 ## The General Requirements of GAAS {/* #the-general-requirements-of-gaas */}
 
-AU-C 200 sets out the overall requirements that apply to every audit of a nonissuer. The auditor must:
+GAAS set out the overall requirements that apply to every audit of a nonissuer. The auditor must:
 
 1. **comply with relevant ethical requirements**, including independence;
 2. **plan and perform the audit with professional skepticism**;
 3. **exercise professional judgment** throughout the audit;
 4. **obtain sufficient appropriate audit evidence** to reduce audit risk to an acceptably low level, so that the auditor can draw reasonable conclusions; and
-5. **comply with every AU-C section relevant to the audit**. The auditor may not claim compliance with GAAS without having complied with all the relevant requirements.
+5. **comply with every section of GAAS relevant to the audit**. The auditor may not claim compliance with GAAS without having complied with all the relevant requirements.
 
 <Picture name="law-books" />
 
@@ -244,24 +246,24 @@ GAAS uses two levels of obligation. An unconditional requirement ("must") is fol
 
 <MultipleChoice id="MCQ-AUD-00086">
 
-Panda Industries, a nonissuer, has no internal audit function, so the AU-C section on using the work of internal auditors does not apply to its audit. The auditor complied with every other AU-C section relevant to the audit and obtained sufficient appropriate evidence. May the auditor's report state that the audit was conducted in accordance with GAAS?
+Panda Industries, a nonissuer, has no internal audit function, so the section of GAAS on using the work of internal auditors does not apply to its audit. The auditor complied with every other section of GAAS relevant to the audit and obtained sufficient appropriate evidence. May the auditor's report state that the audit was conducted in accordance with GAAS?
 
-- No, because GAAS requires compliance with every AU-C section
-  > The auditor complies with every AU-C section relevant to the audit. A section is relevant when it is in effect and the circumstances it addresses exist, so a section on internal auditors' work is not relevant to an entity without them.
-- [o] Yes, because the auditor complied with every relevant AU-C section
+- No, because GAAS requires compliance with every section
+  > The auditor complies with every section of GAAS relevant to the audit. A section is relevant when it is in effect and the circumstances it addresses exist, so a section on internal auditors' work is not relevant to an entity without them.
+- [o] Yes, because the auditor complied with every relevant section
   > The auditor may claim compliance with GAAS after complying with all the requirements relevant to the audit. A section addressing circumstances that do not exist is not relevant.
 - Yes, but only if the report says the internal audit section was not applied
   > The report does not list sections that did not apply. Stating compliance with GAAS already means complying with every relevant requirement.
 - Yes, but only if the file documents a departure from that section
   > A departure is a decision not to follow a relevant presumptively mandatory requirement, documented with its justification. A section that is not relevant involves no departure.
 
-AU-C 200 requires the auditor to comply with every AU-C section relevant to the audit and prohibits claiming compliance with GAAS without having complied with all the relevant requirements. A section is relevant when it is in effect and the circumstances it addresses exist. Panda has no internal audit function, so that section is not relevant, and an auditor who complied with every relevant section may state that the audit was conducted in accordance with GAAS.
+GAAS require the auditor to comply with every relevant section of the auditing standards and prohibit claiming compliance with GAAS without having complied with all the relevant requirements. A section is relevant when it is in effect and the circumstances it addresses exist. Panda has no internal audit function, so that section is not relevant, and an auditor who complied with every relevant section may state that the audit was conducted in accordance with GAAS.
 
 </MultipleChoice>
 
 ### When an Objective Cannot Be Achieved {/* #when-an-objective-cannot-be-achieved */}
 
-Each AU-C section states an objective, a summary of what the auditor is trying to accomplish in that area, and AU-C 200 tells the auditor to use those objectives in planning and performing the audit. They work as a check. Having followed a section's requirements, the auditor asks whether its objective has been met, and whether more procedures are needed to meet it.
+Each section of GAAS states an objective, a summary of what the auditor is trying to accomplish in that area, and GAAS tell the auditor to use those objectives in planning and performing the audit. They work as a check. Having followed a section's requirements, the auditor asks whether its objective has been met, and whether more procedures are needed to meet it.
 
 <Picture name="checklist" />
 
@@ -290,18 +292,18 @@ buckets
 
 <MultipleChoice id="MCQ-AUD-00087">
 
-During the audit of Ursa Security, a nonissuer, the auditor performs every procedure that one relevant AU-C section requires but concludes that the section's objective has not been achieved. No other part of the audit is affected so far. What should the auditor do next?
+During the audit of Ursa Security, a nonissuer, the auditor performs every procedure that one relevant section of GAAS requires but concludes that the section's objective has not been achieved. No other part of the audit is affected so far. What should the auditor do next?
 
 - Withdraw from the engagement, because a GAAS objective was not achieved
   > Withdrawal is one possible outcome, not the automatic one. The auditor first evaluates whether the shortfall prevents it from achieving the overall objectives of the audit.
 - [o] Evaluate whether the shortfall keeps it from the audit's overall objectives
-  > When an objective in a relevant AU-C section cannot be achieved, the auditor evaluates whether this prevents it from achieving its overall objectives, which would require a modified opinion or withdrawal.
+  > When an objective in a relevant section of GAAS cannot be achieved, the auditor evaluates whether this prevents it from achieving its overall objectives, which would require a modified opinion or withdrawal.
 - Continue the audit unchanged, because every required procedure was performed
   > The objectives are a check on the requirements. Performing the required procedures does not settle the matter when the section's objective has not been met.
 - Disclose in the auditor's report which section's objective was not achieved
   > The auditor's report does not list unmet objectives. The auditor evaluates the effect on the overall objectives, and the failure is documented as a significant finding or issue.
 
-AU-C 200 tells the auditor to use the objectives in the AU-C sections to judge whether more procedures are needed and whether enough evidence has been obtained. When an objective cannot be achieved, the auditor evaluates whether this prevents it from achieving its overall objectives: reasonable assurance about the financial statements as a whole and a report as GAAS require. If it does, the auditor modifies the opinion or withdraws where possible. The failure is also a significant finding or issue to be documented.
+GAAS tell the auditor to use the objectives in each section of the standards to judge whether more procedures are needed and whether enough evidence has been obtained. When an objective cannot be achieved, the auditor evaluates whether this prevents it from achieving its overall objectives: reasonable assurance about the financial statements as a whole and a report as GAAS require. If it does, the auditor modifies the opinion or withdraws where possible. The failure is also a significant finding or issue to be documented.
 
 </MultipleChoice>
 
@@ -331,25 +333,25 @@ GAAS distinguish between what the auditor found and what the auditor could not f
 The blueprint asks you to distinguish the kinds of audits performed for issuers and nonissuers. They share the same foundation but have different objectives.
 
 - **Financial statement audit.** An opinion on whether the financial statements are fairly presented. This is the engagement most of the AUD section describes.
-- **Integrated audit of internal control over financial reporting.** An opinion on the effectiveness of internal control, combined with the financial statement audit. Accelerated and large accelerated filers, other than emerging growth companies, must obtain one under SOX Section 404(b) and PCAOB AS 2201. A nonissuer can be engaged to have one under AU-C 940. See [Reporting on Internal Control](/textbook/aud/completing-the-audit-and-reporting/reporting-on-internal-control).
-- **Compliance audit.** An opinion on whether the entity complied with the requirements of laws, regulations, or grant agreements, performed under AU-C 935 when a law, regulation, or award requires it. See [Reporting on Compliance](/textbook/aud/attestation-and-review-engagements/reporting-on-compliance).
+- **Integrated audit of internal control over financial reporting.** An opinion on the effectiveness of internal control, combined with the financial statement audit. Accelerated and large accelerated filers, other than emerging growth companies, must obtain one under SOX Section 404(b) and PCAOB standards. A nonissuer can be engaged to have one under GAAS. See [Reporting on Internal Control](/textbook/aud/completing-the-audit-and-reporting/reporting-on-internal-control).
+- **Compliance audit.** An opinion on whether the entity complied with the requirements of laws, regulations, or grant agreements, performed under GAAS when a law, regulation, or award requires it. See [Reporting on Compliance](/textbook/aud/attestation-and-review-engagements/reporting-on-compliance).
 - **Audits under Government Auditing Standards and single audits.** GAGAS adds requirements to GAAS for audits of governments and recipients of government awards. It covers three kinds of engagements: financial audits, attestation engagements and reviews of financial statements, and performance audits of how well a government program works. A nonfederal entity that expends \$1,000,000 or more of federal awards in a fiscal year beginning on or after October 1, 2024 must have a **single audit** under the Uniform Guidance, which covers both the financial statements and compliance for major federal programs. See [Governmental Auditing](/textbook/aud/attestation-and-review-engagements/governmental-auditing) and [Uniform Guidance for Single Audits](/textbook/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits).
-- **Audits of employee benefit plans subject to ERISA.** These follow AU-C 703. In an ERISA section 103(a)(3)(C) audit, plan management may elect to have the auditor exclude from audit procedures investment information certified by a qualified bank or insurance company, but the auditor still performs specified procedures on that information.
+- **Audits of employee benefit plans subject to ERISA.** These follow specialized AICPA auditing standards for ERISA plans. In an ERISA section 103(a)(3)(C) audit, plan management may elect to have the auditor exclude from audit procedures investment information certified by a qualified bank or insurance company, but the auditor still performs specified procedures on that information.
 
 <MultipleChoice id="MCQ-AUD-00089">
 
 Four entities each engage Honeycomb & Hollow LLP to audit their financial statements for the current year. Which of the following entities is required by law to obtain an integrated audit that includes an opinion on internal control over financial reporting?
 
 - A nonissuer whose bank loan agreement requires audited financial statements
-  > A lender's requirement for audited statements calls for a financial statement audit. A nonissuer has an audit of internal control under AU-C 940 only when it engages its auditor to perform one.
+  > A lender's requirement for audited statements calls for a financial statement audit. A nonissuer has an audit of internal control under GAAS only when it engages its auditor to perform one.
 - An issuer that is a non-accelerated filer
-  > A non-accelerated filer's management assesses internal control under SOX Section 404(a), but Section 404(b), which requires the auditor's opinion, applies to accelerated and large accelerated filers.
-- [o] An issuer that is an accelerated filer
-  > SOX Section 404(b) requires accelerated and large accelerated filers to obtain an auditor's opinion on internal control, performed together with the financial statement audit under AS 2201.
+  > A non-accelerated filer's management assesses internal control under SOX Section 404(a), but Section 404(b), which requires the auditor's opinion, applies to accelerated and large accelerated filers that are not emerging growth companies.
+- [o] An accelerated filer that is not an emerging growth company
+  > SOX Section 404(b) requires accelerated and large accelerated filers, other than emerging growth companies, to obtain an auditor's opinion on internal control, performed together with the financial statement audit under PCAOB standards.
 - A nongovernmental, not-for-profit entity that expends \$1,500,000 of federal awards
   > Expending \$1,000,000 or more of federal awards calls for a single audit, which covers the financial statements and compliance for major federal programs. It is not an integrated audit of internal control over financial reporting.
 
-An integrated audit combines the financial statement audit with an opinion on the effectiveness of internal control over financial reporting. SOX Section 404(b) requires one for accelerated and large accelerated filers, performed under PCAOB AS 2201. A non-accelerated filer reports only management's own assessment under Section 404(a). A nonissuer can engage its auditor for an integrated audit under AU-C 940, and a single audit is a different engagement that adds compliance testing of major federal programs.
+An integrated audit combines the financial statement audit with an opinion on the effectiveness of internal control over financial reporting. SOX Section 404(b) requires one for accelerated and large accelerated filers, other than emerging growth companies, performed under PCAOB standards. A non-accelerated filer (as well as an emerging growth company) reports only management's own assessment under Section 404(a). A nonissuer can engage its auditor for an integrated audit under GAAS, and a single audit is a different engagement that adds compliance testing of major federal programs.
 
 </MultipleChoice>
 
@@ -360,13 +362,13 @@ A qualified bank holds the investments of the Polar Inc. 401(k) plan, which is s
 - The auditor audits it like the plan's other balances
   > Without the election, the auditor would audit the investments like other balances. The election lets the auditor exclude the certified investment information from audit procedures.
 - [o] The auditor performs only specified procedures on it
-  > In an ERISA section 103(a)(3)(C) audit, the certified investment information is excluded from audit procedures, but AU-C 703 still requires the auditor to perform specified procedures on it.
+  > In an ERISA section 103(a)(3)(C) audit, the certified investment information is excluded from audit procedures, but GAAS for ERISA plans still require the auditor to perform specified procedures on it.
 - The auditor performs no procedures, relying on the certification
-  > The election does not remove the auditor's work on the certified information entirely. AU-C 703 still requires specified procedures on it.
+  > The election does not remove the auditor's work on the certified information entirely. GAAS for ERISA plans still require specified procedures on it.
 - The auditor reports on it in a separate compliance audit report
-  > A compliance audit (AU-C 935) is a different engagement, performed when a law, regulation, or the terms of an award require an opinion on compliance. ERISA plan audits follow AU-C 703, and the election changes only the procedures on the certified investment information.
+  > A compliance audit is a different engagement, performed when a law, regulation, or the terms of an award require an opinion on compliance. ERISA plan audits follow specialized GAAS for employee benefit plans, and the election changes only the procedures on the certified investment information.
 
-Audits of employee benefit plans subject to ERISA follow AU-C 703. When plan management elects an ERISA section 103(a)(3)(C) audit, the auditor may exclude from audit procedures the investment information certified by a qualified bank or insurance company, but still performs specified procedures on that information.
+Audits of employee benefit plans subject to ERISA follow specialized AICPA auditing standards. When plan management elects an ERISA section 103(a)(3)(C) audit, the auditor may exclude from audit procedures the investment information certified by a qualified bank or insurance company, but still performs specified procedures on that information.
 
 </MultipleChoice>
 
@@ -379,13 +381,13 @@ Not every engagement is an audit. The table below compares the main alternatives
 | Engagement | Standards | Assurance | What the report says | Independence required? |
 |---|---|---|---|---|
 | **Audit** | GAAS or PCAOB | Reasonable | An opinion: "present fairly, in all material respects" | Yes |
-| **Review of financial statements** | SSARSs (AR-C 90) | Limited | A conclusion: "not aware of any material modifications that should be made" | Yes |
-| **Review of interim financial information** | AU-C 930 (nonissuers); AS 4105 (issuers) | Limited | A conclusion: "not aware of any material modifications that should be made" | Yes |
-| **Compilation** | SSARSs (AR-C 80) | None | States that the accountant did not audit or review the statements and provides no assurance | No, but a lack of independence must be disclosed |
-| **Preparation** | SSARSs (AR-C 70) | None | No report; each page carries a "no assurance is provided" legend | No, and no disclosure is needed |
-| **Examination** | SSAEs (AT-C 205 or 206) | Reasonable | An opinion on the subject matter or an assertion | Yes |
-| **Attestation review** | SSAEs (AT-C 210) | Limited | A conclusion on the subject matter or an assertion | Yes |
-| **Agreed-upon procedures** | SSAEs (AT-C 215) | None | The procedures performed and the findings; users draw their own conclusions | Yes |
+| **Review of financial statements** | SSARSs | Limited | A conclusion: "not aware of any material modifications that should be made" | Yes |
+| **Review of interim financial information** | GAAS (nonissuers); PCAOB standards (issuers) | Limited | A conclusion: "not aware of any material modifications that should be made" | Yes |
+| **Compilation** | SSARSs | None | States that the accountant did not audit or review the statements and provides no assurance | No, but a lack of independence must be disclosed |
+| **Preparation** | SSARSs | None | No report; each page carries a "no assurance is provided" legend | No, and no disclosure is needed |
+| **Examination** | SSAEs | Reasonable | An opinion on the subject matter or an assertion | Yes |
+| **Attestation review** | SSAEs | Limited | A conclusion on the subject matter or an assertion | Yes |
+| **Agreed-upon procedures** | SSAEs | None | The procedures performed and the findings; users draw their own conclusions | Yes |
 
 The eight engagements come down to three levels of assurance:
 
@@ -459,7 +461,7 @@ doc Review report ;; October 28, 2026, on one quarter
 
 A **compilation** goes one step down. The accountant helps management present financial information in the form of financial statements, then reads them to consider whether they are appropriate in form and free from obvious material misstatements. The accountant does not verify the information, and the report says so.
 
-A **preparation** engagement is the most basic service. The accountant prepares the financial statements, issues no report, and places a legend such as "No assurance is provided" on each page. SSARS 27 clarifies that the preparation standard does not apply when financial statements are prepared as part of a consulting engagement whose primary objective is something other than preparing them, a situation common in client advisory services. SSARS 27 becomes eligible for testing January 1, 2027.
+A **preparation** engagement is the most basic service. The accountant prepares the financial statements, issues no report, and places a legend such as "No assurance is provided" on each page. Under current SSARSs, the preparation standard does not apply when financial statements are prepared merely as a by-product of a consulting or client advisory engagement whose primary objective is something other than preparing financial statements.
 
 <Picture name="street-collection" />
 
@@ -475,7 +477,7 @@ stack max=1500000 A charity's revenue and support in one year
 - green 500000 Over $1 million ;; An audit
 ```
 
-**Attestation engagements** apply the same three levels of service to subject matter other than historical financial statements, such as compliance with a contract, the effectiveness of controls, or greenhouse gas emissions. In an **examination**, the practitioner gathers enough evidence to give an opinion. In a **review**, the practitioner gives limited assurance. In an **agreed-upon procedures** engagement, the practitioner performs the specific procedures that the engaging party agreed are appropriate and reports the findings without any opinion or conclusion.
+**Attestation engagements** apply the same three levels of service to subject matter other than historical financial statements, such as compliance with a contract, the effectiveness of controls, or greenhouse gas emissions. In an **examination**, the practitioner gathers enough evidence to give an opinion. Most examinations are **assertion-based**, in which a responsible party measures or evaluates the subject matter against suitable criteria and makes an assertion that the practitioner reports on; in a **direct examination**, the practitioner directly measures or evaluates the underlying subject matter against the criteria and expresses an opinion on the outcome without obtaining a written assertion from the responsible party. In a **review**, the practitioner gives limited assurance. In an **agreed-upon procedures** engagement, the practitioner performs the specific procedures that the engaging party agreed are appropriate and reports the findings without any opinion or conclusion.
 
 **Example:** Grizzly Industries' lender wants to know whether Grizzly's debt-to-equity ratio meets its loan covenant. Grizzly engages its CPA to perform agreed-upon procedures: recalculate the ratio from the financial statements, agree its components to the general ledger, and agree the debt balances to the lender's statements. The report lists each procedure and what the CPA found. It does not say whether the covenant was met; the lender draws that conclusion.
 
@@ -517,7 +519,7 @@ Honeycomb & Hollow LLP, which is independent of Grizzly Industries, a nonissuer,
 - Observation of Grizzly's year-end physical inventory count
   > Observing inventory is an audit procedure. A review does not involve testing the accounting records.
 
-A review of financial statements under AR-C 90 provides limited assurance, mainly through inquiry and analytical procedures, along with written representations from management. The accountant is not required to obtain an understanding of internal control, assess fraud risk, or test the accounting records, so confirmation, tests of controls, and inventory observation are audit procedures. The review report concludes that the accountant is not aware of any material modifications that should be made.
+A review of financial statements under the SSARSs provides limited assurance, mainly through inquiry and analytical procedures, along with written representations from management. The accountant is not required to obtain an understanding of internal control, assess fraud risk, or test the accounting records, so confirmation, tests of controls, and inventory observation are audit procedures. The review report concludes that the accountant is not aware of any material modifications that should be made.
 
 </MultipleChoice>
 
@@ -561,18 +563,18 @@ An audit must be completed in a reasonable time and at a reasonable cost, which 
 
 <MultipleChoice id="MCQ-AUD-00095">
 
-During the audit of Grizzly Industries, a nonissuer, the auditor cannot achieve the objective of one relevant AU-C section. After evaluating the effect, the auditor concludes that the overall objectives of the audit are still achieved and that an unmodified opinion is appropriate. How should the auditor treat the failure to achieve the objective?
+During the audit of Grizzly Industries, a nonissuer, the auditor cannot achieve the objective of one relevant section of GAAS. After evaluating the effect, the auditor concludes that the overall objectives of the audit are still achieved and that an unmodified opinion is appropriate. How should the auditor treat the failure to achieve the objective?
 
 - Leave it out of the documentation, since the opinion is unmodified
   > The documentation requirement does not depend on the opinion. A failure to achieve an objective is a significant finding or issue whatever its effect on the report.
 - [o] Document it as a significant finding or issue
-  > A failure to achieve an objective in a relevant AU-C section is a significant finding or issue that the auditor documents, even when the overall objectives are still achieved.
+  > A failure to achieve an objective in a relevant section of GAAS is a significant finding or issue that the auditor documents, even when the overall objectives are still achieved.
 - Document it as a departure from a presumptively mandatory requirement
   > A departure is a decision not to follow a presumptively mandatory requirement, with alternative procedures that achieve its intent. Failing to achieve a section's objective is a different matter.
 - Describe it in an other-matter paragraph in the auditor's report
   > The auditor's report does not describe unmet objectives. The matter is handled in the audit documentation.
 
-When an objective in a relevant AU-C section cannot be achieved, the auditor evaluates whether this prevents it from achieving the overall objectives of the audit, which would call for a modified opinion or withdrawal. Grizzly's auditor concluded that it does not, so the opinion is unmodified. The failure is still a significant finding or issue that must be documented. It is not a departure from a presumptively mandatory requirement, which involves performing alternative procedures that achieve the requirement's intent.
+When an objective in a relevant section of GAAS cannot be achieved, the auditor evaluates whether this prevents it from achieving the overall objectives of the audit, which would call for a modified opinion or withdrawal. Grizzly's auditor concluded that it does not, so the opinion is unmodified. The failure is still a significant finding or issue that must be documented. It is not a departure from a presumptively mandatory requirement, which involves performing alternative procedures that achieve the requirement's intent.
 
 </MultipleChoice>
 
@@ -621,7 +623,7 @@ Grizzly Industries asks its licensee, Polar Inc., to engage a CPA to perform spe
 - GAAS; an opinion on the royalties as a specific element
   > An audit of a specific element is a different engagement that leads to an opinion. The parties asked for procedures they specified, which is an attestation engagement.
 - [o] SSAEs; the procedures performed and their findings
-  > Agreed-upon procedures engagements follow the SSAEs (AT-C 215). The report lists the procedures and the findings, and the users draw their own conclusions.
+  > Agreed-upon procedures engagements follow the SSAEs. The report lists the procedures and the findings, and the users draw their own conclusions.
 
 Engagements on subject matter other than historical financial statements, such as a royalty calculation, follow the SSAEs, issued by the Auditing Standards Board. In an agreed-upon procedures engagement, the practitioner performs the procedures that the engaging party agreed are appropriate and reports the procedures and findings without an opinion or conclusion. Grizzly, as a user, draws its own conclusion about whether Polar calculated the royalties correctly.
 

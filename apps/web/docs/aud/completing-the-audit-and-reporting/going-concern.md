@@ -7,7 +7,7 @@ description: "Going concern: substantial doubt, the look-ahead period, managemen
 
 <Picture name="aud/12.3/opening" />
 
-Financial statements are normally prepared on the assumption that the entity will keep operating: it will sell its inventory in the ordinary course and pay its debts as they come due, rather than being forced to liquidate. When that assumption is in question, users need to know, and the auditor has to decide whether the doubt is real and whether the financial statements say enough about it. This chapter covers the look-ahead period (where the AICPA and PCAOB differ), the procedures that surface going concern problems, the conditions that raise doubt, the evaluation of management's plans, and the reporting that results. AU-C 570 governs nonissuers and PCAOB AS 2415 governs issuers.
+Financial statements are normally prepared on the assumption that the entity will keep operating: it will sell its inventory in the ordinary course and pay its debts as they come due, rather than being forced to liquidate. When that assumption is in question, users need to know, and the auditor has to decide whether the doubt is real and whether the financial statements say enough about it. This chapter covers the look-ahead period (where AICPA and PCAOB standards differ), the procedures that surface going concern problems, the conditions that raise doubt, the evaluation of management's plans, and the reporting that results. AICPA auditing standards (GAAS) govern nonissuers and PCAOB standards govern issuers.
 
 ---
 
@@ -48,22 +48,22 @@ WeWork, which rents out shared offices, reached this point in 2023. Its [results
 
 </RealExample>
 
-The **auditor** evaluates whether substantial doubt exists and whether the disclosures are adequate. For nonissuers, the auditor considers going concern during risk assessment (including whether management has made a preliminary evaluation), evaluates management's evaluation, and stays alert to new conditions throughout the audit. For issuers, AS 2415 bases the evaluation on the procedures performed for other audit objectives; the auditor does not need to design procedures solely to look for going concern problems. In both cases the auditor is not predicting the future. The auditor is judging whether the evidence available up to the report date points to probable trouble within the look-ahead period.
+The **auditor** evaluates whether substantial doubt exists and whether the disclosures are adequate. For nonissuers, the auditor considers going concern during risk assessment (including whether management has made a preliminary evaluation), evaluates management's evaluation, and stays alert to new conditions throughout the audit. For issuers, PCAOB standards base the evaluation on the procedures performed for other audit objectives; the auditor does not need to design procedures solely to look for going concern problems. In both cases the auditor is not predicting the future. The auditor is judging whether the evidence available up to the report date points to probable trouble within the look-ahead period.
 
 <MultipleChoice id="MCQ-AUD-00831">
 
 Honeycomb & Hollow LLP audits Grizzly Industries, an issuer, under PCAOB standards. Grizzly has been profitable for ten years and has no debt maturing in the next two years. Which of the following statements about the going concern evaluation in this audit is correct?
 
 - [o] The auditor's evaluation rests on procedures performed for other objectives
-  > AS 2415 bases the auditor's evaluation on the procedures performed for other audit objectives. The auditor need not design procedures solely to look for going concern problems.
+  > PCAOB standards base the auditor's evaluation on the procedures performed for other audit objectives. The auditor need not design procedures solely to look for going concern problems.
 - The auditor must design procedures solely to search for going concern problems
-  > AS 2415 does not require such procedures for issuers. The evaluation draws on evidence from procedures performed for other audit objectives.
+  > PCAOB standards do not require such procedures for issuers. The evaluation draws on evidence from procedures performed for other audit objectives.
 - Grizzly's management need not evaluate going concern, since the auditor does
   > ASC 205-40 requires management itself to evaluate whether substantial doubt exists. The auditor evaluates whether substantial doubt exists and whether the disclosures are adequate; it does not replace management's evaluation.
 - Substantial doubt exists if it is reasonably possible Grizzly cannot pay its debts
   > The threshold is probable, not reasonably possible: substantial doubt exists when it is probable that the entity will be unable to meet its obligations as they become due within the look-ahead period.
 
-Under ASC 205-40, management evaluates whether conditions and events, considered in the aggregate, raise substantial doubt, which exists when it is probable that the entity will be unable to meet its obligations as they become due within the look-ahead period. The auditor then evaluates whether substantial doubt exists and whether the disclosures are adequate. For an issuer, AS 2415 bases that evaluation on procedures performed for other audit objectives and does not require procedures designed solely to find going concern problems. For a nonissuer, AU-C 570 has the auditor consider going concern during risk assessment, evaluate management's evaluation, and stay alert throughout the audit.
+Under ASC 205-40, management evaluates whether conditions and events, considered in the aggregate, raise substantial doubt, which exists when it is probable that the entity will be unable to meet its obligations as they become due within the look-ahead period. The auditor then evaluates whether substantial doubt exists and whether the disclosures are adequate. For an issuer, PCAOB standards base that evaluation on procedures performed for other audit objectives and do not require procedures designed solely to find going concern problems. For a nonissuer, AICPA auditing standards (GAAS) have the auditor consider going concern during risk assessment, evaluate management's evaluation, and stay alert throughout the audit.
 
 </MultipleChoice>
 
@@ -115,22 +115,22 @@ The two standard setters look ahead from different starting points.
 
 | Framework or standard | Look-ahead period |
 |---|---|
-| **Nonissuer under U.S. GAAP** (AU-C 570, applying ASC 205-40) | **One year after the date the financial statements are issued** (or available to be issued) |
-| **Issuer** (PCAOB AS 2415) | A reasonable period, **not to exceed one year beyond the date of the financial statements** being audited (the balance sheet date) |
+| **Nonissuer under U.S. GAAP** (AICPA auditing standards, applying ASC 205-40) | **One year after the date the financial statements are issued** (or available to be issued) |
+| **Issuer** (PCAOB standards) | A reasonable period, **not to exceed one year beyond the date of the financial statements** being audited (the balance sheet date) |
 | **Governmental entity** (GASB) | **Twelve months beyond the financial statement date**, plus information already known about conditions shortly after that period |
 
-AU-C 570 looks to the period the financial reporting framework requires. If the framework sets no period, AU-C 570 uses one year after the date the financial statements are issued or available to be issued.
+AICPA auditing standards (GAAS) look to the period the financial reporting framework requires. If the framework sets no period, GAAS uses one year after the date the financial statements are issued or available to be issued.
 
-**Example.** For a December 31, 20X4 year-end with financial statements issued on March 15, 20X5, a nonissuer's evaluation under U.S. GAAP runs through **March 15, 20X6**. An issuer's evaluation under AS 2415 runs through **December 31, 20X5**. (Management of an issuer still applies the GAAP period in its own evaluation and disclosures, and the auditor evaluates whether those disclosures are adequate.)
+**Example.** For a December 31, Year 1 year-end with financial statements issued on March 15, Year 2, a nonissuer's evaluation under U.S. GAAP runs through **March 15, Year 3**. An issuer's evaluation under PCAOB standards runs through **December 31, Year 2**. (Management of an issuer still applies the GAAP period in its own evaluation and disclosures, and the auditor evaluates whether those disclosures are adequate.)
 
 ```drawing
 # One year, but from which day?
-text: A timeline from late 20X4 to early 20X6. A nonissuer's evaluation under AICPA standards and U.S. GAAP runs one year from the issue date, March 15, 20X5, to March 15, 20X6. An issuer's auditor under PCAOB standards looks no further than one year from the balance sheet date, December 31, 20X5. Under the GASB, a government also looks to December 31, 20X5, plus what is already known about shortly after.
+text: A timeline from late Year 1 to early Year 3. A nonissuer's evaluation under AICPA standards and U.S. GAAP runs one year from the issue date, March 15, Year 2, to March 15, Year 3. An issuer's auditor under PCAOB standards looks no further than one year from the balance sheet date, December 31, Year 2. Under the GASB, a government also looks to December 31, Year 2, plus what is already known about shortly after.
 slide: aud/12.3/window
 timeline -1.6..15.8 pad=0 down=88
-- year gray -1.6..0 20X4
-- year gray 0..12 20X5
-- year gray 12..15.8 20X6
+- year gray -1.6..0 Year 1
+- year gray 0..12 Year 2
+- year gray 12..15.8 Year 3
 - -0.01 w=230 December 31 ;; Balance sheet
 - 2.5 w=230 March 15 ;; Issued
 - 11.99 w=230 December 31
@@ -147,13 +147,13 @@ The auditor's report on the December 31, Year 1, financial statements of Grizzly
 - February 28, Year 2
   > This is the report date, when the auditor stops gathering evidence. The look-ahead period reaches up to a year into the future, well past the report date.
 - [o] December 31, Year 2
-  > AS 2415 uses a reasonable period not to exceed one year beyond the date of the financial statements being audited: December 31, Year 1, plus one year.
+  > PCAOB standards use a reasonable period not to exceed one year beyond the date of the financial statements being audited: December 31, Year 1, plus one year.
 - February 28, Year 3
   > This counts one year from the report date. Neither the PCAOB nor the AICPA measures the look-ahead period from the report date.
 - March 10, Year 3
-  > This is one year after the statements are issued, the period ASC 205-40 sets for management and AU-C 570 applies to a nonissuer's auditor. Grizzly is an issuer, so its auditor's evaluation uses the AS 2415 period.
+  > This is one year after the statements are issued, the period ASC 205-40 sets for management and GAAS applies to a nonissuer's auditor. Grizzly is an issuer, so its auditor's evaluation uses the PCAOB period.
 
-The two auditing standards look ahead from different starting points. For a nonissuer under U.S. GAAP, AU-C 570 uses the framework's period, one year after the date the financial statements are issued or available to be issued, which with these dates would run to March 10, Year 3. For an issuer, AS 2415 uses a reasonable period not to exceed one year beyond the date of the financial statements, so Grizzly's auditor looks ahead to December 31, Year 2, at most. Grizzly's management still applies the GAAP period in its own evaluation and disclosures, and the auditor evaluates whether those disclosures are adequate.
+The two auditing standards look ahead from different starting points. For a nonissuer under U.S. GAAP, AICPA auditing standards (GAAS) use the framework's period, one year after the date the financial statements are issued or available to be issued, which with these dates would run to March 10, Year 3. For an issuer, PCAOB standards use a reasonable period not to exceed one year beyond the date of the financial statements, so Grizzly's auditor looks ahead to December 31, Year 2, at most. Grizzly's management still applies the GAAP period in its own evaluation and disclosures, and the auditor evaluates whether those disclosures are adequate.
 
 </MultipleChoice>
 
@@ -170,7 +170,7 @@ Bear City follows GASB standards. The auditor's report on its June 30, Year 1, f
 - December 15, Year 2
   > This is one year after the statements are issued, the period ASC 205-40 sets for nongovernmental entities under U.S. GAAP. A government follows the GASB's period.
 
-AU-C 570 uses the look-ahead period that the applicable financial reporting framework sets. For a nongovernmental entity under U.S. GAAP, that is one year after the date the financial statements are issued or available to be issued; for an issuer's auditor under AS 2415, it is a reasonable period not exceeding one year beyond the balance sheet date. GASB standards use twelve months beyond the financial statement date, plus information currently known about conditions shortly after that period, so Bear City's evaluation looks ahead to June 30, Year 2.
+AICPA auditing standards (GAAS) use the look-ahead period that the applicable financial reporting framework sets. For a nongovernmental entity under U.S. GAAP, that is one year after the date the financial statements are issued or available to be issued; for an issuer's auditor under PCAOB standards, it is a reasonable period not exceeding one year beyond the balance sheet date. GASB standards use twelve months beyond the financial statement date, plus information currently known about conditions shortly after that period, so Bear City's evaluation looks ahead to June 30, Year 2.
 
 </MultipleChoice>
 
@@ -178,7 +178,7 @@ AU-C 570 uses the look-ahead period that the applicable financial reporting fram
 
 <Picture name="aud/12.3/telescope" />
 
-For a nonissuer, the auditor's evaluation covers the same period as management's, the period the framework requires. Sometimes management's own evaluation does not reach that far, often because it looked ahead twelve months from the balance sheet date out of habit, and sometimes management has not evaluated going concern at all. AU-C 570 tells the auditor what to do. If management's evaluation covers less than the required period, the auditor requests that management extend it to the full period. If conditions or events have been identified and management has not yet made an evaluation, the auditor requests that management make one. Either way, the evaluation stays management's: the auditor evaluates it but does not prepare it.
+For a nonissuer, the auditor's evaluation covers the same period as management's, the period the framework requires. Sometimes management's own evaluation does not reach that far, often because it looked ahead twelve months from the balance sheet date out of habit, and sometimes management has not evaluated going concern at all. AICPA auditing standards (GAAS) tell the auditor what to do. If management's evaluation covers less than the required period, the auditor requests that management extend it to the full period. If conditions or events have been identified and management has not yet made an evaluation, the auditor requests that management make one. Either way, the evaluation stays management's: the auditor evaluates it but does not prepare it.
 
 If management is unwilling to make or extend its evaluation when the auditor requests it, the auditor considers the implications for the report. Without management's evaluation, the auditor may be unable to obtain sufficient appropriate evidence about going concern. That is a scope limitation, which leads to a qualified opinion if the possible effects are material but not pervasive, or a disclaimer of opinion if they are pervasive.
 
@@ -191,13 +191,13 @@ Kodiak Partners, a nonissuer, will have its December 31, Year 1, financial state
 - [o] Request that management extend its evaluation through March 15, Year 3
   > For a nonissuer under U.S. GAAP, the evaluation covers one year after the date the statements are available to be issued. When management's evaluation is shorter, the auditor asks management to extend it.
 - Accept it, because it covers one year beyond the balance sheet date
-  > One year beyond the balance sheet date is the AS 2415 limit for an issuer's auditor. Kodiak is a nonissuer, and ASC 205-40 requires one year after the statements are issued or available to be issued.
+  > One year beyond the balance sheet date is the PCAOB limit for an issuer's auditor. Kodiak is a nonissuer, and ASC 205-40 requires one year after the statements are issued or available to be issued.
 - Express a qualified opinion, because the evaluation period is too short
   > A short evaluation period calls first for a request to extend it. The auditor considers the effect on the report only if management is unwilling to make the extension.
 - Extend the evaluation through March 15, Year 3, using the auditor's own forecast
   > The evaluation is management's responsibility. The auditor asks management to extend it rather than preparing it for management.
 
-AU-C 570 has the auditor's evaluation cover the same period as management's, the period the framework requires. Under ASC 205-40, that is one year after the date the financial statements are issued or available to be issued, here March 15, Year 3. Management's evaluation stops at December 31, Year 2, so the auditor requests that management extend it. Only if management is unwilling does the auditor consider the implications for the report.
+AICPA auditing standards (GAAS) have the auditor's evaluation cover the same period as management's, the period the framework requires. Under ASC 205-40, that is one year after the date the financial statements are issued or available to be issued, here March 15, Year 3. Management's evaluation stops at December 31, Year 2, so the auditor requests that management extend it. Only if management is unwilling does the auditor consider the implications for the report.
 
 </MultipleChoice>
 
@@ -290,7 +290,7 @@ Conditions and events that may raise substantial doubt include negative trends (
 
 ## Evaluating Management's Plans {/* #evaluating-managements-plans */}
 
-When conditions raise substantial doubt, the auditor evaluates management's plans to mitigate them. Under ASC 205-40 and AU-C 570, the plans **alleviate** substantial doubt only if it is probable that they will be effectively implemented **and** probable that, once implemented, they will mitigate the conditions within the look-ahead period.
+When conditions raise substantial doubt, the auditor evaluates management's plans to mitigate them. Under ASC 205-40 and AICPA auditing standards (GAAS), the plans **alleviate** substantial doubt only if it is probable that they will be effectively implemented **and** probable that, once implemented, they will mitigate the conditions within the look-ahead period.
 
 | Management's plan | What the auditor examines |
 |---|---|
@@ -384,8 +384,8 @@ Management's plans alleviate substantial doubt only if it is probable that they 
 
 The opinion is **not modified**. The auditor adds language that draws attention to the uncertainty and must use the terms **"substantial doubt"** and **"going concern."** The auditor should not use conditional language, such as saying the entity "may" be unable to continue if financing is not obtained.
 
-- **Nonissuers (AU-C 570):** the report includes a **separate section** with the heading "Substantial Doubt About the Entity's Ability to Continue as a Going Concern" (the AICPA illustration says "Company's" in place of "Entity's"). In the AICPA illustrations it follows the Basis for Opinion section. It refers to the note that describes the conditions and management's plans and states that the opinion is not modified.
-- **Issuers (AS 2415):** the report includes an **explanatory paragraph**, with an appropriate title, immediately following the opinion paragraph. The PCAOB's example says the conditions "raise substantial doubt about its ability to continue as a going concern" and, unlike the AICPA version, has no closing sentence saying the opinion is not modified.
+- **Nonissuers (AICPA auditing standards / GAAS):** the report includes a **separate section** with the heading "Substantial Doubt About the Entity's Ability to Continue as a Going Concern" (the AICPA illustration says "Company's" in place of "Entity's"). In the AICPA illustrations it follows the Basis for Opinion section. It refers to the note that describes the conditions and management's plans and states that the opinion is not modified.
+- **Issuers (PCAOB standards):** the report includes an **explanatory paragraph**, with an appropriate title, immediately following the opinion paragraph. The PCAOB's example says the conditions "raise substantial doubt about its ability to continue as a going concern" and, unlike the AICPA version, has no closing sentence saying the opinion is not modified.
 
 **Example language** for Sloth Security, a nonissuer (adapted from the AICPA illustration):
 
@@ -400,13 +400,13 @@ Sloth Security, a nonissuer, has recurring losses and is in default on a bank lo
 - A qualified opinion, with the doubt described in the basis for opinion
   > Substantial doubt that is adequately disclosed is neither a misstatement nor a scope limitation, so it does not modify the opinion.
 - An unmodified opinion with an emphasis-of-matter paragraph on the doubt
-  > That was the form under earlier AICPA standards. Under the current AU-C 570, substantial doubt is reported in its own section, not in an emphasis-of-matter paragraph.
+  > That was the form under earlier AICPA standards. Under current AICPA auditing standards (GAAS), substantial doubt is reported in its own section, not in an emphasis-of-matter paragraph.
 - [o] An unmodified opinion with a separate section on the substantial doubt
-  > AU-C 570 calls for a section headed "Substantial Doubt About the Entity's Ability to Continue as a Going Concern" that uses both terms, refers to the note, and states that the opinion is not modified.
+  > AICPA auditing standards (GAAS) call for a section headed "Substantial Doubt About the Entity's Ability to Continue as a Going Concern" that uses both terms, refers to the note, and states that the opinion is not modified.
 - An unmodified opinion with a section saying Sloth may be unable to continue
   > The section must not use conditional language such as "may be unable to continue." It states that the conditions raise substantial doubt about the entity's ability to continue as a going concern.
 
-When substantial doubt remains and the disclosure is adequate, the opinion is unmodified, and the nonissuer report adds a separate going concern section. The section must use the terms "substantial doubt" and "going concern," may not use conditional language, refers to the note describing the conditions and management's plans, and states that the opinion is not modified. An issuer's report under AS 2415 uses an explanatory paragraph instead. The opinion changes only if the disclosure is inadequate, the going concern basis is inappropriate, or the auditor cannot obtain enough evidence.
+When substantial doubt remains and the disclosure is adequate, the opinion is unmodified, and the nonissuer report adds a separate going concern section. The section must use the terms "substantial doubt" and "going concern," may not use conditional language, refers to the note describing the conditions and management's plans, and states that the opinion is not modified. An issuer's report under PCAOB standards uses an explanatory paragraph instead. The opinion changes only if the disclosure is inadequate, the going concern basis is inappropriate, or the auditor cannot obtain enough evidence.
 
 </MultipleChoice>
 
@@ -419,7 +419,7 @@ When substantial doubt remains and the disclosure is adequate, the opinion is un
 | Substantial doubt **alleviated** by management's plans | No going concern section or paragraph, but the auditor still evaluates the disclosure GAAP requires about the conditions and the plans, and may add an emphasis-of-matter paragraph about them |
 | Statements use the going concern basis, but the auditor judges that basis **inappropriate** | Adverse opinion |
 | Auditor cannot obtain enough evidence to evaluate going concern | Scope limitation: qualified opinion or disclaimer |
-| Several significant uncertainties together (rare) | The auditor may disclaim an opinion instead of adding a going concern section (both AU-C 570 and AS 2415 allow this) |
+| Several significant uncertainties together (rare) | The auditor may disclaim an opinion instead of adding a going concern section (both AICPA and PCAOB standards allow this) |
 | Liquidation is imminent and the statements use the **liquidation basis** | Going concern language does not apply; the auditor reports on the liquidation basis statements, typically with an emphasis-of-matter paragraph about the basis |
 
 One more rule appears on the exam. If substantial doubt existed last year and has been removed this year, the going concern section in last year's report is **not repeated** when the prior-year statements are presented with the current year's.
@@ -466,6 +466,21 @@ When substantial doubt remains, the opinion depends on the disclosure. If the di
 
 ---
 
+## Summary {/* #summary */}
+
+| Topic | Key point |
+|---|---|
+| **Substantial doubt threshold** | Probable that the entity will be unable to meet its obligations as they come due within the look-ahead period |
+| **Look-ahead period** | Nonissuer (U.S. GAAP / GAAS): one year after statements are issued or available to be issued; Issuer auditor (PCAOB): up to one year beyond the balance sheet date; Government (GASB): twelve months beyond the financial statement date plus known conditions shortly after |
+| **Procedures** | Drawn largely from work already performed: analytical procedures, debt agreement review, subsequent events review, board minutes, legal inquiry, and confirming financial support |
+| **Management's plans** | Alleviate doubt only if it is probable both that the plans will be effectively implemented and that they will mitigate the conditions within the look-ahead period |
+| **Owner or parent support** | Requires evidence of both **intent** (written commitment) and **ability** (supporter's financial resources) |
+| **Disclosures (ASC 205-40)** | Required whenever conditions raise substantial doubt; if doubt remains, notes must also state that substantial doubt exists |
+| **Reporting: doubt remains, disclosure adequate** | Unmodified opinion plus a separate going concern section (nonissuer) or explanatory paragraph following the opinion (issuer); must use "substantial doubt" and "going concern" without conditional language |
+| **Reporting: other outcomes** | Inadequate disclosure leads to qualified or adverse opinion; inappropriate going concern basis leads to adverse opinion; scope limitation leads to qualified opinion or disclaimer; removed prior-year doubt is not repeated in comparative reports |
+
+---
+
 ## Review Questions {/* #review-questions */}
 
 These questions review the whole chapter. Some combine rules from more than one section.
@@ -494,7 +509,7 @@ Sloth Security, a nonissuer, will have its December 31, Year 1, financial statem
 - [o] No, because the new maturity falls within the look-ahead period
   > For a nonissuer under U.S. GAAP, the look-ahead period runs to March 15, Year 3, one year after the statements are available to be issued. A maturity of January 31, Year 3, that Sloth cannot meet falls inside it.
 - Yes, because the new maturity is more than one year after the balance sheet date
-  > One year beyond the balance sheet date is the AS 2415 limit for an issuer's auditor. Sloth is a nonissuer, so the period runs one year after the statements are available to be issued.
+  > One year beyond the balance sheet date is the PCAOB limit for an issuer's auditor. Sloth is a nonissuer, so the period runs one year after the statements are available to be issued.
 - Yes, because the lender has signed the extension and Sloth meets its conditions
   > The signed agreement makes it probable that the plan will be implemented, but the plan must also mitigate the conditions within the look-ahead period. It does not.
 - No, because a debt extension can never alleviate substantial doubt
@@ -543,14 +558,14 @@ When management's plans alleviate substantial doubt, the report includes no goin
 After Grizzly Industries, an issuer, defaulted on its senior notes, its auditor concludes that substantial doubt about its ability to continue as a going concern remains. Grizzly's disclosure is adequate. How should the auditor's report address the substantial doubt?
 
 - [o] In an explanatory paragraph immediately following the opinion paragraph
-  > AS 2415 calls for an explanatory paragraph, with an appropriate title, immediately following the opinion paragraph, using the terms "substantial doubt" and "going concern."
+  > PCAOB standards call for an explanatory paragraph, with an appropriate title, immediately following the opinion paragraph, using the terms "substantial doubt" and "going concern."
 - In a section after the basis for opinion, stating the opinion is not modified
-  > That is the AICPA form under AU-C 570 for a nonissuer. The PCAOB's explanatory paragraph follows the opinion paragraph and has no sentence saying the opinion is not modified.
+  > That is the AICPA form under GAAS for a nonissuer. The PCAOB's explanatory paragraph follows the opinion paragraph and has no sentence saying the opinion is not modified.
 - In a qualified opinion paragraph that describes the default
   > Substantial doubt that is adequately disclosed is neither a misstatement nor a scope limitation, so it does not modify the opinion.
 - In a critical audit matter section, in place of any explanatory paragraph
   > Communicating a critical audit matter never substitutes for required explanatory language. The going concern paragraph is required regardless.
 
-For an issuer, AS 2415 requires an explanatory paragraph, with an appropriate title, immediately following the opinion paragraph. It uses the terms "substantial doubt" and "going concern," avoids conditional language, and, unlike the AICPA version, has no closing sentence saying that the opinion is not modified. Adequately disclosed substantial doubt does not modify the opinion, and a critical audit matter never takes the place of required explanatory language.
+For an issuer, PCAOB standards require an explanatory paragraph, with an appropriate title, immediately following the opinion paragraph. It uses the terms "substantial doubt" and "going concern," avoids conditional language, and, unlike the AICPA version, has no closing sentence saying that the opinion is not modified. Adequately disclosed substantial doubt does not modify the opinion, and a critical audit matter never takes the place of required explanatory language.
 
 </MultipleChoice>

@@ -167,15 +167,15 @@ list numbers
 - @s1 We describe the work and the fee // __@s1+0.9 in writing__
 - @s2 We talk about __@s2+1.6 our independence__
 - @s3 We __@s3+0.3 write down__ what was said
-text @ic The same for work on its __@ic+0.8 internal control__
+text @ic For __@ic+0.8 internal control__ work: written scope // and independence discussion, without a fee structure
 --- @nt
 # The PCAOB bans __@nt+0.7=yellow two kinds of tax work__
 cards h=250
-- @t1 ![tax-shelter] An __@t1+0.6=yellow aggressive__ tax plan, // or a __@t1b=yellow confidential__ one ;; For the company
+- @t1 ![tax-shelter] A __@t1+0.6=yellow listed__, aggressive, // or __@t1b=yellow confidential__ tax plan ;; For the company
 - @t2 ![shoebox] Tax work for the people // who __@t2+1.4=yellow oversee the numbers__ ;; For themselves
 ```
 
-Is [ti1] tax work allowed, then? Look at two companies [a0] that {EY|E Y} audits. [a1] For fiscal 2025, Apple paid it $4.5 million for tax work. [a2] Walmart paid nothing. [a3] Both are fine, as long as the committee says yes first. [st] And before the committee decides, the PCAOB wants [ti2] three steps from us. [s1] We describe the work in writing, and what we'd charge for it. [s2] We talk with the committee about what it could do to our independence. [s3] And we write down what was said. [ic] The same goes for other work on the company's internal control. [nt] But the PCAOB bans two kinds of tax work. [t1] One is an aggressive tax plan: it's made to avoid tax, and it isn't likely to be allowed. [t1b] A confidential one is banned, too, where the client has to keep the plan secret. [t2] The other is personal tax work for the people who oversee the numbers. We'll come back to them.
+Is [ti1] tax work allowed, then? Look at two companies [a0] that {EY|E Y} audits. [a1] For fiscal 2025, Apple paid it $4.5 million for tax work. [a2] Walmart paid nothing. [a3] Both are fine, as long as the committee says yes first. [st] And before the committee decides, the PCAOB wants [ti2] three steps from us. [s1] We describe the work in writing, and what we'd charge for it. [s2] We talk with the committee about what it could do to our independence. [s3] And we write down what was said. [ic] For nonaudit work on the company's internal control, we describe the scope in writing, discuss the potential effects on our independence, and document that discussion, though the rule does not require a written fee structure. [nt] But the PCAOB bans two kinds of tax work. [t1] One is a listed transaction that the IRS flags as tax avoidance, or another aggressive tax plan made to avoid tax that isn't at least more likely than not to be allowed. [t1b] A confidential one is banned, too, where the client has to keep the plan secret. [t2] The other is personal tax work for the people who oversee the numbers. We'll come back to them.
 
 ## How the committee says yes (committee)
 
@@ -284,6 +284,15 @@ list numbers
 - @v1 List __@v1+0.4 every relationship__ that // could affect our independence
 - @v2 __@v2+0.3 Talk about it__, and keep a record
 - @v3 Say in writing that __@v3+0.8 we're independent__
+--- @ei
+# PCAOB integrity and objectivity: __@ei+0.8* EI 1000__
+[left 38]
+image pcaob-board 1:1 w=460
+[right]
+big @ei1 Covers registered firms and // __@ei1+1.0 their associated persons__
+list
+- (x@ei2) @ei2 No __@ei2+0.4=yellow* knowing or reckless__ // misrepresentation of facts
+- (x@ei3) @ei3 No __@ei3+0.4=yellow omitting material facts__ // or subordinating judgment
 --- @cm
 # Private and public, __@ti2 side by side__
 table | Grizzly Inc., private | Grizzly Inc., public
@@ -293,7 +302,7 @@ table | Grizzly Inc., private | Grizzly Inc., public
 - @z4 A yearly letter | __@z4b Not required__ | __@z4c* Required__
 ```
 
-The PCAOB wants one more thing, that a private client doesn't need. [v0] Before we accept the audit of a public company, and [ti1] at least once a year after that, we write to its audit committee. [v1] We list every relationship that could affect our independence. [v2] We talk about it with the committee, and we keep a record. [v3] And every year, we say in writing that we're independent. [cm] So here's Grizzly before and after, [ti2] side by side. [z1] It had one set of rules, and now it has three. [z2] Could we keep its books? [z2b] Yes, if management made the decisions. [z2c] Now, never. [z3] Its tax return? [z3b] Yes, the same way. [z3c] Now, the committee has to say yes first. [z4] And the yearly letter? [z4b] It wasn't required, [z4c] and now it is.
+The PCAOB wants one more thing that private clients don't need. [v0] Before accepting a public audit, and [ti1] every year after, we write to the audit committee. [v1] We list every relationship affecting independence, [v2] discuss it and keep a record, [v3] and confirm our independence in writing. [ei] Under PCAOB {EI|E I} 1000, [ei1] registered firms and associated persons must act with integrity and objectivity: [ei2] never knowingly or recklessly misrepresenting facts, [ei3] omitting material facts, or subordinating judgment. [cm] Here is Grizzly before and after, [ti2] side by side. [z1] One set of rules becomes three. [z2] Keeping its books? [z2b] Yes, if management decides; [z2c] now, never. [z3] Its tax return? [z3b] Yes before; [z3c] now only with preapproval. [z4] The yearly letter? [z4b] Not required before, [z4c] now required.
 
 ## Before you go (recap)
 

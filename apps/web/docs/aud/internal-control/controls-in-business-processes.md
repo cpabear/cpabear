@@ -7,7 +7,7 @@ description: "Controls in business processes: automated and manual controls over
 
 <Picture name="plan" />
 
-Once the auditor has traced a significant process and listed what could go wrong at each step, the next question is what stops it. [Business Processes and Walkthroughs](./business-processes-and-walkthroughs.md) covers the first half of that work: identifying the significant processes and data flows, documenting them, walking a transaction through, and asking what could go wrong (WCGW) at each step. This page finds the transaction-level controls that address each of them, process by process: cash receipts, payroll, inventory and production, and property and equipment. [Risk and Control Matrices](./risk-and-control-matrices.md) then organizes risks and controls in one table, and decides whether each control is effectively designed and placed in operation.
+Once the auditor has traced a significant process and listed what could go wrong at each step, the next question is what stops it. [Business Processes and Walkthroughs](./business-processes-and-walkthroughs.md) covers the first half of that work: identifying the significant processes and data flows, documenting them, walking a transaction through, and asking what could go wrong (WCGW) at each step. After a brief refresher on how automated and manual controls fit into a transaction flow, this chapter walks through four major business cycles in detail: **cash receipts**, **payroll**, **inventory and production**, and **property and equipment** (while order-to-cash is worked out in full in [Risk and Control Matrices](./risk-and-control-matrices.md), and purchasing risks are introduced in [Business Processes and Walkthroughs](./business-processes-and-walkthroughs.md)).
 
 The 2027 AUD blueprint tests this in Area II, Group C, Topic 3, "Business processes and the design of internal controls, including the IT environment":
 
@@ -18,21 +18,9 @@ The 2027 AUD blueprint tests this in Area II, Group C, Topic 3, "Business proces
 
 ## Automated and Manual Controls in the Flow {/* #automated-and-manual-controls-in-the-flow */}
 
-With the WCGWs listed, the auditor looks for the control that addresses each one. The blueprint names five kinds of transaction-level controls, the same ones described in [COSO Framework](./coso-framework.md#control-activities). The examples are from the purchasing process of Grizzly Inc., whose risks are listed in [What Could Go Wrong](./business-processes-and-walkthroughs.md#what-could-go-wrong):
+With the WCGWs listed, the auditor looks for the control that addresses each one. The blueprint groups transaction-level controls into the same five types covered in [COSO Framework](./coso-framework.md#control-activities): **authorizations and approvals**, **verifications**, **reconciliations**, **physical or logical controls**, and **segregation of duties**, split between **preventive** controls (stopping an error before it is recorded) and **detective** controls (finding it afterward in time to correct it). In Grizzly Inc.'s purchasing process ([What Could Go Wrong](./business-processes-and-walkthroughs.md#what-could-go-wrong)), preventive controls such as budget-holder approvals, automated three-way matching, duplicate-invoice checks, restricted vendor-master access, and separated buyer/receiver/payables roles work alongside detective controls such as monthly reconciliations of vendor statements and the payables subledger to the general ledger.
 
-| Control type | Example in Grizzly's purchasing | Usually |
-|---|---|---|
-| **Authorization and approval** | The ERP issues no purchase order until the budget holder approves the requisition | Preventive |
-| **Verification** | The three-way match; edit checks that reject unknown vendors and duplicate invoice numbers | Preventive |
-| **Reconciliation** | Monthly reconciliation of the payables subledger to the general ledger and of vendor statements to the subledger | Detective |
-| **Physical or logical** | A locked receiving area; ERP roles that let only the vendor master team add vendors | Preventive |
-| **Segregation of duties** | Buyers cannot receive goods or add vendors; AP clerks cannot release payments | Preventive |
-
-**Preventive** controls stop an error before it is recorded; **detective** controls find it afterward, in time to correct it. A sound process has both.
-
-An **automated control**, such as the three-way match, works the same way every time, so seeing it work once shows how it works, provided nobody can change its program or configuration or get around it. That proviso is the job of the general IT controls over access and program changes, so an automated control is never more reliable than the ITGCs behind it ([Information Technology Controls](./information-technology-controls.md#general-it-controls-and-application-controls)). Settings matter too: a match that accepts price differences of up to 10% is far less precise than one set at 2%.
-
-A **manual control**, such as a reconciliation or a review, depends on a person doing it on time, with the competence and authority to act. Many manual controls are **IT-dependent**: the reviewer works from a system report, so the control is only as good as the report. The auditor needs evidence that the report is complete and accurate, for example by testing its logic and parameters and agreeing its totals to the ledger. A manager who carefully reviews an aging report that leaves out a tenth of the customers controls nothing about that tenth.
+Whether a control is automated or manual determines what else the auditor must test (see [Information Technology Controls](./information-technology-controls.md#automated-and-manual-controls)). An **automated control** (an IT application control such as a three-way match) performs consistently every time, so one test can cover the period only if effective ITGCs protect its program and settings, and its configuration (for example, a 2% versus 10% price tolerance) is precise enough for the risk. A **manual control** depends on a competent, independent person performing it on time, and many manual controls are **IT-dependent manual controls** that rely on system-generated reports (IPE): the review is only as good as the report, so the auditor also needs evidence that the report is complete and accurate (for example, by testing its logic and parameters, agreeing totals to the ledger, and testing the ITGCs behind it).
 
 <MultipleChoice id="MCQ-AUD-00387">
 
@@ -163,7 +151,7 @@ Cash is the asset most easily stolen, so the cash receipts process separates cus
 
 #### What Each Cash Control Stops {/* #what-each-cash-control-stops */}
 
-Three papers follow a payment. The **remittance advice** is the part of the invoice that the customer sends back with the check, so it names the customer and what is being paid. The **remittance list** is the company's own first record of what arrived. The **validated deposit slip** is stamped by the bank, so it shows what the bank received, rather than what somebody says was taken there. The stamp on the check does a job too. Under the Uniform Commercial Code (UCC 3-206), the bank that first takes a check endorsed "for deposit only" has to use the money as the endorsement says or answer for it, so the check is hard for a thief to cash.
+Three papers follow a payment. The **remittance advice** is the part of the invoice that the customer sends back with the check, so it names the customer and what is being paid. The **remittance list** is the company's own first record of what arrived. The **validated deposit slip** is stamped by the bank, so it shows what the bank received, rather than what somebody says was taken there. The stamp on the check does a job too. Restrictive endorsement rules under commercial law require the bank that first takes a check endorsed "for deposit only" to apply the money as the endorsement says or answer for it, so the check is hard for a thief to cash.
 
 Set beside what could go wrong, each control has a job of its own:
 

@@ -243,14 +243,14 @@ buckets h=190
 - @i5 ![calendar] Public client ;; __@i5+3.0=yellow The start of the audit__
   - @i5b Or the client __@i5b+0.4* commits to a plan__
 --- @c10
-# Case 10: __@c10+0.6 Two gifts__ from the CFO
+# Case 10: __@c10+0.6 A watch and a ball game__
 cards h=230
-- @g1 ![gift-watch] A $900 watch, for Ines ;; Has to be // __@g3* clearly insignificant__ ;; __@g3b=yellow* Not independent__
-- @g2 ![stadium-seats] A ball game, with Nora ;; Has to be // __@g4* reasonable__ ;; __@g4b* Fine__
+- @g1 ![gift-watch] A $900 watch, for Ines ;; Gift: has to be // __@g3* clearly insignificant__ ;; __@g3b=yellow* Not independent__
+- @g2 ![stadium-seats] A ball game with the CFO, for Nora ;; Entertainment: has to be // __@g4* reasonable__ ;; __@g4b* Fine__
 text @g5 The SEC names no amount: it looks at __@g5+1.6 what it is, and how often__
 ```
 
-[c9] Case nine. The client owes us $60,000, [i1] for tax work that we did in June. [i2] The audit starts in October, [i3] and we'll sign the report in February. [iq] When does the bill have to be paid? [i4] For a private client, we look at the date of the report. [i4b] The bill is about eight months old by then. [i4c] That's under a year, so we weigh the threat. [i5] For a public client, the SEC's staff says that it should generally be paid before the audit starts, [i5b] or the client commits to a plan. [c10] Case ten. The {CFO|C F O} gives us two gifts. [g1] For Ines, it's a $900 watch. [g2] For Nora, it's a ball game, in ordinary seats. Is it small, or is it normal? [g3] A gift has to be clearly insignificant. The watch isn't, so [g3b] we aren't independent. [g4] A game only has to be reasonable, and one game is. [g4b] That's fine. [g5] For a public client, the SEC doesn't name an amount. It looks at what it is, and how often it happens.
+[c9] Case nine. The client owes us $60,000, [i1] for tax work that we did in June. [i2] The audit starts in October, [i3] and we'll sign the report in February. [iq] When does the bill have to be paid? [i4] For a private client, we look at the date of the report. [i4b] The bill is about eight months old by then. [i4c] That's under a year, so we weigh the threat. [i5] For a public client, the SEC's staff says that it should generally be paid before the audit starts, [i5b] or the client commits to a plan. [c10] Case ten. A watch and a ball game from the {CFO|C F O}. [g1] For Ines, the {CFO|C F O} gives a $900 watch. [g2] For Nora, the {CFO|C F O} takes her to a ball game, in ordinary seats. One is a gift, and one is entertainment. [g3] A gift has to be clearly insignificant. The watch isn't, so [g3b] we aren't independent. [g4] Entertainment attended with the client only has to be reasonable, and one game with the {CFO|C F O} is. [g4b] That's fine. [g5] For a public client, the SEC doesn't name an amount. It looks at what it is, and how often it happens.
 
 ## A tax return, and a lawsuit (last)
 

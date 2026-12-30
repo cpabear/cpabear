@@ -89,7 +89,7 @@ text @s1 Not tested, so control risk is __@s1b* at the maximum__
 cards h=250
 - @m1 ![handshake] You plan // __@m1+0.6 to rely on it__ ;; and do less other work
 - @m2 ![servers] Other tests // __@m2+0.4 cannot do it alone__ ;; highly automated, // with little on paper
-- @m3 ![shareholders] An __@m3+0.4 integrated audit__ // of a public company ;; AS 2201, // the PCAOB's rule
+- @m3 ![shareholders] An __@m3+0.4 integrated audit__ // of a public company ;; Under the // PCAOB's rules
 text @we We want to rely on Robin, so __@we2 we test__
 ```
 

@@ -183,16 +183,16 @@ Now remember Harford County. What if Moon Bear's time clocks [ti1] stop in Decem
 ## Is a question ever enough? (asking)
 
 ```screen
-# For a public company, __@ti1 maybe__
+# In an integrated audit, __@ti1 maybe__
 [left 38]
 image shareholders 1:1 w=520
 [right]
 big To roll a test forward
 list plain
-- @p0 Moon Bear, by the AICPA's rules: // __@p0+1.2=yellow never by itself__
+- @p0 In a financial statement audit alone: // __@p0+1.2=yellow never by itself__
 - @p1 In an integrated audit, if the control // probably still works: "inquiry alone // __@p1b=line might be sufficient__"
 - @p2 __@p2b=yellow Never__ for the test in October
-small @p1 PCAOB, AS 2201
+small @p1 PCAOB standards (and AICPA rules for integrated audits)
 --- @two
 # When __@ti2 could it be enough__?
 table | Maybe | Not likely
@@ -203,7 +203,7 @@ table | Maybe | Not likely
 small @w1 PCAOB, Staff Audit Practice Alert No. 11, October 24, 2013
 ```
 
-So is it ever enough just to ask? [p0] For Moon Bear, no. The AICPA's rules want more than that. For a public company, [ti1] maybe. [p1] In an integrated audit, the PCAOB says that when there's little risk that the control has stopped working, inquiry alone [p1b] might be sufficient to roll a test forward. [p2] That's only for the months after the test, and [p2b] never for the test itself. [two] So when [ti2] could it be enough? [w1] When the control has a low risk, [w1b] and not a higher one. [w2] When October's test gave us nearly everything we need, [w2b] with no exceptions. [w3] When only a short time is left, [w3b] and not a big part of the year. [w4] And when nothing important has changed. [w4b] Two new managers would be a reason to do more.
+So is it ever enough just to ask? [p0] In a financial statement audit alone, like Moon Bear's, no. The AICPA's rules want more than that. [p1] In an integrated audit, such as for a public company, [ti1] maybe: the PCAOB says that when there's little risk that the control has stopped working, inquiry alone [p1b] might be sufficient to roll a test forward. [p2] That's only for the months after the test, and [p2b] never for the test itself. [two] So when [ti2] could it be enough? [w1] When the control has a low risk, [w1b] and not a higher one. [w2] When October's test gave us nearly everything we need, [w2b] with no exceptions. [w3] When only a short time is left, [w3b] and not a big part of the year. [w4] And when nothing important has changed. [w4b] Two new managers would be a reason to do more.
 
 ## Can last year's test count? (old)
 
@@ -302,7 +302,7 @@ image two-kinds 1:1 w=490
 list plain
 - @n1 For __@n1+0.2 every control__ that we rely on
 - @n2 What we knew before can only // change __@n2+0.6 how much we do__
-text @n3 So the three-year plan is // __@n3+0.6=yellow for private companies__
+text @n3 So the three-year plan is for // __@n3+0.6=yellow private financial statement audits alone__
 --- @srp
 # And don't be __@ti2=yellow easy to predict__
 [left 40]
@@ -313,10 +313,10 @@ list plain
 - @j1 Come in __@j1+0.2 a different month__
 - @j2 Test __@j2+0.2 more, or fewer__
 - @j3 Mix the tests __@j3+0.3 in another way__
-small @j1 AS 2201, for an integrated audit
+small @j1 PCAOB standards, for an integrated audit
 ```
 
-If Moon Bear were a public company, that plan wouldn't work. The PCAOB wants evidence [ti1] every year, [n1] for every control that you rely on. [n2] What you learned before can only change how much you do. [n3] So a plan like this one is for private companies. [srp] And in an integrated audit, you shouldn't be [ti2] easy to predict. If you always come in the first week of October, everybody knows when to be careful. [j1] So come in a different month, [j2] test more or fewer items, [j3] or mix your tests in another way.
+If Moon Bear were a public company, or had an integrated audit of internal control, that plan wouldn't work. The PCAOB wants evidence [ti1] every year, [n1] for every control that you rely on. [n2] What you learned before can only change how much you do. [n3] So a three-year plan like this one is for a private company's financial statement audit alone. [srp] And in an integrated audit, you shouldn't be [ti2] easy to predict. If you always come in the first week of October, everybody knows when to be careful. [j1] So come in a different month, [j2] test more or fewer items, [j3] or mix your tests in another way.
 
 ## Recap (recap)
 

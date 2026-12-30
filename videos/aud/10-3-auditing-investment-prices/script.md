@@ -73,11 +73,13 @@ small @md SEC Office of Inspector General, Report OIG-509, August 31, 2009
 
 ```screen
 # Now ask __@ti1 where the price comes from__
-stairs
-- @s1 Is this same thing quoted // in an active market? | Yes > Level 1
-- @s2 Are the inputs something // that you can observe? | Yes > Level 2
-- @s3 (end) Level 3
-- @s4 (note) Unobservable // inputs
+[left 38]
+image investment-fair-value-tiers 4:3 w=500
+[right]
+list plain
+- @s1 Level 1 ;; Quoted prices for the identical // item in an active market
+- @s2 Level 2 ;; Observable inputs other than // Level 1 quoted prices
+- @s3 Level 3 ;; @s4 Unobservable inputs // (management's own model)
 --- @sort
 # Polar Inc. has __@ti2 one of each__
 cards h=250
@@ -258,7 +260,7 @@ list numbers
 - @z1 Test __@z1b how management did it__
 - @z2 Make __@z2b your own estimate__, and compare
 - @z3 Wait, and see __@z3b* what happens after year-end__
-small @z4 AU-C 540 for a private company, and the PCAOB's AS 2501 for a public one
+small @z4 AICPA auditing standards (GAAS) for a private company, and PCAOB standards for a public one
 --- @jan
 # A sale in January __@ti2 tells you something__
 [left 38]
@@ -284,9 +286,10 @@ table What the notes must show | <Level 1 | <Level 2 | <Level 3
 - @f1 The level | <Yes | <Yes | <Yes
 - @f2 How it was valued, and from what | < | <__@f2b Yes__ | <__@f2c Yes__
 - @f3 What changed during the year | < | < | <__@f3b* Yes__
+small @f4 Public business entities: full Level 3 reconciliation. Others: purchases, issues, and transfers in or out.
 ```
 
-So far, we've used the first of [ti1] three ways to test an estimate. [z1] You test [z1b] how management did it. [z2] You can also make [z2b] your own estimate, and compare. [z3] And you can wait, and see [z3b] what happens after year-end. [z4] It's the same three for a private company and for a public one. [jan] So let's wait. [y1] In January, a farm a lot like Fern is sold, and the price [y1b] fits a rate of 12.5%. That [ti2] tells you something about December, because it's what buyers were really paying. [y2] The books say $2,000,000. [y3] The evidence says $1,600,000. [y4] So you ask Polar to correct [y4b] $400,000. [feb] Then in February, the whole market falls. Is December's price wrong now? [ti3] No. [o1] That came later, so it doesn't change [o1b] December's price. [o2] If it's big enough, Polar may have to add [o2b] a disclosure. [o3] But you judge what it was worth on that day, and you don't have to [o3b] predict what comes next. [notes] Last, [ti4] read the notes. [f1] They give the level of each class of investments. [f2] For [f2b] levels 2 [f2c] and 3, they say how it was valued, and from what. [f3] And for [f3b] level 3, they show what changed during the year.
+So far, we've used the first of [ti1] three ways to test an estimate. [z1] You test [z1b] how management did it. [z2] You can also make [z2b] your own estimate, and compare. [z3] And you can wait, and see [z3b] what happens after year-end. [z4] It's the same three for a private company and for a public one. [jan] So let's wait. [y1] In January, a farm a lot like Fern is sold, and the price [y1b] fits a rate of 12.5%. That [ti2] tells you something about December, because it's what buyers were really paying. [y2] The books say $2,000,000. [y3] The evidence says $1,600,000. [y4] So you ask Polar to correct [y4b] $400,000. [feb] Then in February, the whole market falls. Is December's price wrong now? [ti3] No. [o1] That came later, so it doesn't change [o1b] December's price. [o2] If it's big enough, Polar may have to add [o2b] a disclosure. [o3] But you judge what it was worth on that day, and you don't have to [o3b] predict what comes next. [notes] Last, [ti4] read the notes. [f1] They give the level of each class of investments. [f2] For [f2b] levels 2 [f2c] and 3, they say how it was valued, and from what. [f3] And for [f3b] level 3, they show what changed during the year. [f4] Public business entities give a full opening-to-closing reconciliation, while other entities disclose purchases, issues, and transfers into and out of level 3.
 
 ## Match the work to the price (recap)
 

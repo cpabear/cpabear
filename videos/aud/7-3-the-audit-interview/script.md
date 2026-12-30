@@ -36,7 +36,7 @@ logo ey
 image cracked-record 1:1 w=450
 [right]
 text @q1 "I do not mean to sound like // a broken record, but // __@q2=line I am not following this__"
-small @q1 SEC, order against Ernst & Young, October 18, 2016
+small @q1 SEC, order against Ernst & Young, October 18, 2016 (settled without admitting or denying)
 --- @ask
 # They asked, and they __@ti4=yellow stopped there__
 logo ey
@@ -45,9 +45,10 @@ list
 - (!@a2) @a2 The company's answer __@a2b=yellow was misleading__
 - (x@a3) @a3 They accepted that "__@a3b=line without any corroborating documents__"
 eq @pay EY paid about [g:__@pay2 $11.8 million__] in 2016
+small @pay Settled with the SEC without admitting or denying the findings
 ```
 
-One of the ways that auditors get evidence is [ti1] by asking people questions. [inq] It's called inquiry, and [all] you'll use it [all2] all through an audit. But by itself, an answer is [no] [no2] rarely enough evidence. [ey] {EY|E Y} was the auditor of [w1] Weatherford, an oil services company. [w2] Every year [w2b] from 2007 to 2010, after [ti2] the books were closed, the company made one more entry. It cut its income tax expense by $100 million or more. [w3] And the SEC found that [w3b] nothing supported it. [rev] Somebody at {EY|E Y} [ti3] noticed. They were checking those taxes, and wrote to the company, quote, [q1] "I do not mean to sound like a broken record, but [q2] I am not following this." [ask] So [a1] the auditors [a1b] asked. [a2] And the company explained it, but the SEC found that the explanation [a2b] was misleading. Still, the auditors accepted it, quote, [a3] [a3b] "without any corroborating documents." So they asked, and [ti4] they stopped there. [pay] In 2016, {EY|E Y} paid about [pay2] $11.8 million. [title] In this video, you'll do an interview of your own. We'll see [who] who to ask, [how] how to ask, and [talk] what to listen for. Then somebody says one thing that doesn't fit, so we'll see [next] what to ask next, [worth] what an answer is worth, [control] and if asking can test a control. We'll see [clash] what to do when your evidence doesn't agree. And at the end, you'll have [check] a way to check any answer.
+One of the ways that auditors get evidence is [ti1] by asking people questions. [inq] It's called inquiry, and [all] you'll use it [all2] all through an audit. But by itself, an answer is [no] [no2] rarely enough evidence. [ey] {EY|E Y} was the auditor of [w1] Weatherford, an oil services company. [w2] Every year [w2b] from 2007 to 2010, after [ti2] the books were closed, the company made one more entry. It cut its income tax expense by $100 million or more. [w3] And the SEC found that [w3b] nothing supported it. [rev] Somebody at {EY|E Y} [ti3] noticed. They were checking those taxes, and wrote to the company, quote, [q1] "I do not mean to sound like a broken record, but [q2] I am not following this." [ask] So [a1] the auditors [a1b] asked. [a2] And the company explained it, but the SEC found that the explanation [a2b] was misleading. Still, the auditors accepted it, quote, [a3] [a3b] "without any corroborating documents." So they asked, and [ti4] they stopped there. [pay] In 2016, {EY|E Y} paid about [pay2] $11.8 million, settling without admitting or denying the findings. [title] In this video, you'll do an interview of your own. We'll see [who] who to ask, [how] how to ask, and [talk] what to listen for. Then somebody says one thing that doesn't fit, so we'll see [next] what to ask next, [worth] what an answer is worth, [control] and if asking can test a control. We'll see [clash] what to do when your evidence doesn't agree. And at the end, you'll have [check] a way to check any answer.
 
 ## Who should you ask? (who)
 
@@ -231,11 +232,11 @@ list
 # Is it rarely enough, or __@ti2 never enough__?
 table What you want to know | Is asking enough?
 - @o1 If an amount is right | __@o1b Rarely__
-- @o2 If a control works | __@o2b=yellow* Never__
+- @o2 If a control operated effectively | __@o2b=yellow* Never alone__
 text @o3 With a control, you ask, and you also __@o3b watch it__, // __@o3c look at what it left__, or __@o3d do it again yourself__
 ```
 
-There's one place where the rule is even stricter. [ct] Say that Grizzly has a control: it stops an order when a customer [ct2] owes it more than a limit. You want to know if that works, so [p1] you ask the clerk, who says, [ti1] "We always check the limit." [p2] And you ask [p2b] a second clerk, who says the same. That's still only asking. [p3] So you pick some orders that were over the limit, and [p3b] see if they were stopped. [nv] Here's how to keep it straight. [o1] To show that an amount is right, inquiry alone is [o1b] rarely enough. [o2] To show that a control works, it's [ti2] [o2b] never enough. [o3] You ask, and you also [o3b] watch the control, [o3c] look at what it left behind, or, best of all, [o3d] do it again yourself.
+There's one place where the rule is even stricter. [ct] Say that Grizzly has a control: it stops an order when a customer [ct2] owes it more than a limit. You want to know if that works, so [p1] you ask the clerk, who says, [ti1] "We always check the limit." [p2] And you ask [p2b] a second clerk, who says the same. That's still only asking. [p3] So you pick some orders that were over the limit, and [p3b] see if they were stopped. [nv] Here's how to keep it straight. [o1] To show that an amount is right, inquiry alone is [o1b] rarely enough. [o2] To test whether a control operated effectively, inquiry alone is [ti2] [o2b] never enough. [o3] You ask, and you also [o3b] watch the control, [o3c] look at what it left behind, or, best of all, [o3d] do it again yourself.
 
 ## When your evidence doesn't agree (clash)
 
@@ -295,7 +296,7 @@ So after every answer, ask yourself how you'd check it. Apart from inquiry, ther
 ```screen
 # An answer is where you start
 recap
-- @r1 :message-circle-question-mark: Inquiry | Alone, __@z1* rarely enough__, and __@z1b=yellow* never__ for a control
+- @r1 :message-circle-question-mark: Inquiry | Alone, __@z1* rarely enough__, and __@z1b=yellow* never__ for testing control operation
 - @r2 :users: Who to ask | People __@z2* outside accounting__, too
 - @r3 :message-square-text: How to ask | __@z3* Open questions__, then follow up
 - @r4 :ear: Listen for | Vague, __@z4* inconsistent__, and rehearsed answers
@@ -303,7 +304,7 @@ recap
 - @r6 :search: Every answer | __@z6 Check it__ another way
 ```
 
-So here's how to handle an interview. [r1] Inquiry by itself is [z1] rarely enough evidence, and to test a control, it's [z1b] never enough. [r2] Ask people [z2] outside accounting, too, because they see the deal first. [r3] Ask [z3] open questions, and follow up. [r4] Listen for answers that are vague, [z4] inconsistent, or rehearsed. [r5] When two answers don't agree, do [z5] more work, and look again at the rest of your audit. [r6] And whatever anybody tells you, [z6] check it another way.
+So here's how to handle an interview. [r1] Inquiry by itself is [z1] rarely enough evidence, and to test whether a control operated effectively, it's [z1b] never enough. [r2] Ask people [z2] outside accounting, too, because they see the deal first. [r3] Ask [z3] open questions, and follow up. [r4] Listen for answers that are vague, [z4] inconsistent, or rehearsed. [r5] When two answers don't agree, do [z5] more work, and look again at the rest of your audit. [r6] And whatever anybody tells you, [z6] check it another way.
 
 ## Where to go next (outro)
 

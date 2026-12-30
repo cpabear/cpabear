@@ -45,7 +45,7 @@ list plain
 - @sgr For controls over __@sgr+0.4* significant risks__
 - @tst For controls you __@tst+0.3* plan to test__
 - @nor Even if you __@nor+0.6* do not plan to rely on any__
-small The AICPA's AU-C 315, for private companies
+small AICPA auditing standards (GAAS), for private companies
 ```
 
 Ask about [dsn] the design first. [f1] Would this control work, if everybody did it right? [f2] If the answer is no, stop. There's not much point in asking if people use it, because it can't do the job. [f3] If the answer is yes, ask if somebody is really doing it. [f4] If not, it's not in use. The rules call that not implemented. [f5] And if you get two yeses, it's good, and it's in use. [evy] You do this in every audit. [jes] You do it for the controls over journal entries, [sgr] the ones over significant risks, [tst] and the ones that you plan to test. [nor] You do it even if you don't plan to rely on any control at all.
@@ -274,7 +274,7 @@ table | In use? | Working all year?
 logo equifax
 note @eq2 About __@eq2+0.2* 10 months__ ;; How long the certificate had been expired before the break-in
 text @eq3 "the expired certificate __@eq3+0.7=line* prevented that tool from performing its intended function__ of detecting malicious traffic"
-small U.S. Government Accountability Office, GAO-18-559, August 2018
+small Cybersecurity case; U.S. GAO report GAO-18-559, August 2018
 --- @pbc
 # In a public company, look at __@lsd the last day__
 [left 38]
@@ -293,7 +293,7 @@ text @cln The opinion on its controls can be __@cln+0.8* unqualified__
 text @jan But the audit of the numbers __@jan+0.8=yellow* still covers January to July__
 ```
 
-One more thing. A control that's in use today isn't the same as one that was [wrk] working all year. [c1] You check that it's in use in every audit, and [c3] looking at one is usually enough. [c2] You test if it worked all year when you want to rely on it, and [c4] that takes a sample from the whole year. [eqx] Before its break-in in 2017, Equifax had a tool that looked for attacks. It was there, and it was turned on. [eq2] But a certificate that it needed had expired, about 10 months before. [eq3] So the tool couldn't see what it was supposed to see. That's a deficiency in operation. [pbc] In a public company, the auditor may also give an opinion on the controls, and it's about [lsd] the last day of the year. [adv] If there's a material weakness on that day, the opinion is adverse. [unq] If there isn't one, it can be unqualified. [wkn] So say there's a material weakness from January to July, and [fxd] the company fixes it on August 1. [fxg] We test the new control, and it works. [ops] On December 31, the weakness is gone, so [cln] the opinion on controls can be unqualified. [jan] But the audit of the numbers still covers January to July.
+One more thing. A control that's in use today isn't the same as one that was [wrk] working all year. [c1] You check that it's in use in every audit, and [c3] looking at one is usually enough. [c2] You test if it worked all year when you want to rely on it, and [c4] that takes a sample from the whole year. [eqx] Before its break-in in 2017, Equifax had a tool that looked for attacks. It was there, and it was turned on. [eq2] But a certificate that it needed had expired, about 10 months before. [eq3] So the tool couldn't see what it was supposed to see. That was a cybersecurity failure illustrating weak implementation and operation rather than a financial-statement misstatement case, and it shows why a control has to keep working. [pbc] In a public company, the auditor may also give an opinion on the controls, and it's about [lsd] the last day of the year. [adv] If there's a material weakness on that day, the opinion is adverse. [unq] If there isn't one, it can be unqualified. [wkn] So say there's a material weakness from January to July, and [fxd] the company fixes it on August 1. [fxg] We test the new control, and it works. [ops] On December 31, the weakness is gone, so [cln] the opinion on controls can be unqualified. [jan] But the audit of the numbers still covers January to July.
 
 ## Write down why (write)
 

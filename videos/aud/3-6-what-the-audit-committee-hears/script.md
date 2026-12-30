@@ -53,7 +53,7 @@ list plain
 - @pv It is __@pv1 a private company__
 - @cm Its board has // __@cm1 an audit committee__
 - @ai So we follow __@ai1 the AICPA's rules__
-small American Institute of CPAs (AICPA), AU-C 260
+small American Institute of CPAs (AICPA)
 --- @fit
 # __@ti2 Somebody__ is always charged with governance
 cards h=260
@@ -174,7 +174,7 @@ cards h=230
 table | Tell them? | Why
 - @r1 The dispute | @r1a! ((@r1a+0.3 Yes)) | @r1b! __@r1b+0.3 Settled or not__
 - @r2 The $9,000 | @r2a! ((@r2a+0.3 Yes)) | @r2b! More than __@r2b+0.3* clearly trivial__
-- @r3 The theft | @r3a! ((@r3a+0.3=black Not required)) | @r3b! __@r3b+0.3 Not a manager__, and // __@r3c no key role__ in controls
+- @r3 The theft | @r3a! ((@r3a+0.3=black Not required)) | @r3b! __@r3b+0.3 Not a manager__, __@r3c no key // control role__, and __@r3d not material__
 - @r4 The control | @r4a! ((@r4a+0.3 Yes)) | @r4b! __@r4b+0.3 In writing__, even though it is fixed
 --- @errs
 # What we say about __@ti3 the $9,000__
@@ -192,7 +192,7 @@ list ticks
 - @e4 __@e4a Please fix them__
 ```
 
-In March, before our report goes out, we bring up what we found. There are [ti1] four things in our notes. [t1] We had [t1a] a dispute with management about what some old lamps are worth. It's settled now. [t2] There's [t2a] $9,000 of errors that management won't fix. They aren't material. [t3] A clerk [t3a] stole $2,000 worth of lamps. [t4] And [t4a] an important control didn't work until November, when they fixed it. [res] So which ones does [ti2] the committee have to hear about? [r1] The dispute? [r1a] Yes, [r1b] settled or not. [r2] The $9,000? [r2a] Yes, [r2b] because the line isn't what's material. It's what's clearly trivial. [r3] The theft? You'd tell management, but you [r3a] aren't required to tell the committee. [r3b] You would be, if the thief were in management, or had [r3c] a key role in internal control, or if the fraud made the statements materially wrong. [r4] And the control? [r4a] Yes. It was a material weakness, so it goes [r4b] in writing, even though it's fixed. [errs] Look at [ti3] the $9,000 again, because the committee gets some detail. [e1] They hear what [e1c] each error does, [e2] what the errors do [e2c] together, [e3] and what's [e3c] still there from last year. [e4] And we [e4a] ask for them to be fixed.
+In March, before our report goes out, we bring up what we found. There are [ti1] four things in our notes. [t1] We had [t1a] a dispute with management about what some old lamps are worth. It's settled now. [t2] There's [t2a] $9,000 of errors that management won't fix. They aren't material. [t3] A clerk [t3a] stole $2,000 worth of lamps. [t4] And [t4a] an important control didn't work until November, when they fixed it. [res] So which ones does [ti2] the committee have to hear about? [r1] The dispute? [r1a] Yes, [r1b] settled or not. [r2] The $9,000? [r2a] Yes, [r2b] because the line isn't what's material. It's what's clearly trivial. [r3] The theft? You'd tell management, but you [r3a] aren't required to tell the committee. [r3b] You would be if the thief were in management, had [r3c] a key control role, or made the statements [r3d] materially wrong. [r4] And the control? [r4a] Yes. It was a material weakness, so it goes [r4b] in writing, even though it's fixed. [errs] Look at [ti3] the $9,000 again, because the committee gets some detail. [e1] They hear what [e1c] each error does, [e2] what the errors do [e2c] together, [e3] and what's [e3c] still there from last year. [e4] And we [e4a] ask for them to be fixed.
 
 ## Three more things to bring up (accept)
 
@@ -230,7 +230,7 @@ table What you tell them | In writing?
 note @l3b Two kinds of serious ;; __@l3c Significant deficiencies__, and __@l3d material weaknesses__
 text @l4 Whenever you just talk, you __@l4a put a note in the file__
 --- @due
-# The letter is due __@ti2 60 days__ after the report
+# Due __@ti2 60 days__ after the report release date
 timeline -12..72 pad=0
 - year gray -12..72 Year 2
 - 0 w=420 March 10 ;; The report is released
@@ -240,7 +240,7 @@ note @bst The best time is __@bst1 by March 10__ ;; That way, they hear it with 
 --- @what
 # What the letter __@ti3 says__
 [left 52]
-doc Letter to the audit committee ;; Panda Industries
+doc Letter to the audit committee and management ;; Panda Industries
 - @x1 (hl@x1a) We found a material weakness.
 - @x5 (hl@x5a) What that term means
 - @x2 (hl@x2a) What could go wrong
@@ -251,7 +251,7 @@ big @nev One line that it can never have
 text @nev "We found // __@nev1=yellow no significant deficiencies"__
 ```
 
-What has to be in writing? [l1] For the plan, [l1a] you can just talk. [l2] For what you found, you write it down [l2a] if talking isn't enough, and that's your judgment. [l3] But serious control problems [l3a] always go in writing. [l3b] That means [l3c] significant deficiencies and [l3d] material weaknesses. [l4] And whenever [ti1] you just talk, you [l4a] put a note in the file. [due] So Panda gets a letter about its broken control. When? No later than [ti2] 60 days after the report is released. [sp] That was March 10, so [may] it's due by [may1] May 9. [bst] It's better to send it [bst1] by the day the report goes out. [what] Here's what [ti3] it says. [x1] We found [x1a] a material weakness. [x5] Here's [x5a] what that term means. [x2] Here's [x2a] what could go wrong because of it. [x3] It also says that we [x3a] aren't giving an opinion on the controls, [x4] and that [x4a] it's only for Panda. [nev] There's one line that you never write: "We found [nev1] no significant deficiencies." We weren't looking for all of them, so it would promise too much.
+What has to be in writing? [l1] For the plan, [l1a] you can just talk. [l2] For what you found, write it down [l2a] if talking isn't enough, in your judgment. [l3] Serious control problems [l3a] always go in writing: [l3b] [l3c] significant deficiencies and [l3d] material weaknesses. [l4] Whenever [ti1] you just talk, [l4a] put a note in the file. [due] So Panda's audit committee and management get a letter about its broken control, due no later than [ti2] 60 days after the report release date. [sp] Release was March 10, so [may] it's due [may1] May 9. [bst] Better yet, send it [bst1] by the release date. [what] Here's what [ti3] it says. [x1] We found [x1a] a material weakness, [x5] [x5a] what that term means, [x2] and [x2a] what could go wrong. [x3] We [x3a] give no opinion on controls, [x4] and [x4a] restrict use to Panda. [nev] One line you never write: "We found [nev1] no significant deficiencies." We weren't looking for all of them.
 
 ## If Panda were public (public)
 
@@ -262,14 +262,14 @@ table | Private | Public
 - @p2 The letter on controls | __@p2c Up to 60 days after__ | @p2a __@p2b* Before the report__
 - @p3 The auditor's independence | Not required in writing | @p3a __@p3b In writing, every year__
 - @p4 The auditor's report | No draft required | @p4a __@p4b They see a draft__
-small For public companies: Public Company Accounting Oversight Board (PCAOB), AS 1301
+small For public companies: Public Company Accounting Oversight Board (PCAOB)
 --- @alt
 # They also hear about __@ti2 the other choices__
 cards h=240
 - @o1 ![review-talk] __@o1a What we discussed__ ;; Two methods that GAAP allows
 - @o2 ![scale] __@o2a What changes__ ;; How the numbers would differ
 - @o3 ![pass-file] __@o3a What we prefer__ ;; The auditor's own choice
-small From an SEC rule, Regulation S-X, Rule 2-07
+small Under SEC rules for public companies
 --- @cost
 # At Costco, __@ti3 investors can read about it__
 logo costco
@@ -291,7 +291,7 @@ stack max=14.647 What Costco paid its auditor for fiscal 2026: about $15 million
 small Rounded, from Costco Wholesale's proxy statement, December 9, 2026
 ```
 
-What if Panda were public? Then you'd follow the PCAOB, and the committee would hear [ti1] more, and hear it sooner. [p1] You'd bring up your findings [p1a] [p1b] before the report is issued. [p2] The letter about controls [p2c] couldn't wait 60 days. [p2a] It has to come [p2b] before the report, too. [p3] You'd write to them about your independence, [p3a] before you take the job, and [p3b] every year after that. [p4] And they'd [p4a] see [p4b] a draft of your report. [alt] There's also an SEC rule about [ti2] other choices. [o1] If you and management [o1a] talked about another method that GAAP allows, for something material, the committee hears about it. [o2] You say [o2a] how the numbers would differ, [o3] and [o3a] which method you prefer. [cost] Some of this ends up in public. In 2026, Costco's audit committee [ti3] reported to its shareholders. [v1] It had [v1a] talked with the auditor about what the PCAOB and the SEC require. [v2] It had [v2a] the letter about independence. [v3] And then it recommended that the audited statements [v3a] go into the annual report. [fees] It also approved everything that the auditor did, [ti4] in advance. That was about [fe1] $13 million for the audit, [oth] and about [fe2] $2 million for everything else.
+What if Panda were public? Then you'd follow the PCAOB, and the committee would hear [ti1] more, and sooner. [p1] You bring up your findings [p1a] [p1b] before the report is issued. [p2] The letter on controls [p2c] can't wait 60 days; [p2a] it comes [p2b] before the report, too. [p3] You write about independence [p3a] before taking the job and [p3b] every year after. [p4] And they [p4a] see [p4b] a draft of your report. [alt] SEC rules also cover [ti2] other choices. [o1] If you and management [o1a] discussed an alternative method GAAP allows for a material item, the committee hears about it: [o2] [o2a] how the numbers would differ [o3] and [o3a] which method you prefer. [cost] Some of this is public. In 2026, Costco's audit committee [ti3] reported to shareholders that [v1] it [v1a] talked with the auditor as public company rules require, [v2] received [v2a] the independence letter, [v3] and recommended that the audited statements [v3a] go into the annual report. [fees] It also approved every service [ti4] in advance: about [fe1] $13 million for the audit [oth] and [fe2] $2 million for everything else.
 
 ## The whole thing on one screen (recap)
 

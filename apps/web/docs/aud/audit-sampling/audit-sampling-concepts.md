@@ -133,7 +133,7 @@ buckets h=240
 - ![warehouse] Billed, never shipped ;; __A misstatement__: there is no receivable
 ```
 
-Some selected items cannot be tested as planned. AU-C 530 gives two rules:
+Some selected items cannot be tested as planned. AICPA auditing standards (GAAS) give two rules:
 
 - If the procedure **does not apply** to a selected item, such as a properly voided check in a test of whether payments were approved, the auditor performs the procedure on a **replacement** item.
 - If the auditor **cannot perform** the designed procedure or a suitable alternative on a selected item, for example because the supporting documents have been lost, the auditor treats the item as a **deviation** in a test of controls or a **misstatement** in a test of details.
@@ -174,13 +174,13 @@ One of Sloth Security's customers did not reply to two receivable confirmation r
 - Replace it with another randomly selected customer balance
   > Replacement is for items to which the procedure does not apply, such as a properly voided document. This balance is subject to the test; the auditor simply cannot complete it.
 - Exclude it and project from the remaining sample items
-  > Dropping the item would leave it untested while the projection treats the sample as fully examined. AU-C 530 requires the item to be counted as a misstatement.
+  > Dropping the item would leave it untested while the projection treats the sample as fully examined. AICPA auditing standards (GAAS) require the item to be counted as a misstatement.
 - Count it as correct, since nothing shows it is misstated
   > The absence of evidence is not evidence that the balance is right. An item the auditor cannot test is treated as a misstatement.
 - [o] Treat it as a misstatement in evaluating the sample
-  > When neither the designed procedure nor a suitable alternative can be performed on a selected item, AU-C 530 requires the auditor to treat it as a misstatement in a test of details.
+  > When neither the designed procedure nor a suitable alternative can be performed on a selected item, AICPA auditing standards (GAAS) require the auditor to treat it as a misstatement in a test of details.
 
-An unanswered confirmation normally leads to alternative procedures, such as examining cash received after year-end and shipping documents. When no suitable alternative can be performed, AU-C 530 requires the auditor to treat the item as a misstatement (or, in a test of controls, a deviation) when evaluating the sample. Replacement is only for items to which the procedure does not apply. The auditor also considers whether the reason the item could not be tested has implications for the risk of fraud.
+An unanswered confirmation normally leads to alternative procedures, such as examining cash received after year-end and shipping documents. When no suitable alternative can be performed, AICPA auditing standards (GAAS) require the auditor to treat the item as a misstatement (or, in a test of controls, a deviation) when evaluating the sample. Replacement is only for items to which the procedure does not apply. The auditor also considers whether the reason the item could not be tested has implications for the risk of fraud.
 
 </MultipleChoice>
 
@@ -271,7 +271,7 @@ Systematic selection picks every nth item after a random start, and with a rando
 
 ### What Makes a Sample Statistical {/* #what-makes-a-sample-statistical */}
 
-AU-C 530 defines statistical sampling by two features, and a sample must have **both** to qualify:
+AICPA auditing standards (GAAS) define statistical sampling by two features, and a sample must have **both** to qualify:
 
 1. **Random selection** of the sample items, and
 2. **A statistical technique to evaluate the results**, including a measurement of sampling risk.
@@ -308,7 +308,7 @@ The auditor of Grizzly Industries uses a random number generator to select 70 ve
 - Not audit sampling, because the results were judged rather than measured
   > The procedure was applied to less than 100% of the invoices and the results were projected to the population, so it is audit sampling, of the nonstatistical kind.
 
-Under AU-C 530, statistical sampling has two characteristics: random selection of the sample items and the use of a statistical technique to evaluate the results, including measurement of sampling risk. A sample that lacks either is nonstatistical. Here the selection was random, but the auditor evaluated the projection by judgment, so the approach is nonstatistical sampling, which is acceptable when properly applied.
+Under AICPA auditing standards (GAAS), statistical sampling has two characteristics: random selection of the sample items and the use of a statistical technique to evaluate the results, including measurement of sampling risk. A sample that lacks either is nonstatistical. Here the selection was random, but the auditor evaluated the projection by judgment, so the approach is nonstatistical sampling, which is acceptable when properly applied.
 
 </MultipleChoice>
 

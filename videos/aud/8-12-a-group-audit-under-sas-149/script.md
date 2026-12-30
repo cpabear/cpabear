@@ -1,6 +1,6 @@
 ---
 number: 8.12
-title: A group audit under SAS 149
+title: Planning and checking a group audit
 subtitle: One chocolate company, planned and checked from start to finish
 bear: journal
 voice: Rob
@@ -36,13 +36,14 @@ table Picked for | Parts
 [left 38]
 image law-books 1:1 w=460
 [right]
-big @sas __@sas+0.5* SAS 149__
+big @sas __@sas+0.5* Risk-based scoping__
 list plain
-- @sb The rules for __@sb2 group audits__
+- @sb Plan where to test across __@sb2 the whole group__
 - @sc First the risk, __@sc2 then the size__
+- @sd Set a __@sd2* lower materiality limit__ for each part
 ```
 
-A group audit is [ti0] one audit of many businesses, and they don't all need the same work. Take Unilever, which makes [uni] Dove soap and Hellmann's mayonnaise. [all] Its auditor, {KPMG|K P M G}, divided the company into [ti1] [al2] 584 parts. [gr] And it did audit work at [gr2] 42. [why] So how did it choose? [w1] It picked [w1b] two of them for their size. [w2] It picked [w2c] ten more for a particular risk, like [w2b] the rebates that customers get, [w3] and [w3b] 30 for other risks. So it was [ti2] mostly about risk. [sas] That audit is British, but the AICPA has [sb] a standard for [sb2] group audits, SAS 149, and it starts [ti3] from the risk, too. [sc] After that, you look at [sc2] the size. [title] In this video, we'll audit one group from start to finish. We'll name [parts] its parts, find [risks] the risks, and decide [work] how much work each part gets. We'll set [limit] the limits, [letters] give another firm its instructions, [weak] and find out that its work isn't good enough. Then we'll see [china] a real case, [add] and add it all up.
+A group audit is [ti0] one audit of many businesses, and they don't all need the same work. Take Unilever, which makes [uni] Dove soap and Hellmann's mayonnaise. [all] Its auditor, {KPMG|K P M G}, divided the company into [ti1] [al2] 584 parts. [gr] And it did audit work at [gr2] 42. [why] So how did it choose? [w1] It picked [w1b] two of them for their size. [w2] It picked [w2c] ten more for a particular risk, like [w2b] the rebates that customers get, [w3] and [w3b] 30 for other risks. So it was [ti2] mostly about risk. [sas] That audit is British, and AICPA auditing standards take the same [ti3] risk-based approach. [sb] We plan where to test across [sb2] the whole group, [sc] starting with the risk, and then looking at [sc2] the size. [sd] And we set a [sd2] lower materiality limit for each part, so small mistakes can't add up. [title] In this video, we'll audit one group from start to finish. We'll name [parts] its parts, find [risks] the risks, and decide [work] how much work each part gets. We'll set [limit] the limits, [letters] give another firm its instructions, [weak] and find out that its work isn't good enough. Then we'll see [china] a real case, [add] and add it all up.
 
 ## Five parts of one company (parts)
 
@@ -60,7 +61,7 @@ table | Why it is __@co one component__
 - @a1 The 40 shops | __@a1b Same system__, same manager
 - @a2 The service center | __@a2b It sells nothing__, but it pays everyone
 - @a3 Acorn Cartons | Not controlled, but __@a3b its income is in there__
-small @who AICPA, AU-C 600, as SAS 149 rewrote it
+small @who AICPA auditing standards
 --- @acc
 # Before we say yes: __@ti3 can we see everything__?
 buckets h=190
@@ -148,7 +149,7 @@ stack max=800000 The two limits
 text @l3 Together, $700,000: __@l3b* that is allowed__
 --- @std
 # There is __@ti3=yellow no formula__
-table SAS 149 says | It does not say
+table AICPA standards say | They do not say
 - @d1 Each limit is __@d1b lower than the group's__ | @d2 __@d2b=yellow How much__ lower
 - @d3 __@d3b* We set it__, not the other firm | @d4 That every part gets __@d4b the same__
 --- @sm
@@ -260,7 +261,7 @@ list plain
 - @g4 But a sample that the client picks // __@g4b* proves very little__
 --- @pub
 # For a public company, __@ti3 get it in writing__
-table PCAOB, AS 1201 |
+table Under PCAOB standards |
 - @x1 We tell the other firm | Its work, the risks, and __@x1b its limit__
 - @x2 It tells us | __@x2b How__ it will do the work
 - @x3 At the end, it states | It __@x3b* did what we asked__, or why not

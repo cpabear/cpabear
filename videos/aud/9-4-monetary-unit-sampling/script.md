@@ -71,9 +71,10 @@ table You may see | Because
 - @nm1 Monetary unit sampling (MUS) | It picks __@nw1 units of money__
 - @nm2 Dollar unit sampling | The units are __@nw2 dollars__
 - @nm3 Probability-proportional-to-size // (PPS) sampling | The __@nw3 bigger the balance__, // the better its chance
+text @var A __@var2* variables sampling__ method for __@var3 tests of details__
 ```
 
-If you draw dollars, [s1] a shop that owes $300 gets [x1] 300 chances. [s2] And the one that owes $30,000 gets [x2] 30,000 chances, [ti1] one for every dollar. [hun] It has [hun2] a hundred times the money, so it gets a hundred times the chances. [line] To draw a dollar, put all of them [ti2] in one long line, and number them. [c1] The first shop owes $4,000, so it has dollars 1 through 4,000. [c2] The second shop owes $9,000, so it has the next 9,000. [c3] The third one is big. It owes $32,000. [c4] And you keep going like that, [mil] all the way to the millionth dollar. [whole] Now, when you pick a dollar, you don't test one dollar. [od] That dollar [od2] belongs to a bike shop, [wb] so you test [wb2] that shop's [ti3] whole balance. [names] You may see [ti4] three names for this. [nm1] Monetary unit sampling, because it picks [nw1] units of money. [nm2] Dollar unit sampling, because the units are [nw2] dollars. [nm3] And probability-proportional-to-size sampling, PPS for short, because [nw3] the bigger the balance, the better its chance.
+If you draw dollars, [s1] a shop that owes $300 gets [x1] 300 chances. [s2] And the one that owes $30,000 gets [x2] 30,000 chances, [ti1] one for every dollar. [hun] It has [hun2] a hundred times the money, so it gets a hundred times the chances. [line] To draw a dollar, put all of them [ti2] in one long line, and number them. [c1] The first shop owes $4,000, so it has dollars 1 through 4,000. [c2] The second shop owes $9,000, so it has the next 9,000. [c3] The third one is big. It owes $32,000. [c4] And you keep going like that, [mil] all the way to the millionth dollar. [whole] Now, when you pick a dollar, you don't test one dollar. [od] That dollar [od2] belongs to a bike shop, [wb] so you test [wb2] that shop's [ti3] whole balance. [names] You may see [ti4] three names for this. [nm1] Monetary unit sampling, because it picks [nw1] units of money. [nm2] Dollar unit sampling, because the units are [nw2] dollars. [nm3] And probability-proportional-to-size sampling, PPS for short, because [nw3] the bigger the balance, the better its chance. [var] All three are a form of [var2] variables sampling, used for [var3] tests of details of dollar balances.
 
 ## How far apart? (interval)
 
@@ -149,10 +150,11 @@ image big-stone 1:1 w=480
 list plain
 - @big Shop 3 owes $32,000, // __@mt more than the interval__
 - @alw A balance as big as the interval, // or bigger, is __@alw2* always picked__
+- @few A very large balance can be hit __@few2 twice__, // leaving __@few3 fewer unique shops__ than picks
 - @sml The smaller ones __@sml2 need some luck__
 ```
 
-Now we pick. You need [ti1] a random place to start, [rs] somewhere in [rs2] the first $20,000. [evr] After that, you just [evr2] go up by 20,000 each time. [sev] Say that we draw [sev2] dollar number 7,000. [pick] We find it in the line, [h1] and it belongs to shop 2, so we'll test shop 2. [evy] Then we go up by [evy2] 20,000. [h2] Dollar 27,000 lands on shop 3. [h3] 47,000 is shop 4. [h4] And 67,000 is shop 6. [skip] We skip [skip2] shops 1 and 5, because none of our dollars landed on them. [stone] Now look at shop 3 again. [big] It owes $32,000, which is [mt] more than the interval. We take steps of 20,000, so we [ti3] can't step over it. [alw] A balance that's as big as the interval, or bigger, [alw2] always gets picked, wherever you start. [sml] The smaller ones [sml2] need some luck.
+Now we pick. You need [ti1] a random place to start, [rs] somewhere in [rs2] the first $20,000. [evr] After that, you just [evr2] go up by 20,000 each time. [sev] Say that we draw [sev2] dollar number 7,000. [pick] We find it in the line, [h1] and it belongs to shop 2, so we'll test shop 2. [evy] Then we go up by [evy2] 20,000. [h2] Dollar 27,000 lands on shop 3. [h3] 47,000 is shop 4. [h4] And 67,000 is shop 6. [skip] We skip [skip2] shops 1 and 5, because none of our dollars landed on them. [stone] Now look at shop 3 again. [big] It owes $32,000, which is [mt] more than the interval. We take steps of 20,000, so we [ti3] can't step over it. [alw] A balance that's as big as the interval, or bigger, [alw2] always gets picked, wherever you start. [few] And a very large balance can be hit [few2] more than once, which leaves [few3] fewer unique shops to test than your calculated dollar picks. [sml] The smaller ones [sml2] need some luck.
 
 ## Three mistakes (project)
 
@@ -349,9 +351,10 @@ buckets h=190
   - It has no dollars
 - @z2 ![check] __@z2b A credit balance__
   - Grizzly Industries owes the shop
+text @und Zero, credit, and understated balances __@und2* need separate testing__
 ```
 
-We gave a number to every dollar that's on the books. So here's what this [ti1] is good at. [g1] It can find a balance that's [g1b] too high, [g2] or a customer that [g2b] isn't real. [g3] It always picks [g3b] the very large balances. [g4] And when you don't expect many mistakes, [g4b] the sample stays small. [g5] You also don't need [g5b] the standard deviation, which says how spread out the balances are. [low] But what if the books show too little? [lw] A balance that's [lw2] too low has fewer dollars than it should, so it's less likely to be picked. [ms] And a bill that [ms2] nobody recorded has [ti2] no dollars at all. [ap] So if you're worried about the completeness of accounts payable, this is [ap2] the wrong tool. [zer] And two kinds of balances need [ti3] a test of their own. [z1] A [z1b] zero balance, because it has no dollars, [z2] and a [z2b] credit balance, where Grizzly owes the shop.
+We gave a number to every dollar that's on the books. So here's what this [ti1] is good at. [g1] It can find a balance that's [g1b] too high, [g2] or a customer that [g2b] isn't real. [g3] It always picks [g3b] the very large balances. [g4] And when you don't expect many mistakes, [g4b] the sample stays small. [g5] You also don't need [g5b] the standard deviation, which says how spread out the balances are. [low] But what if the books show too little? [lw] A balance that's [lw2] too low has fewer dollars than it should, so it's less likely to be picked. [ms] And a bill that [ms2] nobody recorded has [ti2] no dollars at all. [ap] So if you're worried about the completeness of accounts payable, this is [ap2] the wrong tool. [zer] And two kinds of balances need [ti3] a test of their own. [z1] A [z1b] zero balance, because it has no dollars, [z2] and a [z2b] credit balance, where Grizzly owes the shop. [und] Whenever understatement is a key risk, zero, credit, and understated balances [und2] need separate testing.
 
 ## The whole thing on one screen (recap)
 

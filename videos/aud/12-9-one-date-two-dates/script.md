@@ -294,7 +294,7 @@ table What we heard about | The report says
 - @k2 It changes __@k2b the numbers__ | @k2c Two dates, or __@k2d one later date__
 - @k3 It belongs in __@k3b the notes__ | @k3 The same two choices
 - @k4 Or in a note marked __@k4b "unaudited"__ | @k5 Still __@k5b* March 5__
-small PCAOB, AS 3110
+small PCAOB auditing standards
 ```
 
 Sometimes nothing changes at all. [c1] Polar Inc. is [c1b] a public company, too, [c2] and our report on it is dated [c2b] March 5. In June, a bank [ti1] asks for a copy. [c3] So do we put [c3b] June on it? No. [old] It keeps [ti2] its original date. [k1] That tells the bank that [k1b] we looked until March 5, [k0] and [k0b] at nothing since. [k6] So we have [k6b] no new work to do. [k7] If we wrote June, we'd be saying that we [k7b] searched until June. [if] But what if we [ti3] have heard about something since then? [k2] If it changes [k2b] the numbers, those have to change first, [k2c] and then we're back to two dates, or [k2d] one later date. [k3] It's the same if it belongs in [k3b] the notes. [k4] But for the notes, there's one more way. Polar can add one that's marked [k4b] "unaudited," [k5] and the report still says [k5b] March 5.

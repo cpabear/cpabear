@@ -13,23 +13,23 @@ Public companies report every quarter, and many private companies give quarterly
 
 ## The Standards and When They Apply {/* #the-standards-and-when-they-apply */}
 
-| Standard | Applies to |
+| Standards | Applies to |
 |---|---|
-| **AU-C 930** (AICPA) | Reviews of a nonissuer's interim financial information when the auditor audits the entity's annual financial statements |
-| **AS 4105** (PCAOB) | Reviews of an issuer's interim financial information, typically the quarterly statements filed on Form 10-Q |
+| **AICPA auditing standards (GAAS)** | Reviews of a nonissuer's interim financial information when the auditor audits the entity's annual financial statements |
+| **PCAOB standards** | Reviews of an issuer's interim financial information, typically the quarterly statements filed on Form 10-Q |
 
-AU-C 930 applies only when the reviewer is also the annual auditor. Specifically, the entity's latest annual financial statements must have been audited (by the auditor or a predecessor), the auditor must have been engaged to audit the current year's statements (or have audited the latest ones, with no other auditor's appointment for the current year taking effect before the start of the interim period being reviewed), and the interim information must use the same financial reporting framework as the annual statements. That connection is what makes a review based mostly on inquiry and analysis meaningful: the auditor already knows the entity, its accounting, and its internal control. A CPA who is not the entity's auditor would review interim statements under the SSARSs instead.
+AICPA interim review standards (under the SASs) apply only when the reviewer is also the annual auditor. Specifically, the entity's latest annual financial statements must have been audited (by the auditor or a predecessor), the auditor must have been engaged to audit the current year's statements (or have audited the latest ones, with no other auditor's appointment for the current year taking effect before the start of the interim period being reviewed), and the interim information must use the same financial reporting framework as the annual statements. That connection is what makes a review based mostly on inquiry and analysis meaningful: the auditor already knows the entity, its accounting, and its internal control. A CPA who is not the entity's auditor would review interim statements under the SSARSs instead.
 
-For issuers, the SEC requires the interim financial statements in each Form 10-Q to be reviewed by an independent accountant under AS 4105 before they are filed.
+For issuers, the SEC requires the interim financial statements in each Form 10-Q to be reviewed by an independent accountant under PCAOB standards before they are filed.
 
 ```drawing
 # Who the company is, and who reviews it, decide the standard
-text: Two questions. Is the company an issuer? If so, the review follows AS 4105 of the PCAOB. Does the reviewer audit its annual statements? If not, the review follows the SSARSs of the AICPA. If so, it follows AU-C 930 of the AICPA.
+text: Two questions. Is the company an issuer? If so, the review follows PCAOB interim review standards. Does the reviewer audit its annual statements? If not, the review follows the SSARSs of the AICPA. If so, it follows AICPA auditing standards (GAAS).
 slide: aud/1.2/rev/5
 flow
-- Is the company // an issuer? | Yes > AS 4105 (PCAOB)
+- Is the company // an issuer? | Yes > PCAOB standards
 - Does the reviewer audit // its annual statements? | No > The SSARSs (AICPA)
-- (end) AU-C 930 (AICPA)
+- (end) AICPA auditing standards (GAAS)
 ```
 
 <MultipleChoice id="MCQ-AUD-01091">
@@ -37,15 +37,15 @@ flow
 Kodiak Partners, a nonissuer, has its annual financial statements audited by another CPA firm. Kodiak's lender asks for a review of Kodiak's June 30, Year 2, interim financial statements, and Kodiak engages Honeycomb & Hollow LLP, which has never audited Kodiak, to perform it. Which standards should Honeycomb & Hollow follow?
 
 - The SASs, because Kodiak's annual statements are audited
-  > Audited annual statements are only one condition. The interim review standard in the SASs (AU-C 930) also requires the reviewer to be the entity's auditor, engaged for the current year or the auditor of the latest annual statements, and Honeycomb & Hollow is neither.
+  > Audited annual statements are only one condition. The interim review standard in the SASs also requires the reviewer to be the entity's auditor, engaged for the current year or the auditor of the latest annual statements, and Honeycomb & Hollow is neither.
 - [o] The SSARSs, because Honeycomb & Hollow is not Kodiak's auditor
-  > A CPA who is not the entity's auditor reviews interim financial statements under the SSARSs, which do not assume the knowledge of the entity and its internal control that an auditor brings to an AU-C 930 review.
+  > A CPA who is not the entity's auditor reviews interim financial statements under the SSARSs, which do not assume the knowledge of the entity and its internal control that an auditor brings to an interim review under the SASs.
 - PCAOB standards, because a lender will rely on the review report
-  > The PCAOB's interim review standard (AS 4105) applies to reviews of an issuer's interim financial information. Kodiak is a nonissuer, and a lender's reliance does not change which standards apply.
+  > The PCAOB's interim review standard applies to reviews of an issuer's interim financial information. Kodiak is a nonissuer, and a lender's reliance does not change which standards apply.
 - The SSAEs, the attestation standards for review engagements
-  > The attestation standards (AT-C 210 for reviews) exclude reviews of historical financial statements, which the SSARSs cover.
+  > The attestation standards for reviews exclude reviews of historical financial statements, which the SSARSs cover.
 
-The interim review standard in the Statements on Auditing Standards (SASs), AU-C 930, is built on the auditor's knowledge of the entity. It applies only when the entity's latest annual statements were audited, the reviewer has been engaged to audit the current year's statements (or audited the latest ones and no other auditor's appointment has taken effect), and the interim information uses the same framework as the annual statements. Honeycomb & Hollow has never audited Kodiak, so AU-C 930 does not apply, and the review is performed under the SSARSs. Issuers' quarterly reviews follow AS 4105 instead.
+The interim review standard in the Statements on Auditing Standards (SASs) is built on the auditor's knowledge of the entity. It applies only when the entity's latest annual statements were audited, the reviewer has been engaged to audit the current year's statements (or audited the latest ones and no other auditor's appointment has taken effect), and the interim information uses the same framework as the annual statements. Honeycomb & Hollow has never audited Kodiak, so the SASs do not apply, and the review is performed under the SSARSs. Issuers' quarterly reviews follow PCAOB standards instead.
 
 </MultipleChoice>
 
@@ -171,13 +171,13 @@ Honeycomb & Hollow LLP reviews the interim financial information of Kodiak Partn
 - Performing analytical procedures on the financial information
   > Analytical procedures are core procedures in both kinds of review.
 - Inquiring of management about accounting principles and practices
-  > Inquiries of management are required under both AU-C 930 and the SSARSs.
+  > Inquiries of management are required under both AICPA auditing standards and the SSARSs.
 - [o] Updating its understanding of the entity's internal control
-  > An AU-C 930 review rests on an understanding of the entity and its internal control, largely carried over from the annual audit and updated for changes. A review under the SSARSs does not require an understanding of internal control.
+  > An interim review under AICPA auditing standards rests on an understanding of the entity and its internal control, largely carried over from the annual audit and updated for changes. A review under the SSARSs does not require an understanding of internal control.
 - Obtaining written representations from management
   > Both standards require written representations from management.
 
-A review under AU-C 930 is performed by the entity's auditor and rests on an understanding of the entity and its environment, including its internal control over annual and interim financial reporting, carried over from the audit and updated for changes. The auditor uses that understanding to identify the kinds of misstatements that could occur and to choose its procedures. A review of financial statements under the SSARSs also relies on analytical procedures, inquiries, and written representations, but the accountant is not required to obtain an understanding of internal control.
+An interim review under AICPA auditing standards (GAAS) is performed by the entity's auditor and rests on an understanding of the entity and its environment, including its internal control over annual and interim financial reporting, carried over from the audit and updated for changes. The auditor uses that understanding to identify the kinds of misstatements that could occur and to choose its procedures. A review of financial statements under the SSARSs also relies on analytical procedures, inquiries, and written representations, but the accountant is not required to obtain an understanding of internal control.
 
 </MultipleChoice>
 
@@ -260,7 +260,7 @@ The auditor in an interim review of Grizzly Industries, a nonissuer, tells the c
 - Resign as auditor of the annual financial statements
   > The auditor considers resigning as the annual auditor only after those charged with governance have also failed to respond appropriately.
 
-Under AU-C 930, when the auditor believes a material modification should be made to the interim information, it tells the appropriate level of management. If management does not respond appropriately within a reasonable time, the auditor informs those charged with governance. Only if they also fail to respond appropriately does the auditor consider whether to modify the review report, withdraw from the review engagement, and resign as auditor of the annual statements.
+Under AICPA auditing standards, when the auditor believes a material modification should be made to the interim information, it tells the appropriate level of management. If management does not respond appropriately within a reasonable time, the auditor informs those charged with governance. Only if they also fail to respond appropriately does the auditor consider whether to modify the review report, withdraw from the review engagement, and resign as auditor of the annual statements.
 
 </MultipleChoice>
 
@@ -272,7 +272,7 @@ Under AU-C 930, when the auditor believes a material modification should be made
 
 The review report includes:
 
-- a **title** that includes the word independent ("Independent Auditor's Review Report" under AU-C 930; "Report of Independent Registered Public Accounting Firm" under AS 4105);
+- a **title** that includes the word independent ("Independent Auditor's Review Report" under AICPA auditing standards; "Report of Independent Registered Public Accounting Firm" under PCAOB standards);
 - an **addressee** and an identification of the interim information reviewed;
 - a statement that **management is responsible** for the interim information;
 - a statement that the review was conducted in accordance with the applicable standards, that a review consists **principally of analytical procedures and inquiries**, that it is **substantially less in scope than an audit**, and that **no opinion is expressed**;
@@ -294,7 +294,7 @@ The auditor completes its review of Panda Industries' June 30, Year 2, interim i
 - August 15, Year 2
   > This is the date Panda sent the information to its lender, which has no bearing on the date of the report.
 
-A review report under AU-C 930 includes a title with the word independent, an addressee, an identification of the information reviewed, a statement of management's responsibility, a description of the review, the conclusion, the firm's signature, and the date. The report is dated as of the date the review procedures, including obtaining management's written representations, were completed: August 6, Year 2. The quarter-end, the delivery date, and the date Panda sends the report to its lender do not set it.
+A review report under AICPA auditing standards includes a title with the word independent, an addressee, an identification of the information reviewed, a statement of management's responsibility, a description of the review, the conclusion, the firm's signature, and the date. The report is dated as of the date the review procedures, including obtaining management's written representations, were completed: August 6, Year 2. The quarter-end, the delivery date, and the date Panda sends the report to its lender do not set it.
 
 </MultipleChoice>
 
@@ -397,7 +397,7 @@ In an interim review of Grizzly Industries, a nonissuer, the auditor's inquiries
 - Replace the representations with confirmations and other audit procedures
   > Audit procedures cannot stand in for management's written representations, which are required in their own right, and they would not make the review complete.
 
-Under AU-C 930, a review consists mainly of analytical procedures and inquiries, supported by written representations from management. When the auditor cannot perform the procedures it considers necessary, or management will not provide the representations, the review is incomplete. The auditor issues no review report, communicates the reasons to management and those charged with governance, and considers what the refusal means for the annual audit, including management's other representations. A review report has no qualified conclusion or disclaimer for a scope limitation.
+Under AICPA auditing standards, a review consists mainly of analytical procedures and inquiries, supported by written representations from management. When the auditor cannot perform the procedures it considers necessary, or management will not provide the representations, the review is incomplete. The auditor issues no review report, communicates the reasons to management and those charged with governance, and considers what the refusal means for the annual audit, including management's other representations. A review report has no qualified conclusion or disclaimer for a scope limitation.
 
 </MultipleChoice>
 
@@ -405,7 +405,7 @@ Under AU-C 930, a review consists mainly of analytical procedures and inquiries,
 
 If there is substantial doubt about the entity's ability to continue as a going concern, the auditor first considers whether the interim information discloses it adequately. If it does not, that is a departure from the framework and the report is modified. If it does, the conclusion stays unmodified, and the next question is whether the report must say something about the doubt.
 
-For a nonissuer, AU-C 930 requires a **separate section** with the heading "Substantial Doubt About the Entity's Ability to Continue as a Going Concern" in either of two cases:
+For a nonissuer, AICPA auditing standards require a **separate section** with the heading "Substantial Doubt About the Entity's Ability to Continue as a Going Concern" in either of two cases:
 
 1. The prior year's audit report had a going concern section, and the conditions behind it still raise substantial doubt that management's plans do not alleviate.
 2. The prior year's report had no such section, but the framework requires management to state in the interim notes that substantial doubt exists, and management has done so.
@@ -414,7 +414,7 @@ The section states the doubt plainly, without conditional wording such as "if th
 
 ```drawing
 # When does a nonissuer's review report need a going concern section?
-text: Three questions under AU-C 930, when there is doubt about a going concern. Do the notes disclose it adequately? If not, the conclusion has an exception. Did last year's report have the section, and does the doubt remain? If so, the section is required. Must the notes state the doubt, and do they? If so, the section is required. Otherwise, it is optional.
+text: Three questions under AICPA auditing standards, when there is doubt about a going concern. Do the notes disclose it adequately? If not, the conclusion has an exception. Did last year's report have the section, and does the doubt remain? If so, the section is required. Must the notes state the doubt, and do they? If so, the section is required. Otherwise, it is optional.
 slide: aud/14.3/doubt/2
 fork
 - Do the interim notes disclose the matter adequately? | No > An exception in the conclusion
@@ -423,11 +423,11 @@ fork
 - (end) The section is optional
 ```
 
-For an issuer, AS 4105 is less demanding. When the interim information discloses the matter adequately, no added paragraph is required, although the accountant may add one.
+For an issuer, PCAOB standards are less demanding. When the interim information discloses the matter adequately, no added paragraph is required, although the accountant may add one.
 
-Under either set of standards, the report may also emphasize another matter, such as a significant subsequent event. Under AU-C 930, that takes an **emphasis-of-matter** or other-matter paragraph.
+Under either set of standards, the report may also emphasize another matter, such as a significant subsequent event. Under AICPA auditing standards, that takes an **emphasis-of-matter** or other-matter paragraph.
 
-**Example:** The 20X4 audit report of Polar Inc., a nonissuer, included a going concern section. During the first-quarter 20X5 review, the auditor learns that losses continued and new financing has not been secured, and management's plans do not alleviate the doubt. The interim information discloses all of this adequately, so the auditor gives an unmodified conclusion and includes a separate going concern section in the review report.
+**Example:** The Year 1 audit report of Polar Inc., a nonissuer, included a going concern section. During the first-quarter Year 2 review, the auditor learns that losses continued and new financing has not been secured, and management's plans do not alleviate the doubt. The interim information discloses all of this adequately, so the auditor gives an unmodified conclusion and includes a separate going concern section in the review report.
 
 ---
 
@@ -476,7 +476,7 @@ For issuers, the review supports the quarterly report on **Form 10-Q**. The inte
 
 The SEC has enforced the rule that a review comes first. In September 2018, the SEC [charged five small public companies](https://www.sec.gov/news/press-release/2018-207) with filing quarterly reports whose statements no outside auditor had reviewed, its first such cases against companies. They settled without admitting or denying the SEC's findings and paid \$250,000 in penalties in all.
 
-| Feature | AICPA (AU-C 930) | PCAOB (AS 4105) |
+| Feature | AICPA auditing standards (GAAS) | PCAOB standards |
 |---|---|---|
 | **Applies to** | Nonissuers, when the reviewer audits the annual statements | Issuers' quarterly financial information |
 | **Procedures** | Analytical procedures and inquiries, based on an understanding of the entity and its internal control | The same |
@@ -506,9 +506,9 @@ The SEC requires an issuer's interim statements in each Form 10-Q to be reviewed
 
 <Picture name="notes-check" />
 
-A Form 10-Q holds more than the interim financial statements. Management's discussion and analysis (MD&A) and other items surround them, and an MD&A that contradicts the reviewed statements would mislead the readers the review is meant to serve. Under AS 4105, the auditor **reads the other information** in documents that contain the reviewed interim financial information and considers whether that information, or the manner of its presentation, is materially inconsistent with the interim financial information.
+A Form 10-Q holds more than the interim financial statements. Management's discussion and analysis (MD&A) and other items surround them, and an MD&A that contradicts the reviewed statements would mislead the readers the review is meant to serve. Under PCAOB interim review standards, the auditor **reads the other information** in documents that contain the reviewed interim financial information and considers whether that information, or the manner of its presentation, is materially inconsistent with the interim financial information.
 
-If the auditor concludes that there is a material inconsistency, or becomes aware of information it believes is a material misstatement of fact, the action it takes depends on its judgment in the circumstances, guided by the same considerations AS 2710 sets out for annual reports. When the interim statements are right and the other information is wrong, the first step is to ask management to correct the other information. The auditor performs no procedures to corroborate the other information and gives no assurance on it, and the review report does not mention it.
+If the auditor concludes that there is a material inconsistency, or becomes aware of information it believes is a material misstatement of fact, the action it takes depends on its judgment in the circumstances, guided by the same considerations PCAOB standards set out for other information in annual reports. When the interim statements are right and the other information is wrong, the first step is to ask management to correct the other information. The auditor performs no procedures to corroborate the other information and gives no assurance on it, and the review report does not mention it.
 
 **Example.** Grizzly Industries' draft second-quarter 10-Q says in the MD&A that gross margin improved to 41%. The reviewed interim statements show a gross margin of 36%. The auditor tells management of the inconsistency and asks that the MD&A be corrected before the filing. Grizzly corrects it, and the review report is unchanged: it covers only the interim financial statements.
 
@@ -519,13 +519,13 @@ Under PCAOB standards, an auditor reviews the interim financial statements of Gr
 - [o] Ask management to correct the MD&A, without giving assurance on it
   > The auditor reads the other information in the 10-Q for material inconsistencies with the interim information. When the interim statements are right and the MD&A is wrong, it asks management to correct the MD&A, but it gives no assurance on the MD&A.
 - Nothing, because the review covers only the interim financial statements
-  > The review report covers only the interim statements, but AS 4105 still requires the auditor to read the other information in the filing and respond to a material inconsistency.
+  > The review report covers only the interim statements, but PCAOB standards still require the auditor to read the other information in the filing and respond to a material inconsistency.
 - Review the MD&A as well and report a conclusion on it in the review report
-  > The PCAOB's interim review standard (AS 4105) covers interim financial information, not the MD&A. The auditor reads the MD&A for inconsistencies but performs no review of it and reports no conclusion on it.
+  > The PCAOB's interim review standard covers interim financial information, not the MD&A. The auditor reads the MD&A for inconsistencies but performs no review of it and reports no conclusion on it.
 - Add an exception for the MD&A to the conclusion in its review report
   > An exception in the conclusion is for a departure from the framework in the interim financial information. The interim statements here are right; the error is in the MD&A.
 
-Under AS 4105, the auditor reads the other information in documents containing the reviewed interim financial information, such as the MD&A in a Form 10-Q, and considers whether it, or its presentation, is materially inconsistent with the interim information. Growth of 18% in the MD&A against 7% in the reviewed statements is a material inconsistency, and the interim statements are the correct figures, so the auditor asks management to correct the MD&A. The auditor does not corroborate or review the other information and gives no assurance on it. If management refused to correct it, the auditor would decide on further action using the considerations in AS 2710.
+Under PCAOB interim review standards, the auditor reads the other information in documents containing the reviewed interim financial information, such as the MD&A in a Form 10-Q, and considers whether it, or its presentation, is materially inconsistent with the interim information. Growth of 18% in the MD&A against 7% in the reviewed statements is a material inconsistency, and the interim statements are the correct figures, so the auditor asks management to correct the MD&A. The auditor does not corroborate or review the other information and gives no assurance on it. If management refused to correct it, the auditor would decide on further action using the considerations in PCAOB other-information standards.
 
 </MultipleChoice>
 
@@ -537,7 +537,7 @@ Under AS 4105, the auditor reads the other information in documents containing t
 |---|---|
 | **Nature** | Limited assurance; no opinion |
 | **Conclusion wording** | "Not aware of any material modifications that should be made" |
-| **Who may perform it** | Under AU-C 930, the auditor of the annual statements; for issuers, under AS 4105 |
+| **Who may perform it** | Under AICPA auditing standards, the auditor of the annual statements; for issuers, under PCAOB standards |
 | **Procedures** | Understanding of the entity and its internal control, analytical procedures, inquiries, reading minutes, agreeing to records, written representations |
 | **Departure from the framework** | Modify the report and except the matter |
 | **Review not completed** | No report is issued |
@@ -553,15 +553,15 @@ These questions review the whole chapter. Some combine rules from more than one 
 Another CPA firm audited Polar Inc., a nonissuer, for Year 1. Engaged to audit Year 2, Honeycomb & Hollow LLP will also review March 31, Year 2, interim information prepared under the same framework. Which standards govern the review, and what level of assurance does it provide, respectively?
 
 - [o] The SASs; limited assurance
-  > The latest annual statements were audited by a predecessor, Honeycomb & Hollow is engaged to audit the current year, and the framework is the same, so the interim review standard in the SASs (AU-C 930) applies. A review provides limited assurance.
+  > The latest annual statements were audited by a predecessor, Honeycomb & Hollow is engaged to audit the current year, and the framework is the same, so the interim review standard in the SASs applies. A review provides limited assurance.
 - The SASs; reasonable assurance
-  > The SASs (AU-C 930) apply, but a review consists mainly of analytical procedures and inquiries and provides only limited assurance. Reasonable assurance comes from an audit.
+  > The SASs apply, but a review consists mainly of analytical procedures and inquiries and provides only limited assurance. Reasonable assurance comes from an audit.
 - PCAOB standards; limited assurance
-  > The PCAOB's interim review standard (AS 4105) applies to reviews of an issuer's interim financial information. Polar is a nonissuer.
+  > The PCAOB's interim review standard applies to reviews of an issuer's interim financial information. Polar is a nonissuer.
 - The SSARSs; limited assurance
   > The SSARSs apply when the reviewer is not the entity's auditor. Honeycomb & Hollow has been engaged to audit Polar's current-year statements, and the prior year's audit by a predecessor satisfies the other condition.
 
-AU-C 930, the interim review standard in the Statements on Auditing Standards (SASs), applies when the entity's latest annual financial statements have been audited, by the auditor or a predecessor; the auditor has been engaged to audit the current year's statements (or audited the latest ones); and the interim information uses the same framework as the annual statements. All three conditions are met here, even though Honeycomb & Hollow did not audit Year 1. The review consists mainly of analytical procedures and inquiries and provides limited assurance, so the report expresses a conclusion rather than an opinion.
+The interim review standard in the Statements on Auditing Standards (SASs) applies when the entity's latest annual financial statements have been audited, by the auditor or a predecessor; the auditor has been engaged to audit the current year's statements (or audited the latest ones); and the interim information uses the same framework as the annual statements. All three conditions are met here, even though Honeycomb & Hollow did not audit Year 1. The review consists mainly of analytical procedures and inquiries and provides limited assurance, so the report expresses a conclusion rather than an opinion.
 
 </MultipleChoice>
 
@@ -606,13 +606,13 @@ The auditor's Year 1 report on Polar Inc., a nonissuer, included a going concern
 - An exception in the conclusion, because substantial doubt exists
   > An exception is for a departure from the framework. Substantial doubt that is adequately disclosed is not a departure.
 - [o] A separate section on the substantial doubt, with an unmodified conclusion
-  > The Year 1 audit report had a going concern section and the same doubt remains, so AU-C 930 requires a separate section. Adequate disclosure leaves the conclusion unmodified.
+  > The Year 1 audit report had a going concern section and the same doubt remains, so AICPA auditing standards require a separate section. Adequate disclosure leaves the conclusion unmodified.
 - An emphasis-of-matter paragraph, if the auditor chooses to add one
   > The auditor has no choice here, and the going concern section has its own heading. An added paragraph is optional in the review of an issuer, under PCAOB standards.
 - Nothing about going concern, because the interim information discloses the doubt
   > Adequate disclosure keeps the conclusion unmodified, but it does not remove the requirement to report the continuing doubt in a separate section.
 
-Under AU-C 930, the review report includes a separate section, headed "Substantial Doubt About the Entity's Ability to Continue as a Going Concern", when the prior year's audit report had one and the conditions still raise substantial doubt that management's plans do not alleviate. Polar meets that test. Because the interim information discloses the doubt adequately, there is no departure from the framework, and the conclusion is unmodified. If the disclosure were inadequate, the report would be modified with an exception.
+Under AICPA auditing standards, the review report includes a separate section, headed "Substantial Doubt About the Entity's Ability to Continue as a Going Concern", when the prior year's audit report had one and the conditions still raise substantial doubt that management's plans do not alleviate. Polar meets that test. Because the interim information discloses the doubt adequately, there is no departure from the framework, and the conclusion is unmodified. If the disclosure were inadequate, the report would be modified with an exception.
 
 </MultipleChoice>
 

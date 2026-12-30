@@ -7,7 +7,7 @@ description: "External confirmations: positive, negative, and blank forms, keepi
 
 <Picture name="letter" />
 
-An **external confirmation** is audit evidence obtained as a direct written response to the auditor from a third party (the **confirming party**), on paper or by electronic or other means. Confirmations are persuasive for two reasons: the information comes from outside the entity, and it travels directly to the auditor, so management has no chance to change it. This chapter covers when confirmations are required (an area where AICPA and PCAOB standards now differ), the forms of confirmation requests, how the auditor keeps control of the process, what to do when management refuses, and how to evaluate exceptions, nonresponses, and incomplete responses. The AICPA standards are AU-C 505 and AU-C 330; the PCAOB standard is AS 2310, *The Auditor's Use of Confirmation*.
+An **external confirmation** is audit evidence obtained as a direct written response to the auditor from a third party (the **confirming party**), on paper or by electronic or other means. Confirmations are persuasive for two reasons: the information comes from outside the entity, and it travels directly to the auditor, so management has no chance to change it. This chapter covers when confirmations are required (an area where AICPA and PCAOB standards differ), the forms of confirmation requests, how the auditor keeps control of the process, what to do when management refuses, and how to evaluate exceptions, nonresponses, and incomplete responses. AICPA auditing standards (GAAS) govern confirmations for nonissuers, and PCAOB standards govern them for issuers.
 
 ---
 
@@ -15,19 +15,17 @@ An **external confirmation** is audit evidence obtained as a direct written resp
 
 ### Nonissuers: AICPA Standards {/* #nonissuers-aicpa-standards */}
 
-The AICPA standards ask the auditor to consider whether to use external confirmations as substantive procedures, and they create a **presumption for accounts receivable**. Under AU-C 330, the auditor should confirm accounts receivable unless one of these exceptions applies:
+AICPA standards ask the auditor to consider whether to use external confirmations as substantive procedures, and they create a **presumption for accounts receivable**. Under GAAS, the auditor should confirm accounts receivable unless one of these exceptions applies:
 
 1. The overall receivables balance is **immaterial**
 2. Confirmation procedures would be **ineffective** (for example, customers are known not to respond)
 3. The assessed risk of material misstatement is **low** and other planned substantive procedures address that risk
 
-When the auditor relies on an exception, the reason is documented. The AICPA standards do not currently require confirming cash, although bank confirmations are standard practice.
-
-**SAS 150**, issued in July 2026, amends AU-C 505 and AU-C 330. Among other changes, it adds a requirement to confirm cash held by third parties, sets new conditions for negative confirmations, and recognizes direct access to information held by a knowledgeable external source. It is effective for periods ending on or after December 15, 2028, so under the AICPA's policy for new pronouncements it would not be eligible for testing before January 1, 2029. Until then, the exam tests the current AICPA rules described here.
+When the auditor relies on an exception, the reason is documented. AICPA standards do not require confirming cash, although bank confirmations are standard practice.
 
 <MultipleChoice id="MCQ-AUD-00562">
 
-The auditor of Bear Co., a nonissuer, is deciding whether to confirm Bear's accounts receivable, which are material to the financial statements. Under current AICPA standards, in which of the following situations may the auditor omit confirmation of the receivables?
+The auditor of Bear Co., a nonissuer, is deciding whether to confirm Bear's accounts receivable, which are material to the financial statements. Under AICPA standards, in which of the following situations may the auditor omit confirmation of the receivables?
 
 - Bear's management asks that its customers not be contacted
   > A management request is not one of the exceptions. The auditor asks why and evaluates the reason, and the presumption to confirm still applies.
@@ -38,15 +36,15 @@ The auditor of Bear Co., a nonissuer, is deciding whether to confirm Bear's acco
 - The balances are small and the customers are numerous and similar
   > Many small, similar balances are one of the conditions for using negative confirmations, not a reason to skip confirmation altogether.
 
-AU-C 330 presumes that the auditor will confirm accounts receivable. The auditor may omit confirmation only when the overall balance is immaterial, when confirmation procedures would be ineffective, or when the assessed risk of material misstatement is low and other planned substantive procedures address it, and the auditor documents which exception applies. Customers with a known practice of not answering make confirmation ineffective. A management request triggers the separate procedures for a refusal, and small, homogeneous balances bear on the form of the request, not on whether to confirm.
+AICPA auditing standards presume that the auditor will confirm accounts receivable. The auditor may omit confirmation only when the overall balance is immaterial, when confirmation procedures would be ineffective, or when the assessed risk of material misstatement is low and other planned substantive procedures address it, and the auditor documents which exception applies. Customers with a known practice of not answering make confirmation ineffective. A management request triggers the separate procedures for a refusal, and small, homogeneous balances bear on the form of the request, not on whether to confirm.
 
 </MultipleChoice>
 
-### Issuers: PCAOB AS 2310 {/* #issuers-pcaob-as-2310 */}
+### Issuers: PCAOB Standards {/* #issuers-pcaob-as-2310 */}
 
 <Picture name="bank" />
 
-The PCAOB replaced AS 2310 with a new standard for audits of fiscal years ending on or after June 15, 2025. It requires the auditor to:
+PCAOB standards require the auditor of an issuer to:
 
 - **Confirm cash and cash equivalents held by third parties**, or obtain the evidence by **directly accessing** the information held by a knowledgeable external source (for example, through an arrangement in which the auditor, not the company, retrieves the bank's records)
 - **Confirm accounts receivable** or use direct access. If neither is feasible, the auditor performs other substantive procedures, including tests of details that obtain external evidence indirectly, such as examining subsequent cash receipts and comparing them with remittance advices and shipping documents.
@@ -60,15 +58,15 @@ If the auditor responds to a significant risk involving cash or receivables with
 Polar Inc. is an issuer with a December 31, Year 2, year-end. It holds cash at two banks and invests its excess cash in a money market account with a broker. The auditor has assessed the risk of material misstatement of cash as low. Under PCAOB auditing standards, which of the following procedures would meet the auditor's requirement for these balances?
 
 - Inspecting the year-end statements that Polar's treasurer downloads and sends to the auditor
-  > Statements that pass through Polar's hands do not come directly from the bank or the broker. AS 2310 requires confirmation or the auditor's own direct access to the information the external source holds.
+  > Statements that pass through Polar's hands do not come directly from the bank or the broker. PCAOB standards require confirmation or the auditor's own direct access to the information the external source holds.
 - Omitting confirmation, since the risk is low and analytical procedures address it
-  > A low-risk exception exists only in the AICPA's presumption to confirm receivables for a nonissuer. AS 2310 has no such exception for cash held by third parties.
+  > A low-risk exception exists only in the AICPA's presumption to confirm receivables for a nonissuer. PCAOB standards have no such exception for cash held by third parties.
 - [o] Retrieving the balances from each institution's system through access the auditor controls
-  > Directly accessing the information a knowledgeable external source holds, with the auditor rather than Polar retrieving it, is an accepted alternative to confirmation under AS 2310.
+  > Directly accessing the information a knowledgeable external source holds, with the auditor rather than Polar retrieving it, is an accepted alternative to confirmation under PCAOB standards.
 - Agreeing the balances to Polar's bank reconciliations and its general ledger
   > Reconciliations and the ledger are Polar's own records, so agreeing them to each other provides no evidence from outside Polar.
 
-AS 2310 requires the auditor of an issuer to confirm cash and cash equivalents held by third parties, or to obtain the evidence by directly accessing information held by a knowledgeable external source, as when the auditor, not the company, retrieves the institution's records. Documents that pass through the company's hands and the company's own reconciliations do not meet the requirement. The AICPA exceptions for an immaterial balance, ineffective procedures, or low risk apply to the presumption to confirm receivables in a nonissuer audit, not to cash under AS 2310, so the low assessed risk does not change the answer.
+PCAOB standards require the auditor of an issuer to confirm cash and cash equivalents held by third parties, or to obtain the evidence by directly accessing information held by a knowledgeable external source, as when the auditor, not the company, retrieves the institution's records. Documents that pass through the company's hands and the company's own reconciliations do not meet the requirement. The AICPA exceptions for an immaterial balance, ineffective procedures, or low risk apply to the presumption to confirm receivables in a nonissuer audit, not to cash under PCAOB standards, so the low assessed risk does not change the answer.
 
 </MultipleChoice>
 
@@ -171,15 +169,15 @@ Under PCAOB standards, negative confirmations are never enough on their own.
 Polar Inc., an issuer, has 4,000 small, similar receivables with a low assessed risk of misstatement, effective controls, a very low expected exception rate, and no reason to expect customers to ignore requests. How may the auditor use negative confirmations for these accounts?
 
 - As the only substantive procedure, because all four conditions are met
-  > The four conditions come from the AICPA standards for nonissuers. AS 2310 never allows negative confirmations to be the only substantive procedure.
+  > The four conditions come from the AICPA standards for nonissuers. PCAOB standards never allow negative confirmations to be the only substantive procedure.
 - [o] Only together with other substantive procedures for the same accounts
-  > AS 2310 permits negative requests for an issuer but treats them as weak evidence, so they must be combined with other substantive procedures, such as examining subsequent cash receipts.
+  > PCAOB standards permit negative requests for an issuer but treat them as weak evidence, so they must be combined with other substantive procedures, such as examining subsequent cash receipts.
 - Not at all, because PCAOB standards require a positive request to every customer
-  > AS 2310 does not require a positive request to every customer or forbid negative requests. It limits how much the auditor can rely on them.
+  > PCAOB standards do not require a positive request to every customer or forbid negative requests. They limit how much the auditor can rely on them.
 - Only after telling the audit committee that positive requests were not used
-  > The audit committee communication in AS 2310 concerns a significant risk involving cash or receivables that was addressed without confirmation or direct access. It does not govern negative requests.
+  > The audit committee communication under PCAOB standards concerns a significant risk involving cash or receivables that was addressed without confirmation or direct access. It does not govern negative requests.
 
-AICPA standards let negative confirmations stand alone when four conditions are all met: a low assessed risk with evidence that the relevant controls operate effectively, a large number of small, homogeneous balances, a very low expected exception rate, and no reason to expect recipients to disregard the requests. PCAOB AS 2310 has no such exception. For an issuer, negative requests are always supplemented by other substantive procedures, because silence does not show that anyone checked the balance.
+AICPA standards let negative confirmations stand alone when four conditions are all met: a low assessed risk with evidence that the relevant controls operate effectively, a large number of small, homogeneous balances, a very low expected exception rate, and no reason to expect recipients to disregard the requests. PCAOB standards have no such exception. For an issuer, negative requests are always supplemented by other substantive procedures, because silence does not show that anyone checked the balance.
 
 </MultipleChoice>
 
@@ -196,7 +194,7 @@ AICPA standards let negative confirmations stand alone when four conditions are 
 | **Investments** | Custodians, brokers | Securities held and their quantities |
 | **Inventory held by others** | Warehouses, consignees | Quantities held for the entity |
 
-Letters to the entity's lawyers about litigation are a related form of external evidence, governed by AU-C 501 and covered in [Litigation, Claims, and Assessments](../auditing-specific-accounts-and-transactions/litigation-claims-and-assessments.md).
+Letters to the entity's lawyers about litigation are a related form of external evidence, covered in [Litigation, Claims, and Assessments](../auditing-specific-accounts-and-transactions/litigation-claims-and-assessments.md).
 
 **Example:** Bear Co., a nonissuer, has three banks and 365 customers. The auditor sends positive confirmations to all three banks, positive confirmations to the 25 largest customers (78% of receivables), and negative confirmations to the other 340 customers, whose balances are all under \$5,000. The negative requests are acceptable as the only substantive procedure for those small balances because all four conditions are met: the auditor assessed the risk as low and tested controls over billing and cash receipts, the balances are small and similar, few exceptions are expected, and nothing suggests customers would ignore the requests. If Bear Co. were an issuer, the negative requests would have to be combined with other substantive procedures.
 
@@ -330,7 +328,7 @@ The value of a confirmation depends on the auditor controlling the process from 
 
 <Picture name="laptop" />
 
-Most bank confirmations, and many receivable confirmations, now go through **secure electronic platforms** operated by **intermediaries**. These are fast, leave a complete audit trail, and reduce the risk of interception. They do not remove the auditor's responsibility. The auditor evaluates the intermediary's controls over the process (often using its SOC report), how it authenticates respondents, and whether it has any relationship with the entity that could compromise the responses.
+Most bank confirmations, and many receivable confirmations, now go through **secure electronic platforms** operated by **intermediaries**. These are fast, leave a complete audit trail, and reduce the risk of interception. They do not remove the auditor's responsibility. The auditor evaluates the intermediary's controls over the process (often using its SOC report), how it authenticates respondents, and whether it has any relationship with the entity that could compromise the responses. The auditor also evaluates **intermediary override risk**, including whether management or another party could intercept, reroute, or manipulate requests and replies through the intermediary channel (for example, by substituting unauthorized respondent contacts or overriding platform controls).
 
 <MultipleChoice id="MCQ-AUD-00571">
 
@@ -395,7 +393,7 @@ The auditor of Grizzly Inc., a nonissuer, selects a \$350,000 receivable from Ko
 - Withdraw from the engagement, since management has limited the audit's scope
   > Withdrawal is far too severe a response to a refusal with a plausible, verifiable reason. The auditor evaluates the reason and seeks other evidence first.
 
-When management refuses to let the auditor confirm a balance, AU-C 505 requires the auditor to inquire about the reasons and seek evidence about their validity and reasonableness, evaluate the implications for the assessed risks of material misstatement (including fraud) and for other procedures, and perform alternative procedures. Pending litigation is a common, reasonable reason, and court filings can corroborate it. Only if the refusal is unreasonable or alternative procedures fail does the auditor communicate with those charged with governance and determine the implications for the audit and the opinion, and only failed alternative procedures lead to a scope limitation. The dispute also raises a valuation question, which the auditor addresses through the legal letter and an evaluation of collectibility.
+When management refuses to let the auditor confirm a balance, AICPA standards require the auditor to inquire about the reasons and seek evidence about their validity and reasonableness, evaluate the implications for the assessed risks of material misstatement (including fraud) and for other procedures, and perform alternative procedures. Pending litigation is a common, reasonable reason, and court filings can corroborate it. Only if the refusal is unreasonable or alternative procedures fail does the auditor communicate with those charged with governance and determine the implications for the audit and the opinion, and only failed alternative procedures lead to a scope limitation. The dispute also raises a valuation question, which the auditor addresses through the legal letter and an evaluation of collectibility.
 
 </MultipleChoice>
 
@@ -413,11 +411,11 @@ Before relying on a response, the auditor considers whether it really came from 
 
 A forged reply can look exactly like a real one. In 2003, [the SEC alleged](https://www.sec.gov/litigation/complaints/comp18527.htm) that Parmalat, an Italian dairy company, had reported 3.95 billion euros of cash and securities, about \$4.9 billion, in an account at Bank of America in New York. A subsidiary's auditors, it said, had relied on a confirmation that seemed to come from the bank. According to the complaint, "The accounts and assets did not exist and the purported confirmation had been forged."
 
+</RealExample>
+
 <Picture name="bank-visit" />
 
 Going back to the source is how such replies are caught. In 2011, the auditor of Longtop Financial Technologies, a Chinese software company listed in New York, already had the banks' written replies when it decided to visit some of the banks. There it learned, [the auditor wrote](https://www.sec.gov/Archives/edgar/data/1412494/000095012311052882/d82501exv99w2.htm), that "confirmation replies previously received were said to be false." By its account, it began a second round of confirmations on May 17, which company officials stopped within hours. Five days later it resigned, citing "the deliberate interference by the management in our audit process."
-
-</RealExample>
 
 <MultipleChoice id="MCQ-AUD-00573">
 
@@ -619,12 +617,12 @@ A response that confirms only part of the information, such as some invoices but
 
 ## AICPA and PCAOB Requirements Compared {/* #aicpa-and-pcaob-requirements-compared */}
 
-| Topic | PCAOB (AS 2310, issuers) | AICPA (AU-C 505 and AU-C 330, nonissuers) |
+| Topic | PCAOB (Issuers) | AICPA (Nonissuers) |
 |---|---|---|
 | **Accounts receivable** | Confirm or use direct access; if neither is feasible, other substantive procedures that obtain external evidence indirectly | Presumed to be confirmed unless immaterial, ineffective, or low risk with other procedures addressing it |
-| **Cash held by third parties** | Confirm or use direct access | No explicit requirement (SAS 150 adds one, effective 2028) |
+| **Cash held by third parties** | Confirm or use direct access | No explicit requirement (though standard practice) |
 | **Negative confirmations** | Only together with other substantive procedures | May be the sole procedure if all four conditions are met |
-| **Direct access to an external source** | Recognized as an alternative to confirmation | Recognized by SAS 150, effective 2028 |
+| **Direct access to an external source** | Recognized as an alternative to confirmation | Not explicitly addressed in the confirmation standard |
 | **Control of the process** | Auditor controls selection, sending, and receipt | Auditor maintains control |
 | **Management refusal** | Evaluate reasons; consider fraud risk and scope limitation | Same |
 
@@ -636,13 +634,12 @@ A response that confirms only part of the information, such as some invoices but
 |---|---|
 | **Definition** | A direct written response to the auditor from a third party |
 | **AICPA receivables presumption** | Confirm unless immaterial, ineffective, or low risk with other procedures; document the reason |
-| **PCAOB AS 2310** | Confirm (or directly access) cash held by third parties and receivables; negative confirmations never alone |
+| **PCAOB requirements** | Confirm (or directly access) cash held by third parties and receivables; negative confirmations never alone |
 | **Positive vs. negative** | Positive requires a response; negative only on disagreement and is weaker |
 | **Blank vs. formatted** | Blank is more reliable; formatted gets more responses |
 | **Control** | The auditor controls selection, sending, and receipt; responses come directly to the auditor |
 | **Management refusal** | Evaluate reasonableness and fraud risk; alternative procedures; possible scope limitation |
 | **Nonresponses** | Follow up, then alternative procedures (subsequent cash receipts), unless a response is necessary |
-| **SAS 150** | Issued July 2026; effective 2028; not tested before 2029 |
 
 ## Review Questions {/* #review-questions */}
 
@@ -653,15 +650,15 @@ These questions review the whole chapter. Some combine rules from more than one 
 Polar Inc., an issuer, has material receivables from government agencies whose policies forbid answering confirmation requests or allowing direct access to their records. The auditor identified no significant risk. Under PCAOB auditing standards, which of the following approaches meets the auditor's requirement for these receivables?
 
 - Sending negative confirmations, since the agencies need to reply only if they disagree
-  > Under AS 2310, negative confirmations are never the only substantive procedure, and from agencies that ignore requests, silence would mean nothing.
+  > Under PCAOB standards, negative confirmations are never the only substantive procedure, and from agencies that ignore requests, silence would mean nothing.
 - Omitting tests of these receivables, since confirmation is not feasible
-  > When neither confirmation nor direct access is feasible, AS 2310 requires other substantive procedures, not none.
+  > When neither confirmation nor direct access is feasible, PCAOB standards require other substantive procedures, not none.
 - [o] Comparing later cash receipts with remittance advices and shipping documents
-  > If confirmation and direct access are not feasible, AS 2310 calls for other substantive procedures, including tests of details that obtain external evidence indirectly, such as this one.
+  > If confirmation and direct access are not feasible, PCAOB standards call for other substantive procedures, including tests of details that obtain external evidence indirectly, such as this one.
 - Telling the audit committee that the receivables will not be confirmed
   > The audit committee communication concerns a significant risk addressed without confirmation or direct access, and it never replaces substantive procedures. No significant risk exists here.
 
-AS 2310 requires the auditor of an issuer to confirm receivables or obtain the evidence by directly accessing information held by a knowledgeable external source. If neither is feasible, the auditor performs other substantive procedures, including tests of details that obtain external evidence indirectly, such as examining cash received after year-end and comparing it with remittance advices and shipping documents. Negative confirmations are never enough on their own for an issuer, skipping the receivables is not an option, and the audit committee communication applies to a significant risk addressed without confirmation or direct access.
+PCAOB standards require the auditor of an issuer to confirm receivables or obtain the evidence by directly accessing information held by a knowledgeable external source. If neither is feasible, the auditor performs other substantive procedures, including tests of details that obtain external evidence indirectly, such as examining cash received after year-end and comparing it with remittance advices and shipping documents. Negative confirmations are never enough on their own for an issuer, skipping the receivables is not an option, and the audit committee communication applies to a significant risk addressed without confirmation or direct access.
 
 </MultipleChoice>
 
@@ -712,7 +709,7 @@ Bear Co.'s management asks the auditor not to confirm its largest customer's bal
 - Withdraw from the engagement, since management restricted the audit
   > Withdrawal is far too severe. The auditor has evidence about the balance and considers what the refusal implies for the rest of the audit.
 
-When management refuses to let the auditor send a confirmation request, AU-C 505 requires the auditor to ask why and seek evidence about the reason, evaluate the implications for the assessed risks, including fraud risk, and perform alternative procedures. If the refusal is unreasonable, or alternative procedures fail, the auditor communicates with those charged with governance and determines the implications for the audit and the opinion. Here the refusal is unreasonable, so the communication is required even though the January payment gives good evidence that the balance existed. Because sufficient evidence was obtained, a scope limitation does not follow.
+When management refuses to let the auditor send a confirmation request, AICPA auditing standards require the auditor to ask why and seek evidence about the reason, evaluate the implications for the assessed risks, including fraud risk, and perform alternative procedures. If the refusal is unreasonable, or alternative procedures fail, the auditor communicates with those charged with governance and determines the implications for the audit and the opinion. Here the refusal is unreasonable, so the communication is required even though the January payment gives good evidence that the balance existed. Because sufficient evidence was obtained, a scope limitation does not follow.
 
 </MultipleChoice>
 

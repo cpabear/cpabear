@@ -100,7 +100,7 @@ table How they do it | What we do
 - @w1 A __@w1+0.2 made-up entry__ | @x1 __@x1+0.1* Test the journal entries__
 - @w2 An __@w2+0.2 estimate that leans__ | @x2 __@x2+0.1* Look for bias__
 - @w3 A __@w3+0.2 big, unusual deal__ | @x3 __@x3+0.1* Ask what it is for__
-small @bth The same three for a nonissuer (AU-C 240) and an issuer (AS 2401)
+small @bth The same three under AICPA standards (nonissuers) and PCAOB standards (issuers)
 ```
 
 Because the boss can do this in any company, the standards call it [fr] a fraud risk, and [sg] a significant risk, in every audit. [rv] With revenue, you can sometimes decide that the fraud risk doesn't apply. [nv] With override, [ti1] you never can. [th] There are [ti2] three common ways to do it. [w1] One is a made-up journal entry, [w2] one is an estimate that leans the way management wants, and [w3] one is a big, unusual deal. So we have a test for each. [x1] We test the entries, [x2] we look for bias in the estimates, [x3] and we ask what the deal is for. [bth] They're the same three for a private company and for a public one.

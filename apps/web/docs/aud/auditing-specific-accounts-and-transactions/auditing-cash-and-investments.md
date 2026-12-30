@@ -19,7 +19,7 @@ The auditor confirms cash balances directly with the financial institutions that
 
 The auditor sends requests to **every bank the client did business with during the year**, including banks where the client closed an account. An account closed in March may have been reopened, and a bank relationship may include a loan the client has not recorded. The standard form does not ask the bank to search its records comprehensively, so the auditor confirms lines of credit, compensating balance arrangements, and guarantees separately, usually with letters addressed to the bank officer responsible for the relationship.
 
-For issuers, PCAOB AS 2310 (effective for fiscal years ending on or after June 15, 2025) **requires** the auditor to confirm cash and cash equivalents held by third parties, or to obtain the same evidence by directly accessing information held by a knowledgeable external source, such as the bank's records. For nonissuers, current AICPA standards (AU-C 505) leave the decision to confirm cash to the auditor's judgment, although confirming bank balances is standard practice. SAS 150 adds an explicit cash confirmation requirement for nonissuers, but it is effective for periods ending on or after December 15, 2028, and is not testable until 2029.
+For issuers, PCAOB standards (under the confirmation standard effective for fiscal years ending on or after June 15, 2025) **require** the auditor to confirm cash and cash equivalents held by third parties, or to obtain the same evidence by directly accessing information held by a knowledgeable external source, such as the bank's records. For nonissuers, current AICPA auditing standards (GAAS) leave the decision to confirm cash to the auditor's judgment, although confirming bank balances is standard practice. A revised AICPA confirmation standard adds an explicit cash confirmation requirement for nonissuers, but it is effective for periods ending on or after December 15, 2028, and is not testable until 2029.
 
 <MultipleChoice id="MCQ-AUD-00660">
 
@@ -383,7 +383,7 @@ Securities the client holds itself are inspected, and the inspection takes place
 
 ### Equity Method Investments {/* #equity-method-investments */}
 
-For an **equity method investment**, the evidence for the entity's share of earnings comes from the investee's financial statements. The auditor reads the investee's audited statements and the auditor's report on them and decides whether they are satisfactory for this purpose. The auditor also evaluates any difference between the investee's year-end and the entity's year-end, and obtains evidence for any material difference between the investment's carrying amount and the entity's share of the investee's net assets. If the investee's statements are unaudited, or the report is not satisfactory, the auditor (or another auditor) performs procedures on the investee's financial information. For nonissuers, AU-C 600 (as revised by SAS 149) sets out these requirements, because an equity method investee is treated as a component of the group.
+For an **equity method investment**, the evidence for the entity's share of earnings comes from the investee's financial statements. The auditor reads the investee's audited statements and the auditor's report on them and decides whether they are satisfactory for this purpose. The auditor also evaluates any difference between the investee's year-end and the entity's year-end, and obtains evidence for any material difference between the investment's carrying amount and the entity's share of the investee's net assets. If the investee's statements are unaudited, or the report is not satisfactory, the auditor (or another auditor) performs procedures on the investee's financial information. For nonissuers, AICPA group audit standards set out these requirements, because an equity method investee is treated as a component of the group.
 
 <MultipleChoice id="MCQ-AUD-00669">
 
@@ -406,11 +406,13 @@ For an equity method investment, the evidence for the investor's share of earnin
 
 <Picture name="no-price" />
 
-Fair value is an accounting estimate, so AU-C 540 (as revised by SAS 143) and, for issuers, PCAOB AS 2501 govern the work, and the approaches from [Auditing Accounting Estimates](./auditing-accounting-estimates.md) apply: the auditor tests how management measured fair value, develops an independent estimate, or uses evidence from events after year-end. What changes from one security to the next is how much judgment the measurement involves, and the fair value hierarchy is a good guide to the risk.
+Fair value is an accounting estimate, so AICPA auditing standards (GAAS) for nonissuers and PCAOB standards for issuers govern the work, and the approaches from [Auditing Accounting Estimates](./auditing-accounting-estimates.md) apply: the auditor tests how management measured fair value, develops an independent estimate, or uses evidence from events after year-end. What changes from one security to the next is how much judgment the measurement involves, and the fair value hierarchy is a good guide to the risk.
 
 - **Level 1 (quoted prices in active markets).** The risk is low. The auditor agrees the prices to an independent source as of the measurement date, such as the closing exchange price on December 31, and recalculates quantity times price.
 - **Level 2 (observable inputs other than Level 1 quoted prices).** Many securities, such as corporate bonds, are priced by a **pricing service** or a broker. The auditor evaluates the source (as described below) and often compares a sample of prices to a second independent source.
 - **Level 3 (unobservable inputs).** The value comes from a model, such as discounted cash flows for a private company investment. The auditor tests management's method, significant assumptions (such as the discount rate and projected cash flows), and data, or develops an independent estimate. A valuation specialist is often involved. Because small changes in assumptions can move the value a great deal, the auditor pays close attention to sensitivity and to bias.
+
+<Picture name="investment-fair-value-tiers" />
 
 Say that a stake in a private company is expected to pay \$200,000 a year for good, and that management values it at \$200,000 ÷ 10% = \$2,000,000. At a discount rate of 12.5%, the same cash flows are worth only \$1,600,000. When one assumption moves the value that much, it gets most of the auditor's attention.
 
@@ -473,7 +475,7 @@ The fair value hierarchy is a good guide to the risk in a fair value measurement
 
 <Picture name="price-list" />
 
-A price from an outside source is not automatically good evidence. AU-C 540 (in an appendix added by SAS 144) and PCAOB AS 2501 (in its Appendix A) ask the same questions about it.
+A price from an outside source is not automatically good evidence. Both AICPA auditing standards (GAAS) and PCAOB standards ask the same questions about it.
 
 For a **pricing service**, a firm that sells uniform prices to subscribers, reliability depends on the service's experience with the type of security, whether its method is consistent with the fair value framework, and whether management has a relationship with the service that would let it influence the price. Relevance depends on what the price is based on. Trades of the identical security in an active market are the strongest evidence; trades of similar securities are weaker, and the auditor asks how the service chose them; when there have been no recent trades, the auditor evaluates how the price was developed and whether its inputs reflect what market participants would assume. When several pricing services price the same security, mostly from observable inputs, and their prices agree, the auditor needs less information about each service's methods.
 
@@ -553,13 +555,13 @@ The bonds are a Level 2 measurement: their fair value comes from observable inpu
 
 <Picture name="share-drop" />
 
-When the fair value of an available-for-sale debt security falls below its amortized cost, management has to decide how much of the decline, if any, belongs in earnings. The answer turns on the entity's intent and on what caused the decline. If the entity intends to sell the security, or more likely than not will be required to sell it before it recovers its amortized cost, the entire decline to fair value goes to earnings. Otherwise only the **credit loss** goes to earnings, through an allowance. The credit loss is the amount by which amortized cost exceeds the present value of the cash flows the entity expects to collect, discounted at the security's effective interest rate, but it can never be more than the amount by which amortized cost exceeds fair value. The rest of the decline goes to other comprehensive income.
+When the fair value of an available-for-sale debt security falls below its amortized cost, management's accounting turns on two judgments that the auditor must test: whether the entity intends (or more likely than not will be required) to sell the security before recovering its amortized cost, and how much of the decline reflects an expected **credit loss** rather than a noncredit fair value change. If a sale is intended or likely to be forced, the entire decline to fair value belongs in earnings; otherwise, only the credit-loss portion (capped at the decline to fair value) goes to earnings through an allowance, and the rest goes to other comprehensive income.
 
-So the auditor needs evidence on both points. For intent, it reads investment committee and board minutes, asks management, and obtains a written representation; for whether a sale may be forced, it looks at cash flow forecasts, debt maturities, and covenants. The expected cash flows are an accounting estimate, tested like any other against the issuer's financial condition, credit ratings, and payment history.
+Because those judgments directly affect valuation, classification, and earnings, the auditor gathers corroborating evidence on both fronts rather than accepting management's conclusions at face value. For management's **intent**, the auditor reads investment committee and board minutes, compares past holding-or-selling behavior, inquires of management, and obtains a written representation. For **forced-sale risk**, the auditor inspects cash flow forecasts, upcoming debt maturities, liquidity needs, and loan covenants. For the **credit-loss estimate**, the auditor tests management's expected cash flow assumptions and fair value measurement against independent evidence, such as the issuer's financial condition, credit ratings, market spreads, and payment history, and checks the related allowance and fair value disclosures.
 
 <Picture name="bond" />
 
-**Example.** Panda Industries holds an available-for-sale bond with an amortized cost of \$1,000,000 and a fair value of \$880,000. The present value of the cash flows Panda expects to collect is \$940,000, and nothing suggests that Panda intends or will need to sell the bond. The credit loss of \$60,000 (\$1,000,000 - \$940,000) goes to earnings, and the remaining \$60,000 of the decline goes to other comprehensive income. If the minutes showed that the investment committee had voted in December to sell the bond, the entire \$120,000 would belong in earnings.
+**Example.** Panda Industries holds an available-for-sale bond with an amortized cost of \$1,000,000 and a fair value of \$880,000. Management asserts it does not plan to sell the bond and estimates expected cash flows with a present value of \$940,000, recording a \$60,000 credit loss in earnings and \$60,000 in other comprehensive income. In auditing the valuation, the auditor verifies the \$880,000 fair value against independent pricing sources, evaluates the \$940,000 cash flow estimate against the issuer's credit profile, and inspects minutes and debt covenants for evidence of intent or liquidity pressure. If the minutes reveal that the investment committee voted in December to sell the bond, management's assertion fails and the entire \$120,000 decline belongs in earnings.
 
 ```drawing
 # Where the $120,000 decline goes
@@ -573,18 +575,18 @@ stack max=120000 Panda has decided to sell
 
 <MultipleChoice id="MCQ-AUD-00675">
 
-Grizzly Inc. has an available-for-sale bond with an amortized cost of \$500,000, a fair value of \$420,000, and expected cash flows with a present value of \$470,000. Grizzly does not intend to sell the bond and will not need to. What credit loss should it recognize in Year 1 earnings?
+Grizzly Inc. holds an available-for-sale corporate bond whose fair value (\$420,000) is below its amortized cost (\$500,000). Management asserts it does not intend to sell the bond, will not be required to sell it before recovery, and estimates a \$30,000 credit loss based on its own projection of expected cash flows, recording the remaining \$50,000 decline in other comprehensive income. Which of the following procedures provides the most persuasive audit evidence for evaluating management's credit-loss assessment?
 
-- \$0
-  > This sends the whole decline to other comprehensive income because Grizzly will not sell. When the expected cash flows fall short of amortized cost, the credit loss goes to earnings whatever the entity's intent.
-- [o] \$30,000
-  > The credit loss is amortized cost less the present value of the expected cash flows, \$500,000 - \$470,000, which is less than the \$80,000 by which amortized cost exceeds fair value.
-- \$50,000
-  > This is the part of the decline not caused by credit, \$470,000 - \$420,000, which goes to other comprehensive income. The two pieces are reversed.
-- \$80,000
-  > The entire decline to fair value goes to earnings only if Grizzly intends to sell the bond or more likely than not will be required to sell it. The evidence shows neither.
+- Obtain a written representation from management confirming the \$30,000 estimate
+  > Written representations are required to support management's assertions, including intent, but they are internal and do not provide sufficient appropriate evidence on their own to corroborate management's cash flow assumptions or credit-loss estimate.
+- [o] Test cash flow assumptions against credit data and review debt covenants
+  > Auditing the credit-loss assessment requires testing both the expected cash flow estimate (against external evidence such as the issuer's financial condition, credit ratings, and payment history) and management's ability to hold the bond without a forced sale (by reviewing cash flow forecasts, debt maturities, and covenants).
+- Recalculate the \$80,000 total decline using amortized cost and fair value
+  > Recalculating the total unrealized loss checks arithmetic, but it does not test whether management properly separated credit losses from noncredit fair value changes or whether a forced sale is likely.
+- Confirm the bond's quantity and amortized cost with the brokerage custodian
+  > Confirming holdings with the custodian provides evidence about existence and rights, not about the reasonableness of management's credit-loss estimate or ability to hold the bond.
 
-Because Grizzly does not intend to sell the bond and is not likely to be required to, only the credit loss goes to earnings. The credit loss is \$500,000 - \$470,000 = \$30,000, which is within the \$80,000 by which amortized cost exceeds fair value, so it is recognized in full through an allowance. The other \$50,000 of the \$80,000 decline goes to other comprehensive income.
+To audit management's credit-loss assessment for an available-for-sale debt security whose fair value is below amortized cost, the auditor must obtain evidence on two fronts: whether management intends or more likely than not will be required to sell the security before recovery (tested through minutes, cash flow forecasts, debt maturities, and loan covenants), and whether the estimated expected cash flows are reasonable (tested like any accounting estimate against independent evidence such as the issuer's financial condition, credit ratings, and payment history). Recalculating the total decline, confirming holdings, or relying solely on written representations does not test those judgments.
 
 </MultipleChoice>
 
@@ -614,15 +616,15 @@ These questions review the whole chapter. Some combine rules from more than one 
 Kodiak Corp., an issuer, holds cash in accounts at three banks and in a money market fund held by a broker, which Kodiak reports as a cash equivalent. Kodiak gives its auditor copies of the year-end statements for all four accounts. Which of the following describes the auditor's responsibility under PCAOB standards for obtaining evidence about these balances?
 
 - The auditor decides whether to confirm them, as a matter of judgment
-  > This describes the current AICPA standard for nonissuers. For an issuer, PCAOB AS 2310 requires confirmation of cash and cash equivalents held by third parties, or direct access to the holder's records.
+  > This describes the current AICPA standard for nonissuers. For an issuer, PCAOB standards require confirmation of cash and cash equivalents held by third parties, or direct access to the holder's records.
 - The auditor must confirm the bank accounts but not the money market fund
   > The PCAOB requirement covers cash equivalents held by third parties as well as bank balances, so the money market fund held by the broker is included.
 - The auditor may rely on the account statements that Kodiak provided
   > Statements that pass through the client's hands are less reliable than evidence the auditor obtains directly, and they do not meet the requirement.
 - [o] The auditor must confirm them or directly access the holders' records
-  > AS 2310 requires the auditor to confirm cash and cash equivalents held by third parties, or to obtain the same evidence by directly accessing information held by a knowledgeable external source.
+  > PCAOB standards require the auditor to confirm cash and cash equivalents held by third parties, or to obtain the same evidence by directly accessing information held by a knowledgeable external source.
 
-For issuers, PCAOB AS 2310 requires the auditor to confirm cash and cash equivalents held by third parties, or to obtain relevant and reliable evidence by directly accessing information maintained by a knowledgeable external source, such as the bank's or the broker's records. Both the bank accounts and the money market fund held by the broker are covered. Statements Kodiak supplies do not meet the requirement, and the AICPA's current standard for nonissuers, which leaves confirming cash to the auditor's judgment, does not apply to an issuer.
+For issuers, PCAOB standards require the auditor to confirm cash and cash equivalents held by third parties, or to obtain relevant and reliable evidence by directly accessing information maintained by a knowledgeable external source, such as the bank's or the broker's records. Both the bank accounts and the money market fund held by the broker are covered. Statements Kodiak supplies do not meet the requirement, and the AICPA's current standard for nonissuers, which leaves confirming cash to the auditor's judgment, does not apply to an issuer.
 
 </MultipleChoice>
 

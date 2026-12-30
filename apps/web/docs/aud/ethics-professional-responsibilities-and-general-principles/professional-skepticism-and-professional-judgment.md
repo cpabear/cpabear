@@ -9,7 +9,7 @@ description: "Professional skepticism and judgment in an audit, and the biases t
 
 Two auditors can perform the same procedures on the same account and reach different conclusions. The difference is usually not technique. It is whether the auditor questioned what the evidence showed and made a sound decision about what to do next. Those two qualities, **professional skepticism** and **professional judgment**, run through every stage of an audit, and the blueprint tests both the concepts and the things that get in their way: unconscious biases, threats, incentives, and mental shortcuts. This chapter defines each concept, shows how they work together, and then looks at the impediments.
 
-Both sets of standards require them. For nonissuers, AU-C 200 requires the auditor to plan and perform the audit with professional skepticism and to exercise professional judgment. For issuers, **AS 1000**, *General Responsibilities of the Auditor in Conducting an Audit*, requires due professional care, which includes professional skepticism. AS 1000 replaced several older PCAOB standards, including AS 1015 on due professional care, for audits of fiscal years beginning on or after December 15, 2024.
+Both sets of standards require them. For nonissuers, GAAS require the auditor to plan and perform the audit with professional skepticism and to exercise professional judgment. For issuers, PCAOB auditing standards on the general responsibilities of the auditor require due professional care, which includes professional skepticism.
 
 ---
 
@@ -93,7 +93,7 @@ Professional skepticism is an attitude that includes a questioning mind, alertne
 
 ### Risk Assessment Procedures Designed Without Bias {/* #risk-assessment-procedures-designed-without-bias */}
 
-Skepticism is an attitude, but the standards also build it into the way the auditor gathers information. A team that has already decided where the risks are tends to look for information that confirms that picture. To counter this, AU-C 315 requires the auditor to design and perform risk assessment procedures in a manner that is **not biased** toward obtaining evidence that may be corroborative or toward excluding evidence that may be contradictory.
+Skepticism is an attitude, but the standards also build it into the way the auditor gathers information. A team that has already decided where the risks are tends to look for information that confirms that picture. To counter this, GAAS require the auditor to design and perform risk assessment procedures in a manner that is **not biased** toward obtaining evidence that may be corroborative or toward excluding evidence that may be contradictory.
 
 <Picture name="review-talk" />
 
@@ -114,7 +114,7 @@ The senior auditing Polar Inc., a nonissuer, plans to base the risk assessment o
 - Postpone skepticism until substantive testing, after risks are assessed
   > Skepticism applies throughout the audit, starting with planning. The requirement applies to the design of the risk assessment procedures themselves.
 
-AU-C 315 requires the auditor to design and perform risk assessment procedures in a manner that is not biased toward obtaining evidence that may be corroborative or toward excluding evidence that may be contradictory. A plan built only on interviews with the CFO and controller leans toward corroboration. Adding sources inside and outside the entity, such as sales staff, industry data, and trade reports, gives the team a chance to find information that management's account leaves out.
+GAAS require the auditor to design and perform risk assessment procedures in a manner that is not biased toward obtaining evidence that may be corroborative or toward excluding evidence that may be contradictory. A plan built only on interviews with the CFO and controller leans toward corroboration. Adding sources inside and outside the entity, such as sales staff, industry data, and trade reports, gives the team a chance to find information that management's account leaves out.
 
 </MultipleChoice>
 
@@ -335,7 +335,7 @@ Some impediments come from the way audits are run. **Fee pressure** and tight bu
 
 <Picture name="overtime" />
 
-An individual auditor cannot fix incentives that the firm creates, so the standards put much of the responsibility on the firm. Under SQMS No. 1, a firm's system of quality management includes quality objectives for governance and leadership and for resources, and two of them speak directly to these pressures.
+An individual auditor cannot fix incentives that the firm creates, so the standards put much of the responsibility on the firm. Under AICPA quality management standards (SQMS 1), a firm's system of quality management includes quality objectives for governance and leadership and for resources, and two of them speak directly to these pressures. For registered firms auditing issuers and SEC-registered broker-dealers, PCAOB **QC 1000** establishes parallel quality control expectations for governance, leadership, and resources, reinforcing a firm culture that prioritizes audit quality and professional skepticism over commercial pressures.
 
 The first concerns the firm's priorities. The firm's culture must recognize the importance of quality in its strategic decisions and actions, including its **financial and operational priorities**, and the firm's resource needs, **including financial resources**, must be planned for, and resources obtained, allocated, or assigned, in a way that is consistent with its commitment to quality. A firm that sets every budget at last year's hours less a discount, whatever has changed at the client, lets its financial priorities drive the work.
 
@@ -350,13 +350,13 @@ Honeycomb & Hollow LLP sets each audit budget at the prior year's hours less 5%,
 - Remind teams that budgets are targets and quality comes first
   > A reminder leaves the budgeting method, and the pressure it creates, in place. The firm's resources, including its financial resources, must be planned consistently with its commitment to quality.
 - [o] Plan each engagement's hours and staffing from the risks it presents
-  > SQMS No. 1 calls for resource needs, including financial resources, to be planned for and resources assigned in a way that is consistent with the firm's commitment to quality, which means budgets that reflect each engagement's risks.
+  > AICPA quality management standards call for resource needs, including financial resources, to be planned for and resources assigned in a way that is consistent with the firm's commitment to quality, which means budgets that reflect each engagement's risks.
 - Raise each budget by 5% while keeping the same method
   > A larger budget set the same way still ignores changes in the client's risks, so teams facing new risks would face the same pressure.
 - Let teams exceed budget only with the client's approval of a higher fee
   > Making the client's fee approval a condition for doing the necessary work puts the firm's financial priorities ahead of quality.
 
-Fee pressure and tight budgets can encourage cutting procedures, and SQMS No. 1 addresses the problem at the firm level. The firm's culture must recognize the importance of quality in its financial and operational priorities, and its resource needs, including financial resources, must be planned for and resources assigned consistently with its commitment to quality. Budgets built from each engagement's risks meet that objective; a formula tied to last year's hours does not. The firm's higher realization rate is part of the problem, not a defense.
+Fee pressure and tight budgets can encourage cutting procedures, and AICPA quality management standards address the problem at the firm level. The firm's culture must recognize the importance of quality in its financial and operational priorities, and its resource needs, including financial resources, must be planned for and resources assigned consistently with its commitment to quality. Budgets built from each engagement's risks meet that objective; a formula tied to last year's hours does not. The firm's higher realization rate is part of the problem, not a defense.
 
 </MultipleChoice>
 
@@ -365,15 +365,15 @@ Fee pressure and tight budgets can encourage cutting procedures, and SQMS No. 1 
 Honeycomb & Hollow LLP pays its partners under a formula based only on each partner's billings and client retention. The firm's leadership wants the formula to support its commitment to quality. Under the AICPA's quality management standards, which of the following changes is most appropriate?
 
 - Leave pay unchanged, since the quality standards do not address pay
-  > SQMS No. 1, the AICPA's quality management standard, does address it: personnel are held accountable or recognized through timely evaluations, compensation, promotion, and other incentives.
+  > AICPA quality management standards do address it: personnel are held accountable or recognized through timely evaluations, compensation, promotion, and other incentives.
 - Pay staff bonuses for finishing engagements under budget
   > A bonus for finishing under budget adds another incentive to cut procedures. It works against quality, not for it.
 - [o] Include quality, such as inspection results, in evaluations and pay
-  > Under SQMS No. 1, personnel are held accountable or recognized for their commitment to quality through timely evaluations, compensation, promotion, and other incentives.
+  > Under AICPA quality management standards, personnel are held accountable or recognized for their commitment to quality through timely evaluations, compensation, promotion, and other incentives.
 - Keep the formula but require partners to sign an annual quality pledge
   > A pledge leaves the incentive unchanged. Partners would still be paid only for billings and client retention.
 
-SQMS No. 1 includes a quality objective that personnel demonstrate a commitment to quality through their actions and behaviors and are held accountable or recognized through timely evaluations, compensation, promotion, and other incentives. A formula based only on billings and client retention rewards the behavior that erodes skepticism. Adding quality measures, such as inspection results, to evaluations and pay aligns the incentive with quality.
+AICPA quality management standards include a quality objective that personnel demonstrate a commitment to quality through their actions and behaviors and are held accountable or recognized through timely evaluations, compensation, promotion, and other incentives. A formula based only on billings and client retention rewards the behavior that erodes skepticism. Adding quality measures, such as inspection results, to evaluations and pay aligns the incentive with quality.
 
 </MultipleChoice>
 
@@ -424,7 +424,7 @@ Under time or cognitive pressure, auditors may set aside evidence that does not 
 | **Professional skepticism** | A questioning mind, alertness to possible misstatement, and critical assessment of evidence; neither assumes dishonesty nor unquestioned honesty |
 | **Professional judgment** | Applying training, knowledge, and experience within the standards to make informed, documented decisions |
 | **Relationship** | Skepticism is the attitude that raises issues; judgment is the decision-making that resolves them |
-| **Standards** | AU-C 200 (nonissuers); AS 1000, which replaced AS 1015 (issuers) |
+| **Standards** | GAAS (nonissuers); PCAOB auditing standards (issuers); SQMS 1 and PCAOB QC 1000 (firm quality management and governance) |
 | **Biases** | Confirmation, anchoring, availability, overconfidence, and automation bias |
 | **Other impediments** | Threats (self-interest, familiarity, undue influence, self-review), incentives (fees, deadlines, client retention), and shortcuts |
 | **Safeguards** | Team discussion, challenge, consultation, engagement quality review, and documenting how contrary evidence was addressed |

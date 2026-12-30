@@ -9,11 +9,11 @@ description: "Required supplementary, supplementary, and other information: what
 
 Audited financial statements rarely travel alone. A government's statements come with management's discussion and analysis and pension schedules; a private company may add a consolidating schedule or a detailed schedule of expenses; an annual report wraps everything in a letter from the CEO. The auditor's opinion covers the financial statements, so what is the auditor's responsibility for the rest? The answer depends on two questions: is the information **required** by an accounting standard setter, and has the auditor been **engaged to report** on it? This chapter covers required supplementary information, supplementary information on which the auditor reports "in relation to" the financial statements, and, briefly, other information in annual reports, and ends with a comparison of the three.
 
-| Category | AICPA standard | PCAOB standard |
+| Category | Nonissuers (AICPA / GAAS) | Issuers (PCAOB) |
 |---|---|---|
-| **Required supplementary information** | AU-C 730 | AS 2705 |
-| **Supplementary information in relation to the financial statements as a whole** | AU-C 725 | AS 2701 (supplemental information the auditor is engaged or required to report on) |
-| **Other information in annual reports** | AU-C 720 | AS 2710 |
+| **Required supplementary information (RSI)** | Limited procedures; always reported in a separate RSI section, with no assurance | Limited procedures; referred to in the report only when an exception exists, with no assurance |
+| **Supplementary information (engaged to report)** | Reconcile and evaluate; "in relation to" opinion (precluded if the financial statement opinion is adverse or a disclaimer) | Reconcile, test, and evaluate; "in relation to" opinion (adverse or disclaimer if the financial statement opinion is adverse or a disclaimer) |
+| **Other information in annual reports** | Read and consider; separate Other Information section when obtained by the report date, with no assurance | Read and consider; no separate report section required unless an unresolved inconsistency leads to an explanatory paragraph |
 
 ---
 
@@ -67,7 +67,7 @@ Bear City presents management's discussion and analysis (MD&A), a budgetary comp
 - Test the operating effectiveness of controls over preparing the MD&A
   > Testing controls over the RSI is not part of the limited procedures, which provide no assurance on the information.
 
-For RSI, the auditor applies limited procedures under AU-C 730: inquire of management about the methods used to prepare the information (including any changes from the prior period and significant assumptions), compare the information for consistency with management's responses, the basic financial statements, and other knowledge from the audit, and obtain written representations. Because these procedures are not designed to support an opinion, the auditor's report says the auditor does not express an opinion or provide any assurance on the RSI.
+For RSI, the auditor applies limited procedures under AICPA auditing standards: inquire of management about the methods used to prepare the information (including any changes from the prior period and significant assumptions), compare the information for consistency with management's responses, the basic financial statements, and other knowledge from the audit, and obtain written representations. Because these procedures are not designed to support an opinion, the auditor's report says the auditor does not express an opinion or provide any assurance on the RSI.
 
 </MultipleChoice>
 
@@ -80,9 +80,9 @@ For nonissuers, the auditor's report always has a **separate section** on RSI, w
 - the auditor was **unable to complete** the limited procedures; or
 - the auditor has **unresolved doubts** about whether the RSI is presented in accordance with the guidelines.
 
-None of these exceptions affects the opinion on the basic financial statements, because RSI is not part of them. For issuers under AS 2705, the report refers to RSI only when one of these exceptions exists.
+None of these exceptions affects the opinion on the basic financial statements, because RSI is not part of them. For issuers under PCAOB standards, the report refers to RSI only when one of these exceptions exists.
 
-Older study materials put RSI, and the supplementary information covered later in this chapter, in an other-matter paragraph. That was the rule before SAS 140, which gave each its own section when the current form of the auditor's report took effect. The words the auditor uses changed little; the place and the heading did.
+Older study materials put RSI, and the supplementary information covered later in this chapter, in an other-matter paragraph. Current AICPA auditing standards give each its own separate section in the auditor's report. The words the auditor uses changed little; the place and the heading did.
 
 <Picture name="amos" />
 
@@ -129,21 +129,21 @@ Required supplementary information is required by the GASB but is not part of th
 Grizzly Inc., an issuer, presents supplementary information that the FASB requires. The auditor applies the limited procedures, finds no exceptions, and expresses an unqualified opinion on the financial statements. How should the auditor's report deal with the information under PCAOB standards?
 
 - [o] It need not refer to the information or to the limited procedures
-  > Under AS 2705, the report on an issuer refers to required supplementary information only when there is an exception, and there is none here.
+  > Under PCAOB standards, the report on an issuer refers to required supplementary information only when there is an exception, and there is none here.
 - It includes a section stating that limited procedures were applied
-  > That section is always required in a nonissuer's report under AU-C 730. For issuers, AS 2705 calls for a reference only when there is an exception.
+  > That section is always required in a nonissuer's report under AICPA auditing standards. For issuers, PCAOB standards call for a reference only when there is an exception.
 - It gives an opinion on whether the information is fairly stated in relation to the statements
   > An "in relation to" opinion is for supplementary information the auditor is engaged to report on. Required supplementary information gets limited procedures and no assurance.
 - It covers the information within the opinion on the financial statements
   > Required supplementary information is not part of the financial statements, and the auditor does not audit it, so the opinion does not extend to it.
 
-Required supplementary information is not audited; the auditor applies limited procedures and gives no assurance on it. The two frameworks differ in how the report mentions it. A nonissuer's report always includes a separate section on RSI, expanded for any exception. Under AS 2705, an issuer's report refers to RSI only when the information is omitted, departs materially from the guidelines, could not be subjected to the limited procedures, or leaves the auditor with unresolved doubts. None applies to Grizzly, so the report need not mention it.
+Required supplementary information is not audited; the auditor applies limited procedures and gives no assurance on it. The two frameworks differ in how the report mentions it. A nonissuer's report always includes a separate section on RSI, expanded for any exception. Under PCAOB standards, an issuer's report refers to RSI only when the information is omitted, departs materially from the guidelines, could not be subjected to the limited procedures, or leaves the auditor with unresolved doubts. None applies to Grizzly, so the report need not mention it.
 
 </MultipleChoice>
 
 #### When the Limited Procedures Cannot Be Completed {/* #when-the-limited-procedures-cannot-be-completed */}
 
-The limited procedures depend on management's help. If management will not explain how it prepared the RSI or what assumptions it used, the auditor cannot finish even these modest steps. AU-C 730 asks the auditor to consider whether **management contributed** to that inability. If the auditor concludes that it could not complete the procedures because of **significant difficulties in dealing with management**, it informs **those charged with governance**, just as it reports other significant difficulties it meets during the audit.
+The limited procedures depend on management's help. If management will not explain how it prepared the RSI or what assumptions it used, the auditor cannot finish even these modest steps. AICPA auditing standards ask the auditor to consider whether **management contributed** to that inability. If the auditor concludes that it could not complete the procedures because of **significant difficulties in dealing with management**, it informs **those charged with governance**, just as it reports other significant difficulties it meets during the audit.
 
 The report then says what happened. The RSI section states that the auditor was unable to apply certain limited procedures to the information, gives the reasons, and repeats that the auditor does not express an opinion or provide any assurance on it. The opinion on the basic financial statements is not affected: the auditor's evidence on the statements is complete, and RSI is not part of them, so there is no scope limitation on the statements to qualify for.
 
@@ -172,7 +172,7 @@ When the auditor cannot complete the limited procedures on RSI, it considers whe
 
 ## Supplementary Information in Relation to the Financial Statements as a Whole {/* #supplementary-information-in-relation-to-the-financial-statements-as-a-whole */}
 
-Other supplementary information is presented with the financial statements but is not required by the framework. Common examples are **consolidating schedules**, **detailed schedules of expenses**, and, in a single audit, the **schedule of expenditures of federal awards**. If the auditor is engaged to report on it, AU-C 725 applies, and the auditor reports on whether the information is **fairly stated, in all material respects, in relation to the financial statements as a whole**.
+Other supplementary information is presented with the financial statements but is not required by the framework. Common examples are **consolidating schedules**, **detailed schedules of expenses**, and, in a single audit, the **schedule of expenditures of federal awards**. If the auditor is engaged to report on it, AICPA auditing standards apply, and the auditor reports on whether the information is **fairly stated, in all material respects, in relation to the financial statements as a whole**.
 
 The auditor can give that opinion only if certain conditions are met. The supplementary information must be derived from, and relate directly to, the same records used to prepare the financial statements, and cover the same period. The auditor must have audited the financial statements and must not have issued an adverse opinion or a disclaimer on them. And the information must accompany the audited financial statements, or the audited statements must be readily available.
 
@@ -189,7 +189,7 @@ Panda Industries, a nonissuer, asks its auditor to report on a schedule of sales
 - The schedule will be issued separately, with the audited statements readily available
   > The schedule must accompany the audited statements, or the audited statements must be readily available. Panda meets the second condition.
 
-Under AU-C 725, the auditor can report on supplementary information in relation to the financial statements as a whole only if the information is derived from, and relates directly to, the records used to prepare the statements and covers the same period; the auditor audited the statements and did not issue an adverse opinion or a disclaimer on them; and the information accompanies the statements or the statements are readily available. A schedule for the year ended June 30 does not cover the period of the December 31 statements, so the auditor cannot give the opinion.
+Under AICPA auditing standards, the auditor can report on supplementary information in relation to the financial statements as a whole only if the information is derived from, and relates directly to, the records used to prepare the statements and covers the same period; the auditor audited the statements and did not issue an adverse opinion or a disclaimer on them; and the information accompanies the statements or the statements are readily available. A schedule for the year ended June 30 does not cover the period of the December 31 statements, so the auditor cannot give the opinion.
 
 </MultipleChoice>
 
@@ -234,7 +234,7 @@ The auditor reports either in a **separate section** of the auditor's report on 
 - If the opinion on the financial statements is **adverse or a disclaimer**, the auditor may not give an "in relation to" opinion. Where law or regulation permits, the auditor may withdraw from the engagement to report on the supplementary information; otherwise, the report states that, because of the significance of the matter, it is inappropriate to express, and the auditor does not express, an opinion on the supplementary information.
 - If the auditor concludes that the supplementary information is **materially misstated** and management will not revise it, the auditor modifies the "in relation to" opinion and describes the misstatement or, if a separate report on the supplementary information was planned, withholds that report.
 
-Those rules come down to three questions. For a nonissuer, under AU-C 725:
+Those rules come down to three questions. For a nonissuer, under AICPA auditing standards:
 
 ```drawing
 # What can the auditor say about the supplementary information?
@@ -266,11 +266,11 @@ The auditor of Panda Industries, a nonissuer, expresses an adverse opinion on it
 - A qualified opinion on the schedule that refers to the adverse opinion
   > A qualified "in relation to" opinion fits when the financial statement opinion is qualified and the matter affects the schedule. An adverse opinion precludes any opinion on the schedule.
 - An adverse opinion on the schedule, matching the opinion on the statements
-  > That is the PCAOB approach under AS 2701 for issuers and brokers and dealers. For a nonissuer, AU-C 725 precludes an opinion on the schedule.
+  > That is the PCAOB approach for issuers and brokers and dealers. For a nonissuer, AICPA auditing standards preclude an opinion on the schedule.
 - [o] A statement that the firm does not express an opinion on the schedule
-  > Under AU-C 725, an adverse opinion on the statements precludes an opinion on the schedule, so the report states that it is inappropriate to express, and the auditor does not express, an opinion on it.
+  > Under AICPA auditing standards, an adverse opinion on the statements precludes an opinion on the schedule, so the report states that it is inappropriate to express, and the auditor does not express, an opinion on it.
 
-An "in relation to" opinion uses the audit of the financial statements as its base, so it can be no better than the opinion on them. When that opinion is adverse or a disclaimer, AU-C 725 precludes an opinion on the supplementary information. The auditor may withdraw from the engagement to report on it, where law or regulation permits; otherwise the report states that, because of the significance of the matter, it is inappropriate to, and the auditor does not, express an opinion on the supplementary information. AS 2701 differs: it calls for an adverse opinion or a disclaimer on the supplemental information.
+An "in relation to" opinion uses the audit of the financial statements as its base, so it can be no better than the opinion on them. When that opinion is adverse or a disclaimer, AICPA auditing standards preclude an opinion on the supplementary information. The auditor may withdraw from the engagement to report on it, where law or regulation permits; otherwise the report states that, because of the significance of the matter, it is inappropriate to, and the auditor does not, express an opinion on the supplementary information. PCAOB standards differ: they call for an adverse opinion or a disclaimer on the supplemental information.
 
 </MultipleChoice>
 
@@ -337,7 +337,7 @@ A separate report on supplementary information must connect the reader to the au
 
 ### Issuers and Brokers and Dealers {/* #issuers-and-brokers-and-dealers */}
 
-Under PCAOB standards, **AS 2701** applies when the auditor is engaged to report on supplemental information that accompanies the audited statements, most often the supporting schedules that SEC-registered brokers and dealers must file under Rule 17a-5. The idea is the same: the auditor reconciles the information to the records or the financial statements, tests its completeness and accuracy to the extent the audit did not, evaluates whether its form and content follow any regulatory requirements, obtains written representations, and gives an opinion on whether it is fairly stated, in all material respects, in relation to the financial statements as a whole. One difference is worth remembering: when the opinion on the financial statements is adverse or a disclaimer, AS 2701 calls for an adverse opinion or a disclaimer on the supplemental information, while AU-C 725 precludes any opinion on it.
+Under **PCAOB standards**, a dedicated supplemental-information standard applies when the auditor is engaged to report on supplemental information that accompanies the audited statements, most often the supporting schedules that SEC-registered brokers and dealers must file under Rule 17a-5. The idea is the same: the auditor reconciles the information to the records or the financial statements, tests its completeness and accuracy to the extent the audit did not, evaluates whether its form and content follow any regulatory requirements, obtains written representations, and gives an opinion on whether it is fairly stated, in all material respects, in relation to the financial statements as a whole. One difference is worth remembering: when the opinion on the financial statements is adverse or a disclaimer, PCAOB standards call for an adverse opinion or a disclaimer on the supplemental information, while AICPA auditing standards preclude any opinion on it.
 
 ---
 
@@ -361,7 +361,7 @@ When information that is not RSI, and that the auditor is not engaged to report 
 
 :::tip[Exam Tip]
 
-Ask two questions in order. Is the information **required** by the standard setter? If so, it is RSI: limited procedures, no assurance. If not, was the auditor **engaged to report** on it? If so, apply AU-C 725 and give an "in relation to" opinion. If not, and it appears in the annual report, it is other information to read and consider.
+Ask two questions in order. Is the information **required** by the standard setter? If so, it is RSI: limited procedures, no assurance. If not, was the auditor **engaged to report** on it? If so, apply the supplementary-information procedures and give an "in relation to" opinion. If not, and it appears in the annual report, it is other information to read and consider.
 
 :::
 
@@ -387,15 +387,15 @@ fork
 Polar Inc., a nonissuer, includes in its annual report a five-year summary of operating data that GAAP does not require. The auditor of Polar's financial statements is not engaged to report on the summary. What is the auditor's responsibility for it?
 
 - None, because GAAP does not require it and the firm was not engaged to report on it
-  > Information in the annual report that is neither RSI nor supplementary information the auditor reports on is other information, and AU-C 720 gives the auditor a duty to read it.
+  > Information in the annual report that is neither RSI nor supplementary information the auditor reports on is other information, and AICPA auditing standards give the auditor a duty to read it.
 - Apply limited procedures and describe them in a section of the report
   > Limited procedures, and the report section that describes them, apply to required supplementary information. The summary is not required by GAAP.
 - [o] Read it and consider whether it is materially inconsistent with the statements
   > The summary is other information in the annual report. The auditor reads it, considers whether it is materially inconsistent with the statements or the auditor's knowledge, and gives no opinion on it.
 - Report whether it is fairly stated in relation to the statements as a whole
-  > An "in relation to" opinion is given only when the auditor is engaged to report on the information under AU-C 725, and here it was not.
+  > An "in relation to" opinion is given only when the auditor is engaged to report on the information under AICPA auditing standards, and here it was not.
 
-Classify the information with two questions in order. Is it required by the standard setter? The summary is not, so it is not RSI. Was the auditor engaged to report on it? No, so AU-C 725 does not apply. Because it appears in the annual report, it is other information under AU-C 720: the auditor reads it, considers whether it is materially inconsistent with the financial statements or with the auditor's knowledge from the audit, and expresses no opinion on it.
+Classify the information with two questions in order. Is it required by the standard setter? The summary is not, so it is not RSI. Was the auditor engaged to report on it? No, so the supplementary-information reporting standard does not apply. Because it appears in the annual report, it is other information under AICPA auditing standards: the auditor reads it, considers whether it is materially inconsistent with the financial statements or with the auditor's knowledge from the audit, and expresses no opinion on it.
 
 </MultipleChoice>
 
@@ -432,7 +432,7 @@ The auditor of Bear City's basic financial statements is also engaged to report 
 - An "in relation to" opinion; limited procedures
   > The statistical section is not required by the GASB as RSI, so limited procedures do not apply. It is other information in the annual report, which the firm reads and considers.
 
-Sort each item with the two questions in order. The combining statements are not RSI, and the firm is engaged to report on them, so AU-C 725 applies and the firm gives an opinion on whether they are fairly stated in relation to the basic financial statements as a whole. The statistical section is not RSI, and the firm is not engaged to report on it, but it appears in the annual report, so it is other information under AU-C 720: the firm reads it, considers whether it is materially inconsistent with the statements or the firm's knowledge, and gives no opinion on it.
+Sort each item with the two questions in order. The combining statements are not RSI, and the firm is engaged to report on them, so the supplementary-information standard applies and the firm gives an opinion on whether they are fairly stated in relation to the basic financial statements as a whole. The statistical section is not RSI, and the firm is not engaged to report on it, but it appears in the annual report, so it is other information under GAAS: the firm reads it, considers whether it is materially inconsistent with the statements or the firm's knowledge, and gives no opinion on it.
 
 </MultipleChoice>
 
@@ -447,7 +447,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 Grizzly Inc., an issuer, presents required supplementary information with its fairly presented financial statements. After the limited procedures, the auditor has unresolved doubts about whether it follows the FASB's guidelines, and management will not change it. Under PCAOB standards, how does the auditor's report treat the information?
 
 - It need not mention the information, because Grizzly is an issuer
-  > Under AS 2705, an issuer's report omits any reference to RSI only when there is no exception. Unresolved doubts are an exception the report must describe.
+  > Under PCAOB standards, an issuer's report omits any reference to RSI only when there is no exception. Unresolved doubts are an exception the report must describe.
 - [o] It describes the doubts, and the opinion is not affected
   > For an issuer, the report refers to RSI when an exception exists and describes it. RSI is not part of the financial statements, so the opinion on them stands.
 - It qualifies the opinion on the financial statements for the doubts
@@ -455,7 +455,7 @@ Grizzly Inc., an issuer, presents required supplementary information with its fa
 - It disclaims an opinion on the supplementary information alone
   > The auditor never expresses an opinion on RSI in the first place. The report describes the doubts rather than disclaiming.
 
-Required supplementary information is not audited: the auditor applies limited procedures and gives no assurance on it. Under AS 2705, an issuer's report refers to RSI only when there is an exception, namely that the information is omitted, departs materially from the guidelines, could not be subjected to the limited procedures, or leaves the auditor with unresolved doubts. Here there is an exception, so the report describes the auditor's unresolved doubts. Because RSI is not part of the financial statements, the opinion on Grizzly's statements is not affected.
+Required supplementary information is not audited: the auditor applies limited procedures and gives no assurance on it. Under PCAOB standards, an issuer's report refers to RSI only when there is an exception, namely that the information is omitted, departs materially from the guidelines, could not be subjected to the limited procedures, or leaves the auditor with unresolved doubts. Here there is an exception, so the report describes the auditor's unresolved doubts. Because RSI is not part of the financial statements, the opinion on Grizzly's statements is not affected.
 
 </MultipleChoice>
 
@@ -472,7 +472,7 @@ Panda Industries, a nonissuer, asks Honeycomb & Hollow LLP, which prepares its t
 - No, because GAAP does not require Panda to present the schedule
   > Not being required by GAAP is what makes the schedule supplementary information rather than RSI. It is no barrier to an "in relation to" opinion.
 
-An opinion on whether supplementary information is fairly stated in relation to the financial statements as a whole rests on the audit of those statements, using the materiality and evidence from that audit. AU-C 725 therefore allows it only if the auditor audited the financial statements, along with the other conditions: the information is derived from the same records, covers the same period, accompanies the statements or they are readily available, and the opinion on the statements is not adverse or a disclaimer. Honeycomb only prepared Panda's tax returns, so it cannot give the opinion. The schedule's being optional under GAAP is what makes it supplementary information in the first place.
+An opinion on whether supplementary information is fairly stated in relation to the financial statements as a whole rests on the audit of those statements, using the materiality and evidence from that audit. AICPA auditing standards therefore allow it only if the auditor audited the financial statements, along with the other conditions: the information is derived from the same records, covers the same period, accompanies the statements or they are readily available, and the opinion on the statements is not adverse or a disclaimer. Honeycomb only prepared Panda's tax returns, so it cannot give the opinion. The schedule's being optional under GAAP is what makes it supplementary information in the first place.
 
 </MultipleChoice>
 
@@ -498,15 +498,15 @@ The "in relation to" opinion uses the same materiality as the audit of the conso
 Honeycomb & Hollow LLP audits the financial statements of Sun Bear Securities LLC, a broker-dealer registered with the SEC, under PCAOB standards. It is also engaged to report on the supporting schedules, including the computation of net capital, that Sun Bear must file under Rule 17a-5. Which of the following procedures should the auditor perform on the schedules?
 
 - [o] Evaluate whether their form and content follow Rule 17a-5
-  > AS 2701 requires the auditor to evaluate whether the supplemental information, including its form and content, is presented in conformity with the regulatory requirements that apply to it.
+  > PCAOB standards require the auditor to evaluate whether the supplemental information, including its form and content, is presented in conformity with the regulatory requirements that apply to it.
 - Read them for material inconsistency with the statements
   > Reading and considering is the auditor's duty for other information it is not engaged to report on. The firm is engaged to give an opinion on these schedules.
 - Audit each schedule at a materiality set for it alone
   > The opinion is in relation to the financial statements as a whole, so the auditor does not audit each schedule as if it stood alone.
 - Rely on the audit procedures already applied to the statements
-  > The audit of the statements is a starting point, but AS 2701 also calls for reconciling the schedules and testing their completeness and accuracy to the extent the audit did not.
+  > The audit of the statements is a starting point, but PCAOB standards also call for reconciling the schedules and testing their completeness and accuracy to the extent the audit did not.
 
-Under AS 2701, when the auditor of an issuer or a broker-dealer is engaged to report on supplemental information such as Rule 17a-5 schedules, it obtains an understanding of how the information was prepared, reconciles it to the records or the financial statements, tests its completeness and accuracy to the extent the audit did not, evaluates whether its form and content follow the regulatory requirements, and obtains written representations. It then gives an opinion on whether the schedules are fairly stated, in all material respects, in relation to the financial statements as a whole.
+Under PCAOB standards, when the auditor of an issuer or a broker-dealer is engaged to report on supplemental information such as Rule 17a-5 schedules, it obtains an understanding of how the information was prepared, reconciles it to the records or the financial statements, tests its completeness and accuracy to the extent the audit did not, evaluates whether its form and content follow the regulatory requirements, and obtains written representations. It then gives an opinion on whether the schedules are fairly stated, in all material respects, in relation to the financial statements as a whole.
 
 </MultipleChoice>
 
@@ -519,10 +519,10 @@ The auditor of Panda City's basic financial statements also reports on its combi
 - A combining statement puts revenue in the wrong nonmajor governmental fund
   > The basic statements show the nonmajor governmental funds together in one column, so the error does not reach them. It modifies the "in relation to" opinion on the combining statement instead.
 - The letter of transmittal overstates the growth in tax revenue
-  > The letter is other information. An uncorrected material misstatement of it is dealt with under AU-C 720, not by modifying the opinion on the statements.
+  > The letter is other information. An uncorrected material misstatement of it is dealt with under the other-information standard, not by modifying the opinion on the statements.
 - [o] The notes omit a debt disclosure that GASB requires
   > The notes are an integral part of the basic financial statements. A material omitted disclosure is a misstatement of the statements, so the opinion on them is modified.
 
-Each problem lands in a different category. The notes are part of the basic financial statements, so an omitted required disclosure misstates the statements and leads to a qualified or adverse opinion. A missing MD&A is an RSI exception, reported in the RSI section without affecting the opinion. A misallocation between two nonmajor governmental funds misstates the combining statement, so the firm modifies its "in relation to" opinion on that statement. An overstatement in the letter of transmittal is a misstatement of other information, which the firm deals with under AU-C 720. Only the omitted note disclosure changes the opinion on the basic financial statements.
+Each problem lands in a different category. The notes are part of the basic financial statements, so an omitted required disclosure misstates the statements and leads to a qualified or adverse opinion. A missing MD&A is an RSI exception, reported in the RSI section without affecting the opinion. A misallocation between two nonmajor governmental funds misstates the combining statement, so the firm modifies its "in relation to" opinion on that statement. An overstatement in the letter of transmittal is a misstatement of other information, which the firm deals with under AICPA other-information standards. Only the omitted note disclosure changes the opinion on the basic financial statements.
 
 </MultipleChoice>

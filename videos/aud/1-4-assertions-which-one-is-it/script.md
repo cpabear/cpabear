@@ -179,12 +179,12 @@ text @jn4 On December 31, __@jn4b receivables__ // are too high, too
 --- @pc
 # The PCAOB's list has __@ti3=yellow no cutoff__
 [left 34]
-image government 1:1 w=430
+image pcaob-board 1:1 w=430
 [right]
 table For a public company | This year's mistake
 - @pc1 A January sale, // recorded in December | @pc2 __@pc2b* Occurrence__
 - @pc3 A December sale, // recorded in January | @pc4 __@pc4b* Completeness__
-small @pc Cutoff is in the AICPA's list (AU-C 315), // and not in the PCAOB's (AS 1105)
+small @pc Cutoff is in the AICPA's list under GAAS, // and not in the PCAOB's
 ```
 
 This pair is about time. [o0] Grizzly ships [ti1] two orders, both of them [o0b] on December 20. [o1] The first one gets into the books [o1b] on January 8. [o2] The second one [o2b] never does. [ye] So on December 31, sales are too low, because of both. [e0] What's the difference? [e1] The first order is in the books, just in the wrong period. That's [e1b] cutoff. [e2] The second one isn't in there at all. That's [e2b] completeness. [jn] Cutoff can go the other way, too. Say that an order ships on [jna] January 4, and Grizzly records it on [jnb] December 31. [jn2] Now Year 2's sales are [jn2b] too high, [jn3] and Year 3's are [jn3b] too low. So a cutoff mistake [ti2] touches two years. [jn4] And on December 31, nobody owes that money yet, so [jn4b] the receivables are too high, too. [pc] So far, we've used the AICPA's names. For a public company, be careful. The PCAOB has five assertions, and [ti3] cutoff isn't one of them. [pc1] So a January sale that's recorded in December didn't happen this year. [pc2] That's [pc2b] occurrence. [pc3] And a December sale that's recorded in January is missing from this year. [pc4] That's [pc4b] completeness.

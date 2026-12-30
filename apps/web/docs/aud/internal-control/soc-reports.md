@@ -9,7 +9,7 @@ description: "SOC 1, SOC 2, and SOC 3 reports, Type 1 and Type 2, and how a user
 
 Many entities hand important processes to outside providers: payroll to a payroll processor, investment custody to a bank, the entire accounting system to a cloud software company. When those providers process transactions that end up in the financial statements, their controls become part of the entity's system of internal control, and the auditor cannot ignore them just because they sit in someone else's building. The usual way the auditor learns about them is a **SOC report**, a report by the provider's own CPA on its controls. This chapter explains the types of SOC reports, the difference between Type 1 and Type 2 reports, how the auditor uses a report, complementary user entity controls, subservice organizations, and the effect on the auditor's report.
 
-Some vocabulary first. The entity being audited is the **user entity**, and its auditor is the **user auditor**. The provider is the **service organization**, and the CPA who reports on its controls is the **service auditor**. **SOC** stands for **System and Organization Controls**. The user auditor's responsibilities are in **AU-C 402** for nonissuers and **AS 2601** for issuers. The service auditor reports under the attestation standards: **AT-C 320** for SOC 1 reports and **AT-C 205** for SOC 2 and SOC 3 reports.
+Some vocabulary first. The entity being audited is the **user entity**, and its auditor is the **user auditor**. The provider is the **service organization**, and the CPA who reports on its controls is the **service auditor**. **SOC** stands for **System and Organization Controls**. The user auditor's responsibilities are set by **AICPA auditing standards (GAAS)** for nonissuers and **PCAOB standards** for issuers. The service auditor reports under **AICPA attestation standards (SSAEs)**.
 
 ---
 
@@ -76,15 +76,15 @@ How much the user auditor depends on a service organization's controls turns on 
 
 <Picture name="ledger" />
 
-At the far end of high interaction, AU-C 402 does not apply at all. Services limited to processing transactions that the entity specifically authorizes, in the entity's own account at a financial institution (a bank clearing the entity's checks, or a broker executing the trades the entity orders), do not make the institution a service organization for the audit. The entity keeps its own records of those transactions, and the auditor uses its usual procedures, such as bank confirmations and a review of the reconciliations.
+At the far end of high interaction, the auditing requirements for service organizations do not apply at all. Services limited to processing transactions that the entity specifically authorizes, in the entity's own account at a financial institution (a bank clearing the entity's checks, or a broker executing the trades the entity orders), do not make the institution a service organization for the audit. The entity keeps its own records of those transactions, and the auditor uses its usual procedures, such as bank confirmations and a review of the reconciliations.
 
-**Example:** Bear Co. holds a portfolio of bonds managed by an investment manager with full discretion to buy and sell, and the manager's monthly statements are Bear's only record of the trades. Bear's operating cash is in a checking account at its bank, and Bear records and reconciles every transaction itself. The investment manager's controls are central to the audit of the investments, so the auditor obtains its SOC 1 report. The bank's processing of Bear's checks is outside AU-C 402.
+**Example:** Bear Co. holds a portfolio of bonds managed by an investment manager with full discretion to buy and sell, and the manager's monthly statements are Bear's only record of the trades. Bear's operating cash is in a checking account at its bank, and Bear records and reconciles every transaction itself. The investment manager's controls are central to the audit of the investments, so the auditor obtains its SOC 1 report. The bank's processing of Bear's checks falls outside the service organization requirements.
 
 ```drawing
 # The less Bear can check, the more the provider's controls matter
-text: Three services in order. The bank only processes what Bear authorizes, and Bear keeps its own records, so AU-C 402 does not apply. The payroll processor has a high degree of interaction: Bear approves the changes and reviews the payroll register. The investment manager has a low degree of interaction: it decides on the trades, and its statements are the only record.
+text: Three services in order. The bank only processes what Bear authorizes, and Bear keeps its own records, so service organization rules do not apply. The payroll processor has a high degree of interaction: Bear approves the changes and reviews the payroll register. The investment manager has a low degree of interaction: it decides on the trades, and its statements are the only record.
 cards h=200
-- ![bank] The bank ;; Outside AU-C 402: Bear // keeps its own records
+- ![bank] The bank ;; Not a service organization: // Bear keeps its own records
 - ![pay-stubs] The payroll processor ;; High interaction: Bear can // check what comes back
 - ![shares] The investment manager ;; Low interaction: Bear has // only its statements
 ```
@@ -111,15 +111,15 @@ The degree of interaction is the extent to which a user entity can, and chooses 
 Grizzly Inc., a nonissuer, writes checks and makes deposits through a checking account at its bank. Grizzly records every transaction in its own cash records and reconciles the account each month. The bank has no SOC 1 report. How do the auditing requirements for an entity that uses a service organization affect the auditor's work on Grizzly's cash?
 
 - [o] They do not apply, so the auditor uses its usual cash procedures
-  > AU-C 402, the standard on audits of entities that use a service organization, does not apply to services limited to processing transactions the entity specifically authorizes, in its own account at a financial institution, such as a bank clearing the entity's checks.
+  > AICPA auditing standards (GAAS) for audits of entities that use a service organization do not apply to services limited to processing transactions the entity specifically authorizes, in its own account at a financial institution, such as a bank clearing the entity's checks.
 - They apply, and the missing report limits the scope of the audit
-  > A missing SOC 1 report could limit the scope only if the services were within AU-C 402 and no other evidence were available. Neither is true here.
+  > A missing SOC 1 report could limit the scope only if the services fell under the service organization requirements and no other evidence were available. Neither is true here.
 - They apply, so the auditor must test the bank's controls at the bank
   > The bank is not acting as a service organization for the audit. Grizzly authorizes each transaction and keeps its own records.
 - They apply, so the auditor needs a SOC 1 report on the bank's processing
-  > A bank processing an entity's authorized checking account transactions is outside AU-C 402, so no SOC 1 report is needed.
+  > A bank processing an entity's authorized checking account transactions is outside the service organization requirements, so no SOC 1 report is needed.
 
-AU-C 402 covers service organizations whose services are part of the user entity's information system relevant to financial reporting. It does not apply to services limited to processing transactions that the entity specifically authorizes, in the entity's own account at a financial institution, such as a bank's processing of checking account transactions or a broker's processing of the trades the entity orders. Grizzly authorizes every transaction and keeps its own records, so its auditor uses ordinary procedures, such as a bank confirmation and a review of the reconciliations.
+AICPA auditing standards (GAAS) cover service organizations whose services are part of the user entity's information system relevant to financial reporting. They do not apply to services limited to processing transactions that the entity specifically authorizes, in the entity's own account at a financial institution, such as a bank's processing of checking account transactions or a broker's processing of the trades the entity orders. Grizzly authorizes every transaction and keeps its own records, so its auditor uses ordinary procedures, such as a bank confirmation and a review of the reconciliations.
 
 </MultipleChoice>
 
@@ -127,11 +127,11 @@ AU-C 402 covers service organizations whose services are part of the user entity
 
 ## Types of SOC Reports {/* #types-of-soc-reports */}
 
-| Report | Standard | Subject matter | Intended users |
-|---|---|---|---|
-| **SOC 1** | AT-C 320 | Controls at the service organization relevant to **user entities' internal control over financial reporting** | Management of the service organization, user entities, and user auditors (restricted use) |
-| **SOC 2** | AT-C 205 | Controls relevant to **security, availability, processing integrity, confidentiality, or privacy**, evaluated against the AICPA Trust Services Criteria | Specified parties with sufficient knowledge of the system, such as customers, business partners, and regulators (restricted use) |
-| **SOC 3** | AT-C 205 | The same Trust Services Criteria as SOC 2, in a short report without the detailed description of tests and results | Anyone (general use), for example posted on the provider's website |
+| Report | Subject matter | Intended users |
+|---|---|---|
+| **SOC 1** | Controls at the service organization relevant to **user entities' internal control over financial reporting** | Management of the service organization, user entities, and user auditors (restricted use) |
+| **SOC 2** | Controls relevant to **security, availability, processing integrity, confidentiality, or privacy**, evaluated against the AICPA Trust Services Criteria | Specified parties with sufficient knowledge of the system, such as customers, business partners, and regulators (restricted use) |
+| **SOC 3** | The same Trust Services Criteria as SOC 2, in a short report without the detailed description of tests and results | Anyone (general use), for example posted on the provider's website |
 
 <Picture name="report" />
 
@@ -445,7 +445,7 @@ A service organization may itself outsource part of its work to a **subservice o
 | **Inclusive method** | The subservice organization's relevant controls are included in the description and in the service auditor's testing | The report covers both organizations |
 | **Carve-out method** | The subservice organization's services are described, but its controls are excluded from the description and testing | The user auditor may need evidence about the subservice organization's controls from another source, such as the subservice organization's own SOC 1 report |
 
-Under the carve-out method, the description also identifies **complementary subservice organization controls**: the controls the service organization assumes the subservice organization performs.
+Under the carve-out method, the description also identifies **complementary subservice organization controls (CSOCs)**: the controls the service organization assumes the subservice organization performs.
 
 **Example:** Honey Entertainment uses a benefits administrator that relies on a subservice organization to process health claims. The administrator's SOC 1 report uses the carve-out method. If the claims processing is significant to Honey Entertainment's financial statements, its auditor obtains the subservice organization's SOC 1 report or performs other procedures to address those controls.
 
@@ -523,7 +523,7 @@ Each party to a SOC report has its own job. Service organization management prep
 
 <Picture name="locked-files" />
 
-If the user auditor cannot obtain sufficient appropriate evidence about services that are significant to the user entity's financial statements (for example, there is no SOC report and the service organization will not allow other procedures), the result is a **scope limitation**. Depending on how material and pervasive the possible effects are, the user auditor issues a **qualified opinion** or a **disclaimer of opinion**. When the possible effects are pervasive, a nonissuer's auditor may instead withdraw from the engagement, when practicable.
+If a suitable SOC 1 Type 2 report is unavailable or unusable and the user auditor cannot obtain sufficient appropriate evidence about significant outsourced services through other means (such as testing controls at the service organization or performing substantive procedures at the user entity), the result is a **scope limitation**. Depending on how material and pervasive the possible effects are, the user auditor issues a **qualified opinion** or a **disclaimer of opinion** on the financial statements. Under AICPA auditing standards (GAAS), when the possible effects are pervasive, a nonissuer's auditor may instead withdraw from the engagement, where withdrawal is practicable under applicable law or regulation. For an issuer in an integrated audit under PCAOB standards, the auditor also evaluates the impact on internal control over financial reporting (ICFR): an inability to obtain sufficient evidence about controls at a significant service organization is a scope limitation that requires disclaiming an opinion on ICFR (or withdrawing), because PCAOB standards do not permit a qualified opinion on ICFR.
 
 The user auditor should **not refer** to the work of the service auditor in a report containing an unmodified opinion, unless law or regulation requires it. A reference could be misread as dividing responsibility or as a qualification. If a reference is relevant to explaining a modification of the opinion, the report should state that the reference does not diminish the user auditor's responsibility for the opinion.
 
@@ -579,6 +579,19 @@ Kodiak Partners' auditor relied on a SOC 1 Type 2 report from Kodiak's investmen
 The user auditor remains fully responsible for the opinion, and the SOC report is evidence like any other. In a report containing an unmodified opinion, the user auditor does not refer to the service auditor's work unless law or regulation requires it, because a reference could be misread as dividing responsibility or as a qualification. If a reference is relevant to explaining a modified opinion, the report states that the reference does not diminish the user auditor's responsibility for the opinion.
 
 </MultipleChoice>
+
+---
+
+## Summary {/* #summary */}
+
+| Topic | Key takeaway |
+|---|---|
+| **Roles and interaction** | User entity and user auditor rely on a service organization and its service auditor; lower user-entity interaction (such as a discretionary investment manager) means greater reliance on the provider's controls, while routine bank check clearing falls outside service organization rules |
+| **SOC 1 vs. SOC 2 vs. SOC 3** | SOC 1 covers controls relevant to financial reporting (restricted use, built for financial audits); SOC 2 covers Trust Services Criteria (security always, plus availability, processing integrity, confidentiality, or privacy; restricted use); SOC 3 is a short general-use version of SOC 2 |
+| **Type 1 vs. Type 2** | Type 1 covers description fairness and design suitability as of a date (understanding only, no reliance); Type 2 adds tests of operating effectiveness over a period (can support reliance) |
+| **Using a SOC 1 Type 2 report** | Evaluate the service auditor's competence, independence, and standards; read past an unmodified opinion to inspect deviations; address gap periods with a bridge letter (inquiry evidence) plus user-entity procedures; ask user management about fraud, noncompliance, or uncorrected misstatements |
+| **CUECs and subservice organizations** | Control objectives depend on complementary user entity controls (CUECs), which the user auditor tests to rely on them; subservice organizations use the inclusive method (controls included) or the carve-out method (controls excluded, with complementary subservice organization controls (CSOCs) listed) |
+| **Effect on the auditor's report** | Never refer to the service auditor in an unmodified opinion unless required by law or regulation; if no suitable report or other evidence is available, a scope limitation leads to a qualified opinion or disclaimer (or withdrawal if practicable under GAAS), and for issuers also affects the ICFR opinion (disclaimer or withdrawal) |
 
 ## Review Questions {/* #review-questions */}
 

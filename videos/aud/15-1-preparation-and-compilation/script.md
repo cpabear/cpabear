@@ -63,7 +63,7 @@ buckets h=190
   - @c2 __@c2 A review__
 - @s3 ![warehouse] __@s3+0.3 Over $20 million__
   - @c3 __@c3 An audit__
-small Yearly receipts. Small Business Administration, 13 CFR 124.602, // with the sizes __@old from a rule of December 17, 2024__
+small Yearly receipts. Small Business Administration rule // __@old effective December 17, 2024__
 ```
 
 Preparation and compilation are two jobs that a CPA can do on [stm] a company's financial statements, [work] and they come with [ti1] no promise. [prm] The CPA [pr2] doesn't say that the numbers are right. [look] Now, a reader can't see that [ti2] just by looking. [same] A page that nobody checked [sm2] looks the same as one that somebody did. [tell] So most of the rules here are about one thing: how do you [tl2] tell the reader? [scl] The exam's word for the promise is assurance. [rea] An audit gives [re2] reasonable assurance. [lim] A review gives [li2] limited assurance. [non] And preparation and compilation give none at all. [sba] So who would [who1] be happy with none? Take the {SBA|S B A}, the Small Business Administration. [prog] It has a program that helps [pg2] small disadvantaged companies win government contracts, [send] and each year, they [sd2] send in their statements. [sizes] How much assurance it asks for [ti3] depends on their size. [s3] With yearly receipts of more than $20 million, [c3] it's an audit. [s2] From $7.5 to $20 million, [c2] a review is enough. [s1] And under that, [c1] a compilation will do. Those are the sizes since [old] a rule from December 2024. [title] In this video, we'll do [prep] a preparation and [comp] a compilation, read [report] the report line by line, and then change the facts: [change] the notes are missing, [land] a number is wrong, or [later] we learn something too late.
@@ -173,10 +173,10 @@ list
 fork
 - @q1 (no) Are the statements // the main point of the job? ;; We were hired for __@cf a cash flow model__ | @no1 No > __@no2=yellow Consulting__
 - (end) A preparation, under the SSARS
-small @new From SSARS 27, on the exam from __@nw2 January 1, 2027__
+small @new Also excluded: __@nw2 business valuation, litigation support__, or CFO advisory work
 ```
 
-Now Panda's owner asks us to [ti1] leave out the notes. In a preparation, we can leave out substantially all of the disclosures, if two things are true. [face] The page [fc2] says that they're [fc3] missing, [ok1] right on [ok2] the face of the statements. [mis] And nobody's trying to [mi2] mislead anyone. [fut] We can also prepare a look ahead, like a projection of next year if Panda builds a second plant. But there, [ti2] the assumptions have to stay. [sum] We can't leave out the summary of [sm3] significant assumptions, because without it, the numbers mean nothing. [hyp] And a projection has to say which assumption is [hy2] hypothetical, [limit] and describe [lm2] its limits. [cons] And one more job looks like a preparation, and [ti3] isn't. Say that Panda hires us as consultants, to build [cf] a cash flow model, and it happens to produce monthly statements. [q1] Were the statements the main point? [no1] No. So it's [no2] consulting, and these rules don't apply. [new] That's new, and it's on the exam from [nw2] January 2027.
+Now Panda's owner asks us to [ti1] leave out the notes. In a preparation, we can leave out substantially all of the disclosures, if two things are true. [face] The page [fc2] says that they're [fc3] missing, [ok1] right on [ok2] the face of the statements. [mis] And nobody's trying to [mi2] mislead anyone. [fut] We can also prepare a look ahead, like a projection of next year if Panda builds a second plant. But there, [ti2] the assumptions have to stay. [sum] We can't leave out the summary of [sm3] significant assumptions, because without it, the numbers mean nothing. [hyp] And a projection has to say which assumption is [hy2] hypothetical, [limit] and describe [lm2] its limits. [cons] And one more job looks like a preparation, and [ti3] isn't. Say that Panda hires us as consultants, to build [cf] a cash flow model, and it happens to produce monthly statements. [q1] Were the statements the main point? [no1] No. So it's [no2] consulting, and these rules don't apply. [new] The same goes for consulting jobs like [nw2] business valuation, litigation support, or CFO advisory work.
 
 ## Compilation: read, but don't test (comp)
 
@@ -205,7 +205,7 @@ note @fix We __@fx2 ask for // corrected numbers__ ;; Inventory is $100,000
 cards h=230
 - @n1 ![phonecall] __@n1a Asking management__ ;; Inquiry
 - @n2 ![trend] __@n2a Comparing years__ ;; Analytical procedures
-- @n3 ![warehouse] __@n3a Checking the goods__ ;; Verification
+- @n3 ![watched-count] __@n3a Checking the goods__ ;; Verification
 text @more Work like that means __@mr2* a review or an audit__
 ```
 

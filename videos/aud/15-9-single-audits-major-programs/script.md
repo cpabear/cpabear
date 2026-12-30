@@ -119,6 +119,7 @@ list plain
 - @alg Each program's // __@alg2 Assistance Listing number__
 - @thr Who __@thr2 passed it through__
 - @fd Donated food, at __@fd2 fair value__
+- @idc Whether it used the // __@idc2 15% de minimis__ indirect cost rate
 --- @who
 # __@ti3 Bruin__ makes the list, and we audit it
 [left 38]
@@ -129,7 +130,7 @@ text @rel Is it right, __@rel2* "in relation to"__ // its financial statements a
 text @opn That is __@opn2 one more opinion__ in our report
 ```
 
-Back to Bruin. [pg] It has programs for young children, health centers, meals, housing, job training, energy bills, an after-school club, and a library. They all go on [ti1] one list. [doc] It adds up to [ti2] $20 million, so Bruin needs a single audit. [sef] The list is called the schedule of expenditures of federal awards, or [sef2] SEFA. [alg] Each program has its [alg2] Assistance Listing number, which is its number on the government's own list, [thr] and if the money came through a state, it says who [thr2] passed it on. [fd] It isn't only cash, either. If the government gave Bruin food for its meals, that counts at [fd2] fair value. [who] Remember that [ti3] Bruin makes this list, and we audit it. [rel] We say if it's right [rel2] in relation to the financial statements as a whole, [opn] and that's [opn2] one more opinion in our report. Now, let's start picking.
+Back to Bruin. [pg] It has programs for young children, health centers, meals, housing, job training, energy bills, an after-school club, and a library. They all go on [ti1] one list. [doc] It adds up to [ti2] $20 million, so Bruin needs a single audit. [sef] The list is called the schedule of expenditures of federal awards, or [sef2] SEFA. [alg] Each program has its [alg2] Assistance Listing number, which is its number on the government's own list, [thr] and if the money came through a state, it says who [thr2] passed it on. [fd] It isn't only cash, either. If the government gave Bruin food for its meals, that counts at [fd2] fair value. [idc] And the notes say whether Bruin elected the [idc2] 15 percent de minimis indirect cost rate. [who] Remember that [ti3] Bruin makes this list, and we audit it. [rel] We say if it's right [rel2] in relation to the financial statements as a whole, [opn] and that's [opn2] one more opinion in our report. Now, let's start picking.
 
 ## Step 1: which programs are big? (line)
 
@@ -224,9 +225,10 @@ image search 1:1 w=460
 big @lim At most, __@lim2 one-fourth__ of the low-risk big ones
 eq @fou 4 × 1/4 | @one2 = __@one2+0.3* 1__
 text @got After school is that one, so __@got2 we can stop__
+small @rnd Round fractions __@rnd2 up__; if zero low-risk Type A, __@rnd3 skip Type B__
 ```
 
-[s3g] Step three goes to the small ones, because a small program can still be a mess. [b1] [b2] [b3] Bruin has three. [q25] We only look at the ones [ti1] over 25 percent of the line. [q25b] Our line is $1 million, so that's [q25c] $250,000. [lib] The library is [lib2] too small, and we leave it alone. [as] That leaves two. Energy bills looks fine. After school doesn't. [fd1] It had [fd1b] findings last year, [fd2] and it has [fd2b] a new manager. So it's [ti2] a high-risk Type B, and we test it. [one] Do we have to [ti3] keep looking? No. [lim] We never need more of these than [lim2] one-fourth of the low-risk big ones. [fou] We had four of those, [one2] and one-fourth of four is one. [got] After school is that one, [got2] so we can stop.
+[s3g] Step three goes to the small ones, because a small program can still be a mess. [b1] [b2] [b3] Bruin has three. [q25] We only look at the ones [ti1] over 25 percent of the line. [q25b] Our line is $1 million, so that's [q25c] $250,000. [lib] The library is [lib2] too small, and we leave it alone. [as] That leaves two. Energy bills looks fine. After school doesn't. [fd1] It had [fd1b] findings last year, [fd2] and it has [fd2b] a new manager. So it's [ti2] a high-risk Type B, and we test it. [one] Do we have to [ti3] keep looking? No. [lim] We never need more of these than [lim2] one-fourth of the low-risk big ones. [fou] We had four of those, [one2] and one-fourth of four is one. [got] After school is that one, [got2] so we can stop. [rnd] If one-fourth is a fraction, round [rnd2] up to the next whole number. And if there are zero low-risk Type A programs, [rnd3] you don't have to assess Type B programs at all.
 
 ## Step 4: is it enough? (cover)
 
@@ -350,7 +352,7 @@ recap
 - @z5 :boxes: Clusters | Many grants, __@z5b* one program__
 ```
 
-So here's the whole thing. [z0] You need a single audit once you've [z0c] spent [z0b] $1 million of federal money in a year. [z1] Step one, everything over the line is [z1b] Type A. [z2] Step two, a big program that was tested lately, and was clean last year, [z2b] can wait. [z3] Step three, look at the small ones over 25 percent of the line, and add any that are [z3b] high risk, up to one-fourth of the low-risk big ones. [z4] Step four, add programs until you've covered [z4b] 40 percent, or [z4c] 20 for a low-risk auditee. [z5] And a cluster counts as [z5b] one program.
+So here's the whole thing. [z0] You need a single audit once you've [z0c] spent [z0b] $1 million of federal money in a year. [z1] Step one, everything over the line is [z1b] Type A. [z2] Step two, a big program that was tested lately, and was clean last year, [z2b] can wait. [z3] Step three, look at the small ones over 25 percent of the line, and add any that are [z3b] high risk, up to one-fourth of the low-risk big ones, rounded up, or skip Type B if there are zero. [z4] Step four, add programs until you've covered [z4b] 40 percent, or [z4c] 20 for a low-risk auditee. [z5] And a cluster counts as [z5b] one program.
 
 ## Where to go next (outro)
 

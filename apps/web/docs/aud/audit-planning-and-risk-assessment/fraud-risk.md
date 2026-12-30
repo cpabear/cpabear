@@ -7,7 +7,7 @@ description: "Fraud risk: the fraud triangle, fraudulent reporting, misappropria
 
 <Picture name="fake-receipt" />
 
-Fraud is what separates a misstatement that someone intended from one that happened by mistake, and that difference changes how the auditor must work. Management and those charged with governance are primarily responsible for preventing and detecting fraud. The auditor's responsibility is to plan and perform the audit to obtain **reasonable assurance** that the financial statements are free of material misstatement, **whether caused by fraud or error**. This chapter defines the two kinds of fraud that matter to an audit, explains the fraud triangle, walks through the auditor's required steps, lists common fraud risk factors, and covers the two fraud risks presumed in every audit: revenue recognition and management override of controls. The AICPA standard is AU-C 240; the PCAOB standard is AS 2401.
+Fraud is what separates a misstatement that someone intended from one that happened by mistake, and that difference changes how the auditor must work. Management and those charged with governance are primarily responsible for preventing and detecting fraud. The auditor's responsibility is to plan and perform the audit to obtain **reasonable assurance** that the financial statements are free of material misstatement, **whether caused by fraud or error**. This chapter defines the two kinds of fraud that matter to an audit, explains the fraud triangle, walks through the auditor's required steps, lists common fraud risk factors, and covers the two fraud risks presumed in every audit: revenue recognition and management override of controls. Both AICPA auditing standards (GAAS) for nonissuers and PCAOB standards for issuers establish similar fraud responsibilities, with a few important differences for public companies.
 
 ---
 
@@ -32,7 +32,7 @@ Why is an auditor less likely to detect a material misstatement caused by fraud 
 - Management fraud rarely involves forged documents or collusion with others
   > Forgery and collusion are ways of concealing fraud, and management is well placed to use them. If they were rare, management fraud would be easier to detect, not harder.
 
-Fraud is harder to detect than error because it is concealed, sometimes through forged documents or collusion. Fraud by management is harder to detect than fraud by employees, because management can override controls that otherwise appear effective and can direct others to record or hide transactions. That is why even a well-planned audit carries a higher risk of missing a material fraud than a material error, and why AU-C 240 requires a skeptical approach and treats management override as a fraud risk in every audit.
+Fraud is harder to detect than error because it is concealed, sometimes through forged documents or collusion. Fraud by management is harder to detect than fraud by employees, because management can override controls that otherwise appear effective and can direct others to record or hide transactions. That is why even a well-planned audit carries a higher risk of missing a material fraud than a material error, and why auditing standards require a skeptical approach and treat management override as a fraud risk in every audit.
 
 </MultipleChoice>
 
@@ -94,7 +94,7 @@ Fraudulent financial reporting is an intentional misstatement or omission design
 
 ## The Fraud Triangle {/* #the-fraud-triangle */}
 
-The **fraud triangle** describes three conditions that are generally present when fraud occurs. AU-C 240 organizes fraud risk factors around them.
+The **fraud triangle** describes three conditions that are generally present when fraud occurs. Auditing standards organize fraud risk factors around them.
 
 | Condition | What It Means | Examples |
 |---|---|---|
@@ -170,7 +170,7 @@ The fraud triangle has three conditions. Incentives and pressures give a reason 
 
 ### 1. Maintain Professional Skepticism {/* #1-maintain-professional-skepticism */}
 
-The auditor approaches the audit with a questioning mind, recognizing that a material misstatement due to fraud could exist **regardless of past experience** with the honesty and integrity of management. Records and documents are generally accepted as genuine, but if conditions suggest a document is not authentic or has been altered, the auditor investigates further.
+The auditor approaches the audit with a questioning mind, recognizing that a material misstatement due to fraud could exist **regardless of past experience** with the honesty and integrity of management. An audit rarely involves the authentication of documents, and the auditor is **neither trained as nor expected to be an expert in document authentication**. Unless the auditor has reason to believe otherwise, records and documents may be accepted as genuine. However, if conditions identified during the audit suggest a document is not authentic or has been altered, the auditor investigates further (for example, by confirming directly with the third party or using a specialist).
 
 ### 2. Discuss Fraud Risks as a Team {/* #2-discuss-fraud-risks-as-a-team */}
 
@@ -202,7 +202,7 @@ The auditor of Kodiak Corp., a nonissuer, identifies a risk of material misstate
 - [o] Evaluate their design and determine whether they have been implemented
   > Assessed fraud risks are treated as significant risks, so the auditor evaluates the design of the related controls and whether they have been implemented, whatever it plans for testing them.
 
-AU-C 240 treats assessed risks of material misstatement due to fraud as significant risks. For each one, the auditor evaluates the design of the entity's related controls and determines whether they have been implemented, as part of its risk assessment, even under a substantive approach. Testing operating effectiveness is a separate decision, required only if the auditor plans to rely on the controls or substantive procedures alone cannot provide sufficient evidence.
+Auditing standards treat assessed risks of material misstatement due to fraud as significant risks. For each one, the auditor evaluates the design of the entity's related controls and determines whether they have been implemented, as part of its risk assessment, even under a substantive approach. Testing operating effectiveness is a separate decision, required only if the auditor plans to rely on the controls or substantive procedures alone cannot provide sufficient evidence.
 
 </MultipleChoice>
 
@@ -228,13 +228,13 @@ Panda Industries has twelve warehouses. In prior audits, the auditor observed in
 - [o] Observing counts, without advance notice, at warehouses not visited before
   > Testing locations not normally tested, without telling management in advance, is a textbook way to make the audit harder to anticipate and to defeat concealment.
 
-AU-C 240 requires the auditor to incorporate an element of unpredictability in selecting the nature, timing, and extent of procedures, because people who commit fraud often know what auditors usually do. Examples include testing accounts or locations not normally tested, changing the timing of procedures, using different sampling methods, and performing procedures without advance notice. Assigning more experienced staff and increasing test counts are useful responses, but neither makes the audit less predictable.
+Auditing standards require the auditor to incorporate an element of unpredictability in selecting the nature, timing, and extent of procedures, because people who commit fraud often know what auditors usually do. Examples include testing accounts or locations not normally tested, changing the timing of procedures, using different sampling methods, and performing procedures without advance notice. Assigning more experienced staff and increasing test counts are useful responses, but neither makes the audit less predictable.
 
 </MultipleChoice>
 
 #### Responding to the Risk of Misappropriation {/* #responding-to-the-risk-of-misappropriation */}
 
-When the assessed fraud risk is misappropriation of assets, the responses aim at the assets at risk and at the records used to hide their loss. AU-C 240's examples include counting cash or securities at or near year-end; confirming account activity, including credit memos and sales returns, directly with customers; analyzing recoveries of written-off accounts; analyzing inventory shortages by location or product type; reviewing the level and propriety of senior management's expense reports; and reviewing the authorization and carrying value of loans to senior management and related parties. Computer searches are common for schemes that create fake payees: matching the vendor list against the employee list for shared addresses or phone numbers, and searching payroll records for duplicate addresses, identification numbers, or bank accounts.
+When the assessed fraud risk is misappropriation of assets, the responses aim at the assets at risk and at the records used to hide their loss. Common procedures under auditing standards include counting cash or securities at or near year-end; confirming account activity, including credit memos and sales returns, directly with customers; analyzing recoveries of written-off accounts; analyzing inventory shortages by location or product type; reviewing the level and propriety of senior management's expense reports; and reviewing the authorization and carrying value of loans to senior management and related parties. Computer searches are common for schemes that create fake payees: matching the vendor list against the employee list for shared addresses or phone numbers, and searching payroll records for duplicate addresses, identification numbers, or bank accounts.
 
 <Picture name="dale-prints" />
 
@@ -271,7 +271,7 @@ The auditor of Polar Inc., a nonissuer, assesses a risk that a payroll clerk, wh
 - [o] Searching payroll records for employees who share bank accounts or addresses
   > Pay diverted to accounts the clerk controls leaves duplicate bank accounts or addresses in the payroll records, which a computer search can find.
 
-Responses to a misappropriation risk aim at the assets at risk and the records used to hide the loss. For fictitious employees, AU-C 240's examples include a computer search of payroll records for duplicate addresses, identification numbers, or bank accounts. A fictitious employee's pay is computed and processed like anyone else's, so recomputing pay, confirming with the payroll processor, and comparing totals with last year or the budget would not reveal it.
+Responses to a misappropriation risk aim at the assets at risk and the records used to hide the loss. For fictitious employees, auditing standards highlight a computer search of payroll records for duplicate addresses, identification numbers, or bank accounts. A fictitious employee's pay is computed and processed like anyone else's, so recomputing pay, confirming with the payroll processor, and comparing totals with last year or the budget would not reveal it.
 
 </MultipleChoice>
 
@@ -315,9 +315,19 @@ During the audit of Polar Inc., a nonissuer, the auditor discovers that a wareho
 - Take no further action, because the theft is clearly immaterial to the statements
   > Immaterial fraud still has to be communicated to management. It also says something about the controls over inventory, which the auditor considers in its evaluation.
 
-Under AU-C 240, when the auditor identifies fraud or has information indicating that fraud may exist, it communicates the matter on a timely basis to an appropriate level of management, usually at least one level above the people involved. Fraud involving management, employees with significant roles in internal control, or others when the fraud causes a material misstatement must also go to those charged with governance. The auditor may agree with those charged with governance to report smaller matters as well, but the standard does not require it here.
+Under AICPA auditing standards, when the auditor identifies fraud or has information indicating that fraud may exist, it communicates the matter on a timely basis to an appropriate level of management, usually at least one level above the people involved. Fraud involving management, employees with significant roles in internal control, or others when the fraud causes a material misstatement must also go to those charged with governance. The auditor may agree with those charged with governance to report smaller matters as well, but the standard does not require it here.
 
 </MultipleChoice>
+
+### 8. Document Fraud Considerations {/* #8-document-fraud-considerations */}
+
+Auditing standards require specific documentation of the auditor's consideration of fraud so that an experienced auditor can trace every risk and response:
+
+- **Engagement team discussion:** how and when the fraud brainstorming discussion took place, the participating team members, and the significant decisions reached regarding how and where the statements could be misstated due to fraud
+- **Identified fraud risks and responses:** the identified and assessed risks of material misstatement due to fraud at the financial statement and assertion levels, and the linkage between those risks and the overall and assertion-level audit responses
+- **Rebuttal of the revenue recognition presumption:** if the auditor concludes that the presumed risk of fraud in revenue recognition does not apply to the engagement, the specific reasons supporting that conclusion
+- **Management override procedures:** the results of the procedures performed to address the risk of management override of controls (journal entry testing, retrospective review of accounting estimates for bias, and evaluation of significant unusual transactions)
+- **Communications and other conditions:** any fraud communications made to management, those charged with governance, regulators, or others, as well as any other fraud risk factors or unusual analytical relationships that led to additional audit work
 
 ---
 
@@ -358,7 +368,7 @@ Fraud risk factors are events or conditions that indicate an incentive or pressu
 
 <Picture name="register" />
 
-Most of the risk factors in the table above point to fraudulent financial reporting. Misappropriation has its own opportunity factors, and AU-C 240 describes two kinds.
+Most of the risk factors in the table above point to fraudulent financial reporting. Misappropriation has its own opportunity factors, and auditing standards describe two kinds.
 
 The first is the **assets themselves**. The more easily an asset can be carried off and turned into cash, the more susceptible it is to theft. Large amounts of cash on hand or processed; inventory items that are small in size, high in value, or in high demand; easily convertible assets such as bearer bonds, diamonds, or computer chips; and fixed assets that are small, marketable, or lack observable identification of ownership all invite theft.
 
@@ -445,7 +455,7 @@ Bear Co. earns all of its revenue from one type of transaction: monthly rent und
 - Obtain the approval of those charged with governance for the conclusion
   > The conclusion is the auditor's professional judgment. No approval from those charged with governance is required.
 
-AU-C 240 requires the auditor to presume a risk of fraud in revenue recognition and to evaluate which types of revenue, revenue transactions, or assertions give rise to it. The presumption can be overcome, as it may be for a single stream of simple rental revenue, but the auditor must document the reasons. The risk of management override is different: it is present in every audit, and the procedures that respond to it are always required.
+Auditing standards require the auditor to presume a risk of fraud in revenue recognition and to evaluate which types of revenue, revenue transactions, or assertions give rise to it. The presumption can be overcome, as it may be for a single stream of simple rental revenue, but the auditor must document the reasons. The risk of management override is different: it is present in every audit, and the procedures that respond to it are always required.
 
 </MultipleChoice>
 
@@ -453,7 +463,7 @@ AU-C 240 requires the auditor to presume a risk of fraud in revenue recognition 
 
 <Picture name="hidden-note" />
 
-Step 3 above requires the auditor to evaluate unusual or unexpected relationships found in analytical procedures, especially those involving revenue. AU-C 240 gives two examples. Comparing the sales volume implied by recorded revenue with the entity's **production capacity** can expose fictitious sales, because an entity cannot sell more units than it could make or buy. And a **trend analysis of revenue and sales returns by month**, shortly before and after year-end, can reveal undisclosed side agreements that let customers return goods, which, if known, would preclude recognizing the revenue: a spike in December sales followed by a wave of January returns is the classic pattern.
+Step 3 above requires the auditor to evaluate unusual or unexpected relationships found in analytical procedures, especially those involving revenue. Auditing standards highlight two examples. Comparing the sales volume implied by recorded revenue with the entity's **production capacity** can expose fictitious sales, because an entity cannot sell more units than it could make or buy. And a **trend analysis of revenue and sales returns by month**, shortly before and after year-end, can reveal undisclosed side agreements that let customers return goods, which, if known, would preclude recognizing the revenue: a spike in December sales followed by a wave of January returns is the classic pattern.
 
 Revenue and receivables move together in the same way. Fictitious or premature sales are usually recorded on account and never collected, so receivables grow faster than revenue and **days sales outstanding** (receivables ÷ revenue × 365) climbs.
 
@@ -480,7 +490,7 @@ Panda Industries can make at most 500,000 units a year. For Year 2, it recorded 
 - \$9,600,000
   > This subtracts ending inventory but leaves out the 20,000 units on hand at the start of the year, which were also available to sell.
 
-Comparing the sales volume implied by recorded revenue with production capacity is one of the analytical procedures AU-C 240 cites for detecting fictitious sales. Recorded revenue of \$66,000,000 at \$120 per unit implies 550,000 units sold. The most Panda could have sold is beginning inventory plus maximum production less ending inventory: 20,000 + 500,000 - 30,000 = 490,000 units. The 60,000-unit excess × \$120 = \$7,200,000 of revenue that Panda could not have earned, a strong sign of fictitious sales.
+Comparing the sales volume implied by recorded revenue with production capacity is one of the analytical procedures auditing standards cite for detecting fictitious sales. Recorded revenue of \$66,000,000 at \$120 per unit implies 550,000 units sold. The most Panda could have sold is beginning inventory plus maximum production less ending inventory: 20,000 + 500,000 - 30,000 = 490,000 units. The 60,000-unit excess × \$120 = \$7,200,000 of revenue that Panda could not have earned, a strong sign of fictitious sales.
 
 </MultipleChoice>
 
@@ -497,7 +507,7 @@ Kodiak Corp.'s business is not seasonal, but sales in December, the last month o
 - Revenue understated by December shipments recorded in January
   > Recording December shipments in January would lower December sales, the opposite of the spike the auditor sees.
 
-AU-C 240 gives a trend analysis of revenue and sales returns by month, shortly before and after year-end, as an example of an analytical procedure that can reveal undisclosed side agreements with customers to return goods. A December spike in sales in a business that is not seasonal, followed by unusually heavy January returns of December shipments, fits that pattern: goods were pushed to customers who could send them back, and the revenue should not have been recognized. The auditor responds, for example by confirming sales terms, including any rights of return, with customers.
+Auditing standards give a trend analysis of revenue and sales returns by month, shortly before and after year-end, as an example of an analytical procedure that can reveal undisclosed side agreements with customers to return goods. A December spike in sales in a business that is not seasonal, followed by unusually heavy January returns of December shipments, fits that pattern: goods were pushed to customers who could send them back, and the revenue should not have been recognized. The auditor responds, for example by confirming sales terms, including any rights of return, with customers.
 
 </MultipleChoice>
 
@@ -534,17 +544,30 @@ In responding to the risk of management override at Grizzly Inc., the auditor re
 - The monthly utility accrual prepared by a staff accountant and reversed the next month
   > A recurring accrual prepared by the person who normally makes it, and reversed on schedule, is a routine entry with little sign of manipulation.
 
-AU-C 240 requires the auditor to test the appropriateness of journal entries and other adjustments in every audit, focusing on the end of the period. Entries with fraud characteristics include entries to unrelated, unusual, or seldom-used accounts; entries made by people who do not normally make entries; entries recorded at the end of the period or after closing with little or no explanation; and entries in round numbers. Routine, system-generated entries carry the lowest risk of being used to override controls.
+Auditing standards require the auditor to test the appropriateness of journal entries and other adjustments in every audit, focusing on the end of the period. Entries with fraud characteristics include entries to unrelated, unusual, or seldom-used accounts; entries made by people who do not normally make entries; entries recorded at the end of the period or after closing with little or no explanation; and entries in round numbers. Routine, system-generated entries carry the lowest risk of being used to override controls.
 
 </MultipleChoice>
 
 ---
 
-## Looking Ahead: SAS 151 {/* #looking-ahead-sas-151 */}
+## PCAOB vs. AICPA Differences for Fraud {/* #pcaob-vs-aicpa-differences-for-fraud */}
+
+The core fraud framework is the same for issuers and nonissuers (professional skepticism, brainstorming, the revenue presumption, and the three management override procedures), but two differences stand out on the exam for public company audits:
+
+| Area | AICPA (Nonissuers) | PCAOB and SOX (Issuers) |
+|---|---|---|
+| **Substantive response to fraud risks** | Tests of details are required when the response to a significant risk (including a fraud risk) is substantive procedures only; if controls are also tested, substantive analytical procedures may suffice in some cases | **Tests of details are always required** for every fraud risk (and every significant risk), even when the auditor also tests and relies on controls; substantive analytical procedures alone are never sufficient |
+| **Management fraud disclosures to the auditor and audit committee** | Management provides written representations on fraud at the end of the audit | **SOX Section 302** requires the CEO and CFO to certify in every quarterly and annual filing that they have disclosed **any fraud, whether or not material**, involving management or other employees with a significant role in ICFR to both the external auditors and the audit committee |
+
+In addition, when a material illegal act (including securities fraud) goes unremedied in an issuer audit, **Exchange Act Section 10A** requires a strict escalation to the full board of directors and potentially to the SEC within one business day (covered in [Compliance with Laws and Regulations](./compliance-with-laws-and-regulations.md#section-10a-for-issuer-audits)).
+
+---
+
+## Looking Ahead: Revised AICPA Fraud Standard {/* #looking-ahead-sas-151 */}
 
 <Picture name="law-books" />
 
-The AICPA's Auditing Standards Board has approved **SAS 151**, *The Auditor's Responsibilities Relating to Fraud in an Audit of Financial Statements*, which will supersede AU-C 240. It adds a stronger fraud focus to risk assessment, requires the auditor to understand the entity's whistleblower or fraud-reporting program, and expands the responses and communications required when fraud is identified or suspected, while keeping the revenue recognition presumption. It is effective for periods ending on or after December 15, 2028, so it is not expected to be tested before 2029; the exam continues to test AU-C 240 as described in this chapter.
+The AICPA's Auditing Standards Board has approved a revised auditing standard on fraud, *The Auditor's Responsibilities Relating to Fraud in an Audit of Financial Statements*, which will replace the current AICPA fraud standard. It adds a stronger fraud focus to risk assessment, requires the auditor to understand the entity's whistleblower or fraud-reporting program, and expands the responses and communications required when fraud is identified or suspected, while keeping the revenue recognition presumption. It is effective for periods ending on or after December 15, 2028, so it is not expected to be tested before 2029; the exam continues to test the current AICPA auditing standards as described in this chapter.
 
 ---
 
@@ -552,13 +575,15 @@ The AICPA's Auditing Standards Board has approved **SAS 151**, *The Auditor's Re
 
 | Topic | Key Takeaway |
 |---|---|
-| **Fraud vs. error** | Intent is the difference; fraud is harder to detect because it is concealed |
+| **Fraud vs. error** | Intent is the difference; fraud is harder to detect because it is concealed; auditors are not experts in document authentication |
 | **Fraudulent financial reporting** | Intentional misstatement, usually by management |
 | **Misappropriation of assets** | Theft or misuse of assets, by employees at any level |
 | **Fraud triangle** | Incentive or pressure, opportunity, attitude or rationalization |
 | **Auditor's responsibility** | Reasonable (not absolute) assurance; skepticism; team discussion; fraud risks are significant risks |
-| **Revenue recognition** | Presumed fraud risk; rebuttable with documentation |
+| **Revenue recognition** | Presumed fraud risk; rebuttable with documented reasons |
 | **Management override** | Present in every audit; not rebuttable; journal entries, estimates, unusual transactions |
+| **Documentation** | Team discussion, fraud risks and responses, revenue rebuttal reasons, override results, and fraud communications |
+| **PCAOB and SOX** | Tests of details always required for fraud risks (no analytics alone); SOX 302 requires management to disclose any fraud by management or significant ICFR staff |
 
 ## Review Questions {/* #review-questions */}
 
@@ -611,7 +636,7 @@ The auditor of Cub Entertainment, a nonissuer, has identified risks of material 
 - Counting merchandise inventory at year-end at locations chosen without notice
   > Counting inventory at year-end at locations chosen without notice changes the timing and nature of the procedures for one account, an assertion-level response.
 
-AU-C 240 responses work at two levels. Overall responses affect the whole audit: assigning more experienced staff and closer supervision, evaluating whether management's choice of accounting policies suggests fraudulent reporting, and building unpredictability into the audit. Assertion-level responses change the nature, timing, and extent of procedures for particular accounts and assertions, such as confirming contract terms, testing cutoff, or counting inventory at year-end at locations chosen without notice.
+Fraud responses work at two levels. Overall responses affect the whole audit: assigning more experienced staff and closer supervision, evaluating whether management's choice of accounting policies suggests fraudulent reporting, and building unpredictability into the audit. Assertion-level responses change the nature, timing, and extent of procedures for particular accounts and assertions, such as confirming contract terms, testing cutoff, or counting inventory at year-end at locations chosen without notice.
 
 </MultipleChoice>
 
@@ -637,7 +662,7 @@ When the auditor identifies fraud, it communicates the matter on a timely basis 
 Honeycomb & Hollow LLP has assessed the risk of material misstatement in the accounting estimates of Bear Co., a nonissuer, as low, and it plans to rely on Bear's controls over them. Which of the following procedures must Honeycomb still perform, regardless of that assessment?
 
 - Engaging a specialist to develop an independent estimate of each one
-  > A specialist may help with a complex estimate, but AU-C 240 does not require one. The override procedure on estimates is a review for bias.
+  > A specialist may help with a complex estimate, but auditing standards do not require one. The override procedure on estimates is a review for bias.
 - Testing every manual journal entry recorded during the year
   > Journal entry testing is required, but the auditor selects entries with fraud characteristics, focusing on the end of the period. It need not test every manual entry.
 - Documenting why the risk of management override does not apply to Bear

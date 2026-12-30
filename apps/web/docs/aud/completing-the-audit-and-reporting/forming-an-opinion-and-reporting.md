@@ -127,7 +127,7 @@ An audit provides reasonable assurance, not absolute assurance, because of inher
 
 ## General Requirements of Every Audit {/* #general-requirements-of-every-audit */}
 
-AU-C 200 sets out requirements that apply throughout every GAAS audit. The PCAOB's general standard, AS 1000, sets similar requirements for issuer audits. A convenient memory aid is **SEJEC**:
+AICPA auditing standards (GAAS) set out general requirements that apply throughout every nonissuer audit, and PCAOB standards set similar requirements for issuer audits. A convenient memory aid is **SEJEC**:
 
 | | Requirement | What it means |
 |---|---|---|
@@ -275,7 +275,7 @@ When the auditor expresses an adverse opinion or disclaims an opinion on the fin
 
 ### Reporting on a Single Statement or Element {/* #reporting-on-a-single-statement-or-element */}
 
-Sometimes the engagement itself covers less than a complete set of financial statements. A buyer may want only an audited balance sheet, or a licensor only an audited schedule of the royalties it is owed. AU-C 805 governs audits of a **single financial statement** or of a **specific element, account, or item** of a financial statement. Such an engagement is not a scope limitation. If the auditor's access to the records is not limited and it performs every procedure it considers necessary, reporting on the balance sheet alone is simply a narrower reporting objective, and the opinion on that statement can be unmodified. Materiality is set for the statement or element being reported on, which is usually lower than materiality for the complete set, so an audit of one account often calls for more work on that account than the audit of the complete set did.
+Sometimes the engagement itself covers less than a complete set of financial statements. A buyer may want only an audited balance sheet, or a licensor only an audited schedule of the royalties it is owed. AICPA auditing standards (GAAS) also govern audits of a **single financial statement** or of a **specific element, account, or item** of a financial statement. Such an engagement is not a scope limitation. If the auditor's access to the records is not limited and it performs every procedure it considers necessary, reporting on the balance sheet alone is simply a narrower reporting objective, and the opinion on that statement can be unmodified. Materiality is set for the statement or element being reported on, which is usually lower than materiality for the complete set, so an audit of one account often calls for more work on that account than the audit of the complete set did.
 
 The harder case is an element of statements that received an adverse opinion or a disclaimer. The piecemeal rule above bars an unmodified opinion on any part of the statements in the same report. In a **separate** report, the auditor may still express an unmodified opinion on a specific element, but only if no law or regulation prohibits it, the report is not published together with the report containing the adverse opinion or disclaimer, and the element is not a major portion of the complete set. A single financial statement is always treated as a major portion, so an unmodified opinion on, say, the balance sheet is not allowed even in a separate report.
 
@@ -283,7 +283,7 @@ The harder case is an element of statements that received an adverse opinion or 
 
 ```drawing
 # After a disclaimer, can a separate report on one part be unmodified? (AICPA)
-text: Three questions under AU-C 805 about a separate report on one part of Bear's statements. If a law or regulation prohibits the opinion, if it is published together with the disclaimer, or if the part is a major portion of the statements, as a single statement always is, an unmodified opinion is not allowed. If the three answers are no, as for the royalty schedule, it is allowed.
+text: Three questions under AICPA auditing standards (GAAS) about a separate report on one part of Bear's statements. If a law or regulation prohibits the opinion, if it is published together with the disclaimer, or if the part is a major portion of the statements, as a single statement always is, an unmodified opinion is not allowed. If the three answers are no, as for the royalty schedule, it is allowed.
 fork
 - Does a law or regulation prohibit it? | Yes > Not allowed
 - Is it published with the disclaimer? | Yes > Not allowed
@@ -329,23 +329,23 @@ After an adverse opinion or a disclaimer on the complete set, the same report ma
 
 ## Group Audits and Other Auditors {/* #group-audits-and-other-auditors */}
 
-Many entities prepare **group financial statements** that combine a parent with subsidiaries, divisions, or other **components**, and some components are audited by other firms. The standards for nonissuers changed with SAS 149, which revised AU-C 600 for audits of group financial statements for periods ending on or after December 15, 2026.
+Many entities prepare **group financial statements** that combine a parent with subsidiaries, divisions, or other **components**, and some components are audited by other firms. The AICPA revised its group audit standard for nonissuers for audits of group financial statements for periods ending on or after December 15, 2026.
 
 :::note[2026 versus 2027]
 
-SAS 149 is eligible for testing starting January 1, 2027. Candidates testing in 2026 are tested on the previous AU-C 600, which identified "significant components," used "component auditor" for any other auditor whether or not on the engagement team, and called the no-reference approach "assuming responsibility."
+The revised AICPA group audit standard is eligible for testing starting January 1, 2027. Candidates testing in 2026 are tested on the previous GAAS group audit standard, which identified "significant components," used "component auditor" for any other auditor whether or not on the engagement team, and called the no-reference approach "assuming responsibility."
 
 :::
 
-### Nonissuers Under SAS 149 {/* #nonissuers-under-sas-149 */}
+### Nonissuers (Revised Group Audit Standard) {/* #nonissuers-under-sas-149 */}
 
 <Picture name="visits-store" />
 
-The **group engagement partner** is responsible for the group audit and for the auditor's report on the group financial statements. SAS 149 takes a **risk-based approach**: instead of classifying components as "significant," the group auditor identifies and assesses the risks of material misstatement of the group financial statements and decides where audit work is needed to respond to them. To address **aggregation risk** (small misstatements at several components adding up to a material amount for the group), the group auditor sets **component performance materiality** lower than group performance materiality.
+The **group engagement partner** is responsible for the group audit and for the auditor's report on the group financial statements. The revised AICPA group audit standard takes a **risk-based approach**: instead of classifying components as "significant," the group auditor identifies and assesses the risks of material misstatement of the group financial statements and decides where audit work is needed to respond to them. To address **aggregation risk** (small misstatements at several components adding up to a material amount for the group), the group auditor sets **component performance materiality** lower than group performance materiality.
 
 The group auditor then decides how to treat the work of another firm's auditors.
 
-**Being involved in the work of component auditors.** A **component auditor** performs audit work on a component for the group audit and, under SAS 149, is a **member of the engagement team**. The group engagement partner directs, supervises, and reviews the component auditor's work, just as for the firm's own staff, under the quality management standard for engagements (AU-C 220). The group auditor evaluates the component auditor's competence and independence, communicates the work to be done and the materiality to use, and receives two-way communications about significant matters, including fraud, related parties, and going concern. The group auditor's report does not mention the component auditor, because the group engagement partner takes responsibility for all of the work.
+**Being involved in the work of component auditors.** A **component auditor** performs audit work on a component for the group audit and, under the revised AICPA standard, is a **member of the engagement team**. The group engagement partner directs, supervises, and reviews the component auditor's work, just as for the firm's own staff, under the AICPA's engagement quality management standard. The group auditor evaluates the component auditor's competence and independence, communicates the work to be done and the materiality to use, and receives two-way communications about significant matters, including fraud, related parties, and going concern. The group auditor's report does not mention the component auditor, because the group engagement partner takes responsibility for all of the work.
 
 <Picture name="aud/8.11/two-reports" />
 
@@ -358,8 +358,8 @@ The group auditor then decides how to treat the work of another firm's auditors.
 Say that Sloth is 10% of consolidated total assets and 12% of consolidated revenues. The two reports would differ like this:
 
 ```drawing
-# What Bear's report says about Sloth's auditors (SAS 149)
-text: Bear's group report in two versions, under SAS 149. When the group auditor is involved in the work of Sloth's auditors, the report covers Bear and its subsidiaries and says nothing about them, and the group engagement partner takes responsibility for all of the work. When it makes reference, the report says that the group auditor did not audit Sloth, which is 10 percent of consolidated total assets and 12 percent of consolidated revenues, and that as far as the opinion relates to Sloth, it is based solely on the report of the other auditors. The opinion is not modified in either one.
+# What Bear's report says about Sloth's auditors (AICPA)
+text: Bear's group report in two versions, under the revised AICPA group audit standard. When the group auditor is involved in the work of Sloth's auditors, the report covers Bear and its subsidiaries and says nothing about them, and the group engagement partner takes responsibility for all of the work. When it makes reference, the report says that the group auditor did not audit Sloth, which is 10 percent of consolidated total assets and 12 percent of consolidated revenues, and that as far as the opinion relates to Sloth, it is based solely on the report of the other auditors. The opinion is not modified in either one.
 slide: aud/8.11/reports/2
 [left 50]
 doc Involved in their work ;; Independent Auditor's Report
@@ -394,7 +394,7 @@ A group auditor can either involve another firm in the group audit, directing an
 The group auditor of Bear Co., a nonissuer, will involve the auditors of a subsidiary, Sloth Security, in the group audit. Group performance materiality is \$400,000. Why does the group auditor set component performance materiality for Sloth lower, at \$150,000?
 
 - Sloth's auditors are outside the engagement team, so their work is less reliable
-  > Under SAS 149, a component auditor that the group auditor involves in the group audit is a member of the engagement team, directed and reviewed like the firm's own staff.
+  > Under the revised AICPA group audit standard, a component auditor that the group auditor involves in the group audit is a member of the engagement team, directed and reviewed like the firm's own staff.
 - The group report must disclose the portion of the group that Sloth represents
   > The report states the portion audited by others only when the group auditor makes reference to a referred-to auditor. Here it involves Sloth's auditors instead, and the report does not mention them.
 - [o] Misstatements at Sloth and other components could add up to a material amount
@@ -402,13 +402,13 @@ The group auditor of Bear Co., a nonissuer, will involve the auditors of a subsi
 - Sloth's own financial statements must receive a separate unmodified opinion
   > The component work serves the group audit. Nothing in the group audit calls for a separate opinion on Sloth's own statements.
 
-Under SAS 149, the group auditor addresses aggregation risk, the risk that small misstatements at several components add up to an amount that is material to the group financial statements, by setting component performance materiality lower than group performance materiality. Component auditors that the group auditor involves are members of the engagement team, and the group report does not mention them. Stating the portion of the group audited by others applies only when the group auditor makes reference to a referred-to auditor.
+Under the revised AICPA group audit standard, the group auditor addresses aggregation risk, the risk that small misstatements at several components add up to an amount that is material to the group financial statements, by setting component performance materiality lower than group performance materiality. Component auditors that the group auditor involves are members of the engagement team, and the group report does not mention them. Stating the portion of the group audited by others applies only when the group auditor makes reference to a referred-to auditor.
 
 </MultipleChoice>
 
 ### Issuers {/* #issuers */}
 
-For issuer audits, PCAOB AS 1201 governs how the **lead auditor** plans and supervises the work of other auditors whose work it uses without making reference. AS 1206, effective for fiscal years ending on or after December 15, 2024, governs **dividing responsibility** with a referred-to auditor: the lead auditor's report states the division of responsibility, names the referred-to auditor and refers to its report, and gives the magnitude of the portion that firm audited.
+For issuer audits, PCAOB standards govern how the **lead auditor** plans and supervises the work of other auditors whose work it uses without making reference. PCAOB standards (effective for fiscal years ending on or after December 15, 2024) also govern **dividing responsibility** with a referred-to auditor: the lead auditor's report states the division of responsibility, names the referred-to auditor and refers to its report, and gives the magnitude of the portion that firm audited.
 
 <RealExample logos="newmont" title="Two audit firms, and a report that divides the work">
 
@@ -420,7 +420,7 @@ Newmont's report for 2025 divides responsibility in this way. EY audits the gold
 
 #### Serving as Lead Auditor {/* #serving-as-lead-auditor */}
 
-Before relying on other firms, the engagement partner on an issuer audit has to decide whether the partner's own firm is doing enough of the work to be the lead auditor at all. A firm that signs the report takes responsibility for the opinion, and it cannot do that credibly if other firms audit nearly everything that matters. Under AS 2101, the PCAOB's planning standard, the engagement partner determines whether the participation of the partner's firm is sufficient for it to carry out the responsibilities of a lead auditor and to report as such on the company's financial statements. In making that determination, the partner weighs the importance of the portion of the financial statements the firm audits, including the risks of material misstatement in that portion, against the portions that other auditors audit. If the firm's share falls short, it must take on more of the work itself before it can serve as lead auditor. When other firms perform significant parts of the audit, the auditor also tells the audit committee the basis for concluding that it can serve as lead auditor.
+Before relying on other firms, the engagement partner on an issuer audit has to decide whether the partner's own firm is doing enough of the work to be the lead auditor at all. A firm that signs the report takes responsibility for the opinion, and it cannot do that credibly if other firms audit nearly everything that matters. Under PCAOB audit planning standards, the engagement partner determines whether the participation of the partner's firm is sufficient for it to carry out the responsibilities of a lead auditor and to report as such on the company's financial statements. In making that determination, the partner weighs the importance of the portion of the financial statements the firm audits, including the risks of material misstatement in that portion, against the portions that other auditors audit. If the firm's share falls short, it must take on more of the work itself before it can serve as lead auditor. When other firms perform significant parts of the audit, the auditor also tells the audit committee the basis for concluding that it can serve as lead auditor.
 
 <Picture name="office" />
 
@@ -428,7 +428,7 @@ Before relying on other firms, the engagement partner on an issuer audit has to 
 
 ```drawing
 # Is Honeycomb's share of Panda large enough to lead? (PCAOB)
-text: A bar for Panda Industries' assets under the first plan. Honeycomb & Hollow would audit the headquarters, 15% of the assets. Three other firms would audit the foreign subsidiaries, which hold 85% of the assets and carry the significant risks. Under the PCAOB's AS 2101, the engagement partner has to decide whether the firm's participation is sufficient to serve as lead auditor.
+text: A bar for Panda Industries' assets under the first plan. Honeycomb & Hollow would audit the headquarters, 15% of the assets. Three other firms would audit the foreign subsidiaries, which hold 85% of the assets and carry the significant risks. Under PCAOB audit planning standards, the engagement partner has to decide whether the firm's participation is sufficient to serve as lead auditor.
 slide: aud/8.11/public/4
 stack max=100 Panda's assets
 - green 15 15% ;; Honeycomb
@@ -448,7 +448,7 @@ Honeycomb & Hollow LLP will audit the headquarters and consolidation of Grizzly 
 - Whether Grizzly's audit committee has approved the firm to serve as lead auditor
   > The audit committee appoints the auditor, but its approval does not show that the firm performs enough of the work to take responsibility for the opinion. The engagement partner must make that determination.
 
-Under AS 2101, when other auditors take part in an issuer audit, the engagement partner determines whether the participation of the partner's firm is sufficient for it to carry out the responsibilities of a lead auditor and to report as such. The partner weighs the importance of the portion of the financial statements the firm audits, including its risks of material misstatement, against the portions the other firms audit. With 70% of the assets audited by others, the partner must consider whether the headquarters and consolidation work is important enough; if not, Honeycomb would need to take on more of the work itself. Tenure, the other firms' registration, and the audit committee's approval do not answer that question.
+Under PCAOB audit planning standards, when other auditors take part in an issuer audit, the engagement partner determines whether the participation of the partner's firm is sufficient for it to carry out the responsibilities of a lead auditor and to report as such. The partner weighs the importance of the portion of the financial statements the firm audits, including its risks of material misstatement, against the portions the other firms audit. With 70% of the assets audited by others, the partner must consider whether the headquarters and consolidation work is important enough; if not, Honeycomb would need to take on more of the work itself. Tenure, the other firms' registration, and the audit committee's approval do not answer that question.
 
 </MultipleChoice>
 
@@ -457,6 +457,21 @@ Under AS 2101, when other auditors take part in an issuer audit, the engagement 
 ## Related Reporting Topics {/* #related-reporting-topics */}
 
 Several reporting situations have their own chapters. Comparative financial statements, changes in auditors, and reports by predecessor auditors are covered in [Comparative Statements and Consistency](./comparative-statements-and-consistency.md). Emphasis-of-matter and other-matter paragraphs are covered in [Emphasis of Matter and Other Matter Paragraphs](./emphasis-of-matter-and-other-matter-paragraphs.md). Reports on cash, tax, regulatory, and contractual basis financial statements are covered in [Special-Purpose Frameworks](./special-purpose-frameworks.md).
+
+---
+
+## Summary {/* #summary */}
+
+| Topic | Key point |
+|---|---|
+| **Two sets of standards** | Nonissuers follow AICPA auditing standards (GAAS); issuers and SEC-registered brokers and dealers follow PCAOB standards; citing two sets requires full compliance with both |
+| **Reasonable assurance** | High but not absolute assurance due to inherent limitations (judgment in estimates, sampling and persuasive evidence, fraud concealment, timeliness and cost) |
+| **General requirements (SEJEC)** | Professional **s**kepticism, **e**thics/independence, professional **j**udgment, sufficient appropriate **e**vidence, and **c**ompliance with standards |
+| **Forming the opinion** | Weigh sufficiency/appropriateness of evidence, uncorrected misstatements, qualitative accounting practices and bias, framework compliance, overall fair presentation, final analytical review, and completion matters |
+| **Different opinions vs. piecemeal opinions** | Separate opinions on separate statements (e.g., unmodified on balance sheet, qualified/disclaimer on income statement when opening inventory is unverified) are allowed; a **piecemeal opinion** alongside an adverse opinion or disclaimer in the same report is prohibited |
+| **Single statement or element** | Narrower objective, not a scope limitation; after an adverse opinion or disclaimer, a separate unmodified opinion on an element is allowed only if not prohibited by law, not published together, and not a major portion (a single statement is always a major portion) |
+| **Group audits (nonissuers)** | Risk-based approach with component performance materiality below group performance materiality; either involve a **component auditor** as part of the engagement team (no report reference) or divide responsibility by making reference to a **referred-to auditor** (not named unless it consents and its report is presented) |
+| **Group audits (issuers)** | Lead auditor must verify its own participation is sufficient (weighing risks and importance); dividing responsibility names the referred-to auditor, refers to its report, and states the magnitude audited |
 
 ---
 
@@ -522,13 +537,13 @@ Honeycomb & Hollow LLP audits the group financial statements of Cub Entertainmen
 - By auditing the complete financial statements of every subsidiary
   > The standard does not call for a full audit of every component. The group auditor decides where work is needed to respond to the assessed risks for the group statements.
 - By treating each subsidiary above 15% of group assets as significant
-  > Classifying components as significant by size, for example above 15% of a chosen benchmark, was the approach of the previous AU-C 600. SAS 149 drops the concept of a significant component.
+  > Classifying components as significant by size, for example above 15% of a chosen benchmark, was the approach of the previous GAAS group audit standard. The revised standard drops the concept of a significant component.
 - [o] By assessing the group statements' risks of material misstatement
-  > SAS 149 takes a risk-based approach: the group auditor identifies and assesses the risks of material misstatement of the group financial statements and plans work to respond to them, wherever in the group they arise.
+  > The revised AICPA group audit standard takes a risk-based approach: the group auditor identifies and assesses the risks of material misstatement of the group financial statements and plans work to respond to them, wherever in the group they arise.
 - By letting each component auditor decide what work its component needs
   > The group engagement partner is responsible for the group audit and directs, supervises, and reviews the component auditors' work. Component auditors do not set the scope of the group audit.
 
-SAS 149, the AICPA's revised standard for group audits, replaced the earlier approach, which classified components as significant by size or risk, with a risk-based approach. The group auditor identifies and assesses the risks of material misstatement of the group financial statements and decides where audit work is needed to respond to them, setting component performance materiality below group performance materiality to address aggregation risk. The sizes of Cub's two largest subsidiaries matter only as they bear on those risks. The group engagement partner, not the component auditors, is responsible for the scope of the group audit.
+The AICPA's revised standard for group audits replaced the earlier approach, which classified components as significant by size or risk, with a risk-based approach. The group auditor identifies and assesses the risks of material misstatement of the group financial statements and decides where audit work is needed to respond to them, setting component performance materiality below group performance materiality to address aggregation risk. The sizes of Cub's two largest subsidiaries matter only as they bear on those risks. The group engagement partner, not the component auditors, is responsible for the scope of the group audit.
 
 </MultipleChoice>
 

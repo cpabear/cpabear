@@ -9,7 +9,7 @@ description: "General IT controls and application controls, spreadsheets, and wh
 
 Almost every transaction an auditor tests today was initiated, recorded, or processed by a computer system. That is good news for consistency (a system performs the same calculation the same way every time) and a source of risk (a single unauthorized change can corrupt thousands of transactions without anyone noticing). The auditor therefore has to understand the entity's **IT environment** and the **controls** over it, both to assess risk and to decide whether the system's output can be trusted. This chapter explains the IT environment, the difference between general IT controls and application controls, the main categories of each, automated and manual controls, spreadsheets and other end-user tools, artificial intelligence, cybersecurity, and how all of this shapes the audit approach.
 
-For nonissuers, AU-C 315 (as revised by **SAS 145**) sets the requirements; for issuers, AS 2110 and AS 2201. SAS 145 expanded the guidance on IT and requires the auditor to identify the risks arising from the entity's use of IT and the general IT controls that address them.
+For nonissuers, **AICPA auditing standards (GAAS)** set the requirements; for issuers, **PCAOB standards** apply. Under both frameworks, the auditor must identify the risks arising from the entity's use of IT and the IT general controls (ITGCs) that address them.
 
 ---
 
@@ -87,10 +87,10 @@ IT controls fall into two broad categories. General IT controls are also called 
 
 | Category | What it does | Scope |
 |---|---|---|
-| **General IT controls (GITCs)** | Support the continued proper operation of the IT environment, including the effective functioning of application controls and the integrity of data | Apply across many applications and the infrastructure beneath them |
-| **Application controls** | Controls within a specific application (often automated) that address the completeness, accuracy, validity, and authorization of transactions | Apply to a particular business process or class of transactions |
+| **IT general controls (ITGCs)** | Support the continued proper operation of the IT environment, including the effective functioning of application controls and the integrity of data | Apply across many applications and the infrastructure beneath them |
+| **IT application controls (ITACs)** | Controls within a specific application (often automated) that address the completeness, accuracy, validity, and authorization of transactions | Apply to a particular business process or class of transactions |
 
-GITCs are the foundation for application controls. An automated control can be trusted only if nobody could have changed the program that runs it or bypassed it through unauthorized access.
+ITGCs are the foundation for ITACs. An automated control can be trusted only if nobody could have changed the program that runs it or bypassed it through unauthorized access.
 
 <Picture name="marlow" />
 
@@ -139,7 +139,7 @@ General IT controls support the continued proper operation of the IT environment
 
 ## General IT Controls {/* #general-it-controls */}
 
-GITCs are organized around the three IT processes.
+ITGCs are organized around the three IT processes.
 
 ### Managing Access {/* #managing-access */}
 
@@ -266,16 +266,16 @@ When an entity replaces a system, it moves its balances and master data (open in
 
 For the auditor, a conversion during the year is a significant change that affects the risk assessment, and it also splits the year in two. The auditor tests controls for the period in which it intends to rely on them, and the old system's controls and the new system's are different controls: evidence about one says nothing about the other. To rely on controls for the whole year, the auditor needs evidence about each system for the months it was used, plus evidence that the balances were converted completely and accurately. Otherwise, it relies on controls only for part of the year and responds substantively for the rest.
 
-**Example:** Polar Inc. moves its receivables to a new ERP system on July 1. Before go-live, the accounting team agrees the 4,812 open invoices and their total of \$9.6 million in the new system to the old system's closing report, and the controller signs off.
+**Example:** Polar Inc. moves its receivables to a new ERP system on July 1. Before go-live, the accounting team agrees the 4,812 open invoices and their total of \$9,630,000 (\$9.63 million) in the new system to the old system's closing report, and the controller signs off.
 
 ```drawing
 # To rely on controls all year, the auditor needs three things
-text: Polar's year, split at July 1. From January to June, evidence about the old system's controls. On July 1, evidence that the 4,812 invoices and their total of $9.6 million were moved completely. From July to December, evidence about the new system's controls.
+text: Polar's year, split at July 1. From January to June, evidence about the old system's controls. On July 1, evidence that the 4,812 invoices and their total of $9,630,000 were moved completely. From July to December, evidence about the new system's controls.
 timeline 0..12
 - span gray 0..6 The old system's controls
 - span green 6..12 The new system's controls
 - 0 w=300 January 1
-- 6 w=560 July 1: the conversion ;; 4,812 invoices, $9.6 million
+- 6 w=560 July 1: the conversion ;; 4,812 invoices, $9,630,000
 - 12 w=300 December 31
 ```
 
@@ -342,7 +342,7 @@ IT operations controls keep systems running as intended day to day: job scheduli
 
 ## Application Controls {/* #application-controls */}
 
-Application controls operate at the transaction level and are usually grouped by the stage of processing they address.
+**IT application controls (ITACs)** operate at the transaction level within a specific application (such as an ERP or billing module) and are usually grouped by the stage of processing they address.
 
 **Input controls** make sure data entered into the system is complete, accurate, and authorized.
 
@@ -386,7 +386,11 @@ table tight | On paper | Typed
 
 **Example:** Honey Entertainment's billing system accepts an invoice only if it has a valid customer number (validity check), an amount between \$1 and \$1,000,000 (range check), and a due date (completeness check). Rejected invoices go to an exception report that the billing supervisor reviews and clears daily.
 
+<RealExample logos="citigroup" title="A warning that did not stop an $894 million mistake">
+
 A check can also be there and not be enough. On August 11, 2020, Citibank meant to send about \$7.8 million of interest to the lenders of Revlon, the cosmetics company. Its program would pay back the whole loan too, unless three boxes were filled in. The person who entered the payment filled in one, and a second and a third person approved it, all believing that one was enough. The program warned that money would leave the bank, but not how much. About \$894 million of the bank's own money went out by mistake ([federal appeals court, 2022](https://www.govinfo.gov/content/pkg/USCOURTS-ca2-21-00487/pdf/USCOURTS-ca2-21-00487-0.pdf)). An automated limit on the amount does not depend on anyone reading a warning closely.
+
+</RealExample>
 
 <MultipleChoice id="MCQ-AUD-00349">
 
@@ -440,9 +444,9 @@ Batch totals compare record counts, dollar or quantity totals, and hash totals o
 | **Volume** | Handle large volumes efficiently | Become less reliable as volume grows |
 | **Judgment** | Cannot handle situations they were not programmed for | Can deal with unusual or complex items |
 | **Evidence** | Leave an electronic trail | Often leave a signature or sign-off |
-| **Dependence on GITCs** | Directly depend on effective GITCs | Often depend on system-generated reports |
+| **Dependence on ITGCs** | Directly depend on effective ITGCs | Often depend on system-generated reports |
 
-Because an automated control performs consistently, an auditor who tests it once can rely on it for the whole period, but only if GITCs show that the program was not changed and the control was not bypassed. If GITCs are weak, the auditor cannot simply rely on the automated control and must either test it more extensively or obtain the evidence some other way.
+Because an automated control performs consistently, an auditor who tests it once can rely on it for the whole period, but only if ITGCs show that the program was not changed and the control was not bypassed. If ITGCs are weak, the auditor cannot simply rely on the automated control and must either test it more extensively or obtain the evidence some other way.
 
 ```drawing
 # One test can stand for a year, if the program stays the same
@@ -457,7 +461,7 @@ timeline 0..12
 
 <Picture name="late-list" />
 
-Manual controls depend on IT more often than they seem to. A manager who reviews an aging report for unusual balances is performing a manual control, but the review is only as good as the report. When a control or a substantive procedure uses **information produced by the entity**, the auditor obtains evidence that the information is complete and accurate, for example by testing the report's logic and the GITCs over the application that produces it. [Controls in Business Processes](./controls-in-business-processes.md) shows how the auditor finds automated and manual controls in the flow of a process, and [Risk and Control Matrices](./risk-and-control-matrices.md) how it records them in a matrix and concludes on their design and implementation.
+Manual controls depend on IT more often than they seem to. A manual review or reconciliation that relies on a system-generated report (such as a manager reviewing a receivables aging report for unusual balances) is an **IT-dependent manual control**, and the review is only as good as the report behind it. That report is **Information Produced by the Entity (IPE)**. Whenever a control or a substantive procedure uses IPE, the auditor must obtain evidence that the information is complete and accurate, for example by testing the report's logic and parameters and the ITGCs over the application that produces it (see [Reliability of Data and Information](../audit-evidence-and-procedures/reliability-of-data-and-information.md#procedures-to-validate-reliability)). [Controls in Business Processes](./controls-in-business-processes.md) shows how the auditor finds automated and manual controls in the flow of a process, and [Risk and Control Matrices](./risk-and-control-matrices.md) how it records them in a matrix and concludes on their design and implementation.
 
 <MultipleChoice id="MCQ-AUD-00351">
 
@@ -580,8 +584,8 @@ Cyber incidents can affect the financial statements directly: data can be lost o
 
 | IT control environment | Effect on the audit |
 |---|---|
-| **Effective GITCs and application controls** | The auditor may test and rely on automated controls, assess control risk below the maximum, and reduce substantive testing |
-| **Ineffective GITCs** | The auditor cannot simply rely on automated controls or system reports in the affected applications; more substantive testing, or testing of the data itself, is needed |
+| **Effective ITGCs and application controls** | The auditor may test and rely on automated controls, assess control risk below the maximum, and reduce substantive testing |
+| **Ineffective ITGCs** | The auditor cannot simply rely on automated controls or system reports in the affected applications; more substantive testing, or testing of the data itself, is needed |
 | **Heavy reliance on spreadsheets** | The auditor evaluates controls over key spreadsheets or reperforms the calculations |
 | **Recent cyber incident** | The auditor considers whether data integrity was compromised and expands procedures |
 
@@ -599,7 +603,7 @@ fork
 
 :::tip[Exam Tip]
 
-A weakness in a GITC is **pervasive** within the applications it covers. If program change controls over the ERP system are ineffective, every automated control and every system-generated report in that system is in question, not just one control.
+A weakness in an ITGC is **pervasive** within the applications it covers. If program change controls over the ERP system are ineffective, every automated control and every system-generated report in that system is in question, not just one control.
 
 :::
 
@@ -711,7 +715,7 @@ A weakness in a general IT control reaches every automated control and every rep
 
 #### Finding Out Whether It Did Harm {/* #finding-out-whether-it-did-harm */}
 
-AU-C 330's guidance on a deficient general IT control starts with a question: did the risk actually **occur**? If users had access that they should not have had, for example, the auditor may inspect the system's logs to see whether they used it. That works only if those users could not get into the logs or change them.
+Guidance under AICPA auditing standards (GAAS) on a deficient general IT control starts with a question: did the risk actually **occur**? If users had access that they should not have had, for example, the auditor may inspect the system's logs to see whether they used it. That works only if those users could not get into the logs or change them.
 
 **Example (continued):** The company that hosts the booking system keeps a log of every change to it, and Nat cannot edit the log. It shows 14 changes in the year. Twelve match a signed request, and two match nothing. In April, one of those two changed a color on the booking page, which cannot affect a bill. On July 1, the other one changed the way the system works out a bill.
 
@@ -803,7 +807,7 @@ When a general IT control does not work, another control can take its place only
 
 #### Testing the Numbers and the Reports {/* #testing-the-numbers-and-the-reports */}
 
-Where no control can be relied on, the evidence has to come from substantive procedures. Control risk for the assertion goes up, to the maximum when nothing supports a lower assessment, and the auditor tests more. PCAOB standards (AS 2301) say the same for an issuer: test other controls over the same assertion, or revise the assessment of control risk and modify the substantive procedures.
+Where no control can be relied on, the evidence has to come from substantive procedures. Control risk for the assertion goes up, to the maximum when nothing supports a lower assessment, and the auditor tests more. PCAOB standards say the same for an issuer: test other controls over the same assertion, or revise the assessment of control risk and modify the substantive procedures.
 
 <Picture name="door-lock" />
 
@@ -900,6 +904,19 @@ Honey Entertainment, an issuer, replaced its weak program change controls on Sep
 The two audits look at different times. An issuer's opinion on internal control speaks as of year-end, so a fix counts if the new control has been in effect long enough for the auditor to test it, as Honey's had. The financial statements cover the whole year. For January through August, the weak controls leave no support for automated controls and reports, so the auditor needs other evidence for those months, such as a protected log of changes or more substantive testing.
 
 </MultipleChoice>
+
+---
+
+## Summary {/* #summary */}
+
+| Topic | Key takeaway |
+|---|---|
+| **IT environment** | Includes IT applications, IT infrastructure (on-site or cloud: IaaS, PaaS, SaaS), and IT processes; even under SaaS, the entity remains responsible for user access, configuration settings, and its own data |
+| **ITGCs vs. ITACs** | **IT general controls (ITGCs)** support the continued proper operation of the IT environment across systems (access management, change management, and IT operations); **IT application controls (ITACs)** operate at the transaction level (input, processing, and output controls) and rely on ITGCs |
+| **Access and change controls** | Access rests on least privilege, segregation of incompatible access, prompt termination removal, periodic reviews, and independent monitoring of privileged access; change management separates development, testing, and production, keeps emergency changes temporary with prompt post-approval, and reconciles record counts and control totals during data conversions |
+| **Automated, IT-dependent manual, and IPE** | One test of an automated control covers the period only if ITGCs are effective; **IT-dependent manual controls** rely on **Information Produced by the Entity (IPE)**, whose completeness and accuracy must be validated |
+| **Spreadsheets, AI, and cybersecurity** | End-user computing and AI models sit outside standard IT controls unless protected by access, change management, and output review; cyber incidents threaten data integrity, completeness during outages, and disclosures |
+| **When an ITGC fails** | Weakness is pervasive across dependent ITACs and reports in that application; check protected logs for whether the risk occurred, look for independent compensating controls, or expand substantive testing (noting that high-volume paperless processing may still require control testing), and judge severity by what could happen |
 
 ## Review Questions {/* #review-questions */}
 

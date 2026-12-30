@@ -9,7 +9,7 @@ description: "Integrated audits: the top-down approach, material weaknesses, and
 
 In an ordinary financial statement audit, the auditor considers internal control only to plan the work and never says publicly whether the controls are effective. In an **integrated audit**, the auditor goes further and gives a separate opinion on the effectiveness of the entity's **internal control over financial reporting (ICFR)**. For larger public companies, SOX requires it. This chapter explains when an integrated audit is required, the top-down approach the auditor uses, how deficiencies are classified and communicated, the possible opinions and what the report contains, how the two opinions relate, and the choice between combined and separate reports.
 
-The governing standard for issuers is **PCAOB AS 2201**, *An Audit of Internal Control Over Financial Reporting That Is Integrated With an Audit of Financial Statements*. A nonissuer can also engage its auditor for an integrated audit under **AU-C 940**, which follows the same model. Banks subject to FDICIA are a common example.
+The governing standard for issuers is **PCAOB integrated audit standards** for an audit of internal control over financial reporting that is integrated with an audit of financial statements. A nonissuer can also engage its auditor for an integrated audit under **AICPA auditing standards (GAAS)**, which follow the same model. Banks subject to FDICIA are a common example.
 
 ---
 
@@ -46,11 +46,11 @@ Honeycomb & Hollow LLP audits the financial statements of each of the following 
 - An emerging growth company in its second year after its initial public offering
   > Emerging growth companies are exempt from Section 404(b) while they keep that status, although management still reports on ICFR.
 - A privately held manufacturer that borrows heavily from banks
-  > SOX applies to public companies. A private company may engage its auditor for an integrated audit under AU-C 940, but SOX does not require one.
+  > SOX applies to public companies. A private company may engage its auditor for an integrated audit under AICPA auditing standards, but SOX does not require one.
 - [o] An accelerated filer that is not an emerging growth company
   > Section 404(b) requires the auditor to attest to ICFR for accelerated filers and large accelerated filers that are not emerging growth companies, so this company needs an integrated audit.
 
-Section 404(a) requires the management of every public company to assess and report on ICFR each year. Section 404(b) adds the auditor's attestation, an opinion on ICFR in an integrated audit under AS 2201, but only for accelerated and large accelerated filers. Non-accelerated filers and emerging growth companies give management's assessment without an auditor's opinion. A nonissuer may engage its auditor for an integrated audit under AU-C 940 (banks subject to FDICIA are a common example), but SOX does not require it.
+Section 404(a) requires the management of every public company to assess and report on ICFR each year. Section 404(b) adds the auditor's attestation, an opinion on ICFR in an integrated audit under PCAOB standards, but only for accelerated and large accelerated filers. Non-accelerated filers and emerging growth companies give management's assessment without an auditor's opinion. A nonissuer may engage its auditor for an integrated audit under AICPA auditing standards (banks subject to FDICIA are a common example), but SOX does not require it.
 
 </MultipleChoice>
 
@@ -63,11 +63,11 @@ Bear Co., a large accelerated filer with a December 31 year-end, has an integrat
 - [o] Whether Bear maintained effective ICFR as of December 31, Year 2
   > The ICFR opinion addresses whether the company maintained effective ICFR as of its fiscal year-end, and the auditor opines on ICFR directly.
 - Whether management's assessment of ICFR is fairly stated in all respects
-  > Under AS 2201, the auditor opines on the effectiveness of ICFR itself, not on management's assessment, although it evaluates management's report.
+  > Under PCAOB standards, the auditor opines on the effectiveness of ICFR itself, not on management's assessment, although it evaluates management's report.
 - Whether ICFR was effective as of the date of the auditor's report
   > The opinion speaks as of the fiscal year-end, December 31, Year 2, not the report date of February 25, Year 3.
 
-In an integrated audit, the auditor forms two opinions: whether the financial statements are fairly presented for the period, and whether the company maintained effective ICFR as of its fiscal year-end, a point in time. AS 2201 has the auditor opine on the effectiveness of ICFR directly rather than on management's assessment of it. Bear's ICFR opinion therefore speaks as of December 31, Year 2, not over the year and not as of the report date.
+In an integrated audit, the auditor forms two opinions: whether the financial statements are fairly presented for the period, and whether the company maintained effective ICFR as of its fiscal year-end, a point in time. PCAOB standards have the auditor opine on the effectiveness of ICFR directly rather than on management's assessment of it. Bear's ICFR opinion therefore speaks as of December 31, Year 2, not over the year and not as of the report date.
 
 </MultipleChoice>
 
@@ -75,7 +75,7 @@ In an integrated audit, the auditor forms two opinions: whether the financial st
 
 ## The Top-Down, Risk-Based Approach {/* #the-top-down-risk-based-approach */}
 
-The auditor does not test every control. AS 2201 requires a **top-down approach** that focuses on the controls that matter most:
+The auditor does not test every control. PCAOB standards require a **top-down approach** that focuses on the controls that matter most:
 
 1. **Begin at the financial statement level**, with an understanding of the overall risks to ICFR.
 2. **Evaluate entity-level controls**, which can affect how much testing is needed at the process level.
@@ -111,7 +111,7 @@ svg w=760 h=470
 In planning the integrated audit of Polar Inc., an issuer, the auditor follows the top-down approach and evaluates entity-level controls before selecting the process-level controls to test. Which of the following is an entity-level control?
 
 - [o] Controls over the period-end financial reporting process
-  > AS 2201 lists controls over the period-end financial reporting process among entity-level controls, because the process that produces the financial statements affects every significant account and disclosure.
+  > PCAOB standards list controls over the period-end financial reporting process among entity-level controls, because the process that produces the financial statements affects every significant account and disclosure.
 - Matching vendor invoices to purchase orders and receiving reports
   > The three-way match is a process-level control in the expenditure cycle, addressing specific assertions about purchases and payables.
 - Approving customer credit before goods are shipped to them
@@ -136,7 +136,7 @@ In the integrated audit of Grizzly Industries, an issuer, the auditor has evalua
 - Reevaluating the control environment and other entity-level controls
   > Entity-level controls were evaluated earlier in the top-down approach. They do not trace how a sale is processed or show where a misstatement in revenue could arise.
 
-AS 2201's top-down approach begins at the financial statement level, evaluates entity-level controls, identifies significant accounts and disclosures and their relevant assertions, has the auditor understand the likely sources of misstatement, and then selects the controls to test. Walkthroughs, which follow a transaction from initiation through recording, are usually the way the auditor gains that understanding. Confirmations are substantive procedures, and the auditor tests the controls that matter rather than every control.
+Under PCAOB standards, the top-down approach begins at the financial statement level, evaluates entity-level controls, identifies significant accounts and disclosures and their relevant assertions, has the auditor understand the likely sources of misstatement, and then selects the controls to test. Walkthroughs, which follow a transaction from initiation through recording, are usually the way the auditor gains that understanding. Confirmations are substantive procedures, and the auditor tests the controls that matter rather than every control.
 
 </MultipleChoice>
 
@@ -184,7 +184,7 @@ Honeycomb & Hollow LLP performs the integrated audit of Polar Inc., an issuer wi
 - Rely only on management's representation that the controls did not change
   > A representation by itself does not show how controls operated. The auditor decides what additional evidence about the remaining period it needs, based on risk and the other factors.
 
-The opinion on ICFR speaks as of year-end, so evidence from interim tests has to be carried forward. AS 2201 requires the auditor to determine what additional evidence it needs about the operation of the controls for the remaining period. The answer depends on the specific control and its risks, the interim results, the evidence obtained at the interim date, the length of the remaining period, and the possibility of significant changes in ICFR since then. For Polar, the auditor plans roll-forward procedures for October through December rather than repeating the year's testing or relying on a representation.
+The opinion on ICFR speaks as of year-end, so evidence from interim tests has to be carried forward. PCAOB standards require the auditor to determine what additional evidence it needs about the operation of the controls for the remaining period. The answer depends on the specific control and its risks, the interim results, the evidence obtained at the interim date, the length of the remaining period, and the possibility of significant changes in ICFR since then. For Polar, the auditor plans roll-forward procedures for October through December rather than repeating the year's testing or relying on a representation.
 
 </MultipleChoice>
 
@@ -209,7 +209,7 @@ The opinion on ICFR speaks as of a point in time. When management replaces a def
 
 ## Classifying Control Deficiencies {/* #classifying-control-deficiencies */}
 
-AS 2201 uses three levels of severity.
+PCAOB standards use three levels of severity.
 
 | Classification | Definition |
 |---|---|
@@ -247,13 +247,13 @@ During an integrated audit of Grizzly Industries, an issuer, the auditor is eval
 - [o] Fraud, of any amount, committed by a member of senior management
   > Fraud by senior management is an indicator whatever its size, because it calls the control environment and the tone at the top into question.
 
-AS 2201 lists four indicators of a material weakness: fraud of any magnitude on the part of senior management; a restatement of previously issued financial statements to correct a material misstatement; a material misstatement in the current period, found by the auditor, that the company's controls would not have detected; and ineffective oversight of financial reporting and ICFR by the audit committee. An indicator points strongly toward a material weakness, and the auditor then evaluates the deficiency's severity. The other three findings involve no error correction, a misstatement the controls caught, and a risk that is only remote.
+PCAOB standards list four indicators of a material weakness: fraud of any magnitude on the part of senior management; a restatement of previously issued financial statements to correct a material misstatement; a material misstatement in the current period, found by the auditor, that the company's controls would not have detected; and ineffective oversight of financial reporting and ICFR by the audit committee. An indicator points strongly toward a material weakness, and the auditor then evaluates the deficiency's severity. The other three findings involve no error correction, a misstatement the controls caught, and a risk that is only remote.
 
 </MultipleChoice>
 
 ### Likelihood, Magnitude, and Compensating Controls {/* #likelihood-magnitude-and-compensating-controls */}
 
-AS 2201 gives the auditor specific factors for the two questions behind every classification.
+PCAOB standards give the auditor specific factors for the two questions behind every classification.
 
 **Likelihood.** Whether a misstatement is reasonably possible depends on factors such as the nature of the accounts, disclosures, and assertions involved; how susceptible the related asset or liability is to loss or fraud; how much subjectivity, complexity, or judgment the amount requires; how the control interacts with other controls, including whether they are interdependent or redundant; how the deficiencies interact; and the possible future consequences of the deficiency. The auditor need not express the likelihood as a percentage. Deficiencies that affect the same account, disclosure, relevant assertion, or component of internal control can together be a material weakness even if each alone is less severe.
 
@@ -263,7 +263,7 @@ AS 2201 gives the auditor specific factors for the two questions behind every cl
 
 **Compensating controls.** The auditor considers compensating controls, but one mitigates a deficiency only if it operates at a level of **precision** that would prevent or detect a misstatement that could be material.
 
-AS 2201 also has the auditor consider what would satisfy prudent officials in the conduct of their own affairs. A deficiency that might keep prudent officials from concluding that they have reasonable assurance that transactions are recorded as necessary to prepare financial statements in conformity with GAAP is an indicator of a material weakness.
+PCAOB standards also have the auditor consider what would satisfy prudent officials in the conduct of their own affairs. A deficiency that might keep prudent officials from concluding that they have reasonable assurance that transactions are recorded as necessary to prepare financial statements in conformity with GAAP is an indicator of a material weakness.
 
 **Example.** Polar Inc.'s controls over the completeness of accrued liabilities do not operate. The recorded balance is only \$90,000, against materiality of \$500,000, but unrecorded liabilities could be far larger. The CFO's quarterly review of total expenses flags only variances above \$2 million, so it is too coarse to catch a \$500,000 omission and does not compensate. The auditor concludes that a material misstatement is reasonably possible, so the deficiency is a material weakness.
 
@@ -306,7 +306,7 @@ The auditor of Grizzly Industries, an issuer, finds that its three-way match was
 - As no mitigation, because only automated controls can compensate for manual ones
   > Manual controls can compensate for other controls. This review fails because of its precision, not because it is manual.
 
-AS 2201 requires the auditor to evaluate the effect of compensating controls in determining whether a deficiency is a material weakness, and a compensating control has a mitigating effect only if it operates at a level of precision that would prevent or detect a misstatement that could be material. The CFO investigates only variances above \$3 million, three times the \$1 million materiality, so a material misstatement of purchases could pass unnoticed. The review does not reduce the severity of the missing three-way match.
+PCAOB standards require the auditor to evaluate the effect of compensating controls in determining whether a deficiency is a material weakness, and a compensating control has a mitigating effect only if it operates at a level of precision that would prevent or detect a misstatement that could be material. The CFO investigates only variances above \$3 million, three times the \$1 million materiality, so a material misstatement of purchases could pass unnoticed. The review does not reduce the severity of the missing three-way match.
 
 </MultipleChoice>
 
@@ -316,13 +316,13 @@ AS 2201 requires the auditor to evaluate the effect of compensating controls in 
 
 <Picture name="review-talk" />
 
-AS 2201 requires the auditor to communicate **in writing**:
+PCAOB standards require the auditor to communicate **in writing**:
 
 - **all material weaknesses** to management and the audit committee, before the report on ICFR is issued;
 - **all significant deficiencies** to the audit committee; and
 - **all deficiencies** of any severity to management, informing the audit committee that this communication was made.
 
-That goes further than AU-C 265 in a financial statement audit of a nonissuer, where only significant deficiencies and material weaknesses must be communicated in writing, and other deficiencies that merit management's attention may be communicated orally (see [Misstatements and Internal Control Deficiencies](./misstatements-and-internal-control-deficiencies.md#communicating-deficiencies)).
+That goes further than AICPA auditing standards in a financial statement audit of a nonissuer, where only significant deficiencies and material weaknesses must be communicated in writing, and other deficiencies that merit management's attention may be communicated orally (see [Misstatements and Internal Control Deficiencies](./misstatements-and-internal-control-deficiencies.md#communicating-deficiencies)).
 
 If the auditor concludes that the audit committee's oversight of financial reporting and ICFR is ineffective, the auditor communicates that conclusion in writing to the board of directors. And because an audit of ICFR does not give assurance that every lesser deficiency was found, the auditor may not issue a report stating that no deficiencies less severe than a material weakness were noted.
 
@@ -335,13 +335,13 @@ During the integrated audit of Polar Inc., an issuer, the auditor concludes that
 - The audit committee
   > The conclusion concerns the audit committee itself, so it goes to the body to which the committee answers.
 - [o] The board of directors
-  > AS 2201 requires the auditor to communicate in writing to the board of directors a conclusion that the audit committee's oversight is ineffective.
+  > PCAOB standards require the auditor to communicate in writing to the board of directors a conclusion that the audit committee's oversight is ineffective.
 - The chief financial officer
   > The audit committee oversees management, not the other way around. A conclusion about the committee goes to the board.
 - The Securities and Exchange Commission
-  > AS 2201 directs this communication to the company's board of directors, not to a regulator.
+  > PCAOB standards direct this communication to the company's board of directors, not to a regulator.
 
-AS 2201 requires written communication of material weaknesses to management and the audit committee, significant deficiencies to the audit committee, and all deficiencies to management. Ineffective oversight by the audit committee is also an indicator of a material weakness, and because the conclusion concerns the committee itself, the auditor communicates it in writing to the board of directors.
+PCAOB standards require written communication of material weaknesses to management and the audit committee, significant deficiencies to the audit committee, and all deficiencies to management. Ineffective oversight by the audit committee is also an indicator of a material weakness, and because the conclusion concerns the committee itself, the auditor communicates it in writing to the board of directors.
 
 </MultipleChoice>
 
@@ -352,13 +352,13 @@ In the integrated audit of Panda Industries, an issuer, the auditor identifies f
 - Communicate them in writing to the audit committee before the report
   > Written communication to the audit committee is required for significant deficiencies and material weaknesses. Lesser deficiencies go to management.
 - Do nothing, because deficiencies below a significant deficiency are not reported
-  > AS 2201 requires the auditor to communicate all deficiencies to management, whatever their severity.
+  > PCAOB standards require the auditor to communicate all deficiencies to management, whatever their severity.
 - [o] Communicate them in writing to management and inform the audit committee
-  > AS 2201 requires the auditor to communicate all deficiencies to management in writing and to tell the audit committee that it has done so.
+  > PCAOB standards require the auditor to communicate all deficiencies to management in writing and to tell the audit committee that it has done so.
 - Communicate them orally to management, documenting the discussion
-  > In a nonissuer's financial statement audit, AU-C 265 allows oral communication of deficiencies that merit management's attention, but AS 2201 requires every deficiency to be communicated to management in writing.
+  > In a nonissuer's financial statement audit, AICPA auditing standards allow oral communication of deficiencies that merit management's attention, but PCAOB standards require every deficiency to be communicated to management in writing.
 
-AS 2201 calls for three written communications: material weaknesses to management and the audit committee before the ICFR report is issued, significant deficiencies to the audit committee, and all deficiencies, of any severity, to management, with notice to the audit committee that the communication was made. Lesser deficiencies are not reported publicly and do not affect the ICFR opinion, but management must still hear about them in writing.
+PCAOB standards call for three written communications: material weaknesses to management and the audit committee before the ICFR report is issued, significant deficiencies to the audit committee, and all deficiencies, of any severity, to management, with notice to the audit committee that the communication was made. Lesser deficiencies are not reported publicly and do not affect the ICFR opinion, but management must still hear about them in writing.
 
 </MultipleChoice>
 
@@ -394,7 +394,7 @@ The management of Kodiak Partners, an issuer, refuses to let the auditor test co
 - Express an adverse opinion on ICFR because of the restriction
   > An adverse opinion responds to a material weakness, and none has been identified. The problem here is missing evidence.
 - [o] Disclaim an opinion on ICFR or withdraw from the engagement
-  > When a restriction on the scope of the engagement keeps the auditor from obtaining sufficient evidence, AS 2201 calls for a disclaimer of opinion or withdrawal.
+  > When a restriction on the scope of the engagement keeps the auditor from obtaining sufficient evidence, PCAOB standards call for a disclaimer of opinion or withdrawal.
 - Express an unqualified opinion based on the controls it tested
   > An unqualified opinion requires sufficient evidence about ICFR as a whole, and controls over 40% of revenue were not tested.
 
@@ -406,22 +406,22 @@ The opinion on ICFR has only three forms: unqualified when no material weakness 
 
 The report on ICFR follows the same plan as the PCAOB report on the financial statements. The **Opinion on Internal Control over Financial Reporting** section states whether the company maintained, in all material respects, effective ICFR as of year-end, **based on** the criteria management used, usually the COSO 2013 framework. The **Basis for Opinion** section identifies management's report on ICFR, states that management is responsible for maintaining effective ICFR and for assessing it, gives the firm's PCAOB registration and independence, and describes the audit: obtaining an understanding of ICFR, assessing the risk that a material weakness exists, and testing and evaluating the design and operating effectiveness of controls based on that risk. A section titled **Definition and Limitations of Internal Control over Financial Reporting** defines ICFR and warns that, because of its inherent limitations, ICFR may not prevent or detect misstatements, and that controls judged effective today may become inadequate as conditions change.
 
-A material weakness is not the only reason to change the report. AS 2201 also requires a modification when, for example, elements of management's report are incomplete or improperly presented, the scope of the engagement is restricted, the auditor relies on and refers to another auditor's report for part of the company, or management's report includes additional information, such as the corrective actions it has taken since year-end. In the last case the auditor disclaims an opinion on that additional information.
+A material weakness is not the only reason to change the report. PCAOB standards also require a modification when, for example, elements of management's report are incomplete or improperly presented, the scope of the engagement is restricted, the auditor relies on and refers to another auditor's report for part of the company, or management's report includes additional information, such as the corrective actions it has taken since year-end. In the last case the auditor disclaims an opinion on that additional information.
 
 <MultipleChoice id="MCQ-AUD-01014">
 
 Grizzly Industries, an issuer, has a material weakness in inventory controls at December 31, Year 2, and its auditor's opinion on internal control over financial reporting (ICFR) is adverse. Management's ICFR report describes corrective actions taken in January, Year 3. How should the auditor's report deal with this information?
 
 - Express an opinion that the corrective actions are effective
-  > The corrective actions came after year-end and were not part of what the auditor audited. AS 2201 does not call for an opinion on them.
+  > The corrective actions came after year-end and were not part of what the auditor audited. PCAOB standards do not call for an opinion on them.
 - Change the ICFR opinion to unqualified, since the weakness was fixed
   > The opinion speaks as of December 31, Year 2, when the weakness existed. Fixing it in January does not change that.
 - Say nothing, since management may add information to its report
   > Management may add the information, but the auditor's report must make clear that the auditor's opinion does not extend to it.
 - [o] Disclaim an opinion on the information about corrective actions
-  > When management's report on ICFR includes additional information, such as corrective actions taken after year-end, AS 2201 requires the auditor to disclaim an opinion on that information.
+  > When management's report on ICFR includes additional information, such as corrective actions taken after year-end, PCAOB standards require the auditor to disclaim an opinion on that information.
 
-AS 2201 requires the auditor to modify its ICFR report in several situations besides a material weakness, including when management's report on ICFR contains additional information, such as corrective actions taken after year-end. The auditor disclaims an opinion on that information. The opinion on ICFR itself still speaks as of December 31, Year 2, when the material weakness existed, so it remains adverse.
+PCAOB standards require the auditor to modify its ICFR report in several situations besides a material weakness, including when management's report on ICFR contains additional information, such as corrective actions taken after year-end. The auditor disclaims an opinion on that information. The opinion on ICFR itself still speaks as of December 31, Year 2, when the material weakness existed, so it remains adverse.
 
 </MultipleChoice>
 
@@ -460,6 +460,8 @@ Management's report on ICFR states management's responsibility for ICFR, identif
 ---
 
 ## How the Two Opinions Relate {/* #how-the-two-opinions-relate */}
+
+<Picture name="icfr-two-opinions" />
 
 The two opinions are related but separate. A material weakness means the controls could fail to prevent or detect a material misstatement, not that one actually occurred. The auditor responds to a material weakness by revisiting the nature, timing, and extent of substantive procedures in the financial statement audit. If the expanded procedures show that the financial statements are fairly presented, the auditor can give an **unqualified opinion on the financial statements** (the PCAOB's term for what the AICPA calls an unmodified opinion) together with an **adverse opinion on ICFR**. That combination is common.
 
@@ -525,7 +527,7 @@ When the reports are separate, each refers to the other. The report on the finan
 Grizzly Industries, an issuer, has an integrated audit for Year 2, and the auditor issues separate reports on the financial statements and on internal control over financial reporting. The ICFR opinion is adverse because of a material weakness; after expanding its substantive procedures, the auditor expresses an unqualified opinion on the financial statements. Which of the following is correct?
 
 - The ICFR report may be dated later than the report on the statements
-  > The two audits are performed together and end together, so AS 2201 requires both reports to bear the same date.
+  > The two audits are performed together and end together, so PCAOB standards require both reports to bear the same date.
 - The report on the statements must be qualified because of the weakness
   > A material weakness does not by itself modify the financial statement opinion. The auditor responds with more substantive testing, and here the statements are fairly presented.
 - [o] Each report is dated the same date and refers to the other report
@@ -543,7 +545,7 @@ The auditor may issue one combined report or two separate reports. Separate repo
 
 | Topic | Key point |
 |---|---|
-| **When required** | Auditor attestation under SOX 404(b) for accelerated and large accelerated filers (AS 2201); optional for nonissuers (AU-C 940) |
+| **When required** | Auditor attestation under SOX 404(b) for accelerated and large accelerated filers (PCAOB standards); optional for nonissuers (AICPA auditing standards) |
 | **Approach** | Top-down and risk-based: financial statement level, entity-level controls, significant accounts and assertions, likely sources of misstatement, controls to test |
 | **Material weakness** | Reasonable possibility (more than remote) of a material misstatement not being prevented or detected on a timely basis |
 | **Communications** | In writing: material weaknesses to management and the audit committee (before the ICFR report is issued); significant deficiencies to the audit committee; all deficiencies to management |
@@ -560,7 +562,7 @@ These questions review the whole chapter. Some combine rules from more than one 
 In planning the integrated audit of Polar Inc., an issuer, the auditor is deciding how much evidence to obtain about each control it has selected for testing. Polar has an internal audit function whose competence and objectivity the auditor has assessed as high. Which of the following approaches is consistent with PCAOB auditing standards?
 
 - Obtain the same amount of evidence for every control selected for testing
-  > AS 2201 is risk-based. The evidence the auditor needs for each control depends on the risk associated with it, so it is not the same for every control.
+  > PCAOB integrated audit standards are risk-based. The evidence the auditor needs for each control depends on the risk associated with it, so it is not the same for every control.
 - Test every control the company has, so that the ICFR opinion covers each one of them
   > The top-down approach tests the controls that address the risk of misstatement for each relevant assertion, not every control the company has.
 - [o] Match evidence to each control's risk, using others' work in lower-risk areas
@@ -568,7 +570,7 @@ In planning the integrated audit of Polar Inc., an issuer, the auditor is decidi
 - Rely on internal auditors' work mainly for the highest-risk controls
   > This reverses the approach. As risk rises, the auditor should do more of the work itself; the work of others is most useful for lower-risk controls.
 
-Under AS 2201's top-down, risk-based approach, the auditor tests the controls that address the risk of misstatement for each relevant assertion, and the evidence it needs for each control depends on the risk associated with that control. Higher-risk controls get more testing by the auditor. Even a highly competent and objective internal audit function is used mainly for lower-risk areas, because the higher the risk, the more of the work the auditor should do itself.
+Under PCAOB standards' top-down, risk-based approach, the auditor tests the controls that address the risk of misstatement for each relevant assertion, and the evidence it needs for each control depends on the risk associated with that control. Higher-risk controls get more testing by the auditor. Even a highly competent and objective internal audit function is used mainly for lower-risk areas, because the higher the risk, the more of the work the auditor should do itself.
 
 </MultipleChoice>
 
@@ -594,15 +596,15 @@ A material weakness is a deficiency, or combination of deficiencies, such that t
 The auditor of Panda Industries, an issuer, finds no material weaknesses and communicates two significant deficiencies to the audit committee in writing. The committee asks for a letter stating that no other deficiencies less severe than a material weakness were noted. What should the auditor do?
 
 - [o] Decline, because the audit does not assure that all lesser deficiencies were found
-  > An audit of ICFR does not give the auditor assurance that it has found every deficiency less severe than a material weakness, so AS 2201 does not allow a report stating that no such deficiencies were noted.
+  > An audit of ICFR does not give the auditor assurance that it has found every deficiency less severe than a material weakness, so PCAOB standards do not allow a report stating that no such deficiencies were noted.
 - Issue the letter, because the significant deficiencies were already communicated
   > Having communicated the significant deficiencies does not make the statement supportable. The audit is not designed to find every deficiency less severe than a material weakness.
 - Issue the letter, with an alert restricting its use to the audit committee and management
-  > Restricting the letter's use does not cure the problem. AS 2201 does not allow the statement at all.
+  > Restricting the letter's use does not cure the problem. PCAOB standards do not allow the statement at all.
 - Issue the letter, since the opinion on ICFR will be unqualified anyway
   > An unqualified ICFR opinion means no material weakness exists as of year-end. It says nothing about whether every lesser deficiency was found.
 
-AS 2201 requires the auditor to communicate in writing all material weaknesses to management and the audit committee, significant deficiencies to the audit committee, and all deficiencies to management. Because an audit of ICFR does not provide assurance that the auditor has identified every deficiency less severe than a material weakness, the auditor may not issue a report stating that no such deficiencies were noted. The auditor declines the request; its unqualified ICFR opinion and its written communications stand on their own.
+PCAOB standards require the auditor to communicate in writing all material weaknesses to management and the audit committee, significant deficiencies to the audit committee, and all deficiencies to management. Because an audit of ICFR does not provide assurance that the auditor has identified every deficiency less severe than a material weakness, the auditor may not issue a report stating that no such deficiencies were noted. The auditor declines the request; its unqualified ICFR opinion and its written communications stand on their own.
 
 </MultipleChoice>
 

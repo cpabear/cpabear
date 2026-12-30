@@ -305,11 +305,11 @@ text @pv The exam calls that __@pv2* pervasive__
 # So what does __@ti3 the auditor__ do?
 fork
 - @d1 Can you rely on // IT general controls? | @d1y Yes > One test of each may be enough
-- @d2 Can you test the payments // themselves, __@d2+1.6 on paper__? | @d2y Yes > Test more of them
+- @d2 Can you test the payments // themselves __@d2+1.6 directly__? | @d2y Yes > Test more of them
 - @d3 (end) Then __@d3b test the controls__, // and __@d4* they have to work__
 ```
 
-[y0] So what does a weak one do to your audit? [y1] In March, you test the limit. You enter a payment for $6,000, and [y1b] it waits for a manager. It works. [y2] In June, somebody adds the zero. [y3] And in October, a payment for $6,000 doesn't wait. So does your test in March [ti1] cover October? It can't. A program does the same thing every time, [y4] so one test can cover a whole year, but only if [y5] nobody could change it. [wk] That's why Costco's auditor gave an adverse opinion. If the base is weak, [wk2] everything on top is [ti2] in doubt, every automatic control, and every report. [pv] The exam calls that [pv2] pervasive. [do] So what [ti3] do you do? [d1] First ask if you can rely on the IT general controls. [d1y] If you can, one test of each automatic control may be enough. [d2] If you can't, is there paper for the payments themselves? [d2y] Then test more of those. [d3] But if thousands of them go through with almost no paper, that won't be enough on its own. Then you have to [d3b] test the controls, and [d4] they have to work.
+[y0] So what does a weak one do to your audit? [y1] In March, you test the limit. You enter a payment for $6,000, and [y1b] it waits for a manager. It works. [y2] In June, somebody adds the zero. [y3] And in October, a payment for $6,000 doesn't wait. So does your test in March [ti1] cover October? It can't. A program does the same thing every time, [y4] so one test can cover a whole year, but only if [y5] nobody could change it. [wk] That's why Costco's auditor gave an adverse opinion. If the base is weak, [wk2] everything on top is [ti2] in doubt, every automatic control, and every report. [pv] The exam calls that [pv2] pervasive. [do] So what [ti3] do you do? [d1] First ask if you can rely on the IT general controls. [d1y] If you can, one test of each automatic control may be enough. [d2] If you can't, can you test the payments themselves directly? [d2y] Then test more of those. [d3] But if thousands of them go through electronically with no outside trail, substantive tests won't be enough on their own. Then you have to [d3b] test the controls, and [d4] they have to work.
 
 ## Six things to look for (recap)
 

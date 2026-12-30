@@ -7,7 +7,7 @@ description: "Materiality for the statements as a whole, performance materiality
 
 <Picture name="measure" />
 
-Materiality is the auditor's measure of what matters. An audit is designed to find misstatements that could change a user's decisions, not every error in the books, so the auditor needs a way to say how large a misstatement must be before it counts. That judgment shapes nearly everything else: which accounts get attention, how many items are tested, and whether the opinion must be modified. This chapter defines materiality, shows how the auditor sets it for the financial statements as a whole and for particular items, explains performance materiality and tolerable misstatement, and covers revising materiality as the audit proceeds. The AICPA standard is AU-C 320; the PCAOB standard is AS 2105.
+Materiality is the auditor's measure of what matters. An audit is designed to find misstatements that could change a user's decisions, not every error in the books, so the auditor needs a way to say how large a misstatement must be before it counts. That judgment shapes nearly everything else: which accounts get attention, how many items are tested, and whether the opinion must be modified. This chapter defines materiality, shows how the auditor sets it for the financial statements as a whole and for particular items, explains performance materiality and tolerable misstatement, and covers revising materiality as the audit proceeds. Both AICPA auditing standards (GAAS) for nonissuers and PCAOB standards for issuers follow the same core framework, with a few differences in terminology.
 
 ---
 
@@ -23,6 +23,8 @@ A few features of the concept matter for the exam:
 - Both **size** (quantitative) and **nature** (qualitative) matter.
 - Materiality is set in the context of the **financial statements as a whole**.
 - Setting materiality is a matter of **professional judgment**, not a formula.
+
+Materiality has an **inverse relationship** with audit risk and with the amount of audit evidence required. When the auditor sets materiality **lower**, the acceptable level of misstatement shrinks, so it is harder to conclude that no material misstatement exists. To hold audit risk to an acceptably low level, the auditor must gather **more audit evidence**, for example by using more reliable procedures, testing closer to year-end, and selecting larger samples. Conversely, a higher materiality level allows less extensive testing because a larger misstatement would be needed to influence a reasonable user.
 
 <MultipleChoice id="MCQ-AUD-00219">
 
@@ -154,7 +156,7 @@ The auditor chooses the benchmark and percentage with the primary users in mind.
 
 <Picture name="ceo-truck" />
 
-Sometimes users care about certain amounts or disclosures at a level **below** overall materiality, such as related party transactions, executive compensation, or a key disclosure in a regulated industry. The auditor then sets a lower **materiality level for those particular classes of transactions, account balances, or disclosures**, and a performance materiality for each that is lower still. PCAOB AS 2105 has the same requirement for issuers: the auditor sets a separate, lower materiality level for any account or disclosure where smaller misstatements would influence a reasonable investor.
+Sometimes users care about certain amounts or disclosures at a level **below** overall materiality, such as related party transactions, executive compensation, or a key disclosure in a regulated industry. The auditor then sets a lower **materiality level for those particular classes of transactions, account balances, or disclosures**, and a performance materiality for each that is lower still. PCAOB standards have the same requirement for issuers: the auditor sets a separate, lower materiality level for any account or disclosure where smaller misstatements would influence a reasonable investor.
 
 **Example:** Grizzly Inc.'s overall materiality is \$500,000. Its shareholders pay close attention to dealings with officers, so the auditor sets a materiality level of \$40,000 for related party transactions and their disclosure. An undisclosed \$60,000 purchase of supplies from a company owned by the CFO is only 12% of overall materiality, but it is material to that disclosure.
 
@@ -190,7 +192,7 @@ The auditor of Panda Industries, a nonissuer, has set overall materiality at \$6
 - The auditor will use audit sampling to test Panda's accounts receivable
   > Applying performance materiality to a sampling procedure gives tolerable misstatement. It does not create a lower materiality level for the account.
 
-Sometimes users care about particular amounts or disclosures at a level below overall materiality, such as related party transactions, executive compensation, or a key disclosure in a regulated industry. The auditor then sets a lower materiality level for those classes of transactions, account balances, or disclosures, and a performance materiality for each that is lower still; AS 2105 has the same requirement for issuers. A small balance, a history of misstatements, and the use of sampling call for other responses: no special level, a lower performance materiality, and tolerable misstatement.
+Sometimes users care about particular amounts or disclosures at a level below overall materiality, such as related party transactions, executive compensation, or a key disclosure in a regulated industry. The auditor then sets a lower materiality level for those classes of transactions, account balances, or disclosures, and a performance materiality for each that is lower still; PCAOB standards have the same requirement for issuers. A small balance, a history of misstatements, and the use of sampling call for other responses: no special level, a lower performance materiality, and tolerable misstatement.
 
 </MultipleChoice>
 
@@ -314,6 +316,10 @@ Performance materiality is set below overall materiality to reduce to an appropr
 
 </MultipleChoice>
 
+### Component Performance Materiality in Group Audits {/* #component-performance-materiality-in-group-audits */}
+
+In a **group audit** covering multiple subsidiaries, divisions, or other components, small misstatements at different components can combine into a material misstatement for the group as a whole. To address this **aggregation risk**, the group auditor determines **component performance materiality** at an amount **lower than group performance materiality** for each component where audit procedures are performed. Setting a lower threshold at the component level reduces to an appropriately low level the probability that the aggregate of uncorrected and undetected misstatements across all components exceeds group materiality. Different components may receive different amounts, and the sum of component performance materialities across components may exceed group materiality, as long as each individual component's threshold stays below group performance materiality (see [Group Audits](../audit-evidence-and-procedures/group-audits.md)).
+
 ---
 
 ## Tolerable Misstatement {/* #tolerable-misstatement */}
@@ -322,7 +328,7 @@ Performance materiality is set below overall materiality to reduce to an appropr
 
 **Example:** Cub Entertainment's overall materiality is \$200,000 and performance materiality is \$140,000. For a sample of receivables, the auditor sets tolerable misstatement at \$140,000. If the projected misstatement from the sample approaches or exceeds \$140,000, the auditor concludes the balance may be materially misstated and performs more work.
 
-**PCAOB terminology differs.** AS 2105 does not use "performance materiality." It requires the auditor to set **tolerable misstatement** at the account or disclosure level, below materiality for the financial statements as a whole, which plays the same role. When a question involves an issuer, expect "tolerable misstatement"; for a nonissuer, expect "performance materiality."
+**PCAOB terminology differs.** PCAOB standards do not use "performance materiality." They require the auditor to set **tolerable misstatement** at the account or disclosure level, below materiality for the financial statements as a whole, which plays the same role. When a question involves an issuer, expect "tolerable misstatement"; for a nonissuer, expect "performance materiality."
 
 | Concept | Level | Purpose |
 |---|---|---|
@@ -331,7 +337,7 @@ Performance materiality is set below overall materiality to reduce to an appropr
 | **Performance materiality** (AICPA) | Below overall materiality | Designing procedures with a cushion for undetected misstatements |
 | **Tolerable misstatement** | A sample or an account (PCAOB) | Maximum acceptable misstatement in that population or account |
 
-At the other end of the scale, the auditor also sets an amount below which misstatements are **clearly trivial**. Clearly trivial is not another way of saying immaterial: it is a much smaller amount, for misstatements that would be inconsequential even added together. Misstatements above that amount are accumulated and evaluated with the others found during the audit.
+At the other end of the scale, the auditor also sets an amount below which misstatements are **clearly trivial** (often called the **posting threshold**). Clearly trivial is not another way of saying immaterial: it is a much smaller amount, commonly set in practice at **3% to 5% of overall materiality** as a rule of thumb, for misstatements that would be inconsequential even added together. Misstatements above that amount are accumulated and evaluated with the others found during the audit.
 
 <MultipleChoice id="MCQ-AUD-00226">
 
@@ -354,7 +360,7 @@ The auditor sets an amount below which misstatements are clearly trivial, meanin
 
 <Picture name="report" />
 
-In an integrated audit of an issuer, the auditor gives two opinions, one on the financial statements and one on internal control over financial reporting, but it does not set two materialities. AS 2201 requires the auditor, in planning the audit of internal control, to use the same materiality considerations it would use in planning the audit of the company's annual financial statements. The logic is simple: internal control over financial reporting matters because it prevents or detects material misstatements in those statements, so the yardstick is the same.
+In an integrated audit of an issuer, the auditor gives two opinions, one on the financial statements and one on internal control over financial reporting, but it does not set two materialities. PCAOB standards require the auditor, in planning the audit of internal control, to use the same materiality considerations it would use in planning the audit of the company's annual financial statements. The logic is simple: internal control over financial reporting matters because it prevents or detects material misstatements in those statements, so the yardstick is the same.
 
 The same yardstick runs through the control work. The auditor identifies significant accounts and disclosures, those with a reasonable possibility of containing a material misstatement, using that materiality, and it applies the same idea of materiality when it judges whether a control deficiency is a material weakness.
 
@@ -367,13 +373,13 @@ In an integrated audit of Polar Inc., an issuer, Honeycomb & Hollow LLP sets ann
 - \$0
   > Materiality still applies in the audit of internal control: the auditor uses it to identify significant accounts and to judge whether a deficiency is a material weakness.
 - \$300,000
-  > This applies 5% to one quarter's pretax income. AS 2201 uses the same materiality considerations as the audit of the annual financial statements.
+  > This applies 5% to one quarter's pretax income. PCAOB standards use the same materiality considerations as the audit of the annual financial statements.
 - \$800,000
   > This is tolerable misstatement for one account, used in planning the procedures on receivables. It is not materiality for the audit as a whole.
 - [o] \$1,200,000
-  > AS 2201 requires the auditor to use the same materiality considerations in planning the audit of internal control as in planning the audit of the annual financial statements.
+  > PCAOB standards require the auditor to use the same materiality considerations in planning the audit of internal control as in planning the audit of the annual financial statements.
 
-In an integrated audit, the auditor uses one set of materiality considerations. AS 2201 requires the materiality considerations used in planning the audit of internal control over financial reporting to be the same as those used in planning the audit of the annual financial statements, here \$1,200,000, which is 5% of annual pretax income of about \$24,000,000. Tolerable misstatement is set below that amount for individual accounts, and a quarter's results do not set materiality for the annual audit.
+In an integrated audit, the auditor uses one set of materiality considerations. PCAOB standards require the materiality considerations used in planning the audit of internal control over financial reporting to be the same as those used in planning the audit of the annual financial statements, here \$1,200,000, which is 5% of annual pretax income of about \$24,000,000. Tolerable misstatement is set below that amount for individual accounts, and a quarter's results do not set materiality for the annual audit.
 
 </MultipleChoice>
 
@@ -451,7 +457,7 @@ Materiality is often set from estimated or interim figures, so the auditor revis
 
 <Picture name="audit" />
 
-Materiality rests on judgment, so the working papers have to show what the auditor decided and why. AU-C 320 requires the auditor to document the following amounts and the factors considered in determining each one:
+Materiality rests on judgment, so the working papers have to show what the auditor decided and why. AICPA auditing standards require the auditor to document the following amounts and the factors considered in determining each one:
 
 - Materiality for the financial statements as a whole
 - Materiality for particular classes of transactions, account balances, or disclosures, if any
@@ -467,7 +473,7 @@ The factors matter as much as the numbers. A reviewer should be able to see the 
 An auditor set overall materiality for Grizzly Inc., a nonissuer, at 5% of estimated pretax income and performance materiality at 60% of that amount, then lowered both when actual results came in below the estimate. Which of the following must the auditor include in the audit documentation?
 
 - [o] The factors it considered in setting performance materiality
-  > AU-C 320 requires the auditor to document each materiality amount and the factors considered in determining it, and performance materiality is one of those amounts.
+  > AICPA auditing standards require the auditor to document each materiality amount and the factors considered in determining it, and performance materiality is one of those amounts.
 - Management's written agreement with the materiality amounts it used
   > Materiality is the auditor's judgment. The standard does not require management to agree to or approve the amounts.
 - A separate materiality level for every account in the trial balance
@@ -475,7 +481,7 @@ An auditor set overall materiality for Grizzly Inc., a nonissuer, at 5% of estim
 - The revised materiality only, replacing the amounts set in planning
   > The documentation covers any revision as the audit progressed, so the file keeps the planning amounts alongside the revised ones and the reason for the change.
 
-Because materiality is a matter of judgment, AU-C 320 requires the auditor to document the amounts and the factors considered in determining them: materiality for the financial statements as a whole, materiality for particular items if any, performance materiality, and any revision of these as the audit progressed. For Grizzly, the file shows the 5% benchmark, the 60% performance materiality and the reasons for it, and both the planning and the revised amounts. Management does not approve materiality, and separate levels are set only for particular items that need them.
+Because materiality is a matter of judgment, AICPA auditing standards require the auditor to document the amounts and the factors considered in determining them: materiality for the financial statements as a whole, materiality for particular items if any, performance materiality, and any revision of these as the audit progressed. For Grizzly, the file shows the 5% benchmark, the 60% performance materiality and the reasons for it, and both the planning and the revised amounts. Management does not approve materiality, and separate levels are set only for particular items that need them.
 
 </MultipleChoice>
 
@@ -485,11 +491,13 @@ Because materiality is a matter of judgment, AU-C 320 requires the auditor to do
 
 | Concept | Key Point |
 |---|---|
-| **Materiality** | Substantial likelihood that a misstatement would influence the judgment of a reasonable user; quantitative and qualitative |
+| **Materiality** | Substantial likelihood that a misstatement would influence the judgment of a reasonable user; quantitative and qualitative; inversely related to audit risk and required audit evidence |
 | **Overall materiality** | Set in planning as a percentage of a benchmark chosen with the primary users in mind |
 | **Particular items** | Lower materiality for items users care about at smaller amounts |
 | **Performance materiality** | Below overall materiality; leaves a cushion for undetected misstatements |
+| **Component performance materiality** | In group audits, set lower than group performance materiality to address aggregation risk across components |
 | **Tolerable misstatement** | Performance materiality applied to a sample; the PCAOB's account-level counterpart to performance materiality |
+| **Clearly trivial** | Posting threshold (commonly 3% to 5% of overall materiality); misstatements above it are accumulated |
 | **Revision** | Required when new information would have changed the original amount |
 
 ## Review Questions {/* #review-questions */}
@@ -544,15 +552,15 @@ When users would be influenced by smaller misstatements of particular items, the
 Honeycomb & Hollow LLP audits Grizzly Industries, an issuer, under PCAOB standards. After setting materiality for the financial statements as a whole, it sets a lower amount for each account and disclosure, which it uses to design its procedures and which leaves room for misstatements it does not detect. What do PCAOB auditing standards call this amount?
 
 - Performance materiality
-  > This is the AICPA term for the amount set below overall materiality to design procedures. AS 2105 does not use it.
+  > This is the AICPA term for the amount set below overall materiality to design procedures. PCAOB standards do not use it.
 - [o] Tolerable misstatement
-  > AS 2105 requires the auditor to set tolerable misstatement at the account or disclosure level, below materiality for the financial statements as a whole, where it plays the role of performance materiality.
+  > PCAOB standards require the auditor to set tolerable misstatement at the account or disclosure level, below materiality for the financial statements as a whole, where it plays the role of performance materiality.
 - Materiality for particular items
   > A separate, lower materiality level applies only to accounts or disclosures where smaller misstatements would influence a reasonable investor. It is not the amount set for every account.
 - The clearly trivial threshold
   > This is the amount below which misstatements are inconsequential even when added together. It is far smaller than the amount used to design procedures.
 
-The PCAOB's terminology differs from the AICPA's. AS 2105 does not use "performance materiality"; it requires tolerable misstatement at the account or disclosure level, set below materiality for the financial statements as a whole, which plays the same role. For an issuer, expect "tolerable misstatement"; for a nonissuer, expect "performance materiality."
+The PCAOB's terminology differs from the AICPA's. PCAOB standards do not use "performance materiality"; they require tolerable misstatement at the account or disclosure level, set below materiality for the financial statements as a whole, which plays the same role. For an issuer, expect "tolerable misstatement"; for a nonissuer, expect "performance materiality."
 
 </MultipleChoice>
 

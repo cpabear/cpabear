@@ -280,21 +280,31 @@ list plain
 - @w2 We __@w2b=yellow never sent the letters__
 - @w3 __@w3b Nothing suggests__ that // the statements are wrong
 --- @sup
-# Can we __@ti2 still support our opinion__?
+# Under AICPA rules, __@ti2 can we still support it__?
 fork
 - @v1 Is our opinion __@v1b weaker__ without it? | @v1n No > Other work __@v1c covers it__
 - @v2 Is anyone __@v2b relying__ on our report, or likely to? | @v2n No > We do not have to go back
 - (end) @v3 Do that test now, or __@v3b* another one__
 text @v4 If we cannot do either one, we __@v4b ask a lawyer__
---- @rules
-# Where are __@ti3 these rules__?
-table What happened | Not public: AICPA | Public: PCAOB
-- @x1 A fact turned up after the report | @x1 __@x1b* AU-C 560__ | @x1c __@x1d* AS 2905__
-- @x2 We never did a test | @x2 __@x2b* AU-C 585__ | @x2c __@x2d* AS 2901__
-- @x3 A report has two dates | @x3 __@x3b* AU-C 560__ | @x3c __@x3d* AS 3110__
+--- @pub
+# For a public company, __@ti3 PCAOB AS 2901__ goes further
+[left 38]
+image post-issuance-deficiency 1:1 w=500
+[right]
+list plain
+- @p1 Covers any __@p1b engagement deficiency__, // not just a skipped test
+- @p2 Take __@p2b* prompt remedial action__ // and document it
+- @p3 If unsupported, notify and // __@p3b* prevent reliance__ on the report
+small Updated PCAOB standard, effective December 15, 2026
+--- @sum
+# Three post-report cases, __@ti4 side by side__
+table What happened | Private: AICPA | Public: PCAOB
+- @x1 Fact found after release | @x1 True on report date? // __@x1b* Revise and notify__ | @x1c Same path
+- @x2 Work missing after release | @x2 __@x2b* Omitted procedures__: // test if still supported | @x2c __@x2d* Engagement deficiencies__: // prompt remediation
+- @x3 Report needs a new date | @x3 __@x3b* Dual date__ one note, // or move the date | @x3c Same two choices
 ```
 
-The last surprise is our own. A year later, we look through Bear's file, and find [ti1] a test that we never did. [w1] We'd planned to ask Bear's customers [w1b] to confirm what they owed, [w2] and we [w2b] never sent the letters. This time, the phone never rang, [w3] so [w3b] nothing suggests that the statements are wrong. [sup] So can we [ti2] still support our opinion? [v1] Is it [v1b] weaker without that test? [v1n] Maybe not. If we saw those customers pay after year-end, [v1c] that may be enough. [v2] But if it is weaker, is anyone [v2b] relying on our report, or likely to? [v2n] If not, we can stop there. [v3] If so, we do that test now, or [v3b] another one that answers the same question. [v4] And if we can't, we [v4b] ask a lawyer. [rules] And [ti3] where are these rules? [x1] For a fact that turned up, it's [x1b] AU-C 560 from the AICPA, [x1c] and [x1d] AS 2905 from the PCAOB. [x2] For a test we never did, it's [x2b] AU-C 585, [x2c] and [x2d] AS 2901. [x3] And for two dates, it's [x3b] AU-C 560 again, [x3c] and [x3d] AS 3110.
+The last surprise is our own. Later, we check Bear's file and find [ti1] a test we never did. [w1] We planned to ask customers [w1b] to confirm balances, [w2] and [w2b] never sent the letters, [w3] though [w3b] nothing suggests an error. [sup] Under AICPA rules, [ti2] can we still support our opinion? [v1] Is it [v1b] weaker without that test? [v1n] If subsequent cash receipts [v1c] cover it, maybe not. [v2] If weaker, is anyone [v2b] relying on the report? [v2n] If not, we stop. [v3] Otherwise, do that test or [v3b] an alternative. [v4] If we can't, [v4b] consult counsel. [pub] For issuers, [ti3] PCAOB AS 2901 goes further. [p1] It covers any [p1b] engagement deficiency: skipped tests, insufficient evidence, or missed standards. [p2] Take [p2b] prompt remedial action, test if needed, and document it. [p3] If unsupported, notify leadership and regulators to [p3b] prevent reliance. [sum] Put all three cases [ti4] side by side. [x1] Post-release facts true on the report date: [x1b] revise and notify [x1c] under both. [x2] Missing work: AICPA covers [x2b] omitted procedures; [x2c] PCAOB covers [x2d] engagement deficiencies. [x3] New report date: [x3b] dual date or redate, [x3c] same two choices.
 
 ## Four facts to sort (sort)
 
@@ -319,7 +329,7 @@ table What we learn | What decides it | What happens
 - @z4 A double count | @z4 __@z4b True__ on March 5 | @z4c Bear Co. corrects it, __@z4d* and tells readers__
 ```
 
-Now [ti1] four facts to sort. [i1] On March 9, we learn that the bank called one of Bear's big loans on March 1. That means Bear has to pay it back now. [i2] On March 20, we hear about a flood two days before. [i3] On March 28, somebody finds a mistake of $300. [i4] And on April 5, Bear finds goods that were counted [i4b] twice at year-end. [so] For each one, ask [ti2] when it was true, and who has the report. [z1] Take the loan. Our report is [z1b] not released, so [z1c] Bear changes the statements, [z1d] or we modify our opinion. [z2] The flood is [z2b] new, and the report is out. [z2c] We have [z2d] no duty to act. [z3] The $300 mistake is [z3b] too small to change our report. [z3c] So there's [z3d] no duty, again. [z4] And those goods? That [z4b] was already true on March 5, and it's material. [z4c] So Bear corrects the statements, and [z4d] tells its readers.
+Now [ti1] four facts to sort. [i1] March 9: the bank called a big loan on March 1. [i2] March 20: a flood hit two days earlier. [i3] March 28: a $300 mistake. [i4] April 5: inventory was counted [i4b] twice at year-end. [so] Ask [ti2] when it was true, and who has the report. [z1] The loan: [z1b] not released yet, so [z1c] adjust the statements [z1d] or modify our opinion. [z2] The flood: [z2b] new after release, [z2c] so [z2d] no duty to act. [z3] The $300 error: [z3b] too small, [z3c] so [z3d] no duty. [z4] The double count: [z4b] true on March 5 and material, so [z4c] Bear corrects and [z4d] notifies readers.
 
 ## What to remember (recap)
 
@@ -331,10 +341,10 @@ recap
 - @r3 :send: After the release | Only what was true __@y3* on the report date__
 - @r4 :megaphone: If it counts | The company corrects, __@y4* and tells its readers__
 - @r5 :calendar-range: Two dates | We answer for __@y5* one note__ after the first date
-- @r6 :clipboard-list: A test we never did | Can we __@y6* still support__ our opinion?
+- @r6 :clipboard-list: Missed work or deficiency | Can we __@y6* still support__ our opinion?
 ```
 
-So here's what to remember. [r1] Up to the report date, [y1] we search. [r2] Before the release, old facts [y2] and new events can both count, and we can still change the report. [r3] After the release, a fact only counts if it was true [y3] on the report date, and might have changed our report. [r4] If it does count, the company corrects the statements, [y4] and tells its readers. [r5] Two dates mean that we answer for just [y5] one note after the first date. [r6] And for a test that we never did, ask if we can [y6] still support our opinion.
+To recap: [r1] up to the report date, [y1] we search. [r2] Before release, old facts [y2] and new events count. [r3] After release, only facts true [y3] on the report date count. [r4] If material, the company corrects [y4] and tells readers. [r5] Two dates limit responsibility to [y5] one note. [r6] For missed work or a deficiency, check if we can [y6] still support our opinion.
 
 ## Where to go next (outro)
 

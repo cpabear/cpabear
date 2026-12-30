@@ -113,7 +113,7 @@ list numbers
 - @de1 A __@de1b questioning mind__
 - @de2 Being __@de2b alert__ to signs of a mistake, // or of fraud
 - @de3 A __@de3b* critical look__ // at the audit evidence
-small @de4 AU-C 200 for a private company, // AS 1000 for a public one
+small @de4 GAAS for a private company, // PCAOB standards for a public one
 --- @tr
 # So which of these __@ti3 is right__?
 list
@@ -256,7 +256,7 @@ buckets h=190
   - @fi2 More hours __@fi2b where the risk is__
 - @fi3 ![coins] Pay
   - @fi4 Partners are paid // for __@fi4b good work__, // and not only for fees
-small @fi AICPA, Statement on Quality Management Standards No. 1
+small @fi AICPA quality management standards and PCAOB QC 1000
 ```
 
 Some mistakes come from [ti1] pressure, too. [e1] The [e1b] hours in the budget are used up. [e2] The report is [e2b] due on Friday. [e3] And nobody wants to [e3b] lose a good client. [e4] None of that is [e5] an excuse. [sh] When people are in a hurry, they take [ti2] shortcuts. [sh1] They take [sh1b] [sh1c] the first explanation, [sh2] or they copy [sh2b] [sh2c] last year's work. [sh3] Or they say, this one's [sh3b] [sh3c] just like that other client. [fi] One auditor can't fix this alone, so [ti3] the firm has to help. [fi1] It has to give a team enough time, [fi2] with more hours [fi2b] where the risk is. [fi3] And it has to look at how it pays people. [fi4] If partners are paid only for keeping clients, and not [fi4b] for good work, then keeping clients is what they'll do.

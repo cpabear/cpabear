@@ -9,7 +9,7 @@ description: "Management's representation letter: who signs, what it must say, i
 
 Near the end of the audit, the auditor asks management to put in writing what it has said throughout the engagement: that it is responsible for the financial statements, that it has given the auditor everything relevant, that it knows of no fraud beyond what it has disclosed, and more. This **management representation letter** does not prove much on its own, but it puts management formally on record, and a refusal to sign it is one of the clearest warning signs an auditor can get. This chapter covers the purpose of written representations, who provides them, which ones are required, their date, and what happens when representations are doubtful or refused.
 
-For nonissuers, the standard is **AU-C 580**; for issuers, **AS 2805**.
+Both AICPA auditing standards (GAAS) for nonissuers and PCAOB standards for issuers require written representations from management.
 
 ---
 
@@ -141,7 +141,7 @@ Some representations are required on every audit. They fall into a few groups.
 
 The auditor requests additional representations when they are needed to support other evidence, such as representations about management's plans when there is substantial doubt about going concern, or about management's intent and ability to carry out a planned course of action.
 
-**Materiality.** Many representations may be limited to matters that are material, individually or collectively, provided management and the auditor have reached an understanding of what material means for this purpose; representation letters often include a paragraph defining it. Materiality does not limit representations that are not tied to amounts in the financial statements, such as management's acknowledgment of its responsibilities or the availability of all records. Nor does it limit representations about fraud involving management or employees with significant roles in internal control, because any such fraud matters to the audit regardless of its size (AS 2805 states this explicitly).
+**Materiality.** Many representations may be limited to matters that are material, individually or collectively, provided management and the auditor have reached an understanding of what material means for this purpose; representation letters often include a paragraph defining it. Materiality does not limit representations that are not tied to amounts in the financial statements, such as management's acknowledgment of its responsibilities or the availability of all records. Nor does it limit representations about fraud involving management or employees with significant roles in internal control, because any such fraud matters to the audit regardless of its size (PCAOB standards state this explicitly).
 
 ```drawing
 # Where the letter may say "material," and where it may not
@@ -217,7 +217,7 @@ The representation letter includes management's belief that the effects of uncor
 
 ### Representations in an Integrated Audit {/* #representations-in-an-integrated-audit */}
 
-When the auditor of an issuer audits internal control over financial reporting together with the financial statements, AS 2201 adds representations about internal control to the letter. Among them, management represents that:
+When the auditor of an issuer audits internal control over financial reporting together with the financial statements, PCAOB standards add representations about internal control to the letter. Among them, management represents that:
 
 - it is responsible for establishing and maintaining effective internal control over financial reporting;
 - it has evaluated that internal control against stated criteria, such as the COSO framework, and reached a stated conclusion about its effectiveness as of year-end;
@@ -229,7 +229,7 @@ When the auditor of an issuer audits internal control over financial reporting t
 
 Management also states whether deficiencies communicated in earlier years have been resolved and whether internal control changed significantly after year-end.
 
-A refusal is treated more strictly than in an audit of the financial statements alone. AS 2201 treats a failure to obtain these representations as a limitation on the scope of the audit, and in an audit of internal control a scope limitation leaves two choices: **withdraw** from the engagement or **disclaim** an opinion. There is no qualified opinion on internal control. The auditor also evaluates what the refusal means for its ability to rely on management's other representations, including those for the financial statements.
+A refusal is treated more strictly than in an audit of the financial statements alone. PCAOB standards treat a failure to obtain these representations as a limitation on the scope of the audit, and in an audit of internal control a scope limitation leaves two choices: **withdraw** from the engagement or **disclaim** an opinion. There is no qualified opinion on internal control. The auditor also evaluates what the refusal means for its ability to rely on management's other representations, including those for the financial statements.
 
 **Example:** Polar Inc.'s management assessed its internal control using the COSO framework and concluded that it was effective at December 31. Its representation letter states that conclusion and the framework used, confirms that management did not base its assessment on the auditor's tests, and lists the two significant deficiencies management found, which the auditor compares with its own findings.
 
@@ -242,11 +242,11 @@ In an integrated audit of Polar Inc., an issuer, which of the following represen
 - The effects of uncorrected misstatements are immaterial
   > The representation about uncorrected misstatements, with a summary attached, is required in every audit of financial statements.
 - [o] Management did not base its assessment on the auditor's procedures
-  > AS 2201 requires management to represent that it did not use the auditor's procedures as part of the basis for its assessment of internal control. It has no counterpart in an audit of the financial statements alone.
+  > PCAOB standards require management to represent that it did not use the auditor's procedures as part of the basis for its assessment of internal control. It has no counterpart in an audit of the financial statements alone.
 - All related party relationships and transactions have been disclosed
   > The related party representation is required in every audit of financial statements, so it is not added by the audit of internal control.
 
-In an integrated audit, AS 2201 adds representations about internal control over financial reporting to those required for the financial statements: management's responsibility for internal control, its evaluation against stated criteria and its conclusion, that it did not use the auditor's procedures as part of the basis for its assessment, that it has disclosed all identified deficiencies (separately identifying significant deficiencies and material weaknesses), fraud, the status of earlier deficiencies, and changes after year-end. Recorded transactions, uncorrected misstatements, and related parties are representations required in every audit.
+In an integrated audit, PCAOB standards add representations about internal control over financial reporting to those required for the financial statements: management's responsibility for internal control, its evaluation against stated criteria and its conclusion, that it did not use the auditor's procedures as part of the basis for its assessment, that it has disclosed all identified deficiencies (separately identifying significant deficiencies and material weaknesses), fraud, the status of earlier deficiencies, and changes after year-end. Recorded transactions, uncorrected misstatements, and related parties are representations required in every audit.
 
 </MultipleChoice>
 
@@ -261,9 +261,9 @@ In an integrated audit of Grizzly Inc., an issuer, management refuses to represe
 - Express an unqualified opinion, since its tests found no material weakness
   > The auditor's tests do not replace the required representation. Without it, the auditor cannot know whether management withheld deficiencies it found.
 - [o] Withdraw or disclaim, and reconsider its other representations
-  > AS 2201 treats a refusal to give the required representations as a scope limitation, which calls for withdrawal or a disclaimer, and the auditor evaluates the effect on its reliance on other representations.
+  > PCAOB standards treat a refusal to give the required representations as a scope limitation, which calls for withdrawal or a disclaimer, and the auditor evaluates the effect on its reliance on other representations.
 
-Failing to obtain the written representations AS 2201 requires, including management's refusal to give them, is a limitation on the scope of the audit of internal control. In that audit, a scope limitation leaves the auditor two choices: withdraw from the engagement or disclaim an opinion. AS 2201 provides for no qualified opinion on internal control. The auditor also evaluates the effect of the refusal on its ability to rely on management's other representations, including those obtained in the audit of the financial statements.
+Failing to obtain the written representations PCAOB standards require, including management's refusal to give them, is a limitation on the scope of the audit of internal control. In that audit, a scope limitation leaves the auditor two choices: withdraw from the engagement or disclaim an opinion. PCAOB standards provide for no qualified opinion on internal control. The auditor also evaluates the effect of the refusal on its ability to rely on management's other representations, including those obtained in the audit of the financial statements.
 
 </MultipleChoice>
 
@@ -320,7 +320,7 @@ Bear Co. drafted its representation letter for the year ended December 31, Year 
 - March 20, Year 2
   > This is the date Bear issued its financial statements. Subsequent events procedures run to the report date, not the issuance date. The auditor still responds to facts that come to its attention later, but the letter matches the report date.
 
-Under AU-C 580, the representation letter is dated as of the date of the auditor's report, here March 3, Year 2. That is the date through which the auditor performs subsequent events procedures, so management's representations, including the one that all subsequent events requiring adjustment or disclosure have been adjusted or disclosed, need to run to the same date. The balance sheet date and the date of a draft are too early and leave a gap, and the issuance date is later than the period the auditor's report covers.
+Under AICPA auditing standards (GAAS), the representation letter is dated as of the date of the auditor's report, here March 3, Year 2. That is the date through which the auditor performs subsequent events procedures, so management's representations, including the one that all subsequent events requiring adjustment or disclosure have been adjusted or disclosed, need to run to the same date. The balance sheet date and the date of a draft are too early and leave a gap, and the issuance date is later than the period the auditor's report covers.
 
 </MultipleChoice>
 
@@ -372,7 +372,7 @@ If management does not provide one or more requested representations, the audito
 
 <Picture name="one-refuses" />
 
-The consequences depend on which representations are involved. If management will not provide the representations about **its responsibilities** (preparing the financial statements, maintaining internal control, providing information and access, and recording all transactions), or if the auditor concludes that those representations are unreliable because of serious doubts about management's integrity, the auditor **disclaims an opinion or withdraws** from the engagement. Without those representations, the foundation of the audit is missing. If management refuses some other representation, the auditor evaluates its importance; the result may be a qualified opinion or a disclaimer. AS 2805 reaches a similar result for issuers: a refusal is a scope limitation that precludes an unqualified opinion and is ordinarily sufficient to cause the auditor to disclaim or withdraw, although, depending on the representation and the circumstances, the auditor may conclude that a qualified opinion is appropriate.
+The consequences depend on which representations are involved. If management will not provide the representations about **its responsibilities** (preparing the financial statements, maintaining internal control, providing information and access, and recording all transactions), or if the auditor concludes that those representations are unreliable because of serious doubts about management's integrity, the auditor **disclaims an opinion or withdraws** from the engagement. Without those representations, the foundation of the audit is missing. If management refuses some other representation, the auditor evaluates its importance; the result may be a qualified opinion or a disclaimer. PCAOB standards reach a similar result for issuers: a refusal is a scope limitation that precludes an unqualified opinion and is ordinarily sufficient to cause the auditor to disclaim or withdraw, although, depending on the representation and the circumstances, the auditor may conclude that a qualified opinion is appropriate.
 
 ```drawing
 # For a nonissuer, it matters which representation is missing
@@ -406,7 +406,7 @@ The CEO and CFO of Kodiak Partners sign every requested representation except th
 - [o] Disclaim an opinion or withdraw from the engagement
   > Refusing a representation about management's responsibilities, such as having provided all relevant information and access, requires the auditor to disclaim an opinion or withdraw.
 
-Under AU-C 580, the representations about management's responsibilities are the premise on which the audit is conducted: among them, that management has fulfilled its responsibility for preparing and fairly presenting the financial statements, that it has provided all relevant information and access as agreed, and that all transactions have been recorded. If management refuses any of them, or the auditor concludes they are unreliable, the auditor disclaims an opinion or withdraws. Clean results from other procedures do not change that, because the auditor cannot know what information was withheld. Refusal of other representations calls for judgment about the effect, which may be a qualified opinion or a disclaimer.
+Under AICPA auditing standards (GAAS), the representations about management's responsibilities are the premise on which the audit is conducted: among them, that management has fulfilled its responsibility for preparing and fairly presenting the financial statements, that it has provided all relevant information and access as agreed, and that all transactions have been recorded. If management refuses any of them, or the auditor concludes they are unreliable, the auditor disclaims an opinion or withdraws. Clean results from other procedures do not change that, because the auditor cannot know what information was withheld. Refusal of other representations calls for judgment about the effect, which may be a qualified opinion or a disclaimer.
 
 </MultipleChoice>
 

@@ -9,19 +9,19 @@ description: "SSARS engagements: preparation, compilation, and review, and what 
 
 Many private companies need financial statements but do not need an audit. An owner may want monthly statements for running the business, and a bank may accept reviewed statements for a line of credit. The **Statements on Standards for Accounting and Review Services (SSARSs)**, issued by the AICPA's Accounting and Review Services Committee (ARSC), govern these engagements for **nonissuers**. This chapter climbs the ladder of service one step at a time: preparation (no report, no assurance), compilation (a report, but no assurance), and review (limited assurance). It then covers misstatements found along the way and facts discovered after the report date.
 
-SSARSs never apply to issuers. Reviews of quarterly information are a separate topic, covered in [Review of Interim Financial Information](../completing-the-audit-and-reporting/review-of-interim-financial-information.md): AU-C 930 governs an interim review performed by a nonissuer's auditor, and PCAOB AS 4105 governs interim reviews of issuers.
+SSARSs never apply to issuers. Reviews of quarterly information are a separate topic, covered in [Review of Interim Financial Information](../completing-the-audit-and-reporting/review-of-interim-financial-information.md): AICPA auditing standards (GAAS) govern an interim review performed by a nonissuer's auditor, and PCAOB standards govern interim reviews of issuers.
 
 ---
 
 ## Overview of Service Levels {/* #overview-of-service-levels */}
 
-| Engagement | Standard | Assurance | Report | Independence |
-|---|---|---|---|---|
-| **Preparation** | AR-C 70 | None | No report; each page states that no assurance is provided | Not required, and a lack of independence need not be disclosed |
-| **Compilation** | AR-C 80 | None | Compilation report | Not required, but a lack of independence must be disclosed in the report |
-| **Review** | AR-C 90 | Limited | Review report | Required |
+| Engagement | Assurance | Report | Independence |
+|---|---|---|---|
+| **Preparation** | None | No report; each page states that no assurance is provided | Not required, and a lack of independence need not be disclosed |
+| **Compilation** | None | Compilation report | Not required, but a lack of independence must be disclosed in the report |
+| **Review** | Limited | Review report | Required |
 
-A simple way to keep the three apart: each step up the ladder adds something. A compilation adds a report. A review adds independence, procedures, and limited assurance. All three engagements require a written engagement letter (or other suitable written agreement) signed by the accountant and by management or those charged with governance.
+A simple way to keep the three apart: each step up the ladder adds something. A compilation adds a report. A review adds independence, procedures, and limited assurance. All three engagements require a written engagement letter (or other suitable written agreement) signed by the accountant and by management or those charged with governance. When a client asks to step down to a lower level of service after work has begun (for example, changing an audit to a review or a review to a compilation), the accountant may agree only with reasonable justification and must not mention the original engagement in the new report; see [Changes in the Terms of the Engagement](../ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms.md#changes-in-the-terms-of-the-engagement).
 
 ```drawing
 # Each step up the ladder adds something
@@ -72,7 +72,7 @@ svg w=760 h=900
 small For a nonissuer. An issuer's audit follows the PCAOB's standards.
 ```
 
-All three also follow **AR-C 60**, the general principles section, which covers ethics, professional judgment, and quality management for every SSARS engagement. **SSARS 26** updated AR-C 60 and the engagement sections to match the AICPA's quality management standards, effective for engagements on financial statements for periods beginning on or after December 15, 2025. Under it, the engagement partner takes overall responsibility for managing and achieving quality on the engagement.
+All three also follow the general principles of the SSARSs, which cover ethics, professional judgment, and quality management for every SSARS engagement. Aligned with the AICPA's quality management standards (effective for engagements on financial statements for periods beginning on or after December 15, 2025), the engagement partner takes overall responsibility for managing and achieving quality on the engagement.
 
 Often it is the reader who picks the step. The Small Business Administration runs a program, called 8(a), for small disadvantaged companies, and [its rule](https://www.law.cornell.edu/cfr/text/13/124.602) asks for more assurance as a company grows. Under \$7.5 million of gross annual receipts, statements prepared in-house or compiled will do. From \$7.5 million to \$20 million, they have to be reviewed, and over \$20 million, audited. (The line for an audit was \$10 million until a rule published in December 2024.)
 
@@ -87,7 +87,7 @@ buckets h=190
   - A review
 - ![warehouse] Over $20 million
   - An audit
-small Gross annual receipts. 13 CFR 124.602, after a rule of December 17, 2024
+small Gross annual receipts. Small Business Administration rule effective December 17, 2024
 ```
 
 <MultipleChoice id="MCQ-AUD-01152">
@@ -109,7 +109,7 @@ Each step up the ladder adds something, but one thing is common to all three run
 
 ---
 
-## Preparation Engagements (AR-C 70) {/* #preparation-engagements-ar-c-70 */}
+## Preparation Engagements {/* #preparation-engagements-ar-c-70 */}
 
 <Picture name="preparer" />
 
@@ -130,38 +130,38 @@ Polar Inc.'s owner engages a CPA to prepare monthly financial statements from Po
 - Issue a brief report disclaiming any opinion or assurance on the statements
   > A preparation engagement has no report; the legend on each page takes its place. A disclaimer is used only when the legend cannot be included on each page.
 - Decline the engagement, because the notes will be omitted
-  > Statements prepared under AR-C 70 may omit substantially all disclosures, as long as the omission is clearly indicated and is not intended to mislead.
+  > Statements prepared in a preparation engagement may omit substantially all disclosures, as long as the omission is clearly indicated and is not intended to mislead.
 
-AR-C 70 governs preparation engagements. The accountant prepares the statements but does not verify the information, issue a report, or provide assurance, so the legend on each page is what tells users that no assurance is provided. Independence is not required and its absence is never disclosed, which is why the CPA's 5% ownership does not matter here. The CPA may omit substantially all disclosures if the omission is clearly indicated, for example by adding a sentence to the legend. A compilation by the same CPA would require a statement in the report that the CPA is not independent, and a review would not be possible.
+The SSARS preparation standard governs preparation engagements. The accountant prepares the statements but does not verify the information, issue a report, or provide assurance, so the legend on each page is what tells users that no assurance is provided. Independence is not required and its absence is never disclosed, which is why the CPA's 5% ownership does not matter here. The CPA may omit substantially all disclosures if the omission is clearly indicated, for example by adding a sentence to the legend. A compilation by the same CPA would require a statement in the report that the CPA is not independent, and a review would not be possible.
 
 </MultipleChoice>
 
-### Statements Prepared During a Consulting Engagement (SSARS 27) {/* #statements-prepared-during-a-consulting-engagement-ssars-27 */}
+### Statements Prepared During a Consulting Engagement {/* #statements-prepared-during-a-consulting-engagement-ssars-27 */}
 
 <Picture name="client-visit" />
 
-Accountants who provide client advisory services often produce financial statements along the way. **SSARS 27**, issued in April 2025, clarifies that AR-C 70 does not apply to financial statements prepared as part of a consulting engagement performed under the AICPA's consulting standards (CS 100) when preparing the statements is not the primary objective of that engagement. A CPA who is hired to build a cash flow model and produces monthly statements as a by-product is performing a consulting service, not a preparation engagement. If preparing the statements is the primary objective, AR-C 70 still applies, whatever the engagement is called. SSARS 27 is effective for periods ending on or after December 15, 2026, and is eligible for testing starting January 1, 2027.
+Accountants who provide client advisory services often produce financial statements along the way. Under the SSARSs (clarified by **SSARS 27**), the preparation standard does not apply to financial statements prepared as part of a consulting engagement performed under the AICPA's consulting standards when preparing the statements is not the primary objective of that engagement. Common excluded consulting engagements include **controllership or CFO advisory services**, **litigation support**, **business valuation**, and **personal financial planning**, as well as building a cash flow model that produces monthly statements as a by-product. If preparing the statements is the primary objective, the SSARS preparation requirements still apply, whatever the engagement is called. This clarification applies to financial statements for periods ending on or after December 15, 2026.
 
 <MultipleChoice id="MCQ-AUD-01154">
 
 Under the AICPA's consulting standards, a CPA is building a model that forecasts cash flows for Grizzly Inc., a nonissuer, and prepares monthly financial statements to test the model. Which of the following standards govern the CPA's work, including the monthly statements?
 
 - [o] The AICPA consulting standards
-  > SSARS 27 clarifies that AR-C 70, the SSARS section on preparation engagements, does not apply to statements prepared during a consulting engagement under the consulting standards (CS 100) when preparing them is not the engagement's primary objective.
+  > The SSARS preparation requirements do not apply to statements prepared during a consulting engagement under the AICPA consulting standards when preparing them is not the engagement's primary objective.
 - The SSARS preparation requirements
-  > The preparation requirements (AR-C 70) would apply if preparing the statements were the primary objective, whatever the engagement is called. Here the statements are a by-product of building the model.
+  > The SSARS preparation requirements would apply if preparing the statements were the primary objective, whatever the engagement is called. Here the statements are a by-product of building the model.
 - The SSARS compilation requirements
-  > The compilation requirements (AR-C 80) apply when the accountant is engaged to compile statements and issue a compilation report. Producing statements along the way does not create a compilation.
+  > The SSARS compilation requirements apply when the accountant is engaged to compile statements and issue a compilation report. Producing statements along the way does not create a compilation.
 - The SSAEs, the attestation standards
   > The attestation standards apply when a practitioner examines, reviews, or performs agreed-upon procedures on subject matter. Building a forecasting model for management is a consulting service.
 
-SSARS 27, an amendment to the Statements on Standards for Accounting and Review Services (SSARSs), clarifies that AR-C 70 does not apply to financial statements prepared as part of a consulting engagement performed under the AICPA's consulting standards (CS 100) when preparing the statements is not the primary objective of that engagement. Grizzly hired the CPA to build a cash flow model, and the monthly statements are a by-product, so the whole engagement is a consulting service under CS 100. Had Grizzly hired the CPA mainly to prepare monthly statements, AR-C 70 would apply, whatever the engagement was called, and each page would need a statement that no assurance is provided.
+Under the SSARSs, the preparation standard does not apply to financial statements prepared as part of a consulting engagement performed under the AICPA's consulting standards (such as controllership or CFO advisory services, litigation support, business valuation, personal financial planning, or cash flow modeling) when preparing the statements is not the primary objective of that engagement. Grizzly hired the CPA to build a cash flow model, and the monthly statements are a by-product, so the whole engagement is governed by the AICPA consulting standards. Had Grizzly hired the CPA mainly to prepare monthly statements, the SSARS preparation requirements would apply, whatever the engagement was called, and each page would need a statement that no assurance is provided.
 
 </MultipleChoice>
 
 ### Preparing Prospective Financial Information {/* #preparing-prospective-financial-information */}
 
-AR-C 70 is not limited to historical statements. Since **SSARS 23**, it also governs an engagement to prepare **prospective financial information**, such as a budget, a forecast, or a projection. A forecast presents the results management expects. A projection presents the results that would follow from one or more **hypothetical assumptions**, the "what if" case, such as a plant that has not been approved. Most of the rules carry over unchanged: the accountant issues no report, provides no assurance, need not be independent, and includes the no-assurance statement on each page.
+The SSARS preparation standard is not limited to historical statements. It also governs an engagement to prepare **prospective financial information**, such as a budget, a forecast, or a projection. A forecast presents the results management expects. A projection presents the results that would follow from one or more **hypothetical assumptions**, the "what if" case, such as a plant that has not been approved. Most of the rules carry over unchanged: the accountant issues no report, provides no assurance, need not be independent, and includes the no-assurance statement on each page.
 
 <Picture name="second-plant" />
 
@@ -174,21 +174,21 @@ The exception is disclosure. Historical statements may omit substantially all di
 In a preparation engagement, a CPA whose brother is the controller of Grizzly Inc., a nonissuer, prepares a financial projection that assumes Grizzly opens three new stores its board has not approved. Which of the following must the projection include?
 
 - A compilation report disclaiming assurance
-  > A preparation engagement ends in no report, whether the information is historical or prospective; a statement on each page that no assurance is provided takes its place. A compilation report comes only from a compilation under AR-C 80.
+  > A preparation engagement ends in no report, whether the information is historical or prospective; a statement on each page that no assurance is provided takes its place. A compilation report comes only from a compilation under the SSARSs.
 - The CPA's opinion on the assumptions
   > An opinion on whether the assumptions provide a reasonable basis comes from an examination under the attestation standards. A preparation engagement gives no assurance of any kind.
 - A statement that the CPA is independent
   > Independence is not required in a preparation engagement, so the brother's position does not stop the CPA, and nothing about independence is stated.
 - [o] A summary of the significant assumptions
-  > AR-C 70 does not allow the accountant to prepare prospective financial information that leaves out the summary of significant assumptions, even though historical statements may omit substantially all disclosures.
+  > The SSARS preparation standard does not allow the accountant to prepare prospective financial information that leaves out the summary of significant assumptions, even though historical statements may omit substantially all disclosures.
 
-AR-C 70 governs the preparation of prospective financial information as well as historical statements, and most of its rules carry over: no report, no assurance, no independence requirement, and a no-assurance statement on each page. The exception is disclosure. Users cannot understand a forecast or projection without its assumptions, so the accountant may not prepare one that leaves out the summary of significant assumptions. Because this is a projection, it must also identify the hypothetical assumption (the three unapproved stores) and describe the limitations on the presentation's usefulness. If Grizzly's owner insisted on leaving all of this out, the CPA would not prepare the projection.
+The SSARS preparation standard governs the preparation of prospective financial information as well as historical statements, and most of its rules carry over: no report, no assurance, no independence requirement, and a no-assurance statement on each page. The exception is disclosure. Users cannot understand a forecast or projection without its assumptions, so the accountant may not prepare one that leaves out the summary of significant assumptions. Because this is a projection, it must also identify the hypothetical assumption (the three unapproved stores) and describe the limitations on the presentation's usefulness. If Grizzly's owner insisted on leaving all of this out, the CPA would not prepare the projection.
 
 </MultipleChoice>
 
 ---
 
-## Compilation Engagements (AR-C 80) {/* #compilation-engagements-ar-c-80 */}
+## Compilation Engagements {/* #compilation-engagements-ar-c-80 */}
 
 <Picture name="reads-pages" />
 
@@ -205,7 +205,7 @@ Kodiak Corp., a nonissuer, engages a CPA to compile its Year 2 financial stateme
 - Express a qualified conclusion in the compilation report because of the missing depreciation
   > A compilation report expresses no conclusion of any kind, so there is nothing to qualify. If management will not correct a departure, the report discloses it in a separate paragraph.
 - [o] Bring the matter to management's attention and request corrected information
-  > When information management supplied appears incorrect or incomplete, AR-C 80 has the CPA bring it to management and ask for additional or corrected information.
+  > When information management supplied appears incorrect or incomplete, the SSARS compilation standard requires the CPA to bring it to management and ask for additional or corrected information.
 
 A compilation does not require the accountant to verify information or perform review procedures, but the accountant must read the statements for obvious material misstatement. Equipment used all year must be depreciated, so statements that show none contain an obvious departure from GAAP. The CPA brings the matter to management and requests corrected information. If management will not correct the statements, the CPA discloses the departure in a separate paragraph of the compilation report, or withdraws if disclosure would not adequately communicate the problem.
 
@@ -278,7 +278,7 @@ An accountant who is not independent may still perform a compilation, but the re
 
 ---
 
-## Review Engagements (AR-C 90) {/* #review-engagements-ar-c-90 */}
+## Review Engagements {/* #review-engagements-ar-c-90 */}
 
 <Picture name="middle-step" />
 
@@ -311,7 +311,7 @@ During a review of the Year 2 financial statements of Grizzly Inc., a nonissuer,
 - Assess the risk of fraud in revenue recognition and design responses to it
   > Assessing fraud risks and designing responses is part of an audit. A review rests on inquiry and analytical procedures, with other procedures only when needed.
 
-AR-C 90 builds limited assurance mainly from inquiry and analytical procedures, focused on the areas where misstatements are most likely. When an analytical procedure shows a fluctuation that differs significantly from expectations, the accountant investigates, usually by asking management for an explanation, and performs other procedures if needed. Receivables growing eight times as fast as sales could point to overstated sales or uncollectible accounts, so the accountant asks why. Confirmations, tests of controls, and fraud risk assessment are audit procedures that a review does not require.
+The SSARS review standard builds limited assurance mainly from inquiry and analytical procedures, focused on the areas where misstatements are most likely. When an analytical procedure shows a fluctuation that differs significantly from expectations, the accountant investigates, usually by asking management for an explanation, and performs other procedures if needed. Receivables growing eight times as fast as sales could point to overstated sales or uncollectible accounts, so the accountant asks why. Confirmations, tests of controls, and fraud risk assessment are audit procedures that a review does not require.
 
 </MultipleChoice>
 
@@ -337,7 +337,7 @@ An accountant who has never had a client in the shipping industry is asked to re
 - The accountant must decline it, for lack of experience in the industry
   > Having had no client in an industry does not bar the accountant from a review. What counts is that the accountant obtains the knowledge that the review needs.
 - [o] The accountant may accept it and obtain knowledge of the industry
-  > AR-C 90 lets the accountant accept the review without earlier experience, as long as the accountant obtains an understanding of the industry and the accounting practices generally used in it.
+  > The SSARS review standard lets the accountant accept the review without earlier experience, as long as the accountant obtains an understanding of the industry and the accounting practices generally used in it.
 - The accountant may accept it, since a review needs no industry knowledge
   > A review rests on questions and comparisons, and neither works for someone who does not know what is normal in the industry. The accountant must understand it.
 - The accountant may accept it if the report discloses the inexperience
@@ -366,7 +366,7 @@ An accountant is engaged to review, rather than audit, the Year 2 financial stat
 - It should be lower, because a review gathers less evidence
   > The accountant does not make up for less evidence by calling smaller amounts material. The amount follows from the users of the statements, not from the procedures.
 - It does not apply, because a review expresses no opinion
-  > A review report says that the accountant is not aware of any material modifications, so the accountant must determine what is material. AR-C 90 requires it.
+  > A review report says that the accountant is not aware of any material modifications, so the accountant must determine what is material. The SSARS review standard requires it.
 
 The accountant determines materiality for the statements as a whole in a review, uses it to design the procedures, and uses it again to evaluate the results. The judgment is about users: an error that would change a lender's decision about Grizzly would change it whether the statements were reviewed or audited. What differs between the two services is the amount of evidence and so the level of assurance, limited in a review and reasonable in an audit.
 
@@ -401,7 +401,7 @@ The inquiries go to the members of management who are responsible for financial 
 
 <Picture name="asks-owner" />
 
-Along with the topics above, AR-C 90 asks for how management decided that its significant estimates are reasonable, unusual or complex transactions, significant transactions in the last several days of the period, misstatements left uncorrected in last year's review, letters from regulators, litigation and claims, and what was decided at meetings of the owners and the board.
+Along with the topics above, the SSARS review standard asks for how management decided that its significant estimates are reasonable, unusual or complex transactions, significant transactions in the last several days of the period, misstatements left uncorrected in last year's review, letters from regulators, litigation and claims, and what was decided at meetings of the owners and the board.
 
 The accountant is **not required to corroborate** management's answers with other evidence, as an auditor would. But an answer is not simply written down, either. The accountant considers whether it is reasonable, and whether it is consistent with the results of the other procedures and with what the accountant knows about the business.
 
@@ -414,7 +414,7 @@ In a review of Panda Industries, a nonissuer, the controller tells the accountan
 - To write it down, with no further thought about whether it fits
   > An answer that makes no sense is no evidence. The accountant considers whether it is reasonable and whether it fits what else the review has shown.
 - [o] To consider whether it is reasonable and fits the other results
-  > AR-C 90 does not require corroboration, but the accountant considers whether the answer is reasonable and consistent with the other procedures and with knowledge of the business.
+  > The SSARS review standard does not require corroboration, but the accountant considers whether the answer is reasonable and consistent with the other procedures and with knowledge of the business.
 - To disregard it until the representation letter confirms it
   > The representation letter puts management's main answers in writing at the end. The accountant uses the answers during the review, to decide what else to ask or do.
 
@@ -428,7 +428,7 @@ An analytical procedure in a review compares a recorded amount with a number the
 
 <Picture name="aud/15.2/own-number" />
 
-AR-C 90 names four comparisons to include: the statements with those of the prior period; plausible relationships, including relationships with nonfinancial information, such as payroll with the number of employees; recorded amounts or ratios with the accountant's own expectations; and revenue broken down, for example by month or by product line.
+The SSARS review standard names four comparisons to include: the statements with those of the prior period; plausible relationships, including relationships with nonfinancial information, such as payroll with the number of employees; recorded amounts or ratios with the accountant's own expectations; and revenue broken down, for example by month or by product line.
 
 **Example (continued):** Birch & Burrow decides that it will accept a difference of up to \$3,000, works out three expectations, and only then opens Koala Tennis's books:
 
@@ -591,7 +591,7 @@ An accountant reviewing Kodiak Corp.'s December 31, Year 2, financial statements
 - March 16, Year 3
   > This is the date the report is delivered, not the date of the report. The representation letter matches the report date.
 
-AR-C 90 requires the accountant to request written representations for all statements and periods covered by the review report, dated as of the date of the review report. The accountant's report is dated March 9, Year 3, so the letter is dated March 9, Year 3. That way management's representations, including those about subsequent events, run through the same date as the accountant's conclusion. The balance sheet date, the date the trial balance arrived, and the date the report is delivered all miss that match.
+The SSARS review standard requires the accountant to request written representations for all statements and periods covered by the review report, dated as of the date of the review report. The accountant's report is dated March 9, Year 3, so the letter is dated March 9, Year 3. That way management's representations, including those about subsequent events, run through the same date as the accountant's conclusion. The balance sheet date, the date the trial balance arrived, and the date the report is delivered all miss that match.
 
 </MultipleChoice>
 
@@ -725,7 +725,7 @@ The going concern section may not use conditional language: it says that substan
 In a review of Panda Industries, a nonissuer, management's plan does not alleviate the substantial doubt about Panda's ability to continue as a going concern. The notes describe the conditions, the plan, and the substantial doubt. How should the accountant report?
 
 - With no mention, since the notes already disclose the matter
-  > Adequate disclosure keeps the conclusion unmodified, but when substantial doubt remains, AR-C 90 also requires a separate section in the report that draws attention to the note.
+  > Adequate disclosure keeps the conclusion unmodified, but when substantial doubt remains, the SSARS review standard also requires a separate section in the report that draws attention to the note.
 - [o] With a separate going concern section and an unmodified conclusion
   > When substantial doubt remains and the note discloses it adequately, the report adds a section headed "Substantial Doubt About the Entity's Ability to Continue as a Going Concern" that refers to the note and states that the conclusion is not modified.
 - With a qualified conclusion and a basis for qualified conclusion paragraph
@@ -733,7 +733,7 @@ In a review of Panda Industries, a nonissuer, management's plan does not allevia
 - With a disclaimer of conclusion because of the uncertainty
   > A review has no disclaimer, and an uncertainty that is adequately disclosed does not keep the accountant from reaching a conclusion.
 
-After considering the conditions and management's plan, the accountant concludes that substantial doubt remains, and Panda's note discloses it adequately. AR-C 90 then calls for an unmodified conclusion plus a separate section headed "Substantial Doubt About the Entity's Ability to Continue as a Going Concern." The section draws attention to the note that describes the conditions, management's plan, and the substantial doubt, and states that the conclusion is not modified with respect to the matter. Only inadequate disclosure would modify the conclusion, and a review never ends in a disclaimer.
+After considering the conditions and management's plan, the accountant concludes that substantial doubt remains, and Panda's note discloses it adequately. The SSARS review standard then calls for an unmodified conclusion plus a separate section headed "Substantial Doubt About the Entity's Ability to Continue as a Going Concern." The section draws attention to the note that describes the conditions, management's plan, and the substantial doubt, and states that the conclusion is not modified with respect to the matter. Only inadequate disclosure would modify the conclusion, and a review never ends in a disclaimer.
 
 </MultipleChoice>
 
@@ -750,13 +750,13 @@ In a review of Grizzly Inc., a nonissuer, management's plan alleviates the subst
 - An adverse conclusion, because the disclosure is inadequate
   > An adverse conclusion is for a departure that is both material and pervasive. The accountant judged this omission material but not pervasive.
 
-Under GAAP, when management's plans alleviate substantial doubt, the notes must still describe the principal conditions or events, management's evaluation of them, and the plans that alleviated the doubt. Grizzly's refusal to include them is a departure from GAAP. AR-C 90 calls for a qualified or adverse conclusion when going concern disclosure is inadequate, with the basis for conclusion section stating that substantial doubt has been alleviated by management's plans but the statements do not adequately disclose the matter. Because the omission is material but not pervasive, the conclusion is qualified. The optional emphasis-of-matter paragraph is available only when the alleviated doubt is adequately disclosed.
+Under GAAP, when management's plans alleviate substantial doubt, the notes must still describe the principal conditions or events, management's evaluation of them, and the plans that alleviated the doubt. Grizzly's refusal to include them is a departure from GAAP. The SSARS review standard calls for a qualified or adverse conclusion when going concern disclosure is inadequate, with the basis for conclusion section stating that substantial doubt has been alleviated by management's plans but the statements do not adequately disclose the matter. Because the omission is material but not pervasive, the conclusion is qualified. The optional emphasis-of-matter paragraph is available only when the alleviated doubt is adequately disclosed.
 
 </MultipleChoice>
 
 ### Compilation and Review Compared {/* #compilation-and-review-compared */}
 
-| Feature | Compilation (AR-C 80) | Review (AR-C 90) |
+| Feature | Compilation | Review |
 |---|---|---|
 | **Assurance** | None | Limited (negative assurance) |
 | **Key procedures** | Read the statements for obvious material misstatement | Inquiry and analytical procedures |
@@ -837,7 +837,7 @@ During a review of the Year 2 financial statements of Panda Industries, a noniss
 - Express an adverse conclusion, with a paragraph describing the departure
   > An adverse conclusion is for a departure that is both material and pervasive. This one is confined to the equipment and expense accounts.
 
-AR-C 90 handles a known departure the way an audit does: describe it and modify the conclusion. A departure that is material but not pervasive leads to a qualified conclusion; one that is material and pervasive leads to an adverse conclusion. A compilation report has no conclusion, so a compilation discloses the departure in a separate paragraph instead. A review has no disclaimer: when the accountant cannot complete the procedures, no report is issued.
+The SSARS review standard handles a known departure the way an audit does: describe it and modify the conclusion. A departure that is material but not pervasive leads to a qualified conclusion; one that is material and pervasive leads to an adverse conclusion. A compilation report has no conclusion, so a compilation discloses the departure in a separate paragraph instead. A review has no disclaimer: when the accountant cannot complete the procedures, no report is issued.
 
 </MultipleChoice>
 
@@ -1021,21 +1021,21 @@ A compilation has no going concern procedures, but an accountant who learns of s
 
 If the statements are plainly wrong, can the accountant simply say that they are wrong? It depends on the service.
 
-- **In a compilation, no.** The report may describe each departure, but it may not say that the statements as a whole are not in accordance with GAAP. AR-C 80 explains why: that would amount to an **adverse opinion**, and an opinion can be expressed only in an audit.
+- **In a compilation, no.** The report may describe each departure, but it may not say that the statements as a whole are not in accordance with GAAP. The SSARS compilation standard explains why: that would amount to an **adverse opinion**, and an opinion can be expressed only in an audit.
 - **In a review, yes, as a conclusion.** An **adverse conclusion** says that, based on the review, "the financial statements are not in accordance with" the framework. It is still not an opinion, because a review gives only limited assurance.
 
 **Example:** At Moon Bear Candles, the broken machine is one problem in one place. Suppose instead that the inventory of candles was never counted, no depreciation was recorded, and a large loan is missing from the books, and the owner will not correct any of it. Those effects are pervasive. In a review, the conclusion is adverse. In a compilation, the accountant may not write that the statements as a whole are wrong, and has to consider whether separate paragraphs would be enough. If they would not, the accountant withdraws.
 
-The adverse conclusion is fairly new. Before SSARS 25, which took effect for periods ending on or after December 15, 2021, an accountant who reviewed statements that were wrong as a whole was not allowed to say so either, and could withdraw. The AICPA's committee [decided](https://assets.ctfassets.net/rb9cdnjh59cm/37wTF1wRjO6Gg0XZmCAfg5/3eb4c95d450c4c45a693b25690e10ab5/ssars-25-at-a-glance.pdf) that this rule was not in the public interest: when an accountant withdraws, the people who use the statements may never learn what was wrong with them.
+The adverse conclusion is fairly new. Before the SSARSs were revised for periods ending on or after December 15, 2021, an accountant who reviewed statements that were wrong as a whole was not allowed to say so either, and could withdraw. The AICPA's committee [decided](https://assets.ctfassets.net/rb9cdnjh59cm/37wTF1wRjO6Gg0XZmCAfg5/3eb4c95d450c4c45a693b25690e10ab5/ssars-25-at-a-glance.pdf) that this rule was not in the public interest: when an accountant withdraws, the people who use the statements may never learn what was wrong with them.
 
 ```drawing
 # When a review can say that the statements are wrong
-text: A timeline. Before SSARS 25, an accountant could not say in a review that the statements were not in accordance with GAAP, and could withdraw. For periods ending on or after December 15, 2021, the accountant gives an adverse conclusion.
+text: A timeline. Before the 2021 SSARS revision, an accountant could not say in a review that the statements were not in accordance with GAAP, and could withdraw. For periods ending on or after December 15, 2021, the accountant gives an adverse conclusion.
 slide: aud/15.4/adv/2
 timeline 0..10 pad=0
 - span gray 0..5 Before
 - span green 5..10 Now
-- 5 w=560 Periods ending December 15, 2021, or later ;; SSARS 25
+- 5 w=560 Periods ending December 15, 2021, or later ;; Revised SSARSs
 list
 - (x) Before: not allowed to say so, but could withdraw
 - (v) Now: __an adverse conclusion__
@@ -1136,7 +1136,7 @@ After issuing a review report, an accountant learns that \$600,000 of inventory 
 - Reissue the review report right away with a qualified conclusion
   > The accountant does not jump to a new report. Management revises the statements and informs users; the accountant first discusses the matter and determines whether revision is needed.
 
-The flood destroyed the inventory before the balance sheet date, so this is a fact that existed at the report date and might have changed the report. AR-C 80 and AR-C 90 call for the accountant to discuss the matter with management (and those charged with governance, if appropriate), determine whether the statements need revision, and, if they do, consider whether management is taking appropriate action to inform users who are likely to rely on them. Only if management fails to act does the accountant notify management and those charged with governance that it will seek to prevent further use of the report, and consider legal advice.
+The flood destroyed the inventory before the balance sheet date, so this is a fact that existed at the report date and might have changed the report. The SSARS compilation and review standards call for the accountant to discuss the matter with management (and those charged with governance, if appropriate), determine whether the statements need revision, and, if they do, consider whether management is taking appropriate action to inform users who are likely to rely on them. Only if management fails to act does the accountant notify management and those charged with governance that it will seek to prevent further use of the report, and consider legal advice.
 
 </MultipleChoice>
 
@@ -1144,11 +1144,11 @@ The flood destroyed the inventory before the balance sheet date, so this is a fa
 
 ## Summary {/* #summary */}
 
-| Engagement | Standard | Assurance | Independence | Report | Key Procedures |
-|---|---|---|---|---|---|
-| **Preparation** | AR-C 70 | None | Not required | None (legend on each page) | Prepare statements from management's records |
-| **Compilation** | AR-C 80 | None | Not required (disclose) | Compilation report | Read statements for obvious misstatement |
-| **Review** | AR-C 90 | Limited | Required | Review report (negative assurance) | Inquiry and analytical procedures |
+| Engagement | Assurance | Independence | Report | Key Procedures |
+|---|---|---|---|---|
+| **Preparation** | None | Not required | None (legend on each page) | Prepare statements from management's records |
+| **Compilation** | None | Not required (disclose) | Compilation report | Read statements for obvious misstatement |
+| **Review** | Limited | Required | Review report (negative assurance) | Inquiry and analytical procedures |
 
 ## Review Questions {/* #review-questions */}
 
@@ -1161,13 +1161,13 @@ In a preparation engagement, management of Bear Co., a nonissuer, insists on car
 - Describe the departure in a separate paragraph of the accountant's report
   > A separate paragraph in the report is how a compilation discloses a departure. A preparation engagement has no report, so there is no paragraph to add.
 - [o] Disclose the departure on the face of the statements or in a note
-  > AR-C 70 requires a known departure that management will not correct to be disclosed in the statements themselves, either on their face or in a note.
+  > The SSARS preparation standard requires a known departure that management will not correct to be disclosed in the statements themselves, either on their face or in a note.
 - Express a qualified conclusion on the statements because of the departure
   > A qualified conclusion is how a review handles a material departure. A preparation engagement gives no conclusion or assurance of any kind.
 - Release the statements unchanged, since no assurance is provided on them
-  > The no-assurance statement on each page does not excuse a known departure. AR-C 70 requires the departure to be disclosed so that users are not misled.
+  > The no-assurance statement on each page does not excuse a known departure. The SSARS preparation standard requires the departure to be disclosed so that users are not misled.
 
-Each rung of the ladder handles a known departure that management will not correct in its own way. A preparation engagement has no report, so AR-C 70 requires the departure to be disclosed in the statements themselves, on their face or in a note, unless the accountant withdraws. A compilation discloses the departure in a separate paragraph of the compilation report, and a review modifies the conclusion (qualified, or adverse if the effects are pervasive). Carrying land \$300,000 above its cost is a departure from GAAP that must be disclosed here.
+Each rung of the ladder handles a known departure that management will not correct in its own way. A preparation engagement has no report, so the SSARS preparation standard requires the departure to be disclosed in the statements themselves, on their face or in a note, unless the accountant withdraws. A compilation discloses the departure in a separate paragraph of the compilation report, and a review modifies the conclusion (qualified, or adverse if the effects are pervasive). Carrying land \$300,000 above its cost is a departure from GAAP that must be disclosed here.
 
 </MultipleChoice>
 
@@ -1210,15 +1210,15 @@ Panda's statements are meant to include all GAAP disclosures, so leaving out the
 In a review of Grizzly Inc., a nonissuer, the accountant's procedures found no material departures from GAAP, but Grizzly's CEO refuses to sign the representation letter, saying that management has already answered every question orally. How should the accountant respond?
 
 - [o] Issue no review report, because the review is incomplete
-  > The representation letter is required review evidence. Without it the review is incomplete, and AR-C 90 does not permit a report on an incomplete review.
+  > The representation letter is required review evidence. Without it the review is incomplete, and the SSARS review standard does not permit a report on an incomplete review.
 - Issue a review report with a qualified conclusion
   > A review does not modify its conclusion for missing evidence. A qualified conclusion answers a known material departure, and none was found.
 - Issue a review report that disclaims a conclusion
   > In an audit, a refusal to provide written representations can lead to a disclaimer of opinion, but a review has no disclaimer.
 - Issue an unmodified report, since the procedures found no departures
-  > Clean results from inquiry and analytical procedures do not replace the written representations, which AR-C 90 requires in every review.
+  > Clean results from inquiry and analytical procedures do not replace the written representations, which the SSARS review standard requires in every review.
 
-AR-C 90 requires written representations from management for all statements and periods covered by the review report. Together with inquiry and analytical procedures, they are a keystone of a review, so a refusal leaves the review incomplete. No review report may be issued on an incomplete review, and a review has no disclaimer or qualification for missing evidence to fall back on. The accountant should also consider withdrawing and whether the refusal raises doubts about management's integrity.
+The SSARS review standard requires written representations from management for all statements and periods covered by the review report. Together with inquiry and analytical procedures, they are a keystone of a review, so a refusal leaves the review incomplete. No review report may be issued on an incomplete review, and a review has no disclaimer or qualification for missing evidence to fall back on. The accountant should also consider withdrawing and whether the refusal raises doubts about management's integrity.
 
 </MultipleChoice>
 

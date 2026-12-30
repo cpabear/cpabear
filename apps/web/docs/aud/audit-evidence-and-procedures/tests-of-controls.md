@@ -7,7 +7,7 @@ description: "Tests of controls: when they are required, how to do them, deviati
 
 <Picture name="shield" />
 
-Once the auditor understands an entity's internal control and has identified the controls that address the risks of material misstatement, the next decision is whether to **test** them. A test of controls asks a simple question: did this control actually work, consistently, throughout the period? The answer drives the auditor's assessment of **control risk** and therefore how much substantive testing is needed. This chapter covers when tests of controls are required, the procedures used, how deviations are evaluated, timing and the use of evidence from prior audits, and dual-purpose tests. The AICPA standard is AU-C 330; the PCAOB standards are AS 2301 and, in an integrated audit, AS 2201.
+Once the auditor understands an entity's internal control and has identified the controls that address the risks of material misstatement, the next decision is whether to **test** them. A test of controls asks a simple question: did this control actually work, consistently, throughout the period? The answer drives the auditor's assessment of **control risk** and therefore how much substantive testing is needed. This chapter covers when tests of controls are required, the procedures used, how deviations are evaluated, timing and the use of evidence from prior audits, and dual-purpose tests under AICPA auditing standards (GAAS) and PCAOB standards.
 
 Testing controls is different from understanding them. During risk assessment, the auditor evaluates the **design** of relevant controls and determines whether they have been **implemented** (see [Risk Assessment Procedures](../audit-planning-and-risk-assessment/risk-assessment-procedures.md)). That tells the auditor a control exists and could work. Only a test of **operating effectiveness** shows that it did work over the period.
 
@@ -19,7 +19,7 @@ Testing controls is different from understanding them. During risk assessment, t
 |---|---|
 | **The auditor plans to rely on controls** | If the risk assessment assumes controls operate effectively, so that substantive testing can be reduced, the auditor must test them to support that assumption |
 | **Substantive procedures alone cannot provide sufficient evidence** | In highly automated processes with little or no paper trail, evidence about the amounts may exist only if the controls over processing are effective |
-| **Integrated audit of an issuer** | When an issuer's auditor must report on internal control over financial reporting under SOX Section 404(b), AS 2201 requires testing controls to support that opinion |
+| **Integrated audit of an issuer** | When an issuer's auditor must report on internal control over financial reporting under SOX Section 404(b), PCAOB standards require testing controls to support that opinion |
 
 Otherwise, testing controls is a choice. The auditor may decide that a **substantive approach** is more efficient, for example when there are few, large transactions. In that case, control risk is assessed at the **maximum**, so the risk of material misstatement equals inherent risk, and substantive procedures carry the full load.
 
@@ -49,7 +49,7 @@ Honeycomb & Hollow LLP is planning its audit of Panda Industries, a nonissuer. I
 - Panda's revenue has a significant risk that Honeycomb will address with tests of details
   > A significant risk requires an evaluation of the related controls' design and implementation and a specific substantive response. Its controls must be tested only if Honeycomb plans to rely on them.
 
-Under AU-C 330, tests of operating effectiveness are required in two situations: when the auditor's risk assessment assumes that controls operate effectively (the auditor plans to rely on them), and when substantive procedures alone cannot provide sufficient appropriate evidence at the assertion level. An integrated audit of an issuer adds a third. Otherwise testing controls is a choice, and a substantive approach with control risk at the maximum is acceptable.
+Under AICPA auditing standards, tests of operating effectiveness are required in two situations: when the auditor's risk assessment assumes that controls operate effectively (the auditor plans to rely on them), and when substantive procedures alone cannot provide sufficient appropriate evidence at the assertion level. An integrated audit of an issuer adds a third. Otherwise testing controls is a choice, and a substantive approach with control risk at the maximum is acceptable.
 
 </MultipleChoice>
 
@@ -164,7 +164,7 @@ Many important controls are reviews. A controller compares each month's expenses
 
 <Picture name="controller-calls" />
 
-To test one, the auditor finds out what the reviewer looks for and what triggers follow-up, such as a dollar threshold, then selects items that met those criteria and inspects how the reviewer investigated and resolved them. The auditor also judges whether the review is **precise** enough to detect a misstatement that could be material. Precision is measured against materiality, not against the size of the account: a review that investigates only variances larger than materiality cannot address the risk, however carefully it is signed. And because most reviews work from system reports, the auditor determines whether it needs evidence that the report is complete and accurate. AU-C 330 calls controls that the tested control depends on, such as IT general controls over the report, **indirect controls**.
+Testing a review control centers on three questions developed in the subsections below: whether the review is **precise** enough (measured against materiality, not account size) to catch a material misstatement; whether the system reports and budgets the reviewer uses are reliable, including any **indirect controls** (such as IT general controls) they depend on; and whether the reviewer actually investigated and resolved items meeting the follow-up criteria.
 
 **Example:** Grizzly Inc.'s controller investigates every expense variance from budget over \$50,000, and materiality is \$400,000. The auditor selects three months, identifies the variances over \$50,000 in each, and inspects the controller's notes and the corrections that followed. Had the threshold been \$1,000,000, the review could not address the risk of a material misstatement of expenses, however consistently it was performed.
 
@@ -218,7 +218,7 @@ Testing a review control asks two questions: did it operate as designed, and is 
 
 <Picture name="signs-report" />
 
-The PCAOB's staff put the problem in one sentence, in [guidance for audits of public companies](https://pcaobus.org/Standards/QandA/10-24-2013_SAPA_11.pdf) from October 2013: "Verifying that a review was signed off provides little or no evidence by itself about the control's effectiveness." AICPA standards do not contain that sentence, but they lead to the same place. AU-C 330 asks for evidence of how a control was applied during the year, how consistently, and by whom, including whether that person has the authority and competence to perform it. A signature speaks only to the last of these, and only in part.
+The PCAOB's staff put the problem in one sentence, in [guidance for audits of public companies](https://pcaobus.org/Standards/QandA/10-24-2013_SAPA_11.pdf) from October 2013: "Verifying that a review was signed off provides little or no evidence by itself about the control's effectiveness." AICPA auditing standards lead to the same place: they require evidence of how a control was applied during the year, how consistently, and by whom, including whether that person has the authority and competence to perform it. A signature speaks only to the last of these, and only in part.
 
 So the auditor asks the questions that a signature cannot answer. Most of them are about the **design** of the review: done exactly as planned, could it catch a material misstatement? The last is about its **operation**: was it done that way all year?
 
@@ -255,7 +255,7 @@ The threshold is only part of a review's precision. The same PCAOB staff guidanc
 - **Purpose.** A review meant to prevent or detect misstatements is generally more precise than one that only identifies and explains differences.
 - **Level of detail.** A comparison by location or product line is generally more precise than one of company totals.
 - **Consistency.** A review done routinely is generally more precise than one done now and then.
-- **Link to the assertion.** A review that relates only indirectly to an assertion is less likely to catch a misstatement of it. AU-C 315 gives an example: a sales manager's review of a summary of sales by region relates only indirectly to the completeness of sales, so it may address that risk less effectively than matching shipping documents with billing documents.
+- **Link to the assertion.** A review that relates only indirectly to an assertion is less likely to catch a misstatement of it. For example, a sales manager's review of a summary of sales by region relates only indirectly to the completeness of sales, so it may address that risk less effectively than matching shipping documents with billing documents.
 - **Predictability.** A review that compares amounts with a budget works for steady, routine expenses. For amounts that are complex or hard to predict, it may not be precise enough, and the auditor may need to test other controls along with it.
 
 **Totals hide errors that offset.** In March, the warehouse expenses of Grizzly, a nonissuer, came to \$2,010,000 against a budget of \$2,000,000. In total, the difference is \$10,000, and nobody would look further. By account, two differences are over the controller's \$50,000 threshold, and both turn out to be errors:
@@ -372,7 +372,7 @@ stack max=2150000 In the ledger
 So the auditor tests the report as well as the review, in one of two ways:
 
 - **The report itself.** Agree its total to the general ledger, which would show the missing \$150,000. Agree a selection of its amounts to their source, and check the dates and filters that it was run with (see [Procedures to Validate Reliability](reliability-of-data-and-information.md#procedures-to-validate-reliability)).
-- **The controls behind it.** When a system produces the report, IT general controls, such as those over who can change the program, support its accuracy month after month. These are the **indirect controls** described above, and AU-C 330 asks the auditor to decide whether evidence about them is necessary. The PCAOB staff's guidance says that supporting a conclusion on such a review involves testing both the review and the controls over the data and reports it uses.
+- **The controls behind it.** When a system produces the report, IT general controls, such as those over who can change the program, support its accuracy month after month. Under AICPA auditing standards, these **indirect controls** must be evaluated whenever the review depends on them, and PCAOB staff guidance similarly notes that supporting a conclusion on a review involves testing both the review and the controls over the data and reports it uses.
 
 The other side of the comparison needs the same care. A budget that is updated during the year to match what was recorded will agree with the books whether or not the books are right.
 
@@ -427,7 +427,7 @@ To test operation, the auditor gets the information that the reviewer used, **re
 
 October is a deviation. The controller saw the difference and did not resolve it, so the signature covers an error of \$80,000 that the review was there to catch. The auditor asks for the error to be corrected, but the correction does not repair the control. The auditor finds out why it happened, decides whether the review can still be relied on, and evaluates the deviation as a possible control deficiency, as the next section describes.
 
-The reverse does not hold. If the auditor's own tests had found no error in freight, that would not show that the review works: under AU-C 330, the absence of misstatements found by substantive procedures is not evidence that a control is effective.
+The reverse does not hold. If the auditor's own tests had found no error in freight, that would not show that the review works: under AICPA auditing standards, the absence of misstatements found by substantive procedures is not evidence that a control is effective.
 
 Some reviews happen in a meeting, and the minutes may say only that it took place. In 2024, the PCAOB's staff [described](https://assets.pcaobus.org/pcaob-dev/docs/default-source/documents/banking-spotlight.pdf) auditors who tested a bank credit committee's review of the allowance for credit losses by reading minutes that did not have enough detail to show how the review was done. Among the good practices it saw were auditors who sat in on such meetings.
 
@@ -509,7 +509,7 @@ The auditor evaluates how a control was applied at relevant times during the per
 
 <Picture name="hourglass" />
 
-The auditor may test controls at an **interim date**. Because the auditor usually relies on a control for the whole year, the interim results must be **rolled forward** to year-end. AU-C 330 requires two steps: obtain evidence about any **significant changes** to the controls after the interim date, and determine what **additional evidence** is needed for the **remaining period**. The factors include the significance of the assessed risks, the controls tested and the results, the length of the remaining period, the planned reduction in substantive procedures, and the control environment.
+The auditor may test controls at an **interim date** rather than waiting until year-end. Because the auditor usually relies on a control for the whole year, those interim results must be **rolled forward** to year-end. Under AICPA auditing standards, rolling forward requires two steps: obtaining evidence about any **significant changes** to the controls after the interim date, and determining what **additional evidence** is needed for the **remaining period** based on the factors detailed in the Moon Bear example below.
 
 **Example:** The auditor tests Bear Co.'s credit approval control on a sample of sales from January through September and finds no deviations. During year-end fieldwork, the auditor asks the credit manager whether the approval process, the people, or the credit limits in the system changed during October through December, inspects the change log for the credit module, and tests a small additional sample of fourth-quarter sales. Together, these procedures extend the conclusion to year-end.
 
@@ -539,11 +539,11 @@ The auditor of Polar Inc., a nonissuer, tests the approval of purchase orders on
 - Repeat the full interim sample on purchase orders from the fourth quarter
   > Testing more purchase orders may be part of the response, but the standard does not require repeating the full sample. How much more evidence is needed depends on factors such as the length of the remaining period and the planned reliance.
 - [o] Obtain evidence about significant changes and decide what more is needed
-  > AU-C 330 requires two steps when controls are tested at an interim date: obtain evidence about significant changes to the controls after that date, and determine what additional evidence is needed for the remaining period.
+  > AICPA auditing standards require two steps when controls are tested at an interim date: obtain evidence about significant changes to the controls after that date, and determine what additional evidence is needed for the remaining period.
 - Obtain a written representation that the control did not change
   > Written representations do not replace evidence about how a control operated. The auditor needs evidence such as inquiry combined with inspection of change logs, or further testing.
 
-When controls are tested at an interim date and relied on for the full period, AU-C 330 requires the auditor to obtain evidence about any significant changes to those controls after the interim date and to determine what additional evidence is needed for the remaining period. The factors include the significance of the assessed risks, the results of the interim tests, the length of the remaining period, the planned reduction in substantive procedures, and the control environment.
+When controls are tested at an interim date and relied on for the full period, AICPA auditing standards require the auditor to obtain evidence about any significant changes to those controls after the interim date and to determine what additional evidence is needed for the remaining period. The factors include the significance of the assessed risks, the results of the interim tests, the length of the remaining period, the planned reduction in substantive procedures, and the control environment.
 
 </MultipleChoice>
 
@@ -566,7 +566,7 @@ After year-end, the auditor asks the head of payroll what changed since Septembe
 
 <Picture name="head-office" />
 
-AU-C 330 names two ways to get the additional evidence, and the auditor may use either or both:
+AICPA auditing standards name two ways to get the additional evidence, and the auditor may use either or both:
 
 - **Extend the tests:** The auditor inspects one approval from the fourth quarter at each of the ten stores with the same manager, and three at each of the two with new managers: 10 + 6 = **16 more approvals**.
 - **Test the monitoring:** Each Tuesday, a payroll supervisor at the head office checks that all 12 approvals came in, and calls any store whose hours look unusual. If the auditor tests that this check worked from October through December, it is evidence about the approvals under it.
@@ -586,7 +586,7 @@ In an audit of financial statements alone, the auditor of Grizzly Inc., a noniss
 - [o] Testing the head office's fourth-quarter check of refund approvals
   > The check monitors the managers' approvals. Evidence that it worked from October through December is evidence about the approvals under it for those months.
 
-When controls are tested at an interim date, AU-C 330 requires evidence about significant changes afterward and a decision about what additional evidence is needed for the remaining period. The auditor can get that evidence by extending its tests of the approvals into the fourth quarter, by testing the company's monitoring of them, or both. Either way, the evidence has to concern the control and has to come from October through December. A larger interim sample covers the wrong months, refunds without errors do not show that anyone approved them, and inquiry alone is not enough.
+When controls are tested at an interim date, AICPA auditing standards require evidence about significant changes afterward and a decision about what additional evidence is needed for the remaining period. The auditor can get that evidence by extending its tests of the approvals into the fourth quarter, by testing the company's monitoring of them, or both. Either way, the evidence has to concern the control and has to come from October through December. A larger interim sample covers the wrong months, refunds without errors do not show that anyone approved them, and inquiry alone is not enough.
 
 </MultipleChoice>
 
@@ -654,7 +654,7 @@ A test of a control supports reliance only for the time when that control operat
 
 <Picture name="review-talk" />
 
-In an **integrated audit**, the PCAOB leaves one narrow opening. AS 2201 says that when the factors point to a low risk that a control is no longer effective, inquiry alone **might** be sufficient as a roll-forward procedure. That covers only the update since the interim date: the interim test itself always needs more than inquiry. AU-C 940 says the same for a nonissuer's integrated audit. The standards for an audit of financial statements alone, AU-C 330 and AS 2301, have no such sentence, so at Moon Bear Grocers, asking is not enough by itself.
+In an **integrated audit**, PCAOB standards leave one narrow opening: when the factors point to a low risk that a control is no longer effective, inquiry alone **might** be sufficient as a roll-forward procedure. That covers only the update since the interim date: the interim test itself always needs more than inquiry. AICPA standards for a nonissuer's integrated audit say the same. The standards for an audit of financial statements alone contain no such exception, so at Moon Bear Grocers, asking is not enough by itself.
 
 The PCAOB's staff has [explained when that fits](https://pcaobus.org/Standards/QandA/10-24-2013_SAPA_11.pdf):
 
@@ -680,7 +680,7 @@ In four audits with December 31 year-ends, the auditor tested a control at an in
 - A nonissuer's audit of financial statements alone, for a low-risk approval tested through November
   > The opening exists only for integrated audits. The standards for an audit of financial statements alone do not say that inquiry might be sufficient by itself.
 
-Inquiry alone is not sufficient to test whether a control operated effectively. There is one narrow opening, in AS 2201 and in AU-C 940, and it covers only the update of an interim test in an integrated audit: when the factors point to a low risk that the control is no longer effective, inquiry alone might be sufficient for the remaining period. The factors point that way when the control has a low risk, the interim tests gave nearly all of the evidence with no exceptions, the remaining period is short, and nothing significant has changed. Only the approval tested through November in the issuer's integrated audit meets all of these. The interim test itself always needs more than inquiry.
+Inquiry alone is not sufficient to test whether a control operated effectively. There is one narrow opening, under PCAOB and AICPA integrated audit standards, and it covers only the update of an interim test in an integrated audit: when the factors point to a low risk that the control is no longer effective, inquiry alone might be sufficient for the remaining period. The factors point that way when the control has a low risk, the interim tests gave nearly all of the evidence with no exceptions, the remaining period is short, and nothing significant has changed. Only the approval tested through November in the issuer's integrated audit meets all of these. The interim test itself always needs more than inquiry.
 
 </MultipleChoice>
 
@@ -690,9 +690,9 @@ The AICPA and PCAOB standards differ here, and the exam tests the difference.
 
 <Picture name="two-kinds" />
 
-Under **AICPA standards (AU-C 330)**, the auditor may use evidence about operating effectiveness obtained in a prior audit, but only after confirming that the control has **not changed**. That confirmation requires inquiry combined with observation or inspection. If the control has changed, it must be tested in the current audit. If it has not changed, the auditor must still test it **at least once every third audit** and should test some controls in each audit. Controls that address a **significant risk** must be tested in the current period.
+Under **AICPA auditing standards** (for a financial statement audit), the auditor may use evidence about operating effectiveness obtained in a prior audit, but only after confirming that the control has **not changed**. That confirmation requires inquiry combined with observation or inspection. If the control has changed, it must be tested in the current audit. If it has not changed, the auditor must still test it **at least once every third audit** and should test some controls in each audit. Controls that address a **significant risk** must be tested in the current period.
 
-Under **PCAOB standards**, there is no three-year rotation. The auditor obtains evidence each year about the controls it relies on, although knowledge from prior audits can reduce the amount of testing needed.
+Under **PCAOB standards** (and in any integrated audit of internal control), there is no three-year rotation. The auditor obtains evidence each year about the controls it relies on, although knowledge from prior audits can reduce the amount of testing needed.
 
 ```drawing
 # When does the auditor have to test a control again?
@@ -726,9 +726,9 @@ Honeycomb & Hollow LLP found four controls of Bear Co., a nonissuer, effective i
 - The ERP's automated three-way match of orders, receipts, and invoices
   > This control is unchanged and was tested last year, so the Year 2 evidence may be used, as for any other control that does not address a significant risk.
 - [o] The controller's review of each bill-and-hold sale before it is recorded
-  > This control addresses the significant risk. AU-C 330 does not allow reliance on prior-audit evidence for such a control, so Honeycomb must test it in the current audit.
+  > This control addresses the significant risk. AICPA auditing standards do not allow reliance on prior-audit evidence for such a control, so Honeycomb must test it in the current audit.
 
-Under AU-C 330, the auditor may use evidence about operating effectiveness from a prior audit if inquiry combined with observation or inspection shows that the control has not changed. Unchanged controls must still be tested at least once in every third audit, and some controls should be tested in each audit. Controls that mitigate a significant risk must be tested in the current period. In an issuer audit, PCAOB standards have no rotation: the auditor obtains evidence each year about the controls it relies on.
+Under AICPA auditing standards, the auditor may use evidence about operating effectiveness from a prior audit if inquiry combined with observation or inspection shows that the control has not changed. Unchanged controls must still be tested at least once in every third audit, and some controls should be tested in each audit. Controls that mitigate a significant risk must be tested in the current period. In an issuer audit, PCAOB standards have no rotation: the auditor obtains evidence each year about the controls it relies on.
 
 </MultipleChoice>
 
@@ -737,7 +737,7 @@ Under AU-C 330, the auditor may use evidence about operating effectiveness from 
 Honeycomb & Hollow LLP found a control of Polar Inc., a nonissuer, effective in Year 1 and plans to rely on it in later audits. The control addresses no significant risk and is not expected to change. What is the latest audit in which Honeycomb must test it again?
 
 - The Year 2 audit
-  > Testing every relied-on control every year is the PCAOB approach for issuers. For a nonissuer, AU-C 330 lets the auditor use prior-audit evidence about an unchanged control that does not address a significant risk.
+  > Testing every relied-on control every year is the PCAOB approach for issuers. For a nonissuer, AICPA auditing standards let the auditor use prior-audit evidence about an unchanged control that does not address a significant risk.
 - The Year 3 audit
   > This allows only one audit without testing. Under the rule of at least once in every third audit, the Year 1 test can support reliance in both the Year 2 and Year 3 audits.
 - [o] The Year 4 audit
@@ -745,13 +745,13 @@ Honeycomb & Hollow LLP found a control of Polar Inc., a nonissuer, effective in 
 - The Year 5 audit
   > This allows three audits without testing. After the Year 1 test, an unchanged control may go untested for only the next two audits.
 
-Under AU-C 330, the auditor may use evidence from a prior audit about an unchanged control that does not address a significant risk, after confirming through inquiry combined with observation or inspection that it has not changed. Such a control must still be tested at least once in every third audit, so a test in Year 1 can support the Year 2 and Year 3 audits, and the next test comes no later than Year 4. The auditor should also test some controls in each audit, so that the testing of all relied-on controls does not fall in a single year.
+Under AICPA auditing standards, the auditor may use evidence from a prior audit about an unchanged control that does not address a significant risk, after confirming through inquiry combined with observation or inspection that it has not changed. Such a control must still be tested at least once in every third audit, so a test in Year 1 can support the Year 2 and Year 3 audits, and the next test comes no later than Year 4. The auditor should also test some controls in each audit, so that the testing of all relied-on controls does not fall in a single year.
 
 </MultipleChoice>
 
 #### Which Changes Matter {/* #which-changes-matter */}
 
-Before the auditor uses last year's evidence, it asks whether the control changed and inspects something that would show it, such as the log of changes to the system. Not every change counts. What matters is whether the change affects the **relevance** of the old evidence, and AU-C 330's guidance draws the line with two examples:
+Before the auditor uses last year's evidence, it asks whether the control changed and inspects something that would show it, such as the log of changes to the system. Not every change counts. What matters is whether the change affects the **relevance** of the old evidence, as two examples show:
 
 - **A new report from the same data** probably does not matter. If Moon Bear Grocers' time system starts to print a weekly summary for each store, the managers still approve the same hours in the same way.
 - **Data accumulated or calculated differently** does matter. If the system used to count overtime by the day and now counts it by the week, last year's test of the overtime calculation says nothing about this year's.
@@ -769,13 +769,13 @@ The auditor of Polar Inc., a nonissuer, tested four automated controls in Year 1
 - [o] A commission calculation now based on cash collected, not sales
   > The system now calculates commissions from different data, so the Year 1 test, which covered the old calculation, is no longer relevant to the control.
 
-Under AU-C 330, the auditor of a nonissuer may use evidence from a prior audit only if the control has not changed in a way that affects the relevance of that evidence. A new report or display of the same data probably does not. A change in how data are accumulated or calculated does: once commissions are based on cash collected, last year's test of a calculation based on sales says nothing about whether the new one is right. For the other three controls, the auditor still asks about the changes, and observes or inspects to confirm that the controls themselves work as they did.
+Under AICPA auditing standards, the auditor of a nonissuer may use evidence from a prior audit only if the control has not changed in a way that affects the relevance of that evidence. A new report or display of the same data probably does not. A change in how data are accumulated or calculated does: once commissions are based on cash collected, last year's test of a calculation based on sales says nothing about whether the new one is right. For the other three controls, the auditor still asks about the changes, and observes or inspects to confirm that the controls themselves work as they did.
 
 </MultipleChoice>
 
 #### What Shortens the Time Between Tests {/* #what-shortens-the-time-between-tests */}
 
-Every third audit is the longest that an auditor may wait, not a schedule that suits every control. The higher the risk of material misstatement and the more the auditor relies on the control, the shorter the time should be. AU-C 330 lists six things that may shorten it, or rule out last year's evidence altogether:
+Every third audit is the longest that an auditor may wait, not a schedule that suits every control. The higher the risk of material misstatement and the more the auditor relies on the control, the shorter the time should be. Six conditions may shorten the interval, or rule out last year's evidence altogether:
 
 | What shortens the time | Example at Moon Bear Grocers |
 |---|---|
@@ -801,7 +801,7 @@ The auditor of Panda Industries, a nonissuer, found four controls effective last
 - An automated credit check on which the auditor plans to place little reliance
   > The more the auditor relies on a control, the sooner it should be tested again. Little reliance points to a longer time, not a shorter one.
 
-Under AU-C 330, every third audit is the longest that the auditor of a nonissuer may wait, not a schedule for every control. The time should be shorter as the risk of material misstatement and the reliance on the control increase, and when certain conditions are present: a deficient control environment, deficient monitoring, a significant manual element, changes in the people who matter to the control, circumstances that call for the control to change, or deficient general IT controls. The manual approval has two of these. An unchanged control is not always good news: an approval designed for half the sales may no longer be enough.
+Under AICPA auditing standards, every third audit is the longest that the auditor of a nonissuer may wait, not a schedule for every control. The time should be shorter as the risk of material misstatement and the reliance on the control increase, and when certain conditions are present: a deficient control environment, deficient monitoring, a significant manual element, changes in the people who matter to the control, circumstances that call for the control to change, or deficient general IT controls. The manual approval has two of these. An unchanged control is not always good news: an approval designed for half the sales may no longer be enough.
 
 </MultipleChoice>
 
@@ -809,7 +809,7 @@ Under AU-C 330, every third audit is the longest that the auditor of a nonissuer
 
 <Picture name="no-review" />
 
-The rule has a second half that is easy to miss: the auditor tests **some controls in every audit**. An auditor who tested everything in Year 1 and nothing in Years 2 and 3 would meet the first half and fail the second.
+To meet the requirement to test **some controls in every audit**, the auditor staggers its rotation rather than testing every unchanged control in Year 1 and none in Years 2 and 3. Staggering keeps fresh evidence flowing into the audit file each year and helps show that the control environment remains effective.
 
 **Example:** The auditor of Moon Bear Grocers relies on seven controls. Control A addresses a significant risk. The other six, B through G, do not, and none of them has changed since it was last tested. The auditor plans to test A every year and to take the other six in turn, two a year:
 
@@ -833,8 +833,6 @@ columns h=340 lines=1
 - Year 2 | 3 | 1
 - Year 3 | 3 | 1
 ```
-
-Testing only A in Years 2 and 3 would bring no fresh evidence about the other six controls, which is what the second half of the rule is for. AU-C 330's guidance adds that testing some of them in each audit helps to show that the control environment is still effective.
 
 **What if a control changes?** Suppose control G is replaced in Year 2. It cannot wait for Year 3, so Year 2's tests are A, D, E, and G. Year 3 then has only A and F, and G's next turn comes no later than Year 5.
 
@@ -863,17 +861,17 @@ Which controls must the auditor test in Year 4?
 - All five controls
   > Obtaining evidence every year about each control relied on is the PCAOB's approach for issuers. For a nonissuer, the auditor may use earlier evidence about D and E.
 
-Under AU-C 330, three rules decide which controls the auditor of a nonissuer must test this year: those that address a significant risk (A), those that have changed since they were last tested (C), and those that would otherwise go more than two audits without a test (B). For D and E, the auditor may use the earlier evidence after inquiry combined with observation or inspection confirms that they have not changed, and it documents that conclusion. D must be tested no later than Year 5 and E no later than Year 6. Testing A, B, and C also meets the rule that some controls be tested in every audit.
+Under AICPA auditing standards, three rules decide which controls the auditor of a nonissuer must test this year: those that address a significant risk (A), those that have changed since they were last tested (C), and those that would otherwise go more than two audits without a test (B). For D and E, the auditor may use the earlier evidence after inquiry combined with observation or inspection confirms that they have not changed, and it documents that conclusion. D must be tested no later than Year 5 and E no later than Year 6. Testing A, B, and C also meets the rule that some controls be tested in every audit.
 
 </MultipleChoice>
 
 #### Last Year's Evidence Under PCAOB Standards {/* #last-years-evidence-under-pcaob-standards */}
 
-An issuer's auditor cannot use this plan. Under AS 2301, it obtains evidence **during the current year's audit** about the design and operating effectiveness of every control it relies on. What it learned before affects only how much evidence it needs this year. Among the factors are the inherent risk, how material the misstatements are that the control should prevent or detect, whether the volume or nature of the transactions changed, whether the account has a history of errors, how competent the people are who perform the control and whether they changed, and how much the control depends on other controls, such as general IT controls.
+For an issuer, prior-audit results still matter, even though current-year evidence is required for every relied-on control: they help determine **how much** evidence the auditor needs this year. Key factors include inherent risk, the potential materiality of misstatements, changes in transaction volume or nature, error history, the competence and turnover of the people operating the control, and reliance on general IT controls.
 
 <Picture name="expected-visit" />
 
-In an integrated audit, AS 2201 adds that the auditor **varies** the tests from year to year, so that they do not become predictable. It might test at a different interim date, test more items or fewer, or combine the procedures differently. If the same auditor always came in the first week of October, a store manager would soon know which approvals to be careful with.
+In an integrated audit, PCAOB standards also require the auditor to **vary** the nature, timing, and extent of tests from year to year so they do not become predictable. It might test at a different interim date, adjust sample sizes, or combine procedures differently. If the same auditor always came in the first week of October, a store manager would soon know which approvals to be careful with.
 
 <MultipleChoice id="MCQ-AUD-02013">
 
@@ -894,7 +892,7 @@ Under PCAOB standards, the auditor obtains evidence every year about the control
 
 #### Benchmarking Automated Controls {/* #benchmarking-automated-controls */}
 
-In an integrated audit, the PCAOB's yearly evidence requirement has a practical strategy for **automated** controls, called **benchmarking** (AS 2201, Appendix B). An automated control does what its program tells it to, every time, unless the program or the data it uses changes. Once the auditor has tested the control (the **baseline**), it may conclude in a later year that the control is still effective without repeating those tests, if two things hold: the IT general controls over program changes, access to programs, and computer operations are effective and are tested again in the current year, and the auditor verifies that the control's program has not changed since the baseline. The auditor still obtains evidence each year; it simply comes from the IT general controls and the check for changes rather than from retesting the control.
+In an integrated audit, PCAOB standards allow a practical strategy for **automated** controls, called **benchmarking**. An automated control does what its program tells it to, every time, unless the program or the data it uses changes. Once the auditor has tested the control (the **baseline**), it may conclude in a later year that the control is still effective without repeating those tests, if two things hold: the IT general controls over program changes, access to programs, and computer operations are effective and are tested again in the current year, and the auditor verifies that the control's program has not changed since the baseline. The auditor still obtains evidence each year; it simply comes from the IT general controls and the check for changes rather than from retesting the control.
 
 <Picture name="system-setup" />
 
@@ -975,7 +973,7 @@ When a control changes during the year, the old and new versions are different c
 
 ## Using the Results: Control Risk and Substantive Testing {/* #using-the-results-control-risk-and-substantive-testing */}
 
-Under SAS 145, the auditor assesses inherent risk and control risk **separately**. The results of tests of controls set control risk, and control risk and the needed amount of substantive testing move in the same direction: the more effective the controls, the lower the control risk and the less substantive work is needed.
+Under AICPA auditing standards, the auditor assesses inherent risk and control risk **separately**. The results of tests of controls set control risk, and control risk and the needed amount of substantive testing move in the same direction: the more effective the controls, the lower the control risk and the less substantive work is needed.
 
 | Test Results | Assessed Control Risk | Effect on Substantive Procedures |
 |---|---|---|
@@ -1000,7 +998,7 @@ Honeycomb & Hollow LLP evaluates the design and implementation of Panda Industri
 - [o] Equal to inherent risk, because control risk is at the maximum
   > When controls are not tested, control risk is assessed at the maximum, so the risk of material misstatement equals inherent risk, and substantive procedures carry the full load.
 
-Under SAS 145, the auditor assesses inherent risk and control risk separately. Tests of operating effectiveness can support control risk below the maximum; without them, control risk is at the maximum, so the risk of material misstatement equals inherent risk, here moderate, and substantive procedures are designed for that level. Evaluating design and implementation is part of every audit's risk assessment, but it does not by itself support a lower control risk.
+Under AICPA auditing standards, the auditor assesses inherent risk and control risk separately. Tests of operating effectiveness can support control risk below the maximum; without them, control risk is at the maximum, so the risk of material misstatement equals inherent risk, here moderate, and substantive procedures are designed for that level. Evaluating design and implementation is part of every audit's risk assessment, but it does not by itself support a lower control risk.
 
 </MultipleChoice>
 
@@ -1074,7 +1072,7 @@ In an integrated audit of Sloth Security, an issuer, Honeycomb & Hollow LLP woul
 - Evaluate their design and implementation, but not their operation
   > Design and implementation show that a control exists and could work. The opinion on internal control also requires evidence that the controls operated effectively.
 - Rely on the tests that management performed for its own assessment
-  > Management's assessment is the subject of the auditor's opinion, so its tests cannot take the place of the auditor's own. AS 2201 lets the auditor use the work of competent, objective others to reduce its own testing, not to replace it.
+  > Management's assessment is the subject of the auditor's opinion, so its tests cannot take the place of the auditor's own. PCAOB standards let the auditor use the work of competent, objective others to reduce its own testing, not to replace it.
 - [o] Test their operating effectiveness to support the internal control opinion
   > An integrated audit requires the auditor to test the operating effectiveness of the controls important to its conclusion about each relevant assertion in a significant account, such as revenue.
 
@@ -1104,15 +1102,15 @@ A deviation is a failure to perform the control as designed, and the auditor loo
 In its Year 2 audit of Panda Industries, a nonissuer, Honeycomb & Hollow LLP plans to use Year 1 evidence that a monthly review of payroll rate changes operated effectively. Which of the following procedures would be sufficient to establish that the review has not changed?
 
 - [o] Inquiry of the payroll manager and inspection of a Year 2 review
-  > AU-C 330 requires inquiry combined with observation or inspection. Inspecting a review performed in Year 2 corroborates the payroll manager's answer that the review still works as it did in Year 1.
+  > AICPA auditing standards require inquiry combined with observation or inspection. Inspecting a review performed in Year 2 corroborates the payroll manager's answer that the review still works as it did in Year 1.
 - Inquiry of the payroll manager and of the controller about changes
-  > Asking two people is still inquiry alone, which is not sufficient. AU-C 330 requires inquiry combined with observation or inspection.
+  > Asking two people is still inquiry alone, which is not sufficient. AICPA auditing standards require inquiry combined with observation or inspection.
 - A written representation from management that it has not changed
   > A written representation does not replace evidence. The auditor must corroborate inquiry with observation or inspection.
 - A comparison of Year 2 payroll expense with Year 1 payroll expense
   > An analytical comparison is a substantive procedure about the expense. It says nothing about whether the review has changed.
 
-Under AU-C 330, the auditor may use evidence from a prior audit about a control that does not address a significant risk, but only after confirming that the control has not changed, through inquiry combined with observation or inspection. Inquiry alone is not sufficient, however many people are asked, and a written representation is not evidence about how a control works. If the inquiry and inspection showed that the review had changed, Honeycomb would have to test it in Year 2.
+Under AICPA auditing standards, the auditor may use evidence from a prior audit about a control that does not address a significant risk, but only after confirming that the control has not changed, through inquiry combined with observation or inspection. Inquiry alone is not sufficient, however many people are asked, and a written representation is not evidence about how a control works. If the inquiry and inspection showed that the review had changed, Honeycomb would have to test it in Year 2.
 
 </MultipleChoice>
 
@@ -1129,7 +1127,7 @@ Honeycomb & Hollow LLP tests Grizzly Inc.'s controls over cash disbursements, fi
 - They must be expanded, because inherent risk is moderate
   > Moderate inherent risk combined with low control risk gives a risk of material misstatement below inherent risk, which calls for less substantive work than a substantive approach would, not more.
 
-Under SAS 145, the auditor assesses inherent risk and control risk separately. Tests of controls with no deviations support control risk below the maximum, here low, so the risk of material misstatement for the occurrence of disbursements is lower than the moderate inherent risk alone would make it. Substantive procedures may then be reduced in nature, timing, or extent, for example by vouching a smaller sample of disbursements. They cannot be eliminated, because substantive procedures are required for each relevant assertion of each significant class of transactions, account balance, and disclosure, whatever the assessed risk.
+Under AICPA auditing standards, the auditor assesses inherent risk and control risk separately. Tests of controls with no deviations support control risk below the maximum, here low, so the risk of material misstatement for the occurrence of disbursements is lower than the moderate inherent risk alone would make it. Substantive procedures may then be reduced in nature, timing, or extent, for example by vouching a smaller sample of disbursements. They cannot be eliminated, because substantive procedures are required for each relevant assertion of each significant class of transactions, account balance, and disclosure, whatever the assessed risk.
 
 </MultipleChoice>
 

@@ -296,7 +296,7 @@ table | Private | Public
 - @dd4 The list over $5,000 | No | __@dd4+1.0* Yes__
 - @dd5 The form | No | __@dd5+0.4 No__
 - @dd6 The empty row | More work | Maybe __@dd6+1.3=yellow* a material weakness__
-small @dd2 Public: the PCAOB's AS 2201
+small @dd2 Public: PCAOB standards
 --- @ev
 # And riskier controls __@ti2 need more proof__
 buckets h=200

@@ -9,13 +9,6 @@ description: "Using internal auditors, direct assistance, specialists, and IT au
 
 Few audits are performed by the engagement team alone. Internal auditors know the business, specialists bring expertise in valuation or actuarial science, IT auditors test systems, and other audit firms may audit a subsidiary in another country ([Group Audits](./group-audits.md) has a chapter of its own). The standards let the auditor use all of this work, but only after evaluating it, and the auditor keeps **sole responsibility** for the opinion in every case except one: making reference to another auditor in a group audit. This chapter covers the internal audit function (including direct assistance), management's and the auditor's specialists, and IT auditors, then closes with the responsibility principle that ties them together.
 
-| Whose Work | AICPA Standard | PCAOB Standard |
-|---|---|---|
-| **Internal audit function** | AU-C 610 | AS 2605 (AS 2201 in an integrated audit) |
-| **Auditor's specialist** | AU-C 620 | AS 1210 (specialist engaged by the firm); AS 1201 (specialist employed by the firm) |
-| **Management's specialist** | AU-C 501 | AS 1105 |
-| **Component auditors and referred-to auditors** | AU-C 600 (as revised by SAS 149) | AS 1201 (supervising other auditors); AS 1206 (dividing responsibility) |
-
 ---
 
 ## Using the Internal Audit Function {/* #using-the-internal-audit-function */}
@@ -29,17 +22,17 @@ Internal auditors are employees or outsourced professionals who provide assuranc
 
 ### Evaluating the Function {/* #evaluating-the-function */}
 
-Under AU-C 610, the external auditor can use the function's work only after evaluating three things:
+Under AICPA auditing standards (GAAS), the external auditor can use the function's work only after evaluating three things:
 
 1. **Objectivity**: whether the function's organizational status and policies support it, for example by reporting to the audit committee and having no operating responsibilities
 2. **Competence**: the internal auditors' education, certifications (such as the CIA), experience, and training
 3. **A systematic and disciplined approach**, including quality control: documented audit programs, supervision, and review
 
-If objectivity is not adequately supported, competence is lacking, or the function does not work in a systematic and disciplined way, the external auditor cannot use its work at all.
+If objectivity is not adequately supported, competence is lacking, or the function does not work in a systematic and disciplined way, the external auditor cannot use its work at all. Under PCAOB standards for issuers, the auditor evaluates two gates, **competence** and **objectivity**, rather than a separate systematic-and-disciplined-approach gate.
 
 ```drawing
 # Three questions before using internal audit's work (AICPA)
-text: Under AU-C 610, the external auditor asks three questions about the internal audit function, in any order. Is it objective? Is it competent? Is its approach systematic and disciplined? If the answer to any of them is no, the auditor cannot use its work. If all three are yes, the auditor can.
+text: Under AICPA auditing standards, the external auditor asks three questions about the internal audit function, in any order. Is it objective? Is it competent? Is its approach systematic and disciplined? If the answer to any of them is no, the auditor cannot use its work. If all three are yes, the auditor can.
 slide: aud/8.9/three/3
 stairs
 - Is it // objective? | No > Cannot use its work
@@ -65,13 +58,13 @@ The internal audit function of Grizzly Inc., a nonissuer, has experienced Certif
 - In low-risk areas only, with more of its own testing
   > Limiting use to low-risk areas is how the auditor responds to weaker, but still adequate, support for objectivity. When objectivity is not adequately supported, the function's work cannot be used at all.
 - In all areas, because the staff are highly competent
-  > Competence does not make up for a lack of objectivity. AU-C 610 requires both, plus a systematic and disciplined approach, before the function's work can be used.
+  > Competence does not make up for a lack of objectivity. AICPA auditing standards require both, plus a systematic and disciplined approach, before the function's work can be used.
 - In all areas, once the audit committee approves
   > The decision to use internal audit's work belongs to the external auditor, and no approval can cure a function whose objectivity is not adequately supported.
 - [o] In no area of the audit
   > Each of the three conditions is a threshold. Because the function's objectivity is not adequately supported, the external auditor cannot use its work.
 
-Under AU-C 610, the external auditor may use the internal audit function's work only if its organizational status and policies adequately support objectivity, its staff are competent, and it applies a systematic and disciplined approach, including quality control. Reporting to an executive who controls the internal auditors' pay, for example, undermines objectivity, and so does performing operating duties such as preparing reconciliations. Because one condition fails, the function's work cannot be used, however competent its staff.
+Under AICPA auditing standards, the external auditor may use the internal audit function's work only if its organizational status and policies adequately support objectivity, its staff are competent, and it applies a systematic and disciplined approach, including quality control. Reporting to an executive who controls the internal auditors' pay, for example, undermines objectivity, and so does performing operating duties such as preparing reconciliations. Because one condition fails, the function's work cannot be used, however competent its staff.
 
 </MultipleChoice>
 
@@ -100,29 +93,30 @@ Even a strong internal audit function cannot take over the external auditor's ju
 
 <Picture name="directs-work" />
 
-When internal auditors provide **direct assistance**, the external auditor directs, supervises, and reviews their work like that of any team member. AU-C 610 adds safeguards:
+When internal auditors provide **direct assistance**, the external auditor directs, supervises, and reviews their work like that of any team member. AICPA auditing standards add safeguards:
 
 - The external auditor evaluates each internal auditor's objectivity and competence, and cannot use an internal auditor who faces significant threats to objectivity or lacks the competence for the work.
-
-- Before the work starts, the auditor obtains a **written acknowledgment** from management or those charged with governance that the internal auditors will be allowed to follow the external auditor's instructions and that the entity will not intervene in the work they do for the external auditor.
+- Before the work starts, the auditor obtains two **written acknowledgments**:
+  - From **management or those charged with governance**, confirming that the internal auditors will be allowed to follow the external auditor's instructions and that the entity will not intervene in the work they do for the external auditor.
+  - From the **internal auditors themselves**, confirming that they will keep specific matters confidential as instructed by the external auditor and will inform the external auditor of any threat to their objectivity.
 - Internal auditors may **not** be used to perform procedures that involve significant judgments, that relate to higher assessed risks where more than limited judgment is required, that relate to work they were involved in and that the internal audit function has reported or will report to management or those charged with governance, or that relate to the external auditor's decisions about using the internal audit function.
 
-PCAOB standards also permit direct assistance. Under AS 2605, the auditor assesses the competence and objectivity of the internal auditors and supervises, reviews, evaluates, and tests their work.
+PCAOB standards also permit direct assistance, with a two-gate evaluation: the auditor evaluates the internal auditors' **competence and objectivity** (with no separate systematic-and-disciplined-approach gate and no required written acknowledgment letters for direct assistance). The external auditor still supervises, reviews, evaluates, and tests their work and makes all significant judgments.
 
 <MultipleChoice id="MCQ-AUD-00585">
 
-Bear Co.'s internal auditors will provide direct assistance to Honeycomb & Hollow LLP in its audit of Bear Co., a nonissuer. Honeycomb has evaluated each internal auditor's objectivity and competence and obtained Bear's required written acknowledgment. Which of the following tasks may Honeycomb assign to them?
+Bear Co.'s internal auditors will provide direct assistance to Honeycomb & Hollow LLP in its audit of Bear Co., a nonissuer. Honeycomb has evaluated each internal auditor's objectivity and competence and obtained the required written acknowledgments. Which of the following tasks may Honeycomb assign to them?
 
 - [o] Vouching a sample of routine disbursements, selected by Honeycomb, to invoices
   > Vouching routine items that Honeycomb selected involves little judgment and no higher-risk area, so it is the kind of work direct assistance is for, under Honeycomb's direction, supervision, and review.
 - Evaluating the reasonableness of the assumptions behind the warranty reserve
-  > Evaluating an estimate's key assumptions involves significant judgment, usually in a higher-risk area, which AU-C 610 keeps away from internal auditors providing direct assistance.
+  > Evaluating an estimate's key assumptions involves significant judgment, usually in a higher-risk area, which AICPA auditing standards keep away from internal auditors providing direct assistance.
 - Testing purchasing controls that internal audit reviewed and reported on this year
   > Internal auditors may not perform procedures on work they were involved in and that internal audit has reported, or will report, to management or those charged with governance.
 - Deciding which of the internal audit function's reports the audit can rely on
-  > Decisions about using the internal audit function's work belong to the external auditor, and AU-C 610 bars internal auditors from performing procedures related to them.
+  > Decisions about using the internal audit function's work belong to the external auditor, and AICPA auditing standards bar internal auditors from performing procedures related to them.
 
-Under AU-C 610, internal auditors providing direct assistance work under the external auditor's direction, supervision, and review. They may not perform procedures that involve significant judgments, that relate to higher assessed risks where more than limited judgment is required, that relate to work they were involved in and that internal audit has reported or will report, or that relate to the external auditor's decisions about using internal audit. Routine procedures on items the external auditor selects are what remains.
+Under AICPA auditing standards, internal auditors providing direct assistance work under the external auditor's direction, supervision, and review. They may not perform procedures that involve significant judgments, that relate to higher assessed risks where more than limited judgment is required, that relate to work they were involved in and that internal audit has reported or will report, or that relate to the external auditor's decisions about using internal audit. Routine procedures on items the external auditor selects are what remains.
 
 </MultipleChoice>
 
@@ -130,7 +124,7 @@ Under AU-C 610, internal auditors providing direct assistance work under the ext
 
 <Picture name="consultant" />
 
-In an integrated audit of an issuer, the auditor reports on internal control over financial reporting as well as on the financial statements, and AS 2201 widens the circle of people whose work it may use. Besides internal auditors, the circle includes other company personnel and third parties working under the direction of management or the audit committee, such as a compliance group that tests controls or a consulting firm the audit committee hires to test them.
+In an integrated audit of an issuer, the auditor reports on internal control over financial reporting as well as on the financial statements, and PCAOB standards widen the circle of people whose work it may use. Besides internal auditors, the circle includes other company personnel and third parties working under the direction of management or the audit committee, such as a compliance group that tests controls or a consulting firm the audit committee hires to test them.
 
 Two qualities decide how much of that work the auditor can use: the **competence** and the **objectivity** of the people who did it. The higher both are, the more the auditor may use. They are separate thresholds, not a trade-off: the auditor does not use the work of people with a low degree of objectivity, however competent they are, or of people with a low level of competence, however objective. People whose core job is testing or compliance, such as internal auditors, normally bring more of both than people who run the controls they are testing. Use also depends on risk. As the risk associated with a control increases, the auditor needs to do more of the work on that control itself.
 
@@ -138,7 +132,7 @@ Two qualities decide how much of that work the auditor can use: the **competence
 
 ```drawing
 # How much of others' testing Kodiak's auditor uses (PCAOB)
-text: Controls at Kodiak, an issuer, in three groups under AS 2201. For routine cash disbursements, the auditor uses the tests of the consulting firm that the audit committee hired. For the warranty reserve, a judgmental estimate, it does most of the testing itself. For the inventory counts, it uses none of the tests, because the supervisor who did them also runs the controls.
+text: Controls at Kodiak, an issuer, in three groups under PCAOB standards. For routine cash disbursements, the auditor uses the tests of the consulting firm that the audit committee hired. For the warranty reserve, a judgmental estimate, it does most of the testing itself. For the inventory counts, it uses none of the tests, because the supervisor who did them also runs the controls.
 slide: aud/8.9/much
 buckets
 - Uses others' tests
@@ -157,15 +151,15 @@ buckets
 In an integrated audit of Grizzly Industries, an issuer, payroll processing is routine, while revenue estimates are complex and require significant judgment. Which of the following work by Grizzly's personnel can Honeycomb & Hollow LLP use most extensively to reduce its own testing?
 
 - Tests of disbursement controls by the payables supervisor who operates them
-  > The supervisor is testing controls he runs himself, so his objectivity is low. AS 2201 bars using the work of people with a low degree of objectivity, however competent they are.
+  > The supervisor is testing controls he runs himself, so his objectivity is low. PCAOB standards bar using the work of people with a low degree of objectivity, however competent they are.
 - [o] Tests of payroll controls by a compliance team that reports to the audit committee
-  > A team whose core job is testing, reporting to the audit committee, normally has the competence and objectivity AS 2201 looks for, and routine payroll controls carry lower risk, so Honeycomb can use this work the most.
+  > A team whose core job is testing, reporting to the audit committee, normally has the competence and objectivity PCAOB standards look for, and routine payroll controls carry lower risk, so Honeycomb can use this work the most.
 - Tests of sales order controls by a newly hired staff accountant with no testing training
   > A low level of competence rules out using the work, however objective the person is. An untrained staff accountant's tests cannot be used.
 - Tests of the controls over revenue estimates by Grizzly's internal audit function
   > Internal auditors may be competent and objective, but controls over complex, judgmental estimates carry higher risk, so Honeycomb must do more of that testing itself.
 
-AS 2201 lets the auditor in an integrated audit use the work of internal auditors, other company personnel, and third parties working under the direction of management or the audit committee. The auditor assesses their competence and objectivity: the higher both are, the more of their work it can use, and it does not use the work of people with low objectivity (a supervisor testing his own controls) or low competence (an untrained staff accountant), whatever their other qualities. Use also falls as risk rises, so Honeycomb does more of the work on the complex revenue estimates itself. A compliance team that reports to the audit committee and tests routine payroll controls is the work Honeycomb can use the most.
+PCAOB standards let the auditor in an integrated audit use the work of internal auditors, other company personnel, and third parties working under the direction of management or the audit committee. The auditor assesses their competence and objectivity: the higher both are, the more of their work it can use, and it does not use the work of people with low objectivity (a supervisor testing his own controls) or low competence (an untrained staff accountant), whatever their other qualities. Use also falls as risk rises, so Honeycomb does more of the work on the complex revenue estimates itself. A compliance team that reports to the audit committee and tests routine payroll controls is the work Honeycomb can use the most.
 
 </MultipleChoice>
 
@@ -195,7 +189,7 @@ An oil company's report shows management's specialists at work. ExxonMobil's own
 
 <Picture name="report" />
 
-Under the AICPA's standards, the auditor does **not** refer to an auditor's specialist in a report containing an **unmodified** opinion, with one exception (a key audit matter), because readers might take the reference as a qualification or as a division of responsibility. A **modified** report may refer to one when that helps explain the modification, and it must then say that the reference does not reduce the auditor's responsibility. [When the Report May Mention a Specialist](#when-the-report-may-mention-a-specialist) explains the exception and sets these rules beside the PCAOB's.
+Under AICPA auditing standards, the auditor does **not** refer to an auditor's specialist in a report containing an **unmodified** opinion unless doing so is required by law or regulation (or appears in describing a key audit matter), because readers might take the reference as a qualification or as a division of responsibility. A **modified** report may refer to an external specialist when that helps explain the modification, and any reference must make clear that it does not reduce the auditor's responsibility. [When the Report May Mention a Specialist](#when-the-report-may-mention-a-specialist) explains these exceptions and sets these rules beside the PCAOB's.
 
 <MultipleChoice id="MCQ-AUD-00587">
 
@@ -204,19 +198,19 @@ Polar Inc., a nonissuer, engages an independent actuarial firm to measure its pe
 - Agree with the actuary on the nature, scope, and objectives of the work
   > Agreeing on the work to be performed is required for an auditor's specialist, whom the auditor engages. Polar's actuary works for management, so the auditor does not set its scope.
 - [o] Evaluate the actuary's competence, capabilities, and objectivity
-  > For a management's specialist, AU-C 501 requires the auditor to evaluate the specialist's competence, capabilities, and objectivity, understand the work, and evaluate whether it is appropriate evidence for the assertion.
+  > For a management's specialist, AICPA auditing standards require the auditor to evaluate the specialist's competence, capabilities, and objectivity, understand the work, and evaluate whether it is appropriate evidence for the assertion.
 - Refer to the actuary's work in the auditor's report
   > The auditor generally does not refer to a specialist in an unmodified report, because readers might take it as a qualification or a division of responsibility.
 - Direct, supervise, and review the actuary as a member of the team
   > Direction, supervision, and review apply to engagement team members, such as the firm's IT auditors. A management's specialist works for the entity, not the auditor.
 
-The actuary is a management's specialist: an expert in a field other than accounting or auditing whose work the entity uses to prepare its statements. AU-C 501 requires the auditor to evaluate the specialist's competence, capabilities, and objectivity, obtain an understanding of the work, and evaluate whether it is appropriate evidence for the relevant assertion. Agreeing on the scope of work belongs to an auditor's specialist under AU-C 620. If the auditor needs actuarial expertise to evaluate the obligation, it may also engage an auditor's specialist, and either way it generally does not mention the specialist in an unmodified report.
+The actuary is a management's specialist: an expert in a field other than accounting or auditing whose work the entity uses to prepare its statements. AICPA auditing standards require the auditor to evaluate the specialist's competence, capabilities, and objectivity, obtain an understanding of the work, and evaluate whether it is appropriate evidence for the relevant assertion. Agreeing on the scope of work belongs to an auditor's specialist. If the auditor needs actuarial expertise to evaluate the obligation, it may also engage an auditor's specialist, and either way it generally does not mention the specialist in an unmodified report.
 
 </MultipleChoice>
 
 ### Working With an Auditor's Specialist {/* #working-with-an-auditors-specialist */}
 
-Using an auditor's specialist takes more than checking credentials. Under AU-C 620, the auditor first decides how much work to do on the specialist's work, considering the nature of the matter, its risks of material misstatement, the significance of the specialist's work to the audit, the auditor's experience with the specialist's earlier work, and whether the specialist is subject to the firm's quality management policies (a specialist employed by the firm usually is).
+Using an auditor's specialist takes more than checking credentials. Under AICPA auditing standards, the auditor first decides how much work to do on the specialist's work, considering the nature of the matter, its risks of material misstatement, the significance of the specialist's work to the audit, the auditor's experience with the specialist's earlier work, and whether the specialist is subject to the firm's quality management policies (a specialist employed by the firm usually is).
 
 <Picture name="hotel-appraiser" />
 
@@ -233,7 +227,7 @@ When the work arrives, the auditor evaluates whether it is adequate for the audi
 
 ```drawing
 # When the appraiser's work falls short
-text: Two questions about a specialist's work that is not adequate, under AU-C 620, in either order. If further work by the specialist can fix it, the auditor agrees on that work, as Honeycomb does with the appraiser. If not, but the auditor's own additional procedures can settle the matter, the auditor performs them. If neither does, the auditor faces a scope limitation, which may call for a modified opinion.
+text: Two questions about a specialist's work that is not adequate, under AICPA auditing standards, in either order. If further work by the specialist can fix it, the auditor agrees on that work, as Honeycomb does with the appraiser. If not, but the auditor's own additional procedures can settle the matter, the auditor performs them. If neither does, the auditor faces a scope limitation, which may call for a modified opinion.
 slide: aud/8.9/check/6
 flow
 - Can further work by // the appraiser fix it? | Yes > Agree on further work ;; What Honeycomb does
@@ -248,13 +242,13 @@ Honeycomb & Hollow LLP engages Den & Ridge Engineering, an outside firm, as an a
 - Den & Ridge's acceptance of part of the responsibility for the opinion
   > Using a specialist never divides responsibility. Honeycomb keeps sole responsibility for the opinion, so no agreement can share it.
 - Den & Ridge's consent to be named in Honeycomb's audit report
-  > AU-C 620 does not require this. A report with an unmodified opinion generally does not refer to a specialist, so consent matters only if Honeycomb may need to mention Den & Ridge to explain a modified opinion.
+  > AICPA auditing standards do not require this. A report with an unmodified opinion generally does not refer to a specialist, so consent matters only if Honeycomb may need to mention Den & Ridge to explain a modified opinion.
 - [o] The form of the report Den & Ridge will provide to Honeycomb
-  > AU-C 620 requires agreement on the nature, timing, and extent of communication between the auditor and its specialist, including the form of any report the specialist will provide.
+  > AICPA auditing standards require agreement on the nature, timing, and extent of communication between the auditor and its specialist, including the form of any report the specialist will provide.
 - Panda management's approval of Den & Ridge's scope of work
   > Den & Ridge is Honeycomb's specialist, so Honeycomb, not Panda's management, sets the nature, scope, and objectives of the work and agrees them with the specialist.
 
-For an auditor's specialist, AU-C 620 requires the auditor to agree, in writing when appropriate, on the nature, scope, and objectives of the specialist's work; the respective roles and responsibilities of the auditor and the specialist; the nature, timing, and extent of communication between them, including the form of any report; and, for an outside specialist such as Den & Ridge, the need to keep the client's information confidential. Honeycomb keeps sole responsibility for the opinion and generally does not name its specialist in an unmodified report.
+For an auditor's specialist, AICPA auditing standards require the auditor to agree, in writing when appropriate, on the nature, scope, and objectives of the specialist's work; the respective roles and responsibilities of the auditor and the specialist; the nature, timing, and extent of communication between them, including the form of any report; and, for an outside specialist such as Den & Ridge, the need to keep the client's information confidential. Honeycomb keeps sole responsibility for the opinion and generally does not name its specialist in an unmodified report.
 
 </MultipleChoice>
 
@@ -263,7 +257,7 @@ For an auditor's specialist, AU-C 620 requires the auditor to agree, in writing 
 Honeycomb & Hollow LLP engages a competent and objective valuation firm to estimate the fair value of properties held by Grizzly Inc., a nonissuer. The firm's estimate for one property rests on rental income from a lease that was terminated before year-end. What should Honeycomb do next?
 
 - [o] Agree with the firm on further work, or perform additional procedures itself
-  > The specialist's work is not adequate as it stands, because it rests on source data inconsistent with other evidence. AU-C 620 then has the auditor agree with the specialist on further work or perform additional procedures.
+  > The specialist's work is not adequate as it stands, because it rests on source data inconsistent with other evidence. AICPA auditing standards then have the auditor agree with the specialist on further work or perform additional procedures.
 - Accept the estimate, because the firm's competence and objectivity are satisfactory
   > A capable, objective specialist can still use flawed data. The auditor evaluates the adequacy of the work itself, including the relevance, completeness, and accuracy of significant source data.
 - Refer to the valuation firm in its report to share responsibility for the estimate
@@ -271,13 +265,13 @@ Honeycomb & Hollow LLP engages a competent and objective valuation firm to estim
 - Express a qualified opinion, because the specialist's estimate is not reliable
   > A modified opinion comes only if the matter cannot be resolved through further work or additional procedures and the auditor lacks sufficient appropriate evidence. Honeycomb has not tried those yet.
 
-AU-C 620 requires the auditor to evaluate the adequacy of its specialist's work, including the relevance and reasonableness of the findings and their consistency with other evidence, the significant assumptions and methods, and the relevance, completeness, and accuracy of significant source data. Rental income from a lease that ended before year-end is source data inconsistent with the lease documents, so the work is not adequate as it stands. Honeycomb agrees with the firm on further work, such as revaluing the property without that lease, or performs additional procedures itself. Only if the matter still cannot be resolved would the resulting scope limitation lead to a modified opinion, and even then a reference to the specialist would not reduce Honeycomb's responsibility.
+AICPA auditing standards require the auditor to evaluate the adequacy of its specialist's work, including the relevance and reasonableness of the findings and their consistency with other evidence, the significant assumptions and methods, and the relevance, completeness, and accuracy of significant source data. Rental income from a lease that ended before year-end is source data inconsistent with the lease documents, so the work is not adequate as it stands. Honeycomb agrees with the firm on further work, such as revaluing the property without that lease, or performs additional procedures itself. Only if the matter still cannot be resolved would the resulting scope limitation lead to a modified opinion, and even then a reference to the specialist would not reduce Honeycomb's responsibility.
 
 </MultipleChoice>
 
 ### Evaluating a Management's Specialist {/* #evaluating-a-managements-specialist */}
 
-A management's specialist helps to prepare the very numbers that the auditor is testing, so its report is not evidence until the auditor has looked behind it. Under AU-C 501, the auditor of a nonissuer does three things, to the extent necessary given how much the specialist's work matters to the audit: evaluate the specialist's competence, capabilities, and objectivity; obtain an understanding of the work; and evaluate whether the work is appropriate evidence for the relevant assertion.
+A management's specialist helps to prepare the very numbers that the auditor is testing, so its report is not evidence until the auditor has looked behind it. Under AICPA auditing standards, the auditor of a nonissuer does three things, to the extent necessary given how much the specialist's work matters to the audit: evaluate the specialist's competence, capabilities, and objectivity; obtain an understanding of the work; and evaluate whether the work is appropriate evidence for the relevant assertion.
 
 <Picture name="dentist-car" />
 
@@ -312,7 +306,7 @@ Grizzly Inc., a nonissuer, uses an actuary on its own staff, who holds a profess
 - As settled once Grizzly confirms it in a written representation
   > Evaluating the specialist's objectivity is the auditor's job. The client's own word about its employee does not settle it.
 
-The actuary is a management's specialist, so AU-C 501 has the auditor evaluate the actuary's competence, capabilities, and objectivity, obtain an understanding of the work, and evaluate whether it is appropriate evidence. Objectivity turns largely on who pays the specialist. For one whom the entity employs, the threat is always there, and the employee cannot ordinarily be regarded as more objective than its other employees. The auditor can still use the work, after it has evaluated the source data, the assumptions, the methods, and the findings closely enough for the risk.
+The actuary is a management's specialist, so AICPA auditing standards require the auditor to evaluate the actuary's competence, capabilities, and objectivity, obtain an understanding of the work, and evaluate whether it is appropriate evidence. Objectivity turns largely on who pays the specialist. For one whom the entity employs, the threat is always there, and the employee cannot ordinarily be regarded as more objective than its other employees. The auditor can still use the work, after it has evaluated the source data, the assumptions, the methods, and the findings closely enough for the risk.
 
 </MultipleChoice>
 
@@ -403,42 +397,26 @@ The area is source data, and the building's plans show that the appraiser's figu
 
 ### Employed or Engaged: Which Rules Apply {/* #employed-or-engaged-which-rules-apply */}
 
-An auditor's specialist can come from inside or outside the firm. For a nonissuer, AU-C 620 covers both, with a few differences:
+An auditor's specialist can come from inside or outside the firm. Under AICPA auditing standards, the same general framework covers both, with a few practical differences:
 
-| AU-C 620 | Internal Specialist | External Specialist |
+| Feature | Internal Specialist | External Specialist |
 |---|---|---|
 | **Who it is** | A partner or staff member of the firm or its network, even a temporary one | A person or firm from outside |
 | **The firm's quality management policies** | Apply, so the auditor may be able to rely on them for matters such as training and independence | Do not apply. It is not a member of the engagement team |
 | **Objectivity** | Subject to the auditor's own ethical requirements, including independence | The auditor **must ask** about interests and relationships with the client |
 | **Agreement on the work** | Required; it may be in a planning memorandum or the firm's policies | Required; generally an engagement letter |
 
-For an issuer, the PCAOB puts each kind of specialist in a different standard:
+<Picture name="specialists-three-roles" />
 
-| PCAOB | Standard | How the Auditor Treats the Work |
+Across both AICPA and PCAOB audits, the key practical distinction is **which of three roles** the specialist holds, because role drives how the auditor evaluates and supervises the work. A **management's specialist** (whether employed by the client or hired from outside) produces information management uses to prepare the financial statements, so the auditor treats that output as audit evidence to test, digging deeper when the company could strongly influence the specialist's judgment. An **auditor's employed (internal) specialist** is a partner or staff member on the engagement team whom the auditor supervises under the firm's quality management and independence policies. An **auditor's engaged (external) specialist** works outside the firm, so the auditor must evaluate knowledge, skill, ability, and objectivity (including inquiring about client relationships), document the agreed scope of work, and review the specialist's report.
+
+| Specialist Role | Who Hires or Employs Them | How the Auditor Works With Them (AICPA and PCAOB) |
 |---|---|---|
-| **The company's specialist**, employed or engaged | AS 1105, Appendix A | As evidence to be tested: the company's data, the significant assumptions, and the methods. More testing is needed when the company could significantly affect the specialist's judgments |
-| **Auditor-employed specialist** | AS 1201, Appendix C | As a member of the engagement team, who is supervised |
-| **Auditor-engaged specialist** | AS 1210 | Assesses knowledge, skill, ability, and objectivity; agrees on the work and documents it; reviews the report. If a relationship with the company affects objectivity, performs additional procedures or engages someone else |
+| **Management's specialist** (employed or engaged by the entity) | The client | Treat the work as audit evidence to test: evaluate competence, capabilities, and objectivity; test source data, significant assumptions, methods, and findings. Perform more testing when management can significantly influence the specialist's judgments |
+| **Auditor's employed (internal) specialist** | The audit firm or its network | Treat as a member of the engagement team, subject to the firm's quality management and independence rules; direct, supervise, and review the work |
+| **Auditor's engaged (external) specialist** | Engaged from outside by the audit firm | Not a team member under the firm's independence policies; assess competence, capabilities, and objectivity (explicitly asking about relationships with the client), agree on and document the scope of work, and evaluate the report. Under PCAOB standards, if a relationship affects objectivity, perform additional procedures or engage another specialist |
 
-```drawing
-# Whose specialist is it? (PCAOB)
-text: A tree. A specialist who works for the company, as an employee or an outside firm, falls under AS 1105, and the auditor tests the work as evidence. A specialist who works for the auditor falls under AS 1201 if employed by the firm, and is supervised as a member of the team, or under AS 1210 if engaged from outside, and the auditor assesses the specialist's objectivity.
-slide: aud/8.10/public/2
-tree
-- Whose specialist?
-  - The company's
-    - AS 1105 ;; Test the work
-  - The auditor's
-    - Employed: AS 1201 ;; On the team
-    - Engaged: AS 1210 ;; Not on the team
-[phone]
-table Whose specialist? | PCAOB
-- The company's | AS 1105
-- The auditor's, employed | AS 1201
-- The auditor's, engaged | AS 1210
-```
-
-The PCAOB treats income taxes and information technology as parts of accounting and auditing, so experts in those two are ordinary members of the team, not specialists. Under the AICPA's standard, it depends on the expertise. Someone who interprets complex tax law is a specialist, and someone who knows how to account for deferred taxes is not.
+The PCAOB treats income taxes and information technology as parts of accounting and auditing, so experts in those two are ordinary members of the team, not specialists. Under AICPA auditing standards, it depends on the expertise. Someone who interprets complex tax law is a specialist, and someone who knows how to account for deferred taxes is not.
 
 <RealExample logos="hca-healthcare" title="Two sets of actuaries for one number">
 
@@ -453,7 +431,7 @@ HCA Healthcare runs hospitals, and it records a liability for malpractice claims
 In its audit of Bear Co., a nonissuer, Honeycomb & Hollow LLP uses two valuation specialists: one on its own staff and one from an outside firm. Which of the following must Honeycomb do for the outside specialist but not for the one on its staff?
 
 - [o] Ask about the specialist's interests in and relationships with Bear
-  > An outside specialist is not covered by the firm's own independence rules, so AU-C 620 requires the auditor to ask about interests and relationships that may threaten objectivity.
+  > An outside specialist is not covered by the firm's own independence rules, so AICPA auditing standards require the auditor to ask about interests and relationships that may threaten objectivity.
 - Evaluate whether the specialist's work is adequate for the audit
   > This applies to both. The auditor evaluates the findings, assumptions, methods, and source data of any specialist whose work it uses.
 - Agree with the specialist on the nature and scope of the work
@@ -461,7 +439,7 @@ In its audit of Bear Co., a nonissuer, Honeycomb & Hollow LLP uses two valuation
 - Take full responsibility for the opinion that uses the specialist's work
   > This applies to both. Using a specialist never reduces the auditor's responsibility, wherever the specialist works.
 
-AU-C 620 covers specialists from inside and outside the firm. For both, the auditor evaluates competence, capabilities, and objectivity, agrees on the work, evaluates whether it is adequate, and keeps sole responsibility for the opinion. The difference lies in what the auditor already knows. A partner or staff member is subject to the firm's quality management policies and to the ethical requirements for the audit, including independence. An outside specialist is not, so the auditor has to ask about its interests in and relationships with the client.
+AICPA auditing standards cover specialists from inside and outside the firm. For both, the auditor evaluates competence, capabilities, and objectivity, agrees on the work, evaluates whether it is adequate, and keeps sole responsibility for the opinion. The difference lies in what the auditor already knows. A partner or staff member is subject to the firm's quality management policies and to the ethical requirements for the audit, including independence. An outside specialist is not, so the auditor has to ask about its interests in and relationships with the client.
 
 </MultipleChoice>
 
@@ -478,7 +456,7 @@ Honeycomb & Hollow LLP engages an outside appraiser for its audit of Grizzly Ind
 - [o] Perform additional procedures on the work or engage another specialist
   > When a relationship with the company affects the objectivity of a specialist whom the auditor engaged, PCAOB standards call for one or the other.
 
-Under the PCAOB's AS 1210, the auditor assesses the knowledge, skill, ability, and objectivity of a specialist whom it engages. If a relationship with the company affects the specialist's objectivity, the auditor performs additional procedures to evaluate the data, assumptions, and methods, or it engages another specialist. A specialist whom the firm employs falls under AS 1201 instead and is supervised as a member of the engagement team. In both cases, the auditor keeps sole responsibility for the opinion.
+Under PCAOB standards, the auditor assesses the knowledge, skill, ability, and objectivity of a specialist whom it engages. If a relationship with the company affects the specialist's objectivity, the auditor performs additional procedures to evaluate the data, assumptions, and methods, or it engages another specialist. A specialist whom the firm employs is treated differently and is supervised as a member of the engagement team. In both cases, the auditor keeps sole responsibility for the opinion.
 
 </MultipleChoice>
 
@@ -488,18 +466,18 @@ A mention of the auditor's own specialist never divides responsibility, under ei
 
 | The Report | AICPA (Nonissuer) | PCAOB (Issuer) |
 |---|---|---|
-| **Unmodified or unqualified opinion** | No mention, with the exception below | AS 1210 no longer forbids a mention. Its usual place is a **critical audit matter**, whose wording may not seem to reduce the auditor's responsibility |
+| **Unmodified or unqualified opinion** | No mention, unless required by law or regulation or in describing a key audit matter (see below) | PCAOB standards do not forbid a mention. Its usual place is a **critical audit matter**, whose wording may not seem to reduce the auditor's responsibility |
 | **Modified opinion** | An **external** specialist may be mentioned when that helps readers understand the modification. The report says that this does not reduce the auditor's responsibility, and the auditor may need the specialist's permission | No rule forbids it, for example to explain the departure from an unqualified opinion |
 
-The exception for a nonissuer is a report that includes **key audit matters**, which an auditor adds only when engaged to do so. In describing one, the auditor may say that it used a specialist, internal or external. That still does not reduce its responsibility, and AU-C 620 does not treat it as a breach of the general rule.
+For a nonissuer, there are two narrow exceptions to the general bar in an unmodified report: when reference to the auditor's specialist is **required by law or regulation**, or when the auditor is engaged to report **key audit matters** and explains in describing one that it used an internal or external specialist. In either case, the reference does not reduce the auditor's sole responsibility for the opinion (and when required by law or regulation, the report explicitly states that it does not).
 
 ```drawing
 # May the report mention the auditor's specialist? (AICPA)
-text: Two questions under AU-C 620. If the opinion is modified, the report may mention an external specialist to explain why. If the opinion is unmodified but the report includes key audit matters, a key audit matter may mention an internal or external specialist. Otherwise, the report does not mention one.
+text: Two questions under AICPA auditing standards. If the opinion is modified, the report may mention an external specialist to explain why. If the opinion is unmodified, a reference is allowed only if required by law or regulation, or in describing a key audit matter (internal or external). Otherwise, the report does not mention one.
 slide: aud/8.10/report/3
 flow
 - Is the opinion modified? | Yes > An external specialist, // to explain why
-- Does the report include // key audit matters? | Yes > In describing one, // internal or external
+- Required by law or regulation, // or in a key audit matter? | Yes > Allowed, without reducing // auditor responsibility
 - (end) No mention
 ```
 
@@ -510,7 +488,7 @@ flow
 Cub Entertainment, a nonissuer, engaged its auditor to report key audit matters. The value of Cub's film library is one of them, and a valuation specialist on the audit firm's staff helped to test it. The opinion is unmodified. What may the report say about the specialist?
 
 - Nothing, because the opinion is unmodified
-  > That is the general rule for a nonissuer. The description of a key audit matter is the exception to it.
+  > That is the general rule for a nonissuer. The description of a key audit matter is an exception to it.
 - [o] That the auditor used a specialist, in describing the matter
   > In a report that includes key audit matters, the auditor may say in describing one that it used a specialist, internal or external.
 - That the specialist is responsible for the value of the library
@@ -518,7 +496,7 @@ Cub Entertainment, a nonissuer, engaged its auditor to report key audit matters.
 - That it used a specialist, but only if the specialist is from outside the firm
   > The limit to an external specialist belongs to a mention that explains a modified opinion. In a key audit matter, the specialist may be internal or external.
 
-For a nonissuer, a report with an unmodified opinion generally does not mention the auditor's specialist, because readers might take the mention as a qualification or as a division of responsibility. There is one exception. When the auditor has been engaged to report key audit matters, it may say in describing one that it used a specialist, who may be internal or external. The mention tells readers how the matter was addressed. It does not reduce the auditor's responsibility for the opinion.
+For a nonissuer, a report with an unmodified opinion generally does not mention the auditor's specialist unless required by law or regulation or in describing a key audit matter, because readers might take a mention as a qualification or as a division of responsibility. When the auditor has been engaged to report key audit matters, it may say in describing one that it used a specialist, who may be internal or external. The mention tells readers how the matter was addressed. It does not reduce the auditor's responsibility for the opinion.
 
 </MultipleChoice>
 
@@ -527,7 +505,7 @@ For a nonissuer, a report with an unmodified opinion generally does not mention 
 In its unqualified report on Grizzly Industries, an issuer, the auditor describes the valuation of a patent as a critical audit matter. An outside appraiser whom the auditor engaged helped it to test the value. Which of the following statements about the report is correct?
 
 - [o] It may mention the appraiser but may not seem to share responsibility
-  > PCAOB standards no longer forbid a mention, and a critical audit matter is its usual place. The wording may not suggest that the auditor's responsibility is any smaller.
+  > PCAOB standards do not forbid a mention, and a critical audit matter is its usual place. The wording may not suggest that the auditor's responsibility is any smaller.
 - It may not mention the appraiser, because the opinion is unqualified
   > For an issuer, no rule limits a mention to a modified opinion. This applies the AICPA's general rule for a nonissuer.
 - It must name the appraiser and give the size of the part that was tested
@@ -535,7 +513,7 @@ In its unqualified report on Grizzly Industries, an issuer, the auditor describe
 - It may mention the appraiser only if Grizzly's audit committee agrees
   > The auditor decides what its report says about a critical audit matter. The audit committee's agreement is not a condition.
 
-The rules differ by the kind of client. For an issuer, AS 1210 no longer forbids a mention of the auditor's specialist, and the usual place for one is the description of a critical audit matter, where it helps to explain how the auditor addressed the matter. The wording may not seem to reduce the auditor's responsibility for the opinion. For a nonissuer, a report with an unmodified opinion generally does not mention the auditor's specialist, except in a key audit matter.
+The rules differ by the kind of client. For an issuer, PCAOB standards do not forbid a mention of the auditor's specialist, and the usual place for one is the description of a critical audit matter, where it helps to explain how the auditor addressed the matter. The wording may not seem to reduce the auditor's responsibility for the opinion. For a nonissuer, a report with an unmodified opinion generally does not mention the auditor's specialist, unless required by law or regulation or in describing a key audit matter.
 
 </MultipleChoice>
 
@@ -583,7 +561,7 @@ Whatever work the auditor uses, the responsibility for the opinion stays with th
 
 :::danger[Common Exam Trap]
 
-Using a specialist, internal auditor, or component auditor never lets the auditor disclaim responsibility. Under AICPA standards, a report with an **unmodified** opinion does not refer to a specialist, except in a key audit matter. The only report wording that divides responsibility is a reference to another auditor's audit of a component in a group audit.
+Using a specialist, internal auditor, or component auditor never lets the auditor disclaim responsibility. Under AICPA standards, a report with an **unmodified** opinion does not refer to a specialist unless required by law or regulation or in describing a key audit matter. The only report wording that divides responsibility is a reference to another auditor's audit of a component in a group audit.
 
 :::
 
@@ -610,11 +588,11 @@ Whatever work the auditor uses, it keeps sole responsibility for the opinion: it
 
 | Topic | Key Takeaway |
 |---|---|
-| **Internal audit function** | Evaluate objectivity, competence, and a systematic and disciplined approach; the auditor makes all significant judgments |
-| **Direct assistance** | Permitted under AICPA and PCAOB standards; directed, supervised, and reviewed; barred from significant judgments and higher-risk areas needing more than limited judgment |
+| **Internal audit function** | AICPA: evaluate objectivity, competence, and a systematic and disciplined approach; PCAOB: evaluate competence and objectivity; the auditor makes all significant judgments |
+| **Direct assistance** | Permitted under AICPA and PCAOB standards; directed, supervised, and reviewed; AICPA requires written acknowledgments from both management/governance and the internal auditors themselves (PCAOB does not); barred from significant judgments and higher-risk areas needing more than limited judgment |
 | **Specialists** | Evaluate competence, capabilities, and objectivity before using the work |
-| **Management's or the auditor's** | The entity's specialist is evidence to test (AU-C 501; AS 1105). The auditor's own is agreed with, checked, and supervised if on the team (AU-C 620; AS 1201 and AS 1210) |
-| **Mention of an auditor's specialist** | AICPA: not in an unmodified report, except in a key audit matter; an external one may help explain a modified opinion. PCAOB: usually in a critical audit matter. Never to share responsibility |
+| **Three specialist roles** | Management's specialist is evidence to test; an auditor's employed specialist is supervised as a team member; an auditor's engaged specialist requires scope agreement, objectivity inquiry, and work evaluation |
+| **Mention of an auditor's specialist** | AICPA: not in an unmodified report unless required by law or regulation or in a key audit matter; an external specialist may help explain a modified opinion. PCAOB: usually in a critical audit matter. Never reduces auditor responsibility |
 | **IT auditors** | Engagement team members subject to supervision and review |
 | **Making reference** | To a referred-to auditor (AICPA) or another firm (PCAOB); the only way to divide responsibility |
 
@@ -629,13 +607,13 @@ Honeycomb & Hollow LLP plans to use internal auditors of Polar Inc., a nonissuer
 - That Polar will review the internal auditors' work before Honeycomb sees it
   > The external auditor directs, supervises, and reviews work done under direct assistance. A review by Polar first would be the kind of intervention that the acknowledgment rules out.
 - [o] That they may follow Honeycomb's instructions without Polar's intervention
-  > AU-C 610 requires a written acknowledgment from management or those charged with governance that the internal auditors may follow the external auditor's instructions and that the entity will not intervene in that work.
+  > AICPA auditing standards require a written acknowledgment from management or those charged with governance that the internal auditors may follow the external auditor's instructions and that the entity will not intervene in that work.
 - That Polar shares responsibility for the procedures the internal auditors perform
   > Honeycomb keeps sole responsibility for the opinion, including the work done under direct assistance. Nothing Polar signs transfers part of it.
 - That Polar has found the internal auditors to be objective and competent
   > Evaluating the internal auditors' objectivity and competence is the external auditor's job, and Honeycomb has already done it. It cannot rest on the client's word.
 
-Before using internal auditors to provide direct assistance, AU-C 610 requires the external auditor to obtain a written acknowledgment from management or those charged with governance. It says that the internal auditors will be allowed to follow the external auditor's instructions and that the entity will not intervene in the work they do for the external auditor. Honeycomb then directs, supervises, and reviews their work, keeps them away from significant judgments and higher-risk areas, and keeps sole responsibility for the opinion.
+Before using internal auditors to provide direct assistance under AICPA auditing standards, the external auditor obtains two written acknowledgments: one from management or those charged with governance confirming that the internal auditors will be allowed to follow the external auditor's instructions without entity intervention, and a second from the internal auditors themselves confirming that they will keep specific matters confidential as instructed and inform the external auditor of any threat to their objectivity. Honeycomb then directs, supervises, and reviews their work, keeps them away from significant judgments and higher-risk areas, and keeps sole responsibility for the opinion.
 
 </MultipleChoice>
 
@@ -646,13 +624,13 @@ Honeycomb & Hollow LLP is auditing Grizzly Inc., a nonissuer with significant oi
 - A Honeycomb partner who is an expert in revenue recognition for energy contracts
   > Revenue recognition is accounting. A specialist has expertise in a field other than accounting or auditing, so this partner is a member of the engagement team with specialized accounting expertise.
 - A petroleum engineer whom Grizzly hires to estimate its proved reserves
-  > An expert whose work the entity uses to prepare its statements is a management's specialist. The auditor evaluates that work under AU-C 501 but did not engage the engineer.
+  > An expert whose work the entity uses to prepare its statements is a management's specialist. The auditor evaluates that work as audit evidence but did not engage the engineer.
 - [o] A geologist whom Honeycomb engages to evaluate Grizzly's reserve estimates
-  > The geologist has expertise in a field other than accounting or auditing and works for the auditor, helping it obtain evidence, so the geologist is an auditor's specialist under AU-C 620.
+  > The geologist has expertise in a field other than accounting or auditing and works for the auditor, helping it obtain evidence, so the geologist is an auditor's specialist.
 - A Grizzly internal auditor who tests the controls over reserve reporting
-  > Internal auditors are evaluated under AU-C 610 and may provide direct assistance, but auditing is their field, so they are not specialists.
+  > Internal auditors are evaluated under internal audit rules and may provide direct assistance, but auditing is their field, so they are not specialists.
 
-A specialist is an individual or organization with expertise in a field other than accounting or auditing, such as engineering or geology. Who engaged the specialist decides the type: one engaged or employed by the auditor to help it obtain evidence is an auditor's specialist under AU-C 620, and one whose work the entity uses to prepare its statements is a management's specialist under AU-C 501. Accounting experts on the team and internal auditors are not specialists at all.
+A specialist is an individual or organization with expertise in a field other than accounting or auditing, such as engineering or geology. Who engaged the specialist decides the type: one engaged or employed by the auditor to help it obtain evidence is an auditor's specialist, and one whose work the entity uses to prepare its statements is a management's specialist. Accounting experts on the team and internal auditors are not specialists at all.
 
 </MultipleChoice>
 

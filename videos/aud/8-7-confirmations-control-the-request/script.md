@@ -235,8 +235,7 @@ What does silence tell you? It could mean [ti1] two things. [q1] Maybe they chec
 # It depends on __@ti1 whose rules__
 table | AICPA, not public | PCAOB, public
 - @rec Receivables | @re1 __@re1+0.5 Yes__, with three exceptions | @re2 __@re2+0.4 Yes__, or direct access
-- @cas Cash at a bank | @ca2 __@ca2+0.8=yellow Not required yet__ | @ca1 __@ca1+0.4 Yes__, or direct access
-small @ca3 AICPA: required for periods ending on or after December 15, 2028 (SAS 150)
+- @cas Cash at a bank | @ca2 __@ca2+0.8=yellow Not required__ | @ca1 __@ca1+0.4 Yes__, or direct access
 --- @exc
 # AICPA: when you can __@ti2 skip receivables__
 cards h=220
@@ -262,7 +261,7 @@ list plain
 - @x5 A significant risk? // __@x6 Tell the audit committee__
 ```
 
-Do you have to send them? It depends on [ti1] whose rules you follow. [rec] Take receivables. [re1] Under the AICPA's rules, yes, with three exceptions. [re2] Under the PCAOB's, yes, or you use direct access. [cas] Now take cash. [ca1] The PCAOB says the same thing. [ca2] The AICPA doesn't require it yet, though most auditors do it. [ca3] A new standard will, starting in 2028, so the exam doesn't test it yet. [exc] So when can you [ti2] skip the receivables, under the AICPA's rules? [e1] When the total is immaterial. [e2] When it wouldn't work, because these customers never reply. [e3] Or when the risk is low, and your other tests cover it. [e4] You have to write down your reason. [dir] And what is [ti3] direct access? [x1] The auditor goes into the bank's own records, and looks. [x2] It doesn't count if the client looks, and shows you. [x3] What if you [ti4] can't do either one? [x4] For receivables, you do other tests that use evidence from outside. [x5] And if there's a significant risk in the cash or the receivables, and you didn't confirm them or look for yourself, [x6] you tell the audit committee.
+Do you have to send them? It depends on [ti1] whose rules you follow. [rec] Take receivables. [re1] Under the AICPA's rules, yes, with three exceptions. [re2] Under the PCAOB's, yes, or you use direct access. [cas] Now take cash. [ca1] The PCAOB says the same thing. [ca2] The AICPA doesn't require it, though most auditors do it. [exc] So when can you [ti2] skip the receivables, under the AICPA's rules? [e1] When the total is immaterial. [e2] When it wouldn't work, because these customers never reply. [e3] Or when the risk is low, and your other tests cover it. [e4] You have to write down your reason. [dir] And what is [ti3] direct access? [x1] The auditor goes into the bank's own records, and looks. [x2] It doesn't count if the client looks, and shows you. [x3] What if you [ti4] can't do either one? [x4] For receivables, you do other tests that use evidence from outside. [x5] And if there's a significant risk in the cash or the receivables, and you didn't confirm them or look for yourself, [x6] you tell the audit committee.
 
 ## When management says no (refuse)
 

@@ -282,7 +282,7 @@ list numbers
 - @q3 Who can __@q3+0.4 release a blocked bill__?
 --- @ov
 # One clerk can __@ti3=yellow get around it__
-table At Grizzly Inc. | A better way
+table At Moon Bear Bakery | A better way
 - @o1 A clerk releases a blocked bill // by typing in __@o1+1.3=yellow a reason__ | @o3 __@o3+0.3* A supervisor__ releases it
 - @o2 __@o2+0.1=yellow Nobody__ reviews the releases | @o4 __@o4+0.2* Somebody else__ reviews // a list of them
 --- @once
@@ -297,7 +297,7 @@ list ticks
 text @on4 Then __@on4+0.4 one test__ may be enough
 ```
 
-At many companies, a computer does the match, and it blocks a bill that doesn't agree. But how close is [ti1] close enough? [ord20] The order says $20, [bill] and the bill says $22. [t10] If the setting allows 10%, [t10b] $22 goes right through. [t2] At 2%, anything over [t2b] $20.40 gets blocked. [as] So an auditor asks [ti2] three questions. [q1] What's the setting? [q2] Who can change it? [q3] And who can release a bill that was blocked? [ov] That last one matters. Say that at Grizzly Inc., [o1] a clerk can release a blocked bill [ti3] just by typing in a reason, [o2] and nobody reviews it. Then the control isn't designed well, however good the computer is. [o3] A supervisor should release it, [o4] and somebody else should look over the list. [once] And how many times do you test it? [on1] A computer does the match the same way every time. [on2] So if the general IT controls work, [on3] and nobody can get around the match, [on4] [ti4] one test may be enough.
+At many companies, a computer does the match, and it blocks a bill that doesn't agree. But how close is [ti1] close enough? [ord20] The order says $20, [bill] and the bill says $22. [t10] If the setting allows 10%, [t10b] $22 goes right through. [t2] At 2%, anything over [t2b] $20.40 gets blocked. [as] So an auditor asks [ti2] three questions. [q1] What's the setting? [q2] Who can change it? [q3] And who can release a bill that was blocked? [ov] That last one matters. Say that at Moon Bear Bakery, [o1] a clerk can release a blocked bill [ti3] just by typing in a reason, [o2] and nobody reviews it. Then the control isn't designed well, however good the computer is. [o3] A supervisor should release it, [o4] and somebody else should look over the list. [once] And how many times do you test it? [on1] A computer does the match the same way every time. [on2] So if the general IT controls work, [on3] and nobody can get around the match, [on4] [ti4] one test may be enough.
 
 ## What the match leaves out (which)
 

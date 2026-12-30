@@ -60,13 +60,13 @@ table | Gives the service | Uses the service
 --- @rul
 # Whose __@ti3 rules__ do we follow?
 cards h=220
-- @u1 ![cinema] A private company ;; AICPA: __@u1+0.7* AU-C 402__
-- @u2 ![office] A public company ;; PCAOB: __@u2+0.6* AS 2601__
+- @u1 ![cinema] A private company ;; __@u1+0.7* AICPA auditing standards__ // (GAAS)
+- @u2 ![office] A public company ;; __@u2+0.6* PCAOB standards__
 - @u3 ![bank] The client's bank ;; __@u3b=yellow Neither one__ applies
-text @u3c It only clears checks that __@u3c+0.5 the client approves__
+text @u3c How much we rely on a provider depends on the __@u3d* degree of interaction__
 ```
 
-Our client is [ti1] Grizzly Cinemas. In Year 2, it sold $12 million of tickets. [door] It sold $3 million at its own doors. [paw] Another company, Paw Tickets, sold the other [paw2] $9 million online. [thr] That's three out of four. [nm] The exam has [ti2] a name for everybody. [n1] Paw gives the service, so it's the service organization, [n2] and its CPA is the service auditor. [n3] Grizzly uses the service, so it's the user entity, [n4] and we're the user auditor. [rul] And whose [ti3] rules do we follow? [u1] Grizzly is private, so it's the AICPA's AU-C 402. [u2] For a public company, it's AS 2601, from the PCAOB. [u3] And what about our client's bank? If all it does is clear checks, [u3b] neither one applies. [u3c] Grizzly approves each check, and keeps its own records.
+Our client is [ti1] Grizzly Cinemas. In Year 2, it sold $12 million of tickets. [door] It sold $3 million at its own doors. [paw] Another company, Paw Tickets, sold the other [paw2] $9 million online. [thr] That's three out of four. [nm] The exam has [ti2] a name for everybody. [n1] Paw gives the service, so it's the service organization, [n2] and its CPA is the service auditor. [n3] Grizzly uses the service, so it's the user entity, [n4] and we're the user auditor. [rul] And whose [ti3] rules do we follow? [u1] Grizzly is private, so we follow AICPA auditing standards, or GAAS. [u2] For a public company, we follow PCAOB standards. [u3] And what about our client's bank? If all it does is clear checks that Grizzly approves and records itself, [u3b] neither set of service organization rules applies. [u3c] More broadly, how much we depend on a provider's controls turns on the [u3d] degree of interaction between the user entity and the service organization: the less Grizzly can check on its own, the more Paw's controls matter.
 
 ## Three reports, one that we need (kinds)
 
@@ -277,11 +277,13 @@ big @i1 Inclusive
 text @i2 The report __@i2+0.3* covers__ // that company's controls
 [right]
 big @i3 Carve-out
-text @i4 The report __@i4+0.3=yellow* leaves them out__
+text @i4 The report __@i4+0.3=yellow* leaves them out__ // and lists __@i4b* CSOCs__
 text @i5 We may need __@i5+0.4 that company's report__, // or other evidence
+[full]
+small @i4b CSOCs: complementary subservice organization controls
 ```
 
-The report also [ti1] has a list for customers. Paw built its system for theaters that do their part. [h1] A theater compares the statement with its own count. [h1y] Grizzly does. [h2] It approves each price. [h2y] It does. [h3] And when somebody leaves, it removes their login. [h3n] Grizzly doesn't. [cu] The exam calls these complementary user entity controls. [log] So Grizzly has a login that [ti2] still works. [k1] A manager left in March, [k2] and that login can still change a price. [k3] Nobody at Paw did anything wrong. [k4] But at Grizzly, we can't rely on Paw's control without more testing. [sub] And what if Paw [ti3] hires a company, too, such as a data center? [i0] That's a subservice organization, and the report handles it in one of two ways. [i1] Under the inclusive method, [i2] it covers that company's controls. [i3] Under the carve-out method, [i4] it leaves them out. [i5] Then we may need that company's own report, or other evidence.
+The report also [ti1] has a list for customers. Paw built its system for theaters that do their part. [h1] A theater compares the statement with its own count. [h1y] Grizzly does. [h2] It approves each price. [h2y] It does. [h3] And when somebody leaves, it removes their login. [h3n] Grizzly doesn't. [cu] The exam calls these complementary user entity controls. [log] So Grizzly has a login that [ti2] still works. [k1] A manager left in March, [k2] and that login can still change a price. [k3] Nobody at Paw did anything wrong. [k4] But at Grizzly, we can't rely on Paw's control without more testing. [sub] And what if Paw [ti3] hires a company, too, such as a data center? [i0] That's a subservice organization, and the report handles it in one of two ways. [i1] Under the inclusive method, [i2] it covers that company's controls. [i3] Under the carve-out method, [i4] it leaves them out, and lists the [i4b] complementary subservice organization controls that Paw assumes the data center performs. [i5] Then we may need that company's own report, or other evidence.
 
 ## If there's no report (none)
 
