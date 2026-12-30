@@ -20,7 +20,7 @@ list plain
 - @h3 Even when __@h3b the rent goes up__
 - @h4 Even when a year is __@h4b rent-free__
 --- @k0
-# The Knicks' rent __@k1 goes up 3% every year__
+# Knicks and Rangers rent __@k1 goes up 3% every year__
 logo new-york-knicks
 [left 38]
 image stadium-seats 1:1 w=500
@@ -30,7 +30,7 @@ list plain
 - @k3 A lease __@k3b through June 30, 2055__
 - @k1 The rent: 3% more every year
 --- @m0
-# But its cost __@m1 did not move__
+# Combined Knicks and Rangers cost __@m1 did not move__
 logo new-york-knicks
 [left 56]
 columns h=400

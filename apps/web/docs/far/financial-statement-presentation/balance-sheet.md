@@ -691,7 +691,7 @@ Panda Industries sells goods to Polar Co. and also buys services from it. At yea
 
 <RealExample logos="apple" title="What suppliers owe Apple has its own line">
 
-Apple shows both sides. It sells components to some of the manufacturers that build its products, so they owe it money while it owes its suppliers for what they deliver. Its balance sheet at September 27, 2025, reports \$33.2 billion of vendor non-trade receivables in current assets and \$69.9 billion of accounts payable in current liabilities ([Form 10-K for fiscal 2025](https://s2.q4cdn.com/470004039/files/doc_earnings/2025/q4/filing/10K-Q4-2025-as-filed.pdf)). The filing does not say how much of the payables is owed to those same manufacturers, but a reader can see what Apple is to collect and what it has to pay.
+Apple shows both sides. It sells components to some of the manufacturers that build its products, so they owe it money while it owes its suppliers for what they deliver. Its balance sheet at September 26, 2026, reports \$39.9 billion of vendor non-trade receivables in current assets and \$82.3 billion of accounts payable in current liabilities ([Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm)). The filing does not say how much of the payables is owed to those same manufacturers, but a reader can see what Apple is to collect and what it has to pay.
 
 </RealExample>
 
@@ -854,7 +854,7 @@ Cr. Accounts payable[l] 20,000
 
 Each entry adds the same amount to current assets and current liabilities, so working capital does not change. The current ratio does. Because it is above 1.0, adding the same amount to both sides lowers it, from 2.35 to 2.28 (\$410,000 ÷ \$180,000), and then to 2.15 (\$430,000 ÷ \$200,000).
 
-The mistake also happens the other way around. When a company has overpaid a vendor, that vendor's account in the payables ledger has a [debit balance](../liabilities/current-liabilities-and-contingencies.md#goods-in-transit-and-vendor-debit-balances), which is a receivable and is not netted against what the company owes to its other vendors.
+The mistake also happens the other way around. When a company has overpaid a vendor, that vendor's account in the payables ledger has a [debit balance](../liabilities/current-liabilities.md#goods-in-transit-and-vendor-debit-balances), which is a receivable and is not netted against what the company owes to its other vendors.
 
 <MultipleChoice id="MCQ-FAR-01559">
 
@@ -936,7 +936,7 @@ Cr. Investment in own shares[a] 40,000
 
 Total assets and total equity both fall by \$40,000. Nothing goes to income, because a company has no gain or loss on its own shares.
 
-A **reserve** is another equity item that ends up in the wrong place. Suppose that Cub's board had voted to set aside \$25,000 of retained earnings for slow years, and the bookkeeper had listed a "Reserve for slow years" among the liabilities. Cub owes that money to nobody, so it is not a liability. It is an [appropriation](../equity/stockholders-equity.md#appropriations) of retained earnings, which stays in equity. If the bookkeeper had charged the \$25,000 to expense instead, the entry would be reversed, because a [general business risk](../liabilities/contingencies-and-commitments.md#what-the-notes-disclose) is not a loss that has happened.
+A **reserve** is another equity item that ends up in the wrong place. Suppose that Cub's board had voted to set aside \$25,000 of retained earnings for slow years, and the bookkeeper had listed a "Reserve for slow years" among the liabilities. Cub owes that money to nobody, so it is not a liability. It is an [appropriation](../equity/stockholders-equity.md#appropriations) of retained earnings, which stays in equity. If the bookkeeper had charged the \$25,000 to expense instead, the entry would be reversed, because a [general business risk](../liabilities/contingencies.md#what-the-notes-disclose) is not a loss that has happened.
 
 <MultipleChoice id="MCQ-FAR-01561">
 

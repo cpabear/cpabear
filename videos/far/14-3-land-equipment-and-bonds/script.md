@@ -262,14 +262,15 @@ buckets h=210
   - @x2b $99,000 for a $96,000 debt
   - @x2c __@x2d=yellow* A loss__
 --- @intr
-# From then on, the interest __@tn comes out, too__
+# Later years: interest __@tn comes out, too__
 [left 38]
-image coins 1:1 w=440
+image bond-exchange 1:1 w=460
 [right]
 list plain
-- @i1 Grizzly Inc. still has __@i1b interest expense__
-- @i2 Cub Entertainment has __@i2b interest revenue__
-- @i3 No outsider gets that money, // so the group __@i3b* reports neither__
+- @i1 Grizzly Inc. records __@i1b interest expense__
+- @i2 Cub Entertainment's __@i2b interest revenue__ is larger
+- @i3 The gap amortizes the __@i3b* $5,000 gain__
+- @i4 Eliminating both __@i4b* avoids double-counting__ it
 --- @part
 # What if the park buys __@ti3 only 40% of the bonds__?
 stack max=96000 Grizzly Inc.'s bonds, on its books: $96,000
@@ -284,7 +285,7 @@ table The park pays $41,000 | Amount
 - @q3 (total) The group's loss | __@q3b=yellow* ($2,600)__
 ```
 
-Because the debt is gone, the group may have a gain or a loss. [m1] The bonds have a face amount of $100,000, and [m2] a discount of $4,000 left, so they're on the books for [m3] $96,000. [m4] Cub gets them for [m4b] $91,000. [m5] So the group got rid of its debt for [ti1] $5,000 less, and that's [m5b] a gain. [bent] And here's the odd part. Neither company recorded it. Grizzly didn't do anything, and Cub just bought an investment. [ti2] So the worksheet records it. [n1] Debit [n1b] the bonds, and they're gone. [n2] Credit [n2b] the discount, [n3] and [n3b] Cub's investment, [n4] and the difference is the gain. We call it [n4b] constructive, because only the group has it. It goes in the group's income. [way] Could it be [tw] a loss? Sure. [x1] When the group pays less than the debt on its books, [x1b] [x1c] it has [x1d] a gain. [x2] If the price had gone up, and Cub had paid [x2b] $99,000, [x2c] the group would have [x2d] a loss of $3,000. [intr] And from then on, [i1] Grizzly still pays [i1b] interest, [i2] and Cub [i2b] gets it. [i3] That's one more thing that [tn] comes out, [i3b] on both sides. [part] Now, what if Cub buys [ti3] only some of the bonds, say 40% of them? [q1] On Grizzly's books, that's 40% of $96,000, [q1b] or $38,400. [q4] The other 60% is still owed to outsiders, so it [q4b] stays in the group's debt. [pl] So compare the price with [ti4] only that 40%. [q2] The books say $38,400. [q2b] If Cub pays $41,000, [q3] the group has [q3b] a loss of $2,600.
+Because the debt is gone, the group may have a gain or a loss. [m1] The bonds have a face amount of $100,000, and [m2] a discount of $4,000 left, so they're on the books for [m3] $96,000. [m4] Cub gets them for [m4b] $91,000. [m5] So the group got rid of its debt for [ti1] $5,000 less, and that's [m5b] a gain. [bent] And here's the odd part. Neither company recorded it. Grizzly didn't do anything, and Cub just bought an investment. [ti2] So the worksheet records it. [n1] Debit [n1b] the bonds, and they're gone. [n2] Credit [n2b] the discount, [n3] and [n3b] Cub's investment, [n4] and the difference is the gain. We call it [n4b] constructive, because only the group has it. It goes in the group's income. [way] Could it be [tw] a loss? Sure. [x1] When the group pays less than the debt on its books, [x1b] [x1c] it has [x1d] a gain. [x2] If the price had gone up, and Cub had paid [x2b] $99,000, [x2c] the group would have [x2d] a loss of $3,000. [intr] And in later years, [i1] Grizzly still records [i1b] interest expense, [i2] while Cub records [i2b] interest revenue that is larger, because Cub bought the bonds at a deeper discount. [i3] Each year, that difference amortizes part of the [i3b] $5,000 constructive gain. [i4] Eliminating both [tn] removes that piecemeal amortization and [i4b] avoids double-counting the gain the group already recognized in Year 1. [part] Now, what if Cub buys [ti3] only some of the bonds, say 40% of them? [q1] On Grizzly's books, that's 40% of $96,000, [q1b] or $38,400. [q4] The other 60% is still owed to outsiders, so it [q4b] stays in the group's debt. [pl] So compare the price with [ti4] only that 40%. [q2] The books say $38,400. [q2b] If Cub pays $41,000, [q3] the group has [q3b] a loss of $2,600.
 
 ## The whole thing on one screen (recap)
 

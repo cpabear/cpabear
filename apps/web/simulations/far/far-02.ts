@@ -133,7 +133,7 @@ export const simulations: TbsQuestion[] = [
     title: "NFP statement of activities: contributions, investment return, and releases by net asset class",
     blueprint: "I-B-2",
     skill: "Application",
-    reference: "/textbook/far/specialized-reporting/not-for-profit-accounting",
+    reference: "/textbook/far/specialized-reporting/not-for-profit-financial-statements",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -329,7 +329,7 @@ export const simulations: TbsQuestion[] = [
     title: "NFP contributions: promises to give, conditional grants, agency transfers, and contributed services",
     blueprint: "III-C",
     skill: "Application",
-    reference: "/textbook/far/specialized-reporting/not-for-profit-accounting",
+    reference: "/textbook/far/specialized-reporting/not-for-profit-contributions",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -516,7 +516,7 @@ export const simulations: TbsQuestion[] = [
     title: "NFP expenses by nature and function: joint costs of activities with a fundraising appeal",
     blueprint: "I-B-2",
     skill: "Application",
-    reference: "/textbook/far/specialized-reporting/not-for-profit-accounting",
+    reference: "/textbook/far/specialized-reporting/not-for-profit-financial-statements",
     directions: SCROLL,
     exhibits: [
       exhibit(
@@ -661,7 +661,7 @@ export const simulations: TbsQuestion[] = [
     title: "NFP statement of cash flows and cash in the statement of financial position",
     blueprint: "I-B-3",
     skill: "Application",
-    reference: "/textbook/far/specialized-reporting/not-for-profit-accounting",
+    reference: "/textbook/far/specialized-reporting/not-for-profit-financial-statements",
     directions: SCROLL,
     exhibits: [
       exhibit(

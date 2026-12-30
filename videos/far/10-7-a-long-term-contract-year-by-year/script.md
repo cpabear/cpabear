@@ -297,12 +297,12 @@ big @u1 A plant, for a fixed __@u1b $245 million__
 list plain
 - @u2 It left out costs that it __@u2b=yellow knew about__, // or should have
 - @u3 So a losing contract __@u3b=yellow did not show its loss__
-- @u4 Net earnings for 2017 // were overstated by __@u4b* $38 million__
+- @u4 Net earnings for 2018 // were overstated by __@u4b* $43 million__
 - @u5 It settled, __@u5b without admitting or denying__ it
 small SEC order, Fluor Corporation, September 2023
 ```
 
-Everything rests on that estimate. So what if, in Year 2, Grizzly knew about the $10 million, [ti1] and kept quiet? [d1] With [d1b] the old total, [d2] the library looks [d2b] 87.5% done, [d3] and Year 2 shows a profit of [d3b] $2.5 million. [cmp] But the library still costs $10 million. [q1] Year 1 is the same, [q2] Year 2 looks wonderful, [q3] and then Year 3 has [q3b] a loss of $1.5 million. The old estimate [ti2] only moves the bad news. And hiding what you know isn't a change in estimate. It's an error. [flu] [ti3] Fluor Corporation had one. [u1] In 2015, it took a job to build a plant for the U.S. Army, for a fixed [u1b] $245 million. [u2] Later, the SEC found that Fluor had left out costs that it [u2b] knew about, or should have. [u3] So a contract that was losing money [u3b] didn't show its loss. [u4] In 2017 alone, it overstated its net earnings by [u4b] $38 million. [u5] Fluor settled [u5b] without admitting or denying it, and it restated its results.
+Everything rests on that estimate. So what if, in Year 2, Grizzly knew about the $10 million, [ti1] and kept quiet? [d1] With [d1b] the old total, [d2] the library looks [d2b] 87.5% done, [d3] and Year 2 shows a profit of [d3b] $2.5 million. [cmp] But the library still costs $10 million. [q1] Year 1 is the same, [q2] Year 2 looks wonderful, [q3] and then Year 3 has [q3b] a loss of $1.5 million. The old estimate [ti2] only moves the bad news. And hiding what you know isn't a change in estimate. It's an error. [flu] [ti3] Fluor Corporation had one. [u1] In 2015, it took a job to build a plant for the U.S. Army, for a fixed [u1b] $245 million. [u2] Later, the SEC found that Fluor had left out costs that it [u2b] knew about, or should have. [u3] So a contract that was losing money [u3b] didn't show its loss. [u4] In 2018 alone, it overstated its net earnings by [u4b] $43 million. [u5] Fluor settled [u5b] without admitting or denying it, and it restated its results.
 
 ## A wall in the wrong place (waste)
 

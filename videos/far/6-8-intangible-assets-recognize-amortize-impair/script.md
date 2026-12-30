@@ -67,10 +67,10 @@ buckets h=210
   - @win2 The legal costs __@win3* go into the patent__
 - @lose ![torn-contract] Bear Co. loses
   - @lose2 The legal costs are __@lose3 an expense__
-  - @lose4 And __@lose5=yellow* the patent is written off__
+  - @lose4 Write off the patent only if // __@lose5=yellow* invalidated or impaired__
 ```
 
-[be] Bear Co. and Cub Co. both make umbrellas. [cu] Each one gets a patent on an umbrella that the wind can't break, and each one [ti1] spends $160,000. Bear [be2] buys its patent from an inventor. Cub [cu2] invents its own. [books] [r1] Bear pays the inventor [r1b] $150,000. That's a real price, so nobody has to guess. [r2] Cub's $150,000 goes to salaries and materials in its lab. That's research and development, so it's [r2b] an expense right away. [r3] Then both of them pay legal fees to register the patent. That's an asset, even for Cub, because [r3b] the $10,000 bought a legal right. [tot] So Bear shows [t1] $160,000, and Cub shows [t2] $10,000. [ti2] The spending was the same, and the asset isn't. [why] Why is the lab work [ti3] an expense? [w1] Because its cost is mixed up with [w2] the cost of running the business. Which part of a salary became the patent? Nobody can say. [w3] So [w3b] buy it, and it's an asset. [w4] [w4b] Build it, and it's an expense, [w5] except for [w5b] the direct cost of the legal right. [sue] Now say that somebody copies the umbrella, and Bear [ti4] goes to court. [win] If it wins, [win2] the legal costs [win3] go into the patent. [lose] If it loses, [lose2] they're [lose3] an expense, [lose4] and [lose5] the patent gets written off, too.
+[be] Bear Co. and Cub Co. both make umbrellas. [cu] Each gets a patent on a windproof umbrella and [ti1] spends $160,000. Bear [be2] buys its patent from an inventor; Cub [cu2] invents its own. [books] [r1] Bear pays the inventor [r1b] $150,000, a real price nobody has to guess. [r2] Cub's $150,000 goes to lab salaries and materials. That's research and development, [r2b] an expense right away. [r3] Both pay legal fees to register the patent. That's an asset, even for Cub, because [r3b] $10,000 bought a legal right. [tot] Bear shows [t1] $160,000, and Cub shows [t2] $10,000. [ti2] Same spending, different asset. [why] Why is lab work [ti3] an expense? [w1] Its cost is mixed with [w2] running the business. [w3] So [w3b] buy it, asset. [w4] [w4b] Build it, expense, [w5] except [w5b] the direct cost of the legal right. [sue] Now say Bear [ti4] goes to court over the patent. [win] If it wins a defense, [win2] legal costs [win3] go into the patent. [lose] If it loses, [lose2] fees are [lose3] an expense, [lose4] and the patent is written off only if [lose5] invalidated or impaired; merely failing to prove infringement doesn't write off a valid patent.
 
 ## Costs that never become assets (sort)
 
@@ -294,8 +294,9 @@ small Rounded, from Strategy's Form 10-K for 2025
 --- @s4
 # Two changes in value, and two places to go
 table | Amount | Where it went
-- @s4 The jump on January 1, 2025 | $17.9 billion | __@s4b Equity__
+- @s4 January 1, 2025 jump // (net of tax) | ((@s4a $12.7 billion)) | __@s4b Opening retained earnings__
 - @s3 The loss in 2025 | ((@s3b $5.4 billion)) | __@s3c* Net income__
+text @s4t Pre-tax jump: $17.9 billion, less $5.2 billion deferred tax
 small Rounded, from Strategy's Form 10-K for 2025
 --- @own
 # A gain, __@ti3 before anything is sold__
@@ -315,7 +316,7 @@ list plain
 - @n3 So it stays at __@n3b* cost, less impairment__
 ```
 
-One kind of intangible has [ti1] rules of its own. [b1] A crypto asset, such as bitcoin, [b2] isn't cash, and there's [b2b] nothing to touch. So it's [b3] an intangible asset. [ru] But if it passes six conditions, it's reported at [ru1] fair value, [ru2] and the changes go to [ru3] net income. [str] Look at Strategy, a company that holds a lot of bitcoin. [s1] On December 31, 2024, its bitcoin was on the books at [s1b] $23.9 billion, under the old rule: cost, less impairment. [s2] [ti2] The next day, at fair value, the same bitcoin was at [s2b] $41.8 billion. [s4] That jump went [s4b] to equity. [s3] But in 2025, when the price fell, a loss of [s3b] $5.4 billion went through [s3c] net income. [own] [o1] Now say that Bear buys 5 bitcoin at $30,000 each, and at year-end, one is worth $35,000. [o1b] That's a gain of $25,000. [o2] Debit [o2b] crypto assets, [o3] and credit [o3b] an unrealized gain, [ti3] before anything is sold. [nft] But [ti4] not every digital asset passes. [n0] Take an {NFT|N F T}, or non-fungible token, such as a digital picture. [n1] One of the six conditions is that any unit can be [n1b] swapped for any other, [n2] and there's [n2b] only one of this. [n3] So it stays at [n3b] cost, less impairment.
+One kind of intangible has [ti1] rules of its own. [b1] A crypto asset, such as bitcoin, [b2] isn't cash, and there's [b2b] nothing to touch. So it's [b3] an intangible asset. [ru] If it passes six conditions, it's measured at [ru1] fair value, [ru2] with changes in [ru3] net income. [str] Look at Strategy, which holds a lot of bitcoin. [s1] On December 31, 2024, its bitcoin was at [s1b] $23.9 billion, at cost less impairment. [s2] [ti2] The next day, at fair value, those same coins were [s2b] $41.8 billion. [s4] That [s4t] $17.9 billion pre-tax jump, minus $5.2 billion of deferred tax, added [s4a] $12.7 billion to [s4b] opening retained earnings in equity, not income. [s3] Then in 2025, when the price fell, a [s3b] $5.4 billion loss went through [s3c] net income. [own] [o1] Now say Bear buys 5 bitcoin at $30,000 each, and at year-end each is worth $35,000. [o1b] That's a $25,000 gain. [o2] Debit [o2b] crypto assets, [o3] and credit [o3b] unrealized gain, [ti3] before anything is sold. [nft] But [ti4] not every digital asset passes. [n0] Take an {NFT|N F T}, or non-fungible token, like digital art. [n1] One condition is that any unit can be [n1b] swapped for any other, [n2] and there's [n2b] only one of this. [n3] So it stays at [n3b] cost, less impairment.
 
 ## The whole thing on one screen (recap)
 

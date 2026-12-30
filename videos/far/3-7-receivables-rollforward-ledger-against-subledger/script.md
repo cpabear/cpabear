@@ -254,7 +254,7 @@ There's one more number to fix. Polar had already worked out its allowance, from
 # Does the ledger __@ti1 need an entry__?
 table What you find |
 - @k1 The ledger __@k1b missed a write-off__ | @k1c! __@k1c+0.2* Entry__
-- @k2 The subledger has a payment // under __@k2b the wrong customer__ | @k2c! __@k2c+0.2=yellow* No entry__: move it
+- @k2 A payment posted to // __@k2b the wrong customer__ (totals still match) | @k2c! __@k2c+0.2=yellow* No entry__: move it
 - @k3 One report was run __@k3b in January__ | @k3c! __@k3c+0.2=yellow* No entry__: run it again
 - @k4 Nobody can __@k4b explain it__ | @k4c! __@k4c+0.2=yellow* No entry__: keep looking
 --- @cl
@@ -275,7 +275,7 @@ table A payment |
 eq @c8 $540 ÷ 9 = $60, with __@c8b nothing left over__
 ```
 
-So when you find a difference, does the ledger [ti1] need an entry? Try four. [k1] The ledger [k1b] missed a write-off. [k1c] The ledger is wrong, so yes, it needs an entry. [k2] In the subledger, a payment is under [k2b] the wrong customer. [k2c] The ledger is right, so just move it. [k3] One of the two reports was run [k3b] in January, so it has January's payments in it. [k3c] Nothing is wrong. Run it again, as of December 31. [k4] And what if nobody can [k4b] explain it? [k4c] Then don't make an entry yet. Keep looking. [cl] And [ti2] the size can help. [c1] If the difference is the same as one item, [c1b] it's probably in only one record. [c2] If it's twice an item, [c2b] somebody may have added it, when it should be subtracted. [c3] And if it divides evenly by 9, [c3b] look for two digits that were switched. [c4] Here's how [c4b] that works. [c5] Say that a shop paid [c5b] $2,930, [c6] and somebody typed [c6b] $2,390. [c7] That's off by [c7b] $540. [c8] Divide it by 9, and you get 60, [c8b] with nothing left over.
+So when you find an error or a difference, does the ledger [ti1] need an entry? Try four. [k1] The ledger [k1b] missed a write-off. [k1c] The ledger is wrong, so yes, it needs an entry. [k2] In the subledger, a payment is posted to [k2b] the wrong customer. Notice that the subledger total still matches the control account, so you catch that through customer statements or the aging, not a total mismatch. [k2c] The ledger is right, so there's no entry; just move it in the subledger. [k3] One of the two reports was run [k3b] in January, so it has January's payments in it. [k3c] Nothing is wrong. Run it again, as of December 31. [k4] And what if nobody can [k4b] explain it? [k4c] Then don't make an entry yet. Keep looking. [cl] And [ti2] the size can help. [c1] If the difference is the same as one item, [c1b] it's probably in only one record. [c2] If it's twice an item, [c2b] somebody may have added it, when it should be subtracted. [c3] And if it divides evenly by 9, [c3b] look for two digits that were switched. [c4] Here's how [c4b] that works. [c5] Say that a shop paid [c5b] $2,930, [c6] and somebody typed [c6b] $2,390. [c7] That's off by [c7b] $540. [c8] Divide it by 9, and you get 60, [c8b] with nothing left over.
 
 ## Going down without a collection (reduce)
 

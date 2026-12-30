@@ -272,7 +272,7 @@ const adjustingEntries: TbsQuestion = {
   title: "Income statement: year-end adjusting entries and the corrected multiple-step statement",
   blueprint: "I-A-2",
   skill: "Analysis",
-  reference: "/textbook/far/accounting-basics/adjusting-journal-entries",
+  reference: "/textbook/far/foundations/adjusting-journal-entries",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -829,7 +829,7 @@ const fixedAssetRegister: TbsQuestion = {
   title: "Property, plant and equipment: reconciling the fixed asset register to the general ledger",
   blueprint: "II-D",
   skill: "Analysis",
-  reference: "/textbook/far/accounting-basics/reconciling-inventory-ppe-and-payables",
+  reference: "/textbook/far/reconciliations/reconciling-inventory-ppe-and-payables",
   directions: SCROLL,
   exhibits: [
     exhibit(

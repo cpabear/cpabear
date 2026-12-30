@@ -98,7 +98,7 @@ image notes 1:1 w=420
 # Note 1 gives __@ti2 methods, not amounts__
 buckets
 - @q1 In Note 1
-  - @q1a Inventory: __@q1a+0.4 FIFO__
+  - @q1a Inventory: __@q1a+0.4 first-in, first-out (FIFO)__
   - @q1b Depreciation: __@q1b+0.6 straight-line__
   - @q1c What counts as // __@q1c+0.4 a cash equivalent__
 - @q2 In a later note
@@ -107,7 +107,7 @@ buckets
 text @q3 It matters most where __@q3b* GAAP gives a choice__
 ```
 
-The notes usually come [ti1] in the same order. [o1] First, [o1b] the accounting policies. [o2] Then [o2b] the accounts, in about the same order as the statements. [o3] Then commitments and [o3b] contingencies, [o4] [o4b] related parties, [o5] and [o5b] subsequent events, which are things that happened after the balance sheet date. [pol] Note 1 is the policies, and it gives [ti2] methods, not amounts. [q1] For Bruin, it says that [q1a] inventory is on FIFO, [q1b] depreciation is straight-line, [q1c] and which investments count as cash equivalents. [q3] It matters most where [q3b] GAAP gives a company a choice, because then you can't guess the method. [q2] The amounts belong in later notes, [q2a] like $180,000 of finished goods, [q2b] or $400,000 of machines.
+The notes usually come [ti1] in the same order. [o1] First, [o1b] the accounting policies. [o2] Then [o2b] the accounts, in about the same order as the statements. [o3] Then commitments and [o3b] contingencies, [o4] [o4b] related parties, [o5] and [o5b] subsequent events, which are things that happened after the balance sheet date. [pol] Note 1 is the policies, and it gives [ti2] methods, not amounts. [q1] For Bruin, it says that [q1a] inventory is on first-in, first-out, or FIFO, [q1b] depreciation is straight-line, [q1c] and which investments count as cash equivalents. [q3] It matters most where [q3b] GAAP gives a company a choice, because then you can't guess the method. [q2] The amounts belong in later notes, [q2a] like $180,000 of finished goods, [q2b] or $400,000 of machines.
 
 ## Inventory, property, and debt (accts)
 
@@ -174,17 +174,17 @@ bridge h=430 max=2450 $
 small In millions of dollars, from CVS Health's Form 10-K for 2025, Note 12
 --- @rate
 # Public companies also __@ti3 reconcile the rate__
-bridge h=370 max=275 $
+bridge h=340 max=275 $
 - @u1 (start) Tax // at 21% | ((@u1b=black 210))
 - @u2 State // taxes | ((@u2b +40))
 - @u3 Research // credit | ((@u3b -30))
 - @u4 Fines | ((@u4b +15))
 - @u5 (total) Tax // expense | ((@u5b 235))
-text @u6 An item of __@u6b* $10,500__ or more (5% × $210,000) is named on its own
-small In thousands, if Bruin Co. were public and had pretax income of $1,000,000
+text @u6 Shown in __@u6c percentages and dollars__ across eight categories; // items of __@u6b* $10,500__ or more (5% × $210,000) are broken out
+small In thousands, if Bruin Co. were public ($1,000,000 pretax). Non-public companies give qualitative disclosures.
 ```
 
-A new rule has made the income tax note longer. Every company now has to split up [ti1] the income taxes that it paid. [t1] It shows [t1b] federal, state, and foreign, [t2] and any one place that got [t2b] 5 percent or more of the total. [t3] It also splits its pretax income into [t3b] domestic and foreign, [t4] and its tax expense into [t4b] federal, state, and foreign. [cvs] Look at {CVS|C V S} Health's for 2025. [v1] [v1b] $1,583 million federal, [v2] [v2b] 457 state, [v3] and [v3b] 126 foreign. [v4] That adds up to [v4b] $2,166 million, and [ti2] it's the same number that's on its statement of cash flows. [rate] Public companies also have to [ti3] reconcile the rate, in a table. Say that Bruin was public, and earned $1,000,000 before tax. [u1] At 21 percent, its tax would be [u1b] $210,000. [u2] State taxes [u2b] add 40, [u3] a research credit [u3b] takes off 30, [u4] and fines that it can't deduct [u4b] add 15. [u5] So its expense is [u5b] $235,000. [u6] And any item that's at least 5 percent of the $210,000, or [u6b] $10,500, has to be named on its own.
+A new rule has made the income tax note longer. Every company now has to split up [ti1] the income taxes that it paid. [t1] It shows [t1b] federal, state, and foreign, [t2] and any one place that got [t2b] 5 percent or more of the total. [t3] It also splits its pretax income into [t3b] domestic and foreign, [t4] and its tax expense into [t4b] federal, state, and foreign. [cvs] Look at {CVS|C V S} Health's for 2025. [v1] [v1b] $1,583 million federal, [v2] [v2b] 457 state, [v3] and [v3b] 126 foreign. [v4] That adds up to [v4b] $2,166 million, and [ti2] it's the same number that's on its statement of cash flows. [rate] Public companies also have to [ti3] reconcile the rate, in a table. Say that Bruin was public, and earned $1,000,000 before tax. [u1] At 21 percent, its tax would be [u1b] $210,000. [u2] State taxes [u2b] add 40, [u3] a research credit [u3b] takes off 30, [u4] and fines that it can't deduct [u4b] add 15. [u5] So its expense is [u5b] $235,000. [u6] The table reports [u6c] both percentages and dollars across eight standard categories, and any qualifying item that's at least 5 percent of the $210,000, or [u6b] $10,500, has to be broken out on its own. Non-public companies don't print the table; they give qualitative disclosures instead.
 
 ## Related parties (rel)
 

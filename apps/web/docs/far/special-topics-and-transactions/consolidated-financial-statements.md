@@ -90,6 +90,61 @@ The worksheet adds the two companies' balances line by line, 100% of each, and t
 
 </MultipleChoice>
 
+### Worked Example: Four-Column Consolidation Worksheet {/* #worked-example-four-column-consolidation-worksheet */}
+
+To see the worksheet work end to end, suppose Bear Co. acquires 80% of Polar Co. on January 1, Year 1, for \$640,000 when the 20% noncontrolling interest has a fair value of \$160,000 (total fair value \$800,000). Polar's January 1 equity is \$500,000 (common stock \$100,000, additional paid-in capital \$150,000, and retained earnings \$250,000). The \$300,000 fair value excess is allocated to undervalued equipment (\$100,000, 10-year remaining life, \$10,000 annual depreciation), customer relationships (\$50,000, 10-year life, \$5,000 annual amortization), and goodwill (\$150,000).
+
+During Year 1, Polar reports \$100,000 of net income and declares \$20,000 of dividends (\$16,000 to Bear, \$4,000 to the NCI). Under the equity method, Bear records equity in Polar's earnings of \$68,000 (80% × (\$100,000 - \$15,000)), so its year-end Investment in Polar balance is \$692,000 (\$640,000 + \$68,000 - \$16,000). At December 31, Year 1, Bear also holds a \$50,000 trade receivable from Polar.
+
+| Account | Bear Co. (Parent) | Polar Co. (Sub) | Eliminations (Dr / Cr) | Consolidated |
+|---|---:|---:|---|---:|
+| **Income Statement** | | | | |
+| Sales | \$1,200,000 | \$500,000 | | \$1,700,000 |
+| Cost of goods sold | (700,000) | (280,000) | | (980,000) |
+| Operating expenses | (220,000) | (120,000) | Dr. \$15,000 | (355,000) |
+| Equity in Polar's earnings | 68,000 | 0 | Dr. \$68,000 | 0 |
+| **Consolidated net income** | **\$348,000** | **\$100,000** | | **\$365,000** |
+| Less: Net income attributable to NCI | 0 | 0 | Dr. \$17,000 | (17,000) |
+| **Net income attributable to Bear Co.** | **\$348,000** | **\$100,000** | | **\$348,000** |
+| **Statement of Retained Earnings** | | | | |
+| Retained earnings, January 1 | \$600,000 | \$250,000 | Dr. \$250,000 | \$600,000 |
+| Net income | 348,000 | 100,000 | | 348,000 |
+| Dividends declared | (100,000) | (20,000) | Cr. \$20,000 | (100,000) |
+| **Retained earnings, December 31** | **\$848,000** | **\$330,000** | | **\$848,000** |
+| **Balance Sheet** | | | | |
+| Cash | \$200,000 | \$90,000 | | \$290,000 |
+| Accounts receivable | 250,000 | 110,000 | Cr. \$50,000 | 310,000 |
+| Inventory | 300,000 | 180,000 | | 480,000 |
+| Investment in Polar | 692,000 | 0 | Dr. \$16,000 / Cr. \$708,000 | 0 |
+| Equipment, net | 800,000 | 450,000 | Dr. \$100,000 / Cr. \$10,000 | 1,340,000 |
+| Customer relationships, net | 0 | 0 | Dr. \$50,000 / Cr. \$5,000 | 45,000 |
+| Goodwill | 0 | 0 | Dr. \$150,000 | 150,000 |
+| **Total assets** | **\$2,242,000** | **\$830,000** | | **\$2,615,000** |
+| Accounts payable | \$394,000 | \$150,000 | Dr. \$50,000 | \$494,000 |
+| Long-term debt | 500,000 | 100,000 | | 600,000 |
+| Common stock | 200,000 | 100,000 | Dr. \$100,000 | 200,000 |
+| Additional paid-in capital | 300,000 | 150,000 | Dr. \$150,000 | 300,000 |
+| Retained earnings, December 31 | 848,000 | 330,000 | | 848,000 |
+| Noncontrolling interest | 0 | 0 | Dr. \$4,000 / Cr. \$177,000 | 173,000 |
+| **Total liabilities and equity** | **\$2,242,000** | **\$830,000** | | **\$2,615,000** |
+
+The eliminations column posts six balanced entries (total debits = total credits = \$970,000):
+
+1. **Investment and acquisition-date fair values:** Debits Polar's beginning equity (\$100,000 common stock, \$150,000 APIC, \$250,000 beginning retained earnings) and records the fair value step-ups (\$100,000 equipment, \$50,000 customer relationships, \$150,000 goodwill); credits Investment in Polar (\$640,000) and NCI (\$160,000).
+2. **Equity-method earnings:** Debits Equity in Polar's earnings (\$68,000) and credits Investment in Polar (\$68,000), bringing total credits to the investment account to \$708,000.
+3. **Subsidiary dividends:** Debits Investment in Polar (\$16,000) and NCI (\$4,000) and credits Polar's dividends declared (\$20,000). Together with Entries 1 and 2, Investment in Polar nets to \$0.
+4. **Fair value depreciation and amortization:** Debits operating expenses (\$15,000) and credits Equipment, net (\$10,000) and Customer relationships, net (\$5,000).
+5. **NCI share of income:** Debits Net income attributable to NCI (\$17,000, or 20% × \$85,000) and credits NCI (\$17,000), bringing total credits to NCI to \$177,000 and ending NCI to \$173,000.
+6. **Intercompany receivable and payable:** Debits Accounts payable (\$50,000) and credits Accounts receivable (\$50,000).
+
+Notice the built-in self-checks in the consolidated column: consolidated net income attributable to Bear Co. (\$348,000) and consolidated ending retained earnings (\$848,000) match Bear's separate equity-method amounts, Investment in Polar is \$0, and consolidated total assets equal total liabilities and equity (\$2,615,000).
+
+<RealExample logos="john-deere" title="Four columns, and $920 million eliminated">
+
+Deere & Company manufactures tractors and equipment, while its financial services unit lends customers the money to buy them. Each quarter, Deere publishes a four-column supplemental statement showing equipment operations, financial services, eliminations, and consolidated totals (each operating column already reflects its own subsidiaries). In fiscal 2026 (ended November 1, 2026, unaudited), the eliminations column removed \$920 million from total revenues (\$650 million of finance and interest income and \$270 million of other income) and removed the same \$920 million from total costs and expenses, leaving consolidated net income of \$4,853 million unchanged (\$3,968 million from equipment operations plus \$885 million from financial services) ([Earnings release for fiscal 2026](https://www.sec.gov/Archives/edgar/data/315189/000110465926131741/de-ex99d1.htm)).
+
+</RealExample>
+
 ---
 
 ## Intercompany Balances and Transactions {/* #intercompany-balances-and-transactions */}
@@ -196,6 +251,12 @@ buckets h=230
   - The subsidiary sells to the parent
   - __The parent and the NCI__ share the elimination
 ```
+
+<RealExample logos="intel" title="A chipmaker that is its own biggest customer">
+
+Intel reports its chip factories, Intel Foundry, as an operating segment of its own. In 2025, Intel Foundry recorded \$17,826 million of revenue, of which only \$307 million came from external customers (the other \$17,519 million was sold inside Intel). On the way to consolidated net revenue of \$52,853 million, Intel removed \$17,683 million of intersegment eliminations, which also include a small amount from other parts of the company. Although these are segments rather than a parent and subsidiary, the consolidation mechanics are the same: Intel discloses that "Intersegment sales and related gross profit on inventory recorded at the end of the period or sold through to third-party customers is eliminated for consolidation purposes" ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/R12.htm)).
+
+</RealExample>
 
 ### Downstream Sale (Parent to Subsidiary) {/* #downstream-sale-parent-to-subsidiary */}
 
@@ -509,6 +570,63 @@ From the group's point of view, Bear's purchase retires 40% of Polar's bonds: th
 
 ---
 
+## Year 2+ Intercompany Follow-Up Entries {/* #year-2-intercompany-follow-up-entries */}
+
+Intercompany eliminations do not live in either company's general ledger, so every unrealized profit left on the books at the end of Year 1 has to be carried forward in the Year 2 (and later) consolidation worksheets. Because Year 1's income statement accounts have closed into retained earnings, the Year 2+ entries replace Year 1's revenue or gain debits with `Investment in subsidiary` (when the parent uses the equity method) or beginning `Retained earnings` (when the parent uses the cost method), splitting upstream items with `Noncontrolling interest`.
+
+### Year 2 Beginning-Inventory Profit Realization {/* #year-2-beginning-inventory-profit-realization */}
+
+Return to the upstream sale in which 80%-owned Polar Co. sold inventory to Bear Co. with \$6,000 of unrealized profit still in Bear's Year 1 ending inventory. When Bear sells those goods to outside customers in Year 2, the group realizes that \$6,000 profit by reducing Year 2 consolidated cost of goods sold. Assuming Bear uses the equity method, the Year 2 worksheet splits the debit 80% to Bear's investment account and 20% to beginning NCI:
+
+```journal
+Year 2 (Upstream beginning inventory, equity method)
+Dr. Investment in Polar[a]          4,800
+Dr. Noncontrolling interest[e]      1,200
+    Cr. Cost of goods sold[x]               6,000
+```
+
+Under the cost method, Bear's \$4,800 debit goes to `Retained earnings (Bear)` instead of `Investment in Polar`. For a **downstream** sale (parent to subsidiary), 100% of the debit goes to `Investment in subsidiary` (or parent `Retained earnings`) with no effect on NCI.
+
+### Year 2+ Land Gain Deferral and Equipment Excess Depreciation {/* #year-2-land-gain-deferral-and-equipment-excess-depreciation */}
+
+**Land still held by the group.** In Bear's downstream sale of land to Polar at a \$30,000 gain, Polar still carries the land at \$130,000 in Year 2 and every later year until it sells the land to an outsider. Each year's worksheet keeps the land at its \$100,000 historical group cost (using `Investment in Polar` under the equity method, or `Retained earnings (Bear)` under the cost method):
+
+```journal
+Year 2+ (Downstream land still held, equity method)
+Dr. Investment in Polar[a]         30,000
+    Cr. Land[a]                            30,000
+```
+
+If the land sale had been upstream (subsidiary to parent), the \$30,000 debit would be split between the parent and `Noncontrolling interest` in proportion to ownership.
+
+**Depreciable equipment in Year 2 and beyond.** In Panda Industries' downstream sale of equipment to Cub Entertainment (original cost \$80,000, accumulated depreciation \$30,000, selling price \$70,000, 5-year remaining life), \$4,000 of the \$20,000 gain was realized through Year 1's lower consolidated depreciation, leaving **\$16,000** unrealized at the start of Year 2. In Year 2, Cub carries the equipment at \$70,000 cost and \$14,000 accumulated depreciation, while the group's January 1, Year 2 basis is \$80,000 cost and \$40,000 accumulated depreciation (\$30,000 pre-sale plus \$10,000 Year 1). Two worksheet entries keep Year 2 accurate:
+
+```journal
+Year 2 (Restore basis and beginning unrealized gain, equity method)
+Dr. Investment in Cub[a]           16,000
+Dr. Equipment[a]                   10,000
+    Cr. Accumulated depreciation[ca]       26,000
+```
+
+```journal
+Year 2 (Eliminate Year 2 excess depreciation)
+Dr. Accumulated depreciation[ca]    4,000
+    Cr. Depreciation expense[x]             4,000
+```
+
+Under the cost method, the \$16,000 debit goes to `Retained earnings (Panda)`. If the equipment sale were upstream, the \$16,000 beginning-of-year debit would be split between the parent and `Noncontrolling interest`, and Year 2's \$4,000 depreciation elimination would increase the subsidiary's adjusted income shared with the NCI.
+
+### Constructive Bond Gain or Loss: NCI Attribution and Year 2+ Interest {/* #constructive-bond-gain-or-loss-nci-attribution-and-year-2-interest */}
+
+When one affiliate buys another affiliate's bonds from outside investors, **whose debt was retired** determines whether the noncontrolling interest shares in the constructive gain or loss:
+
+- **Parent's bonds retired by subsidiary (downstream debt):** The constructive gain or loss is attributed **100% to the parent**, with no effect on the NCI.
+- **Subsidiary's bonds retired by parent (upstream debt):** The constructive gain or loss is attributed to the **subsidiary** and therefore **allocated between the parent and the NCI** according to their ownership percentages. For instance, if Bear Co. (80% parent) retires Polar Co.'s bonds at an \$18,000 constructive loss, Polar's adjusted net income drops by \$18,000, reducing Bear's share by \$14,400 (80%) and the NCI's share by \$3,600 (20%).
+
+In **Year 2 and subsequent years**, the issuer still records interest expense and the affiliate holding the bonds still records interest revenue. Because their unamortized discounts or premiums differ by the constructive gain or loss, the two interest amounts are unequal: after a constructive gain, the holder's interest revenue **exceeds** the issuer's interest expense each year by the annual amortization of that constructive gain (and the reverse after a constructive loss). Eliminating both interest revenue and interest expense on the worksheet removes that piecemeal amortization so the consolidated group never double-counts the constructive gain or loss already recognized in full in the year of purchase.
+
+---
+
 ## Noncontrolling Interest in Net Income {/* #noncontrolling-interest-in-net-income */}
 
 <Picture name="park-cake" />
@@ -723,6 +841,106 @@ During Year 2, Bear Co., which owned 70% of Polar Co., paid \$150,000 to buy ano
 Cash flows with the noncontrolling shareholders are financing activities, like those with Bear's own stockholders: \$150,000 + \$15,000 + \$200,000 = \$365,000. The \$35,000 of dividends Polar paid to Bear stays within the group and is eliminated, and the dividends received from Kodiak are an operating inflow.
 
 </MultipleChoice>
+
+---
+
+## Checking a Draft Consolidated Statement Against Its Support {/* #checking-a-draft-consolidated-statement-against-its-support */}
+
+The FAR exam does not stop at preparing consolidation entries from scratch; it also tests **Analysis** tasks (Blueprint Area I.A.6) in which you inspect a draft consolidated balance sheet and income statement alongside supporting intercompany schedules, detect discrepancies, and record the missing elimination entries. A crucial insight is that a draft consolidated balance sheet can **still balance** even when major consolidation eliminations were missed, because each omitted entry affects both sides of the accounting equation equally.
+
+Suppose Grizzly Inc. acquired 80% of Cub Entertainment on January 1, Year 2, for \$640,000 when the 20% NCI had a fair value of \$160,000. Grizzly uses the cost method in its own books. The acquisition-date entry properly eliminated Cub's January 1 equity (\$620,000) and recorded a \$100,000 equipment fair value step-up (10-year remaining life, straight-line) and \$80,000 of goodwill. At December 31, Year 2, a staff accountant prepares the following **draft** consolidated statements (where Cub reported \$150,000 of separate net income and paid \$30,000 of dividends, and the draft already eliminated an \$80,000 intercompany sale and COGS):
+
+| Draft Consolidated Income Statement (Year 2) | Draft |
+|---|---:|
+| Sales | \$1,500,000 |
+| Cost of goods sold | (860,000) |
+| Operating expenses | (290,000) |
+| Dividend income | 24,000 |
+| **Consolidated net income** | **374,000** |
+| Less: Net income attributable to NCI (20% × \$150,000) | (30,000) |
+| **Net income attributable to Grizzly Inc.** | **\$344,000** |
+
+| Draft Consolidated Balance Sheet (Dec 31, Year 2) | Draft |
+|---|---:|
+| Cash | \$240,000 |
+| Accounts receivable | 320,000 |
+| Inventory | 410,000 |
+| Equipment, net | 1,150,000 |
+| Goodwill | 80,000 |
+| **Total assets** | **\$2,200,000** |
+| Accounts payable | \$360,000 |
+| Long-term debt | 496,000 |
+| Common stock and APIC (Grizzly) | 500,000 |
+| Retained earnings (Grizzly) | 660,000 |
+| Noncontrolling interest | 184,000 |
+| **Total liabilities and equity** | **\$2,200,000** |
+
+### Supporting Schedules Reveal Four Classic Discrepancies {/* #supporting-schedules-reveal-four-classic-discrepancies */}
+
+Comparing the draft against the supporting schedules uncovers four omissions:
+
+1. **Uneliminated intercompany AR/AP:** The intercompany aging schedule shows Grizzly owes Cub \$40,000 on open account at December 31, Year 2, and both `Accounts receivable` and `Accounts payable` still include it.
+2. **Unrealized upstream inventory profit (plus NCI impact):** During Year 2, Cub sold inventory costing \$60,000 to Grizzly for \$80,000. The draft eliminated the \$80,000 sale and COGS, but the year-end inventory schedule shows Grizzly still holds **50%** of those goods. Unrealized profit is (\$80,000 - \$60,000) × 50% = **\$10,000**. Because the sale was **upstream**, eliminating it reduces Cub's adjusted net income by \$10,000, lowering the NCI's share by \$2,000 (20%) and Grizzly's share by \$8,000 (80%).
+3. **Uneliminated intercompany dividend:** Cub declared and paid \$30,000 of dividends in Year 2. Grizzly received 80% (**\$24,000**) and recorded `Dividend income` under the cost method. Leaving that \$24,000 in the draft overstates consolidated net income and net income attributable to Grizzly by \$24,000 (while Cub's matching \$24,000 parent-share dividend reduced draft retained earnings by \$24,000, so ending consolidated retained earnings netted to no change, hiding the error from a balance-sheet-only check).
+4. **Omitted fair-value depreciation adjustment:** The acquisition-date equipment step-up of \$100,000 has a 10-year remaining life, requiring **\$10,000** of extra depreciation in Year 2. Omitting it overstated `Equipment, net` and consolidated net income by \$10,000, and overstated Cub's adjusted net income by \$10,000 (overstating NCI by \$2,000 and Grizzly's share by \$8,000).
+
+### Missing Consolidation Elimination Entries {/* #missing-consolidation-elimination-entries */}
+
+Post the four missing worksheet eliminations (plus the \$4,000 reduction in NCI income attribution: \$2,000 for upstream inventory + \$2,000 for fair-value depreciation):
+
+```journal
+Dec 31, Year 2 (1. Intercompany AR/AP)
+Dr. Accounts payable[l]               40,000
+    Cr. Accounts receivable[a]                40,000
+```
+
+```journal
+Dec 31, Year 2 (2. Unrealized upstream inventory profit)
+Dr. Cost of goods sold[x]             10,000
+    Cr. Inventory[a]                          10,000
+```
+
+```journal
+Dec 31, Year 2 (3. Intercompany dividend)
+Dr. Dividend income[r]                24,000
+    Cr. Dividends declared (Cub)[e]           24,000
+```
+
+```journal
+Dec 31, Year 2 (4. Fair-value equipment depreciation)
+Dr. Depreciation expense[x]           10,000
+    Cr. Accumulated depreciation[ca]          10,000
+```
+
+```journal
+Dec 31, Year 2 (NCI share of upstream profit and FV depreciation: 20% of $20,000)
+Dr. Noncontrolling interest[e]         4,000
+    Cr. Net income attributable to NCI[e]      4,000
+```
+
+### Corrected Consolidated Statements {/* #corrected-consolidated-statements */}
+
+After posting the four missing eliminations and updating NCI attribution, Cub's adjusted Year 2 net income falls from \$150,000 to \$130,000 (\$150,000 - \$10,000 - \$10,000), so NCI net income drops from \$30,000 to **\$26,000** (20% × \$130,000) and ending NCI drops from \$184,000 to **\$180,000** (\$160,000 + \$26,000 - \$6,000):
+
+| Consolidated Line Item | Draft | Adjustments | Corrected |
+|---|---:|---:|---:|
+| Sales | \$1,500,000 | \$0 | \$1,500,000 |
+| Cost of goods sold | (860,000) | (10,000) | (870,000) |
+| Operating expenses | (290,000) | (10,000) | (300,000) |
+| Dividend income | 24,000 | (24,000) | 0 |
+| **Consolidated net income** | **374,000** | **(44,000)** | **330,000** |
+| Less: Net income attributable to NCI | (30,000) | 4,000 | (26,000) |
+| **Net income attributable to Grizzly Inc.** | **\$344,000** | **(\$40,000)** | **\$304,000** |
+| Accounts receivable | \$320,000 | (\$40,000) | \$280,000 |
+| Inventory | 410,000 | (10,000) | 400,000 |
+| Equipment, net | 1,150,000 | (10,000) | 1,140,000 |
+| **Total assets** | **\$2,200,000** | **(\$60,000)** | **\$2,140,000** |
+| Accounts payable | \$360,000 | (\$40,000) | \$320,000 |
+| Retained earnings (Grizzly) | 660,000 | (16,000) | 644,000 |
+| Noncontrolling interest | 184,000 | (4,000) | 180,000 |
+| **Total liabilities and equity** | **\$2,200,000** | **(\$60,000)** | **\$2,140,000** |
+
+Notice how each discrepancy leaves a distinct diagnostic footprint: uneliminated AR/AP inflates both assets and liabilities with zero income effect; an uneliminated cost-method dividend inflates consolidated income and dividends declared equally with zero ending retained-earnings effect; and omitted upstream inventory profit and fair-value depreciation overstate assets, consolidated income, parent retained earnings (80%), and NCI (20%).
 
 ---
 

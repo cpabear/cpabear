@@ -287,9 +287,9 @@ statement Grizzly Inc. ;; Balance sheet | Day one
 table Grizzly Inc.'s bonds | Without the costs | With them
 - @m1 __@m1+0.2 Cash it keeps__ | $461,391 | $449,391
 - @m2 __@m2+0.2 Cash it pays back__ | $700,000 | $700,000
-- @m3 __@m3+0.2 Rate for each period__ | 5% | ((@m3n About 5.33%))
-- @m4 __@m4+0.2 First period's interest__ | $23,070 | ((@m4n About $23,960))
-text @life The $12,000 becomes __@life2 interest expense__, too
+- @m3 __@m3+0.2 Rate for each period__ | 5% | ((@m3n About 5.332%))
+- @m4 __@m4+0.2 First period's interest__ | $23,070 | ((@m4n $23,962))
+text @life Amortization rises to __@life3 $3,962__ (carrying amount __@life4 $453,353__): // the $12,000 becomes __@life2 interest expense__, too
 --- @ap
 # Apple's 2043 bonds had __@ti5 both__
 logo apple
@@ -301,7 +301,7 @@ table When it sold them |
 small Rounded, from Apple's prospectus supplement, April 30, 2013. The fee is called an "underwriting discount" there.
 ```
 
-[ti1] Selling bonds isn't free, either. There are [c1] lawyers, [c2] accountants, and [c3] underwriters to pay. [tw] Say that it costs Grizzly [tw2] $12,000. Where does that go? [j0] [n1] It's [n1b] not an asset, and it's [n2] not an expense today. [e1] Debit debt issue costs, [e2] and credit cash. [n3] It's [n3b] a contra-liability, so [ti2] it comes off the debt, the way a discount does. [bs] Start with [s1] the face value. [s2] Subtract the discount, [s3] and the issue costs. [s4] The net carrying amount is $449,391, and that's all the cash that Grizzly [ti3] got to keep. [more] What does that do to the interest? [m1] Grizzly keeps less, [m2] but it still pays back the same $700,000. [ti4] So the borrowing costs more. [m3] The effective rate goes from 5% a period to [m3n] about 5.33%, [m4] and the first period's interest goes up to [m4n] about $23,960. [life] So the issue costs become [life2] interest expense, too, over the life of the bonds. [ap] Now go back to Apple, because its bond had [ti5] both. [p1] The face value was $3 billion. [p2] The discount was $17.5 million, [p3] and the banks' fee was $21 million. [p4] So Apple got [p4n] about $2.96 billion.
+[ti1] Selling bonds isn't free, either. There are [c1] lawyers, [c2] accountants, and [c3] underwriters to pay. [tw] Say that it costs Grizzly [tw2] $12,000. Where does that go? [j0] [n1] It's [n1b] not an asset, and it's [n2] not an expense today. [e1] Debit debt issue costs, [e2] and credit cash. [n3] It's [n3b] a contra-liability, so [ti2] it comes off the debt, the way a discount does. [bs] Start with [s1] the face value. [s2] Subtract the discount, [s3] and the issue costs. [s4] The net carrying amount is $449,391, and that's all the cash that Grizzly [ti3] got to keep. [more] What does that do to the interest? [m1] Grizzly keeps less, [m2] but it still pays back the same $700,000. [ti4] So the borrowing costs more. [m3] The effective rate goes from 5% a period to [m3n] about 5.332%, [m4] and the first period's interest goes up to [m4n] $23,962. [life] After the $20,000 coupon, amortization is [life3] $3,962, bringing the carrying amount to [life4] $453,353, so the issue costs become [life2] interest expense, too, over the life of the bonds. [ap] Now go back to Apple, because its bond had [ti5] both. [p1] The face value was $3 billion. [p2] The discount was $17.5 million, [p3] and the banks' fee was $21 million. [p4] So Apple got [p4n] about $2.96 billion.
 
 ## The whole thing on one screen (recap)
 

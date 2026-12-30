@@ -188,28 +188,28 @@ logo ford
 stack max=5400
 - @x1 gray 5400 __@x1b $5.4 billion__ ;; The most it could have to pay on its guarantees
 stack max=5400
-- @x2 green 92 __@x2b $92 million__ ;; What it had on its books for them
+- @x2 green 92 __@x2b $92 million__ ;; On its books for guarantees and limited indemnities
 small Ford's Form 10-K for 2025, amounts at December 31, 2025
 --- @fee
 # What if there is __@ti3 no fee__?
 table A guarantee for | On the balance sheet | Note?
 - @v1 An unrelated company, for a fee | The fee | Yes
 - @v2 An unrelated company, __@v2b for nothing__ | @v2c __@v2d The fee it would charge__ | Yes
-- @v3 Its __@v3b own subsidiary or parent__ | @v3c __@v3d=yellow* Nothing__ | @v3e __@v3f* Yes__
+- @v3 Its __@v3b parent, subsidiary, or // common-control affiliate__ | @v3c __@v3d=yellow* Nothing__ ;; Standalone statements | @v3e __@v3f* Yes__
 text @v4 For nothing: __@v4b debit an expense__, because no cash came in
 ```
 
-The note gives a different number: [ti1] the most that Polar could ever have to pay. [m1] That's the whole [m1b] $600,000. [m2] Say that the supplier pledged [m2b] $150,000 of equipment to Polar. Don't subtract it. It gets [m2c] its own line. [m3] The note also gives [m3b] the liability on the books. [m4] And the chance of paying is [m4b] remote. [m5] Most remote losses need no note, but a guarantee gets one [m5b] anyway. [fg] For Ford, the two numbers [ti2] are far apart. [x1] The most it could have to pay was [x1b] $5.4 billion. [x2] On its books, it had [x2b] $92 million. [fee] What if there's [ti3] no fee? [v1] We've seen a guarantee with one. [v2] If Polar guarantees an unrelated company's loan [v2b] for nothing, [v2c] it estimates [v2d] the fee it would've charged. [v4] Then it [v4b] debits an expense, because no cash came in. [v3] And if the loan is its [v3b] own subsidiary's, or its parent's, [v3c] it records [v3d] nothing. [v3e] But it [v3f] still writes the note.
+The note gives a different number: [ti1] the most that Polar could ever have to pay. [m1] That's the whole [m1b] $600,000. [m2] Say that the supplier pledged [m2b] $150,000 of equipment to Polar. Don't subtract it. It gets [m2c] its own line. [m3] The note also gives [m3b] the liability on the books. [m4] And the chance of paying is [m4b] remote. [m5] Most remote losses need no note, but a guarantee gets one [m5b] anyway. [fg] For Ford, the two numbers [ti2] are far apart. [x1] The most it could have to pay was [x1b] $5.4 billion. [x2] On its books, it had [x2b] $92 million, which covers guarantees and limited indemnities. [fee] What if there's [ti3] no fee? [v1] We've seen a guarantee with one. [v2] If Polar guarantees an unrelated company's loan [v2b] for nothing, [v2c] it estimates [v2d] the fee it would've charged. [v4] Then it [v4b] debits an expense, because no cash came in. [v3] And if the loan is its [v3b] parent's, its subsidiary's, or a company under common control, [v3c] it records [v3d] nothing in standalone statements, and intercompany guarantees are eliminated in consolidation. [v3e] In standalone statements, it [v3f] still writes the note.
 
 ## The kettles that will break (warranty)
 
 ```screen
-# Who __@ti1 pays for the warranty__?
+# __@ti1 Assurance or service__ warranty?
 buckets h=200
 - @k1 ![kettle-repair] It comes with the kettle
   - @k2 __@k2b* Assurance-type__
   - @k3 An expense, __@k3b* when the kettle is sold__
-- @k4 ![card] The customer buys it
+- @k4 ![card] Bought separately, or adds service
   - @k5 __@k5b* Service-type__
   - @k6 Revenue, __@k6b* over the years it covers__
 --- @cnt
@@ -231,7 +231,7 @@ tacct Warranty liability
 text @l7 Year 2's expense: __@l7b* $12,000__, not the $9,000 it spent
 ```
 
-Third, warranties, and there are two kinds. So ask who [ti1] pays for the warranty. [k1] If it comes with the kettle, and only promises that the kettle works, [k2] it's [k2b] an assurance-type warranty. [k3] The cost is an expense [k3b] when the kettle is sold. [k4] If the customer buys it separately, [k5] it's [k5b] a service-type warranty. [k6] That's revenue, and Polar earns it [k6b] over the years it covers. [cnt] Polar's comes with the kettle, so it counts the repairs [ti2] before they happen. [w1] In Year 1, it sells 10,000 kettles. [w2] About 4% will break, [w3] so that's 400 repairs, [w4] at $25 each, [w5] or [w5b] $10,000. [w6] Debit [w6b] warranty expense, [w7] and credit [w7b] a liability. [tac] [l1] That opens the account. [l2] In Year 1, Polar spends [l2b] $3,000 on repairs. That [ti3] isn't a new expense. It comes out of the liability, [l3] and leaves [l3b] $7,000. [l4] In Year 2, it sells 12,000 kettles, and the same math adds [l4b] $12,000. [l5] Repairs take out [l5b] $9,000, on old kettles and new ones, [l6] and that leaves [l6b] $10,000. [l7] So Year 2's expense is [l7b] $12,000, whatever it spent.
+Third, warranties, and there are two kinds: [ti1] assurance or service. [k1] If it comes with the kettle, and only promises that the kettle works, [k2] it's [k2b] an assurance-type warranty. [k3] The cost is an expense [k3b] when the kettle is sold. [k4] If the customer buys it separately, or it adds an extra service, [k5] it's [k5b] a service-type warranty. [k6] That's revenue, and Polar earns it [k6b] over the years it covers. [cnt] Polar's comes with the kettle, so it counts the repairs [ti2] before they happen. [w1] In Year 1, it sells 10,000 kettles. [w2] About 4% will break, [w3] so that's 400 repairs, [w4] at $25 each, [w5] or [w5b] $10,000. [w6] Debit [w6b] warranty expense, [w7] and credit [w7b] a liability. [tac] [l1] That opens the account. [l2] In Year 1, Polar spends [l2b] $3,000 on repairs. That [ti3] isn't a new expense. It comes out of the liability, [l3] and leaves [l3b] $7,000. [l4] In Year 2, it sells 12,000 kettles, and the same math adds [l4b] $12,000. [l5] Repairs take out [l5b] $9,000, on old kettles and new ones, [l6] and that leaves [l6b] $10,000. [l7] So Year 2's expense is [l7b] $12,000, whatever it spent.
 
 ## When the estimate was wrong (change)
 

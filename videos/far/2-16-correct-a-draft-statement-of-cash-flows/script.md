@@ -1,7 +1,7 @@
 ---
 number: 2.16
 title: Simulation: correct a draft // statement of cash flows
-subtitle: Ollerton Hardware Supply, $156,000 off
+subtitle: Ollerton Hardware Supply Inc., $156,000 off
 bear: laptop
 voice: Rob
 spoken: shine
@@ -36,7 +36,7 @@ table Cash flows, __@sm 2019__ | First | Corrected
 - Operating | ((@s1=black $409 million)) | ((@s2 $551 million))
 - Investing | (315 million) | @s2 (457 million)
 - Financing | (120 million) | @s2+0.2 (120 million)
-- (total) @s3 Change in cash | __@s3+0.5=black $(26 million)__ | __@s3+0.9=black $(26 million)__
+- (total) @s3 Change in cash | __@s3+0.5=black ($26 million)__ | __@s3+0.9=black ($26 million)__
 text @q3 Readers look at __@q3+1.2 operating__ to see what the business itself brings in
 small Rounded, from Spirit Airlines' Form 10-K/A for 2019, Note 22
 ```
@@ -46,7 +46,7 @@ small Rounded, from Spirit Airlines' Form 10-K/A for 2019, Note 22
 ## What is on the screen (view)
 
 ```screen
-# __@ti1 Ollerton Hardware Supply__ has a draft
+# __@ti1 Ollerton Hardware Supply Inc.__ has a draft
 [left 38]
 image hardware-shop 1:1 w=500
 [right]
@@ -72,7 +72,7 @@ small Practice exam view. Not affiliated with or endorsed by the AICPA, NASBA, o
 --- @dr
 # The draft and the balance sheets __@ti3=yellow disagree__
 [left 52]
-doc Draft statement of cash flows ;; Ollerton Hardware Supply // Year 2
+doc Draft statement of cash flows ;; Ollerton Hardware Supply Inc. // Year 2
 - @dr+0.3 Operating | 561,500
 - @dr+0.3 Investing | (358,000)
 - @dr+0.3 Financing | (265,000)
@@ -267,7 +267,7 @@ image forklift 1:1 w=480
 table Investing | Amount
 - @e4 From the shelving | $64,000
 - @e5 Equipment, in cash | (310,000)
-- (total) @e6 Total | ((@e6+0.5 $(246,000)))
+- (total) @e6 Total | ((@e6+0.5 ($246,000)))
 --- @dv
 # Dividends __@ti2 paid__, not declared
 [left 38]
@@ -285,7 +285,7 @@ table Financing | Draft | Correct
 - @f2 Note for the machine | __@f2+0.4=yellow Not included__ | (18,000)
 - @f3 Dividends | __@f3+0.4=yellow (120,000)__ | (110,000)
 - @f4 Treasury stock | (45,000) | (45,000)
-- (total) @f5 Total | $(265,000) | ((@f5+0.6 $(273,000)))
+- (total) @f5 Total | ($265,000) | ((@f5+0.6 ($273,000)))
 ```
 
 Part 3 asks for the other two totals. In investing, the draft had [e1] $400,000 of equipment. [e2] The company paid $310,000 in cash, for forklifts and racking. [e3] The other $90,000 is [ti1] the note, [e7] so it comes out. [inv] Now correct [ti4] the total. [e4] Investing is $64,000 in, [e5] and $310,000 out. [e6] That's negative $246,000. [dv] For financing, you need the dividends that were [ti2] paid. [d1] The company owed $30,000 at the beginning. [d2] It declared $120,000, [d3] and it owed $40,000 at the end. [d5] So it paid $110,000. The draft used [d6] the amount declared. [fin] Now add up [ti3] financing. [f1] The bank note is $100,000. [f2] The draft left out the $18,000 on the machine's note. [f3] The dividends are $110,000, [f4] and the company bought $45,000 of its own stock. [f5] That's negative $273,000.
@@ -350,12 +350,13 @@ table Income taxes | Amount
 - (total) @w9 Income taxes paid | ((@w9+0.4 $102,500))
 --- @nc
 # The draft disclosed only __@ti4=yellow one__ of these
-cards h=260
+cards h=230
 - @n1 ![empty-lot] The land, for shares ;; __@n1+0.8 $150,000__: in the draft
 - @n2 ![factory-machine] The machine, for a note ;; __@n2+0.8 $90,000__: __@n3=yellow left out__
+text @n4 Undrawn Year 3 credit line (Note 9): __@n4+0.6 no Year 2 cash flow__
 ```
 
-The simulation ends there, but the statement doesn't. A company also has to [ti3] show [u5] the interest that it paid, [u6] the income taxes that it paid, [u7] and the noncash items. [u8] The indirect method hides the first two in net income, [u9] so work them out from the same exhibits. [it] First, [ti1] the interest. [u1] The expense was $64,000. [u2] Take out the $4,000 of discount, since nobody paid it. [u3] Interest payable went down by $2,000, so the company paid that much more. [u4] It paid $62,000. [tx] Next, [ti2] the taxes. [w6] The expense was $122,500. [w7] $12,000 of it is deferred, [w8] and taxes payable went up by $8,000. [w9] So the company paid $102,500. [nc] And the noncash items? [n1] The land is in the draft, at $150,000. [n2] But the $90,000 machine [n3] was left out, so it disclosed only [ti4] one of the two.
+The simulation ends there, but the statement doesn't. A company also has to [ti3] show [u5] the interest that it paid, [u6] the income taxes that it paid, [u7] and the noncash items. [u8] The indirect method hides the first two in net income, [u9] so work them out from the same exhibits. [it] First, [ti1] the interest. [u1] The expense was $64,000. [u2] Take out the $4,000 of discount, since nobody paid it. [u3] Interest payable went down by $2,000, so the company paid that much more. [u4] It paid $62,000. [tx] Next, [ti2] the taxes. [w6] The expense was $122,500. [w7] $12,000 of it is deferred, [w8] and taxes payable went up by $8,000. [w9] So the company paid $102,500. [nc] And the noncash items? [n1] The land is in the draft, at $150,000. [n2] But the $90,000 machine [n3] was left out, so it disclosed only [ti4] one of the two. [n4] And Exhibit 2's last note mentions a $500,000 credit line approved in January of Year 3 that is still undrawn, so it has zero effect on Year 2's statement of cash flows.
 
 ## Six checks for your next draft (recap)
 

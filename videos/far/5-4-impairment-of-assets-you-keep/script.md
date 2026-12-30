@@ -42,7 +42,7 @@ stack @op max=2.5 Operating profit, fiscal 2025
 small Kroger's Form 10-K for fiscal 2025
 ```
 
-Impairment means that [ti1] the books show too much for an asset: [mor] [mor2] more than the company can ever get back from it. [cst] Depreciation takes the cost down a little each year, but sometimes, that [cst2] isn't fast enough. [wr] So the company [wr2] writes the asset down, [ls] and the loss goes in [ls2] this year's income. [kro] Kroger, the supermarket chain, built [ti2] automated warehouses [onl] to fill [onl2] online grocery orders. [cl] In 2025, it decided to close [cl3] three of them, and to cancel [cl4] a fourth. [bk] For each one, the books showed more than [bk2] all of the cash that Kroger expected from using it and selling it. [chg] So Kroger wrote them down, and recorded [c25] $2.5 billion of [irc] impairment and related charges. [oc] About $350 million of that was [oc2] a payment to a partner. [op] And after all of it, Kroger's operating profit for the year was [o19] $1.9 billion. [title] In this video, we'll see [when] when to test an asset, and the two steps: [step1] is there a loss, and [step2] how big is it? Then we'll see [two kart] why the two steps use different numbers, [after] what happens in the years after, and [group share] what to do when several assets go together.
+Impairment means that [ti1] the books show too much for an asset: [mor] [mor2] more than the company can ever get back from it. [cst] Depreciation takes the cost down a little each year, but sometimes, that [cst2] isn't fast enough. [wr] So the company [wr2] writes the asset down, [ls] and the loss goes in [ls2] this year's income. [kro] Kroger, the supermarket chain, built [ti2] automated warehouses [onl] to fill [onl2] online grocery orders. [cl] In 2025, it decided to close [cl3] three of them, and to cancel [cl4] a fourth. [bk] For each one, the books showed more than [bk2] all of the cash that Kroger expected from using it and selling it. [chg] So Kroger wrote them down, and recorded [c25] $2.5 billion of [irc] impairment and related charges. [oc] About $350 million of that was [oc2] a payment to a partner. [op] And after all of it, Kroger's operating profit for the year was [o19] $1.9 billion. [title] In this video, we'll see [when] when to test an asset, and the two steps: [step1] is there a loss, and [step2] how big is it? Then we'll see [two kart] why the two steps use different numbers, [after] what happens in the years after, and [group] what changes when assets work together in a group.
 
 ## When to test (when)
 
@@ -291,83 +291,29 @@ chart h=520 x=0..4 y=0..600:200 $ xt="0 Year 3, 1 Year 4, 2 Year 5, 3 Year 6, 4 
 
 What happens in Year 4? The coaster has [ti1] a new cost, and depreciation goes on from there. [d1] Before the loss, it was $800,000 over four more years, [d2] or [d20] $200,000 a year. [d3] Now it's [d5] $500,000 over four years, [d4] so [d12] $125,000 a year. [sm] In the end, the same $800,000 gets expensed. [e1] Without a loss, it's four equal years. [e2] With one, [e23] $300,000 comes [ti2] sooner, [e3] and each later year has less. [pop] Now say that [ti3] the riders come back. [f5] At the end of Year 4, the coaster is worth [f55] $550,000, [f3] and it's on the books at [f37] $375,000. [nv] Can Cub write it back up? [nv2] Never. That's the rule in U.S. GAAP for an asset that you're keeping. [cht] On the books, [ti4] it only goes down. [dot] So if a question gives you a fair value from a later year, [nou] leave it alone.
 
-## One ticket, three assets (group)
+## When assets work together (group)
 
 ```screen
 # One ticket pays for __@ti1 the whole water park__
-[left 38]
-image sunny-park 1:1 w=520
-[right]
-big @wp Cub Entertainment's water park
-list plain
-- @al Can it test __@al2 the wave pool alone__? // __@al3=yellow No__
-- @nb __@nb2 Nobody buys a ticket__ // just for the pool
---- @gr
-# So test them __@ti2 as one group__
 cards h=230 join=+
-- @g1 ![water-slide] Slides ;; $600,000
-- @g2 ![wave-pool] Wave pool ;; $300,000
-- @g3 ![soda-crate] Drinks to sell ;; $100,000
+- @g1 ![water-slide] Slides
+- @g2 ![wave-pool] Wave pool
+- @g3 ![soda-crate] Drinks to sell
 text @ag An __@ag2* asset group__: the lowest level with __@ag3 cash flows of its own__
---- @kg
-# At Kroger, __@ti3 each warehouse__ was a group
-logo kroger
-[left 38]
-image robot-warehouse 1:1 w=500
-[right]
-list plain
-- @kg Each one had its own __@kg2 carrying amount__
-- @kg3 And its own __@kg4 expected cash__
-small Kroger's Form 10-K for fiscal 2025, Note 19
---- @gt
-# The group takes __@ti4 the same two steps__
-columns h=400 max=1000 $
-- (legend) gray The water park, in thousands
-- @gt Carrying amount | ((@g10=black 1000))
-- @g90 Undiscounted cash flows | ((@g90b=black 900))
-- @g82 green Fair value | ((@g82b 820))
-text @g18 The group's loss: __@g18b* $180,000__
-```
-
-Some assets can't be tested alone. The coaster can, because it sells its own tickets. But [wp] Cub also has [ti1] a water park, where one ticket pays for everything. [al] Can it test [al2] the wave pool by itself? [al3] No, because [nb] [nb2] nobody buys a ticket just for the pool. [gr] So Cub tests it all [ti2] as one group: [g1] the slides, [g2] the wave pool, [g3] and the drinks that it sells there. [ag] That's called [ag2] an asset group. It's the lowest level that has [ag3] cash flows of its own. [kg] At Kroger, [ti3] each warehouse was a group, [kg2] with its own carrying amount, [kg3] and [kg4] its own expected cash. [gt] The group takes [ti4] the same two steps. The water park is on the books at [g10] a million dollars. [g90] Its undiscounted cash flows are [g90b] $900,000, so there's a loss. [g82] Its fair value is [g82b] $820,000, [g18] so the loss is [g18b] $180,000.
-
-## Who takes the group's loss? (share)
-
-```screen
-# Only __@ti1 the long-lived assets__ share it
+small @kg At Kroger, each automated warehouse was tested as its own asset group
+--- @sh
+# Only __@ti2 the long-lived assets__ share the loss
 buckets h=200
-- @ll ![water-slide] The slides and the wave pool
-  - @ll __@ll2* They share the loss__
-- @iv ![soda-crate] The drinks
-  - @iv __@iv2=yellow* No share__
-  - @iv3 Inventory has __@iv4 a test of its own__
---- @pr
-# They share it __@ti2 by carrying amount__
-table | Carrying amount | Share | Loss
-- @p1 Slides | $600,000 | @p1b __@p1c 2/3__ | @p1b ((@p12 $120,000))
-- @p2 Wave pool | 300,000 | @p2b __@p2c 1/3__ | @p2b ((@p6 60,000))
-- @p1 (total) Total | $900,000 | | @p2b $180,000
---- @fl
-# But no asset goes __@ti3=yellow below its own fair value__
-stack max=300 The wave pool, on the books at $300,000
-- @fl gray 270 __@f27 $270,000__ ;; Its fair value, from an appraiser
-- @f30 green 30 __@f3b $30,000__
-text @most That is __@most2* the most__ it can lose
---- @mv
-# __@ti4 The rest__ goes to the slides
-table | First split | With the limit
-- @mv Wave pool | ((@mv6=black $60,000)) | @mw ((@mw3 $30,000))
-- @mv Slides | 120,000 | @mx ((@mx15 150,000))
-- @mv (total) Total | $180,000 | @mx $180,000
---- @gj
-# One entry records __@ti5 the whole loss__
-journal December 31, Year 3
-- @gj Dr __@gj1 Impairment loss__ | 180,000
-- @gk Cr Accumulated depreciation, __@gk1 slides__ | 150,000
-- @gl Cr Accumulated depreciation, __@gl1 pool__ | 30,000
+- @ll ![water-slide] Long-lived assets
+  - @ll2 Share the loss __@ll3* by carrying amount__
+  - @fl Never below __@fl2=yellow their own fair value__
+- @iv ![soda-crate] Current assets
+  - @iv2 __@iv3=yellow* No share__ of the loss
+  - @iv4 Measured under __@iv5 their own rules__ first
+text @nxt We work a full asset group step by step in the lesson on asset groups
 ```
 
-Now, who takes that loss? There are three rules. First, [ll] only [ti1] the long-lived assets [ll2] share it. [iv] The drinks take [iv2] none, because [iv3] inventory has [iv4] a test of its own. [pr] Second, they share it [ti2] by carrying amount. [p1] The slides are $600,000 out of $900,000. [p1b] That's [p1c] two thirds, so they take [p12] $120,000. [p2] The pool is [p2b] [p2c] one third, and takes [p6] $60,000. [fl] Third, an asset doesn't go [ti3] below its own fair value, if the company can find that without too much cost or effort. Say an appraiser puts the pool at [f27] $270,000. [f30] Then [most] [most2] the most that it can lose is [f3b] $30,000. [mv] We gave it [mv6] $60,000. [mw] So it keeps [mw3] $30,000, and [ti4] the rest moves to the slides, [mx] which now take [mx15] $150,000. [gj] Then [ti5] one entry records it: debit [gj1] the whole loss, [gk] and credit accumulated depreciation for [gk1] the slides [gl] and for [gl1] the pool.
+Some assets can't be tested alone. The coaster sells its own tickets, so Cub can test it by itself. But at Cub's [ti1] water park, one ticket pays for everything: [g1] the slides, [g2] the wave pool, [g3] and the drinks it sells inside. Nobody buys a ticket just for the wave pool, so Cub tests them together as [ag] [ag2] an asset group, the lowest level with [ag3] cash flows of its own. [kg] At Kroger, each automated warehouse was its own asset group, too. [sh] The group uses the same two steps, and if there's a loss, [ti2] only the long-lived assets share it. [ll] The slides and wave pool [ll2] split the loss [ll3] in proportion to their carrying amounts, [fl] though no asset goes [fl2] below its own fair value when that can be found without undue cost or effort. [iv] Current assets like the drinks take [iv2] [iv3] no share of the loss, [iv4] because they're [iv5] measured under their own rules first. [nxt] In our lesson on impairment of an asset group, we'll walk through a full plant step by step.
 
 ## The whole thing on one screen (recap)
 

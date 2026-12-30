@@ -11,15 +11,15 @@ Financial statements are useful for comparison only if a company applies the sam
 
 ## The Four Types at a Glance {/* #the-four-types-at-a-glance */}
 
-| Type | Example | Treatment | Restate Prior Periods? |
+| Type | Example | Treatment | Adjust Prior Periods? |
 | ---- | ------- | --------- | ---------------------- |
 | Change in estimate | Revising an asset's useful life | Prospective | No |
 | Change in estimate effected by a change in principle | Switching from double-declining balance to straight-line depreciation | Prospective | No |
-| Change in principle | Switching from FIFO to weighted-average inventory | Retrospective | Yes |
-| Change in reporting entity | Presenting consolidated statements instead of individual company statements | Retrospective | Yes |
-| Error correction | Discovering that last year's depreciation was never recorded | Restatement (prior period adjustment) | Yes |
+| Change in principle | Switching from FIFO to weighted-average inventory | Retrospective application | Yes (as adjusted) |
+| Change in reporting entity | Presenting consolidated statements instead of individual company statements | Retrospective application | Yes (as adjusted) |
+| Error correction | Discovering that last year's depreciation was never recorded | Restatement (prior period adjustment) | Yes (as restated) |
 
-The pattern is worth remembering. Changes in estimate are a normal part of accounting, so they affect only the current and future periods. Changes in principle and reporting entity are applied retrospectively so that all periods presented are comparable. Errors are corrected retrospectively because the earlier statements were wrong.
+The pattern is worth remembering. Changes in estimate are a normal part of accounting, so they affect only the current and future periods. Changes in principle and reporting entity are applied retrospectively so that all periods presented are comparable. Errors are corrected by restatement because the earlier statements were wrong. Note the ASC 250 terminology distinction: **restatement** (columns labeled "As restated") applies strictly to **error corrections**, whereas changes in accounting principle and reporting entity use **retrospective application** (columns labeled "As adjusted").
 
 ```drawing
 # A change goes forward, or it goes back
@@ -85,7 +85,7 @@ A **change in depreciation method** (for example, from double-declining balance 
 
 <Picture name="bamboo-bender" />
 
-Panda Industries bought a machine for \$100,000 (5-year life, no salvage value) and depreciated it by double-declining balance, at 40% a year. After 2 years, depreciation of \$40,000 and \$24,000 leaves a book value of \$36,000. Panda then switches to straight-line. Nothing is restated; the \$36,000 is spread over the 3 remaining years, so depreciation is \$12,000 a year from Year 3 on.
+Panda Industries bought a machine for \$100,000 (5-year life, no salvage value) and depreciated it by double-declining balance, at 40% a year. After 2 years, depreciation of \$40,000 and \$24,000 leaves a book value of \$36,000. Panda then switches to straight-line. Prior periods are not adjusted; the \$36,000 is spread over the 3 remaining years, so depreciation is \$12,000 a year from Year 3 on.
 
 ```drawing
 # The $36,000 that is left is spread evenly
@@ -204,7 +204,7 @@ A **change in principle** occurs when an entity switches from one generally acce
 
 Changes in principle are applied **retrospectively**, as if the new principle had always been used:
 
-1. Restate the prior-period financial statements that are presented.
+1. Adjust the prior-period financial statements that are presented (labeled "As adjusted", not "As restated", because ASC 250 reserves restatement for error corrections).
 2. Adjust the **beginning balance of retained earnings** for the earliest period presented for the cumulative effect on earlier periods, net of tax.
 3. Disclose the nature of and reason for the change, including why the new principle is preferable.
 
@@ -217,13 +217,13 @@ Dr. Retained earnings[e]       25,000
     Cr. Inventory[a]                   25,000
 ```
 
-If Year 1 and Year 2 financial statements are presented for comparison, they are restated using weighted-average.
+If Year 1 and Year 2 financial statements are presented for comparison, they are retrospectively adjusted using weighted-average.
 
-The part of the \$25,000 that built up before Year 1 goes to retained earnings at January 1, Year 1, the beginning of the earliest period presented. The rest is in the restated income of Years 1 and 2.
+The part of the \$25,000 that built up before Year 1 goes to retained earnings at January 1, Year 1, the beginning of the earliest period presented. The rest is in the adjusted income of Years 1 and 2.
 
 ```drawing
 # The change in Year 3 reaches back to the first year presented
-text: A timeline. Polar changes its method on January 1, Year 3. Years 1 and 2, which it presents for comparison, are restated. The effect on all the years before them is one adjustment to retained earnings at January 1, Year 1.
+text: A timeline. Polar changes its method on January 1, Year 3. Years 1 and 2, which it presents for comparison, are retrospectively adjusted. The effect on all the years before them is one adjustment to retained earnings at January 1, Year 1.
 slide: far/13.1/principle/4
 timeline 0..4 pad=0
 - year gray 0..1 Before Year 1
@@ -232,14 +232,14 @@ timeline 0..4 pad=0
 - year gray 3..4 Year 3
 - 1 w=560 January 1, Year 1 ;; Retained earnings adjusted // for all earlier years
 - 3 w=420 January 1, Year 3 ;; Polar changes // its method
-- span green 1..3 Restated using weighted-average
+- span green 1..3 Adjusted using weighted-average
 [phone]
 timeline 0..4 pad=0
 - year gray 0..1 Before Year 1
 - span gray 0..1 One adjustment to retained earnings at January 1, Year 1
 - year green 1..2 Year 1
 - year green 2..3 Year 2
-- span green 1..3 Restated using weighted-average
+- span green 1..3 Adjusted using weighted-average
 - year gray 3..4 Year 3
 - span gray 3..4 Polar changes its method on January 1
 ```
@@ -258,7 +258,7 @@ A change **to** LIFO from another method is not applied retrospectively, because
 
 :::
 
-**Indirect effects** of a change in principle, such as a change in profit-sharing or royalty payments based on reported income, are recognized in the period of change. They are **not** included in the retrospective restatement.
+**Indirect effects** of a change in principle, such as a change in profit-sharing or royalty payments based on reported income, are recognized in the period of change. They are **not** included in the retrospective application.
 
 <MultipleChoice id="MCQ-FAR-00601">
 
@@ -300,23 +300,23 @@ Retrospective application is required unless it is **impracticable**, and ASC 25
 
 <Picture name="lost-records" />
 
-When retrospective application is impracticable, the change goes back as far as it can. If the cumulative effect on all prior periods can be determined, but not the effects on each prior period presented, the new principle is applied to the carrying amounts of assets and liabilities at the beginning of the earliest period for which that is practicable, which may be the current year, with the offset to retained earnings at that date. The periods before it are not restated. If even the cumulative effect cannot be determined, the new principle is applied prospectively from the earliest date practicable. The change to LIFO in the warning above is the standard example of this second case. Either way, the entity discloses why retrospective application is impracticable and how it applied the change instead.
+When retrospective application is impracticable, the change goes back as far as it can. If the cumulative effect on all prior periods can be determined, but not the effects on each prior period presented, the new principle is applied to the carrying amounts of assets and liabilities at the beginning of the earliest period for which that is practicable, which may be the current year, with the offset to retained earnings at that date. The periods before it are not retrospectively adjusted. If even the cumulative effect cannot be determined, the new principle is applied prospectively from the earliest date practicable. The change to LIFO in the warning above is the standard example of this second case. Either way, the entity discloses why retrospective application is impracticable and how it applied the change instead.
 
 ```drawing
 # What is known about the past decides how far back to go
-text: Two questions, in order. Is the cumulative effect on all prior periods known? If not, the new principle is applied prospectively. Is the effect on each period presented known, too? If not, the opening balances are adjusted, as far back as practicable. If both are known, every period presented is restated.
+text: Two questions, in order. Is the cumulative effect on all prior periods known? If not, the new principle is applied prospectively. Is the effect on each period presented known, too? If not, the opening balances are adjusted, as far back as practicable. If both are known, every period presented is retrospectively adjusted.
 slide: far/13.1/limits/2
 fork
 - Is the cumulative effect on // all prior periods known? | No > Apply it prospectively
 - And the effect on // each period presented? | No > Adjust opening balances, // as far back as practicable
-- (end) Restate every period presented
+- (end) Adjust every period presented
 ```
 
 Suppose Panda Industries changes from FIFO to weighted-average on January 1, Year 3, but its purchase records for earlier years are too incomplete to compute weighted-average costs for any past date. Panda applies weighted-average prospectively: the FIFO cost of the inventory on hand at January 1, Year 3, becomes its starting weighted-average cost, and no prior period or opening balance is adjusted.
 
 <RealExample logos="macys" title="A change that old records could not support">
 
-Macy's had old records that could not answer the question. On February 4, 2024, it moved its inventory from one LIFO method, which works from retail prices, to another, which works from cost. It did not restate earlier years, because its systems had not kept the information by period ([Form 10-Q for the third quarter of 2024](https://www.sec.gov/Archives/edgar/data/794367/000162828024051058/R10.htm)).
+Macy's had old records that could not answer the question. On February 4, 2024, it moved its inventory from one LIFO method, which works from retail prices, to another, which works from cost. It did not retrospectively adjust earlier years, because its systems had not kept the information by period ([Form 10-Q for the third quarter of 2024](https://www.sec.gov/Archives/edgar/data/794367/000162828024051058/R10.htm)).
 
 </RealExample>
 
@@ -585,9 +585,9 @@ An inventory method decides how costs are divided between inventory and cost of 
 
 <Picture name="shops" />
 
-A **change in reporting entity** occurs when the entity being reported on differs from the one reported in prior periods. Examples include presenting consolidated statements in place of individual company statements and changing which subsidiaries are included in the consolidated group. All prior-period statements presented are **restated** as if the new entity structure had always existed.
+A **change in reporting entity** occurs when the entity being reported on differs from the one reported in prior periods. Examples include presenting consolidated statements in place of individual company statements and changing which subsidiaries are included in the consolidated group. All prior-period statements presented are **retrospectively adjusted** as if the new entity structure had always existed.
 
-Two events that change what a company reports are **not** changes in reporting entity. A business combination accounted for by the acquisition method brings the acquiree's results into the consolidated statements only from the acquisition date, and earlier periods are not restated. An increase in ownership that brings an investee under the equity method is applied prospectively, from the date the investment qualifies.
+Two events that change what a company reports are **not** changes in reporting entity. A business combination accounted for by the acquisition method brings the acquiree's results into the consolidated statements only from the acquisition date, and earlier periods are not retrospectively adjusted. An increase in ownership that brings an investee under the equity method is applied prospectively, from the date the investment qualifies.
 
 <MultipleChoice id="MCQ-FAR-00604">
 
@@ -689,12 +689,14 @@ Some errors correct themselves over two periods. Suppose Polar Co. understates i
 | Net income | Understated \$10,000 | Overstated \$10,000 |
 | Ending retained earnings | Understated \$10,000 | Correct |
 
-When the error is found determines the entry. If Polar discovers it during Year 2, before the Year 2 books are closed, retained earnings is still understated, so Polar records a prior period adjustment and Year 2 cost of goods sold is then computed from the corrected beginning inventory:
+When the error is found determines the entry. Assuming Polar uses a **periodic inventory system**, if Polar discovers the error during Year 2 before the Year 2 books are closed, retained earnings is still understated and `Inventory` still holds Year 2's beginning balance, so Polar records a prior period adjustment to `Inventory` and Year 2 cost of goods sold is then computed from the corrected beginning inventory:
 
 ```journal
 Dr. Inventory[a] 10,000
     Cr. Retained earnings[e] 10,000
 ```
+
+(Under a **perpetual inventory system**, once Year 1's beginning inventory has been sold during Year 2, the offset goes to `Cost of goods sold` instead of `Inventory`.)
 
 If Polar discovers the error after the Year 2 books are closed, no entry is needed, because retained earnings has already corrected itself. The Year 1 and Year 2 statements are still restated if they are presented for comparison. Other common counterbalancing errors are failures to record accrued expenses, accrued revenue, and prepaid items. Errors such as unrecorded depreciation are **non-counterbalancing**: they do not reverse until the asset is disposed of, so they always require a correcting entry.
 
@@ -766,7 +768,7 @@ Dr. Repairs expense[x]          5,000
     Cr. Equipment[a]                    5,000
 ```
 
-Correcting entries are different from **adjusting entries**, which are routine end-of-period entries for accruals and deferrals and are covered in [Adjusting Journal Entries](../accounting-basics/adjusting-journal-entries.md). If a mistake affects a period whose books have already been closed, the income statement accounts for that period no longer exist, so the correction goes through retained earnings as shown above.
+Correcting entries are different from **adjusting entries**, which are routine end-of-period entries for accruals and deferrals and are covered in [Adjusting Journal Entries](../foundations/adjusting-journal-entries.md). If a mistake affects a period whose books have already been closed, the income statement accounts for that period no longer exist, so the correction goes through retained earnings as shown above.
 
 <MultipleChoice id="MCQ-FAR-00608">
 
@@ -966,7 +968,7 @@ Dr. Cost of goods sold[x] 10,000
     Cr. Inventory[a] 10,000
 ```
 
-**In Year 2, before its books are closed,** Year 1's income is already in retained earnings, so the entries go there. The other side sets Year 2 right: it takes out the extra beginning inventory and the wages that belong to Year 1, and puts in the revenue from the lessons given in January.
+**In Year 2, before its books are closed,** Year 1's income is already in retained earnings, so the entries go there. The other side sets Year 2 right: assuming a **periodic inventory system**, it takes out the extra beginning inventory (still sitting in `Inventory` until Year 2 closing) along with the wages that belong to Year 1, and puts in the revenue from the lessons given in January. (Under a **perpetual inventory system**, once Year 1's beginning inventory has been sold in Year 2, the credit goes to `Cost of goods sold` instead of `Inventory`.)
 
 ```journal
 Year 2, before closing
@@ -1008,7 +1010,7 @@ Dr. Machine[a] 40,000
 
 Having no entry does not mean that nothing is left to correct. If the errors are material, the statements of Years 1 and 2 are restated wherever they are presented, for the errors that fixed themselves as well.
 
-**With income taxes,** each correction is net of tax. Suppose that the skis were counted twice in the tax return as well, at a rate of 25%. Polar then paid \$2,500 too much tax for Year 1, and an entry made in Year 2 claims it back:
+**With income taxes,** each correction is net of tax. Suppose that the skis were counted twice in the tax return as well, at a rate of 25%. Polar then paid \$2,500 too much tax for Year 1, and an entry made in Year 2 (assuming a periodic inventory system) claims it back:
 
 ```journal
 Year 2, before closing
@@ -1016,6 +1018,8 @@ Dr. Retained earnings[e] 7,500
 Dr. Income tax refund receivable[a] 2,500
     Cr. Inventory[a] 10,000
 ```
+
+(Under a perpetual inventory system, once the Year 1 beginning inventory has been sold in Year 2, the \$10,000 credit goes to `Cost of goods sold` instead of `Inventory`.)
 
 <MultipleChoice id="MCQ-FAR-01541">
 

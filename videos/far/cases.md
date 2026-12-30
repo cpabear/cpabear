@@ -233,11 +233,11 @@ Looked at and left out: Bed Bath & Beyond moved $909 million of debt to current 
 ### Apple shows both sides (logo: apple; other videos have other facts about Apple)
 - What happened: Apple sells parts to the manufacturers that build its products, so they owe it money. Its balance sheet shows those receivables on a line of their own among the current assets. What Apple owes its suppliers is among the current liabilities, in full.
 - What it shows: No offsetting. A receivable and a payable each go on the balance sheet at their own amount, unless all the conditions for a right of setoff are met. Receivables that do not come from customers go on a line of their own.
-- Figures: At September 27, 2025, in millions: vendor non-trade receivables 33,180; accounts receivable, net, 39,777; total current assets 147,957; accounts payable 69,860; total assets 359,241. In billions: $33.2 of receivables from vendors and $69.9 of accounts payable.
+- Figures: At September 26, 2026, in millions: vendor non-trade receivables 39,896; accounts receivable, net, 43,817; total current assets 173,857; accounts payable 82,252; total assets 404,548. In billions: $39.9 of receivables from vendors and $82.3 of accounts payable. (At September 27, 2025, vendor non-trade receivables were $33,180 million and accounts payable were $69,860 million.)
 - Quote, exact: "The Company has non-trade receivables from certain of its manufacturing vendors resulting from the sale of components to these vendors who manufacture subassemblies or assemble final products for the Company."
-- For the slide's source line: Apple Inc.'s Form 10-K for fiscal 2025
-- Careful: The filing does not say why the amounts are not offset, or how much of the 69.9 billion is owed to the same vendors. That Apple also owes these manufacturers is our inference, so say "what it owes its suppliers", not "what it owes them". Do not show a net figure as if Apple reported one. It is an example of a balance sheet done right, not of a mistake.
-- Source: https://s2.q4cdn.com/470004039/files/doc_earnings/2025/q4/filing/10K-Q4-2025-as-filed.pdf (opened, yes)
+- For the slide's source line: Apple Inc.'s Form 10-K for fiscal 2026
+- Careful: The filing does not say why the amounts are not offset, or how much of the $82.3 billion is owed to the same vendors. That Apple also owes these manufacturers is our inference, so say "what it owes its suppliers", not "what it owes them". Do not show a net figure as if Apple reported one. It is an example of a balance sheet done right, not of a mistake.
+- Source: https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm (opened, yes)
 
 ## 2.8 Find what is wrong with a draft income statement
 

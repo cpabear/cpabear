@@ -64,7 +64,7 @@ list plain
 # __@ti2 Three questions__ decide what it is
 stairs
 - @q1 __@q1c Out of reach__ // of its creditors? | @q1+1.4 No > Loan
-- @q2 Can the buyer // resell them? | @q2+1.4 No > Loan
+- @q2 Can the buyer // pledge or resell them? | @q2+1.4 No > Loan
 - @q3 Has the seller // really let go? | @q3+1.4 No > Loan
 - @fn (end) Sale
 --- @iso
@@ -80,7 +80,7 @@ list plain
 # Three questions decide what it is
 stairs
 - @q1 Out of reach // of its creditors? | @q1+1.4 No > Loan
-- @q2 Can the buyer // __@q2c resell them__? | @q2+1.4 No > Loan
+- @q2 Can the buyer // __@q2c pledge or resell them__? | @q2+1.4 No > Loan
 - @q3 Has the seller // really let go? | @q3+1.4 No > Loan
 - @fn (end) Sale
 --- @tie
@@ -96,13 +96,13 @@ list plain
 # Three questions decide what it is
 stairs
 - @q1 Out of reach // of its creditors? | @q1+1.4 No > Loan
-- @q2 Can the buyer // resell them? | @q2+1.4 No > Loan
+- @q2 Can the buyer // pledge or resell them? | @q2+1.4 No > Loan
 - @q3 Has the seller // really let go? | @q3+1.4 No > Loan
 - @fn (end) Sale
 text @sec One no makes it __@sec+0.8* a secured borrowing__: a loan, with collateral
 ```
 
-[ti1] Grizzly Inc. [giz] makes skis. [owe] The shops that sell them owe it [k100] $100,000, [sp] and they'll pay in the spring. But Grizzly needs money now, for wood and wages. [fin] So a finance company offers to take the receivables, and pay cash today. Is that a sale, or a loan? [st] It doesn't matter what the contract is called. What matters is who controls the receivables now, and [ti2] three questions decide that. [q1] First, are they [q1c] out of reach of Grizzly's creditors? [iso] That's called legal isolation. [bk] Say that Grizzly went bankrupt tomorrow. [cr] The people it owes would come for everything it has. [cn] If they could still take these receivables, Grizzly never really sold them. [q2] Second, can the buyer do what it wants with them? It has to be free to [q2c] resell them, or to pledge them for a loan of its own. [tie] Third, [let] has Grizzly really let go? [ag] If it has agreed to buy the receivables back before they're due, [hld] then it still has control. [q3] [fn] Three yeses make it a sale. [sec] Even one no makes it a secured borrowing. That's a loan, with the receivables as collateral.
+[ti1] Grizzly Inc. [giz] makes skis. [owe] The shops that sell them owe it [k100] $100,000, [sp] and they'll pay in the spring. But Grizzly needs money now, for wood and wages. [fin] So a finance company offers to take the receivables, and pay cash today. Is that a sale, or a loan? [st] It doesn't matter what the contract is called. What matters is who controls the receivables now, and [ti2] three questions decide that. [q1] First, are they [q1c] out of reach of Grizzly's creditors? [iso] That's called legal isolation. [bk] Say that Grizzly went bankrupt tomorrow. [cr] The people it owes would come for everything it has. [cn] If they could still take these receivables, Grizzly never really sold them. [q2] Second, can the buyer do what it wants with them? It has to be free to [q2c] pledge them for a loan of its own, or resell them. [tie] Third, [let] has Grizzly really let go? [ag] If it has agreed to buy the receivables back before they're due, [hld] then it still has control. [q3] [fn] Three yeses make it a sale. [sec] Even one no makes it a secured borrowing. That's a loan, with the receivables as collateral.
 
 ## Two contracts, one line apart (line)
 
@@ -231,7 +231,7 @@ list plain
 # __@ti2 Recourse__ is not one of the questions
 list ticks
 - (v@c1) @c1 Out of reach of its creditors
-- (v@c2) @c2 The buyer can resell them
+- (v@c2) @c2 The buyer can pledge or resell them
 - (v@c3) @c3 Grizzly Inc. has let go
 big @ss Three yeses: __@ss+0.8* still a sale__
 --- @e
@@ -244,7 +244,7 @@ journal With recourse
 - @e1 Cr __@e1b* Recourse liability__ | 1,000
 ```
 
-Now change one fact. The deal is [wr] with recourse. [ti1] If a shop never pays, [pay] Grizzly has to pay the factor for it. [still] So is it still a sale? [ck] Go back to the three questions. [c1] Are the receivables out of reach of its creditors? Yes. [c2] Can the buyer resell them? Yes. [c3] Has Grizzly let go of them? Yes. [ti2] Recourse isn't on the list. It's about who pays, and not about who's in control. [ss] So it's still a sale. [e] But Grizzly has made a promise, and [pr] that promise is a liability. Say that its fair value is $1,000. [e1] Credit [e1b] a recourse liability for $1,000. [e2] And [ti3] the loss goes up by the same amount, [e2b] from $3,000 to $4,000.
+Now change one fact. The deal is [wr] with recourse. [ti1] If a shop never pays, [pay] Grizzly has to pay the factor for it. [still] So is it still a sale? [ck] Go back to the three questions. [c1] Are the receivables out of reach of its creditors? Yes. [c2] Can the buyer pledge or resell them? Yes. [c3] Has Grizzly let go of them? Yes. [ti2] Recourse isn't on the list. It's about who pays, and not about who's in control. [ss] So it's still a sale. [e] But Grizzly has made a promise, and [pr] that promise is a liability. Say that its fair value is $1,000. [e1] Credit [e1b] a recourse liability for $1,000. [e2] And [ti3] the loss goes up by the same amount, [e2b] from $3,000 to $4,000.
 
 ## Pledging and assigning (pledge)
 
@@ -264,7 +264,7 @@ journal Assigning $100,000 of accounts
 - @l1 Dr __@l1+0.3 Cash__ | 79,200
 - @l2 Dr __@l2b* Discount on notes payable__ | 800
 - @l3 Cr __@l3+0.4 Notes payable__ | 80,000
-text @l4 The fee becomes __@l4+0.4 interest expense__ over the loan
+text @l4 Nets to $79,200 on the balance sheet, just like Contract B; // the fee becomes __@l4b interest expense__ over the loan
 --- @mv
 # The accounts __@ti3 move__, but they __@ti4 do not leave__
 journal The assigned accounts
@@ -272,7 +272,7 @@ journal The assigned accounts
 - @m2 Cr __@m2+0.4 Accounts receivable__ | 100,000
 ```
 
-Next, the loans. There are [ti1] two common ways to borrow. [p] One is a pledge. [p1] Grizzly's receivables [p1b] in general are the collateral. [p2] So it records [p2b] only the loan, and nothing happens to the receivables. [as] The other is an assignment. [a1] Here, Grizzly names [a1b] specific accounts. [a2] It records the loan, and [a2b] moves those accounts to a line of their own. [di] It discloses either one in the notes. [ln] Let's do an assignment. Grizzly assigns $100,000 of its accounts to a bank, and [l0] borrows $80,000. The bank keeps [ti2] a 1% fee out of the cash. [l3] Credit notes payable for $80,000. [l1] Debit cash for what came in, $79,200. [l2] The $800 fee is [l2b] a discount on the note, [l4] and it turns into interest expense over the life of the loan. [mv] Then [ti3] move the accounts. [m1] Debit [m1b] accounts receivable assigned, [m2] and credit accounts receivable. [ti4] They haven't left the balance sheet. They've only changed their name.
+Next, the loans. There are [ti1] two common ways to borrow. [p] One is a pledge. [p1] Grizzly's receivables [p1b] in general are the collateral. [p2] So it records [p2b] only the loan, and nothing happens to the receivables. [as] The other is an assignment. [a1] Here, Grizzly names [a1b] specific accounts. [a2] It records the loan, and [a2b] moves those accounts to a line of their own. [di] It discloses either one in the notes. [ln] Let's do an assignment. Grizzly assigns $100,000 of its accounts to a bank, and [l0] borrows $80,000. The bank keeps [ti2] a 1% fee out of the cash. [l3] Credit notes payable for $80,000. [l1] Debit cash for what came in, $79,200. [l2] The $800 fee is [l2b] a discount on the note. [l4] On the balance sheet, that reduces the note to $79,200 net, the same net carrying amount as Contract B's $97,000 borrowing, and the fee turns into [l4b] interest expense over the life of the loan. [mv] Then [ti3] move the accounts. [m1] Debit [m1b] accounts receivable assigned, [m2] and credit accounts receivable. [ti4] They haven't left the balance sheet. They've only changed their name.
 
 ## When those customers pay (collect)
 
@@ -306,14 +306,14 @@ In a deal like this, Grizzly keeps collecting. [ti1] Say that the shops pay $60,
 ```screen
 # __@ti1 Four contracts__: sale or loan?
 table What the contract says |
-- @k1 The buyer __@k1c may not resell__ the receivables | @k1b! __@k1b+0.2* Loan__
+- @k1 The buyer __@k1c may not pledge or resell__ them | @k1b! __@k1b+0.2* Loan__
 - @k2 Grizzly Inc. __@k2c guarantees__ that the shops will pay | @k2b! __@k2b+0.2* Sale__, and a liability
 - @k3 Grizzly Inc. __@k3c still collects__ from the shops | @k3b! __@k3b+0.2* Sale__
 - @k4 In a bankruptcy, creditors __@k4c could take them__ | @k4b! __@k4b+0.2* Loan__
 small @k0 Everything else meets the three tests
 ```
 
-Now test [ti1] four contracts. [k0] In each one, everything that we don't mention meets the three tests. [k1] First, the buyer [k1c] isn't allowed to resell the receivables. [k1b] That's a loan, because the buyer doesn't really control them. [k2] Second, Grizzly [k2c] guarantees that the shops will pay. [k2b] That's recourse, so it's a sale, with a liability. [k3] Third, Grizzly [k3c] still collects the money from the shops, and passes it on. [k3b] It's still a sale. T-Mobile collects on the receivables that it sold, too. [k4] And fourth, if Grizzly went bankrupt, its creditors [k4c] could still take the receivables. [k4b] That's a loan, because they were never out of reach.
+Now test [ti1] four contracts. [k0] In each one, everything that we don't mention meets the three tests. [k1] First, the buyer [k1c] isn't allowed to pledge or resell the receivables. [k1b] That's a loan, because the buyer doesn't really control them. [k2] Second, Grizzly [k2c] guarantees that the shops will pay. [k2b] That's recourse, so it's a sale, with a liability. [k3] Third, Grizzly [k3c] still collects the money from the shops, and passes it on. [k3b] It's still a sale. T-Mobile collects on the receivables that it sold, too. [k4] And fourth, if Grizzly went bankrupt, its creditors [k4c] could still take the receivables. [k4b] That's a loan, because they were never out of reach.
 
 ## The whole thing on one screen (recap)
 

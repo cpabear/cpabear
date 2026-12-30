@@ -790,6 +790,18 @@ $$
 \frac{\$90{,}000}{\$300{,}000} = 30\%
 $$
 
+:::warning[Exam Trap: Negative Stockholders' Equity]
+
+Heavy share buybacks, dividends exceeding earnings, or accumulated operating deficits can push total stockholders' equity below zero. When equity is negative, **ROE** turns negative even for a profitable company (or positive for a company with a net loss), and **debt-to-equity** turns negative as well, inverting both ratios and making them meaningless. In that situation, rely on measures that do not divide by equity, such as **debt-to-assets**, **ROA**, **times interest earned**, or **debt-to-EBITDA**.
+
+:::
+
+<RealExample logos="starbucks" title="Negative equity at a profitable company">
+
+On September 27, 2026, Starbucks reported \$28.4 billion of total assets and \$36.1 billion of total liabilities (including \$7.8 billion of long-term operating lease liabilities and \$5.6 billion of deferred revenue), leaving a total stockholders' deficit of \$7.7 billion. It was not losing money: it earned \$2.5 billion of net income attributable to Starbucks in fiscal 2026 and paid \$2.8 billion in cash dividends, following years of dividends and share repurchases beyond earnings. Because equity was below zero, ROE and debt-to-equity were meaningless; its debt-to-assets ratio (liabilities over assets) was 1.27 ([Form 10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/829224/000082922426000162/R5.htm)).
+
+</RealExample>
+
 ### Earnings Per Share (Basic EPS) {/* #earnings-per-share-basic-eps */}
 
 The portion of net income allocated to each outstanding share of common stock.
@@ -1231,11 +1243,11 @@ The formulas are in the summary table that follows.
 | Quick Ratio | (\$80k + \$20k + \$150k) ÷ \$250k | **1.00** |
 | Operating Cash Flow Ratio | \$280,000 ÷ \$250,000 | **1.12** |
 | A/R Turnover | \$2,000k ÷ \$140k | **14.29×** |
-| DSO | 365 ÷ 14.29 | **25.5 days** |
+| DSO | 365 ÷ 14.2857 | **25.6 days** |
 | Inventory Turnover | \$1,200k ÷ \$190k | **6.32×** |
-| Days in Inventory | 365 ÷ 6.32 | **57.8 days** |
-| DPO | \$100k ÷ \$3,288 | **30.4 days** |
-| Cash Conversion Cycle | 57.8 + 25.5 - 30.4 | **52.9 days** |
+| Days in Inventory | 365 ÷ 6.3158 | **57.8 days** |
+| DPO | \$100k ÷ (\$1,200k ÷ 365) | **30.4 days** |
+| Cash Conversion Cycle | 57.8 + 25.6 - 30.4 | **53.0 days** |
 | Total Asset Turnover | \$2,000k ÷ \$1,100k | **1.82×** |
 | Fixed Asset Turnover | \$2,000k ÷ \$650k | **3.08×** |
 | Debt-to-Assets | \$600k ÷ \$1,200k | **0.50** |
@@ -1252,7 +1264,7 @@ The formulas are in the summary table that follows.
 | P/E Ratio | \$38 ÷ \$1.90 | **20.0** |
 | Dividend Payout Ratio | \$0.90 ÷ \$1.90 | **47.4%** |
 
-The DuPont ROE matches the direct ROE calculation, which makes it a useful self-check. The equity accounts also tie: beginning equity of \$500,000 plus net income of \$200,000 minus total dividends of \$100,000 equals ending equity of \$600,000.
+DSO and days in inventory use the unrounded turnover figures (14.2857 and 6.3158), matching the rule earlier in the chapter. The DuPont ROE matches the direct ROE calculation, which makes it a useful self-check. The equity accounts also tie: beginning equity of \$500,000 plus net income of \$200,000 minus total dividends of \$100,000 equals ending equity of \$600,000.
 
 ---
 
@@ -1260,8 +1272,10 @@ The DuPont ROE matches the direct ROE calculation, which makes it a useful self-
 
 | Ratio | Formula | "Good" Direction |
 |-------|---------|-----------------|
+| Working Capital | Current assets - Current liabilities | Higher (positive) |
 | Current Ratio | Current assets ÷ Current liabilities | Higher (≥ 1.0) |
 | Quick Ratio | (Cash + Marketable securities + Net A/R) ÷ Current liabilities | Higher (≥ 1.0) |
+| Cash Ratio | (Cash and cash equivalents + Marketable securities) ÷ Current liabilities | Higher (within reason) |
 | Operating Cash Flow Ratio | Cash flow from operations ÷ Ending current liabilities | Higher (≥ 1.0) |
 | A/R Turnover | Net credit sales ÷ Average net A/R | Higher |
 | DSO | 365 ÷ A/R turnover | Lower |
@@ -1279,16 +1293,21 @@ The DuPont ROE matches the direct ROE calculation, which makes it a useful self-
 | Net Profit Margin (Return on Sales) | Net income ÷ Net sales | Higher |
 | ROA | Net income ÷ Average total assets | Higher |
 | ROE | Net income ÷ Average total equity | Higher |
+| Return on Common Equity | (Net income - Preferred dividends) ÷ Average common stockholders' equity | Higher |
+| DuPont ROE | Net profit margin × Total asset turnover × Equity multiplier | Higher |
 | Basic EPS | (Net income - Preferred dividends) ÷ Weighted average shares | Higher |
 | EBITDA | Net income + Interest + Taxes + Depreciation + Amortization | Higher |
+| Debt-to-EBITDA | Interest-bearing debt (ending) ÷ EBITDA | Lower |
 | P/E Ratio | Market price per share ÷ EPS | Depends on growth expectations |
 | Dividend Payout Ratio | Dividends per common share ÷ EPS | Depends on dividend policy |
+| Dividend Yield | Dividends per common share ÷ Market price per common share | Depends on investor goals |
 
 :::warning[Common Exam Traps]
 
 - **Net credit sales vs. net sales:** A/R turnover technically uses net *credit* sales. If the question gives only net sales, use that.
 - **Preferred dividends in EPS:** Always subtract preferred dividends from net income in the numerator of basic EPS.
 - **EBIT ≠ net income:** TIE uses EBIT, not net income. Remember to add back interest and taxes.
+- **Negative stockholders' equity:** Heavy share buybacks, dividends above earnings, or accumulated deficits can drive total equity below zero, making ROE and debt-to-equity negative and meaningless. Use debt-to-assets, ROA, TIE, or debt-to-EBITDA instead.
 
 :::
 

@@ -92,8 +92,8 @@ list plain
 --- @st
 # When does __@st+0.7 a bonus count__?
 stairs
-- @st1 Is it probable // to earn it? | @st1+1.6 No > Leave it out, // as in Year 1
-- @st2 Will you get // to keep it? | @st2+1.4 No > Leave it out
+- @st1 Most likely // to earn it? | @st1n No > Leave it out, // as in Year 1
+- @st2 Probable: no // significant reversal? | @st2n No > Leave it out
 - @st3 (end) Year 2: // count it
 --- @dl
 # The airport job will __@ti2=yellow miss its deadline__
@@ -109,7 +109,7 @@ table | Year 1 | Year 2
 - @t2 Airport | $5,000,000 | ((@t2b=black $5,000,000))
 ```
 
-Set the price first. Does the water plant's bonus [ti1] count? [c1] It's $600,000, if the plant passes the state's tests the first time. [c2] In Year 1, the design was new, and nobody could say if it would pass. [c3] In November of Year 2, the first half of the plant passed easily. [st] So when does a bonus count? [st1] First, it has to be probable that you'll earn it. In Year 1, it wasn't. [st2] And there can't be a real chance that you'd give the revenue back. [st3] In Year 2, both are true, so it counts. [dl] The airport has a bonus, too, but that job will [ti2] miss its deadline. [d0] In Year 3, [d1] the work has to be done by June 30, [d2] and it won't be done before November. [d3] So that bonus stays out. [pr] So [ti3] what's the price? [t1] The water plant's was $8,000,000, [t1b] and now it's $8,600,000. [t2] The airport's was $5,000,000, [t2b] and it still is.
+Set the price first. Does the water plant's bonus [ti1] count? [c1] It's $600,000, if the plant passes the state's tests the first time. [c2] In Year 1, the design was new, and nobody could say if it would pass. [c3] In November of Year 2, the first half of the plant passed easily. [st] So when does a bonus count? [st1] First, is earning it the most likely outcome? [st1n] In Year 1, it wasn't, so leave it out. [st2] Second, it must be probable that a significant reversal of cumulative revenue won't happen. [st2n] Otherwise, leave it out. [st3] In Year 2, both are met, so it counts. [dl] The airport has a bonus, too, but that job will [ti2] miss its deadline. [d0] In Year 3, [d1] the work has to be done by June 30, [d2] and it won't be done before November. [d3] So that bonus stays out. [pr] So [ti3] what's the price? [t1] The water plant's was $8,000,000, [t1b] and now it's $8,600,000. [t2] The airport's was $5,000,000, [t2b] and it still is.
 
 ## How much of the work is done? (progress)
 
@@ -193,11 +193,11 @@ table Year 2 | Amount
 eq @m2b $4,900,000 - $1,950,000 = ((@m2c=black $2,950,000))
 --- @lo
 # The airport job costs __@ti2=yellow more than its price__
-stack max=5200000 Price
-- @l1 green 5000000 $5,000,000
-stack max=5200000 Total cost
-- @l2 gray 5000000 $5,200,000
-- @l3 (hatch) 200000 __@l3b=yellow $200,000__ ;; Loss
+stack max=5200000 Price: $5,000,000
+- @l1 green 5000000 $5,000,000 ;; Contract price
+stack max=5200000 Total cost: $5,200,000
+- @l2 gray 5000000 $5,000,000 ;; Covered by price
+- @l3 (hatch) 200000 __@l3b=yellow $200,000__ ;; Expected loss
 text @l4 Expect a loss, and you record __@l4+0.9* all of it now__
 --- @tb
 # How far does __@ti3 Year 2__ have to go?
@@ -293,7 +293,7 @@ Part 3 is the balance sheet. A receivable is what you've billed, but [ti1] not c
 ```screen
 # Was __@ti1 Year 1 wrong__?
 table New fact in Year 2 | Year 1 | Year 2
-- @z1 The bonus is probable | __@z1b No change__ | __@z1c The effect to date__
+- @z1 The bonus clears the constraint | __@z1b No change__ | __@z1c The effect to date__
 - @z2 The fuel is deeper | __@z2b No change__ | __@z2c The effect to date__
 - @z3 The engineer says 75% | __@z3b=yellow No effect__ | __@z3c=yellow No effect__
 --- @cu
@@ -303,7 +303,7 @@ stack max=420000 In Year 2's revenue: 70% × $600,000 = __@s0 $420,000__
 - @s2 gray 240000 $240,000 ;; For Year 2's work
 ```
 
-Part 4 asks what each new fact changes. Was [ti1] Year 1 wrong? [z1] The bonus became probable in Year 2. [z1b] Year 1 was right, with what people knew then, so it doesn't change. [z1c] The whole effect to date goes in Year 2. [z2] The deeper fuel is the same: [z2b] a new estimate, not an error. [z2c] So Year 2 takes all of it. [z3] And the engineer's 75% [z3b] has no effect [z3c] on either year. [cu] That's why Year 2 [ti2] catches up. 70% of the bonus is in its revenue, [s0] or $420,000. [s1] $180,000 of that is for work from Year 1, [s2] and the rest is for Year 2.
+Part 4 asks what each new fact changes. Was [ti1] Year 1 wrong? [z1] The bonus cleared the constraint in Year 2. [z1b] Year 1 was right, with what people knew then, so it doesn't change. [z1c] The whole effect to date goes in Year 2. [z2] The deeper fuel is the same: [z2b] a new estimate, not an error. [z2c] So Year 2 takes all of it. [z3] And the engineer's 75% [z3b] has no effect [z3c] on either year. [cu] That's why Year 2 [ti2] catches up. 70% of the bonus is in its revenue, [s0] or $420,000. [s1] $180,000 of that is for work from Year 1, [s2] and the rest is for Year 2.
 
 ## What if the facts were different? (ifs)
 
@@ -339,14 +339,14 @@ Now, what if the bonus were [ti1] still uncertain? You'd use the old price. [i1]
 # __@ti9 Six habits__ for a long contract
 recap
 - @y4 :list-checks: Read every part first | @y4b The last part __@y4b+0.4* can change the first__
-- @y5 :tag: Set the price | @y5b A bonus counts __@y5b+0.5* when it's probable__
+- @y5 :tag: Set the price | @y5b Count a bonus only when // __@y5b+0.7* no significant reversal__ is probable
 - @y6 :gauge: Measure the work | @y6b __@y6b+0.3* One method__, latest estimates
 - @y7 :calendar-minus: Start from the total to date | @y7b Then __@y7b+0.4* take away Year 1__
 - @y8 :triangle-alert: Expect a loss? | @y8b __@y8b+0.4* Record all of it now__
 - @y9 :split: Two contracts? | @y9b __@y9b+0.2=yellow No netting__
 ```
 
-Here are [ti9] six habits for a long contract. [y4] Read every part first, [y4b] because the last part can change the first. [y5] Set the price. [y5b] A bonus counts when it's probable. [y6] Measure the work [y6b] with one method, and the latest estimate. [y7] Start from the total to date, [y7b] and take away Year 1. [y8] If you expect a loss, [y8b] record all of it now. [y9] And with two contracts, [y9b] don't net them.
+Here are [ti9] six habits for a long contract. [y4] Read every part first, [y4b] because the last part can change the first. [y5] Set the price. [y5b] Count a bonus only when it's probable there'll be no significant reversal. [y6] Measure the work [y6b] with one method, and the latest estimate. [y7] Start from the total to date, [y7b] and take away Year 1. [y8] If you expect a loss, [y8b] record all of it now. [y9] And with two contracts, [y9b] don't net them.
 
 ## Where to go next (outro)
 

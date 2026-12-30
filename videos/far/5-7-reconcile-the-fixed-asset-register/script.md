@@ -23,28 +23,22 @@ list plain
 --- @gov
 # When __@ti2=yellow the list is wrong__
 [left 38]
-image warehouse 1:1 w=480
+image parts-audit 1:1 w=480
 [right]
 big @g1 U.S. Department of Defense
 list plain
-- @g1b __@g1b+0.4 About 26 million__ spare parts
-- @g1c For its F-35 fighter jets
---- @g2
-# What did __@g2+0.6 the auditors__ say?
-[left 38]
-image dusty-files 1:1 w=480
-[right]
-big @g2b The records // "__@g2b+0.6=line are inaccurate and incomplete__"
-text @g3 So the parts __@g3+0.8=yellow can't go__ // on the financial statements
-small U.S. Government Accountability Office, // GAO-27-108713, November 2026
+- @g1b __@g1b+0.4 About 26 million__ estimated F-35 spare parts
+- @g2b Auditors found the records // "__@g2b+0.6=line are inaccurate and incomplete__"
+- @g3 Federal rules differ from GAAP, // but it is __@g3+0.5 the same idea__
+small U.S. Government Accountability Office, GAO-27-108713, November 2026
 ```
 
-[ti1] What is a fixed asset register? [r1] It's a list of every machine that a company owns, [r2] with its cost and its depreciation. [r3] The general ledger has only the totals, [r4] and the two have to agree. [gov] What happens when [ti2] the list is wrong? [g1] The U.S. Department of Defense owns [g1b] about 26 million spare parts [g1c] for its F-35 fighter jets. [g2] In 2026, government auditors said that the records of them [g2b] "are inaccurate and incomplete," [g3] and that this keeps the parts off its financial statements. [title] In this video, two records of the same machines are $56,000 apart. We'll see [view] what's on the screen, and follow [press cutter wrapper] four differences back to their documents. Then we'll [agree] bring both records to the same cost, [roll entries] correct the depreciation, and write the entries. At the end, [explain] we'll explain the $56,000, [adds] and look at new machines that a review can miss.
+[ti1] What is a fixed asset register? [r1] It's a list of every machine that a company owns, [r2] with its cost and its depreciation. [r3] The general ledger has only the totals, [r4] and the two have to agree. [gov] When [ti2] a list is wrong, nobody can trust the balance sheet: [g1] federal government accounting rules differ from GAAP, [g3] but it's the same idea as the Department of Defense's [g1b] estimated 26 million F-35 spare parts, whose records government auditors reported [g2b] "are inaccurate and incomplete" in 2026, keeping them off its statements. [title] In this video, two records of the same machines are $56,000 apart. We'll see [view] what's on the screen, and follow [press cutter wrapper] four differences back to their documents. Then we'll [agree] bring both records to the same cost, [roll entries] correct the depreciation, and write the entries. At the end, [explain] we'll explain the $56,000, [adds] and look at new machines that a review can miss.
 
 ## What is on the screen (view)
 
 ```screen
-# __@ti1 Farrowgate Packaging__ has two records
+# __@ti1 Farrowgate Packaging Corp.__ has two records
 [left 38]
 image packages 1:1 w=480
 [right]
@@ -87,7 +81,7 @@ cards h=220
 - @w3 ![invoice] The documents ;; __@w3+0.4* These decide__
 ```
 
-[ti1] Farrowgate Packaging [a1] makes cartons and shrink film. [a2] After depreciation, its ledger has [a2b] $1,592,500 of machinery, [a3] and its register has [a3b] $1,536,500. [a4] That's $56,000 apart. [plan] The staff accountant couldn't explain it. [p1] The plan is to charge the $56,000 to miscellaneous expense. [ti2] Can you just write it off? [p2] The records would agree, [p3] but nobody would know what was wrong. [shot] This is the simulation, in our practice exam view. It's linked below the video. [exh] There are [ti3] four exhibits along the top. [open] Click one, and it opens beside the task. [colb] Column B is what to change in the ledger, [colc] and column C is what to change in the register. [cz] If a record is right, enter a zero. [who] So which record do you [ti4] believe? [w1] Not the ledger, [w2] and not the register. Either one can be wrong. [w3] The invoice, the work order, or the bill of sale decides.
+[ti1] Farrowgate Packaging Corp. [a1] makes cartons and shrink film. [a2] After depreciation, its ledger has [a2b] $1,592,500 of machinery, [a3] and its register has [a3b] $1,536,500. [a4] That's $56,000 apart. [plan] The staff accountant couldn't explain it. [p1] The plan is to charge the $56,000 to miscellaneous expense. [ti2] Can you just write it off? [p2] The records would agree, [p3] but nobody would know what was wrong. [shot] This is the simulation, in our practice exam view. It's linked below the video. [exh] There are [ti3] four exhibits along the top. [open] Click one, and it opens beside the task. [colb] Column B is what to change in the ledger, [colc] and column C is what to change in the register. [cz] If a record is right, enter a zero. [who] So which record do you [ti4] believe? [w1] Not the ledger, [w2] and not the register. Either one can be wrong. [w3] The invoice, the work order, or the bill of sale decides.
 
 ## The new press, and the conveyors (press)
 

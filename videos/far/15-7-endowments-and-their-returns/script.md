@@ -110,8 +110,7 @@ list plain
 --- @ra
 # How much should a board __@ti5 take in a year__?
 cards h=230
-- @ra1 ![doctor] {american-heart-association} ;; __@ra1b At most 4%__ of a fund's // average value
-- @ra2 ![university] {yale} ;; __@ra2b About 5.25%__, // over the long term
+- @ra2 ![university] {yale} ;; __@ra2b Target of 5.25%__, // over the long term
 - @ra3 ![painting] {moma} ;; __@ra3b At most 5.75%__ of // market value
 text @ra4 The rest stays, so that the fund __@ra4b* keeps up with prices__
 small From their audited financial statements, June 30, 2026
@@ -130,7 +129,7 @@ stack max=40000 The board approved __@w1 $40,000__
 text @w4 With no purpose in the letter, // __@w4b* the approval alone__ would release all of it
 ```
 
-The return has [ti1] two steps to go. [q1] First, the board has to [q1b] appropriate it. [q2] Second, if the donor named a purpose, the money has to meet [q2b] that purpose. [q3] After both, it's released. [ap] Appropriate is a word to know for the exam. It means [ti2] to approve an amount for spending. [a1] At the library, the board approves [a1b] $40,000. [a2] A board can do that in a budget, or [a2b] during the year. [a3] And if it approves money for next year, that counts [a3b] when next year begins. [ra] So how much should a board [ti5] take? Not everything that the fund earns. [ra1] The American Heart Association takes [ra1b] at most 4% a year. [ra2] Yale aims for [ra2b] 5.25%, [ra3] and the Museum of Modern Art takes [ra3b] at most 5.75%. [ra4] Prices go up, so some of the return has to stay, or the fund will buy [ra4b] less and less. [ye] In Year 1, [ti3] both steps are done, because the library also spent $40,000 on tutoring. [y1] So debit net assets [y1b] with donor restrictions. [y2] The purpose, [y2b] tutoring, has been met. [y3] And credit net assets [y3b] without donor restrictions. The fund goes down to $1,040,000. [wh] What if the board approved [w1] $40,000, but the library spent [ti4] only $25,000? [w2] Then only [w2b] $25,000 is released. [w3] The other $15,000 is [w3b] still with donor restrictions, until it pays for tutoring too. [w4] And if the teacher hadn't named a purpose, [w4b] the approval alone would release it.
+The return has [ti1] two steps to go. [q1] First, the board has to [q1b] appropriate it. [q2] Second, if the donor named a purpose, the money has to meet [q2b] that purpose. [q3] After both, it's released. [ap] Appropriate is a word to know for the exam. It means [ti2] to approve an amount for spending. [a1] At the library, the board approves [a1b] $40,000. [a2] A board can do that in a budget, or [a2b] during the year. [a3] And if it approves money for next year, that counts [a3b] when next year begins. [ra] So how much should a board [ti5] take? Not everything that the fund earns. [ra2] Yale sets a target spending rate of [ra2b] 5.25%, [ra3] and the Museum of Modern Art limits its draw to [ra3b] at most 5.75% of market value. [ra4] Prices go up, so some of the return has to stay, or the fund will buy [ra4b] less and less. [ye] In Year 1, [ti3] both steps are done, because the library also spent $40,000 on tutoring. [y1] So debit net assets [y1b] with donor restrictions. [y2] The purpose, [y2b] tutoring, has been met. [y3] And credit net assets [y3b] without donor restrictions. The fund goes down to $1,040,000. [wh] What if the board approved [w1] $40,000, but the library spent [ti4] only $25,000? [w2] Then only [w2b] $25,000 is released. [w3] The other $15,000 is [w3b] still with donor restrictions, until it pays for tutoring too. [w4] And if the teacher hadn't named a purpose, [w4b] the approval alone would release it.
 
 ## The board has a fund too (board)
 

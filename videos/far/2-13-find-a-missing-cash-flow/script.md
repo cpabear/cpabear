@@ -375,7 +375,7 @@ table In thousands of dollars | Amount
 text @s3 The balance sheet __@s3b* never shows that number__
 ```
 
-Now for the real test: [ti1] Ulta Beauty again. [a1] Its account starts at $1,182 million. [a2] Depreciation was about $267 million. [a3] It also scrapped some things, and shows no cash for them, so its loss of about $12 million is [a3b] their whole carrying amount. [a4] And the account ends at $1,239 million. [sol] So what did it [ti2] buy? [b1] [b2] [b3] Take out the depreciation, and what was scrapped. [b4] To end where it did, [b5] Ulta must have bought [b6] $335 million of property and equipment. [upay] But what did it [ti3] pay? [p1] It started the year owing about $62 million for earlier purchases. [p2] It bought 335 more, [p3] and ended the year owing just 23. [p4] So it paid [p5] $374,458,000. [same] And what does its statement of cash flows say? [s1] We got [s1b] $374,458,000. [s2] Ulta reports [s2b] the same number, [ti4] to the thousand. [s3] And the balance sheet [s3b] never shows that number.
+Now for the real test: [ti1] Ulta Beauty again. [a1] Its account starts at $1,182.3 million. [a2] Depreciation was $266.7 million. [a3] It also scrapped some things, and shows no cash for them, so its loss of $11.6 million is [a3b] their whole carrying amount. [a4] And the account ends at $1,239.3 million. [sol] So what did it [ti2] buy? [b1] [b2] [b3] Take out the depreciation, and what was scrapped. [b4] To end where it did, [b5] Ulta must have bought [b6] $335.3 million of property and equipment. [upay] But what did it [ti3] pay? [p1] It started the year owing $61.8 million for earlier purchases. [p2] It bought $335.3 million more, [p3] and ended the year owing $22.6 million. [p4] So it paid about $374.5 million, or [p5] $374,458,000 to the thousand. [same] And what does its statement of cash flows say? [s1] We got [s1b] $374,458,000. [s2] Ulta reports [s2b] the same number, [ti4] to the thousand. [s3] And the balance sheet [s3b] never shows that number.
 
 ## And Coca-Cola's dividends (coke)
 
@@ -400,7 +400,7 @@ table Dividends, in millions | 2024 | 2025
 text @y3 What it declared, __@y3b* it paid in the same year__
 ```
 
-And here's Coca-Cola, and its [ti1] retained earnings, which it calls reinvested earnings. [k1] It started 2025 with $76.1 billion. [k2] Net income for its own shareholders added $13.1 billion. [k3] And it ended with $80.4 billion. [k4] So the dividends must have been [k5] $8,779 million. [two] [y1] That's [y1b] our answer. [y2] And its statement of cash flows [y2b] says the same. It works for the year before, too: [y2c] $8,359 million, so that's [ti2] two years in a row. [y3] We didn't need a second account, because Coca-Cola [y3b] paid its dividends in the year that it declared them.
+And here's Coca-Cola, and its [ti1] retained earnings, which it calls reinvested earnings. [k1] It started 2025 with $76.1 billion. [k2] Net income for its own shareholders added $13.1 billion. [k3] And it ended with $80.4 billion. [k4] So the dividends must have been about $8.8 billion, or [k5] $8,779 million to the million. [two] [y1] That's [y1b] our answer. [y2] And its statement of cash flows [y2b] says the same. It works for the year before, too: [y2c] $8,359 million, so that's [ti2] two years in a row. [y3] We didn't need a second account, because Coca-Cola [y3b] paid its dividends in the year that it declared them.
 
 ## The whole thing on one screen (recap)
 

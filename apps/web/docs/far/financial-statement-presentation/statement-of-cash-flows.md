@@ -46,6 +46,26 @@ The statement explains the change in cash, cash equivalents, and restricted cash
 
 </MultipleChoice>
 
+### Reconciling Restricted Cash to the Balance Sheet {/* #reconciling-restricted-cash-to-the-balance-sheet */}
+
+When cash, cash equivalents, and restricted cash appear on more than one line of the balance sheet, ASC 230-10-50-8 (ASU 2016-18) requires a reconciliation tying those balance sheet lines to the beginning and ending totals on the statement of cash flows, either on the face of the statement or in the notes. For example, suppose Kodiak Corp. reports unrestricted cash and cash equivalents, current restricted cash (held in an escrow account for next year's debt service), and noncurrent restricted cash (held as collateral for a multi-year lease) on three separate lines of its balance sheet:
+
+```statement
+Kodiak Corp.
+Reconciliation of Cash, Cash Equivalents, and Restricted Cash
+December 31, Year 2 and Year 1
+
+| Year 2 | Year 1
+Cash and cash equivalents | $118,000 | $92,000
+Restricted cash, current | 12,000 | 15,000
+Restricted cash, noncurrent (included in other assets) | 45,000 | 38,000
+---
+Total cash, cash equivalents, and restricted cash per statement of cash flows | $175,000 | $145,000
+===
+```
+
+The statement of cash flows explains the \$30,000 net increase from \$145,000 to \$175,000. Any transfer between Kodiak's unrestricted checking account and either restricted account stays inside those totals and is not reported as a cash inflow or outflow.
+
 ---
 
 ## The Three Sections {/* #the-three-sections */}
@@ -186,14 +206,16 @@ A few classifications run against intuition, and they are tested constantly:
 | Insurance proceeds | Based on the nature of the loss | Operating for an inventory loss; investing for destroyed PP&E |
 | Settling a lawsuit, giving to charity, or refunding customers | Operating | Neither an investing nor a financing activity |
 | Crypto assets received from customers as payment and sold nearly immediately | Operating | Under ASU 2023-08, the sale proceeds are in substance collections from customers |
+| Bank overdrafts (not offset against an unrestricted balance at the same bank) | Financing | In substance a short-term bank borrowing |
+| Cash paid to tax authorities for shares withheld to cover employees' taxes on share-based awards | Financing | Treated like a share repurchase under ASC 230-10-45-15(f) |
 
-The cash side of a journal entry gives the amount, and the other account usually gives the classification. When Kodiak Partners debits Equipment and credits Cash for \$80,000, the \$80,000 is an investing outflow. When it debits Cash and credits Bonds Payable, the inflow is financing. When it collects \$25,000 of principal on a note receivable from another company, the inflow is investing; the interest it collects on the same note is operating.
+The cash side of a journal entry gives the amount, and the other account usually gives the classification. When Kodiak Corp. debits Equipment and credits Cash for \$80,000, the \$80,000 is an investing outflow. When it debits Cash and credits Bonds Payable, the inflow is financing. When it collects \$25,000 of principal on a note receivable from another company, the inflow is investing; the interest it collects on the same note is operating.
 
 <Picture name="far/2.10/wrong-tray" />
 
 The rule covers interest that is capitalized, too. When Kodiak pays \$3,000 of interest while a shop is being built, and the \$3,000 becomes part of the shop's cost, the entry debits Building rather than Interest Expense, and the payment is an investing outflow. The rule fails when two different things share one account. A customer's note and a loan made to a supplier are both notes receivable, so the entry for a collection looks the same for either one, and the section depends on where the note came from.
 
-Not-for-profit entities use the same three sections, with one notable difference: cash contributions that donors restrict for long-term purposes, such as buying a building or adding to an endowment, are financing inflows. The [not-for-profit accounting](../specialized-reporting/not-for-profit-accounting.md) chapter covers their statement of cash flows.
+Not-for-profit entities use the same three sections, with one notable difference: cash contributions that donors restrict for long-term purposes, such as buying a building or adding to an endowment, are financing inflows. The [not-for-profit accounting](../specialized-reporting/not-for-profit-financial-statements.md) chapter covers their statement of cash flows.
 
 <MultipleChoice id="MCQ-FAR-00111">
 
@@ -480,18 +502,23 @@ The **indirect method** starts with **net income** and adjusts it to cash from o
 2. **Remove gains and losses on investing and financing transactions.** Subtract gains and add back losses, because the **total** cash from the transaction, such as the proceeds from selling equipment, is reported in investing or financing.
 3. **Adjust for changes in operating assets and liabilities**, including deferred taxes and unearned revenue:
 
-| Change                                                                    | Effect on Cash from Operations |
+| Change in Operating Asset or Liability                                    | Effect on Cash from Operations |
 | ------------------------------------------------------------------------- | ------------------------------ |
-| Current asset **increases** (for example, accounts receivable goes up)    | **Subtract**                   |
-| Current asset **decreases** (for example, inventory goes down)            | **Add**                        |
-| Current liability **increases** (for example, accounts payable goes up)   | **Add**                        |
-| Current liability **decreases** (for example, wages payable goes down)    | **Subtract**                   |
+| Operating asset **increases** (for example, accounts receivable goes up)    | **Subtract**                   |
+| Operating asset **decreases** (for example, inventory goes down)            | **Add**                        |
+| Operating liability **increases** (for example, accounts payable goes up)   | **Add**                        |
+| Operating liability **decreases** (for example, wages payable goes down)    | **Subtract**                   |
 
-The logic is that a growing current asset means cash was tied up (sales were made but not collected), while a growing current liability means cash was conserved (expenses were recognized but not yet paid).
+The logic is that a growing operating asset means cash was tied up (sales were made but not collected), while a growing operating liability means cash was conserved (expenses were recognized but not yet paid).
+
+Not every current account is an operating account, and not every operating account is current:
+
+- **Excluded non-operating current items:** Changes in short-term bank debt, current maturities of long-term debt, dividends payable, payables to equipment vendors, and non-trading investments (such as available-for-sale or held-to-maturity securities) are **excluded** from the operating section because they relate to financing or investing activities.
+- **Included noncurrent operating items:** Changes in deferred tax assets and liabilities, operating lease right-of-use assets and lease liabilities, long-term operating receivables, and long-term deferred revenue are **included** in the operating section because they relate to operating activities even though they sit outside current assets and current liabilities.
 
 :::tip[Remember CLAD]
 
-**C**urrent asset and liability changes; **L**osses added back and gains subtracted; **A**mortization, depreciation, and depletion added back; **D**eferred items, such as deferred taxes and unearned revenue, adjusted for their change.
+**C**urrent (and noncurrent) **operating** asset and liability changes; **L**osses added back and gains subtracted; **A**mortization, depreciation, and depletion added back; **D**eferred items, such as deferred taxes and unearned revenue, adjusted for their change.
 
 :::
 
@@ -594,6 +621,14 @@ The dividends paid appear in the financing section, not here.
 
 </MultipleChoice>
 
+### Other Operating Adjustments {/* #other-operating-adjustments */}
+
+Three noncash items show up frequently in indirect-method questions and catch candidates who rely on a short list:
+
+- **Credit loss expense and gross vs. net accounts receivable.** Credit loss expense reduces net income without using cash. If the operating section uses the change in **gross** accounts receivable, credit loss expense is added back as a noncash expense, and gross accounts receivable must also be adjusted for actual write-offs (which lowered gross receivables without bringing in cash). Most statements instead use the change in **net** accounts receivable (gross accounts receivable minus the allowance for credit losses). Because credit loss expense already reduced net accounts receivable, using the change in net accounts receivable automatically captures both credit loss expense and write-offs, so credit loss expense is **not** added back separately (adding it back while using net receivables would double-count it).
+- **Bond discount and premium amortization.** For a borrower, amortizing a bond discount (or debt issue costs) increases interest expense without using cash, so it is **added back** to net income. Amortizing a bond premium decreases interest expense without bringing in cash, so it is **subtracted** from net income. For an investor holding bonds, the signs reverse: discount amortization raised interest income without cash (subtract), and premium amortization reduced interest income without cash (add back).
+- **Stock-based compensation.** Stock-based compensation expense reduces net income without using cash, so it is **added back** to net income in operating activities. If the employer later withholds shares on vesting and pays cash to tax authorities to cover employees' income tax withholding, that cash payment is reported as a **financing outflow**, like a share repurchase (ASC 230-10-45-15(f)).
+
 ### Payables for Equipment {/* #payables-for-equipment */}
 
 The working capital adjustments cover operating assets and liabilities only. When an entity buys equipment on credit, the amount it owes the equipment vendor is not an operating liability, so the change in that payable does not belong in the operating section, even when the entity records it in accounts payable. No cash moves at the purchase, and an unpaid purchase at year-end is a noncash investing activity, disclosed if significant. When the entity pays the vendor at the purchase or soon after it, the payment is an investing outflow, the purchase of equipment. When the seller instead finances the purchase over a longer term, the later principal payments are financing outflows, repayments of debt, just as they are on a mortgage note given to the seller of a building.
@@ -651,7 +686,7 @@ The **direct method** reports the actual cash receipts and payments from operati
 Each line is computed by converting an income statement amount to cash using the related balance sheet changes. In each formula below, Δ is the increase in the balance during the period (a decrease enters as a negative number):
 
 $$
-\text{Cash from customers} = \text{Revenue} - \Delta\text{Accounts receivable} + \Delta\text{Unearned revenue}
+\text{Cash from customers} = \text{Revenue} - \Delta\text{Gross AR} - \text{Net write-offs} + \Delta\text{Unearned revenue}
 $$
 
 $$
@@ -661,6 +696,8 @@ $$
 $$
 \text{Cash paid for operating expenses} = \text{Operating expenses (excluding noncash items)} + \Delta\text{Prepaids} - \Delta\text{Accrued liabilities}
 $$
+
+In the first formula, write-offs (net of recoveries) lowered gross accounts receivable without bringing in cash, so subtracting them prevents noncash write-offs from inflating cash collected. If you use **net** accounts receivable instead of gross accounts receivable, subtract credit loss expense in place of net write-offs ($\text{Revenue} - \Delta\text{Net AR} - \text{Credit loss expense} + \Delta\text{Unearned revenue}$); both formulas give the same cash figure.
 
 <Picture name="packages" />
 
@@ -780,7 +817,7 @@ Cash received from customers = revenue - increase in accounts receivable + incre
 | Cash and cash equivalents, beginning of year | 84,000 |
 | **Cash and cash equivalents, end of year** | **\$180,000** |
 
-Notice that the \$5,000 loss on the equipment is added back in operating activities while the \$15,000 of proceeds appears in investing. Cash flows are generally reported **gross**: the purchase and the sale of equipment are separate lines, not netted. For a complete statement with two years side by side and its supplemental disclosures, see Bear Co.'s [statements of cash flows](./sample-financial-statements.md#statements-of-cash-flows) in the Sample Financial Statements chapter.
+Notice that the \$5,000 loss on the equipment is added back in operating activities while the \$15,000 of proceeds appears in investing. Cash flows are generally reported **gross**: the purchase and the sale of equipment are separate lines, not netted. When an entity holds cash denominated in foreign currencies, the **effect of exchange rate changes on cash, cash equivalents, and restricted cash** is reported as a separate line between the three sections and the net change in cash, so beginning and ending balances reconcile cleanly (ASC 830-230-45-1). For a complete statement with two years side by side and its supplemental disclosures, see Bear Co.'s [statements of cash flows](./sample-financial-statements.md#statements-of-cash-flows) in the Sample Financial Statements chapter.
 
 However many lines it has, the statement comes down to three totals, which explain the whole change in cash:
 
@@ -886,7 +923,7 @@ Start with the sale. The account loses what the books carried the jar filler at,
 ```drawing
 # First what was bought, then what was paid
 text: Two T accounts for Grizzly Inc. Equipment, net, starts at $500,000. Depreciation takes out $80,000 and the sale $30,000. It ends at $620,000, so $230,000 was bought. The amount owed for equipment starts at $15,000, rises by the $230,000 bought, and ends at $45,000, so $200,000 was paid.
-slide: far/2.13/equip/3
+slide: far/2.13/equip/4
 [left 50]
 tacct Equipment, net
 - left Start | 500,000
@@ -1120,7 +1157,7 @@ Even under the indirect method, the entity must disclose **cash paid for interes
 
 <Picture name="stock-for-warehouse" />
 
-**Significant noncash investing and financing activities** are **excluded** from the statement itself because no cash changed hands, but they must be disclosed in a supplemental schedule or in the notes. Common examples are converting bonds or preferred stock into common stock, acquiring an asset with a finance lease, issuing stock for land or other assets, and exchanging one noncash asset for another.
+**Significant noncash investing and financing activities** are **excluded** from the statement itself because no cash changed hands, but they must be disclosed in a supplemental schedule or in the notes. Common examples are converting bonds or preferred stock into common stock, acquiring an asset with a finance lease, obtaining right-of-use (ROU) assets in exchange for new operating lease liabilities (required as supplemental noncash information under ASC 842-20-50-4(g)), issuing stock for land or other assets, and exchanging one noncash asset for another.
 
 Grizzly Inc. acquires land valued at \$200,000 by issuing 10,000 shares of \$1 par common stock:
 
@@ -1226,6 +1263,12 @@ Ross Stores reported \$697.1 million of income tax expense for fiscal 2025. Its 
 
 </RealExample>
 
+<RealExample logos="cvs-health" title="$408 million of tax expense, $2,166 million paid">
+
+Expense and cash paid can sit far apart on a real filing. In 2025, CVS Health reported income tax expense of \$408 million while paying \$2,166 million of income taxes, and reported interest expense of \$3,119 million while paying \$2,991 million of interest ([Form 10-K for 2025](https://www.sec.gov/Archives/edgar/data/64803/000006480326000010/R7.htm)). Deferred taxes and changes in balances owed can separate accrual expense from cash outflows by billions, which is why GAAP requires both cash paid for interest and cash paid for income taxes to be disclosed separately.
+
+</RealExample>
+
 <MultipleChoice id="MCQ-FAR-00124">
 
 Polar Co. reported income tax expense of \$150,000 for Year 2, made up of current tax expense of \$125,000 and deferred tax expense of \$25,000; its deferred tax liability increased by \$25,000 during the year. Income taxes payable decreased from \$30,000 at January 1, Year 2, to \$18,000 at December 31, Year 2. Polar paid \$60,000 of interest, net of amounts capitalized. What amount should Polar disclose as income taxes paid for Year 2?
@@ -1242,6 +1285,38 @@ Polar Co. reported income tax expense of \$150,000 for Year 2, made up of curren
 Income taxes paid = \$150,000 - (-\$12,000) - \$25,000 = \$137,000. Put another way, Polar paid its \$125,000 of current tax expense for Year 2 and also reduced its income taxes payable by \$12,000. The \$60,000 of interest paid is a separate disclosure and does not enter the calculation.
 
 </MultipleChoice>
+
+---
+
+## Reviewing and Correcting a Draft Statement of Cash Flows {/* #reviewing-and-correcting-a-draft-statement-of-cash-flows */}
+
+A task-based simulation often gives you a staff accountant's draft statement of cash flows alongside supporting schedules and asks you to correct each section. Never rely on the bottom line alone: classification errors and grossed-up noncash transactions leave the net change in cash untouched while distorting operating, investing, and financing subtotals.
+
+<RealExample logos="spirit-airlines" title="$142 million moved between two sections">
+
+In March 2020, Spirit Airlines reported that its 2019 statement of cash flows had a \$142.1 million classification error, moving that amount from other liabilities in operating activities to purchase of property and equipment in investing activities. Net cash provided by operating activities rose from \$409.2 million to \$551.3 million, and net cash used in investing activities increased from \$314.8 million to \$456.9 million. Financing cash flows (\$120.2 million used) and the net decrease in cash (\$25.8 million) did not change. As the company noted, "The error did not stem from a misapplication of GAAP, but rather from a classification error in the preparation of the statements of cash flows" ([Form 10-K/A for 2019](https://s204.q4cdn.com/112592003/files/doc_financials/2019/ar/2019-Form-10-KA.pdf), Note 22).
+
+</RealExample>
+
+**Worked review.** Bear Co.'s unrestricted cash rose from \$65,000 to \$114,000 in Year 2 (a \$49,000 increase), and its restricted cash rose from \$15,000 to \$20,000 (a \$5,000 increase), so combined cash, cash equivalents, and restricted cash rose by \$54,000 (from \$80,000 to \$134,000). A staff accountant prepared a draft that ties to unrestricted cash alone:
+
+| Bear Co., Year 2 | Draft | Adjustments | Corrected |
+|---|---:|---:|---:|
+| Net cash provided by operating activities | \$194,000 | \$4,000 | \$198,000 |
+| Net cash used in investing activities | (155,000) | 90,000 | (65,000) |
+| Net cash provided by (used in) financing activities | 10,000 | (89,000) | (79,000) |
+| **Net increase in cash, cash equivalents, and restricted cash** | **\$49,000** | **\$5,000** | **\$54,000** |
+| Beginning cash, cash equivalents, and restricted cash | 65,000 | 15,000 | 80,000 |
+| **Ending cash, cash equivalents, and restricted cash** | **\$114,000** | **\$20,000** | **\$134,000** |
+
+Comparing the draft against the supporting documents uncovers four errors:
+
+1. **Dividends paid in operating.** Bear paid \$29,000 of cash dividends, which the draft deducted in operating activities. Dividends paid are a financing outflow: add \$29,000 to operating and subtract \$29,000 from financing (net change in cash: \$0).
+2. **Unpaid equipment payable.** Accounts payable rose by \$45,000, including \$25,000 owed for a machine delivered December 20, Year 2 (with \$0 equipment payable at January 1). The draft added the full \$45,000 increase in operating and included the \$25,000 in investing equipment purchases. Only the \$20,000 increase in operating payables belongs in operating, and no cash was paid for the machine yet: subtract \$25,000 from operating, add \$25,000 back to investing (reducing the investing outflow), and disclose \$25,000 as a noncash investing activity (net change in cash: \$0).
+3. **Equipment financed by a seller note.** Bear acquired \$60,000 of equipment by signing a long-term note directly to the seller. The draft reported a \$60,000 investing outflow and a \$60,000 financing inflow. Because no cash moved, remove both lines (add \$60,000 to investing and subtract \$60,000 from financing) and disclose \$60,000 as a noncash investing and financing activity (net change in cash: \$0).
+4. **Restricted cash omitted.** The draft excluded restricted cash from beginning and ending cash and reported the \$5,000 transfer from Bear's checking account to its restricted account as an investing outflow. Transfers between unrestricted and restricted cash are not cash flows: remove the \$5,000 investing outflow (add \$5,000 to investing), raise the net increase by \$5,000 to \$54,000, and include restricted cash in beginning (\$80,000) and ending (\$134,000) totals.
+
+Summing each section's adjustments confirms the corrected subtotals: operating rises by \$4,000 (+\$29,000 - \$25,000 = +\$4,000, to \$198,000), investing improves by \$90,000 (+\$25,000 + \$60,000 + \$5,000, from (\$155,000) to (\$65,000)), and financing falls by \$89,000 (-\$29,000 - \$60,000, from \$10,000 to (\$79,000)). Bear also discloses \$85,000 of noncash investing and financing activities (\$60,000 seller note plus \$25,000 unpaid equipment).
 
 ---
 

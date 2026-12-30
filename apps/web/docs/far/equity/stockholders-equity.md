@@ -157,7 +157,7 @@ The cash debit is the \$600,000 of proceeds less the \$18,000 of issuance costs 
 
 <Picture name="brick-shop" />
 
-Stock issued for property or services is recorded at the **fair value of the consideration received** or the **fair value of the stock issued**, whichever is more readily determinable. Polar Co. issues 5,000 shares of \$1 par common stock, which trades at \$30 per share, in exchange for a building with an appraised value of \$140,000. A quoted market price is more reliable than an appraisal, so Polar uses the stock's fair value of \$150,000 (5,000 × \$30):
+Stock issued for **property** (outside the scope of share-based payment guidance) is recorded at the **fair value of the property received** or the **fair value of the stock issued**, whichever is more readily determinable. Polar Co. issues 5,000 shares of \$1 par common stock, which trades at \$30 per share, in exchange for a building with an appraised value of \$140,000. A quoted market price is more reliable than an appraisal, so Polar uses the stock's fair value of \$150,000 (5,000 × \$30):
 
 ```journal
 Dr. Building[a]                 150,000
@@ -177,7 +177,7 @@ table What is the building worth? |
 - 5,000 shares at $30 ;; What buyers pay | __$150,000__
 ```
 
-Stock issued to **nonemployees** for goods or services is a share-based payment under ASC 718 and is measured at the **grant-date fair value of the equity instruments issued**. If Sloth Security issues 500 shares of \$1 par common stock (market price \$40 per share) to an attorney for legal services billed at \$19,000, it records legal expense of \$20,000 (500 × \$40), Common Stock of \$500, and APIC of \$19,500. Share-based payments in general, including employee stock options, are a BAR topic, covered in the BAR [Stock Compensation](../../bar/technical-accounting-assets-and-revenue/stock-compensation.md) chapter.
+By contrast, stock issued to **nonemployees** for goods or services is a share-based payment under ASC 718 (as amended by ASU 2018-07) and is measured at the **grant-date fair value of the equity instruments issued**, rather than choosing whichever fair value is more readily determinable. If Sloth Security issues 500 shares of \$1 par common stock (market price \$40 per share) to an attorney for legal services billed at \$19,000, it records legal expense of \$20,000 (500 × \$40), Common Stock of \$500, and APIC of \$19,500. Share-based payments in general, including employee stock options, are a BAR topic, covered in the BAR [Stock Compensation](../../bar/technical-accounting-assets-and-revenue/stock-compensation.md) chapter.
 
 <MultipleChoice id="MCQ-FAR-00452">
 
@@ -206,7 +206,7 @@ Dr. Land[a] 360,000
 
 <Picture name="first-ticket" />
 
-**Stock rights** (or warrants) give existing shareholders the right to buy additional shares at a specified price. Issuing rights to existing shareholders requires only a memo entry. If they are exercised, the corporation records an ordinary stock issuance at the exercise price; if they expire, nothing is recorded.
+**Stock rights** give existing shareholders the right to buy additional shares at a specified price. Issuing pro-rata stock rights to existing shareholders for no consideration requires only a memo entry. If they are exercised, the corporation records an ordinary stock issuance at the exercise price; if they expire, nothing is recorded. By contrast, **stock warrants** issued for cash, for goods or services, or together with debt (such as bonds with detachable warrants) are not memo-only: their fair value (or allocated proceeds) is recognized in APIC when issued.
 
 A **stock subscription** is a contract in which an investor agrees to buy shares now and pay for them later, often in installments. The shares are issued only when they are fully paid. Panda Industries receives subscriptions for 2,000 shares of \$5 par common stock at \$22 per share and collects a 50% down payment:
 
@@ -444,7 +444,14 @@ stack max=200000 The dividend: $200,000
 - green 20000 $20,000 ;; 3. Common, whatever is left
 ```
 
-Some preferred stock pays **paid-in-kind (PIK) dividends**: additional preferred shares instead of cash. Under ASU 2026-01, a PIK dividend on equity-classified preferred stock is initially measured using the PIK rate in the preferred stock agreement, for example the PIK rate times the liquidation value of the preferred shares outstanding. If Polar's preferred stock instead paid a 6% PIK dividend on a \$1,000,000 liquidation value, the dividend would be measured at \$60,000. ASU 2026-01 is eligible for testing starting January 1, 2027; before that, GAAP had no specific guidance and practice varied.
+Some preferred stock pays **paid-in-kind (PIK) dividends**: additional preferred shares instead of cash. Under ASU 2026-01, a PIK dividend on equity-classified preferred stock is initially measured using the PIK rate in the preferred stock agreement, for example the PIK rate times the liquidation value of the preferred shares outstanding. If Polar's 10,000 shares of \$100 par preferred stock instead paid a 6% PIK dividend on a \$1,000,000 liquidation value (600 additional \$100 par preferred shares), the dividend would be measured at \$60,000. Issuing the shares reclassifies \$60,000 within stockholders' equity (with any excess of the measured amount over par credited to APIC (Preferred)):
+
+```journal
+Dr. Retained Earnings[e]        60,000
+    Cr. Preferred Stock[e]          60,000
+```
+
+ASU 2026-01 is eligible for testing starting January 1, 2027; before that, GAAP had no specific guidance and practice varied.
 
 <MultipleChoice id="MCQ-FAR-00458">
 
@@ -700,14 +707,19 @@ APIC is \$340,000 - \$68,000 + \$16,000 = \$288,000. Neither net income nor reta
 
 <Picture name="far/9.3/shred-shares" />
 
-The par value method treats a repurchase as if the shares were retired. Treasury stock is recorded at **par value**, the original APIC on those shares is removed, and any excess of cost over the original issue price is charged to retained earnings (or credited to APIC from treasury stock if the cost is lower). Grizzly Inc. reacquires 500 shares of its own \$10 par common stock, originally issued at \$28 per share, at \$32 per share:
+The par value method treats a repurchase as if the shares were retired. Treasury stock is recorded at **par value**, and the original APIC on those shares is removed. If the purchase price is **below** the original issue price, the difference is credited to **APIC (Treasury Stock)**. If the purchase price **exceeds** the original issue price, the excess is charged **first to any existing credit balance in APIC (Treasury Stock)** (from earlier treasury stock transactions of the same class of stock), and only any remaining excess is debited to **Retained Earnings** (ASC 505-30-30-8).
+
+Grizzly Inc. reacquires 500 shares of its own \$10 par common stock, originally issued at \$28 per share, at \$32 per share, when it has an existing \$500 credit balance in APIC (Treasury Stock). The purchase price exceeds the original issue price by \$2,000 (500 × \$4), so Grizzly uses up the \$500 of APIC (Treasury Stock) first and debits the remaining \$1,500 to Retained Earnings:
 
 ```journal
 Dr. Treasury Stock[ce]           5,000
 Dr. APIC (Common)[e]             9,000
-Dr. Retained Earnings[e]         2,000
+Dr. APIC (Treasury Stock)[e]       500
+Dr. Retained Earnings[e]         1,500
     Cr. Cash[a]                     16,000
 ```
+
+If Grizzly had no existing balance in APIC (Treasury Stock), the full \$2,000 excess would be debited to Retained Earnings.
 
 Reissuance is then treated like a **new issuance**: credit Treasury Stock for par and APIC for the excess. Grizzly reissues 300 of the treasury shares at \$36 per share:
 
@@ -1226,11 +1238,11 @@ When a parent consolidates a subsidiary that it does not wholly own, the portion
 | Topic                                  | Key Rule                                                |
 | -------------------------------------- | ------------------------------------------------------- |
 | Common stock issuance                  | Credit par to Common Stock, excess to APIC; issue costs reduce APIC |
-| Noncash issuance                       | Fair value of stock or of consideration received, whichever is more readily determinable |
+| Noncash issuance                       | Property exchanges: fair value of stock or property, whichever is more readily determinable; nonemployee goods or services (ASC 718): grant-date fair value of equity issued |
 | Mandatorily redeemable preferred stock | Classify as a **liability**; dividends are interest expense |
 | Cumulative preferred arrears           | Disclose in notes; not a liability until declared       |
 | Treasury stock (cost method)           | Record at reacquisition cost; shortfalls on reissue hit APIC (Treasury Stock), then retained earnings |
-| Treasury stock (par value method)      | Record at par; remove original APIC at purchase         |
+| Treasury stock (par value method)      | Record at par; remove original APIC at purchase; excess over original issue price reduces APIC (Treasury Stock) first, then retained earnings |
 | Small stock dividend                   | Record at **fair value**; debit Retained Earnings       |
 | Large stock dividend                   | Record at **par value**; debit Retained Earnings        |
 | Stock split                            | Memo entry only; par value decreases, shares increase   |

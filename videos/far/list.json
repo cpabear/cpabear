@@ -21,7 +21,7 @@
     "question": "MCQ-FAR-00882",
     "chapter": "Types of Accounts",
     "sources": [
-      "/textbook/far/accounting-basics/types-of-accounts#balance-sheet-accounts"
+      "/textbook/far/foundations/types-of-accounts#balance-sheet-accounts"
     ]
   },
   {
@@ -35,7 +35,7 @@
     "simulation": "TBS-FAR-00072",
     "chapter": "Adjusting Journal Entries",
     "sources": [
-      "/textbook/far/accounting-basics/adjusting-journal-entries#the-four-types-of-adjustment"
+      "/textbook/far/foundations/adjusting-journal-entries#the-four-types-of-adjustment"
     ]
   },
   {
@@ -48,7 +48,7 @@
     "question": "MCQ-FAR-00004",
     "chapter": "Financial Reporting Foundations",
     "sources": [
-      "/textbook/far/introduction-and-conceptual-framework/introduction#a-complete-set-of-financial-statements",
+      "/textbook/far/foundations/introduction#a-complete-set-of-financial-statements",
       "/textbook/far/financial-statement-presentation/sample-financial-statements#how-the-statements-tie-together"
     ]
   },
@@ -62,7 +62,7 @@
     "question": "MCQ-FAR-00017",
     "chapter": "Conceptual Framework for Financial Reporting",
     "sources": [
-      "/textbook/far/introduction-and-conceptual-framework/conceptual-framework#qualitative-characteristics-of-useful-information"
+      "/textbook/far/foundations/conceptual-framework#qualitative-characteristics-of-useful-information"
     ]
   },
   {
@@ -90,7 +90,7 @@
     "chapter": "Balance Sheet",
     "sources": [
       "/textbook/far/financial-statement-presentation/balance-sheet#classified-and-unclassified-balance-sheets",
-      "/textbook/far/liabilities/current-liabilities-and-contingencies#current-vs-non-current-classification"
+      "/textbook/far/liabilities/current-liabilities#current-vs-non-current-classification"
     ]
   },
   {
@@ -170,6 +170,7 @@
     "minutes": 10,
     "visual": "A draft balance sheet beside its support, corrected line by line",
     "question": "MCQ-FAR-01562",
+    "simulation": "TBS-FAR-00051",
     "chapter": "Balance Sheet",
     "sources": [
       "/textbook/far/financial-statement-presentation/balance-sheet#offsetting-assets-and-liabilities",
@@ -338,7 +339,7 @@
     "chapter": "Cash and Receivables",
     "sources": [
       "/textbook/far/assets/cash-and-receivables#bank-reconciliations",
-      "/textbook/far/accounting-basics/reconciliations-and-rollforwards#exercise-1-bear-co-bank-reconciliation"
+      "/textbook/far/reconciliations/reconciliations-and-rollforwards#exercise-1-bear-co-bank-reconciliation"
     ]
   },
   {
@@ -351,8 +352,8 @@
     "question": "MCQ-FAR-01584",
     "chapter": "Reconciliations and Rollforwards",
     "sources": [
-      "/textbook/far/accounting-basics/reconciliations-and-rollforwards#proof-of-cash",
-      "/textbook/far/accounting-basics/reconciliations-and-rollforwards#transfers-between-bank-accounts"
+      "/textbook/far/reconciliations/reconciliations-and-rollforwards#proof-of-cash",
+      "/textbook/far/reconciliations/reconciliations-and-rollforwards#transfers-between-bank-accounts"
     ]
   },
   {
@@ -406,7 +407,7 @@
     "question": "MCQ-FAR-00930",
     "chapter": "Reconciliations and Rollforwards",
     "sources": [
-      "/textbook/far/accounting-basics/reconciliations-and-rollforwards#how-reconciliations-and-rollforwards-work"
+      "/textbook/far/reconciliations/reconciliations-and-rollforwards#how-reconciliations-and-rollforwards-work"
     ]
   },
   {
@@ -487,7 +488,7 @@
     "question": "MCQ-FAR-00935",
     "chapter": "Reconciling Inventory, PP&E, and Payables",
     "sources": [
-      "/textbook/far/accounting-basics/reconciling-inventory-ppe-and-payables#exercise-3-kodiak-partners-inventory",
+      "/textbook/far/reconciliations/reconciling-inventory-ppe-and-payables#exercise-3-kodiak-partners-inventory",
       "/textbook/far/assets/inventory#rollforwards-and-count-reconciliations"
     ]
   },
@@ -583,7 +584,7 @@
     "simulation": "TBS-FAR-00075",
     "chapter": "Reconciling Inventory, PP&E, and Payables",
     "sources": [
-      "/textbook/far/accounting-basics/reconciling-inventory-ppe-and-payables#exercise-4-grizzly-inc-property-plant-and-equipment"
+      "/textbook/far/reconciliations/reconciling-inventory-ppe-and-payables#exercise-4-grizzly-inc-property-plant-and-equipment"
     ]
   },
   {
@@ -635,6 +636,7 @@
     "minutes": 10,
     "visual": "One bond on two lines, amortized cost and fair value, over three years",
     "question": "MCQ-FAR-01547",
+    "simulation": "TBS-FAR-00030",
     "chapter": "Investments",
     "sources": [
       "/textbook/far/assets/investments#available-for-sale-bonds-bought-at-a-discount-or-premium",
@@ -691,6 +693,7 @@
     "minutes": 10,
     "visual": "Two columns, finite and indefinite, with the test for each",
     "question": "MCQ-FAR-00288",
+    "simulation": "TBS-FAR-00063",
     "chapter": "Intangible Assets",
     "sources": [
       "/textbook/far/assets/intangible-assets#recognizing-intangible-assets"
@@ -721,7 +724,7 @@
     "simulation": "TBS-FAR-00036",
     "chapter": "Current Liabilities",
     "sources": [
-      "/textbook/far/liabilities/current-liabilities-and-contingencies#trade-accounts-payable"
+      "/textbook/far/liabilities/current-liabilities#trade-accounts-payable"
     ]
   },
   {
@@ -735,7 +738,7 @@
     "simulation": "TBS-FAR-00065",
     "chapter": "Current Liabilities",
     "sources": [
-      "/textbook/far/liabilities/current-liabilities-and-contingencies#exit-or-disposal-activities-asc-420"
+      "/textbook/far/liabilities/current-liabilities#exit-or-disposal-activities-asc-420"
     ]
   },
   {
@@ -749,7 +752,7 @@
     "simulation": "TBS-FAR-00035",
     "chapter": "Current Liabilities",
     "sources": [
-      "/textbook/far/liabilities/current-liabilities-and-contingencies#asset-retirement-obligations-asc-410-20"
+      "/textbook/far/liabilities/current-liabilities#asset-retirement-obligations-asc-410-20"
     ]
   },
   {
@@ -760,9 +763,10 @@
     "minutes": 9,
     "visual": "Two-by-two: likelihood against whether it can be estimated",
     "question": "MCQ-FAR-01201",
+    "simulation": "TBS-FAR-00043",
     "chapter": "Contingencies",
     "sources": [
-      "/textbook/far/liabilities/contingencies-and-commitments#three-likelihood-categories"
+      "/textbook/far/liabilities/contingencies#three-likelihood-categories"
     ]
   },
   {
@@ -775,8 +779,8 @@
     "question": "MCQ-FAR-01580",
     "chapter": "Contingencies",
     "sources": [
-      "/textbook/far/liabilities/contingencies-and-commitments#environmental-remediation-liabilities",
-      "/textbook/far/liabilities/contingencies-and-commitments#insurance-and-other-recoveries"
+      "/textbook/far/liabilities/contingencies#environmental-remediation-liabilities",
+      "/textbook/far/liabilities/contingencies#insurance-and-other-recoveries"
     ]
   },
   {
@@ -791,7 +795,7 @@
     "chapter": "Commitments and Warranties",
     "sources": [
       "/textbook/far/liabilities/commitments-and-warranties#commitments",
-      "/textbook/far/liabilities/contingencies-and-commitments#guarantees"
+      "/textbook/far/liabilities/contingencies#guarantees"
     ]
   },
   {
@@ -818,7 +822,7 @@
     "question": "MCQ-FAR-00965",
     "chapter": "Reconciling Inventory, PP&E, and Payables",
     "sources": [
-      "/textbook/far/accounting-basics/reconciling-inventory-ppe-and-payables#exercise-5-grizzly-inc-payables-and-accrued-liabilities"
+      "/textbook/far/reconciliations/reconciling-inventory-ppe-and-payables#exercise-5-grizzly-inc-payables-and-accrued-liabilities"
     ]
   },
   {
@@ -831,7 +835,7 @@
     "simulation": "TBS-FAR-00067",
     "chapter": "Contingencies",
     "sources": [
-      "/textbook/far/liabilities/contingencies-and-commitments#decision-framework-for-loss-contingencies"
+      "/textbook/far/liabilities/contingencies#decision-framework-for-loss-contingencies"
     ]
   },
   {
@@ -991,7 +995,7 @@
     "minutes": 9,
     "visual": "Income allocated in layers: salary, interest, remainder",
     "question": "MCQ-FAR-00485",
-    "chapter": "Partnership Accounting",
+    "chapter": "Partnerships, LLCs, and S Corporations",
     "sources": [
       "/textbook/far/equity/partnerships#capital-accounts-and-taxation"
     ]
@@ -1005,7 +1009,7 @@
     "visual": "Capital accounts as columns that rise and fall",
     "question": "MCQ-FAR-00493",
     "simulation": "TBS-FAR-00056",
-    "chapter": "Partnership Accounting",
+    "chapter": "Partnerships, LLCs, and S Corporations",
     "sources": [
       "/textbook/far/equity/partnerships#admitting-a-new-partner"
     ]
@@ -1018,7 +1022,7 @@
     "minutes": 9,
     "visual": "One phone-and-service contract carried through five panels",
     "question": "MCQ-FAR-00507",
-    "chapter": "Revenue Recognition",
+    "chapter": "Revenue Recognition: The Five-Step Model",
     "sources": [
       "/textbook/far/special-topics-and-transactions/revenue-recognition#step-1-identify-the-contract"
     ]
@@ -1032,7 +1036,7 @@
     "visual": "Bundle taken apart; modification flowchart",
     "question": "MCQ-FAR-00509",
     "simulation": "TBS-FAR-00057",
-    "chapter": "Revenue Recognition",
+    "chapter": "Revenue Recognition: The Five-Step Model",
     "sources": [
       "/textbook/far/special-topics-and-transactions/revenue-recognition#step-1-identify-the-contract"
     ]
@@ -1046,7 +1050,7 @@
     "visual": "Price tag adjusted one feature at a time",
     "question": "MCQ-FAR-00513",
     "simulation": "TBS-FAR-00058",
-    "chapter": "Revenue Recognition",
+    "chapter": "Revenue Recognition: The Five-Step Model",
     "sources": [
       "/textbook/far/special-topics-and-transactions/revenue-recognition#step-3-determine-the-transaction-price"
     ]
@@ -1060,7 +1064,7 @@
     "visual": "One bar split by standalone selling prices",
     "question": "MCQ-FAR-00517",
     "simulation": "TBS-FAR-00044",
-    "chapter": "Revenue Recognition",
+    "chapter": "Revenue Recognition: The Five-Step Model",
     "sources": [
       "/textbook/far/special-topics-and-transactions/revenue-recognition#step-4-allocate-the-transaction-price"
     ]
@@ -1073,7 +1077,7 @@
     "minutes": 11,
     "visual": "Construction progress with revenue and contract balance",
     "question": "MCQ-FAR-00519",
-    "chapter": "Revenue Recognition",
+    "chapter": "Revenue Recognition: The Five-Step Model",
     "sources": [
       "/textbook/far/special-topics-and-transactions/revenue-recognition#step-5-recognize-revenue"
     ]
@@ -1086,7 +1090,7 @@
     "minutes": 10,
     "visual": "A price change shared over what is done and what is not yet",
     "question": "MCQ-FAR-01596",
-    "chapter": "Revenue Recognition",
+    "chapter": "Revenue Recognition: The Five-Step Model",
     "sources": [
       "/textbook/far/special-topics-and-transactions/revenue-recognition#changes-in-the-transaction-price",
       "/textbook/far/special-topics-and-transactions/revenue-recognition#allocating-variable-consideration"
@@ -1100,7 +1104,7 @@
     "minutes": 10,
     "visual": "Three years of costs, billings, and collections in one schedule",
     "question": "MCQ-FAR-01604",
-    "chapter": "Revenue Recognition",
+    "chapter": "Revenue Recognition: The Five-Step Model",
     "sources": [
       "/textbook/far/special-topics-and-transactions/revenue-recognition#satisfaction-over-time",
       "/textbook/far/special-topics-and-transactions/revenue-recognition#contract-balances-on-long-term-contracts"
@@ -1114,7 +1118,7 @@
     "minutes": 10,
     "visual": "Who has done what, on two sides of one contract",
     "question": "MCQ-FAR-01602",
-    "chapter": "Revenue Recognition",
+    "chapter": "Revenue Recognition: The Five-Step Model",
     "sources": [
       "/textbook/far/special-topics-and-transactions/revenue-recognition#contract-assets-and-contract-liabilities",
       "/textbook/far/special-topics-and-transactions/revenue-recognition#presentation-and-disclosure"
@@ -1129,9 +1133,9 @@
     "visual": "Cost sorter: asset or expense, then amortization",
     "question": "MCQ-FAR-00526",
     "simulation": "TBS-FAR-00026",
-    "chapter": "Revenue Recognition",
+    "chapter": "Revenue Recognition: Contract Costs and Special Arrangements",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/revenue-recognition#costs-to-obtain-and-fulfill-a-contract"
+      "/textbook/far/special-topics-and-transactions/revenue-contract-costs-and-special-arrangements#costs-to-obtain-and-fulfill-a-contract"
     ]
   },
   {
@@ -1143,9 +1147,9 @@
     "visual": "Who controls the goods? The same picture for each",
     "question": "MCQ-FAR-01274",
     "simulation": "TBS-FAR-00049",
-    "chapter": "Revenue Recognition",
+    "chapter": "Revenue Recognition: Contract Costs and Special Arrangements",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/revenue-recognition#principal-vs-agent"
+      "/textbook/far/special-topics-and-transactions/revenue-contract-costs-and-special-arrangements#principal-vs-agent"
     ]
   },
   {
@@ -1156,9 +1160,9 @@
     "minutes": 10,
     "visual": "100 units sold, with the expected returns grayed out",
     "question": "MCQ-FAR-00545",
-    "chapter": "Revenue Recognition",
+    "chapter": "Revenue Recognition: Contract Costs and Special Arrangements",
     "sources": [
-      "/textbook/far/special-topics-and-transactions/revenue-recognition#warranties"
+      "/textbook/far/special-topics-and-transactions/revenue-contract-costs-and-special-arrangements#warranties"
     ]
   },
   {
@@ -1169,7 +1173,7 @@
     "minutes": 14,
     "visual": "The exam view, exhibits first",
     "simulation": "TBS-FAR-00078",
-    "chapter": "Revenue Recognition",
+    "chapter": "Revenue Recognition: The Five-Step Model",
     "sources": [
       "/textbook/far/special-topics-and-transactions/revenue-recognition#step-5-recognize-revenue"
     ]
@@ -1409,6 +1413,7 @@
     "minutes": 10,
     "visual": "Two years of statements, before and after the change",
     "question": "MCQ-FAR-01536",
+    "simulation": "TBS-FAR-00066",
     "chapter": "Accounting Changes and Error Corrections",
     "sources": [
       "/textbook/far/special-topics-and-transactions/accounting-changes-and-error-corrections#changes-in-accounting-principle",
@@ -1427,7 +1432,7 @@
     "chapter": "Accounting Changes and Error Corrections",
     "sources": [
       "/textbook/far/special-topics-and-transactions/accounting-changes-and-error-corrections#error-corrections",
-      "/textbook/far/accounting-basics/adjusting-journal-entries#correcting-entries-are-different"
+      "/textbook/far/foundations/adjusting-journal-entries#correcting-entries-are-different"
     ]
   },
   {
@@ -1466,6 +1471,7 @@
     "minutes": 10,
     "visual": "A timeline from year-end to the day the statements are out, with ten events on it",
     "question": "MCQ-FAR-01511",
+    "simulation": "TBS-FAR-00070",
     "chapter": "Subsequent Events",
     "sources": [
       "/textbook/far/special-topics-and-transactions/subsequent-events#classifying-events-in-practice",
@@ -1494,6 +1500,7 @@
     "minutes": 10,
     "visual": "One asset priced in two markets, and one piece of land with two uses",
     "question": "MCQ-FAR-01496",
+    "simulation": "TBS-FAR-00069",
     "chapter": "Fair Value Measurement",
     "sources": [
       "/textbook/far/special-topics-and-transactions/fair-value-measurement#principal-market-vs-most-advantageous-market",
@@ -1593,9 +1600,9 @@
     "visual": "Business and not-for-profit statements side by side",
     "question": "MCQ-FAR-00712",
     "simulation": "TBS-FAR-00053",
-    "chapter": "Not-for-Profit Accounting",
+    "chapter": "Not-for-Profit Financial Statements",
     "sources": [
-      "/textbook/far/specialized-reporting/not-for-profit-accounting#financial-statements-overview"
+      "/textbook/far/specialized-reporting/not-for-profit-financial-statements#financial-statements-overview"
     ]
   },
   {
@@ -1607,9 +1614,9 @@
     "visual": "Pledge flowchart, then the release between columns",
     "question": "MCQ-FAR-00727",
     "simulation": "TBS-FAR-00012",
-    "chapter": "Not-for-Profit Accounting",
+    "chapter": "Not-for-Profit Contributions",
     "sources": [
-      "/textbook/far/specialized-reporting/not-for-profit-accounting#contributions-general-rules"
+      "/textbook/far/specialized-reporting/not-for-profit-contributions#contributions-general-rules"
     ]
   },
   {
@@ -1620,9 +1627,9 @@
     "minutes": 10,
     "visual": "A pledge, its discount, and its allowance, drawn down year by year",
     "question": "MCQ-FAR-01516",
-    "chapter": "Not-for-Profit Accounting",
+    "chapter": "Not-for-Profit Contributions",
     "sources": [
-      "/textbook/far/specialized-reporting/not-for-profit-accounting#unconditional-promises-to-give-pledges",
+      "/textbook/far/specialized-reporting/not-for-profit-contributions#unconditional-promises-to-give-pledges",
       "/textbook/far/specialized-reporting/nfp-statement-of-financial-position#1-discount-and-allowance-on-the-multi-year-pledge"
     ]
   },
@@ -1635,9 +1642,9 @@
     "visual": "Donor, agent, and beneficiary as three figures",
     "question": "MCQ-FAR-00731",
     "simulation": "TBS-FAR-00068",
-    "chapter": "Not-for-Profit Accounting",
+    "chapter": "Not-for-Profit Contributions",
     "sources": [
-      "/textbook/far/specialized-reporting/not-for-profit-accounting#contributed-services"
+      "/textbook/far/specialized-reporting/not-for-profit-contributions#contributed-services"
     ]
   },
   {
@@ -1649,9 +1656,9 @@
     "visual": "Matrix of expenses by nature and by function",
     "question": "MCQ-FAR-01367",
     "simulation": "TBS-FAR-00013",
-    "chapter": "Not-for-Profit Accounting",
+    "chapter": "Not-for-Profit Financial Statements",
     "sources": [
-      "/textbook/far/specialized-reporting/not-for-profit-accounting#statement-of-activities"
+      "/textbook/far/specialized-reporting/not-for-profit-financial-statements#statement-of-activities"
     ]
   },
   {
@@ -1676,10 +1683,11 @@
     "minutes": 10,
     "visual": "One fund with its gift, its returns, and its spending in layers",
     "question": "MCQ-FAR-01523",
-    "chapter": "Not-for-Profit Accounting",
+    "simulation": "TBS-FAR-00011",
+    "chapter": "Not-for-Profit Financial Statements",
     "sources": [
-      "/textbook/far/specialized-reporting/not-for-profit-accounting#investments",
-      "/textbook/far/specialized-reporting/not-for-profit-accounting#underwater-endowments"
+      "/textbook/far/specialized-reporting/not-for-profit-financial-statements#investments",
+      "/textbook/far/specialized-reporting/not-for-profit-financial-statements#underwater-endowments"
     ]
   },
   {
@@ -1705,9 +1713,9 @@
     "visual": "Restricted gifts routed to operating or financing",
     "question": "MCQ-FAR-00716",
     "simulation": "TBS-FAR-00014",
-    "chapter": "Not-for-Profit Accounting",
+    "chapter": "Not-for-Profit Financial Statements",
     "sources": [
-      "/textbook/far/specialized-reporting/not-for-profit-accounting#statement-of-cash-flows"
+      "/textbook/far/specialized-reporting/not-for-profit-financial-statements#statement-of-cash-flows"
     ]
   },
   {

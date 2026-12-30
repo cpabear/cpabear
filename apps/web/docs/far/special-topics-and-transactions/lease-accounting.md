@@ -95,7 +95,7 @@ A lessee classifies a lease as a **finance lease** if it meets **any one** of th
 |---|---|---|
 | **O** | Ownership transfer | Title transfers to the lessee by the end of the lease |
 | **W** | Written purchase option | Lessee has a purchase option it is reasonably certain to exercise |
-| **N** | Ninety percent | Present value (PV) of lease payments plus any residual value guaranteed by the lessee ≥ 90% of the asset's fair value |
+| **N** | Ninety percent | Present value (PV) of lease payments plus any residual value guaranteed by the lessee not already reflected in the lease payments ≥ 90% of the asset's fair value |
 | **E** | Economic life | Lease term ≥ 75% of the asset's remaining economic life |
 | **S** | Specialized asset | Asset is so specialized it has no alternative use to the lessor at the end of the lease |
 
@@ -128,19 +128,21 @@ At the commencement date, the lessee measures the **lease liability** at the pre
 
 ### Lease Term {/* #lease-term */}
 
-The lease term is the **noncancelable period**, plus periods covered by an **option to extend** that the lessee is reasonably certain to exercise, plus periods covered by an **option to terminate** that the lessee is reasonably certain **not** to exercise.
+The lease term is the **noncancelable period**, plus periods covered by an **option to extend** that the lessee is reasonably certain to exercise, plus periods covered by an **option to terminate** that the lessee is reasonably certain **not** to exercise. Periods covered by an option to extend (or not to terminate) that is controlled solely by the **lessor** are also included in the lease term, because the lessee cannot unilaterally avoid those periods.
 
 ### Lease Payments {/* #lease-payments */}
 
 Lease payments include:
 
-- Fixed payments, less any lease incentives receivable
+- Fixed payments (including **in-substance fixed payments**), less any lease incentives receivable
 - Variable payments that depend on an **index or rate**
 - The exercise price of a purchase option the lessee is reasonably certain to exercise
 - Termination penalties, if the lease term reflects the lessee exercising a termination option
 - Amounts **probable of being owed** under residual value guarantees
 
-Three items deserve a closer look, because the exam tests them by name.
+Four items deserve a closer look, because the exam tests them by name.
+
+**In-substance fixed payments and minimum payment floors.** Payments that look variable in form but have no real variability are **in-substance fixed payments** and belong in the lease liability at commencement. A common example is a **minimum payment floor**, such as retail rent equal to 3% of annual sales with a minimum of \$50,000 per year, or an annual rent escalator equal to the greater of 2% and the CPI increase. The unavoidable floor (\$50,000 per year, or the 2% annual step-up) is included in the lease liability; only the variable excess above the floor is excluded and expensed as incurred.
 
 <Picture name="deed" />
 
@@ -402,7 +404,17 @@ Grizzly Inc. leases equipment for three years under an operating lease, paying \
 | Amortization (\$30,000 - \$4,041) | | (25,959) |
 | End of Year 1 | \$64,853 | \$54,853 |
 
-Grizzly has recognized \$30,000 of cost but paid only \$20,000, so it has \$10,000 of accrued rent, and the ROU asset is \$10,000 below the liability.
+Grizzly has recognized \$30,000 of cost but paid only \$20,000, so it has \$10,000 of accrued rent, and the ROU asset is \$10,000 below the liability. The combined Year 1 journal entry shows all four accounts at once:
+
+```journal
+Dec 31, Year 1
+Dr. Lease expense[x]           30,000
+Dr. Lease liability[l]         15,959
+    Cr. Right-of-use asset[a]          25,959
+    Cr. Cash[a]                        20,000
+```
+
+The debit to `Lease liability` (\$15,959) is the Year 1 cash payment minus Year 1 interest (\$20,000 - \$4,041), and the credit to `Right-of-use asset` (\$25,959) is straight-line lease cost minus interest (\$30,000 - \$4,041). (If a year's cash payment were smaller than interest, `Lease liability` would be credited instead, increasing the liability.)
 
 ```drawing
 # Accrued rent keeps the asset $10,000 below the liability
@@ -440,7 +452,7 @@ Straight-line lease cost is \$100,000 ÷ 4 = \$25,000 a year. Interest on the li
 
 ### Impairment of the ROU Asset {/* #impairment-of-the-rou-asset */}
 
-An ROU asset is a long-lived asset, so it is tested for impairment under the same rules as property and equipment. When events suggest its carrying amount may not be recoverable, such as a decision to close a leased store, the lessee compares the undiscounted cash flows of the asset group with its carrying amount and, if they fall short, writes the assets down to fair value. Impairment reduces the ROU asset only. The lease liability still equals the present value of the remaining payments and does not change.
+An ROU asset is a long-lived asset, so it is tested for impairment under the same rules as property and equipment. When events suggest its carrying amount may not be recoverable, such as a decision to close a leased store, the lessee compares the undiscounted cash flows of the asset group with its carrying amount and, if they fall short, writes the assets down to fair value. Impairment reduces the ROU asset only. The lease liability still equals the present value of the remaining payments and does not change. Under U.S. GAAP, once an ROU asset is impaired, the impairment loss is **never reversed**, even if the asset's fair value or expected cash flows later recover.
 
 <RealExample logos="dropbox" title="Offices written down, and rent still owed">
 
@@ -450,7 +462,7 @@ In late 2020, Dropbox made remote work its main way of working and planned to su
 
 </RealExample>
 
-For an operating lease, impairment also ends the straight-line pattern. From then on, the single lease cost each period is the sum of two pieces: amortization of the remaining ROU asset, usually straight-line over the remaining term, and interest on the lease liability. Because the interest declines as the liability is paid down, the cost is front-loaded, like a finance lease's.
+For an operating lease, impairment also breaks the single flat lease cost pattern. From the date of impairment forward, the lessee amortizes the reduced ROU asset on a **straight-line basis** over the remaining lease term (unless another systematic basis is more representative) and adds the effective-interest accretion on the lease liability to arrive at each period's single operating lease cost. Because interest declines as the liability is paid down while amortization stays straight-line, total operating lease cost becomes front-loaded, like a finance lease's.
 
 At the end of Year 2 of a five-year operating lease, Polar Co. closes a store whose lease is tested as its own asset group. The ROU asset and the lease liability are each \$62,000, and the discount rate is 6%. The undiscounted cash flows fall short of the asset's carrying amount, and its fair value is \$24,000, so Polar recognizes a \$38,000 impairment loss. In Year 3, lease cost is \$8,000 of amortization (\$24,000 ÷ 3) plus \$3,720 of interest (\$62,000 × 6%), or \$11,720.
 
@@ -636,6 +648,90 @@ Both classifications put the same right-of-use asset and lease liability on the 
 
 </MultipleChoice>
 
+### Statement of Cash Flows Classification for Lessees {/* #statement-of-cash-flows-classification-for-lessees */}
+
+How a lessee reports lease cash flows in the statement of cash flows depends on the type of lease and the nature of the payment:
+
+| Lease Cash Flow or Event | Statement of Cash Flows Classification |
+|---|---|
+| Finance lease: principal portion of payment | **Financing** cash outflow |
+| Finance lease: interest portion of payment | **Operating** cash outflow |
+| Operating lease: fixed lease payments | **Operating** cash outflow |
+| Variable lease payments (not in lease liability) | **Operating** cash outflow |
+| Short-term lease payments | **Operating** cash outflow |
+| Initial recognition of ROU asset and lease liability | **Supplemental noncash** investing and financing disclosure (never an investing cash outflow) |
+
+Because obtaining an ROU asset in exchange for a lease liability involves no cash, a lessee reports **\$0 in investing activities** at commencement and discloses the ROU assets obtained in exchange for new lease liabilities as a supplemental noncash item. Under an operating lease, the entire periodic payment is an operating outflow (unless the lease payments are capitalized as part of the cost of constructing another asset, in which case they are investing outflows). Under a finance lease, each payment is split: the portion reducing the lease liability is a financing outflow, and the interest portion is an operating outflow.
+
+---
+
+## Lease Remeasurements and Modifications {/* #lease-remeasurements-and-modifications */}
+
+A lease does not always stay the way it looked on day one. Even without rewriting the contract, events after commencement can require the lessee to **remeasure** the lease liability. And if the lessee and lessor agree to change the contract itself, the change is a **lease modification**.
+
+### Remeasurement Triggers {/* #remeasurement-triggers */}
+
+A lessee remeasures its lease liability (without a contract modification) when any of the following events occurs:
+
+- **Change in lease term or purchase option assessment:** A significant event or change in circumstances within the lessee's control (such as installing major leasehold improvements whose economic life extends well past the noncancelable term, or electing to exercise or not exercise an option differently than originally assumed) changes whether the lessee is reasonably certain to exercise an extension, termination, or purchase option.
+- **Change in probable residual value guarantee (RVG):** The amount the lessee expects to owe under a residual value guarantee changes.
+- **Resolution of a contingency:** A contingency is resolved so that some or all variable lease payments become fixed payments for the remainder of the lease term.
+
+:::warning[Index or rate changes alone do not trigger remeasurement]
+Under ASC 842, a change in a reference index or rate (such as CPI or SOFR) **by itself does not trigger remeasurement** of the lease liability. The lessee records the extra (or lower) rent in current-period lease cost as a variable lease payment. However, **when the lease liability is remeasured for another reason** (such as a change in the lease term), the lessee **must update** the index- or rate-based payments using the index or rate in effect on the remeasurement date.
+:::
+
+### Updating the Discount Rate and Reassessing Classification {/* #updating-the-discount-rate-and-reassessing-classification */}
+
+Whether the lessee updates the discount rate and reassesses lease classification depends on what triggered the remeasurement:
+
+| Remeasurement Trigger | Update Discount Rate? | Reassess Lease Classification? |
+|---|---|---|
+| Change in lease term or purchase option assessment | **Yes** (use current implicit rate if determinable, else current IBR for the remaining term) | **Yes** |
+| Change in probable RVG only | **No** (keep original discount rate) | **No** |
+| Resolution of a contingency making variable payments fixed | **No** (keep original discount rate) | **No** |
+| Lease modification not accounted for as a separate contract | **Yes** | **Yes** |
+
+In all remeasurements, the adjustment to the lease liability is recorded as an offset to the **ROU asset**, so no gain or loss is recognized when the liability increases. If a downward remeasurement would reduce the ROU asset below zero, the lessee reduces the ROU asset to zero and recognizes the remaining excess immediately in **profit or loss** (net income).
+
+### Worked Example: Remeasurement With Renewal and CPI Reset {/* #worked-example-remeasurement-with-renewal-and-cpi-reset */}
+
+On January 1, Year 1, Bear Co. leases a cold-storage warehouse under a 5-year operating lease with a 3-year renewal option that Bear is not reasonably certain to exercise at commencement. Annual rent is \$100,000, paid at the **start** of each year (January 1), adjusted each year for changes in CPI (index = 100 at commencement). Bear's incremental borrowing rate (IBR) at commencement is 5%.
+
+- **Commencement (January 1, Year 1):** Five payments at the commencement CPI level (\$100,000 each) discounted as an annuity due at 5% (factor 4.545951) give an initial ROU asset of \$454,595. After paying the first \$100,000 on day one, Bear's initial lease liability is \$354,595 (also \$100,000 × 3.545951 for the four remaining payments).
+- **Year 2 CPI change only (no remeasurement):** By December 1, Year 1, the CPI index rises to 103, so Bear pays \$103,000 on January 1, Year 2 (\$100,000 base rent plus \$3,000 CPI adjustment). Because only the index changed, Bear does **not** remeasure the liability. Only the \$100,000 base rent reduces the lease liability; the extra \$3,000 is recognized directly in Year 2 operating lease cost (total Year 2 lease cost = \$103,000).
+- **Carrying amount before remeasurement (December 31, Year 2):** Three base payments of \$100,000 remain (Years 3 through 5, with the Year 3 payment due tomorrow, January 1, Year 3). Discounted as an annuity due for 3 periods at the original 5% rate (factor 2.859410), the lease liability before remeasurement is **\$285,941** (which also matches the year-by-year rollforward: \$354,595 + \$17,730 Year 1 interest - \$100,000 Year 2 base payment + \$13,616 Year 2 interest = \$285,941).
+- **Remeasurement event (December 31, Year 2):** Bear completes installation of permanent refrigeration equipment with a 10-year useful life, making Bear **reasonably certain** to exercise the 3-year renewal option. On December 31, Year 2, the CPI index is 106 (resetting annual rent to \$106,000) and Bear's current IBR for a 6-year term is 6% (annuity due factor for 6 periods at 6% = 5.212364). Because the lease term changed, Bear updates all three inputs (remaining payments from 3 to 6, rent to the current CPI level of \$106,000, and discount rate to 6%):
+  - **Remeasured lease liability:** \$106,000 × 5.212364 = **\$552,511**
+  - **Remeasurement increase:** \$552,511 - \$285,941 = **\$266,570**
+
+Bear records the remeasurement adjustment on December 31, Year 2:
+
+```journal
+Dec 31, Year 2
+Dr. Right-of-use asset[a]     266,570
+    Cr. Lease liability[l]            266,570
+```
+
+Bear also reassesses lease classification on December 31, Year 2. Assuming the lease remains an operating lease, straight-line lease cost for Years 3 through 8 resets to \$106,000 per year, and future variable lease cost is only the portion arising from CPI increases above 106. No gain or loss is recorded on the upward remeasurement (a gain or loss occurs only if a downward adjustment would push the ROU asset below zero, in which case the excess goes to profit or loss).
+
+### Lease Modifications {/* #lease-modifications */}
+
+A **lease modification** is an agreed change to the terms and conditions of a contract that alters the scope of, or the consideration for, a lease (for example, adding or removing floor space, extending or shortening the term, or changing rent). A lessee accounts for a modification in one of two ways:
+
+1. **Separate contract:** The lessee accounts for the modification as a **new, separate lease** (leaving the original lease untouched) if **both** of the following conditions are met:
+   - The modification grants the lessee an **additional right of use** not included in the original lease (such as leasing an extra warehouse or an additional floor of a building; simply extending the term of the existing asset is not an additional right of use), **and**
+   - The lease payments increase **commensurate with the standalone price** for that additional right of use (adjusted for the circumstances of the contract).
+2. **Not a separate contract:** If either condition fails, the lessee does not create a second lease. Instead, at the modification's effective date, it **remeasures the existing lease liability** using a **current discount rate** and **reassesses lease classification**:
+   - **No scope reduction** (extending the term, adding space at a below-market discount, or changing only the lease payments): Adjust the ROU asset by the change in the lease liability (no gain or loss unless a downward adjustment reduces the ROU asset below zero).
+   - **Partial termination (scope reduction)** (such as giving back half the leased floor space or shortening the lease term): Reduce the ROU asset proportionately to the decrease in scope (based on either the proportionate reduction in the remaining ROU asset or the proportionate reduction in the lease liability), reduce the lease liability, and recognize any difference between the two reductions immediately as a **gain or loss** in profit or loss.
+
+| Modification Type | Separate Lease? | Remeasure Liability at Current Rate? | Gain or Loss Recognized? |
+|---|---|---|---|
+| Adds new ROU at standalone price | **Yes** | No (original lease unchanged) | No |
+| Extends term, changes rent only, or adds ROU below standalone price | **No** | **Yes** (reassess classification) | No (unless ROU reduced below zero) |
+| Partial termination (reduces space or shortens term) | **No** | **Yes** (reassess classification) | **Yes** (difference between ROU and liability reductions) |
+
 ---
 
 ## Short-Term Lease Exception {/* #short-term-lease-exception */}
@@ -672,7 +768,10 @@ A short-term lease has a lease term of 12 months or less at commencement, counti
 
 ## Leasehold Improvements and Common Control Leases {/* #leasehold-improvements-and-common-control-leases */}
 
-Improvements a lessee makes to leased property, such as interior build-outs, are normally amortized over the **shorter** of their useful life and the remaining lease term. ASU 2023-01 created an exception for leases between entities under **common control** (for example, two companies owned by the same parent). In those leases, the lessee amortizes the improvements over their useful life to the common control group, regardless of the lease term, for as long as it controls the use of the leased asset. If the lessee later stops controlling the asset, the remaining improvements are accounted for as a transfer between entities under common control, through equity. The same ASU lets private companies (and not-for-profit entities that are not conduit bond obligors) use the written terms of a common control arrangement to decide whether a lease exists and how to classify it.
+Improvements a lessee makes to leased property, such as interior build-outs, are normally amortized over the **shorter** of their useful life and the remaining lease term. ASU 2023-01 established two distinct rules for leases between entities under **common control** (for example, two companies owned by the same parent), and the exam tests who may use each one:
+
+- **Leasehold improvement amortization (applies to ALL entities, both public and private):** In a common-control lease, the lessee amortizes leasehold improvements over their useful life to the common control group, regardless of the lease term, for as long as it controls the use of the leased asset. If the lessee later stops controlling the asset, the remaining improvements are accounted for as a transfer between entities under common control, through equity.
+- **Written-terms practical expedient (applies ONLY to non-public business entities):** Private companies and not-for-profit entities that are not conduit bond obligors may elect to use the written terms and conditions of a common-control arrangement to determine whether a lease exists and how to classify and account for it. Public business entities cannot elect this practical expedient; they must still evaluate all legally enforceable terms and conditions, whether written or unwritten.
 
 <MultipleChoice id="MCQ-FAR-00561">
 

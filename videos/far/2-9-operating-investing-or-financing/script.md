@@ -103,7 +103,7 @@ buckets h=160
 --- @ask
 # Ask __@ti2 two questions__
 flow
-- @q1 Long-term assets, investments, or loans to others? | @q1b Yes > Investing
+- @q1 Long-term assets, investments // not for trading, or loans to others? | @q1b Yes > Investing
 - @q2 The company's own lenders or owners? | @q2b Yes > Financing
 - @q3 (end) __@q3b* Operating__
 --- @ent
@@ -116,7 +116,7 @@ list plain
 - @e4 The other line gives __@e4b* the section__
 ```
 
-Now, [ti1] what goes in each section? [o0] [o0b] Operating is the everyday business. [o1] For Cub, that's ticket sales, [o2] wages, and film rentals. [i0] [i0b] Investing is buying and selling things that last. [i1] New screens go here, [i2] and so does the cash from selling old projectors. [i3] So do loans that Cub makes to somebody else. [f0] And [f0b] financing is about the people who fund the company, its lenders and its owners. [f1] That's money it borrows, [f2] principal it pays back, [f3] and new stock it sells. [ask] When you aren't sure, ask [ti2] two questions. [q1] Is it about long-term assets, investments, or loans to others? [q1b] That's investing. [q2] Is it about the company's own lenders or owners? [q2b] That's financing. [q3] If both answers are no, it's [q3b] operating. [ent] Or think of the journal entry, because it [ti3] tells you both things you need. [e1] Cub debits [e1b] equipment [e2] and credits cash for [e2b] $116,000. [e3] The cash line gives you [e3b] the amount, [e4] and the other line gives you [e4b] the section. Equipment means investing.
+Now, [ti1] what goes in each section? [o0] [o0b] Operating is the everyday business. [o1] For Cub, that's ticket sales, [o2] wages, and film rentals. [i0] [i0b] Investing is buying and selling things that last. [i1] New screens go here, [i2] and so does the cash from selling old projectors. [i3] So do loans that Cub makes to somebody else. [f0] And [f0b] financing is about the people who fund the company, its lenders and its owners. [f1] That's money it borrows, [f2] principal it pays back, [f3] and new stock it sells. [ask] When you aren't sure, ask [ti2] two questions. [q1] Is it about long-term assets, investments not for trading, or loans to others? [q1b] That's investing. [q2] Is it about the company's own lenders or owners? [q2b] That's financing. [q3] If both answers are no, it's [q3b] operating. [ent] Or think of the journal entry, because it [ti3] tells you both things you need. [e1] Cub debits [e1b] equipment [e2] and credits cash for [e2b] $116,000. [e3] The cash line gives you [e3b] the amount, [e4] and the other line gives you [e4b] the section. Equipment means investing.
 
 ## Interest, dividends, and taxes (tricky)
 
@@ -242,7 +242,7 @@ Two amounts can look alike, so ask [ti1] where each one came from. [a1] A compan
 # Cub Entertainment pays for land __@ti1 with its own stock__
 journal Land for a second theater
 - @y1 Dr __@y1b Land__ | 100,000
-- @y2 Cr __@y2b Common stock and APIC__ | 100,000
+- @y2 Cr __@y2b Common stock and additional paid-in capital (APIC)__ | 100,000
 text @y3 There is __@y3b=yellow* no cash line__, so nothing goes on the statement
 --- @disc
 # It goes __@ti2 in the disclosures__ instead
@@ -256,7 +256,7 @@ list plain
 - @z3 A building bought with // __@z3b a loan from the seller__
 ```
 
-What if there's no cash at all? Cub wants land for a second theater, and pays [ti1] with its own stock. [y1] The entry debits [y1b] land for $100,000 [y2] and credits [y2b] stock. [y3] There's [y3b] no cash line, so there's nothing to put on the statement. [disc] But it's still a big deal, so it goes [ti2] in the disclosures. [z0] The same is true of [z1] [z1b] stock for land, [z2] bonds that [z2b] turn into stock, [z3] and a building that's bought with [z3b] a loan from the seller.
+What if there's no cash at all? Cub wants land for a second theater, and pays [ti1] with its own stock. [y1] The entry debits [y1b] land for $100,000 [y2] and credits [y2b] common stock and additional paid-in capital. [y3] There's [y3b] no cash line, so there's nothing to put on the statement. [disc] But it's still a big deal, so it goes [ti2] in the disclosures. [z0] The same is true of [z1] [z1b] stock for land, [z2] bonds that [z2b] turn into stock, [z3] and a building that's bought with [z3b] a loan from the seller.
 
 ## A theater's whole year (whole)
 

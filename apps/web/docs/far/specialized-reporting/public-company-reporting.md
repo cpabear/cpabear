@@ -199,11 +199,12 @@ The condensed statements in Item 1 compare each period with the same period a ye
 |---|---|
 | Balance sheet | The end of the current quarter and the end of the preceding fiscal year |
 | Income statement and statement of comprehensive income | The current quarter and the year to date, and the same periods of the preceding year |
+| Statement of changes in stockholders' equity (or note analysis) | The current quarter and the year to date, and the same periods of the preceding year (Reg S-X 10-01(a)(7)) |
 | Statement of cash flows | The year to date and the same period of the preceding year |
 
 A balance sheet at the end of the same quarter of the preceding year is added only when it is needed to understand the effect of seasonal swings on the company's financial condition.
 
-Polar Co.'s 10-Q for the quarter ended September 30, Year 2, therefore includes balance sheets at September 30, Year 2, and December 31, Year 1; income statements for the three and nine months ended September 30, Year 2 and Year 1; and statements of cash flows for the nine months ended September 30, Year 2 and Year 1. In the first-quarter 10-Q, the quarter and the year to date are the same period.
+Polar Co.'s 10-Q for the quarter ended September 30, Year 2, therefore includes balance sheets at September 30, Year 2, and December 31, Year 1; income statements and statements of changes in stockholders' equity (or note analyses) for the three and nine months ended September 30, Year 2 and Year 1; and statements of cash flows for the nine months ended September 30, Year 2 and Year 1. In the first-quarter 10-Q, the quarter and the year to date are the same period.
 
 ```drawing
 # The periods in Polar's third-quarter 10-Q
@@ -514,7 +515,7 @@ A stock dividend or split changes the number of shares without bringing in any r
 
 <RealExample logos="nvidia" title="EPS restated for a 10-for-1 split">
 
-NVIDIA split its stock ten for one in June 2024, after it had filed its [10-K for fiscal 2024](https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/R3.htm), which reported basic EPS of \$12.05. Its [10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/R3.htm) shows \$1.21 for that same year. Net income for the year did not change, about \$29.8 billion in both. Only the shares were restated, from about 2.5 billion to about 24.7 billion.
+NVIDIA split its stock ten for one in June 2024, after it had filed its [10-K for fiscal 2024](https://www.sec.gov/Archives/edgar/data/1045810/000104581024000029/R3.htm), which reported basic EPS of \$12.05. Its [10-K for fiscal 2026](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/R3.htm) shows \$1.21 for that same year. Net income for the year did not change, about \$29.8 billion in both. Only the shares were restated, from about 2.47 billion to about 24.7 billion.
 
 </RealExample>
 
@@ -708,6 +709,15 @@ Under the treasury stock method, options and warrants are dilutive only when the
 | Convertible preferred | If-converted | Incremental EPS < EPS before including it |
 | Contingently issuable shares | Include if the conditions are met | Conditions are satisfied as of period-end |
 
+### Contingently Issuable Shares {/* #contingently-issuable-shares */}
+
+**Contingently issuable shares** are common shares issuable for little or no cash consideration upon satisfaction of specified conditions, such as reaching an earnings target, opening a number of stores, or meeting a share-price threshold (ASC 260-10-45-48 through 45-57).
+
+- **Basic EPS:** Include contingently issuable shares **only as of the date all necessary conditions have been satisfied** (so no contingency remains, or issuance depends solely on the passage of time).
+- **Diluted EPS:** Include contingently issuable shares from the beginning of the period (or the date of the contingent share agreement, if later) **if the conditions are satisfied as of the reporting date, treating the reporting date as if it were the end of the contingency period**. If the condition is not satisfied as of the reporting date, exclude the shares from diluted EPS.
+
+For example, on January 1, Year 1, Kodiak Corp. agrees to issue 10,000 common shares if cumulative net income for Years 1 and 2 combined is at least \$600,000. In Year 1, Kodiak earns \$650,000 of net income. Because a Year 2 loss could still reduce two-year cumulative net income below \$600,000, all conditions are not yet permanently satisfied, so **0 shares** enter Year 1 **basic EPS**. For Year 1 **diluted EPS**, however, Kodiak treats December 31, Year 1, as if it were the end of the contingency period; since \$650,000 already meets the \$600,000 target, **10,000 shares** are included in diluted EPS (if dilutive). Had Year 1 net income been \$500,000, **0 shares** would enter both basic and diluted EPS for Year 1.
+
 ### Antidilution {/* #antidilution */}
 
 :::danger[Critical Rule]
@@ -766,6 +776,27 @@ svg h=470 w=760
 <circle cx="470" cy="291" r="13" style="fill:var(--green)" /><text x="470" y="353" text-anchor="middle" font-weight="500">$3.74</text><text class="ax" x="470" y="454" text-anchor="middle">Bonds</text>
 <circle cx="680" cy="138" r="13" style="fill:var(--quiet)" /><text x="680" y="106" text-anchor="middle" font-weight="500">$3.92</text><text class="ax" x="680" y="454" text-anchor="middle">Preferred</text>
 ```
+
+#### Sequencing Example: Below Basic EPS, Yet Antidilutive {/* #sequencing-example-below-basic-eps-yet-antidilutive */}
+
+Never test a security only against basic EPS. A security whose incremental EPS is **below basic EPS** can still be **antidilutive** once more-dilutive securities have pulled the running diluted EPS lower.
+
+Suppose Bear Co. reports net income of \$680,000, pays \$180,000 of dividends on convertible preferred stock, and has 100,000 weighted average common shares outstanding. Income available to common shareholders is \$500,000, so **basic EPS is \$5.00** (\$500,000 ÷ 100,000). All year, Bear Co. also has three potentially dilutive securities, each with an incremental EPS below \$5.00:
+
+| Rank | Security | Numerator Effect | Denominator Effect | Incremental EPS |
+|---|---|--:|--:|--:|
+| 1 | Stock options (treasury stock method) | \$0 | +20,000 | \$0.00 |
+| 2 | 8% convertible bonds (\$1,000,000 face, 25% tax rate) | +\$60,000 | +30,000 | \$2.00 |
+| 3 | Convertible preferred stock | +\$180,000 | +40,000 | \$4.50 |
+
+Add them one at a time in rank order:
+
+1. **Start (Basic EPS):** \$500,000 ÷ 100,000 = **\$5.00**
+2. **Add options (\$0.00 < \$5.00):** \$500,000 ÷ 120,000 = **\$4.17** (dilutive)
+3. **Add convertible bonds (\$2.00 < \$4.17):** (\$500,000 + \$60,000) ÷ (120,000 + 30,000) = \$560,000 ÷ 150,000 = **\$3.73** (dilutive)
+4. **Test convertible preferred (\$4.50 > \$3.73):** Even though \$4.50 is below basic EPS of \$5.00, it exceeds the running diluted EPS of \$3.73. Including it would raise EPS to (\$560,000 + \$180,000) ÷ (150,000 + 40,000) = \$740,000 ÷ 190,000 = **\$3.89**, so it is **antidilutive** and excluded.
+
+**Diluted EPS = \$3.73**. Ranking from lowest to highest incremental EPS and comparing each security to the **running diluted EPS** prevents mistakenly including the preferred stock.
 
 ### Securities Converted or Exercised During the Year {/* #securities-converted-or-exercised-during-the-year */}
 

@@ -675,6 +675,13 @@ Income from operations is \$800,000 - \$700,000 - \$30,000 = \$70,000, and addin
 
 </MultipleChoice>
 
+#### Balance Sheet and Earnings Per Share Presentation {/* #balance-sheet-and-earnings-per-share-presentation */}
+
+Two additional presentation rules apply when a component qualifies as a discontinued operation:
+
+- **Balance sheet presentation (ASC 205-20-45-10):** When a discontinued component is classified as held for sale at the balance sheet date, the assets and liabilities of the disposal group are presented **separately** in the asset and liability sections of the balance sheet (for example, "Assets of discontinued operations" and "Liabilities of discontinued operations"). They are **never netted** into a single line item. Prior-period balance sheets presented comparatively also reclassify those assets and liabilities separately, and the major classes of assets and liabilities are disclosed either on the face of the balance sheet or in the notes.
+- **Earnings per share (ASC 260-10-45-3):** An entity required to report earnings per share (EPS) that reports discontinued operations must present per-share amounts for **income from continuing operations** and **net income** on the face of the income statement, and must present per-share amounts for **discontinued operations** either on the face of the income statement or in the notes (see [Earnings Per Share (EPS)](/textbook/far/specialized-reporting/public-company-reporting#earnings-per-share-eps)).
+
 ---
 
 ## Expense Disaggregation Disclosures (ASU 2024-03) {/* #expense-disaggregation-disclosures-asu-2024-03 */}
@@ -1042,7 +1049,7 @@ Dr. Dividends[ce] 24,000
 Cr. Dividends paid (expense)[x] 24,000
 ```
 
-A company gets no tax deduction for the dividends it pays, so income before taxes rises by the whole \$24,000, tax expense by \$6,000, and net income by \$18,000.
+Dividends are not a tax deduction, so subtracting them in the draft before applying the 25% tax rate understated taxable income by \$24,000 and understated income tax expense by \$6,000. Removing the dividends raises income before income taxes by \$24,000 and increases income tax expense by \$6,000, so net income rises by \$18,000.
 
 <MultipleChoice id="MCQ-FAR-01565">
 

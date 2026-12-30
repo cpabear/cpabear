@@ -526,7 +526,7 @@ New shares reach back into the year-end statements only when nobody pays for the
 
 <Picture name="note-swap" />
 
-Two events after year-end can change **where** a debt is shown in the year-end balance sheet, though not how much is owed. They have rules of their own in ASC 470-10, which are explained with [current liabilities](../liabilities/current-liabilities-and-contingencies.md#current-vs-non-current-classification) and [debt covenants](../liabilities/long-term-liabilities-and-bonds.md#debt-covenants):
+Two events after year-end can change **where** a debt is shown in the year-end balance sheet, though not how much is owed. They have rules of their own in ASC 470-10, which are explained with [current liabilities](../liabilities/current-liabilities.md#current-vs-non-current-classification) and [debt covenants](../liabilities/long-term-liabilities-and-bonds.md#debt-covenants):
 
 - **A short-term note is refinanced.** If the company replaces the note with long-term debt before the statements are issued (or available to be issued), the amount refinanced is noncurrent at year-end, although the new loan did not exist then. Any part paid from the company's own cash stays current.
 - **A broken covenant is waived.** If the company broke a covenant by year-end, so that the lender could demand its money, the loan is current. It stays noncurrent if, before the statements are issued, the lender gives up that right for more than a year from the balance sheet date.
@@ -729,7 +729,10 @@ timeline 0..8 pad=130
 - span gray 2..8 Not recognized in the reissued statements
 ```
 
-**Revised** financial statements, such as statements corrected for an error or restated for the retrospective application of a new standard, are a form of reissued statements. An entity that is not an SEC filer discloses in the revised statements both the date through which subsequent events were evaluated in the original statements and the date through which they were evaluated in the revised statements.
+**Revised** financial statements, such as statements restated to correct an error or retrospectively adjusted for a change in accounting principle, are a form of reissued statements. Under **ASC 855-10-50-5**, disclosure of subsequent-events evaluation dates for reissued or revised financial statements follows the same SEC versus non-SEC split:
+
+- **Non-SEC entities:** When financial statements are revised and reissued, an entity that is not an SEC filer must disclose **both** (1) the date through which subsequent events were evaluated for the **original** financial statements (stating whether that was the issued or available-to-be-issued date) and (2) the date through which subsequent events were evaluated for the **revised or reissued** financial statements. For example, if a private company's original Year 1 statements were available to be issued on March 1, Year 2, and revised statements correcting an error were available to be issued on September 1, Year 2, the revised statements disclose both March 1 and September 1.
+- **SEC filers:** An SEC filer does **not** disclose the date through which subsequent events were evaluated in either its original financial statements or its reissued or revised financial statements.
 
 <MultipleChoice id="MCQ-FAR-00684">
 

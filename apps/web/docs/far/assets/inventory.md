@@ -423,6 +423,22 @@ columns h=600 $ stacked | phone: columns h=700 $ stacked
 small At the end of each year, in thousands of dollars at base-year prices
 ```
 
+Where does the price index come from? Most companies compute it with the **double-extension method**, which prices every item in ending inventory twice, once at current-year cost and once at base-year cost:
+
+$$
+\text{Price index} = \frac{\text{Ending inventory at current-year cost}}{\text{Ending inventory at base-year cost}}
+$$
+
+Extending the entire pool matters because a single item's price change does not reflect the pool's mix. Suppose a pool holds two products at the end of Year 1:
+
+| Product | Units | Base-year unit cost | Current-year unit cost | Ending inventory at base-year cost | Ending inventory at current-year cost |
+|---|---:|---:|---:|---:|---:|
+| Product A | 2,000 | \$10 | \$13 (+30%) | \$20,000 | \$26,000 |
+| Product B | 4,000 | 20 | 21 (+5%) | 80,000 | 84,000 |
+| **Total pool** | | | | **\$100,000** | **\$110,000** |
+
+The pool's double-extension price index is \$110,000 ÷ \$100,000 = **1.10**. Neither product's individual price ratio (1.30 or 1.05), nor their simple average (1.175), equals 1.10: because Product B accounts for 80% of the pool at base-year cost, the double-extension formula weights each item's price change by its share of the ending pool.
+
 <MultipleChoice id="MCQ-FAR-00213">
 
 Grizzly Inc. adopted dollar-value LIFO on January 1, Year 1, when its inventory was \$200,000 (a base-year price index of 1.00). Its inventory at year-end prices and its price indexes were:
@@ -463,6 +479,31 @@ Kodiak Partners uses a periodic inventory system and LIFO. Its inventory at Janu
 Under LIFO, the newest costs go to cost of goods sold first. Kodiak sold 300 units more than it bought, so it dipped into its old layers, a LIFO liquidation, starting with the most recent: 5,000 × \$20 + 300 × \$14 = \$104,200. Ending inventory is the base layer and 100 units of the Year 1 layer, \$7,400. Had Kodiak bought 300 more units at \$20, cost of goods sold would have been \$106,000, so the liquidation raised Year 2 gross profit by \$1,800.
 
 </MultipleChoice>
+
+#### LIFO Reserve Formulas {/* #lifo-reserve-formulas */}
+
+Financial statement users often compare a LIFO company with a FIFO competitor using the disclosed **LIFO reserve** (the excess of FIFO inventory over LIFO inventory at the balance sheet date). Three formulas convert LIFO figures to FIFO and estimate the cumulative tax effect:
+
+$$
+\text{FIFO inventory} = \text{LIFO inventory} + \text{LIFO reserve}
+$$
+
+$$
+\text{FIFO COGS} = \text{LIFO COGS} - \Delta \text{LIFO reserve}
+$$
+
+$$
+\text{Cumulative tax savings} = \text{LIFO reserve} \times \text{Tax rate}
+$$
+
+Here $\Delta \text{LIFO reserve}$ is the ending LIFO reserve minus the beginning LIFO reserve. When prices rise and the reserve increases, FIFO cost of goods sold is lower than LIFO cost of goods sold by that increase. If a LIFO liquidation or falling prices shrink the reserve, $\Delta \text{LIFO reserve}$ is negative, so FIFO cost of goods sold is higher than LIFO cost of goods sold.
+
+Suppose Polar Co. uses LIFO, faces a 25% tax rate, and reports Year 2 LIFO cost of goods sold of \$750,000, beginning LIFO inventory of \$180,000 (beginning LIFO reserve \$30,000), and ending LIFO inventory of \$210,000 (ending LIFO reserve \$42,000):
+
+- **Ending FIFO inventory:** \$210,000 + \$42,000 = **\$252,000**.
+- **Change in LIFO reserve:** \$42,000 - \$30,000 = \$12,000 increase.
+- **Year 2 FIFO COGS:** \$750,000 - \$12,000 = **\$738,000**.
+- **Cumulative tax savings:** \$42,000 × 25% = **\$10,500** (\$3,000 of which came from Year 2's \$12,000 reserve increase).
 
 ## Subsequent Measurement {/* #subsequent-measurement */}
 
@@ -526,6 +567,11 @@ chart h=480 x=0..2 y=36..52:4 $ right=150 xt="0 Bought, 1 End of Year 1, 2 End o
 - dot green 2,41.5 at=2.03,41.5 ;; $41.5
 small In thousands of dollars
 ```
+
+**Aggregation level.** Under ASC 330, a company may apply lower of cost and NRV (and likewise lower of cost or market) on an **item-by-item** basis, by **major category**, or to **total inventory**, as long as it uses the chosen level consistently from period to period. **Item-by-item** always produces the lowest ending inventory and the largest write-down, because an excess of NRV over cost on one item cannot offset a shortfall on another. **Total inventory** produces the highest ending inventory and the smallest write-down, with category-level testing in between. For example, suppose a company holds Item A (cost \$10,000, NRV \$12,000) and Item B (cost \$10,000, NRV \$7,000):
+
+- **Item-by-item:** \$10,000 + \$7,000 = **\$17,000** (\$3,000 write-down).
+- **Total inventory:** lower of \$20,000 total cost and \$19,000 total NRV = **\$19,000** (\$1,000 write-down).
 
 <MultipleChoice id="MCQ-FAR-00216">
 
@@ -849,18 +895,20 @@ Goods available at cost are \$192,000, including freight-in. At retail, before m
 
 Real retail records hold more than purchases, markups, markdowns, and sales, and each extra item needs a place. The guiding idea is that the cost-to-retail ratio should show the normal relationship between what the goods available cost and what they are priced to sell for. Items that change the goods available therefore go in before the ratio is computed, in whichever columns they affect. Items that reduce the goods on hand once they are available come out of the retail column afterward, like sales.
 
-| Item | Cost column | Retail column | In the ratio? |
-|---|---|---|---|
-| Freight-in | Add | Nothing | Yes |
-| Purchase returns | Subtract | Subtract | Yes |
-| Purchase discounts and allowances | Subtract | Nothing | Yes |
-| Abnormal shortages (theft, casualty) | Subtract | Subtract | Yes |
-| Sales returns | Nothing | Reduce sales | No |
-| Employee discounts | Nothing | Subtract, like sales | No |
-| Normal shrinkage | Nothing | Subtract, like sales | No |
-| Sales discounts | Nothing | Nothing | No |
+| Item | Cost column | Retail column | Conventional (LCM) ratio | Average cost ratio |
+|---|---|---|---|---|
+| Freight-in | Add | None | Numerator | Numerator |
+| Purchase returns | Subtract | Subtract | Both | Both |
+| Purchase discounts and allowances | Subtract | None | Numerator | Numerator |
+| Net markups | None | Add | Denominator | Denominator |
+| Net markdowns | None | Subtract | Excluded (after ratio) | Denominator |
+| Abnormal spoilage or shortages | Subtract | Subtract | Both | Both |
+| Normal spoilage or shrinkage | None | Subtract | Excluded (after ratio) | Excluded (after ratio) |
+| Employee discounts | None | Subtract | Excluded (after ratio) | Excluded (after ratio) |
+| Sales returns | None | Reduce sales | Excluded | Excluded |
+| Sales discounts | None | None | Excluded | Excluded |
 
-Sales discounts are left out because they reduce the cash collected for goods already sold at their full retail price, not the goods on hand.
+Notice the one difference between the two ratio columns: **net markdowns** are included in the denominator under the average cost method, but excluded from the ratio under the conventional (LCM) method and subtracted from retail afterward (along with net sales, employee discounts, and normal shrinkage) to arrive at ending inventory at retail. Sales discounts are left out altogether because they reduce the cash collected for goods already sold at their full retail price, not the goods on hand.
 
 Bear Co. uses the conventional method. Its goods available before markdowns are \$120,000 at cost and \$200,000 at retail, a ratio of 60%. During the year it has net markdowns of \$10,000, net sales of \$150,000, employee discounts of \$2,000, and normal shrinkage of \$3,000. Ending inventory at retail is \$200,000 - \$10,000 - \$150,000 - \$2,000 - \$3,000 = \$35,000, and at cost it is \$35,000 × 60% = \$21,000.
 
@@ -945,7 +993,7 @@ Dr. Cost of goods sold[x]    1,500
 
 For reference, the basic perpetual entries are a purchase (debit Inventory, credit Accounts Payable) and, for each sale, two entries: one recording the revenue and receivable at the selling price, and one moving the cost of the goods from Inventory to Cost of Goods Sold.
 
-[Exercise 3 in Reconciling Inventory, PP&E, and Payables](../accounting-basics/reconciling-inventory-ppe-and-payables.md#exercise-3-kodiak-partners-inventory) works a full year-end reconciliation of the general ledger, the perpetual records, and the physical count, with goods in transit, consigned goods, a cutoff error, and shrinkage, and ends with the corrected rollforward and adjusting entries.
+[Exercise 3 in Reconciling Inventory, PP&E, and Payables](../reconciliations/reconciling-inventory-ppe-and-payables.md#exercise-3-kodiak-partners-inventory) works a full year-end reconciliation of the general ledger, the perpetual records, and the physical count, with goods in transit, consigned goods, a cutoff error, and shrinkage, and ends with the corrected rollforward and adjusting entries.
 
 <MultipleChoice id="MCQ-FAR-00225">
 
@@ -963,6 +1011,48 @@ Bear Co. uses a periodic inventory system. Its December 31, Year 1, physical cou
 Cost of goods sold is beginning inventory plus purchases less ending inventory. Leaving \$15,000 out of the Year 1 count understates ending inventory, overstates Year 1 cost of goods sold, and understates Year 1 net income by \$15,000. In Year 2 the same \$15,000 understates beginning inventory and cost of goods sold, so Year 2 net income is overstated by \$15,000. The error counterbalances: retained earnings are correct at December 31, Year 2.
 
 </MultipleChoice>
+
+### Periodic Inventory Entries {/* #periodic-inventory-entries */}
+
+Under a **periodic** system, purchases and related adjustments go to temporary accounts during the period rather than to the Inventory account. Suppose Bear Co. uses a periodic system (gross method) with beginning inventory of \$40,000. During Year 1, Bear buys merchandise of \$200,000 on account (terms 2/10, n/30), pays \$5,000 of freight-in, and pays the invoice within the discount period for a \$4,000 purchase discount:
+
+```journal
+Dr. Purchases[x] 200,000
+    Cr. Accounts payable[l] 200,000
+```
+
+```journal
+Dr. Freight-in[x] 5,000
+    Cr. Cash[a] 5,000
+```
+
+```journal
+Dr. Accounts payable[l] 200,000
+    Cr. Purchase discounts[cx] 4,000
+    Cr. Cash[a] 196,000
+```
+
+At year-end, a physical count shows ending inventory of \$51,000. Bear closes beginning inventory and the temporary purchase accounts, records ending inventory, and records cost of goods sold of \$190,000 (\$40,000 + \$200,000 + \$5,000 - \$4,000 - \$51,000):
+
+```journal
+Dec 31, Year 1
+Dr. Inventory (ending)[a] 51,000
+Dr. Purchase discounts[cx] 4,000
+Dr. Cost of goods sold[x] 190,000
+    Cr. Inventory (beginning)[a] 40,000
+    Cr. Purchases[x] 200,000
+    Cr. Freight-in[x] 5,000
+```
+
+### Offsetting Cutoff Errors {/* #offsetting-cutoff-errors */}
+
+Not every year-end cutoff error changes net income. Under a periodic system, suppose Bear Co. buys \$12,000 of goods shipped FOB shipping point on December 30, Year 1, that are still in transit at year-end. Bear forgets to record the purchase in Year 1 **and** omits the goods from its December 31, Year 1, ending inventory count, recording the invoice in January, Year 2, when the truck arrives.
+
+Because cost of goods sold is $\text{Beginning inventory} + \text{Purchases} - \text{Ending inventory}$, understating both Purchases and Ending inventory by \$12,000 cancels out:
+
+- **Year 1 cost of goods sold and net income:** **no effect** (-\$12,000 in purchases minus -\$12,000 in ending inventory = \$0).
+- **December 31, Year 1, balance sheet:** both **Inventory** and **Accounts payable** are **understated by \$12,000** (working capital is unchanged, though the current ratio is distorted whenever it is not 1:1).
+- **Year 2 cost of goods sold and net income:** **no effect** (Year 2 beginning inventory is understated by \$12,000 while Year 2 purchases are overstated by \$12,000, so the two errors cancel again).
 
 ## Review Questions {/* #review-questions */}
 

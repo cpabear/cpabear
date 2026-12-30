@@ -44,7 +44,7 @@ image roastery 3:2 w=620
 list plain
 - @g1 It __@g1b roasts coffee__
 - @g2 Anybody can // __@g2b buy its shares__
-- @g3 So it has to // __@g3b* file reports with the SEC__
+- @g3 Under the __@g3a Securities Exchange // Act of 1934__, it must // __@g3b* file with the SEC__
 --- @two
 # __@ti2 Two groups__ write the rules
 buckets h=190
@@ -66,7 +66,7 @@ timeline 0..12 pad=150
 text @y5 The 10-K covers the fourth quarter, so it has __@y5b=yellow* no 10-Q__
 ```
 
-Let's follow one company. Grizzly Inc. [g1] [g1b] roasts coffee, and it's [ti1] a public company. [g2] Anybody can [g2b] buy its shares, [g3] so it has to [g3b] file reports with the SEC. [two] Who writes the rules? [ti2] Two groups. [fa] The FASB decides how to [fa1] do the accounting. [fa2] The SEC has the legal power to set those rules, too, but it relies on the FASB. [se] What the SEC does decide is what companies report, [se1] and when. [sx] [sx1] Regulation S-X covers the financial statements, [sk] and [sk1] Regulation S-K covers everything else, such as the description of the business and its risks. [yr] Now look at [ti3] one year. [y0] Grizzly's fiscal year ends on December 31. [y1] In March, it files a 10-K for last year. [y2] Then it files a 10-Q after the first quarter, [y3] the second, [y4] and the third. [y5] The fourth quarter has [y5b] no 10-Q, because the next 10-K covers it. [y6] And if something big happens, there's an 8-K, on any day of the year.
+Let's follow Grizzly Inc. It [g1] [g1b] roasts coffee, and it's [ti1] a public company. [g2] Anybody can [g2b] buy its shares, [g3] so under the [g3a] Securities Exchange Act of 1934, it has to [g3b] file periodic reports with the SEC. [two] Who writes the rules? [ti2] Two groups. [fa] The FASB decides how to [fa1] do the accounting. [fa2] The SEC has legal authority to set those rules, too, but relies on the FASB. [se] What the SEC sets is what companies report, [se1] and when. [sx] [sx1] Regulation S-X covers the financial statements, [sk] and [sk1] Regulation S-K covers everything else, like the business and its risks. [yr] Look at [ti3] one year. [y0] Grizzly's year ends December 31. [y1] In March, it files a 10-K for last year, [y2] then 10-Qs after the first quarter, [y3] the second, [y4] and the third. [y5] The fourth quarter has [y5b] no 10-Q, because the next 10-K covers it. [y6] And an 8-K comes whenever big news hits.
 
 ## How big is the company? (size)
 
@@ -105,7 +105,7 @@ buckets
 text @m3 It is allowed to __@m3b* report less__
 ```
 
-A lot depends on how big the company is. For the SEC, size means [ti1] public float. That's the market value of the common stock that [f1] outsiders hold. [fn] The SEC calls them [fn1] nonaffiliates. For Grizzly, it's [f1b] [f1c] $500 million. [f2] The officers and directors own another [f2b] [f2c] $100 million, and that doesn't count. [f3] You measure it once a year, at the end of [f3b] the second quarter. [th] The float gives you [ti2] the category. [c1] [c1b] Below [c1c] $75 million, a company is a non-accelerated filer. [c2] From there, it's accelerated. [c3] [c3b] And at [c3c] $700 million, it's a large accelerated filer. [c4] So [c4b] Grizzly, with $500 million, is an accelerated filer. [ex] The exam may give you [ti3] the revenue, too, and there's a reason. [x1] Is it [x1b] under $100 million? [x1n] If not, go by the float. [x2] And is the float [x2b] under $700 million? [x2n] [x3] If both are true, the company is a non-accelerated filer, [x3b] even if its float is above $75 million. [sm] That same test makes it [ti4] a smaller reporting company. [m1] So that's one way: revenue under [m1b] $100 million, [m1c] and a float under [m1d] $700 million. [m2] The other way is a float under [m2b] $250 million, with any revenue. [m3] Either way, it's allowed to [m3b] report less.
+A lot depends on size. For the SEC, size means [ti1] public float: the market value of common stock that [f1] outsiders hold. [fn] The SEC calls them [fn1] nonaffiliates. For Grizzly, that's [f1b] [f1c] $500 million. [f2] Officers and directors hold another [f2b] [f2c] $100 million, which doesn't count. [f3] You measure float once a year, at the end of [f3b] the second quarter. [th] That float gives you [ti2] the category. [c1] [c1b] Below [c1c] $75 million, a company is a non-accelerated filer. [c2] From there, it's accelerated. [c3] [c3b] And at [c3c] $700 million, it's a large accelerated filer. [c4] So [c4b] Grizzly, at $500 million, is an accelerated filer. [ex] Watch [ti3] the revenue, too. [x1] Is it [x1b] under $100 million? [x1n] If not, go by the float. [x2] And is the float [x2b] under $700 million? [x2n] [x3] If both hold, the company is a non-accelerated filer, [x3b] even above $75 million. [sm] That same test makes it [ti4] a smaller reporting company. [m1] One way: revenue under [m1b] $100 million, [m1c] and a float under [m1d] $700 million. [m2] The other way is a float under [m2b] $250 million, with any revenue. [m3] Either way, it's allowed to [m3b] report less.
 
 ## How long they have (deadlines)
 
@@ -146,11 +146,14 @@ list plain
 - @n2 How it handles // __@n2b cybersecurity risk__
 - @n3 Its __@n3b internal control__
 --- @it
-# For FAR, know __@ti2* these three items__
-cards h=250
-- @i7 ![megaphone] __@i7b Item 7__ ;; Management's // discussion and // analysis (MD&A)
-- @i7a ![beans] __@i7c Item 7A__ ;; Market risk
-- @i8 ![audit] __@i8b Item 8__ ;; The audited // statements // and notes
+# In __@ti2* Part II of the 10-K__, know three items
+[left 34]
+image form-10k-items 1:1 w=440
+[right]
+list plain
+- @i7 __@i7b Item 7__ ;; Management's Discussion and Analysis // of Financial Condition and Results of Operations (MD&A)
+- @i7a __@i7c Item 7A__ ;; Quantitative and Qualitative Disclosures // About Market Risk
+- @i8 __@i8b Item 8__ ;; Financial Statements and // Supplementary Data
 --- @so
 # Now sort __@ti3 three examples__
 table In Grizzly Inc.'s 10-K | Where it goes
@@ -171,20 +174,20 @@ cards h=290
 small @c3 Emerging growth companies are exempt from the attestation
 ```
 
-The 10-K covers the year, and it gives [ti1] the whole picture. [n1] It describes the business and [n1b] its risks, [n2] how the company handles [n2b] cybersecurity risk, [n3] and its [n3b] internal control. [it] For FAR, know [ti2] three items. [i7] [i7b] Item 7 is management's discussion and analysis, or MD&A. It's the story behind the numbers, in management's own words. [i7a] [i7c] Item {7A|7 A} is market risk: what happens if interest rates, currencies, or prices move? For Grizzly, that's the price of beans. [i8] And [i8b] Item 8 has the statements, the notes, and the auditor's report. [so] Let's sort [ti3] three examples. [s1] Why did sales fall? [s1a] Explaining is management's job, so it's [s1b] Item 7. [s2] What would a jump in the price of beans cost? [s2a] That's market risk, [s2b] Item {7A|7 A}. [s4] And a trend that could use up its cash? [s4a] That's [s4b] Item 7 again, because liquidity belongs there. [yr] How many [ti4] years does it show? [r1] The balance sheet has [r1b] two. [r2] The other statements generally have [r2b] three, [r3] or only [r3b] two for a smaller reporting company. [r4] That company may also [r4b] leave out Item {7A|7 A}. [ic] There can be two reports on [ti5] internal control. [c1] Management writes one in [c1b] every 10-K after the company's first. [c2] The auditor's own opinion is called an attestation. In general, only [c2b] accelerated and large accelerated filers need it, so Grizzly does. [c3] Emerging growth companies are exempt.
+The 10-K covers the year and gives [ti1] the whole picture. [n1] It describes the business and [n1b] its risks, [n2] how the company handles [n2b] cybersecurity risk, [n3] and its [n3b] internal control. [it] For FAR, know three items in [ti2] Part II of the 10-K. [i7] [i7b] Item 7 is Management's Discussion and Analysis of Financial Condition and Results of Operations, or MD&A: the story behind the numbers in management's own words. [i7a] [i7c] Item {7A|7 A} is Quantitative and Qualitative Disclosures About Market Risk, such as interest rates, currencies, or the price of coffee beans for Grizzly. [i8] And [i8b] Item 8 is Financial Statements and Supplementary Data: the audited statements, the notes, and the auditor's report. [so] Let's sort [ti3] three examples. [s1] Why did sales fall? [s1a] Explaining results is [s1b] Item 7. [s2] What would a jump in bean prices cost? [s2a] That's market risk, [s2b] Item {7A|7 A}. [s4] And a trend that could drain cash? [s4a] Liquidity belongs in [s4b] Item 7. [yr] How many [ti4] years does it show? [r1] Balance sheets show [r1b] two. [r2] The other statements generally show [r2b] three, [r3] or only [r3b] two for a smaller reporting company, [r4] which may also [r4b] leave out Item {7A|7 A}. [ic] Two reports cover [ti5] internal control. [c1] Management writes one in [c1b] every 10-K after the company's first. [c2] The auditor's attestation is generally required only for [c2b] accelerated and large accelerated filers, [c3] and emerging growth companies are exempt.
 
 ## The 10-Q: one quarter (quarterly)
 
 ```screen
-# The 10-Q is __@ti1 a shorter version__
-[left 38]
-image thick-thin 1:1 w=460
+# In __@ti1* Part I of the 10-Q__, three items
+[left 32]
+image thick-thin 1:1 w=400
 [right]
-table | 10-K | 10-Q
-- @r1 Statements | Item 8 | @t1 __@t1b* Item 1__
+table | 10-K // Part II | 10-Q // Part I
+- @r1 Financial Statements | Item 8 | @t1 __@t1b* Item 1__
 - @r2 MD&A | Item 7 | @t2 __@t2b* Item 2__
-- @r3 Market risk | Item 7A | @t3 __@t3b* Item 3__
-small @r2 MD&A: management's discussion // and analysis. In the 10-Q, these are in Part I
+- @r3 Quantitative and Qualitative // Disclosures About Market Risk | Item 7A | @t3 __@t3b* Item 3__
+small @r2 MD&A: Management's Discussion and Analysis // of Financial Condition and Results of Operations
 --- @rv
 # It is __@ti2* reviewed__, not audited
 [left 38]
@@ -205,7 +208,8 @@ timeline 0..21 pad=150
 - @p3+0.4 span row=2 gray 0..9 Year to date
 table tight
 - @p4 Income statement | __@p4b Quarter and year to date__, against last year
-- @p5 Cash flows | __@p5b Year to date__, against last year
+- @p4c Changes in stockholders' equity | __@p4d Quarter and year to date__, against last year
+- @p5 Statement of cash flows | __@p5b Year to date__, against last year
 --- @bs
 # The balance sheet goes back __@ti4* to December 31__
 timeline 0..21 pad=150
@@ -214,7 +218,7 @@ timeline 0..21 pad=150
 - @b2 9 ^ September 30, // Year 1 ;; __@b2b=yellow Only if seasonal__
 ```
 
-The 10-Q is [ti1] a shorter version of the same thing, for the first three quarters. [r1] Here, the statements come first, and they're condensed. [t1] That's [t1b] Item 1. [r2] MD&A is [t2] [t2b] Item 2, and it covers what has changed. [r3] Market risk is [t3] [t3b] Item 3. [rv] And the auditor's work is different. A 10-Q is [ti2] reviewed. [v1] The auditor [v1b] asks questions, and compares the numbers. [v2] That's [v2b] a lot less work than an audit, [v3] so the statements are still [v3b] unaudited. [pr] Now, [ti3] which periods does it show? Take the third quarter. [p0] It ends on September 30. [p1] There's the quarter itself, [p2] and the nine months to date. [p3] Beside them are the same periods of last year. [p4] The income statement shows [p4b] both. [p5] The cash flows are only for [p5b] the nine months. [bs] The balance sheet is the one to watch. [b1] It shows [b1b] September 30 of this year. [b2] You'd expect last September beside it, but that's [b2b] only for a seasonal business. [b3] It goes back [ti4] to December 31, because that's [b3b] the last one that was audited.
+The 10-Q is a shorter report for the first three quarters, and FAR tests three items in [ti1] Part I of the 10-Q. [r1] [t1] [t1b] Item 1 is Financial Statements, condensed for the quarter. [r2] [t2] [t2b] Item 2 is Management's Discussion and Analysis of Financial Condition and Results of Operations, or MD&A, covering what changed. [r3] And [t3] [t3b] Item 3 is Quantitative and Qualitative Disclosures About Market Risk. [rv] The auditor's work is different, too. A 10-Q is [ti2] reviewed. [v1] The auditor [v1b] asks questions and compares numbers. [v2] That's [v2b] less work than an audit, [v3] so the statements remain [v3b] unaudited. [pr] Now, [ti3] which periods does it show? Take the third quarter, ending [p0] September 30. [p1] There's the quarter itself [p2] and the nine months to date, [p3] beside the same periods of last year. [p4] The income statement shows [p4b] both. [p4c] So does the statement of changes in stockholders' equity, [p4d] quarter and year to date. [p5] Cash flows cover only [p5b] the nine months. [bs] Watch the balance sheet. [b1] It shows [b1b] September 30 of this year. [b2] Last September appears [b2b] only for a seasonal business. [b3] Normally it goes back [ti4] to December 31, [b3b] the last one that was audited.
 
 ## A quarter is part of a year (interim)
 
@@ -272,7 +276,7 @@ journal Old beans sold, to be replaced this year
 - @j3 Cr __@j3b* Liability to replace the beans__ | 60,000
 ```
 
-Now look at Grizzly's coffee beans. [n1] They cost $500,000. [n2] By March 31, the price has dropped, and they're worth [n2b] $450,000. Grizzly doesn't think that the price will come back this year, [n4] so the first quarter has [n4b] a loss of $50,000. [n3] By June 30, they're worth [n3b] $520,000. So the price [ti3] came back after all. [n5] The second quarter has a gain, but only [n5b] $50,000. [n6] It stops [n6b] at the earlier loss, because inventory never goes above its cost. [tm] What if Grizzly had expected it to come back [ti4] before the end of the year? [m1] A drop like that is [m1b] temporary, [m2] and it [m2b] doesn't have to be recorded at all. [lf] One more, if Grizzly uses [ti5] LIFO. In a busy quarter, it sells 1,000 sacks of very old beans. [l1] They cost only $100 each. [l2] Grizzly will replace them by December, and that will cost [l2b] $160 each. [l3] In all, the difference is [l3b] $60,000. [je] [j1] Debit [j1b] cost of goods sold at the new price, so that this quarter doesn't show a profit that the year won't have. [j2] Credit [j2b] inventory for the old cost. [j3] And [ti6] the difference is [j3b] a liability until the new beans arrive.
+Now look at Grizzly's coffee beans. [n1] They cost $500,000. [n2] By March 31, the price drops to [n2b] $450,000. Grizzly doesn't expect a recovery this year, [n4] so the first quarter has [n4b] a $50,000 loss. [n3] By June 30, they're worth [n3b] $520,000, so the price [ti3] came back. [n5] The second quarter records a gain, but only [n5b] $50,000. [n6] It stops [n6b] at the earlier loss, because inventory never goes above cost. [tm] What if Grizzly had expected recovery [ti4] before year-end? [m1] That drop is [m1b] temporary, [m2] and [m2b] doesn't have to be recorded. [lf] One more, if Grizzly uses [ti5] LIFO. In a busy quarter, it sells 1,000 sacks of old beans [l1] that cost $100 each. [l2] It will replace them by December at [l2b] $160 each, [l3] a difference of [l3b] $60,000. [je] [j1] Debit [j1b] cost of goods sold at the replacement price, so this quarter doesn't show a profit the year won't have. [j2] Credit [j2b] inventory for the old cost, [j3] and [ti6] the difference is [j3b] a liability until new beans arrive.
 
 ## The 8-K: four business days (current)
 
@@ -325,7 +329,7 @@ list plain
 small @a4 Both can come later, in an amended 8-K
 ```
 
-The 8-K isn't about a period. It's about an event. So [ti1] what counts? [e1] [e1b] A new auditor. [e2] [e2b] A big acquisition, [e3] or [e3b] a bankruptcy. [e4] And there are [ti6] three more. [e4b] A director or a top officer leaves or joins. [e5] [e5b] Old statements turn out to be wrong, so nobody can rely on them. [e6] Or there's [e6b] a cyberattack, and it's material. [no] What [ti2] doesn't? [n1] A drop in [n1b] the stock price, [n2] hiring [n2b] a regional manager, [n3] or [n3b] a routine review by the auditor. [ck] The deadline is generally four business days. Say that Grizzly fires its auditor [k0] [ti3] on a Thursday, [k0b] and start counting on the next business day. [k1] Friday is one. [kw] Skip the weekend. [k2] Monday, two. [k3] Tuesday, three. [k4] And the 8-K is due [k4b] on Wednesday. [cy] A cyberattack has [ti4] a different start. [y1] When a company finds the attack, [y1b] the clock isn't running yet. [y2] It starts when the company [y2b] decides that the attack is material. [y3] The 8-K is due [y3b] four business days after that. [y4] But it can't put off the decision. It has to decide [y4b] without unreasonable delay. [st] And does an 8-K have [ti5] financial statements? Usually not. [a1] The exception is a big acquisition. [a2] Then investors get the statements of [a2b] the business it bought, [a3] and [a3b] pro forma numbers, which show the two as if they'd been one. [a4] Both can come later, in an amended 8-K.
+The 8-K isn't about a period; it's about an event. So [ti1] what counts? [e1] [e1b] A new auditor, [e2] [e2b] a big acquisition, [e3] or [e3b] a bankruptcy. [e4] And [ti6] three more: [e4b] a director or top officer leaves or joins, [e5] [e5b] old statements can no longer be relied on, [e6] or [e6b] a material cyberattack. [no] What [ti2] doesn't? [n1] A drop in [n1b] the stock price, [n2] hiring [n2b] a regional manager, [n3] or [n3b] a routine auditor review. [ck] The deadline is generally four business days. Say Grizzly fires its auditor [k0] [ti3] on a Thursday, [k0b] and start counting the next business day. [k1] Friday is one. [kw] Skip the weekend. [k2] Monday, two. [k3] Tuesday, three. [k4] The 8-K is due [k4b] Wednesday. [cy] A cyberattack has [ti4] a different start. [y1] Discovering the attack [y1b] doesn't start the clock. [y2] It starts when the company [y2b] decides the attack is material, [y3] with [y3b] four business days after that. [y4] And it must decide [y4b] without unreasonable delay. [st] Does an 8-K have [ti5] financial statements? Usually not. [a1] The exception is a big acquisition: [a2] investors get the statements of [a2b] the business it bought, [a3] and [a3b] pro forma numbers showing the two as one. [a4] Both can come later, in an amended 8-K.
 
 ## Three forms, side by side (recap)
 

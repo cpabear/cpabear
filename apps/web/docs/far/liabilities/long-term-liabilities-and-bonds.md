@@ -23,6 +23,16 @@ $$
 
 Here $FV$ is the future value, $PMT$ is the periodic payment, $r$ is the interest rate per period, and $n$ is the number of periods. A bond combines the two: its price is the PV of the face value (a single sum) plus the PV of the interest payments (an annuity).
 
+An **ordinary annuity** has payments at the **end** of each period (such as bond interest payments), while an **annuity due** has payments at the **beginning** of each period (such as many lease payments). Because every payment in an annuity due arrives one period earlier, its present value is one period of interest larger:
+
+$$
+\text{PV of Annuity Due} = \text{PV of Ordinary Annuity} \times (1 + r)
+$$
+
+In the 10%, three-year example below, if the three \$100,000 payments arrived at the start of each year rather than the end, their present value would be \$248,685 × 1.10 = \$273,554.
+
+**Semiannual and other compounding periods.** Always match both $r$ and $n$ to the payment frequency. For **semiannual** payments, **halve the annual interest rate** ($r = \text{annual rate} \div 2$) and **double the number of periods** ($n = \text{years} \times 2$): an 8% annual rate over 5 years becomes 4% per half-year for 10 periods. Quarterly payments divide the annual rate by 4 and multiply the number of years by 4.
+
 <Picture name="first-payment" />
 
 Each payment is divided by $1 + r$ once for every period it is away, so the later it comes, the less it is worth today. At 10%, \$100,000 due in one year is worth \$90,909 today, \$100,000 due in two years is worth \$82,645, and \$100,000 due in three years is worth \$75,131. A company that promises all three payments records a liability for their total, \$248,685, not for \$300,000:
@@ -232,6 +242,7 @@ A **bond** is a formal debt instrument in which the issuer promises to pay the h
 | **Convertible** | Can be converted into common stock            |
 | **Callable**    | Issuer can retire early at a call price       |
 | **Zero-coupon** | No periodic interest; issued at deep discount |
+| **Serial**      | Principal matures in installments over several dates rather than all at once |
 
 The stated rate fixes the cash interest. The **effective (market or yield) rate** is the return investors demand, and it sets the price. When the two differ, the bond sells at whatever price makes its yield equal the market rate:
 
@@ -289,6 +300,8 @@ Dr. Cash[a]                   461,391
 Dr. Discount on bonds payable[cl]  38,609
     Cr. Bonds payable[l]              500,000
 ```
+
+**Serial bonds.** Unlike a term bond, whose entire face value matures on one date, a **serial bond** issue matures in installments over several dates. Its issue price is the **sum of the present values** of its separate maturities: each maturity tranche is priced like its own bond by discounting its principal and its periodic interest payments at the market rate (or the market yield applicable to each maturity).
 
 <MultipleChoice id="MCQ-FAR-00422">
 
@@ -348,7 +361,9 @@ Dr. Debt issue costs[cl]       12,000
     Cr. Cash[a]                        12,000
 ```
 
-The bonds' net carrying amount is then \$449,391 (\$461,391 - \$12,000). The effective rate becomes the rate that discounts the bond payments to that amount, about 5.33% per half-year instead of 5%, so first-period interest expense would be about \$23,960 (\$449,391 × 5.332%) rather than the \$23,070 computed below. To keep the numbers simple, the rest of the Grizzly example ignores issue costs.
+The bonds' net carrying amount is then \$449,391 (\$461,391 - \$12,000). The effective rate becomes the rate that discounts the bond payments to that amount, about 5.332% per half-year instead of 5%, so first-period interest expense is \$23,962 (\$449,391 × 5.332%) rather than the \$23,070 computed below, with \$3,962 of combined discount and issue-cost amortization raising the carrying amount to \$453,353. To keep the numbers simple, the rest of the Grizzly example ignores issue costs.
+
+**Line-of-credit exception (ASU 2015-15).** Upfront fees paid to establish a revolving line of credit often arise before any funds are drawn, leaving no debt balance to offset. Under ASU 2015-15 (ASC 835-30-45-3), an entity may present debt issue costs for line-of-credit arrangements as an **asset** and amortize them ratably over the term of the arrangement, regardless of whether there are any outstanding borrowings.
 
 <RealExample logos="apple" title="A bond discount, and the banks' fee">
 
@@ -485,6 +500,33 @@ Dr. Cash[a] 1,040,000
     Cr. Bonds payable[l] 1,000,000
     Cr. Premium on bonds payable[l] 19,200
     Cr. Additional paid-in capital, warrants[e] 20,800
+```
+
+**Incremental method.** If the fair value of **only one** security is known at issuance, the issuer assigns that known fair value to that security and allocates the remainder of the proceeds to the other. If only the fair value of Bear Co.'s bonds without the warrants (\$980,000) were known, Bear would record the bonds at \$980,000 (a \$20,000 discount) and allocate the remaining \$60,000 (\$1,040,000 - \$980,000) to the warrants:
+
+```journal
+Dr. Cash[a] 1,040,000
+Dr. Discount on bonds payable[cl] 20,000
+    Cr. Bonds payable[l] 1,000,000
+    Cr. Additional paid-in capital, warrants[e] 60,000
+```
+
+**Exercise and expiration.** Suppose each of Bear Co.'s 1,000 detachable warrants (allocated \$20,800 under the relative fair value method above) lets the holder buy 10 shares of Bear's \$1 par common stock for \$25 per share. If all 1,000 warrants are exercised, holders pay \$250,000 (10,000 shares × \$25), and Bear closes the warrant balance into common stock (\$10,000 par) and additional paid-in capital (\$250,000 + \$20,800 - \$10,000 = \$260,800):
+
+```journal
+At exercise
+Dr. Cash[a] 250,000
+Dr. Additional paid-in capital, warrants[e] 20,800
+    Cr. Common stock[e] 10,000
+    Cr. Additional paid-in capital, common stock[e] 260,800
+```
+
+If the warrants expire unexercised, no gain or loss is recognized; Bear reclassifies the balance within paid-in capital:
+
+```journal
+At expiration
+Dr. Additional paid-in capital, warrants[e] 20,800
+    Cr. Additional paid-in capital, expired warrants[e] 20,800
 ```
 
 <MultipleChoice id="MCQ-FAR-00425">
@@ -658,6 +700,15 @@ Bear Co. has violated the interest coverage covenant. A violation matters for cl
 
 1. **Waiver.** Before the financial statements are issued (or available to be issued), the lender waives or loses its right to demand repayment for more than one year from the balance sheet date.
 2. **Grace period.** The agreement gives the borrower a grace period to cure the violation, and it is probable that the borrower will cure it within that period.
+
+Three related classification rules are frequently tested alongside those two exceptions:
+
+- **Subsequent 12-month compliance test (with a waiver).** If a debt agreement requires periodic covenant testing during the next 12 months (for example, quarterly measurement dates), obtaining a waiver for the year-end violation is not enough by itself. Under ASC 470-10-45-11, the debt remains noncurrent only if it is **probable** that the borrower will satisfy the covenant at the future measurement dates within the next 12 months (or the waiver covers those future dates as well). If another breach within the next 12 months is probable and unwaived, the debt is classified as current.
+- **Post-balance-sheet-date covenant breach.** If the borrower is in compliance at the balance sheet date and violates a covenant only **after** year-end (before the financial statements are issued), the breach is a **nonrecognized subsequent event** (ASC 470-10-45-11 and ASC 855). The debt remains **noncurrent** on the year-end balance sheet, with footnote disclosure of the subsequent violation and its expected impact.
+- **Subjective acceleration clauses (ASC 470-10-45-2).** Some long-term debt agreements permit the lender to accelerate repayment based on a subjective judgment, such as a "material adverse change" in the borrower's business, rather than an objective ratio test. Classification depends on the likelihood that the lender will exercise the clause:
+  - **Remote:** classify the debt as **noncurrent**; no disclosure of the clause is required.
+  - **Reasonably possible:** classify the debt as **noncurrent** and **disclose** the clause and circumstances in the notes.
+  - **Probable:** reclassify the debt as a **current liability**.
 
 <RealExample logos="irobot" title="A waiver that did not last long enough">
 
@@ -909,6 +960,12 @@ If the change is not a TDR, ASC 470-50 asks whether the new terms are **substant
 | Gain or loss | Recognized now | None |
 | Fees paid to the lender | Included in the gain or loss | Amortized as an adjustment of interest expense |
 | Third-party costs | Treated as issue costs of the new debt | Expensed as incurred |
+| Pre-existing unamortized issue costs | Written off in the gain or loss | Kept on the books and amortized over the new term |
+
+**Fees in the 10% test and pre-existing issue costs.** When running the 10% present value test, **fees paid between the borrower and the lender** (paid to or received from the lender) are included in the new cash flows, because they change the economic cash flows of the debt. **Third-party costs** (such as legal or investment-banking fees paid to outside advisers) are excluded from the 10% test. Once the test determines the accounting, the two types of fees follow opposite rules:
+
+- In an **extinguishment**, lender fees enter the immediate gain or loss, third-party costs are capitalized as debt issue costs of the new debt (reducing its carrying amount), and any **pre-existing unamortized debt issue costs** (along with unamortized discount or premium) from the old debt are written off in the gain or loss.
+- In a **modification**, lender fees are deferred and amortized over the remaining term through the new effective interest rate alongside any **pre-existing unamortized debt issue costs**, while third-party costs are expensed as incurred.
 
 For example, if the remaining cash flows on Grizzly Inc.'s note have a present value of \$1,000,000 and the cash flows under the proposed new terms have a present value of \$880,000 (both at the original rate), the 12% difference makes the change an extinguishment.
 

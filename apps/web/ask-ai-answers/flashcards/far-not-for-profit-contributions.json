@@ -1,0 +1,1152 @@
+{
+  "chapter": "far-not-for-profit-contributions",
+  "cards": [
+    {
+      "question": "far-not-for-profit-contributions.contribution-vs-exchange",
+      "hash": "14056455bc02",
+      "answers": [
+        {
+          "id": "far-not-for-profit-contributions.contribution-vs-exchange.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Look at what comes back to the person who pays. If they receive something worth about what they gave, they bought it. If not, they gave it away.\n\n**Exchange.** A student pays tuition and gets classes. A patient pays a fee and gets care. Members who pay dues for substantial benefits are buyers as well. The NFP earns the money by doing what it promised, so revenue comes as it satisfies each performance obligation, just as in a business. Until then, cash collected in advance is a liability.\n\n**Contribution.** A contribution is voluntary, and the giver does not receive equal value in return. A thank-you letter or a name on a plaque does not count as equal value. Nothing has to be earned, so the NFP asks two other questions. Is the promise conditional? That decides when the revenue is recognized. Did the donor limit the use? That decides which class of net assets it goes in.\n\n**The class.** Exchange revenue is always without donor restrictions, because a customer is not a donor. Only a contribution can carry a donor restriction.\n\nTwo points catch people on the exam. A government grant is usually a contribution, because a benefit to the general public is not value received by the government. And one payment can be both kinds. A $300 gala ticket that buys a $100 dinner is a $100 exchange and a $200 contribution.",
+          "followups": [
+            "Which receivables of an NFP use the CECL model?",
+            "How is tuition reported when students get scholarships?",
+            "What makes a contribution conditional?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-contributions.contribution-vs-exchange.card-example.v2",
+          "preset": "card-example",
+          "text": "Grizzly Inc. pays Polar University $20,000. What Grizzly gets back decides the accounting.\n\n1. **Payment for testing.** The university tests Grizzly's water samples, and Grizzly alone keeps the results. Each side gets about equal value, so this is an exchange. Revenue comes as the tests are performed. If half are done by year-end, the university reports $10,000 of revenue and a $10,000 contract liability.\n2. **Support for research.** Grizzly pays the same $20,000 toward the university's water research, and the results are published for anyone. Grizzly gets nothing of equal value, so this is a contribution. With no conditions attached, all **$20,000** is revenue now, even if no research has started. It is with donor restrictions, because it may be used only for that research.\n\n**Change one fact.** In the second case, Grizzly says that the university must publish by June 30 or return the money. The payment is still a contribution, but now it is conditional. The $20,000 is a refundable advance, a liability, until the results are published. The same $20,000 can be earned over time, recognized at once, or held as a debt, depending on the terms.",
+          "followups": [
+            "When is the research gift's restriction released?",
+            "What does \"right of return\" mean for a grant?",
+            "Are membership dues an exchange or a contribution?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-contributions.contribution-vs-exchange.card-matters.v2",
+          "preset": "card-matters",
+          "text": "The two kinds of revenue follow different rules, so a wrong label changes both the year and the column.\n\nSuppose Polar University collects $300,000 in December for classes it will teach in the spring. It treats the money as contributions.\n\n- **Revenue** is $300,000 too high this year and $300,000 too low next year.\n- **Liabilities** are $300,000 too low, because the duty to teach is missing.\n- **Net assets** at year-end are $300,000 too high.\n\nA lender who looks at the December statements sees a strong year and approves a new loan. In the spring the university must pay its teachers, and the revenue that should cover them has already been counted.\n\nThe opposite mistake hurts donors. If a $300,000 gift restricted to a research project were treated as a sale, revenue would wait for work that nobody ordered. When it finally appeared, it would be without donor restrictions, since all exchange revenue is. A donor who reads the statements would find no trace of the limit they set, and the board might think the money was free to spend on anything.",
+          "followups": [
+            "How are gala tickets split between the two?",
+            "When would the $300,000 of tuition become revenue?",
+            "Are government grants usually contributions or exchanges?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-contributions.contribution-vs-exchange.card-plain": 1,
+        "far-not-for-profit-contributions.contribution-vs-exchange.card-example": 2,
+        "far-not-for-profit-contributions.contribution-vs-exchange.card-matters": 2,
+        "far-not-for-profit-contributions.contribution-vs-exchange.card-detail": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-contributions.conditional-promise-test",
+      "hash": "4f05a14ba457",
+      "answers": [
+        {
+          "id": "far-not-for-profit-contributions.conditional-promise-test.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Both features must be present, because together they mean that the NFP may never be entitled to the money.\n\n**The barrier.** Something has to be achieved, or has to happen, before the NFP can claim the assets. Raising matching funds, obtaining a license, and incurring allowable costs under a grant are common examples. A barrier leaves real doubt about whether the NFP will get there.\n\n**The way back.** If the barrier is not overcome, the giver gets back what was transferred, or is released from paying what was promised. This feature is what makes the barrier bite. If the donor must pay whatever happens, a goal in the letter is only a hope.\n\nWhen both are present, the NFP records no revenue and no receivable until the barrier is overcome. If some cash arrives early, it is a liability. The notes disclose the promise.\n\nIf either is missing, the promise is unconditional. Revenue is recognized now, less any amount the NFP expects not to collect.\n\n**A restriction is something else.** \"For scholarships\" tells the NFP how to use money that it is already entitled to. There is no hurdle, and the donor still owes the gift. It affects the class of net assets, not the timing.\n\nOn the exam, look for \"if\" and then ask what happens when the answer is no. A phrase such as \"to be used for\" or \"to be paid next March\" is not a condition.",
+          "followups": [
+            "What entry is made when the barrier is overcome?",
+            "What is a refundable advance?",
+            "Which class do unconditional pledges due next year go in?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-contributions.conditional-promise-test.card-example.v2",
+          "preset": "card-example",
+          "text": "Cub Co. makes two promises to Bear Haven, an animal shelter.\n\n1. **\"We will give $25,000 if you open a second shelter by June 30. If you do not, we owe nothing.\"** Opening the shelter is the barrier. \"We owe nothing\" releases Cub if it does not happen. Both features are present, so the promise is conditional, and Bear Haven records nothing yet.\n2. **\"We will give $10,000 in March for dog food.\"** There is no hurdle, only a limit on use and a payment date. The promise is unconditional. If Bear Haven expects to collect it all, it records $10,000 of revenue now, with donor restrictions.\n\nRevenue on the day of the promises is **$10,000**, not $35,000.\n\n**Change one fact.** Cub writes, \"We will give $25,000, and we hope you will open a second shelter by June 30.\" The shelter is still mentioned, but Cub owes the money either way. There is no right of release, so the promise is unconditional. Bear Haven recognizes the $25,000 now, and total revenue is $35,000.",
+          "followups": [
+            "What if Cub paid the first $25,000 up front?",
+            "When does the dog food restriction end?",
+            "What would Bear Haven record on opening the shelter?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-contributions.conditional-promise-test.card-matters.v3",
+          "preset": "card-matters",
+          "text": "The test decides whether an NFP has an asset today or only a chance at one. Readers cannot tell the difference from the balance sheet unless the NFP gets it right first.\n\nSuppose a donor offers Kodiak Food Bank $500,000 if it raises an equal amount by December, and owes nothing if it does not. The food bank overlooks the condition and records a pledge. Receivables, revenue, and net assets are all overstated by $500,000. A bank lends $200,000 for a new warehouse, counting on that receivable. The campaign stalls at $300,000, the donor owes nothing, and the food bank has a loan with no gift behind it.\n\nNow take a firm $500,000 gift \"for scholarships\" that a college mistakes for a conditional one. It records nothing. Net assets with donor restrictions are $500,000 too low, and the donor, who signed a binding pledge, cannot find it in the statements. The college may turn away students because its budget shows no scholarship money.\n\nThe first error invents support, and the second hides it. The size of the gift and the warmth of the letter are no guide. Only the two features are.",
+          "followups": [
+            "Can a gift be both conditional and restricted?",
+            "Do government grants follow the same test?",
+            "What do the notes say about conditional promises?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-contributions.conditional-promise-test.card-plain": 2,
+        "far-not-for-profit-contributions.conditional-promise-test.card-example": 2,
+        "far-not-for-profit-contributions.conditional-promise-test.card-matters": 3,
+        "far-not-for-profit-contributions.conditional-promise-test.card-detail": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-contributions.cost-reimbursement-grant",
+      "hash": "d97c354a9977",
+      "answers": [
+        {
+          "id": "far-not-for-profit-contributions.cost-reimbursement-grant.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The grantor is saying, \"Spend money on the things we approved, and we will pay you back.\" Until the NFP spends, nobody owes it anything. The total in the award letter is a ceiling, not a gift.\n\n**Why it is a contribution.** Most of these grants pay for services to the public. A benefit to the public is not value received by the government, so the grant is not a sale, and the contribution rules apply.\n\n**Why it is conditional.** Incurring allowable costs is the barrier. The grantor owes nothing for amounts the NFP does not spend, which is the right of release. Both features of a condition are there.\n\n**When revenue comes.** Each dollar of allowable cost overcomes a dollar of the barrier, so revenue is recognized as the costs are incurred. The date of the check does not matter:\n\n- Costs come first: record revenue and a **grants receivable** for the part not yet reimbursed.\n- Cash comes first: record a **refundable advance**, a liability, until the costs are incurred.\n\n**What does not count.** Costs outside the grant's terms earn nothing. The unspent part of the award is not recorded. It is disclosed as a conditional promise.\n\nExam questions may give three amounts: the award, the cash received, and the allowable costs. Revenue is the third, as long as it stays within the award.\n\nASU 2025-10, the newer model for government grants, applies only to business entities, so it does not change any of this for an NFP.",
+          "followups": [
+            "Can grant revenue exceed the amount of the award?",
+            "Would the revenue carry a donor restriction?",
+            "What entry clears a refundable advance?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-contributions.cost-reimbursement-grant.card-example.v2",
+          "preset": "card-example",
+          "text": "Bear Valley Hospital is awarded a $300,000 cost-reimbursement grant. In Year 1 it incurs $110,000 of allowable costs and $8,000 that the grant does not allow. By year-end it has been reimbursed $90,000.\n\n1. **Revenue** follows the allowable costs: **$110,000**. The $8,000 earns nothing.\n2. **Receivable:** $110,000 - $90,000 = **$20,000** still owed by the grantor.\n3. **The rest of the award:** $300,000 - $110,000 = $190,000. It is a conditional promise, so it is disclosed and not recorded.\n\nFor the year:\n\n```journal\nDr. Cash[a] 90,000\nDr. Grants receivable[a] 20,000\nCr. Contribution revenue[r] 110,000\n```\n\n**Change one fact.** The government paid $150,000 during Year 1 instead of $90,000. Revenue is still $110,000, because the allowable costs did not change. The extra $150,000 - $110,000 = $40,000 is a refundable advance, a liability. It becomes revenue as the hospital incurs $40,000 more of allowable costs in Year 2.",
+          "followups": [
+            "What if no allowable costs came until Year 2?",
+            "What happens to the $40,000 if the program ends early?",
+            "Which column shows the $110,000 of costs?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-contributions.cost-reimbursement-grant.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Reimbursement grants pay for a large part of what many NFPs do, and three dates compete for the revenue: the award, the spending, and the check. Only the spending gives the NFP a right to the money.\n\nSuppose Panda Health Fund runs a clinic on a $240,000 grant. It incurs $240,000 of allowable costs in Year 1 and is reimbursed for all of them in January, Year 2.\n\n- **Recorded when incurred,** revenue and costs are both $240,000 in Year 1, and the clinic breaks even.\n- **Recorded when the check arrives,** Year 1 shows a loss of $240,000 and Year 2 shows a gain with no work behind it.\n\nA board that sees the second version may close a clinic that was fully paid for.\n\nRecording on the award date fails the other way. A grant awarded in December would add $240,000 of revenue before a single patient was seen. If the program then spent only $150,000, the NFP would have to reverse $90,000 of revenue it was never owed. A lender who relied on the first figure would have counted money that the government never had to pay.",
+          "followups": [
+            "What are the two features of a conditional promise?",
+            "How is the unspent part of an award disclosed?",
+            "Why isn't the grant an exchange transaction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-contributions.cost-reimbursement-grant.card-plain": 1,
+        "far-not-for-profit-contributions.cost-reimbursement-grant.card-example": 2,
+        "far-not-for-profit-contributions.cost-reimbursement-grant.card-matters": 2,
+        "far-not-for-profit-contributions.cost-reimbursement-grant.card-detail": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-contributions.promise-revenue-now",
+      "hash": "0882eeef6b88",
+      "answers": [
+        {
+          "id": "far-not-for-profit-contributions.promise-revenue-now.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The two promises answer different questions, and only one of the answers affects timing.\n\n**\"For scholarships\" says how the money must be used.** The donor owes the $50,000 whatever happens. The NFP has a claim today, so it has revenue today. The limit on use puts that revenue in the class with donor restrictions. When the scholarships are awarded, the amount is released to the other class. That release is a move between classes, not new revenue.\n\n**\"If you raise a matching $80,000\" says whether the money is owed at all.** Raising the match is a barrier, and the donor is released if the NFP falls short. The NFP has only a chance at the money, and a chance is not revenue. It records no receivable either. The notes disclose the promise and its condition.\n\nWhen the match is raised, the condition is met and all $80,000 becomes revenue at that point, whether or not the cash has arrived. It would have no donor restriction unless the donor also limited its use.\n\nPartial progress does not count here. If the NFP has raised $60,000 of the $80,000, the barrier still stands, because the promise depends on the whole match.\n\nThe tempting wrong answers are $130,000, which treats both as firm, and $0, which treats both as uncertain. Read each promise by itself. One donor letter can hold both kinds.",
+          "followups": [
+            "What if the donor paid some of the $80,000 early?",
+            "Are uncollectible amounts deducted from pledge revenue?",
+            "What happens if the match is never raised?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-contributions.promise-revenue-now.card-example.v2",
+          "preset": "card-example",
+          "text": "Grizzly Inc. promises Bear Haven, an animal shelter, $30,000 \"for veterinary care\" and $45,000 \"if your new clinic receives a state license; if not, we owe nothing.\"\n\n1. **The $30,000** has no hurdle, only a limit on use. It is unconditional, so it is revenue now, with donor restrictions.\n2. **The $45,000** has a barrier (the license) and a release (Grizzly owes nothing without it). It is conditional, so nothing is recorded, and the notes disclose it.\n\nRevenue on the day of the promises is **$30,000**.\n\n3. **In October** the state grants the license. The barrier is gone, so Bear Haven recognizes $45,000 then:\n\n```journal\nDr. Pledges receivable[a] 45,000\nCr. Contribution revenue[r] 45,000\n```\n\n**Change one fact.** The license had already been granted before Grizzly made its promise. Then there is no barrier left to overcome, and the second promise is unconditional too. Bear Haven recognizes $30,000 + $45,000 = $75,000 on the day of the promises.",
+          "followups": [
+            "Would the $45,000 carry a donor restriction?",
+            "When is the $30,000 released from its restriction?",
+            "What if Grizzly had paid the $45,000 early?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-contributions.promise-revenue-now.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Most fundraising letters mix firm gifts with gifts that depend on something. A board that adds up the letters gets a total that is part money and part hope.\n\nIf this NFP counts both promises, revenue is $130,000 instead of $50,000. Pledges receivable and net assets are overstated by $80,000. Suppose the board uses the higher figure to hire two teachers for $80,000 a year. The matching campaign raises only $35,000, so the donor owes nothing. The NFP now has two salaries and no gift to pay them, and the only money it did receive may be used for scholarships alone.\n\nCounting neither promise is also wrong. The $50,000 is firm, so leaving it out understates revenue and net assets with donor restrictions by $50,000. The NFP may tell students that it has no scholarships to award while a donor is bound to pay for them.\n\nSeparating the two gives readers both facts: what the NFP has, in the statements, and what it might get, in the notes. A lender or a board can then plan with the first and watch the second.",
+          "followups": [
+            "Can one gift have both a condition and a restriction?",
+            "What must the note on conditional promises describe?",
+            "How is the $50,000 shown if it is due next year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-contributions.promise-revenue-now.card-plain": 1,
+        "far-not-for-profit-contributions.promise-revenue-now.card-example": 2,
+        "far-not-for-profit-contributions.promise-revenue-now.card-matters": 2,
+        "far-not-for-profit-contributions.promise-revenue-now.card-detail": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-contributions.pledge-due-next-year",
+      "hash": "87a7610725ab",
+      "answers": [
+        {
+          "id": "far-not-for-profit-contributions.pledge-due-next-year.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The entry answers three questions: whether to record the pledge, how much, and in which class.\n\n**Whether.** The pledge is unconditional, so the donor owes it and the NFP has an asset in December. Waiting for the cash would leave out support that has already been committed.\n\n**How much.** Some pledges are never paid. The NFP credits an allowance for the 5% it does not expect to collect and recognizes only the rest as revenue. There is no separate bad debt expense at this point, because the pledge is measured net from the start. This is not the CECL model, which covers receivables from exchange transactions. Pledges are outside its scope.\n\n**Which class.** The donor never wrote \"restricted,\" but payment is due in April. A gift that cannot be used until next year cannot support this year's work, so the pledge carries an **implied time restriction**. The revenue goes in the class with donor restrictions. When the time passes in Year 2, the $38,000 is released to the class without donor restrictions, as long as the donor set no other limit.\n\n**What a longer pledge adds.** Cash due in more than one year is recorded at the present value of the amounts expected. The discount is then accreted as more **contribution revenue**, not as interest income, which is a trap to watch for on the exam. This pledge is due in four months, so there is no discount.",
+          "followups": [
+            "What if the gift were also limited to scholarships?",
+            "Can an oral pledge be recognized?",
+            "What if the pledge depended on a matching campaign?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-contributions.pledge-due-next-year.card-steps.v3",
+          "preset": "card-steps",
+          "text": "1. **Record the full claim.** The pledge is unconditional, so the receivable is **$40,000** in December, Year 1, when the promise is made.\n2. **Estimate what will not be paid.** 5% × $40,000 = **$2,000**, credited to the allowance. The balance sheet then shows the pledge at the amount the NFP expects to collect.\n3. **Find the revenue.** Only the expected amount counts: $40,000 - $2,000 = **$38,000**.\n4. **Pick the class.** Payment is due in Year 2, so an implied time restriction applies and the revenue is with donor restrictions.\n5. **Check for a discount.** The cash is due in about four months, within a year, so no present value is needed.\n6. **Look ahead.** If the donor pays as expected in April, cash replaces the receivable, and $38,000 is released from restrictions.\n\nAn easy mistake is to recognize revenue of **$40,000** and a $2,000 bad debt expense, as a business would on a sale. The change in net assets comes out the same, but contribution revenue and expenses are each $2,000 too high. Reporting the $38,000 without donor restrictions is another mistake.",
+          "followups": [
+            "What if the pledge were due in three years?",
+            "How is the discount on a long-term pledge accreted?",
+            "What evidence does a promise to give need?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-contributions.pledge-due-next-year.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Pledges often arrive in December and are paid in the spring, so the timing rule affects almost every NFP with a year-end campaign.\n\nSuppose Bear Haven ignores this pledge until the cash comes. Year 1 is missing $38,000 of support, and Year 2 gets credit for a gift made the year before. The board thinks the year-end campaign failed and cancels the next one.\n\nNow suppose it records the pledge but puts it in the class without donor restrictions. Total net assets are right, so the mistake is quiet. But the shelter seems to have $38,000 free for January's bills when nothing is due until April. A bank asked for a short-term loan looks at the unrestricted total, decides the shelter does not need one, and declines. The shelter then cannot pay its staff in February.\n\nSkipping the allowance does smaller damage of the same kind. The receivable would read $40,000, and a budget built on it would come up about $2,000 short when some donors do not pay.\n\nThe entry keeps three facts in view at once: the support is real, part of it will not arrive, and none of it can be used yet.",
+          "followups": [
+            "Does the release in Year 2 count as revenue?",
+            "Why doesn't the CECL model apply to pledges?",
+            "What does the liquidity note say about pledges?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-contributions.pledge-due-next-year.card-plain": 1,
+        "far-not-for-profit-contributions.pledge-due-next-year.card-steps": 3,
+        "far-not-for-profit-contributions.pledge-due-next-year.card-matters": 2,
+        "far-not-for-profit-contributions.pledge-due-next-year.card-detail": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-contributions.bequest-recognition",
+      "hash": "cabac8442cda",
+      "answers": [
+        {
+          "id": "far-not-for-profit-contributions.bequest-recognition.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A will is a plan that its author can rewrite on any day. However kind the words, a charity named in one has no claim while that person is alive, so there is nothing to record. The standards call this an **intention to give**, and it is not a promise.\n\nTwo events turn the plan into a promise:\n\n1. **The donor dies.** The will can no longer be changed by its author.\n2. **The probate court declares the will valid.** This confirms that the will is genuine and is the one that counts. Before this, a later will or a challenge could take the gift away.\n\nAfter both, the estate owes the gift much as a living donor owes a signed pledge. The NFP recognizes a receivable and contribution revenue at the **fair value of what it expects to receive**. The estate may take months to pay, but slow payment does not make the gift uncertain. When the cash arrives, it only replaces the receivable.\n\nAny limit in the will works like any other donor restriction. A bequest \"for the library\" is revenue with donor restrictions when it is recognized.\n\nExam questions give several dates and ask for the year of the revenue. The tempting wrong ones are the year the donor announced the gift, the year of death when the court ruled later, and the year the check arrived. Look for the court's date.",
+          "followups": [
+            "Is a spoken promise to give ever recognized?",
+            "What would a signed pledge from a living donor change?",
+            "What if the will leaves stock instead of cash?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-contributions.bequest-recognition.card-example.v2",
+          "preset": "card-example",
+          "text": "Polar University's year ends December 31. In Year 1, a donor shows it a will that leaves it $250,000. The donor dies in November, Year 2. The probate court declares the will valid in February, Year 3, and the estate pays in Year 4.\n\n- **Year 1:** nothing. It is an intention to give.\n- **Year 2:** nothing. The donor has died, but the court has not yet declared the will valid.\n- **Year 3:** the bequest is now an unconditional promise, so the university recognizes it:\n\n```journal\nDr. Bequest receivable[a] 250,000\nCr. Contribution revenue[r] 250,000\n```\n\n- **Year 4:** cash replaces the receivable, with no new revenue:\n\n```journal\nDr. Cash[a] 250,000\nCr. Bequest receivable[a] 250,000\n```\n\n**Change one fact.** The court declares the will valid on December 20, Year 2, rather than in February. Both events have now happened in Year 2, so the $250,000 is Year 2 revenue. The payment in Year 4 still changes nothing but the kind of asset.",
+          "followups": [
+            "What if the will limits the gift to nursing scholarships?",
+            "Should the university mention the will in its Year 1 notes?",
+            "How would a $250,000 pledge made in Year 1 differ?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-contributions.bequest-recognition.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Charities often learn about wills decades before the donor dies. Without a clear rule, some would record every kind word and others would wait for the check, and their statements could not be compared.\n\nSuppose Koala Relief Fund knows of ten wills that name it for $100,000 each and records them all. Net assets rise by $1,000,000. The fund uses that figure to borrow $600,000 for a new building. Over the next few years, four of the donors change their wills and two outlive their savings. The fund still owes the loan, and most of the assets behind it never existed. The lender took a risk that the statements did not show.\n\nWaiting for the estate's check causes the opposite harm. Once the court has ruled, the fund holds a real claim. If it leaves out a $250,000 bequest because the estate is slow, revenue and net assets for that year are $250,000 too low. The board may cut a program that the bequest could have paid for.\n\nThe rule picks the point where the gift stops depending on anyone's change of mind.",
+          "followups": [
+            "How does an intention to give differ from a pledge?",
+            "At what amount is a bequest recorded?",
+            "Which class of net assets does a bequest go in?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-contributions.bequest-recognition.card-plain": 1,
+        "far-not-for-profit-contributions.bequest-recognition.card-example": 2,
+        "far-not-for-profit-contributions.bequest-recognition.card-matters": 2,
+        "far-not-for-profit-contributions.bequest-recognition.card-detail": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-contributions.pledge-payment-year",
+      "hash": "9c6fdfaf9b6d",
+      "answers": [
+        {
+          "id": "far-not-for-profit-contributions.pledge-payment-year.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Two things happen to a long pledge in a year when a payment comes in, and each touches the statement of activities in its own way.\n\n**Time passes.** The NFP recorded the pledge at present value, so every year the remaining payments get closer and the pledge gains value at the original rate. That gain is contribution revenue in the pledge's own class. It is not interest income, because the donor promised a gift and did not borrow anything.\n\n**A payment comes due.** The cash replaces part of the receivable, which has no effect on net assets. What does have an effect is the end of the time restriction on that payment. The amount moves from one class to the other as **net assets released from restrictions**. The release appears in both columns with opposite signs, so it adds nothing to the total.\n\n**What the total shows.** The two classes together rise by $18,000 only. The year looks poor on paper and is rich in cash, because the promise was counted as revenue in the year it was made.\n\n**What would change the split.** The pledge is for general use, so the due date is its only restriction. If the donor had named a program, the $90,000 would stay with donor restrictions until it was spent on that program.\n\nDon't confuse the discount with the allowance. The discount comes back as revenue year by year. The allowance is for payments that are not expected to come at all, and it is used up as they fail to arrive.",
+          "followups": [
+            "What are the entries for the year?",
+            "What if part of the payment did not come?",
+            "How is the pledge measured on the first day?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-not-for-profit-contributions.pledge-payment-year.card-steps.v1",
+          "preset": "card-steps",
+          "text": "1. **Compute the discount for the year.** The payment arrives on the last day, so the rate applies to the whole opening balance: $300,000 × 6% = **$18,000**. It is contribution revenue with donor restrictions.\n2. **Find the release.** The payment came due on December 31, and no purpose was named, so its time restriction ends: **$90,000** leaves the class with donor restrictions.\n3. **Combine them for that class.** $18,000 - $90,000 = **($72,000)**.\n4. **Take the other side of the release.** Net assets without donor restrictions rise by **$90,000**.\n5. **Add the classes.** ($72,000) + $90,000 = $18,000, which equals the year's revenue. That is a good check, since the cash itself is not revenue.\n6. **Check the receivable.** $300,000 + $18,000 - $90,000 = $228,000, which is $72,000 less than at the start.\n\nThe mistake to avoid is recording the $90,000 as a contribution without donor restrictions. That class would show the right change, but the class with donor restrictions would still hold $90,000 that is no longer owed, and total revenue would be $90,000 too high.",
+          "followups": [
+            "What is next year's revenue from this pledge?",
+            "What if the payment had come in on January 1?",
+            "What if the donor had named a purpose?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-not-for-profit-contributions.pledge-payment-year.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The revenue from a long pledge comes almost entirely in the year of the promise, and the cash comes later. A reader has to be able to see both, and mixing them up counts a gift twice.\n\nSuppose Koala College records this $90,000 payment as a new contribution. Revenue for the year is $108,000 in place of $18,000. The pledge had already been counted in full, at its present value, when the donor signed it. The college reports a strong year of giving, and its board tells the alumni office that the campaign is working. In fact, no one gave anything new. Over the life of the pledge, the college would report far more revenue than it ever receives.\n\nThe opposite mistake hides money. If the college forgets the release, the $90,000 sits in the class with donor restrictions after its due date. The budget office sees a deficit in the class without donor restrictions and cuts an evening program, while the cash to pay for it is in the bank and free to use.\n\nThe two lines, contribution revenue and net assets released, keep these facts apart: how much was newly given, and how much became free to spend.",
+          "followups": [
+            "How does the release look in each column?",
+            "Why does a year of cash show so little revenue?",
+            "What does the note on pledges add?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-contributions.pledge-payment-year.card-detail": 1,
+        "far-not-for-profit-contributions.pledge-payment-year.card-steps": 1,
+        "far-not-for-profit-contributions.pledge-payment-year.card-matters": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-contributions.pledge-release-date",
+      "hash": "33a15ad33ef5",
+      "answers": [
+        {
+          "id": "far-not-for-profit-contributions.pledge-release-date.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A pledge for general use has no limit that the donor wrote down. It still starts with donor restrictions, because money payable next month or next year cannot pay for today's work. Accountants call that an **implied time restriction**.\n\nA time restriction ends when the time comes. For a pledge, that is the date when the donor has to pay. From then on, the NFP has a right to the money now, and nothing limits what it may do with it. The amount is released: it goes down in the class with donor restrictions and up in the class without.\n\n**What the late payment is.** It is a receivable that has not been collected, like a customer's overdue bill. The asset stays on the statement of financial position until the check arrives. When it does, cash goes up, the receivable goes down, and neither class of net assets changes.\n\n**If the delay means trouble.** The NFP asks whether it will still collect the full amount. If not, it reports the decrease in the class where the receivable now sits, without donor restrictions.\n\nTwo things can change the date. A donor who also named a purpose has set a second restriction, and the release waits for that one too. And a donor who makes clear that the gift is for the current year's activities has set no time restriction, even if the cash comes later.\n\nThe point easiest to confuse with this one is revenue, which came earlier still, on the day of the promise.",
+          "followups": [
+            "What entry records the release?",
+            "What if the donor named a program for the pledge?",
+            "When is a pledge's revenue recognized?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-not-for-profit-contributions.pledge-release-date.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala College has a pledge of $25,000 for general use. The donor promised it in March, Year 1, with payment due on December 20, Year 1. The check arrives on January 8, Year 2.\n\n- **March, Year 1:** the college records a receivable and $25,000 of contribution revenue. If the payment date falls in a later reporting period, the revenue is with donor restrictions. The college's year ends on June 30, so it is.\n- **December 20, Year 1:** the payment is due, and the time restriction ends. The college releases $25,000.\n- **December 31, Year 1:** interim statements show the $25,000 as a receivable, in net assets without donor restrictions.\n- **January 8, Year 2:** cash goes up and the receivable goes down. Net assets do not change.\n\nNow change one fact: the donor agreed to pay on July 15, Year 2. The pledge would still be with donor restrictions in the college's statements for the year ended June 30, Year 2, because the due date has not come. The release would belong to the next year.",
+          "followups": [
+            "What if the check had arrived early?",
+            "What if the donor paid only $20,000?",
+            "How are pledges due within one year measured?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-not-for-profit-contributions.pledge-release-date.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Donors pay late all the time, often because a year-end check is written after the holidays. If the release followed the cash, the donor's mail would decide what an NFP's statements say.\n\nSuppose Grizzly Wildlife Fund has $80,000 of general pledges due in December, and half of them arrive in January. It releases only what it collected. Its class without donor restrictions is $40,000 too low at December 31, and the statement of activities shows a small deficit there where there should be a small surplus. The fund's loan agreement requires a minimum balance in that class. The bank sees the balance below the minimum and asks for a meeting, and the fund agrees to a higher rate to settle the matter. Nothing was wrong except the date of an entry.\n\nThe error also turns up in the next year. The January collections add $40,000 to that year's release, so the two years cannot be compared, and a drop in giving could pass unnoticed.\n\nGoing by the due date avoids all of that. The amounts still unpaid are visible as receivables, where a reader can ask whether they will come in, and the net assets show what the fund is free to use.",
+          "followups": [
+            "Could a late payment also mean a loss?",
+            "How does the liquidity note treat such a receivable?",
+            "Does the same rule hold for restricted grants?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-contributions.pledge-release-date.card-detail": 1,
+        "far-not-for-profit-contributions.pledge-release-date.card-example": 1,
+        "far-not-for-profit-contributions.pledge-release-date.card-matters": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-contributions.pledge-date-and-purpose",
+      "hash": "fffdaddb6644",
+      "answers": [
+        {
+          "id": "far-not-for-profit-contributions.pledge-date-and-purpose.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A donor who promises money next year for a named program has set two limits. One is written down, the program. The other follows from the payment date, since money that is not due cannot be used yet. The pledge is free only when neither limit is left.\n\n**Why the date has to come first.** A purpose is met by spending the donor's money on it. Before the due date, there is no such money to spend. If the NFP runs the program anyway, it is using its own cash, and the donor's gift is still waiting to do its job. So early spending counts for nothing, even when it goes to the right program and is more than the pledge.\n\n**After the date.** The purpose is met dollar by dollar. If the NFP has spent only part of the pledge on the program by year-end, only that part is released.\n\n**The long-lived asset.** Here the donor's words decide alone. A donor who pledges money for a building wants the building, and that is complete when it is placed in service. Waiting for the last payment would keep the gift restricted after its purpose was met. The exception ends if the donor also said how long the asset must be used. Then the release is spread over that period.\n\nThis is all about **classification**. The pledge was revenue when it was made, with donor restrictions, and none of these dates changes that.",
+          "followups": [
+            "What if the donor names a purpose but pays at once?",
+            "How is a gift of cash for a building released?",
+            "What does a release do to total net assets?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-not-for-profit-contributions.pledge-date-and-purpose.card-example.v1",
+          "preset": "card-example",
+          "text": "Grizzly Wildlife Fund has an unconditional pledge of $40,000 for new trail signs, due on July 1, Year 2. From March to June, it spends $15,000 of its own cash on signs. From July to December, it spends another $30,000 on them.\n\n1. **The $15,000** came before the due date. The pledge was not available, so nothing is released.\n2. **On July 1,** the time restriction ends. The purpose has not been met since then, so still nothing is released.\n3. **The $30,000** is spent on signs once the money is available, so $30,000 is released in Year 2.\n4. **What is left:** $40,000 - $30,000 = $10,000 stays with donor restrictions until Grizzly spends it on signs.\n\nNow change the gift: the $40,000 is for building a visitor shelter, and the shelter opens in May, Year 2, before the pledge is due. A shelter is a long-lived asset, so all $40,000 is released in May, when it is placed in service. The July 1 payment then only turns the receivable into cash.",
+          "followups": [
+            "What if the signs were bought after Year 2?",
+            "What if the shelter must be used for ten years?",
+            "How is the $15,000 of early spending reported?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-not-for-profit-contributions.pledge-date-and-purpose.card-matters.v1",
+          "preset": "card-matters",
+          "text": "The class with donor restrictions is a promise to donors: this much of your money has not yet been used as you asked. Releasing a pledge too early breaks that promise quietly.\n\nSuppose a donor pledges Koala College $60,000 for a tutoring center, due next January. This year, the college spends $70,000 of tuition money on the center, and it releases the pledge on the strength of that spending. The statements now say that the donor's gift has been used. In January, the $60,000 arrives, looks like free money, and goes to repaving a parking lot. The donor asks for a report on the tutoring center and learns that none of the gift was spent there after it was paid. The college has to find $60,000 for the center from somewhere else, and the donor may not give again.\n\nWith the release held back, the statements would have warned the college. The $60,000 would still be with donor restrictions in January, marked for the center.\n\nFor a building, too long a wait does harm of another kind. The building is open and in use, and the statements still show the gift as unspent, which makes the college look slower to act on its donors' wishes than it is.",
+          "followups": [
+            "How do the notes describe donor restrictions?",
+            "Can an NFP use its own cash first?",
+            "When is a purpose restriction met?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-contributions.pledge-date-and-purpose.card-detail": 1,
+        "far-not-for-profit-contributions.pledge-date-and-purpose.card-example": 1,
+        "far-not-for-profit-contributions.pledge-date-and-purpose.card-matters": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-contributions.pledge-later-shortfall",
+      "hash": "8db5f833b261",
+      "answers": [
+        {
+          "id": "far-not-for-profit-contributions.pledge-later-shortfall.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The timing decides everything here. An NFP estimates what it will not collect more than once: when it records the pledge, and again at each year-end after that.\n\n**The first estimate is part of measuring the gift.** If a donor group usually pays 90% of what it promises, the NFP received a gift worth 90%. It recognizes that much revenue, and there is no loss, because it never had the rest.\n\n**A later drop is something else.** The NFP had an asset, counted on it, and now has less. Last year's revenue was right on the facts known then, so it is not restated. The decrease is an event of the current year.\n\n**Why \"loss\" and not \"expense.\"** All of an NFP's expenses are reported in the without donor restrictions column. A pledge that is still restricted sits in the other class, so its decrease cannot be an expense there. Losses may appear in either column, so the decrease is called a loss and stays with the pledge. A pledge whose restriction has already ended is in the class without donor restrictions, and so is its decrease.\n\n**How much.** A long pledge is carried at present value, so the loss is measured the same way, with the original discount rate: the carrying amount less the present value of what is still expected.\n\nThe idea to keep apart from this one is the credit loss model for receivables from sales of goods and services. Pledges are outside it.",
+          "followups": [
+            "What entry records the loss?",
+            "What if the pledge later turns out better than expected?",
+            "Which NFP receivables follow the credit loss model?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-not-for-profit-contributions.pledge-later-shortfall.card-example.v1",
+          "preset": "card-example",
+          "text": "Polar University has a pledge of $100,000 for research, made in October, Year 1, and due in September, Year 2. It expected to collect all of it, and with payment due within a year, it recorded no discount. At December 31, Year 1, the donor has closed several stores, and Polar now expects $70,000.\n\nThe pledge is still restricted, by its date and its purpose, so the $30,000 decrease stays in its class:\n\n```journal\nDec 31, Year 1\nDr. Loss on uncollectible pledges (with donor restrictions)[lo] 30,000\nCr. Allowance for uncollectible pledges[ca] 30,000\n```\n\nContribution revenue stays at $100,000. The class with donor restrictions shows the gift and the loss on two lines, for a net increase of $70,000.\n\nNow change one fact: Polar already knew in October that it would probably collect only $70,000. Then its contribution revenue is $70,000 from the start, the allowance is recorded with it, and there is no loss. The class ends the year with the same $70,000, but it tells a different story: a smaller gift, not one that shrank.",
+          "followups": [
+            "What if the donor pays all $100,000 after all?",
+            "What if the pledge had been due in three years?",
+            "What happens when Polar writes off the $30,000?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-not-for-profit-contributions.pledge-later-shortfall.card-matters.v1",
+          "preset": "card-matters",
+          "text": "A pledge that goes bad is news, and it belongs to the donors' side of the statements. Putting it anywhere else hides one fact and distorts another.\n\nSuppose Bear Valley Hospital learns that $50,000 of a pledge for a new nursery will not come. Its bookkeeper charges bad debt expense, as a business would. The without donor restrictions column is now $50,000 too low, so the hospital's daily operations seem to have cost more than they did. The nursery's column still shows the full pledge. The building committee reads that column, signs a contract for the whole amount, and finds itself $50,000 short when the invoices arrive.\n\nNetting the drop against the year's contribution revenue does harm too. New gifts for the year look $50,000 smaller, and the fundraising staff is asked to explain a decline that never happened.\n\nReported as a loss with donor restrictions, the decrease sits beside the gift that it belongs to. The committee sees at once that the nursery has less to spend, operations are not blamed for it, and a reader can tell the year's giving apart from the trouble with an old promise.",
+          "followups": [
+            "What does the note on pledges say about the allowance?",
+            "What if the hospital had expected the drop from the start?",
+            "How is a loss on endowment investments classified?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-contributions.pledge-later-shortfall.card-detail": 1,
+        "far-not-for-profit-contributions.pledge-later-shortfall.card-example": 1,
+        "far-not-for-profit-contributions.pledge-later-shortfall.card-matters": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-contributions.pledge-note-groups",
+      "hash": "cc3a6dd5393e",
+      "answers": [
+        {
+          "id": "far-not-for-profit-contributions.pledge-note-groups.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The statement of financial position shows one amount for pledges, and that amount answers neither of a reader's questions: when will the money come, and how much was promised in the first place? The note answers both.\n\n**When.** Each payment is sorted by the time from the balance sheet date to its due date, not from the date of the promise. A pledge with several payments is split, so one donor's promise may appear in all three groups. As each year passes, payments move up a group.\n\n**How much.** The groups hold the promised amounts. Two deductions then lead to the net receivable. The allowance covers what is not expected to come. The discount covers the wait for the rest. Keeping them apart tells a reader whether a pledge is worth less because of doubt or because of time. The discount may be shown on the face of the statement in place of the note.\n\n**What stays out.** A conditional promise is not a receivable, so it has no place in the groups, however likely it seems. The NFP describes it separately, with the amount and the condition. It joins the groups only once the condition is met.\n\nThe liquidity note is a different disclosure. It asks what the NFP can spend on general needs within a year. A pledge due in six months for a new building is in this note's first group and is not available for general needs.",
+          "followups": [
+            "What does the liquidity note include?",
+            "How is the discount rate chosen?",
+            "What must be said about conditional promises?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-not-for-profit-contributions.pledge-note-groups.card-example.v1",
+          "preset": "card-example",
+          "text": "Koala College's only pledge is $10,000 a year, due on June 30 of Years 2 through 10: nine payments, $90,000 in all. At December 31, Year 1, the note sorts them:\n\n| Due | Payments | Amount |\n|---|---|---:|\n| Within one year | Year 2 | $10,000 |\n| In one to five years | Years 3 to 6 | 40,000 |\n| In more than five years | Years 7 to 10 | 40,000 |\n\nThe college expects to collect every payment, so the only deduction is the discount. If the payments are worth $72,800 today, the discount is $17,200, and the note ends with $72,800, the amount on the statement of financial position.\n\nNow move one year ahead, to December 31, Year 2, with the first payment collected. The groups are $10,000 (Year 3), $40,000 (Years 4 to 7), and $30,000 (Years 8 to 10), for $80,000 in all. The promise has not changed. Each payment is simply a year closer, and the group of the most distant ones has lost one.",
+          "followups": [
+            "What if another donor's promise had a condition?",
+            "What if the college expected only 90% of each payment?",
+            "Which statement line does the note explain?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        },
+        {
+          "id": "far-not-for-profit-contributions.pledge-note-groups.card-matters.v1",
+          "preset": "card-matters",
+          "text": "Two NFPs can report the same net pledges and be in very different positions. The note is where a reader finds out.\n\nSuppose Bruin Community Foundation and Grizzly Wildlife Fund each report $900,000 of pledges. Nearly all of Bruin's are due next spring. Grizzly's run over fifteen years. A bank is asked to lend each of them $500,000 for one year. Without the groups, the two look equally safe, and the bank lends to both. Bruin repays the loan from its pledges. Grizzly collects $60,000 in that year and has to sell investments at a bad time.\n\nThe separate lines for the deductions matter too. If a pledge is far below its promised amount, a reader wants to know why. A large discount only means a long wait. A large allowance means that donors are not paying, and that is a question for the fundraising staff.\n\nLeaving conditional promises out of the groups protects the same reader. Suppose that Grizzly had listed a $400,000 matching promise with the rest. The bank would count on money that comes only if Grizzly first raises as much from others.",
+          "followups": [
+            "What does a conditional promise's disclosure say?",
+            "How do notes describe donor-imposed restrictions?",
+            "Why is a long pledge discounted at all?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-30"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-contributions.pledge-note-groups.card-detail": 1,
+        "far-not-for-profit-contributions.pledge-note-groups.card-example": 1,
+        "far-not-for-profit-contributions.pledge-note-groups.card-matters": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-contributions.refundable-advance",
+      "hash": "0e608294dea8",
+      "answers": [
+        {
+          "id": "far-not-for-profit-contributions.refundable-advance.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Having cash is not the same as owning it. The donor sent $30,000 early, but if the NFP does not raise the match, the money goes back. For now the NFP is holding the donor's money, much as a landlord holds a deposit, so it shows the cash and an equal liability.\n\n**The unpaid $50,000** is different, because the NFP has nothing in hand and nothing it can collect. The donor does not owe it yet. Recording a receivable would claim an asset that may never exist, so the promise appears only in the notes, with the amount and a description of the condition.\n\n**When the match is raised**, the condition is met for the whole promise at once:\n\n- the $30,000 liability becomes contribution revenue\n- the $50,000 becomes an unconditional promise, so it is recorded as a receivable and as revenue\n\nAll **$80,000** of revenue comes at that moment, though part of the cash came much earlier.\n\n**If the match fails**, the NFP returns the $30,000. The entry removes the liability and the cash, and no revenue ever appears.\n\nDo not confuse this with a gift that is only restricted. If the donor had paid $30,000 \"for scholarships\" with no match required, the money would be the NFP's to keep, so it would be revenue at once, with donor restrictions. The word \"refundable\" tells you that the NFP is not yet entitled to the cash.",
+          "followups": [
+            "Can meeting a condition leave a restriction in place?",
+            "What is a barrier other than a match?",
+            "What if the donor waives the matching requirement?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-contributions.refundable-advance.card-example.v2",
+          "preset": "card-example",
+          "text": "Kodiak Co. promises Polar University $120,000 if it enrolls 50 students in a new nursing program, and it pays $40,000 up front. If the university falls short, it must return the money.\n\n1. **On receipt,** the condition is unmet, so the cash is a liability. The other $80,000 is only disclosed.\n\n```journal\nDr. Cash[a] 40,000\nCr. Refundable advance[l] 40,000\n```\n\n2. **In September,** the 50th student enrolls. The advance is now the university's to keep, and Kodiak owes $120,000 - $40,000 = $80,000 more.\n\n```journal\nDr. Refundable advance[l] 40,000\nDr. Pledges receivable[a] 80,000\nCr. Contribution revenue[r] 120,000\n```\n\nAll of the revenue comes in September, including the part received months before.\n\n**Change one fact.** Only 40 students enroll before the deadline. The barrier was not overcome, so the university sends the $40,000 back and removes the liability. It never recognizes any revenue, and the $80,000 simply disappears from the notes. Coming close does not earn part of the gift, because the promise was all or nothing.",
+          "followups": [
+            "What if the money had to be spent on nursing?",
+            "What do the notes disclose before September?",
+            "How would a gift of $2,400 per student work?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-contributions.refundable-advance.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Money in the bank feels earned, and money that feels earned gets spent. Showing the advance as a liability warns everyone that it may have to go back.\n\nSuppose the NFP records the $30,000 as revenue. Net assets are $30,000 too high and liabilities are $30,000 too low. The board sees a good year and spends the cash on repairs. In June the matching campaign fails, and the donor asks for the money. The NFP has to find $30,000 it no longer has. A supplier who gave it credit on the strength of those statements now waits behind the donor.\n\nThe unpaid $50,000 can mislead as well:\n\n- **Recorded as a receivable,** it adds an asset that nobody owes. With the advance also in revenue, net assets would be overstated by the full $80,000.\n- **Left out of the notes,** it keeps readers from knowing that support may be close, and what the NFP must do to get it.\n\nReporting the cash as a liability and the rest in a note tells the truth about both parts. One has arrived but is not yet the NFP's, and the other may arrive if the NFP does its share.",
+          "followups": [
+            "What entry is made when the match is raised?",
+            "How do I spot a barrier in a gift agreement?",
+            "Is a cost-reimbursement grant paid early treated the same way?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-contributions.refundable-advance.card-plain": 1,
+        "far-not-for-profit-contributions.refundable-advance.card-example": 2,
+        "far-not-for-profit-contributions.refundable-advance.card-matters": 2,
+        "far-not-for-profit-contributions.refundable-advance.card-detail": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-contributions.contributed-services-criteria",
+      "hash": "46ee1240aed4",
+      "answers": [
+        {
+          "id": "far-not-for-profit-contributions.contributed-services-criteria.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Most volunteer time is never recorded, because its value is hard to measure and the charity would not have paid for it. The two tests pick out the help that has a clear value.\n\n**Test 1: the work creates or enhances a nonfinancial asset.** A volunteer crew builds a ramp or paints a clinic's walls. The charity owns something better than it did, so the gift can be seen and valued. This test says nothing about skill. Untrained volunteers can pass it.\n\n**Test 2: skilled work that the charity would have bought.** All three parts must hold:\n\n- The work itself requires specialized skills, as legal, medical, or accounting work does.\n- The person has those skills.\n- The charity would typically need to purchase the service if it were not donated.\n\nIf any part is missing, the test fails. A surgeon who serves soup has the skill, but the work does not need it.\n\n**The entry.** Credit contribution revenue at fair value. Debit an asset if the work created or enhanced one, and an expense if it did not. In the second case revenue and expense are equal, so net assets do not change.\n\nThe word \"either\" matters. Exam choices may say that every contributed service must require special skills, which would wrongly leave out the untrained crew that built the ramp. Others count all volunteer hours at an hourly wage. Match each service to one of the two tests, and record nothing if neither fits.",
+          "followups": [
+            "How is the fair value of donated time measured?",
+            "Which function does a donated CPA's time belong to?",
+            "How are donated materials recorded?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-contributions.contributed-services-criteria.card-example.v2",
+          "preset": "card-example",
+          "text": "Three kinds of help arrive at Bear Haven, an animal shelter, this year:\n\n1. **An attorney reviews its lease.** The work is worth $2,000, and the shelter would have paid for it. It needs a specialized skill, the attorney has it, and the shelter would have bought it. Test 2 is met: revenue and legal expense of $2,000.\n2. **Untrained volunteers build a fence around the dog run.** The work is worth $3,000. It creates a nonfinancial asset, so test 1 is met, and no special skill is needed. Revenue is $3,000, and the $3,000 is part of the cost of the fence.\n3. **Volunteers answer the phones for 300 hours.** The work takes no specialized skill and builds nothing. Nothing is recorded.\n\nContribution revenue from services is $2,000 + $3,000 = **$5,000**.\n\n**Change one fact.** The attorney answers the phones instead of reviewing the lease. The attorney still has a specialized skill, but answering phones does not require it. Test 2 fails, so revenue from services falls to $3,000.",
+          "followups": [
+            "What is the full journal entry for the fence?",
+            "What if the shelter would never have hired an attorney?",
+            "Would the fence be depreciated?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-contributions.contributed-services-criteria.card-matters.v2",
+          "preset": "card-matters",
+          "text": "The rule has to steer between two bad outcomes: counting everything and counting nothing.\n\nIf every hour counted, a charity could grow its revenue at will. Suppose Panda Health Fund has $400,000 of real support and 10,000 hours of volunteers stuffing envelopes. It values them at $20 an hour and reports another $200,000 of contributions and expenses. Revenue now reads $600,000, half again as large as it was. Nobody can check the hours or the rate, and a grantor that funds only larger charities is misled.\n\nIf nothing counted, real costs would vanish. Suppose the fund's audit preparation and legal work are donated and worth $50,000 a year. Without an entry, it seems to run on $50,000 less than it does. When the two professionals retire, the fund has to pay for that work, and its budget has no line for it. Donors who praised its low overhead learn that the cost was there all along.\n\nThe two tests draw the line where a service has a value that others can verify, either in an asset that can be seen or in a bill that the charity avoided.",
+          "followups": [
+            "Do donated services change total net assets?",
+            "Which volunteer work at a soup kitchen would count?",
+            "When is the debit an asset instead of an expense?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-contributions.contributed-services-criteria.card-plain": 1,
+        "far-not-for-profit-contributions.contributed-services-criteria.card-example": 2,
+        "far-not-for-profit-contributions.contributed-services-criteria.card-matters": 2,
+        "far-not-for-profit-contributions.contributed-services-criteria.card-detail": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-contributions.donated-construction-labor",
+      "hash": "db7a9523515b",
+      "answers": [
+        {
+          "id": "far-not-for-profit-contributions.donated-construction-labor.card-detail.v1",
+          "preset": "card-detail",
+          "text": "If the clinic had paid the electrician, the $6,000 would be part of what the building cost. The work was a gift, but the building gained just as much, so the debit goes to the same place. The gift itself is the revenue.\n\n**Why it is recorded.** Contributed services count if they create or enhance a nonfinancial asset. Wiring enhances the building, so that test is met, and it is enough alone. The electrician's license is not needed for this test. It would matter only if the work built no asset, when the NFP would have to show that the service needed specialized skill, that the person had it, and that the NFP would otherwise have bought it.\n\n**Why the debit is an asset.** A CPA's donated accounting work is used up as it is received, so it is an expense at once. Wiring serves patients for years. Its cost reaches expense slowly, as part of the building's depreciation.\n\n**What it does to net assets.** Donated accounting work leaves net assets unchanged, because the revenue and the expense are equal. Donated construction raises net assets by $6,000 now, since there is revenue and no expense yet.\n\n**The amount** is the fair value of the work, not zero because nothing was paid.\n\nA trap to watch for is a debit to expense because the item is described as \"services\". Ask what the work left behind. If the answer is a building or equipment that is better than before, debit the asset.",
+          "followups": [
+            "When would the depreciation begin?",
+            "What if the donor also supplied the wire?",
+            "Does this gift carry a donor restriction?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-contributions.donated-construction-labor.card-example.v2",
+          "preset": "card-example",
+          "text": "A carpenter and a group of untrained volunteers build a storage shed for Bear Haven, using lumber given by Cub Co. The carpenter's labor is worth $4,000, the volunteers' labor $1,500, and the lumber $2,500.\n\n1. **Labor.** All of it created a nonfinancial asset, so all of it counts, even the untrained part: $4,000 + $1,500 = $5,500.\n2. **Lumber.** This is a gift of materials, recorded at fair value: $2,500.\n3. **The shed** cost $5,500 + $2,500 = $8,000.\n\n```journal\nDr. Building[a] 8,000\nCr. Contribution revenue (donated services)[r] 5,500\nCr. Contribution revenue (donated materials)[r] 2,500\n```\n\n**Change one fact.** The untrained volunteers walk dogs while the carpenter builds alone. Their $1,500 of time now builds nothing and needs no specialized skill, so it is not recorded at all. The shed is recorded at $4,000 + $2,500 = $6,500, and revenue is $6,500. The same people gave the same hours. Only what the hours produced is different.",
+          "followups": [
+            "What expense does the shed create in later years?",
+            "What if the carpenter had been paid $4,000?",
+            "What if the lumber were still unused at year-end?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-contributions.donated-construction-labor.card-matters.v2",
+          "preset": "card-matters",
+          "text": "A building should show what it took to put it there, whether the work was bought or given. Otherwise the balance sheet depends on how generous the builders were.\n\nSuppose the NFP debits the $6,000 to expense. The building is $6,000 too low on the balance sheet. The expense cancels the revenue, so this year's change in net assets is $6,000 too low as well. The clinic seems to have had an expensive year, when in fact it gained an asset. Later years are wrong in the other direction. The missing $6,000 is never depreciated, so each year's expense is a little too small until the building wears out.\n\nRecording nothing gives the same balance sheet and hides the gift as well. The clinic seems to have cost $6,000 less than it did. When the board plans a second clinic from that figure, it asks donors for too little and runs out of money before the wiring is finished.\n\nThe amounts here are small. On a building put up mostly by volunteers, they can be most of the cost, and a lender or an insurer who looks at the recorded amount would think there was almost nothing there.",
+          "followups": [
+            "What is the other test for recording donated services?",
+            "Which net asset column shows the building's depreciation?",
+            "How would donated equipment be valued?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-contributions.donated-construction-labor.card-plain": 1,
+        "far-not-for-profit-contributions.donated-construction-labor.card-example": 2,
+        "far-not-for-profit-contributions.donated-construction-labor.card-matters": 2,
+        "far-not-for-profit-contributions.donated-construction-labor.card-detail": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-contributions.donated-time-computation",
+      "hash": "1c6303df8f3f",
+      "answers": [
+        {
+          "id": "far-not-for-profit-contributions.donated-time-computation.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each kind of help is tested alone, and only the CPA's passes.\n\n**The CPA's work.** It creates no asset, so it has to meet the skills test, which has three parts. Accounting requires specialized skill. A CPA has that skill. And the NFP would have bought the work if nobody had donated it. All three hold, so the NFP records the $8,000 as contribution revenue at fair value.\n\n**The meals.** Serving food builds no asset and takes no specialized skill. Neither test is met, so nothing is recorded, however much the help was worth. The $5,000 is there to tempt you into adding it.\n\n**Why there is an expense too.** The NFP received a gift of accounting services and used them up at the same moment. The books show both sides: $8,000 of revenue and $8,000 of accounting expense. The change in net assets is zero. The expense is a supporting service, management and general, because accounting keeps the organization running.\n\n**What decides is the work, not the person.** If the CPA had served meals, those hours would not count. If the meal volunteers had built a new kitchen counter, their time would count under the other test, because it would have enhanced a nonfinancial asset.\n\nAn exam question may ask for the effect on the change in net assets instead of the revenue. For donated services that are used at once, that effect is $0, even though revenue rises.",
+          "followups": [
+            "What if the NFP would not have hired a CPA?",
+            "How does donated legal work appear by nature?",
+            "When does donated labor raise net assets?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-contributions.donated-time-computation.card-example.v2",
+          "preset": "card-example",
+          "text": "A registered nurse gives Bear Valley Hospital 40 hours of vaccinations that it would have paid $50 an hour for. The same nurse also spends 10 hours running the gift shop.\n\n1. **Vaccinations.** They need specialized skill, the nurse has it, and the hospital would have bought the service. Value: 40 × $50 = **$2,000**.\n2. **Gift shop.** Running the shop needs no specialized skill and builds nothing. Having a nurse do it does not change that. Value recorded: **$0**.\n\n```journal\nDr. Nursing services expense[x] 2,000\nCr. Contribution revenue (donated services)[r] 2,000\n```\n\nThe vaccinations are patient care, so the expense is a program service. The change in net assets is zero.\n\n**Change one fact.** The nurse spends the 10 hours helping to build an exam room instead, work worth $25 an hour. No nursing skill is involved, but the work creates a nonfinancial asset, so it counts. The hospital records another 10 × $25 = $250 of revenue and adds $250 to the building. Revenue is $2,250, and net assets rise by $250.",
+          "followups": [
+            "Why is the exam room labor not an expense?",
+            "What if the hospital would not have hired anyone?",
+            "What fair value applies if the nurse normally charges more?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-contributions.donated-time-computation.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Donated time is easy to describe and hard to measure, so the figure has to rest on services that someone would have sent a bill for.\n\nIf this NFP adds the meals, it reports $13,000 of contributed services instead of $8,000. Revenue and expenses are both $5,000 too high. The change in net assets is right either way, which is why the mistake can sit unnoticed. The charity looks larger and busier than it is, and if the $5,000 goes into program services, it also seems to spend more on its mission. A grantor who gives according to program spending is misled.\n\nLeaving out the CPA's $8,000 tilts the picture in another way. Suppose the NFP has $70,000 of program expense and $12,000 of other supporting costs.\n\n- **With the entry,** supporting costs are $20,000 of $90,000, about 22%.\n- **Without it,** they are $12,000 of $82,000, about 15%.\n\nThe charity seems leaner than it would be if it paid for its own accounting. When the CPA moves away, the board faces an $8,000 bill that no past statement prepared it for.",
+          "followups": [
+            "What are the two tests for recording services?",
+            "Which function does the CPA's work belong to?",
+            "Why are revenue and expense equal here?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-contributions.donated-time-computation.card-plain": 1,
+        "far-not-for-profit-contributions.donated-time-computation.card-example": 2,
+        "far-not-for-profit-contributions.donated-time-computation.card-matters": 2,
+        "far-not-for-profit-contributions.donated-time-computation.card-detail": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-contributions.collection-items",
+      "hash": "8e924404a8f2",
+      "answers": [
+        {
+          "id": "far-not-for-profit-contributions.collection-items.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Most donated assets are recorded at fair value. Collections are an exception, because a museum does not hold a dinosaur skeleton to make money, and pricing every piece would cost a great deal and tell readers little. The three conditions make sure that the exception covers only real collections.\n\n1. **Held for the public.** The items are shown, taught from, or studied. A work held for its resale value is an investment, not a collection item.\n2. **Cared for and unencumbered.** The NFP protects and preserves the items, and it does not pledge them as security for a loan. An item that backs a debt is being used as a financial asset.\n3. **Sale proceeds stay in the collection.** By policy, money from a sale buys other collection items or pays for the direct care of existing ones. It may not pay salaries or fix the roof.\n\n**All three** are needed. If one fails, the item is recorded like any other gift: an asset and contribution revenue at fair value.\n\nNot capitalizing is a choice, even when all three are met. The NFP may capitalize its collection if it prefers. Whichever policy it picks, it applies the policy consistently and discloses it.\n\nA trap to watch for is half an entry. If the collection is not capitalized, there is no asset **and** no revenue. A choice that records contribution revenue with no asset, or an asset with no revenue, is wrong.",
+          "followups": [
+            "How would a capitalized painting be measured?",
+            "Does a skeleton kept in storage for research qualify?",
+            "Does the rule also cover historical treasures?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-contributions.collection-items.card-example.v2",
+          "preset": "card-example",
+          "text": "Polar University's museum has a policy of not capitalizing its collection. In Year 1 it receives two paintings.\n\n1. **A landscape worth $400,000.** The museum hangs it in its gallery, protects it, and cares for it. Its policy puts any sale proceeds toward other works. All three conditions are met, so there is no entry at all: no asset and no revenue.\n2. **A portrait worth $50,000,** given so that the museum can auction it to help pay for a new roof. It is held for money, not for exhibition, so it is not a collection item. The museum records it at fair value:\n\n```journal\nDr. Artwork held for sale[a] 50,000\nCr. Contribution revenue[r] 50,000\n```\n\n**Change one fact.** The museum changes its policy so that proceeds from any painting may go to general operating costs. The landscape still hangs in the same gallery, but the third condition now fails. The museum can no longer leave donated works off the books, so a gift like the landscape would be recorded as a $400,000 asset and $400,000 of revenue.",
+          "followups": [
+            "Does the portrait gift carry a donor restriction?",
+            "Would pledging the landscape for a loan matter?",
+            "Could the museum choose to capitalize the landscape?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-contributions.collection-items.card-matters.v2",
+          "preset": "card-matters",
+          "text": "The exception spares museums from pricing things they never plan to sell. It also leaves a large gap in the balance sheet, so readers need to know it is there.\n\nSuppose Polar Museum has $50 million of art on its walls and reports net assets of $2 million. A donor who does not read the policy note may think the museum is close to failing. The disclosure tells them that the art exists and was left out on purpose.\n\nThe conditions protect readers from the opposite problem. Suppose the museum could sell pieces to meet its payroll. The art would then be a hidden reserve of cash. In a bad year it might sell one painting for $900,000 and report a gain of the same size, because the painting had no carrying amount. The statement of activities would show a strong year just as the museum was running out of money. A lender might extend a loan on the strength of it, and the public would have lost a painting to pay ordinary bills.\n\nTying sale proceeds to the collection closes that door. The museum may keep the art off its books only if it really treats the art as something held for others.",
+          "followups": [
+            "How are other donated assets measured?",
+            "Must the policy be the same every year?",
+            "What if only one of the conditions fails?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-contributions.collection-items.card-plain": 1,
+        "far-not-for-profit-contributions.collection-items.card-example": 2,
+        "far-not-for-profit-contributions.collection-items.card-matters": 2,
+        "far-not-for-profit-contributions.collection-items.card-detail": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-contributions.donated-supplies-entry",
+      "hash": "582fb2dd6368",
+      "answers": [
+        {
+          "id": "far-not-for-profit-contributions.donated-supplies-entry.card-detail.v1",
+          "preset": "card-detail",
+          "text": "What did the NFP receive? Supplies that it would have had to spend $15,000 to buy. That is the size of the gift, whether the donor paid $9,000 for them or found them in a closet. The donor's cost tells you about the donor.\n\n**The credit.** Donated materials are a contribution, so they are revenue on the date of the gift, at fair value on that date. A donor's limit on use would change the class of net assets, not the amount.\n\n**The debit.** None of the supplies has been used, so they are an asset. As staff open the boxes, the cost moves from inventory to expense. If the supplies had been used at once, the debit would go straight to expense. The revenue is counted once, when the gift arrives, and never again when the supplies are used.\n\n**The presentation.** Gifts of nonfinancial assets, often called gifts in kind, sit on their own line in the statement of activities, apart from gifts of cash and other financial assets. The notes break the line down by category, such as medical supplies or use of facilities. A reader can then see how much support came in a form that cannot pay a bill.\n\nExam questions may give three amounts: the donor's cost, the fair value, and sometimes the donor's selling price or tax deduction. Take the fair value to the NFP. Then check whether the question asks about the gift, the part used, or the part left on hand.",
+          "followups": [
+            "What if the supplies were restricted to one clinic?",
+            "How is free use of a building shown?",
+            "How would donated labor be recorded instead?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-contributions.donated-supplies-entry.card-example.v2",
+          "preset": "card-example",
+          "text": "Cub Co. gives Bear Haven, an animal shelter, dog food with a fair value of $6,000. It cost Cub $4,500.\n\n1. **When it arrives,** Bear Haven records the gift at fair value:\n\n```journal\nDr. Inventory (donated supplies)[a] 6,000\nCr. Contribution revenue (donated materials)[r] 6,000\n```\n\n2. **By year-end,** the dogs have eaten $5,000 of it:\n\n```journal\nDr. Supplies expense[x] 5,000\nCr. Inventory (donated supplies)[a] 5,000\n```\n\n3. **The statements** show $6,000 of revenue on the gifts-in-kind line, $5,000 of program expense, and $1,000 of food on hand. Net assets rise by $6,000 - $5,000 = $1,000, which is the food left.\n\nCub's $4,500 appears nowhere in Bear Haven's books.\n\n**Change one fact.** The dogs eat all of the food by year-end. Revenue is still $6,000, but expense is $6,000 too, so net assets do not change and no inventory remains. The size of the gift is fixed on the day it arrives. How fast it is used decides only the timing of the expense.",
+          "followups": [
+            "What if Cub had given $6,000 of cash for dog food?",
+            "Is this gift in the operating section of cash flows?",
+            "Which net asset class does the dog food go in?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-contributions.donated-supplies-entry.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Many charities live on donated goods. If those goods were recorded at whatever they cost the donor, two identical boxes of supplies would have two different values.\n\nSuppose the clinic uses the donor's $9,000. Inventory and contribution revenue are both $6,000 too low. The error does not stop there. As the supplies are used, expense comes out $6,000 too low as well, so the clinic seems cheaper to run than it is. A grantor who sets next year's award from the reported cost of treating a patient gives too little. When the donations stop, the clinic has to buy the same supplies for $15,000 with a grant built on $9,000.\n\nThe separate line protects a different reader. Medical supplies cannot pay a nurse. Suppose the clinic reports $100,000 of contributions, and $40,000 of that was goods. If everything sat on one line, a board member could plan $100,000 of spending with only $60,000 of cash behind it.\n\nFair value gets the size of the gift right, and the separate line shows its form. A reader needs both to know what the clinic has to work with.",
+          "followups": [
+            "What do the notes say about gifts in kind?",
+            "Which date sets the fair value?",
+            "When does donated inventory become an expense?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-contributions.donated-supplies-entry.card-plain": 1,
+        "far-not-for-profit-contributions.donated-supplies-entry.card-example": 2,
+        "far-not-for-profit-contributions.donated-supplies-entry.card-matters": 2,
+        "far-not-for-profit-contributions.donated-supplies-entry.card-detail": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-contributions.free-use-of-facilities",
+      "hash": "301a3b4f976a",
+      "answers": [
+        {
+          "id": "far-not-for-profit-contributions.free-use-of-facilities.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A landlord who charges nothing is, in effect, giving the NFP rent money and taking it straight back. Two things happened: a gift was received, and a year of space was used. The entry shows both.\n\n**The amount** is the fair rental value, the rent the NFP would pay for similar space in an arm's-length lease. That is what the gift saved the NFP. The donor's $14,000 of depreciation, taxes, and upkeep says what the space costs its owner. An old building may be nearly free to own and still be worth a great deal to rent.\n\n**The credit** is contribution revenue. Like donated supplies, the use of facilities is a gift in kind, so it is part of the separate line for contributed nonfinancial assets, and the notes describe it.\n\n**The debit** is rent expense, because the space is used up month by month. The expense is spread over the functions that use the space. If programs use 80% of the floor, 80% of the rent is a program expense.\n\n**The effect.** Revenue and expense are equal for a year that has been used, so net assets and cash do not change.\n\nDo not confuse free use with a gift of the building itself. If the donor transferred title, the NFP would record the building at its fair value, a much larger amount, and depreciate it.\n\nTempting wrong choices on the exam are $14,000, the donor's cost, and $0, on the reasoning that no cash changed hands.",
+          "followups": [
+            "What if the NFP pays half of the fair rent?",
+            "Does the donated rent appear in the cash flow statement?",
+            "What if fair rent rises in the middle of the year?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-contributions.free-use-of-facilities.card-steps.v3",
+          "preset": "card-steps",
+          "text": "1. **Find the monthly value.** Similar space rents for $2,500 a month. That is what the NFP is spared from paying, so it measures the gift.\n2. **Multiply by the months used.** $2,500 × 12 = **$30,000** for the year.\n3. **Record the gift.** Credit contribution revenue (contributed use of facilities) for $30,000. It goes on the gifts-in-kind line.\n4. **Record the use.** The space was used up over the year, so debit rent expense for the same $30,000.\n5. **Check the effect.** $30,000 of revenue - $30,000 of expense = $0. Net assets do not change, which makes sense, because nothing is left over at the end of the year.\n\nAn easy mistake is to use the donor's costs, which gives **$14,000**. That understates revenue and expense by $16,000 each. A second one adds the two amounts, $30,000 + $14,000 = $44,000, as if the NFP also received the donor's upkeep. The fair rent already covers everything the NFP gets. The third is to record nothing because no cash was paid.",
+          "followups": [
+            "What if the space were used for only seven months?",
+            "How would you split the rent among functions?",
+            "What if the donor gave the building itself?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-contributions.free-use-of-facilities.card-matters.v2",
+          "preset": "card-matters",
+          "text": "An NFP's expenses should show what its work takes, whether it paid for everything or not. Free space is one of the largest costs that can go missing.\n\nSuppose the entry is skipped. Revenue and expenses are both $30,000 too low, and the change in net assets is still right. Nothing looks broken, so nobody asks.\n\nNow compare two charities that each serve 1,000 children. One pays $30,000 of rent and reports expenses of $150,000. The other has a generous landlord and reports $120,000. A grantor works out $150 a child for the first and $120 for the second and funds the second as the more efficient. The two do exactly the same work for the same real cost. The honest-looking difference is only the missing rent.\n\nThe board of the second charity is misled as well. If the landlord sells the building, it has to find $30,000 a year for a cost that its own statements never showed, and it has no reserve for it.\n\nRecording the gift costs nothing and changes no total. It tells readers how much the charity depends on one donor, and what its programs would cost without that donor.",
+          "followups": [
+            "What do the notes say about donated facilities?",
+            "How is donated equipment recorded instead?",
+            "Which functions can share the rent expense?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-contributions.free-use-of-facilities.card-plain": 1,
+        "far-not-for-profit-contributions.free-use-of-facilities.card-steps": 3,
+        "far-not-for-profit-contributions.free-use-of-facilities.card-matters": 2,
+        "far-not-for-profit-contributions.free-use-of-facilities.card-detail": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-contributions.restriction-vs-condition",
+      "hash": "16eb95df73b2",
+      "answers": [
+        {
+          "id": "far-not-for-profit-contributions.restriction-vs-condition.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The two words sound alike and answer different questions.\n\n**A condition asks whether the money is yours.** It has a barrier, such as raising a match or getting a license, and the donor gets the money back or owes nothing if the barrier is not overcome. Until then the NFP is not entitled to anything, so there is no revenue. Cash received early is a liability called a refundable advance.\n\n**A restriction asks how you may use money that is already yours.** The donor names a purpose or a time, but does not take back the gift. The NFP is entitled to it today, so it is revenue today, in the class with donor restrictions. When the purpose is carried out or the time passes, the amount is released to the other class. The release is not new revenue.\n\n| | Condition | Restriction |\n|---|---|---|\n| Decides | When revenue is recognized | Which class it is in |\n| Cash received early | Liability | Revenue |\n| When met | Revenue appears | Net assets move between classes |\n\nOne gift can have both. Deal with the condition first. Once it is met, the whole amount becomes revenue, and the restriction decides the column.\n\nThe trap on the exam is the word \"deferred\". A choice that defers a restricted gift until it is spent treats a restriction as if it were a condition. For NFPs that is wrong.",
+          "followups": [
+            "How do I spot a condition in the wording?",
+            "Can a time limit alone restrict a gift?",
+            "What happens to the advance if the condition fails?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-contributions.restriction-vs-condition.card-example.v2",
+          "preset": "card-example",
+          "text": "Panda Industries promises Polar University $100,000 \"if you earn engineering accreditation by June 30, to be spent only on lab supplies.\" If the university fails, Panda owes nothing. This gift has both features.\n\n1. **Before accreditation.** The condition is unmet, so the university records nothing and discloses the promise.\n2. **May 15, accredited.** The condition is met. The full **$100,000** is revenue, with donor restrictions, because the lab limit remains.\n3. **By December 31, $65,000 has been spent on lab supplies.** That much of the restriction is satisfied, so $65,000 is released to net assets without donor restrictions. The rest, $100,000 - $65,000 = **$35,000**, stays restricted.\n\nThe condition decided when the revenue came. The restriction decided the column.\n\n**Change one fact.** Panda drops the accreditation requirement and promises $100,000 \"to be spent only on lab supplies.\" Now there is no barrier. All $100,000 is revenue on the day of the promise, with donor restrictions, before any supplies are bought. The release of $65,000 is the same.",
+          "followups": [
+            "Where is the $65,000 of lab expense reported?",
+            "What if Panda had paid $40,000 before May 15?",
+            "What if accreditation came on July 10?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-contributions.restriction-vs-condition.card-matters.v2",
+          "preset": "card-matters",
+          "text": "The two mistakes push the statements in opposite directions, and both start with one phrase in a gift letter.\n\n**A restriction treated as a condition.** Koala College receives $100,000 in cash for scholarships and records it as a liability until the scholarships are awarded. Liabilities are $100,000 too high, and revenue and net assets are $100,000 too low. A bank sees a college with more debt and less support than it has, and it raises the interest rate on a loan. The donor looks for the gift among the contributions and does not find it.\n\n**A condition treated as a restriction.** The college is promised $100,000 if it builds a new lab by next June, and nothing if it does not. It records the pledge as restricted revenue. Net assets are overstated by $100,000. If the lab is late, the donor owes nothing, and the college has to take back revenue that its readers already relied on.\n\nIn both cases the revenue lands in the wrong year, so two years are misstated: the one with the error and the one that corrects it. A board comparing the two years would see a swing in support that never took place.",
+          "followups": [
+            "Which is it when a pledge is due next year?",
+            "Does releasing a restriction create new revenue?",
+            "Are board designations conditions or restrictions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-contributions.restriction-vs-condition.card-plain": 2,
+        "far-not-for-profit-contributions.restriction-vs-condition.card-example": 2,
+        "far-not-for-profit-contributions.restriction-vs-condition.card-matters": 2,
+        "far-not-for-profit-contributions.restriction-vs-condition.card-detail": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-contributions.placed-in-service-release",
+      "hash": "bc866f8b5a1d",
+      "answers": [
+        {
+          "id": "far-not-for-profit-contributions.placed-in-service-release.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The donor asked for one thing: buy equipment and put it to work. On the day the equipment is in service, that wish has been carried out completely, so the whole restriction expires at once.\n\n**When.** Buying the equipment is not enough. If it sits in a crate at year-end, the restriction is still in place. Placing it in service is what counts.\n\n**How much.** The release is the donor's gift, up to what was spent. Here the equipment cost more than the gift, so all $60,000 is released. The other $15,000 came from the NFP's own unrestricted cash and never needed a release.\n\n**Why it is not spread out.** It is tempting to let the restriction fade a little each year, the way depreciation does. But the donor never said, \"Use it for ten years.\" The NFP may not imply a time restriction over the asset's useful life. Only an explicit donor stipulation about how long the asset must be used keeps a restriction going, and then it expires over that stated period.\n\n**Afterward.** Depreciation on the full $75,000 is an expense in the column without donor restrictions, with no more releases to match it. Later years carry the expense alone.\n\nThe same rule covers a gift of the asset itself. Equipment given with no stipulations is a contribution without donor restrictions from the start, even though it will be used for many years.",
+          "followups": [
+            "What if the donor required ten years of use?",
+            "Where does the Year 1 gift go in the cash flow statement?",
+            "What if the donor gave the equipment itself?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-contributions.placed-in-service-release.card-steps.v3",
+          "preset": "card-steps",
+          "text": "1. **Year 1: record the gift.** The $60,000 is revenue with donor restrictions when it is received. No equipment is in service yet, so the release is **$0**.\n2. **Year 2: compare the gift with the cost.** The equipment cost $75,000, which is more than the gift, so the whole gift has been used as the donor asked.\n3. **Year 2: release it.** The equipment is in service, so the full **$60,000** moves from net assets with donor restrictions to net assets without.\n4. **Account for the rest.** $75,000 - $60,000 = $15,000 came from the NFP's other cash. It was never restricted, so there is nothing to release.\n5. **Later years.** Depreciation is taken on the full $75,000 in the column without donor restrictions. The release in those years is $0.\n\nAn easy mistake is to spread the release over the asset's life. With a ten-year life, that gives $60,000 ÷ 10 = **$6,000** a year, and $54,000 would still look restricted at the end of the first year of use. Another is to release $75,000, the cost of the equipment, which is more than the donor ever gave.",
+          "followups": [
+            "What if the equipment had cost only $50,000?",
+            "What is the journal entry for the release?",
+            "What if the equipment arrives in Year 2 but starts in Year 3?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-contributions.placed-in-service-release.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Donors read the release line to see whether their money has done its job. The rule ties that line to a visible event, the day the equipment starts working.\n\nSuppose Bear Valley Hospital receives $600,000 for a scanner, buys it, and spreads the release over ten years.\n\n- After the first year in service, $540,000 still sits in net assets with donor restrictions. The donor reads that most of the gift is unspent and holds back the next one.\n- Net assets without donor restrictions are $540,000 too low. A lender who tests that figure against a loan covenant may find a violation that does not exist.\n- For nine more years, a $60,000 release arrives beside the depreciation. Operations look better in those years than they should, because no new resources came in.\n\nReleasing too early is worse for trust. If the hospital reports the release in Year 1 while the cash is still in the bank, it has told the donor that the scanner is running. If the purchase then falls through, the hospital must explain why the statements said the gift had already been used.",
+          "followups": [
+            "How are gifts of actual equipment treated?",
+            "Can an NFP imply a time restriction on a building?",
+            "Which column shows the scanner's depreciation?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-contributions.placed-in-service-release.card-plain": 1,
+        "far-not-for-profit-contributions.placed-in-service-release.card-steps": 3,
+        "far-not-for-profit-contributions.placed-in-service-release.card-matters": 2,
+        "far-not-for-profit-contributions.placed-in-service-release.card-detail": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-contributions.fundraising-event-tickets",
+      "hash": "630f8c276c2d",
+      "answers": [
+        {
+          "id": "far-not-for-profit-contributions.fundraising-event-tickets.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Each guest does two things with $300: buys a dinner worth $100 and gives away $200. The NFP reports them separately, because one is a sale and the other is a gift.\n\n**The dividing line is fair value.** What matters is what the dinner is worth to the guest. Someone who could buy the same dinner for $100 has paid $100 for it, even though the NFP got it for $70. So the exchange part is $100 and the contribution is the rest.\n\n**The dinner's cost is the cost of what was sold.** The $70 is like cost of goods sold in a store. It goes on a line called **costs of direct benefits to donors**, and it is not a fundraising expense. Costs of promoting the gala, such as printed invitations, are fundraising expenses, because they were spent to bring in gifts.\n\n**The class.** The $20,000 of special event revenue is exchange revenue, so it is without donor restrictions. The $40,000 of contributions is too, unless the donors were told that the gifts were for a stated purpose.\n\nSo a single ticket touches three amounts: the price, the fair value, and the cost. The price and the fair value split the revenue. The cost only measures the expense. Wrong choices on the exam may be built by letting the cost do the fair value's job, or by calling the whole price a contribution.",
+          "followups": [
+            "What if the dinner's fair value equaled the ticket price?",
+            "What if the ticket price rose to $400?",
+            "What if the caterer donated the dinners?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-contributions.fundraising-event-tickets.card-steps.v3",
+          "preset": "card-steps",
+          "text": "1. **Split one ticket at fair value.** The guest received a dinner worth $100, so the gift is $300 - $100 = $200.\n2. **Contribution revenue:** 200 tickets × $200 = **$40,000**.\n3. **Special event (exchange) revenue:** 200 × $100 = **$20,000**. This is what the guests paid for their dinners.\n4. **Check against the cash.** $40,000 + $20,000 = $60,000, and 200 × $300 = $60,000.\n5. **Cost of the dinners:** 200 × $70 = **$14,000**, reported as costs of direct benefits to donors, not as fundraising.\n6. **Net effect of the evening:** $60,000 - $14,000 = $46,000, before any cost of promoting it.\n\nAn easy mistake is to subtract the $70 cost instead of the $100 fair value in step 1. That gives contributions of 200 × $230 = **$46,000** and exchange revenue of $14,000. Each is off by $6,000. The check in step 4 will not catch it, because the total is still $60,000. And $46,000 looks right to anyone thinking of the net proceeds, which makes it a tempting choice.",
+          "followups": [
+            "What is the journal entry for one ticket?",
+            "What if promoting the gala cost $5,000?",
+            "What if only 150 tickets were sold?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-contributions.fundraising-event-tickets.card-matters.v2",
+          "preset": "card-matters",
+          "text": "A gala looks like pure generosity from the outside. Part of it is a restaurant, and readers need to see the two parts apart.\n\nSuppose the NFP reports all $60,000 as contributions. Donor support looks $20,000 stronger than it was. The development director builds next year's budget on $60,000 of giving. If the gala is replaced by a letter to the same guests, with no dinner, the most those gifts were ever worth was $40,000. The budget is $20,000 short before the year begins.\n\nThe $14,000 matters as well. Reported as fundraising expense, it makes the charity look like a costly fundraiser. Say its other fundraising costs are $6,000. Total fundraising would read $20,000 instead of $6,000, more than three times too high. A donor who avoids charities with heavy fundraising costs would cross this one off, though most of that money bought what the guests ate.\n\nWith the dinners on their own lines, a reader can see what the event really did. Guests gave $40,000. They also bought dinners for $20,000 that cost $14,000 to serve. Nothing is hidden, and nothing is made to look worse than it was.",
+          "followups": [
+            "Which gala costs are fundraising expenses?",
+            "How are membership dues with benefits treated?",
+            "Is special event revenue ever donor-restricted?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-contributions.fundraising-event-tickets.card-plain": 1,
+        "far-not-for-profit-contributions.fundraising-event-tickets.card-steps": 3,
+        "far-not-for-profit-contributions.fundraising-event-tickets.card-matters": 2,
+        "far-not-for-profit-contributions.fundraising-event-tickets.card-detail": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-contributions.variance-power",
+      "hash": "7656017dc2ec",
+      "answers": [
+        {
+          "id": "far-not-for-profit-contributions.variance-power.card-detail.v1",
+          "preset": "card-detail",
+          "text": "A donor gives money to a community foundation, names a hospital, and adds, \"If you think it should go elsewhere, you may send it elsewhere on your own decision.\" That last sentence is variance power. Three parts of it matter.\n\n- **The recipient holds it.** The foundation, not the donor, can redirect the gift. If the donor keeps that right, nothing has really been given away, and the foundation records a liability.\n- **It is explicit.** The donor has to grant it. A foundation cannot assume it, even if it has always chosen causes for other gifts.\n- **It is unilateral.** The foundation can act alone, without asking the donor, the hospital, or anyone else.\n\n**Why it changes the entry.** Without the power, the foundation only delivers money that belongs to someone else. With it, the foundation decides who benefits, so the gift is its own. It debits cash and credits contribution revenue.\n\n**Why the hospital records nothing.** It has been named but promised nothing, because the foundation could choose another cause tomorrow. A hope is not an asset. The hospital recognizes a contribution only if the foundation later gives or promises it the money.\n\nVariance power is one of two routes to contribution revenue for the recipient. The other is financial interrelationship, where the recipient has no power to redirect but is closely tied to the beneficiary. On the exam, look for one of them. If neither is present, the recipient is an agent.",
+          "followups": [
+            "What does the foundation record without variance power?",
+            "What does it take to be financially interrelated?",
+            "Which transfers are never contributions?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-contributions.variance-power.card-example.v2",
+          "preset": "card-example",
+          "text": "Cub Co. gives Bruin Community Foundation $70,000 and names Bear Haven, an animal shelter, as the beneficiary. The agreement says that Bruin may redirect the money to any other charity on its own decision.\n\n1. **Who can redirect?** Bruin, the recipient, alone. Cub granted the power in writing. That is variance power.\n2. **Bruin** treats the gift as its own:\n\n```journal\nDr. Cash[a] 70,000\nCr. Contribution revenue[r] 70,000\n```\n\n3. **Bear Haven** records nothing. Bruin may choose someone else.\n\n**Change one fact.** The agreement says that **Cub** may redirect the money. The donor now holds the power, so this is not variance power. Cub has not really given anything away. Bruin records a liability:\n\n```journal\nDr. Cash[a] 70,000\nCr. Liability to Cub Co.[l] 70,000\n```\n\nCub keeps an asset, and Bear Haven still records nothing. One name in one sentence moved $70,000 out of revenue.",
+          "followups": [
+            "What if the agreement says nothing about redirecting?",
+            "What if Bruin later sends the $70,000 to Bear Haven?",
+            "What if Bruin needed Cub's approval to redirect?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-contributions.variance-power.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Community foundations receive many gifts with a charity's name on them. Whether each one is the foundation's money or someone else's can turn on a single sentence in the agreement.\n\nSuppose Bruin overlooks its variance power over a $700,000 gift. It reports a $700,000 debt that it does not owe, and its contributions and net assets are $700,000 too low. Its reports to the public show a poor year for giving, and donors who like to back a growing foundation look elsewhere.\n\nThe named charity can go wrong too. Suppose Bear Haven hears about the gift and records a $700,000 receivable. It uses that asset to get a loan for a new building. A year later Bruin decides that flood relief is more urgent and sends the money there, as the donor allowed. Bear Haven has a loan, no gift, and no claim against anyone.\n\nIf Bruin records revenue and Bear Haven records it as well, the same $700,000 is counted as a contribution twice. Following the power to redirect puts the gift in one set of books: those of the organization that truly decides where the money goes.",
+          "followups": [
+            "How does financial interrelationship change the entry?",
+            "What makes a power to redirect unilateral?",
+            "When does a named beneficiary recognize a contribution?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-contributions.variance-power.card-plain": 1,
+        "far-not-for-profit-contributions.variance-power.card-example": 2,
+        "far-not-for-profit-contributions.variance-power.card-matters": 2,
+        "far-not-for-profit-contributions.variance-power.card-detail": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-contributions.financially-interrelated",
+      "hash": "1d35b729c784",
+      "answers": [
+        {
+          "id": "far-not-for-profit-contributions.financially-interrelated.card-detail.v1",
+          "preset": "card-detail",
+          "text": "Some foundations exist to raise money for one hospital. The hospital has a say in how the foundation is run, and whatever the foundation builds up is meant for the hospital in the end. The two are separate on paper but joined in practice.\n\n**Influence.** One organization can affect the other's operating and financial decisions. Appointing much of its board is the usual sign.\n\n**Ongoing economic interest.** One has a lasting stake in the other's net assets. If the foundation's net assets grow, the hospital is better off. A single grant does not create this. The stake has to continue.\n\n**Both** are required. Influence without a stake, or a stake without influence, is not enough.\n\n**What it changes for the recipient.** The foundation is more than a messenger, so gifts it receives for the hospital are its own contribution revenue. Variance power is not needed.\n\n**What it changes for the beneficiary.** The hospital does not record a receivable for each gift. It reports an **interest in the net assets of the foundation**, which rises and falls as the foundation's net assets do.\n\nThe exam may test this against variance power. Both lead the recipient to record revenue, but the beneficiary's side differs. With variance power, the named beneficiary recognizes nothing. With a financial interrelationship and no variance power, the beneficiary recognizes its interest. If neither is present, the recipient records a liability.",
+          "followups": [
+            "What does the hospital record if neither condition is met?",
+            "Do two charities with one shared donor qualify?",
+            "When is a transfer to an affiliate not a contribution?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-contributions.financially-interrelated.card-example.v2",
+          "preset": "card-example",
+          "text": "Bear Valley Hospital appoints most of the board of the Bear Valley Hospital Foundation, and the foundation's net assets must eventually go to the hospital. Grizzly Inc. gives the foundation $120,000 for the hospital, with no variance power.\n\n1. **Influence?** Yes. The hospital appoints most of the foundation's board.\n2. **Ongoing economic interest?** Yes. The foundation's net assets are headed to the hospital. The two are financially interrelated.\n3. **The foundation** records the gift as its own:\n\n```journal\nDr. Cash[a] 120,000\nCr. Contribution revenue[r] 120,000\n```\n\n4. **The hospital** raises its **interest in the net assets of the foundation** by $120,000.\n\n**Change one fact.** The hospital still appoints the board, but the foundation may leave its net assets to any charity. Only the first condition is met, so the two are not financially interrelated. The foundation is an agent for this gift and records a $120,000 **liability** to the hospital instead of revenue. The hospital records a receivable and contribution revenue of $120,000.",
+          "followups": [
+            "What if the foundation spent $20,000 on its own costs?",
+            "Can influence run from the foundation to the hospital?",
+            "What happens when the foundation pays the hospital?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-contributions.financially-interrelated.card-matters.v2",
+          "preset": "card-matters",
+          "text": "A fundraising foundation's whole purpose is to bring in gifts. If each gift were booked as a debt to its hospital, its statement of activities would show the cost of raising money and almost nothing raised.\n\nSuppose Koala Hospital Foundation raises $5,000,000 in Year 1, spends $400,000 to do it, and still holds the rest. Treated as an agent, it would report expenses of $400,000, no contribution revenue, and a $5,000,000 liability. Donors would think that the foundation loses money and that their gifts went nowhere. In truth its net assets grew by $4,600,000.\n\nThe hospital's readers need the link as well. Its interest in the foundation's net assets tells a lender that $4,600,000 is building up on its behalf. If the hospital leaves that out, its assets and net assets are understated by the same amount, and it may pay a higher rate on its bonds than it should.\n\nCalling two organizations interrelated when they are not does harm the other way. The recipient would report revenue for money it is bound to hand over, and look richer than it is until the day it pays.",
+          "followups": [
+            "How does an agent report gifts it passes along?",
+            "How does this differ from variance power?",
+            "What signs show an ongoing economic interest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-contributions.financially-interrelated.card-plain": 1,
+        "far-not-for-profit-contributions.financially-interrelated.card-example": 2,
+        "far-not-for-profit-contributions.financially-interrelated.card-matters": 2,
+        "far-not-for-profit-contributions.financially-interrelated.card-detail": 1
+      }
+    },
+    {
+      "question": "far-not-for-profit-contributions.agent-transfer",
+      "hash": "d7ca18e41c57",
+      "answers": [
+        {
+          "id": "far-not-for-profit-contributions.agent-transfer.card-detail.v1",
+          "preset": "card-detail",
+          "text": "The foundation is a messenger here. Someone handed it $90,000 addressed to the hospital, and its job is to deliver it. It cannot choose another recipient, and it has no close tie to the hospital. It holds $90,000 and owes $90,000, so its net assets are the same as before.\n\n**How you get there.** Two questions decide a gift for a named beneficiary:\n\n1. Did the donor explicitly give the recipient variance power? If yes, the gift is the recipient's own contribution.\n2. If not, are the recipient and the beneficiary financially interrelated? If yes, the recipient again records contribution revenue.\n\nTwo answers of no make the recipient an agent, and it records a liability.\n\n**The hospital's side.** The hospital is the one that received a contribution. Nobody can redirect the money, so it recognizes a receivable (or a beneficial interest) and contribution revenue when the foundation receives the gift, even before any cash reaches it.\n\n**When the foundation pays**, it debits the liability and credits cash. Neither the receipt nor the payment appears in its statement of activities.\n\nExam questions add details to pull you toward revenue. The foundation may be an NFP that normally receives contributions, or it may hold the cash for months, or it may invest it in the meantime. None of that matters. Only variance power or a financial interrelationship would change the credit.",
+          "followups": [
+            "What if the donor could still take the money back?",
+            "How would a transfer of stock be recorded?",
+            "What is a beneficial interest?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-contributions.agent-transfer.card-example.v2",
+          "preset": "card-example",
+          "text": "Panda Industries gives Bruin Community Foundation $25,000 for Polar University in June. Bruin has no variance power, and the two are not financially interrelated. Bruin pays the university in August.\n\n1. **June.** Bruin is an agent, so it records a liability:\n\n```journal\nDr. Cash[a] 25,000\nCr. Liability to Polar University[l] 25,000\n```\n\n2. **June, at the university.** It now has a right to the money, so it records a $25,000 receivable and contribution revenue.\n3. **August.** Bruin delivers the cash:\n\n```journal\nDr. Liability to Polar University[l] 25,000\nCr. Cash[a] 25,000\n```\n\nBruin's statement of activities shows no revenue and no expense from any of this.\n\n**Change one fact.** Panda's letter lets Bruin send the money to a different school if it chooses, without asking anyone. Now Bruin has variance power. In June it credits contribution revenue instead of a liability, and the university records nothing. When Bruin pays the university in August, it reports a $25,000 grant expense.",
+          "followups": [
+            "What if Bruin and the university were interrelated?",
+            "When would the university record its gift under variance power?",
+            "What does the university record in August?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        },
+        {
+          "id": "far-not-for-profit-contributions.agent-transfer.card-matters.v2",
+          "preset": "card-matters",
+          "text": "Community foundations and federated campaigns pass along large sums for other charities. If each one counted that money as its own, the same gift would appear as revenue in several places.\n\nSuppose the foundation credits this $90,000 to contribution revenue. Until it pays, its net assets are overstated by $90,000 and its liabilities are understated by the same amount. The hospital reports the gift too, correctly, so the donor's $90,000 is now revenue twice.\n\nThe error grows when the money goes out. The foundation would report a $90,000 expense, probably as a program service. If its own programs cost $210,000, it would show $300,000, and it would seem to do far more than it does. A donor choosing between charities could be won over by grants that the foundation never decided to make.\n\nA lender is at risk too. The $90,000 of cash is already promised to the hospital. If the bank counts it as the foundation's own and the foundation spends it on its bills, the hospital goes unpaid. Recording a liability on the first day keeps that claim in view.",
+          "followups": [
+            "Which transfers to a recipient are always liabilities?",
+            "When does the named beneficiary recognize nothing?",
+            "What does the hospital record when the cash arrives?"
+          ],
+          "model": "claude-code",
+          "written": "2026-12-25"
+        }
+      ],
+      "versions": {
+        "far-not-for-profit-contributions.agent-transfer.card-plain": 1,
+        "far-not-for-profit-contributions.agent-transfer.card-example": 2,
+        "far-not-for-profit-contributions.agent-transfer.card-matters": 2,
+        "far-not-for-profit-contributions.agent-transfer.card-detail": 1
+      }
+    }
+  ]
+}

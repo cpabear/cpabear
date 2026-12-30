@@ -892,7 +892,7 @@ const accruedLiabilities: TbsQuestion = {
   title: "Accrued liabilities: vesting sick pay, a bonus after taxes, workers' compensation claims and a plant closure",
   blueprint: "II-G",
   skill: "Application",
-  reference: "/textbook/far/liabilities/current-liabilities-and-contingencies",
+  reference: "/textbook/far/liabilities/current-liabilities",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1266,7 +1266,7 @@ const contingenciesNote: TbsQuestion = {
   title: "Contingencies: review of a draft note with a range, an inestimable fine, a jury award and a common-control guarantee",
   blueprint: "III-B",
   skill: "Analysis",
-  reference: "/textbook/far/liabilities/contingencies-and-commitments",
+  reference: "/textbook/far/liabilities/contingencies",
   directions: SCROLL,
   exhibits: [
     exhibit(
@@ -1490,7 +1490,7 @@ const nfpContributions: TbsQuestion = {
   title: "NFP contributions: matching grants, pledge discounts, variance power, contributed services and gifts in kind",
   blueprint: "III-C",
   skill: "Application",
-  reference: "/textbook/far/specialized-reporting/not-for-profit-accounting",
+  reference: "/textbook/far/specialized-reporting/not-for-profit-contributions",
   directions: SCROLL,
   exhibits: [
     exhibit(
