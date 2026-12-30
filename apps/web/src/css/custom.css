@@ -85,6 +85,13 @@
   /* A question's ID under its label: pale on purpose, so it stays out of
      the way of the label and the question (2.0:1 on the page). */
   --cpab-question-id: #b4b9c1;
+
+  /* Subtle horizontal-scroll cues for wide KaTeX display formulas
+     (src/clientModules/katexScroll.ts). Transparent foreground tints so they
+     work on the page background and inside tinted admonition fills alike. */
+  --cpab-scroll-shadow: rgb(0 0 0 / 0.13);
+  --cpab-scroll-track: rgb(0 0 0 / 0.08);
+  --cpab-scroll-thumb: rgb(0 0 0 / 0.28);
 }
 
 :root {
@@ -185,6 +192,10 @@
   --cpab-link-underline: color-mix(in srgb, var(--ifm-color-primary) 50%, transparent);
 
   --cpab-question-id: #575757; /* 2.4:1 on the page */
+
+  --cpab-scroll-shadow: rgb(255 255 255 / 0.08);
+  --cpab-scroll-track: rgb(255 255 255 / 0.09);
+  --cpab-scroll-thumb: rgb(255 255 255 / 0.26);
 }
 
 /* Highlights: the bright yellow with dark text, in both modes */
@@ -535,12 +546,91 @@ svg[id^="mermaid-svg"] .edgeLabel foreignObject {
 
 /* Long display formulas scroll sideways instead of being cut off at the edge
    of narrow screens. The padding keeps tall fractions from being clipped, and
-   the smaller margin keeps the total spacing at KaTeX's default 1em. */
+   the smaller margin keeps the total spacing at KaTeX's default 1em.
+   Overflowing formulas get subtle elliptical edge shadows on the scrollable
+   side(s) and a whisper-thin 3px progress rail underneath, driven by
+   src/clientModules/katexScroll.ts without changing the DOM structure. */
 .katex-display {
   overflow-x: auto;
   overflow-y: hidden;
   margin: 0.5em 0;
   padding: 0.5em 0;
+}
+
+.katex-display[data-scroll-overflow] {
+  padding-bottom: calc(0.5em + 8px);
+  scrollbar-width: none;
+  --cpab-edge-l: 0px;
+  --cpab-edge-r: 0px;
+  background-image:
+    radial-gradient(
+      farthest-side at 0% 50%,
+      var(--cpab-scroll-shadow),
+      transparent
+    ),
+    radial-gradient(
+      farthest-side at 100% 50%,
+      var(--cpab-scroll-shadow),
+      transparent
+    ),
+    linear-gradient(var(--cpab-scroll-thumb), var(--cpab-scroll-thumb)),
+    linear-gradient(var(--cpab-scroll-track), var(--cpab-scroll-track));
+  background-repeat: no-repeat;
+  background-attachment: scroll;
+  background-position:
+    left calc(50% - 4px),
+    right calc(50% - 4px),
+    var(--cpab-scroll-thumb-x, 0px) bottom,
+    left bottom;
+  background-size:
+    var(--cpab-edge-l) calc(100% - 14px),
+    var(--cpab-edge-r) calc(100% - 14px),
+    var(--cpab-scroll-thumb-w, 32px) 3px,
+    100% 3px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .katex-display[data-scroll-overflow] {
+    transition: background-size 160ms ease;
+  }
+}
+
+.katex-display[data-scroll-overflow]::-webkit-scrollbar {
+  display: none;
+}
+
+.katex-display[data-scroll-left] {
+  --cpab-edge-l: 14px;
+}
+
+.katex-display[data-scroll-right] {
+  --cpab-edge-r: 14px;
+}
+
+.katex-display[data-scroll-overflow]:hover {
+  --cpab-scroll-thumb: color-mix(
+    in srgb,
+    var(--cpab-link-accent) 48%,
+    transparent
+  );
+}
+
+.katex-display[data-scroll-rail-hover] {
+  cursor: pointer;
+  --cpab-scroll-thumb: var(--cpab-link-accent);
+}
+
+.katex-display[data-scroll-dragging] {
+  cursor: grabbing;
+  user-select: none;
+  --cpab-scroll-thumb: var(--cpab-link-accent);
+}
+
+@media print {
+  .katex-display[data-scroll-overflow] {
+    padding-bottom: 0.5em;
+    background-image: none;
+  }
 }
 
 /* Infima sizes headings with --ifm-hN-font-size, which .markdown overrides on
