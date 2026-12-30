@@ -15,7 +15,7 @@ A **financial instrument** is cash, an ownership interest in an entity, or a con
 
 ## Debt Securities {/* #debt-securities */}
 
-A **debt security** represents a creditor relationship, such as a government bond, a corporate bond, or commercial paper. Under U.S. GAAP, a debt security is classified when it is acquired into one of three categories, based on management's intent and ability:
+A **debt security** represents a creditor relationship, such as a government bond, a corporate bond, or commercial paper. Under U.S. GAAP (**ASC 320**), a debt security is classified when it is acquired into one of three categories, based on management's intent and ability:
 
 ```drawing
 # The plan on the day of purchase decides the category
@@ -92,7 +92,7 @@ Trading securities are remeasured to fair value at each reporting date, and the 
 
 ### Available-for-Sale Securities {/* #available-for-sale-securities */}
 
-AFS securities are also reported at **fair value**, but the unrealized gains and losses go to **OCI** and accumulate in equity as accumulated other comprehensive income (AOCI). The exception is a decline caused by **credit losses**: that portion is recognized in net income through an allowance under the credit-loss standard. The allowance cannot exceed the amount by which fair value is below amortized cost, because an investor could always sell the security at fair value.
+AFS securities are also reported at **fair value**, but the unrealized gains and losses go to **OCI** and accumulate in equity as accumulated other comprehensive income (AOCI). The exception is a decline caused by **credit losses**: that portion is recognized in net income through an allowance under the credit-loss standard (**ASC 326**). The allowance cannot exceed the amount by which fair value is below amortized cost, because an investor could always sell the security at fair value.
 
 Polar Co. buys AFS bonds at par for \$100,000. At year-end, fair value has dropped to \$92,000, and Polar determines that \$5,000 of the decline is a credit loss. The credit portion goes to net income:
 
@@ -792,7 +792,7 @@ Dr. Cash[a]                             3,000
 
 ## Equity Securities {/* #equity-securities */}
 
-Under U.S. GAAP, investments in stock that do **not** give the investor significant influence or control are measured at **fair value through net income (FVTNI)**. There is no AFS category for equity securities. Dividends received are dividend income.
+Under U.S. GAAP (**ASC 321**), investments in stock that do **not** give the investor significant influence or control are measured at **fair value through net income (FVTNI)**. There is no AFS category for equity securities. Dividends received are dividend income.
 
 Kodiak Partners buys equity securities for \$30,000. At year-end, fair value has risen to \$34,000:
 
@@ -908,7 +908,7 @@ Under the measurement alternative, the carrying amount is cost, plus or minus ob
 
 <Picture name="panda-board" />
 
-When an investor holds enough voting stock to have **significant influence** over the investee's operating and financial policies, but not control, fair value no longer tells the whole story. The investor applies the **equity method**.
+When an investor holds enough voting stock to have **significant influence** over the investee's operating and financial policies, but not control, fair value no longer tells the whole story. The investor applies the **equity method** (**ASC 323**).
 
 Ownership of **20% to 50%** of the voting stock creates a **rebuttable presumption** of significant influence. The presumption can be overcome by evidence such as the investee's successful opposition to the investor's influence, and significant influence can exist below 20%. Indicators include representation on the board of directors, participation in policy-making, material transactions between the two companies, interchange of managerial personnel, and technological dependency. An investor that qualifies for the equity method may instead elect the fair value option.
 

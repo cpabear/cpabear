@@ -9,7 +9,7 @@ description: "Integrated audits: the top-down approach, material weaknesses, and
 
 In an ordinary financial statement audit, the auditor considers internal control only to plan the work and never says publicly whether the controls are effective. In an **integrated audit**, the auditor goes further and gives a separate opinion on the effectiveness of the entity's **internal control over financial reporting (ICFR)**. For larger public companies, SOX requires it. This chapter explains when an integrated audit is required, the top-down approach the auditor uses, how deficiencies are classified and communicated, the possible opinions and what the report contains, how the two opinions relate, and the choice between combined and separate reports.
 
-The governing standard for issuers is **PCAOB integrated audit standards** for an audit of internal control over financial reporting that is integrated with an audit of financial statements. A nonissuer can also engage its auditor for an integrated audit under **AICPA auditing standards (GAAS)**, which follow the same model. Banks subject to FDICIA are a common example.
+The governing standard for issuers is **PCAOB integrated audit standards (AS 2201)** for an audit of internal control over financial reporting that is integrated with an audit of financial statements. A nonissuer can also engage its auditor for an integrated audit under **AICPA auditing standards (GAAS)**, which follow the same model. Banks subject to FDICIA are a common example.
 
 ---
 

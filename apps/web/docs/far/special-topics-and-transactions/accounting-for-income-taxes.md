@@ -7,7 +7,7 @@ description: "Deferred taxes: temporary and permanent differences, DTAs and DTLs
 
 <Picture name="tax-return" />
 
-A company keeps two sets of rules in mind when it reports income: generally accepted accounting principles (GAAP) for its financial statements and the Internal Revenue Code (IRC) for its tax return. The two often recognize the same revenue or expense in different years, and sometimes one recognizes an item the other never does. U.S. GAAP income tax accounting rules reconcile them. The result is income tax expense that has two parts: the tax actually owed for the year, and the future tax effects of differences that will reverse later. FAR tests this topic through calculation: current and deferred tax, the journal entry for the provision, valuation allowances, and uncertain tax positions. The chapter closes with the current income tax disclosures.
+A company keeps two sets of rules in mind when it reports income: generally accepted accounting principles (GAAP) for its financial statements and the Internal Revenue Code (IRC) for its tax return. The two often recognize the same revenue or expense in different years, and sometimes one recognizes an item the other never does. U.S. GAAP income tax accounting rules (**ASC 740**) reconcile them. The result is income tax expense that has two parts: the tax actually owed for the year, and the future tax effects of differences that will reverse later. FAR tests this topic through calculation: current and deferred tax, the journal entry for the provision, valuation allowances, and uncertain tax positions. The chapter closes with the current income tax disclosures.
 
 ## Why Book Income and Taxable Income Differ {/* #why-book-income-and-taxable-income-differ */}
 

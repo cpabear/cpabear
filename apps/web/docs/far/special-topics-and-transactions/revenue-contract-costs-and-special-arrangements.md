@@ -5,7 +5,7 @@ description: "Revenue contract costs, principal vs. agent, returns, warranties, 
 
 # Revenue Recognition: Contract Costs and Special Arrangements
 
-The [Revenue Recognition: The Five-Step Model](./revenue-recognition.md) chapter walks through the core five-step framework, long-term contracts, and contract balances. This chapter covers the rest of revenue accounting tested on FAR: capitalizing and impairing contract costs, deciding whether an entity is a principal or an agent, and applying control and allocation rules to special arrangements including repurchase agreements, bill-and-hold sales, consignments, warranties, customer returns, gift cards, licenses of intellectual property, and nonrefundable upfront fees.
+The [Revenue Recognition: The Five-Step Model](./revenue-recognition.md) chapter walks through the core five-step framework under **ASC 606**, long-term contracts, and contract balances. This chapter covers the rest of revenue accounting tested on FAR: capitalizing and impairing contract costs, deciding whether an entity is a principal or an agent, and applying control and allocation rules to special arrangements including repurchase agreements, bill-and-hold sales, consignments, warranties, customer returns, gift cards, licenses of intellectual property, and nonrefundable upfront fees.
 
 ## Costs to Obtain and Fulfill a Contract {/* #costs-to-obtain-and-fulfill-a-contract */}
 

@@ -7,7 +7,7 @@ description: "Comprehensive income: what goes in OCI and AOCI, one or two statem
 
 <Picture name="share-price" />
 
-Net income does not capture every change in a company's equity from nonowner sources. A few kinds of gains and losses, mostly unrealized changes in the value of certain assets and liabilities, are kept out of net income so that it is not whipsawed by remeasurements that may reverse before they are ever realized. Those items are **other comprehensive income (OCI)**, and **comprehensive income** is the total of the two:
+Net income does not capture every change in a company's equity from nonowner sources. Under U.S. GAAP (**ASC 220**), a few kinds of gains and losses, mostly unrealized changes in the value of certain assets and liabilities, are kept out of net income so that it is not whipsawed by remeasurements that may reverse before they are ever realized. Those items are **other comprehensive income (OCI)**, and **comprehensive income** is the total of the two:
 
 $$
 \text{Comprehensive income} = \text{Net income} + \text{Other comprehensive income (OCI)}

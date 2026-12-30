@@ -7,7 +7,7 @@ description: "PP&E: capitalized cost and interest, depreciation methods, depleti
 
 <Picture name="factory" />
 
-Property, plant, and equipment (PP&E) are the **tangible, long-lived assets** a business uses to operate: its land, buildings, machinery, and vehicles. Under U.S. generally accepted accounting principles (GAAP), PP&E is carried at **historical cost** less accumulated depreciation and any impairment losses. The life of an asset gives this chapter its structure: what goes into the cost at acquisition, how that cost is spread over the asset's useful life, when the carrying amount must be written down, and what happens when the asset is held for sale or disposed of. The chapter ends with the rollforward that ties these pieces together, a common simulation format.
+Property, plant, and equipment (PP&E) are the **tangible, long-lived assets** a business uses to operate: its land, buildings, machinery, and vehicles. Under U.S. generally accepted accounting principles (**ASC 360**), PP&E is carried at **historical cost** less accumulated depreciation and any impairment losses. The life of an asset gives this chapter its structure: what goes into the cost at acquisition, how that cost is spread over the asset's useful life, when the carrying amount must be written down, and what happens when the asset is held for sale or disposed of. The chapter ends with the rollforward that ties these pieces together, a common simulation format.
 
 ## What Qualifies as PP&E {/* #what-qualifies-as-ppe */}
 
@@ -705,7 +705,7 @@ The depletion base is \$4,800,000 + \$600,000 + \$400,000 - \$300,000 = \$5,500,
 
 <Picture name="lone-rider" />
 
-An asset's carrying amount should not exceed what the company can recover from it. Under U.S. GAAP, a long-lived asset held for use is tested for impairment whenever events or changes in circumstances (**triggering events**) indicate that its carrying amount may not be recoverable. Examples include a significant drop in the asset's market price, a major adverse change in how it is used, or a history of operating losses tied to it. The test has two steps:
+An asset's carrying amount should not exceed what the company can recover from it. Under U.S. GAAP (**ASC 360**), a long-lived asset held for use is tested for impairment whenever events or changes in circumstances (**triggering events**) indicate that its carrying amount may not be recoverable. Examples include a significant drop in the asset's market price, a major adverse change in how it is used, or a history of operating losses tied to it. The test has two steps:
 
 ```mermaid
 graph TD

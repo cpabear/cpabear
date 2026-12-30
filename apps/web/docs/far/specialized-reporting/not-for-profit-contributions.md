@@ -5,7 +5,7 @@ description: "Not-for-profit contributions for FAR: pledges, conditional grants,
 
 # Not-for-Profit Contributions
 
-The [Not-for-Profit Financial Statements](./not-for-profit-financial-statements.md) chapter covers Blueprint Area I.B: the three required statements, net asset classes, functional expenses, cash flows, and endowments. This chapter covers Blueprint Area III.C: how nongovernmental not-for-profit entities distinguish contributions from exchange transactions and recognize unconditional promises, conditional grants, contributed services, collection items, gifts in kind, fundraising events, and transfers through intermediaries under U.S. GAAP.
+The [Not-for-Profit Financial Statements](./not-for-profit-financial-statements.md) chapter covers Blueprint Area I.B: the three required statements, net asset classes, functional expenses, cash flows, and endowments. This chapter covers Blueprint Area III.C: how nongovernmental not-for-profit entities distinguish contributions from exchange transactions and recognize unconditional promises, conditional grants, contributed services, collection items, gifts in kind, fundraising events, and transfers through intermediaries under U.S. GAAP (**ASC 958**).
 
 ## Revenue Recognition for NFPs {/* #revenue-recognition-for-nfps */}
 

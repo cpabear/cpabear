@@ -536,7 +536,7 @@ Installment and deferred receivables from customers are current assets when thei
 
 ## The Allowance for Credit Losses (CECL) {/* #the-allowance-for-credit-losses-cecl */}
 
-U.S. generally accepted accounting principles (GAAP) use the **current expected credit loss (CECL)** model for trade receivables and most other financial assets measured at amortized cost. Under CECL, an entity records an allowance for the **lifetime expected credit losses** on its receivables, starting the day they are recognized. The estimate draws on historical loss experience, adjusted for current conditions and reasonable and supportable forecasts. The goal is to show the expected loss in the period of the sale, before any specific account goes bad.
+U.S. generally accepted accounting principles (GAAP) use the **current expected credit loss (CECL)** model (**ASC 326**) for trade receivables and most other financial assets measured at amortized cost. Under CECL, an entity records an allowance for the **lifetime expected credit losses** on its receivables, starting the day they are recognized. The estimate draws on historical loss experience, adjusted for current conditions and reasonable and supportable forecasts. The goal is to show the expected loss in the period of the sale, before any specific account goes bad.
 
 <RealExample logos="jpmorgan-chase" title="The first quarter of CECL, and of the pandemic">
 
