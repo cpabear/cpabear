@@ -238,6 +238,7 @@ const config: Config = {
   // sidebar to the current page (see each module)
   clientModules: [
     "./src/clientModules/tableLayout.ts",
+    "./src/clientModules/katexScroll.ts",
     "./src/clientModules/sidebarScroll.ts",
     "./src/clientModules/history.ts",
     "./src/clientModules/siteData.ts",
