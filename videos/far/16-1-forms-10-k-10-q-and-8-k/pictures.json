@@ -1,5 +1,5 @@
 {
   "old-sacks": {"shape": "square", "bears": ["brown"], "shows": "A brown bear in a charcoal apron and a green cap lifts a dusty old gray sack of coffee beans off a wooden pallet that is almost empty: only one low row of the same dusty gray sacks is left on it, with a small cobweb in the corner. No words on the sacks."},
   "thick-thin": {"shape": "square", "shows": "Two green folders full of white pages stand upright side by side on a tile. The left one is as thick as a brick and held shut with a wide gray band. The right one is very thin, with only a few pages in it. No words and no numbers."},
-  "annual-report": {"shape": "square", "bears": ["brown"], "shows": "A brown bear in a light gray sweater stands on a green-over-brown tile beside a tall upright thick green-bound hardcover annual report with white pages and three divider tabs along its edge, resting one paw on top of the book. No words and no numbers."}
+  "form-10k-items": {"shape": "square", "bears": ["brown"], "shows": "A brown bear in a light gray sweater stands on a green-over-brown tile beside a tall upright thick green-bound hardcover annual report with white pages and three divider tabs along its edge, resting one paw on top of the book. No words and no numbers."}
 }

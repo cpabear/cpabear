@@ -148,7 +148,7 @@ list plain
 --- @it
 # In __@ti2* Part II of the 10-K__, know three items
 [left 34]
-image annual-report 1:1 w=440
+image form-10k-items 1:1 w=440
 [right]
 list plain
 - @i7 __@i7b Item 7__ ;; Management's Discussion and Analysis // of Financial Condition and Results of Operations (MD&A)
